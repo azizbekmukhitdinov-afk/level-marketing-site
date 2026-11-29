@@ -11,6 +11,8 @@ rubric: target
 
 Direct’ga yozdiradigan reklama O‘zbekistonda eng ko‘p ishlatiladigan formatlardan biri. Lekin xabarlar kampaniyasini baholash ko‘pincha bitta raqamga tushib qoladi: «bitta yozishma necha pul». Bu raqam arzon bo‘lsa — hamma xursand, qimmat bo‘lsa — kreativ o‘chiriladi. Aslida suhbat narxi faqat zanjirning boshi. Quyida kabinet nimani ko‘rsatishi, nimani ko‘rsatmasligi va har bir e’lonni sotuvgacha qanday kuzatish haqida gaplashamiz.
 
+![Asosiy xato: faqat suhbat narxiga qarash](/img/blog/illus/xabarlar-kampaniyasini-baholash-1.jpg 1200x675)
+
 ## Asosiy xato: faqat suhbat narxiga qarash
 
 Reklama kabineti bosish va yozishmani ko‘radi. Undan keyin nima bo‘lganini — menejer javob berdimi, mijoz narxni so‘radimi, telefon qoldirdimi, pul to‘ladimi — kabinet bilmaydi. Shuning uchun «suhbat narxi» bo‘yicha eng yaxshi e’lon ko‘pincha sotuv bo‘yicha eng yaxshisi bo‘lmaydi.
@@ -54,6 +56,8 @@ Reklamani baholash uchun asosiy raqam — oxirgisi. Qolganlari muammo qayerda ek
 
 «Maqsadli suhbat»ni oldindan aniq ta’riflab qo‘ying, aks holda har menejer o‘zicha belgilaydi. Mebel do‘koni uchun bu, masalan, «mijoz o‘lcham, rang yoki yetkazib berish manzilini aytdi» bo‘lishi mumkin. O‘quv markazi uchun — «bolaning yoshi yoki kurs darajasini aytdi».
 
+![Har bir e’lonni sotuvgacha qanday kuzatish](/img/blog/illus/xabarlar-kampaniyasini-baholash-2.jpg 1200x675)
+
 ## Har bir e’lonni sotuvgacha qanday kuzatish
 
 Zanjirni e’lon bo‘yicha ko‘rish uchun har suhbat qaysi e’londan kelganini bilish kerak. Buning uchun oddiy tartib yetarli:
@@ -94,6 +98,8 @@ Bitta haftalik kichik raqamlar bilan qat’iy xulosa qilish xavfli: 3 va 7 sotuv
 4. **Uch narxni hisoblang.** Suhbat, maqsadli suhbat va sotuv narxi.
 5. **Yo‘qotish qayerda ekanini toping.** 1→2 da katta yo‘qotish — javob tezligi. 2→3 da — e’lon noto‘g‘ri odamlarni chaqiryapti yoki birinchi javob zaif. 3→5 da — narx, taklif yoki sotuv skripti.
 6. **Bitta qaror qabul qiling.** Byudjetni sotuv narxi past e’longa o‘tkazish, zaif e’lonni o‘chirish yoki salomlashuv matnini o‘zgartirish. Bir haftada bitta asosiy o‘zgarish — aks holda nima ishlaganini bilmaysiz.
+
+![5 ta ko‘p uchraydigan xato](/img/blog/illus/xabarlar-kampaniyasini-baholash-3.jpg 1200x675)
 
 ## 5 ta ko‘p uchraydigan xato
 

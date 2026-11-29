@@ -11,6 +11,8 @@ rubric: target
 
 Click-to-Direct ads are one of the most popular formats in Uzbekistan. Yet evaluating a messaging campaign often comes down to a single number: "how much does one conversation cost". Cheap — everyone is happy; expensive — the creative gets switched off. In reality, cost per conversation is only the start of the chain. Below we look at what Ads Manager shows, what it doesn't, and how to track every ad all the way to a sale.
 
+![The main mistake: looking only at cost per conversation](/img/blog/illus/xabarlar-kampaniyasini-baholash-1.jpg 1200x675)
+
 ## The main mistake: looking only at cost per conversation
 
 Ads Manager sees the click and the conversation that started. What happened next — did a manager reply, did the customer ask for the price, leave a phone number, pay — it doesn't know. That's why the best ad by cost per conversation is often not the best ad by sales.
@@ -54,6 +56,8 @@ The number that judges the ad is the last one. The others help you find where th
 
 Define a "qualified conversation" in advance and the same way for everyone, otherwise each manager will mark it differently. For a furniture store it might be "the customer gave a size, colour or delivery address"; for a learning centre, "they gave the child's age or course level".
 
+![How to track each ad to a sale](/img/blog/illus/xabarlar-kampaniyasini-baholash-2.jpg 1200x675)
+
 ## How to track each ad to a sale
 
 To see the chain per ad, you need to know which ad each conversation came from. A simple routine is enough:
@@ -94,6 +98,8 @@ Drawing firm conclusions from small one-week numbers is risky: the difference be
 4. **Calculate the three costs.** Conversation, qualified conversation and sale.
 5. **Find where you lose people.** A big drop from 1→2 means reply speed. 2→3 means the ad attracts the wrong people or the first reply is weak. 3→5 points to price, offer or sales script.
 6. **Make one decision.** Move budget to the ad with the lowest cost per sale, switch off a weak ad, or change the greeting. One main change per week — otherwise you won't know what worked.
+
+![5 common mistakes](/img/blog/illus/xabarlar-kampaniyasini-baholash-3.jpg 1200x675)
 
 ## 5 common mistakes
 
