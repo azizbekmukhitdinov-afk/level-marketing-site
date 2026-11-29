@@ -116,6 +116,6 @@ Forma — tez va arzon arizalar, xabarlar — iliqroq suhbat. To‘g‘ri tanlov
 
 ## Shu mavzuda yana
 
-- [Reklama kabineti bloklandi: nima qilish va qanday oldini olish](/blog/reklama-kabineti-bloklandi/)
+- [Xabarlar kampaniyasini baholash: suhbat narxidan sotuv narxigacha](/blog/xabarlar-kampaniyasini-baholash/)
 - [Direct’ga yo‘naltiruvchi reklama: 7 kunlik oyna va javob rejasi](/blog/directga-reklama-7-kunlik-oyna/)
 - [Instagram'da target reklama qanday sozlanadi: bosqichma-bosqich qo‘llanma](/blog/instagramda-target-reklama-sozlash/)

@@ -116,6 +116,6 @@ rubric: target
 
 ## Ещё по теме
 
-- [Рекламный кабинет заблокирован: что делать и как не допустить](/ru/blog/reklamnyy-kabinet-zablokirovan/)
+- [Оценка рекламы на сообщения: от цены переписки до цены продажи](/ru/blog/otsenka-kampanii-na-soobshcheniya/)
 - [Реклама с переходом в Direct: окно 7 дней и план ответов](/ru/blog/reklama-v-direct-okno-7-dney/)
 - [Как настроить таргет в Instagram: пошаговое руководство](/ru/blog/kak-nastroit-target-v-instagram/)

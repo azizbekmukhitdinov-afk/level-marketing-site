@@ -123,4 +123,4 @@ rubric: target
 
 - [Лид-форма или сообщения в Direct: что приносит больше продаж](/ru/blog/lid-forma-ili-soobshcheniya/)
 - [Ретаргетинг: как вернуть тех, кто не купил](/ru/blog/retargeting-kak-rabotaet/)
-- [Реклама не откручивается: 6 причин, почему бюджет не расходуется](/ru/blog/reklamnyy-byudzhet-ne-raskhoduetsya/)
+- [Оценка рекламы на сообщения: от цены переписки до цены продажи](/ru/blog/otsenka-kampanii-na-soobshcheniya/)

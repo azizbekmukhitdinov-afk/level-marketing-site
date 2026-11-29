@@ -123,4 +123,4 @@ Click-to-Direct ads now give you up to a week of conversation instead of a day, 
 
 - [Lead form or Direct messages: which brings more sales](/en/blog/lead-form-or-messages/)
 - [Retargeting: how to bring back people who didn't buy](/en/blog/how-retargeting-works/)
-- [Meta ads not spending: 6 reasons your budget isn't delivered](/en/blog/ad-budget-not-spending/)
+- [Evaluating messaging ads: from cost per chat to cost per sale](/en/blog/messaging-campaign-evaluation/)

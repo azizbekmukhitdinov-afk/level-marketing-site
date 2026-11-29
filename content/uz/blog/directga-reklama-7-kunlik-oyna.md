@@ -123,4 +123,4 @@ Direct’ga yo‘naltiruvchi reklama endi suhbat uchun bir kun emas, bir haftaga
 
 - [Instant forma yoki Direct'ga xabar: qaysi biri ko‘proq sotuv olib keladi](/blog/instant-forma-yoki-xabarlar/)
 - [Retargeting: sotib olmaganlarni qanday qaytarish mumkin](/blog/retargeting-qanday-ishlaydi/)
-- [Reklama byudjeti sarflanmayapti: 6 sabab va tekshiruv ro‘yxati](/blog/reklama-byudjeti-sarflanmayapti/)
+- [Xabarlar kampaniyasini baholash: suhbat narxidan sotuv narxigacha](/blog/xabarlar-kampaniyasini-baholash/)
