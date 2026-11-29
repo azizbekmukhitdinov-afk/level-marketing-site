@@ -140,4 +140,4 @@ weight: 1
 
 - [Как перевести подписчиков канала в бота: пошаговый план](/ru/blog/podpischiki-kanala-v-bota/)
 - [Как раскрутить Telegram-канал с нуля](/ru/blog/kak-raskrutit-telegram-kanal/)
-- [Опрос в Telegram-канале: 7 идей и как использовать результат](/ru/blog/opros-v-telegram-kanale/)
+- [Статистика Telegram-канала: как читать и собрать отчёт за месяц](/ru/blog/statistika-telegram-kanala/)

@@ -132,4 +132,4 @@ A Telegram channel is your own media outlet. Build the foundation, post useful c
 
 - [Moving Telegram channel subscribers into your bot: step by step](/en/blog/move-channel-subscribers-to-telegram-bot/)
 - [Telegram channel post with a button: bot setup and click counts](/en/blog/telegram-channel-post-with-button/)
-- [Telegram channel polls: 7 ideas and how to use the results](/en/blog/telegram-channel-polls/)
+- [Telegram channel statistics: how to read them and report monthly](/en/blog/telegram-channel-statistics/)

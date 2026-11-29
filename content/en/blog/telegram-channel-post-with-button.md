@@ -140,4 +140,4 @@ A channel post with a button is not complicated: the bot becomes an administrato
 
 - [Moving Telegram channel subscribers into your bot: step by step](/en/blog/move-channel-subscribers-to-telegram-bot/)
 - [How to grow a Telegram channel from zero](/en/blog/grow-a-telegram-channel/)
-- [Telegram channel polls: 7 ideas and how to use the results](/en/blog/telegram-channel-polls/)
+- [Telegram channel statistics: how to read them and report monthly](/en/blog/telegram-channel-statistics/)
