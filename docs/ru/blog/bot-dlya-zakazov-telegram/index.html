@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бот для заказов в Telegram: меню, корзина и карточка заказа — Level Marketing</title>
+<meta name="description" content="Бот для заказов в Telegram для кафе или магазина: обязательные шаги, корзина, зоны доставки, карточка для оператора, где клиенты отваливаются и какие метрики считать.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/bot-dlya-zakazov-telegram/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-buyurtma-boti/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/bot-dlya-zakazov-telegram/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/telegram-order-bot/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/telegram-buyurtma-boti/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Бот для заказов в Telegram: меню, корзина и карточка заказа — Level Marketing">
+<meta property="og:description" content="Бот для заказов в Telegram для кафе или магазина: обязательные шаги, корзина, зоны доставки, карточка для оператора, где клиенты отваливаются и какие метрики считать.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/bot-dlya-zakazov-telegram/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Бот для заказов в Telegram: меню, корзина и карточка заказа", "description": "Бот для заказов в Telegram для кафе или магазина: обязательные шаги, корзина, зоны доставки, карточка для оператора, где клиенты отваливаются и какие метрики считать.", "image": "https://levelm.uz/covers/ru-bot-dlya-zakazov-telegram.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/bot-dlya-zakazov-telegram/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/telegram-buyurtma-boti/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/bot-dlya-zakazov-telegram/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/telegram-order-bot/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/sotuv/">Продажи и аналитика</a></p>
+  <h1>Бот для заказов в Telegram: меню, корзина и карточка заказа</h1>
+  <p class="meta">1 декабря 2026 · 6 мин чтения</p>
+  <img class="cover" src="/covers/ru-bot-dlya-zakazov-telegram.svg" alt="Бот для заказов в Telegram: меню, корзина и карточка заказа" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#когда-бот-для-заказов-нужен-а-когда-нет">Когда бот для заказов нужен, а когда нет</a></li><li><a href="#обязательный-сценарий-9-шагов">Обязательный сценарий: 9 шагов</a></li><li><a href="#меню-и-корзина-6-правил">Меню и корзина: 6 правил</a></li><li><a href="#зоны-доставки">Зоны доставки</a></li><li><a href="#карточка-заказа-для-оператора">Карточка заказа для оператора</a></li><li><a href="#статусы-для-клиента">Статусы для клиента</a></li><li><a href="#где-клиенты-отваливаются">Где клиенты отваливаются</a></li><li><a href="#таблица-метрик">Таблица метрик</a></li><li><a href="#разбор-на-цифрах-бот-кафе">Разбор на цифрах: бот кафе</a></li><li><a href="#типичные-ошибки">Типичные ошибки</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Многие кафе и магазины в Узбекистане принимают заказы в переписке в Telegram: клиент просит фото, уточняет цену, диктует адрес голосовым. При 10 заказах в день это работает, при 60 оператор путается, а ответы задерживаются. Бот для заказов наводит порядок — но только если сценарий построен правильно. Разберём, какие шаги обязательны, что должен видеть оператор и какие показатели отслеживать.</p>
+<h2 id="когда-бот-для-заказов-нужен-а-когда-нет">Когда бот для заказов нужен, а когда нет</h2>
+<p>Бот сам по себе продажи не увеличивает. Он ускоряет типовой заказ и снижает число ошибок. Простые правила для решения:</p>
+<div class="table"><table><thead><tr><th>Ситуация</th><th>Рекомендация</th></tr></thead><tbody><tr><td>20+ заказов в день, стабильное меню</td><td>Бот для заказов окупится</td></tr><tr><td>Каждый заказ индивидуален (торты, мебель, шторы)</td><td>Бот собирает заявку, цену называет менеджер</td></tr><tr><td>100+ позиций, много фото и фильтров</td><td>Рассмотрите Mini App</td></tr><tr><td>5–10 заказов в день</td><td>Хватит переписки и шаблонов ответов</td></tr></tbody></table></div>
+<p>Для индивидуальных заказов подойдёт бот для заявок — о нём статья <a href="/ru/blog/telegram-bot-dlya-zayavok/">о сборе заявок через Telegram-бота</a>. Для большого каталога удобнее может быть <a href="/ru/blog/telegram-mini-app-dlya-biznesa/">Telegram Mini App</a>.</p>
+<h2 id="обязательный-сценарий-9-шагов">Обязательный сценарий: 9 шагов</h2>
+<p>Каждый лишний вопрос снижает конверсию, но без нужных данных оператору придётся звонить клиенту. Баланс такой:</p>
+<div class="table"><table><thead><tr><th>Шаг</th><th>Что спрашивает бот</th><th>Тип кнопки</th></tr></thead><tbody><tr><td>1. Старт</td><td>Язык (узбекский/русский)</td><td>Инлайн-кнопки</td></tr><tr><td>2. Меню</td><td>Категория</td><td>Инлайн-кнопки</td></tr><tr><td>3. Товар</td><td>Фото, цена, состав, «+/−»</td><td>Инлайн-кнопки</td></tr><tr><td>4. Корзина</td><td>Список, итог, «Оформить»</td><td>Инлайн-кнопки</td></tr><tr><td>5. Самовывоз или доставка</td><td>Способ</td><td>Инлайн-кнопки</td></tr><tr><td>6. Адрес</td><td>Геолокация или текст</td><td>Кнопка отправки геолокации</td></tr><tr><td>7. Телефон</td><td>Номер</td><td>Кнопка отправки контакта</td></tr><tr><td>8. Время и оплата</td><td>«Сейчас» или к часу, наличные/карта/онлайн</td><td>Инлайн-кнопки</td></tr><tr><td>9. Подтверждение</td><td>Итоговая сводка и «Подтвердить»</td><td>Инлайн-кнопка</td></tr></tbody></table></div>
+<p>По <a href="https://core.telegram.org/bots/api#keyboardbutton" target="_blank" rel="noopener">Bot API</a> специальные кнопки запроса номера телефона и геолокации работают только в личном чате с ботом. Поэтому заказ оформляется в самом боте, а не в группе. Служебные данные, которые передаёт инлайн-кнопка, ограничены 1–64 байтами — это для разработчика: в кнопку пишут короткий ID товара, а не всю корзину.</p>
+<p>Как создать бота с нуля, смотрите в руководстве <a href="/ru/blog/kak-sozdat-telegram-bota/">как создать Telegram-бота</a>.</p>
+<h2 id="меню-и-корзина-6-правил">Меню и корзина: 6 правил</h2>
+<ul><li><strong>Не больше 8 категорий.</strong> Длинный список на телефоне приходится листать.</li><li><strong>У каждого товара фото и точная цена.</strong> «Цена договорная» в боте для заказов неуместна.</li><li><strong>Корзина всегда на виду.</strong> На каждом экране кнопка «Корзина (3) — 126 000 сум».</li><li><strong>Минимальную сумму заказа сообщайте заранее.</strong> Если клиент узнаёт её на последнем шаге, он уходит.</li><li><strong>Скрывайте позиции, которых нет.</strong> Закончившийся товар в корзине — это звонок оператора клиенту.</li><li><strong>Кнопка «Повторить прошлый заказ».</strong> Самый быстрый путь для постоянных клиентов.</li></ul>
+<h2 id="зоны-доставки">Зоны доставки</h2>
+<p>Если бот определяет зону сам, оператор экономит время, а клиент видит цену заранее. Простой вариант — зоны по расстоянию от кафе:</p>
+<div class="table"><table><thead><tr><th>Зона</th><th>Расстояние</th><th>Доставка</th><th>Минимальный заказ</th><th>Время</th></tr></thead><tbody><tr><td>A</td><td>0–3 км</td><td>бесплатно</td><td>80 000 сум</td><td>30–40 минут</td></tr><tr><td>B</td><td>3–7 км</td><td>15 000 сум</td><td>120 000 сум</td><td>45–60 минут</td></tr><tr><td>C</td><td>7–12 км</td><td>25 000 сум</td><td>180 000 сум</td><td>60–90 минут</td></tr><tr><td>Вне зоны</td><td>12+ км</td><td>—</td><td>—</td><td>предлагается самовывоз</td></tr></tbody></table></div>
+<p>Таблица — условный пример, цифры считайте от своих расходов на курьеров. Если клиент отправил геолокацию, бот считает расстояние и выбирает зону сам. С текстовым адресом зону подтверждает оператор вручную — это источник задержек.</p>
+<h2 id="карточка-заказа-для-оператора">Карточка заказа для оператора</h2>
+<p>Заказ должен приходить в рабочую группу или CRM карточкой единого формата. Оператор должен прочитать её за 5 секунд:</p>
+<p>``<code> #1047 | ДОСТАВКА | Зона B Клиент: Дильшод, +998 90 <strong>* </strong> 12 (3-й заказ) Адрес: геолокация + "Юнусабад 4, дом 12, подъезд 3" Время: сейчас — Лаваш большой x2 — 64 000 — Чай с лимоном x1 — 12 000 Доставка: 15 000 ИТОГО: 91 000 сум | Оплата: наличные Комментарий: без лука Источник: kanal_post_28nov [Принял] [Позвонить] [Отменить] </code>``</p>
+<p>Главное в карточке: номер заказа, какой это по счёту заказ клиента, метка источника (какой пост или реклама привели) и быстрые кнопки. После нажатия «Принял» бот автоматически пишет клиенту, а имя оператора остаётся в карточке. Чтобы потом анализировать заказы, их нужно записывать в CRM — о выборе системы в статье <a href="/ru/blog/kakaya-crm-dlya-malogo-biznesa/">что такое CRM и какая подойдёт малому бизнесу</a>.</p>
+<h2 id="статусы-для-клиента">Статусы для клиента</h2>
+<p>Когда клиент видит в боте, что происходит с заказом, звонков «где мой заказ?» становится меньше. Минимальный набор: «Принят», «Готовится», «Курьер в пути», «Доставлен» и через 1–2 часа после доставки короткий запрос оценки. Это служебные сообщения, а не реклама. Для рекламных рассылок свои правила — о них в статье <a href="/ru/blog/rassylka-v-telegram-bote-pravila/">о рассылке в Telegram-боте</a>.</p>
+<h2 id="где-клиенты-отваливаются">Где клиенты отваливаются</h2>
+<p>На практике больше всего теряется в четырёх местах:</p>
+<ul><li><strong>Старт → меню.</strong> Выбор языка или длинное приветствие. Решение: одно короткое приветствие и сразу меню.</li><li><strong>Корзина → оформление.</strong> Неожиданно всплывает минимальная сумма или цена доставки. Решение: показывать их заранее в меню.</li><li><strong>Адрес.</strong> Клиент не дома или не умеет отправлять геолокацию. Решение: варианты «геолокация» и «текст», запоминать прошлый адрес.</li><li><strong>Телефон.</strong> Клиент не хочет давать номер. Решение: под кнопкой контакта пометка «Только для звонка курьера».</li></ul>
+<h2 id="таблица-метрик">Таблица метрик</h2>
+<p>Поставьте запись событий на каждый шаг (старт, открыл меню, добавил в корзину, начал оформление, заказ, доставлен). Так вы увидите, какой шаг «течёт».</p>
+<div class="table"><table><thead><tr><th>Метрика</th><th>Формула</th><th>Что показывает</th></tr></thead><tbody><tr><td>Переход в меню</td><td>открыли меню / старты</td><td>Качество приветствия</td></tr><tr><td>Конверсия в корзину</td><td>добавили в корзину / открыли меню</td><td>Меню и цены</td></tr><tr><td>Оформление</td><td>заказы / корзины</td><td>Шаги сценария</td></tr><tr><td>Доля доставленных</td><td>доставлено / заказы</td><td>Работа оператора и курьеров</td></tr><tr><td>Средний чек</td><td>выручка / доставлено</td><td>Предложение и допродажи</td></tr><tr><td>CPO</td><td>расход на рекламу / доставлено</td><td>Эффективность рекламы</td></tr><tr><td>Повторные заказы</td><td>доля сделавших 2+ заказа за 30 дней</td><td>Лояльность</td></tr></tbody></table></div>
+<p>Как считать CPO и найти его максимальное значение, подробно в статье <a href="/ru/blog/cpo-stoimost-zakaza/">CPO: стоимость заказа</a>.</p>
+<h2 id="разбор-на-цифрах-бот-кафе">Разбор на цифрах: бот кафе</h2>
+<p>Условный пример. Кафе в Ташкенте получает за месяц 1 800 стартов бота из рекламы и канала. Расход на рекламу — 6 млн сум, средний чек — 145 000 сум.</p>
+<div class="table"><table><thead><tr><th>Шаг</th><th>До</th><th>После правки шага «адрес»</th></tr></thead><tbody><tr><td>Старт</td><td>1 800</td><td>1 800</td></tr><tr><td>Открыли меню (70%)</td><td>1 260</td><td>1 260</td></tr><tr><td>Добавили в корзину (40%)</td><td>504</td><td>504</td></tr><tr><td>Заказ</td><td>277 (55%)</td><td>343 (68%)</td></tr><tr><td>Доставлено (92%)</td><td>255</td><td>316</td></tr><tr><td>Выручка</td><td>36,98 млн сум</td><td>45,82 млн сум</td></tr><tr><td>CPO</td><td>23 529 сум</td><td>18 987 сум</td></tr></tbody></table></div>
+<p>Что изменили: на шаге адреса бот просил только текст, а оператор вручную относил каждый заказ к зоне. Добавили кнопку геолокации, автоматическую зону и запоминание прошлого адреса. Бюджет не менялся, а за месяц появился 61 дополнительный доставленный заказ и 8,8 млн сум выручки сверху.</p>
+<h2 id="типичные-ошибки">Типичные ошибки</h2>
+<ul><li><strong>В боте нет кнопки «связаться с оператором».</strong> Клиент со сложным вопросом уходит.</li><li><strong>В карточке нет источника.</strong> Непонятно, какой пост или реклама принесли заказ.</li><li><strong>Заказы принимаются в нерабочее время, но никто не отвечает.</strong> Бот должен называть часы работы и время открытия.</li><li><strong>Цены и меню обновляются вручную.</strong> Блюдо закончилось в кафе, но висит в боте.</li><li><strong>Причины отмен не записываются.</strong> Без причин статистика бесполезна.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="как-связать-бота-с-каналом">Как связать бота с каналом?</h3>
+<p>Поставьте кнопку «Заказать» в закреплённый пост и в каждый пост с меню. Об этом статья <a href="/ru/blog/post-s-knopkoy-v-telegram-kanale/">о посте с кнопкой в Telegram-канале</a>.</p>
+<h3 id="нужно-ли-сразу-подключать-онлайн-оплату">Нужно ли сразу подключать онлайн-оплату?</h3>
+<p>Не обязательно. Многие кафе начинают с оплаты курьеру наличными или картой. Онлайн-оплата полезна там, где нужна предоплата (крупный заказ, дальняя зона) — подробности в статье <a href="/ru/blog/oplata-v-telegram-bote/">об оплате в Telegram-боте</a>.</p>
+<h3 id="может-ли-один-бот-обслуживать-несколько-филиалов">Может ли один бот обслуживать несколько филиалов?</h3>
+<p>Да. Определяйте ближайший филиал по геолокации и отправляйте заказ в группу этого филиала. Для каждого филиала своя таблица зон.</p>
+<h3 id="за-сколько-нужно-подтверждать-заказ">За сколько нужно подтверждать заказ?</h3>
+<p>Для клиента главное — быстрый ответ. Введите внутреннее правило: например, если «Принял» не нажали за 3 минуты, руководителю уходит уведомление.</p>
+<h2 id="итог">Итог</h2>
+<p>Хороший бот для заказов — это не красивое меню, а короткий сценарий, понятная карточка для оператора и метрики на каждом шаге. Сначала найдите шаг, где теряется больше всего клиентов, потом исправляйте его. На бесплатном аудите Level Marketing мы вместе посмотрим ваш бот и рекламу и найдём, где теряются заказы.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/kak-sozdat-telegram-bota/">Как создать Telegram-бота: от BotFather до первой заявки</a></li><li><a href="/ru/blog/telegram-mini-app-dlya-biznesa/">Telegram Mini App для бизнеса: каталог, запись и оплата</a></li><li><a href="/ru/blog/oplata-v-telegram-bote/">Оплата в Telegram-боте: провайдер, ссылка или Stars</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/oplata-v-telegram-bote/">
+  <span class="thumb"><img src="/covers/ru-oplata-v-telegram-bote.svg" alt="Оплата в Telegram-боте: провайдер, ссылка или Stars" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Продажи и аналитика</b> · 1 декабря 2026 · 7 мин чтения</span>
+  <h3>Оплата в Telegram-боте: провайдер, ссылка или Stars</h3>
+  <p>Как принимать оплату в Telegram-боте: основы Bot Payments API, провайдер или платёжная ссылка, правило Stars для цифровых товаров, чеки и проверка перед запуском.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/marketing-optovoy-pekarni/">
+  <span class="thumb"><img src="/covers/ru-marketing-optovoy-pekarni.svg" alt="Маркетинг оптовой пекарни: магазины, кафе и маршруты доставки" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 30 ноября 2026 · 6 мин чтения</span>
+  <h3>Маркетинг оптовой пекарни: магазины, кафе и маршруты доставки</h3>
+  <p>Маркетинг для пекарни, которая продаёт хлеб и выпечку оптом: как привлечь магазины, кафе и офисы, ежедневные маршруты доставки, правила возврата и KPI.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/marketing-kurerskoy-sluzhby/">
+  <span class="thumb"><img src="/covers/ru-marketing-kurerskoy-sluzhby.svg" alt="Маркетинг курьерской службы: B2B-клиенты, SLA и тарифы" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 29 ноября 2026 · 8 мин чтения</span>
+  <h3>Маркетинг курьерской службы: B2B-клиенты, SLA и тарифы</h3>
+  <p>Маркетинг курьерской службы: кто B2B-клиенты, по каким признакам выбирают, SLA и трекинг, таблица тарифов, каналы, KPI и пример юнит-экономики.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

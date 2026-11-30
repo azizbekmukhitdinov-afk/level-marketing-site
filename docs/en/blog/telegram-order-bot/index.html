@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegram order bot: menu, cart and the operator&#x27;s order card — Level Marketing</title>
+<meta name="description" content="A Telegram order bot for a cafe or shop: the required steps, cart, delivery zones, the operator&#x27;s order card, where customers drop off and which metrics to track.">
+<link rel="canonical" href="https://levelm.uz/en/blog/telegram-order-bot/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-buyurtma-boti/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/bot-dlya-zakazov-telegram/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/telegram-order-bot/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/telegram-buyurtma-boti/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Telegram order bot: menu, cart and the operator&#x27;s order card — Level Marketing">
+<meta property="og:description" content="A Telegram order bot for a cafe or shop: the required steps, cart, delivery zones, the operator&#x27;s order card, where customers drop off and which metrics to track.">
+<meta property="og:url" content="https://levelm.uz/en/blog/telegram-order-bot/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Telegram order bot: menu, cart and the operator's order card", "description": "A Telegram order bot for a cafe or shop: the required steps, cart, delivery zones, the operator's order card, where customers drop off and which metrics to track.", "image": "https://levelm.uz/covers/en-telegram-order-bot.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/telegram-order-bot/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/telegram-buyurtma-boti/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/bot-dlya-zakazov-telegram/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/telegram-order-bot/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/sotuv/">Sales and analytics</a></p>
+  <h1>Telegram order bot: menu, cart and the operator&#x27;s order card</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-telegram-order-bot.svg" alt="Telegram order bot: menu, cart and the operator&#x27;s order card" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#when-you-need-an-order-bot-and-when-you-dont">When you need an order bot and when you don&#x27;t</a></li><li><a href="#the-required-flow-9-steps">The required flow: 9 steps</a></li><li><a href="#menu-and-cart-6-rules">Menu and cart: 6 rules</a></li><li><a href="#delivery-zones">Delivery zones</a></li><li><a href="#the-operators-order-card">The operator&#x27;s order card</a></li><li><a href="#status-updates-for-the-customer">Status updates for the customer</a></li><li><a href="#where-customers-drop-off">Where customers drop off</a></li><li><a href="#metrics-table">Metrics table</a></li><li><a href="#worked-example-a-cafe-bot">Worked example: a cafe bot</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Many cafes and shops in Uzbekistan take orders in a Telegram chat: the customer asks for photos, checks the price, dictates the address in a voice note. At 10 orders a day this works; at 60 the operator gets confused and replies slow down. An order bot brings order to the process — but only if the flow is built properly. Below: which steps are required, what the operator should see and which metrics to track.</p>
+<h2 id="when-you-need-an-order-bot-and-when-you-dont">When you need an order bot and when you don't</h2>
+<p>A bot does not increase sales by itself. It speeds up routine orders and cuts mistakes. Simple decision rules:</p>
+<div class="table"><table><thead><tr><th>Situation</th><th>Recommendation</th></tr></thead><tbody><tr><td>20+ orders a day, stable menu</td><td>An order bot pays off</td></tr><tr><td>Every order is custom (cakes, furniture, curtains)</td><td>The bot collects a request, a manager quotes the price</td></tr><tr><td>100+ items, many photos and filters</td><td>Consider a Mini App</td></tr><tr><td>5–10 orders a day</td><td>Chat and saved replies are enough</td></tr></tbody></table></div>
+<p>For custom orders a lead bot fits better — see <a href="/en/blog/telegram-bot-for-leads/">collecting leads with a Telegram bot</a>. For a large catalog, a <a href="/en/blog/telegram-mini-apps-for-business/">Telegram Mini App</a> may be more convenient.</p>
+<h2 id="the-required-flow-9-steps">The required flow: 9 steps</h2>
+<p>Every extra question lowers conversion, but without the necessary data the operator has to call the customer. The balance looks like this:</p>
+<div class="table"><table><thead><tr><th>Step</th><th>What the bot asks</th><th>Button type</th></tr></thead><tbody><tr><td>1. Start</td><td>Language (Uzbek/Russian)</td><td>Inline buttons</td></tr><tr><td>2. Menu</td><td>Category</td><td>Inline buttons</td></tr><tr><td>3. Item</td><td>Photo, price, ingredients, "+/−"</td><td>Inline buttons</td></tr><tr><td>4. Cart</td><td>List, total, "Check out"</td><td>Inline buttons</td></tr><tr><td>5. Pickup or delivery</td><td>Method</td><td>Inline buttons</td></tr><tr><td>6. Address</td><td>Location or text</td><td>Send-location button</td></tr><tr><td>7. Phone</td><td>Number</td><td>Send-contact button</td></tr><tr><td>8. Time and payment</td><td>"Now" or a set time; cash, card or online</td><td>Inline buttons</td></tr><tr><td>9. Confirmation</td><td>Final summary and "Confirm"</td><td>Inline button</td></tr></tbody></table></div>
+<p>According to the <a href="https://core.telegram.org/bots/api#keyboardbutton" target="_blank" rel="noopener">Bot API</a>, the special buttons that request a phone number or location work only in a private chat with the bot. So checkout happens in the bot itself, not in a group. The hidden data an inline button sends is limited to 1–64 bytes — a note for your developer: put a short item ID in the button, not the whole cart.</p>
+<p>To build a bot from scratch, see <a href="/en/blog/create-a-telegram-bot/">how to create a Telegram bot</a>.</p>
+<h2 id="menu-and-cart-6-rules">Menu and cart: 6 rules</h2>
+<ul><li><strong>No more than 8 categories.</strong> A long list means scrolling on a phone.</li><li><strong>Every item has a photo and an exact price.</strong> "Price on request" does not belong in an order bot.</li><li><strong>The cart is always visible.</strong> Every screen has a "Cart (3) — 126,000 soums" button.</li><li><strong>Show the minimum order amount up front.</strong> If the customer learns it at the last step, they leave.</li><li><strong>Hide items that are out of stock.</strong> A sold-out item in the cart means the operator has to call.</li><li><strong>A "Repeat last order" button.</strong> The fastest path for regulars.</li></ul>
+<h2 id="delivery-zones">Delivery zones</h2>
+<p>If the bot detects the zone itself, the operator saves time and the customer sees the price in advance. A simple option is zones by distance from the cafe:</p>
+<div class="table"><table><thead><tr><th>Zone</th><th>Distance</th><th>Delivery fee</th><th>Minimum order</th><th>Time</th></tr></thead><tbody><tr><td>A</td><td>0–3 km</td><td>free</td><td>80,000 soums</td><td>30–40 min</td></tr><tr><td>B</td><td>3–7 km</td><td>15,000 soums</td><td>120,000 soums</td><td>45–60 min</td></tr><tr><td>C</td><td>7–12 km</td><td>25,000 soums</td><td>180,000 soums</td><td>60–90 min</td></tr><tr><td>Out of zone</td><td>12+ km</td><td>—</td><td>—</td><td>pickup offered</td></tr></tbody></table></div>
+<p>This table is an illustrative example; work out your own numbers from courier costs. When a customer sends a location, the bot calculates the distance and picks the zone. With a text address the operator confirms the zone manually — a source of delays.</p>
+<h2 id="the-operators-order-card">The operator's order card</h2>
+<p>Each order should land in a work group or CRM as a card in one fixed format. The operator should be able to read it in 5 seconds:</p>
+<p>``<code> #1047 | DELIVERY | Zone B Customer: Dilshod, +998 90 <strong>* </strong> 12 (3rd order) Address: location + "Yunusabad 4, bldg 12, entrance 3" Time: now — Large lavash x2 — 64,000 — Lemon tea x1 — 12,000 Delivery: 15,000 TOTAL: 91,000 soums | Payment: cash Note: no onion Source: channel_post_28nov [Accept] [Call] [Cancel] </code>``</p>
+<p>The essentials: order number, which order this is for the customer, a source tag (which post or ad brought it) and quick buttons. When "Accept" is pressed, the bot automatically messages the customer and the operator's name stays on the card. To analyse orders later, log them in a CRM — on choosing one, see <a href="/en/blog/crm-for-small-business/">what a CRM is and which one suits a small business</a>.</p>
+<h2 id="status-updates-for-the-customer">Status updates for the customer</h2>
+<p>When the customer can see progress in the bot, "where is my order?" calls drop. A minimal set: "Accepted", "Being prepared", "Courier on the way", "Delivered", and a short rating request 1–2 hours after delivery. These are service messages, not ads. Promotional broadcasts have their own rules, covered in <a href="/en/blog/telegram-bot-broadcast-rules/">Telegram bot broadcasts</a>.</p>
+<h2 id="where-customers-drop-off">Where customers drop off</h2>
+<p>In practice most losses happen in four places:</p>
+<ul><li><strong>Start → menu.</strong> A language picker or a long greeting. Fix: one short greeting, then the menu straight away.</li><li><strong>Cart → checkout.</strong> The minimum amount or delivery fee appears unexpectedly. Fix: show them in the menu in advance.</li><li><strong>Address.</strong> The customer is away from home or doesn't know how to send a location. Fix: offer location and text options and remember the previous address.</li><li><strong>Phone.</strong> The customer doesn't want to share their number. Fix: a note under the contact button: "Only for the courier's call".</li></ul>
+<h2 id="metrics-table">Metrics table</h2>
+<p>Log an event at every step (start, menu opened, added to cart, checkout started, order, delivered). Then you can see which step leaks.</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Formula</th><th>What it shows</th></tr></thead><tbody><tr><td>Menu rate</td><td>menu opens / starts</td><td>Quality of the greeting</td></tr><tr><td>Cart rate</td><td>added to cart / menu opens</td><td>Menu and prices</td></tr><tr><td>Checkout rate</td><td>orders / carts</td><td>The flow's steps</td></tr><tr><td>Delivered share</td><td>delivered / orders</td><td>Operator and couriers</td></tr><tr><td>Average order value</td><td>revenue / delivered</td><td>Offer and upsells</td></tr><tr><td>CPO</td><td>ad spend / delivered</td><td>Ad efficiency</td></tr><tr><td>Repeat orders</td><td>share with 2+ orders in 30 days</td><td>Loyalty</td></tr></tbody></table></div>
+<p>How to calculate CPO and find its maximum is explained in <a href="/en/blog/cpo-cost-per-order/">CPO: cost per order</a>.</p>
+<h2 id="worked-example-a-cafe-bot">Worked example: a cafe bot</h2>
+<p>Illustrative example. A cafe in Tashkent gets 1,800 bot starts a month from ads and its channel. Ad spend is 6 million soums, the average order is 145,000 soums.</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Before</th><th>After fixing the address step</th></tr></thead><tbody><tr><td>Start</td><td>1,800</td><td>1,800</td></tr><tr><td>Menu opened (70%)</td><td>1,260</td><td>1,260</td></tr><tr><td>Added to cart (40%)</td><td>504</td><td>504</td></tr><tr><td>Order</td><td>277 (55%)</td><td>343 (68%)</td></tr><tr><td>Delivered (92%)</td><td>255</td><td>316</td></tr><tr><td>Revenue</td><td>36.98m soums</td><td>45.82m soums</td></tr><tr><td>CPO</td><td>23,529 soums</td><td>18,987 soums</td></tr></tbody></table></div>
+<p>What changed: the address step accepted text only, and the operator assigned each order to a zone by hand. A location button, automatic zone detection and a remembered previous address were added. The budget stayed the same, yet the month brought 61 more delivered orders and 8.8 million soums of extra revenue.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>No "contact an operator" button.</strong> A customer with a tricky question leaves.</li><li><strong>No source on the card.</strong> You can't tell which post or ad brought the order.</li><li><strong>Orders accepted after hours with nobody answering.</strong> The bot should state opening hours and when you open next.</li><li><strong>Prices and menu updated by hand.</strong> A dish runs out in the cafe but stays in the bot.</li><li><strong>Cancellation reasons not recorded.</strong> Without reasons the statistics are useless.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-do-i-connect-the-bot-to-my-channel">How do I connect the bot to my channel?</h3>
+<p>Add an "Order" button to the pinned post and to every menu post. We covered this in <a href="/en/blog/telegram-channel-post-with-button/">Telegram channel post with a button</a>.</p>
+<h3 id="should-i-connect-online-payment-right-away">Should I connect online payment right away?</h3>
+<p>Not necessarily. Many cafes start with cash or card payment to the courier. Online payment helps where prepayment is needed (large orders, distant zones) — details in <a href="/en/blog/telegram-bot-payments/">Telegram bot payments</a>.</p>
+<h3 id="can-one-bot-serve-several-branches">Can one bot serve several branches?</h3>
+<p>Yes. Detect the nearest branch from the location and send the order to that branch's group. Each branch gets its own zone table.</p>
+<h3 id="how-fast-should-an-order-be-confirmed">How fast should an order be confirmed?</h3>
+<p>For the customer, speed matters most. Set an internal rule: for example, if "Accept" isn't pressed within 3 minutes, the manager gets an alert.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A good order bot is not a pretty menu; it is a short flow, a clear card for the operator and a metric at every step. Find the step where you lose the most customers first, then fix it. At a free Level Marketing audit we will review your bot and ads together and find where orders are getting lost.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/create-a-telegram-bot/">How to create a Telegram bot: from BotFather to your first lead</a></li><li><a href="/en/blog/telegram-mini-apps-for-business/">Telegram Mini Apps for business: catalogs, booking, payments</a></li><li><a href="/en/blog/telegram-bot-payments/">Telegram bot payments: provider, payment link or Stars</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/telegram-bot-payments/">
+  <span class="thumb"><img src="/covers/en-telegram-bot-payments.svg" alt="Telegram bot payments: provider, payment link or Stars" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Telegram bot payments: provider, payment link or Stars</h3>
+  <p>How to accept payments in a Telegram bot: Bot Payments API basics, provider vs payment link, the Stars rule for digital goods, receipts and what to check before launch.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/wholesale-bakery-marketing/">
+  <span class="thumb"><img src="/covers/en-wholesale-bakery-marketing.svg" alt="Wholesale bakery marketing: shops, cafes and delivery routes" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · November 30, 2026 · 7 min read</span>
+  <h3>Wholesale bakery marketing: shops, cafes and delivery routes</h3>
+  <p>Marketing for a bakery that sells bread and pastries wholesale: winning shops, cafes and offices, daily delivery routes, a returns policy and the KPIs to track.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/courier-service-marketing/">
+  <span class="thumb"><img src="/covers/en-courier-service-marketing.svg" alt="Courier service marketing: B2B clients, SLAs and a price table" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · November 29, 2026 · 10 min read</span>
+  <h3>Courier service marketing: B2B clients, SLAs and a price table</h3>
+  <p>Courier service marketing in Uzbekistan: who the B2B clients are, how they choose, SLAs and tracking, a price table, channels, KPIs and a unit-economics example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
