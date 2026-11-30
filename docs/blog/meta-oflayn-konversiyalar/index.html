@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta oflayn konversiyalar: CRM sotuvlarini reklamaga qaytarish — Level Marketing</title>
+<meta name="description" content="CRM’dagi sotuvlarni Meta’ga qanday yuborish: nima uchun kerak, Conversions API orqali ulanishning 4 yo‘li, ma’lumot moslash sifati va tez-tez uchraydigan xatolar.">
+<link rel="canonical" href="https://levelm.uz/blog/meta-oflayn-konversiyalar/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-oflayn-konversiyalar/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/oflayn-konversii-meta/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-offline-conversions/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/meta-oflayn-konversiyalar/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Meta oflayn konversiyalar: CRM sotuvlarini reklamaga qaytarish — Level Marketing">
+<meta property="og:description" content="CRM’dagi sotuvlarni Meta’ga qanday yuborish: nima uchun kerak, Conversions API orqali ulanishning 4 yo‘li, ma’lumot moslash sifati va tez-tez uchraydigan xatolar.">
+<meta property="og:url" content="https://levelm.uz/blog/meta-oflayn-konversiyalar/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Meta oflayn konversiyalar: CRM sotuvlarini reklamaga qaytarish", "description": "CRM’dagi sotuvlarni Meta’ga qanday yuborish: nima uchun kerak, Conversions API orqali ulanishning 4 yo‘li, ma’lumot moslash sifati va tez-tez uchraydigan xatolar.", "image": "https://levelm.uz/covers/uz-meta-oflayn-konversiyalar.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/meta-oflayn-konversiyalar/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/meta-oflayn-konversiyalar/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/oflayn-konversii-meta/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/meta-offline-conversions/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/target/">Target reklama</a></p>
+  <h1>Meta oflayn konversiyalar: CRM sotuvlarini reklamaga qaytarish</h1>
+  <p class="meta">1 dekabr 2026 · 6 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-meta-oflayn-konversiyalar.svg" alt="Meta oflayn konversiyalar: CRM sotuvlarini reklamaga qaytarish" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#muammo-meta-sotuvni-kormaydi">Muammo: Meta sotuvni ko‘rmaydi</a></li><li><a href="#hozirgi-holat-hammasi-conversions-api-orqali">Hozirgi holat: hammasi Conversions API orqali</a></li><li><a href="#ulashning-4-yoli">Ulashning 4 yo‘li</a></li><li><a href="#moslash-sifati-meta-mijozni-taniydimi">Moslash sifati: Meta mijozni taniydimi</a></li><li><a href="#shartli-misol-oquv-markazi">Shartli misol: o‘quv markazi</a></li><li><a href="#ishga-tushirishdan-oldin-tekshiruv-royxati">Ishga tushirishdan oldin tekshiruv ro‘yxati</a></li><li><a href="#tez-tez-uchraydigan-xatolar">Tez-tez uchraydigan xatolar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Ko‘p biznesda reklama ariza olib keladi, sotuv esa keyin — telefonda, ofisda yoki do‘konda bo‘ladi. Meta faqat arizani ko‘radi va shuning uchun eng arzon arizani olib keladigan odamlarni qidiradi, ular sotib oladimi-yo‘qmi — bilmaydi. Oflayn konversiyalar bu bo‘shliqni yopadi: CRM’dagi sotuvlar Meta’ga qaytariladi va algoritm «ariza qoldiradiganlar»ni emas, «sotib oladiganlar»ni qidirishni o‘rganadi. Quyida nima uchun bu kerak, qanday ulash mumkin va ma’lumot sifatini qanday tekshirishni ko‘rib chiqamiz.</p>
+<h2 id="muammo-meta-sotuvni-kormaydi">Muammo: Meta sotuvni ko‘rmaydi</h2>
+<p>Tasavvur qiling: ikki ad set bor. Birinchisi arizani 15 000 so‘mdan, ikkinchisi 25 000 so‘mdan olib keladi. Kabinetga qaraganda birinchisi yaxshiroq. Lekin CRM’da birinchi ad setdan kelgan arizalarning 3 foizi sotuvga aylangan, ikkinchisidan esa 12 foizi. Haqiqatda ikkinchisi ancha foydali, Meta esa byudjetni birinchisiga suradi.</p>
+<p>Bu <a href="/blog/arzon-lid-tuzogi/">arzon lid tuzog‘i</a> deb ataladigan holat. Uning sababi oddiy: algoritm faqat o‘zi ko‘rgan natijani optimallashtiradi. Agar unga «bu odam sotib oldi» degan signal bermasangiz, u buni bilmaydi.</p>
+<p>Oflayn konversiyalar uchta narsani beradi:</p>
+<ul><li><strong>Optimizatsiya.</strong> Algoritm sotib oladigan odamlarga o‘xshaganlarni qidiradi.</li><li><strong>Hisobot.</strong> Kabinetda qaysi kampaniya va kreativ haqiqiy sotuv olib kelgani ko‘rinadi.</li><li><strong>Auditoriyalar.</strong> Xaridorlarni retargetingdan istisno qilish va ularga o‘xshash auditoriya yaratish osonlashadi.</li></ul>
+<h2 id="hozirgi-holat-hammasi-conversions-api-orqali">Hozirgi holat: hammasi Conversions API orqali</h2>
+<p>Ilgari Meta’da alohida «oflayn hodisalar to‘plami» va Offline Conversions API bor edi. Meta ularni Conversions API bilan almashtirdi: endi oflayn hodisalar ham <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api/offline-events" target="_blank" rel="noopener">Conversions API orqali datasetga yuboriladi</a>. Agar biror qo‘llanmada «offline event set yarating» deyilgan bo‘lsa — u eskirgan.</p>
+<p>Ikki asosiy ssenariy bor:</p>
+<div class="table"><table><thead><tr><th>Ssenariy</th><th>Qachon mos</th><th>Asosiy identifikator</th></tr></thead><tbody><tr><td>Lid-formalar uchun CRM integratsiyasi (Conversion Leads)</td><td>Arizalar Meta lid-formasidan keladi, sotuv CRM’da</td><td>Meta lead ID</td></tr><tr><td>Oflayn hodisalar (do‘kon, ofis, telefon orqali sotuv)</td><td>Arizalar sayt, Direct, qo‘ng‘iroq orqali; sotuv oflayn</td><td>Telefon, email, ism, shahar</td></tr></tbody></table></div>
+<h3 id="lid-formalar-uchun-crm-integratsiyasi">Lid-formalar uchun CRM integratsiyasi</h3>
+<p>Agar arizalar Meta lid-formasidan kelsa, bu eng aniq yo‘l. Meta hujjatiga ko‘ra <a href="https://developers.facebook.com/docs/marketing-api/conversions-api/conversion-leads-integration" target="_blank" rel="noopener">CRM integratsiyasi uchun</a> CRM’da 15–17 xonali Meta lead ID saqlanishi kerak, ma’lumot kamida kuniga bir marta yuklanishi kerak. «Conversion Leads» optimizatsiyasi uchun esa qo‘shimcha shartlar bor: oyiga kamida 200 ta lid, optimallashtiriladigan bosqich liddan keyin 28 kun ichida sodir bo‘lishi va bu bosqichga o‘tish darajasi 1–40 foiz oralig‘ida bo‘lishi. Bu optimizatsiya faqat lid-formalar bilan ishlaydi.</p>
+<p>Lead ID CRM’ga tushishi uchun lid-forma to‘g‘ri ulanishi kerak — bu haqda <a href="/blog/lid-formani-crmga-ulash/">lid formani CRM’ga ulash</a> maqolasida yozganmiz.</p>
+<h3 id="oflayn-hodisalar">Oflayn hodisalar</h3>
+<p>Agar ariza sayt yoki qo‘ng‘iroq orqali kelsa va sotuv ofisda bo‘lsa, CRM’dan «Purchase» hodisasi mijozning kontakt ma’lumotlari bilan yuboriladi. Do‘kon va oflayn hodisalar uchun Meta <code>action_source</code> qiymatini <code>physical_store</code> qilib yuborishni talab qiladi va ma’lumotni real vaqtda yoki har kuni yuklashni tavsiya qiladi. Eski hodisalarni yuborish cheklangan, shuning uchun bir oyda bir marta «yig‘ib» yuklash yaramaydi.</p>
+<h2 id="ulashning-4-yoli">Ulashning 4 yo‘li</h2>
+<div class="table"><table><thead><tr><th>Yo‘l</th><th>Kimga mos</th><th>Afzallik</th><th>Kamchilik</th></tr></thead><tbody><tr><td>CRM’ning tayyor Meta integratsiyasi</td><td>CRM’da shunday modul bo‘lsa</td><td>Tez, dasturchisiz</td><td>Hamma CRM’da yo‘q, bosqichlarni sozlash cheklangan</td></tr><tr><td>Events Manager’dagi hamkor integratsiyasi</td><td>Mashhur CRM’lar</td><td>Interfeysdan sozlanadi</td><td>Ro‘yxat cheklangan</td></tr><tr><td>Make, Zapier kabi vositachi xizmatlar</td><td>O‘z CRM’i yoki Google Sheets</td><td>Kod deyarli yo‘q</td><td>Oylik to‘lov, xatolarni kuzatish kerak</td></tr><tr><td>To‘g‘ridan-to‘g‘ri Conversions API</td><td>O‘z CRM’i, dasturchi bor</td><td>To‘liq nazorat, arzon</td><td>Dasturchi vaqti, xeshlashni to‘g‘ri qilish kerak</td></tr></tbody></table></div>
+<p>Qaysi yo‘lni tanlasangiz ham, savol bir xil: CRM’dagi qaysi bosqich Meta’ga qaysi hodisa sifatida ketadi. Oddiy sxema: «sifatli lid» (menejer tasdiqlagan), «uchrashuv bo‘ldi», «to‘lov». Bosqichlar ta’rifi hamma uchun bir xil bo‘lishi kerak — aks holda Meta tartibsiz signal oladi. Saralash mezonlari haqida — <a href="/blog/sifatli-lid/">sifatli lid</a> maqolasida.</p>
+<h2 id="moslash-sifati-meta-mijozni-taniydimi">Moslash sifati: Meta mijozni taniydimi</h2>
+<p>Meta CRM’dagi sotuvni reklama ko‘rgan odamga bog‘lashi kerak. Buning uchun siz yuborgan ma’lumotlar (telefon, email, ism, lead ID) Meta foydalanuvchisi bilan solishtiriladi. Events Manager’da buning ko‘rsatkichi bor — hodisalar moslash sifati (Event Match Quality), 10 ballik shkala.</p>
+<p>Moslashni oshiradigan qoidalar:</p>
+<ul><li><strong>Telefon to‘liq formatda.</strong> Davlat kodi bilan, faqat raqamlar: 998901234567. «90 123-45-67» yoki «+998 (90)…» ko‘rinishida emas.</li><li><strong>Email kichik harflarda, bo‘sh joysiz.</strong></li><li><strong>Shaxsiy ma’lumot xeshlanadi.</strong> Telefon va email SHA-256 bilan xeshlanib yuboriladi, lead ID esa xeshlanmaydi.</li><li><strong>Bir nechta identifikator.</strong> Faqat telefon emas: ism, shahar, mamlakat, agar bo‘lsa — email va lead ID.</li><li><strong>Takrorlanishni oldini olish.</strong> Har bir sotuvga yagona buyurtma raqami bering. <a href="/blog/crmda-dubllar/">CRM’dagi dubllar</a> bitta sotuvni ikki marta yuborib, hisobotni buzadi.</li></ul>
+<p>Mijozlar ma’lumotlari bilan ishlashda qonun talablarini ham unutmang: kim ma’lumotga kira olishi, qanday saqlanishi va rozilik — <a href="/blog/mijozlar-bazasi-shaxsiy-malumotlar/">mijozlar bazasi va shaxsga doir ma’lumotlar</a> maqolasiga qarang.</p>
+<h2 id="shartli-misol-oquv-markazi">Shartli misol: o‘quv markazi</h2>
+<p>Shartli misol. O‘quv markazi Meta lid-formalaridan oyiga 600 ta ariza oladi, reklama byudjeti 18 mln so‘m.</p>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich</th><th>Ulashdan oldin</th><th>Ulashdan keyin (2–3 oy)</th></tr></thead><tbody><tr><td>Arizalar</td><td>600</td><td>480</td></tr><tr><td>Ariza narxi</td><td>30 000 so‘m</td><td>37 500 so‘m</td></tr><tr><td>Sifatli lidlar (menejer tasdiqlagan)</td><td>180 (30%)</td><td>216 (45%)</td></tr><tr><td>Kursga yozilganlar</td><td>54</td><td>72</td></tr><tr><td>Bitta o‘quvchi narxi</td><td>333 000 so‘m</td><td>250 000 so‘m</td></tr></tbody></table></div>
+<p>Bu misolda ariza qimmatlashdi va soni kamaydi — kabinetga qaragan odam «yomonlashdi» deyishi mumkin. Lekin bitta o‘quvchi narxi taxminan 25 foizga tushdi. Qaror qoidasi: CRM ulanganidan keyin kampaniyalarni ariza narxi bilan emas, sifatli lid va sotuv narxi bilan baholang. Shartlarni ham tekshiring: 600 ta lid, sifatli lidga o‘tish 30 foiz — bu Conversion Leads talablariga mos keladi.</p>
+<h2 id="ishga-tushirishdan-oldin-tekshiruv-royxati">Ishga tushirishdan oldin tekshiruv ro‘yxati</h2>
+<ul><li>CRM’da har bir arizada manba belgilanadi: lid-forma, sayt, Direct yoki qo‘ng‘iroq.</li><li>Lid-formadan kelgan arizalarda lead ID saqlanadi.</li><li>Bosqichlar ro‘yxati yozilgan va menejerlar bir xil tushunadi.</li><li>Telefon raqamlari bitta formatga keltirilgan.</li><li>Har bir sotuvning yagona raqami bor.</li><li>Events Manager’da sinov hodisasi yuborilib, qabul qilingani ko‘rilgan.</li><li>Birinchi haftadan keyin moslash sifati va qabul qilingan hodisalar soni CRM bilan solishtiriladi.</li></ul>
+<h2 id="tez-tez-uchraydigan-xatolar">Tez-tez uchraydigan xatolar</h2>
+<ul><li><strong>Oyiga bir marta yuklash.</strong> Signal kechikadi, eski hodisalar qabul qilinmasligi mumkin. Kamida har kuni.</li><li><strong>Bosqichlar menejerga qarab o‘zgaradi.</strong> Biri «qiziqdi»ni sifatli lid deb belgilaydi, boshqasi faqat to‘lovni. Avval bosqichlar ta’rifini yozib qo‘ying.</li><li><strong>Telefon raqami har xil formatda.</strong> Moslash sifati past bo‘ladi va sotuvlarning katta qismi «yo‘qoladi».</li><li><strong>Faqat to‘lov yuboriladi.</strong> Sotuv kam bo‘lsa, algoritmga signal yetmaydi. Oraliq bosqichni ham yuboring.</li><li><strong>Kabinet va CRM raqamlarini taqqoslamaslik.</strong> Ulanishdan keyin ham farq bo‘ladi — sabablari <a href="/blog/kabinet-va-crm-lidlar/">kabinetdagi lidlar va CRM</a> maqolasida. Hisobotdagi sotuvlar qaysi kunga yozilishi esa <a href="/blog/meta-atributsiya-oynasi/">atributsiya oynasi</a>ga bog‘liq.</li></ul>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="sayt-orqali-sotuv-bolsa-oflayn-konversiya-kerakmi">Sayt orqali sotuv bo‘lsa, oflayn konversiya kerakmi?</h3>
+<p>Agar to‘lov saytda bo‘lsa va Pixel bilan Conversions API Purchase hodisasini yuborayotgan bo‘lsa — alohida oflayn integratsiya shart emas. U sotuv saytdan tashqarida — telefon, ofis, do‘konda — yakunlanganda kerak.</p>
+<h3 id="oyiga-200-dan-kam-lid-bolsa-manosi-bormi">Oyiga 200 dan kam lid bo‘lsa, ma’nosi bormi?</h3>
+<p>Ha. Conversion Leads optimizatsiyasi ishlamasa ham, sotuvlar hisobotda ko‘rinadi va siz kampaniyalarni sotuv bo‘yicha solishtira olasiz. Xaridorlarni retargetingdan istisno qilish ham osonlashadi.</p>
+<h3 id="direct-va-telegramdan-kelgan-sotuvlarni-yuborsa-boladimi">Direct va Telegram’dan kelgan sotuvlarni yuborsa bo‘ladimi?</h3>
+<p>Agar CRM’da mijozning telefoni bo‘lsa — oflayn hodisa sifatida yuborish mumkin. Lekin moslash faqat telefon bo‘yicha bo‘lgani uchun natija lid-formadagi lead ID’ga qaraganda kamroq aniq bo‘ladi.</p>
+<h3 id="ulash-qancha-vaqt-oladi">Ulash qancha vaqt oladi?</h3>
+<p>Tayyor integratsiyada bir necha soat, vositachi xizmat orqali bir-ikki kun, o‘z API ulanishida — dasturchi bandligiga qarab. Asosiy vaqt CRM’dagi bosqichlarni tartibga keltirishga ketadi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Meta faqat ko‘rgan narsasini optimallashtiradi. Sotuvlarni CRM’dan qaytarib yubormasangiz, u arzon arizalar qidirishda davom etadi. Bosqichlarni aniqlang, telefon formatini tartibga keltiring, ma’lumotni har kuni yuboring va kampaniyalarni sotuv narxi bilan baholang. Kabinetingiz va CRM’ingiz qanchalik bog‘langanini tekshirmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yoziling.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/meta-pixel-conversions-api/">Meta Pixel va Conversions API: 2026 uchun o‘rnatish qo‘llanmasi</a></li><li><a href="/blog/kabinet-va-crm-lidlar/">Kabinetdagi lidlar va CRM mos kelmasa: 7 sabab va tekshiruv</a></li><li><a href="/blog/arzon-lid-tuzogi/">Arzon lid tuzog‘i: arizalar ko‘p va arzon, tushum esa o‘smaydi</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/whatsapp-ga-reklama/">
+  <span class="thumb"><img src="/covers/uz-whatsapp-ga-reklama.svg" alt="WhatsApp’ga reklama: raqamni ulash, salomlashuv va sozlash" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>WhatsApp’ga reklama: raqamni ulash, salomlashuv va sozlash</h3>
+  <p>Click-to-WhatsApp reklama qanday sozlanadi: raqamni sahifaga ulash, salomlashuv va tayyor xabar, hisob-kitob misoli hamda WhatsApp qachon Direct’dan foydaliroq.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/sayt-tashrifchilari-auditoriyasi/">
+  <span class="thumb"><img src="/covers/uz-sayt-tashrifchilari-auditoriyasi.svg" alt="Sayt tashrifchilari auditoriyasi: sahifa, hodisa va vaqt" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Sayt tashrifchilari auditoriyasi: sahifa, hodisa va vaqt</h3>
+  <p>Meta’da sayt tashrifchilari auditoriyasini sahifa, hodisa va saytda o‘tkazilgan vaqt bo‘yicha qurish, 180 kunlik muddat, xizmat va do‘kon uchun tayyor segmentlar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/retargeting-oynalari/">
+  <span class="thumb"><img src="/covers/uz-retargeting-oynalari.svg" alt="Retargeting oynalari: 1, 7, 30 yoki 180 kun — qaysi biri" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Retargeting oynalari: 1, 7, 30 yoki 180 kun — qaysi biri</h3>
+  <p>Retargeting auditoriyasi necha kunlik bo‘lishi kerak: nisha va xarid sikli bo‘yicha oynalar, har bir qatlamga alohida taklif va auditoriya hajmi hisobi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meta audience overlap: when it hurts and how to fix ad sets — Level Marketing</title>
+<meta name="description" content="How to check audience overlap in Meta Ads Manager, when overlapping ad sets waste budget, and simple rules for merging or separating them.">
+<link rel="canonical" href="https://levelm.uz/en/blog/meta-audience-overlap/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/auditoriyalar-kesishuvi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/peresechenie-auditoriy/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-audience-overlap/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/auditoriyalar-kesishuvi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Meta audience overlap: when it hurts and how to fix ad sets — Level Marketing">
+<meta property="og:description" content="How to check audience overlap in Meta Ads Manager, when overlapping ad sets waste budget, and simple rules for merging or separating them.">
+<meta property="og:url" content="https://levelm.uz/en/blog/meta-audience-overlap/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Meta audience overlap: when it hurts and how to fix ad sets", "description": "How to check audience overlap in Meta Ads Manager, when overlapping ad sets waste budget, and simple rules for merging or separating them.", "image": "https://levelm.uz/covers/en-meta-audience-overlap.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/meta-audience-overlap/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/auditoriyalar-kesishuvi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/peresechenie-auditoriy/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/meta-audience-overlap/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>Meta audience overlap: when it hurts and how to fix ad sets</h1>
+  <p class="meta">December 1, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-meta-audience-overlap.svg" alt="Meta audience overlap: when it hurts and how to fix ad sets" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-overlap-is-and-why-meta-cares">What overlap is and why Meta cares</a></li><li><a href="#how-to-check-overlap-in-ads-manager">How to check overlap in Ads Manager</a></li><li><a href="#when-overlap-hurts-and-when-it-doesnt">When overlap hurts and when it doesn&#x27;t</a></li><li><a href="#worked-example-three-ad-sets-for-a-beauty-salon">Worked example: three ad sets for a beauty salon</a></li><li><a href="#how-to-merge-ad-sets-correctly">How to merge ad sets correctly</a></li><li><a href="#how-to-separate-ad-sets-that-must-stay-separate">How to separate ad sets that must stay separate</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>A typical small account in Tashkent has four or five ad sets that look different in Ads Manager: "beauty interests", "cosmetics interests", "lookalike of buyers", "women 25–45 broad". In reality, most of them are trying to reach the same people. That's audience overlap. Sometimes it's harmless, sometimes it quietly splits your budget and data. This article shows how to measure overlap, how to tell when it hurts, and what to do with overlapping ad sets.</p>
+<h2 id="what-overlap-is-and-why-meta-cares">What overlap is and why Meta cares</h2>
+<p>Each ad set has an audience. If two ad sets have many of the same people, their audiences overlap. Overlap by itself doesn't mean you pay twice for one impression. Meta's help centre explains that when several ad sets from the same advertiser would enter the same auction, the system enters the one with the best performance history and keeps the others from competing (<a href="https://en-gb.facebook.com/business/help/1679591828938781" target="_blank" rel="noopener">Meta Business Help</a>).</p>
+<p>So you don't bid against yourself in the literal sense. The real costs are different:</p>
+<ul><li><strong>Some ad sets barely deliver.</strong> The ad set that "loses" inside your account gets fewer impressions, shows "Learning limited" and never collects enough data.</li><li><strong>Data is split.</strong> Instead of one ad set with 50 conversions a week, you get three with 15–20 each. None of them exits learning, as explained in <a href="/en/blog/meta-learning-limited/">Learning limited in Meta ads: why results are unstable</a>.</li><li><strong>False conclusions.</strong> You think "interests" lost to "lookalike", but in fact they were simply sharing the same people and the system picked one.</li></ul>
+<p>There is also an auction overlap diagnostic in the inspect tool for ad sets that lose delivery to other ad sets in the same account (<a href="https://en-gb.facebook.com/business/help/537699989762051" target="_blank" rel="noopener">Meta Business Help</a>). If you see it on an important ad set, that's a direct signal.</p>
+<h2 id="how-to-check-overlap-in-ads-manager">How to check overlap in Ads Manager</h2>
+<p>The tool lives in the Audiences section of Ads Manager. Steps, according to Meta's help page:</p>
+<ol><li>Open Audiences and tick up to five audiences you want to compare.</li><li>Open the Actions menu and choose "Show audience overlap".</li><li>The first audience you ticked becomes the "Selected audience", the others are "Comparison audiences".</li></ol>
+<p>Two details matter. First, the tool gives useful data only for audiences of at least 10,000 people, so small retargeting lists won't show anything. Second, the percentage is calculated relative to the selected audience. If audience A has 1 million people, B has 10 million and they share 800,000, the overlap is 80% for A and 8% for B. Always look at the percentage from the side of the smaller audience; that's the one that suffers.</p>
+<p>A practical limitation: the tool compares saved and custom audiences, not live ad set settings. If your ad sets use detailed targeting typed directly into the ad set, save those settings as audiences first and then compare them.</p>
+<h2 id="when-overlap-hurts-and-when-it-doesnt">When overlap hurts and when it doesn't</h2>
+<p>The same 40% overlap can be a problem in one account and irrelevant in another. Below is the decision table we use in practice. The thresholds are rules of thumb from our work, not Meta's official numbers.</p>
+<div class="table"><table><thead><tr><th>Situation</th><th>Overlap from the smaller side</th><th>What to do</th></tr></thead><tbody><tr><td>Two prospecting ad sets, same offer, same creative</td><td>Above 30%</td><td>Merge into one ad set</td></tr><tr><td>Prospecting and retargeting</td><td>Any</td><td>Exclude the warm audience from prospecting</td></tr><tr><td>Ad sets in different cities or regions</td><td>Near 0%</td><td>Nothing, they're already separate</td></tr><tr><td>Small budget, each ad set under 50 events a week</td><td>Above 20%</td><td>Merge, even if they look different</td></tr><tr><td>Separate offers for different segments (e.g. kids vs adults)</td><td>Any</td><td>Keep, but separate by creative and exclusions</td></tr><tr><td>A controlled test in Meta's A/B test tool</td><td>Not relevant</td><td>Meta splits the audience itself</td></tr></tbody></table></div>
+<p>Notice that the table depends more on budget than on percentages. With $200 a day, three overlapping ad sets can each collect enough events. With $30 a day, even 20% overlap is a luxury.</p>
+<h2 id="worked-example-three-ad-sets-for-a-beauty-salon">Worked example: three ad sets for a beauty salon</h2>
+<p>Illustrative example. A beauty salon in Tashkent runs three ad sets, $15 a day each, optimised for leads from an instant form:</p>
+<div class="table"><table><thead><tr><th>Ad set</th><th>Audience</th><th>Leads per week</th><th>CPL</th></tr></thead><tbody><tr><td>Beauty interests</td><td>Women 22–45, beauty and cosmetics</td><td>16</td><td>$6.60</td></tr><tr><td>Fitness interests</td><td>Women 22–45, fitness and wellness</td><td>14</td><td>$7.50</td></tr><tr><td>Lookalike 1%</td><td>Lookalike of past clients</td><td>19</td><td>$5.50</td></tr></tbody></table></div>
+<p>The overlap tool shows 55% between the two interest audiences and around 35% between each of them and the lookalike. All three ad sets are "Learning limited", because none of them reaches 50 events a week.</p>
+<p>The salon merges the two interest ad sets into one broad ad set with both interest groups and $30 a day, and keeps the lookalike at $15. After two weeks the merged ad set collects about 36 leads a week at $5.80, and the lookalike keeps its level. Total leads grow only a little, from 49 to about 55 a week, but the more important change is that the merged ad set now learns faster, and the next budget increase goes into one ad set instead of being spread across three. The numbers are invented to show the logic, not a promise of results.</p>
+<h2 id="how-to-merge-ad-sets-correctly">How to merge ad sets correctly</h2>
+<p>Merging is also a significant edit, so do it in a planned way:</p>
+<ul><li><strong>Create a new ad set rather than editing an old one.</strong> Combine the targeting, move in the best ads using existing post IDs to keep likes and comments, and launch it.</li><li><strong>Run old and new in parallel for 3–5 days,</strong> then switch the old ones off. This avoids a drop in leads during learning. The edit routine for this step is in <a href="/en/blog/meta-learning-phase-reset/">Meta learning phase reset: which edits restart it, how to edit</a>.</li><li><strong>Consider broad targeting.</strong> If merged interests already cover a big share of the city, an ad set with Advantage+ audience may do the same job with fewer settings, as described in <a href="/en/blog/advantage-plus-audience/">Advantage+ audience: when broad targeting works and when not</a>.</li><li><strong>Don't merge different offers.</strong> If one ad set sells a manicure promo and another sells a premium hair treatment, they need different creatives and should stay separate, even with overlap.</li></ul>
+<h2 id="how-to-separate-ad-sets-that-must-stay-separate">How to separate ad sets that must stay separate</h2>
+<p>Sometimes you need two ad sets with similar people: one for new customers, one for warm ones. Here the tool is exclusions.</p>
+<ul><li><strong>Prospecting vs retargeting.</strong> Exclude site visitors, engaged users and leads from the prospecting ad set. Then the cold ad set really looks for new people, and the warm one handles those who already know you. Details are in <a href="/en/blog/how-retargeting-works/">Retargeting: how to bring back people who didn't buy</a>.</li><li><strong>Lookalike vs source.</strong> Exclude the source list (existing clients) from the lookalike ad set, otherwise part of the budget goes to people who already bought.</li><li><strong>Interest vs interest.</strong> Since 2025 Meta no longer allows new detailed targeting exclusions in ad sets; custom audience exclusions remain (<a href="https://developers.facebook.com/blog/post/2025/01/21/removal-of-detailed-targeting-exclusions/" target="_blank" rel="noopener">Meta for Developers</a>). So you can't cleanly separate two interest groups. If the overlap is big, merging is usually the only practical answer.</li></ul>
+<p>How to choose and set exclusions is described in detail in <a href="/en/blog/meta-audience-exclusions/">Meta audience exclusions: buyers, leads, staff and Advantage+</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Testing interests with separate ad sets on a small budget.</strong> Each "test" gets 10–15 events, and the result is noise.</li><li><strong>Reading the overlap percentage from the wrong side.</strong> 8% from the big audience can be 80% from the small one.</li><li><strong>Copying the same ad set with different budgets.</strong> Two copies of one audience are 100% overlap by definition.</li><li><strong>Fighting overlap in Advantage+ audience.</strong> Several broad ad sets in one country will always overlap heavily; there the answer is fewer ad sets, not more settings.</li><li><strong>Ignoring frequency.</strong> When several ad sets chase the same people, frequency grows quietly; check it as described in <a href="/en/blog/ad-frequency/">Ad frequency: how many times should one person see your ad?</a>.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-overlap-percentage-is-acceptable">What overlap percentage is acceptable?</h3>
+<p>There is no official norm. In practice, with a small budget we merge prospecting ad sets above roughly 20–30% overlap from the smaller side. With a large budget and different offers, higher overlap can be acceptable.</p>
+<h3 id="why-does-the-overlap-tool-show-nothing">Why does the overlap tool show nothing?</h3>
+<p>Most often the audience is smaller than 10,000 people, or the audience is still being populated. Small retargeting lists can't be compared with this tool.</p>
+<h3 id="do-i-pay-twice-when-my-ad-sets-overlap">Do I pay twice when my ad sets overlap?</h3>
+<p>No. Meta enters only one of your ad sets into a given auction. The cost of overlap is split data and weak delivery of some ad sets, not double payment.</p>
+<h3 id="should-i-merge-a-lookalike-with-interest-targeting">Should I merge a lookalike with interest targeting?</h3>
+<p>Only if they serve the same offer and the budget is small. Otherwise keep them separate, exclude the source list from the lookalike and compare cost per sale, not just CPL.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Overlap is not a bug to eliminate at any price; it's a budget question. On small budgets, fewer and bigger ad sets almost always win. On larger budgets, separate by offer and funnel stage, and use exclusions where separation really matters. If you're not sure whether your ad sets compete with each other, Level Marketing's free audit will check the structure of your account and show where data is being split.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/lookalike-audiences/">Lookalike audiences: how to find people like your customers</a></li><li><a href="/en/blog/advantage-plus-audience/">Advantage+ audience: when broad targeting works and when not</a></li><li><a href="/en/blog/meta-audience-exclusions/">Meta audience exclusions: buyers, leads, staff and Advantage+</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/retargeting-windows/">
+  <span class="thumb"><img src="/covers/en-retargeting-windows.svg" alt="Retargeting windows: 1, 7, 30 or 180 days, which to choose" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>Retargeting windows: 1, 7, 30 or 180 days, which to choose</h3>
+  <p>How many days a retargeting audience should cover: windows by niche and buying cycle, a separate offer for each layer, and audience size maths.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/meta-website-custom-audiences/">
+  <span class="thumb"><img src="/covers/en-meta-website-custom-audiences.svg" alt="Meta website custom audiences: pages, events and time on site" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Meta website custom audiences: pages, events and time on site</h3>
+  <p>How to build Meta website custom audiences by page, event and time on site, with retention up to 180 days and ready segments for service businesses and online shops.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/meta-video-ad-metrics/">
+  <span class="thumb"><img src="/covers/en-meta-video-ad-metrics.svg" alt="Meta video ad metrics: hook rate, hold rate and ThruPlay" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>Meta video ad metrics: hook rate, hold rate and ThruPlay</h3>
+  <p>How to diagnose video ads by the numbers: 3-second plays, hook rate, hold rate, ThruPlay and the retention curve, with a decision table for each metric and a worked example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
