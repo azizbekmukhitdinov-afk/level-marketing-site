@@ -143,5 +143,5 @@ Unanswered Instagram DMs are money quietly leaking from your ad budget. You don'
 ## More on this topic
 
 - [Lead response time: how it affects sales](/en/blog/lead-response-time/)
-- [Leads don't answer the phone: 7 reasons for "empty" leads and what to do](/en/blog/leads-dont-answer-the-phone/)
+- [Qualified conversations: criteria for 4 niches and a rep test](/en/blog/qualified-conversation-criteria/)
 - [Winning back a customer you replied to late: 3 templates](/en/blog/win-back-customer-after-late-reply/)

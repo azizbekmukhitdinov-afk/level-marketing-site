@@ -126,5 +126,5 @@ Rep conversion is the strongest lever for growing sales without growing the ad b
 ## More on this topic
 
 - [Making marketing and sales one team: 7 practical rules](/en/blog/marketing-and-sales-alignment/)
-- [Lead response time: how it affects sales](/en/blog/lead-response-time/)
+- [Qualified conversations: criteria for 4 niches and a rep test](/en/blog/qualified-conversation-criteria/)
 - [Ads running, no sales: how to find the problem step by step](/en/blog/why-ads-dont-bring-sales/)

@@ -126,5 +126,5 @@ Menejerlar konversiyasi — reklamaga pul qo‘shmasdan sotuvni oshirishning eng
 ## Shu mavzuda yana
 
 - [Marketing va sotuv bir jamoa bo‘lishi uchun: 7 ta amaliy qoida](/blog/sotuv-va-marketing-hamkorligi/)
-- [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/)
+- [Maqsadli suhbat: 4 nisha uchun mezonlar jadvali va menejer testi](/blog/maqsadli-suhbat-mezonlari/)
 - [Reklama bor, sotuv yo‘q: muammoni bosqichma-bosqich qanday topish](/blog/reklama-sotuv-bermasa/)

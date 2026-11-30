@@ -143,5 +143,5 @@ Direct’dagi javobsiz suhbatlar — reklama byudjetidan sezdirmay oqib ketadiga
 ## Shu mavzuda yana
 
 - [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/)
-- [Lidlar telefon ko‘tarmaydi: «bo‘sh» arizalarning 7 sababi va nima qilish kerak](/blog/lidlar-telefon-kotarmaydi/)
+- [Maqsadli suhbat: 4 nisha uchun mezonlar jadvali va menejer testi](/blog/maqsadli-suhbat-mezonlari/)
 - [Kech javob berilgan mijozni qaytarish: uzr va 3 shablon](/blog/kech-javob-berilgan-mijozni-qaytarish/)

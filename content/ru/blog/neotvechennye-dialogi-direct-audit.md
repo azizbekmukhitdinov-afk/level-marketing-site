@@ -143,5 +143,5 @@ rubric: sotuv
 ## Ещё по теме
 
 - [Скорость ответа на заявку: как она влияет на продажи](/ru/blog/skorost-otveta-na-zayavku/)
-- [Лиды не берут трубку: 7 причин «пустых» заявок и что с этим делать](/ru/blog/lidy-ne-berut-trubku/)
+- [Целевая переписка: критерии для 4 ниш и тест для менеджеров](/ru/blog/kriterii-tselevoy-perepiski/)
 - [Как вернуть клиента, которому ответили поздно: 3 шаблона](/ru/blog/kak-vernut-klienta-kotoromu-otvetili-pozdno/)

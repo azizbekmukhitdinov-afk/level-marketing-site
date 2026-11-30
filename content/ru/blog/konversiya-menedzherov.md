@@ -126,5 +126,5 @@ rubric: sotuv
 ## Ещё по теме
 
 - [Чтобы маркетинг и продажи стали одной командой: 7 практических правил](/ru/blog/marketing-i-prodazhi-vmeste/)
-- [Скорость ответа на заявку: как она влияет на продажи](/ru/blog/skorost-otveta-na-zayavku/)
+- [Целевая переписка: критерии для 4 ниш и тест для менеджеров](/ru/blog/kriterii-tselevoy-perepiski/)
 - [Реклама есть, продаж нет: как пошагово найти проблему](/ru/blog/pochemu-reklama-ne-prinosit-prodazh/)
