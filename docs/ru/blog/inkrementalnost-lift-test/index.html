@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Инкрементальность и lift-тест: была бы продажа без рекламы? — Level Marketing</title>
+<meta name="description" content="Что такое инкрементальность: как holdout, гео-тест и lift-тесты платформ показывают, сколько продаж реклама добавила на самом деле. Формулы и пример.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/inkrementalnost-lift-test/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inkrementallik-lift-test/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/inkrementalnost-lift-test/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/incrementality-lift-test/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/inkrementallik-lift-test/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Инкрементальность и lift-тест: была бы продажа без рекламы? — Level Marketing">
+<meta property="og:description" content="Что такое инкрементальность: как holdout, гео-тест и lift-тесты платформ показывают, сколько продаж реклама добавила на самом деле. Формулы и пример.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/inkrementalnost-lift-test/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Инкрементальность и lift-тест: была бы продажа без рекламы?", "description": "Что такое инкрементальность: как holdout, гео-тест и lift-тесты платформ показывают, сколько продаж реклама добавила на самом деле. Формулы и пример.", "image": "https://levelm.uz/covers/ru-inkrementalnost-lift-test.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/inkrementalnost-lift-test/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/inkrementallik-lift-test/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/inkrementalnost-lift-test/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/incrementality-lift-test/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/target/">Таргет и реклама</a></p>
+  <h1>Инкрементальность и lift-тест: была бы продажа без рекламы?</h1>
+  <p class="meta">30 ноября 2026 · 7 мин чтения</p>
+  <img class="cover" src="/covers/ru-inkrementalnost-lift-test.svg" alt="Инкрементальность и lift-тест: была бы продажа без рекламы?" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#атрибуция-и-инкрементальность-в-чём-разница">Атрибуция и инкрементальность: в чём разница</a></li><li><a href="#основные-формулы">Основные формулы</a></li><li><a href="#условный-пример-ретаргетинг-интернет-магазина-косметики">Условный пример: ретаргетинг интернет-магазина косметики</a></li><li><a href="#способы-измерить-инкрементальность">Способы измерить инкрементальность</a></li><li><a href="#практичный-план-для-малого-бизнеса">Практичный план для малого бизнеса</a></li><li><a href="#правила-принятия-решений">Правила принятия решений</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Инкрементальность — это дополнительный результат, который появился благодаря рекламе и без неё бы не случился: заявки, продажи или выручка. Кабинет пишет «150 покупок», но часть из них произошла бы и так: человек уже знал ваш магазин и вернулся бы сам. Lift-тест сравнивает группы, которым реклама показывалась и не показывалась, и измеряет именно эту разницу. Ниже — формулы, виды тестов, возможности платформ и практичные способы для малого бизнеса.</p>
+<h2 id="атрибуция-и-инкрементальность-в-чём-разница">Атрибуция и инкрементальность: в чём разница</h2>
+<p>Вопрос атрибуции: «На какую рекламу записать эту продажу?» Вопрос инкрементальности: «Если бы рекламы не было, случилась бы эта продажа?» Первая делит кредит, вторая измеряет причинно-следственную связь.</p>
+<p>Любая модель атрибуции — и последний клик, и <a href="/ru/blog/atributsiya-na-osnove-dannyh/">атрибуция на основе данных</a> — считает людей, которые контактировали с рекламой и потом купили. Проблема в том, что реклама часто показывается тем, кто уже готов купить. Ретаргетинг, брендовый поиск, реклама на текущих клиентов дают в кабинете лучший ROAS, потому что ловят «тёплую» аудиторию. Но их дополнительный эффект может быть небольшим.</p>
+<p>Как работает окно атрибуции и почему кабинет завышает продажи — в статье <a href="/ru/blog/okno-atributsii-meta/">об окне атрибуции в Meta</a>.</p>
+<h2 id="основные-формулы">Основные формулы</h2>
+<div class="table"><table><thead><tr><th>Показатель</th><th>Формула</th><th>Что показывает</th></tr></thead><tbody><tr><td>Конверсия контрольной группы</td><td>Продажи контроля ÷ размер контроля</td><td>«Естественный» уровень без рекламы</td></tr><tr><td>Ожидаемые продажи (без рекламы)</td><td>Размер тестовой группы × конверсия контроля</td><td>Продажи в тестовой группе, которые были бы и без рекламы</td></tr><tr><td>Инкрементальные продажи</td><td>Продажи теста − ожидаемые продажи</td><td>Продажи, которые добавила реклама</td></tr><tr><td>Lift, %</td><td>Инкрементальные продажи ÷ ожидаемые × 100</td><td>На сколько процентов реклама подняла результат</td></tr><tr><td>iROAS</td><td>Инкрементальная выручка ÷ расход на рекламу</td><td>Реальная окупаемость</td></tr><tr><td>Цена инкрементальной продажи</td><td>Расход ÷ инкрементальные продажи</td><td>Стоимость одного дополнительного клиента</td></tr></tbody></table></div>
+<p>Чем больше разрыв между ROAS в кабинете и iROAS, тем больше «случившихся бы и так» продаж реклама записала на себя.</p>
+<h2 id="условный-пример-ретаргетинг-интернет-магазина-косметики">Условный пример: ретаргетинг интернет-магазина косметики</h2>
+<p>Условный пример. Интернет-магазин косметики ведёт в Instagram ретаргетинг на посетителей сайта и базу клиентов. Расход за месяц — 30 млн сумов, средний чек — 300 тыс. сумов. По окну атрибуции кабинет показывает 700 покупок: выручка 210 млн сумов, ROAS = 7.</p>
+<p>Магазин случайным образом делит аудиторию в 200 тысяч человек: 90% (180 тысяч) видят рекламу, 10% (20 тысяч) — контрольная группа, которой реклама не показывается. Результат:</p>
+<div class="table"><table><thead><tr><th></th><th>Тестовая группа</th><th>Контрольная группа</th></tr></thead><tbody><tr><td>Размер</td><td>180 000</td><td>20 000</td></tr><tr><td>Покупки (по сайту и CRM)</td><td>1 080</td><td>100</td></tr><tr><td>Конверсия</td><td>0,60%</td><td>0,50%</td></tr></tbody></table></div>
+<p>Расчёт:</p>
+<ul><li>Ожидаемые покупки в тестовой группе без рекламы: 180 000 × 0,50% = 900.</li><li>Инкрементальные покупки: 1 080 − 900 = 180.</li><li>Lift: 180 ÷ 900 = 20%.</li><li>Инкрементальная выручка: 180 × 300 000 = 54 млн сумов.</li><li>iROAS: 54 ÷ 30 = 1,8 (вместо 7 в кабинете).</li><li>При марже 40% инкрементальная валовая прибыль — 21,6 млн сумов, это меньше расхода в 30 млн.</li></ul>
+<p>Вывод: ретаргетинг работает в минус, хотя кабинет показывает ROAS 7. Решение — сузить аудиторию (например, только добавившие в корзину за последние 7 дней), снизить частоту, перенести освободившийся бюджет на новую аудиторию и протестировать снова. Как считать прибыль, мы показали в статье <a href="/ru/blog/kak-poschitat-romi/">про ROMI</a>.</p>
+<p>Оговорка: 100 покупок в контрольной группе — маленькое число, случайные колебания велики. В реальном тесте группы и срок должны быть достаточными, иначе «lift 20%» на деле может оказаться и 5%, и 35%.</p>
+<h2 id="способы-измерить-инкрементальность">Способы измерить инкрементальность</h2>
+<div class="table"><table><thead><tr><th>Способ</th><th>Как работает</th><th>Кому подходит</th><th>Слабое место</th></tr></thead><tbody><tr><td>Conversion lift на платформе</td><td>Платформа случайно делит аудиторию на тест и контроль</td><td>Аккаунты с большим бюджетом и множеством конверсий</td><td>Доступ ограничен, есть минимальные требования</td></tr><tr><td>Гео-тест</td><td>В одних регионах реклама включена, в похожих — выключена</td><td>Бизнес, который продаёт в нескольких городах или районах</td><td>Регионы неодинаковы, нужен большой объём</td></tr><tr><td>Holdout в CRM</td><td>Части базы не отправляются SMS, Telegram-рассылка или ретаргетинг</td><td>Магазин, клиника, учебный центр со своей базой</td><td>Только для каналов, работающих по базе</td></tr><tr><td>Включение/выключение по времени</td><td>Канал выключают на 2–4 недели и сравнивают с прошлым периодом</td><td>Лучше, чем ничего</td><td>Мешают сезонность, цены, конкуренты</td></tr></tbody></table></div>
+<h3 id="conversion-lift-в-meta">Conversion lift в Meta</h3>
+<p>У Meta есть исследования conversion lift, которые случайно делят аудиторию на тестовую и контрольную группы. Но в документации для разработчиков сказано, что инструмент сейчас ограничен и для доступа нужно обратиться к представителю Meta (<a href="https://developers.facebook.com/docs/marketing-api/guides/lift-studies" target="_blank" rel="noopener">Meta for Developers</a>). На практике: откройте раздел «Эксперименты» в Ads Manager и проверьте, есть ли в вашем аккаунте вариант lift-теста. Если нет — остаются гео-тест и holdout в CRM.</p>
+<h3 id="conversion-lift-в-google-ads">Conversion Lift в Google Ads</h3>
+<p>В Google Ads Conversion Lift на основе пользователей запускается во вкладке Lift studies раздела Кампании → Эксперименты. По справке, он доступен не всем аккаунтам, требует не меньше 1 000 наблюдаемых конверсий в месяц и бюджета кампании от 5 000 долларов США; контрольная группа (holdback) выбирается от 1% до 50%, тест рекомендуется вести дольше 14 дней (<a href="https://support.google.com/google-ads/answer/12005564" target="_blank" rel="noopener">справка Google Ads</a>). Большинство небольших аккаунтов в Узбекистане до этих порогов не дотягивают.</p>
+<h3 id="гео-тест-и-geolift">Гео-тест и GeoLift</h3>
+<p>В гео-тесте реклама работает в одних регионах и не работает в других, затем продажи сравнивают. Открытый пакет GeoLift от Meta (на языке R) методом синтетического контроля помогает подобрать тестовые и контрольные регионы и оценить результат (<a href="https://github.com/facebookincubator/GeoLift" target="_blank" rel="noopener">GeoLift, GitHub</a>). В документации пакета рекомендуют больше 20 географических единиц и не менее 25 периодов до теста. В Узбекистане 14 регионов верхнего уровня, поэтому на практике работают с городами или районами и собирают более длинную историю.</p>
+<h2 id="практичный-план-для-малого-бизнеса">Практичный план для малого бизнеса</h2>
+<ul><li><strong>1.</strong> Выберите канал, который вызывает больше всего сомнений: обычно это ретаргетинг, брендовый поиск или рассылки по текущим клиентам.</li><li><strong>2.</strong> Запишите гипотезу: «Без ретаргетинга продажи упадут не больше чем на 20%». Как формулировать и оценивать гипотезы — в статье <a href="/ru/blog/marketingovye-gipotezy/">о маркетинговых гипотезах</a>.</li><li><strong>3.</strong> Выберите контрольную группу случайно: в CRM по последней цифре номера телефона, по регионам или инструментом платформы. Не отправляйте в контроль «худших клиентов».</li><li><strong>4.</strong> Измеряйте результат не по кабинету, а по CRM и кассе: в обеих группах продажи должны считаться одинаково.</li><li><strong>5.</strong> Ведите тест хотя бы один полный цикл покупки, обычно 2–4 недели, и не останавливайте его на середине.</li><li><strong>6.</strong> Сравните iROAS с маржой и примите решение.</li></ul>
+<h2 id="правила-принятия-решений">Правила принятия решений</h2>
+<div class="table"><table><thead><tr><th>Результат</th><th>Интерпретация</th><th>Действие</th></tr></thead><tbody><tr><td>iROAS × маржа &gt; 1</td><td>Канал приносит прибыль</td><td>Увеличивайте бюджет поэтапно и проверяйте снова</td></tr><tr><td>iROAS × маржа ≈ 1</td><td>На грани безубыточности</td><td>Оптимизируйте аудиторию, частоту и оффер</td></tr><tr><td>iROAS × маржа &lt; 1</td><td>Канал в основном записывает на себя продажи, которые были бы и так</td><td>Сокращайте, переносите бюджет на новую аудиторию</td></tr><tr><td>Lift статистически неясен</td><td>Объёма теста не хватило</td><td>Продлите срок или увеличьте долю контроля</td></tr></tbody></table></div>
+<p>Такую проверку полезно делать перед ростом бюджета, иначе есть риск «умножить ноль» — подробнее в статье <a href="/ru/blog/pered-uvelicheniem-reklamnogo-byudzheta/">о проверках перед увеличением бюджета</a>.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<ul><li><strong>Принимать ROAS кабинета за iROAS.</strong> Кабинет атрибутирует, а не измеряет инкрементальность.</li><li><strong>Неслучайная контрольная группа.</strong> Например, тест — только Ташкент, контроль — регионы: это два разных рынка.</li><li><strong>Менять что-то во время теста.</strong> Цена, акция или новый креатив ломают результат.</li><li><strong>Слишком маленький тест.</strong> Выводы по 20–30 продажам в контроле — это принимать случайность за находку.</li><li><strong>Тестировать один раз.</strong> Аудитория и сезон меняются; ключевые каналы стоит перепроверять раз в полгода.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="какой-бюджет-нужен-для-lift-теста">Какой бюджет нужен для lift-теста?</h3>
+<p>У тестов платформ есть минимальные требования (например, для Google Conversion Lift — бюджет кампании от 5 000 долларов). Для holdout в CRM или простого гео-теста отдельный бюджет не нужен — вы просто не показываете часть рекламы контрольной группе.</p>
+<h3 id="не-показывать-рекламу-контролю-это-же-потерянные-продажи">Не показывать рекламу контролю — это же потерянные продажи?</h3>
+<p>В короткой перспективе часть продаж может потеряться. Зато взамен вы узнаёте, работает ли канал, на который уходят миллионы сумов в год. Долю контроля можно ограничить 10–20%.</p>
+<h3 id="lift-тест-и-ab-тест-одно-и-то-же">Lift-тест и A/B-тест — одно и то же?</h3>
+<p>Нет. A/B-тест сравнивает два варианта (какой креатив лучше), а lift-тест — ситуацию «реклама есть» и «рекламы нет». Подробнее о различиях — в статье <a href="/ru/blog/ab-i-multivariantnyy-test/">A/B и мультивариантный тест</a>.</p>
+<h3 id="с-какого-канала-начать">С какого канала начать?</h3>
+<p>С того, который лучше всех выглядит в кабинете и работает на самую «тёплую» аудиторию: ретаргетинг, брендовый поиск, рассылки по базе. Разрыв между отчётом и реальностью у них обычно самый большой.</p>
+<h2 id="итог">Итог</h2>
+<p>Инкрементальность отвечает на самый честный вопрос о рекламе: принесли ли эти деньги дополнительные продажи или записали на себя те, что случились бы и так. Lift-тесты платформ доступны не всем, но holdout в CRM и гео-тест реальны и для малого бизнеса. Если не знаете, с чего начать проверку ваших ключевых каналов, запишитесь на бесплатный аудит Level Marketing — вместе составим план теста.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/atributsiya-na-osnove-dannyh/">Атрибуция на основе данных в Google Ads и GA4: как работает</a></li><li><a href="/ru/blog/ab-i-multivariantnyy-test/">A/B и мультивариантный тест: что выбрать и когда</a></li><li><a href="/ru/blog/kak-poschitat-romi/">ROMI: окупается ли маркетинг и как это посчитать</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/view-through-konversiya-prosmotr/">
+  <span class="thumb"><img src="/covers/ru-view-through-konversiya-prosmotr.svg" alt="View-through конверсии: как читать продажи после просмотра" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 30 ноября 2026 · 7 мин чтения</span>
+  <h3>View-through конверсии: как читать продажи после просмотра</h3>
+  <p>Что такое view-through конверсия, чем она отличается от click-through, как её считают Google Ads и Meta, почему отчёт завышает продажи и как принимать решения.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/posledniy-i-pervyy-klik/">
+  <span class="thumb"><img src="/covers/ru-posledniy-i-pervyy-klik.svg" alt="Последний и первый клик: один путь клиента, два разных отчёта" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 30 ноября 2026 · 6 мин чтения</span>
+  <h3>Последний и первый клик: один путь клиента, два разных отчёта</h3>
+  <p>Атрибуция по последнему и первому клику на примере одного пути клиента: как каждая модель искажает решения по бюджету, таблица ролей каналов и как вести оба источника в CRM.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/modeli-atributsii/">
+  <span class="thumb"><img src="/covers/ru-modeli-atributsii.svg" alt="Модели атрибуции: от последнего клика до data-driven" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 30 ноября 2026 · 6 мин чтения</span>
+  <h3>Модели атрибуции: от последнего клика до data-driven</h3>
+  <p>Что такое модели атрибуции: последний и первый клик, линейная, с угасанием во времени, позиционная и data-driven — сравнение на одном примере и выбор для малого бизнеса.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

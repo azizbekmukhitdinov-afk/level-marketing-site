@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incrementality and lift tests: would the sale happen anyway? — Level Marketing</title>
+<meta name="description" content="What incrementality is: how holdouts, geo tests and platform lift tests show how many sales your ads really added. Formulas, methods and a worked example.">
+<link rel="canonical" href="https://levelm.uz/en/blog/incrementality-lift-test/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inkrementallik-lift-test/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/inkrementalnost-lift-test/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/incrementality-lift-test/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/inkrementallik-lift-test/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Incrementality and lift tests: would the sale happen anyway? — Level Marketing">
+<meta property="og:description" content="What incrementality is: how holdouts, geo tests and platform lift tests show how many sales your ads really added. Formulas, methods and a worked example.">
+<meta property="og:url" content="https://levelm.uz/en/blog/incrementality-lift-test/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Incrementality and lift tests: would the sale happen anyway?", "description": "What incrementality is: how holdouts, geo tests and platform lift tests show how many sales your ads really added. Formulas, methods and a worked example.", "image": "https://levelm.uz/covers/en-incrementality-lift-test.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/incrementality-lift-test/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/inkrementallik-lift-test/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/inkrementalnost-lift-test/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/incrementality-lift-test/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>Incrementality and lift tests: would the sale happen anyway?</h1>
+  <p class="meta">November 30, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-incrementality-lift-test.svg" alt="Incrementality and lift tests: would the sale happen anyway?" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#attribution-vs-incrementality">Attribution vs incrementality</a></li><li><a href="#core-formulas">Core formulas</a></li><li><a href="#illustrative-example-retargeting-for-an-online-cosmetics-sho">Illustrative example: retargeting for an online cosmetics shop</a></li><li><a href="#ways-to-measure-incrementality">Ways to measure incrementality</a></li><li><a href="#a-practical-plan-for-a-small-business">A practical plan for a small business</a></li><li><a href="#decision-rules">Decision rules</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Incrementality is the extra result your advertising caused and that would not have happened without it: leads, sales or revenue. Ads Manager says "150 purchases", but some of them would have happened anyway: the person already knew your shop and would have come back on their own. A lift test compares a group that saw the ads with a group that did not, and measures exactly that difference. Below are the formulas, the types of test, what the platforms offer and practical methods for a small business.</p>
+<h2 id="attribution-vs-incrementality">Attribution vs incrementality</h2>
+<p>The attribution question is: "Which ad gets credit for this sale?" The incrementality question is: "Without the ad, would this sale have happened?" The first splits credit; the second measures cause and effect.</p>
+<p>Every attribution model, whether last click or <a href="/en/blog/data-driven-attribution/">data-driven attribution</a>, counts people who interacted with an ad and then bought. The trouble is that ads are often shown to people who are already about to buy. Retargeting, brand search and ads to existing customers show the best ROAS in the dashboard because they catch a "warm" audience. Their additional effect can still be small.</p>
+<p>How the attribution window works, and why the dashboard overstates sales, is covered in our article on the <a href="/en/blog/meta-attribution-window/">Meta attribution window</a>.</p>
+<h2 id="core-formulas">Core formulas</h2>
+<div class="table"><table><thead><tr><th>Metric</th><th>Formula</th><th>What it shows</th></tr></thead><tbody><tr><td>Control conversion rate</td><td>Control sales ÷ control group size</td><td>The "natural" rate without ads</td></tr><tr><td>Expected sales (no ads)</td><td>Test group size × control conversion rate</td><td>Sales in the test group that would happen anyway</td></tr><tr><td>Incremental sales</td><td>Test sales − expected sales</td><td>Sales the ads added</td></tr><tr><td>Lift, %</td><td>Incremental sales ÷ expected sales × 100</td><td>How much the ads raised the result</td></tr><tr><td>iROAS</td><td>Incremental revenue ÷ ad spend</td><td>The real return</td></tr><tr><td>Cost per incremental sale</td><td>Spend ÷ incremental sales</td><td>The price of one extra customer</td></tr></tbody></table></div>
+<p>The bigger the gap between dashboard ROAS and iROAS, the more "would-have-happened-anyway" sales the ads have claimed.</p>
+<h2 id="illustrative-example-retargeting-for-an-online-cosmetics-sho">Illustrative example: retargeting for an online cosmetics shop</h2>
+<p>Illustrative example. An online cosmetics shop runs Instagram retargeting to site visitors and its customer list. Monthly spend is 30 million soums and the average order is 300,000 soums. Under its attribution window, the dashboard shows 700 purchases: 210 million soums of revenue, ROAS = 7.</p>
+<p>The shop randomly splits an audience of 200,000 people: 90% (180,000) see the ads, 10% (20,000) form a control group that sees none. The result:</p>
+<div class="table"><table><thead><tr><th></th><th>Test group</th><th>Control group</th></tr></thead><tbody><tr><td>Size</td><td>180,000</td><td>20,000</td></tr><tr><td>Purchases (site and CRM)</td><td>1,080</td><td>100</td></tr><tr><td>Conversion rate</td><td>0.60%</td><td>0.50%</td></tr></tbody></table></div>
+<p>The maths:</p>
+<ul><li>Expected purchases in the test group without ads: 180,000 × 0.50% = 900.</li><li>Incremental purchases: 1,080 − 900 = 180.</li><li>Lift: 180 ÷ 900 = 20%.</li><li>Incremental revenue: 180 × 300,000 = 54 million soums.</li><li>iROAS: 54 ÷ 30 = 1.8 (instead of 7 in the dashboard).</li><li>At a 40% margin, incremental gross profit is 21.6 million soums, less than the 30 million spent.</li></ul>
+<p>Conclusion: the retargeting loses money even though the dashboard shows ROAS 7. The fix is to narrow the audience (for example, only people who added to cart in the last 7 days), cut frequency, move the freed budget to new audiences and test again. We show how to work out profit in our <a href="/en/blog/how-to-calculate-romi/">ROMI article</a>.</p>
+<p>A caveat: 100 purchases in the control group is a small number, and random swings are large. In a real test the groups and duration must be big enough; otherwise a "20% lift" could really be 5% or 35%.</p>
+<h2 id="ways-to-measure-incrementality">Ways to measure incrementality</h2>
+<div class="table"><table><thead><tr><th>Method</th><th>How it works</th><th>Who it suits</th><th>Weak spot</th></tr></thead><tbody><tr><td>Platform conversion lift</td><td>The platform randomly splits the audience into test and control</td><td>Accounts with big budgets and many conversions</td><td>Limited access, minimum requirements</td></tr><tr><td>Geo test</td><td>Ads run in some regions and are switched off in similar ones</td><td>Businesses selling in several cities or districts</td><td>Regions are never identical; needs volume</td></tr><tr><td>CRM holdout</td><td>Part of the customer list gets no SMS, Telegram message or retargeting</td><td>Shops, clinics, training centres with their own list</td><td>Only for channels that work on your list</td></tr><tr><td>On/off over time</td><td>A channel is paused for 2–4 weeks and compared with the previous period</td><td>Better than nothing</td><td>Season, prices and competitors get mixed in</td></tr></tbody></table></div>
+<h3 id="conversion-lift-on-meta">Conversion lift on Meta</h3>
+<p>Meta has conversion lift studies that randomly split the audience into test and control groups. However, Meta's developer documentation says the tool is currently limited and you need to contact a Meta representative for access (<a href="https://developers.facebook.com/docs/marketing-api/guides/lift-studies" target="_blank" rel="noopener">Meta for Developers</a>). In practice: open Experiments in Ads Manager and check whether a lift test option appears in your account. If it does not, geo tests and CRM holdouts remain.</p>
+<h3 id="conversion-lift-in-google-ads">Conversion Lift in Google Ads</h3>
+<p>In Google Ads, user-based Conversion Lift runs from the Lift studies tab under Campaigns → Experiments. According to the help centre it is not available to every account, needs at least 1,000 observed conversions per month and a minimum campaign budget of 5,000 US dollars; the holdback is set between 1% and 50%, and running longer than 14 days is recommended (<a href="https://support.google.com/google-ads/answer/12005564" target="_blank" rel="noopener">Google Ads Help</a>). Most small accounts in Uzbekistan do not reach these thresholds.</p>
+<h3 id="geo-tests-and-geolift">Geo tests and GeoLift</h3>
+<p>In a geo test, ads run in some regions and not in others, and sales are compared. Meta's open-source GeoLift package (in R) uses a synthetic control method to help choose test and control regions and to estimate the result (<a href="https://github.com/facebookincubator/GeoLift" target="_blank" rel="noopener">GeoLift on GitHub</a>). Its documentation recommends more than 20 geographic units and at least 25 pre-test periods. Uzbekistan has 14 top-level regions, so in practice you work with cities or districts and collect a longer history.</p>
+<h2 id="a-practical-plan-for-a-small-business">A practical plan for a small business</h2>
+<ul><li><strong>1.</strong> Pick the channel you doubt most: usually retargeting, brand search or messages to existing customers.</li><li><strong>2.</strong> Write the hypothesis down: "Without retargeting, sales will fall by no more than 20%." How to write and score hypotheses is covered in <a href="/en/blog/marketing-experiments-ice/">marketing experiments</a>.</li><li><strong>3.</strong> Choose the control group at random: in the CRM by the last digit of the phone number, by region, or with a platform tool. Do not put your "worst customers" in control.</li><li><strong>4.</strong> Measure the result from your CRM and till, not the dashboard: sales in both groups must be counted the same way.</li><li><strong>5.</strong> Run the test for at least one full purchase cycle, usually 2–4 weeks, and do not stop it halfway.</li><li><strong>6.</strong> Compare iROAS with your margin and decide.</li></ul>
+<h2 id="decision-rules">Decision rules</h2>
+<div class="table"><table><thead><tr><th>Result</th><th>Interpretation</th><th>Action</th></tr></thead><tbody><tr><td>iROAS × margin &gt; 1</td><td>The channel makes a profit</td><td>Raise the budget in steps and test again</td></tr><tr><td>iROAS × margin ≈ 1</td><td>Break-even</td><td>Optimise audience, frequency and offer</td></tr><tr><td>iROAS × margin &lt; 1</td><td>The channel mostly claims sales that would happen anyway</td><td>Cut it, move budget to new audiences</td></tr><tr><td>Lift statistically unclear</td><td>The test was too small</td><td>Extend it or increase the control share</td></tr></tbody></table></div>
+<p>This check is worth doing before scaling a budget; otherwise you risk "multiplying zero". More in <a href="/en/blog/before-increasing-ad-budget/">before you increase your ad budget</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Treating dashboard ROAS as iROAS.</strong> The dashboard attributes; it does not measure incrementality.</li><li><strong>A non-random control group.</strong> For example, Tashkent as test and the regions as control: these are two different markets.</li><li><strong>Changing things during the test.</strong> A price change, promotion or new creative breaks the result.</li><li><strong>A test that is too small.</strong> Drawing conclusions from 20–30 sales in control means mistaking chance for a finding.</li><li><strong>Testing only once.</strong> Audiences and seasons change; re-check key channels every six months.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-budget-does-a-lift-test-need">What budget does a lift test need?</h3>
+<p>Platform tests have minimums (for example, a 5,000 dollar campaign budget for Google Conversion Lift). A CRM holdout or a simple geo test needs no extra budget: you simply do not show part of your ads to the control group.</p>
+<h3 id="isnt-withholding-ads-from-the-control-group-lost-sales">Isn't withholding ads from the control group lost sales?</h3>
+<p>Some sales may be lost in the short term. In return you learn whether a channel that costs millions of soums a year actually works. You can cap the control share at 10–20%.</p>
+<h3 id="are-a-lift-test-and-an-ab-test-the-same-thing">Are a lift test and an A/B test the same thing?</h3>
+<p>No. An A/B test compares two versions (which creative is better); a lift test compares "ads" with "no ads". The difference is covered in <a href="/en/blog/ab-vs-multivariate-testing/">A/B vs multivariate testing</a>.</p>
+<h3 id="which-channel-should-i-start-with">Which channel should I start with?</h3>
+<p>The one that looks best in the dashboard and works on the warmest audience: retargeting, brand search, messages to your list. The gap between report and reality is usually largest there.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Incrementality answers the most honest question about advertising: did this money bring extra sales, or did it claim sales that would have happened anyway? Platform lift tests are not open to everyone, but CRM holdouts and geo tests are realistic for a small business. If you are not sure where to start testing your key channels, book a free audit with Level Marketing and we will draw up a test plan together.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/data-driven-attribution/">Data-driven attribution in Google Ads and GA4: how it works</a></li><li><a href="/en/blog/ab-vs-multivariate-testing/">A/B vs multivariate testing: which to use and when</a></li><li><a href="/en/blog/how-to-calculate-romi/">ROMI: is your marketing paying off, and how to calculate it</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-cpi-cost-per-install/">
+  <span class="thumb"><img src="/covers/en-what-is-cpi-cost-per-install.svg" alt="What is CPI: cost per install and the metrics that follow it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 7 min read</span>
+  <h3>What is CPI: cost per install and the metrics that follow it</h3>
+  <p>What CPI is: the cost per install formula for mobile apps, what drives it, why an install is not yet a user, and which post-install metrics show the real result of app ads.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-cpa/">
+  <span class="thumb"><img src="/covers/en-what-is-cpa.svg" alt="What is CPA: cost per action, formula and target CPA" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 7 min read</span>
+  <h3>What is CPA: cost per action, formula and target CPA</h3>
+  <p>What CPA is: the cost per action formula, how it differs from CPL and CAC, how to derive a target CPA from unit economics, Target CPA bidding and common reporting mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/view-through-conversions/">
+  <span class="thumb"><img src="/covers/en-view-through-conversions.svg" alt="View-through conversions: how to read sales after an ad view" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 8 min read</span>
+  <h3>View-through conversions: how to read sales after an ad view</h3>
+  <p>What a view-through conversion is, how it differs from click-through, how Google Ads and Meta count it, why reports inflate sales and how to use it in decisions.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

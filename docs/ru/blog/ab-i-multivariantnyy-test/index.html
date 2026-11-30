@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A/B и мультивариантный тест: что выбрать и когда — Level Marketing</title>
+<meta name="description" content="Чем A/B-тест отличается от мультивариантного: сколько трафика нужно каждому, что выбрать для лендинга и рекламных сообщений, формула расчёта и пример.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/ab-i-multivariantnyy-test/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ab-va-multivariant-test/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ab-i-multivariantnyy-test/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ab-vs-multivariate-testing/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ab-va-multivariant-test/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A/B и мультивариантный тест: что выбрать и когда — Level Marketing">
+<meta property="og:description" content="Чем A/B-тест отличается от мультивариантного: сколько трафика нужно каждому, что выбрать для лендинга и рекламных сообщений, формула расчёта и пример.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/ab-i-multivariantnyy-test/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A/B и мультивариантный тест: что выбрать и когда", "description": "Чем A/B-тест отличается от мультивариантного: сколько трафика нужно каждому, что выбрать для лендинга и рекламных сообщений, формула расчёта и пример.", "image": "https://levelm.uz/covers/ru-ab-i-multivariantnyy-test.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/ab-i-multivariantnyy-test/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ab-va-multivariant-test/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/ab-i-multivariantnyy-test/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ab-vs-multivariate-testing/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>A/B и мультивариантный тест: что выбрать и когда</h1>
+  <p class="meta">30 ноября 2026 · 6 мин чтения</p>
+  <img class="cover" src="/covers/ru-ab-i-multivariantnyy-test.svg" alt="A/B и мультивариантный тест: что выбрать и когда" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#главное-различие">Главное различие</a></li><li><a href="#почему-мультивариантному-тесту-нужно-много-трафика">Почему мультивариантному тесту нужно много трафика</a></li><li><a href="#условный-пример-лендинг-учебного-центра">Условный пример: лендинг учебного центра</a></li><li><a href="#что-выбрать-в-зависимости-от-трафика">Что выбрать в зависимости от трафика</a></li><li><a href="#что-тестировать-на-лендинге-в-первую-очередь">Что тестировать на лендинге в первую очередь</a></li><li><a href="#для-рекламных-сообщений-и-креативов">Для рекламных сообщений и креативов</a></li><li><a href="#правила-теста">Правила теста</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>A/B-тест — это эксперимент, в котором два варианта одного элемента показывают случайным половинам аудитории и сравнивают, какой даёт лучший результат. Мультивариантный тест меняет сразу несколько элементов (заголовок, фото, кнопку) и проверяет все их комбинации. Оба отвечают на вопрос «какой вариант лучше», но требования к трафику отличаются в разы. Ниже — когда что выбирать, сколько визитов нужно и практичные правила для малого бизнеса в Узбекистане.</p>
+<h2 id="главное-различие">Главное различие</h2>
+<div class="table"><table><thead><tr><th></th><th>A/B-тест</th><th>A/B/n-тест</th><th>Мультивариантный тест</th></tr></thead><tbody><tr><td>Что меняется</td><td>Один элемент или страница целиком</td><td>Один элемент, 3–4 варианта</td><td>Несколько элементов одновременно</td></tr><tr><td>Число вариантов</td><td>2</td><td>3–4</td><td>Произведение комбинаций (например, 3 × 2 × 2 = 12)</td></tr><tr><td>На какой вопрос отвечает</td><td>«Что лучше?»</td><td>«Какая из нескольких идей лучшая?»</td><td>«Насколько влияет каждый элемент и как они работают вместе?»</td></tr><tr><td>Требования к трафику</td><td>Минимальные</td><td>Средние</td><td>Максимальные</td></tr><tr><td>Кому подходит</td><td>Почти всем</td><td>Сайтам и рекламе со средним трафиком</td><td>Сайтам с сотнями тысяч визитов в месяц</td></tr></tbody></table></div>
+<p>Важный нюанс: A/B-тест не ограничен «одной мелочью». Сравнение двух совершенно разных лендингов — тоже A/B-тест. При малом трафике полезнее всего тестировать именно такие, сильно различающиеся варианты.</p>
+<h2 id="почему-мультивариантному-тесту-нужно-много-трафика">Почему мультивариантному тесту нужно много трафика</h2>
+<p>Каждый вариант должен набрать достаточно визитов для надёжного результата. Распространённая в статистике приближённая формула (95% достоверности, 80% мощности) даёт нужное число визитов на один вариант:</p>
+<p><strong>n ≈ 16 × p × (1 − p) ÷ d²</strong></p>
+<p>Здесь p — текущая конверсия, d — разница, которую вы хотите заметить (в абсолютных величинах). Это прикидка; для точного расчёта используйте онлайн-калькуляторы размера выборки.</p>
+<p>Из формулы следуют два вывода. Первый: заметить маленькую разницу очень дорого — если разница меньше вдвое, трафика нужно вчетверо больше. Второй: в мультивариантном тесте нужный трафик умножается на число комбинаций. 12 комбинаций — в шесть раз больше визитов, чем A/B-тест.</p>
+<h2 id="условный-пример-лендинг-учебного-центра">Условный пример: лендинг учебного центра</h2>
+<p>Условный пример. На лендинг центра английского языка из рекламы приходят 300 человек в день, конверсия страницы — 4%, то есть 12 заявок в день. О структуре страницы и блоках подробно — в статье <a href="/ru/blog/lending-kotoryy-prinosit-zayavki/">о лендинге, который приносит заявки</a>.</p>
+<p>Команда собрала идеи по трём элементам: 3 заголовка, 2 фото, 2 варианта кнопки формы. Это 12 комбинаций.</p>
+<div class="table"><table><thead><tr><th>Сценарий</th><th>Нужно на вариант</th><th>Вариантов</th><th>Всего визитов</th><th>Срок при 300 визитах в день</th></tr></thead><tbody><tr><td>A/B, заметить 4% → 5%</td><td>6 144</td><td>2</td><td>12 288</td><td>~41 день</td></tr><tr><td>Мультивариантный, 4% → 5%</td><td>6 144</td><td>12</td><td>73 728</td><td>~246 дней</td></tr><tr><td>A/B, заметить 4% → 6%</td><td>1 536</td><td>2</td><td>3 072</td><td>~10 дней</td></tr><tr><td>Мультивариантный, 4% → 6%</td><td>1 536</td><td>12</td><td>18 432</td><td>~61 день</td></tr></tbody></table></div>
+<p>Расчёт: 16 × 0,04 × 0,96 ÷ 0,01² = 6 144; при d = 0,02 — 1 536.</p>
+<p>Вывод: при таком трафике мультивариантный тест практически невыполним — за восемь месяцев изменятся оффер, сезон и цены. Правильный путь — проверить A/B-тестом одну идею с самым большим потенциальным влиянием (например, оффер в заголовке: «Бесплатный тест уровня» против «Скидка 30% на первый месяц») и выбрать смелый вариант, от которого можно ждать скачка с 4% хотя бы до 6%.</p>
+<h2 id="что-выбрать-в-зависимости-от-трафика">Что выбрать в зависимости от трафика</h2>
+<div class="table"><table><thead><tr><th>Визитов в месяц (или аудитория рекламы)</th><th>Что можно делать</th><th>Чего избегать</th></tr></thead><tbody><tr><td>До 3 000</td><td>A/B с сильными различиями: другой оффер, другая страница, другая форма</td><td>Тестов цвета кнопки и мелкого текста</td></tr><tr><td>3 000–20 000</td><td>Один A/B в месяц, иногда A/B/n на 3 варианта</td><td>Мультивариантных тестов</td></tr><tr><td>20 000–100 000</td><td>Регулярные A/B, осторожно — маленький мультивариантный на 4 комбинации</td><td>10+ комбинаций</td></tr><tr><td>Больше 100 000</td><td>Полноценный мультивариантный тест, изучение взаимного влияния элементов</td><td>Пересекающихся одновременных тестов</td></tr></tbody></table></div>
+<p>Правило простое: чем меньше трафика, тем сильнее должны отличаться варианты.</p>
+<h2 id="что-тестировать-на-лендинге-в-первую-очередь">Что тестировать на лендинге в первую очередь</h2>
+<p>Примерный порядок по силе влияния:</p>
+<ul><li><strong>1.</strong> Оффер: что и на каких условиях вы предлагаете (бесплатная консультация, скидка, гарантия).</li><li><strong>2.</strong> Заголовок и первый экран: что человек понимает за 3 секунды.</li><li><strong>3.</strong> Форма: число полей и вопросы. Здесь баланс между количеством и качеством заявок — см. статью <a href="/ru/blog/voprosy-v-lid-forme/">о вопросах в лид-форме</a>.</li><li><strong>4.</strong> Элементы доверия: отзывы, результаты, лицензия.</li><li><strong>5.</strong> Детали дизайна: цвет, фото, текст кнопки.</li></ul>
+<p>Сначала убедитесь, что конверсия считается правильно: <a href="/ru/blog/chto-takoe-konversiya/">что такое конверсия и как её посчитать</a>. На неверно измеренной конверсии даже лучший тест даст ложный результат.</p>
+<h2 id="для-рекламных-сообщений-и-креативов">Для рекламных сообщений и креативов</h2>
+<p>В рекламе тест ограничен не визитами, а аудиторией и бюджетом. Инструмент A/B-тестов в Meta Ads Manager делит аудиторию между вариантами, чтобы один человек не видел оба; как построить тест креативов — в статье <a href="/ru/blog/ab-test-kreativov/">об A/B-тестах рекламных креативов</a>.</p>
+<p>В Google Ads эксперименты забирают часть трафика и бюджета исходной кампании; долю вы выбираете сами. В поисковых кампаниях разделение может быть по cookie или по поисковым запросам, одновременно работает только один эксперимент (<a href="https://support.google.com/google-ads/answer/6261395" target="_blank" rel="noopener">справка Google Ads</a>).</p>
+<p>В Telegram- и SMS-рассылках тест строите сами: случайно разделите базу на две части (например, по чётной или нечётной последней цифре телефона), отправьте каждой своё сообщение и сравните продажи в CRM. Призыв в каждом сообщении — ссылка на сайт или форма заявки, чтобы результат отслеживался полностью.</p>
+<p>Мультивариантная логика в рекламе часто автоматизирована: платформы сами комбинируют несколько заголовков и изображений. Это удобно, но это не тест — алгоритм быстро уводит бюджет в один вариант, остальные не получают равных шансов.</p>
+<h2 id="правила-теста">Правила теста</h2>
+<ul><li><strong>Одна главная метрика.</strong> Выберите заранее: заявка, качественная заявка или продажа. Если следить за восемью метриками, одна из них случайно окажется «победителем».</li><li><strong>Полные недели.</strong> Аудитория понедельника и субботы разная; ведите тест циклами по 7 дней.</li><li><strong>Срок заранее.</strong> Посчитайте нужный объём и не останавливайте тест, пока его не наберёте. Смотреть каждый день и останавливаться на первой «разнице» — ошибка, которая чаще всего даёт ложного победителя.</li><li><strong>Проверьте соотношение групп.</strong> Если планировали 50/50, а вышло 58/42, в разделении техническая ошибка — результату не доверяйте.</li><li><strong>Отслеживайте до продажи.</strong> Вариант с дешёвыми заявками может давать и некачественные. Записывайте каждый тест в журнал гипотез — метод в статье <a href="/ru/blog/marketingovye-gipotezy/">о маркетинговых гипотезах</a>.</li></ul>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<ul><li><strong>Мультивариантный тест при малом трафике.</strong> Результат ждут месяцами, и он всё равно размытый.</li><li><strong>Тестирование мелочей.</strong> При 300 визитах в день разницу в цвете кнопки не заметить.</li><li><strong>Несколько тестов одновременно.</strong> Если одновременно меняются лендинг и реклама, непонятно, что сработало.</li><li><strong>Путать A/B-тест с lift-тестом.</strong> A/B показывает, какой вариант лучше, но не то, нужна ли реклама вообще. Для этого вопроса нужен <a href="/ru/blog/inkrementalnost-lift-test/">lift-тест и оценка инкрементальности</a>.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="сколько-минимум-заявок-нужно-для-ab-теста">Сколько минимум заявок нужно для A/B-теста?</h3>
+<p>Точное число зависит от конверсии и ожидаемой разницы. Практический ориентир: если в каждом варианте нет хотя бы нескольких десятков целевых действий, результат слишком близок к случайности. Посчитайте по формуле выше.</p>
+<h3 id="можно-ли-вместо-мультивариантного-теста-провести-несколько-a">Можно ли вместо мультивариантного теста провести несколько A/B подряд?</h3>
+<p>Да, при малом трафике это лучший путь. Минус — вы не увидите, как элементы влияют друг на друга, но для малого бизнеса это обычно не критично.</p>
+<h3 id="сколько-должен-длиться-тест">Сколько должен длиться тест?</h3>
+<p>Пока не набран нужный объём, и не меньше одной полной недели. Если выходит больше одного-двух месяцев, сделайте гипотезу смелее или увеличьте трафик.</p>
+<h3 id="ставить-победителя-сразу-на-100">Ставить победителя сразу на 100%?</h3>
+<p>Да, но следующие 2–4 недели следите за результатом. Иногда после «эффекта новизны» разница уменьшается.</p>
+<h2 id="итог">Итог</h2>
+<p>A/B-тест подходит почти любому бизнесу, особенно с сильно различающимися вариантами. Мультивариантный тест требует очень много трафика и для большинства небольших сайтов в Узбекистане непрактичен. Сначала посчитайте трафик, потом выбирайте тип теста. Если хотите понять, с какого теста начать на вашем сайте или в рекламе, запишитесь на бесплатный аудит Level Marketing.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/ab-test-kreativov/">A/B-тесты рекламных креативов: как проводить</a></li><li><a href="/ru/blog/inkrementalnost-lift-test/">Инкрементальность и lift-тест: была бы продажа без рекламы?</a></li><li><a href="/ru/blog/lending-kotoryy-prinosit-zayavki/">Лендинг, который приносит заявки: структура по блокам</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/view-through-konversiya-prosmotr/">
+  <span class="thumb"><img src="/covers/ru-view-through-konversiya-prosmotr.svg" alt="View-through конверсии: как читать продажи после просмотра" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 30 ноября 2026 · 7 мин чтения</span>
+  <h3>View-through конверсии: как читать продажи после просмотра</h3>
+  <p>Что такое view-through конверсия, чем она отличается от click-through, как её считают Google Ads и Meta, почему отчёт завышает продажи и как принимать решения.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/statisticheskaya-znachimost/">
+  <span class="thumb"><img src="/covers/ru-statisticheskaya-znachimost.svg" alt="Статистическая значимость: p-value простыми словами" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 30 ноября 2026 · 7 мин чтения</span>
+  <h3>Статистическая значимость: p-value простыми словами</h3>
+  <p>Что такое статистическая значимость в маркетинговых тестах: p-value без формул, расчёт в Google Sheets, условный пример, ложные победители и правила решений.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/razmer-vyborki-dlya-testa/">
+  <span class="thumb"><img src="/covers/ru-razmer-vyborki-dlya-testa.svg" alt="Размер выборки для теста: сколько нужно трафика и лидов" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 30 ноября 2026 · 6 мин чтения</span>
+  <h3>Размер выборки для теста: сколько нужно трафика и лидов</h3>
+  <p>Размер выборки для A/B-теста: сколько визитов, кликов или лидов нужно, быстрая таблица, формула для Google Sheets, расчёт срока и бюджета теста на условных примерах.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

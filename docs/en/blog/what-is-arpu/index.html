@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is ARPU: revenue per user and how it differs from ARPPU — Level Marketing</title>
+<meta name="description" content="What ARPU and ARPPU are, how to calculate them and how they differ from average order value and LTV. An example for subscriptions and apps, plus decision rules.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-arpu/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/arpu-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-arpu/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-arpu/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/arpu-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is ARPU: revenue per user and how it differs from ARPPU — Level Marketing">
+<meta property="og:description" content="What ARPU and ARPPU are, how to calculate them and how they differ from average order value and LTV. An example for subscriptions and apps, plus decision rules.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-arpu/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is ARPU: revenue per user and how it differs from ARPPU", "description": "What ARPU and ARPPU are, how to calculate them and how they differ from average order value and LTV. An example for subscriptions and apps, plus decision rules.", "image": "https://levelm.uz/covers/en-what-is-arpu.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-arpu/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/arpu-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-arpu/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-arpu/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>What is ARPU: revenue per user and how it differs from ARPPU</h1>
+  <p class="meta">November 30, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-what-is-arpu.svg" alt="What is ARPU: revenue per user and how it differs from ARPPU" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#the-arpu-and-arppu-formulas">The ARPU and ARPPU formulas</a></li><li><a href="#arpu-average-order-value-and-ltv-the-difference">ARPU, average order value and LTV: the difference</a></li><li><a href="#worked-example-a-language-learning-app">Worked example: a language-learning app</a></li><li><a href="#where-arpu-is-used">Where ARPU is used</a></li><li><a href="#how-to-measure-it-in-practice">How to measure it in practice</a></li><li><a href="#decision-rules">Decision rules</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p><strong>ARPU (average revenue per user)</strong> is a metric that shows how much revenue one user or customer brings in on average over a period, usually a month. Its close relative <strong>ARPPU</strong> (average revenue per paying user) counts only those who paid. These two numbers are among the key metrics for subscription services, mobile apps, Telegram bots, gyms and training centres: they show how much the product earns and how much you can afford to pay in advertising per user.</p>
+<h2 id="the-arpu-and-arppu-formulas">The ARPU and ARPPU formulas</h2>
+<div class="table"><table><thead><tr><th>Metric</th><th>Formula</th><th>Who it counts</th></tr></thead><tbody><tr><td>ARPU</td><td>revenue for the period / average number of users in the period</td><td>All active users, including non-payers</td></tr><tr><td>ARPPU</td><td>revenue for the period / number of payers in the period</td><td>Payers only</td></tr><tr><td>Paying share</td><td>payers / all active users</td><td>Rate of moving from free to paid</td></tr><tr><td>Link</td><td>ARPU = ARPPU × paying share</td><td>—</td></tr></tbody></table></div>
+<p>The last row matters most. It splits ARPU into two levers: how much payers pay (ARPPU) and what share of users pay at all. If ARPU drops, first find out which lever is responsible, because the fixes are completely different.</p>
+<p>How do you count "average number of users"? The simplest way is the average of active users at the start and end of the period. What matters is defining "active" once and sticking to it: for example, someone who opened the app or used the service at least once during the month. If you count active users one month and all registered users the next, ARPU will "fall" artificially.</p>
+<h2 id="arpu-average-order-value-and-ltv-the-difference">ARPU, average order value and LTV: the difference</h2>
+<p>These three are often confused because they all sound like "how much money per customer".</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Divided by</th><th>Period</th><th>Useful for</th></tr></thead><tbody><tr><td>ARPU</td><td>Number of users</td><td>Month, quarter</td><td>Subscriptions, apps, freemium</td></tr><tr><td>ARPPU</td><td>Number of payers</td><td>Month, quarter</td><td>Analysing paid plans and in-app purchases</td></tr><tr><td>Average order value (AOV)</td><td>Number of orders</td><td>Any</td><td>Retail, shops, delivery</td></tr><tr><td>LTV</td><td>One customer</td><td>The customer's whole "lifetime"</td><td>Working out how much you can pay for ads</td></tr></tbody></table></div>
+<p>Average order value measures one purchase; ARPU measures one person over a period. If a customer buys three times a month for 50,000 soums each time, AOV is 50,000 and ARPPU is 150,000 soums. Ways to raise order value in a shop are covered in <a href="/en/blog/upsell-and-cross-sell/">upselling and cross-selling</a>, and items per receipt in the article on <a href="/en/blog/units-per-transaction-upt/">UPT</a>.</p>
+<p>LTV is ARPU accumulated over time. For a subscription business, a simple estimate is: LTV ≈ ARPPU × gross margin / monthly churn rate. How to calculate and reduce churn is explained in <a href="/en/blog/customer-churn-rate/">customer churn rate</a>.</p>
+<h2 id="worked-example-a-language-learning-app">Worked example: a language-learning app</h2>
+<p><em>Illustrative example.</em> A Tashkent team has launched an app for learning English. Some lessons are free, the full course unlocks with a monthly subscription, and users can also buy extra lesson packs. October results:</p>
+<div class="table"><table><thead><tr><th>Data</th><th>Value</th></tr></thead><tbody><tr><td>Active users during the month (average)</td><td>12,000</td></tr><tr><td>Users who paid</td><td>900</td></tr><tr><td>Number of payments (subscriptions + packs)</td><td>1,080</td></tr><tr><td>Revenue (after store commission and taxes)</td><td>81 million soums</td></tr></tbody></table></div>
+<p>Calculation:</p>
+<ul><li>ARPU = 81,000,000 / 12,000 = 6,750 soums.</li><li>ARPPU = 81,000,000 / 900 = 90,000 soums.</li><li>Paying share = 900 / 12,000 = 7.5%. Check: 90,000 × 0.075 = 6,750 ✓.</li><li>Average payment (order value) = 81,000,000 / 1,080 = 75,000 soums.</li></ul>
+<p>Now LTV and advertising. Assume a gross margin of 80% (after servers, content and payment costs) and monthly churn among payers of 10%. LTV ≈ 90,000 × 0.8 / 0.1 = 720,000 soums per payer. One install from ads costs 15,000 soums, and 7.5% of installers become payers. So acquiring one payer costs 15,000 / 0.075 = 200,000 soums. LTV / CAC = 720,000 / 200,000 = 3.6, a healthy ratio. More on how to calculate it: <a href="/en/blog/customer-acquisition-cost-cac/">customer acquisition cost (CAC)</a>.</p>
+<p>Compare two scenarios:</p>
+<ul><li><strong>A: raise the paying share from 7.5% to 9%</strong> (better free trial, onboarding). ARPU = 90,000 × 0.09 = 8,100 soums (+20%). Cost per payer = 15,000 / 0.09 ≈ 166,700 soums. LTV / CAC ≈ 4.3.</li><li><strong>B: raise the subscription price by 10%.</strong> ARPPU rises to 99,000, but if the paying share falls to 6.5%, ARPU = 99,000 × 0.065 ≈ 6,435 soums, lower than before.</li></ul>
+<p>The takeaway: raising the price does not always raise ARPU. Improving conversion is often the safer path, and price changes should first be tested on part of your users.</p>
+<h2 id="where-arpu-is-used">Where ARPU is used</h2>
+<ul><li><strong>Subscription services and SaaS.</strong> CRM, accounting software, online cinema. ARPU evaluates pricing and plan structure.</li><li><strong>Mobile apps and games.</strong> In freemium, most users never pay, so the gap between ARPU and ARPPU is huge.</li><li><strong>Telegram bots and paid channels.</strong> Many subscribers, few payers: the same logic as an app.</li><li><strong>Gyms, training centres, internet providers, water delivery.</strong> Membership models: ARPU shows how well add-ons (personal trainer, extra course) sell.</li></ul>
+<p>In one-off purchase businesses (furniture, real estate) ARPU is of little use; average order value and conversion matter more.</p>
+<h2 id="how-to-measure-it-in-practice">How to measure it in practice</h2>
+<ol><li>Export payments from your billing system, App Store / Google Play reports or CRM: date, user ID, amount.</li><li>Take active users from analytics (app analytics, Yandex Metrica, bot statistics), with the same definition of "active" every month.</li><li>Build a monthly table in Google Sheets: revenue, active users, payers, ARPU, ARPPU, share. SUMIFS and COUNTUNIQUE (or UNIQUE + COUNTA) are enough.</li><li>Also look at ARPU by sign-up month (cohorts): newer users naturally have lower ARPU than older ones.</li><li>Split ARPU by ad channel: users from which source pay more. For budget allocation this matters more than CPI or cost per lead.</li></ol>
+<p>If you add ARPU to your <a href="/en/blog/what-is-kpi/">KPI</a> system, always show it with paying share and churn, or a single number may mislead.</p>
+<h2 id="decision-rules">Decision rules</h2>
+<div class="table"><table><thead><tr><th>Signal</th><th>Likely cause</th><th>What to do</th></tr></thead><tbody><tr><td>ARPU fell, ARPPU unchanged</td><td>Paying share dropped or many free users arrived</td><td>Check the quality of new traffic and the step to the paid offer</td></tr><tr><td>ARPPU fell, share unchanged</td><td>Downgrades to cheaper plans, discounts, fewer add-ons</td><td>Review your discount policy and the gaps between plans</td></tr><tr><td>ARPU rose but churn rose too</td><td>Price went up, users unhappy</td><td>Calculate LTV: is a shorter lifetime eating the higher ARPU?</td></tr><tr><td>ARPU is high but users are not growing</td><td>Product serves a narrow audience</td><td>There is a case for more ad budget: check LTV / CAC</td></tr><tr><td>ARPU differs 2x+ between channels</td><td>Different audience quality</td><td>Shift budget to high-ARPU channels; do not judge by CPI alone</td></tr></tbody></table></div>
+<p>To know exactly how much you can pay for advertising, add ARPU to your <a href="/en/blog/unit-economics-for-small-business/">unit economics</a>, and check overall marketing efficiency with <a href="/en/blog/marketing-efficiency-ratio-mer/">MER</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Using gross revenue.</strong> Without subtracting app store commissions, payment costs and refunds, ARPU looks higher than it really is.</li><li><strong>Counting every registered user.</strong> People who signed up a year ago and forgot about you drag ARPU down and distort the picture.</li><li><strong>Booking an annual plan in one month.</strong> Spread the annual payment across 12 months, or January's ARPU will spike and the following months will look weak.</li><li><strong>Using ARPU instead of LTV.</strong> ARPU is a monthly metric; the amount you can pay for ads is set by LTV.</li><li><strong>Trusting the average.</strong> If 5% of "whales" bring half of revenue, the average ARPU says nothing about the majority. Segment it.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="are-arpu-and-average-order-value-the-same-thing">Are ARPU and average order value the same thing?</h3>
+<p>No. Average order value is the size of one purchase; ARPU is revenue per user over a period. If a customer buys several times a month, or not at all, the two numbers differ sharply.</p>
+<h3 id="what-is-a-good-arpu">What is a good ARPU?</h3>
+<p>There is no universal benchmark: it depends on price, model and market. Rather than comparing with other companies, track your own trend and compare ARPU with CAC: LTV should be several times higher than acquisition cost.</p>
+<h3 id="should-arpu-be-monthly-or-annual">Should ARPU be monthly or annual?</h3>
+<p>For subscriptions and apps, monthly ARPU is usually convenient because payments are monthly. In a seasonal business, quarterly or annual ARPU gives a steadier picture. The key is to compare without changing the period.</p>
+<h3 id="do-free-users-spoil-arpu">Do free users spoil ARPU?</h3>
+<p>They lower ARPU, but that is not distortion; it is the real state of the model. That is exactly why you should look at ARPPU and paying share next to ARPU: it shows where the problem is.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>ARPU shows how much the product earns per user; ARPPU shows how much payers pay. Read them in one formula with paying share and it becomes clear what growth needs: a higher price or better conversion. Update one table every month and connect ARPU with LTV and CAC. If you want to understand which users your ad channels bring and how much they pay, ask Level Marketing for a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/repeat-sales-and-ltv/">Repeat sales and LTV: more revenue from existing customers</a></li><li><a href="/en/blog/unit-economics-for-small-business/">Unit economics: how to know how much you can pay for ads</a></li><li><a href="/en/blog/customer-churn-rate/">Customer churn rate: formula, early warning signs and win-back</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/share-of-voice/">
+  <span class="thumb"><img src="/covers/en-share-of-voice.svg" alt="Share of voice (SOV): what it is and how to measure it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · November 30, 2026 · 8 min read</span>
+  <h3>Share of voice (SOV): what it is and how to measure it</h3>
+  <p>What share of voice (SOV) is, how it differs from share of market and what ESOV means. How to estimate SOV with the Meta Ad Library, search data and mentions.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ltv-to-cac-ratio/">
+  <span class="thumb"><img src="/covers/en-ltv-to-cac-ratio.svg" alt="LTV:CAC ratio: calculating it on margin and what 3:1 means" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · November 30, 2026 · 7 min read</span>
+  <h3>LTV:CAC ratio: calculating it on margin and what 3:1 means</h3>
+  <p>LTV:CAC compares the margin a customer brings with the cost of acquiring them. The margin-based formula, what 1:1, 3:1 and 5:1 mean, a channel example and decisions.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/brand-equity/">
+  <span class="thumb"><img src="/covers/en-brand-equity.svg" alt="Brand equity: why a known brand can charge more" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · November 30, 2026 · 8 min read</span>
+  <h3>Brand equity: why a known brand can charge more</h3>
+  <p>What brand equity is and how to measure it through price premium, branded search share, direct traffic and repeat purchases. A worked example and common mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

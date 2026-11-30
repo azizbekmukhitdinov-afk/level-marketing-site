@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkrementallik va lift test: sotuv reklamasiz ham bo‘larmidi? — Level Marketing</title>
+<meta name="description" content="Inkrementallik nima: reklama haqiqatan qancha qo‘shimcha sotuv berganini holdout, geo test va platformalardagi lift test bilan qanday o‘lchash, formulalar va misol.">
+<link rel="canonical" href="https://levelm.uz/blog/inkrementallik-lift-test/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inkrementallik-lift-test/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/inkrementalnost-lift-test/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/incrementality-lift-test/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/inkrementallik-lift-test/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Inkrementallik va lift test: sotuv reklamasiz ham bo‘larmidi? — Level Marketing">
+<meta property="og:description" content="Inkrementallik nima: reklama haqiqatan qancha qo‘shimcha sotuv berganini holdout, geo test va platformalardagi lift test bilan qanday o‘lchash, formulalar va misol.">
+<meta property="og:url" content="https://levelm.uz/blog/inkrementallik-lift-test/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Inkrementallik va lift test: sotuv reklamasiz ham bo‘larmidi?", "description": "Inkrementallik nima: reklama haqiqatan qancha qo‘shimcha sotuv berganini holdout, geo test va platformalardagi lift test bilan qanday o‘lchash, formulalar va misol.", "image": "https://levelm.uz/covers/uz-inkrementallik-lift-test.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/inkrementallik-lift-test/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/inkrementallik-lift-test/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/inkrementalnost-lift-test/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/incrementality-lift-test/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/target/">Target reklama</a></p>
+  <h1>Inkrementallik va lift test: sotuv reklamasiz ham bo‘larmidi?</h1>
+  <p class="meta">30 noyabr 2026 · 6 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-inkrementallik-lift-test.svg" alt="Inkrementallik va lift test: sotuv reklamasiz ham bo‘larmidi?" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#atributsiya-va-inkrementallik-farqi-nimada">Atributsiya va inkrementallik: farqi nimada</a></li><li><a href="#asosiy-formulalar">Asosiy formulalar</a></li><li><a href="#shartli-misol-kosmetika-internet-dokoni-retargetingi">Shartli misol: kosmetika internet-do‘koni retargetingi</a></li><li><a href="#inkrementallikni-olchash-usullari">Inkrementallikni o‘lchash usullari</a></li><li><a href="#kichik-biznes-uchun-amaliy-reja">Kichik biznes uchun amaliy reja</a></li><li><a href="#qaror-qoidalari">Qaror qoidalari</a></li><li><a href="#keng-tarqalgan-xatolar">Keng tarqalgan xatolar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Inkrementallik — bu reklama tufayli paydo bo‘lgan, reklamasiz bo‘lmaydigan qo‘shimcha natija: ariza, sotuv yoki tushum. Kabinet «150 ta xarid» deydi, lekin ularning bir qismi baribir bo‘lardi: odam do‘koningizni allaqachon bilardi, o‘zi qaytib kelardi. Lift test esa reklama ko‘rsatilgan va ko‘rsatilmagan guruhlarni solishtirib, aynan shu farqni o‘lchaydi. Quyida formulalar, test turlari, platformalardagi imkoniyatlar va kichik biznes uchun amaliy usullarni ko‘rib chiqamiz.</p>
+<h2 id="atributsiya-va-inkrementallik-farqi-nimada">Atributsiya va inkrementallik: farqi nimada</h2>
+<p>Atributsiya savoli: «Bu sotuv qaysi reklamaga yoziladi?» Inkrementallik savoli: «Agar reklama bo‘lmaganida, bu sotuv bo‘larmidi?» Birinchisi kreditni taqsimlaydi, ikkinchisi sabab-oqibatni o‘lchaydi.</p>
+<p>Har qanday atributsiya modeli — oxirgi bosish ham, <a href="/blog/data-driven-atributsiya/">data-driven atributsiya</a> ham — reklama bilan aloqada bo‘lgan va keyin xarid qilgan odamlarni sanaydi. Muammo shundaki, reklama ko‘pincha xarid qilishga allaqachon tayyor odamlarga ko‘rsatiladi. Retargeting, brend qidiruvi, mavjud mijozlarga reklama — bular kabinetda eng yaxshi ROAS’ni ko‘rsatadi, chunki ular «issiq» auditoriyani ushlaydi. Ammo ularning qo‘shimcha ta’siri kichik bo‘lishi mumkin.</p>
+<p>Atributsiya oynasi qanday ishlashi va nega kabinet sotuvlarni ko‘paytirib ko‘rsatishi haqida <a href="/blog/meta-atributsiya-oynasi/">Meta’dagi atributsiya oynasi maqolasida</a> yozganmiz.</p>
+<h2 id="asosiy-formulalar">Asosiy formulalar</h2>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich</th><th>Formula</th><th>Nimani ko‘rsatadi</th></tr></thead><tbody><tr><td>Nazorat guruhi konversiyasi</td><td>Nazorat sotuvlari ÷ nazorat guruhi hajmi</td><td>Reklamasiz «tabiiy» daraja</td></tr><tr><td>Kutilgan sotuv (reklamasiz)</td><td>Test guruhi hajmi × nazorat konversiyasi</td><td>Test guruhida reklamasiz ham bo‘ladigan sotuvlar</td></tr><tr><td>Inkremental sotuvlar</td><td>Test sotuvlari − kutilgan sotuv</td><td>Reklama qo‘shgan sotuvlar</td></tr><tr><td>Lift, %</td><td>Inkremental sotuvlar ÷ kutilgan sotuv × 100</td><td>Reklama natijani necha foiz oshirdi</td></tr><tr><td>iROAS</td><td>Inkremental tushum ÷ reklama xarajati</td><td>Haqiqiy qaytim</td></tr><tr><td>Inkremental sotuv narxi</td><td>Xarajat ÷ inkremental sotuvlar</td><td>Bitta qo‘shimcha mijoz narxi</td></tr></tbody></table></div>
+<p>Kabinetdagi ROAS va iROAS o‘rtasidagi farq qanchalik katta bo‘lsa, reklama shunchalik ko‘p «baribir bo‘ladigan» sotuvlarni o‘ziga yozib olgan.</p>
+<h2 id="shartli-misol-kosmetika-internet-dokoni-retargetingi">Shartli misol: kosmetika internet-do‘koni retargetingi</h2>
+<p>Shartli misol. Kosmetika internet-do‘koni Instagram’da saytga kirganlar va mijozlar bazasiga retargeting yuritadi. Bir oylik xarajat — 30 mln so‘m, o‘rtacha chek — 300 ming so‘m. Kabinet atributsiya oynasi bo‘yicha 700 ta xaridni ko‘rsatadi: tushum 210 mln so‘m, ROAS = 7.</p>
+<p>Do‘kon 200 ming kishilik auditoriyani tasodifiy bo‘ladi: 90% (180 ming) reklamani ko‘radi, 10% (20 ming) — nazorat guruhi, ularga reklama ko‘rsatilmaydi. Natija:</p>
+<div class="table"><table><thead><tr><th></th><th>Test guruhi</th><th>Nazorat guruhi</th></tr></thead><tbody><tr><td>Hajm</td><td>180 000</td><td>20 000</td></tr><tr><td>Xaridlar (sayt va CRM bo‘yicha)</td><td>1 080</td><td>100</td></tr><tr><td>Konversiya</td><td>0,60%</td><td>0,50%</td></tr></tbody></table></div>
+<p>Hisob:</p>
+<ul><li>Test guruhida reklamasiz kutilgan xaridlar: 180 000 × 0,50% = 900.</li><li>Inkremental xaridlar: 1 080 − 900 = 180.</li><li>Lift: 180 ÷ 900 = 20%.</li><li>Inkremental tushum: 180 × 300 000 = 54 mln so‘m.</li><li>iROAS: 54 ÷ 30 = 1,8 (kabinetdagi 7 o‘rniga).</li><li>Marja 40% bo‘lsa, inkremental yalpi foyda 21,6 mln so‘m — bu 30 mln so‘m xarajatdan kam.</li></ul>
+<p>Xulosa: retargeting zararga ishlayapti, garchi kabinet ROAS 7 ni ko‘rsatsa ham. Yechim — auditoriyani toraytirish (masalan, faqat oxirgi 7 kunda savatga qo‘shganlar), chastotani kamaytirish, bo‘shagan byudjetni yangi auditoriyaga o‘tkazish va keyin yana test qilish. Foyda hisobi qanday qilinishini <a href="/blog/romi-hisoblash/">ROMI maqolasida</a> ko‘rsatganmiz.</p>
+<p>Eslatma: nazorat guruhida 100 ta xarid — bu kichik son, tasodifiy tebranish katta. Haqiqiy testda natija ishonchli bo‘lishi uchun guruhlar va muddat yetarli bo‘lishi kerak; aks holda «20% lift» aslida 5% ham, 35% ham bo‘lishi mumkin.</p>
+<h2 id="inkrementallikni-olchash-usullari">Inkrementallikni o‘lchash usullari</h2>
+<div class="table"><table><thead><tr><th>Usul</th><th>Qanday ishlaydi</th><th>Kimga mos</th><th>Zaif tomoni</th></tr></thead><tbody><tr><td>Platformadagi konversiya lift testi</td><td>Platforma auditoriyani tasodifiy test va nazoratga bo‘ladi</td><td>Katta byudjet va ko‘p konversiyali akkauntlar</td><td>Kirish cheklangan, minimal talablar bor</td></tr><tr><td>Geo test</td><td>Bir hududlarda reklama yoqiladi, o‘xshash hududlarda o‘chiriladi</td><td>Bir nechta shahar yoki tumanda sotadigan biznes</td><td>Hududlar bir xil emas, kerakli hajm katta</td></tr><tr><td>CRM holdout</td><td>Mijozlar bazasining bir qismiga SMS, Telegram yoki retargeting yuborilmaydi</td><td>O‘z bazasi bor do‘kon, klinika, o‘quv markazi</td><td>Faqat bazaga ishlaydigan kanallar uchun</td></tr><tr><td>Yoqish/o‘chirish (vaqt bo‘yicha)</td><td>Kanal 2–4 hafta o‘chiriladi va oldingi davr bilan solishtiriladi</td><td>Hech narsa qilmaslikdan yaxshiroq</td><td>Mavsum, narx, raqobat aralashadi</td></tr></tbody></table></div>
+<h3 id="metada-konversiya-lift-testi">Meta’da konversiya lift testi</h3>
+<p>Meta auditoriyani tasodifiy test va nazorat guruhlariga ajratadigan konversiya lift tadqiqotlariga ega. Biroq Meta dasturchilar hujjatida bu vosita hozircha cheklangan va kirish uchun Meta vakiliga murojaat qilish kerakligi aytilgan (<a href="https://developers.facebook.com/docs/marketing-api/guides/lift-studies" target="_blank" rel="noopener">Meta for Developers</a>). Amalda: Ads Manager’dagi «Eksperimentlar» bo‘limini oching va sizning akkauntingizda lift test varianti bor-yo‘qligini tekshiring. Yo‘q bo‘lsa, quyidagi geo yoki CRM holdout usullari qoladi.</p>
+<h3 id="google-adsda-conversion-lift">Google Ads’da Conversion Lift</h3>
+<p>Google Ads’da foydalanuvchilar asosidagi Conversion Lift Kampaniyalar → Eksperimentlar bo‘limidagi Lift tadqiqotlari orqali ishlaydi. Yordam markaziga ko‘ra u hamma akkauntlar uchun mavjud emas, oyiga kamida 1 000 ta kuzatilgan konversiya va kamida 5 000 AQSh dollari kampaniya byudjeti talab qilinadi; nazorat guruhi (holdback) 1% dan 50% gacha tanlanadi, test 14 kundan uzoq bo‘lishi tavsiya etiladi (<a href="https://support.google.com/google-ads/answer/12005564" target="_blank" rel="noopener">Google Ads yordami</a>). O‘zbekistondagi ko‘pchilik kichik akkauntlar bu chegaraga yetmaydi.</p>
+<h3 id="geo-test-va-geolift">Geo test va GeoLift</h3>
+<p>Geo testda reklama ba’zi hududlarda ishlaydi, boshqalarida yo‘q, keyin sotuvlar solishtiriladi. Meta’ning ochiq kodli GeoLift paketi (R tili) sintetik nazorat usuli bilan qaysi hududlarni test va nazorat qilish kerakligini tanlashga va natijani baholashga yordam beradi (<a href="https://github.com/facebookincubator/GeoLift" target="_blank" rel="noopener">GeoLift, GitHub</a>). Paket hujjatlarida 20 dan ortiq geo birlik va kamida 25 ta test oldi davri tavsiya qilinadi. O‘zbekistonda yuqori darajadagi hududlar 14 ta, shuning uchun amalda shaharlar yoki tumanlar bo‘yicha ishlash va uzoqroq tarixiy ma’lumot yig‘ish kerak bo‘ladi.</p>
+<h2 id="kichik-biznes-uchun-amaliy-reja">Kichik biznes uchun amaliy reja</h2>
+<ul><li><strong>1.</strong> Eng katta shubha tug‘diradigan kanalni tanlang: odatda retargeting, brend qidiruvi yoki mavjud mijozlarga xabarlar.</li><li><strong>2.</strong> Gipotezani yozing: «Retargeting bo‘lmasa, sotuvlar 20% dan ko‘p kamaymaydi». Gipotezani qanday yozish va baholash — <a href="/blog/marketing-gipotezalari/">marketing gipotezalari</a> maqolasida.</li><li><strong>3.</strong> Nazorat guruhini tasodifiy tanlang: CRM’da telefon raqamining oxirgi raqami bo‘yicha, hududlar bo‘yicha yoki platforma vositasi bilan. «Eng yomon mijozlarni» nazoratga qo‘ymang.</li><li><strong>4.</strong> Natijani kabinetdan emas, CRM va kassadan o‘lchang: ikkala guruhda ham sotuvlar bir xil usulda sanalishi kerak.</li><li><strong>5.</strong> Testni kamida bitta to‘liq xarid siklicha, odatda 2–4 hafta yuriting va o‘rtada to‘xtatmang.</li><li><strong>6.</strong> iROAS’ni marja bilan solishtiring va qaror qabul qiling.</li></ul>
+<h2 id="qaror-qoidalari">Qaror qoidalari</h2>
+<div class="table"><table><thead><tr><th>Natija</th><th>Talqin</th><th>Harakat</th></tr></thead><tbody><tr><td>iROAS × marja &gt; 1</td><td>Kanal foyda keltiradi</td><td>Byudjetni bosqichma-bosqich oshiring va yana tekshiring</td></tr><tr><td>iROAS × marja ≈ 1</td><td>Zararsizlik chegarasi</td><td>Auditoriya, chastota va taklifni optimallashtiring</td></tr><tr><td>iROAS × marja &lt; 1</td><td>Kanal asosan «baribir bo‘ladigan» sotuvlarni yozib oladi</td><td>Qisqartiring, byudjetni yangi auditoriyaga o‘tkazing</td></tr><tr><td>Lift statistik jihatdan noaniq</td><td>Test hajmi yetmadi</td><td>Muddatni uzaytiring yoki nazorat ulushini oshiring</td></tr></tbody></table></div>
+<p>Byudjetni oshirishdan oldin aynan shunday tekshiruv o‘tkazish foydali: aks holda «nolni ko‘paytirish» xavfi bor — batafsil <a href="/blog/reklama-byudjetini-oshirishdan-oldin/">byudjetni oshirishdan oldingi tekshiruvlar</a> haqida.</p>
+<h2 id="keng-tarqalgan-xatolar">Keng tarqalgan xatolar</h2>
+<ul><li><strong>Kabinet ROAS’ini iROAS deb o‘ylash.</strong> Kabinet atributsiya qiladi, inkrementallikni o‘lchamaydi.</li><li><strong>Nazorat guruhini tasodifiy tanlamaslik.</strong> Masalan, faqat Toshkentni test, viloyatlarni nazorat qilish — bu ikki xil bozor.</li><li><strong>Test vaqtida boshqa narsalarni o‘zgartirish.</strong> Narx, aksiya yoki yangi kreativ natijani buzadi.</li><li><strong>Juda kichik test.</strong> Nazorat guruhida 20–30 ta sotuv bilan xulosa qilish tasodifni «topilma» deb qabul qilishga olib keladi.</li><li><strong>Faqat bir marta test qilish.</strong> Auditoriya va mavsum o‘zgaradi; asosiy kanallarni yarim yilda bir marta qayta tekshirish ma’qul.</li></ul>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="lift-test-uchun-qancha-byudjet-kerak">Lift test uchun qancha byudjet kerak?</h3>
+<p>Platforma testlari uchun minimal talablar bor (masalan, Google Conversion Lift uchun 5 000 dollar kampaniya byudjeti). CRM holdout yoki oddiy geo test uchun alohida byudjet kerak emas — siz shunchaki reklamaning bir qismini nazorat guruhiga ko‘rsatmaysiz.</p>
+<h3 id="nazorat-guruhiga-reklama-korsatmaslik-bu-yoqotilgan-sotuv-em">Nazorat guruhiga reklama ko‘rsatmaslik — bu yo‘qotilgan sotuv emasmi?</h3>
+<p>Qisqa muddatda bir qism sotuv yo‘qolishi mumkin. Ammo shu yo‘qotish evaziga siz yiliga millionlab so‘m sarflanayotgan kanal haqiqatan ishlayaptimi — bilib olasiz. Nazorat ulushini 10–20% bilan cheklash mumkin.</p>
+<h3 id="lift-test-va-ab-test-bir-xil-narsami">Lift test va A/B test bir xil narsami?</h3>
+<p>Yo‘q. A/B test ikki variantni solishtiradi (qaysi kreativ yaxshiroq), lift test esa «reklama bor» va «reklama yo‘q» holatini solishtiradi. Farqi haqida <a href="/blog/ab-va-multivariant-test/">A/B va multivariant test</a> maqolasida.</p>
+<h3 id="qaysi-kanaldan-boshlash-kerak">Qaysi kanaldan boshlash kerak?</h3>
+<p>Kabinetda eng yaxshi ko‘rinadigan va eng «issiq» auditoriyaga ishlaydigan kanaldan: retargeting, brend qidiruvi, mijozlar bazasiga xabarlar. Ularning hisobotdagi va haqiqiy natijasi orasidagi farq odatda eng katta bo‘ladi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Inkrementallik reklama haqidagi eng halol savolga javob beradi: bu pul qo‘shimcha sotuv olib keldimi yoki baribir bo‘ladigan sotuvni o‘ziga yozib oldimi? Platformalardagi lift testlar hammaga ochiq emas, lekin CRM holdout va geo test kichik biznes uchun ham mumkin. Asosiy kanallaringiz qanchalik inkremental ekanini tekshirishni qayerdan boshlashni bilmasangiz, Level Marketing’ning bepul auditiga yoziling — test rejasini birga tuzamiz.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/data-driven-atributsiya/">Data-driven atributsiya: Google Ads va GA4’da qanday ishlaydi</a></li><li><a href="/blog/ab-va-multivariant-test/">A/B va multivariant test: qaysi birini qachon tanlash kerak</a></li><li><a href="/blog/romi-hisoblash/">ROMI: marketing foyda keltiryaptimi, qanday hisoblash</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/view-through-konversiya/">
+  <span class="thumb"><img src="/covers/uz-view-through-konversiya.svg" alt="View-through konversiya: ko‘rish orqali sotuvni qanday o‘qish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>View-through konversiya: ko‘rish orqali sotuvni qanday o‘qish</h3>
+  <p>View-through konversiya nima, click-through’dan farqi, Google Ads va Meta uni qanday hisoblaydi, nega hisobot shishadi va qaror qabul qilishda qanday o‘qish kerak.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/tofu-mofu-bofu-kontent/">
+  <span class="thumb"><img src="/covers/uz-tofu-mofu-bofu-kontent.svg" alt="TOFU, MOFU, BOFU: voronka bosqichlari uchun kontent va reklama" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>TOFU, MOFU, BOFU: voronka bosqichlari uchun kontent va reklama</h3>
+  <p>TOFU, MOFU va BOFU nima: voronkaning har bir bosqichiga qanday kontent va reklama mos, byudjetni qanday bo‘lish, har bosqich uchun KPI, misol va xatolar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/oxirgi-va-birinchi-klik/">
+  <span class="thumb"><img src="/covers/uz-oxirgi-va-birinchi-klik.svg" alt="Oxirgi va birinchi klik: bitta mijoz yo‘lida ikki xil hisob" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Oxirgi va birinchi klik: bitta mijoz yo‘lida ikki xil hisob</h3>
+  <p>Oxirgi klik va birinchi klik atributsiyasi bitta mijoz yo‘li misolida: har biri byudjet qarorini qanday buzadi, kanal rolini aniqlash jadvali va CRM’da ikkalasini o‘lchash.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

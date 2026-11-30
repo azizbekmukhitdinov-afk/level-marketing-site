@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing efficiency ratio (MER): blended ROAS explained — Level Marketing</title>
+<meta name="description" content="MER is total revenue divided by total marketing spend. The formula, how it differs from ROAS and ROMI, why it stays honest when attribution breaks, an example and rules.">
+<link rel="canonical" href="https://levelm.uz/en/blog/marketing-efficiency-ratio-mer/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mer-marketing-samaradorligi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mer-koeffitsient-effektivnosti-marketinga/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/marketing-efficiency-ratio-mer/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/mer-marketing-samaradorligi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Marketing efficiency ratio (MER): blended ROAS explained — Level Marketing">
+<meta property="og:description" content="MER is total revenue divided by total marketing spend. The formula, how it differs from ROAS and ROMI, why it stays honest when attribution breaks, an example and rules.">
+<meta property="og:url" content="https://levelm.uz/en/blog/marketing-efficiency-ratio-mer/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Marketing efficiency ratio (MER): blended ROAS explained", "description": "MER is total revenue divided by total marketing spend. The formula, how it differs from ROAS and ROMI, why it stays honest when attribution breaks, an example and rules.", "image": "https://levelm.uz/covers/en-marketing-efficiency-ratio-mer.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/marketing-efficiency-ratio-mer/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/mer-marketing-samaradorligi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/mer-koeffitsient-effektivnosti-marketinga/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/marketing-efficiency-ratio-mer/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Marketing efficiency ratio (MER): blended ROAS explained</h1>
+  <p class="meta">November 30, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-marketing-efficiency-ratio-mer.svg" alt="Marketing efficiency ratio (MER): blended ROAS explained" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#the-mer-formula-and-how-it-differs-from-related-metrics">The MER formula and how it differs from related metrics</a></li><li><a href="#why-mer-stays-honest-when-attribution-breaks">Why MER stays honest when attribution breaks</a></li><li><a href="#worked-example-an-online-clothing-store">Worked example: an online clothing store</a></li><li><a href="#how-to-measure-it-in-practice">How to measure it in practice</a></li><li><a href="#decision-rules">Decision rules</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p><strong>MER (marketing efficiency ratio)</strong> is a metric that shows a business's total revenue for a period divided by its total marketing spend for the same period. It is often called <strong>blended ROAS</strong>: instead of rating one campaign or channel, it rates all of your marketing with a single number. When ad accounts claim the same sale several times over and customers buy by phone, through Telegram and in the shop, MER remains one of the most honest control numbers you have.</p>
+<h2 id="the-mer-formula-and-how-it-differs-from-related-metrics">The MER formula and how it differs from related metrics</h2>
+<p>The core formula: <strong>MER = total revenue for the period / total marketing spend for the same period.</strong></p>
+<p>Revenue means real takings from the till, CRM or accounts, not "conversion value" from an ad account. Spend means all marketing: ad budgets, influencers, agency and specialist fees, content production, banners. Agree once on what goes in and keep it the same.</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Formula</th><th>What it rates</th><th>Data source</th></tr></thead><tbody><tr><td>ROAS</td><td>channel revenue / channel ad spend</td><td>One campaign or channel</td><td>Ad account (with attribution)</td></tr><tr><td>MER</td><td>total revenue / total marketing spend</td><td>All marketing together</td><td>Till, CRM + all costs</td></tr><tr><td>aMER (new-customer MER)</td><td>revenue from new customers / total marketing spend</td><td>Acquisition efficiency</td><td>CRM that separates new and returning customers</td></tr><tr><td>ROMI</td><td>(gross profit from marketing − spend) / spend</td><td>Whether marketing makes a profit</td><td>Revenue, margin and spend</td></tr></tbody></table></div>
+<p>The <a href="/en/blog/what-is-roas/">ROAS</a> question is "how good is this campaign?". The MER question is "how much revenue does the business as a whole see for every soum put into marketing?". <a href="/en/blog/how-to-calculate-romi/">ROMI</a> goes one step further and turns revenue into profit. None of the three replaces the others; each serves decisions at a different level.</p>
+<h2 id="why-mer-stays-honest-when-attribution-breaks">Why MER stays honest when attribution breaks</h2>
+<p>Each ad platform counts sales by its own rules: which clicks or views count, and within how many days, is set by the platform's attribution settings. More detail in the article on the <a href="/en/blog/meta-attribution-window/">Meta attribution window</a>. The problem is that platforms know nothing about each other:</p>
+<ul><li>A customer sees an ad on Instagram, later searches for you on Google, visits the site and buys. Both Meta and Google may claim the sale.</li><li>A customer sees an ad, then calls a salesperson or walks into the shop. The ad account never sees it.</li><li>Privacy restrictions in browsers and phones mean tracking code loses part of the data.</li><li>Ads on branded searches claim sales from people who were already looking for you.</li></ul>
+<p>As a result, the sum of revenue across ad accounts is often higher or lower than real revenue, and you cannot tell in advance which way it is off. Why ad account and CRM numbers disagree: <a href="/en/blog/ad-leads-vs-crm-mismatch/">Ads Manager leads don't match your CRM</a>.</p>
+<p>MER sidesteps these arguments: revenue comes from the till and spend from the accounts. It does not say who "brought" a sale, but it gives an answer that cannot be gamed to the question of whether marketing works at all.</p>
+<h2 id="worked-example-an-online-clothing-store">Worked example: an online clothing store</h2>
+<p><em>Illustrative example.</em> A clothing store in Tashkent sells through its website, Instagram and Telegram. October data:</p>
+<div class="table"><table><thead><tr><th>Cost item</th><th>Amount, million soums</th></tr></thead><tbody><tr><td>Meta ads</td><td>40</td></tr><tr><td>Google ads</td><td>15</td></tr><tr><td>Influencers</td><td>10</td></tr><tr><td>SMM and content</td><td>15</td></tr><tr><td>Total marketing</td><td>80</td></tr></tbody></table></div>
+<p>Revenue reported by the ad accounts: Meta 260 million, Google 110 million, 370 million soums in total. By account ROAS everything looks great: 370 / 55 ≈ 6.7. But real monthly revenue from the CRM and till is 300 million soums.</p>
+<ul><li>MER = 300 / 80 = 3.75.</li><li>Gross margin (after cost of goods) is 40%. Gross profit before marketing = 300 × 0.4 = 120 million. After marketing = 120 − 80 = 40 million soums.</li><li>Break-even MER = 1 / margin = 1 / 0.4 = 2.5. Below an MER of 2.5, marketing eats all gross profit (before other fixed costs).</li></ul>
+<p>In November the owner, trusting the 6.7 ROAS in the ad account, raised the budget by 50% to 120 million soums. Revenue came to 360 million soums. MER = 360 / 120 = 3.0, which still looks "good". But look at the incremental (marginal) result:</p>
+<ul><li>Extra spend: 120 − 80 = 40 million.</li><li>Extra revenue: 360 − 300 = 60 million.</li><li>Marginal MER = 60 / 40 = 1.5, below the break-even level of 2.5.</li><li>Extra gross profit = 60 × 0.4 = 24 million against 40 million of spend. A loss of 16 million soums every month.</li></ul>
+<p>The drop in overall MER hides the loss; marginal MER shows it openly. What to check before raising spend: <a href="/en/blog/before-increasing-ad-budget/">before increasing your ad budget</a>.</p>
+<h2 id="how-to-measure-it-in-practice">How to measure it in practice</h2>
+<ol><li><strong>Revenue.</strong> Total weekly or monthly takings from the till, 1C, CRM or payment systems. Subtract refunds.</li><li><strong>Spend.</strong> All ad accounts (including VAT and fees), influencers, agency, production. In one Google Sheets table, every week.</li><li><strong>MER and marginal MER.</strong> Every month: MER = revenue / spend. In months when the budget changed: (change in revenue) / (change in spend).</li><li><strong>Seasonality.</strong> Compare November not only with October but also with last November. MER rises naturally before holidays.</li><li><strong>New vs returning customers.</strong> Flag in the CRM whether a customer is buying for the first time. Then you can calculate aMER and see whether marketing brings new customers or just takes credit for sales to your existing base.</li></ol>
+<p>If many sales happen offline, here is how to account for them: <a href="/en/blog/measure-offline-advertising/">how to measure offline advertising</a>.</p>
+<h2 id="decision-rules">Decision rules</h2>
+<div class="table"><table><thead><tr><th>Situation</th><th>Reading</th><th>What to do</th></tr></thead><tbody><tr><td>MER below break-even</td><td>Marketing is eating gross profit</td><td>Cut the weakest channels; review the offer and margin</td></tr><tr><td>MER high and stable, revenue flat</td><td>Marketing is cautious; room to grow</td><td>Raise the budget in steps (+15–20%) and watch marginal MER</td></tr><tr><td>Budget raised, marginal MER below break-even</td><td>Extra money is being wasted</td><td>Return to the previous level or move the extra to another channel</td></tr><tr><td>Ad account ROAS rising, MER falling</td><td>Attribution is claiming sales</td><td>Rely on MER and the CRM, not account numbers</td></tr><tr><td>MER rising, fewer new customers</td><td>Growth comes from existing customers</td><td>Check aMER and CAC; strengthen acquisition channels</td></tr></tbody></table></div>
+<p>MER is a direction metric. It will not tell you which channel to cut. For channel decisions, pair it with experiments: for example, pause one channel for two weeks and see how much total revenue changes. If revenue barely moves when a channel is off, it was not really driving the sales its account reported.</p>
+<p>Where does a target MER come from? From your <a href="/en/blog/unit-economics-for-small-business/">unit economics</a> and <a href="/en/blog/break-even-point/">break-even point</a>: knowing margin, fixed costs and required profit, you can calculate the level MER must not fall below.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Counting only ad budget as spend.</strong> Leaving out influencers, agency fees and content inflates MER artificially.</li><li><strong>Putting ad account revenue into MER.</strong> Then it is no longer MER but the sum of account ROAS figures, the very error you were trying to avoid.</li><li><strong>Watching only overall MER.</strong> When the budget changes, marginal MER matters more: the overall number hides how inefficient the new money is.</li><li><strong>Ignoring seasons and price changes.</strong> A discount month can lift MER while cutting margin. Always read MER together with margin.</li><li><strong>Forgetting the time lag.</strong> For expensive products and services, weeks pass between ad and sale. In such businesses, read MER quarterly rather than monthly.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-is-a-good-mer">What is a good MER?</h3>
+<p>There is no universal benchmark. The threshold depends on margin: break-even MER = 1 / gross margin. At a 40% margin it is 2.5; at 70% it is about 1.4. A target MER must also cover fixed costs and the profit you need, so it sits above break-even.</p>
+<h3 id="does-mer-replace-roas">Does MER replace ROAS?</h3>
+<p>No. ROAS is for optimisation within a channel: which creative, audience or campaign performs better. MER answers whether marketing works overall and whether the budget can grow. Use both.</p>
+<h3 id="what-if-the-business-has-many-repeat-customers">What if the business has many repeat customers?</h3>
+<p>Then overall MER overstates marketing efficiency, because repeat customers come back without ads. Separate revenue from new customers and track aMER.</p>
+<h3 id="how-often-should-mer-be-calculated">How often should MER be calculated?</h3>
+<p>A weekly table is convenient, but make decisions on at least a month of data. Week-to-week swings are often random.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>MER is a number that does not lie, however broken attribution gets: money in the till divided by money spent on marketing. Compare it with break-even, calculate marginal MER whenever the budget changes, and use ad account ROAS only for optimisation within a channel. If you want to see the real return on your marketing in one table, ask Level Marketing for a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/what-is-roas/">What is ROAS: return on ad spend and how it differs from ROMI</a></li><li><a href="/en/blog/how-to-calculate-romi/">ROMI: is your marketing paying off, and how to calculate it</a></li><li><a href="/en/blog/meta-attribution-window/">Meta attribution window: how to read results in your report</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/view-through-conversions/">
+  <span class="thumb"><img src="/covers/en-view-through-conversions.svg" alt="View-through conversions: how to read sales after an ad view" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 8 min read</span>
+  <h3>View-through conversions: how to read sales after an ad view</h3>
+  <p>What a view-through conversion is, how it differs from click-through, how Google Ads and Meta count it, why reports inflate sales and how to use it in decisions.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/last-click-vs-first-click/">
+  <span class="thumb"><img src="/covers/en-last-click-vs-first-click.svg" alt="Last click vs first click: one customer path, two stories" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 7 min read</span>
+  <h3>Last click vs first click: one customer path, two stories</h3>
+  <p>Last-click and first-click attribution on one customer path: how each model distorts budget decisions, a table to find each channel&#x27;s role, and how to track both in a CRM.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/incrementality-lift-test/">
+  <span class="thumb"><img src="/covers/en-incrementality-lift-test.svg" alt="Incrementality and lift tests: would the sale happen anyway?" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 8 min read</span>
+  <h3>Incrementality and lift tests: would the sale happen anyway?</h3>
+  <p>What incrementality is: how holdouts, geo tests and platform lift tests show how many sales your ads really added. Formulas, methods and a worked example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cohort analysis: a customer retention table in Google Sheets — Level Marketing</title>
+<meta name="description" content="What cohort analysis is: build a retention table by month of first purchase in Google Sheets, read it in three directions, a worked example, decision rules and mistakes.">
+<link rel="canonical" href="https://levelm.uz/en/blog/cohort-analysis/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kogorta-tahlili/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kogortnyy-analiz/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/cohort-analysis/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/kogorta-tahlili/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cohort analysis: a customer retention table in Google Sheets — Level Marketing">
+<meta property="og:description" content="What cohort analysis is: build a retention table by month of first purchase in Google Sheets, read it in three directions, a worked example, decision rules and mistakes.">
+<meta property="og:url" content="https://levelm.uz/en/blog/cohort-analysis/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cohort analysis: a customer retention table in Google Sheets", "description": "What cohort analysis is: build a retention table by month of first purchase in Google Sheets, read it in three directions, a worked example, decision rules and mistakes.", "image": "https://levelm.uz/covers/en-cohort-analysis.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/cohort-analysis/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/kogorta-tahlili/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kogortnyy-analiz/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/cohort-analysis/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Cohort analysis: a customer retention table in Google Sheets</h1>
+  <p class="meta">November 30, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-cohort-analysis.svg" alt="Cohort analysis: a customer retention table in Google Sheets" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-overall-numbers-mislead">Why overall numbers mislead</a></li><li><a href="#how-a-retention-table-works">How a retention table works</a></li><li><a href="#google-sheets-in-6-steps">Google Sheets in 6 steps</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#read-the-table-three-ways">Read the table three ways</a></li><li><a href="#decision-rules">Decision rules</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#cohorts-by-channel">Cohorts by channel</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p><strong>Cohort analysis</strong> is a way of splitting customers into groups (cohorts) that share one trait and watching how each group behaves over time. The most common trait is the month of first purchase: everyone who first bought in January is one cohort, February is another. Instead of one average answer to "do customers come back?", you get a separate answer for every month.</p>
+<h2 id="why-overall-numbers-mislead">Why overall numbers mislead</h2>
+<p>A typical report says: "1,200 orders this month, 40% of them repeat." The problem is that this number mixes customers who arrived at different times. If you ran a big promotion in spring and won many new customers, the repeat share drops for a while, even if old customers keep returning as before. Or the opposite: ads get worse, fewer new customers arrive, the repeat share rises and everything looks fine.</p>
+<p>Cohort analysis separates that mix. Each row is the customers who arrived in one month. Each column is how many months have passed since their first purchase. You then see two things separately: how a customer's "life" fades, and whether new customers are getting better or worse.</p>
+<h2 id="how-a-retention-table-works">How a retention table works</h2>
+<div class="table"><table><thead><tr><th>Element</th><th>What it is</th><th>Example</th></tr></thead><tbody><tr><td>Cohort</td><td>Month of first purchase</td><td>January 2026</td></tr><tr><td>Cohort size</td><td>Customers who bought for the first time that month</td><td>400 people</td></tr><tr><td>Month index</td><td>Months since first purchase</td><td>0, 1, 2, 3…</td></tr><tr><td>Retention in month N</td><td>Customers who bought at least once in month N ÷ cohort size</td><td>112 ÷ 400 = 28%</td></tr></tbody></table></div>
+<p>Month 0 is always 100%, because everyone in the cohort bought that month. The interesting part starts at month 1.</p>
+<p>You can build the same table on revenue or order count instead of customers. Customer retention answers "how many people came back"; revenue retention answers "how much money did the cohort bring". You need both, but customers are enough to start.</p>
+<h2 id="google-sheets-in-6-steps">Google Sheets in 6 steps</h2>
+<p>You need one export from your CRM or till: one row per order, with customer ID (a phone number works), order date and amount. How to choose a CRM and keep data clean: <a href="/en/blog/crm-for-small-business/">What a CRM is and which one suits a small business</a>.</p>
+<ol><li>Paste the export into a new sheet: A — customer ID, B — date, C — amount.</li><li>Column D — first day of the order month: <code>=EOMONTH(B2,-1)+1</code>.</li><li>Column E — the customer's first purchase date: <code>=MINIFS(B:B,A:A,A2)</code>, then column F — the first day of that month: <code>=EOMONTH(E2,-1)+1</code>. That is the cohort.</li><li>Column G — month index: <code>=DATEDIF(F2,D2,"M")</code>.</li><li>Insert → Pivot table: Rows = F (cohort), Columns = G (month index), Values = A summarised by COUNTUNIQUE. Each cell now shows the number of unique customers who bought in that month.</li><li>Next to it, a percentage table: divide each cell by its row's month-0 value and colour it with conditional formatting.</li></ol>
+<p>In a sheet with a Russian or other European locale, use semicolons: <code>=MINIFS(B:B;A:A;A2)</code>. Phone numbers must share one format: "+998 90…" and "90…" count as two customers and retention drops artificially.</p>
+<p>If you sell online, GA4 has a ready <a href="https://support.google.com/analytics/answer/9670133" target="_blank" rel="noopener">Cohort exploration</a> report with daily, weekly or monthly cohorts and inclusion and return criteria. But many Tashkent businesses close sales by phone, in Telegram or in store, so the CRM stays the main source.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Illustrative example: an online cosmetics shop, average order 250,000 soums, gross margin 40%. Customer retention table:</p>
+<div class="table"><table><thead><tr><th>Cohort</th><th>Size</th><th>M0</th><th>M1</th><th>M2</th><th>M3</th><th>M4</th><th>M5</th></tr></thead><tbody><tr><td>January</td><td>400</td><td>100%</td><td>28%</td><td>22%</td><td>19%</td><td>18%</td><td>17%</td></tr><tr><td>February</td><td>380</td><td>100%</td><td>27%</td><td>21%</td><td>18%</td><td>17%</td><td></td></tr><tr><td>March</td><td>520</td><td>100%</td><td>18%</td><td>13%</td><td>11%</td><td></td><td></td></tr><tr><td>April</td><td>450</td><td>100%</td><td>26%</td><td>20%</td><td></td><td></td><td></td></tr><tr><td>May</td><td>410</td><td>100%</td><td>25%</td><td></td><td></td><td></td><td></td></tr><tr><td>June</td><td>390</td><td>100%</td><td></td><td></td><td></td><td></td><td></td></tr></tbody></table></div>
+<p>What we see:</p>
+<ul><li><strong>The curve flattens.</strong> The January cohort settles at 17–19% after month 3. That is the core: customers who genuinely like the product. If the curve never flattens and slides to zero, the problem is in the product or service.</li><li><strong>The March cohort is bigger but weaker.</strong> March had a Navruz promotion: 520 new customers, but only 18% came back in month 1. People who came for the discount did not buy at full price.</li><li><strong>Turn it into money.</strong> A January customer made on average 1 + 0.28 + 0.22 + 0.19 + 0.18 + 0.17 = 2.04 orders in 5 months: 510,000 soums of revenue and 204,000 soums of gross margin. The March cohort reached 1.42 orders by month 3; January had 1.69 over the same period.</li></ul>
+<p>If acquiring a customer (CAC) costs 120,000 soums, a January customer brings 100,000 soums of margin on the first order and covers the rest with month-1 returns. For a March customer the CAC may have looked low thanks to the promotion, but the margin went into the discount and few returned, so real payback comes much later. How to calculate CAC: <a href="/en/blog/customer-acquisition-cost-cac/">Customer acquisition cost (CAC): how to calculate and lower it</a>.</p>
+<h2 id="read-the-table-three-ways">Read the table three ways</h2>
+<ul><li><strong>Along a row.</strong> The life of one cohort: in which month you lose the most customers. Usually the biggest drop is from month 0 to month 1. That point is the cheapest to influence: a message after the first purchase, a how-to guide, a reason for a second order.</li><li><strong>Down a column.</strong> Comparing cohorts of the same age: is April's month 1 better than January's? If month-1 retention falls in newer cohorts, the ad audience, the offer or the first-purchase experience got worse.</li><li><strong>Along a diagonal.</strong> Cells from the same calendar month sit on a diagonal. If one diagonal lights up across all cohorts, that is a season or a promotion (for example, before Ramadan or 8 March). Do not read it as a product improvement.</li></ul>
+<h2 id="decision-rules">Decision rules</h2>
+<div class="table"><table><thead><tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr></thead><tbody><tr><td>Month-1 retention falls in new cohorts</td><td>Ads moved to a colder audience or the offer changed</td><td>Build cohorts by channel and find the source of weak customers</td></tr><tr><td>The curve slides to zero</td><td>One-off product or poor experience</td><td>Call customers, find the reasons, check service quality</td></tr><tr><td>Promo cohort is big but weak</td><td>Discount hunters</td><td>Judge the promotion by month-3 retention and margin, not new customer count</td></tr><tr><td>Retention rises in later months</td><td>Reactivation is working, or seasonality</td><td>Check the diagonal, keep the reactivation going</td></tr><tr><td>Flat core of 25%+</td><td>Strong repeat demand</td><td>Invest in repeat sales and subscriptions; you can raise your CAC ceiling</td></tr></tbody></table></div>
+<p>How to grow repeat revenue: <a href="/en/blog/repeat-sales-and-ltv/">Repeat sales and LTV: more revenue from existing customers</a>. The other side of retention is churn; its early warning signs are covered in <a href="/en/blog/customer-churn-rate/">Customer churn rate: formula, early warning signs and win-back</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Mixing cohort traits.</strong> "Sign-up month" and "first purchase month" answer different questions. Use one per table.</li><li><strong>Drawing conclusions from young cohorts.</strong> The June cohort has no month 1 yet. Counting an empty cell as 0% drags average retention down.</li><li><strong>Small cohorts.</strong> In a cohort of 20–30 people, one or two customers move the percentage by 5–10 points. Small businesses get more reliable results by grouping per quarter.</li><li><strong>Businesses with rare purchases.</strong> For furniture or renovation, monthly retention means little; use yearly cohorts and referrals instead.</li><li><strong>Duplicates.</strong> A customer recorded under two numbers counts as "new" twice. Clean the CRM first.</li><li><strong>Looking only at percentages.</strong> 30% of a 50-person cohort and of a 500-person cohort look the same, but the money differs tenfold. Keep the size column next to it.</li></ul>
+<h2 id="cohorts-by-channel">Cohorts by channel</h2>
+<p>The most useful next step is to cut cohorts by channel. Store each customer's first source in the CRM: Instagram ad, Google search, Telegram post, referral. For that, tag every link: <a href="/en/blog/utm-tags/">UTM tags: how to know where every customer came from</a>. Then add a filter to the pivot table and get a separate retention curve per channel.</p>
+<p>Often it turns out that the channel with cheap leads brings customers who buy once and leave, while a pricier channel brings customers who return. For splitting the ad budget, that is a more reliable signal than CPL.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-much-data-does-cohort-analysis-need">How much data does cohort analysis need?</h3>
+<p>At least 6 months of order history and a few dozen new customers a month. With less, switch to quarterly cohorts.</p>
+<h3 id="what-retention-is-good">What retention is good?</h3>
+<p>There is no universal norm: high retention is natural for water delivery or a coffee shop, low for home appliances. The best benchmark is your own past cohorts. New cohorts should not be worse than older ones.</p>
+<h3 id="how-is-cohort-analysis-different-from-churn">How is cohort analysis different from churn?</h3>
+<p>Churn is the share of customers lost in a period, one number. A cohort table shows the same process for each group and each month, so it helps you find the cause.</p>
+<h3 id="can-i-do-this-in-excel">Can I do this in Excel?</h3>
+<p>Yes. MINIFS, EOMONTH and DATEDIF exist in Excel too; for a distinct count in a pivot table you add the data to the Data Model. Google Sheets is simply easier to share with your team.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Cohort analysis turns "are customers coming back?" from an average into a precise answer: which month's customers are good, which promotion brought weak ones, and when a customer pays back what it cost to acquire them. A CRM export and one pivot table are enough to start. If you want to see which ad channel brings customers who return, we can look at your numbers together in Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/repeat-sales-and-ltv/">Repeat sales and LTV: more revenue from existing customers</a></li><li><a href="/en/blog/customer-churn-rate/">Customer churn rate: formula, early warning signs and win-back</a></li><li><a href="/en/blog/unit-economics-for-small-business/">Unit economics: how to know how much you can pay for ads</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/mrr-and-arr/">
+  <span class="thumb"><img src="/covers/en-mrr-and-arr.svg" alt="MRR and ARR: recurring revenue for subscription businesses" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · November 30, 2026 · 7 min read</span>
+  <h3>MRR and ARR: recurring revenue for subscription businesses</h3>
+  <p>What MRR and ARR are, how to calculate them and how to split monthly change into new, expansion, contraction and churned MRR. With an illustrative gym example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/micro-conversions/">
+  <span class="thumb"><img src="/covers/en-micro-conversions.svg" alt="Micro-conversions: how to judge ads when sales are few" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 7 min read</span>
+  <h3>Micro-conversions: how to judge ads when sales are few</h3>
+  <p>What micro-conversions are: add to cart, form open, call click, bot start. Which ones to track, how to choose the right one and how to use it to optimise campaigns.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/cac-payback-period/">
+  <span class="thumb"><img src="/covers/en-cac-payback-period.svg" alt="CAC payback period: how many months to earn back a customer" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · November 30, 2026 · 7 min read</span>
+  <h3>CAC payback period: how many months to earn back a customer</h3>
+  <p>What the CAC payback period is, how to calculate it on margin, how it shapes cash flow and how much cash growth really needs. Illustrative example in soums and decision rules.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
