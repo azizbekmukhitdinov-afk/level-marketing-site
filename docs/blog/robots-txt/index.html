@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robots.txt nima: sintaksis, xatolar va tekshirish — Level Marketing</title>
+<meta name="description" content="Robots.txt nima, Disallow va noindex farqi, Google va Yandex qoidalari, butun saytni yoki CSS/JS’ni yopib qo‘yish kabi xavfli xatolar va faylni tekshirish tartibi.">
+<link rel="canonical" href="https://levelm.uz/blog/robots-txt/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/robots-txt/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/fajl-robots-txt/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/robots-txt-guide/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/robots-txt/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Robots.txt nima: sintaksis, xatolar va tekshirish — Level Marketing">
+<meta property="og:description" content="Robots.txt nima, Disallow va noindex farqi, Google va Yandex qoidalari, butun saytni yoki CSS/JS’ni yopib qo‘yish kabi xavfli xatolar va faylni tekshirish tartibi.">
+<meta property="og:url" content="https://levelm.uz/blog/robots-txt/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Robots.txt nima: sintaksis, xatolar va tekshirish", "description": "Robots.txt nima, Disallow va noindex farqi, Google va Yandex qoidalari, butun saytni yoki CSS/JS’ni yopib qo‘yish kabi xavfli xatolar va faylni tekshirish tartibi.", "image": "https://levelm.uz/covers/uz-robots-txt.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/robots-txt/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/robots-txt/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/fajl-robots-txt/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/robots-txt-guide/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/target/">Target reklama</a></p>
+  <h1>Robots.txt nima: sintaksis, xatolar va tekshirish</h1>
+  <p class="meta">30 noyabr 2026 · 6 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-robots-txt.svg" alt="Robots.txt nima: sintaksis, xatolar va tekshirish" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#robotstxt-qanday-ishlaydi">Robots.txt qanday ishlaydi</a></li><li><a href="#sintaksis-oddiy-biznes-sayti-uchun-namuna">Sintaksis: oddiy biznes sayti uchun namuna</a></li><li><a href="#disallow-va-noindex-eng-kop-chalkashtiriladigan-farq">Disallow va noindex: eng ko‘p chalkashtiriladigan farq</a></li><li><a href="#eng-xavfli-xatolar">Eng xavfli xatolar</a></li><li><a href="#amaliy-misol-ishga-tushirishdan-keyingi-jimlik">Amaliy misol: ishga tushirishdan keyingi jimlik</a></li><li><a href="#qanday-tekshirish">Qanday tekshirish</a></li><li><a href="#afsonalar">Afsonalar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Robots.txt — bu sayt ildizida turadigan oddiy matnli fayl bo‘lib, qidiruv robotlariga saytning qaysi qismlarini skanerlash mumkin va qaysilarini mumkin emasligini aytadi. U robotlar trafigini boshqarish uchun mo‘ljallangan, sahifani qidiruvdan yashirish uchun emas. Bitta noto‘g‘ri qator butun saytni Google va Yandex’dan uzib qo‘yishi mumkin, shuning uchun bu fayl kichik bo‘lsa ham, unga e’tibor katta. Quyida sintaksis, Disallow va noindex farqi, eng xavfli xatolar va tekshirish tartibi.</p>
+<h2 id="robotstxt-qanday-ishlaydi">Robots.txt qanday ishlaydi</h2>
+<p>Robot saytga kelganda birinchi bo‘lib <code>https://sayt.uz/robots.txt</code> manzilini so‘raydi. Fayldagi qoidalar faqat o‘sha host, protokol va portga tegishli: <code>sayt.uz</code> uchun yozilgan fayl <code>shop.sayt.uz</code> subdomeniga ta’sir qilmaydi.</p>
+<p>Google’ning rasmiy spetsifikatsiyasidagi asosiy faktlar (<a href="https://developers.google.com/search/docs/crawling-indexing/robots/robots_txt" target="_blank" rel="noopener">Google Search Central: robots.txt spetsifikatsiyasi</a>):</p>
+<ul><li>Google faylning faqat birinchi 500 KiB qismini o‘qiydi, qolgani e’tiborsiz qoladi;</li><li>fayl odatda 24 soatgacha keshlanadi — o‘zgarish darhol kuchga kirmaydi;</li><li>qo‘llab-quvvatlanadigan maydonlar: <code>user-agent</code>, <code>allow</code>, <code>disallow</code>, <code>sitemap</code>; <code>crawl-delay</code> kabi boshqa maydonlarni Google qo‘llamaydi;</li><li>yo‘llar katta-kichik harfni farqlaydi; <code>*</code> istalgan belgilar ketma-ketligini, <code>$</code> URL oxirini bildiradi;</li><li>qoidalar to‘qnashsa, eng aniq (eng uzun yo‘lli) qoida yutadi; teng bo‘lsa, kamroq cheklovchi <code>allow</code> qo‘llanadi;</li><li>fayl 4xx xatosini qaytarsa (429 dan tashqari), Google uni yo‘q deb hisoblaydi va hech qanday cheklov qo‘ymaydi; 5xx qaytarsa, skanerlashni 12 soatgacha to‘xtatadi.</li></ul>
+<p>Yandex ham faylni ildizda, 500 KB dan oshmagan holda va 200 OK javobi bilan kutadi. U <code>User-agent</code>, <code>Disallow</code>, <code>Allow</code>, <code>Sitemap</code> va o‘ziga xos <code>Clean-param</code> direktivasini qo‘llaydi; fayl talablarga javob bermasa, sayt indeksatsiya uchun ochiq hisoblanadi (<a href="https://yandex.ru/support/webmaster/ru/controlling-robot/robots-txt" target="_blank" rel="noopener">Yandex Vebmaster: robots.txt</a>).</p>
+<h2 id="sintaksis-oddiy-biznes-sayti-uchun-namuna">Sintaksis: oddiy biznes sayti uchun namuna</h2>
+<p>Fayl guruhlardan iborat: avval <code>User-agent</code> (qaysi robot uchun), keyin shu robot uchun qoidalar. Xizmat ko‘rsatadigan kompaniyaning odatiy fayli taxminan shunday:</p>
+<ul><li><code>User-agent: *</code></li><li><code>Disallow: /admin/</code></li><li><code>Disallow: /search</code></li><li><code>Disallow: /*?sort=</code></li><li><code>Allow: /admin/uploads/</code></li><li><code>Sitemap: https://sayt.uz/sitemap.xml</code></li></ul>
+<p>Bu yerda barcha robotlarga admin panel, saytichidagi qidiruv va saralash parametrli URL’lar yopilgan, admin ichidagi yuklangan rasmlar papkasi esa ochiq qoldirilgan (uzunroq yo‘l yutadi). Oxirgi qator xaritani ko‘rsatadi — u haqida <a href="/blog/sitemap-xml/">Sitemap.xml nima: sayt xaritasini to‘g‘ri tuzish va yuborish</a> maqolasida.</p>
+<div class="table"><table><thead><tr><th>Yozuv</th><th>Ma’nosi</th></tr></thead><tbody><tr><td><code>Disallow: /</code></td><td>Butun saytni yopish</td></tr><tr><td><code>Disallow:</code> (bo‘sh)</td><td>Hech narsa yopilmagan</td></tr><tr><td><code>Disallow: /blog</code></td><td><code>/blog</code>, <code>/blog/</code>, <code>/blog-yangi</code> — hammasi yopiladi</td></tr><tr><td><code>Disallow: /blog/</code></td><td>Faqat <code>/blog/</code> papkasi ichidagilar</td></tr><tr><td><code>Disallow: /*.pdf$</code></td><td><code>.pdf</code> bilan tugaydigan barcha URL’lar</td></tr><tr><td><code>Allow: /katalog/aksiya/</code></td><td>Yopilgan papka ichida bitta bo‘limni ochish</td></tr></tbody></table></div>
+<h2 id="disallow-va-noindex-eng-kop-chalkashtiriladigan-farq">Disallow va noindex: eng ko‘p chalkashtiriladigan farq</h2>
+<p>Google aniq yozadi: robots.txt sahifani Google’dan chetda saqlash mexanizmi emas. Yopilgan sahifa boshqa saytlardan havola olsa, uning URL’i qidiruvda tavsifsiz chiqishi mumkin (<a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" target="_blank" rel="noopener">Google: robots.txt’ga kirish</a>). Sahifani indeksdan chiqarish uchun <code>noindex</code> (meta-teg yoki HTTP sarlavha) yoki parol kerak.</p>
+<div class="table"><table><thead><tr><th>Vazifa</th><th>To‘g‘ri vosita</th><th>Nega</th></tr></thead><tbody><tr><td>Sahifa qidiruvda chiqmasin</td><td><code>noindex</code></td><td>Robot sahifani o‘qiydi va indeksga olmaydi</td></tr><tr><td>Robot minglab keraksiz URL’ga vaqt sarflamasin</td><td><code>Disallow</code></td><td>Skanerlash yuki kamayadi</td></tr><tr><td>Maxfiy ma’lumot</td><td>Parol, avtorizatsiya</td><td>robots.txt ochiq fayl, uni hamma o‘qiy oladi</td></tr><tr><td>Takroriy sahifa (UTM, filtr)</td><td>Kanonik teg, Yandex uchun <code>Clean-param</code></td><td>Signallar asosiy sahifaga yig‘iladi</td></tr></tbody></table></div>
+<p>Eng muhim tuzoq: agar sahifaga <code>noindex</code> qo‘yib, uni robots.txt’da ham yopsangiz, robot sahifani o‘qiy olmaydi va <code>noindex</code>ni ko‘rmaydi. Natijada URL indeksda qolishi mumkin. <strong>Qaror qoidasi:</strong> avval <code>noindex</code> qo‘ying, sahifa indeksdan chiqishini kuting, faqat keyin kerak bo‘lsa Disallow qiling.</p>
+<p>Yana bir eslatma: robots.txt hammaga ochiq. <code>Disallow: /yangi-narxlar-2027/</code> deb yozsangiz, raqobatchi bu manzilni fayldan o‘qib oladi.</p>
+<h2 id="eng-xavfli-xatolar">Eng xavfli xatolar</h2>
+<ul><li><strong>Test saytdan qolgan <code>Disallow: /</code>.</strong> Dasturchi ishlab chiqish vaqtida saytni yopadi va ishga tushirishda ochishni unutadi. Eng qimmat xato.</li><li><strong>CSS va JS’ni yopish.</strong> Google ogohlantiradi: resurslarsiz sahifani tushunish qiyinlashsa, ularni yopmang. Aks holda Google sahifani yaxshi tahlil qila olmaydi.</li><li><strong><code>Disallow: /blog</code> oxirida slashsiz.</strong> Rejadagidan ko‘proq URL yopiladi.</li><li><strong>Katta-kichik harf.</strong> <code>/Katalog/</code> va <code>/katalog/</code> — turli yo‘llar.</li><li><strong>Har bir robot uchun alohida guruh va umumiy qoidalarni unutish.</strong> Google eng aniq mos keladigan guruhni tanlaydi: <code>User-agent: Googlebot</code> guruhi bo‘lsa, <code>User-agent: *</code> guruhidagi qoidalar Googlebot uchun ishlamaydi.</li><li><strong>robots.txt 5xx xatosi.</strong> Server fayl o‘rniga xato qaytarsa, Google skanerlashni to‘xtatadi. Hosting sozlamalarini tekshiring.</li><li><strong>Boshqa hostlarni unutish.</strong> www, subdomen va test subdomenining har biri o‘z faylini o‘qiydi. Test subdomenini esa robots.txt bilan emas, parol bilan yopgan ma’qul.</li></ul>
+<h2 id="amaliy-misol-ishga-tushirishdan-keyingi-jimlik">Amaliy misol: ishga tushirishdan keyingi jimlik</h2>
+<p><em>Shartli misol.</em> Toshkentdagi qurilish materiallari do‘koni yangi saytini dushanba kuni ishga tushirdi. Eski saytdan oyiga 1 800 ta organik tashrif kelardi. Ikki haftadan keyin Search Console’da ko‘rsatishlar 70% ga tushdi, yangi sahifalar indeksga kirmayapti.</p>
+<div class="table"><table><thead><tr><th>Tekshiruv</th><th>Topildi</th><th>Tuzatish</th></tr></thead><tbody><tr><td><code>sayt.uz/robots.txt</code></td><td><code>User-agent: *</code> va <code>Disallow: /</code></td><td>Qatorni olib tashlash</td></tr><tr><td>Search Console → robots.txt hisoboti</td><td>Fayl ishga tushirish kuni yangilangan</td><td>Qayta skanerlashni so‘rash</td></tr><tr><td>Yandex Vebmaster → robots.txt tahlili</td><td>Bosh sahifa «taqiqlangan»</td><td>Tuzatilgan faylni tekshirish</td></tr><tr><td><code>/assets/</code> papkasi</td><td>CSS va JS ham yopilgan</td><td>Disallow’ni o‘chirish</td></tr><tr><td>Sitemap qatori</td><td>Yo‘q</td><td>Qo‘shish</td></tr></tbody></table></div>
+<p>Hisob-kitob (shartli): agar organik tashriflarning 3% i ariza qoldirsa, oyiga 54 ta ariza. Tiklanish uchun 3–4 hafta ketsa, do‘kon taxminan 50 ta arizani yo‘qotadi; o‘rtacha chek 4 mln so‘m va 25% konversiya bo‘lsa, bu 12–13 ta sotuv yoki 50 mln so‘m atrofida. Xulosa: saytni ishga tushirish ro‘yxatida robots.txt tekshiruvi birinchi qatorlarda turishi kerak.</p>
+<h2 id="qanday-tekshirish">Qanday tekshirish</h2>
+<ul><li><strong>Brauzerda oching:</strong> <code>sayt.uz/robots.txt</code> — fayl bormi, <code>Disallow: /</code> yo‘qmi, Sitemap qatori bormi.</li><li><strong>Search Console → Sozlamalar → robots.txt hisoboti:</strong> Google topgan fayllar, oxirgi tekshiruv sanasi, holat va tahlil xatolari. Tuzatgandan keyin shu yerdan qayta skanerlashni so‘rash mumkin (<a href="https://support.google.com/webmasters/answer/6062598" target="_blank" rel="noopener">Google yordami: robots.txt hisoboti</a>).</li><li><strong>Search Console → URL tekshiruvi:</strong> muhim sahifa «robots.txt tomonidan bloklangan» deb chiqmayaptimi.</li><li><strong>Yandex Vebmaster → Instrumentlar → robots.txt tahlili:</strong> istalgan URL ro‘yxatini kiritib, ruxsat yoki taqiqni ko‘rish.</li><li><strong>Har chorakda:</strong> asosiy 10–20 ta URL’ni tekshirish va natijani Google Sheets’da saqlash.</li></ul>
+<p>Search Console’ni ulash — <a href="/blog/google-search-console/">Google Search Console: biznes egasi uchun qo‘llanma</a> maqolasida. Texnik sozlamalar saytni ko‘taradigan umumiy tizimning bir qismi, xolos — <a href="/blog/seo-nima/">SEO nima: saytni Google va Yandex’da qanday ko‘tarish</a>.</p>
+<h2 id="afsonalar">Afsonalar</h2>
+<ul><li><strong>«robots.txt saytni xakerlardan himoya qiladi».</strong> Yo‘q. Yomon niyatli botlar uni shunchaki e’tiborsiz qoldiradi.</li><li><strong>«Fayl bo‘lmasa, sayt indekslanmaydi».</strong> Teskarisi: fayl yo‘q bo‘lsa (404), cheklov yo‘q deb hisoblanadi.</li><li><strong>«Crawl-delay Google’ni sekinlashtiradi».</strong> Google bu maydonni qo‘llamaydi.</li><li><strong>«Ko‘proq yopsam, qolganlari tezroq ko‘tariladi».</strong> Kichik saytda bu deyarli ta’sir qilmaydi; foydali sahifalarni yopib qo‘yish xavfi esa katta.</li></ul>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="kichik-saytga-robotstxt-umuman-kerakmi">Kichik saytga robots.txt umuman kerakmi?</h3>
+<p>Majburiy emas, fayl bo‘lmasa sayt ochiq hisoblanadi. Lekin admin panel, qidiruv sahifalari va Sitemap qatori uchun kichik fayl foydali. Asosiysi — unda butun saytni yopuvchi qator bo‘lmasin.</p>
+<h3 id="konstruktorda-tilda-wix-va-boshqalar-faylni-qanday-ozgartira">Konstruktorda (Tilda, Wix va boshqalar) faylni qanday o‘zgartiraman?</h3>
+<p>Ko‘p konstruktorlar faylni avtomatik yaratadi va SEO sozlamalarida tahrirlashga ruxsat beradi (platforma tanlash haqida — <a href="/blog/sayt-yasash/">Biznes uchun sayt yasash: konstruktor, AI yoki dasturchi</a>). Aniq menyu platformaga bog‘liq, shuning uchun o‘z platformangiz yordam bo‘limini tekshiring va o‘zgarishdan keyin faylni brauzerda ochib ko‘ring.</p>
+<h3 id="ozgarish-qachon-kuchga-kiradi">O‘zgarish qachon kuchga kiradi?</h3>
+<p>Google faylni odatda 24 soatgacha keshlaydi. Muhim tuzatishdan keyin Search Console’dagi robots.txt hisobotidan qayta skanerlashni so‘rang, Yandex Vebmaster’da esa tahlil vositasi bilan tekshiring.</p>
+<h3 id="utm-teglari-uchun-nima-qilish-kerak">UTM teglari uchun nima qilish kerak?</h3>
+<p>Google uchun kanonik teg ishlatiladi. Yandex uchun robots.txt’da <code>Clean-param</code> direktivasi bilan qaysi parametrlar e’tiborsiz qolishini ko‘rsatish mumkin.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Robots.txt — kichik, lekin xavfli fayl. U skanerlashni boshqaradi, indeksatsiyani emas: sahifani qidiruvdan olib tashlash uchun <code>noindex</code> kerak, robots.txt emas. Eng katta xavflar — ishga tushirishdan keyin qolgan <code>Disallow: /</code>, yopilgan CSS/JS va <code>noindex</code> bilan to‘qnashuv. Saytingiz robotlar uchun to‘g‘ri ochiqligini tekshirib bermoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga ariza qoldiring.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/sitemap-xml/">Sitemap.xml nima: sayt xaritasini to‘g‘ri tuzish va yuborish</a></li><li><a href="/blog/schema-markup/">Schema markup nima: mikrorazmetka va rich natijalar 2026</a></li><li><a href="/blog/seo-nima/">SEO nima: saytni Google va Yandex’da qanday ko‘tarish</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/telegram-qidiruv-seo/">
+  <span class="thumb"><img src="/covers/uz-telegram-qidiruv-seo.svg" alt="Telegram qidiruvi: kanalni nom, username va tavsif orqali topish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Telegram qidiruvi: kanalni nom, username va tavsif orqali topish</h3>
+  <p>Telegram qidiruvi qanday ishlaydi: kanal nomi, username, tavsif, global qidiruv, o‘xshash kanallar va Google’da t.me sahifalari. Jadval, misol va xatolar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/sitemap-xml/">
+  <span class="thumb"><img src="/covers/uz-sitemap-xml.svg" alt="Sitemap.xml nima: sayt xaritasini to‘g‘ri tuzish va yuborish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Sitemap.xml nima: sayt xaritasini to‘g‘ri tuzish va yuborish</h3>
+  <p>Sitemap.xml nima, unga qaysi sahifalar kiradi, lastmod qanday ishlaydi, Google va Yandex’ga qanday yuboriladi hamda uz/ru/en sayt uchun hreflang xaritasi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/schema-markup/">
+  <span class="thumb"><img src="/covers/uz-schema-markup.svg" alt="Schema markup nima: mikrorazmetka va rich natijalar 2026" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Schema markup nima: mikrorazmetka va rich natijalar 2026</h3>
+  <p>Schema markup (mikrorazmetka) nima, LocalBusiness, Organization, Product va Article qachon kerak, 2026-yilda Google’da qaysi rich natijalar qoldi va qanday tekshiriladi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

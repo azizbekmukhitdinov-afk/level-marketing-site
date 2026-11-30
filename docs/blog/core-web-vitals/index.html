@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Core Web Vitals: LCP, INP va CLS oddiy tilda — Level Marketing</title>
+<meta name="description" content="Core Web Vitals nima: LCP, INP va CLS me’yorlari, dala va laboratoriya ma’lumotlari, PageSpeed Insights va Search Console’da tekshirish, kichik sayt uchun tuzatishlar.">
+<link rel="canonical" href="https://levelm.uz/blog/core-web-vitals/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/core-web-vitals/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/core-web-vitals-chto-eto/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/core-web-vitals/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/core-web-vitals/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Core Web Vitals: LCP, INP va CLS oddiy tilda — Level Marketing">
+<meta property="og:description" content="Core Web Vitals nima: LCP, INP va CLS me’yorlari, dala va laboratoriya ma’lumotlari, PageSpeed Insights va Search Console’da tekshirish, kichik sayt uchun tuzatishlar.">
+<meta property="og:url" content="https://levelm.uz/blog/core-web-vitals/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Core Web Vitals: LCP, INP va CLS oddiy tilda", "description": "Core Web Vitals nima: LCP, INP va CLS me’yorlari, dala va laboratoriya ma’lumotlari, PageSpeed Insights va Search Console’da tekshirish, kichik sayt uchun tuzatishlar.", "image": "https://levelm.uz/covers/uz-core-web-vitals.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/core-web-vitals/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/core-web-vitals/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/core-web-vitals-chto-eto/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/core-web-vitals/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/target/">Target reklama</a></p>
+  <h1>Core Web Vitals: LCP, INP va CLS oddiy tilda</h1>
+  <p class="meta">30 noyabr 2026 · 6 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-core-web-vitals.svg" alt="Core Web Vitals: LCP, INP va CLS oddiy tilda" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#uchta-korsatkich-va-ularning-meyorlari">Uchta ko‘rsatkich va ularning me’yorlari</a></li><li><a href="#har-bir-korsatkich-amalda-nimani-anglatadi">Har bir ko‘rsatkich amalda nimani anglatadi</a></li><li><a href="#dala-va-laboratoriya-malumotlari">Dala va laboratoriya ma’lumotlari</a></li><li><a href="#core-web-vitals-reytingga-qanday-tasir-qiladi">Core Web Vitals reytingga qanday ta’sir qiladi</a></li><li><a href="#shartli-misol-mebel-dokoni-sayti">Shartli misol: mebel do‘koni sayti</a></li><li><a href="#kichik-saytlar-uchun-tez-tuzatishlar">Kichik saytlar uchun tez tuzatishlar</a></li><li><a href="#amalda-qanday-tekshirish">Amalda qanday tekshirish</a></li><li><a href="#qaror-qoidalari">Qaror qoidalari</a></li><li><a href="#keng-tarqalgan-xatolar-va-afsonalar">Keng tarqalgan xatolar va afsonalar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Core Web Vitals — bu Google sahifadan foydalanish qulayligini o‘lchaydigan uchta ko‘rsatkich: LCP (asosiy kontent qancha tez yuklanadi), INP (sahifa bosish va yozishga qancha tez javob beradi) va CLS (yuklanish paytida elementlar qanchalik «sakraydi»). Ular real foydalanuvchilar ma’lumotlari asosida hisoblanadi va Google ularni yaxshi sahifa tajribasining bir qismi deb biladi. Quyida har bir ko‘rsatkich nimani bildirishini, me’yorlarni, ularni qayerda tekshirishni va O‘zbekistondagi kichik biznes saytlarida eng ko‘p uchraydigan muammolarni qanday tuzatishni ko‘rib chiqamiz.</p>
+<h2 id="uchta-korsatkich-va-ularning-meyorlari">Uchta ko‘rsatkich va ularning me’yorlari</h2>
+<p>Google <a href="https://web.dev/articles/defining-core-web-vitals-thresholds" target="_blank" rel="noopener">web.dev</a> saytida quyidagi chegaralarni beradi:</p>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich</th><th>Nimani o‘lchaydi</th><th>Yaxshi</th><th>Yaxshilash kerak</th><th>Yomon</th></tr></thead><tbody><tr><td>LCP — Largest Contentful Paint</td><td>Ekrandagi eng katta element (banner, sarlavha, rasm) qachon ko‘rindi</td><td>2,5 s gacha</td><td>2,5–4 s</td><td>4 s dan ko‘p</td></tr><tr><td>INP — Interaction to Next Paint</td><td>Bosish, teginish yoki yozishdan keyin sahifa qancha tez javob berdi</td><td>200 ms gacha</td><td>200–500 ms</td><td>500 ms dan ko‘p</td></tr><tr><td>CLS — Cumulative Layout Shift</td><td>Yuklanish paytida kontent qanchalik siljidi</td><td>0,1 gacha</td><td>0,1–0,25</td><td>0,25 dan ko‘p</td></tr></tbody></table></div>
+<p>Ikki muhim detal. Birinchidan, baho <a href="https://web.dev/articles/vitals" target="_blank" rel="noopener">75-persentil bo‘yicha</a> beriladi: tashriflarning kamida 75 foizi «yaxshi» zonada bo‘lishi kerak. Mobil va kompyuter alohida hisoblanadi. Ikkinchidan, INP 2024-yil 12-martda <a href="https://web.dev/blog/inp-cwv-march-12" target="_blank" rel="noopener">FID o‘rniga</a> asosiy ko‘rsatkichga aylangan. Eski maqolalarda FID haqida o‘qisangiz, bu endi joriy me’yor emas.</p>
+<h2 id="har-bir-korsatkich-amalda-nimani-anglatadi">Har bir ko‘rsatkich amalda nimani anglatadi</h2>
+<p><strong>LCP — «sahifa ochildimi?» hissi.</strong> Odam reklamani bosdi va oq ekranga qaraydi. Eng katta element — odatda bosh sahifadagi katta banner yoki slayder. Kichik saytlarda LCP ko‘pincha 3–5 MB’lik banner surati, sekin hosting yoki yuklanishni to‘xtatib turuvchi skriptlar tufayli yomonlashadi.</p>
+<p><strong>INP — «tugma ishlayaptimi?» hissi.</strong> Foydalanuvchi «Ariza qoldirish» tugmasini bosdi, lekin bir soniya hech narsa bo‘lmadi. Sababi — brauzer band: chat vidjeti, bir nechta analitika kodi, animatsiyali slayder. Telefonda bu sezilarli.</p>
+<p><strong>CLS — «bosmoqchi bo‘lgan joyim qochib ketdi» hissi.</strong> Matn o‘qilyapti, birdan yuqoridan banner chiqib, hamma narsa pastga suriladi va odam noto‘g‘ri tugmani bosadi. Sabablari: o‘lchami ko‘rsatilmagan rasmlar, kech yuklanadigan reklama bloklari va pop-up’lar, shrift almashishi.</p>
+<h2 id="dala-va-laboratoriya-malumotlari">Dala va laboratoriya ma’lumotlari</h2>
+<p>Bu farqni tushunmaslik — eng ko‘p uchraydigan chalkashlik.</p>
+<div class="table"><table><thead><tr><th></th><th>Dala ma’lumotlari (field)</th><th>Laboratoriya ma’lumotlari (lab)</th></tr></thead><tbody><tr><td>Manba</td><td>Real Chrome foydalanuvchilari (CrUX hisoboti)</td><td>Lighthouse — bitta sinov yuklanishi</td></tr><tr><td>Davr</td><td>Oxirgi 28 kun</td><td>Hozirgi bir lahza</td></tr><tr><td>Qayerda</td><td>PageSpeed Insights yuqori qismi, Search Console</td><td>PageSpeed Insights pastki qismi, Chrome DevTools</td></tr><tr><td>Nimaga kerak</td><td>Haqiqiy holatni baholash</td><td>Sababini topish va tuzatishni tekshirish</td></tr><tr><td>Kamchiligi</td><td>Kam trafikli saytda ma’lumot bo‘lmasligi mumkin</td><td>Real tarmoq va telefonlarni to‘liq aks ettirmaydi</td></tr></tbody></table></div>
+<p><a href="https://developers.google.com/speed/docs/insights/v5/about" target="_blank" rel="noopener">PageSpeed Insights hujjatlariga</a> ko‘ra, Core Web Vitals bahosi LCP, INP va CLS’ning 75-persentili «yaxshi» bo‘lganda o‘tgan hisoblanadi. 0 dan 100 gacha bo‘lgan «Performance» ball esa laboratoriya bahosi: 90 va undan yuqori — yaxshi, 50–89 — yaxshilash kerak, 50 dan past — yomon. Ya’ni yashil 95 ball va «Core Web Vitals o‘tmadi» bir vaqtda bo‘lishi mumkin.</p>
+<p>Kichik saytlarda ko‘pincha «yetarli ma’lumot yo‘q» degan yozuv chiqadi. Bu xato emas: trafik CrUX statistikasi uchun kam. Bunda laboratoriya testiga va o‘z kuzatuvingizga tayaning.</p>
+<h2 id="core-web-vitals-reytingga-qanday-tasir-qiladi">Core Web Vitals reytingga qanday ta’sir qiladi</h2>
+<p>Google <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" target="_blank" rel="noopener">Core Web Vitals sahifasida</a> yaxshi ko‘rsatkichlar uning asosiy reyting tizimlari mukofotlashga intiladigan narsaga mos kelishini aytadi va ularga erishishni tavsiya qiladi. Lekin bu kafolat emas: tezkor, ammo so‘rovga javob bermaydigan sahifa yuqoriga chiqmaydi. Kontent va moslik birinchi o‘rinda, tezlik esa o‘xshash sahifalar orasida va foydalanuvchi qolib-qolmasligida rol o‘ynaydi. Umumiy rasm uchun — <a href="/blog/seo-nima/">SEO nima</a>.</p>
+<p>Biznes uchun yana bir sabab bor: reklama. Siz har bir bosish uchun pul to‘laysiz, sekin sahifa esa bu bosishlarning bir qismini yo‘qotadi. Bu hisob-kitob <a href="/blog/sayt-tezligi/">sayt tezligi</a> maqolasida batafsil.</p>
+<h2 id="shartli-misol-mebel-dokoni-sayti">Shartli misol: mebel do‘koni sayti</h2>
+<p>Raqamlar shartli misol. Toshkentdagi mebel do‘koni saytini konstruktorda yasagan. Mobil telefonda PageSpeed Insights natijasi:</p>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich</th><th>Boshida</th><th>Asosiy sabab</th><th>Tuzatish</th><th>Keyin</th></tr></thead><tbody><tr><td>LCP</td><td>5,2 s</td><td>Bosh sahifada 4 MB’lik slayder, 5 ta katta surat</td><td>Slayder o‘rniga bitta WebP banner (180 KB), qolgan rasmlar «lazy»</td><td>2,3 s</td></tr><tr><td>INP</td><td>380 ms</td><td>3 ta chat vidjeti, ikki marta o‘rnatilgan analitika kodi</td><td>Bitta chat qoldirildi, dubl kod olib tashlandi</td><td>170 ms</td></tr><tr><td>CLS</td><td>0,31</td><td>O‘lchamsiz rasmlar, yuqoridan chiqadigan aksiya paneli</td><td>Rasmlarga width/height, panel uchun oldindan joy</td><td>0,05</td></tr></tbody></table></div>
+<p>Ishga taxminan 2 kun ketdi. Dala ma’lumotlari 28 kunlik bo‘lgani uchun Search Console’dagi yangilanish darhol emas, bir necha hafta ichida ko‘rinadi. Shu davrda laboratoriya testi va saytdagi ariza konversiyasini kuzatish mantiqiy.</p>
+<h2 id="kichik-saytlar-uchun-tez-tuzatishlar">Kichik saytlar uchun tez tuzatishlar</h2>
+<div class="table"><table><thead><tr><th>Muammo</th><th>Qaysi ko‘rsatkichga ta’sir</th><th>Tuzatish</th><th>Qiyinlik</th></tr></thead><tbody><tr><td>Katta JPG/PNG rasmlar</td><td>LCP</td><td>WebP/AVIF, kerakli o‘lchamga kesish, siqish</td><td>Oson</td></tr><tr><td>Bosh ekrandagi slayder</td><td>LCP, CLS</td><td>Bitta statik banner</td><td>Oson</td></tr><tr><td>Rasm va bannerlarda o‘lcham yo‘q</td><td>CLS</td><td>width/height yoki aspect-ratio</td><td>Oson</td></tr><tr><td>Ko‘p chat va vidjetlar</td><td>INP</td><td>Bittasini qoldirish, kechiktirib yuklash</td><td>O‘rtacha</td></tr><tr><td>Dubl analitika va piksellar</td><td>INP</td><td>Hammasini bitta Tag Manager orqali, dubllarni o‘chirish</td><td>O‘rtacha</td></tr><tr><td>Sekin yoki uzoq hosting</td><td>LCP</td><td>Tezroq tarif, CDN, keshlash</td><td>O‘rtacha</td></tr><tr><td>Ko‘p shriftlar</td><td>LCP, CLS</td><td>1–2 shrift, kerakli og‘irliklar, font-display</td><td>O‘rtacha</td></tr><tr><td>Og‘ir konstruktor shabloni</td><td>Hammasi</td><td>Yengilroq shablon yoki saytni qayta qurish</td><td>Qiyin</td></tr></tbody></table></div>
+<p>Konstruktor va dasturchi o‘rtasidagi tanlov haqida — <a href="/blog/sayt-yasash/">biznes uchun sayt yasash</a> maqolasida.</p>
+<h2 id="amalda-qanday-tekshirish">Amalda qanday tekshirish</h2>
+<ul><li><strong>PageSpeed Insights.</strong> Sahifa manzilini kiriting, avval «Mobil» tabini o‘qing. Yuqori qism — dala ma’lumotlari, pastki qism — laboratoriya va tavsiyalar. Faqat bosh sahifani emas, reklama yuboriladigan sahifani ham tekshiring.</li><li><strong>Google Search Console → Core Web Vitals hisoboti.</strong> U URL’larni o‘xshash sahifalar guruhiga ajratadi va qaysi guruh «yomon» ekanini ko‘rsatadi. Sozlash — <a href="/blog/google-search-console/">Google Search Console</a> qo‘llanmasida.</li><li><strong>Chrome DevTools → Lighthouse va Performance.</strong> Muammoli skriptni topish uchun.</li><li><strong>Google Sheets jurnali.</strong> Har oy: sana, sahifa, LCP, INP, CLS (mobil), nima o‘zgartirildi. Shunda qaysi o‘zgarish yordam berganini bilasiz.</li></ul>
+<h2 id="qaror-qoidalari">Qaror qoidalari</h2>
+<ul><li><strong>Mobil birinchi.</strong> Instagram va Telegram reklamasi asosan telefonda ko‘riladi, shuning uchun mobil natijani asos qiling.</li><li><strong>LCP 4 soniyadan oshsa — reklamani kengaytirishdan oldin tuzating.</strong></li><li><strong>CLS yomon bo‘lsa, birinchi rasm o‘lchamlari va pop-up’larni tekshiring</strong> — bu eng arzon tuzatish.</li><li><strong>INP yomon bo‘lsa, birinchi uchinchi tomon skriptlarini sanang.</strong> Har bir vidjet «foydasi bormi?» savolidan o‘tsin.</li><li><strong>Yaxshi zonaga chiqdingizmi — to‘xtang.</strong> 2,3 s ni 1,9 s ga tushirish odatda kontent va reklamadan kam foyda beradi.</li></ul>
+<h2 id="keng-tarqalgan-xatolar-va-afsonalar">Keng tarqalgan xatolar va afsonalar</h2>
+<ul><li><strong>«Performance 100 bo‘lishi shart».</strong> Ball laboratoriya bahosi; maqsad — real foydalanuvchilar uchun yaxshi zona.</li><li><strong>Faqat kompyuterda tekshirish.</strong> Ofisdagi tez internetda hammasi yaxshi ko‘rinadi, mijozning telefonida esa yo‘q.</li><li><strong>Bir marta tekshirib unutish.</strong> Yangi vidjet yoki banner qo‘shildi — ko‘rsatkichlar yana yomonlashdi.</li><li><strong>«Tezlashtirish plaginlari» uyumi.</strong> Bir nechta optimallashtirish plagini bir-biriga xalal berib, saytni sekinlashtirishi mumkin.</li><li><strong>Tezlik — hammasi deb o‘ylash.</strong> Tez, ammo tushunarsiz taklifli sahifa baribir ariza bermaydi.</li></ul>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="core-web-vitals-yomon-bolsa-sayt-qidiruvdan-chiqib-ketadimi">Core Web Vitals yomon bo‘lsa, sayt qidiruvdan chiqib ketadimi?</h3>
+<p>Yo‘q. Google kontent va so‘rovga moslikni birinchi o‘ringa qo‘yadi. Lekin yaxshi ko‘rsatkichlar Google tavsiya qiladigan sahifa tajribasining bir qismi va ular foydalanuvchi saytda qolishiga ta’sir qiladi.</p>
+<h3 id="nega-pagespeed-insights-malumot-yetarli-emas-deydi">Nega PageSpeed Insights «ma’lumot yetarli emas» deydi?</h3>
+<p>Dala ma’lumotlari Chrome foydalanuvchilarining oxirgi 28 kunlik statistikasidan olinadi. Saytga tashrif kam bo‘lsa, statistika yig‘ilmaydi. Bunda laboratoriya testi va o‘z kuzatuvlaringizdan foydalaning.</p>
+<h3 id="fid-hali-ham-kerakmi">FID hali ham kerakmi?</h3>
+<p>Yo‘q. 2024-yil 12-martdan boshlab INP uning o‘rnini egallagan. Hisobotlarda va maqsadlarda INP’ga qarang.</p>
+<h3 id="tuzatishdan-keyin-natija-qachon-korinadi">Tuzatishdan keyin natija qachon ko‘rinadi?</h3>
+<p>Laboratoriya testida — darhol. Search Console va PageSpeed’dagi dala ma’lumotlari 28 kunlik davrni qamraydi, shuning uchun to‘liq yangilanish bir necha haftaga cho‘ziladi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Core Web Vitals uchta oddiy savolga javob beradi: sahifa tez ochiladimi, tugmalar darhol ishlaydimi va kontent sakramaydimi. Kichik saytlarda ko‘p muammolar rasmlar, slayderlar va ortiqcha vidjetlardan kelib chiqadi va ularni bir-ikki kunda tuzatsa bo‘ladi. Saytingiz reklama trafigini qanchalik yo‘qotayotganini bilmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yoziling — sayt va reklama yo‘lini birga ko‘rib chiqamiz.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/sayt-tezligi/">Sayt tezligi: sekin sahifa reklama lidlarini qanday yo‘qotadi</a></li><li><a href="/blog/google-search-console/">Google Search Console: biznes egasi uchun qo‘llanma</a></li><li><a href="/blog/seo-nima/">SEO nima: saytni Google va Yandex’da qanday ko‘tarish</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/telegram-qidiruv-seo/">
+  <span class="thumb"><img src="/covers/uz-telegram-qidiruv-seo.svg" alt="Telegram qidiruvi: kanalni nom, username va tavsif orqali topish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Telegram qidiruvi: kanalni nom, username va tavsif orqali topish</h3>
+  <p>Telegram qidiruvi qanday ishlaydi: kanal nomi, username, tavsif, global qidiruv, o‘xshash kanallar va Google’da t.me sahifalari. Jadval, misol va xatolar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/sitemap-xml/">
+  <span class="thumb"><img src="/covers/uz-sitemap-xml.svg" alt="Sitemap.xml nima: sayt xaritasini to‘g‘ri tuzish va yuborish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Sitemap.xml nima: sayt xaritasini to‘g‘ri tuzish va yuborish</h3>
+  <p>Sitemap.xml nima, unga qaysi sahifalar kiradi, lastmod qanday ishlaydi, Google va Yandex’ga qanday yuboriladi hamda uz/ru/en sayt uchun hreflang xaritasi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/schema-markup/">
+  <span class="thumb"><img src="/covers/uz-schema-markup.svg" alt="Schema markup nima: mikrorazmetka va rich natijalar 2026" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 30 noyabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Schema markup nima: mikrorazmetka va rich natijalar 2026</h3>
+  <p>Schema markup (mikrorazmetka) nima, LocalBusiness, Organization, Product va Article qachon kerak, 2026-yilda Google’da qaysi rich natijalar qoldi va qanday tekshiriladi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

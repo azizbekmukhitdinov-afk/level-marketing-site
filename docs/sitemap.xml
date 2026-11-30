@@ -183,6 +183,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-skromnoy-mody/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/modest-fashion-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/virusli-koeffitsient/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/virusli-koeffitsient/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/virusnyj-koefficient/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/viral-coefficient/"/>
+</url>
 <url><loc>https://levelm.uz/blog/view-through-konversiya/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/view-through-konversiya/"/>
@@ -231,6 +237,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-dlya-prodavtsa-na-optovom-rynke/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/wholesale-market-seller-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/ulashishlar-shares/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ulashishlar-shares/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/reposty-i-shering/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/shares-and-sends/"/>
+</url>
 <url><loc>https://levelm.uz/blog/tofu-mofu-bofu-kontent/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tofu-mofu-bofu-kontent/"/>
@@ -254,6 +266,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/test-uchun-tanlama-hajmi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/razmer-vyborki-dlya-testa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sample-size-for-tests/"/>
+</url>
+<url><loc>https://levelm.uz/blog/telegram-qidiruv-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-qidiruv-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seo-v-telegram-poisk/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/telegram-search-seo/"/>
 </url>
 <url><loc>https://levelm.uz/blog/tarjima-byurosi-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -291,6 +309,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-chasov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/watch-store-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/sitemap-xml/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sitemap-xml/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/karta-sajta-sitemap-xml/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/xml-sitemap/"/>
+</url>
 <url><loc>https://levelm.uz/blog/shirinlik-dokoni-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/shirinlik-dokoni-marketing/"/>
@@ -302,6 +326,48 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/shimoliy-yulduz-metrikasi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/metrika-polyarnoy-zvezdy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/north-star-metric/"/>
+</url>
+<url><loc>https://levelm.uz/blog/sharhlar-tezligi/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sharhlar-tezligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/skorost-poyavleniya-otzyvov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/review-velocity/"/>
+</url>
+<url><loc>https://levelm.uz/blog/schema-markup/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/schema-markup/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mikrorazmetka-schema-org/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/schema-markup/"/>
+</url>
+<url><loc>https://levelm.uz/blog/sayt-tezligi/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sayt-tezligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/skorost-zagruzki-sajta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/website-speed/"/>
+</url>
+<url><loc>https://levelm.uz/blog/sayt-indeksatsiyasi/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sayt-indeksatsiyasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/indeksaciya-sajta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/website-indexing/"/>
+</url>
+<url><loc>https://levelm.uz/blog/saqlashlar-instagram/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/saqlashlar-instagram/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sohraneniya-v-instagram/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/instagram-saves/"/>
+</url>
+<url><loc>https://levelm.uz/blog/sahifa-ichki-optimallashtirish/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sahifa-ichki-optimallashtirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vnutrennyaya-optimizaciya-stranicy/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/on-page-seo-checklist/"/>
+</url>
+<url><loc>https://levelm.uz/blog/robots-txt/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/robots-txt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/fajl-robots-txt/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/robots-txt-guide/"/>
 </url>
 <url><loc>https://levelm.uz/blog/reklama-ishlab-chiqarish-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -332,6 +398,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/qassobxona-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-myasnoy-lavki/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/butcher-shop-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/blog/qamrov-darajasi-reach-rate/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/qamrov-darajasi-reach-rate/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/koefficient-ohvata-reach-rate/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/reach-rate/"/>
 </url>
 <url><loc>https://levelm.uz/blog/qadoq-ishlab-chiqaruvchi-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -381,17 +453,41 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sredniy-chek-aov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/average-order-value-aov/"/>
 </url>
+<url><loc>https://levelm.uz/blog/organik-qamrov/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/organik-qamrov/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/organicheskij-ohvat/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/organic-reach/"/>
+</url>
+<url><loc>https://levelm.uz/blog/obunachilar-osish-surati/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/obunachilar-osish-surati/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tempy-rosta-podpischikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/follower-growth-rate/"/>
+</url>
 <url><loc>https://levelm.uz/blog/non-ulgurji-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/non-ulgurji-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-optovoy-pekarni/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/wholesale-bakery-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/nap-izchilligi/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nap-izchilligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/nap-soglasovannost/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/nap-consistency/"/>
+</url>
 <url><loc>https://levelm.uz/blog/mrr-arr-nima/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mrr-arr-nima/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-mrr-arr/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/mrr-and-arr/"/>
+</url>
+<url><loc>https://levelm.uz/blog/mobile-first-indeksatsiya/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mobile-first-indeksatsiya/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mobile-first-indeksaciya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/mobile-first-indexing/"/>
 </url>
 <url><loc>https://levelm.uz/blog/minimarket-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -417,11 +513,23 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-metallokonstruktsiy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/metal-fabrication-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/meta-title-nima/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-title-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meta-title-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-title/"/>
+</url>
 <url><loc>https://levelm.uz/blog/meta-relevantlik-diagnostikasi/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-relevantlik-diagnostikasi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/diagnostika-relevantnosti-meta/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-ad-relevance-diagnostics/"/>
+</url>
+<url><loc>https://levelm.uz/blog/meta-description-nima/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-description-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meta-description-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-description/"/>
 </url>
 <url><loc>https://levelm.uz/blog/mer-marketing-samaradorligi/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -458,6 +566,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ltv-cac-nisbati/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sootnoshenie-ltv-cac/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ltv-to-cac-ratio/"/>
+</url>
+<url><loc>https://levelm.uz/blog/lokal-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/lokal-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/lokalnoe-seo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/local-seo/"/>
+</url>
+<url><loc>https://levelm.uz/blog/kraul-byudjet/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kraul-byudjet/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kraulingovyj-byudzhet/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/crawl-budget/"/>
 </url>
 <url><loc>https://levelm.uz/blog/korsatish-ulushi-impression-share/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -525,6 +645,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-teplichnogo-hozyaystva/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/greenhouse-business-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/instagram-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/instagram-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seo-v-instagram/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/instagram-seo/"/>
+</url>
 <url><loc>https://levelm.uz/blog/inkrementallik-lift-test/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inkrementallik-lift-test/"/>
@@ -543,6 +669,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-belya/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/lingerie-store-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/ichki-havolalar/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ichki-havolalar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vnutrennyaya-perelinkovka/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/internal-linking/"/>
+</url>
 <url><loc>https://levelm.uz/blog/hr-agentlik-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/hr-agentlik-marketing/"/>
@@ -554,6 +686,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/horeca-taminotchi-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-postavshchika-horeca/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/horeca-supplier-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/blog/heshteg-strategiyasi/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/heshteg-strategiyasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/strategiya-heshtegov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/hashtag-strategy/"/>
+</url>
+<url><loc>https://levelm.uz/blog/h1-sarlavha-tuzilmasi/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/h1-sarlavha-tuzilmasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/struktura-zagolovkov-h1-h2/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/heading-structure-h1-h2/"/>
 </url>
 <url><loc>https://levelm.uz/blog/google-ads-sifat-balli/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -596,6 +740,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ecpm-nima/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-ecpm/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-ecpm/"/>
+</url>
+<url><loc>https://levelm.uz/blog/e-e-a-t-nima/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/e-e-a-t-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/e-e-a-t-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/e-e-a-t-explained/"/>
+</url>
+<url><loc>https://levelm.uz/blog/domen-reytingi-afsonalari/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/domen-reytingi-afsonalari/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mify-o-reytinge-domena/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/domain-authority-myths/"/>
 </url>
 <url><loc>https://levelm.uz/blog/distribyutor-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -645,11 +801,23 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-cpa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-cpa/"/>
 </url>
+<url><loc>https://levelm.uz/blog/core-web-vitals/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/core-web-vitals/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/core-web-vitals-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/core-web-vitals/"/>
+</url>
 <url><loc>https://levelm.uz/blog/choy-qahva-dokoni-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/choy-qahva-dokoni-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-chaya-i-kofe/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/tea-coffee-shop-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/blog/canonical-teg/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/canonical-teg/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kanonicheskij-url-canonical/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/canonical-tag/"/>
 </url>
 <url><loc>https://levelm.uz/blog/cac-qoplanish-muddati/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -693,6 +861,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-rybnogo-magazina/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/fish-shop-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/blog/backlink-nima/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/backlink-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/obratnye-ssylki-bekliki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/backlinks-explained/"/>
+</url>
 <url><loc>https://levelm.uz/blog/atributsiya-modellari/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/atributsiya-modellari/"/>
@@ -704,6 +878,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/arpu-nima/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-arpu/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-arpu/"/>
+</url>
+<url><loc>https://levelm.uz/blog/alt-matn/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alt-matn/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alt-tekst-izobrazhenij/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/alt-text/"/>
 </url>
 <url><loc>https://levelm.uz/blog/ab-va-multivariant-test/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -3345,11 +3525,47 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kriterii-tselevoy-perepiski/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/qualified-conversation-criteria/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/vnutrennyaya-perelinkovka/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ichki-havolalar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vnutrennyaya-perelinkovka/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/internal-linking/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/vnutrennyaya-optimizaciya-stranicy/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sahifa-ichki-optimallashtirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vnutrennyaya-optimizaciya-stranicy/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/on-page-seo-checklist/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/virusnyj-koefficient/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/virusli-koeffitsient/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/virusnyj-koefficient/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/viral-coefficient/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/view-through-konversiya-prosmotr/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/view-through-konversiya/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/view-through-konversiya-prosmotr/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/view-through-conversions/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/tempy-rosta-podpischikov/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/obunachilar-osish-surati/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tempy-rosta-podpischikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/follower-growth-rate/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/struktura-zagolovkov-h1-h2/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/h1-sarlavha-tuzilmasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/struktura-zagolovkov-h1-h2/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/heading-structure-h1-h2/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/strategiya-heshtegov/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/heshteg-strategiyasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/strategiya-heshtegov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/hashtag-strategy/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/statisticheskaya-znachimost/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -3375,6 +3591,42 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sootnoshenie-ltv-cac/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ltv-to-cac-ratio/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/sohraneniya-v-instagram/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/saqlashlar-instagram/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sohraneniya-v-instagram/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/instagram-saves/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/skorost-zagruzki-sajta/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sayt-tezligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/skorost-zagruzki-sajta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/website-speed/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/skorost-poyavleniya-otzyvov/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sharhlar-tezligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/skorost-poyavleniya-otzyvov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/review-velocity/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/seo-v-telegram-poisk/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-qidiruv-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seo-v-telegram-poisk/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/telegram-search-seo/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/seo-v-instagram/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/instagram-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seo-v-instagram/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/instagram-seo/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/reposty-i-shering/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ulashishlar-shares/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/reposty-i-shering/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/shares-and-sends/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/razmer-vyborki-dlya-testa/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/test-uchun-tanlama-hajmi/"/>
@@ -3393,17 +3645,53 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pokazatel-kachestva-google-ads/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/google-ads-quality-score/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/organicheskij-ohvat/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/organik-qamrov/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/organicheskij-ohvat/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/organic-reach/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/obratnye-ssylki-bekliki/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/backlink-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/obratnye-ssylki-bekliki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/backlinks-explained/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/nap-soglasovannost/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nap-izchilligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/nap-soglasovannost/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/nap-consistency/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/modeli-atributsii/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/atributsiya-modellari/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/modeli-atributsii/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/attribution-models/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/mobile-first-indeksaciya/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mobile-first-indeksatsiya/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mobile-first-indeksaciya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/mobile-first-indexing/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/mikrorazmetka-schema-org/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/schema-markup/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mikrorazmetka-schema-org/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/schema-markup/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/mikrokonversii/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mikrokonversiyalar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mikrokonversii/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/micro-conversions/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/mify-o-reytinge-domena/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/domen-reytingi-afsonalari/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mify-o-reytinge-domena/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/domain-authority-myths/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/metriki-tshcheslaviya/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -3416,6 +3704,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/shimoliy-yulduz-metrikasi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/metrika-polyarnoy-zvezdy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/north-star-metric/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/meta-title-chto-eto/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-title-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meta-title-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-title/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/meta-description-chto-eto/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-description-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meta-description-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-description/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/mer-koeffitsient-effektivnosti-marketinga/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -3783,6 +4083,18 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-arendy-oborudovaniya/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/equipment-rental-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/lokalnoe-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/lokal-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/lokalnoe-seo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/local-seo/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kraulingovyj-byudzhet/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kraul-byudjet/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kraulingovyj-byudzhet/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/crawl-budget/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/kontent-tofu-mofu-bofu/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tofu-mofu-bofu-kontent/"/>
@@ -3795,17 +4107,53 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kogortnyy-analiz/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/cohort-analysis/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/koefficient-ohvata-reach-rate/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/qamrov-darajasi-reach-rate/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/koefficient-ohvata-reach-rate/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/reach-rate/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/karta-sajta-sitemap-xml/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sitemap-xml/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/karta-sajta-sitemap-xml/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/xml-sitemap/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/kapital-brenda/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/brend-kapitali/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kapital-brenda/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/brand-equity/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/kanonicheskij-url-canonical/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/canonical-teg/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kanonicheskij-url-canonical/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/canonical-tag/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/inkrementalnost-lift-test/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inkrementallik-lift-test/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/inkrementalnost-lift-test/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/incrementality-lift-test/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/indeksaciya-sajta/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sayt-indeksatsiyasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/indeksaciya-sajta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/website-indexing/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/fajl-robots-txt/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/robots-txt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/fajl-robots-txt/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/robots-txt-guide/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/e-e-a-t-chto-eto/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/e-e-a-t-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/e-e-a-t-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/e-e-a-t-explained/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/dolya-pokazov-impression-share/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -3830,6 +4178,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/cpo-buyurtma-narxi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/cpo-stoimost-zakaza/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/cpo-cost-per-order/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/core-web-vitals-chto-eto/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/core-web-vitals/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/core-web-vitals-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/core-web-vitals/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/chto-takoe-mrr-arr/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -3878,6 +4232,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/data-driven-atributsiya/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/atributsiya-na-osnove-dannyh/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/data-driven-attribution/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/alt-tekst-izobrazhenij/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alt-matn/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alt-tekst-izobrazhenij/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/alt-text/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/ab-i-multivariantnyy-test/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6519,6 +6879,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kriterii-tselevoy-perepiski/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/qualified-conversation-criteria/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/xml-sitemap/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sitemap-xml/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/karta-sajta-sitemap-xml/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/xml-sitemap/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/window-door-manufacturer-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deraza-eshik-ishlab-chiqarish-marketing/"/>
@@ -6567,11 +6933,29 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-arpu/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-arpu/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/website-speed/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sayt-tezligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/skorost-zagruzki-sajta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/website-speed/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/website-indexing/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sayt-indeksatsiyasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/indeksaciya-sajta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/website-indexing/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/watch-store-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/soat-dokoni-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-chasov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/watch-store-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/viral-coefficient/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/virusli-koeffitsient/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/virusnyj-koefficient/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/viral-coefficient/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/view-through-conversions/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6602,6 +6986,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kafel-santexnika-dokoni-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-plitki-i-santekhniki/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/tile-bathroom-store-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/telegram-search-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-qidiruv-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seo-v-telegram-poisk/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/telegram-search-seo/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/tea-coffee-shop-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6663,6 +7053,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-obuvi-i-sumok/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/shoe-bag-store-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/shares-and-sends/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ulashishlar-shares/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/reposty-i-shering/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/shares-and-sends/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/share-of-voice/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ovoz-ulushi-sov/"/>
@@ -6675,17 +7071,41 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-shveynogo-tseha/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sewing-workshop-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/schema-markup/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/schema-markup/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mikrorazmetka-schema-org/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/schema-markup/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/sample-size-for-tests/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/test-uchun-tanlama-hajmi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/razmer-vyborki-dlya-testa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sample-size-for-tests/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/robots-txt-guide/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/robots-txt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/fajl-robots-txt/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/robots-txt-guide/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/review-velocity/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sharhlar-tezligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/skorost-poyavleniya-otzyvov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/review-velocity/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/recruiting-agency-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/hr-agentlik-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-kadrovogo-agentstva/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/recruiting-agency-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/reach-rate/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/qamrov-darajasi-reach-rate/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/koefficient-ohvata-reach-rate/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/reach-rate/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/printing-house-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6723,11 +7143,29 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-proizvoditelya-upakovki/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/packaging-manufacturer-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/organic-reach/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/organik-qamrov/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/organicheskij-ohvat/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/organic-reach/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/on-page-seo-checklist/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sahifa-ichki-optimallashtirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vnutrennyaya-optimizaciya-stranicy/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/on-page-seo-checklist/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/north-star-metric/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/shimoliy-yulduz-metrikasi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/metrika-polyarnoy-zvezdy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/north-star-metric/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/nap-consistency/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nap-izchilligi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/nap-soglasovannost/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/nap-consistency/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/mrr-and-arr/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6741,6 +7179,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-skromnoy-mody/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/modest-fashion-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/mobile-first-indexing/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mobile-first-indeksatsiya/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mobile-first-indeksaciya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/mobile-first-indexing/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/micro-conversions/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mikrokonversiyalar/"/>
@@ -6752,6 +7196,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/metall-konstruksiya-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-metallokonstruktsiy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/metal-fabrication-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/meta-title/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-title-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meta-title-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-title/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/meta-description/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-description-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meta-description-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meta-description/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/meta-ad-relevance-diagnostics/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6789,6 +7245,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sootnoshenie-ltv-cac/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ltv-to-cac-ratio/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/local-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/lokal-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/lokalnoe-seo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/local-seo/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/lingerie-store-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ichki-kiyim-dokoni-marketing/"/>
@@ -6819,6 +7281,24 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-it-autsorsinga/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/it-outsourcing-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/internal-linking/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ichki-havolalar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vnutrennyaya-perelinkovka/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/internal-linking/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/instagram-seo/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/instagram-seo/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seo-v-instagram/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/instagram-seo/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/instagram-saves/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/saqlashlar-instagram/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sohraneniya-v-instagram/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/instagram-saves/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/incrementality-lift-test/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inkrementallik-lift-test/"/>
@@ -6842,6 +7322,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uy-tekstili-dokoni-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-domashnego-tekstilya/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/home-textile-store-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/heading-structure-h1-h2/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/h1-sarlavha-tuzilmasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/struktura-zagolovkov-h1-h2/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/heading-structure-h1-h2/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/hashtag-strategy/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/heshteg-strategiyasi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/strategiya-heshtegov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/hashtag-strategy/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/grocery-minimarket-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6903,6 +7395,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-eksporta-fruktov-i-ovoshchey/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/fruit-vegetable-export-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/follower-growth-rate/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/obunachilar-osish-surati/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tempy-rosta-podpischikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/follower-growth-rate/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/fish-shop-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/baliq-dokoni-marketing/"/>
@@ -6921,11 +7419,23 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-arendy-oborudovaniya/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/equipment-rental-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/e-e-a-t-explained/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/e-e-a-t-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/e-e-a-t-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/e-e-a-t-explained/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/dried-fruit-nut-shop-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/quruq-meva-yongoq-dokoni-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-sukhofruktov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/dried-fruit-nut-shop-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/domain-authority-myths/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/domen-reytingi-afsonalari/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mify-o-reytinge-domena/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/domain-authority-myths/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/distributor-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6951,6 +7461,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-salona-shtor/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/curtain-studio-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/crawl-budget/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kraul-byudjet/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kraulingovyj-byudzhet/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/crawl-budget/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/cpo-cost-per-order/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/cpo-buyurtma-narxi/"/>
@@ -6962,6 +7478,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/korporativ-trening-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-korporativnyh-treningov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/corporate-training-company-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/core-web-vitals/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/core-web-vitals/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/core-web-vitals-chto-eto/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/core-web-vitals/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/consulting-firm-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -6992,6 +7514,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gilam-dokoni-marketing/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-magazina-kovrov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/carpet-store-marketing/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/canonical-tag/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/canonical-teg/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kanonicheskij-url-canonical/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/canonical-tag/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/candy-sweets-shop-marketing/</loc>
 <lastmod>2026-11-30</lastmod>
@@ -7035,6 +7563,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/marketing-velomagazina/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/bicycle-shop-marketing/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/backlinks-explained/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/backlink-nima/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/obratnye-ssylki-bekliki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/backlinks-explained/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/average-order-value-aov/</loc>
 <lastmod>2026-11-30</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ortacha-chek-aov/"/>
@@ -7046,6 +7580,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/atributsiya-modellari/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/modeli-atributsii/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/attribution-models/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/alt-text/</loc>
+<lastmod>2026-11-30</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alt-matn/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alt-tekst-izobrazhenij/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/alt-text/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/air-conditioner-installation-marketing/</loc>
 <lastmod>2026-11-30</lastmod>

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canonical tag: how to consolidate duplicate pages — Level Marketing</title>
+<meta name="description" content="What a canonical URL is, where duplicates come from (UTM, filters, http/https, www), rel=canonical vs redirect, Google and Yandex rules, and the most common errors.">
+<link rel="canonical" href="https://levelm.uz/en/blog/canonical-tag/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/canonical-teg/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kanonicheskij-url-canonical/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/canonical-tag/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/canonical-teg/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Canonical tag: how to consolidate duplicate pages — Level Marketing">
+<meta property="og:description" content="What a canonical URL is, where duplicates come from (UTM, filters, http/https, www), rel=canonical vs redirect, Google and Yandex rules, and the most common errors.">
+<meta property="og:url" content="https://levelm.uz/en/blog/canonical-tag/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Canonical tag: how to consolidate duplicate pages", "description": "What a canonical URL is, where duplicates come from (UTM, filters, http/https, www), rel=canonical vs redirect, Google and Yandex rules, and the most common errors.", "image": "https://levelm.uz/covers/en-canonical-tag.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/canonical-tag/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/canonical-teg/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kanonicheskij-url-canonical/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/canonical-tag/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>Canonical tag: how to consolidate duplicate pages</h1>
+  <p class="meta">November 30, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-canonical-tag.svg" alt="Canonical tag: how to consolidate duplicate pages" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-canonical-matters">Why canonical matters</a></li><li><a href="#where-duplicates-come-from">Where duplicates come from</a></li><li><a href="#canonical-redirect-and-sitemap-which-signal-is-strongest">Canonical, redirect and sitemap: which signal is strongest</a></li><li><a href="#how-yandex-reads-canonical">How Yandex reads canonical</a></li><li><a href="#illustrative-example-a-furniture-store-selling-through-insta">Illustrative example: a furniture store selling through Instagram</a></li><li><a href="#how-to-check-your-site">How to check your site</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>A canonical URL is the version a search engine treats as the main one among several addresses with the same or nearly the same content. The <code>rel="canonical"</code> tag is a marker in the page code that tells the search engine: "the main address of this page is this one". This article covers where duplicates come from, when to use canonical and when a 301 redirect, Google's and Yandex's rules, how to check your site, and the most common mistakes.</p>
+<h2 id="why-canonical-matters">Why canonical matters</h2>
+<p>To a person, <code>site.uz/prices/</code> and <code>site.uz/prices/?utm_source=instagram</code> are one page. To search robots they are two different URLs. When such variants multiply, three problems appear:</p>
+<ul><li><strong>Signals get split.</strong> Links and other signals go not to one page but to several copies of it.</li><li><strong>The wrong version shows in search.</strong> For example, an address with UTM or a sort parameter.</li><li><strong>Crawling is wasted.</strong> The robot reads the same content over and over. This matters most for large sites: <a href="/en/blog/crawl-budget/">Crawl budget: when it matters and how to stop wasting it</a>.</li></ul>
+<p>Google detects duplicates on its own and picks one version as canonical. The canonical tag is your say in that choice: you state which version is the main one.</p>
+<p>The tag sits in the page's <code>head</code> and contains the full address, for example: <code>&lt;link rel="canonical" href="https://site.uz/prices/"&gt;</code>. Most site builders and CMSs add it automatically. What matters is checking that they add it correctly.</p>
+<h2 id="where-duplicates-come-from">Where duplicates come from</h2>
+<p>The most common sources on small business sites in Uzbekistan:</p>
+<div class="table"><table><thead><tr><th>Source</th><th>Example</th><th>Usual fix</th></tr></thead><tbody><tr><td>UTM and ad parameters</td><td><code>/prices/?utm_source=telegram</code></td><td>Canonical to the clean URL</td></tr><tr><td>http and https</td><td><code>http://site.uz/</code> and <code>https://site.uz/</code></td><td>301 to https</td></tr><tr><td>www and non-www</td><td><code>www.site.uz</code> and <code>site.uz</code></td><td>301 to one variant</td></tr><tr><td>Trailing slash</td><td><code>/contact</code> and <code>/contact/</code></td><td>301 to one variant</td></tr><tr><td>Filters and sorting</td><td><code>/sofas/?sort=price</code></td><td>Canonical to the category, or robots.txt</td></tr><tr><td>One product in several categories</td><td><code>/men/sneaker-x/</code> and <code>/sport/sneaker-x/</code></td><td>One main URL plus canonical</td></tr><tr><td>Print or AMP version</td><td><code>/article/?print=1</code></td><td>Canonical to the original page</td></tr><tr><td>Test or old domain</td><td><code>test.site.uz</code></td><td>Block it or 301</td></tr></tbody></table></div>
+<p>Important: language versions (uz, ru, en) are not duplicates. Each language version is canonical to itself. Google's guide also advises that when you use hreflang, the canonical should point to a page in the same language.</p>
+<p>More on UTM tags themselves: <a href="/en/blog/utm-tags/">UTM tags: how to know where every customer came from</a>.</p>
+<h2 id="canonical-redirect-and-sitemap-which-signal-is-strongest">Canonical, redirect and sitemap: which signal is strongest</h2>
+<p>Google's official guide ranks the methods of consolidating duplicates by strength (<a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" target="_blank" rel="noopener">Google Search Central: consolidate duplicate URLs</a>):</p>
+<div class="table"><table><thead><tr><th>Method</th><th>Google's rating</th><th>What the user sees</th><th>When to use</th></tr></thead><tbody><tr><td>301 redirect</td><td>Strong signal</td><td>Taken automatically to the main page</td><td>The duplicate is no longer needed: http, www, an old URL</td></tr><tr><td>rel=canonical</td><td>Strong signal</td><td>The variant page stays available</td><td>The variant is useful to users: UTM, filter, category variant</td></tr><tr><td>Listing in the sitemap</td><td>Weak signal</td><td>Nothing changes</td><td>As a supporting signal, not instead of the main method</td></tr></tbody></table></div>
+<p><strong>Decision rule:</strong> does the variant page need to exist for users? If not, use a 301 redirect. If yes (a UTM link is needed for ad reporting, a sorted list is useful to shoppers), use rel=canonical.</p>
+<p>A few more rules from Google's guide:</p>
+<ul><li>Use a <strong>full (absolute) address</strong> in canonical, not a relative one.</li><li>The canonical page itself should also carry a <strong>self-referencing</strong> canonical.</li><li>Don't specify <strong>different canonicals</strong> for the same page via different methods.</li><li>Don't use robots.txt or noindex for canonicalisation: Google can't see a canonical on a page blocked by robots.txt, and noindex removes the page from search entirely.</li><li>Point internal links to the canonical URL, not to a duplicate.</li><li>Other things being equal, Google prefers the HTTPS version as canonical; bad SSL certificates and HTTPS-to-HTTP redirects break that.</li></ul>
+<h2 id="how-yandex-reads-canonical">How Yandex reads canonical</h2>
+<p>Yandex treats canonical as a <strong>recommendation</strong>, not a directive, and ignores it in some cases (<a href="https://yandex.ru/support/webmaster/en/robot-workings/canonical" target="_blank" rel="noopener">Yandex Webmaster help: canonical</a>). The rules from Yandex help:</p>
+<div class="table"><table><thead><tr><th>Rule</th><th>What it means</th></tr></thead><tbody><tr><td>Within one domain</td><td>A canonical pointing to another domain or subdomain is not honoured</td></tr><tr><td>Full address</td><td>An absolute URL such as <code>https://site.uz/prices/</code></td></tr><tr><td>Content must be similar</td><td>If pages differ significantly, canonical is ignored</td></tr><tr><td>The canonical page must be accessible</td><td>Don't point to an address that redirects or is closed from indexing</td></tr><tr><td>One canonical</td><td>Several canonicals or canonical chains don't work</td></tr></tbody></table></div>
+<p>For parameter duplicates, Yandex also offers the <code>Clean-param</code> directive in robots.txt (<a href="https://yandex.ru/support/webmaster/en/robot-workings/clean-param" target="_blank" rel="noopener">Yandex: Clean-param</a>). According to Yandex help, it removes some tracking parameters such as <code>utm_source</code>, <code>utm_medium</code> and <code>utm_campaign</code> on its own.</p>
+<h2 id="illustrative-example-a-furniture-store-selling-through-insta">Illustrative example: a furniture store selling through Instagram</h2>
+<p>A furniture store website (illustrative example): 120 products, 12 categories, ads coming from Instagram and Telegram with UTM-tagged links. Search Console shows this picture:</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td>Useful pages</td><td>~150</td></tr><tr><td>URLs known to Google</td><td>~640</td></tr><tr><td>"Duplicate without user-selected canonical"</td><td>210</td></tr><tr><td>"Duplicate, Google chose different canonical than user"</td><td>35</td></tr><tr><td>Pages showing in search with a UTM address</td><td>6</td></tr></tbody></table></div>
+<p>Causes and fixes (illustrative example):</p>
+<div class="table"><table><thead><tr><th>Problem</th><th>What was found</th><th>Fix</th></tr></thead><tbody><tr><td>UTM URLs</td><td>No canonical at all</td><td>Self-referencing canonical on every page</td></tr><tr><td>Both www and non-www open</td><td>No redirect set up</td><td>301 to the non-www https version</td></tr><tr><td>Product in 2–3 categories, each with its own URL</td><td>120 products became ~300 URLs</td><td>One main URL per product, the rest with canonical</td></tr><tr><td>Canonical to the home page</td><td>Template gave every product <code>https://site.uz/</code></td><td>Template fixed, each page points to itself</td></tr><tr><td>Duplicates in the sitemap</td><td>Sitemap listed every category variant</td><td>Only canonical URLs kept</td></tr></tbody></table></div>
+<p>The fourth row deserves special attention: pointing every page's canonical at the home page is the most dangerous mistake. It tells Google "this site has only one page". Google usually notices such a faulty signal and picks a different canonical itself, which is exactly why the "Google chose different canonical" status appeared.</p>
+<p>Expected result: within one or two months, the number of URLs Google knows approaches the number of useful pages, and UTM addresses disappear from search. The exact timing depends on site size and crawl frequency.</p>
+<h2 id="how-to-check-your-site">How to check your site</h2>
+<p><strong>1. In the page code.</strong> Open the page in a browser, view the source (Ctrl+U or Cmd+Option+U) and search for "canonical". Check that the address is full, uses https and points to the right page. A page should have only one canonical.</p>
+<p><strong>2. In Google Search Console.</strong> In URL Inspection, compare two fields: "User-declared canonical" (yours) and "Google-selected canonical" (Google's). If they don't match, your signals conflict. In the Page indexing report, look at the "Duplicate without user-selected canonical" and "Duplicate, Google chose different canonical than user" statuses. Working with reports: <a href="/en/blog/google-search-console-guide/">Google Search Console guide for business owners</a>.</p>
+<p><strong>3. In Yandex Webmaster.</strong> Under <strong>Indexing → Searchable pages</strong>, open the list of excluded pages: pages excluded as non-canonical show up there.</p>
+<p><strong>4. Checking redirects.</strong> Type the <code>http://</code>, <code>www.</code> and no-trailing-slash variants into the browser. All of them should lead to one address in a single hop.</p>
+<p>Indexing statuses and what they mean are covered in detail in <a href="/en/blog/website-indexing/">Website indexing: why a page is not in Google</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Canonical to the home page on every page.</strong> A template error, and the most dangerous one.</li><li><strong>A relative address</strong> (<code>/prices/</code>) or a canonical to the <strong>http</strong> version on an https site.</li><li><strong>Canonical to a page that returns 404, redirects or has noindex.</strong> The signals contradict each other.</li><li><strong>Two canonicals on one page</strong>, for example one from the template and one from an SEO plugin.</li><li><strong>Canonical, sitemap and internal links contradict each other.</strong> Canonical points to A, the sitemap and menu to B.</li><li><strong>Using canonical to "merge" different content.</strong> Pointing different service pages to one page via canonical may be ignored by Google and Yandex when the pages differ noticeably, and useful pages risk dropping out of search.</li><li><strong>Canonicals between language versions.</strong> If the Russian page is canonicalised to the Uzbek one, the Russian version may disappear from search.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="if-i-have-canonical-do-i-still-need-a-301-redirect">If I have canonical, do I still need a 301 redirect?</h3>
+<p>They do different jobs. For technical duplicates such as http/https and www, a 301 is better: both the user and the robot land on one address. When the variant page should stay available (UTM, filter), use canonical.</p>
+<h3 id="is-canonical-a-directive-or-a-hint">Is canonical a directive or a hint?</h3>
+<p>Google calls it a strong signal but picks the final canonical itself, taking other signals into account. Yandex explicitly calls it a recommendation. So canonical, redirects, the sitemap and internal links should all point the same way.</p>
+<h3 id="do-utm-links-hurt-seo">Do UTM links hurt SEO?</h3>
+<p>With a correct canonical, usually not. The problem appears when there is no canonical and UTM links are used inside the site. Use UTM only for external links and ads.</p>
+<h3 id="does-a-small-10-page-site-need-canonical">Does a small 10-page site need canonical?</h3>
+<p>Yes, in a simple form: a self-referencing canonical on every page and a 301 redirect for http/www. It is one-off work, and it protects you from duplicates once ad UTMs appear. Ask for it at the build stage: <a href="/en/blog/how-to-build-a-business-website/">How to build a business website: site builder, AI or developer</a>.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Canonical is how you tell a search engine which address on your site is the main one. Close technical duplicates with a 301, consolidate user-facing variants with canonical, and check in Search Console and Yandex Webmaster that all signals point the same way. If you want to know how many duplicates your site has and how they affect search, book a free audit with Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/website-indexing/">Website indexing: why a page is not in Google</a></li><li><a href="/en/blog/crawl-budget/">Crawl budget: when it matters and how to stop wasting it</a></li><li><a href="/en/blog/what-is-seo/">What is SEO? How to rank a website in Google and Yandex</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/xml-sitemap/">
+  <span class="thumb"><img src="/covers/en-xml-sitemap.svg" alt="XML sitemap: what to include and how to submit it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 8 min read</span>
+  <h3>XML sitemap: what to include and how to submit it</h3>
+  <p>What an XML sitemap is, which pages belong in it, how lastmod works, how to submit it to Google and Yandex, and how to build one for a uz/ru/en multilingual site.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/website-indexing/">
+  <span class="thumb"><img src="/covers/en-website-indexing.svg" alt="Website indexing: why a page is not in Google" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 9 min read</span>
+  <h3>Website indexing: why a page is not in Google</h3>
+  <p>What indexing is, crawled vs indexed pages, why pages don&#x27;t get indexed, how to check with URL Inspection and Yandex Webmaster, and realistic timelines.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-search-seo/">
+  <span class="thumb"><img src="/covers/en-telegram-search-seo.svg" alt="Telegram search SEO: get your channel found by name and username" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · November 30, 2026 · 7 min read</span>
+  <h3>Telegram search SEO: get your channel found by name and username</h3>
+  <p>How Telegram search works: channel name, username, description, global search, similar channels and t.me pages in Google. A table, a worked example and mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

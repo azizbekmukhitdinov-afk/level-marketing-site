@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XML sitemap: what to include and how to submit it — Level Marketing</title>
+<meta name="description" content="What an XML sitemap is, which pages belong in it, how lastmod works, how to submit it to Google and Yandex, and how to build one for a uz/ru/en multilingual site.">
+<link rel="canonical" href="https://levelm.uz/en/blog/xml-sitemap/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sitemap-xml/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/karta-sajta-sitemap-xml/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/xml-sitemap/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/sitemap-xml/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="XML sitemap: what to include and how to submit it — Level Marketing">
+<meta property="og:description" content="What an XML sitemap is, which pages belong in it, how lastmod works, how to submit it to Google and Yandex, and how to build one for a uz/ru/en multilingual site.">
+<meta property="og:url" content="https://levelm.uz/en/blog/xml-sitemap/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "XML sitemap: what to include and how to submit it", "description": "What an XML sitemap is, which pages belong in it, how lastmod works, how to submit it to Google and Yandex, and how to build one for a uz/ru/en multilingual site.", "image": "https://levelm.uz/covers/en-xml-sitemap.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/xml-sitemap/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/sitemap-xml/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/karta-sajta-sitemap-xml/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/xml-sitemap/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>XML sitemap: what to include and how to submit it</h1>
+  <p class="meta">November 30, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-xml-sitemap.svg" alt="XML sitemap: what to include and how to submit it" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#how-a-sitemap-works">How a sitemap works</a></li><li><a href="#what-belongs-in-a-sitemap-and-what-does-not">What belongs in a sitemap and what does not</a></li><li><a href="#lastmod-when-it-helps-and-when-it-hurts">lastmod: when it helps and when it hurts</a></li><li><a href="#submitting-to-google-and-yandex">Submitting to Google and Yandex</a></li><li><a href="#a-sitemap-for-a-three-language-site-uzruen">A sitemap for a three-language site (uz/ru/en)</a></li><li><a href="#worked-example-a-120-page-furniture-store-site">Worked example: a 120-page furniture store site</a></li><li><a href="#how-to-check-it-in-practice">How to check it in practice</a></li><li><a href="#common-mistakes-and-myths">Common mistakes and myths</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>An XML sitemap is a list of the pages on your site that should appear in search, written in a special XML format for search engine crawlers. It tells Google and Yandex: "these URLs exist, they matter, and this is when they last changed." A sitemap does not lift your rankings, but it helps crawlers find new and deeply buried pages faster and more completely. Below: what goes in, what stays out, how to submit it, and how to build one for a three-language site.</p>
+<h2 id="how-a-sitemap-works">How a sitemap works</h2>
+<p>Crawlers discover pages in two ways: by following links and by reading your list. The sitemap is the second way. Each entry usually has two parts: <code>&lt;loc&gt;</code>, the full page URL, and <code>&lt;lastmod&gt;</code>, the date the main content last changed.</p>
+<p>The key rules from Google's official guide (<a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">Google Search Central: build a sitemap</a>):</p>
+<ul><li>one file holds at most 50,000 URLs or 50 MB uncompressed; a larger site splits the map into several files and lists them in a sitemap index;</li><li>the file is UTF-8 encoded and uses full, absolute URLs (with https://);</li><li>Google ignores the <code>&lt;priority&gt;</code> and <code>&lt;changefreq&gt;</code> tags;</li><li><code>&lt;lastmod&gt;</code> is used only if it is consistently and verifiably accurate;</li><li>submitting a sitemap is only a hint: Google does not guarantee it will download or use it.</li></ul>
+<p>In other words, a sitemap is a polite "please look at these", not a command. Whether a page gets indexed depends on its quality, uniqueness and internal links. For the bigger picture, see <a href="/en/blog/what-is-seo/">What is SEO? How to rank a website in Google and Yandex</a>.</p>
+<h2 id="what-belongs-in-a-sitemap-and-what-does-not">What belongs in a sitemap and what does not</h2>
+<p>The most common mistake is dumping "everything" into the map. It should contain only canonical pages you actually want in search results.</p>
+<div class="table"><table><thead><tr><th>Page type</th><th>Include?</th><th>Why</th></tr></thead><tbody><tr><td>Service, product and category pages</td><td>Yes</td><td>Main entry points from search</td></tr><tr><td>Blog articles</td><td>Yes</td><td>New content gets found faster</td></tr><tr><td>Home, About, Contacts</td><td>Yes</td><td>Brand searches</td></tr><tr><td>URLs with UTM or filter parameters (<code>?utm_source=...</code>)</td><td>No</td><td>Duplicate, not canonical</td></tr><tr><td>On-site search results</td><td>No</td><td>Endless low-value pages</td></tr><tr><td>Thank-you page, cart, account area</td><td>No</td><td>Not meant as search landing pages</td></tr><tr><td>Page with <code>noindex</code></td><td>No</td><td>Contradictory signal</td></tr><tr><td>Page blocked in robots.txt</td><td>No</td><td>The crawler cannot read it anyway</td></tr><tr><td>Redirecting (301) or 404 URL</td><td>No</td><td>Only the final working address</td></tr></tbody></table></div>
+<p><strong>Decision rule:</strong> a page goes into the sitemap only if three things are true — it returns status 200, it has no <code>noindex</code>, and its canonical URL points to itself. If any one fails, take it out. robots.txt and the sitemap must not contradict each other; more on that in <a href="/en/blog/robots-txt-guide/">Robots.txt guide: syntax, dangerous mistakes and testing</a>.</p>
+<h2 id="lastmod-when-it-helps-and-when-it-hurts">lastmod: when it helps and when it hurts</h2>
+<p>Google recommends updating <code>&lt;lastmod&gt;</code> when the main content, structured data or links change significantly. A new copyright year in the footer or a view counter does not count as a significant change.</p>
+<p>Many site builders and plugins stamp today's date on every page every day. Then lastmod means nothing, and Google may stop trusting it. Done right, the date changes only when text, prices, images or structure change.</p>
+<h2 id="submitting-to-google-and-yandex">Submitting to Google and Yandex</h2>
+<p>There are two main ways to submit a sitemap, and it is best to use both.</p>
+<div class="table"><table><thead><tr><th>Method</th><th>Google</th><th>Yandex</th></tr></thead><tbody><tr><td>Webmaster panel</td><td>Search Console → "Sitemaps" report</td><td>Yandex Webmaster → "Indexing" → "Sitemap files"</td></tr><tr><td>Line in robots.txt</td><td><code>Sitemap: https://sayt.uz/sitemap.xml</code></td><td>Same line</td></tr><tr><td>"Ping" request</td><td>Not working since 2023</td><td>—</td></tr></tbody></table></div>
+<p>Google announced in 2023 that it was retiring the sitemap ping endpoint, because most of those submissions were spam (<a href="https://developers.google.com/search/blog/2023/06/sitemaps-lastmod-ping" target="_blank" rel="noopener">Google Search Central blog</a>). So do not rely on the "ping Google" feature of old plugins.</p>
+<p>According to Yandex's help, a newly added file joins a queue and the robot loads it within two weeks; you do not need to re-add a changed file, because the robot checks for updates regularly. If you request a recrawl from the interface, the data loads within three days (<a href="https://yandex.ru/support/webmaster/ru/indexing-options/sitemap" target="_blank" rel="noopener">Yandex Webmaster: Sitemap</a>). How to connect Search Console is covered in <a href="/en/blog/google-search-console-guide/">Google Search Console guide for business owners</a>.</p>
+<h2 id="a-sitemap-for-a-three-language-site-uzruen">A sitemap for a three-language site (uz/ru/en)</h2>
+<p>Many sites in Uzbekistan run in three languages: <code>/</code>, <code>/ru/</code>, <code>/en/</code>. On such a site each language version is a separate URL in the sitemap, and the versions can be linked with hreflang. Google allows this inside the sitemap using <code>xhtml:link</code> elements (<a href="https://developers.google.com/search/docs/specialty/international/localized-versions" target="_blank" rel="noopener">Google: localized versions</a>):</p>
+<ul><li>each <code>&lt;url&gt;</code> block lists <strong>every</strong> language version of the page, including itself;</li><li>links must be reciprocal: if the uz page points to ru but the ru page does not point back, the tags are ignored;</li><li>language codes follow ISO 639-1: <code>uz</code>, <code>ru</code>, <code>en</code>; <code>x-default</code> marks the page shown when no version matches the user's language.</li></ul>
+<p>For one services page the block looks roughly like this:</p>
+<ul><li><code>&lt;loc&gt;https://sayt.uz/en/services/&lt;/loc&gt;</code></li><li><code>&lt;xhtml:link rel="alternate" hreflang="uz" href="https://sayt.uz/xizmatlar/"/&gt;</code></li><li><code>&lt;xhtml:link rel="alternate" hreflang="ru" href="https://sayt.uz/ru/uslugi/"/&gt;</code></li><li><code>&lt;xhtml:link rel="alternate" hreflang="en" href="https://sayt.uz/en/services/"/&gt;</code></li></ul>
+<p>The same three lines repeat in the uz and ru page blocks. If an article exists in only one language, it needs no hreflang — never point to a translation that does not exist.</p>
+<h2 id="worked-example-a-120-page-furniture-store-site">Worked example: a 120-page furniture store site</h2>
+<p><em>Illustrative example.</em> A furniture store in Tashkent has 40 products, 8 categories, 20 articles and 5 service pages on its site — 73 useful pages, or 219 URLs across three languages. The sitemap generated by its plugin, however, contained 1,140 URLs.</p>
+<div class="table"><table><thead><tr><th>What we found</th><th>URLs</th><th>Action</th></tr></thead><tbody><tr><td>Colour and price filters (<code>?color=</code>, <code>?price=</code>)</td><td>610</td><td>Remove from map; canonical = category</td></tr><tr><td>Tag and archive pages</td><td>190</td><td>Remove; set <code>noindex</code> on useless ones</td></tr><tr><td>http:// and www duplicates</td><td>95</td><td>https only, one host</td></tr><tr><td>Old products returning 404</td><td>26</td><td>Delete or 301-redirect</td></tr><tr><td>Useful pages (uz/ru/en)</td><td>219</td><td>Keep, with hreflang</td></tr></tbody></table></div>
+<p>After the clean-up the sitemap held 219 URLs. In Search Console's indexing report the "submitted but not indexed" line shrank accordingly, and the work narrowed to the pages that genuinely had problems. Note that the sitemap did not raise rankings here — it cleaned up the signal and made the real problem pages visible.</p>
+<h2 id="how-to-check-it-in-practice">How to check it in practice</h2>
+<ul><li><strong>Open it in a browser:</strong> does <code>sayt.uz/sitemap.xml</code> load, and does it contain full https URLs?</li><li><strong>Search Console → Sitemaps:</strong> status "Success", and the discovered URL count close to your own count.</li><li><strong>Search Console → Pages (indexing):</strong> filter to sitemap URLs only and read the "not indexed" reasons.</li><li><strong>Yandex Webmaster → Sitemap files:</strong> errors and last download date.</li><li><strong>Google Sheets:</strong> import the sitemap and check each URL's status code and canonical; every row that is not 200 is a task to fix.</li></ul>
+<p>Depending on your platform, the sitemap is generated automatically or by hand; on choosing a platform, see <a href="/en/blog/how-to-build-a-business-website/">How to build a business website: site builder, AI or developer</a>.</p>
+<h2 id="common-mistakes-and-myths">Common mistakes and myths</h2>
+<ul><li><strong>"Submit a sitemap and the site will rank."</strong> No. It helps discovery, not ranking.</li><li><strong>priority 1.0 on every page.</strong> Google does not read this tag.</li><li><strong><code>noindex</code> pages in the map.</strong> Telling the crawler "look" and "don't index" at once.</li><li><strong>lastmod that changes every day.</strong> The signal loses its value.</li><li><strong>Old domain URLs after a migration.</strong> The map must list only the current domain and protocol.</li><li><strong>A sitemap instead of structured data.</strong> A sitemap does not explain what a page is about; that is the job of <a href="/en/blog/schema-markup/">Schema markup: structured data that still works in 2026</a>.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="does-a-small-site-need-a-sitemap">Does a small site need a sitemap?</h3>
+<p>Google says you may not need one if your site has about 500 pages or fewer and every important page is reachable through links from the home page. Still, a sitemap is free, generated automatically and makes indexing easier to monitor in Search Console, so it is worth having even on a 10-page site.</p>
+<h3 id="do-i-need-a-separate-image-sitemap">Do I need a separate image sitemap?</h3>
+<p>Google supports extensions for images, video and news. If image search traffic matters for your products (furniture, clothing), the image extension is useful. A service company usually needs only a standard sitemap.</p>
+<h3 id="do-i-need-a-separate-sitemap-for-yandex">Do I need a separate sitemap for Yandex?</h3>
+<p>No, one file serves both search engines. Reference it with a <code>Sitemap:</code> line in robots.txt and add it in both webmaster panels.</p>
+<h3 id="how-long-until-a-new-article-is-indexed">How long until a new article is indexed?</h3>
+<p>There is no fixed timeline, and nobody can guarantee one. To speed things up, link to the new page from existing pages and request indexing through URL Inspection in Search Console.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A sitemap is your site's table of contents for search engines. It pays off when it lists only canonical, working pages without <code>noindex</code>, when lastmod is updated honestly, and when it is referenced in robots.txt and submitted in both webmaster panels. On a three-language site, a sitemap with hreflang keeps language versions from getting mixed up. If you would like us to review your sitemap, indexing and search visibility, request a free audit from Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/robots-txt-guide/">Robots.txt guide: syntax, dangerous mistakes and testing</a></li><li><a href="/en/blog/schema-markup/">Schema markup: structured data that still works in 2026</a></li><li><a href="/en/blog/google-search-console-guide/">Google Search Console guide for business owners</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/website-indexing/">
+  <span class="thumb"><img src="/covers/en-website-indexing.svg" alt="Website indexing: why a page is not in Google" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 9 min read</span>
+  <h3>Website indexing: why a page is not in Google</h3>
+  <p>What indexing is, crawled vs indexed pages, why pages don&#x27;t get indexed, how to check with URL Inspection and Yandex Webmaster, and realistic timelines.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-search-seo/">
+  <span class="thumb"><img src="/covers/en-telegram-search-seo.svg" alt="Telegram search SEO: get your channel found by name and username" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · November 30, 2026 · 7 min read</span>
+  <h3>Telegram search SEO: get your channel found by name and username</h3>
+  <p>How Telegram search works: channel name, username, description, global search, similar channels and t.me pages in Google. A table, a worked example and mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/schema-markup/">
+  <span class="thumb"><img src="/covers/en-schema-markup.svg" alt="Schema markup: structured data that still works in 2026" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 7 min read</span>
+  <h3>Schema markup: structured data that still works in 2026</h3>
+  <p>What schema markup is, when you need LocalBusiness, Organization, Product and Article, which Google rich results remain in 2026, and how to test your structured data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

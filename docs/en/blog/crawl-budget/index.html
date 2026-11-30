@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crawl budget: when it matters and how to stop wasting it — Level Marketing</title>
+<meta name="description" content="Crawl budget is the set of URLs Google can and wants to crawl on your site. When it matters, how filters and duplicates waste it, and how to check it in Search Console.">
+<link rel="canonical" href="https://levelm.uz/en/blog/crawl-budget/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kraul-byudjet/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kraulingovyj-byudzhet/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/crawl-budget/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/kraul-byudjet/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Crawl budget: when it matters and how to stop wasting it — Level Marketing">
+<meta property="og:description" content="Crawl budget is the set of URLs Google can and wants to crawl on your site. When it matters, how filters and duplicates waste it, and how to check it in Search Console.">
+<meta property="og:url" content="https://levelm.uz/en/blog/crawl-budget/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Crawl budget: when it matters and how to stop wasting it", "description": "Crawl budget is the set of URLs Google can and wants to crawl on your site. When it matters, how filters and duplicates waste it, and how to check it in Search Console.", "image": "https://levelm.uz/covers/en-crawl-budget.svg", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/crawl-budget/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/kraul-byudjet/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kraulingovyj-byudzhet/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/crawl-budget/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>Crawl budget: when it matters and how to stop wasting it</h1>
+  <p class="meta">November 30, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-crawl-budget.svg" alt="Crawl budget: when it matters and how to stop wasting it" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#how-crawl-budget-works">How crawl budget works</a></li><li><a href="#who-should-care-and-who-should-not">Who should care, and who should not</a></li><li><a href="#what-eats-the-budget">What eats the budget</a></li><li><a href="#noindex-vs-robotstxt-a-common-mix-up">Noindex vs robots.txt: a common mix-up</a></li><li><a href="#illustrative-example-an-online-store-with-900-products">Illustrative example: an online store with 900 products</a></li><li><a href="#how-to-check-it-in-search-console">How to check it in Search Console</a></li><li><a href="#common-mistakes-and-myths">Common mistakes and myths</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Crawl budget is the set of URLs on your site that Google can and wants to crawl within a given time. Put simply: how much "time and effort" Googlebot gives your site and which pages it spends it on. This article covers when crawl budget really matters, why it is usually a non-issue for small sites, how filters and duplicates in online stores eat it up, and how to check it in Search Console.</p>
+<h2 id="how-crawl-budget-works">How crawl budget works</h2>
+<p>According to Google's official guide, crawl budget has two parts (<a href="https://developers.google.com/crawling/docs/crawl-budget" target="_blank" rel="noopener">Google Search Central: crawl budget</a>):</p>
+<div class="table"><table><thead><tr><th>Part</th><th>What it means</th><th>What it depends on</th></tr></thead><tbody><tr><td>Crawl capacity limit</td><td>How many requests Googlebot can send without overloading your server</td><td>Server speed and stability; errors push the limit down</td></tr><tr><td>Crawl demand</td><td>How much Google "wants" to crawl your site</td><td>Site size, update frequency, page quality and popularity</td></tr></tbody></table></div>
+<p>So the budget is capped from two sides: the load your server can handle and Google's interest. A slow server that often returns 5xx errors gets crawled less. A site whose pages repeat each other attracts less interest.</p>
+<p>One key point: crawling does not guarantee indexing. Google may read a page and still leave it out of the index. That difference is covered in detail in <a href="/en/blog/website-indexing/">Website indexing: why a page is not in Google</a>.</p>
+<h2 id="who-should-care-and-who-should-not">Who should care, and who should not</h2>
+<p>Google's guide says openly who it is written for: large sites of roughly 1 million+ unique pages that change about once a week; medium sites of 10,000+ pages with content that changes daily; and sites where many URLs sit in the "Discovered – currently not indexed" status in Search Console. Google adds that these are not exact thresholds.</p>
+<p>The practical takeaway for a business in Uzbekistan:</p>
+<div class="table"><table><thead><tr><th>Site type</th><th>Typical size</th><th>Will crawl budget be a problem</th></tr></thead><tbody><tr><td>Service site (clinic, training centre, agency)</td><td>10–100 pages</td><td>Almost never</td></tr><tr><td>Landing page</td><td>1–5 pages</td><td>No</td></tr><tr><td>Blog or media site</td><td>200–5,000 pages</td><td>Rarely, if there are technical errors</td></tr><tr><td>Online store with filters</td><td>Few products, but tens of thousands of URLs</td><td>Yes, if filters are uncontrolled</td></tr><tr><td>Marketplace or classifieds site</td><td>Hundreds of thousands of URLs</td><td>Yes, ongoing work</td></tr></tbody></table></div>
+<p><strong>Decision rule:</strong> if your site has a few hundred pages and new pages get indexed within a week or two, forget about crawl budget. Spend your effort on content quality and the basics from <a href="/en/blog/what-is-seo/">What is SEO? How to rank a website in Google and Yandex</a>. If you have tens of times more URLs than real pages, budget is leaking.</p>
+<h2 id="what-eats-the-budget">What eats the budget</h2>
+<p>The problem is almost never "too many pages" but "too many useless URLs". The main sources:</p>
+<ul><li><strong>Filter and sort parameters.</strong> Combinations like <code>?color=black&amp;size=42&amp;sort=price</code>. Five filters with six values each means thousands of possible variants in theory, each a separate URL.</li><li><strong>Duplicates.</strong> http and https, www and non-www, trailing slash or not, links with UTM tags. How to consolidate them is covered in <a href="/en/blog/canonical-tag/">Canonical tag: how to consolidate duplicate pages</a>.</li><li><strong>Soft 404s.</strong> A product is sold out, the page says "not found", but the server returns a 200 code. Google keeps crawling such pages again and again.</li><li><strong>Long redirect chains.</strong> A → B → C → D: every hop is a separate request.</li><li><strong>Infinite spaces.</strong> Calendars, endless pagination, session IDs inside URLs.</li><li><strong>A slow server.</strong> When response time grows, Google reduces its crawl rate on its own.</li></ul>
+<p>Google's official recommendations point the same way: consolidate duplicates, block URLs you don't need crawled with robots.txt, fix soft 404s, return 404 or 410 for removed pages, keep sitemaps up to date and avoid long redirect chains.</p>
+<h2 id="noindex-vs-robotstxt-a-common-mix-up">Noindex vs robots.txt: a common mix-up</h2>
+<p>Many site owners put <code>noindex</code> on useless filter pages and think they have saved crawl budget. Google's guide says the opposite: Google still requests a noindex page and only then drops it, so the crawl time is already spent. For URLs that should not be crawled, use <code>Disallow</code> in robots.txt.</p>
+<div class="table"><table><thead><tr><th>Tool</th><th>Stops crawling</th><th>Removes from index</th><th>When to use</th></tr></thead><tbody><tr><td>robots.txt Disallow</td><td>Yes</td><td>Not guaranteed</td><td>Infinite filters, sorting, internal search results</td></tr><tr><td>meta noindex</td><td>No</td><td>Yes</td><td>Page stays open but should not appear in search</td></tr><tr><td>rel=canonical</td><td>May reduce it over time</td><td>Consolidates signals on the main URL</td><td>Duplicates and variants</td></tr><tr><td>301 redirect</td><td>Old URL fades gradually</td><td>Yes, passes to the new URL</td><td>Page has moved</td></tr><tr><td>404 / 410</td><td>Drops over time</td><td>Yes</td><td>Page removed for good</td></tr></tbody></table></div>
+<p>One more caveat: Google advises against using robots.txt to "temporarily free up" budget for other pages. Budget is reallocated only when a site is already hitting its crawl capacity limit.</p>
+<p>Google has a separate guide for filtered pages (<a href="https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation" target="_blank" rel="noopener">faceted navigation</a>). Its key ideas: block filter URLs you don't need indexed with robots.txt, or implement filters with URL fragments (<code>#</code>); always keep the filter order the same; return a 404 for filter combinations with no results. Canonical helps too, but according to the guide it is the less effective route.</p>
+<h2 id="illustrative-example-an-online-store-with-900-products">Illustrative example: an online store with 900 products</h2>
+<p>A shoe store website in Tashkent (illustrative example). The data:</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td>Products</td><td>900</td></tr><tr><td>Categories</td><td>30</td></tr><tr><td>Useful pages in total (products + categories + blog)</td><td>~1,000</td></tr><tr><td>Filters in each category</td><td>size, colour, brand, price, sort</td></tr><tr><td>URLs known to Google (per Search Console)</td><td>~38,000</td></tr><tr><td>Crawl requests per day</td><td>~2,500</td></tr><tr><td>Share of parameter URLs</td><td>~75%</td></tr></tbody></table></div>
+<p>The maths: of 2,500 daily requests, about 1,875 go to filter and sort pages, leaving ~625 for useful pages. When a new collection goes live, Google gets to it in turn, and new products show up in search weeks late.</p>
+<p>What was done (illustrative example):</p>
+<ol><li>Sorting (<code>?sort=</code>) and combinations of two or more filters were blocked in robots.txt.</li><li>Single-filter pages with real demand (for example "men's sneakers size 42") kept a clean URL and their own text, because they are useful for keywords.</li><li>Sold-out products: a 301 to a similar product or a genuine 404 instead of a soft 404.</li><li>Internal links were pointed only at clean (canonical) URLs.</li><li>The sitemap was trimmed to the ~1,000 useful pages.</li></ol>
+<p>Expected result: within one or two months the share of parameter URLs falls and more requests go to products and categories. Exact numbers differ for every site, so track the change month by month in Crawl stats.</p>
+<h2 id="how-to-check-it-in-search-console">How to check it in Search Console</h2>
+<p>Google's main tool is the <strong>Crawl stats</strong> report. In Search Console it opens via <strong>Settings</strong> (the gear icon) → <strong>Crawl stats</strong>, and it is available only for root-level properties: a Domain property or a URL-prefix property like <code>https://site.uz/</code> (<a href="https://support.google.com/webmasters/answer/9679690" target="_blank" rel="noopener">Google help: Crawl Stats</a>).</p>
+<p>What to look at in the report:</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>What to look at</th><th>Warning sign</th></tr></thead><tbody><tr><td>Total crawl requests</td><td>Overall trend</td><td>A sharp drop, or a spike driven by useless URLs</td></tr><tr><td>Average response time</td><td>Server speed</td><td>Steady growth</td></tr><tr><td>Host status</td><td>robots.txt, DNS, server connectivity</td><td>Anything other than green</td></tr><tr><td>By response</td><td>Share of 200, 301, 404, 5xx</td><td>Growing 5xx and redirects</td></tr><tr><td>By purpose</td><td>Discovery (new) vs Refresh (recrawl)</td><td>Too little discovery means new pages are not being found</td></tr><tr><td>By Googlebot type</td><td>Smartphone, Desktop and others</td><td>Unexpected share of other bots</td></tr></tbody></table></div>
+<p>Also watch the <strong>Page indexing</strong> report to see whether the number of "Discovered – currently not indexed" URLs is growing. General work with the tool is covered in <a href="/en/blog/google-search-console-guide/">Google Search Console guide for business owners</a>.</p>
+<p>In Yandex, similar data lives under <strong>Indexing → Crawl statistics</strong>: which pages the robot crawled and with what response codes (<a href="https://yandex.com/support/webmaster/en/service/site-indexing" target="_blank" rel="noopener">Yandex Webmaster help</a>). For parameter duplicates, Yandex supports the <code>Clean-param</code> directive in robots.txt, which tells the robot to ignore unneeded parameters (<a href="https://yandex.ru/support/webmaster/en/robot-workings/clean-param" target="_blank" rel="noopener">Yandex: Clean-param</a>).</p>
+<p>If you have access to server logs, they are the most accurate source: you see directly which bot came to which URL and how often. A simple method: load one week of logs into Google Sheets and group URLs into "with parameters / without parameters".</p>
+<h2 id="common-mistakes-and-myths">Common mistakes and myths</h2>
+<ul><li><strong>"To increase crawl budget, you need to write to Google."</strong> There is no such button. You influence it through server speed, site quality and popularity.</li><li><strong>"More pages means more traffic."</strong> Auto-generated filter pages bring waste, not traffic.</li><li><strong>Blocking everything in robots.txt.</strong> If you block CSS and JS files, Google cannot render the page properly.</li><li><strong>Treating noindex as a budget tool.</strong> As shown above, a noindex page still gets crawled.</li><li><strong>Blaming crawl budget on a small site.</strong> If a 50-page site is not indexed, the cause is almost always something else: duplicates, quality, a technical block or a lack of links.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-can-i-increase-crawl-budget">How can I increase crawl budget?</h3>
+<p>There is no direct setting. The practical route: speed up the server and remove 5xx errors, block useless URLs, give useful pages internal links and improve site quality. Then Google spends the same "budget" more usefully.</p>
+<h3 id="does-a-100-page-service-site-need-this">Does a 100-page service site need this?</h3>
+<p>Usually not. For such a site it matters more that each page is unique, with a proper title, fast loading and a place in the sitemap. If pages still don't get indexed, look for the cause in the indexing report.</p>
+<h3 id="crawl-requests-dropped-sharply-in-crawl-stats-is-that-a-pena">Crawl requests dropped sharply in Crawl stats. Is that a penalty?</h3>
+<p>Not necessarily. First check host status and server response time: if the server slowed down or returns errors, Google cuts crawling on its own. Also check whether robots.txt was changed recently.</p>
+<h3 id="do-ad-utm-tags-eat-crawl-budget">Do ad UTM tags eat crawl budget?</h3>
+<p>If UTM-tagged links spread across the site itself or in public places, Google may discover them as separate URLs. Use UTM tags only in ads and external links, and set canonical tags correctly. More on tags in <a href="/en/blog/utm-tags/">UTM tags: how to know where every customer came from</a>.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Crawl budget is a concern for large sites and online stores with filters. On a small service site, focus on quality and indexing instead of optimising it. If your store has many times more URLs than pages, it is time to tidy up the filters, consolidate duplicates and check Crawl stats every month. If you want to know where your site stands, book a free audit with Level Marketing: our specialists will review the technical state and traffic sources and tell you where to start.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/website-indexing/">Website indexing: why a page is not in Google</a></li><li><a href="/en/blog/canonical-tag/">Canonical tag: how to consolidate duplicate pages</a></li><li><a href="/en/blog/marketing-an-online-store/">Online store marketing: sales from Instagram, Telegram and ads</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/xml-sitemap/">
+  <span class="thumb"><img src="/covers/en-xml-sitemap.svg" alt="XML sitemap: what to include and how to submit it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 8 min read</span>
+  <h3>XML sitemap: what to include and how to submit it</h3>
+  <p>What an XML sitemap is, which pages belong in it, how lastmod works, how to submit it to Google and Yandex, and how to build one for a uz/ru/en multilingual site.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/website-indexing/">
+  <span class="thumb"><img src="/covers/en-website-indexing.svg" alt="Website indexing: why a page is not in Google" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · November 30, 2026 · 9 min read</span>
+  <h3>Website indexing: why a page is not in Google</h3>
+  <p>What indexing is, crawled vs indexed pages, why pages don&#x27;t get indexed, how to check with URL Inspection and Yandex Webmaster, and realistic timelines.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-search-seo/">
+  <span class="thumb"><img src="/covers/en-telegram-search-seo.svg" alt="Telegram search SEO: get your channel found by name and username" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · November 30, 2026 · 7 min read</span>
+  <h3>Telegram search SEO: get your channel found by name and username</h3>
+  <p>How Telegram search works: channel name, username, description, global search, similar channels and t.me pages in Google. A table, a worked example and mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
