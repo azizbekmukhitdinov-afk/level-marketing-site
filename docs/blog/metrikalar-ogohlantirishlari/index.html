@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metrika ogohlantirishlari: CPL, lidlar va konversiya chegaralari — Level Marketing</title>
+<meta name="description" content="Normal diapazonni tarixdan qanday olish, CPL, lid soni, konversiya va javob vaqti uchun chegaralar, kim reaksiya qiladi va Google Sheets’da oddiy ogohlantirish.">
+<link rel="canonical" href="https://levelm.uz/blog/metrikalar-ogohlantirishlari/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/metrikalar-ogohlantirishlari/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alerty-po-metrikam/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/metric-alerts-thresholds/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/metrikalar-ogohlantirishlari/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Metrika ogohlantirishlari: CPL, lidlar va konversiya chegaralari — Level Marketing">
+<meta property="og:description" content="Normal diapazonni tarixdan qanday olish, CPL, lid soni, konversiya va javob vaqti uchun chegaralar, kim reaksiya qiladi va Google Sheets’da oddiy ogohlantirish.">
+<meta property="og:url" content="https://levelm.uz/blog/metrikalar-ogohlantirishlari/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Metrika ogohlantirishlari: CPL, lidlar va konversiya chegaralari", "description": "Normal diapazonni tarixdan qanday olish, CPL, lid soni, konversiya va javob vaqti uchun chegaralar, kim reaksiya qiladi va Google Sheets’da oddiy ogohlantirish.", "image": "https://levelm.uz/covers/uz-metrikalar-ogohlantirishlari.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/metrikalar-ogohlantirishlari/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/metrikalar-ogohlantirishlari/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/alerty-po-metrikam/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/metric-alerts-thresholds/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Metrika ogohlantirishlari: CPL, lidlar va konversiya chegaralari</h1>
+  <p class="meta">1 dekabr 2026 · 6 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-metrikalar-ogohlantirishlari.svg" alt="Metrika ogohlantirishlari: CPL, lidlar va konversiya chegaralari" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#nega-ogohlantirish-dashborddan-farq-qiladi">Nega ogohlantirish dashborddan farq qiladi</a></li><li><a href="#normal-diapazonni-tarixdan-qanday-olish">Normal diapazonni tarixdan qanday olish</a></li><li><a href="#qaysi-metrikalarga-chegara-kerak">Qaysi metrikalarga chegara kerak</a></li><li><a href="#shartli-misol-cpl-chegarasini-hisoblash">Shartli misol: CPL chegarasini hisoblash</a></li><li><a href="#kim-va-qanday-reaksiya-qiladi">Kim va qanday reaksiya qiladi</a></li><li><a href="#google-sheetsda-oddiy-ogohlantirish">Google Sheets’da oddiy ogohlantirish</a></li><li><a href="#kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Ko‘p biznesda muammo oylik hisobotda ko‘rinadi: lid narxi uch hafta oldin ikki baravar oshgan, forma esa besh kun ishlamagan. Ogohlantirish tizimi shu kechikishni yo‘qotadi: har bir muhim raqam uchun «normal» chegara belgilanadi va raqam undan chiqsa, aniq bir odam aniq bir tekshiruvni boshlaydi. Bu maqolada chegaralarni tarixdan qanday olish, qaysi metrikalarni kuzatish va hammasini oddiy jadvalda qanday yig‘ishni ko‘rib chiqamiz.</p>
+<h2 id="nega-ogohlantirish-dashborddan-farq-qiladi">Nega ogohlantirish dashborddan farq qiladi</h2>
+<p>Dashbord savolga javob beradi, lekin uni kimdir ochishi kerak. Ogohlantirish esa o‘zi keladi va faqat g‘ayrioddiy holatda keladi. Shuning uchun ularning vazifasi har xil:</p>
+<ul><li><strong>Dashbord</strong> — vaziyatni tushunish uchun: tendensiya, kanallar, plan va fakt.</li><li><strong>Ogohlantirish</strong> — tez harakat uchun: «bugun nimadir buzildi, kim tekshiradi».</li></ul>
+<p>Yaxshi ogohlantirish uchta shartga javob beradi: u kamdan-kam keladi (aks holda hamma unga e’tibor bermay qo‘yadi), u aniq odamga yo‘naltirilgan va u bilan birga birinchi qadam yozilgan. «CPL oshdi» degan xabar foydasiz. «CPL ketma-ket ikki kun 55 000 so‘mdan yuqori — targetolog to‘lov, moderatsiya va kreativ chastotasini tekshirsin» degan xabar ishlaydi.</p>
+<h2 id="normal-diapazonni-tarixdan-qanday-olish">Normal diapazonni tarixdan qanday olish</h2>
+<p>Chegarani «his bilan» qo‘ymang. Oxirgi 8–12 haftalik ma’lumotni oling va undan diapazon hisoblang. Bu yerda o‘rtacha qiymat emas, mediana va persentillar kerak, chunki bitta g‘alati kun o‘rtachani buzadi. Bu haqda batafsil: <a href="/blog/ortacha-va-mediana/">o‘rtacha va mediana farqi</a>.</p>
+<p>Oddiy usul:</p>
+<ol><li>Har kun yoki har hafta uchun metrikani yozing (masalan, kunlik CPL).</li><li>Medianani toping — bu «odatdagi» qiymat.</li><li>10- va 90-persentilni toping — bu «normal» koridor. Kunlarning taxminan 80% shu oraliqda bo‘ladi.</li><li>Sariq chegara = 90-persentil (yomon tomonga). Qizil chegara = mediana va 90-persentil orasidagi masofani yana bir marta qo‘shish.</li></ol>
+<p>Ikkita tuzatish muhim. Birinchisi — hafta kunlari: dam olish kunlari lid kam bo‘lsa, yakshanbani dushanba bilan solishtirmang, har kun turini alohida hisoblang yoki haftalik raqam bilan ishlang. Ikkinchisi — mavsum: bayram oldidan yoki yozgi pasayishda koridor siljiydi. Agar sizda <a href="/blog/mavsumiylik-indeksi/">mavsumiylik indeksi</a> bo‘lsa, chegarani shu indeksga ko‘paytiring.</p>
+<h2 id="qaysi-metrikalarga-chegara-kerak">Qaysi metrikalarga chegara kerak</h2>
+<p>Hamma narsaga ogohlantirish qo‘ymang. Kichik va o‘rta biznes uchun to‘rt-besh metrika yetarli:</p>
+<div class="table"><table><thead><tr><th>Metrika</th><th>Davr</th><th>Qachon signal</th><th>Kim reaksiya qiladi</th><th>Birinchi tekshiruv</th></tr></thead><tbody><tr><td>CPL (lid narxi)</td><td>kunlik, 2 kun ketma-ket</td><td>90-persentildan yuqori</td><td>Targetolog</td><td>To‘lov, moderatsiya, chastota, auditoriya</td></tr><tr><td>Lidlar soni</td><td>kunlik</td><td>10-persentildan past yoki nol</td><td>Targetolog + administrator</td><td>Forma, sayt, integratsiya, byudjet</td></tr><tr><td>Lid → sotuv konversiyasi</td><td>haftalik</td><td>mediana – 30% dan past</td><td>Sotuv rahbari</td><td>Lid sifati, menejer, narx</td></tr><tr><td>Birinchi javob vaqti</td><td>kunlik</td><td>belgilangan me’yordan oshsa</td><td>Sotuv rahbari</td><td>Smena, navbat, bildirishnomalar</td></tr><tr><td>Kunlik sarf</td><td>kunlik</td><td>plandan ±25%</td><td>Targetolog</td><td>Byudjet sozlamalari, kampaniya holati</td></tr></tbody></table></div>
+<p>Bir nechta izoh:</p>
+<ul><li><strong>CPL</strong> bitta kun uchun shovqinli. Shuning uchun signalni «ketma-ket ikki kun» qoidasi bilan bering. CPL’ning o‘zi haqida: <a href="/blog/lid-narxi-cpl-qanday-kamaytirish/">lid narxi va uni kamaytirish</a>.</li><li><strong>Lidlar soni nol</strong> — eng muhim ogohlantirish. Odatda bu reklama emas, texnik nosozlik: forma, integratsiya yoki CRM. Kabinetda lid bor-u CRM’da yo‘q bo‘lsa, <a href="/blog/kabinet-va-crm-lidlar/">kabinet va CRM farqi</a> bo‘yicha tekshiring.</li><li><strong>Konversiya</strong> kichik sonlarda sakraydi. Haftasiga 15 ta lid bo‘lsa, 2 ta sotuv bilan 4 ta sotuv o‘rtasidagi farq tasodif bo‘lishi mumkin. Konversiya uchun kamida 30–50 lidli davrni oling.</li><li><strong>Javob vaqti</strong> — tarixdan emas, standartdan olinadi. Masalan, Level Marketing’da lidga 30 daqiqa ichida javob berish qoidasi bor. Nega bu sotuvga ta’sir qiladi: <a href="/blog/arizaga-javob-tezligi/">arizaga javob berish tezligi</a>.</li></ul>
+<h2 id="shartli-misol-cpl-chegarasini-hisoblash">Shartli misol: CPL chegarasini hisoblash</h2>
+<p>Shartli misol. Ta’lim markazi oxirgi 10 haftada kunlik CPL’ni yozib borgan. Saralangan qiymatlardan:</p>
+<ul><li>mediana: 38 000 so‘m;</li><li>10-persentil: 31 000 so‘m;</li><li>90-persentil: 47 000 so‘m.</li></ul>
+<p>Chegaralar:</p>
+<ul><li><strong>Yashil:</strong> 47 000 so‘mgacha — hech narsa qilinmaydi.</li><li><strong>Sariq:</strong> 47 000 dan yuqori, ketma-ket ikki kun — targetolog kun oxirigacha sababni yozadi.</li><li><strong>Qizil:</strong> 38 000 + 2 × (47 000 – 38 000) = 56 000 so‘mdan yuqori — o‘sha kuni harakat: kreativni almashtirish yoki kampaniyani qayta ko‘rib chiqish.</li></ul>
+<p>Lidlar soni uchun: kunlik mediana 24 ta, 10-persentil 15 ta. Qoidalar: 15 tadan kam — sariq, 8 tadan kam yoki soat 14:00 gacha bitta ham lid yo‘q — qizil, darhol forma va integratsiya tekshiriladi.</p>
+<p>Endi pul ma’nosida. Kuniga 900 000 so‘m sarf bilan CPL 38 000 dan 56 000 ga ko‘tarilsa, kuniga taxminan 24 o‘rniga 16 ta lid keladi. Ogohlantirishsiz bu holat hisobotgacha 10 kun davom etsa — 80 ta lid yo‘qotiladi. Lid → sotuv konversiyasi 10% bo‘lsa, bu 8 ta sotuv. Bitta ogohlantirish qoidasi shu yo‘qotishni bir-ikki kunga qisqartiradi.</p>
+<h2 id="kim-va-qanday-reaksiya-qiladi">Kim va qanday reaksiya qiladi</h2>
+<p>Ogohlantirishning yarmi — texnika, yarmi — tartib. Har bir qoida uchun uch narsani yozing:</p>
+<ul><li><strong>Egasi.</strong> Bitta odam, guruh emas. «Marketing bo‘limi» degan javob — hech kim degani.</li><li><strong>Muddat.</strong> Sariq — kun oxirigacha izoh. Qizil — 2 soat ichida birinchi harakat.</li><li><strong>Birinchi uchta tekshiruv.</strong> Masalan, lidlar nol bo‘lsa: (1) saytdagi formani o‘zingiz to‘ldiring; (2) reklama kabinetida kampaniya va to‘lov holatini ko‘ring; (3) integratsiya yoki CRM’ga test lid tushdimi.</li></ul>
+<p>Ogohlantirish yopilganda sababi bir qatorda yoziladi: «karta limiti», «kreativ charchagan», «bayram kuni». Bir oydan keyin bu jurnal eng foydali hujjatga aylanadi: qaysi muammo qayta-qayta takrorlanayotgani ko‘rinadi va uni tizim darajasida yopish mumkin.</p>
+<h2 id="google-sheetsda-oddiy-ogohlantirish">Google Sheets’da oddiy ogohlantirish</h2>
+<p>Maxsus servis shart emas. Bitta jadval yetarli:</p>
+<div class="table"><table><thead><tr><th>Ustun</th><th>Mazmuni</th></tr></thead><tbody><tr><td>A</td><td>Sana</td></tr><tr><td>B</td><td>Sarf</td></tr><tr><td>C</td><td>Lidlar</td></tr><tr><td>D</td><td>CPL = B / C</td></tr><tr><td>E</td><td>Mediana (oxirgi 70 kun)</td></tr><tr><td>F</td><td>90-persentil</td></tr><tr><td>G</td><td>Holat: «yashil / sariq / qizil»</td></tr></tbody></table></div>
+<p>Formulalar g‘oyasi: E ustunida <code>MEDIAN</code> oxirgi 70 qatorga, F ustunida <code>PERCENTILE</code> 0,9 bilan, G ustunida <code>IF</code> bilan holat. Keyin shartli formatlash: sariq va qizil kataklar rangga bo‘yaladi. Kim kerak bo‘lsa, ertalab bitta ustunga qaraydi — bu besh soniya oladi.</p>
+<p>Keyingi bosqich — avtomatik xabar. Google Sheets’da Apps Script bilan holat «qizil» bo‘lganda pochtaga xat yuborish mumkin, Telegram bot orqali xabar yuborish ham texnik jihatdan qiyin emas. Lekin avval qo‘lda bir oy ishlating: chegaralar to‘g‘ri tanlanganini shunda ko‘rasiz.</p>
+<p>Ma’lumot manbai muhim. CPL reklama kabinetidan, lidlar soni esa CRM’dan olinsa yaxshi: kabinetda lid bor-u CRM’da yo‘q bo‘lsa, bu o‘zi bir ogohlantirish.</p>
+<h2 id="kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</h2>
+<ul><li><strong>Juda ko‘p qoida.</strong> Kuniga o‘nta xabar kelsa, bir haftada hech kim o‘qimaydi. 5 tadan boshlang.</li><li><strong>Mutlaq chegara.</strong> «CPL 50 000 dan yuqori — yomon» qoidasi mavsumni hisobga olmaydi. Diapazonni tarixdan oling va har chorakda yangilang.</li><li><strong>Bir kunlik shovqinga reaksiya.</strong> CPL bir kun oshdi — kampaniya o‘chirildi — o‘rganish bosqichi qaytadan. Ikki kunlik qoida shunday asabiy qarorlardan saqlaydi.</li><li><strong>Egasiz ogohlantirish.</strong> Umumiy guruhga tushgan xabarni hamma ko‘radi, hech kim bajarmaydi.</li><li><strong>Faqat yomon tomonga qarash.</strong> CPL keskin tushib, lidlar ikki barobar oshsa — bu ham signal: ko‘pincha spam yoki noto‘g‘ri auditoriya. Sifatni tekshiring.</li></ul>
+<p>Qaysi ko‘rsatkichlar umuman kuzatishga arziydi, qaysilari faqat chiroyli ko‘rinadi — bu haqda <a href="/blog/kpi-nima/">KPI nima</a> maqolasida.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="tarix-kam-bolsa-chegarani-qanday-qoyish-mumkin">Tarix kam bo‘lsa, chegarani qanday qo‘yish mumkin?</h3>
+<p>4 haftadan kam ma’lumot bo‘lsa, vaqtinchalik chegara qo‘ying: rejadagi CPL’dan +30% sariq, +60% qizil. Har hafta yangi ma’lumot qo‘shib, 8 haftadan keyin persentil usuliga o‘ting.</p>
+<h3 id="kunlik-yoki-haftalik-ogohlantirish-yaxshiroqmi">Kunlik yoki haftalik ogohlantirish yaxshiroqmi?</h3>
+<p>Texnik nosozliklar (lid nol, sarf to‘xtadi) uchun — kunlik, hatto kun ichida. Samaradorlik metrikalari (konversiya, sotuv narxi) uchun — haftalik, chunki kunlik sonlar juda kichik.</p>
+<h3 id="platformaning-oz-ogohlantirishlari-yetarli-emasmi">Platformaning o‘z ogohlantirishlari yetarli emasmi?</h3>
+<p>Reklama kabinetlaridagi qoidalar faqat o‘sha platformani ko‘radi. Ular CRM’dagi sotuvni, javob vaqtini va menejer ishini bilmaydi. Ularni qo‘shimcha sifatida ishlating, lekin asosiy jadval kabinet va CRM’ni birlashtirishi kerak.</p>
+<h3 id="chegaralarni-qanchalik-tez-tez-yangilash-kerak">Chegaralarni qanchalik tez-tez yangilash kerak?</h3>
+<p>Har chorakda bir marta yoki biznesda katta o‘zgarish bo‘lganda: yangi mahsulot, narx o‘zgarishi, yangi kanal. Eski chegara bilan yangi vaziyatni baholash noto‘g‘ri signal beradi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Ogohlantirish — bu murakkab dasturiy ta’minot emas, kelishilgan qoidalar: tarixdan olingan normal koridor, ikki darajali chegara, aniq ega va birinchi uchta tekshiruv. Bir oyda shu tizim qo‘lda ishlasa, keyin uni avtomatlashtirish oson. Agar reklama va CRM raqamlaringiz bir joyga yig‘ilmagan bo‘lsa, Level Marketing’ning bepul auditidan boshlang: qaysi metrikalar kuzatilishi va qayerda ma’lumot yo‘qolayotganini birga ko‘rib chiqamiz.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/marketing-dashboard/">Marketing dashboard: biznes egasi uchun bir sahifalik panel</a></li><li><a href="/blog/ai-bilan-reklama-hisoboti-tahlili/">AI bilan reklama hisoboti tahlili: anomaliyalar, CPL va qarorlar</a></li><li><a href="/blog/arizaga-javob-tezligi/">Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/xodimlar-kpi-tizimi/">
+  <span class="thumb"><img src="/covers/uz-xodimlar-kpi-tizimi.svg" alt="Xodimlar uchun KPI: administrator, SMM va ombor uchun tizim" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Xodimlar uchun KPI: administrator, SMM va ombor uchun tizim</h3>
+  <p>Sotuvdan tashqari lavozimlar uchun KPI qanday tuziladi: 3–5 ko‘rsatkich, vaznlar, chegaralar, bonusga bog‘lash va eng ko‘p uchraydigan xatolar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/voronka-matematikasi/">
+  <span class="thumb"><img src="/covers/uz-voronka-matematikasi.svg" alt="Voronka matematikasi: daromad maqsadidan reklama byudjetigacha" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 1 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Voronka matematikasi: daromad maqsadidan reklama byudjetigacha</h3>
+  <p>Teskari voronka: daromad maqsadidan sotuvlar, arizalar, kliklar va byudjetni hisoblash, diapazonli reja va qaysi bosqich natijani ko‘proq siljitishini ko‘rsatuvchi jadval.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/utm-nomlash-standarti/">
+  <span class="thumb"><img src="/covers/uz-utm-nomlash-standarti.svg" alt="UTM nomlash standarti: butun jamoa uchun bitta lug‘at" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>UTM nomlash standarti: butun jamoa uchun bitta lug‘at</h3>
+  <p>UTM lug‘ati qanday tuziladi: kichik harf qoidasi, source va medium uchun ruxsat etilgan qiymatlar, kampaniya nomi shabloni, generator jadval va eski ma’lumotni tozalash.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

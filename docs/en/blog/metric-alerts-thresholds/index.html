@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric alerts: thresholds for CPL, leads and conversion — Level Marketing</title>
+<meta name="description" content="How to take a normal range from history, which thresholds to set for CPL, lead volume, conversion and response time, who reacts, and simple alerts in Google Sheets.">
+<link rel="canonical" href="https://levelm.uz/en/blog/metric-alerts-thresholds/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/metrikalar-ogohlantirishlari/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alerty-po-metrikam/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/metric-alerts-thresholds/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/metrikalar-ogohlantirishlari/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Metric alerts: thresholds for CPL, leads and conversion — Level Marketing">
+<meta property="og:description" content="How to take a normal range from history, which thresholds to set for CPL, lead volume, conversion and response time, who reacts, and simple alerts in Google Sheets.">
+<meta property="og:url" content="https://levelm.uz/en/blog/metric-alerts-thresholds/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Metric alerts: thresholds for CPL, leads and conversion", "description": "How to take a normal range from history, which thresholds to set for CPL, lead volume, conversion and response time, who reacts, and simple alerts in Google Sheets.", "image": "https://levelm.uz/covers/en-metric-alerts-thresholds.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/metric-alerts-thresholds/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/metrikalar-ogohlantirishlari/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/alerty-po-metrikam/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/metric-alerts-thresholds/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Metric alerts: thresholds for CPL, leads and conversion</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-metric-alerts-thresholds.svg" alt="Metric alerts: thresholds for CPL, leads and conversion" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-an-alert-is-not-a-dashboard">Why an alert is not a dashboard</a></li><li><a href="#taking-the-normal-range-from-history">Taking the normal range from history</a></li><li><a href="#which-metrics-need-thresholds">Which metrics need thresholds</a></li><li><a href="#illustrative-example-calculating-a-cpl-threshold">Illustrative example: calculating a CPL threshold</a></li><li><a href="#who-reacts-and-how">Who reacts and how</a></li><li><a href="#simple-alerts-in-google-sheets">Simple alerts in Google Sheets</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>In many businesses a problem only shows up in the monthly report: the cost per lead doubled three weeks ago, and the website form was broken for five days. An alert system removes that delay. Each important number gets a "normal" range, and when the number leaves it, a named person starts a named check. Below: how to take thresholds from history, which metrics to watch and how to build it all in a simple spreadsheet.</p>
+<h2 id="why-an-alert-is-not-a-dashboard">Why an alert is not a dashboard</h2>
+<p>A dashboard answers questions, but someone has to open it. An alert arrives on its own, and only when something unusual happens. So they do different jobs:</p>
+<ul><li><strong>Dashboard</strong> — to understand the situation: trends, channels, plan vs actual.</li><li><strong>Alert</strong> — to act fast: "something broke today, who checks it".</li></ul>
+<p>A good alert meets three conditions: it is rare (otherwise people stop looking), it goes to one specific person, and it comes with the first step written down. "CPL went up" is useless. "CPL above 55,000 soums two days in a row — the media buyer checks payment, ad review status and creative frequency" works.</p>
+<h2 id="taking-the-normal-range-from-history">Taking the normal range from history</h2>
+<p>Don't set thresholds by gut feeling. Take the last 8–12 weeks of data and calculate a range from it. Use the median and percentiles, not the average, because one strange day distorts the average. More on that in <a href="/en/blog/average-vs-median/">average vs median</a>.</p>
+<p>A simple method:</p>
+<ol><li>Record the metric for each day or week (for example, daily CPL).</li><li>Find the median — the "usual" value.</li><li>Find the 10th and 90th percentiles — the "normal" corridor. About 80% of days fall inside it.</li><li>Yellow threshold = the 90th percentile (on the bad side). Red threshold = the median plus twice the distance from the median to the 90th percentile.</li></ol>
+<p>Two corrections matter. First, weekdays: if weekends bring fewer leads, don't compare Sunday with Monday; calculate each day type separately or work with weekly numbers. Second, season: before holidays or in the summer dip the corridor moves. If you have a <a href="/en/blog/seasonality-index/">seasonality index</a>, multiply the thresholds by it.</p>
+<h2 id="which-metrics-need-thresholds">Which metrics need thresholds</h2>
+<p>Don't put an alert on everything. Four or five metrics are enough for a small or mid-sized business:</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Period</th><th>When to signal</th><th>Who reacts</th><th>First check</th></tr></thead><tbody><tr><td>CPL (cost per lead)</td><td>daily, 2 days in a row</td><td>above 90th percentile</td><td>Media buyer</td><td>Payment, ad review, frequency, audience</td></tr><tr><td>Lead volume</td><td>daily</td><td>below 10th percentile or zero</td><td>Media buyer + admin</td><td>Form, website, integration, budget</td></tr><tr><td>Lead-to-sale conversion</td><td>weekly</td><td>30% below median</td><td>Head of sales</td><td>Lead quality, manager, price</td></tr><tr><td>First response time</td><td>daily</td><td>above the standard</td><td>Head of sales</td><td>Shift, queue, notifications</td></tr><tr><td>Daily spend</td><td>daily</td><td>±25% from plan</td><td>Media buyer</td><td>Budget settings, campaign status</td></tr></tbody></table></div>
+<p>A few notes:</p>
+<ul><li><strong>CPL</strong> for a single day is noisy, so signal on the "two days in a row" rule. On the metric itself: <a href="/en/blog/cost-per-lead-cpl-how-to-lower/">cost per lead and how to lower it</a>.</li><li><strong>Zero leads</strong> is the most important alert. Usually the cause is not the ads but something technical: the form, the integration or the CRM. If the ad account shows leads and the CRM doesn't, use the checklist in <a href="/en/blog/ad-leads-vs-crm-mismatch/">Ads Manager leads vs CRM</a>.</li><li><strong>Conversion</strong> jumps around at small numbers. With 15 leads a week, the gap between 2 and 4 sales can be pure chance. For conversion, use a period with at least 30–50 leads.</li><li><strong>Response time</strong> comes from a standard, not from history. At Level Marketing, for example, the rule is to reply to a lead within 30 minutes. Why it matters for sales: <a href="/en/blog/lead-response-time/">lead response time</a>.</li></ul>
+<h2 id="illustrative-example-calculating-a-cpl-threshold">Illustrative example: calculating a CPL threshold</h2>
+<p>Illustrative example. A training centre recorded its daily CPL for 10 weeks. From the sorted values:</p>
+<ul><li>median: 38,000 soums;</li><li>10th percentile: 31,000 soums;</li><li>90th percentile: 47,000 soums.</li></ul>
+<p>Thresholds:</p>
+<ul><li><strong>Green:</strong> up to 47,000 soums — no action.</li><li><strong>Yellow:</strong> above 47,000 two days in a row — the media buyer writes down the cause by end of day.</li><li><strong>Red:</strong> above 38,000 + 2 × (47,000 – 38,000) = 56,000 soums — action the same day: swap the creative or rework the campaign.</li></ul>
+<p>For lead volume: the daily median is 24, the 10th percentile is 15. Rules: fewer than 15 is yellow; fewer than 8, or no leads at all by 2 p.m., is red, and the form and integration are checked immediately.</p>
+<p>Now in money. At 900,000 soums of spend per day, if CPL rises from 38,000 to 56,000, you get about 16 leads instead of 24. If this runs for 10 days unnoticed until the report, about 80 leads are lost. At a 10% lead-to-sale rate, that is 8 sales. One alert rule cuts that loss down to a day or two.</p>
+<h2 id="who-reacts-and-how">Who reacts and how</h2>
+<p>Half of an alert is technology, half is routine. For each rule, write down three things:</p>
+<ul><li><strong>Owner.</strong> One person, not a group. "The marketing team" means nobody.</li><li><strong>Deadline.</strong> Yellow — a comment by end of day. Red — first action within 2 hours.</li><li><strong>First three checks.</strong> For zero leads, for example: (1) fill in the website form yourself; (2) check campaign and payment status in the ad account; (3) check whether the test lead reached the integration and the CRM.</li></ul>
+<p>When an alert is closed, write the cause in one line: "card limit", "creative fatigue", "public holiday". After a month this log becomes the most useful document you have: you can see which problems keep coming back and fix them at the system level.</p>
+<h2 id="simple-alerts-in-google-sheets">Simple alerts in Google Sheets</h2>
+<p>You don't need a special service. One sheet is enough:</p>
+<div class="table"><table><thead><tr><th>Column</th><th>Content</th></tr></thead><tbody><tr><td>A</td><td>Date</td></tr><tr><td>B</td><td>Spend</td></tr><tr><td>C</td><td>Leads</td></tr><tr><td>D</td><td>CPL = B / C</td></tr><tr><td>E</td><td>Median (last 70 days)</td></tr><tr><td>F</td><td>90th percentile</td></tr><tr><td>G</td><td>Status: "green / yellow / red"</td></tr></tbody></table></div>
+<p>The idea of the formulas: column E uses <code>MEDIAN</code> over the last 70 rows, column F uses <code>PERCENTILE</code> with 0.9, column G uses <code>IF</code> for the status. Then conditional formatting colours the yellow and red cells. The owner looks at one column in the morning — it takes five seconds.</p>
+<p>The next step is an automatic message. With Apps Script, Google Sheets can send an email when the status turns red; sending a Telegram message through a bot is also not hard technically. But run it manually for a month first: that is how you find out whether the thresholds are right.</p>
+<p>The data source matters. Ideally CPL comes from the ad account and lead volume from the CRM: if the ad account shows leads and the CRM doesn't, that is an alert in itself.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Too many rules.</strong> Ten messages a day and nobody reads them after a week. Start with five.</li><li><strong>Absolute thresholds.</strong> "CPL above 50,000 is bad" ignores the season. Take the range from history and update it every quarter.</li><li><strong>Reacting to one day of noise.</strong> CPL rises for a day, the campaign is switched off, learning starts again. The two-day rule protects against nervous decisions.</li><li><strong>No owner.</strong> A message in a shared chat is seen by everyone and acted on by no one.</li><li><strong>Only looking at the bad side.</strong> If CPL suddenly drops and leads double, that is also a signal: often it means spam or the wrong audience. Check lead quality.</li></ul>
+<p>Which metrics are worth tracking at all, and which only look good, is covered in <a href="/en/blog/what-is-kpi/">what is a KPI</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-do-i-set-a-threshold-with-little-history">How do I set a threshold with little history?</h3>
+<p>With less than 4 weeks of data, set a temporary threshold: planned CPL +30% is yellow, +60% is red. Add new data every week and switch to percentiles after 8 weeks.</p>
+<h3 id="are-daily-or-weekly-alerts-better">Are daily or weekly alerts better?</h3>
+<p>For technical failures (zero leads, spend stopped), daily or even intraday. For efficiency metrics (conversion, cost per sale), weekly, because daily numbers are too small.</p>
+<h3 id="arent-the-ad-platforms-own-notifications-enough">Aren't the ad platforms' own notifications enough?</h3>
+<p>Rules inside ad accounts only see their own platform. They don't know about CRM sales, response time or managers' work. Use them as an extra, but your main sheet should combine the ad account and the CRM.</p>
+<h3 id="how-often-should-thresholds-be-updated">How often should thresholds be updated?</h3>
+<p>Once a quarter, or after a big change in the business: a new product, a price change, a new channel. An old threshold in a new situation gives false signals.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Alerts are not complex software; they are agreements: a normal corridor taken from history, two threshold levels, a named owner and the first three checks. Once the system has run by hand for a month, automating it is easy. If your ad and CRM numbers are not yet in one place, start with Level Marketing's free audit: we will look together at which metrics to track and where data gets lost.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/marketing-dashboard/">Marketing dashboard: a one-page panel for business owners</a></li><li><a href="/en/blog/ai-ad-report-analysis/">Analysing ad reports with AI: anomalies, CPL and decisions</a></li><li><a href="/en/blog/lead-response-time/">Lead response time: how it affects sales</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/utm-naming-convention/">
+  <span class="thumb"><img src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>UTM naming convention: one dictionary for the whole team</h3>
+  <p>How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-invite-links/">
+  <span class="thumb"><img src="/covers/en-telegram-invite-links.svg" alt="Telegram invite links: a separate link for every ad" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram invite links: a separate link for every ad</h3>
+  <p>Telegram invite links: a named link for every ad and partner, join requests, expiry and limits, and how to measure which source brought each subscriber.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-bot-analytics/">
+  <span class="thumb"><img src="/covers/en-telegram-bot-analytics.svg" alt="Telegram bot analytics: funnel, events and cohorts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram bot analytics: funnel, events and cohorts</h3>
+  <p>How to measure a Telegram bot funnel: starts, steps, leads, payments and blocks. An event log, a cohort table and rules for what to fix first.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

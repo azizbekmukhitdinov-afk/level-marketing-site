@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing data quality: a 20-minute monthly audit — Level Marketing</title>
+<meta name="description" content="How to find duplicates, empty source fields, wrong statuses, test leads and currency mix-ups in CRM and ad data: a monthly check and simple rules for the team.">
+<link rel="canonical" href="https://levelm.uz/en/blog/marketing-data-quality/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/marketing-malumotlari-sifati/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kachestvo-marketingovyh-dannyh/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/marketing-data-quality/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/marketing-malumotlari-sifati/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Marketing data quality: a 20-minute monthly audit — Level Marketing">
+<meta property="og:description" content="How to find duplicates, empty source fields, wrong statuses, test leads and currency mix-ups in CRM and ad data: a monthly check and simple rules for the team.">
+<meta property="og:url" content="https://levelm.uz/en/blog/marketing-data-quality/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Marketing data quality: a 20-minute monthly audit", "description": "How to find duplicates, empty source fields, wrong statuses, test leads and currency mix-ups in CRM and ad data: a monthly check and simple rules for the team.", "image": "https://levelm.uz/covers/en-marketing-data-quality.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/marketing-data-quality/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/marketing-malumotlari-sifati/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kachestvo-marketingovyh-dannyh/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/marketing-data-quality/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Marketing data quality: a 20-minute monthly audit</h1>
+  <p class="meta">December 1, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-marketing-data-quality.svg" alt="Marketing data quality: a 20-minute monthly audit" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-this-matters-to-the-business-owner">Why this matters to the business owner</a></li><li><a href="#five-main-errors-and-their-traces">Five main errors and their traces</a></li><li><a href="#the-20-minute-monthly-check">The 20-minute monthly check</a></li><li><a href="#illustrative-example-how-the-report-changes-after-cleaning">Illustrative example: how the report changes after cleaning</a></li><li><a href="#team-rules-so-errors-dont-come-back">Team rules so errors don&#x27;t come back</a></li><li><a href="#reading-the-check-results-month-by-month">Reading the check results month by month</a></li><li><a href="#who-does-what">Who does what</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>However polished a marketing report looks, it can't be better than the data inside it. If one customer appears three times in the CRM, half the source fields are empty and test leads are mixed in with sales, then CPL, conversion rate and every channel conclusion will be wrong. This article covers the five main data errors, how to find them in 20 minutes a month, and team rules that stop them coming back.</p>
+<h2 id="why-this-matters-to-the-business-owner">Why this matters to the business owner</h2>
+<p>Data quality isn't a technical topic, it's a money topic. Decisions about which channel gets more budget and which one gets switched off are made from the report. And the report is built from rows in the CRM.</p>
+<p>A simple calculation. If 15% of leads are duplicates, the real CPL is about 18% higher than the report says: 1 / 0.85 ≈ 1.18. If 30% of leads have no source, the channel comparison is made without a third of the data. Errors add up, and small deviations turn into a big wrong decision. There is a second effect too: once the owner catches the report in an obvious mistake a couple of times, they stop trusting the numbers altogether and go back to deciding by gut feeling. Winning back trust in a report is harder than cleaning the data once.</p>
+<h2 id="five-main-errors-and-their-traces">Five main errors and their traces</h2>
+<div class="table"><table><thead><tr><th>Error</th><th>What it looks like</th><th>What it breaks</th></tr></thead><tbody><tr><td>Duplicates</td><td>several leads from one phone number</td><td>lead count, CPL, conversion</td></tr><tr><td>Empty source</td><td>"source" field empty or "other"</td><td>CAC and ROMI by channel</td></tr><tr><td>Wrong statuses</td><td>a sale stuck in "new", a rejection "in progress"</td><td>funnel conversion, forecast</td></tr><tr><td>Test leads</td><td>"test", "1111", a staff number</td><td>lead count, response time</td></tr><tr><td>Currency mix-up</td><td>soums and dollars in one column</td><td>revenue, average order, ROAS</td></tr></tbody></table></div>
+<h3 id="1-duplicates">1. Duplicates</h3>
+<p>A customer fills in the form twice, then writes on Telegram, then calls — three leads in the CRM. How to handle duplicates and which record to keep as the main one is covered in <a href="/en/blog/duplicate-leads-in-crm/">Duplicate leads in your CRM</a>. For the audit, the key point is to store phone numbers in one format (for example, <code>998901234567</code>, no spaces or "+"). If formats differ, even a formula won't catch the duplicate.</p>
+<h3 id="2-empty-or-messy-source">2. Empty or messy source</h3>
+<p>A lead without a source doesn't count towards any channel in the report. The causes: the form doesn't pass UTMs, the manager forgets to fill the field, or one source is written ten different ways. The fix is a closed list and one dictionary, as shown in <a href="/en/blog/utm-naming-convention/">UTM naming convention</a>.</p>
+<h3 id="3-wrong-statuses">3. Wrong statuses</h3>
+<p>A customer who bought is stuck in "negotiation", a rejected lead sits in "new". As a result, lead-to-sale conversion looks low and the ads get blamed unfairly. Every status needs a precise definition and a transition rule — there's a template in <a href="/en/blog/crm-lead-statuses/">CRM lead statuses</a>.</p>
+<h3 id="4-test-leads">4. Test leads</h3>
+<p>A developer, media buyer or manager setting up a form submits a lead to check it works. One or two go unnoticed, but in the month a new form is connected there can be dozens. They also distort response time: nobody calls a test lead.</p>
+<h3 id="5-currency-mix-ups">5. Currency mix-ups</h3>
+<p>One manager records the deal amount in soums, another in dollars. The report shows a "deal" worth 1,200 soums or "revenue" of 15 billion dollars. Ad spend is often in dollars and sales in soums, so comparison needs one rate and one rule — for example, converting at the Central Bank's <a href="https://cbu.uz/" target="_blank" rel="noopener">official rate</a> for the month.</p>
+<h2 id="the-20-minute-monthly-check">The 20-minute monthly check</h2>
+<p>On the first working day of each month, before preparing the monthly report, export last month's leads from the CRM into a sheet and run these 8 checks.</p>
+<div class="table"><table><thead><tr><th>#</th><th>Check</th><th>How</th><th>Threshold (illustrative)</th></tr></thead><tbody><tr><td>1</td><td>Duplicates</td><td>COUNTIF by phone &gt; 1</td><td>under 5%</td></tr><tr><td>2</td><td>Empty source</td><td>source empty or "other"</td><td>under 10%</td></tr><tr><td>3</td><td>Source not in dictionary</td><td>list with UNIQUE, compare with dictionary</td><td>0</td></tr><tr><td>4</td><td>Stuck statuses</td><td>in "new" for more than 14 days</td><td>0</td></tr><tr><td>5</td><td>No rejection reason</td><td>status "rejected", reason empty</td><td>0</td></tr><tr><td>6</td><td>Test leads</td><td>"test" in name/comment, staff numbers</td><td>0</td></tr><tr><td>7</td><td>Amount limits</td><td>deal amount outside the normal range</td><td>manual review</td></tr><tr><td>8</td><td>Ad account vs CRM gap</td><td>Meta/Google leads vs CRM leads</td><td>under 10%</td></tr></tbody></table></div>
+<p>The thresholds are illustrative: set your own from 2–3 months of history. What matters is running the same checks every month and recording the result. Then you can see whether data quality is improving or getting worse.</p>
+<p>If lead counts in the ad account and the CRM differ a lot, the causes are usually technical — <a href="/en/blog/ad-leads-vs-crm-mismatch/">here are 7 causes and how to check them</a>.</p>
+<h2 id="illustrative-example-how-the-report-changes-after-cleaning">Illustrative example: how the report changes after cleaning</h2>
+<p>Illustrative example. A clinic spent $2,000 on ads in November. CRM report: 500 leads, CPL $4, 60 appointments. Audit findings:</p>
+<ul><li>45 duplicates (same phone number);</li><li>15 test leads (from when the form was connected);</li><li>25 appointments left in "negotiation" status, although the patients came;</li><li>120 leads with an empty source, of which 70 were recovered from call recordings and comments.</li></ul>
+<div class="table"><table><thead><tr><th>Metric</th><th>Before cleaning</th><th>After cleaning</th></tr></thead><tbody><tr><td>Leads</td><td>500</td><td>440</td></tr><tr><td>CPL</td><td>$4.00</td><td>$4.55</td></tr><tr><td>Appointments</td><td>60</td><td>85</td></tr><tr><td>Lead-to-appointment conversion</td><td>12.0%</td><td>19.3%</td></tr><tr><td>Cost per appointment</td><td>$33.3</td><td>$23.5</td></tr><tr><td>Unknown source</td><td>24%</td><td>11%</td></tr></tbody></table></div>
+<p>The picture changed completely: a lead is slightly more expensive, but a customer is much cheaper. Looking at the uncleaned report, the clinic manager might have cut the ads as "ineffective". In reality the problem was that the sales team wasn't updating statuses.</p>
+<h2 id="team-rules-so-errors-dont-come-back">Team rules so errors don't come back</h2>
+<p>Cleaning is treatment. Prevention is rules at the point of entry:</p>
+<ol><li><strong>Required fields.</strong> Source, phone, status — the CRM won't save a lead without them.</li><li><strong>Drop-down lists.</strong> Source, rejection reason, currency — chosen from a list, not typed freely.</li><li><strong>Phone format.</strong> Automatic cleaning on entry or an input mask (<code>998XXXXXXXXX</code>).</li><li><strong>Test marker.</strong> A test lead is submitted only with a name starting with "TEST" and moved to a "test" status straight away.</li><li><strong>Status deadline.</strong> A lead that sits in "new" for more than 24 hours becomes visible to the manager.</li><li><strong>One currency.</strong> Deal amounts in soums only; a dollar contract is converted at the day's rate, with the original amount in the comment.</li><li><strong>Data owner.</strong> Each field has an owner: source belongs to marketing, status and amount to sales.</li></ol>
+<p>When storing customer data, don't forget the legal requirements — see <a href="/en/blog/customer-database-personal-data-uzbekistan/">Customer database and personal data in Uzbekistan</a>.</p>
+<h2 id="reading-the-check-results-month-by-month">Reading the check results month by month</h2>
+<p>One check shows the current state; a series of checks shows the trend. Keep a simple table: rows are months, columns are the 8 checks. An illustrative example over three months:</p>
+<div class="table"><table><thead><tr><th>Month</th><th>Duplicates</th><th>No source</th><th>Stuck statuses</th><th>Test</th></tr></thead><tbody><tr><td>September</td><td>11%</td><td>27%</td><td>34</td><td>9</td></tr><tr><td>October</td><td>7%</td><td>15%</td><td>12</td><td>2</td></tr><tr><td>November</td><td>4%</td><td>9%</td><td>3</td><td>0</td></tr></tbody></table></div>
+<p>The decision rule is simple. If a number jumped after a change (a new form, a new manager, a new integration), look for the cause in that change. If it stays high for several months, the entry rule isn't working — make it mandatory in the CRM instead of reminding people verbally. And don't compare CPL across two months whose duplicate shares differ twofold: that comparison shows a difference in data quality, not in advertising.</p>
+<h2 id="who-does-what">Who does what</h2>
+<div class="table"><table><thead><tr><th>Role</th><th>Task</th><th>Time</th></tr></thead><tbody><tr><td>Marketing lead</td><td>runs the 8 checks, records the result</td><td>20 minutes a month</td></tr><tr><td>Head of sales</td><td>fixes statuses and amounts</td><td>30 minutes a month</td></tr><tr><td>Business owner</td><td>reviews the check result with the report</td><td>5 minutes</td></tr></tbody></table></div>
+<p>Important: the check result should sit on the first page of the report. A line like "duplicates 4% this month, no source 9%" shows immediately how far the report can be trusted. Make that line one of the required parts of <a href="/en/blog/what-an-ad-report-should-include/">an advertising report</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="do-i-need-to-clean-everything-at-once">Do I need to clean everything at once?</h3>
+<p>No. Clean the last 3 months — that's enough for decisions. Clean older data only when you need a year-on-year comparison.</p>
+<h3 id="should-duplicates-be-deleted-or-merged">Should duplicates be deleted or merged?</h3>
+<p>Merged. Deleting a duplicate also deletes its source, while knowing which channel brought the customer's first and later enquiries is useful.</p>
+<h3 id="does-a-small-business-with-50-leads-a-month-need-this">Does a small business with 50 leads a month need this?</h3>
+<p>Yes, even more so: at small volumes one error shifts the shares a lot. 5 test leads out of 50 is 10%.</p>
+<h3 id="can-this-be-automated">Can this be automated?</h3>
+<p>Partly. Checks in a sheet can be calculated automatically with formulas, and the CRM can enforce required fields and lists. But someone still needs to review whether statuses are right.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Data quality isn't a one-off project but a monthly habit: 8 checks, 20 minutes and rules at the point of entry. After that, you can trust the CPL, conversion and channel comparison in your report. If your reports don't agree with each other, Level Marketing's free audit will check your ad account and CRM data together and show where the gaps are.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/duplicate-leads-in-crm/">Duplicate leads in your CRM: when one client applies twice</a></li><li><a href="/en/blog/crm-lead-statuses/">CRM lead statuses: definitions, entry and exit rules</a></li><li><a href="/en/blog/what-an-ad-report-should-include/">What an advertising report should include</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/utm-naming-convention/">
+  <span class="thumb"><img src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>UTM naming convention: one dictionary for the whole team</h3>
+  <p>How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-invite-links/">
+  <span class="thumb"><img src="/covers/en-telegram-invite-links.svg" alt="Telegram invite links: a separate link for every ad" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram invite links: a separate link for every ad</h3>
+  <p>Telegram invite links: a named link for every ad and partner, join requests, expiry and limits, and how to measure which source brought each subscriber.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-crm-integration/">
+  <span class="thumb"><img src="/covers/en-telegram-crm-integration.svg" alt="Telegram CRM integration: what to send, how, and how fast" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Telegram CRM integration: what to send, how, and how fast</h3>
+  <p>What should flow from Telegram into your CRM: bot leads, chats and source. Webhook or ready integration, merging duplicates and a manager response-time standard.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

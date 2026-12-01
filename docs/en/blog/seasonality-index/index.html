@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seasonality index: how to calculate it and use it in planning — Level Marketing</title>
+<meta name="description" content="How to calculate a monthly seasonality index from 2–3 years of sales or leads, use it for budget, stock and sales planning, and what to do with only one year of data.">
+<link rel="canonical" href="https://levelm.uz/en/blog/seasonality-index/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mavsumiylik-indeksi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/indeks-sezonnosti/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/seasonality-index/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/mavsumiylik-indeksi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Seasonality index: how to calculate it and use it in planning — Level Marketing">
+<meta property="og:description" content="How to calculate a monthly seasonality index from 2–3 years of sales or leads, use it for budget, stock and sales planning, and what to do with only one year of data.">
+<meta property="og:url" content="https://levelm.uz/en/blog/seasonality-index/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Seasonality index: how to calculate it and use it in planning", "description": "How to calculate a monthly seasonality index from 2–3 years of sales or leads, use it for budget, stock and sales planning, and what to do with only one year of data.", "image": "https://levelm.uz/covers/en-seasonality-index.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/seasonality-index/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/mavsumiylik-indeksi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/indeks-sezonnosti/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/seasonality-index/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Seasonality index: how to calculate it and use it in planning</h1>
+  <p class="meta">December 1, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-seasonality-index.svg" alt="Seasonality index: how to calculate it and use it in planning" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-a-seasonality-index-is">What a seasonality index is</a></li><li><a href="#what-data-you-need">What data you need</a></li><li><a href="#the-calculation-in-four-steps">The calculation in four steps</a></li><li><a href="#worked-example-a-training-centres-leads">Worked example: a training centre&#x27;s leads</a></li><li><a href="#moving-holidays">Moving holidays</a></li><li><a href="#using-the-index-in-planning">Using the index in planning</a></li><li><a href="#if-you-only-have-one-year-of-data">If you only have one year of data</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Almost every business has strong and weak months: September for a training centre, May and June for air-conditioner installers, March for a flower shop. The trouble is that most owners "feel" the season without measuring it. So when sales drop in July, panic sets in, and in September there is not enough stock or enough sales staff. A seasonality index turns that feeling into one number per month. This article shows how to calculate it from 2–3 years of data, how to use it for budget, stock and planning, and what to do if you only have one year.</p>
+<h2 id="what-a-seasonality-index-is">What a seasonality index is</h2>
+<p>The index is a month's value relative to a typical month. 1.00 is an ordinary month. 1.48 means the month is 48% stronger than usual. 0.54 is just over half of a typical month. The twelve indexes add up to 12: they redistribute the annual volume across months without changing it.</p>
+<p>The index answers three questions:</p>
+<ul><li><strong>Planning:</strong> how should the annual target be split across months?</li><li><strong>Analysis:</strong> is this month's drop the season or a real problem?</li><li><strong>Resources:</strong> when do you need more stock, people and budget?</li></ul>
+<h2 id="what-data-you-need">What data you need</h2>
+<p>An index is only as good as its data. Check four things before calculating:</p>
+<div class="table"><table><thead><tr><th>Requirement</th><th>Why it matters</th><th>Practical fix</th></tr></thead><tbody><tr><td>At least 2 years, ideally 3</td><td>One year mistakes chance for season</td><td>With one year, see the section below</td></tr><tr><td>One metric</td><td>Leads and sales may peak at different times</td><td>A separate index for each</td></tr><tr><td>Units or transactions</td><td>Price rises and inflation distort money totals</td><td>If using revenue, account for price changes</td></tr><tr><td>Unusual months flagged</td><td>Closures, big promotions and stock-outs break the index</td><td>Exclude such a month from the average or use the median</td></tr></tbody></table></div>
+<p>Lead data comes from the CRM, sales data from the till or accounting. If you switched ads off completely for a month in some year, that month reflects your decision rather than demand, so flag it.</p>
+<h2 id="the-calculation-in-four-steps">The calculation in four steps</h2>
+<ul><li><strong>1.</strong> For each year, calculate the monthly average: annual total / 12.</li><li><strong>2.</strong> Divide each month by its own year's average. That gives the month's ratio for that year.</li><li><strong>3.</strong> For each month, average the ratios across years. If one year is unusual, use the median instead of the mean.</li><li><strong>4.</strong> Check the sum of the indexes. If it is not 12, multiply each index by 12 / sum.</li></ul>
+<p>Step two matters: each month is divided by <strong>its own year's</strong> average. If the business grows 20% a year, every month in year three is bigger than in year one. Divide all years by a single overall average and growth gets mixed up with the season. Dividing each year by its own average strips the growth out.</p>
+<p>This is a simplified method. If growth within a year is very fast (say, doubling), dividing by a 12-month moving average is more accurate. For a small or mid-sized business, the four-step method is usually enough.</p>
+<h2 id="worked-example-a-training-centres-leads">Worked example: a training centre's leads</h2>
+<p>Illustrative example. A training centre counted the leads entering its CRM for three years. It averaged 99.6 leads a month in year one, 121.0 in year two and 141.7 in year three: the business is growing.</p>
+<div class="table"><table><thead><tr><th>Month</th><th>Year 1</th><th>Year 2</th><th>Year 3</th><th>Ratios</th><th>Index</th></tr></thead><tbody><tr><td>January</td><td>121</td><td>156</td><td>171</td><td>1.22 / 1.29 / 1.21</td><td>1.24</td></tr><tr><td>February</td><td>101</td><td>120</td><td>132</td><td>1.01 / 0.99 / 0.93</td><td>0.98</td></tr><tr><td>March</td><td>94</td><td>116</td><td>139</td><td>0.94 / 0.96 / 0.98</td><td>0.96</td></tr><tr><td>April</td><td>91</td><td>103</td><td>126</td><td>0.91 / 0.85 / 0.89</td><td>0.88</td></tr><tr><td>May</td><td>86</td><td>104</td><td>122</td><td>0.86 / 0.86 / 0.86</td><td>0.86</td></tr><tr><td>June</td><td>57</td><td>75</td><td>88</td><td>0.57 / 0.62 / 0.62</td><td>0.60</td></tr><tr><td>July</td><td>52</td><td>66</td><td>79</td><td>0.52 / 0.55 / 0.56</td><td>0.54</td></tr><tr><td>August</td><td>99</td><td>117</td><td>140</td><td>0.99 / 0.97 / 0.99</td><td>0.98</td></tr><tr><td>September</td><td>146</td><td>184</td><td>207</td><td>1.47 / 1.52 / 1.46</td><td>1.48</td></tr><tr><td>October</td><td>121</td><td>142</td><td>181</td><td>1.22 / 1.17 / 1.28</td><td>1.22</td></tr><tr><td>November</td><td>117</td><td>136</td><td>153</td><td>1.17 / 1.12 / 1.08</td><td>1.13</td></tr><tr><td>December</td><td>110</td><td>133</td><td>162</td><td>1.10 / 1.10 / 1.14</td><td>1.12</td></tr></tbody></table></div>
+<p>Take September: 146 / 99.6 = 1.47 in year one, 184 / 121.0 = 1.52 in year two, 207 / 141.7 = 1.46 in year three. The average is 1.48. The indexes add up to about 12.0, so no normalisation is needed.</p>
+<p>The picture is clear: September is the strongest month (+48%) and July the weakest (−46%). The ratios stay close across the three years, so the season is stable and the index can be trusted. If a month's ratios jump around from year to year (say, 0.7 / 1.2 / 0.9), that month's index is unreliable; look for the reason.</p>
+<h2 id="moving-holidays">Moving holidays</h2>
+<p>Some seasons are not tied to a calendar month. Ramadan and the Eid holidays follow the Islamic lunar calendar and move about 10–11 days earlier each year. So the "April index" includes Ramadan in one year and not in another. A business affected by this has two options:</p>
+<ul><li>flag the holiday months when calculating the monthly index, then adjust by hand depending on which month the holiday falls in next year;</li><li>keep a separate "holiday factor" for periods tied to the holiday itself (for example, "the 10 days before Eid").</li></ul>
+<p>For dates, see the <a href="/en/blog/marketing-calendar-2027-uzbekistan/">marketing calendar 2027</a> and the <a href="/en/blog/ramadan-2027-marketing/">Ramadan 2027 plan</a>.</p>
+<h2 id="using-the-index-in-planning">Using the index in planning</h2>
+<h3 id="sales-and-lead-plans">Sales and lead plans</h3>
+<p>Splitting an annual forecast into months: <strong>monthly plan = annual plan / 12 × month index</strong>.</p>
+<p>Illustrative example. Next year's plan is 1,960 leads, or 163 a month on average. September plan: 163 × 1.48 ≈ 242. July plan: 163 × 0.54 ≈ 88. Split the annual plan evenly into twelve and July sends a false "we missed the plan" signal while September brings false joy at "beating the plan". A more precise monthly lead forecast is covered in the article on <a href="/en/blog/lead-forecasting/">lead forecasting</a>.</p>
+<h3 id="reading-the-real-trend">Reading the real trend</h3>
+<p>Divide actuals by the index and you get a seasonally adjusted number. Illustrative example: 150 leads in March. 150 / 0.96 ≈ 156 is the "season-free" equivalent. Against the planned average of 163, March is about 4% below plan. Without the adjustment, it would be easy to compare March with January (171) and wrongly conclude "we fell 12%".</p>
+<h3 id="ad-budget">Ad budget</h3>
+<p>You do not have to move the budget fully in line with the index. In strong months competition rises too and each extra lead costs more, while switching ads off completely in weak months slows your entry into the next season. As a starting rule, take about 60% of the index's deviation:</p>
+<p><strong>Budget factor = 1 + 0.6 × (index − 1)</strong></p>
+<p>Illustrative example with an average monthly budget of 10 million soums: September is 1 + 0.6 × 0.48 = 1.29, or 12.9 million; July is 1 + 0.6 × (−0.46) = 0.72, or 7.2 million. Refine it from there with marginal data. The rules for splitting between channels are in the article on <a href="/en/blog/budget-allocation-by-channel/">budget allocation by channel</a>, and the strategy for weak months is in the article on <a href="/en/blog/advertising-in-low-season/">advertising in the low season</a>.</p>
+<h3 id="stock-and-staff">Stock and staff</h3>
+<p>The index tells you when you will sell, but orders go in earlier. If delivery takes 45 days, the September order has to be placed in mid-July, in the weakest month, when sales are at their lowest. A business that orders based on current sales enters September without stock. The reorder point is covered in the article on <a href="/en/blog/inventory-planning/">inventory planning</a>.</p>
+<p>Staff work the same way: if September brings 242 leads and one sales manager can handle, say, 120 leads a month properly, a second manager must be trained by the end of August.</p>
+<h2 id="if-you-only-have-one-year-of-data">If you only have one year of data</h2>
+<p>An index from a single year cannot separate season from chance: one successful promotion that year becomes "the season". There are three options:</p>
+<ul><li><strong>Shrinkage.</strong> Average your index with 1: 0.75 instead of 0.50, 1.20 instead of 1.40. This gives a more cautious plan.</li><li><strong>External data.</strong> Look at the monthly pattern of search queries in your niche in <a href="https://trends.google.com/" target="_blank" rel="noopener">Google Trends</a> or <a href="https://wordstat.yandex.ru/" target="_blank" rel="noopener">Yandex Wordstat</a>. They show interest, not sales, but they help confirm or reject the shape of the season.</li><li><strong>Monthly updates.</strong> Recalculate the index every time a new month of data arrives. By the end of year two you can drop the shrinkage.</li></ul>
+<p>With no data at all, set the index to 1 for every month and flag by hand only the seasons you are sure about (for example, the school season).</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>A money-based index in years of rising prices.</strong> Price rises look like a season. Count units or transactions.</li><li><strong>Mistaking your own decision for the season.</strong> A month with ads switched off comes out low; that is not demand. Flag such months.</li><li><strong>Calculating the index once and forgetting it.</strong> Business models change, and a new product can shift the season.</li><li><strong>Confusing season with cause.</strong> "Ads worked brilliantly in September" may simply mean demand is high in September. We cover such traps in the article on <a href="/en/blog/correlation-vs-causation/">correlation vs causation</a>.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="should-the-index-be-based-on-leads-or-sales">Should the index be based on leads or sales?</h3>
+<p>Both, separately. With a long sales cycle, the lead season arrives a month or two before the sales season. Use the lead index for the ad budget and the sales index for stock and cash.</p>
+<h3 id="can-i-calculate-weekly-seasonality-too">Can I calculate weekly seasonality too?</h3>
+<p>Yes, with the same method: divide each weekday by the weekly average. It helps with the sales team's schedule and the daily ad budget.</p>
+<h3 id="should-the-most-recent-year-get-more-weight">Should the most recent year get more weight?</h3>
+<p>If the business model has changed (a new branch, a new product), yes: for example, 50% for year three, 30% for year two, 20% for year one. If the model is stable, a simple average is enough.</p>
+<h3 id="how-precise-does-the-index-need-to-be">How precise does the index need to be?</h3>
+<p>Two decimal places are enough. Treat months that differ by less than 0.05 as the same; a difference that small is usually noise.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A seasonality index is a table you can build in an hour from 2–3 years of monthly data, yet it changes the plan for the whole year. It lets you split the annual target across months correctly, separate a real drop from the season, and prepare stock and people in advance. If you want to pull your data together and build a marketing plan that fits your season, book a free audit with Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/sales-forecast/">Sales forecasting: pipeline, run-rate and seasonality</a></li><li><a href="/en/blog/inventory-planning/">Inventory planning: reorder point, safety stock and lead time</a></li><li><a href="/en/blog/advertising-in-low-season/">Advertising in the low season: stop or keep going?</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/weekly-planning-for-owners/">
+  <span class="thumb"><img src="/covers/en-weekly-planning-for-owners.svg" alt="Weekly planning for business owners: a 60-minute ritual" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 9 min read</span>
+  <h3>Weekly planning for business owners: a 60-minute ritual</h3>
+  <p>A weekly planning ritual for business owners: review last week, pick 3 priorities, block time, build a delegation list, plus a ready-to-copy template table.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/voice-messages-in-sales/">
+  <span class="thumb"><img src="/covers/en-voice-messages-in-sales.svg" alt="Voice messages in sales: when they help and when they hurt" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Voice messages in sales: when they help and when they hurt</h3>
+  <p>When Telegram and WhatsApp voice messages help sales and when they hurt: length rules, a 40-second voice note structure, asking permission, transcripts and rules for reps.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/utm-naming-convention/">
+  <span class="thumb"><img src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>UTM naming convention: one dictionary for the whole team</h3>
+  <p>How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

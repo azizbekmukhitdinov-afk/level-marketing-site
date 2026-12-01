@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UTM naming convention: one dictionary for the whole team — Level Marketing</title>
+<meta name="description" content="How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.">
+<link rel="canonical" href="https://levelm.uz/en/blog/utm-naming-convention/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/utm-nomlash-standarti/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/standart-imenovaniya-utm/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/utm-naming-convention/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/utm-nomlash-standarti/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="UTM naming convention: one dictionary for the whole team — Level Marketing">
+<meta property="og:description" content="How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.">
+<meta property="og:url" content="https://levelm.uz/en/blog/utm-naming-convention/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "UTM naming convention: one dictionary for the whole team", "description": "How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.", "image": "https://levelm.uz/covers/en-utm-naming-convention.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/utm-naming-convention/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/utm-nomlash-standarti/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/standart-imenovaniya-utm/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/utm-naming-convention/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>UTM naming convention: one dictionary for the whole team</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-you-need-a-convention-where-it-breaks">Why you need a convention: where it breaks</a></li><li><a href="#the-6-core-rules-of-the-dictionary">The 6 core rules of the dictionary</a></li><li><a href="#source-and-medium-allowed-values">source and medium: allowed values</a></li><li><a href="#the-campaign-name-pattern">The campaign name pattern</a></li><li><a href="#dynamic-parameters-dont-type-values-by-hand">Dynamic parameters: don&#x27;t type values by hand</a></li><li><a href="#the-builder-sheet-links-are-never-typed-by-hand">The builder sheet: links are never typed by hand</a></li><li><a href="#illustrative-example-cleaning-old-messy-data">Illustrative example: cleaning old messy data</a></li><li><a href="#rollout-a-2-week-plan">Rollout: a 2-week plan</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Adding UTM tags is easy; adding them consistently is hard. One media buyer writes "Instagram", another "ig", the social media manager "insta" — and at the end of the month one channel is split across three rows of the report. This article shows how to build a single UTM dictionary for the whole team, a campaign name pattern, a builder sheet, and how to clean up the old mess.</p>
+<h2 id="why-you-need-a-convention-where-it-breaks">Why you need a convention: where it breaks</h2>
+<p>We covered what UTM tags are in the <a href="/en/blog/utm-tags/">main article on UTM tags</a>. The problem here is different: the tags exist, but you can't build a report on them. There are usually three causes:</p>
+<ul><li><strong>Case.</strong> The Google Analytics 4 help centre says parameter values are <a href="https://support.google.com/analytics/answer/10917952" target="_blank" rel="noopener">case sensitive</a>: <code>utm_source=google</code> and <code>utm_source=Google</code> are two different sources.</li><li><strong>Synonyms.</strong> "telegram", "tg", "t.me", "telegram_channel" — one source spelled four ways.</li><li><strong>Meaningless campaign names.</strong> "test2", "new", "campaign_final" — three months later nobody remembers what they were.</li></ul>
+<p>As a result, when you group CRM sales by source, half of them land in "other" or "unknown". You can't split a budget between channels with that report. <a href="/en/blog/end-to-end-analytics/">End-to-end analytics</a> breaks at exactly this link.</p>
+<h2 id="the-6-core-rules-of-the-dictionary">The 6 core rules of the dictionary</h2>
+<ol><li><strong>Lowercase Latin letters only.</strong> No capitals, no Cyrillic, no emoji.</li><li><strong>Underscore only between words</strong> (<code>_</code>). A space turns into <code>%20</code> in the link, and mixing hyphens with underscores breaks search and filters. Pick one character.</li><li><strong>A closed list for each parameter.</strong> source and medium come only from the dictionary; new values are added only by the dictionary owner.</li><li><strong>Campaign names follow a pattern</strong>, not free text.</li><li><strong>No personal data.</strong> Customer names, phone numbers or emails never go into UTM — the link is visible to anyone.</li><li><strong>The dictionary has one owner.</strong> Usually the head of marketing or an analyst. Without an owner the list "grows" within a month.</li></ol>
+<h2 id="source-and-medium-allowed-values">source and medium: allowed values</h2>
+<p>GA4 automatically sorts traffic into channels (Paid Social, Organic Social, Email and so on) based on source and medium. Under the <a href="https://support.google.com/analytics/answer/9756891" target="_blank" rel="noopener">default channel group rules</a>, for example, a paid channel needs a medium that matches <code>^(.<em>cp.</em>|ppc|retargeting|paid.*)$</code>, organic social accepts values such as <code>social</code>, and email accepts <code>email</code>. So build the dictionary around values GA4 understands.</p>
+<div class="table"><table><thead><tr><th>Channel</th><th>utm_source</th><th>utm_medium</th><th>Note</th></tr></thead><tbody><tr><td>Instagram/Facebook ads</td><td>instagram or facebook</td><td>paid_social</td><td>GA4 recognises "paid"</td></tr><tr><td>Instagram profile link</td><td>instagram</td><td>social</td><td>organic</td></tr><tr><td>Post in your own Telegram channel</td><td>telegram</td><td>social</td><td>organic</td></tr><tr><td>Paid post in someone else's Telegram channel</td><td>telegram</td><td>paid_social</td><td>channel name in utm_content</td></tr><tr><td>Telegram Ads</td><td>telegram_ads</td><td>cpc</td><td></td></tr><tr><td>Google Search</td><td>google</td><td>cpc</td><td>for manual links, even with auto-tagging</td></tr><tr><td>Yandex Direct</td><td>yandex</td><td>cpc</td><td></td></tr><tr><td>Email newsletter</td><td>email</td><td>email</td><td></td></tr><tr><td>SMS</td><td>sms</td><td>sms</td><td>may end up in Unassigned in GA4</td></tr><tr><td>Partner site or blogger</td><td>partner_name</td><td>referral</td><td></td></tr><tr><td>QR code (offline)</td><td>qr</td><td>offline</td><td>location in utm_content</td></tr></tbody></table></div>
+<p>A value that isn't on the list is an error and must be fixed. Channel grouping rules change over time, so compare the dictionary with the GA4 help page once a year.</p>
+<h2 id="the-campaign-name-pattern">The campaign name pattern</h2>
+<p>utm_campaign is the field that gets messiest. It needs a pattern built from parts, not free text:</p>
+<p><code>year-month_product_goal_audience_geo</code></p>
+<p>For example: <code>2026-12_sofa_lead_lookalike_tashkent</code>. Each part comes from its own list:</p>
+<div class="table"><table><thead><tr><th>Part</th><th>Allowed values (sample)</th></tr></thead><tbody><tr><td>year-month</td><td>2026-12 (launch month)</td></tr><tr><td>product</td><td>sofa, armchair, mattress, audit</td></tr><tr><td>goal</td><td>lead, sale, traffic, reach, message</td></tr><tr><td>audience</td><td>broad, interest, lookalike, retarget, base</td></tr><tr><td>geo</td><td>tashkent, regions, uz</td></tr></tbody></table></div>
+<p>utm_content identifies the creative: <code>video_review_v2</code>, <code>carousel_price_v1</code>. utm_term stays for the keyword in search ads.</p>
+<p>One important detail: the campaign name in the ad account and utm_campaign should be identical. Then you can join ad account data with the CRM on a single key.</p>
+<h2 id="dynamic-parameters-dont-type-values-by-hand">Dynamic parameters: don't type values by hand</h2>
+<p>In Meta ads you don't need to type values into the link — you can put dynamic variables into the URL parameters field. Meta's developer documentation <a href="https://developers.facebook.com/docs/instagram/ads-api/guides/url-tags-for-tracking" target="_blank" rel="noopener">describes variables</a> such as <code>{{campaign.name}}</code>, <code>{{adset.name}}</code> and <code>{{ad.name}}</code>; they store the name as it was when the ad was first published. So if the name follows the pattern, the UTM is clean automatically. If you rename the campaign later, the old name may stay in the link — set the right name before launch.</p>
+<p>In Google Ads, auto-tagging (gclid) lets GA4 identify the source on its own when the accounts are linked, but manual UTMs are still useful for saving the lead with its source in the CRM. Conversion setup is covered in <a href="/en/blog/google-ads-conversion-tracking/">Google Ads conversion tracking</a>.</p>
+<h2 id="the-builder-sheet-links-are-never-typed-by-hand">The builder sheet: links are never typed by hand</h2>
+<p>The most reliable approach is a UTM builder in Google Sheets. Columns:</p>
+<div class="table"><table><thead><tr><th>Column</th><th>How it's filled</th></tr></thead><tbody><tr><td>Page URL</td><td>manually</td></tr><tr><td>source</td><td>drop-down list (from the dictionary tab)</td></tr><tr><td>medium</td><td>drop-down list</td></tr><tr><td>year-month, product, goal, audience, geo</td><td>drop-down lists</td></tr><tr><td>utm_campaign</td><td>formula: joins the parts with <code>_</code></td></tr><tr><td>utm_content</td><td>manually, cleaned with LOWER and SUBSTITUTE</td></tr><tr><td>Final link</td><td>formula</td></tr><tr><td>Who, when</td><td>manually</td></tr></tbody></table></div>
+<p>The final link formula looks roughly like this: <code>=A2&amp;IF(ISNUMBER(SEARCH("?",A2)),"&amp;","?")&amp;"utm_source="&amp;B2&amp;"&amp;utm_medium="&amp;C2&amp;"&amp;utm_campaign="&amp;I2&amp;"&amp;utm_content="&amp;LOWER(SUBSTITUTE(J2," ","_"))</code>. Drop-down lists use the Sheets "Data validation" feature, which rejects values not on the list. More on these functions in <a href="/en/blog/google-sheets-for-marketers/">Google Sheets for marketers</a>.</p>
+<p>Add one sentence to the team rules: "A link that isn't in the sheet doesn't go into an ad." That way every link has a history.</p>
+<h2 id="illustrative-example-cleaning-old-messy-data">Illustrative example: cleaning old messy data</h2>
+<p>Illustrative example. A furniture store received 1,200 leads in its CRM over 3 months. The utm_source field has 23 different values: "Instagram", "instagram", "IG", "insta", "tg", "Telegram", "telegram_channel", empty and so on.</p>
+<p>The cleaning steps:</p>
+<ol><li>Export the leads with the source field from the CRM into Sheets.</li><li>Get the list of unique values (the UNIQUE function).</li><li>In the next column write the "correct" value for each one — this is the mapping table.</li><li>Use VLOOKUP or XLOOKUP to add the cleaned source to every lead.</li><li>Don't delete the original column — keep the new one next to it.</li></ol>
+<div class="table"><table><thead><tr><th>State</th><th>Leads</th><th>Share</th></tr></thead><tbody><tr><td>Before cleaning: unknown/empty</td><td>380</td><td>32%</td></tr><tr><td>After cleaning: unknown/empty</td><td>140</td><td>12%</td></tr><tr><td>Instagram (all spellings merged)</td><td>610</td><td>51%</td></tr><tr><td>Telegram</td><td>290</td><td>24%</td></tr><tr><td>Google</td><td>160</td><td>13%</td></tr></tbody></table></div>
+<p>The mapping table reduced 23 values to 6, and the "unknown" share fell from 32% to 12%. The remaining 12% are links with no UTM at all (for example, a profile link without tags). You can't recover them retroactively, but the loss stops from next month.</p>
+<p>Keep the mapping table: it will automatically fix new misspellings while the team gets used to the convention.</p>
+<h2 id="rollout-a-2-week-plan">Rollout: a 2-week plan</h2>
+<ul><li><strong>Days 1–2.</strong> Build the dictionary tab: source, medium, campaign name parts.</li><li><strong>Days 3–4.</strong> Build the builder sheet with drop-down lists.</li><li><strong>Day 5.</strong> A 20-minute walkthrough for the team: why and how.</li><li><strong>Days 6–10.</strong> Move links in all active ads to the new convention. Don't forget the Instagram bio, the Telegram channel description and QR codes.</li><li><strong>Days 11–14.</strong> Check incoming leads in the CRM: did the "unknown" share drop?</li></ul>
+<p>After that, 10 minutes a month: compare new unique values in the CRM with the dictionary. If ad account and CRM numbers differ, go through the <a href="/en/blog/ad-leads-vs-crm-mismatch/">7 causes in this article</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>UTMs on internal site links.</strong> If a visitor clicks a tagged link inside your own site, the source is overwritten and the original channel is lost.</li><li><strong>Channel name in utm_medium.</strong> <code>utm_medium=instagram</code> is wrong: medium describes the type of channel.</li><li><strong>Everything in utm_campaign.</strong> If creative, audience and placement are glued into one long string, you can't filter.</li><li><strong>Forgotten hidden form fields.</strong> The UTM is on the site, but the lead form doesn't pass it to the CRM — the convention is useless.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-the-dictionary-use-uzbek-or-russian-words">Can the dictionary use Uzbek or Russian words?</h3>
+<p>Yes, but in Latin letters only and without apostrophes. <code>divan</code> and <code>tashkent</code> are fine; Cyrillic and the marks in o‘ and g‘ get encoded in the link and break filters.</p>
+<h3 id="do-i-need-utms-for-google-if-auto-tagging-is-on">Do I need UTMs for Google if auto-tagging is on?</h3>
+<p>For GA4, gclid is enough. But to save the lead with its source in the CRM, the form needs to read UTMs, so many teams use both.</p>
+<h3 id="which-source-for-instagram-ads-instagram-or-facebook">Which source for Instagram ads: instagram or facebook?</h3>
+<p>One Meta campaign runs on both platforms. If you need to split them, you can put a dynamic platform variable into source; if you don't, choose a single value such as <code>meta</code> and stick to it.</p>
+<h3 id="can-i-rewrite-old-data-in-ga4">Can I rewrite old data in GA4?</h3>
+<p>Data already collected in GA4 can't be changed. Cleaning happens outside — in Sheets or a dashboard, through the mapping table.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A UTM convention is one dictionary tab, one builder sheet and one owner. With all three, at the end of the month you see each channel's leads and sales in a single row and allocate budget by the numbers. If half the sources in your reports are "unknown" today, Level Marketing's free audit will help you find the gaps between ads, links and the CRM.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/utm-tags/">UTM tags: how to know where every customer came from</a></li><li><a href="/en/blog/ad-leads-vs-crm-mismatch/">Ads Manager leads don't match your CRM: 7 causes and a check</a></li><li><a href="/en/blog/instagram-link-sticker-stories/">Instagram link sticker in Stories: placement, text, UTM, CTR</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/telegram-invite-links/">
+  <span class="thumb"><img src="/covers/en-telegram-invite-links.svg" alt="Telegram invite links: a separate link for every ad" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram invite links: a separate link for every ad</h3>
+  <p>Telegram invite links: a named link for every ad and partner, join requests, expiry and limits, and how to measure which source brought each subscriber.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-bot-analytics/">
+  <span class="thumb"><img src="/covers/en-telegram-bot-analytics.svg" alt="Telegram bot analytics: funnel, events and cohorts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram bot analytics: funnel, events and cohorts</h3>
+  <p>How to measure a Telegram bot funnel: starts, steps, leads, payments and blocks. An event log, a cohort table and rules for what to fix first.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/seasonality-index/">
+  <span class="thumb"><img src="/covers/en-seasonality-index.svg" alt="Seasonality index: how to calculate it and use it in planning" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 9 min read</span>
+  <h3>Seasonality index: how to calculate it and use it in planning</h3>
+  <p>How to calculate a monthly seasonality index from 2–3 years of sales or leads, use it for budget, stock and sales planning, and what to do with only one year of data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

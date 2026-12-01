@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Sheets marketolog uchun: bitta lidlar jadvali, 6 vosita — Level Marketing</title>
+<meta name="description" content="SUMIFS, pivot jadval, QUERY, IMPORTRANGE, ma’lumot tekshiruvi va shartli formatlash — hammasi bitta lidlar jadvali ustida, formulalar va oylik hisobot misoli bilan.">
+<link rel="canonical" href="https://levelm.uz/blog/google-sheets-marketolog-uchun/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-sheets-marketolog-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-sheets-dlya-marketologa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/google-sheets-for-marketers/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/google-sheets-marketolog-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Sheets marketolog uchun: bitta lidlar jadvali, 6 vosita — Level Marketing">
+<meta property="og:description" content="SUMIFS, pivot jadval, QUERY, IMPORTRANGE, ma’lumot tekshiruvi va shartli formatlash — hammasi bitta lidlar jadvali ustida, formulalar va oylik hisobot misoli bilan.">
+<meta property="og:url" content="https://levelm.uz/blog/google-sheets-marketolog-uchun/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Google Sheets marketolog uchun: bitta lidlar jadvali, 6 vosita", "description": "SUMIFS, pivot jadval, QUERY, IMPORTRANGE, ma’lumot tekshiruvi va shartli formatlash — hammasi bitta lidlar jadvali ustida, formulalar va oylik hisobot misoli bilan.", "image": "https://levelm.uz/covers/uz-google-sheets-marketolog-uchun.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/google-sheets-marketolog-uchun/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/google-sheets-marketolog-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/google-sheets-dlya-marketologa/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/google-sheets-for-marketers/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Google Sheets marketolog uchun: bitta lidlar jadvali, 6 vosita</h1>
+  <p class="meta">1 dekabr 2026 · 7 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-google-sheets-marketolog-uchun.svg" alt="Google Sheets marketolog uchun: bitta lidlar jadvali, 6 vosita" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#onta-varaq-emas-bitta-jadvaldan-boshlang">O‘nta varaq emas, bitta jadvaldan boshlang</a></li><li><a href="#1-vosita-malumot-tekshiruvi-tartibsizlikni-kiritishda-toxtat">1-vosita. Ma’lumot tekshiruvi: tartibsizlikni kiritishda to‘xtatish</a></li><li><a href="#2-vosita-countifs-va-sumifs-manbalar-boyicha-oylik-jadval">2-vosita. COUNTIFS va SUMIFS: manbalar bo‘yicha oylik jadval</a></li><li><a href="#3-vosita-pivot-jadval-savol-hali-nomalum-bolganda">3-vosita. Pivot jadval: savol hali noma’lum bo‘lganda</a></li><li><a href="#4-vosita-query-bitta-formula-bilan-jonli-filtrlangan-korinis">4-vosita. QUERY: bitta formula bilan jonli filtrlangan ko‘rinish</a></li><li><a href="#5-vosita-importrange-bitta-egalik-fayli-bir-nechta-ishchi-fa">5-vosita. IMPORTRANGE: bitta egalik fayli, bir nechta ishchi fayl</a></li><li><a href="#6-vosita-shartli-formatlash-muammolarni-korinadigan-qilish">6-vosita. Shartli formatlash: muammolarni ko‘rinadigan qilish</a></li><li><a href="#kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>O‘zbekistondagi kichik bizneslarning ko‘pchiligi lidlarni allaqachon jadvalda yuritadi, lekin bu jadval savollarga javob bermaydi. U shunchaki ismlar va telefon raqamlari ro‘yxati, har oy kimdir sotuvlarni qo‘lda sanab chiqadi. Buni tuzatish uchun ellikta funksiya kerak emas. To‘g‘ri tuzilgan bitta lidlar jadvali atrofidagi oltita vosita marketolog va biznes egasi ko‘rishi kerak bo‘lgan deyarli hamma narsani qamrab oladi.</p>
+<h2 id="onta-varaq-emas-bitta-jadvaldan-boshlang">O‘nta varaq emas, bitta jadvaldan boshlang</h2>
+<p>Quyidagi barcha formulalar bitta qoidaga tayanadi: bitta qator — bitta lid, va barcha lidlar bitta varaqda turadi. Har oy yoki har menejer uchun alohida varaq chiroyli ko‘rinadi, lekin oylar kesimidagi har qanday umumiy hisobotni qo‘l mehnatiga aylantiradi.</p>
+<p>«Lidlar» varag‘ining minimal tuzilmasi:</p>
+<div class="table"><table><thead><tr><th>Ustun</th><th>Maydon</th><th>Format</th><th>Nega kerak</th></tr></thead><tbody><tr><td>A</td><td>Sana</td><td>Matn emas, sana</td><td>Oy va hafta bo‘yicha guruhlash</td></tr><tr><td>B</td><td>Lid ID</td><td>Takrorlanmas raqam</td><td>Dublsiz sanash</td></tr><tr><td>C</td><td>Ism</td><td>Matn</td><td>Aloqa</td></tr><tr><td>D</td><td>Telefon</td><td>Matn, bitta formatda</td><td>Qayta murojaat qilganlarni topish</td></tr><tr><td>E</td><td>Manba</td><td>Ochiladigan ro‘yxat</td><td>Kanal bo‘yicha lid va sotuv</td></tr><tr><td>F</td><td>Kampaniya</td><td>Matn yoki UTM qiymati</td><td>Kanal ichida reklamalarni solishtirish</td></tr><tr><td>G</td><td>Menejer</td><td>Ochiladigan ro‘yxat</td><td>Yuklama va menejer konversiyasi</td></tr><tr><td>H</td><td>Status</td><td>Ochiladigan ro‘yxat</td><td>Voronka bosqichlari</td></tr><tr><td>I</td><td>Bitim summasi</td><td>Raqam, valyuta so‘zisiz</td><td>Tushum</td></tr><tr><td>J</td><td>Yopilish sanasi</td><td>Sana</td><td>Sotuv sikli va kogortalar</td></tr></tbody></table></div>
+<p>Jadvalni yaroqli saqlaydigan uchta odat: bitta sarlavha qatori, birlashtirilgan katakchalar yo‘q, ma’lumot ichida oraliq jamlar yo‘q. Jamlar alohida varaqda bo‘ladi. Statuslarni aniqlashda yordam kerak bo‘lsa, <a href="/blog/crm-lid-statuslari/">CRM’da lid statuslari</a> maqolasini ko‘ring.</p>
+<h2 id="1-vosita-malumot-tekshiruvi-tartibsizlikni-kiritishda-toxtat">1-vosita. Ma’lumot tekshiruvi: tartibsizlikni kiritishda to‘xtatish</h2>
+<p>Oylik hisobot noto‘g‘ri chiqishining eng ko‘p uchraydigan sababi buzilgan formula emas. Sababi — manba ustunida «Instagram», «instagram», «Insta», «IG» va «inst reklama» yonma-yon turgani. «Instagram» so‘zini sanaydigan formula qolgan to‘rttasini o‘tkazib yuboradi.</p>
+<p>Ma’lumot tekshiruvi (Data → Data validation) ustunni ochiladigan ro‘yxatga aylantiradi. Ruxsat etilgan qiymatlarni alohida «Ro‘yxatlar» varag‘ida saqlang, qoidani shu diapazonga bog‘lang va «Reject the input» variantini tanlang — shunda hech kim yangi yozilishni kirita olmaydi. Kamida Manba, Menejer va Status ustunlari uchun shunday qiling.</p>
+<p>Manba qiymatlari UTM belgilarida ishlatadigan nomlaringiz bilan bir xil bo‘lishi kerak — shunda sayt, reklama kabineti va jadval bir tilda gapiradi. Bu haqida batafsil: <a href="/blog/utm-belgilar/">UTM-belgilar: har bir mijoz qayerdan kelganini qanday bilish</a>.</p>
+<h2 id="2-vosita-countifs-va-sumifs-manbalar-boyicha-oylik-jadval">2-vosita. COUNTIFS va SUMIFS: manbalar bo‘yicha oylik jadval</h2>
+<p>«Hisobot» varag‘ini yarating. A ustuniga manbalarni (o‘sha «Ro‘yxatlar» varag‘idan), 1-qatorga har oyning birinchi kunini yozing (B1 = 01.11.2026, C1 = 01.12.2026 va hokazo). Keyin:</p>
+<ul><li>oy bo‘yicha manbadagi lidlar: <code>=COUNTIFS(Leads!$E:$E, $A2, Leads!$A:$A, "&gt;="&amp;B$1, Leads!$A:$A, "&lt;"&amp;EDATE(B$1,1))</code></li><li>sotuvlar: <code>Leads!$H:$H, "Sale"</code> shartini qo‘shing (statusingiz qanday nomlangan bo‘lsa, shuni yozing)</li><li>tushum: <code>=SUMIFS(Leads!$I:$I, Leads!$E:$E, $A2, Leads!$H:$H, "Sale", Leads!$J:$J, "&gt;="&amp;B$1, Leads!$J:$J, "&lt;"&amp;EDATE(B$1,1))</code></li></ul>
+<p>E’tibor bering: tushum yopilish sanasi bo‘yicha, lidlar esa lid sanasi bo‘yicha filtrlanadi. Ularni aralashtirib yuborish — hisobot «o‘tgan oydan ko‘proq sotuv» ko‘rsatishining klassik sababi, holbuki jamoa shunchaki eski lidlarni yopgan bo‘ladi.</p>
+<p>Alohida qatorlar blokiga har bir manba bo‘yicha reklama xarajatini qo‘shing — shunda CPL va CAC’ni to‘g‘ridan-to‘g‘ri hisobotda hisoblash mumkin.</p>
+<h3 id="ishlangan-misol-shartli-misol">Ishlangan misol (shartli misol)</h3>
+<div class="table"><table><thead><tr><th>Manba</th><th>Xarajat, so‘m</th><th>Lidlar</th><th>Sotuvlar</th><th>Tushum, so‘m</th><th>CPL</th><th>CAC</th><th>Bir lidga tushum</th></tr></thead><tbody><tr><td>Instagram reklama</td><td>18 900 000</td><td>420</td><td>38</td><td>136 800 000</td><td>45 000</td><td>497 368</td><td>325 714</td></tr><tr><td>Google qidiruv</td><td>9 600 000</td><td>120</td><td>19</td><td>85 500 000</td><td>80 000</td><td>505 263</td><td>712 500</td></tr><tr><td>Telegram kanal</td><td>4 000 000</td><td>50</td><td>3</td><td>9 000 000</td><td>80 000</td><td>1 333 333</td><td>180 000</td></tr></tbody></table></div>
+<p>Faqat CPL’ga qarasangiz, Instagram aniq g‘olib. Bir lidga tushumga qarasangiz, Google qidiruv har bir liddan ikki baravar ko‘p pul olib keladi, CAC esa deyarli bir xil. Telegram kanal ikkala ko‘rsatkichda ham yutqazadi. Manbalar bo‘yicha jadval aynan shunday xulosani yaqqol ko‘rsatadi, ismlar ro‘yxati esa uni yashiradi. Bu ko‘rsatkichlar formulalari: <a href="/blog/mijoz-jalb-qilish-narxi-cac/">Mijoz jalb qilish narxi (CAC): qanday hisoblash va qanday kamaytirish</a>.</p>
+<h2 id="3-vosita-pivot-jadval-savol-hali-nomalum-bolganda">3-vosita. Pivot jadval: savol hali noma’lum bo‘lganda</h2>
+<p>COUNTIFS qat’iy oylik hisobot uchun yaxshi. Biznes egasi yangi savol bersa — «Google lidlarini qaysi menejer yaxshiroq yopadi?» — pivot jadval bir daqiqada javob beradi.</p>
+<p>«Lidlar» varag‘ining A:J ustunlarini belgilang, Insert → Pivot table ni tanlang, keyin:</p>
+<ul><li>Rows: Manba; Columns: Menejer;</li><li>Values: Lid ID, COUNTA bo‘yicha jamlangan;</li><li>Filter: ikkinchi pivotda Status = Sotuv, so‘ng ikkalasini solishtiring.</li></ul>
+<p>Ikkita amaliy maslahat. A1:J500 kabi qat’iy diapazon emas, butun ustunlarni (A:J) oling — shunda yangi qatorlar avtomatik qo‘shiladi. Oy bo‘yicha guruhlash uchun pivot qatoridagi sanaga sichqonchaning o‘ng tugmasi bilan bosing va «yil-oy» kabi sana guruhini tanlang.</p>
+<h2 id="4-vosita-query-bitta-formula-bilan-jonli-filtrlangan-korinis">4-vosita. QUERY: bitta formula bilan jonli filtrlangan ko‘rinish</h2>
+<p>QUERY katakcha ichida kichik ma’lumotlar bazasi so‘rovini yozish imkonini beradi. Sintaksis <code>QUERY(data, query, [headers])</code> — <a href="https://support.google.com/docs/answer/3093343" target="_blank" rel="noopener">Google Docs yordamidagi QUERY sahifasida</a> tavsiflangan.</p>
+<p>Odatiy marketing xulosasi bitta formulaga sig‘adi:</p>
+<p><code>=QUERY(Leads!A:J, "select E, count(B), sum(I) where H = 'Sale' group by E order by sum(I) desc", 1)</code></p>
+<p>Bu manbalar, sotuvlar soni va tushumni qaytaradi, tushum bo‘yicha saralangan holda. Matn qiymatlari bitta qo‘shtirnoqqa olinadi, ustun harflari esa manba diapazoniga ishora qiladi.</p>
+<p>Bitta tuzoqni bilish kerak. Google yordamiga ko‘ra, ustunda aralash turdagi qiymatlar bo‘lsa, ko‘pchilik turi ustun turini belgilaydi, qolgan qiymatlar esa bo‘sh (null) deb hisoblanadi. Agar bir nechta bitim summasi 1200000 o‘rniga «1,2 mln» deb yozilgan bo‘lsa, QUERY ularni jimgina e’tiborsiz qoldiradi. I ustunidagi ma’lumot tekshiruvi (faqat raqamlar) bunga yo‘l qo‘ymaydi.</p>
+<h2 id="5-vosita-importrange-bitta-egalik-fayli-bir-nechta-ishchi-fa">5-vosita. IMPORTRANGE: bitta egalik fayli, bir nechta ishchi fayl</h2>
+<p>Amalda marketolog reklama xarajatini bitta faylda yuritadi, sotuv menejerlari boshqasida ishlaydi, biznes egasi esa bitta umumiy hisobot istaydi. IMPORTRANGE boshqa jadvaldan diapazonni tortib oladi: <code>=IMPORTRANGE("fayl URL", "Spend!A:D")</code>.</p>
+<p><a href="https://support.google.com/docs/answer/3093340" target="_blank" rel="noopener">IMPORTRANGE yordam sahifasiga</a> ko‘ra bilish kerak bo‘lgan narsalar:</p>
+<ul><li>birinchi marta qabul qiluvchi jadval varaqlarni ulashni so‘raydigan xato ko‘rsatadi, siz «Allow access» tugmasini bosasiz;</li><li>har bir so‘rovda qabul qilinadigan ma’lumot 10 MB bilan cheklangan, shuning uchun imkon qadar xom tarixni emas, xulosalarni import qiling;</li><li>hujjat ochiq turganda import yangilanishlarni har soatda tekshiradi.</li></ul>
+<p>Yaxshi usul — uni QUERY ichiga o‘rash: <code>=QUERY(IMPORTRANGE(url, "Spend!A:D"), "select Col1, sum(Col4) group by Col1", 1)</code>. Import qilingan diapazon ichida ustunlarga Col1, Col2 va hokazo deb murojaat qilinadi.</p>
+<h2 id="6-vosita-shartli-formatlash-muammolarni-korinadigan-qilish">6-vosita. Shartli formatlash: muammolarni ko‘rinadigan qilish</h2>
+<p>Hech kim qaramaydigan hisobot foyda bermaydi. Shartli formatlash (Format → Conditional formatting) harakat talab qiladigan katakchalarni bo‘yaydi. «Custom formula is» orqali qo‘yishga arziydigan uchta qoida:</p>
+<ul><li>bir kundan ortiq aloqasiz qolgan yangi lid: <code>=AND($H2="New", TODAY()-$A2&gt;1)</code> → qizil;</li><li>manbasi bo‘sh lid: <code>=AND($B2&lt;&gt;"", $E2="")</code> → sariq;</li><li>hisobotda CPL chegaradan yuqori, masalan 70 000 so‘mdan oshsa → to‘q sariq.</li></ul>
+<p>Birinchi qoidaning o‘zi ko‘pincha butun ishning xarajatini qoplaydi: qizil qator — sovib borayotgan lid. Tezlik nega muhimligi haqida: <a href="/blog/arizaga-javob-tezligi/">Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi</a>.</p>
+<h2 id="kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</h2>
+<div class="table"><table><thead><tr><th>Xato</th><th>Belgisi</th><th>Yechim</th></tr></thead><tbody><tr><td>Sanalar matn sifatida yozilgan</td><td>Oylar guruhlanmaydi, COUNTIFS 0 qaytaradi</td><td>A ustunini sana formatiga o‘tkazing, matnli sanalarni qayta kiriting</td></tr><tr><td>Manba erkin matnda</td><td>«Boshqa» har oy o‘sadi</td><td>«Reject the input» bilan ochiladigan ro‘yxat</td></tr><tr><td>Summalar so‘z bilan</td><td>Tushum haqiqatdan past</td><td>I ustunida faqat raqamlar</td></tr><tr><td>Har oyga alohida varaq</td><td>Yillik xulosa bir kun oladi</td><td>Bitta «Lidlar» varag‘i, sana bo‘yicha filtr</td></tr><tr><td>Formulalarni hamma tahrirlay oladi</td><td>Hisobot jimgina buziladi</td><td>«Hisobot» varag‘ini himoyalang</td></tr></tbody></table></div>
+<p>Formulalarni yordamchi bilan yozishni afzal ko‘rsangiz, <a href="/blog/ai-bilan-excel-jadvallar/">AI bilan Excel va Google Sheets: formula, tozalash, pivot</a> maqolasini ko‘ring, lekin har bir formulani qo‘lda sanash mumkin bo‘lgan bir necha qatorda tekshiring.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="jadval-yetarlimi-yoki-crm-kerakmi">Jadval yetarlimi yoki CRM kerakmi?</h3>
+<p>Oyiga bir necha yuz lid va ikki-uch menejergacha yaxshi tuzilgan jadval ishlaydi. Menejerlar vazifa va eslatmalarni yo‘qota boshlasa yoki qo‘ng‘iroq yozuvlari kerak bo‘lsa, keyingi qadam — CRM. Maydonlar o‘sha-o‘sha qoladi, shuning uchun jadval ustidagi mehnat behuda ketmaydi — <a href="/blog/crm-marketing-hisobotlari/">CRM’dagi marketing hisobotlari</a> maqolasini ko‘ring.</p>
+<h3 id="jadvalni-kim-tahrirlashi-mumkin">Jadvalni kim tahrirlashi mumkin?</h3>
+<p>Menejerlar faqat o‘z ishchi ustunlarini (status, summa, yopilish sanasi) tahrirlaydi. Marketolog «Ro‘yxatlar» varag‘i va xarajat ma’lumotlari uchun javob beradi. «Hisobot» varag‘i himoyalangan, formulalarni faqat bitta odam o‘zgartiradi.</p>
+<h3 id="hisobotni-qanchalik-tez-tez-yangilash-kerak">Hisobotni qanchalik tez-tez yangilash kerak?</h3>
+<p>Formulalar butun ustunlarga ishora qilsa, hisobot o‘zi yangilanadi. Inson qismi haftalik: har bir lidda manba va status borligini tekshirish va qizil qatorlarga qarash.</p>
+<h3 id="buni-biznes-egasiga-dashboard-sifatida-korsatsa-boladimi">Buni biznes egasiga dashboard sifatida ko‘rsatsa bo‘ladimi?</h3>
+<p>Ha. Grafiklar bilan xulosa varag‘ini yarating yoki jadvalni Looker Studio’ga ulang — <a href="/blog/looker-studio-hisobot/">Looker Studio’da hisobot</a> maqolasini ko‘ring.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Oltita vosita yetarli: toza kiritish uchun ma’lumot tekshiruvi, oylik jadval uchun COUNTIFS va SUMIFS, yangi savollar uchun pivot jadval, filtrlangan ko‘rinish uchun QUERY, fayllarni birlashtirish uchun IMPORTRANGE va harakat talab qiladigan joyni ko‘rish uchun shartli formatlash. Ularning hammasi faqat lidlar bitta tuzilgan jadvalda yashasa ishlaydi. Lidlaringiz va reklama xarajatingiz qanday hisobga olinayotganiga ikkinchi nazar kerak bo‘lsa, Level Marketing bepul audit taklif qiladi.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/marketing-dashboard/">Marketing dashboard: biznes egasi uchun bir sahifalik panel</a></li><li><a href="/blog/kogorta-tahlili/">Kogorta tahlili: Google Sheets’da mijozlar qaytishini o‘qish</a></li><li><a href="/blog/rfm-tahlil/">RFM tahlil: Google Sheets’da mijozlarni 1–5 ball bilan baholash</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/whatsapp-ga-reklama/">
+  <span class="thumb"><img src="/covers/uz-whatsapp-ga-reklama.svg" alt="WhatsApp’ga reklama: raqamni ulash, salomlashuv va sozlash" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>WhatsApp’ga reklama: raqamni ulash, salomlashuv va sozlash</h3>
+  <p>Click-to-WhatsApp reklama qanday sozlanadi: raqamni sahifaga ulash, salomlashuv va tayyor xabar, hisob-kitob misoli hamda WhatsApp qachon Direct’dan foydaliroq.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/tadbirkor-dashbordi/">
+  <span class="thumb"><img src="/covers/uz-tadbirkor-dashbordi.svg" alt="Tadbirkor dashbordi: butun biznes uchun 15 ko‘rsatkich" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Tadbirkor dashbordi: butun biznes uchun 15 ko‘rsatkich</h3>
+  <p>Butun biznes uchun bir sahifalik dashbord: moliya, sotuv, marketing, jamoa va mijozlar bo‘yicha 15 ko‘rsatkich, ularni qanchalik tez-tez yangilash va ma’lumot manbalari.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/sayt-uchun-ai-chatbot/">
+  <span class="thumb"><img src="/covers/uz-sayt-uchun-ai-chatbot.svg" alt="Saytga AI chatbot: qachon foyda beradi va qanday sozlash kerak" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sotuv va analitika</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Saytga AI chatbot: qachon foyda beradi va qanday sozlash kerak</h3>
+  <p>Biznes sayti uchun AI chatbot: qachon o‘zini oqlaydi, bilim bazasi, menejerga o‘tkazish, kontakt yig‘ish formasi, containment va lid ulushi metrikalari, xarajat hisobi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

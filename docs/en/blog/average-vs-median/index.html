@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Average vs median: why averages lie in marketing data — Level Marketing</title>
+<meta name="description" content="When the mean misleads in deal size, CPL and response time, when to use the median, percentiles or a weighted average, with worked examples in soums.">
+<link rel="canonical" href="https://levelm.uz/en/blog/average-vs-median/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ortacha-va-mediana/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/srednee-i-mediana/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/average-vs-median/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ortacha-va-mediana/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Average vs median: why averages lie in marketing data — Level Marketing">
+<meta property="og:description" content="When the mean misleads in deal size, CPL and response time, when to use the median, percentiles or a weighted average, with worked examples in soums.">
+<meta property="og:url" content="https://levelm.uz/en/blog/average-vs-median/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Average vs median: why averages lie in marketing data", "description": "When the mean misleads in deal size, CPL and response time, when to use the median, percentiles or a weighted average, with worked examples in soums.", "image": "https://levelm.uz/covers/en-average-vs-median.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/average-vs-median/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ortacha-va-mediana/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/srednee-i-mediana/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/average-vs-median/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Average vs median: why averages lie in marketing data</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-average-vs-median.svg" alt="Average vs median: why averages lie in marketing data" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-the-mean-breaks-on-marketing-data">Why the mean breaks on marketing data</a></li><li><a href="#worked-example-1-deal-size-with-one-big-order">Worked example 1: deal size with one big order</a></li><li><a href="#worked-example-2-averaging-cpls-is-not-the-blended-cpl">Worked example 2: averaging CPLs is not the blended CPL</a></li><li><a href="#worked-example-3-response-time-and-percentiles">Worked example 3: response time and percentiles</a></li><li><a href="#which-measure-to-use-a-decision-table">Which measure to use: a decision table</a></li><li><a href="#where-marketing-reports-usually-go-wrong">Where marketing reports usually go wrong</a></li><li><a href="#how-to-calculate-it-in-a-spreadsheet">How to calculate it in a spreadsheet</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>"Our average deal is 10 million soums" sounds like a fact, but it can describe almost none of your real deals. Marketing data is full of outliers: one wholesale order, one campaign that spent its budget on five leads, one lead that waited two days for a call. The arithmetic mean absorbs all of them and hands you a number that looks precise and points in the wrong direction. This article explains when the mean is fine, when to switch to the median, percentiles or a weighted average, and how to put all of this into a report an owner can act on.</p>
+<h2 id="why-the-mean-breaks-on-marketing-data">Why the mean breaks on marketing data</h2>
+<p>The mean is the sum divided by the count. It works well when values sit close together and are roughly symmetric, for example the price of a fixed menu item. Marketing numbers are rarely like that. Deal sizes, cost per lead, time to first contact and sales cycle length are all <strong>skewed</strong>: most values are small and a few are very large. A handful of large values pull the mean up, while the typical case stays where it was.</p>
+<p>The <strong>median</strong> is the middle value after you sort the list. Half of the values are below it and half above. One huge order moves the mean a lot and the median barely at all. That is the whole point: the median answers "what does a normal case look like", the mean answers "what is the total divided evenly".</p>
+<p>Both answers are useful, but for different decisions. The total matters for budgeting and revenue forecasts. The typical case matters for pricing, scripts, staffing and judging whether a channel works.</p>
+<h2 id="worked-example-1-deal-size-with-one-big-order">Worked example 1: deal size with one big order</h2>
+<p>Illustrative example. A furniture workshop closed 10 deals in a month (amounts in million soums):</p>
+<div class="table"><table><thead><tr><th>Deal</th><th>Amount</th></tr></thead><tbody><tr><td>1–2</td><td>3.0, 3.5</td></tr><tr><td>3–5</td><td>4.0, 4.0, 4.5</td></tr><tr><td>6–9</td><td>5.0, 5.0, 5.5, 6.0</td></tr><tr><td>10</td><td>60.0 (an office fit-out)</td></tr></tbody></table></div>
+<ul><li>Sum: 100.5 million, so the <strong>mean is 10.05 million</strong>.</li><li>Sorted, the 5th and 6th values are 4.5 and 5.0, so the <strong>median is 4.75 million</strong>.</li></ul>
+<p>Nine deals out of ten are below 6 million, yet the mean says 10. If the owner uses 10 million to calculate the acceptable cost per customer, marketing will overspend by about two times on every ordinary client. If the owner uses 4.75 million and ignores the office project, he misses that a B2B segment exists and may deserve its own campaign.</p>
+<p>The right move is to report both and split the outlier into its own line: "retail: median 4.75 million, 9 deals; corporate: 1 deal, 60 million". This connects directly to <a href="/en/blog/average-order-value-aov/">average order value</a>, where the same trap appears in shop receipts.</p>
+<h2 id="worked-example-2-averaging-cpls-is-not-the-blended-cpl">Worked example 2: averaging CPLs is not the blended CPL</h2>
+<p>A very common reporting error is to average ratios. Illustrative example, three campaigns in one month:</p>
+<div class="table"><table><thead><tr><th>Campaign</th><th>Spend, soums</th><th>Leads</th><th>CPL, soums</th></tr></thead><tbody><tr><td>A</td><td>2,000,000</td><td>100</td><td>20,000</td></tr><tr><td>B</td><td>500,000</td><td>5</td><td>100,000</td></tr><tr><td>C</td><td>1,000,000</td><td>40</td><td>25,000</td></tr><tr><td>Total</td><td>3,500,000</td><td>145</td><td>?</td></tr></tbody></table></div>
+<p>The simple average of the three CPLs is (20,000 + 100,000 + 25,000) / 3 = <strong>48,333 soums</strong>. The real cost of a lead for the business is total spend divided by total leads: 3,500,000 / 145 = <strong>24,138 soums</strong>. The first number is twice as high because the tiny campaign B gets the same weight as campaign A, which bought twenty times more leads.</p>
+<p>Rule: for any rate (CPL, CPC, conversion, CTR) the total is <strong>sum of numerators divided by sum of denominators</strong>, never an average of the rates. That is a weighted average, where the weight is the denominator. The same applies to conversion by manager or by branch. If you want to dig deeper into lead cost itself, see <a href="/en/blog/cost-per-lead-cpl-how-to-lower/">cost per lead (CPL)</a>.</p>
+<h2 id="worked-example-3-response-time-and-percentiles">Worked example 3: response time and percentiles</h2>
+<p>Illustrative example. A sales team answered 200 leads in a week. The mean time to first call is 41 minutes, the median is 9 minutes. Which one is true? Both, and neither is enough. The median says a typical lead is handled fast. The mean says something is dragging the total up. The <strong>90th percentile</strong> (p90) tells you what: 10% of leads waited more than 2 hours and 40 minutes, mostly those that came in after 19:00.</p>
+<p>Percentiles describe the tail, and the tail is often where money is lost. A lead that waits three hours has often already talked to someone else. For service standards, set the target on a percentile, not on the mean: for example "90% of leads get a reply within 30 minutes" (Level Marketing's own rule is to reply to leads within 30 minutes). A mean of 20 minutes can hide dozens of leads that never got a call.</p>
+<h2 id="which-measure-to-use-a-decision-table">Which measure to use: a decision table</h2>
+<div class="table"><table><thead><tr><th>Question you are answering</th><th>Use</th><th>Why</th></tr></thead><tbody><tr><td>How much revenue will 100 customers bring?</td><td>Mean</td><td>Totals scale with the mean</td></tr><tr><td>What does a typical deal or receipt look like?</td><td>Median</td><td>Not moved by rare giants</td></tr><tr><td>What is our CPL / conversion across campaigns?</td><td>Weighted average (sum ÷ sum)</td><td>Gives each campaign its real weight</td></tr><tr><td>Do we keep the service promise?</td><td>Percentiles (p75, p90)</td><td>Shows the slow tail</td></tr><tr><td>Did the typical result change after a test?</td><td>Median plus mean</td><td>Separates a shift from one outlier</td></tr><tr><td>Noisy daily data with rare spikes</td><td>Trimmed mean (drop top and bottom 5–10%)</td><td>Keeps most data, removes extremes</td></tr></tbody></table></div>
+<p>A simple warning sign: if the mean is more than about 1.3 times the median, the data is skewed enough that a single number is misleading. Show both, and look at the largest values one by one.</p>
+<h2 id="where-marketing-reports-usually-go-wrong">Where marketing reports usually go wrong</h2>
+<ul><li><strong>Daily averages of averages.</strong> A dashboard shows the "average CPL for the month" as the mean of 30 daily CPLs. Days with 2 leads count as much as days with 40. Recalculate from monthly totals.</li><li><strong>Mixing segments.</strong> Retail and wholesale, Tashkent and regions, new and repeat clients in one mean. Split first, then average inside each group.</li><li><strong>Reporting the mean of a short period.</strong> With 8 deals, one large deal changes everything. Show the list of deals instead of a statistic.</li><li><strong>Removing outliers silently.</strong> Excluding the 60 million order to make the chart "cleaner" hides real business. Move it to a separate line, do not delete it.</li><li><strong>Comparing a mean with a median.</strong> Last month's mean against this month's median looks like a drop that never happened. Fix the measure in the report template.</li><li><strong>No count next to the number.</strong> "Median deal 4.75 million" needs "n = 9" beside it. Without the count, nobody knows how much to trust it.</li></ul>
+<p>A good <a href="/en/blog/what-an-ad-report-should-include/">advertising report</a> shows totals, the right type of average and the count in the same row.</p>
+<h2 id="how-to-calculate-it-in-a-spreadsheet">How to calculate it in a spreadsheet</h2>
+<p>In Google Sheets or Excel you do not need anything special:</p>
+<ul><li>Mean: <code>=AVERAGE(range)</code></li><li>Median: <code>=MEDIAN(range)</code></li><li>Percentile: <code>=PERCENTILE(range, 0.9)</code> for p90</li><li>Weighted CPL: <code>=SUM(spend)/SUM(leads)</code></li><li>Trimmed mean: <code>=TRIMMEAN(range, 0.1)</code> drops 10% of values in total, half from each end</li></ul>
+<p>Put the median and the count next to every average on your <a href="/en/blog/marketing-dashboard/">marketing dashboard</a>, and add a small histogram for deal size once a quarter. A histogram shows at a glance whether you have one market or two.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="should-i-stop-using-the-average-altogether">Should I stop using the average altogether?</h3>
+<p>No. The mean is the correct measure for totals: revenue forecast, budget, stock. The problem is using it to describe a "typical" customer or campaign. Keep both and label which question each one answers.</p>
+<h3 id="how-many-data-points-do-i-need-for-a-median-to-be-meaningful">How many data points do I need for a median to be meaningful?</h3>
+<p>There is no magic number, but with fewer than 10–15 values any statistic is fragile. Show the raw list, and wait for more data before making a pricing or budget decision on the median alone.</p>
+<h3 id="is-it-fine-to-remove-outliers-before-analysis">Is it fine to remove outliers before analysis?</h3>
+<p>Remove only errors: test leads, duplicates, wrong currency, a deal entered with an extra zero. Real but rare events, like a large corporate order, stay in the data as a separate segment. Deleting them makes reports look stable and hides opportunities.</p>
+<h3 id="what-about-comparing-two-campaigns-mean-or-median">What about comparing two campaigns: mean or median?</h3>
+<p>For rates, compare weighted totals and check whether the difference is bigger than random noise; our guide to <a href="/en/blog/statistical-significance/">statistical significance</a> explains how. For values per deal, compare medians and look at the spread, not only the centre.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>The average is not wrong, it is just often used for the wrong question. Use the mean for totals, the median for the typical case, weighted averages for rates and percentiles for service standards, and always show the count. If your reports still mix these up, Level Marketing can review them during a free audit and show which numbers your decisions should rest on.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/average-order-value-aov/">Average order value (AOV): formula, median and how to raise it</a></li><li><a href="/en/blog/statistical-significance/">Statistical significance in marketing tests, in plain words</a></li><li><a href="/en/blog/correlation-vs-causation/">Correlation vs causation: 5 traps in marketing decisions</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/utm-naming-convention/">
+  <span class="thumb"><img src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>UTM naming convention: one dictionary for the whole team</h3>
+  <p>How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-invite-links/">
+  <span class="thumb"><img src="/covers/en-telegram-invite-links.svg" alt="Telegram invite links: a separate link for every ad" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram invite links: a separate link for every ad</h3>
+  <p>Telegram invite links: a named link for every ad and partner, join requests, expiry and limits, and how to measure which source brought each subscriber.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-bot-analytics/">
+  <span class="thumb"><img src="/covers/en-telegram-bot-analytics.svg" alt="Telegram bot analytics: funnel, events and cohorts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram bot analytics: funnel, events and cohorts</h3>
+  <p>How to measure a Telegram bot funnel: starts, steps, leads, payments and blocks. An event log, a cohort table and rules for what to fix first.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

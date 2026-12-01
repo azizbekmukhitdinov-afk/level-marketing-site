@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead forecasting: budget, CPL trend and seasonality ranges — Level Marketing</title>
+<meta name="description" content="How to forecast next month&#x27;s leads from budget, CPL trend and seasonality: low, base and high scenarios, and how to check the forecast against actuals during the month.">
+<link rel="canonical" href="https://levelm.uz/en/blog/lead-forecasting/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/lidlar-prognozi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prognoz-lidov/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/lead-forecasting/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/lidlar-prognozi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lead forecasting: budget, CPL trend and seasonality ranges — Level Marketing">
+<meta property="og:description" content="How to forecast next month&#x27;s leads from budget, CPL trend and seasonality: low, base and high scenarios, and how to check the forecast against actuals during the month.">
+<meta property="og:url" content="https://levelm.uz/en/blog/lead-forecasting/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Lead forecasting: budget, CPL trend and seasonality ranges", "description": "How to forecast next month's leads from budget, CPL trend and seasonality: low, base and high scenarios, and how to check the forecast against actuals during the month.", "image": "https://levelm.uz/covers/en-lead-forecasting.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/lead-forecasting/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/lidlar-prognozi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/prognoz-lidov/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/lead-forecasting/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>Lead forecasting: budget, CPL trend and seasonality ranges</h1>
+  <p class="meta">December 1, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-lead-forecasting.svg" alt="Lead forecasting: budget, CPL trend and seasonality ranges" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#the-core-forecasting-formula">The core forecasting formula</a></li><li><a href="#count-leads-the-same-way">Count leads the same way</a></li><li><a href="#removing-the-season-what-a-cpl-increase-really-means">Removing the season: what a CPL &quot;increase&quot; really means</a></li><li><a href="#the-budget-effect-more-money-more-expensive-leads">The budget effect: more money, more expensive leads</a></li><li><a href="#worked-example-a-forecast-for-january">Worked example: a forecast for January</a></li><li><a href="#three-scenarios-not-one-number">Three scenarios, not one number</a></li><li><a href="#checking-against-actuals-during-the-month">Checking against actuals during the month</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>"How many leads will we get next month?" The answer drives the sales team's schedule, the cash plan and the ad budget. Most businesses answer with a simple sum: last month's CPL and the new budget. That approach ignores the season, the way leads get more expensive as the budget grows, and the forecast's own error. In this article we build a lead forecast from five components, express it as three scenarios rather than one number, and show how to check it against actuals as the month goes on.</p>
+<h2 id="the-core-forecasting-formula">The core forecasting formula</h2>
+<p>The number of leads from ads is the product of two numbers:</p>
+<p><strong>Leads = budget × leads per 1 million soums</strong></p>
+<p>Leads per 1 million soums is simply CPL turned upside down (1,000,000 / CPL). It is easier to work with in a forecast because the effects of season and budget can be added as multipliers. Five factors drive it:</p>
+<div class="table"><table><thead><tr><th>Component</th><th>Question</th><th>Data source</th></tr></thead><tbody><tr><td>Base efficiency</td><td>How many leads does 1 million soums bring, ignoring the season?</td><td>Last 3 months, adjusted for seasonality</td></tr><tr><td>Trend</td><td>Is efficiency rising or falling month to month?</td><td>Direction of the adjusted series</td></tr><tr><td>Seasonality</td><td>How different is the forecast month from a typical month?</td><td>Monthly index from past years</td></tr><tr><td>Budget effect</td><td>How does efficiency change when the budget changes?</td><td>Past budget steps</td></tr><tr><td>One-off factors</td><td>Holidays, price changes, a new website, a promotion</td><td>Marketing calendar and plan</td></tr></tbody></table></div>
+<p>Leads that come without ads (referrals, organic search, people messaging your profile directly) are forecast separately and added at the end. Mixing them into the ad formula overstates the effect of the budget.</p>
+<h2 id="count-leads-the-same-way">Count leads the same way</h2>
+<p>A forecast depends on which leads you count. Leads in the ad account, leads in the CRM and unique contacts without duplicates are three different numbers. The forecast and the actuals must come from the same source, ideally the CRM, because those are the leads that reach the sales team. If the numbers do not match, first <a href="/en/blog/ad-leads-vs-crm-mismatch/">reconcile the ad account and the CRM</a>, then forecast.</p>
+<h2 id="removing-the-season-what-a-cpl-increase-really-means">Removing the season: what a CPL "increase" really means</h2>
+<p>If CPL has risen in recent months, the first question is: trend or season? To separate them, divide each month's efficiency by that month's seasonality index. The index is the month's efficiency divided by the yearly average, calculated from 2–3 past years of data; the method is laid out step by step in the article on the <a href="/en/blog/seasonality-index/">seasonality index</a>.</p>
+<p>Illustrative example. A training centre spent 9 million soums a month from September to November:</p>
+<div class="table"><table><thead><tr><th>Month</th><th>Leads (CRM)</th><th>CPL, soums</th><th>Leads per 1 mln</th><th>Season index</th><th>Adjusted efficiency</th></tr></thead><tbody><tr><td>September</td><td>297</td><td>30,303</td><td>33.0</td><td>1.10</td><td>30.0</td></tr><tr><td>October</td><td>279</td><td>32,258</td><td>31.0</td><td>1.03</td><td>30.1</td></tr><tr><td>November</td><td>270</td><td>33,333</td><td>30.0</td><td>1.00</td><td>30.0</td></tr></tbody></table></div>
+<p>In the raw numbers, CPL rose 10% over three months, and the obvious conclusion is "the ads are burning out". The adjusted series is flat: about 30 leads per 1 million. The decline was seasonal and ad quality did not change. There was no need to rush new creatives or cut the channel.</p>
+<p>The trend comes from the adjusted series. If it is falling by, say, 3% a month, carry that forward to the forecast month. Do not extrapolate far from three points: a trend is reliable a month or two ahead, not half a year.</p>
+<h2 id="the-budget-effect-more-money-more-expensive-leads">The budget effect: more money, more expensive leads</h2>
+<p>When the budget goes up, efficiency usually goes down as the platform moves into broader, colder audiences. How much varies by business, and only your own data can tell you: what happened to efficiency when you raised the budget by 20–30% before? The measurement method is in the article on <a href="/en/blog/marginal-cac/">marginal CAC</a>. Without such data, make the base scenario more cautious in a month with a sharp budget increase, then refine the adjustment from next month's actuals.</p>
+<h2 id="worked-example-a-forecast-for-january">Worked example: a forecast for January</h2>
+<p>Illustrative example, continuing with the training centre. The owner wants to raise the January budget from 9 to 12 million soums.</p>
+<ul><li><strong>1. Base efficiency:</strong> the adjusted series is ~30.0 leads per 1 million, with a flat trend.</li><li><strong>2. Season:</strong> past years put the January index at 1.20, as interest rises with the start of a new study term. 30.0 × 1.20 = 36.0 leads per 1 million.</li><li><strong>3. Budget effect:</strong> previously, a budget increase of about 30% cut efficiency by ~10%. 36.0 × 0.9 = 32.4 leads per 1 million.</li><li><strong>4. Ad leads:</strong> 12 million × 32.4 = <strong>389 leads</strong>, expected CPL ≈ 30,850 soums.</li><li><strong>5. Organic leads:</strong> about 40 a month on average, added separately. Total ≈ 429.</li></ul>
+<p>For comparison, the "simple" method: November CPL was 33,333 soums, so 12 million / 33,333 = 360 leads. The gap is 29 leads, which is several extra working days of load for the sales team. The simple method ignored both the January season and the budget effect; by chance they partly cancel out, but you cannot know that in advance.</p>
+<h2 id="three-scenarios-not-one-number">Three scenarios, not one number</h2>
+<p>Every forecast is wrong. The question is by how much, and your own history answers it: keep a log of the gap between forecast and actuals.</p>
+<p>Illustrative example, a 6-month log:</p>
+<div class="table"><table><thead><tr><th>Month</th><th>Base forecast</th><th>Actual</th><th>Error</th></tr></thead><tbody><tr><td>June</td><td>250</td><td>205</td><td>−18%</td></tr><tr><td>July</td><td>220</td><td>231</td><td>+5%</td></tr><tr><td>August</td><td>300</td><td>273</td><td>−9%</td></tr><tr><td>September</td><td>265</td><td>297</td><td>+12%</td></tr><tr><td>October</td><td>290</td><td>279</td><td>−4%</td></tr><tr><td>November</td><td>303</td><td>270</td><td>−11%</td></tr></tbody></table></div>
+<p>Errors range from −18% to +12%, averaging −4%. Two conclusions follow:</p>
+<ul><li><strong>Range:</strong> setting aside the single most extreme month, we take −15% as the lower bound and +10% as the upper bound.</li><li><strong>Bias:</strong> an average error of −4% means the forecast is slightly optimistic. If it repeats for another 2–3 months, lower the base forecast by 4% as a rule.</li></ul>
+<p>January scenarios (ad leads, budget 12 million soums):</p>
+<div class="table"><table><thead><tr><th>Scenario</th><th>Leads</th><th>CPL, soums</th><th>Sales (20% conversion)</th></tr></thead><tbody><tr><td>Low</td><td>331</td><td>36,250</td><td>66</td></tr><tr><td>Base</td><td>389</td><td>30,850</td><td>78</td></tr><tr><td>High</td><td>428</td><td>28,040</td><td>86</td></tr></tbody></table></div>
+<p>Tie a decision to each scenario: in the low case, can the sales team cope without extra staff; in the high case, can it still answer leads within 30 minutes? Level Marketing answers its own leads to the same 30-minute standard, which is exactly why a forecast matters for staffing.</p>
+<h2 id="checking-against-actuals-during-the-month">Checking against actuals during the month</h2>
+<p>A forecast is useful during the month, not just at the end. Build a daily plan line: spread each scenario's total across the days of the month (give holidays and weekends a smaller share if they are weaker) and compare the cumulative actuals with those lines.</p>
+<p>Illustrative example. On 10 January:</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Low</th><th>Base</th><th>High</th><th>Actual</th></tr></thead><tbody><tr><td>Cumulative leads after 10 days</td><td>107</td><td>125</td><td>138</td><td>104</td></tr></tbody></table></div>
+<p>Actuals are below even the low scenario line. That is a signal, but not yet a reason to panic. The order of checks:</p>
+<ul><li><strong>1.</strong> Are all leads reaching the CRM (form connection, duplicate filter)?</li><li><strong>2.</strong> Is spend on pace, or is budget going unspent?</li><li><strong>3.</strong> Has CPL risen, or have leads fallen together with spend?</li><li><strong>4.</strong> Is there a new factor: the website went down, the price changed, creative frequency climbed?</li></ul>
+<p>If the cause is found, fix it and leave the forecast as it is. If not, plan for the low scenario until the month ends. Turning such bounds into automatic alerts is covered in the article on <a href="/en/blog/metric-alerts-thresholds/">metric alerts</a>.</p>
+<p>At month-end, log the actuals, calculate the error, and use <a href="/en/blog/plan-vs-actual-analysis/">plan vs actual analysis</a> to break the gap into components: did the budget differ from plan, did CPL, or did the season behave differently than expected? That way the model learns from its own error every month.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Forecasting ad-account leads but comparing them with CRM leads.</strong> Part of the gap is not forecast error but a difference in sources.</li><li><strong>Basing the forecast on one month's CPL.</strong> A single month can be random; use at least three, adjusted for the season.</li><li><strong>Twice the budget, twice the leads.</strong> Because of diminishing returns, this almost never happens.</li><li><strong>Crediting organic leads to ads.</strong> Later, when ads pause, leads fall less than expected and the wrong conclusion gets drawn.</li><li><strong>A forecast without a range.</strong> A single number creates false precision and turns every deviation into a "problem".</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-if-i-have-no-seasonality-data">What if I have no seasonality data?</h3>
+<p>With only one year of data, pull the index towards 1 (for example, average your index with 1). With no data at all, set the seasonal component to 1 but widen the range.</p>
+<h3 id="how-far-ahead-can-i-forecast">How far ahead can I forecast?</h3>
+<p>For leads, one month ahead is reasonably reliable. A quarter is possible, but the range widens and it needs updating monthly. Annual numbers call for a <a href="/en/blog/sales-forecast/">sales forecast</a> and a budget plan.</p>
+<h3 id="how-do-i-forecast-a-new-channel">How do I forecast a new channel?</h3>
+<p>You don't. A new channel is a test: it gets a budget, but its leads stay out of the main forecast. After two months of data it joins the model.</p>
+<h3 id="what-forecast-error-is-normal">What forecast error is normal?</h3>
+<p>There is no universal norm; it depends on volume. At 30 leads a month, ±25% is ordinary; at 500 leads the error is smaller. What matters is not the size of the error but that it shrinks over time and does not keep leaning one way.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A lead forecast is built from five parts: base efficiency adjusted for the season, trend, seasonality index, budget effect and one-off factors. Present it as three scenarios, compare it with a daily line during the month and log the error at the end, and within three months your forecast will be noticeably more accurate. If you want help building such a model from your ad and CRM data, book a free audit with Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/sales-forecast/">Sales forecasting: pipeline, run-rate and seasonality</a></li><li><a href="/en/blog/media-plan/">Media plan: what it is and how to build one, with a template</a></li><li><a href="/en/blog/cost-per-lead-cpl-how-to-lower/">Cost per lead (CPL): what it is and how to lower it</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/utm-naming-convention/">
+  <span class="thumb"><img src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>UTM naming convention: one dictionary for the whole team</h3>
+  <p>How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-invite-links/">
+  <span class="thumb"><img src="/covers/en-telegram-invite-links.svg" alt="Telegram invite links: a separate link for every ad" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram invite links: a separate link for every ad</h3>
+  <p>Telegram invite links: a named link for every ad and partner, join requests, expiry and limits, and how to measure which source brought each subscriber.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-crm-integration/">
+  <span class="thumb"><img src="/covers/en-telegram-crm-integration.svg" alt="Telegram CRM integration: what to send, how, and how fast" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Telegram CRM integration: what to send, how, and how fast</h3>
+  <p>What should flow from Telegram into your CRM: bot leads, chats and source. Webhook or ready integration, merging duplicates and a manager response-time standard.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

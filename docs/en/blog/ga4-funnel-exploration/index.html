@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GA4 funnel exploration: steps, breakdowns and drop-off pages — Level Marketing</title>
+<meta name="description" content="How to build a GA4 funnel exploration: defining steps, open vs closed funnels, breakdowns by device and source, and finding the page where users drop off.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ga4-funnel-exploration/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ga4-voronka-hisoboti/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/voronka-v-ga4/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ga4-funnel-exploration/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ga4-voronka-hisoboti/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GA4 funnel exploration: steps, breakdowns and drop-off pages — Level Marketing">
+<meta property="og:description" content="How to build a GA4 funnel exploration: defining steps, open vs closed funnels, breakdowns by device and source, and finding the page where users drop off.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ga4-funnel-exploration/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "GA4 funnel exploration: steps, breakdowns and drop-off pages", "description": "How to build a GA4 funnel exploration: defining steps, open vs closed funnels, breakdowns by device and source, and finding the page where users drop off.", "image": "https://levelm.uz/covers/en-ga4-funnel-exploration.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ga4-funnel-exploration/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ga4-voronka-hisoboti/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/voronka-v-ga4/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ga4-funnel-exploration/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>GA4 funnel exploration: steps, breakdowns and drop-off pages</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-ga4-funnel-exploration.svg" alt="GA4 funnel exploration: steps, breakdowns and drop-off pages" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#where-the-funnel-lives-and-what-it-is-for">Where the funnel lives and what it is for</a></li><li><a href="#defining-the-steps">Defining the steps</a></li><li><a href="#open-vs-closed-funnel">Open vs closed funnel</a></li><li><a href="#directly-vs-indirectly-and-time-limits">&quot;Directly&quot; vs &quot;indirectly&quot;, and time limits</a></li><li><a href="#breakdowns-by-device-and-source">Breakdowns by device and source</a></li><li><a href="#finding-the-drop-off-page">Finding the drop-off page</a></li><li><a href="#worked-example-illustrative-example">Worked example (illustrative example)</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Ad traffic is reaching your website but enquiries are few, so people are dropping off somewhere. The funnel exploration in GA4 shows exactly where: at which step, on which device and from which source the most people leave. This article walks through building a funnel from scratch, choosing the right settings and turning the result into a decision.</p>
+<h2 id="where-the-funnel-lives-and-what-it-is-for">Where the funnel lives and what it is for</h2>
+<p>GA4 has two kinds of reports: standard reports (Reports) and explorations (Explore). The funnel exploration sits in Explore and shows how users move through a sequence of steps you define. Standard reports answer "how many people visited", the funnel answers "where did they stop".</p>
+<p>Check two things before you start:</p>
+<ul><li><strong>Are events being collected?</strong> The funnel is built only from events that reach GA4. Basic setup is covered in the <a href="/en/blog/google-analytics-4-basics/">Google Analytics 4 basics</a> guide.</li><li><strong>Data retention.</strong> According to Google's help center, a standard GA4 property can keep event data for 2 or 14 months, and this setting affects explorations, not standard reports (<a href="https://support.google.com/analytics/answer/7667196" target="_blank" rel="noopener">source</a>). If it is set to 2 months, you cannot compare your funnel with last year's season. Check it in Admin and switch to 14 months.</li></ul>
+<h2 id="defining-the-steps">Defining the steps</h2>
+<p>According to Google, a funnel can have up to 10 steps, and a step condition is set with an event or a dimension value, not with metrics (<a href="https://support.google.com/analytics/answer/9327974" target="_blank" rel="noopener">source</a>). In practice 3–5 steps read best.</p>
+<p>Sample funnel for a services website:</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Condition</th><th>Note</th></tr></thead><tbody><tr><td>1. View service page</td><td>page_view, page path contains /services/</td><td>ads send traffic here</td></tr><tr><td>2. Start form</td><td>form_start</td><td>collected by enhanced measurement</td></tr><tr><td>3. Lead</td><td>generate_lead or "thank you" page view</td><td>only on successful submission</td></tr></tbody></table></div>
+<p>For an online store the classic chain is view_item → add_to_cart → begin_checkout → purchase. More in the article on <a href="/en/blog/ecommerce-analytics/">ecommerce analytics</a>.</p>
+<p>Enhanced measurement collects form_start and form_submit events for form interactions (<a href="https://support.google.com/analytics/answer/9216061" target="_blank" rel="noopener">source</a>). But form_submit can fire even when the form comes back with an error, so a more reliable final step is a generate_lead event sent after the server responds, or the "thank you" page. Why intermediate steps help is covered in <a href="/en/blog/micro-conversions/">micro-conversions</a>.</p>
+<h2 id="open-vs-closed-funnel">Open vs closed funnel</h2>
+<p>This is the setting people mix up most.</p>
+<div class="table"><table><thead><tr><th></th><th>Closed funnel</th><th>Open funnel</th></tr></thead><tbody><tr><td>Entry</td><td>only at step 1</td><td>at any step</td></tr><tr><td>What it shows</td><td>people who followed the path from the start</td><td>how many people reached each step</td></tr><tr><td>When to use</td><td>checking the path from ad landing page to lead</td><td>when people reach the form from other pages too</td></tr></tbody></table></div>
+<p>As Google describes it, in a closed funnel users can enter only at the first step, in an open funnel at any step (<a href="https://support.google.com/analytics/answer/9327974" target="_blank" rel="noopener">source</a>). To judge an ad landing page you need a closed funnel. Otherwise people who reached the form from the home page get counted, and you cannot tell how well the landing page itself works.</p>
+<h2 id="directly-vs-indirectly-and-time-limits">"Directly" vs "indirectly", and time limits</h2>
+<p>For each step you choose how the next one follows:</p>
+<ul><li><strong>Indirectly followed by</strong>: other actions can happen between steps. This is right in most cases.</li><li><strong>Directly followed by</strong>: the next step must come immediately. It is a very strict condition; a single scroll event in between breaks the chain.</li><li><strong>Within</strong>: how soon after the previous step the next one must happen. For example, a lead within 30 minutes of starting the form.</li></ul>
+<p>One more important rule: per Google's help, only the first sequence of steps a user completes within the date range is counted. So one person will not show up as leaving two leads; the funnel counts users, not sessions.</p>
+<h2 id="breakdowns-by-device-and-source">Breakdowns by device and source</h2>
+<p>The real power of the funnel is the breakdown. An overall funnel says "60% abandon the form"; a breakdown shows who abandons it.</p>
+<p>The most useful breakdowns:</p>
+<ul><li><strong>Device category</strong>: mobile vs desktop. Most local ad traffic is mobile, so the mobile funnel is the main one.</li><li><strong>Session source / medium</strong>: Instagram, Google, Telegram. UTM tags must be set correctly here, otherwise traffic lands in "direct" or unclear sources. How to tag links is in the article on <a href="/en/blog/utm-tags/">UTM tags</a>.</li><li><strong>Landing page</strong>: which entry page leads to enquiries better.</li></ul>
+<p>Per Google's help, in a breakdown a user is attributed only to the first value that applies to them. So someone who visited first on a phone and then on a laptop is counted once. You can also compare up to 4 segments, for example "ad traffic" vs "organic".</p>
+<h2 id="finding-the-drop-off-page">Finding the drop-off page</h2>
+<p>Once you see where the loss is large, look for the cause. Three tools help:</p>
+<ul><li><strong>Next action.</strong> You pick a dimension (such as page title) and GA4 shows the 5 most common actions after each step. If people go to the "Prices" page after starting the form, the price question was not answered before the form. Google warns that "(no next action)" does not always mean a drop-off.</li><li><strong>Show elapsed time.</strong> The average time between steps. Three minutes on a form points to too many fields or a confusing phone format.</li><li><strong>Trended funnel.</strong> The steps as a line chart over time. This is where you see conversion fall on the day the site was updated.</li></ul>
+<p>Once you have a likely cause, confirm it on the page: fill in the form on a phone yourself, check <a href="/en/blog/website-speed/">website speed</a>, look for error messages.</p>
+<h2 id="worked-example-illustrative-example">Worked example (illustrative example)</h2>
+<p>A renovation services website, one month, closed funnel, broken down by device:</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Mobile</th><th>Desktop</th></tr></thead><tbody><tr><td>1. Service page</td><td>4,000</td><td>1,000</td></tr><tr><td>2. Form start</td><td>600 (15%)</td><td>200 (20%)</td></tr><tr><td>3. Lead</td><td>180 (30%)</td><td>120 (60%)</td></tr><tr><td>Overall conversion</td><td>4.5%</td><td>12%</td></tr></tbody></table></div>
+<p>At first glance it is easy to say "mobile traffic is poor quality". But the gap at step 1→2 is small (15% vs 20%); the big gap is at 2→3: on mobile only 30% of people who start the form finish it, on desktop 60%. Elapsed time is 3 minutes on mobile and 1 minute on desktop. The problem is not the traffic but the mobile form.</p>
+<p>The check: on a phone the form has 7 fields and the phone mask makes people type +998 twice. Fields were cut to 3 and the mask fixed. If mobile form completion reaches 45%, that is 600 × 45% = 270 leads, or 90 more leads a month on the same budget. That is faster and cheaper than reworking the ads.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Retention set to 2 months.</strong> Old data disappears from explorations.</li><li><strong>A step that is too broad.</strong> If step one is "any page_view", the funnel tells you nothing.</li><li><strong>Treating form_submit as a lead.</strong> Use an event fired after server confirmation.</li><li><strong>No UTM tags.</strong> The source breakdown will be empty or confusing.</li><li><strong>Conclusions from small numbers.</strong> On a step with 20 people a 10% difference may be chance. Extend the period.</li><li><strong>Not reconciling GA4 with the CRM.</strong> The funnel shows on-site behaviour, not sales. Compare lead counts with your CRM regularly.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-there-no-funnel-in-standard-reports">Is there no funnel in standard reports?</h3>
+<p>Standard reports give overall numbers. A funnel with your own steps, open or closed mode, breakdowns and next action is built with funnel exploration in Explore.</p>
+<h3 id="how-many-steps-should-a-funnel-have">How many steps should a funnel have?</h3>
+<p>GA4 allows up to 10, but 3–5 are enough. Every step should serve a specific decision: if removing a step would not change the decision, it is not needed.</p>
+<h3 id="is-the-funnel-linked-to-google-ads-conversions">Is the funnel linked to Google Ads conversions?</h3>
+<p>Not directly. The funnel shows the path through the site; Google Ads conversions are for optimising ads. But using the same event (for example generate_lead) in both makes reconciliation easier; see <a href="/en/blog/google-ads-conversion-tracking/">Google Ads conversion tracking</a>.</p>
+<h3 id="what-if-the-ga4-interface-changes">What if the GA4 interface changes?</h3>
+<p>Google updates menus and names from time to time. Setting names here follow the current help page; before you start, check the latest description in the official help center.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>The GA4 funnel exploration is one of the fastest ways to get more enquiries without raising the budget. Define 3–5 clear steps, use a closed funnel for ad landing pages, break it down by device and source, find the cause with next action and elapsed time, and confirm it on the page. If you want to know where your website is losing ad traffic, sign up for Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/customer-journey-friction/">Customer journey friction: where buyers drop off and why</a></li><li><a href="/en/blog/what-is-a-sales-funnel/">What a sales funnel is, in plain words</a></li><li><a href="/en/blog/what-is-conversion-rate/">What is conversion rate? How to calculate and improve it</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/utm-naming-convention/">
+  <span class="thumb"><img src="/covers/en-utm-naming-convention.svg" alt="UTM naming convention: one dictionary for the whole team" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>UTM naming convention: one dictionary for the whole team</h3>
+  <p>How to build a UTM dictionary: lowercase rules, allowed values for source and medium, a campaign name pattern, a builder sheet and cleaning up old messy data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-bot-analytics/">
+  <span class="thumb"><img src="/covers/en-telegram-bot-analytics.svg" alt="Telegram bot analytics: funnel, events and cohorts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram bot analytics: funnel, events and cohorts</h3>
+  <p>How to measure a Telegram bot funnel: starts, steps, leads, payments and blocks. An event log, a cohort table and rules for what to fix first.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/measurement-plan/">
+  <span class="thumb"><img src="/covers/en-measurement-plan.svg" alt="Measurement plan: one page before you launch ads" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 7 min read</span>
+  <h3>Measurement plan: one page before you launch ads</h3>
+  <p>Goals, KPIs, events, where data lives and who checks it. A one-page template for a website, Telegram and lead forms, plus a pre-launch test checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
