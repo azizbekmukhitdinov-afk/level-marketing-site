@@ -135,4 +135,4 @@ rubric: target
 
 - [Реклама с переходом в Direct: окно 7 дней и план ответов](/ru/blog/reklama-v-direct-okno-7-dney/)
 - [Лид-форма или сообщения в Direct: что приносит больше продаж](/ru/blog/lid-forma-ili-soobshcheniya/)
-- [Окно атрибуции в Meta: как читать результаты в отчёте](/ru/blog/okno-atributsii-meta/)
+- [A/B-тест приветствия в рекламе на сообщения: 6 шагов](/ru/blog/ab-test-privetstviya-v-reklame/)

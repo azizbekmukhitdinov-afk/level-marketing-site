@@ -135,4 +135,4 @@ Xabarlar kampaniyasini baholash kabinetdagi suhbat narxi bilan tugamaydi — u y
 
 - [Direct’ga yo‘naltiruvchi reklama: 7 kunlik oyna va javob rejasi](/blog/directga-reklama-7-kunlik-oyna/)
 - [Instant forma yoki Direct'ga xabar: qaysi biri ko‘proq sotuv olib keladi](/blog/instant-forma-yoki-xabarlar/)
-- [Atributsiya oynasi Meta’da: hisobotdagi natijani qanday o‘qish](/blog/meta-atributsiya-oynasi/)
+- [Xabarlar reklamasida salomlashuvni A/B test qilish: 6 qadam](/blog/salomlashuv-ab-testi/)

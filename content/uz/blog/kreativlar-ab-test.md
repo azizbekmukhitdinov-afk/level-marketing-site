@@ -120,6 +120,6 @@ A/B test reklamani taxmindan raqamlarga o‘tkazadi. Har hafta kamida bitta test
 
 ## Shu mavzuda yana
 
-- [Advantage+ creative: Meta AI reklamangizni o‘zgartirsa](/blog/advantage-creative-ai-ozgartirishlari/)
+- [Xabarlar reklamasida salomlashuvni A/B test qilish: 6 qadam](/blog/salomlashuv-ab-testi/)
 - [Learning limited nima: Meta reklamasi nega beqaror ishlaydi](/blog/learning-limited-meta/)
 - [Kreativ charchashi: reklama qachon «yonadi» va qanday almashtirish](/blog/kreativ-charchashi/)

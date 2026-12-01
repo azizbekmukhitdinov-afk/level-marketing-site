@@ -135,4 +135,4 @@ Evaluating a messaging campaign doesn't end with the cost per conversation in Ad
 
 - [Click-to-Direct ads: the 7-day window and a follow-up plan](/en/blog/click-to-direct-ads-7-day-window/)
 - [Lead form or Direct messages: which brings more sales](/en/blog/lead-form-or-messages/)
-- [Meta attribution window: how to read results in your report](/en/blog/meta-attribution-window/)
+- [A/B testing the greeting in messaging ads: 6 steps](/en/blog/greeting-ab-test-messaging-ads/)

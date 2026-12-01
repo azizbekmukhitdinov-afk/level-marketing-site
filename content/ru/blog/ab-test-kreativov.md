@@ -120,6 +120,6 @@ A/B-тесты переводят рекламу из догадок в цифр
 
 ## Ещё по теме
 
-- [Advantage+ creative: когда ИИ Meta меняет вашу рекламу](/ru/blog/advantage-creative-ii-menyaet-reklamu/)
+- [A/B-тест приветствия в рекламе на сообщения: 6 шагов](/ru/blog/ab-test-privetstviya-v-reklame/)
 - [«Ограниченное обучение» в Meta: почему реклама нестабильна](/ru/blog/ogranichennoe-obuchenie-meta/)
 - [Выгорание креативов: когда реклама «выгорает» и как её менять](/ru/blog/vygoranie-kreativov/)
