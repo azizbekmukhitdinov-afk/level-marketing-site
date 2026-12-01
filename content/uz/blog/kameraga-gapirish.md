@@ -146,4 +146,4 @@ Kameraga gapirish — o‘rganiladigan ko‘nikma: ob’ektivga qarash, matnni t
 
 - [Biznes egasi kamerada: asoschi kontenti kompaniyaga foydasi](/blog/asoschi-kamerada/)
 - [Ekspert intervyu video: ishonch qozonadigan format](/blog/ekspert-intervyu-video/)
-- [Reels formatlari: biznes uchun 25 ta format ro‘yxati](/blog/reels-formatlari-royxati/)
+- [Karaoke-subtitr: qachon ushlab turadi, qachon charchatadi](/blog/karaoke-subtitr/)

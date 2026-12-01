@@ -165,4 +165,4 @@ Instagram, CapCut и другие приложения делают субтит
 
 - [Звук в рекламном видео: диктор, живая речь или музыка](/ru/blog/zvuk-v-reklamnom-video/)
 - [Дикторский текст: сколько слов в ролик на 15 и 30 секунд](/ru/blog/diktorskiy-tekst-khronometrazh/)
-- [Размеры видео для рекламы: где нужен 9:16, 4:5, 1:1 и 16:9](/ru/blog/razmery-video-dlya-reklamy/)
+- [Субтитры-караоке: когда удерживают, а когда утомляют](/ru/blog/subtitry-karaoke/)

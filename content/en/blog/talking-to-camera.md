@@ -146,4 +146,4 @@ Talking to camera is a learnable skill: look into the lens, size your script to 
 
 - [Founder on camera: how the owner's content works for the company](/en/blog/founder-on-camera/)
 - [Expert interview videos: a format that builds trust](/en/blog/expert-interview-videos/)
-- [Reels formats: a list of 25 formats for business](/en/blog/reels-formats-list/)
+- [Karaoke captions: when they hold viewers and when they tire](/en/blog/karaoke-captions/)

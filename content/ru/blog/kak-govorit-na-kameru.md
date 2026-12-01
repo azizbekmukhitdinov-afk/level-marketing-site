@@ -146,4 +146,4 @@ rubric: video
 
 - [Основатель в кадре: как контент владельца работает на компанию](/ru/blog/osnovatel-v-kadre/)
 - [Экспертное интервью: формат видео, который вызывает доверие](/ru/blog/ekspertnoe-intervyu-video/)
-- [Форматы Reels: список из 25 форматов для бизнеса](/ru/blog/formaty-reels-spisok/)
+- [Субтитры-караоке: когда удерживают, а когда утомляют](/ru/blog/subtitry-karaoke/)

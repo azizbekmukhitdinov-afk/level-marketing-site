@@ -165,4 +165,4 @@ Yaxshi subtitrni tomoshabin sezmaydi — u shunchaki gapni tushunadi. Buning uch
 
 - [Reklama videosida ovoz: diktor, jonli nutq yoki musiqa](/blog/reklama-videosida-ovoz/)
 - [Diktor matni: 15 va 30 soniyaga nechta so‘z sig‘adi](/blog/diktor-matni-xronometraj/)
-- [Reklama videosi o‘lchamlari: 9:16, 4:5, 1:1 va 16:9 qayerda kerak](/blog/reklama-videosi-olchamlari/)
+- [Karaoke-subtitr: qachon ushlab turadi, qachon charchatadi](/blog/karaoke-subtitr/)

@@ -165,4 +165,4 @@ Good subtitles go unnoticed — the viewer simply understands what is said. That
 
 - [Sound in video ads: voice-over, live speech or music](/en/blog/sound-in-video-ads/)
 - [Voiceover script: how many words fit in 15 and 30 seconds](/en/blog/voiceover-script-word-count/)
-- [Ad video sizes: where to use 9:16, 4:5, 1:1 and 16:9](/en/blog/ad-video-sizes/)
+- [Karaoke captions: when they hold viewers and when they tire](/en/blog/karaoke-captions/)
