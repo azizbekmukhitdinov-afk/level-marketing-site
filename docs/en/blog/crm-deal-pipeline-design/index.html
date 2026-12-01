@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM deal pipeline design: stages for 3 business models — Level Marketing</title>
+<meta name="description" content="How to design CRM deal stages for a short B2C sale, a sale through a consultation or visit, and a long B2B deal: exit criteria, time limits and a stage conversion table.">
+<link rel="canonical" href="https://levelm.uz/en/blog/crm-deal-pipeline-design/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/bitimlar-voronkasi-dizayni/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/dizajn-voronki-sdelok-v-crm/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/crm-deal-pipeline-design/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/bitimlar-voronkasi-dizayni/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CRM deal pipeline design: stages for 3 business models — Level Marketing">
+<meta property="og:description" content="How to design CRM deal stages for a short B2C sale, a sale through a consultation or visit, and a long B2B deal: exit criteria, time limits and a stage conversion table.">
+<meta property="og:url" content="https://levelm.uz/en/blog/crm-deal-pipeline-design/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CRM deal pipeline design: stages for 3 business models", "description": "How to design CRM deal stages for a short B2C sale, a sale through a consultation or visit, and a long B2B deal: exit criteria, time limits and a stage conversion table.", "image": "https://levelm.uz/covers/en-crm-deal-pipeline-design.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/crm-deal-pipeline-design/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/bitimlar-voronkasi-dizayni/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/dizajn-voronki-sdelok-v-crm/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/crm-deal-pipeline-design/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/sotuv/">Sales and analytics</a></p>
+  <h1>CRM deal pipeline design: stages for 3 business models</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-crm-deal-pipeline-design.svg" alt="CRM deal pipeline design: stages for 3 business models" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-a-stage-is-and-what-it-isnt">What a stage is, and what it isn&#x27;t</a></li><li><a href="#exit-criteria-the-door-of-each-stage">Exit criteria: the &quot;door&quot; of each stage</a></li><li><a href="#model-1-short-b2c-sale">Model 1: short B2C sale</a></li><li><a href="#model-2-sale-through-a-consultation-or-visit">Model 2: sale through a consultation or visit</a></li><li><a href="#model-3-long-b2b-sale">Model 3: long B2B sale</a></li><li><a href="#when-you-need-several-pipelines">When you need several pipelines</a></li><li><a href="#stage-conversion-table">Stage conversion table</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#rolling-out-a-new-pipeline-in-a-week">Rolling out a new pipeline in a week</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>When setting up a CRM, many teams write their deal stages in ten minutes, off the top of their heads: "Negotiation", "Proposal", "Thinking", "Closed". A few months later the stages show nothing: deals sit in "Negotiation" for months, no forecast is possible, and nobody knows where customers drop off. This article covers how to design stages for three business models, how to write an exit criterion for each stage, and when you need more than one pipeline.</p>
+<h2 id="what-a-stage-is-and-what-it-isnt">What a stage is, and what it isn't</h2>
+<p>We explained the general idea in plain words in <a href="/en/blog/what-is-a-sales-funnel/">what a sales funnel is</a>. Here the focus is on deal stages inside the CRM. There is one core rule:</p>
+<p><strong>A stage is the customer's state or a verifiable action they took, not the rep's activity.</strong></p>
+<ul><li>Bad: "Call", "Prepare proposal", "In progress". These are tasks; they say nothing about the deal.</li><li>Good: "Meeting held", "Proposal sent and received", "Deposit paid". Each one is a verifiable fact.</li></ul>
+<p>The deal pipeline starts with a qualified lead. Lead statuses (new, no answer, junk) are kept separately; see <a href="/en/blog/crm-lead-statuses/">CRM lead statuses</a>. Mixing them into one pipeline is the most common mistake: junk leads distort every conversion rate.</p>
+<h2 id="exit-criteria-the-door-of-each-stage">Exit criteria: the "door" of each stage</h2>
+<p>For each stage, write one question: "What must be true for the deal to move on?" That is the exit criterion. It must be:</p>
+<ul><li><strong>Verifiable:</strong> confirmed in the CRM by a document, a recording or a date.</li><li><strong>Customer-driven:</strong> the customer's answer or action, not the rep's promise.</li><li><strong>Unambiguous:</strong> two reps would put the same deal in the same stage.</li></ul>
+<p>Also give each stage a <strong>maximum time in stage</strong>. When it runs out, the CRM flags the deal red and the head of sales sees it at the daily meeting. That stops dead deals from clogging the pipeline and inflating the forecast.</p>
+<p>Five to seven stages are usually enough. With more, reps start skipping them; with fewer, you can't see where the problem is.</p>
+<h2 id="model-1-short-b2c-sale">Model 1: short B2C sale</h2>
+<p>Online store, delivery, a product sold through Instagram. The decision takes hours or days, and one person decides.</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>Exit criterion</th><th>Max time</th></tr></thead><tbody><tr><td>Qualified</td><td>Product, size or model identified</td><td>1 day</td></tr><tr><td>Order confirmed</td><td>Customer confirmed address, date and amount</td><td>1 day</td></tr><tr><td>Paid</td><td>Payment or prepayment received</td><td>1 day</td></tr><tr><td>Delivered</td><td>Courier handed over, customer accepted</td><td>3 days</td></tr><tr><td>Completed</td><td>Return period passed, feedback requested</td><td>14 days</td></tr></tbody></table></div>
+<p>In this model the biggest loss is between "Qualified" and "Order confirmed": the customer hears the price and goes silent. Response speed and <a href="/en/blog/replying-to-how-much/">replying to "How much?"</a> matter most here.</p>
+<h2 id="model-2-sale-through-a-consultation-or-visit">Model 2: sale through a consultation or visit</h2>
+<p>Clinic, training centre, beauty salon, a developer's showroom, furniture store. The sale happens at the meeting, so the visit is the heart of the pipeline.</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>Exit criterion</th><th>Max time</th></tr></thead><tbody><tr><td>Qualified</td><td>Need and timing identified</td><td>1 day</td></tr><tr><td>Booked</td><td>Date and time agreed, entry in the CRM calendar</td><td>7 days</td></tr><tr><td>Visit confirmed</td><td>The day before, customer said "I'll come"</td><td>1 day</td></tr><tr><td>Showed up</td><td>Arrival marked</td><td>0 days</td></tr><tr><td>Contract or receipt</td><td>Bought or signed a contract</td><td>3 days</td></tr><tr><td>Paid</td><td>Full payment or first instalment received</td><td>7 days</td></tr></tbody></table></div>
+<p>Many teams skip "Visit confirmed", yet it is exactly what reduces no-shows. More on turning consultations into sales in <a href="/en/blog/consultation-to-sale-conversion/">from consultation to sale</a>.</p>
+<h2 id="model-3-long-b2b-sale">Model 3: long B2B sale</h2>
+<p>Equipment, services for companies, wholesale supply. The cycle runs weeks or months and several people decide. We covered the differences in <a href="/en/blog/b2b-vs-b2c/">B2B vs B2C</a>.</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>Exit criterion</th><th>Max time</th></tr></thead><tbody><tr><td>Qualified</td><td>Company profile fits, need confirmed</td><td>3 days</td></tr><tr><td>Discovery meeting held</td><td>Problem, budget range and decision process recorded</td><td>14 days</td></tr><tr><td>Solution agreed</td><td>Customer confirmed the option and scope</td><td>14 days</td></tr><tr><td>Proposal sent</td><td>Proposal sent, review date agreed</td><td>10 days</td></tr><tr><td>Reviewed with decision-maker</td><td>Decision-maker saw the proposal, questions known</td><td>21 days</td></tr><tr><td>Contract signed</td><td>Signed contract in the CRM</td><td>14 days</td></tr><tr><td>First payment</td><td>Money received</td><td>14 days</td></tr></tbody></table></div>
+<p>In B2B the quality of the discovery meeting decides almost everything. How to run it through questions is covered in <a href="/en/blog/spin-selling/">SPIN selling</a>.</p>
+<h2 id="when-you-need-several-pipelines">When you need several pipelines</h2>
+<p>One pipeline is not enough when:</p>
+<ul><li><strong>The stages differ.</strong> A clinic sells both consultations and cosmetics online: two different processes.</li><li><strong>A different team works the deals.</strong> New customers versus repeat sales or contract renewals.</li><li><strong>Partners and dealers.</strong> Selling to them looks nothing like selling to a retail customer.</li></ul>
+<p>You <strong>don't</strong> need several pipelines if the only difference is the source (Instagram, Telegram, website) or the rep. Use filters and fields for that. Otherwise every report has to be stitched together by hand.</p>
+<h2 id="stage-conversion-table">Stage conversion table</h2>
+<p>Once the pipeline is live, fill in a table like this every month. It is the fastest way to find the bottleneck.</p>
+<div class="table"><table><thead><tr><th>Transition</th><th>Conversion</th><th>Average time</th><th>What drives it</th></tr></thead><tbody><tr><td>Qualified → Booked</td><td>60%</td><td>1.5 days</td><td>Response speed, script</td></tr><tr><td>Booked → Visit confirmed</td><td>85%</td><td>—</td><td>Reminder system</td></tr><tr><td>Confirmed → Showed up</td><td>80%</td><td>—</td><td>Location, timing, reminder</td></tr><tr><td>Showed up → Contract</td><td>50%</td><td>0–3 days</td><td>Consultant skill, price</td></tr><tr><td>Contract → Paid</td><td>95%</td><td>2 days</td><td>Ease of payment</td></tr></tbody></table></div>
+<p>The figures are an illustrative example. Collect your own over 2–3 months and split them by rep: if one person converts "Showed up → Contract" at 30% and another at 60%, the problem is training, not the pipeline.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Illustrative example. A dental clinic gets 300 qualified leads a month; the average first bill is 1.5 million soums.</p>
+<ul><li>Qualified → Booked: 60% → 180 bookings</li><li>Booked → Showed up (with confirmation): 70% → 126 visits</li><li>Showed up → Started treatment: 50% → 63 patients</li><li>Revenue: 63 × 1.5m = 94.5 million soums</li></ul>
+<p>Compare two ways to improve:</p>
+<div class="table"><table><thead><tr><th>Option</th><th>What changes</th><th>Patients</th><th>Revenue</th></tr></thead><tbody><tr><td>Today</td><td>—</td><td>63</td><td>94.5m</td></tr><tr><td>Ads +20%</td><td>360 leads, everything else equal</td><td>≈ 76</td><td>≈ 113m</td></tr><tr><td>Show-up 70% → 80%</td><td>Day-before confirmation and reminder</td><td>72</td><td>108m</td></tr></tbody></table></div>
+<p>More ads cost money; a better show-up rate only needs the "Visit confirmed" stage and discipline. Do both and you get 360 × 0.6 × 0.8 × 0.5 ≈ 86 patients. That is exactly the kind of decision pipeline stages are meant to reveal. The same figures are the basis for your monthly <a href="/en/blog/sales-plan/">sales plan</a>.</p>
+<h2 id="rolling-out-a-new-pipeline-in-a-week">Rolling out a new pipeline in a week</h2>
+<p>A good design on paper achieves nothing if reps keep working the old way. A rollout order that works:</p>
+<ul><li><strong>Day 1.</strong> The head of sales writes the stages and exit criteria into one table and shows it to the two most experienced reps. Their questions almost always expose a vague stage.</li><li><strong>Day 2.</strong> Required fields are set up in the CRM for each stage: meeting date, amount, proposal file, signed contract. Without the field filled in, the deal doesn't move forward.</li><li><strong>Day 3.</strong> All open deals are moved to the new stages. Deals that fit no criterion are closed with a reason.</li><li><strong>Days 4–5.</strong> Short training: using three real deals, the team decides together which stage each one is in.</li><li><strong>After a month.</strong> The first conversion table and a review at the daily meeting: where deals stay longer than the time limit, and why.</li></ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>A "Thinking" stage.</strong> It is a state, not a stage. If the customer is thinking, the deal stays in the previous stage with a task for a specific date.</li><li><strong>Allowing stage skipping.</strong> A deal jumps from "Qualified" straight to "Paid" and the intermediate conversion rates break. Prevent it with required fields.</li><li><strong>Deleting lost deals.</strong> Close them with a reason and keep them, or you'll never know at which stage you lose.</li><li><strong>A separate pipeline per rep.</strong> Comparison becomes impossible.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-often-can-we-change-the-stages">How often can we change the stages?</h3>
+<p>Rarely, no more than once a quarter. Every change breaks comparison with past periods. When you do change them, write down in advance how old deals map to the new stages.</p>
+<h3 id="does-a-deposit-need-its-own-stage">Does a deposit need its own stage?</h3>
+<p>Yes, if customers still drop off after prepaying (common in furniture or renovation). If payment is one-off, "Paid" is enough.</p>
+<h3 id="at-which-stage-should-the-deal-amount-be-entered">At which stage should the deal amount be entered?</h3>
+<p>An estimate at qualification, the exact amount at the proposal or contract stage. You can't forecast from deals without amounts.</p>
+<h3 id="does-a-small-team-need-this">Does a small team need this?</h3>
+<p>Yes, even with two reps. The pipeline can be simple (4–5 stages), but the exit criteria still need to be written down.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A good deal pipeline is built from the customer's verifiable actions: every stage has an exit criterion and a time limit, lead statuses live separately, and you have as many pipelines as you have processes, not sources. Then the conversion table tells you where to add money and where to fix the process. If you'd like to find the bottleneck in your ads and sales pipeline together, book Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/crm-lead-statuses/">CRM lead statuses: definitions, entry and exit rules</a></li><li><a href="/en/blog/sales-follow-up-cadence/">Sales follow-up cadence: a day-by-day touch plan for leads</a></li><li><a href="/en/blog/daily-sales-meeting/">Daily sales meeting: a 15-minute agenda that works</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/telegram-crm-integration/">
+  <span class="thumb"><img src="/covers/en-telegram-crm-integration.svg" alt="Telegram CRM integration: what to send, how, and how fast" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Telegram CRM integration: what to send, how, and how fast</h3>
+  <p>What should flow from Telegram into your CRM: bot leads, chats and source. Webhook or ready integration, merging duplicates and a manager response-time standard.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/sales-training-plan/">
+  <span class="thumb"><img src="/covers/en-sales-training-plan.svg" alt="Sales training plan: a 90-day program and certification levels" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Sales training plan: a 90-day program and certification levels</h3>
+  <p>Ongoing training for sales reps after onboarding: a weekly rhythm, product knowledge tests, call reviews, certification levels and a 90-day plan table with an example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/sales-tools-stack/">
+  <span class="thumb"><img src="/covers/en-sales-tools-stack.svg" alt="Sales tools stack: what to add at each team size" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 8 min read</span>
+  <h3>Sales tools stack: what to add at each team size</h3>
+  <p>The tools a sales team needs: CRM, telephony, messengers, call analytics, documents and e-signature, calendar. What to add at which team size, with an illustrative budget.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
