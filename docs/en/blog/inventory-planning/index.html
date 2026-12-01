@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inventory planning: reorder point, safety stock and lead time — Level Marketing</title>
+<meta name="description" content="Inventory planning for a small business: reorder point, safety stock, supplier lead time from China and Turkey, seasonality and a simple weekly spreadsheet.">
+<link rel="canonical" href="https://levelm.uz/en/blog/inventory-planning/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tovar-zaxirasini-rejalashtirish/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/planirovanie-tovarnyh-zapasov/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/inventory-planning/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/tovar-zaxirasini-rejalashtirish/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Inventory planning: reorder point, safety stock and lead time — Level Marketing">
+<meta property="og:description" content="Inventory planning for a small business: reorder point, safety stock, supplier lead time from China and Turkey, seasonality and a simple weekly spreadsheet.">
+<meta property="og:url" content="https://levelm.uz/en/blog/inventory-planning/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Inventory planning: reorder point, safety stock and lead time", "description": "Inventory planning for a small business: reorder point, safety stock, supplier lead time from China and Turkey, seasonality and a simple weekly spreadsheet.", "image": "https://levelm.uz/covers/en-inventory-planning.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/inventory-planning/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/tovar-zaxirasini-rejalashtirish/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/planirovanie-tovarnyh-zapasov/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/inventory-planning/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Inventory planning: reorder point, safety stock and lead time</h1>
+  <p class="meta">December 1, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-inventory-planning.svg" alt="Inventory planning: reorder point, safety stock and lead time" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#stockout-or-overstock-which-costs-more">Stockout or overstock: which costs more</a></li><li><a href="#the-key-terms">The key terms</a></li><li><a href="#lead-time-from-china-and-turkey-what-it-includes">Lead time from China and Turkey: what it includes</a></li><li><a href="#formulas-safety-stock-and-reorder-point">Formulas: safety stock and reorder point</a></li><li><a href="#a-worked-example">A worked example</a></li><li><a href="#how-to-account-for-seasonality">How to account for seasonality</a></li><li><a href="#the-weekly-spreadsheet-10-columns">The weekly spreadsheet: 10 columns</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Retail has two classic pains: a product sells out and the customer goes to a competitor, or a product sits in the warehouse and freezes your cash. Both usually have the same cause — stock is planned by gut feeling. In this article we calculate the reorder point, safety stock and lead time with simple formulas, then build a spreadsheet you can update in 15 minutes a week.</p>
+<h2 id="stockout-or-overstock-which-costs-more">Stockout or overstock: which costs more</h2>
+<p>Many owners only see one of the two risks. Some buy a big batch "so it doesn't run out", others buy a small one "so the money isn't frozen". In fact both mistakes have a price, and you can calculate it.</p>
+<div class="table"><table><thead><tr><th>Mistake</th><th>Direct loss</th><th>Hidden loss</th></tr></thead><tbody><tr><td>Stockout</td><td>Margin on units you couldn't sell</td><td>Ads run for nothing, the marketplace listing drops in search, the customer doesn't come back</td></tr><tr><td>Overstock</td><td>Frozen cash, storage costs</td><td>Clearance discounts, items going out of date, no money for new products</td></tr></tbody></table></div>
+<p>A simple rule: for fast-moving, high-margin products a stockout is more expensive; for slow, fashion or seasonal products overstock is. That is why one rule for the whole range doesn't work.</p>
+<p>We covered how overstock hits cash in the article on the <a href="/en/blog/cash-gap/">cash gap</a>: there is profit on paper, but the money is sitting in boxes.</p>
+<h2 id="the-key-terms">The key terms</h2>
+<p>Before the formulas, let's agree on the vocabulary.</p>
+<div class="table"><table><thead><tr><th>Term</th><th>Meaning</th><th>Where it comes from</th></tr></thead><tbody><tr><td>Average daily sales</td><td>Units sold on an average day</td><td>Last 4–8 weeks, excluding days when the item was out of stock</td></tr><tr><td>Maximum daily sales</td><td>A normal peak day</td><td>Best days in the same period (excluding promotions)</td></tr><tr><td>Lead time</td><td>From the day you order to the day the item is on sale</td><td>History of previous batches</td></tr><tr><td>Safety stock</td><td>A buffer against delays and demand spikes</td><td>Formula</td></tr><tr><td>Reorder point</td><td>The stock level at which you place a new order</td><td>Formula</td></tr><tr><td>In transit</td><td>Paid for but not yet in your warehouse</td><td>Supplier correspondence</td></tr></tbody></table></div>
+<p>The most common mistake is in the first row. If the item was missing for 10 days and you count those days as "0 sales", demand looks artificially low and the next order is too small again. It becomes a loop.</p>
+<h2 id="lead-time-from-china-and-turkey-what-it-includes">Lead time from China and Turkey: what it includes</h2>
+<p>When a supplier says "delivery in 20 days", they usually mean time on the road. You need the full lead time — from the day you place the order to the day the product can be sold. It has several stages:</p>
+<ul><li><strong>Agreement and payment:</strong> price, sample, invoice, transfer.</li><li><strong>Production or picking:</strong> short if the goods are in stock, long if they are made to order.</li><li><strong>Consolidation:</strong> the cargo company waits to fill a shared shipment.</li><li><strong>Transit:</strong> road, rail or air.</li><li><strong>Customs clearance:</strong> fast with correct documents, delayed with mistakes.</li><li><strong>Warehouse intake:</strong> counting, sorting, labelling, sending to a marketplace warehouse.</li><li><strong>Going live:</strong> photos, listing, adding to the website.</li></ul>
+<p>For every batch, record two dates: the order date and the date the product went on sale. After 3–4 batches you will have an average and a longest lead time. Track China and Turkey separately: route, transport type and season (pre-holiday, New Year) change lead times noticeably. Ask your supplier and cargo company for stage-by-stage estimates, not one overall number.</p>
+<h2 id="formulas-safety-stock-and-reorder-point">Formulas: safety stock and reorder point</h2>
+<p>For small and mid-sized businesses the clearest method uses the gap between maximum and average values.</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Formula</th></tr></thead><tbody><tr><td>Safety stock</td><td>(max daily sales × longest lead time) − (average daily sales × average lead time)</td></tr><tr><td>Reorder point</td><td>average daily sales × average lead time + safety stock</td></tr><tr><td>Available stock</td><td>on hand + in transit − reserved orders</td></tr><tr><td>Order quantity</td><td>average daily sales × days of cover + reorder point − available stock</td></tr><tr><td>Days of cover</td><td>available stock ÷ average daily sales</td></tr></tbody></table></div>
+<p>This method is conservative: it combines the worst day and the longest delivery. That is right for your core products; for slow sellers you can cut safety stock by half. The statistical method (with standard deviation and a service level) is more precise, but it needs several months of clean sales history.</p>
+<h2 id="a-worked-example">A worked example</h2>
+<p>Illustrative example: a women's handbag imported from Turkey.</p>
+<ul><li>Average daily sales: 10 units, maximum: 14.</li><li>Average lead time: 30 days, longest: 40.</li><li>Landed cost: 180,000 soums, selling price: 320,000 soums.</li></ul>
+<p>The calculation:</p>
+<ul><li>Safety stock = 14 × 40 − 10 × 30 = 560 − 300 = <strong>260 units</strong>.</li><li>Reorder point = 10 × 30 + 260 = <strong>560 units</strong>.</li><li>500 on hand, 0 in transit, 20 reserved → 480 available. That is below 560, so the order is already late.</li><li>An order covering 45 days of sales: 10 × 45 + 560 − 480 = <strong>530 units</strong>, i.e. 530 × 180,000 = 95.4 million soums.</li></ul>
+<p>Now compare the cost of the two mistakes. If the order is 10 days late and the bag is missing for 7 days, 70 units go unsold: 70 × (320,000 − 180,000) = 9.8 million soums of lost margin, plus the ads that kept running. If instead you buy 900 units rather than 530, the extra 370 bags — 66.6 million soums — sit in stock for about 37 days. That money could have been working in a faster-selling product.</p>
+<p>These numbers turn the choice into a conscious one: you see which mistake costs you more and tune safety stock accordingly.</p>
+<h2 id="how-to-account-for-seasonality">How to account for seasonality</h2>
+<p>Average daily sales come from past weeks, but you will sell the stock in the future. With a 30–40 day lead time, you are ordering today for next month's demand. In a seasonal business this is decisive.</p>
+<p>A simple tool is the seasonal index:</p>
+<div class="table"><table><thead><tr><th>Step</th><th>What to do</th></tr></thead><tbody><tr><td>1</td><td>List last year's sales by month</td></tr><tr><td>2</td><td>Find the monthly average</td></tr><tr><td>3</td><td>Index = the month's sales ÷ the monthly average</td></tr><tr><td>4</td><td>Next month's plan = current daily sales × next month's index ÷ current month's index</td></tr></tbody></table></div>
+<p>Illustrative example: if November's index is 1.0 and December's is 1.6, plan December at 16 units a day, not 10. Mark Navruz, back-to-school, New Year and Black Friday in advance using the <a href="/en/blog/marketing-calendar-2027-uzbekistan/">marketing calendar 2027</a>, and check promotions against our guide to <a href="/en/blog/black-friday-for-business/">Black Friday for business</a>: if a promotion lifts sales, stock has to be raised in advance too. For building the demand forecast itself, see <a href="/en/blog/sales-forecast/">sales forecasting</a>.</p>
+<h2 id="the-weekly-spreadsheet-10-columns">The weekly spreadsheet: 10 columns</h2>
+<p>You don't need special software. In Google Sheets or Excel these columns are enough:</p>
+<div class="table"><table><thead><tr><th>Column</th><th>Content</th></tr></thead><tbody><tr><td>SKU</td><td>Product code and variant (colour, size)</td></tr><tr><td>On hand</td><td>Units in the warehouse</td></tr><tr><td>In transit</td><td>Units on the way</td></tr><tr><td>Reserved</td><td>Unpaid or picking orders</td></tr><tr><td>Average daily sales</td><td>Last 28 days, excluding stockout days</td></tr><tr><td>Max daily sales</td><td>Normal peak day in the same period</td></tr><tr><td>Lead time (average / longest)</td><td>From batch history</td></tr><tr><td>Reorder point</td><td>Formula</td></tr><tr><td>Days of cover</td><td>Available stock ÷ daily sales</td></tr><tr><td>Status</td><td>"Order", "OK", "Overstock"</td></tr></tbody></table></div>
+<p>Put a simple rule in the status column: available stock below the reorder point means "Order"; more than 90 days of cover means "Overstock". For overstock items, plan ads, bundles or a discount. If you update the sheet on the same day as your <a href="/en/blog/sales-reports/">sales reports</a>, it takes 15 minutes.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Forgetting stock in transit.</strong> If you ignore what is on the road, you order twice.</li><li><strong>One rule for every SKU.</strong> Your core 20% of products and the rest need different safety stock.</li><li><strong>The minimum order quantity (MOQ) trap.</strong> When a supplier says "cheaper from 1,000 units", compare the discount with the cost of frozen cash.</li><li><strong>No link to marketing.</strong> Ads keep running on a sold-out item, or a promotion is announced without stock.</li><li><strong>Thinking only in totals.</strong> "We have 200 million soums of stock" says little. Look at how many days each SKU will last.</li><li><strong>Not checking cash.</strong> Before a large order, line up payment dates with your <a href="/en/blog/cash-flow-statement/">cash flow statement</a>.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-often-should-i-update-the-spreadsheet">How often should I update the spreadsheet?</h3>
+<p>Once a week is enough. During the season or a big promotion, twice a week. The important thing is the same day and the same data source every time.</p>
+<h3 id="what-about-a-new-product-with-no-history">What about a new product with no history?</h3>
+<p>Buy a small first batch and watch sales for 3–4 weeks. In the meantime use a similar product as a reference, but keep a larger safety stock because uncertainty is higher.</p>
+<h3 id="how-do-i-count-stock-in-a-marketplace-warehouse">How do I count stock in a marketplace warehouse?</h3>
+<p>Keep a separate row for each warehouse: your own and the marketplace's. Shipping to the marketplace warehouse is a separate stage and its time is added to the lead time.</p>
+<h3 id="is-excel-enough-or-do-i-need-software">Is Excel enough, or do I need software?</h3>
+<p>Up to 100–200 SKUs a well-built spreadsheet is enough. With more SKUs or several warehouses, inventory software saves time, but the formulas stay the same as in this article.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Inventory planning isn't complex maths: average and maximum sales, a real lead time, safety stock and a weekly spreadsheet. This routine reduces both stockouts and cash frozen in the warehouse, and helps you point your ads at products you actually have. If your advertising isn't connected to stock and margin, book a free audit with Level Marketing — we'll look together at how much money each product brings in from ads.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/sales-forecast/">Sales forecasting: pipeline, run-rate and seasonality</a></li><li><a href="/en/blog/cash-gap/">Cash gap: why a profitable business runs out of money</a></li><li><a href="/en/blog/margin-vs-markup/">Margin vs markup: the difference, formulas and a conversion table</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/wildberries-in-uzbekistan/">
+  <span class="thumb"><img src="/covers/en-wildberries-in-uzbekistan.svg" alt="Wildberries in Uzbekistan: a guide for sellers and buyers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 7 min read</span>
+  <h3>Wildberries in Uzbekistan: a guide for sellers and buyers</h3>
+  <p>How Wildberries works in Uzbekistan: ordering and pickup for buyers, seller registration, logistics, exporting, a comparison with Uzum and a checklist before you start.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/weekly-planning-for-owners/">
+  <span class="thumb"><img src="/covers/en-weekly-planning-for-owners.svg" alt="Weekly planning for business owners: a 60-minute ritual" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 9 min read</span>
+  <h3>Weekly planning for business owners: a 60-minute ritual</h3>
+  <p>A weekly planning ritual for business owners: review last week, pick 3 priorities, block time, build a delegation list, plus a ready-to-copy template table.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/team-meeting-rhythm/">
+  <span class="thumb"><img src="/covers/en-team-meeting-rhythm.svg" alt="Team meeting rhythm: daily, weekly, monthly and quarterly" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>Team meeting rhythm: daily, weekly, monthly and quarterly</h3>
+  <p>A meeting system for a small company: daily, weekly, monthly and quarterly meetings, agendas, length, attendees, a decision log and how to cut useless meetings.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
