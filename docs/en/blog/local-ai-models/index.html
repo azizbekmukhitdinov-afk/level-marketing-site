@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local AI models: when a business needs them and what they cost — Level Marketing</title>
+<meta name="description" content="Local AI models on your own server: what open weights are, when a business needs them, what hardware they require, what they cost and what you trade in quality.">
+<link rel="canonical" href="https://levelm.uz/en/blog/local-ai-models/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/lokal-ai-modellar/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/lokalnye-ai-modeli/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/local-ai-models/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/lokal-ai-modellar/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Local AI models: when a business needs them and what they cost — Level Marketing">
+<meta property="og:description" content="Local AI models on your own server: what open weights are, when a business needs them, what hardware they require, what they cost and what you trade in quality.">
+<meta property="og:url" content="https://levelm.uz/en/blog/local-ai-models/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Local AI models: when a business needs them and what they cost", "description": "Local AI models on your own server: what open weights are, when a business needs them, what hardware they require, what they cost and what you trade in quality.", "image": "https://levelm.uz/covers/en-local-ai-models.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/local-ai-models/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/lokal-ai-modellar/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/lokalnye-ai-modeli/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/local-ai-models/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Local AI models: when a business needs them and what they cost</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-local-ai-models.svg" alt="Local AI models: when a business needs them and what they cost" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-a-local-model-is-and-what-open-weights-means">What a local model is and what &quot;open weights&quot; means</a></li><li><a href="#when-a-business-needs-a-local-model">When a business needs a local model</a></li><li><a href="#what-hardware-you-need-the-memory-rule">What hardware you need: the memory rule</a></li><li><a href="#what-you-give-up-in-quality">What you give up in quality</a></li><li><a href="#costs-a-worked-example">Costs: a worked example</a></li><li><a href="#security-local-does-not-automatically-mean-safe">Security: local does not automatically mean safe</a></li><li><a href="#rollout-steps">Rollout steps</a></li><li><a href="#how-the-model-knows-your-documents">How the model &quot;knows&quot; your documents</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Most people use AI through the cloud: text travels over the internet to the provider's server and the answer comes back. For some businesses this raises a question: customer data, contracts or medical records must not leave the company. That is when they start thinking about a local model, an AI that runs on your own computer or server. Here is when a local model pays off, what hardware it needs and what you give up in quality.</p>
+<h2 id="what-a-local-model-is-and-what-open-weights-means">What a local model is and what "open weights" means</h2>
+<p>An AI model is a large file: a set of billions of numbers (weights). Some developers allow this file to be downloaded; these are called open-weight models. Download it, run it on your own machine, and the requests never leave.</p>
+<p>Two important clarifications:</p>
+<ul><li><strong>Open weights are not always "open source".</strong> Each model has its own licence: some fully allow commercial use, others restrict it by number of users or purpose. Do not use a model in your business without reading the licence on its page.</li><li><strong>The strongest commercial models usually cannot be downloaded.</strong> They run only through the cloud or an API. Locally you work with other, often smaller, models.</li></ul>
+<p>There are dedicated programs to run them. For example, <a href="https://github.com/ollama/ollama" target="_blank" rel="noopener">Ollama</a> is a free MIT-licensed program that runs on macOS, Windows and Linux and exposes its own API so other systems can connect. There are alternatives; the main selection criterion is whether your team can support it.</p>
+<h2 id="when-a-business-needs-a-local-model">When a business needs a local model</h2>
+<p>A local model is a tool, not a goal. Before choosing one, fill in this table.</p>
+<div class="table"><table><thead><tr><th>Situation</th><th>Local model</th><th>Cloud / API</th></tr></thead><tbody><tr><td>Data must not leave the company (medicine, legal, finance)</td><td>Strong candidate</td><td>Only after checking the contract and settings</td></tr><tr><td>Unstable internet or a closed network</td><td>Strong candidate</td><td>Not suitable</td></tr><tr><td>Very many similar, simple requests (classification, extraction)</td><td>Can be cheaper</td><td>Cheap at small volumes</td></tr><tr><td>Complex analysis, long documents, high-quality writing</td><td>Usually weaker</td><td>Strong candidate</td></tr><tr><td>Polished text in Uzbek</td><td>Many models are weak</td><td>Usually better</td></tr><tr><td>No IT specialist</td><td>Risky</td><td>Easy</td></tr></tbody></table></div>
+<p>Decision rule: if the main reason is privacy and the task is simple (search, classification, short summaries), a local model makes sense. If the task is complex and quality comes first, a cloud model's business plan or API is often the better choice. How APIs work is covered in <a href="/en/blog/ai-api-for-business/">using AI through an API</a>.</p>
+<p>Do not forget the law either: processing of personal data in Uzbekistan is governed by the <a href="https://lex.uz/docs/4396419" target="_blank" rel="noopener">Law on Personal Data</a>. A local model keeps data inside, but the rules on consent, access and storage still apply. More in <a href="/en/blog/ai-law-uzbekistan-business/">AI and the law in Uzbekistan</a>.</p>
+<h2 id="what-hardware-you-need-the-memory-rule">What hardware you need: the memory rule</h2>
+<p>The main requirement of a local model is memory (GPU memory, or unified memory on Apple computers). A rough rule: the more parameters a model has, the more weights must fit into memory.</p>
+<ul><li>In 16-bit format one parameter takes about 2 bytes.</li><li>In a compressed (quantised) 4-bit format, about 0.5 bytes.</li><li>On top of that you need 10–30% headroom for running it.</li></ul>
+<div class="table"><table><thead><tr><th>Model size</th><th>4-bit, approx.</th><th>16-bit, approx.</th><th>What kind of computer</th></tr></thead><tbody><tr><td>3–4 billion parameters</td><td>2–3 GB</td><td>6–8 GB</td><td>An ordinary laptop</td></tr><tr><td>7–8 billion</td><td>5–6 GB</td><td>15–18 GB</td><td>A computer with 16 GB of memory</td></tr><tr><td>13–14 billion</td><td>8–10 GB</td><td>28–32 GB</td><td>32 GB of memory or a mid-range GPU</td></tr><tr><td>30–32 billion</td><td>18–22 GB</td><td>60–70 GB</td><td>64 GB of memory or a powerful GPU</td></tr><tr><td>70 billion</td><td>40–45 GB</td><td>140–150 GB</td><td>Server class</td></tr></tbody></table></div>
+<p>These figures are approximate: the exact number depends on the format, context length and software. Speed matters too: if the model fits in memory but answers slowly, staff will not use it. Before buying anything, test a small model on a computer you already have.</p>
+<h2 id="what-you-give-up-in-quality">What you give up in quality</h2>
+<p>When working with a local model, set expectations correctly:</p>
+<ul><li><strong>Language.</strong> Small models make grammar mistakes in Uzbek, do better in Russian and best in English. Test this separately for any customer-facing text.</li><li><strong>Complex reasoning.</strong> Multi-step analysis or fully understanding a long contract: large cloud models are usually stronger.</li><li><strong>Facts.</strong> Any model can invent facts, and small models do it more often. Ground the answers in your own documents.</li><li><strong>Updates.</strong> A cloud service updates itself; updating a local model is your job.</li></ul>
+<p>A practical approach: collect 20–30 real examples from your own tasks (anonymised) and give the same set to a local and a cloud model. This is more useful than general leaderboards. For comparing cloud models, see <a href="/en/blog/chatgpt-or-gemini-for-business/">ChatGPT or Gemini</a>.</p>
+<h2 id="costs-a-worked-example">Costs: a worked example</h2>
+<p>Illustrative example: a company with 40 employees. The task is Q&amp;A over internal documents and classifying customer requests. The data is confidential.</p>
+<div class="table"><table><thead><tr><th>Option</th><th>Upfront cost</th><th>Monthly cost</th><th>Note</th></tr></thead><tbody><tr><td>Cloud business plan, 40 seats × $25</td><td>0</td><td>$1,000</td><td>High quality, data goes to the provider</td></tr><tr><td>Local server, mid-size model</td><td>$5,000</td><td>$150 (power, upkeep) + IT time</td><td>Data stays inside, lower quality</td></tr><tr><td>Hybrid: local + API where needed</td><td>$5,000</td><td>$150 + $200 API</td><td>Confidential work local, complex work in the cloud</td></tr></tbody></table></div>
+<p>In this illustrative example the local server matches the cloud subscription after about 6 months. But one cost is missing: the IT specialist's time. At 20 hours a month and $15 an hour, that adds $300, stretching payback to 8–9 months. The takeaway: a local model does not become cheap in a month or two; it pays off when privacy requirements are strict and volume is high.</p>
+<h2 id="security-local-does-not-automatically-mean-safe">Security: local does not automatically mean safe</h2>
+<ul><li><strong>Access.</strong> Who connects to the server and which documents they see: restrict it by role.</li><li><strong>Logs.</strong> Record who asked what, but remember the log itself is confidential.</li><li><strong>Source.</strong> Download models only from the developer's official page or a trusted catalogue.</li><li><strong>Updates.</strong> Keep the software and operating system up to date.</li><li><strong>Backups.</strong> Keep a copy of the settings and the internal knowledge base.</li></ul>
+<h2 id="rollout-steps">Rollout steps</h2>
+<ul><li><strong>Step 1.</strong> Pick one task and one metric, for example "sort requests into 5 categories with accuracy above 90%".</li><li><strong>Step 2.</strong> Try a 7–8 billion parameter model on a computer you already own.</li><li><strong>Step 3.</strong> Compare it with a cloud model on 30 real examples.</li><li><strong>Step 4.</strong> If the result is good enough, plan the server purchase and security rules.</li><li><strong>Step 5.</strong> Run it for a month and measure accuracy and whether staff actually use it.</li></ul>
+<p>If the model must act on its own rather than just answer (write to the CRM, send messages), it is already an agent; see <a href="/en/blog/ai-agent-for-business/">AI agents for business</a>. To experiment with Google's models, see <a href="/en/blog/google-ai-studio-for-business/">Google AI Studio</a>.</p>
+<h2 id="how-the-model-knows-your-documents">How the model "knows" your documents</h2>
+<p>A local model does not know your prices, procedures and contracts by itself. Retraining it is expensive and complex, so businesses usually use another method: documents are split into chunks, and when a question comes in, the system finds the 3–5 most relevant chunks and passes them to the model together with the question. The model writes its answer based on those texts.</p>
+<p>This approach has three advantages. First, when a document changes, you update the knowledge base, not the model. Second, the source is shown under the answer, so an employee can check it. Third, even a small model answers far more accurately about your own documents.</p>
+<p>Quality, however, depends on how tidy the documents are. If there are two different outdated procedures on one topic, the model will quote both. Clean the base before launch: remove outdated files and give each document a date and an owner.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-a-local-model-free">Is a local model free?</h3>
+<p>The model file is often free to download, but the computer, electricity and IT time cost money. Also check that the licence allows commercial use.</p>
+<h3 id="will-it-run-on-an-ordinary-office-computer">Will it run on an ordinary office computer?</h3>
+<p>A small model (3–8 billion parameters, 4-bit) runs on a computer with 16 GB of memory, but more slowly. That is enough for one employee's experiments; a whole team needs a dedicated server.</p>
+<h3 id="does-a-local-model-understand-uzbek">Does a local model understand Uzbek?</h3>
+<p>Many open models understand Uzbek but make mistakes when writing it. A person should always check customer-facing text, or use a stronger model for that task.</p>
+<h3 id="which-is-safer-a-local-model-or-a-cloud-business-plan">Which is safer: a local model or a cloud business plan?</h3>
+<p>With a local model data never leaves, but you organise the protection yourself. With a cloud business plan the provider protects it, but the data is sent to them. The choice depends on the type of data and your team's capabilities.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A local AI model is useful for confidential data, closed networks and large volumes of simple requests. For complex tasks and quality writing, cloud models are usually stronger, so many businesses are best served by a hybrid approach. If you want to see how AI and advertising can work together for you, book a free audit with Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-law-uzbekistan-business/">AI and the law in Uzbekistan: what business owners need to know</a></li><li><a href="/en/blog/ai-agent-for-business/">AI agents for business: what they are and how they work</a></li><li><a href="/en/blog/customer-database-personal-data-uzbekistan/">Customer database and personal data in Uzbekistan: a guide</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/perplexity-for-business/">
+  <span class="thumb"><img src="/covers/en-perplexity-for-business.svg" alt="Perplexity for business research: search with sources" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>Perplexity for business research: search with sources</h3>
+  <p>Perplexity for business: answers with sources, checking citations, market and supplier research, limits of Uzbekistan data, and team plans.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/notebooklm-staff-training/">
+  <span class="thumb"><img src="/covers/en-notebooklm-staff-training.svg" alt="NotebookLM for staff training: SOPs, quizzes and audio" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>NotebookLM for staff training: SOPs, quizzes and audio</h3>
+  <p>NotebookLM (now Gemini Notebook) for staff training: uploading SOPs and scripts, Q&amp;A, quizzes and flashcards, audio overviews, and a 10-day onboarding plan.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/microsoft-copilot-for-business/">
+  <span class="thumb"><img src="/covers/en-microsoft-copilot-for-business.svg" alt="Microsoft Copilot for business: Word, Excel, Outlook and Teams" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>Microsoft Copilot for business: Word, Excel, Outlook and Teams</h3>
+  <p>Microsoft Copilot for business: free Copilot Chat vs the paid licence, tasks in Word, Excel, Outlook and Teams, when it pays off and a 30-day pilot plan.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

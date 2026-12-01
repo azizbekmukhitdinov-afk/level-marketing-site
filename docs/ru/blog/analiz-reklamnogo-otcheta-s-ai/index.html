@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анализ рекламного отчёта с ИИ: аномалии, CPL и решения — Level Marketing</title>
+<meta name="description" content="Как выгрузить отчёт из Ads Manager, попросить ИИ найти аномалии и объяснить рост CPL, проверить его расчёты и превратить выводы в решения по простой таблице.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/analiz-reklamnogo-otcheta-s-ai/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-bilan-reklama-hisoboti-tahlili/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/analiz-reklamnogo-otcheta-s-ai/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-ad-report-analysis/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ai-bilan-reklama-hisoboti-tahlili/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Анализ рекламного отчёта с ИИ: аномалии, CPL и решения — Level Marketing">
+<meta property="og:description" content="Как выгрузить отчёт из Ads Manager, попросить ИИ найти аномалии и объяснить рост CPL, проверить его расчёты и превратить выводы в решения по простой таблице.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/analiz-reklamnogo-otcheta-s-ai/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Анализ рекламного отчёта с ИИ: аномалии, CPL и решения", "description": "Как выгрузить отчёт из Ads Manager, попросить ИИ найти аномалии и объяснить рост CPL, проверить его расчёты и превратить выводы в решения по простой таблице.", "image": "https://levelm.uz/covers/ru-analiz-reklamnogo-otcheta-s-ai.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/analiz-reklamnogo-otcheta-s-ai/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ai-bilan-reklama-hisoboti-tahlili/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/analiz-reklamnogo-otcheta-s-ai/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ai-ad-report-analysis/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/target/">Таргет и реклама</a></p>
+  <h1>Анализ рекламного отчёта с ИИ: аномалии, CPL и решения</h1>
+  <p class="meta">1 декабря 2026 · 6 мин чтения</p>
+  <img class="cover" src="/covers/ru-analiz-reklamnogo-otcheta-s-ai.svg" alt="Анализ рекламного отчёта с ИИ: аномалии, CPL и решения" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#что-даёт-ии-и-где-он-ошибается">Что даёт ИИ и где он ошибается</a></li><li><a href="#шаг-1-выгрузите-правильные-данные">Шаг 1. Выгрузите правильные данные</a></li><li><a href="#шаг-2-разберитесь-в-формуле-cpl-до-вопроса-к-ии">Шаг 2. Разберитесь в формуле CPL до вопроса к ИИ</a></li><li><a href="#шаг-3-промпты-которые-работают">Шаг 3. Промпты, которые работают</a></li><li><a href="#шаг-4-проверка-на-здравый-смысл-10-минут-которые-спасают-бюд">Шаг 4. Проверка на здравый смысл: 10 минут, которые спасают бюджет</a></li><li><a href="#пример-с-цифрами">Пример с цифрами</a></li><li><a href="#шаг-5-таблица-решений">Шаг 5. Таблица решений</a></li><li><a href="#как-мы-работаем-с-отчётами">Как мы работаем с отчётами</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Рекламный кабинет с десятью кампаниями и сорока объявлениями выдаёт больше цифр, чем собственник успевает прочитать в понедельник утром. ИИ прочитает всю таблицу за секунды и скажет, где что-то изменилось. А ещё он может уверенно объяснить изменение неверным расчётом. В статье — как выгрузить отчёт, какие промпты использовать, как проверить ответ и как превратить его в решения.</p>
+<h2 id="что-даёт-ии-и-где-он-ошибается">Что даёт ИИ и где он ошибается</h2>
+<p>В рекламном отчёте ИИ хорош в трёх вещах: находит выбросы среди десятков строк, сравнивает два периода и объясняет изменение простым языком. Слабые места: арифметика на больших таблицах (может неверно сложить), незнание того, что происходило вне таблицы (изменили цену, менеджер в отпуске, сайт лежал), и незнание реальной цели вашего бизнеса. Поэтому ИИ даёт гипотезы, а решение принимает тот, кто знает контекст.</p>
+<p>Прежде чем подключать ИИ, убедитесь, что в самом отчёте есть нужные цифры: <a href="/ru/blog/chto-dolzhno-byt-v-otchete-po-reklame/">что должно быть в отчёте по рекламе</a>.</p>
+<h2 id="шаг-1-выгрузите-правильные-данные">Шаг 1. Выгрузите правильные данные</h2>
+<p>В Ads Manager можно экспортировать видимую таблицу в файл (CSV или Excel; меню экспорта находится над таблицей). Выгружается то, что на экране, поэтому сначала подготовьте вид.</p>
+<ul><li><strong>Уровень:</strong> объявления, а не кампании. Проблема обычно сидит в одном креативе или одной группе.</li><li><strong>Период:</strong> два равных периода, например последние 7 дней и предыдущие 7. Или месяц с разбивкой по дням.</li><li><strong>Столбцы:</strong> расход, показы, охват, частота, CPM, клики по ссылке, CTR (по ссылке), результаты, цена за результат. Для лид-форм — лиды, для сообщений — начатые переписки. Наборы столбцов — в статье <a href="/ru/blog/stolbcy-otcheta-meta/">столбцы отчёта Meta</a>.</li><li><strong>Разбивка:</strong> по дням для анализа динамики; по плейсментам, возрасту или регионам — только когда нужно (<a href="/ru/blog/razbivka-otchetov-meta/">разбивка отчётов в Meta</a>).</li></ul>
+<p>В рекламном отчёте обычно нет персональных данных клиентов, а в файлах лидов есть. Не загружайте файлы лидов с именами и телефонами в ИИ-сервис — работайте со сводной статистикой.</p>
+<h2 id="шаг-2-разберитесь-в-формуле-cpl-до-вопроса-к-ии">Шаг 2. Разберитесь в формуле CPL до вопроса к ИИ</h2>
+<p>Цена лида — не одно число, а цепочка:</p>
+<div class="table"><table><thead><tr><th>Звено</th><th>Формула</th><th>Что на него влияет</th></tr></thead><tbody><tr><td>CPM</td><td>Расход ÷ показы × 1 000</td><td>Аукцион, размер аудитории, сезон, конкуренция</td></tr><tr><td>CTR</td><td>Клики ÷ показы</td><td>Креатив, оффер, частота, выгорание креатива</td></tr><tr><td>Конверсия в лид</td><td>Лиды ÷ клики</td><td>Форма или лендинг, оффер, скорость загрузки</td></tr><tr><td>CPL</td><td>CPM ÷ (1 000 × CTR × конверсия)</td><td>Все три вместе</td></tr></tbody></table></div>
+<p>Если CPL вырос, ухудшилось одно из трёх звеньев. Задача ИИ — показать, какое. Основы цены лида — в статье <a href="/ru/blog/tsena-lida-cpl-kak-snizit/">цена лида (CPL)</a>.</p>
+<h2 id="шаг-3-промпты-которые-работают">Шаг 3. Промпты, которые работают</h2>
+<p>Дайте ИИ контекст, данные и жёсткий формат. Три промпта закрывают большую часть еженедельных разборов.</p>
+<p><strong>Аномалии.</strong></p>
+<blockquote><p>Ниже выгрузка Meta Ads, уровень объявлений, два периода. Наша цель: лиды через лид-форму, целевой CPL 30 000 сумов. Найди: 1) объявления, у которых CPL выше среднего по кабинету более чем на 50%; 2) объявления с частотой выше 3 и падающим CTR; 3) объявления, потратившие больше 10% бюджета без лидов. Для каждого дай название, цифры и одну гипотезу. Покажи расчёты. Не придумывай данные, которых нет в файле.</p></blockquote>
+<p><strong>Изменение CPL.</strong></p>
+<blockquote><p>Сравни период 1 и период 2 по всему кабинету и по каждой кампании. Разложи изменение CPL на изменения CPM, CTR и конверсии из клика в лид. Дай таблицу: метрика, период 1, период 2, изменение в %. Затем скажи, какое звено объясняет большую часть изменения.</p></blockquote>
+<p><strong>Черновик решений.</strong></p>
+<blockquote><p>На основе анализа предложи действие для каждого объявления: оставить, сменить креатив, снизить бюджет, выключить, тестировать. Правила: не выключать объявление с менее чем 1 000 показов; не оценивать группу на этапе обучения; менять бюджет не больше чем на 20% за раз. Отметь каждое предложение как «уверенно» или «нужно проверить».</p></blockquote>
+<p>Правила в последнем промпте — ваши собственные, подстройте пороги под свой кабинет. Явным правилам ИИ следует гораздо лучше, чем придумывает их сам.</p>
+<h2 id="шаг-4-проверка-на-здравый-смысл-10-минут-которые-спасают-бюд">Шаг 4. Проверка на здравый смысл: 10 минут, которые спасают бюджет</h2>
+<p>Никогда не действуйте по анализу ИИ без этих проверок.</p>
+<ul><li><strong>Итоги.</strong> Общий расход и общее число лидов в ответе ИИ должны совпадать с Ads Manager. Если нет — ИИ неправильно прочитал файл.</li><li><strong>Выборочный пересчёт.</strong> Пересчитайте CPL двух-трёх объявлений сами в таблице.</li><li><strong>Малые числа.</strong> Объявление с 2 лидами и CPL 90 000 — не аномалия, а шум. Попросите ИИ игнорировать строки ниже порога.</li><li><strong>Атрибуция.</strong> Убедитесь, что в обоих периодах одинаковая настройка атрибуции, иначе сравнение бессмысленно.</li><li><strong>CRM.</strong> Лиды в кабинете и в CRM часто расходятся. Если в кабинете 120, а в CRM 90, анализируйте 90; см. <a href="/ru/blog/lidy-v-kabinete-i-crm-ne-sovpadayut/">лиды в кабинете и в CRM не совпадают</a>.</li><li><strong>Внешние события.</strong> Спросите отдел продаж: менялись ли цены, работал ли телефон, были ли праздники?</li></ul>
+<h2 id="пример-с-цифрами">Пример с цифрами</h2>
+<p>Условный пример. Одна кампания, одинаковый бюджет две недели подряд: по 3 000 000 сумов.</p>
+<div class="table"><table><thead><tr><th>Метрика</th><th>Неделя 1</th><th>Неделя 2</th><th>Изменение</th></tr></thead><tbody><tr><td>CPM</td><td>30 000 сумов</td><td>36 000 сумов</td><td>+20%</td></tr><tr><td>Показы</td><td>100 000</td><td>83 333</td><td>−17%</td></tr><tr><td>CTR</td><td>1,2%</td><td>0,9%</td><td>−25%</td></tr><tr><td>Клики</td><td>1 200</td><td>750</td><td>−38%</td></tr><tr><td>Конверсия клик → лид</td><td>10%</td><td>10%</td><td>0%</td></tr><tr><td>Лиды</td><td>120</td><td>75</td><td>−38%</td></tr><tr><td>CPL</td><td>25 000 сумов</td><td>40 000 сумов</td><td>+60%</td></tr></tbody></table></div>
+<p>Разложение: CPL — это CPM, делённый на CTR и конверсию. CPM вырос в 1,2 раза, CTR упал до 0,75 от прежнего уровня, значит CPL вырос в 1,2 ÷ 0,75 = 1,6 раза, то есть на 60%. Конверсия не изменилась — форма не виновата. Основной рост даёт CTR, а столбец частоты показал 3,4 на второй неделе против 1,9 на первой. Вероятная причина — <a href="/ru/blog/vygoranie-kreativov/">выгорание креативов</a>; решение — добавить два новых креатива и проверить через 5–7 дней. Рост CPM — частично сезон, частично падение CTR, за которое аукцион «наказывает».</p>
+<p>ИИ-инструмент может выдать ровно этот вывод. Ваша задача — проверить арифметику (две минуты в таблице) и уточнить у отдела продаж, что больше ничего не менялось.</p>
+<h2 id="шаг-5-таблица-решений">Шаг 5. Таблица решений</h2>
+<p>Превратите анализ в действия с понятными триггерами.</p>
+<div class="table"><table><thead><tr><th>Сигнал</th><th>Вероятная причина</th><th>Действие</th></tr></thead><tbody><tr><td>CTR падает, частота выше 3</td><td>Выгорание креатива</td><td>Новые креативы, оффер оставить</td></tr><tr><td>CPM растёт, CTR стабилен</td><td>Аукцион, сезон, узкая аудитория</td><td>Расширить аудиторию, учесть сезон, неделю не паниковать</td></tr><tr><td>CTR стабилен, конверсия падает</td><td>Форма, лендинг, оффер</td><td>Проверить форму, скорость страницы, оффер</td></tr><tr><td>CPL в норме, CRM говорит — лиды плохие</td><td>Не та аудитория или слишком лёгкая форма</td><td>Добавить квалифицирующий вопрос, проверить таргетинг</td></tr><tr><td>Одно объявление забирает бюджет без лидов</td><td>Выбор алгоритма не сработал</td><td>Выключить, тестировать новые варианты</td></tr><tr><td>Всё стабильно</td><td>—</td><td>Не трогать; масштабировать постепенно</td></tr></tbody></table></div>
+<p>Последняя строка важна: ИИ склонен предлагать изменения, даже когда они не нужны. Стабильная кампания — это результат.</p>
+<h2 id="как-мы-работаем-с-отчётами">Как мы работаем с отчётами</h2>
+<p>В Level Marketing каждый месяц заканчивается отчётом, который мы презентуем в офисе клиента: план против факта, от точки А к точке Б. ИИ ускоряет подготовку, но выводы делает специалист, который знает кабинет, клиента и отдел продаж.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="какой-ии-лучше-для-анализа-рекламных-отчётов">Какой ИИ лучше для анализа рекламных отчётов?</h3>
+<p>Любой ассистент, который принимает табличные файлы и умеет считать. Инструмент важен меньше, чем промпт и проверки. Если сервис может выполнять код над файлом, его арифметика обычно надёжнее, чем расчёт «в уме».</p>
+<h3 id="как-часто-анализировать-отчёт-с-ии">Как часто анализировать отчёт с ИИ?</h3>
+<p>Раз в неделю — быстрая проверка аномалий, раз в месяц — полный разбор план/факт. Ежедневный анализ обычно ведёт к слишком частым изменениям и сбросу обучения.</p>
+<h3 id="может-ли-ии-управлять-бюджетом-автоматически">Может ли ИИ управлять бюджетом автоматически?</h3>
+<p>У рекламных платформ уже есть своя автоматическая оптимизация. Давать отдельному ИИ прямой доступ к бюджетам без одобрения человека рискованно: одно неверное прочтение данных может потратить месячный бюджет. Используйте ИИ для анализа и предложений, одобрение оставьте человеку.</p>
+<h3 id="что-делать-если-цифры-ии-не-совпадают-с-ads-manager">Что делать, если цифры ИИ не совпадают с Ads Manager?</h3>
+<p>Отбросьте анализ и найдите причину: не тот файл, смешанные периоды, склеенные столбцы, десятичные запятые. Затем попросите ИИ показать формулы, которые он использовал, и перепроверьте.</p>
+<h2 id="итог">Итог</h2>
+<p>ИИ за минуты превращает большую рекламную таблицу в короткий список аномалий и гипотез. Это полезно только при хороших данных, понятной формуле CPL, строгих промптах и 10-минутной проверке арифметики. Решение остаётся за человеком, который знает, что происходило вне таблицы. Если нужен второй взгляд на ваш рекламный кабинет, Level Marketing проведёт бесплатный аудит — покажем, где теряется бюджет и что менять в первую очередь.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/chastota-pokazov-reklamy/">Частота показов рекламы: сколько раз показывать одному человеку</a></li><li><a href="/ru/blog/okno-atributsii-meta/">Окно атрибуции в Meta: как читать результаты в отчёте</a></li><li><a href="/ru/blog/chto-takoe-ctr/">Что такое CTR: как посчитать и повысить кликабельность рекламы</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/tipy-lid-form-meta/">
+  <span class="thumb"><img src="/covers/ru-tipy-lid-form-meta.svg" alt="Типы лид-форм Meta: More volume, Higher intent и другие" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 1 декабря 2026 · 6 мин чтения</span>
+  <h3>Типы лид-форм Meta: More volume, Higher intent и другие</h3>
+  <p>Чем отличаются типы мгновенных форм Meta: More volume, Higher intent, экран проверки, SMS-подтверждение и условные ответы. Какой тип выбрать под нишу.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/stolbcy-otcheta-meta/">
+  <span class="thumb"><img src="/covers/ru-stolbcy-otcheta-meta.svg" alt="Столбцы отчёта Meta: наборы для лидов, переписок и продаж" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 1 декабря 2026 · 7 мин чтения</span>
+  <h3>Столбцы отчёта Meta: наборы для лидов, переписок и продаж</h3>
+  <p>Как собрать наборы столбцов в Ads Manager, написать пользовательские метрики и настроить сохранённый отчёт, который владелец бизнеса получает на почту.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/statistika-biznes-profilya-google/">
+  <span class="thumb"><img src="/covers/ru-statistika-biznes-profilya-google.svg" alt="Статистика Бизнес-профиля Google: как читать цифры" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 1 декабря 2026 · 6 мин чтения</span>
+  <h3>Статистика Бизнес-профиля Google: как читать цифры</h3>
+  <p>Статистика Бизнес-профиля Google: что значат просмотры, поисковые запросы, звонки, маршруты и переходы на сайт, ежемесячная таблица и действия при слабом показателе.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

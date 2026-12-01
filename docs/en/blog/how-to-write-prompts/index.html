@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to write prompts: role, context, task and format — Level Marketing</title>
+<meta name="description" content="How to write prompts for business: role, context, task, format, examples and constraints, a bad vs good prompt table, iterating, and a prompt library for your team.">
+<link rel="canonical" href="https://levelm.uz/en/blog/how-to-write-prompts/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/prompt-yozish-qoidalari/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-pisat-prompty/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-write-prompts/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/prompt-yozish-qoidalari/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to write prompts: role, context, task and format — Level Marketing">
+<meta property="og:description" content="How to write prompts for business: role, context, task, format, examples and constraints, a bad vs good prompt table, iterating, and a prompt library for your team.">
+<meta property="og:url" content="https://levelm.uz/en/blog/how-to-write-prompts/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to write prompts: role, context, task and format", "description": "How to write prompts for business: role, context, task, format, examples and constraints, a bad vs good prompt table, iterating, and a prompt library for your team.", "image": "https://levelm.uz/covers/en-how-to-write-prompts.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-write-prompts/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/prompt-yozish-qoidalari/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-pisat-prompty/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-write-prompts/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>How to write prompts: role, context, task and format</h1>
+  <p class="meta">December 1, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-how-to-write-prompts.svg" alt="How to write prompts: role, context, task and format" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-a-prompt-is-and-why-it-works-like-a-brief">What a prompt is and why it works like a brief</a></li><li><a href="#the-6-parts-of-a-good-prompt">The 6 parts of a good prompt</a></li><li><a href="#bad-vs-good-prompts">Bad vs good prompts</a></li><li><a href="#worked-example-improving-one-request-three-times">Worked example: improving one request three times</a></li><li><a href="#iterating-a-conversation-not-a-single-command">Iterating: a conversation, not a single command</a></li><li><a href="#saving-prompts-for-a-team">Saving prompts for a team</a></li><li><a href="#4-techniques-for-complex-tasks">4 techniques for complex tasks</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>An AI answer cannot be better than your request. "Write a post" produces generic text that would fit anyone, because the AI knows nothing about your business, your customer or your goal. This article covers the six parts of a prompt, the difference between a bad and a good request, how to iterate on an answer and how to store prompts for a team.</p>
+<h2 id="what-a-prompt-is-and-why-it-works-like-a-brief">What a prompt is and why it works like a brief</h2>
+<p>A prompt is a task for the AI. Think of it as a brief for a new hire who is smart and fast but on their first day at your company. Tell them "reply to the customer" and they will guess who, about what and in which tone. Guessing produces average results.</p>
+<p>AI developers recommend the same approach themselves: be clear and direct, give context, show examples and improve results by testing. See the <a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener">Anthropic guide</a> and the <a href="https://platform.openai.com/docs/guides/prompt-engineering" target="_blank" rel="noopener">OpenAI guide</a> for details. The rules below adapt those principles to small business tasks.</p>
+<h2 id="the-6-parts-of-a-good-prompt">The 6 parts of a good prompt</h2>
+<div class="table"><table><thead><tr><th>Part</th><th>Question</th><th>Example</th></tr></thead><tbody><tr><td>Role</td><td>Who is the AI answering as?</td><td>"You are a sales manager at a furniture store in Tashkent"</td></tr><tr><td>Context</td><td>What is the situation?</td><td>Product, price, who the customer is, what happened</td></tr><tr><td>Task</td><td>What exactly is needed?</td><td>"Write 3 reply options"</td></tr><tr><td>Format</td><td>What should the output look like?</td><td>Table, list, up to 80 words, in Uzbek</td></tr><tr><td>Example</td><td>What does good look like?</td><td>An excerpt from a strong past reply</td></tr><tr><td>Constraints</td><td>What is off limits?</td><td>"Do not promise a discount, do not change the price"</td></tr></tbody></table></div>
+<p>You do not need every part every time. A simple question needs only the task and format. But customer-facing text, ads and reports need all six.</p>
+<h3 id="role">Role</h3>
+<p>The role tells the AI which knowledge and tone to use. "Explain as an experienced accountant" and "explain to a 14-year-old" give very different answers to the same question. A role is not magic, though: without context it only changes the tone.</p>
+<h3 id="context">Context</h3>
+<p>This is the part people skip most often. The AI does not know your prices, delivery terms or which language your customers speak. The more precise the context, the less the AI invents. Just do not paste confidential data such as customer phone numbers, contract amounts or passwords.</p>
+<h3 id="task-and-format">Task and format</h3>
+<p>One main task per prompt. Instead of "write a post, an ad and a content plan", three separate requests work better. Name the format precisely: word count, table columns, language, formal or informal address.</p>
+<h3 id="example-and-constraints">Example and constraints</h3>
+<p>One good example beats ten descriptions. Instead of explaining your brand voice, give 2–3 of your best posts. Constraints protect you from costly mistakes: "use only the information provided; if you do not know, say so".</p>
+<h2 id="bad-vs-good-prompts">Bad vs good prompts</h2>
+<div class="table"><table><thead><tr><th>Task</th><th>Bad prompt</th><th>Good prompt</th></tr></thead><tbody><tr><td>Customer reply</td><td>"Reply to the customer"</td><td>"You are a beauty salon administrator. A client's review complains she waited 20 minutes. Apologise, explain why (the stylist ran late with the previous client), offer a convenient time for the next visit. Up to 60 words, polite form"</td></tr><tr><td>Ad copy</td><td>"Write an ad for courses"</td><td>"English course, ages 16–25, IELTS 6.5 goal, 3 months, free trial lesson. 5 headline options, each from a different angle (result, time, price, fear, social proof). Up to 40 characters"</td></tr><tr><td>Analysis</td><td>"Analyse sales"</td><td>"The table below has 3 months of sales. Which product's share fell, in which month and by how much? Use only the table's numbers, give the conclusion in 5 points"</td></tr><tr><td>Editing</td><td>"Improve this"</td><td>"Cut the text by 30%, keep the numbers, replace bureaucratic words with plain ones, list what changed separately"</td></tr></tbody></table></div>
+<p>The difference is precision, not length. A good prompt leaves the AI nothing to guess.</p>
+<h2 id="worked-example-improving-one-request-three-times">Worked example: improving one request three times</h2>
+<p>Illustrative example. A building materials store owner needs an Instagram post about a cement promotion.</p>
+<ul><li><strong>Attempt 1:</strong> "Write a post about a cement promotion." Result: generic text, "quality product, affordable price", lots of emoji. Not usable.</li><li><strong>Attempt 2:</strong> context added: M400 cement, 50 kg bags, regular price 75,000 soums, promotion price 68,000 soums, free delivery from 20 bags, until 15 December. Result: accurate numbers, but the tone reads like a slogan.</li><li><strong>Attempt 3:</strong> example and constraints added: an excerpt from the store's most-saved post, "write the way builders talk, no unnecessary adjectives, end with a link to the request form on the website". Result: nearly ready to publish; one sentence needed editing.</li></ul>
+<p>Illustrative calculation: 20 bags × 68,000 = 1,360,000 soums. That figure can go in the post too, because the customer sees right away what they will pay. Still, check any amount the AI calculates yourself.</p>
+<p>The key lesson: reaching the third version took 10 minutes, but now it is a template, and future promotions only need new numbers.</p>
+<h2 id="iterating-a-conversation-not-a-single-command">Iterating: a conversation, not a single command</h2>
+<p>The first answer is a draft. Instead of starting over, give precise feedback:</p>
+<ul><li>"Option 2 is good, but the first sentence is long. Cut it to 10 words."</li><li>"The tone is too formal. Friendly, but no jokes."</li><li>"Do not mention the price; offer only the trial lesson."</li><li>"Why this conclusion? Which number did you rely on?"</li></ul>
+<p>The last question matters most: AI can be wrong in a confident voice. When numbers, laws or facts are involved, ask for the source and check it yourself. For tasks where AI should not be trusted at all, read <a href="/en/blog/what-not-to-delegate-to-ai/">what not to delegate to AI</a>.</p>
+<p>If three or four rounds of feedback do not improve the answer, the problem is usually the prompt: missing context or a missing example. Rewrite the prompt instead of continuing the chat.</p>
+<h2 id="saving-prompts-for-a-team">Saving prompts for a team</h2>
+<p>A good prompt is a company asset. If every employee writes prompts from scratch, quality depends on the person. Set it up like this:</p>
+<ul><li><strong>Library.</strong> A shared document or sheet: task name, prompt text, author, last updated date, sample output.</li><li><strong>Variables.</strong> Mark the parts that change in square brackets: [product], [price], [deadline]. Staff fill in only those.</li><li><strong>Owner.</strong> One person updates the library and removes outdated prompts.</li><li><strong>Review rule.</strong> A person reads every AI text before it reaches a customer.</li></ul>
+<p>A prompt library is really part of your <a href="/en/blog/business-sops/">business SOPs</a>: it records how work gets done. If you need ready-made samples, start with <a href="/en/blog/marketing-prompts/">50 ready-to-use marketing prompts</a>, and for a staff training plan see <a href="/en/blog/train-team-on-ai/">training your team on AI</a>.</p>
+<h2 id="4-techniques-for-complex-tasks">4 techniques for complex tasks</h2>
+<p>For a simple post the six parts above are enough. For analysing a report, drafting a strategy or working with a long document, these techniques noticeably improve the result:</p>
+<ul><li><strong>Let it ask first.</strong> End the prompt with "before you start, ask me 5 clarifying questions". The AI finds what is missing, and your answers fill in the context.</li><li><strong>Break it into steps.</strong> Instead of one large request, use a chain: structure first, then each section, then a final edit. You check the output at every step, so an error does not carry forward.</li><li><strong>Separate the data.</strong> When you paste a table or text, mark it clearly: "The data is below, inside triple quotes." That way the AI does not mix up the task and the data.</li><li><strong>Make it check itself.</strong> After the answer, ask: "Compare your answer with the task's requirements: which requirement was not met?" This simple question often exposes errors in length, format and numbers.</li></ul>
+<p>These techniques take time, so use them where the result affects money or reputation.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>A role with no context: "you are a marketer", and not a word about the product.</li><li>Five tasks in one prompt.</li><li>No format specified, then trimming long text by hand.</li><li>Accepting facts and statistics from AI without a source.</li><li>Pasting confidential data into a prompt.</li><li>Not saving a prompt that worked and writing from scratch every time.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-i-write-prompts-in-uzbek">Can I write prompts in Uzbek?</h3>
+<p>Yes. Modern AI tools understand Uzbek requests, but answer quality depends on the tool. If the result is weak, write the prompt in Russian or English, ask for the answer in Uzbek and compare. For differences between tools, see <a href="/en/blog/chatgpt-or-gemini-for-business/">ChatGPT or Gemini</a>.</p>
+<h3 id="how-long-should-a-prompt-be">How long should a prompt be?</h3>
+<p>Long enough to hold the information needed. A simple question needs one line; a customer reply template is typically 80–150 words. What matters is not length but leaving nothing for the AI to guess.</p>
+<h3 id="should-i-hire-a-prompt-engineer">Should I hire a "prompt engineer"?</h3>
+<p>A small business usually does not need one. Five to ten good templates per department and one person who keeps them updated are enough.</p>
+<h3 id="why-does-the-same-prompt-give-a-different-answer-each-time">Why does the same prompt give a different answer each time?</h3>
+<p>AI generates the text afresh each time, so answers vary slightly. For consistency, give an example and a strict format, and for important tasks ask for several options and pick the best.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A good prompt is a good brief: role, context, task, format, example and constraints. Treat the first answer as a draft, improve it with precise feedback and save prompts that work in a team library. If ads and content made with AI are not delivering, book a free audit with Level Marketing and we will work out together whether the issue is the copy or the setup.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/marketing-prompts/">50 ready-to-use marketing prompts: posts, ads, customer replies</a></li><li><a href="/en/blog/how-to-use-chatgpt-for-business/">How to use ChatGPT for business: a starter guide for owners</a></li><li><a href="/en/blog/how-to-use-gemini-for-business/">How to use Gemini for business: 10 practical tasks</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/perplexity-for-business/">
+  <span class="thumb"><img src="/covers/en-perplexity-for-business.svg" alt="Perplexity for business research: search with sources" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>Perplexity for business research: search with sources</h3>
+  <p>Perplexity for business: answers with sources, checking citations, market and supplier research, limits of Uzbekistan data, and team plans.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/notebooklm-staff-training/">
+  <span class="thumb"><img src="/covers/en-notebooklm-staff-training.svg" alt="NotebookLM for staff training: SOPs, quizzes and audio" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>NotebookLM for staff training: SOPs, quizzes and audio</h3>
+  <p>NotebookLM (now Gemini Notebook) for staff training: uploading SOPs and scripts, Q&amp;A, quizzes and flashcards, audio overviews, and a 10-day onboarding plan.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/microsoft-copilot-for-business/">
+  <span class="thumb"><img src="/covers/en-microsoft-copilot-for-business.svg" alt="Microsoft Copilot for business: Word, Excel, Outlook and Teams" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>Microsoft Copilot for business: Word, Excel, Outlook and Teams</h3>
+  <p>Microsoft Copilot for business: free Copilot Chat vs the paid licence, tasks in Word, Excel, Outlook and Teams, when it pays off and a 30-day pilot plan.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

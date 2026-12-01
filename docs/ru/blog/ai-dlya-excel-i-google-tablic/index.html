@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИИ для Excel и Google Таблиц: формулы, очистка, сводные — Level Marketing</title>
+<meta name="description" content="ИИ в Excel и Google Таблицах: как писать формулы, чистить данные, строить сводные таблицы, что умеют Gemini и Copilot, как проверять формулы — пример на таблице продаж.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/ai-dlya-excel-i-google-tablic/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-bilan-excel-jadvallar/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ai-dlya-excel-i-google-tablic/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-spreadsheets/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ai-bilan-excel-jadvallar/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ИИ для Excel и Google Таблиц: формулы, очистка, сводные — Level Marketing">
+<meta property="og:description" content="ИИ в Excel и Google Таблицах: как писать формулы, чистить данные, строить сводные таблицы, что умеют Gemini и Copilot, как проверять формулы — пример на таблице продаж.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/ai-dlya-excel-i-google-tablic/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ИИ для Excel и Google Таблиц: формулы, очистка, сводные", "description": "ИИ в Excel и Google Таблицах: как писать формулы, чистить данные, строить сводные таблицы, что умеют Gemini и Copilot, как проверять формулы — пример на таблице продаж.", "image": "https://levelm.uz/covers/ru-ai-dlya-excel-i-google-tablic.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/ai-dlya-excel-i-google-tablic/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ai-bilan-excel-jadvallar/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/ai-dlya-excel-i-google-tablic/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ai-for-spreadsheets/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>ИИ для Excel и Google Таблиц: формулы, очистка, сводные</h1>
+  <p class="meta">1 декабря 2026 · 6 мин чтения</p>
+  <img class="cover" src="/covers/ru-ai-dlya-excel-i-google-tablic.svg" alt="ИИ для Excel и Google Таблиц: формулы, очистка, сводные" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#чем-ии-полезен-в-таблицах">Чем ИИ полезен в таблицах</a></li><li><a href="#какой-инструмент-gemini-copilot-или-обычный-чат">Какой инструмент: Gemini, Copilot или обычный чат</a></li><li><a href="#как-просить-формулу">Как просить формулу</a></li><li><a href="#очистка-данных">Очистка данных</a></li><li><a href="#сводные-таблицы">Сводные таблицы</a></li><li><a href="#проверка-формулы-5-шагов">Проверка формулы: 5 шагов</a></li><li><a href="#пример-на-таблице-продаж">Пример на таблице продаж</a></li><li><a href="#конфиденциальность-перед-тем-как-отдать-таблицу-ии">Конфиденциальность: перед тем как отдать таблицу ИИ</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Во многих компаниях продажи, склад и отчёт по рекламе до сих пор живут в таблицах. Проблема в том, что таблицы хорошо знают немногие, а формулы хранятся в голове одного сотрудника. ИИ закрывает этот пробел: пишет формулы, подсказывает, как почистить неряшливые данные, и помогает делать выводы. Но ошибочную формулу он пишет так же уверенно, как верную, — поэтому половина статьи посвящена проверке.</p>
+<h2 id="чем-ии-полезен-в-таблицах">Чем ИИ полезен в таблицах</h2>
+<p>В работе с таблицами у ИИ четыре основные задачи:</p>
+<div class="table"><table><thead><tr><th>Задача</th><th>Что делает ИИ</th><th>Уровень риска</th></tr></thead><tbody><tr><td>Написать формулу</td><td>вы описываете задачу словами, получаете формулу</td><td>средний: неверный диапазон</td></tr><tr><td>Почистить данные</td><td>находит дубли, разные написания, форматы дат</td><td>высокий: можно испортить исходные данные</td></tr><tr><td>Сводные и итоговые таблицы</td><td>подсказывает, в каком разрезе смотреть</td><td>низкий</td></tr><tr><td>Объяснить результат</td><td>описывает цифры словами</td><td>высокий: может придумать причину</td></tr></tbody></table></div>
+<p>Самый безопасный вариант — просить у ИИ формулы и шаги, а данные менять самому. Самый опасный — загрузить весь файл, попросить «сделай выводы» и отправить цифры руководителю без проверки.</p>
+<h2 id="какой-инструмент-gemini-copilot-или-обычный-чат">Какой инструмент: Gemini, Copilot или обычный чат</h2>
+<p>Есть три пути, и они не заменяют друг друга.</p>
+<p><strong>Gemini внутри Google Таблиц.</strong> В Таблицах есть функция <code>=AI("задача"; диапазон)</code> (работает и <code>=Gemini()</code>): она раскладывает текст по категориям, сокращает его или определяет тональность. По данным справки Google, функции нужен подходящий тариф Google Workspace или Google AI, она возвращает только текст, не видит всю таблицу и имеет лимиты генераций — актуальные условия проверяйте на <a href="https://support.google.com/docs/answer/15877199" target="_blank" rel="noopener">официальной странице</a>. Она удобна для текстовых столбцов, а не для расчётов: например, разнести комментарии клиентов по категориям «цена», «доставка», «качество».</p>
+<p><strong>Copilot в Excel.</strong> Панель Microsoft Copilot в Excel предлагает формулы, анализирует данные и строит диаграммы; для неё нужен подходящий тариф Microsoft 365. Обратите внимание: отдельная функция <code>COPILOT</code> перестала работать в Excel с 14 сентября 2026 года, а в старых файлах при пересчёте выдаёт ошибку — это указано на <a href="https://support.microsoft.com/en-us/excel/copilot-function" target="_blank" rel="noopener">странице поддержки Microsoft</a>. Если у вас есть такие файлы, сохраните результаты как обычные значения.</p>
+<p><strong>Обычный ИИ-чат.</strong> Дать ChatGPT, Gemini или Claude описание столбцов и попросить формулу — самый дешёвый и универсальный путь. Какой чат выбрать, мы разбирали в статье <a href="/ru/blog/chatgpt-ili-gemini/">ChatGPT или Gemini</a>.</p>
+<h2 id="как-просить-формулу">Как просить формулу</h2>
+<p>Чтобы ИИ написал верную формулу, ему нужно показать таблицу, но не весь файл. Напишите в промпте четыре вещи:</p>
+<ol><li>Буквы и содержание столбцов: «A — дата, B — менеджер, C — канал, E — сумма в сумах, F — статус».</li><li>3–5 строк-примеров (без персональных данных).</li><li>Где и в каком виде должен быть результат.</li><li>Программа и язык: Excel или Таблицы, русский или английский интерфейс, разделитель «;» или «,».</li></ol>
+<p>Последний пункт забывают чаще всего. В зависимости от языка интерфейса и региональных настроек названия функций и разделитель аргументов могут отличаться, поэтому если формула от ИИ сразу выдаёт ошибку, проверьте сначала это. Просите ИИ вместе с формулой объяснить каждую её часть — тогда сможете поправить сами.</p>
+<h2 id="очистка-данных">Очистка данных</h2>
+<p>В таблицах продаж в Узбекистане типичный набор ошибок: телефон в разных форматах (+998, 998, 90...), город написан тремя способами (Ташкент, Toshkent, Tashkent), лишние пробелы в статусе, дата сохранена как текст. ИИ быстро всё это находит, но пользоваться им нужно по правилам:</p>
+<ul><li><strong>Не меняйте исходный столбец.</strong> Создайте рядом новый и получайте очищенное значение формулой.</li><li><strong>Просите у ИИ правило, а не результат.</strong> «Напиши формулу, которая приводит телефон к виду 998XXXXXXXXX» — это повторяемо. «Вот 500 номеров, почисти» — это не проверить.</li><li><strong>Считайте до и после очистки.</strong> Количество строк, уникальных клиентов и общая сумма не должны меняться (кроме удаления дублей).</li><li><strong>Предотвращайте ошибки в будущем.</strong> Для столбцов статуса и канала поставьте выпадающий список (проверка данных) — ошибки ручного ввода исчезнут.</li></ul>
+<h2 id="сводные-таблицы">Сводные таблицы</h2>
+<p>Сводная таблица — самый полезный для собственника и самый редко используемый инструмент. ИИ здесь решает вопрос «какая сводная отвечает на какой вопрос». Дайте ему вопрос: «Какой канал из месяца в месяц даёт больше продаж?» — и он подскажет строки, столбцы, значения и фильтр: строки — канал, столбцы — месяц, значения — сумма, фильтр — статус «Продано».</p>
+<p>Если столбца с месяцем нет, ИИ даст и формулу вспомогательного столбца: <code>=TEXT(A2;"YYYY-MM")</code> (в русском Excel — ТЕКСТ и маска формата может отличаться). Как превратить сводную в постоянную панель, читайте в статье <a href="/ru/blog/marketingovyy-dashbord/">маркетинговый дашборд</a>, а как читать возвраты клиентов — в статье <a href="/ru/blog/kogortnyy-analiz/">когортный анализ</a>.</p>
+<h2 id="проверка-формулы-5-шагов">Проверка формулы: 5 шагов</h2>
+<p>То, что формула ИИ «сработала», не значит, что она посчитала верно. Каждая новая формула проходит пять проверок:</p>
+<div class="table"><table><thead><tr><th>Шаг</th><th>Что сделать</th></tr></thead><tbody><tr><td>1. Ручной расчёт</td><td>пересчитайте результат для 2–3 строк на калькуляторе</td></tr><tr><td>2. Сверка итога</td><td>сумма всех групп равна общей сумме</td></tr><tr><td>3. Пустые и ошибочные ячейки</td><td>пустые строки и числа в виде текста не искажают результат</td></tr><tr><td>4. Граничные случаи</td><td>как считаются конец месяца, нулевая сумма, возврат</td></tr><tr><td>5. Копирование</td><td>при протягивании формулы диапазон не съезжает (знаки $)</td></tr></tbody></table></div>
+<p>Второй шаг ловит больше всего ошибок — это видно на примере ниже.</p>
+<h2 id="пример-на-таблице-продаж">Пример на таблице продаж</h2>
+<p>Условный пример. В таблице мебельного магазина за октябрь 1 200 строк: дата, менеджер, канал, товар, сумма и статус. Собственник хочет увидеть продажи по каналам.</p>
+<p>Формула от ИИ: <code>=SUMIFS($E:$E;$C:$C;H2;$F:$F;"Продано")</code> (в русском Excel — СУММЕСЛИМН), где в столбце H названия каналов. Результат:</p>
+<div class="table"><table><thead><tr><th>Канал</th><th>Продажи, млн сумов</th></tr></thead><tbody><tr><td>Instagram</td><td>186</td></tr><tr><td>Telegram</td><td>94</td></tr><tr><td>Сайт</td><td>61</td></tr><tr><td>Итого</td><td>341</td></tr></tbody></table></div>
+<p>Вторая проверка: обычный фильтр по статусу «Продано» показывает 372 млн сумов. Разница — 31 млн. Просим ИИ найти причину, и он находит две: в 37 строках статус записан как «Продано » с пробелом в конце, а в 9 строках канал введён как «Insta». SUMIFS их не учла.</p>
+<p>Исправление: вспомогательный столбец с TRIM (СЖПРОБЕЛЫ) для статуса и канала, замена «Insta» на «Instagram» и выпадающий список в обоих столбцах. После этого итог сходится на 372 млн, а доля Instagram оказывается выше, чем в первом расчёте. Без проверки собственник мог бы принять неверное решение урезать рекламу в Instagram.</p>
+<p>Для конверсии менеджеров ИИ даст формулу вида <code>=COUNTIFS(B:B;"Менеджер А";F:F;"Продано")/COUNTIF(B:B;"Менеджер А")</code>. И здесь сначала нужно почистить столбец статуса. Формы ежедневных и месячных отчётов — в статье <a href="/ru/blog/otchety-otdela-prodazh/">отчёты отдела продаж</a>.</p>
+<h2 id="конфиденциальность-перед-тем-как-отдать-таблицу-ии">Конфиденциальность: перед тем как отдать таблицу ИИ</h2>
+<p>В таблице продаж есть имена и телефоны клиентов. Для формулы они не нужны. Перед загрузкой файла в ИИ:</p>
+<ul><li>удалите столбцы с именем и телефоном или замените их кодом вида «Клиент 001»;</li><li>оставьте только нужные столбцы;</li><li>проверьте бизнес-тариф сервиса и настройки использования данных.</li></ul>
+<p>Данные клиентов в Узбекистане защищены законом — подробнее в статье <a href="/ru/blog/ii-i-zakon-uzbekistan/">ИИ и закон в Узбекистане</a>.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<ul><li><strong>Верить «причине», которую объяснил ИИ.</strong> ИИ видит, что цифра изменилась, но не знает почему — он только предполагает.</li><li><strong>Отдавать весь файл на изменение.</strong> Если не сохранён оригинал, ошибку не откатить.</li><li><strong>Путать маржу и наценку.</strong> ИИ понимает слова буквально; пишите точно, что имеете в виду, разница — в статье <a href="/ru/blog/marzha-i-natsenka/">маржа и наценка</a>.</li><li><strong>Проверить один раз и верить всегда.</strong> Новые строки приносят новые ошибки; сверяйте итог каждый месяц.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="можно-ли-работать-с-ии-не-зная-excel">Можно ли работать с ИИ, не зная Excel?</h3>
+<p>Для простых задач да. Но базовые понятия — диапазон, относительные и абсолютные ссылки, фильтр — знать нужно, иначе вы не увидите ошибку ИИ. Базовый курс на один-два дня делает работу с ИИ заметно безопаснее.</p>
+<h3 id="нужно-ли-отдельно-платить-за-gemini-или-copilot">Нужно ли отдельно платить за Gemini или Copilot?</h3>
+<p>Оба привязаны к определённым тарифам, и условия часто меняются. Сначала попробуйте писать формулы в обычном ИИ-чате; если работаете с таблицами каждый день, тогда оцените переход на встроенный инструмент.</p>
+<h3 id="может-ли-ии-сам-построить-сводную-таблицу">Может ли ИИ сам построить сводную таблицу?</h3>
+<p>Copilot в Excel и некоторые чат-сервисы умеют строить итоговую таблицу по загруженному файлу. Но результат всё равно сверяйте с итогом и сами просматривайте настройки сводной.</p>
+<h3 id="какие-данные-никогда-не-загружать">Какие данные никогда не загружать?</h3>
+<p>Телефоны клиентов, паспортные данные, номера карт и зарплаты сотрудников. Для формулы ничего из этого не нужно.</p>
+<h2 id="итог">Итог</h2>
+<p>ИИ ускоряет работу с таблицами: формулу, правило очистки и структуру сводной он даёт за минуты. Но каждый результат должен пройти сверку итога и ручной расчёт — иначе красивая таблица приведёт к неверному решению. Если хотите понять, сходятся ли ваши цифры по рекламе и продажам, запишитесь на бесплатный аудит Level Marketing.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/otchety-otdela-prodazh/">Отчёты отдела продаж: ежедневный, недельный и месячный</a></li><li><a href="/ru/blog/marketingovyy-dashbord/">Маркетинговый дашборд: одна страница для собственника</a></li><li><a href="/ru/blog/kogortnyy-analiz/">Когортный анализ: удержание клиентов в Google Sheets</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/statistika-biznes-profilya-google/">
+  <span class="thumb"><img src="/covers/ru-statistika-biznes-profilya-google.svg" alt="Статистика Бизнес-профиля Google: как читать цифры" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 1 декабря 2026 · 6 мин чтения</span>
+  <h3>Статистика Бизнес-профиля Google: как читать цифры</h3>
+  <p>Статистика Бизнес-профиля Google: что значат просмотры, поисковые запросы, звонки, маршруты и переходы на сайт, ежемесячная таблица и действия при слабом показателе.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/ssylki-priglasheniya-telegram/">
+  <span class="thumb"><img src="/covers/ru-ssylki-priglasheniya-telegram.svg" alt="Ссылки-приглашения в Telegram: отдельная ссылка на каждую рекламу" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 1 декабря 2026 · 6 мин чтения</span>
+  <h3>Ссылки-приглашения в Telegram: отдельная ссылка на каждую рекламу</h3>
+  <p>Ссылки-приглашения в Telegram: именная ссылка для каждой рекламы и партнёра, заявки на вступление, срок и лимит, как измерить, откуда пришёл подписчик.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/razbivka-otchetov-meta/">
+  <span class="thumb"><img src="/covers/ru-razbivka-otchetov-meta.svg" alt="Разбивка отчётов в Meta: как читать возраст, регион и плейсменты" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Таргет и реклама</b> · 1 декабря 2026 · 6 мин чтения</span>
+  <h3>Разбивка отчётов в Meta: как читать возраст, регион и плейсменты</h3>
+  <p>Разбивка (Breakdown) в Meta Ads Manager: возраст, пол, регион, плейсмент, платформа и время суток, как делать из неё выводы и какие выводы окажутся ложными.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

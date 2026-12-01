@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI API biznes uchun: tokenlar, integratsiya va xarajat nazorati — Level Marketing</title>
+<meta name="description" content="AI’dan API orqali foydalanish: API nima, token narxi qanday hisoblanadi, CRM va bot bilan integratsiya, dasturchiga topshiriq va xarajatni nazorat qilish.">
+<link rel="canonical" href="https://levelm.uz/blog/ai-api-biznes-uchun/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-api-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ai-api-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-api-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ai-api-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI API biznes uchun: tokenlar, integratsiya va xarajat nazorati — Level Marketing">
+<meta property="og:description" content="AI’dan API orqali foydalanish: API nima, token narxi qanday hisoblanadi, CRM va bot bilan integratsiya, dasturchiga topshiriq va xarajatni nazorat qilish.">
+<meta property="og:url" content="https://levelm.uz/blog/ai-api-biznes-uchun/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI API biznes uchun: tokenlar, integratsiya va xarajat nazorati", "description": "AI’dan API orqali foydalanish: API nima, token narxi qanday hisoblanadi, CRM va bot bilan integratsiya, dasturchiga topshiriq va xarajatni nazorat qilish.", "image": "https://levelm.uz/covers/uz-ai-api-biznes-uchun.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/ai-api-biznes-uchun/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/ai-api-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/ai-api-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ai-api-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>AI API biznes uchun: tokenlar, integratsiya va xarajat nazorati</h1>
+  <p class="meta">1 dekabr 2026 · 6 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-ai-api-biznes-uchun.svg" alt="AI API biznes uchun: tokenlar, integratsiya va xarajat nazorati" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#api-nima-oddiy-tilda">API nima: oddiy tilda</a></li><li><a href="#token-narxi-qanday-hisoblanadi">Token narxi qanday hisoblanadi</a></li><li><a href="#hisob-kitob-misoli-telegram-bot">Hisob-kitob misoli: Telegram bot</a></li><li><a href="#tez-ozini-oqlaydigan-integratsiyalar">Tez o‘zini oqlaydigan integratsiyalar</a></li><li><a href="#dasturchiga-topshiriq-shablon">Dasturchiga topshiriq: shablon</a></li><li><a href="#xarajatni-nazorat-qilish">Xarajatni nazorat qilish</a></li><li><a href="#xavfsizlik-va-malumot">Xavfsizlik va ma’lumot</a></li><li><a href="#kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</a></li><li><a href="#birinchi-api-loyihasi-4-haftalik-reja">Birinchi API loyihasi: 4 haftalik reja</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Chat-assistentda AI bilan siz o‘zingiz gaplashasiz. API orqali esa AI bilan sizning dasturingiz gaplashadi: CRM, Telegram bot yoki sayt o‘zi savol yuboradi va javobni o‘zi ishlatadi. Shu tufayli AI bitta xodimning yordamchisidan butun jarayonning qismiga aylanadi. Bu maqolada API nima, pul qanday hisoblanadi, qaysi integratsiyalar tez o‘zini oqlaydi va dasturchiga qanday topshiriq berish kerakligini ko‘rib chiqamiz.</p>
+<h2 id="api-nima-oddiy-tilda">API nima: oddiy tilda</h2>
+<p>API — dasturlar bir-biri bilan gaplashadigan «eshik». AI provayderi API orqali shunday xizmat beradi: sizning dasturingiz matn (va kerak bo‘lsa, rasm yoki hujjat) yuboradi, model javob qaytaradi. Inson oynani ochib, nusxa ko‘chirib o‘tirmaydi.</p>
+<p>Chat-obuna va API farqi:</p>
+<div class="table"><table><thead><tr><th></th><th>Chat-obuna</th><th>API</th></tr></thead><tbody><tr><td>Kim ishlatadi</td><td>Xodim</td><td>Dastur (CRM, bot, sayt)</td></tr><tr><td>To‘lov</td><td>Har bir foydalanuvchi uchun oylik</td><td>Ishlatilgan token uchun</td></tr><tr><td>Sozlash</td><td>Darhol</td><td>Dasturchi kerak</td></tr><tr><td>Kimga mos</td><td>Matn yozish, tahlil, g‘oyalar</td><td>Takrorlanadigan, ko‘p hajmli jarayonlar</td></tr><tr><td>Xavf</td><td>Xodim xatosi</td><td>Dastur xatosi ko‘p marta takrorlanadi</td></tr></tbody></table></div>
+<p>Qoida: agar bir xil ishni kuniga o‘nlab-yuzlab marta qilsangiz (arizani tasniflash, qo‘ng‘iroq xulosasi, mijozga birinchi javob), API haqida o‘ylash vaqti keldi. Agar ish har safar har xil bo‘lsa, chat-obuna yetadi.</p>
+<h2 id="token-narxi-qanday-hisoblanadi">Token narxi qanday hisoblanadi</h2>
+<p>API’da pul tokenlar uchun to‘lanadi. Token — so‘z bo‘lagi: qisqa so‘z bitta token, uzun so‘z bir nechta token bo‘lishi mumkin. Narx odatda 1 million token uchun beriladi va ikki qismdan iborat:</p>
+<ul><li><strong>Kirish tokenlari</strong> — modelga yuborgan hamma narsa: ko‘rsatma, bilimlar bazasi, suhbat tarixi, mijoz xabari.</li><li><strong>Chiqish tokenlari</strong> — model yozgan javob. Ular odatda kirishdan bir necha barobar qimmat.</li></ul>
+<p>Masalan, Anthropic o‘z <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener">narxlar sahifasida</a> har bir model uchun kirish va chiqish narxini 1 million token (MTok) uchun alohida ko‘rsatadi. U yerda shoshilinch bo‘lmagan so‘rovlar uchun Batch API ikkala turdagi tokenga 50% chegirma berishi va keshdan o‘qilgan takroriy qism asosiy narxdan ancha arzon hisoblanishi yozilgan. Google ham <a href="https://aistudio.google.com/docs/pricing" target="_blank" rel="noopener">Gemini API narxlarida</a> bepul va pullik darajalarni ajratadi: bepul darajada yuborilgan kontent mahsulotlarni yaxshilash uchun ishlatiladi, pullik darajada esa ishlatilmaydi. OpenAI narxlari — <a href="https://openai.com/api/pricing/" target="_blank" rel="noopener">rasmiy sahifada</a>. Narxlar tez-tez o‘zgaradi, shuning uchun hisob-kitobdan oldin har doim joriy sahifani oching.</p>
+<p>Yana bir nozik joy: bir xil ma’noli matn turli tillarda turli miqdorda token olishi mumkin. O‘zbek va rus tilidagi matnlaringizni provayderning token hisoblagichida tekshirib ko‘ring.</p>
+<h2 id="hisob-kitob-misoli-telegram-bot">Hisob-kitob misoli: Telegram bot</h2>
+<p>Shartli misol: bot oyiga 3 000 ta suhbat o‘tkazadi, har birida 6 ta so‘rov. Har bir so‘rovda: ko‘rsatma va bilimlar bazasi 3 000 token, suhbat tarixi va xabar 1 000 token, javob 200 token. Model narxi (shartli): kirish $1, chiqish $5 har 1 million token uchun.</p>
+<div class="table"><table><thead><tr><th>Qism</th><th>Hisob</th><th>Natija</th></tr></thead><tbody><tr><td>So‘rovlar soni</td><td>3 000 × 6</td><td>18 000</td></tr><tr><td>Kirish tokenlari</td><td>18 000 × 4 000</td><td>72 mln → $72</td></tr><tr><td>Chiqish tokenlari</td><td>18 000 × 200</td><td>3,6 mln → $18</td></tr><tr><td><strong>Oyiga jami</strong></td><td></td><td><strong>$90</strong></td></tr></tbody></table></div>
+<p>Endi kesh qo‘shamiz: 3 000 tokenlik bilimlar bazasi har safar bir xil, uni keshdan o‘qish shartli ravishda asosiy narxning 10% iga tushadi. Kirish: 18 mln oddiy token ($18) + 54 mln keshlangan token ($5,4). Jami taxminan $18 + $5,4 + $18 = $41,4. Bitta sozlama xarajatni ikki barobardan ko‘proq kamaytirdi.</p>
+<p>Bu raqamni foyda bilan solishtiring. Agar bot tufayli kechasi kelgan arizalardan oyiga 10 tasi qo‘shimcha mijozga aylansa va bitta mijozdan foyda 300 000 so‘m bo‘lsa, bu 3 mln so‘m — API xarajatidan bir necha barobar ko‘p.</p>
+<h2 id="tez-ozini-oqlaydigan-integratsiyalar">Tez o‘zini oqlaydigan integratsiyalar</h2>
+<ul><li><strong>CRM: arizani tasniflash.</strong> Yangi ariza kelishi bilan AI uni xizmat turi, hudud va shoshilinchlik bo‘yicha belgilaydi. CRM tanlash haqida — <a href="/blog/crm-tanlash/">CRM nima va kichik biznesga qaysi biri mos</a>.</li><li><strong>Qo‘ng‘iroq xulosasi.</strong> Yozuv matnga aylantiriladi, AI qisqa xulosa va keyingi qadamni CRM kartochkasiga yozadi. Batafsil — <a href="/blog/ai-qongiroq-tahlili/">AI bilan qo‘ng‘iroq tahlili</a>.</li><li><strong>Telegram yoki sayt boti.</strong> Tez-tez beriladigan savollarga javob va ariza yig‘ish. Bot yaratish asoslari — <a href="/blog/telegram-bot-yaratish/">Telegram bot yaratish</a>, AI qismi — <a href="/blog/telegram-ai-javobchi/">Telegram’da AI-javobchi</a>.</li><li><strong>Sharh va murojaatlarni guruhlash.</strong> Yuzlab sharhlardan mavzular va shikoyat turlari.</li><li><strong>Hujjatdan ma’lumot ajratish.</strong> Hisob-faktura yoki ariza shaklidan maydonlarni avtomatik to‘ldirish.</li></ul>
+<p>API’ni kod yozmasdan sinab ko‘rish uchun avval brauzerdagi konsolda ishlab chiqing: masalan, <a href="/blog/google-ai-studio/">Google AI Studio</a> yoki boshqa provayderning tajriba oynasi. Ko‘rsatma yaxshi ishlasagina, dasturchiga bering.</p>
+<h2 id="dasturchiga-topshiriq-shablon">Dasturchiga topshiriq: shablon</h2>
+<p>Yomon topshiriq: «Botga AI ulab ber». Yaxshi topshiriq quyidagilarni o‘z ichiga oladi.</p>
+<div class="table"><table><thead><tr><th>Bo‘lim</th><th>Nima yoziladi</th></tr></thead><tbody><tr><td>Maqsad</td><td>Qaysi ish, qanday natija bilan (masalan, arizaga 1 daqiqada javob)</td></tr><tr><td>Kirish ma’lumotlari</td><td>Qayerdan keladi, qaysi maydonlar, qaysilari maxfiy</td></tr><tr><td>Ko‘rsatma</td><td>Sinovdan o‘tgan prompt va bilimlar bazasi fayli</td></tr><tr><td>Chiqish formati</td><td>Matn yoki JSON, qaysi maydonlar, qayerga yoziladi</td></tr><tr><td>Taqiqlar</td><td>Narx va chegirma va’da qilmaslik, mavzudan chiqmaslik</td></tr><tr><td>Insonga uzatish</td><td>Qachon va kimga (shikoyat, noaniq savol)</td></tr><tr><td>Limitlar</td><td>Oylik byudjet, javob uzunligi chegarasi</td></tr><tr><td>Jurnal</td><td>Nima yoziladi, qancha saqlanadi</td></tr><tr><td>Qabul mezoni</td><td>50 ta sinov misolida kamida 90% to‘g‘ri</td></tr></tbody></table></div>
+<p>Qabul mezoni eng ko‘p unutiladigan qism. Usiz «ishlayapti» degan gap hech narsani anglatmaydi.</p>
+<h2 id="xarajatni-nazorat-qilish">Xarajatni nazorat qilish</h2>
+<ul><li><strong>Oylik limit.</strong> Provayder kabinetida xarajat chegarasi va ogohlantirish qo‘ying.</li><li><strong>To‘g‘ri model.</strong> Oddiy tasniflash uchun eng arzon model ko‘pincha yetadi; qimmat modelni faqat murakkab vazifaga bering.</li><li><strong>Javob uzunligi.</strong> Chiqish tokenlari qimmat — maksimal uzunlikni cheklang.</li><li><strong>Kesh.</strong> Har safar takrorlanadigan ko‘rsatma va bilimlar bazasini keshlang.</li><li><strong>Batch.</strong> Shoshilinch bo‘lmagan ishlar (kechagi qo‘ng‘iroqlar tahlili) uchun paketli rejim.</li><li><strong>Tarixni qisqartirish.</strong> Uzun suhbatda butun tarixni emas, xulosasini yuboring.</li><li><strong>Haftalik hisobot.</strong> So‘rovlar soni, o‘rtacha token, bitta ariza narxi.</li></ul>
+<h2 id="xavfsizlik-va-malumot">Xavfsizlik va ma’lumot</h2>
+<p>API kaliti — parol bilan teng. Uni sayt kodiga yoki ochiq faylga qo‘ymang, har bir loyiha uchun alohida kalit yarating va xodim ketganda almashtiring. Shaxsiy ma’lumotlarni yuborishdan oldin provayderning biznes shartlarini o‘qing va keraksiz maydonlarni olib tashlang. Ma’lumot umuman tashqariga chiqmasligi kerak bo‘lsa — <a href="/blog/lokal-ai-modellar/">lokal AI modellar</a> variantini ko‘ring.</p>
+<h2 id="kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</h2>
+<ul><li>Narxni faqat kirish tokenlari bo‘yicha hisoblash va chiqishni unutish.</li><li>Har bir so‘rovga butun bilimlar bazasini keshsiz yuborish.</li><li>Bot javoblarini tekshirmasdan mijozlarga ochish.</li><li>Limit qo‘ymaslik: dasturdagi xato bir kechada katta hisob chiqarishi mumkin.</li><li>Qabul mezonisiz loyiha topshirish.</li></ul>
+<h2 id="birinchi-api-loyihasi-4-haftalik-reja">Birinchi API loyihasi: 4 haftalik reja</h2>
+<ul><li><strong>1-hafta.</strong> Bitta jarayonni tanlang va hozirgi holatni o‘lchang: masalan, arizaga o‘rtacha javob vaqti va bitta ariza uchun xodim sarflaydigan daqiqalar.</li><li><strong>2-hafta.</strong> Konsolda ko‘rsatma yozing va 50 ta haqiqiy (anonim) misolda sinang. Xatolarni jadvalga yozib, ko‘rsatmani tuzating.</li><li><strong>3-hafta.</strong> Dasturchi integratsiyani quradi: limitlar, jurnal va insonga uzatish bilan. Avval faqat ichki rejimda — javoblarni xodim ko‘radi, mijoz emas.</li><li><strong>4-hafta.</strong> Mijozlar uchun ochish, har kuni 10–20 ta javobni tanlab tekshirish va xarajatni haftalik hisobot bilan solishtirish.</li></ul>
+<p>Har hafta oxirida bitta savol: o‘lchov yaxshilandimi? Agar 4 haftada natija ko‘rinmasa, muammo odatda modelda emas, jarayonning o‘zida yoki noaniq ko‘rsatmada bo‘ladi.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="api-uchun-dasturchi-shartmi">API uchun dasturchi shartmi?</h3>
+<p>Oddiy ulanishlar uchun kodsiz avtomatlashtirish xizmatlari yetadi, lekin CRM bilan jiddiy integratsiya, xavfsizlik va xarajat nazorati uchun dasturchi kerak.</p>
+<h3 id="oylik-xarajatni-oldindan-qanday-bilish-mumkin">Oylik xarajatni oldindan qanday bilish mumkin?</h3>
+<p>So‘rovlar sonini, bir so‘rovdagi kirish va chiqish tokenlarini baholang va provayderning joriy narxiga ko‘paytiring. Birinchi oyda 20–30% zaxira qo‘ying va haqiqiy hisob bilan solishtiring.</p>
+<h3 id="bepul-api-darajasidan-foydalansa-boladimi">Bepul API darajasidan foydalansa bo‘ladimi?</h3>
+<p>Sinov uchun — ha, lekin shartlarni o‘qing. Masalan, Google bepul darajada yuborilgan kontent mahsulotlarni yaxshilash uchun ishlatilishini ochiq yozadi, shuning uchun mijozlar ma’lumotini u yerga yubormang.</p>
+<h3 id="api-va-chat-obuna-birga-kerakmi">API va chat-obuna birga kerakmi?</h3>
+<p>Ko‘pincha ha: xodimlar kundalik ish uchun chat-obunadan, jarayonlar esa API’dan foydalanadi. Ular turli vazifalarni yopadi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>API AI’ni xodimning yordamchisidan jarayon qismiga aylantiradi: ariza, qo‘ng‘iroq va murojaatlar avtomatik qayta ishlanadi. Muvaffaqiyat — aniq topshiriq, qabul mezoni va xarajat limitlarida. Reklamadan kelayotgan arizalar tez va to‘g‘ri qayta ishlanayotganini tekshirmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yoziling.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/ai-agent-yaratish/">AI agent yaratish: biznes uchun kodsiz birinchi agent</a></li><li><a href="/blog/telegram-ai-javobchi/">Telegram’da AI-javobchi: arizalarga 24/7 javob</a></li><li><a href="/blog/lid-formani-crmga-ulash/">Lid formani CRM’ga ulash: 4 usul va tekshiruv ro‘yxati</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/yoqotilgan-bitimlar-tahlili/">
+  <span class="thumb"><img src="/covers/uz-yoqotilgan-bitimlar-tahlili.svg" alt="Yo‘qotilgan bitimlar tahlili: sabablar ro‘yxati va oylik reja" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sotuv va analitika</b> · 1 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Yo‘qotilgan bitimlar tahlili: sabablar ro‘yxati va oylik reja</h3>
+  <p>Yo‘qotilgan bitimlarni qanday tahlil qilish: majburiy sabablar ro‘yxati, oylik yig‘ilish tartibi, har bir sabab marketing, mahsulot va sotuv uchun nimani anglatishi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/xarajatlarni-qisqartirish/">
+  <span class="thumb"><img src="/covers/uz-xarajatlarni-qisqartirish.svg" alt="Xarajatlarni qisqartirish: o‘sishni to‘xtatmasdan tejash" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Xarajatlarni qisqartirish: o‘sishni to‘xtatmasdan tejash</h3>
+  <p>Xarajatlarni o‘sishga zarar bermay qisqartirish: 4 guruhga ajratish, har bir qator ROI’si, avval nimani kesish, nimaga tegmaslik va oylik ko‘rik tartibi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/telegram-crm-integratsiya/">
+  <span class="thumb"><img src="/covers/uz-telegram-crm-integratsiya.svg" alt="Telegram va CRM integratsiyasi: nimani, qanday va qanchalik tez" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sotuv va analitika</b> · 1 dekabr 2026 · 6 daqiqa o‘qish</span>
+  <h3>Telegram va CRM integratsiyasi: nimani, qanday va qanchalik tez</h3>
+  <p>Telegram’dan CRM’ga nima tushishi kerak: bot arizalari, chatlar va manba. Webhook yoki tayyor integratsiya, dubllarni birlashtirish va menejer javob vaqti standarti.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

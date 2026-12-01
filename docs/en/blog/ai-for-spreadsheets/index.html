@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for Excel and Google Sheets: formulas, cleaning, pivots — Level Marketing</title>
+<meta name="description" content="AI in Excel and Google Sheets: writing formulas, cleaning data, pivot tables, what Gemini and Copilot can do, checking formulas, with a worked example on a sales table.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-spreadsheets/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-bilan-excel-jadvallar/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ai-dlya-excel-i-google-tablic/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-spreadsheets/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ai-bilan-excel-jadvallar/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for Excel and Google Sheets: formulas, cleaning, pivots — Level Marketing">
+<meta property="og:description" content="AI in Excel and Google Sheets: writing formulas, cleaning data, pivot tables, what Gemini and Copilot can do, checking formulas, with a worked example on a sales table.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-spreadsheets/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for Excel and Google Sheets: formulas, cleaning, pivots", "description": "AI in Excel and Google Sheets: writing formulas, cleaning data, pivot tables, what Gemini and Copilot can do, checking formulas, with a worked example on a sales table.", "image": "https://levelm.uz/covers/en-ai-for-spreadsheets.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-spreadsheets/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ai-bilan-excel-jadvallar/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/ai-dlya-excel-i-google-tablic/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-spreadsheets/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for Excel and Google Sheets: formulas, cleaning, pivots</h1>
+  <p class="meta">December 1, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-ai-for-spreadsheets.svg" alt="AI for Excel and Google Sheets: formulas, cleaning, pivots" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-ai-is-good-for-in-spreadsheets">What AI is good for in spreadsheets</a></li><li><a href="#which-tool-gemini-copilot-or-a-plain-chat">Which tool: Gemini, Copilot or a plain chat</a></li><li><a href="#how-to-ask-for-a-formula">How to ask for a formula</a></li><li><a href="#cleaning-data">Cleaning data</a></li><li><a href="#pivot-tables">Pivot tables</a></li><li><a href="#checking-a-formula-5-steps">Checking a formula: 5 steps</a></li><li><a href="#worked-example-on-a-sales-table">Worked example on a sales table</a></li><li><a href="#privacy-before-you-give-ai-your-spreadsheet">Privacy: before you give AI your spreadsheet</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>In many businesses, sales, stock and ad reporting still live in spreadsheets. The problem is that few people know spreadsheets well, and the formulas live in one employee's head. AI closes that gap: it writes formulas, shows how to clean messy data and helps you draw conclusions from a table. But it writes a wrong formula just as confidently as a right one — which is why half of this article is about checking.</p>
+<h2 id="what-ai-is-good-for-in-spreadsheets">What AI is good for in spreadsheets</h2>
+<p>AI has four main jobs when you work with spreadsheets:</p>
+<div class="table"><table><thead><tr><th>Task</th><th>What AI does</th><th>Risk level</th></tr></thead><tbody><tr><td>Writing formulas</td><td>you describe the task in words and get a formula</td><td>medium: wrong range</td></tr><tr><td>Cleaning data</td><td>finds duplicates, spelling variants, date formats</td><td>high: original data can be damaged</td></tr><tr><td>Pivot and summary tables</td><td>suggests which breakdown to look at</td><td>low</td></tr><tr><td>Explaining results</td><td>describes the numbers in words</td><td>high: it may invent a cause</td></tr></tbody></table></div>
+<p>The safest use is asking AI for formulas and steps while you change the data yourself. The riskiest is uploading the whole file, asking for "insights" and sending the numbers to your boss unchecked.</p>
+<h2 id="which-tool-gemini-copilot-or-a-plain-chat">Which tool: Gemini, Copilot or a plain chat</h2>
+<p>There are three routes, and they do not replace each other.</p>
+<p><strong>Gemini inside Google Sheets.</strong> Sheets has an <code>=AI("task", range)</code> function (<code>=Gemini()</code> also works): it sorts text into categories, summarises it or detects sentiment. According to Google's help centre, it needs an eligible Google Workspace or Google AI plan, returns text only, cannot see the whole spreadsheet and has generation limits — check the current terms on the <a href="https://support.google.com/docs/answer/15877199" target="_blank" rel="noopener">official page</a>. It suits text columns rather than calculations: for example, sorting customer comments into "price", "delivery" and "quality".</p>
+<p><strong>Copilot in Excel.</strong> The Microsoft Copilot pane in Excel suggests formulas, analyses data and builds charts; it needs an eligible Microsoft 365 plan. Note that the separate <code>COPILOT</code> function stopped working in Excel on 14 September 2026, and in older files it returns an error when recalculated — this is stated on <a href="https://support.microsoft.com/en-us/excel/copilot-function" target="_blank" rel="noopener">Microsoft's support page</a>. If you have such files, save the results as plain values.</p>
+<p><strong>A plain AI chat.</strong> Giving ChatGPT, Gemini or Claude a description of your columns and asking for a formula is the cheapest and most universal route. We compared chat assistants in <a href="/en/blog/chatgpt-or-gemini-for-business/">ChatGPT or Gemini</a>.</p>
+<h2 id="how-to-ask-for-a-formula">How to ask for a formula</h2>
+<p>For AI to write a correct formula, it needs to see the table — but not the whole file. Put four things in the prompt:</p>
+<ol><li>Column letters and contents: "A — date, B — salesperson, C — channel, E — amount in soums, F — status".</li><li>3–5 sample rows (with no personal data).</li><li>Where the result goes and what it should look like.</li><li>Software and language: Excel or Sheets, Russian or English interface, separator ";" or ",".</li></ol>
+<p>The last point is the one most often forgotten. Depending on the interface language and regional settings, function names and the argument separator can differ, so if a formula from AI throws an error right away, check this first. Ask AI to explain each part of the formula too — then you can fix it yourself.</p>
+<h2 id="cleaning-data">Cleaning data</h2>
+<p>Sales spreadsheets in Uzbekistan have a typical set of errors: phone numbers in different formats (+998, 998, 90...), a city spelled three ways (Toshkent, Tashkent and a Cyrillic variant), trailing spaces in the status column, dates stored as text. AI finds all of this quickly, but there is a right way to use it:</p>
+<ul><li><strong>Do not change the original column.</strong> Add a new column next to it and produce the cleaned value with a formula.</li><li><strong>Ask AI for a rule, not a result.</strong> "Write a formula that converts a phone number to 998XXXXXXXXX" is repeatable. "Here are 500 numbers, clean them" cannot be checked.</li><li><strong>Count before and after cleaning.</strong> The number of rows, unique customers and the total amount should not change (except when removing duplicates).</li><li><strong>Prevent it next time.</strong> Add a dropdown list (data validation) to the status and channel columns — manual typing errors disappear.</li></ul>
+<h2 id="pivot-tables">Pivot tables</h2>
+<p>A pivot table is the most useful and least used tool for a business owner. AI solves the "which pivot answers which question" problem. Give it the question: "Which channel brings more sales month by month?" — and it will name the rows, columns, values and filter: rows — channel, columns — month, values — sum of amount, filter — status "Sold".</p>
+<p>If there is no month column, AI will also give you a helper column formula: <code>=TEXT(A2,"YYYY-MM")</code>. How to turn a pivot into a permanent panel is covered in <a href="/en/blog/marketing-dashboard/">marketing dashboard</a>, and how to read customer return rates in <a href="/en/blog/cohort-analysis/">cohort analysis</a>.</p>
+<h2 id="checking-a-formula-5-steps">Checking a formula: 5 steps</h2>
+<p>An AI formula that "worked" is not the same as one that calculated correctly. Every new formula should pass these five checks:</p>
+<div class="table"><table><thead><tr><th>Step</th><th>What to do</th></tr></thead><tbody><tr><td>1. Manual calculation</td><td>recalculate the result for 2–3 rows on a calculator</td></tr><tr><td>2. Reconcile the total</td><td>the sum of all groups equals the overall total</td></tr><tr><td>3. Blank and error cells</td><td>blank rows and numbers stored as text do not distort the result</td></tr><tr><td>4. Edge cases</td><td>how month-end, zero amounts and refunds are counted</td></tr><tr><td>5. Copying</td><td>the range does not shift when you drag the formula down ($ signs)</td></tr></tbody></table></div>
+<p>The second step catches the most errors — as the example below shows.</p>
+<h2 id="worked-example-on-a-sales-table">Worked example on a sales table</h2>
+<p>Illustrative example. A furniture store's October sheet has 1,200 rows: date, salesperson, channel, product, amount and status. The owner wants sales by channel.</p>
+<p>The formula from AI: <code>=SUMIFS($E:$E,$C:$C,H2,$F:$F,"Sold")</code>, where column H holds the channel names. The result:</p>
+<div class="table"><table><thead><tr><th>Channel</th><th>Sales, million soums</th></tr></thead><tbody><tr><td>Instagram</td><td>186</td></tr><tr><td>Telegram</td><td>94</td></tr><tr><td>Website</td><td>61</td></tr><tr><td>Total</td><td>341</td></tr></tbody></table></div>
+<p>The second check: a simple filter on status "Sold" shows 372 million soums. There is a 31 million gap. We ask AI to find the cause and it finds two: in 37 rows the status was typed as "Sold " with a trailing space, and in 9 rows the channel was entered as "Insta". SUMIFS did not count them.</p>
+<p>The fix: a helper column with TRIM for status and channel, replacing "Insta" with "Instagram", and a dropdown list on both columns. After that the total matches 372 million, and Instagram's share comes out higher than in the first calculation. Without the check, the owner might have made the wrong decision to cut Instagram ads.</p>
+<p>For salesperson conversion, AI will give a formula like <code>=COUNTIFS(B:B,"Rep A",F:F,"Sold")/COUNTIF(B:B,"Rep A")</code>. Here too, the status column must be cleaned first. Daily and monthly report formats are in <a href="/en/blog/sales-reports/">sales reports</a>.</p>
+<h2 id="privacy-before-you-give-ai-your-spreadsheet">Privacy: before you give AI your spreadsheet</h2>
+<p>A sales sheet contains customer names and phone numbers. A formula does not need them. Before uploading a file to AI:</p>
+<ul><li>delete the name and phone columns or replace them with a code such as "Customer 001";</li><li>keep only the columns you need;</li><li>check the service's business plan and data use settings.</li></ul>
+<p>Customer data in Uzbekistan is protected by law — read more in <a href="/en/blog/ai-law-uzbekistan-business/">AI and the law in Uzbekistan</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li><strong>Trusting the "cause" AI explains.</strong> AI sees that a number changed but does not know why — it only guesses.</li><li><strong>Handing over the whole file for editing.</strong> If the original is not saved, the error cannot be undone.</li><li><strong>Mixing up margin and markup.</strong> AI takes your words literally; say exactly which you mean — the difference is in <a href="/en/blog/margin-vs-markup/">margin vs markup</a>.</li><li><strong>Checking once and trusting forever.</strong> New rows bring new errors; reconcile the total every month.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-i-work-with-ai-without-knowing-excel">Can I work with AI without knowing Excel?</h3>
+<p>For simple tasks, yes. But you need the basics — ranges, relative and absolute references, filters — or you will not spot AI's mistakes. A one- or two-day basic course makes working with AI much safer.</p>
+<h3 id="do-i-have-to-pay-separately-for-gemini-or-copilot">Do I have to pay separately for Gemini or Copilot?</h3>
+<p>Both are tied to specific plans, and the terms change often. Start by writing formulas in a plain AI chat; if you work with spreadsheets every day, then consider moving to a built-in tool.</p>
+<h3 id="can-ai-build-a-pivot-table-on-its-own">Can AI build a pivot table on its own?</h3>
+<p>Copilot in Excel and some chat services can build a summary table from an uploaded file. Still reconcile the result with the total and review the pivot settings yourself.</p>
+<h3 id="what-data-should-never-be-uploaded">What data should never be uploaded?</h3>
+<p>Customer phone numbers, passport details, card numbers and staff salaries. A formula needs none of these.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI speeds up spreadsheet work: it gives you a formula, a cleaning rule and a pivot structure in minutes. But every result must pass a total reconciliation and a manual check — otherwise a neat table leads to a wrong decision. If you want to know whether your ad and sales numbers actually match, book a free audit with Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/sales-reports/">Sales reports: daily, weekly and monthly templates</a></li><li><a href="/en/blog/marketing-dashboard/">Marketing dashboard: a one-page panel for business owners</a></li><li><a href="/en/blog/cohort-analysis/">Cohort analysis: a customer retention table in Google Sheets</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/telegram-invite-links/">
+  <span class="thumb"><img src="/covers/en-telegram-invite-links.svg" alt="Telegram invite links: a separate link for every ad" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram invite links: a separate link for every ad</h3>
+  <p>Telegram invite links: a named link for every ad and partner, join requests, expiry and limits, and how to measure which source brought each subscriber.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-bot-analytics/">
+  <span class="thumb"><img src="/covers/en-telegram-bot-analytics.svg" alt="Telegram bot analytics: funnel, events and cohorts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 1, 2026 · 8 min read</span>
+  <h3>Telegram bot analytics: funnel, events and cohorts</h3>
+  <p>How to measure a Telegram bot funnel: starts, steps, leads, payments and blocks. An event log, a cohort table and rules for what to fix first.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/perplexity-for-business/">
+  <span class="thumb"><img src="/covers/en-perplexity-for-business.svg" alt="Perplexity for business research: search with sources" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 1, 2026 · 7 min read</span>
+  <h3>Perplexity for business research: search with sources</h3>
+  <p>Perplexity for business: answers with sources, checking citations, market and supplier research, limits of Uzbekistan data, and team plans.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
