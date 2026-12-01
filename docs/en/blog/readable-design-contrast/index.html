@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Readable design: contrast and text size that work on phones — Level Marketing</title>
+<meta name="description" content="Readable design for business: WCAG contrast ratios, text size on phones, text over photos, line length, colour-blind users and quick tools to check your layouts.">
+<link rel="canonical" href="https://levelm.uz/en/blog/readable-design-contrast/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dizayn-kontrasti-oqilishi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chitaemost-i-kontrast-v-dizayne/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/readable-design-contrast/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/dizayn-kontrasti-oqilishi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Readable design: contrast and text size that work on phones — Level Marketing">
+<meta property="og:description" content="Readable design for business: WCAG contrast ratios, text size on phones, text over photos, line length, colour-blind users and quick tools to check your layouts.">
+<meta property="og:url" content="https://levelm.uz/en/blog/readable-design-contrast/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Readable design: contrast and text size that work on phones", "description": "Readable design for business: WCAG contrast ratios, text size on phones, text over photos, line length, colour-blind users and quick tools to check your layouts.", "image": "https://levelm.uz/covers/en-readable-design-contrast.svg", "datePublished": "2026-12-01", "dateModified": "2026-12-01", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/readable-design-contrast/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/dizayn-kontrasti-oqilishi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chitaemost-i-kontrast-v-dizayne/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/readable-design-contrast/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/smm/">SMM</a></p>
+  <h1>Readable design: contrast and text size that work on phones</h1>
+  <p class="meta">December 1, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-readable-design-contrast.svg" alt="Readable design: contrast and text size that work on phones" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-readability-is-a-conversion-issue">Why readability is a conversion issue</a></li><li><a href="#contrast-ratio-what-wcag-says">Contrast ratio: what WCAG says</a></li><li><a href="#a-worked-example-checking-brand-colours">A worked example: checking brand colours</a></li><li><a href="#text-size-on-phones">Text size on phones</a></li><li><a href="#text-over-photos">Text over photos</a></li><li><a href="#line-length-and-spacing">Line length and spacing</a></li><li><a href="#colour-blind-users">Colour-blind users</a></li><li><a href="#quick-tools-to-check">Quick tools to check</a></li><li><a href="#the-most-common-mistakes">The most common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>A beautiful banner that nobody can read is decoration, not advertising. Many posts and website blocks fail for exactly this reason: white text on yellow, a thin font over a busy part of a photo, grey captions on a grey background. This article covers how to measure contrast, how large text should be on a phone, how to put text over photos and how to design for people who struggle to tell colours apart.</p>
+<h2 id="why-readability-is-a-conversion-issue">Why readability is a conversion issue</h2>
+<p>In an Instagram feed, people look at a post for a second or two. If they cannot read the headline in that time, they never learn the offer, the price or the call to action. Websites work the same way: if a button label blends into the background, people spend time hunting for what to tap, and many simply leave.</p>
+<p>Other factors make it worse. Outdoors, in the sun, a phone screen looks washed out. Many people keep brightness low to save battery. Budget phones show colours differently from a designer's calibrated monitor. Something that is "clearly visible" on a large screen in the studio can be invisible to a customer on a bus. That is why readability should be treated as a measurable parameter, not a matter of taste.</p>
+<h2 id="contrast-ratio-what-wcag-says">Contrast ratio: what WCAG says</h2>
+<p>Judging contrast by eye is unreliable, but it can be measured as a number. The international reference for the web is the W3C's <a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">WCAG 2.2</a>. It expresses the luminance ratio between text and background from 1:1 (identical colours) to 21:1 (black on white).</p>
+<div class="table"><table><thead><tr><th>Requirement</th><th>Normal text</th><th>Large text</th><th>Level</th></tr></thead><tbody><tr><td>Contrast minimum (1.4.3)</td><td>at least 4.5:1</td><td>at least 3:1</td><td>AA</td></tr><tr><td>Contrast enhanced (1.4.6)</td><td>at least 7:1</td><td>at least 4.5:1</td><td>AAA</td></tr><tr><td>Non-text elements: icons, button borders (1.4.11)</td><td>—</td><td>at least 3:1</td><td>AA</td></tr></tbody></table></div>
+<p>In WCAG, "large-scale" text means at least 18 point, or 14 point bold. The practical rule for a business is simple: all main text passes at least AA, and key words in headlines and buttons aim for something close to 7:1 where possible.</p>
+<p>The standard was written for websites, but it is a good benchmark for posts, banners and Reels covers too. Social images are shown scaled down, so you need even more margin there.</p>
+<h2 id="a-worked-example-checking-brand-colours">A worked example: checking brand colours</h2>
+<p>Illustrative example. A cafe brand's main colour is bright yellow (#FFD400) and its secondary colour is orange (#FF6A00). The designer has made a promo banner with white text on yellow. Let's check:</p>
+<div class="table"><table><thead><tr><th>Pair</th><th>Contrast</th><th>Verdict</th></tr></thead><tbody><tr><td>White text on yellow (#FFD400)</td><td>1.43:1</td><td>Almost unreadable</td></tr><tr><td>Black text on yellow (#FFD400)</td><td>14.67:1</td><td>Excellent</td></tr><tr><td>White text on orange (#FF6A00)</td><td>2.87:1</td><td>Not good enough for normal text</td></tr><tr><td>Dark (#1A1A1A) text on orange</td><td>6.06:1</td><td>Passes AA</td></tr><tr><td>Grey (#999999) text on white</td><td>2.85:1</td><td>Not for small captions</td></tr><tr><td>Grey (#767676) text on white</td><td>4.54:1</td><td>Just passes AA</td></tr></tbody></table></div>
+<p>The conclusion: the brand colours stay, only the text rule changes. On yellow and orange backgrounds, text is always dark. Light grey small print goes. Write this rule into your <a href="/en/blog/what-is-a-brand-book/">brand book</a> once and every new designer or social media manager will stop repeating the same mistake.</p>
+<h2 id="text-size-on-phones">Text size on phones</h2>
+<p>On a phone, a post occupies roughly 360–430 pixels of width. A 1080-pixel image shrinks almost three times. So text that is 30 pixels tall in your layout ends up around 10–11 pixels on screen, which is tiny.</p>
+<p>Our working rules (not a standard, just a practical benchmark):</p>
+<ul><li>On a 1080 px wide post or carousel, the main headline is at least 70–90 px and body text at least 40–48 px.</li><li>No more than 25–30 words per slide. If you need more, split the slide in two.</li><li>On a website, body text on mobile is around 16 px, captions no smaller than 14 px.</li><li>Very thin weights (Thin, Light) only for large headlines. In small text on a light background they dissolve.</li><li>Long passages in all caps read more slowly, so keep that style for short headlines.</li></ul>
+<p>The simplest test: send the layout to your phone, hold it at arm's length and see whether you can read the headline within 2 seconds. How images are cropped in the profile grid is covered in <a href="/en/blog/instagram-profile-grid-3-4/">Instagram 3:4 profile grid: sizes, crops and safe zones</a>.</p>
+<h2 id="text-over-photos">Text over photos</h2>
+<p>A photo is the hardest background because it mixes light and dark areas. Part of a line might sit on a white wall and part on a dark jacket. Four reliable fixes:</p>
+<ul><li><strong>Plan empty space.</strong> Leave a calm area for text when you shoot: sky, a wall, a tabletop. This is the cleanest solution.</li><li><strong>Gradient or darkening.</strong> Add a black gradient at 40–60% opacity over the part of the image where the text sits. The photo stays visible and the text gets a stable background.</li><li><strong>A solid panel.</strong> Put a brand-colour rectangle behind the text. Contrast is then measured between the panel and the text.</li><li><strong>Blur.</strong> Lightly blurring the area behind the text removes fine detail, and letters stand out more clearly.</li></ul>
+<p>"Rescuing" text with a drop shadow usually looks cheap and does not help much at small sizes. When you measure contrast on a photo, take the lightest point of the background, not the average colour. More on text for Reels covers in <a href="/en/blog/instagram-reels-cover/">Instagram Reels cover: grid crop, text and niche templates</a>.</p>
+<h2 id="line-length-and-spacing">Line length and spacing</h2>
+<p>Text is read thanks to layout as well as contrast. In a very long line the eye loses the start of the next one; in a very short one it keeps jumping. WCAG success criterion 1.4.8 (level AAA) asks for a way to keep blocks of text to no more than 80 characters wide. A common typographic benchmark is roughly 45–75 characters per line.</p>
+<p>In practice:</p>
+<ul><li>An article column on a website should not stretch across the whole screen; on desktop about 680–760 px is comfortable.</li><li>Line spacing around 1.4–1.6 times the font size.</li><li>Paragraphs of no more than 3–4 lines, especially on mobile.</li><li>Align text to the left. Justified text on a phone creates large gaps between words.</li></ul>
+<h2 id="colour-blind-users">Colour-blind users</h2>
+<p>According to <a href="https://medlineplus.gov/genetics/condition/color-vision-deficiency/" target="_blank" rel="noopener">MedlinePlus</a>, red-green colour vision deficiency affects about 1 in 12 males and 1 in 200 females in populations of Northern European ancestry, with lower rates in most other populations. Even so, any large audience will include such people.</p>
+<p>Their biggest problem is information carried by colour alone. WCAG criterion 1.4.1 says exactly this: colour should not be the only way to convey meaning. Examples:</p>
+<ul><li>Do not rely on "red price is old, green is new". Make the old price smaller and add the word "was".</li><li>In charts, tell lines apart with markers or direct labels, not only colour.</li><li>Show form errors with a text message, not just a red border.</li><li>Avoid red and green side by side as "yes/no".</li></ul>
+<h2 id="quick-tools-to-check">Quick tools to check</h2>
+<div class="table"><table><thead><tr><th>Task</th><th>Tool</th><th>What you get</th></tr></thead><tbody><tr><td>Contrast of two colours</td><td><a href="https://webaim.org/resources/contrastchecker/" target="_blank" rel="noopener">WebAIM Contrast Checker</a></td><td>Ratio and AA/AAA result</td></tr><tr><td>Contrast on a website</td><td>Colour picker in Chrome DevTools</td><td>Ratio right on the element</td></tr><tr><td>Colour vision simulation</td><td>Chrome DevTools, Rendering panel</td><td>Shows the page as seen with different deficiencies</td></tr><tr><td>Layouts</td><td>Contrast plugins in Figma and Canva</td><td>Checks at the design stage</td></tr><tr><td>Real conditions</td><td>Your own phone, in the sun</td><td>The most honest test</td></tr></tbody></table></div>
+<p>A simple process: measure every "text + background" pair in your brand palette once, make a table of allowed pairs and build it into your design templates. After that you no longer need to measure each post.</p>
+<h2 id="the-most-common-mistakes">The most common mistakes</h2>
+<ul><li>White text on a bright brand colour (yellow, lime, pink).</li><li>Small text over a photo with no panel or gradient.</li><li>Light grey captions "for elegance".</li><li>A whole paragraph on a single slide.</li><li>A button colour that does not stand out from the elements around it.</li><li>Designs approved on a big monitor only; nobody checks on a phone.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-wcag-mandatory-for-social-media-posts">Is WCAG mandatory for social media posts?</h3>
+<p>No. WCAG is a guideline for web content, not a requirement for posts. But its contrast ratios are a good minimum benchmark for any screen design, and they matter even more in posts, because images are displayed scaled down.</p>
+<h3 id="if-our-brand-colour-fails-the-contrast-check-do-we-have-to-c">If our brand colour fails the contrast check, do we have to change it?</h3>
+<p>Usually not. Keep the colour for backgrounds, accents or decoration and pick a dark or light colour for text that works with it. Sometimes a slightly darker "text version" of the colour is added and listed separately in the brand book.</p>
+<h3 id="do-we-need-to-check-dark-mode">Do we need to check dark mode?</h3>
+<p>If your site or app supports a dark theme, yes: measure each pair separately. Pure white text on a dark background can tire the eyes, so a slightly softer light tone is often used, but contrast should still not drop below AA.</p>
+<h3 id="how-many-font-sizes-should-one-post-have">How many font sizes should one post have?</h3>
+<p>Two or three: a headline, body text and, if needed, a small caption. More sizes break the hierarchy and the eye does not know what to read first.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Readable design is a set of rules you can check with numbers: contrast of at least 4.5:1, sizes made for phones, a panel or gradient on photos, short lines and information that does not depend on colour alone. Check your palette and templates once, and every post after that will be readable by default. If your posts or website are not delivering the results you expect, book a free audit with Level Marketing and we will review design, content and advertising together.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/profile-picture-and-cover-design/">Profile picture and cover design: fitting a logo into a circle</a></li><li><a href="/en/blog/visual-identity-for-small-business/">Visual identity: the minimum a small business needs</a></li><li><a href="/en/blog/instagram-profile-grid-3-4/">Instagram 3:4 profile grid: sizes, crops and safe zones</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/social-media-post-templates/">
+  <span class="thumb"><img src="/covers/en-social-media-post-templates.svg" alt="Social media post templates: 7 types and a template library" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 1, 2026 · 7 min read</span>
+  <h3>Social media post templates: 7 types and a template library</h3>
+  <p>Post templates for business: offer, review, tip, case, announcement and two more types, grid consistency, safe zones for feed, Stories and Reels, and a template library.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/premium-look-on-a-budget/">
+  <span class="thumb"><img src="/covers/en-premium-look-on-a-budget.svg" alt="A premium look on a small budget: making a brand look expensive" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · December 1, 2026 · 7 min read</span>
+  <h3>A premium look on a small budget: making a brand look expensive</h3>
+  <p>How to look premium without a big budget: fewer colours, white space, good photos, one typeface, packaging details and service language. 10 mistakes that cheapen a brand.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/logo-file-formats/">
+  <span class="thumb"><img src="/covers/en-logo-file-formats.svg" alt="Logo file formats: what you must get from your designer" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · December 1, 2026 · 8 min read</span>
+  <h3>Logo file formats: what you must get from your designer</h3>
+  <p>Which logo files to get from a designer: SVG, AI, EPS and PDF vectors, transparent PNG, versions, colour codes, favicon, and who owns the source files.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
