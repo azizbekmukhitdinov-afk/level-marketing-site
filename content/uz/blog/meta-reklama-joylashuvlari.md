@@ -136,4 +136,4 @@ Meta joylashuvlarni tobora ko‘proq tizimga topshirmoqda, shuning uchun sizning
 
 - [Advantage+ creative: Meta AI reklamangizni o‘zgartirsa](/blog/advantage-creative-ai-ozgartirishlari/)
 - [Kreativ charchashi: reklama qachon «yonadi» va qanday almashtirish](/blog/kreativ-charchashi/)
-- [CPM nima: 1000 ta ko‘rsatish narxi va unga nima ta’sir qiladi](/blog/cpm-nima/)
+- [Reels’dan keyingi reklama: 5 soniyalik hisoblagich nima beradi](/blog/reelsdan-keyingi-reklama/)

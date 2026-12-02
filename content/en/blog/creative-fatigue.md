@@ -147,5 +147,5 @@ Creative fatigue is a natural stage in the life of every ad: you can't avoid it,
 ## More on this topic
 
 - [A/B testing ad creatives: how to run it](/en/blog/ab-testing-ad-creatives/)
-- [Learning limited in Meta ads: why results are unstable](/en/blog/meta-learning-limited/)
+- [Post-Reel ads: what the 5-second countdown means for you](/en/blog/post-reel-ads/)
 - [Advantage+ creative: when Meta's AI edits your ads](/en/blog/advantage-plus-creative-ai-edits/)

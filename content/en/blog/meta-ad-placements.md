@@ -136,4 +136,4 @@ Meta is handing placements to the system more and more, so your job is to supply
 
 - [Advantage+ creative: when Meta's AI edits your ads](/en/blog/advantage-plus-creative-ai-edits/)
 - [Creative fatigue: when ads burn out and how to replace them](/en/blog/creative-fatigue/)
-- [What is CPM: the cost of 1,000 impressions and what drives it](/en/blog/what-is-cpm/)
+- [Post-Reel ads: what the 5-second countdown means for you](/en/blog/post-reel-ads/)

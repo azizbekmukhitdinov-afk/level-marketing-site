@@ -147,5 +147,5 @@ Kreativ charchashi — har qanday reklamaning tabiiy bosqichi, uni oldini olib b
 ## Shu mavzuda yana
 
 - [Reklama kreativlari uchun A/B test: qanday o‘tkaziladi](/blog/kreativlar-ab-test/)
-- [Learning limited nima: Meta reklamasi nega beqaror ishlaydi](/blog/learning-limited-meta/)
+- [Reels’dan keyingi reklama: 5 soniyalik hisoblagich nima beradi](/blog/reelsdan-keyingi-reklama/)
 - [Advantage+ creative: Meta AI reklamangizni o‘zgartirsa](/blog/advantage-creative-ai-ozgartirishlari/)

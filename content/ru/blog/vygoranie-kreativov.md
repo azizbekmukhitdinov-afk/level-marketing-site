@@ -147,5 +147,5 @@ rubric: target
 ## Ещё по теме
 
 - [A/B-тесты рекламных креативов: как проводить](/ru/blog/ab-test-kreativov/)
-- [«Ограниченное обучение» в Meta: почему реклама нестабильна](/ru/blog/ogranichennoe-obuchenie-meta/)
+- [Реклама после Reels: что даёт 5-секундный отсчёт](/ru/blog/reklama-posle-reels/)
 - [Advantage+ creative: когда ИИ Meta меняет вашу рекламу](/ru/blog/advantage-creative-ii-menyaet-reklamu/)

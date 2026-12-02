@@ -136,4 +136,4 @@ Meta всё больше отдаёт плейсменты системе, по�
 
 - [Advantage+ creative: когда ИИ Meta меняет вашу рекламу](/ru/blog/advantage-creative-ii-menyaet-reklamu/)
 - [Выгорание креативов: когда реклама «выгорает» и как её менять](/ru/blog/vygoranie-kreativov/)
-- [Что такое CPM: цена 1000 показов и от чего она зависит](/ru/blog/chto-takoe-cpm/)
+- [Реклама после Reels: что даёт 5-секундный отсчёт](/ru/blog/reklama-posle-reels/)
