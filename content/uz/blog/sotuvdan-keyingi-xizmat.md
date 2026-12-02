@@ -132,4 +132,4 @@ Sotuvdan keyingi xizmat — to‘rtta rejalashtirilgan aloqa: tekshiruv, maslaha
 
 - [Yangi mijoz onbordingi: xariddan keyingi birinchi 30 kun](/blog/yangi-mijoz-onboarding/)
 - [Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad](/blog/takroriy-sotuv-ltv/)
-- [Upsell va cross-sell: o‘rtacha chekni oshirishning oddiy usullari](/blog/upsell-cross-sell/)
+- [Servis murojaatlarini sotuvdan ajratish: Direct va botda 6 qadam](/blog/servis-murojaatlarini-ajratish/)

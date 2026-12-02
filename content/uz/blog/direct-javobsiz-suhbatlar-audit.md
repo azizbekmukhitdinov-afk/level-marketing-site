@@ -142,6 +142,6 @@ Direct’dagi javobsiz suhbatlar — reklama byudjetidan sezdirmay oqib ketadiga
 
 ## Shu mavzuda yana
 
-- [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/)
+- [Servis murojaatlarini sotuvdan ajratish: Direct va botda 6 qadam](/blog/servis-murojaatlarini-ajratish/)
 - [Maqsadli suhbat: 4 nisha uchun mezonlar jadvali va menejer testi](/blog/maqsadli-suhbat-mezonlari/)
 - [Kech javob berilgan mijozni qaytarish: uzr va 3 shablon](/blog/kech-javob-berilgan-mijozni-qaytarish/)

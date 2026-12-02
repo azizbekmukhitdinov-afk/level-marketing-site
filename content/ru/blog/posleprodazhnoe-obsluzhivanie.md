@@ -132,4 +132,4 @@ rubric: sotuv
 
 - [Онбординг клиента: первые 30 дней после покупки](/ru/blog/onbording-klienta/)
 - [Повторные продажи и LTV: больше дохода от текущих клиентов](/ru/blog/povtornye-prodazhi-i-ltv/)
-- [Апселл и кросс-селл: простые способы увеличить средний чек](/ru/blog/apsell-i-kross-sell/)
+- [Сервисные обращения отдельно от продаж: 6 шагов для Direct и бота](/ru/blog/servisnye-obrashcheniya-otdelit-ot-prodazh/)

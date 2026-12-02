@@ -132,4 +132,4 @@ After-sales service is four planned touchpoints: a check-in, tips, a service rem
 
 - [Customer onboarding: the first 30 days after purchase](/en/blog/customer-onboarding/)
 - [Repeat sales and LTV: more revenue from existing customers](/en/blog/repeat-sales-and-ltv/)
-- [Upselling and cross-selling: simple ways to raise order value](/en/blog/upsell-and-cross-sell/)
+- [Separate service requests from sales: 6 steps for DMs and bots](/en/blog/separate-service-requests-from-sales/)
