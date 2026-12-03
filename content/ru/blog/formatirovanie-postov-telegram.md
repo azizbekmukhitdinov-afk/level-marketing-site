@@ -138,5 +138,5 @@ Telegram показывает новые функции в старых верс
 ## Ещё по теме
 
 - [Пост с кнопкой в Telegram-канале: бот, текст и подсчёт нажатий](/ru/blog/post-s-knopkoy-v-telegram-kanale/)
-- [Что такое копирайтинг: основы продающего текста для бизнеса](/ru/blog/chto-takoe-kopirayting/)
+- [Пост на двух языках: узбекский и русский текст в одном посте](/ru/blog/post-na-dvuh-yazykah/)
 - [Статистика Telegram-канала: как читать и собрать отчёт за месяц](/ru/blog/statistika-telegram-kanala/)

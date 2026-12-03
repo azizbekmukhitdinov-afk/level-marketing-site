@@ -138,5 +138,5 @@ Telegram formatting has one job: answer "what, how much, when, and what next" fo
 ## More on this topic
 
 - [Telegram channel post with a button: bot setup and click counts](/en/blog/telegram-channel-post-with-button/)
-- [What is copywriting: the basics of writing copy that sells](/en/blog/what-is-copywriting/)
+- [Bilingual social media post: Uzbek and Russian in one post](/en/blog/bilingual-social-media-post/)
 - [Telegram channel statistics: how to read them and report monthly](/en/blog/telegram-channel-statistics/)

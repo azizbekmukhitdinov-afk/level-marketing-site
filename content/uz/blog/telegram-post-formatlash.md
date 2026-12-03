@@ -138,5 +138,5 @@ Telegram formatlashining vazifasi bitta: o‘quvchiga 5 soniyada «nima, qancha,
 ## Shu mavzuda yana
 
 - [Kanaldagi tugmali post: bot orqali joylash va bosishni sanash](/blog/kanalda-tugmali-post/)
-- [Kopirayting nima: biznes uchun sotadigan matn yozish asoslari](/blog/kopirayting-nima/)
+- [Ikki tilli post: o‘zbek va rus matnini bitta postda joylash](/blog/ikki-tilli-post/)
 - [Telegram kanal statistikasi: o‘qish va oylik hisobot tuzish](/blog/telegram-kanal-statistikasi/)

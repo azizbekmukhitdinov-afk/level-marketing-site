@@ -134,5 +134,5 @@ A good carousel is a clear structure first and nice design second: a cover that 
 ## More on this topic
 
 - [Before–after carousel: shooting rules and a 5-slide structure](/en/blog/before-after-carousel/)
-- [The Instagram algorithm in 2026: what drives reach](/en/blog/how-the-instagram-algorithm-works/)
+- [Bilingual social media post: Uzbek and Russian in one post](/en/blog/bilingual-social-media-post/)
 - [Instagram content plan: 30 post ideas for a month](/en/blog/instagram-content-plan/)

@@ -134,5 +134,5 @@ rubric: smm
 ## Ещё по теме
 
 - [Карусель «до–после»: правила съёмки и структура из 5 слайдов](/ru/blog/karusel-do-posle/)
-- [Алгоритм Instagram в 2026 году: что влияет на охват](/ru/blog/kak-rabotaet-algoritm-instagram/)
+- [Пост на двух языках: узбекский и русский текст в одном посте](/ru/blog/post-na-dvuh-yazykah/)
 - [Контент-план для Instagram: 30 идей на месяц](/ru/blog/kontent-plan-dlya-instagram/)

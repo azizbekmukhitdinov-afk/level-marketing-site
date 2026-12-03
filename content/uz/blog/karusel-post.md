@@ -134,5 +134,5 @@ Yaxshi karusel — chiroyli dizayndan oldin aniq tuzilma: to‘xtatadigan muqova
 ## Shu mavzuda yana
 
 - [«Oldin–keyin» karuseli: surat qoidalari va 5 slayd tuzilmasi](/blog/oldin-keyin-karuseli/)
-- [Instagram algoritmi 2026: qamrovga nima ta’sir qiladi](/blog/instagram-algoritmi/)
+- [Ikki tilli post: o‘zbek va rus matnini bitta postda joylash](/blog/ikki-tilli-post/)
 - [Instagram uchun kontent-reja: oyiga 30 ta post g‘oyasi](/blog/instagram-kontent-reja/)
