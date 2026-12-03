@@ -127,5 +127,5 @@ rubric: smm
 ## Ещё по теме
 
 - [Продающий профиль Instagram: шапка, хайлайты и первые 9 постов](/ru/blog/prodayushchiy-profil-instagram/)
-- [Дизайн актуальных Stories: обложки, порядок и содержание](/ru/blog/dizayn-aktualnyh-stories/)
+- [Праздничный логотип: как украсить бренд к Новому году](/ru/blog/prazdnichnyy-logotip/)
 - [Что такое брендбук: минимальный брендбук для малого бизнеса](/ru/blog/chto-takoe-brendbuk/)

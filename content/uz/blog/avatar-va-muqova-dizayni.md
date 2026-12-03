@@ -127,5 +127,5 @@ Yaxshi avatar — kichik o‘lchamda ham taniladigan, doirada kesilmaydigan va b
 ## Shu mavzuda yana
 
 - [Sotadigan Instagram profil: bio, highlights va birinchi 9 post](/blog/instagram-profil-sotadigan/)
-- [Aktual Stories dizayni: muqovalar, tartib va ichidagi kontent](/blog/aktual-stories-dizayni/)
+- [Mavsumiy logotip: Yangi yil uchun brendni buzmasdan bezash](/blog/mavsumiy-logotip/)
 - [Brendbuk nima: kichik biznes uchun minimal brendbuk tarkibi](/blog/brendbuk-nima/)

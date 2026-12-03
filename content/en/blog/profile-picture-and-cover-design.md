@@ -127,5 +127,5 @@ A good profile picture is a symbol that stays recognisable at small sizes, is ne
 ## More on this topic
 
 - [An Instagram profile that sells: bio, highlights and the first 9 posts](/en/blog/instagram-profile-that-sells/)
-- [Instagram Highlights design: covers, order and what goes inside](/en/blog/instagram-highlights-design/)
+- [Seasonal logo: decorating your brand for New Year safely](/en/blog/seasonal-logo/)
 - [What is a brand book? A minimal brand book for small businesses](/en/blog/what-is-a-brand-book/)
