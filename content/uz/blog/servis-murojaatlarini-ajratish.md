@@ -12,6 +12,8 @@ weight: 1
 
 Direct’ga kunda 60 ta xabar keladi, lekin ularning bir qismi yangi xaridor emas: «buyurtmam qachon keladi?», «kafolat taloni yo‘qoldi», «usta qachon keladi?». Servis murojaatlari sotuv suhbatlari bilan aralashsa, menejer yangi mijozga kech javob beradi, eski mijoz esa navbatda qoladi, reklama hisobotida esa «suhbatlar» soni bor-u, sotuv yo‘q. Bu maqolada servis oqimini Direct va Telegram botda 6 qadamda qanday ajratishni ko‘rib chiqamiz.
 
+![Nega servis murojaatlari sotuv raqamlarini buzadi](/img/blog/illus/servis-murojaatlarini-ajratish-1.jpg 1200x675)
+
 ## Nega servis murojaatlari sotuv raqamlarini buzadi
 
 Ko‘p bizneslar Direct va botdagi barcha yangi suhbatlarni bitta raqam bilan sanaydi. Reklama ishlagan oyda bu raqam o‘sadi va hamma xursand. Lekin ichiga qarasangiz, uchta muammo chiqadi.
@@ -93,6 +95,8 @@ Reklama samaradorligini faqat oxirgi qator bo‘yicha baholang: sotuv suhbati na
 
 Servis suhbatida ham sotuv tug‘iladi: usta kelganda mijoz yana bitta konditsioner so‘raydi, kafolat bo‘yicha yozgan mijoz yangi model haqida so‘raydi. Bunday holatda servis menejeri yorliqni «sotuv»ga o‘zgartiradi, CRM’da yangi bitim ochadi va manbaga **«takroriy mijoz»** deb yozadi — reklama emas. Shunda takroriy sotuv ham ko‘rinadi, reklama hisobotiga ham yot raqam tushmaydi.
 
+![Shartli misol: maishiy texnika do‘koni](/img/blog/illus/servis-murojaatlarini-ajratish-2.jpg 1200x675)
+
 ## Shartli misol: maishiy texnika do‘koni
 
 *Shartli misol, raqamlar tushuntirish uchun.* Toshkentdagi maishiy texnika do‘koni Direct’ga reklama beradi. Ajratishdan oldin haftalik hisobotda 300 ta suhbat va 30 ta sotuv bor edi — konversiya 10% ko‘rinardi. Yorliqlar qo‘yilgandan keyin bir hafta shunday chiqdi:
@@ -119,6 +123,8 @@ Servisning o‘z standarti bo‘lsin, u sotuv standartidan farq qiladi:
 - **Shikoyat — alohida yo‘l:** muddat va vakolatlar uchun [shikoyatlar bilan ishlash tartibi](/blog/shikoyatlar-bilan-ishlash/) bo‘yicha.
 
 Ko‘p takrorlanadigan servis savollari uchun tayyor javoblarni yozib qo‘ying: buyurtma holati, o‘rnatish vaqti, kafolat shartlari. Qanday tuzish haqida: [tayyor javoblar kitobi](/blog/tayyor-javoblar-kitobi/).
+
+![Ko‘p uchraydigan xatolar](/img/blog/illus/servis-murojaatlarini-ajratish-3.jpg 1200x675)
 
 ## Ko‘p uchraydigan xatolar
 

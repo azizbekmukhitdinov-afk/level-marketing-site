@@ -12,6 +12,8 @@ weight: 1
 
 Your Instagram DMs get 60 messages a day, but some of them aren't from new buyers: "when will my order arrive?", "I lost the warranty card", "when is the technician coming?". When service requests are mixed with sales conversations, the sales rep answers new prospects late, existing customers wait in line, and the ad report shows plenty of "conversations" but few sales. Here is how to split off the service flow in DMs and a Telegram bot in 6 steps.
 
+![Why service requests distort your sales numbers](/img/blog/illus/servis-murojaatlarini-ajratish-1.jpg 1200x675)
+
 ## Why service requests distort your sales numbers
 
 Many businesses count every new conversation in DMs and the bot as one number. In a month when ads are working, that number grows and everyone is happy. Look inside, though, and three problems show up.
@@ -93,6 +95,8 @@ Judge ad performance only on the last line: cost per sales conversation = ad spe
 
 Sales are born in service conversations too: the technician arrives and the customer asks for another air conditioner; someone writes about warranty and asks about a new model. Then the service manager switches the label to "sales", opens a new deal in the CRM and sets the source to **"repeat customer"**, not ads. That way repeat sales stay visible and the ad report doesn't pick up numbers that aren't its own.
 
+![Illustrative example: a home appliance store](/img/blog/illus/servis-murojaatlarini-ajratish-2.jpg 1200x675)
+
 ## Illustrative example: a home appliance store
 
 *Illustrative example, numbers for explanation only.* A home appliance store in Tashkent runs ads to Instagram DMs. Before the split, the weekly report showed 300 conversations and 30 sales — a 10% conversion. After the team started labelling, one week looked like this:
@@ -119,6 +123,8 @@ Service needs its own standard, different from the sales one:
 - **Complaints take a separate path:** deadlines and authority follow your [complaint handling process](/en/blog/handling-customer-complaints/).
 
 Prepare saved replies for frequent service questions: order status, installation time, warranty terms. How to build them: [saved replies library](/en/blog/saved-replies-library/).
+
+![Common mistakes](/img/blog/illus/servis-murojaatlarini-ajratish-3.jpg 1200x675)
 
 ## Common mistakes
 
