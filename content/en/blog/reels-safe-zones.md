@@ -110,4 +110,4 @@ A safe zone is not a design nicety; it decides whether the viewer sees your offe
 
 - [Ad video sizes: where to use 9:16, 4:5, 1:1 and 16:9](/en/blog/ad-video-sizes/)
 - [Subtitles for video ads: line length, timing and 7 rules](/en/blog/subtitles-for-video-ads/)
-- [10 Reels hooks: how to hold attention in the first 3 seconds](/en/blog/reels-hooks/)
+- [Video pre-publish checklist: the sound-off test and 12 checks](/en/blog/video-pre-publish-checklist/)

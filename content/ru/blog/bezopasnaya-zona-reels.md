@@ -110,4 +110,4 @@ rubric: video
 
 - [Размеры видео для рекламы: где нужен 9:16, 4:5, 1:1 и 16:9](/ru/blog/razmery-video-dlya-reklamy/)
 - [Субтитры в рекламном ролике: длина строки, время и 7 правил](/ru/blog/subtitry-v-reklamnom-rolike/)
-- [10 хуков для Reels: как удержать внимание в первые 3 секунды](/ru/blog/huki-dlya-reels/)
+- [Проверка ролика перед публикацией: тест без звука и 12 пунктов](/ru/blog/proverka-rolika-pered-publikatsiey/)

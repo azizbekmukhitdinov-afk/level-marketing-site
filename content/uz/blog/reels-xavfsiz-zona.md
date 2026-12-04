@@ -110,4 +110,4 @@ Xavfsiz zona dizayndagi mayda narsa emas: tomoshabin taklifingizni umuman ko‘r
 
 - [Reklama videosi o‘lchamlari: 9:16, 4:5, 1:1 va 16:9 qayerda kerak](/blog/reklama-videosi-olchamlari/)
 - [Reklama videosiga subtitr: qator uzunligi, vaqt va 7 qoida](/blog/videoga-subtitr-qoidalari/)
-- [Reels uchun 10 ta hook: birinchi 3 soniyada e'tiborni ushlash](/blog/reels-uchun-hooklar/)
+- [Rolikni chiqarishdan oldin tekshirish: ovozsiz test va 12 band](/blog/rolikni-chiqarishdan-oldin-tekshirish/)

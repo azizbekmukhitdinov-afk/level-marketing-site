@@ -164,5 +164,5 @@ Good subtitles go unnoticed — the viewer simply understands what is said. That
 ## More on this topic
 
 - [Sound in video ads: voice-over, live speech or music](/en/blog/sound-in-video-ads/)
-- [Voiceover script: how many words fit in 15 and 30 seconds](/en/blog/voiceover-script-word-count/)
+- [Video pre-publish checklist: the sound-off test and 12 checks](/en/blog/video-pre-publish-checklist/)
 - [Karaoke captions: when they hold viewers and when they tire](/en/blog/karaoke-captions/)
