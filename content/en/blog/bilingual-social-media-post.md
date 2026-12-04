@@ -14,6 +14,8 @@ Most businesses in Tashkent have followers who read in two languages: some in Uz
 
 This article compares 4 ways to place two languages, shows in a table which one fits which job, and gives concrete rules for captions, carousels, Reels and Telegram.
 
+![First question: do you need a bilingual post at all](/img/blog/illus/ikki-tilli-post-1.jpg 1200x675)
+
 ## First question: do you need a bilingual post at all
 
 Writing in two languages is not always the right call. Check your audience first:
@@ -65,6 +67,8 @@ Same topic: the Uzbek post today, the Russian one tomorrow or at another time. O
 | Reels | Voice in one language + subtitles in the other | Details below |
 
 Do not force one option on every post. In your content plan, assign an option to each post type.
+
+![Which language goes first](/img/blog/illus/ikki-tilli-post-2.jpg 1200x675)
 
 ## Which language goes first
 
@@ -118,6 +122,8 @@ Since 2025 Meta has been rolling out AI translation and dubbing for Reels in sta
 In a Telegram channel, a bilingual post is easy to format: the Uzbek block as plain text, the Russian block inside an expandable quote that readers open if they need it. Quotes and other formats are covered in [Telegram post formatting](/en/blog/telegram-post-formatting/).
 
 Watch the caption length under a photo or video: on a regular account it is capped at 1,024 characters (more with Premium). If the bilingual text does not fit, send the image on its own and the text as the next message.
+
+![6 common mistakes](/img/blog/illus/ikki-tilli-post-3.jpg 1200x675)
 
 ## 6 common mistakes
 

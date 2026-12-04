@@ -14,6 +14,8 @@ Toshkentdagi ko‘p bizneslarning obunachilari ikki tilda o‘qiydi: kimdir o‘
 
 Bu maqolada ikki tilni joylashning 4 usulini solishtiramiz, qaysi biri qaysi holatga mos kelishini jadvalda ko‘rsatamiz va imzo, karusel, Reels hamda Telegram uchun aniq qoidalarni beramiz.
 
+![Avval savol: ikki tilli post sizga umuman kerakmi](/img/blog/illus/ikki-tilli-post-1.jpg 1200x675)
+
 ## Avval savol: ikki tilli post sizga umuman kerakmi
 
 Ikki tilda yozish — har doim ham to‘g‘ri qaror emas. Avval auditoriyangizni tekshiring:
@@ -65,6 +67,8 @@ Bir xil mavzu bo‘yicha o‘zbekcha post bugun, ruscha — ertaga yoki boshqa v
 | Reels | Bir tilda ovoz + ikkinchi tilda subtitr | Pastda batafsil |
 
 Bitta usulni hamma postga majburlamang. Kontent reja ichida har bir post turiga o‘z usulini belgilab qo‘ying.
+
+![Qaysi til birinchi bo‘ladi](/img/blog/illus/ikki-tilli-post-2.jpg 1200x675)
 
 ## Qaysi til birinchi bo‘ladi
 
@@ -118,6 +122,8 @@ Meta 2025-yildan beri Reels uchun AI tarjima va dublyajni bosqichma-bosqich qo�
 Telegram kanalda ikki tilli post uchun formatlash qulay: o‘zbekcha blok oddiy matnda, ruscha blok esa yig‘iladigan iqtibos ichida — o‘qimoqchi bo‘lgan odam bosib ochadi. Iqtibos va boshqa formatlar — [Telegram postlarini formatlash](/blog/telegram-post-formatlash/) maqolasida.
 
 Rasm yoki video ostidagi imzo uzunligiga e’tibor bering: oddiy akkauntda u 1 024 belgi bilan cheklangan (Premium’da ko‘proq). Ikki tilli matn sig‘masa, rasmni alohida, matnni keyingi xabarda yuboring.
+
+![6 ta ko‘p uchraydigan xato](/img/blog/illus/ikki-tilli-post-3.jpg 1200x675)
 
 ## 6 ta ko‘p uchraydigan xato
 
