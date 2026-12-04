@@ -138,4 +138,4 @@ A seasonal employee is not a cost but insurance against peak losses, as long as 
 
 - [Employee probation period in Uzbekistan: rules and 30/60/90 plan](/en/blog/employee-probation-period/)
 - [Sales team during the holidays: how not to lose leads](/en/blog/sales-team-during-holidays/)
-- [Job interview questions: structure, test task and scorecard](/en/blog/job-interview-questions/)
+- [Shift work schedule in Uzbekistan: rules for shops and cafés](/en/blog/shift-work-schedule-uzbekistan/)

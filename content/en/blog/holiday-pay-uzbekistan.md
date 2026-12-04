@@ -123,4 +123,4 @@ Level Marketing plans advertising and lead handling for the holiday season toget
 
 - [The January sales slump: getting through the post-holiday lull](/en/blog/january-sales-slump/)
 - [Photo and video consent for advertising: staff and customers](/en/blog/photo-video-consent-for-advertising/)
-- [Training your team on AI: a 30-day plan for small businesses](/en/blog/train-team-on-ai/)
+- [Shift work schedule in Uzbekistan: rules for shops and cafés](/en/blog/shift-work-schedule-uzbekistan/)

@@ -123,4 +123,4 @@ Level Marketing mijozlari bilan bayram mavsumida reklama va arizalarni qabul qil
 
 - [Yanvar savdo pasayishi: bayramdan keyingi sukunatni yengish](/blog/yanvar-savdo-pasayishi/)
 - [Suratga olishga rozilik: xodim va mijoz reklamada chiqsa](/blog/suratga-olishga-rozilik/)
-- [Jamoani AI’ga o‘rgatish: kichik biznes uchun 30 kunlik reja](/blog/jamoani-ai-ga-orgatish/)
+- [Smenali ish grafigi: do‘kon va restoran uchun qonun qoidalari](/blog/smenali-ish-grafigi/)

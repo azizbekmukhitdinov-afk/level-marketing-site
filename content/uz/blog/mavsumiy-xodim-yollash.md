@@ -138,4 +138,4 @@ Mavsumiy xodim — bu xarajat emas, cho‘qqidagi yo‘qotishlarga qarshi sug‘
 
 - [Sinov muddati: Mehnat kodeksi qoidalari va 30/60/90 reja](/blog/sinov-muddati/)
 - [Bayram kunlari sotuv bo‘limi: arizalarni yo‘qotmaslik rejasi](/blog/bayram-kunlari-sotuv-bolimi/)
-- [Ishga qabul intervyusi: savollar, test topshiriq va baholash](/blog/ishga-qabul-intervyu-savollari/)
+- [Smenali ish grafigi: do‘kon va restoran uchun qonun qoidalari](/blog/smenali-ish-grafigi/)

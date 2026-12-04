@@ -140,4 +140,4 @@ rubric: biznes
 
 - [Испытательный срок сотрудника: правила ТК и план 30/60/90](/ru/blog/ispytatelnyj-srok-sotrudnika/)
 - [Отдел продаж в праздники: как не потерять заявки в Новый год](/ru/blog/otdel-prodazh-v-prazdniki/)
-- [Вопросы на собеседовании: структура, тестовое задание и оценка](/ru/blog/voprosy-na-sobesedovanii/)
+- [Сменный график работы: правила для магазина и ресторана](/ru/blog/smennyj-grafik-raboty/)
