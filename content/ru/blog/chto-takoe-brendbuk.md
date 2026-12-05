@@ -102,5 +102,5 @@ rubric: brend
 ## Ещё по теме
 
 - [Фирменный стиль: минимум для малого бизнеса](/ru/blog/firmennyy-stil-dlya-malogo-biznesa/)
-- [Книга готовых ответов: 15 вопросов для Direct и телефона](/ru/blog/kniga-gotovykh-otvetov/)
+- [Сезонное оформление бренда: одно правило на все праздники года](/ru/blog/sezonnoe-oformlenie-brenda/)
 - [Tone of voice бренда: как описать голос компании на 1 странице](/ru/blog/ton-golosa-brenda/)

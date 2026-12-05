@@ -140,5 +140,5 @@ A seasonal logo is a small, temporary and orderly decoration. Decide whether you
 ## More on this topic
 
 - [Profile picture and cover design: fitting a logo into a circle](/en/blog/profile-picture-and-cover-design/)
-- [Logo file formats: what you must get from your designer](/en/blog/logo-file-formats/)
+- [Seasonal brand system: one rule for every holiday of the year](/en/blog/seasonal-brand-system/)
 - [Brand consistency audit: checking every touchpoint](/en/blog/brand-consistency-audit/)

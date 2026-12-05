@@ -4,8 +4,10 @@
 Можете сами вписывать темы в начало списка — агент возьмёт их первыми.
 22.10.2026 на сайт вышел пакет из 50 статей — перед выбором темы проверь `ls content/uz/blog`, чтобы не повторяться.
 
-- [brend] Brendning mavsumiy tizimi: yil davomida Yangi yil, Navro‘z, Mustaqillik kuni uchun bitta qoida — fon, rang aksenti, Stories muqovalari va qaytish sanasi jadvali (mavsumiy-logotip davomi, takrorlamasdan — faqat yillik kalendar) | Сезонная система бренда: один набор правил на весь год
 - [brend] Tovar belgisini ro‘yxatdan o‘tkazilgan ko‘rinishda ishlatish: logotipni o‘zgartirsa nima bo‘ladi, peshlavha va qadoqda nimaga e’tibor berish (ima.uz va lex.uz bo‘yicha tekshirib yozish) | Товарный знак в зарегистрированном виде: можно ли менять логотип
+- [brend] Bayram aksent rangini tanlash: asosiy palitra bilan kontrast, to‘q va och fonda sinov, bosmada qanday chiqadi — 4 bayram uchun rang juftlari (brend-ranglari va brend-mavsumiy-uslubi bilan kesishmasin — faqat vaqtinchalik rang tanlovi) | Акцентный цвет к празднику: как подобрать к основной палитре
+- [target] Bayram kreativlarini vaqtida o‘chirish: Ads Manager’da e’lon tugash sanasi, avtomatik qoidalar va bayramdan keyingi tekshiruv ro‘yxati (Meta Business Help bo‘yicha tekshirib yozish) | Как вовремя выключить праздничные креативы: дата окончания и автоправила
+- [smm] Mart 2027 kontent-rejasi: Ramazon oxiri, hayit, 8-mart va Navro‘z ketma-ket kelganda postlar tartibi va ohang (marketing-kalendari-2027 bilan kesishmasin — faqat bir oylik reja) | Контент-план на март 2027: хайит, 8 марта и Навруз подряд
 - [smm] Bayram davrida profil sarlavhasi va bio: ish vaqti, yetkazish muddati va aksiya muddatini bio va aktual Stories’da qanday ko‘rsatish (bayram-ish-vaqti-posti bilan kesishmasin) | Шапка профиля в праздники: график, сроки доставки и акция
 - [biznes] Ish vaqti tabeli: qo‘lda, Excel yoki yuz tanish terminali — 200-modda talablari va oylik yopish tartibi (smenali-ish-grafigi davomi, takrorlamasdan — faqat tabel) | Табель учёта рабочего времени: бумага, Excel или терминал — требования ст. 200 ТК и закрытие месяца
 - [biznes] Ish vaqtidan tashqari ish: 4 soat chegarasi, 1,5 va 2 hissa to‘lov yoki dam olish vaqti — rozilik va buyruq namunasi (Mehnat kodeksi 189, 190, 262-moddalar; smenali-ish-grafigi bilan kesishmasin) | Сверхурочная работа: лимит 4 часа, оплата и согласие сотрудника

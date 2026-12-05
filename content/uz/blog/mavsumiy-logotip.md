@@ -140,5 +140,5 @@ Mavsumiy logotip — kichik, vaqtinchalik va tartibli bezak. Avval kerakligini h
 ## Shu mavzuda yana
 
 - [Avatar va muqova dizayni: logotipni doiraga moslash va o‘lchamlar](/blog/avatar-va-muqova-dizayni/)
-- [Logotip fayllari: dizaynerdan nimalarni olish shart](/blog/logotip-fayllari/)
+- [Brendning mavsumiy uslubi: yil bo‘yi bayramlar uchun bitta qoida](/blog/brend-mavsumiy-uslubi/)
 - [Brend izchilligi auditi: barcha aloqa nuqtalarini tekshirish](/blog/brend-izchilligi-auditi/)
