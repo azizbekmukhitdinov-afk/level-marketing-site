@@ -22,5 +22,21 @@
       "uz": "https://levelm.uz/blog/xonadonni-oila-bilan-qayta-korish/",
       "en": "https://levelm.uz/en/blog/apartment-viewing-second-decision-maker/"
     }
+  },
+  {
+    "key": "ofis-buyurtmasida-quti-va-dona",
+    "urls": {
+      "ru": "https://levelm.uz/ru/blog/kak-sverit-upakovki-v-zayavke-na-kanctovary/",
+      "uz": "https://levelm.uz/blog/ofis-buyurtmasida-quti-va-dona/",
+      "en": "https://levelm.uz/en/blog/compare-office-supply-quotes-by-pack-size/"
+    }
+  },
+  {
+    "key": "qolmagan-poyabzal-olchamiga-talab",
+    "urls": {
+      "ru": "https://levelm.uz/ru/blog/spros-na-razmery-obuvi-kotoryh-net/",
+      "uz": "https://levelm.uz/blog/qolmagan-poyabzal-olchamiga-talab/",
+      "en": "https://levelm.uz/en/blog/record-demand-for-missing-shoe-sizes/"
+    }
   }
 ]
