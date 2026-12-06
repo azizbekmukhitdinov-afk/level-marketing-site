@@ -113,4 +113,4 @@ rubric: target
 
 - [«Ограниченное обучение» в Meta: почему реклама нестабильна](/ru/blog/ogranichennoe-obuchenie-meta/)
 - [Выгорание креативов: когда реклама «выгорает» и как её менять](/ru/blog/vygoranie-kreativov/)
-- [Реклама не откручивается: 6 причин, почему бюджет не расходуется](/ru/blog/reklamnyy-byudzhet-ne-raskhoduetsya/)
+- [Как вовремя выключить праздничную рекламу: даты и автоправила](/ru/blog/kak-vyklyuchit-prazdnichnuyu-reklamu/)

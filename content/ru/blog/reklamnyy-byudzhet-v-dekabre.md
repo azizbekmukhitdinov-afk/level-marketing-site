@@ -148,5 +148,5 @@ weight: 1
 ## Ещё по теме
 
 - [Ретаргетинг: как вернуть тех, кто не купил](/ru/blog/retargeting-kak-rabotaet/)
-- [Сколько стоит таргетированная реклама в Узбекистане и как посчитать бюджет](/ru/blog/skolko-stoit-target-v-uzbekistane/)
+- [Как вовремя выключить праздничную рекламу: даты и автоправила](/ru/blog/kak-vyklyuchit-prazdnichnuyu-reklamu/)
 - [A/B-тесты рекламных креативов: как проводить](/ru/blog/ab-test-kreativov/)

@@ -148,5 +148,5 @@ A December ad budget isn't one big number. It's a four-period plan: build audien
 ## More on this topic
 
 - [Retargeting: how to bring back people who didn't buy](/en/blog/how-retargeting-works/)
-- [How much paid advertising costs in Uzbekistan and how to plan the budget](/en/blog/paid-ads-cost-in-uzbekistan/)
+- [Turning off holiday ads on time: end dates and automated rules](/en/blog/turning-off-holiday-ads/)
 - [A/B testing ad creatives: how to run it](/en/blog/ab-testing-ad-creatives/)

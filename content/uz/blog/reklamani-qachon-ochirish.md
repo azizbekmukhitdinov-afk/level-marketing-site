@@ -113,4 +113,4 @@ Reklamani o‘chirish — oldindan yozilgan qoidalar bo‘yicha qaror. Maqsadli 
 
 - [Learning limited nima: Meta reklamasi nega beqaror ishlaydi](/blog/learning-limited-meta/)
 - [Kreativ charchashi: reklama qachon «yonadi» va qanday almashtirish](/blog/kreativ-charchashi/)
-- [Reklama byudjeti sarflanmayapti: 6 sabab va tekshiruv ro‘yxati](/blog/reklama-byudjeti-sarflanmayapti/)
+- [Bayram reklamasini vaqtida o‘chirish: sana, qoida, chek-list](/blog/bayram-reklamasini-ochirish/)

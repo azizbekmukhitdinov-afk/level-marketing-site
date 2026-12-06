@@ -148,5 +148,5 @@ Dekabrda reklama byudjeti — bitta katta summa emas, to‘rt davrdan iborat rej
 ## Shu mavzuda yana
 
 - [Retargeting: sotib olmaganlarni qanday qaytarish mumkin](/blog/retargeting-qanday-ishlaydi/)
-- [Target reklama narxi O‘zbekistonda: byudjet qanday hisoblanadi](/blog/target-reklama-narxi-ozbekistonda/)
+- [Bayram reklamasini vaqtida o‘chirish: sana, qoida, chek-list](/blog/bayram-reklamasini-ochirish/)
 - [Reklama kreativlari uchun A/B test: qanday o‘tkaziladi](/blog/kreativlar-ab-test/)
