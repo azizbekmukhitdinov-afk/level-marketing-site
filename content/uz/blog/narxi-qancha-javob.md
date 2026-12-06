@@ -127,4 +127,4 @@ Agar shablon so‘zma-so‘z va ismsiz yuborilsa — ha. Shablon — tuzilma, ma
 
 - [Sotuv skripti: telefon va Telegram uchun tuzilma](/blog/sotuv-skripti/)
 - [Izohlar va Direct bilan ishlash: javoblar qanday sotuvga aylanadi](/blog/izohlar-va-direct/)
-- [Konsultatsiyadan sotuvgacha: reklamaga pul qo‘shmasdan mijoz narxini ikki baravar arzonlashtirish](/blog/konsultatsiyadan-sotuvgacha/)
+- [Aksiya tugagandan keyin kelgan arizalar: javob skripti](/blog/aksiya-tugagandan-keyingi-arizalar/)

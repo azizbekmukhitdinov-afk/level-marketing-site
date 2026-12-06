@@ -127,4 +127,4 @@ rubric: sotuv
 
 - [Скрипт продаж: структура для звонков и Telegram](/ru/blog/skript-prodazh/)
 - [Работа с комментариями и Direct: как ответы превращаются в продажи](/ru/blog/rabota-s-kommentariyami-i-direct/)
-- [Из консультации в продажу: как вдвое удешевить клиента, не добавляя денег в рекламу](/ru/blog/iz-konsultatsii-v-prodazhu/)
+- [Заявки после окончания акции: скрипт ответа менеджера](/ru/blog/zayavki-posle-okonchaniya-aktsii/)

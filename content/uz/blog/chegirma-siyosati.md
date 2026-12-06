@@ -150,4 +150,4 @@ Chegirma siyosati sotuvni to‘xtatmaydi — u chegirmani boshqariladigan vosita
 
 - [Chegirma tuzog‘i: aksiyasiz sotishni qanday o‘rganish](/blog/chegirma-tuzogi/)
 - [Marja va ustama: farqi, formulalar va hisoblash jadvali](/blog/marja-va-ustama/)
-- [Sotuv menejeri motivatsiyasi: oklad, bonus va KPI tizimi](/blog/sotuv-menejeri-motivatsiyasi/)
+- [Aksiya tugagandan keyin kelgan arizalar: javob skripti](/blog/aksiya-tugagandan-keyingi-arizalar/)

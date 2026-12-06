@@ -150,4 +150,4 @@ rubric: sotuv
 
 - [Ловушка скидок: как научиться продавать без акций](/ru/blog/lovushka-skidok/)
 - [Маржа и наценка: в чём разница, формулы и таблица пересчёта](/ru/blog/marzha-i-natsenka/)
-- [Мотивация менеджеров по продажам: оклад, бонус и KPI](/ru/blog/motivatsiya-menedzherov-po-prodazham/)
+- [Заявки после окончания акции: скрипт ответа менеджера](/ru/blog/zayavki-posle-okonchaniya-aktsii/)

@@ -150,4 +150,4 @@ A discount policy does not stop sales. It turns discounting into a managed tool.
 
 - [The discount trap: how to learn to sell without promotions](/en/blog/discount-trap/)
 - [Margin vs markup: the difference, formulas and a conversion table](/en/blog/margin-vs-markup/)
-- [Sales team motivation: base salary, bonus and KPIs](/en/blog/sales-team-motivation/)
+- [Leads after a promotion ends: a reply script for managers](/en/blog/leads-after-promotion-ends/)

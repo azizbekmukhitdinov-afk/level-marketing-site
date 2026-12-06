@@ -127,4 +127,4 @@ If sent word for word without a name, yes. A template is a structure; the text g
 
 - [Sales script: a structure for calls and Telegram](/en/blog/sales-script/)
 - [Handling comments and DMs: how replies turn into sales](/en/blog/handling-comments-and-dms/)
-- [From consultation to sale: halve the cost of a customer without adding ad spend](/en/blog/consultation-to-sale-conversion/)
+- [Leads after a promotion ends: a reply script for managers](/en/blog/leads-after-promotion-ends/)
