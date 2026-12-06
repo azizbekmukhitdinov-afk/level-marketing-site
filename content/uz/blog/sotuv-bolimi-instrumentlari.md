@@ -31,7 +31,7 @@ Ikkinchi qoida — mijozning bitta kartochkasi. Qo‘ng‘iroq, Telegram yozishm
 
 ### CRM
 
-CRM — to‘plamning markazi, qolgan hamma narsa unga ulanadi. Kichik jamoa uchun asosiy talablar: reklama lid formalari va sayt arizalari avtomatik tushishi, telefoniya va messenjerlar bilan tayyor integratsiya, majburiy maydonlar (manba, status, yo‘qotish sababi) va oddiy hisobotlar. Tanlash mezonlari [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasida, lid formalarni ulash esa [Lid formani CRM’ga ulash: 4 usul va tekshiruv ro‘yxati](/blog/lid-formani-crmga-ulash/) maqolasida.
+CRM — to‘plamning markazi, qolgan hamma narsa unga ulanadi. Kichik jamoa uchun asosiy talablar: reklama lid formalari va sayt arizalari avtomatik tushishi, telefoniya va messenjerlar bilan tayyor integratsiya, majburiy maydonlar (manba, status, yo‘qotish sababi) va oddiy hisobotlar. Tanlash mezonlari [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasida, lid formalarni ulash esa [Lid formani CRM’ga ulash: 4 usul va tekshiruv ro‘yxati](/blog/lid-formani-crmga-ulash/) maqolasida.
 
 ### Telefoniya
 
@@ -143,6 +143,6 @@ Sotuv bo‘limining yaxshi to‘plami — eng ko‘p instrument emas, balki bitt
 
 ## Shu mavzuda yana
 
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [Lid formani CRM’ga ulash: 4 usul va tekshiruv ro‘yxati](/blog/lid-formani-crmga-ulash/)
 - [Menejerlar konversiyasi: kim arizani sotuvga aylantiradi](/blog/menejerlar-konversiyasi/)

@@ -76,6 +76,6 @@ Sifatli lid — oldindan kelishilgan mezonlar, saralovchi forma, CRM holatlari v
 
 ## Shu mavzuda yana
 
-- [Lid nima: ariza, sifatli lid va lid generatsiya oddiy tilda](/blog/lid-nima/)
+- [Lid nima: turlari, lid narxi va 100 ta liddan sotuv hisobi](/blog/lid-nima/)
 - [Arzon lid tuzog‘i: arizalar ko‘p va arzon, tushum esa o‘smaydi](/blog/arzon-lid-tuzogi/)
 - [Sotuv voronkasi nima: oddiy so‘zlar bilan](/blog/sotuv-voronkasi/)

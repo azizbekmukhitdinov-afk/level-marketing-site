@@ -84,7 +84,7 @@ Manba: kanal_post_28nov
 [Qabul qildim] [Qo‘ng‘iroq] [Bekor qilish]
 ```
 
-Kartochkadagi muhim elementlar: buyurtma raqami, mijozning nechanchi buyurtmasi, manba belgisi (qaysi post yoki reklamadan kelgani) va tezkor tugmalar. «Qabul qildim» bosilganda bot mijozga avtomatik xabar yuboradi va operator ismi kartochkada qoladi. Buyurtmalarni keyinchalik tahlil qilish uchun ularni CRM’ga yozish kerak — tizim tanlash haqida [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasida.
+Kartochkadagi muhim elementlar: buyurtma raqami, mijozning nechanchi buyurtmasi, manba belgisi (qaysi post yoki reklamadan kelgani) va tezkor tugmalar. «Qabul qildim» bosilganda bot mijozga avtomatik xabar yuboradi va operator ismi kartochkada qoladi. Buyurtmalarni keyinchalik tahlil qilish uchun ularni CRM’ga yozish kerak — tizim tanlash haqida [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasida.
 
 ## Mijozga statuslar
 

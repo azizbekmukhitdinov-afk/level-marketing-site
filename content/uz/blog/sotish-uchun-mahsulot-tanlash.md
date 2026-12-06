@@ -152,6 +152,6 @@ Onlayn sotish uchun yaxshi mahsulot — «qiziq buyum» emas, balki tekshirilgan
 
 ## Shu mavzuda yana
 
-- [Biznes g‘oyalar 2026: talabni reklamasiz qanday tekshirish](/blog/biznes-goyalar-2026/)
+- [Biznes g‘oyalar 2026: qanday biznes qilsa bo‘ladi, 20 misol](/blog/biznes-goyalar-2026/)
 - [Narx belgilash: mahsulot va xizmatga to‘g‘ri narx qo‘yish](/blog/narx-belgilash/)
 - [Zararsizlik nuqtasi: dona va so‘mda hisoblash, reklama byudjeti](/blog/zararsizlik-nuqtasi/)

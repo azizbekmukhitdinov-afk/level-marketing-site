@@ -116,6 +116,6 @@ rubric: sotuv
 
 ## Ещё по теме
 
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
 - [Что должно быть в отчёте по рекламе](/ru/blog/chto-dolzhno-byt-v-otchete-po-reklame/)
 - [Отдел продаж в праздники: как не потерять заявки в Новый год](/ru/blog/otdel-prodazh-v-prazdniki/)

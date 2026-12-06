@@ -129,4 +129,4 @@ Kichik va o‘rta biznesda egasining yuzi — eng arzon va nusxa ko‘chirib bo�
 
 - [Shaxsiy brend: ekspert qayerdan boshlashi kerak](/blog/shaxsiy-brend-qayerdan-boshlash/)
 - [Shifokor, psixolog va yurist uchun Reels: kameradan qo‘rqmasdan mijozlar oqimini qurish](/blog/ekspert-uchun-reels/)
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)

@@ -47,7 +47,7 @@ Unda qanday o‘lchaymiz? Uch qatlam bilan:
 - **2. Saytdagi raqamni bosish.** Saytda `tel:` havolasi bosilishini [Google Tag Manager](/blog/google-tag-manager/) orqali konversiya sifatida yozing. Bu ham urinish, lekin saytga kelgan odamni ko‘rsatadi.
 - **3. CRM’dagi haqiqiy qo‘ng‘iroq.** Reklama uchun alohida raqam oling (IP-telefoniya yoki alohida SIM) va uni faqat call asset hamda reklama landingida ishlating. Shu raqamga tushgan har bir qo‘ng‘iroq — Google Ads’dan, CRM’da yozib olinadi, davomiyligi va natijasi ko‘rinadi.
 
-Uchinchi qatlam eng ishonchli. Telefoniya ko‘pincha CRM bilan ulanadi: qo‘ng‘iroq yozuvi, javobsiz qo‘ng‘iroqlar va menejer avtomatik bog‘lanadi. CRM tanlash haqida — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+Uchinchi qatlam eng ishonchli. Telefoniya ko‘pincha CRM bilan ulanadi: qo‘ng‘iroq yozuvi, javobsiz qo‘ng‘iroqlar va menejer avtomatik bog‘lanadi. CRM tanlash haqida — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 
 ## Jadval: ish soatlari va kim javob beradi
 

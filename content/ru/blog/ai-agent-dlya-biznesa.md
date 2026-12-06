@@ -101,5 +101,5 @@ rubric: biznes
 ## Ещё по теме
 
 - [Сбор заявок через Telegram-бота: инструкция для бизнеса](/ru/blog/telegram-bot-dlya-zayavok/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
 - [Что такое искусственный интеллект: простыми словами для бизнеса](/ru/blog/chto-takoe-iskusstvennyy-intellekt/)

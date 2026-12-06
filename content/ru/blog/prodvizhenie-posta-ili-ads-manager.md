@@ -80,5 +80,5 @@ rubric: target
 ## Ещё по теме
 
 - [Как настроить таргет в Instagram: пошаговое руководство](/ru/blog/kak-nastroit-target-v-instagram/)
-- [Что такое таргет: таргетированная реклама простыми словами](/ru/blog/chto-takoe-target/)
+- [Что такое таргет простыми словами: виды, пример, расчёт](/ru/blog/chto-takoe-target/)
 - [Лид-форма или сообщения в Direct: что приносит больше продаж](/ru/blog/lid-forma-ili-soobshcheniya/)

@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABC analysis: a 10-product example with Sheets formulas — Level Marketing</title>
+<meta name="description" content="ABC analysis step by step: a worked 10-product example, ready Google Sheets formulas, the ABC XYZ matrix with actions, customer analysis and six common mistakes.">
+<link rel="canonical" href="https://levelm.uz/en/blog/abc-analysis/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/abc-tahlil/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/abc-analiz/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/abc-analysis/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/abc-tahlil/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ABC analysis: a 10-product example with Sheets formulas — Level Marketing">
+<meta property="og:description" content="ABC analysis step by step: a worked 10-product example, ready Google Sheets formulas, the ABC XYZ matrix with actions, customer analysis and six common mistakes.">
+<meta property="og:url" content="https://levelm.uz/en/blog/abc-analysis/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ABC analysis: a 10-product example with Sheets formulas", "description": "ABC analysis step by step: a worked 10-product example, ready Google Sheets formulas, the ABC XYZ matrix with actions, customer analysis and six common mistakes.", "image": "https://levelm.uz/covers/en-abc-analysis.svg", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/abc-analysis/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/abc-tahlil/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/abc-analiz/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/abc-analysis/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/sotuv/">Sales and analytics</a></p>
+  <h1>ABC analysis: a 10-product example with Sheets formulas</h1>
+  <p class="meta">December 6, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-abc-analysis.svg" alt="ABC analysis: a 10-product example with Sheets formulas" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-abc-analysis-is-for">What ABC analysis is for</a></li><li><a href="#abc-analysis-example-10-products">ABC analysis example: 10 products</a></li><li><a href="#abc-analysis-in-google-sheets-ready-formulas">ABC analysis in Google Sheets: ready formulas</a></li><li><a href="#abc-xyz-analysis-adding-stability">ABC XYZ analysis: adding stability</a></li><li><a href="#abc-analysis-of-customers">ABC analysis of customers</a></li><li><a href="#six-mistakes-in-abc-analysis">Six mistakes in ABC analysis</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>ABC analysis is a way to sort products or customers into three groups by their contribution: A brings about 80% of the profit, B the next 15% and C the last 5%. It shows which products must never run out and which ones only keep your money locked up in the stockroom.</p>
+<h2 id="what-abc-analysis-is-for">What ABC analysis is for</h2>
+<p>It helps you divide money and attention by contribution instead of equally. It rests on the Pareto principle: a small share of causes produces most of the result. "80/20" is an observation, not a law, and your own split may be 70/30 or 85/15.</p>
+<p>The analysis answers three practical questions:</p>
+<ul><li><strong>Buying:</strong> what do we order every week, and what once a month?</li><li><strong>Advertising:</strong> which products get the content and the ad budget?</li><li><strong>Dropping:</strong> which product can make way for a new one?</li></ul>
+<p>The question decides what you measure:</p>
+<div class="table"><table><thead><tr><th>Question</th><th>What to measure</th></tr></thead><tbody><tr><td>Which product feeds the business?</td><td>Gross profit</td></tr><tr><td>How should we divide storage space?</td><td>Units or volume sold</td></tr><tr><td>Which customer needs a personal manager?</td><td>Gross profit per customer</td></tr><tr><td>Which supplier should we negotiate with?</td><td>Purchase amount</td></tr></tbody></table></div>
+<p>Most people use revenue and get it wrong. You'll see why in a moment.</p>
+<h2 id="abc-analysis-example-10-products">ABC analysis example: 10 products</h2>
+<p>A homeware shop, three months of sales: revenue of 500 million soums and gross profit of 150 million (illustrative example). The limits: a cumulative share up to 80% is A, up to 95% is B, the rest is C.</p>
+<div class="table"><table><thead><tr><th>Product</th><th>Revenue, million</th><th>By revenue</th><th>Gross profit, million</th><th>Share of profit</th><th>Cumulative</th><th>By profit</th></tr></thead><tbody><tr><td>Tea set</td><td>95</td><td>A</td><td>38</td><td>25.3%</td><td>25.3%</td><td><strong>A</strong></td></tr><tr><td>Cauldron</td><td>130</td><td>A</td><td>26</td><td>17.3%</td><td>42.7%</td><td><strong>A</strong></td></tr><tr><td>Containers</td><td>60</td><td>A</td><td>24</td><td>16.0%</td><td>58.7%</td><td><strong>A</strong></td></tr><tr><td>Frying pan</td><td>75</td><td>A</td><td>21</td><td>14.0%</td><td>72.7%</td><td><strong>A</strong></td></tr><tr><td>Thermos</td><td>35</td><td>B</td><td>14</td><td>9.3%</td><td>82.0%</td><td><strong>B</strong></td></tr><tr><td>Knives</td><td>40</td><td>A</td><td>12</td><td>8.0%</td><td>90.0%</td><td><strong>B</strong></td></tr><tr><td>Dish rack</td><td>18</td><td>C</td><td>6</td><td>4.0%</td><td>94.0%</td><td><strong>B</strong></td></tr><tr><td>Towel</td><td>25</td><td>B</td><td>4</td><td>2.7%</td><td>96.7%</td><td><strong>C</strong></td></tr><tr><td>Cutting board</td><td>12</td><td>C</td><td>3</td><td>2.0%</td><td>98.7%</td><td><strong>C</strong></td></tr><tr><td>Tablecloth</td><td>10</td><td>C</td><td>2</td><td>1.3%</td><td>100%</td><td><strong>C</strong></td></tr></tbody></table></div>
+<p>Four products (A) bring 72.7% of the profit, three (B) bring 21.3% and three (C) bring 6%. The interesting part is that three products change group when you change the measure:</p>
+<ul><li><strong>The towel</strong> is B by revenue but C by profit: 25 million of sales leaves just 4 million.</li><li><strong>The dish rack</strong> is C by revenue but B by profit: it sells little, yet 18 million brings 6 million.</li><li><strong>The knives</strong> drop from A to B.</li></ul>
+<p>A shop that went by revenue, ordered more towels and dropped the dish racks would lose profit. So first get your <a href="/en/blog/how-to-calculate-cost-price/">cost price</a> right, and don't mix up <a href="/en/blog/margin-vs-markup/">margin and markup</a>.</p>
+<h2 id="abc-analysis-in-google-sheets-ready-formulas">ABC analysis in Google Sheets: ready formulas</h2>
+<p>Export your sales from the till or CRM: product names in column A, revenue in B, gross profit in C. Row 1 holds the headings and the products are in rows 2–11. Enter three formulas and drag them down.</p>
+<div class="table"><table><thead><tr><th>Cell</th><th>Formula</th><th>What it gives</th></tr></thead><tbody><tr><td>D2</td><td><code>=C2/SUM(C$2:C$11)</code></td><td>Share of profit</td></tr><tr><td>E2</td><td><code>=SUMIF(C$2:C$11,"&gt;="&amp;C2)/SUM(C$2:C$11)</code></td><td>Cumulative share</td></tr><tr><td>F2</td><td><code>=IF(ROUND(E2,4)&lt;=80%,"A",IF(ROUND(E2,4)&lt;=95%,"B","C"))</code></td><td>Group</td></tr></tbody></table></div>
+<p>The formula in E2 needs no sorting: for each product it adds up the profit of everything that is at least as large. Paste in a new month and the groups update themselves. If your sheet uses Russian or Uzbek settings, replace the commas between arguments with semicolons. The same formulas work in Excel.</p>
+<p>If you have 500 products rather than 10, write 501 instead of 11.</p>
+<h2 id="abc-xyz-analysis-adding-stability">ABC XYZ analysis: adding stability</h2>
+<p>ABC shows how much a product brings; XYZ shows how predictable its demand is. XYZ uses the coefficient of variation over six months of sales: standard deviation ÷ average. X is up to 10%, Y is 10–25% and Z is above 25%.</p>
+<p>With monthly units in columns G–L:</p>
+<ul><li>M2: <code>=STDEV.P(G2:L2)/AVERAGE(G2:L2)</code></li><li>N2: <code>=IF(M2&lt;=10%,"X",IF(M2&lt;=25%,"Y","Z"))</code></li><li>O2: <code>=F2&amp;N2</code></li></ul>
+<div class="table"><table><thead><tr><th>Product</th><th>Units sold over 6 months</th><th>Variation</th><th>Group</th></tr></thead><tbody><tr><td>Tea set</td><td>40, 44, 38, 42, 41, 35</td><td>7.2%</td><td><strong>AX</strong></td></tr><tr><td>Cauldron</td><td>30, 36, 24, 33, 27, 30</td><td>12.9%</td><td><strong>AY</strong></td></tr><tr><td>Thermos</td><td>10, 12, 20, 40, 58, 40</td><td>57.9%</td><td><strong>BZ</strong></td></tr><tr><td>Towel</td><td>20, 5, 31, 12, 4, 48</td><td>77.7%</td><td><strong>CZ</strong></td></tr><tr><td>Tablecloth</td><td>10, 11, 9, 10, 11, 9</td><td>8.2%</td><td><strong>CX</strong></td></tr></tbody></table></div>
+<p>Look at the thermos: it isn't erratic, it's seasonal and grows towards winter. The formula calls both Z. So compare any A or B product marked Z with the same months of last year by hand.</p>
+<h3 id="what-to-do-in-the-9-cells">What to do in the 9 cells</h3>
+<div class="table"><table><thead><tr><th></th><th>X — stable</th><th>Y — variable</th><th>Z — erratic</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>Must never run out: automatic orders, weekly checks</td><td>Keep 1–2 weeks more stock</td><td>Plan by hand, agree on fast delivery</td></tr><tr><td><strong>B</strong></td><td>Standard order twice a month</td><td>Monthly order, small stock</td><td>One batch before the season</td></tr><tr><td><strong>C</strong></td><td>Small amounts, the simplest order</td><td>Sell it in a bundle</td><td>Bring it to order or drop it</td></tr></tbody></table></div>
+<h3 id="what-it-means-in-money">What it means in money</h3>
+<p>The tea sets sold in the quarter cost 57 million soums (95 − 38), and there is 9.5 million in stock: 9.5 ÷ 57 × 90 = 15 days of supply. The towels sold cost 21 million, and there is 18 million in stock: 77 days. The most profitable product runs out in two weeks; the one with the lowest margin lies there for two and a half months.</p>
+<p>Bring both to 30 days. Towels go from 18 to 7 million, which frees 11 million. Tea sets get 9.5 million more. Stock of the main product has doubled <strong>with no new money</strong>. For reorder points see <a href="/en/blog/inventory-planning/">inventory planning</a>; for rules on dropping products see <a href="/en/blog/sku-assortment-management/">SKU and assortment management</a>.</p>
+<h2 id="abc-analysis-of-customers">ABC analysis of customers</h2>
+<p>Customers can be sorted with the same formulas: just put customer names instead of products. Take a wholesaler with 50 customers and 200 million soums of gross profit a year (illustrative example):</p>
+<div class="table"><table><thead><tr><th>Group</th><th>Customers</th><th>Gross profit</th><th>Share</th><th>What to do</th></tr></thead><tbody><tr><td>A</td><td>9</td><td>158 million</td><td>79%</td><td>Personal manager, a monthly talk, a yearly contract</td></tr><tr><td>B</td><td>15</td><td>31 million</td><td>15.5%</td><td>A plan to move them to A: offer related products</td></tr><tr><td>C</td><td>26</td><td>11 million</td><td>5.5%</td><td>Bot, catalogue and online orders, little manual work</td></tr></tbody></table></div>
+<p>If one customer brings more than a third of your profit, that customer is not only an A but also a risk. To see who bought last and when, use <a href="/en/blog/rfm-analysis/">RFM analysis</a>; for how to talk to each, see <a href="/en/blog/types-of-customers/">types of customers</a>.</p>
+<h2 id="six-mistakes-in-abc-analysis">Six mistakes in ABC analysis</h2>
+<ul><li><strong>Using one month.</strong> A sale or a holiday distorts the picture. Take at least 3 months, ideally 6–12.</li><li><strong>Putting new products in C.</strong> They haven't had time to sell. Keep them out for the first three months.</li><li><strong>Dropping C at once.</strong> If people buy the tablecloth with the tea set, it sells an A product. Check the receipts first.</li><li><strong>Counting out-of-stock products as C.</strong> The demand was there; the stock wasn't. Mark those days.</li><li><strong>One product brings over 80%.</strong> The formula won't call it A, so set it by hand, and worry about that dependence.</li><li><strong>Analysis without a decision.</strong> Write down three things each time: what to add, what to cut, what to drop.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-often-should-i-do-an-abc-analysis">How often should I do an ABC analysis?</h3>
+<p>Every quarter, and before the season if your business is seasonal. With the formulas ready, it takes half an hour: load the sales and see which products changed group.</p>
+<h3 id="can-i-change-the-80155-limits">Can I change the 80/15/5 limits?</h3>
+<p>Yes. With a very wide range you can use 70% for A. What matters is to choose the limits once and compare periods by them.</p>
+<h3 id="what-is-the-difference-between-abc-and-xyz">What is the difference between ABC and XYZ?</h3>
+<p>ABC measures contribution and XYZ measures stability. Buying needs both; for advertising ABC is often enough.</p>
+<h3 id="does-abc-analysis-work-for-services">Does ABC analysis work for services?</h3>
+<p>Yes, list your services instead of products. In a salon or clinic, divide gross profit by the specialist's hours: an expensive service may take so long that it ends up in C.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>ABC analysis shows what brings the profit, and XYZ shows how confidently you can plan it. Export three months of sales today, add the three formulas on gross profit and shift your stock towards A. Whether your ad budget works for those same products is something Level Marketing can check in a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/sku-assortment-management/">SKU and assortment management: ABC/XYZ analysis and dead stock</a></li><li><a href="/en/blog/inventory-planning/">Inventory planning: reorder point, safety stock and lead time</a></li><li><a href="/en/blog/rfm-analysis/">RFM analysis in Google Sheets: scoring customers 1–5</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/leads-after-promotion-ends/">
+  <span class="thumb"><img src="/covers/en-leads-after-promotion-ends.svg" alt="Leads after a promotion ends: a reply script for managers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 6, 2026 · 9 min read</span>
+  <h3>Leads after a promotion ends: a reply script for managers</h3>
+  <p>How to answer leads after a promotion ends: an internal rule, a 4-step reply script, 5 alternative offers and templates for DMs, Telegram and phone.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-erp/">
+  <span class="thumb"><img src="/covers/en-what-is-erp.svg" alt="What is ERP: modules, ERP vs CRM and a requirements list" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 6, 2026 · 7 min read</span>
+  <h3>What is ERP: modules, ERP vs CRM and a requirements list</h3>
+  <p>What ERP is in plain words: modules, ERP vs CRM vs accounting software, when it pays off in soums, a 12-week rollout plan and a 12-point requirements template.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-does-a-call-center-agent-do/">
+  <span class="thumb"><img src="/covers/en-what-does-a-call-center-agent-do.svg" alt="What does a call center agent do: duties, KPIs and script" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 6, 2026 · 7 min read</span>
+  <h3>What does a call center agent do: duties, KPIs and script</h3>
+  <p>What a call center agent does: duties, a ready greeting script, AHT, FCR and answer rate formulas, a pay example in soums and a 100-point call scorecard.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

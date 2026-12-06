@@ -113,5 +113,5 @@ Ijtimoiy isbot — sharhlardan ancha keng: video guvohlik, mijozlar kontenti, ha
 ## Shu mavzuda yana
 
 - [Onlayn obro‘: sharhlarni qanday yig‘ish va salbiy sharhga javob berish](/blog/onlayn-obro-sharhlar/)
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Shaxsiy brend: ekspert qayerdan boshlashi kerak](/blog/shaxsiy-brend-qayerdan-boshlash/)

@@ -34,7 +34,7 @@ Formulaning o‘zi oddiy, xato ko‘pincha kiruvchi raqamlarda bo‘ladi. To‘r
 - **Konversiya kechikishini hisobga oling.** Ariza noyabrda kelib, sotuv dekabrda yopilishi mumkin. Bitim odatda necha kunda yopilishini bilmasangiz, oxirgi oy konversiyasi past ko‘rinadi.
 - **Bir kanal, bir format.** Instagram’dagi lid formasi va Google qidiruvi turli konversiya beradi. Ular aralashgan «o‘rtacha» reja kanallar ulushi o‘zgarishi bilan buziladi.
 
-Konversiyani to‘g‘ri sanash haqida batafsil: [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/).
+Konversiyani to‘g‘ri sanash haqida batafsil: [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/).
 
 ## Ishlangan misol: 300 million so‘m daromad
 

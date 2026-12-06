@@ -89,4 +89,4 @@ YouTube Shorts — Reels uchun tayyorlangan videolardan qo‘shimcha ko‘rish v
 
 - [YouTube biznes uchun: kanal, Shorts va uzun videolar](/blog/youtube-biznes-uchun/)
 - [SMM trendlari 2027: ijtimoiy tarmoqlarda nima o‘zgaradi](/blog/smm-trendlari-2027/)
-- [TikTok biznes uchun: akkaunt ochish va organik o‘sish](/blog/tiktok-biznes-akkaunt/)
+- [TikTok ochish 2026: akkaunt ochish va O‘zbekistondagi holat](/blog/tiktok-biznes-akkaunt/)

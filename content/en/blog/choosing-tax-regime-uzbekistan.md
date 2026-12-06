@@ -37,7 +37,7 @@ The Code itself still states a turnover tax threshold of 1 billion soums a year 
 
 Three more rules matter:
 
-- Turnover tax is not open to everyone. From 2026, for example, importers, sellers of medicines and medical providers, jewellery businesses, markets, audit firms and several other categories cannot use it (Article 461, part two).
+- Turnover tax is not open to everyone. From 2026, for example, sellers of medicines and medical providers, jewellery businesses, markets, audit firms and several other categories cannot use it (Article 461, part two).
 - A new legal entity picks its regime at state registration. Later it can move to turnover tax from the next tax period by notifying the tax office at least 10 days before that period starts (Article 462; Tax Committee [explanation](https://gov.uz/oz/soliq/news/view/183078)).
 - For a business opened mid-year, the threshold is prorated to the remaining days (Article 462). Noticing the breach too late because "the year is still long" is a common mistake.
 

@@ -123,4 +123,4 @@ weight: 1
 
 - [Как подключить лид-форму Meta к CRM: 4 способа и проверка](/ru/blog/podklyuchit-lid-formu-k-crm/)
 - [Дубли в CRM: что делать, если клиент оставил две заявки](/ru/blog/dubli-v-crm/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)

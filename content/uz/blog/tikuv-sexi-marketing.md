@@ -104,7 +104,7 @@ Oxirgi qadamni ko‘p sexlar qilmaydi va eng arzon sotuvni yo‘qotadi.
 | O‘rtacha buyurtma | 60 komplekt × 250 000 = 15 000 000 so‘m |
 | Marja 30% | 4 500 000 so‘m |
 
-Bu shartli misolda birinchi buyurtmaning o‘zi reklama xarajatini bir necha baravar qoplaydi. Agar mijoz yiliga yana ikki marta 20 komplektdan qayta buyurtma bersa, qo‘shimcha marja reklamasiz keladi. Shuning uchun sex uchun asosiy KPI ikkita: bitta yangi mijoz narxi va qayta buyurtma beradigan mijozlar ulushi. Umumiy KPI tizimi: [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/).
+Bu shartli misolda birinchi buyurtmaning o‘zi reklama xarajatini bir necha baravar qoplaydi. Agar mijoz yiliga yana ikki marta 20 komplektdan qayta buyurtma bersa, qo‘shimcha marja reklamasiz keladi. Shuning uchun sex uchun asosiy KPI ikkita: bitta yangi mijoz narxi va qayta buyurtma beradigan mijozlar ulushi. Umumiy KPI tizimi: [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/).
 
 ## Tikuv sexlari qiladigan xatolar
 

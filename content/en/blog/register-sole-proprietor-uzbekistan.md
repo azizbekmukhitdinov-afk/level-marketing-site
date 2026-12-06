@@ -61,8 +61,8 @@ Under the ["start a business in 15 minutes" principle](https://uza.uz/posts/bizn
 Taxation of sole proprietors has changed a lot in the last two years, so do not rely on older articles.
 
 - **The fixed personal income tax is abolished.** Under [Presidential Resolution PQ-247 of 12 August 2025](https://lex.uz/docs/7681524), from 1 January 2026 the fixed-amount personal income tax for sole proprietors was abolished ([Tax Committee announcement](https://gov.uz/oz/soliq/news/view/78155)).
-- **Turnover tax at 1%.** The same resolution set a 1% turnover tax rate for sole proprietors and self-employed people with annual turnover up to 1 billion soums.
-- **A higher threshold for the general regime.** According to the [Tax Committee](https://gov.uz/ru/soliq/news/view/196345), from 1 June 2026 the threshold for mandatory transition to VAT and profit tax rose from 1 billion soums to 12,000 BCV. Ask your accountant which rate applies between 1 billion soums and that threshold.
+- **Turnover tax at 1%.** Sole proprietors and the self-employed pay 1% turnover tax while yearly income stays within 12,000 BCV, now 5.28 billion soums ([Tax Committee, 16 November 2026](https://gov.uz/ru/soliq/news/view/248290)).
+- **A higher threshold for the general regime.** According to the [Tax Committee](https://gov.uz/ru/soliq/news/view/196345), from 1 June 2026 the threshold for mandatory transition to VAT and profit tax rose from 1 billion soums to 12,000 BCV.
 - **Social tax.** The Tax Committee page lists a social tax of 1 BCV per month for the proprietor and 1 BCV per year for each employee. Check the current procedure in my.soliq.uz.
 
 ### Illustrative example: annual taxes
@@ -117,7 +117,7 @@ An official status is not only about taxes; it directly affects sales.
 - **Relying on outdated information.** The fixed tax and the 4% rate in pre-2025 articles no longer apply to sole proprietors.
 - **Mixing a personal card with business payments.** It later makes proving income and reporting harder.
 - **Employees without a contract.** The resolution requires a written contract and tax registration.
-- **Opening a second location.** A sole proprietorship is tied to one address; if you plan to expand, look at an LLC early.
+- **Opening a second location.** A sole proprietor with hired staff is tied to one address; if you plan to expand, look at an LLC early.
 
 ## Questions and answers
 
@@ -131,7 +131,7 @@ No, a sole proprietor is one individual. If you work with a partner, formalise s
 
 ### What happens when revenue grows?
 
-Up to 1 billion soums of annual turnover the 1% rate applies. Above that, and as you approach the general-regime threshold (12,000 BCV from 1 June 2026), the rules change. Track turnover month by month and plan ahead with an accountant.
+Up to 12,000 BCV of yearly income (5.28 billion soums) the 1% rate applies. Above that you move to VAT and profit tax. Track turnover month by month and plan ahead with an accountant.
 
 ### How do I close a sole proprietorship?
 
@@ -139,7 +139,7 @@ Closing is also done through public services, but tax debts and reports must be 
 
 ## Conclusion
 
-A sole proprietorship is a fast and cheap start for a business with one owner, an activity from the list and a small team. From 2026 the tax burden is lower, but the limits (activity list, up to five employees, one address) remain. After registering, the key is to connect your official status with payments, contracts and marketing. If you want to launch and build advertising and sales channels properly, book a free audit with Level Marketing: we will review where you are and suggest the first steps.
+A sole proprietorship is a fast and cheap start for a business with one owner, an activity from the list and a small team. From 2026 the tax burden is lower, but the limits (activity list, up to five employees, one address if you hire staff) remain. After registering, the key is to connect your official status with payments, contracts and marketing. If you want to launch and build advertising and sales channels properly, book a free audit with Level Marketing: we will review where you are and suggest the first steps.
 
 ## More on this topic
 

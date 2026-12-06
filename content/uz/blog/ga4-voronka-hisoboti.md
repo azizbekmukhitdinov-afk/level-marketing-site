@@ -130,4 +130,4 @@ GA4 voronka tadqiqoti — reklama byudjetini oshirmasdan arizalarni ko‘paytiri
 
 - [Mijoz yo‘lidagi to‘siqlar: xaridor qayerda tushib qoladi](/blog/mijoz-yolidagi-tosiqlar/)
 - [Sotuv voronkasi nima: oddiy so‘zlar bilan](/blog/sotuv-voronkasi/)
-- [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/)
+- [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/)

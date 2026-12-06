@@ -36,7 +36,7 @@ To‘siq — vazifani qiyinlashtiradigan har qanday narsa: ortiqcha bosish, kuti
 | Kuch to‘sig‘i | 8 maydonli forma, kapcha, buyurtmadan oldin ro‘yxatdan o‘tish | Faqat ism va telefon so‘rash, ro‘yxatdan o‘tishni olib tashlash |
 | Texnik to‘siq | Sekin yuklanish, telefon maydoni +998 ni qabul qilmaydi, tugma iPhone’da ishlamaydi | Haqiqiy telefonlarda sinash, qayta dizayndan oldin xatolarni tuzatish |
 
-Lidlarning ko‘pi kuch va texnik to‘siqlarda yo‘qoladi, chunki ular siz bilan bog‘lanishga allaqachon qaror qilgan odamlarga duch keladi. Shuning uchun har qanday UX ishida formalar va tugmalar birinchi o‘rinda. Buning iqtisodiyoti [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/) maqolasida.
+Lidlarning ko‘pi kuch va texnik to‘siqlarda yo‘qoladi, chunki ular siz bilan bog‘lanishga allaqachon qaror qilgan odamlarga duch keladi. Shuning uchun har qanday UX ishida formalar va tugmalar birinchi o‘rinda. Buning iqtisodiyoti [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/) maqolasida.
 
 ## Besh kishilik test
 

@@ -147,5 +147,5 @@ Telegram-бот решает задачу с другой стороны: **кл
 ## Ещё по теме
 
 - [Скорость ответа на заявку: как она влияет на продажи](/ru/blog/skorost-otveta-na-zayavku/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
 - [UTM-метки: как узнать, откуда пришёл каждый клиент](/ru/blog/utm-metki/)

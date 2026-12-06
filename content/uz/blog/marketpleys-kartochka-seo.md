@@ -87,7 +87,7 @@ Tekshirishda bir xil sharoitni saqlang: bir xil shahar, bir xil saralash (odatda
 
 ### Shartli misol
 
-Shartli misol: saqlash qutilari kartochkasi oyiga 2 000 marta ko‘rsatiladi. Bosish darajasi 2% — 40 ta o‘tish, ulardan 5% buyurtma — 2 ta buyurtma. Sotuvchi nomni formula bo‘yicha qayta yozdi, atributlarni to‘ldirdi va asosiy fotoni almashtirdi. Natijada kartochka ko‘proq so‘rovga chiqdi: 5 000 ko‘rish, bosish darajasi 3,5% — 175 ta o‘tish, konversiya 6% — 10–11 ta buyurtma. Reklamaga bir so‘m qo‘shilmagan, lekin buyurtmalar besh baravar ko‘paydi. Konversiyani qanday hisoblash — [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/) maqolasida.
+Shartli misol: saqlash qutilari kartochkasi oyiga 2 000 marta ko‘rsatiladi. Bosish darajasi 2% — 40 ta o‘tish, ulardan 5% buyurtma — 2 ta buyurtma. Sotuvchi nomni formula bo‘yicha qayta yozdi, atributlarni to‘ldirdi va asosiy fotoni almashtirdi. Natijada kartochka ko‘proq so‘rovga chiqdi: 5 000 ko‘rish, bosish darajasi 3,5% — 175 ta o‘tish, konversiya 6% — 10–11 ta buyurtma. Reklamaga bir so‘m qo‘shilmagan, lekin buyurtmalar besh baravar ko‘paydi. Konversiyani qanday hisoblash — [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/) maqolasida.
 
 Raqamlar shartli, lekin mantiq real: ko‘rishlar, bosish va konversiya bir-biriga ko‘paytiriladi, shuning uchun har birini ozgina yaxshilash umumiy natijani keskin oshiradi.
 

@@ -119,6 +119,6 @@ Vazifa trekeri tartibni sotib olmaydi, uni ko‘rinadigan qiladi. Jamoangizga mo
 
 ## Shu mavzuda yana
 
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [Sotuv bo‘limi instrumentlari: jamoa hajmiga qarab to‘plam](/blog/sotuv-bolimi-instrumentlari/)
 - [Biznes reglamentlari: qanday yozish va jonli saqlash](/blog/biznes-reglamentlari/)

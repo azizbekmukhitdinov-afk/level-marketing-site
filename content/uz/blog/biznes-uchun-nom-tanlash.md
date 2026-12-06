@@ -95,6 +95,6 @@ Yaxshi nom — oddiy, noyob, uch tilda ham tushunarli va huquqiy himoyalangan. A
 
 ## Shu mavzuda yana
 
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Unikal savdo taklifi (USP): raqobatchilardan qanday ajralish](/blog/unikal-savdo-taklifi/)
 - [Kraud-marketing nima va u saytingizga mijozlarni qanday olib keladi](/blog/kraud-marketing/)

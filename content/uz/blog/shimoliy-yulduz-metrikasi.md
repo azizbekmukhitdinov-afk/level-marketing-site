@@ -136,6 +136,6 @@ Shimoliy yulduz metrikasi — bu biznesingiz mijozga qiymat berayotganini ko‘r
 
 ## Shu mavzuda yana
 
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Marketing dashboard: biznes egasi uchun bir sahifalik panel](/blog/marketing-dashboard/)
 - [Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad](/blog/takroriy-sotuv-ltv/)

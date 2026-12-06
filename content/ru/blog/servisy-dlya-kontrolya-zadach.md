@@ -119,6 +119,6 @@ rubric: biznes
 
 ## Ещё по теме
 
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
 - [Инструменты отдела продаж: набор по размеру команды](/ru/blog/instrumenty-otdela-prodazh/)
 - [Регламенты в бизнесе: как написать и поддерживать живыми](/ru/blog/reglamenty-v-biznese/)

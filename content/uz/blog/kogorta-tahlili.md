@@ -32,7 +32,7 @@ Formulani ikkinchi xil ham qurish mumkin: mijozlar soni o‘rniga tushum yoki bu
 
 ## Google Sheets’da 6 qadamda
 
-Sizga CRM yoki kassadan bitta jadval kerak: har bir qatorda buyurtma, ustunlar — mijoz ID (telefon raqami ham bo‘ladi), buyurtma sanasi, summa. CRM’ni qanday tanlash va ma’lumotni toza saqlash haqida — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+Sizga CRM yoki kassadan bitta jadval kerak: har bir qatorda buyurtma, ustunlar — mijoz ID (telefon raqami ham bo‘ladi), buyurtma sanasi, summa. CRM’ni qanday tanlash va ma’lumotni toza saqlash haqida — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 
 1. Eksportni yangi varaqqa qo‘ying: A — mijoz ID, B — sana, C — summa.
 2. D ustuni — buyurtma oyi boshi: `=EOMONTH(B2,-1)+1`.

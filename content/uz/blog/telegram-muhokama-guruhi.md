@@ -81,7 +81,7 @@ Do‘kon muhokama guruhini ulaydi va moderator belgilaydi. Bir oydan keyingi hol
 
 Qo‘shimcha 6 ta buyurtma haftasiga 2 100 000 so‘m tushum beradi. Agar moderatorning kunlik bir soati oyiga taxminan 1 000 000 so‘m tursa, hisob aniq foyda tomonda. Lekin bu faqat javob tez bo‘lsa ishlaydi: javobsiz qolgan izoh boshqa o‘quvchiga «bu yerda javob berishmaydi» degan signal beradi.
 
-Izohlardan kelgan arizalarni hisobga olish uchun ularni CRM’da alohida manba sifatida belgilang: [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+Izohlardan kelgan arizalarni hisobga olish uchun ularni CRM’da alohida manba sifatida belgilang: [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 
 ## Keng tarqalgan xatolar
 

@@ -165,4 +165,4 @@ Urug‘ va bog‘ do‘koni bahorda sotadi, lekin qishda va yozda tayyorlanadi. 
 
 - [Telegram kanal ochish: biznes uchun qadamma-qadam qo‘llanma](/blog/telegram-kanal-ochish/)
 - [Biznesni Google va Yandex Xaritalarga qanday qo‘shish mumkin](/blog/biznesni-xaritalarga-qoshish/)
-- [Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash](/blog/mijoz-turlari/)
+- [Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval](/blog/mijoz-turlari/)

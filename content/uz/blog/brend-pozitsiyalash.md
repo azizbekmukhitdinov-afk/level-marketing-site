@@ -86,6 +86,6 @@ Pozitsiyalash — mijoz ongidagi bitta so‘zni tanlash: auditoriya, foyda va is
 
 ## Shu mavzuda yana
 
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Unikal savdo taklifi (USP): raqobatchilardan qanday ajralish](/blog/unikal-savdo-taklifi/)
 - [Slogan yaratish: biznes uchun eslab qolinadigan shior](/blog/slogan-yaratish/)

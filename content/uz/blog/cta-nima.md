@@ -77,5 +77,5 @@ CTA — keyingi qadamni aniq aytadigan jumla: fe’l, foyda, oson qadam va bitta
 ## Shu mavzuda yana
 
 - [Reklama matni qanday yoziladi: sotadigan matn formulalari](/blog/reklama-matni/)
-- [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/)
+- [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/)
 - [Kreativ nima: reklama kreativi turlari va yaxshi kreativ belgisi](/blog/kreativ-nima/)

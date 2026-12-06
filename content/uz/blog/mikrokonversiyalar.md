@@ -13,7 +13,7 @@ rubric: target
 
 ## Makro va mikro: farqi nimada
 
-**Makrokonversiya** — biznes uchun pul olib keladigan asosiy harakat: to‘lov, buyurtma, sifatli ariza. **Mikrokonversiya** — makrokonversiyaga olib boradigan qadam. Konversiyaning o‘zi qanday hisoblanishi haqida — [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/).
+**Makrokonversiya** — biznes uchun pul olib keladigan asosiy harakat: to‘lov, buyurtma, sifatli ariza. **Mikrokonversiya** — makrokonversiyaga olib boradigan qadam. Konversiyaning o‘zi qanday hisoblanishi haqida — [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/).
 
 Mikrokonversiya ikkita vazifani bajaradi:
 

@@ -130,6 +130,6 @@ Agar brendingiz ohangi postdan postga o‘zgarayotgandek tuyulsa, Level Marketin
 
 ## Shu mavzuda yana
 
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Slogan yaratish: biznes uchun eslab qolinadigan shior](/blog/slogan-yaratish/)
 - [Brendbuk nima: kichik biznes uchun minimal brendbuk tarkibi](/blog/brendbuk-nima/)

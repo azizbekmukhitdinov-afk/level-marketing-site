@@ -79,4 +79,4 @@ rubric: sotuv
 
 - [Скрипт продаж: структура для звонков и Telegram](/ru/blog/skript-prodazh/)
 - [Работа с возражениями: «дорого», «я подумаю» и другие](/ru/blog/rabota-s-vozrazheniyami/)
-- [SPIN-продажи: 4 типа вопросов для крупных сделок](/ru/blog/spin-prodazhi/)
+- [СПИН-продажи: 4 типа вопросов, примеры и шаблон](/ru/blog/spin-prodazhi/)

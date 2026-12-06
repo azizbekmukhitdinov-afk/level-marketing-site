@@ -140,5 +140,5 @@ Mavjud baza — eng arzon savdo kanali, lekin faqat to‘g‘ri bo‘linganda. B
 ## Shu mavzuda yana
 
 - [RFM tahlil: Google Sheets’da mijozlarni 1–5 ball bilan baholash](/blog/rfm-tahlil/)
-- [Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash](/blog/mijoz-turlari/)
+- [Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval](/blog/mijoz-turlari/)
 - [Telegram botda rassilka: mijoz bloklamasligi uchun 7 qoida](/blog/telegram-bot-rassilka-qoidalari/)

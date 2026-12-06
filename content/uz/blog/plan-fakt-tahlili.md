@@ -141,5 +141,5 @@ Plan-fakt — bu farqni qayd etish emas, uni sabablarga bo‘lish va harakatga a
 ## Shu mavzuda yana
 
 - [Reklama hisobotida qanday raqamlar bo‘lishi shart](/blog/reklama-hisoboti/)
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Mediareja nima va qanday tuziladi: shablon va hisob-kitob](/blog/media-reja/)

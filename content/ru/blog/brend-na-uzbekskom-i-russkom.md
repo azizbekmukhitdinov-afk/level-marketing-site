@@ -131,5 +131,5 @@ rubric: brend
 ## Ещё по теме
 
 - [Tone of voice бренда: как описать голос компании на 1 странице](/ru/blog/ton-golosa-brenda/)
-- [На каком языке давать рекламу: узбекский, русский или оба](/ru/blog/reklama-na-uzbekskom-ili-russkom/)
+- [Реклама на узбекском или русском: закон, примеры, тест](/ru/blog/reklama-na-uzbekskom-ili-russkom/)
 - [Аудит единства бренда: проверка всех точек контакта](/ru/blog/audit-edinstva-brenda/)

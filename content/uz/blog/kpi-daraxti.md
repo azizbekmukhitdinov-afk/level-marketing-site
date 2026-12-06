@@ -139,6 +139,6 @@ KPI daraxti «tushum tushdi» degan xavotirni «konversiya bizga 100 mln so‘mg
 
 ## Shu mavzuda yana
 
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Shimoliy yulduz metrikasi: kichik biznes uchun bitta asosiy raqam](/blog/shimoliy-yulduz-metrikasi/)
 - [Sotuv rejasini tuzish: daromad maqsadidan arizalar soniga](/blog/sotuv-rejasi/)

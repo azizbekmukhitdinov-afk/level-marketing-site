@@ -168,6 +168,6 @@ rubric: sotuv
 
 ## Ещё по теме
 
-- [SPIN-продажи: 4 типа вопросов для крупных сделок](/ru/blog/spin-prodazhi/)
+- [СПИН-продажи: 4 типа вопросов, примеры и шаблон](/ru/blog/spin-prodazhi/)
 - [Коммерческое предложение: образец структуры, которая продаёт](/ru/blog/kommercheskoe-predlozhenie-obrazets/)
 - [B2B и B2C: в чём разница для маркетинга и продаж](/ru/blog/b2b-i-b2c-raznitsa/)

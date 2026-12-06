@@ -145,4 +145,4 @@ Sekin sayt — reklama byudjetidagi ko‘rinmas teshik: bosishlar uchun to‘lay
 
 - [Core Web Vitals: LCP, INP va CLS oddiy tilda](/blog/core-web-vitals/)
 - [Landing sahifa: ariza olib keladigan tuzilma](/blog/landing-sahifa/)
-- [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/)
+- [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/)

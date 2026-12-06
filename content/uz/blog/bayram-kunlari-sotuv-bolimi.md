@@ -138,4 +138,4 @@ Bayram kunlari sotuv bo‘limi yopilishi shart emas — u boshqacha ishlashi ker
 
 - [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/)
 - [Sotuv skripti: telefon va Telegram uchun tuzilma](/blog/sotuv-skripti/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)

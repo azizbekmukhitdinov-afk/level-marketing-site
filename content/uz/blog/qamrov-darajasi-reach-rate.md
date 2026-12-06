@@ -121,7 +121,7 @@ Bir nechta filial uchun alohida profillar bo‘lsa, qamrov darajasini har biri u
 
 - **Turli hajmdagi akkauntlarni solishtirish.** Kichik akkauntning foizi tabiiy ravishda yuqori.
 - **Reels qamrovini obunachilarga bo‘lib, «300% — zo‘r» deyish.** Bu obunachilar haqida emas, tavsiyalar haqida.
-- **Obunachilarni ko‘paytirish uchun konkurs, keyin qamrov darajasiga hayron qolish.** Sovg‘a uchun kelganlar postlarni ko‘rmaydi — [Instagram’da obunachilarni ko‘paytirish: nakrutkasiz 9 usul](/blog/instagram-obunachi-kopaytirish/).
+- **Obunachilarni ko‘paytirish uchun konkurs, keyin qamrov darajasiga hayron qolish.** Sovg‘a uchun kelganlar postlarni ko‘rmaydi — [Instagramda obunachi ko‘paytirish: 9 usul, 30 kunlik reja](/blog/instagram-obunachi-kopaytirish/).
 - **Bitta postga qarab xulosa.** Oylik o‘rtacha bilan ishlang.
 - **Stories qamrovini kunlar bo‘yicha qo‘shish.** Qamrov noyob odamlar, ularni qo‘shib bo‘lmaydi.
 

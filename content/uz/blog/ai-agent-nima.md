@@ -101,5 +101,5 @@ AI-agent — gapiradigan emas, harakat qiladigan yordamchi: arizalarni o‘qiydi
 ## Shu mavzuda yana
 
 - [Telegram bot orqali arizalarni yig‘ish: biznes uchun qo‘llanma](/blog/telegram-bot-orqali-arizalar/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [Sun’iy intellekt nima: tadbirkor uchun oddiy tilda](/blog/suniy-intellekt-nima/)

@@ -104,7 +104,7 @@ Bu nazorat kunlik yig‘ilishda emas, haftalik uchrashuvda qilinadi. Kunlik yig�
 
 Faqat sotuv soni bo‘yicha maqsad menejerga nima qilish kerakligini aytmaydi. Shuning uchun natija maqsadi yoniga 2–3 ta faollik ko‘rsatkichi qo‘shiladi: masalan, yangi lidga 15 daqiqada javob, uchrashuvlar soni, tijorat takliflari soni. Ularni kompaniya konversiyasidan teskari hisoblang: agar uchrashuvdan sotuvga 40% bo‘lsa, 52 ta bitim uchun A ga taxminan 130 ta uchrashuv kerak.
 
-KPI tanlash tamoyillari — [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/). Maqsadni bonus bilan bog‘lash haqida — [Sotuv menejeri motivatsiyasi: oklad, bonus va KPI tizimi](/blog/sotuv-menejeri-motivatsiyasi/).
+KPI tanlash tamoyillari — [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/). Maqsadni bonus bilan bog‘lash haqida — [Sotuv menejeri motivatsiyasi: oklad, bonus va KPI tizimi](/blog/sotuv-menejeri-motivatsiyasi/).
 
 ## Tez-tez uchraydigan xatolar
 

@@ -61,8 +61,8 @@ Prezident 2025-yilda e’lon qilgan [«Biznesni 15 daqiqada boshlash» tamoyili]
 YaTT soliq tizimi so‘nggi ikki yilda sezilarli o‘zgardi, shuning uchun eski maqolalarga ishonmang.
 
 - **Qat’iy summadagi daromad solig‘i bekor qilindi.** Prezidentning [2025-yil 12-avgustdagi PQ-247 qarori](https://lex.uz/docs/7681524) bo‘yicha 2026-yil 1-yanvardan YaTT uchun qat’iy summadagi jismoniy shaxslardan olinadigan daromad solig‘i bekor qilingan ([Soliq qo‘mitasi xabari](https://gov.uz/oz/soliq/news/view/78155)).
-- **Aylanma solig‘i 1%.** O‘sha qaror bilan yillik aylanmasi 1 mlrd so‘mgacha bo‘lgan YaTT va o‘zini o‘zi band qilganlar uchun aylanmadan olinadigan soliq stavkasi 1% etib belgilandi.
-- **Umumiy tizimga o‘tish chegarasi oshdi.** Soliq qo‘mitasi [xabariga ko‘ra](https://gov.uz/ru/soliq/news/view/196345), 2026-yil 1-iyundan umumbelgilangan soliqlarga (QQS va foyda solig‘i) majburiy o‘tish chegarasi 1 mlrd so‘mdan 12 000 BHM ga oshirildi. 1 mlrd so‘m bilan bu chegara oralig‘ida qaysi stavka qo‘llanishini buxgalteringiz bilan aniqlang.
+- **Aylanma solig‘i 1%.** YaTT va o‘zini o‘zi band qilganlar uchun aylanmadan olinadigan soliq stavkasi 1%: yillik daromad 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmaguncha ([Soliq qo‘mitasi, 2026-yil 16-noyabr](https://gov.uz/ru/soliq/news/view/248290)).
+- **Umumiy tizimga o‘tish chegarasi oshdi.** Soliq qo‘mitasi [xabariga ko‘ra](https://gov.uz/ru/soliq/news/view/196345), 2026-yil 1-iyundan umumbelgilangan soliqlarga (QQS va foyda solig‘i) majburiy o‘tish chegarasi 1 mlrd so‘mdan 12 000 BHM ga oshirildi.
 - **Ijtimoiy soliq.** Soliq qo‘mitasining YaTT sahifasida YaTT uchun oyiga 1 BHM ijtimoiy soliq va har bir xodim uchun yiliga 1 BHM ko‘rsatilgan. Joriy tartibni my.soliq.uz da tekshiring.
 
 ### Shartli misol: oyiga qancha soliq
@@ -117,7 +117,7 @@ Rasmiy maqom faqat soliq masalasi emas, u sotuvga bevosita ta’sir qiladi.
 - **Eski soliq ma’lumotiga tayanish.** 2025-yilgacha yozilgan maqolalardagi qat’iy soliq va 4% stavka endi YaTT uchun amal qilmaydi.
 - **Shaxsiy karta bilan biznes to‘lovlarini aralashtirish.** Bu keyin daromadni isbotlash va hisobotni murakkablashtiradi.
 - **Xodimni shartnomasiz ishlatish.** Qaror bo‘yicha yozma shartnoma va soliq organida hisobga qo‘yish shart.
-- **Ikkinchi nuqta ochish.** YaTT uchun faoliyat bitta manzil bilan cheklangan, kengayish rejasi bo‘lsa MChJ ni oldindan ko‘ring.
+- **Ikkinchi nuqta ochish.** Xodim yollagan YaTT faoliyati bitta manzil bilan cheklangan, kengayish rejasi bo‘lsa MChJ ni oldindan ko‘ring.
 
 ## Savol-javob
 
@@ -131,7 +131,7 @@ Yo‘q, YaTT bitta jismoniy shaxs. Sherik bilan ishlamoqchi bo‘lsangiz, ulushl
 
 ### Tushum oshsa nima bo‘ladi?
 
-Yillik aylanma 1 mlrd so‘mgacha bo‘lsa 1% stavka qo‘llanadi. Undan yuqorida va umumiy tizim chegarasiga yaqinlashganda (2026-yil 1-iyundan 12 000 BHM) tartib o‘zgaradi. Aylanma oshishini oyma-oy kuzating va oldindan buxgalter bilan reja tuzing.
+Yillik daromad 12 000 BHM (5,28 mlrd so‘m) gacha bo‘lsa 1% stavka qo‘llanadi. Undan oshsa, QQS va foyda solig‘iga o‘tiladi. Aylanma oshishini oyma-oy kuzating va oldindan buxgalter bilan reja tuzing.
 
 ### YaTT ni qanday yopish mumkin?
 
@@ -139,7 +139,7 @@ Faoliyatni tugatish ham davlat xizmatlari orqali amalga oshiriladi, lekin undan 
 
 ## Xulosa
 
-YaTT bitta egasi bor, ro‘yxatdagi faoliyat bilan shug‘ullanadigan va kichik jamoaga ega biznes uchun tez va arzon start. 2026-yildan soliq yuki kamaydi, lekin cheklovlar (faoliyat ro‘yxati, beshtagacha xodim, bitta manzil) saqlanib qoldi. Ro‘yxatdan o‘tgach, eng muhimi to‘lov qabul qilish, shartnomalar va marketingni rasmiy maqom bilan bog‘lash. Agar biznesingizni ishga tushirib, reklama va sotuv kanallarini to‘g‘ri qurmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yoziling: hozirgi holatni ko‘rib chiqib, birinchi qadamlarni tavsiya qilamiz.
+YaTT bitta egasi bor, ro‘yxatdagi faoliyat bilan shug‘ullanadigan va kichik jamoaga ega biznes uchun tez va arzon start. 2026-yildan soliq yuki kamaydi, lekin cheklovlar (faoliyat ro‘yxati, beshtagacha xodim, xodim bo‘lsa bitta manzil) saqlanib qoldi. Ro‘yxatdan o‘tgach, eng muhimi to‘lov qabul qilish, shartnomalar va marketingni rasmiy maqom bilan bog‘lash. Agar biznesingizni ishga tushirib, reklama va sotuv kanallarini to‘g‘ri qurmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yoziling: hozirgi holatni ko‘rib chiqib, birinchi qadamlarni tavsiya qilamiz.
 
 ## Shu mavzuda yana
 

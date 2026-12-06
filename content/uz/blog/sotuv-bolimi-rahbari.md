@@ -44,7 +44,7 @@ Kichik bo‘limda rahbar o‘zi ham sotishi mumkin («o‘ynovchi murabbiy»). Q
 
 ## Rahbarning KPI’lari
 
-Rahbar bo‘lim natijasi uchun javob beradi, o‘z shaxsiy sotuvi uchun emas. KPI tushunchasining o‘zi haqida batafsil: [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/). Rahbar uchun 4–6 ta ko‘rsatkich yetarli:
+Rahbar bo‘lim natijasi uchun javob beradi, o‘z shaxsiy sotuvi uchun emas. KPI tushunchasining o‘zi haqida batafsil: [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/). Rahbar uchun 4–6 ta ko‘rsatkich yetarli:
 
 | KPI | Formula | Nimani ko‘rsatadi |
 |---|---|---|

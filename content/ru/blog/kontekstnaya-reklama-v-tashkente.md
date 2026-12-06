@@ -112,4 +112,4 @@ rubric: target
 
 - [Google Ads или Meta Ads: что выбрать малому бизнесу](/ru/blog/google-ads-ili-meta-ads/)
 - [Яндекс Директ в Узбекистане: когда полезен и как начать](/ru/blog/yandeks-direkt-v-uzbekistane/)
-- [Что такое таргет: таргетированная реклама простыми словами](/ru/blog/chto-takoe-target/)
+- [Что такое таргет простыми словами: виды, пример, расчёт](/ru/blog/chto-takoe-target/)

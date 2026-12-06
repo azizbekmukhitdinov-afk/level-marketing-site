@@ -94,7 +94,7 @@ Oddiy tartib:
 
 - Avtojavob yuborildi → suhbat kirish qutisida **javob berilmagan** bo‘lib turadi.
 - Menejer ish vaqtida kamida har 15–30 daqiqada kirish qutisini tekshiradi.
-- Mijoz aniq qiziqish bildirgan bo‘lsa, menejer uni CRM’ga kiritadi. CRM tanlash haqida — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+- Mijoz aniq qiziqish bildirgan bo‘lsa, menejer uni CRM’ga kiritadi. CRM tanlash haqida — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 
 Javob tezligi nega shunchalik muhimligini [Arizaga javob berish tezligi](/blog/arizaga-javob-tezligi/) maqolasida batafsil yozganmiz. Qisqasi: avtojavob «biz shu yerdamiz» deydi, lekin sotuvni odam qiladi.
 

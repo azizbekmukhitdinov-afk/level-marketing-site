@@ -49,7 +49,7 @@ Telefoniya CRM’dan alohida yashasa, call-markaz «ko‘r» bo‘ladi. Ulanishd
 4. Lid formadan kelgan ariza darhol chiquvchi qo‘ng‘iroq vazifasini yaratadi.
 5. Bir mijoz ikki marta murojaat qilsa, ikkinchi kartochka ochilmaydi — bu haqda [CRM’da dubllar: bitta mijoz ikki marta ariza qoldirsa](/blog/crmda-dubllar/) maqolasida yozilgan.
 
-CRM hali tanlanmagan bo‘lsa, avval [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasidagi mezonlarni ko‘rib chiqing, keyin telefoniyani shunga moslang. Butun instrumentlar to‘plami haqida [sotuv bo‘limi instrumentlari](/blog/sotuv-bolimi-instrumentlari/) maqolasida yozganmiz.
+CRM hali tanlanmagan bo‘lsa, avval [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasidagi mezonlarni ko‘rib chiqing, keyin telefoniyani shunga moslang. Butun instrumentlar to‘plami haqida [sotuv bo‘limi instrumentlari](/blog/sotuv-bolimi-instrumentlari/) maqolasida yozganmiz.
 
 ## Nechta operator kerak: oddiy hisob
 
@@ -156,5 +156,5 @@ Kichik call-markaz uchta narsadan iborat: CRM bilan ulangan telefoniya, hisob bi
 ## Shu mavzuda yana
 
 - [Sotuv skripti: telefon va Telegram uchun tuzilma](/blog/sotuv-skripti/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [AI bilan qo‘ng‘iroq tahlili: sotuv bo‘limini nazorat qilish](/blog/ai-qongiroq-tahlili/)

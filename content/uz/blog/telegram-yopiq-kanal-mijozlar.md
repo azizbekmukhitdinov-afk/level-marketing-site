@@ -129,5 +129,5 @@ Yopiq kanal mavjud mijozlarga «siz alohida» degan aniq sabab berganda va qayta
 ## Shu mavzuda yana
 
 - [Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad](/blog/takroriy-sotuv-ltv/)
-- [Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash](/blog/mijoz-turlari/)
+- [Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval](/blog/mijoz-turlari/)
 - [Promokod marketingda: sotuvni oshirish va kanallarni o‘lchash](/blog/promokod-marketing/)

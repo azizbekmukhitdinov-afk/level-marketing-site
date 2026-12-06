@@ -137,6 +137,6 @@ rubric: biznes
 
 ## Ещё по теме
 
-- [Как открыть ИП в Узбекистане: кому подходит и первые шаги](/ru/blog/kak-otkryt-ip-v-uzbekistane/)
+- [ИП в Узбекистане 2026: как быстро открыть, налоги, расчёт](/ru/blog/kak-otkryt-ip-v-uzbekistane/)
 - [Договор между партнёрами: доли, роли и выход из бизнеса](/ru/blog/dogovor-mezhdu-partnerami/)
 - [Отчёт о прибылях и убытках (P&L): гид для собственника](/ru/blog/otchet-o-pribylyah-i-ubytkah/)

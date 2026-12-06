@@ -96,4 +96,4 @@ rubric: sotuv
 
 - [Повторные продажи и LTV: больше дохода от текущих клиентов](/ru/blog/povtornye-prodazhi-i-ltv/)
 - [Промокоды в маркетинге: рост продаж и измерение каналов](/ru/blog/promokody-v-marketinge/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)

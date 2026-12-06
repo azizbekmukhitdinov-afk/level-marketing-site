@@ -70,5 +70,5 @@ Omnikanal marketing — mijoz qaysi kanaldan kelmasin, uni taniydigan va davom e
 ## Shu mavzuda yana
 
 - [Mijoz yo‘li xaritasi: odam sizdan sotib olguncha nimani boshidan kechiradi](/blog/mijoz-yoli-xaritasi/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [Raqamli marketing nima: kanallar, o‘lchash va qayerdan boshlash](/blog/raqamli-marketing/)

@@ -141,6 +141,6 @@ Marketolog yollash rolni aniqlashdan boshlanadi, rezyumedan emas. Rol kartochkas
 
 ## Shu mavzuda yana
 
-- [Marketolog kim va nima ish qiladi: biznes egasi uchun qo‘llanma](/blog/marketolog-kim/)
+- [Marketolog kim va nima ish qiladi: vazifalari va maoshi](/blog/marketolog-kim/)
 - [Agentlik, frilanser yoki shtatdagi marketolog: kimni tanlash kerak](/blog/agentlik-frilanser-yoki-shtat/)
 - [Yangi xodim adaptatsiyasi: 1-kun, 1-hafta va 1-oy rejasi](/blog/yangi-xodim-adaptatsiyasi/)

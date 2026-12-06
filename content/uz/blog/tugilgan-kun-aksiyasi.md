@@ -156,5 +156,5 @@ Tug‘ilgan kun aksiyasi — kam xarajatli va avtomatlashtiriladigan qayta sotuv
 ## Shu mavzuda yana
 
 - [Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad](/blog/takroriy-sotuv-ltv/)
-- [Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash](/blog/mijoz-turlari/)
+- [Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval](/blog/mijoz-turlari/)
 - [Keshbek biznes uchun: mexanika, hisob-kitob va chegirmadan farqi](/blog/keshbek-marketing/)

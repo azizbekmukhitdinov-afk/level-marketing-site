@@ -15,7 +15,7 @@ Sotuv menejeri uchun KPI tuzish oson: reja bor, sotuv bor, foiz bor. Administrat
 
 Sotuvda natija pul bilan o‘lchanadi. Boshqa lavozimlarda natija ko‘pincha «hech narsa buzilmadi» shaklida bo‘ladi: ombor to‘g‘ri yuritildi, mijoz navbatda kutib qolmadi, post o‘z vaqtida chiqdi. Bunday natijani sanash uchun avval lavozim nima uchun mavjudligini bir jumlada yozish kerak.
 
-Misol uchun, salon administratori lavozimining maqsadi: «har bir mijoz o‘z vaqtida qabul qilinadi va qaytib keladi». Shu jumladan ko‘rsatkichlar o‘zi chiqadi: yozilgan mijozlarning necha foizi keldi, qayta yozilish ulushi, telefonga javob tezligi. KPI asoslari haqida umumiy tushuncha kerak bo‘lsa, avval [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/) maqolasini o‘qing — bu yerda biz aynan xodim darajasidagi tizimga to‘xtalamiz.
+Misol uchun, salon administratori lavozimining maqsadi: «har bir mijoz o‘z vaqtida qabul qilinadi va qaytib keladi». Shu jumladan ko‘rsatkichlar o‘zi chiqadi: yozilgan mijozlarning necha foizi keldi, qayta yozilish ulushi, telefonga javob tezligi. KPI asoslari haqida umumiy tushuncha kerak bo‘lsa, avval [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/) maqolasini o‘qing — bu yerda biz aynan xodim darajasidagi tizimga to‘xtalamiz.
 
 ## Qoida: 3–5 ko‘rsatkich, ortiq emas
 
@@ -143,6 +143,6 @@ Yaxshi KPI tizimi — bu lavozim maqsadidan kelib chiqqan 3–5 ta o‘lchanadig
 
 ## Shu mavzuda yana
 
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Sotuv menejeri motivatsiyasi: oklad, bonus va KPI tizimi](/blog/sotuv-menejeri-motivatsiyasi/)
 - [Marketing dashboard: biznes egasi uchun bir sahifalik panel](/blog/marketing-dashboard/)

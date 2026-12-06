@@ -116,6 +116,6 @@ Sotuv skripti — reklama olib kelgan arizalarni sotuvga aylantirishning tizimi.
 
 ## Shu mavzuda yana
 
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [Reklama hisobotida qanday raqamlar bo‘lishi shart](/blog/reklama-hisoboti/)
 - [Bayram kunlari sotuv bo‘limi: arizalarni yo‘qotmaslik rejasi](/blog/bayram-kunlari-sotuv-bolimi/)

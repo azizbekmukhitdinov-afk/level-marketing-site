@@ -131,6 +131,6 @@ Brend stikeri — kundalik suhbatga kirib boradigan arzon tanilish vositasi, lek
 
 ## Shu mavzuda yana
 
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Hamjamiyat marketingi: brend atrofida jamoa qurish](/blog/hamjamiyat-marketingi/)
 - [Telegram kanalni noldan qanday o‘stirish mumkin](/blog/telegram-kanal-osish/)

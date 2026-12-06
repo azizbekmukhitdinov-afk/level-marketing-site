@@ -126,5 +126,5 @@ Bo‘sh metrikalar yolg‘on emas — ular shunchaki qaror qabul qilish uchun ya
 ## Shu mavzuda yana
 
 - [Reklama hisobotida qanday raqamlar bo‘lishi shart](/blog/reklama-hisoboti/)
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
-- [Instagram’da obunachilarni ko‘paytirish: nakrutkasiz 9 usul](/blog/instagram-obunachi-kopaytirish/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
+- [Instagramda obunachi ko‘paytirish: 9 usul, 30 kunlik reja](/blog/instagram-obunachi-kopaytirish/)

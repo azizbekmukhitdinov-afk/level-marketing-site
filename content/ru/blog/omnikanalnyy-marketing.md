@@ -70,5 +70,5 @@ rubric: biznes
 ## Ещё по теме
 
 - [Карта пути клиента: что человек проходит, прежде чем купить у вас](/ru/blog/karta-puti-klienta/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
 - [Что такое цифровой маркетинг: каналы, измерение и с чего начать](/ru/blog/tsifrovoy-marketing/)

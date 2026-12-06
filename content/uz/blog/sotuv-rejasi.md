@@ -173,6 +173,6 @@ Agar reja va reklamadan keladigan arizalar soni bir-biriga mos kelmayotgan bo‘
 
 ## Shu mavzuda yana
 
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Sotuv menejerini ishga olish: vakansiya, suhbat va birinchi oy](/blog/sotuv-menejerini-ishga-olish/)
 - [Mijoz jalb qilish narxi (CAC): qanday hisoblash va qanday kamaytirish](/blog/mijoz-jalb-qilish-narxi-cac/)

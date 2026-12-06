@@ -35,7 +35,7 @@ Shuning uchun mijozlar ketishi ko‘pincha birinchi oyda eng yuqori bo‘ladi. B
 | 14 | Foydali maslahat, savollarni yig‘ish, muammolarni aniqlash | Telegram | Menejer |
 | 30 | Oy yakuni: nima bo‘ldi, NPS savoli, keyingi oyga reja | Qo‘ng‘iroq yoki uchrashuv | Rahbar yoki mutaxassis |
 
-Bu jadvalni har bir yangi mijoz uchun CRM’dagi vazifalarga aylantiring. Shunda onboarding menejerning xotirasiga bog‘liq bo‘lmaydi. CRM tanlash bo‘yicha [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasini o‘qing.
+Bu jadvalni har bir yangi mijoz uchun CRM’dagi vazifalarga aylantiring. Shunda onboarding menejerning xotirasiga bog‘liq bo‘lmaydi. CRM tanlash bo‘yicha [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasini o‘qing.
 
 Muhim texnik nuqta: Telegram bot foydalanuvchiga birinchi bo‘lib yoza olmaydi — Telegram hujjatlariga ko‘ra, foydalanuvchi avval botga yozishi kerak ([core.telegram.org/bots](https://core.telegram.org/bots)). Shuning uchun 0-kunda mijoz botni ochib «Start» tugmasini bosganini sotuvchi tekshirishi lozim. Keyin buni so‘rash ancha qiyinroq. Bot qanday quriladi — [Telegram bot yaratish](/blog/telegram-bot-yaratish/) maqolasida.
 

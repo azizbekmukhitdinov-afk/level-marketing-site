@@ -83,7 +83,7 @@ Distribyutorda reklama faqat arizani beradi, nuqtani esa agent ulaydi. Agar bu i
 - Ariza holati CRM’da: «qo‘ng‘iroq qilindi», «tashrif», «birinchi buyurtma», «rad etdi — sababi».
 - Oy oxirida marketing va savdo birga qaraydi: qaysi hudud va qaysi reklama birinchi buyurtma bergan nuqtalarni olib keldi.
 
-CRM tanlash haqida [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasida yozganmiz.
+CRM tanlash haqida [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasida yozganmiz.
 
 **Trade-marketing** — javon va do‘kon ichidagi ish: mahsulotni ko‘z darajasiga qo‘yish, narx yorlig‘i, kichik POS-materiallar, «2 ta olsang — 1 ta sovg‘a» kabi aksiyalar. Distribyutor buni brend egasi bilan birga moliyalashtirishi mumkin va bu brend egalari uchun kuchli dalil bo‘ladi: «biz faqat olib bormaymiz, javonda sotamiz».
 

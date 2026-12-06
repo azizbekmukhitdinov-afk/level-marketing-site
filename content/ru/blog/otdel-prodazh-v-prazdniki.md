@@ -138,4 +138,4 @@ rubric: sotuv
 
 - [Скорость ответа на заявку: как она влияет на продажи](/ru/blog/skorost-otveta-na-zayavku/)
 - [Скрипт продаж: структура для звонков и Telegram](/ru/blog/skript-prodazh/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)

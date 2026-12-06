@@ -1,7 +1,8 @@
 ---
-title: Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash
-description: Mijoz turlari: potentsial, yangi, takroriy, sodiq va yo‘qolgan — har biri uchun marketing vazifasi, kanallar, xabarlar va ko‘rsatkichlar.
+title: Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval
+description: Mijoz turlari: mijoz kim va xaridordan farqi, munosabat bosqichi bo‘yicha 5 tur, xarakter bo‘yicha 6 tur, har biriga tayyor gap va bazani ajratish jadvali.
 date: 2026-11-10
+updated: 2026-12-06
 slug: mijoz-turlari
 type: article
 tags: mijozlar, segmentatsiya, sotuv, LTV
@@ -9,121 +10,153 @@ key: mijoz-turlari
 rubric: sotuv
 ---
 
-Ko‘p bizneslar uchun «mijoz» — bitta so‘z: kim pul to‘lasa, o‘sha mijoz. Natijada hamma bir xil xabar oladi: birinchi marta kelgan odam ham, besh yildan beri sotib olayotgan odam ham. Holbuki mijozlar munosabat bosqichiga qarab turlicha — va har biriga boshqa gap, boshqa taklif va boshqa kanal kerak. Bu maqolada mijoz turlarini va har biri bilan qanday ishlashni ko‘rib chiqamiz.
+Mijoz — bu mahsulot yoki xizmatingizni sotib oladigan yoki undan foydalanadigan odam yoki kompaniya. Mijoz turlari munosabat bosqichiga ko‘ra beshta: potensial, yangi, takroriy, sodiq va yo‘qolgan. Xarakteriga ko‘ra esa oltita: shoshqaloq, shubhalanuvchi, tejamkor, ekspert, ikkilanuvchi va jahldor. Har biriga boshqa gap va boshqa taklif kerak.
 
-## 5 ta mijoz turi: munosabat bosqichi bo‘yicha
+## Mijoz kim: xaridor va iste’molchidan farqi
 
-| Tur | Kim | Asosiy savol | Marketing vazifasi |
+Mijoz — siz bilan munosabat o‘rnatgan odam: so‘ragan, sotib olgan yoki qaytib kelgan. Kundalik gapda mijoz, xaridor va iste’molchi bir xil ishlatiladi, biznesda esa farqi bor.
+
+| So‘z | Kim | Misol: bolalar kiyimi do‘koni |
+|---|---|---|
+| Mijoz | Siz bilan doimiy yoki bir martalik aloqada bo‘lgan odam | Telegram kanalingizdagi va kassadan o‘tgan ona |
+| Xaridor | Pul to‘lagan odam | Kurtkani olgan buvi |
+| Iste’molchi | Mahsulotdan foydalanadigan odam | Kurtkani kiyadigan bola |
+| Qaror qiluvchi | «Olamiz» deydigan odam | Ona |
+
+Nega bu muhim? Reklamani bolaga qaratib, narxni buviga tushuntirib, qarorni onadan kutsangiz, sotuv bo‘lmaydi. Reklama matni **qaror qiluvchiga** yoziladi, dalillar esa pul to‘laydiganga beriladi.
+
+Yana ikkita bo‘linish uchraydi:
+
+- **Ichki va tashqi mijoz.** Tashqi — sizdan sotib oladigan, ichki — kompaniya ichida ishingiz natijasini oladigan bo‘lim. Omborchi uchun sotuvchi ichki mijoz.
+- **B2C va B2B mijoz.** Jismoniy shaxs tez va his bilan oladi, kompaniya esa bir necha odamning roziligi bilan. Farqi — [ulgurji va chakana savdo](/blog/ulgurji-va-chakana-savdo/) maqolasida.
+
+## Mijoz turlari: munosabat bosqichi bo‘yicha
+
+| Tur | Kim | Ichidagi savoli | Sizning vazifangiz |
 |---|---|---|---|
-| Potentsial | Hali sotib olmagan, lekin qiziqqan | «Bularga ishonsa bo‘ladimi?» | Ishonch va birinchi xarid |
-| Yangi | Bir marta sotib olgan | «To‘g‘ri tanladimmi?» | Yaxshi tajriba, ikkinchi xarid |
-| Takroriy | 2+ marta sotib olgan | «Yana nima bor?» | Chekni oshirish, odatga aylantirish |
-| Sodiq | Doimiy, tavsiya qiladi | «Meni qadrlashadimi?» | Minnatdorchilik, tavsiya dasturi |
-| Yo‘qolgan | Ilgari olgan, endi kelmaydi | «Nega qaytishim kerak?» | Sababni bilish, qaytarish |
+| Potensial | Hali olmagan, qiziqqan | «Ishonsa bo‘ladimi?» | Birinchi xarid |
+| Yangi | Bir marta olgan | «To‘g‘ri tanladimmi?» | Ikkinchi xarid |
+| Takroriy | 2+ marta olgan | «Yana nima bor?» | Odatga aylantirish |
+| Sodiq | Doimiy, tavsiya qiladi | «Meni qadrlashadimi?» | Tavsiya |
+| Yo‘qolgan | Ilgari olgan, endi kelmaydi | «Nega qaytay?» | Sababni bilish |
 
-## Potentsial mijoz: ishonch
+### Potensial mijoz: ishonch bering
 
-U sizni hali bilmaydi yoki ishonmaydi. Unga kerak:
+Unga aniq narx mo‘ljali, boshqa xaridorlarning fikri va xavfsiz birinchi qadam kerak: bepul o‘lchov, sinov darsi, kichik buyurtma — [kirish taklifi](/blog/kirish-taklifi/). Kontaktini qoldirgan potensial mijoz [lid](/blog/lid-nima/) deyiladi.
 
-- aniq taklif va narx mo‘ljali — [reklamada narx ko‘rsatish](/blog/reklamada-narx-korsatish/);
-- ijtimoiy isbot: sharhlar, mijozlar videosi — [ijtimoiy isbot](/blog/ijtimoiy-isbot/);
-- past xavfli birinchi qadam: bepul konsultatsiya, o‘lchov, sinov — [kirish taklifi](/blog/kirish-taklifi/);
-- tez javob.
+### Yangi mijoz: birinchi 30 kun
 
-Kanal: reklama, retargeting, xarita kartochkasi, Instagram profil.
+Aynan shu davrda odam qaytishi yoki unutishi hal bo‘ladi:
 
-## Yangi mijoz: birinchi tajriba
+- **1-kun:** rahmat va foydalanish bo‘yicha bitta maslahat;
+- **3–7-kun:** «Hammasi joyidami?» — muammo bo‘lsa, sharhga aylanmasdan hal qilinadi;
+- **14-kun:** sharh so‘rash — [onlayn obro‘](/blog/onlayn-obro-sharhlar/);
+- **30-kun:** ikkinchi xaridga sabab: mos aksessuar, xizmat, eslatma — [ikkinchi xarid](/blog/ikkinchi-xarid/).
 
-Birinchi xariddan keyingi 30 kun — eng muhim davr. Agar tajriba yaxshi bo‘lsa, u qaytadi; yomon bo‘lsa — boshqalarga aytadi.
+### Takroriy mijoz: odatga aylantiring
 
-- xariddan keyin rahmat xabari va foydalanish bo‘yicha maslahat;
-- 3–7 kundan keyin: «hammasi yaxshimi?» — muammo bo‘lsa, darhol hal qilish;
-- sharh so‘rash — [onlayn obro‘ va sharhlar](/blog/onlayn-obro-sharhlar/);
-- ikkinchi xarid uchun sabab: mos aksessuar, xizmat, eslatma.
+U sizni biladi, endi qulaylik kerak: avvalgi buyurtmani bir xabar bilan takrorlash, muddat kelganda eslatma, o‘ziga mos tavsiya. Bu yerda sotuv deyarli reklamasiz keladi — [takroriy sotuv va LTV](/blog/takroriy-sotuv-ltv/).
 
-## Takroriy mijoz: odat
+### Sodiq mijoz: chegirma emas, e’tibor
 
-U sizni biladi va ishonadi. Endi vazifa — xaridni odatga aylantirish va chekni oshirish:
+Sodiq mijozga yangi mahsulotni birinchi ko‘rsating, shaxsiy menejer bering, do‘stini olib kelsa, rahmat ayting. Doimiy chegirma uni ham [chegirma ovchisiga](/blog/chegirma-tuzogi/) aylantiradi.
 
-- shaxsiy tavsiyalar: avvalgi xaridiga mos;
-- eslatmalar: xizmat muddati, mavsum, to‘ldirish;
-- Telegram kanal yoki bot orqali yangiliklar — [Telegram yoki Instagram](/blog/telegram-yoki-instagram/).
+### Yo‘qolgan mijoz: avval so‘rang
 
-Takroriy sotuvning iqtisodiyoti — [takroriy sotuv va LTV](/blog/takroriy-sotuv-ltv/).
+Xarid muddati odatdagidan ikki barobar o‘tib ketgan mijozga bitta xabar yozing: «Sardor aka, oxirgi marta martda kelgan edingiz. Biz biror joyda xato qildikmi?» Sabab aytilsa — tuzatib javob bering, javob bo‘lmasa — bezovta qilmang. Tayyor matnlar — [mijozlarni qayta faollashtirish](/blog/mijozlarni-qayta-faollashtirish/).
 
-## Sodiq mijoz: minnatdorchilik va tavsiya
+Ommaviy xabar yuborishdan oldin rozilik talablarini ko‘ring: [mijozlar bazasi va shaxsga doir ma’lumotlar](/blog/mijozlar-bazasi-shaxsiy-malumotlar/).
 
-Sodiq mijoz — eng arzon marketing kanali: u boshqalarni olib keladi. U bilan:
+## Mijoz turlari: xarakter bo‘yicha va ularga nima deyish kerak
 
-- chegirma emas, e’tibor: yopiq takliflar, birinchi bo‘lib yangilik, shaxsiy menejer;
-- tavsiya dasturi: do‘stini olib kelgani uchun bonus;
-- guvohlik videosi — rozilik bilan — [mijoz guvohligi videosi](/blog/mijoz-guvohligi-video/).
+Sotuvchi birinchi ikki daqiqada mijozning xarakterini aniqlab, gapini moslashtiradi. Odam bir kuni shoshqaloq, boshqa kuni ikkilanuvchi bo‘lishi mumkin, shuning uchun bu tamg‘a emas, hozirgi holat.
 
-Doimiy chegirma sodiq mijozni ham «chegirma ovchisi»ga aylantiradi — [chegirma tuzog‘i](/blog/chegirma-tuzogi/).
+| Tur | Qanday taniysiz | Xato javob | To‘g‘ri gap |
+|---|---|---|---|
+| Shoshqaloq | «Qisqa qiling, qancha?» | Kompaniya tarixini aytish | «14 million, 10 kunda. Ertaga o‘lchovga 11:00 bo‘ladimi?» |
+| Shubhalanuvchi | «Aldamaysizlarmi?» | «Bizga ishoning» | «Shartnomaning 3-bandida yozilgan, rasmini yuboraman» |
+| Tejamkor | «Falonchida arzon ekan» | Darrov chegirma | «U narxga furnitura kirganmi? Keling, bir xil ro‘yxatni solishtiraylik» |
+| Ekspert | Atamalarni biladi, tekshiradi | Bilmagan narsani o‘ylab topish | «Aniq raqamni texnologdan so‘rab, soat 16:00 da yozaman» |
+| Ikkilanuvchi | «Bilmadim, o‘ylab ko‘ray» | Yana 10 ta variant | «Siz aytganlarga shu ikkitasi mos. Men birinchisini olardim, sababi…» |
+| Jahldor | Baland ovoz, ayblov | «Tinchlaning» | «Tushundim, kechikibmiz. Hozir tekshirib, 20 daqiqada qo‘ng‘iroq qilaman» |
 
-## Yo‘qolgan mijoz: sababni bilish
+Ikkilanuvchiga tanlov ko‘paytirilsa, u ketadi. Ekspertga esa bilmaganini tan olgan sotuvchi ko‘proq yoqadi: bitta o‘ylab topilgan raqam butun ishonchni yo‘qotadi. Murakkab suhbatlar — [qiyin mijozlar](/blog/qiyin-mijozlar/).
 
-Ilgari sotib olgan, lekin uzoq vaqtdan beri kelmagan mijozlar — ko‘pincha unutilgan oltin. Yangi mijozni jalb qilishdan ko‘ra eskisini qaytarish ko‘pincha arzonroq. Qadamlar:
+## Mijozlarni qanday ajratish: jadvalda 10 daqiqa
 
-1. CRM’da «uzoq vaqt xarid qilmagan» ro‘yxatni ajrating (muddat — biznesingiz tsikliga qarab).
-2. Qisqa xabar: «Sizni sog‘indik. Nima o‘zgardi?» — sabab so‘rash.
-3. Sababga qarab taklif: yangi mahsulot, yaxshilangan xizmat.
-4. Javob bo‘lmasa — bezovta qilmang.
+Bazani turlarga ajratish uchun uchta ustun yetadi: xaridlar soni, oxirgi xarid sanasi va umumiy summa. Shartli misol: kosmetika do‘koni, mijozlar odatda 45 kunda qaytadi.
 
-Rozilik qoidalari — reklama xabarlari uchun alohida rozilik kerak bo‘lishi mumkin: [mijozlar bazasi va shaxsga doir ma’lumotlar](/blog/mijozlar-bazasi-shaxsiy-malumotlar/) va [SMS reklama yangi qoidalari](/blog/sms-reklama-yangi-qoidalar/).
+| Mijoz | Xaridlar | Oxirgi xarid | Summa | Turi | Shu haftaning ishi |
+|---|---|---|---|---|---|
+| Malika | 1 | 6 kun oldin | 280 000 so‘m | Yangi | «Krem yoqdimi?» deb yozish |
+| Gulnora | 4 | 30 kun oldin | 1 600 000 so‘m | Takroriy | Tugash vaqti yaqin, eslatish |
+| Shahnoza | 11 | 12 kun oldin | 5 200 000 so‘m | Sodiq | Yangi kolleksiyani birinchi ko‘rsatish |
+| Kamola | 3 | 140 kun oldin | 900 000 so‘m | Yo‘qolgan | Sababini so‘rash |
 
-## CRM’da segmentatsiya: oddiy usul
+Qoidasi oddiy:
 
-Murakkab tizim shart emas. CRM’da uchta maydon yetarli:
+1. Xarid 0 ta — potensial.
+2. Xarid 1 ta va 90 kundan oshmagan — yangi.
+3. Xarid 2–7 ta va 90 kundan oshmagan — takroriy.
+4. Xarid 8+ va 90 kundan oshmagan — sodiq.
+5. 90 kundan oshgan — yo‘qolgan.
 
-- birinchi xarid sanasi;
-- oxirgi xarid sanasi;
-- xaridlar soni va umumiy summa.
+90 kun shu do‘kon uchun qaytish davrining ikki barobari. Kafeda bu 14 kun, mebelda bir necha yil bo‘lishi mumkin. Aniqroq usul — [RFM tahlil](/blog/rfm-tahlil/), tovar va mijozlarni foydasiga qarab ajratish — [ABC tahlil](/blog/abc-tahlil/).
 
-Shu uchta maydon bilan beshta guruhni avtomatik ajratish mumkin. CRM tanlash — [CRM nima va qaysi biri mos](/blog/crm-tanlash/).
+### Qaysi turga ko‘proq vaqt ajratish kerak
 
-## Har bir tur uchun o‘lchov
+Shartli hisob: bazada 400 ta mijoz. Yangi mijoz reklama orqali 60 000 so‘mga tushadi, eski mijozga qo‘ng‘iroq 5 000 so‘m turadi.
 
-| Tur | Asosiy ko‘rsatkich |
-|---|---|
-| Potentsial | Arizadan birinchi xaridga konversiya |
-| Yangi | Ikkinchi xaridga o‘tish ulushi |
-| Takroriy | Xaridlar chastotasi, o‘rtacha chek |
-| Sodiq | Tavsiyalar soni |
-| Yo‘qolgan | Qaytganlar ulushi |
+- 50 ta yangi mijoz: 50 × 60 000 = **3 000 000 so‘m**.
+- 100 ta yo‘qolgan mijozga qo‘ng‘iroq: 500 000 so‘m. 12 tasi qaytsa, bittasi **taxminan 42 000 so‘mdan**.
+
+Qaytganlar ham sotib olishga tayyor, ham arzonroq. Shuning uchun reklamaga pul qo‘shishdan oldin eski bazani bir marta aylanib chiqing.
+
+## Har bir tur uchun ko‘rsatkich
+
+| Tur | Nimani o‘lchash | Yaxshilanish belgisi |
+|---|---|---|
+| Potensial | Arizadan xaridga [konversiya](/blog/konversiya-nima/) | Bir xil arizadan ko‘proq sotuv |
+| Yangi | Ikkinchi xarid qilganlar ulushi | Har oy oshadi |
+| Takroriy | Xaridlar orasidagi kunlar | Qisqaradi |
+| Sodiq | Tavsiya bilan kelganlar | Ism bilan sanab bo‘ladi |
+| Yo‘qolgan | Qaytganlar ulushi va sabablar | Bitta sabab takrorlanmaydi |
+
+## Mijoz turi va mijoz portreti: farqi nimada
+
+Mijoz turi odam siz bilan qaysi bosqichda ekanini aytadi, mijoz portreti esa uning kimligini: yoshi, oilasi, daromadi, qo‘rquvi. Ikkalasi birga ishlatiladi. «Yangi mijoz, 32 yosh, ikki bolali ona, yetkazish kechikishidan qo‘rqadi» degan yozuvdan xabar matni tayyor chiqadi: «Buyurtmangiz yo‘lda, kuryer soat 15:00 gacha yetib boradi». Faqat tur bo‘lsa, «Xaridingiz uchun rahmat» degan quruq gap qoladi. Shablon — [mijoz portreti](/blog/mijoz-portreti/).
 
 ## Ko‘p uchraydigan xatolar
 
-- Barcha mijozlarga bir xil xabar.
-- Faqat yangi mijozlar uchun reklama — mavjudlarni unutish.
-- Birinchi xariddan keyin aloqani to‘xtatish.
-- Sodiq mijozlarni faqat chegirma bilan rag‘batlantirish.
-- Roziliksiz reklama xabarlari.
+- **Hammaga bitta xabar.** Kecha to‘liq narxda olgan mijozga bugun «−30%» kelsa, u o‘zini aldangan his qiladi.
+- **Faqat yangilarga pul sarflash.** Reklama ishlaydi, orqa eshikdan esa eskilar ketadi.
+- **Mijozga tamg‘a qo‘yish.** CRM’ga «injiq» deb yozilgan odam bilan keyingi sotuvchi ham sovuq gaplashadi. Xulq emas, faktni yozing: «yetkazish vaqtini ikki marta so‘ragan».
+- **Fikr so‘ramaslik.** Ketgan mijozlarning ko‘pi indamay ketadi — [feedback nima](/blog/feedback-nima/).
 
 ## Savol-javob
 
-### Qaysi mijoz turi eng muhim?
+### Eng muhim mijoz turi qaysi?
 
-Hammasi muhim, lekin ko‘p bizneslar yangi mijozga haddan tashqari ko‘p, mavjudlariga esa kam e’tibor beradi. Balansni tekshiring.
+Yangi biznesga — potensial, ikki yildan beri ishlayotganiga — takroriy va yo‘qolgan. Bazangizdagi eng katta guruhdan boshlang.
 
-### Kichik biznesga segmentatsiya kerakmi?
+### Potensial mijoz va lid farqi nima?
 
-Ha, oddiy versiyasi: hatto jadvalda uch ustun ham yetarli.
+Potensial mijoz sotib olishi mumkin bo‘lgan har qanday odam, lid esa kontaktini qoldirgani — [potensial mijoz nima](/blog/potensial-mijoz-nima/).
 
-### Yo‘qolgan mijoz qachon «yo‘qolgan» hisoblanadi?
+### Mijoz qachon yo‘qolgan hisoblanadi?
 
-Biznes tsikliga bog‘liq: kafe uchun bir oy, mebel uchun bir necha yil. O‘zingiz uchun muddatni belgilang.
+Odatdagi qaytish davridan ikki barobar ko‘p vaqt o‘tganda. Davrni oxirgi 20 ta takroriy xarid orasidagi kunlardan hisoblang.
 
-### Reklamada mavjud mijozlarni chiqarib tashlash kerakmi?
+### Kichik do‘konga CRM shartmi?
 
-Yangi mijoz jalb qilish kampaniyasida — ko‘pincha ha, byudjet tejaladi. Ular uchun alohida xabarlar va takliflar bo‘lsin.
+Yo‘q, 200–300 ta mijozgacha jadval yetadi. Undan keyin — [CRM nima va qanday tanlanadi](/blog/crm-tanlash/).
 
 ## Xulosa
 
-Mijozlar — bitta guruh emas: potentsial, yangi, takroriy, sodiq va yo‘qolgan mijozlarga har xil gap, taklif va kanal kerak. Oddiy CRM segmentatsiyasi va har bir tur uchun bitta ko‘rsatkich — shu bilan boshlang. Level Marketing reklama natijasini faqat yangi arizalar bilan emas, sotuv bilan o‘lchaydi — va mavjud mijozlardan qo‘shimcha sotuv qayerda ekanini ham ko‘rsatadi.
+Mijoz turlarini bilish bitta amaliy narsani beradi: kimga nima deyishni. Bugun bazangizni beshta turga ajrating va yo‘qolganlarga yozing. Yangi mijozlar oqimi qayerda to‘xtayotganini bilmoqchi bo‘lsangiz, Level Marketing’ning bepul auditidan foydalaning.
 
 ## Shu mavzuda yana
 
 - [Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad](/blog/takroriy-sotuv-ltv/)
 - [Mijoz yo‘li xaritasi: odam sizdan sotib olguncha nimani boshidan kechiradi](/blog/mijoz-yoli-xaritasi/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [Qiyin mijozlar: g‘azab, savdolashuv va qo‘pollik bilan ishlash](/blog/qiyin-mijozlar/)

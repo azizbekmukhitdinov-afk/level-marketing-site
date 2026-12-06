@@ -31,7 +31,7 @@ RFM uchun murakkab tizim shart emas. Kassa yoki CRM’dan bitta eksport yetarli,
 | Sana | Buyurtma sanasi | Format bir xil bo‘lsin |
 | Summa | Buyurtma summasi, so‘m | Qaytarilgan buyurtmalarni olib tashlang |
 
-Eng ko‘p uchraydigan muammo — bitta mijozning ikki xil yozilgan raqami (+998 bilan va usiz). Tahlildan oldin raqamlarni bitta formatga keltiring, aks holda Frequency sun’iy ravishda past chiqadi. Agar ma’lumotlar hali tartibsiz bo‘lsa, avval [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasidagi asoslarni ko‘rib chiqing.
+Eng ko‘p uchraydigan muammo — bitta mijozning ikki xil yozilgan raqami (+998 bilan va usiz). Tahlildan oldin raqamlarni bitta formatga keltiring, aks holda Frequency sun’iy ravishda past chiqadi. Agar ma’lumotlar hali tartibsiz bo‘lsa, avval [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasidagi asoslarni ko‘rib chiqing.
 
 ## Google Sheets’da 7 qadam
 

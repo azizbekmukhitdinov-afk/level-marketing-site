@@ -19,7 +19,7 @@ Mijoz har bir xaridda risk his qiladi: «pulim behuda ketmaydimi?». Tanilgan va
 - **Jalb qilish narxi.** Sizni allaqachon taniydigan odam reklamani tezroq bosadi va tezroq ariza qoldiradi. Natijada lid va mijoz arzonroq tushadi.
 - **Sodiqlik.** Mijoz qaytib keladi va do‘stiga tavsiya qiladi, ya’ni har bir mijozdan keladigan umumiy daromad oshadi.
 
-Brend logotipdan farq qiladi — bu haqda [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/) maqolasida yozganmiz. Brend kapitali esa shu brendning o‘lchanadigan natijasi.
+Brend logotipdan farq qiladi — bu haqda [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/) maqolasida yozganmiz. Brend kapitali esa shu brendning o‘lchanadigan natijasi.
 
 ## Brend kapitali va qo‘shni tushunchalar
 

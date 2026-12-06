@@ -131,4 +131,4 @@ rubric: target
 
 - [Оплата рекламы Meta из Узбекистана: карты, валюта и ошибки](/ru/blog/oplata-reklamy-meta/)
 - [Как настроить Google Ads: поисковая реклама по шагам](/ru/blog/kak-nastroit-google-ads/)
-- [Сколько стоит таргет в Узбекистане в 2026 и как посчитать бюджет](/ru/blog/skolko-stoit-target-v-uzbekistane/)
+- [Сколько стоит таргет в Узбекистане: цены и расчёт 2026](/ru/blog/skolko-stoit-target-v-uzbekistane/)

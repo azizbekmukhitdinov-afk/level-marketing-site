@@ -114,7 +114,7 @@ Beshinchi raqam eng muhimi: u qamrovni biznes natijasiga bog‘laydi. Qamrov o�
 - **Postni o‘chirib, qayta joylash.** Bu qamrovni tiklamaydi, lekin to‘plangan izoh va saqlashlarni yo‘qotadi.
 - **Faqat umumiy qamrovga qarash.** Obunachi va obuna bo‘lmaganlar ajratilmasa, nima ishlaganini bilmaysiz.
 - **Kunlar qamrovini qo‘shish.** Qamrov noyob odamlar soni, uni kunlar bo‘yicha qo‘shib bo‘lmaydi.
-- **Obunachi sotib olish.** Son oshadi, qamrov ulushi tushadi — [Instagram’da obunachilarni ko‘paytirish: nakrutkasiz 9 usul](/blog/instagram-obunachi-kopaytirish/).
+- **Obunachi sotib olish.** Son oshadi, qamrov ulushi tushadi — [Instagramda obunachi ko‘paytirish: 9 usul, 30 kunlik reja](/blog/instagram-obunachi-kopaytirish/).
 - **Qamrovni maqsad qilish.** Qamrov — vosita. Natija — ariza va sotuv.
 
 ## Savol-javob

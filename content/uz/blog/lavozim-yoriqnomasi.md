@@ -153,4 +153,4 @@ Ishlaydigan lavozim yo‘riqnomasi — bir-ikki sahifalik hujjat: bir jumlali ma
 
 - [Vazifalarni topshirish: tadbirkor nimadan boshlashi kerak](/blog/vazifalarni-topshirish/)
 - [Birinchi xodimni ishga olish: qachon, kim va qancha turadi](/blog/birinchi-xodimni-ishga-olish/)
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)

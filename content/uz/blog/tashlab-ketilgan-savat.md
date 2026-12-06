@@ -27,7 +27,7 @@ Lekin bitta umumiy foiz kam narsa aytadi. Voronkani qadamlarga bo‘lib ko‘rin
 | Kontaktlarni kiritish | Telefon raqami kiritilgan | Endi eslatma yuborish mumkin |
 | Buyurtma | Purchase hodisasi yoki CRM’dagi buyurtma | Yakuniy natija |
 
-Agar ko‘pchilik savatni ochib, rasmiylashtirishga o‘tmasa — muammo narx yoki yetkazib berish narxida. Agar rasmiylashtirishni boshlab, telefon raqamini kiritmasa — muammo shaklning o‘zida. Bu hodisalarni sayt analitikasida yoki Meta Pixel’ning [standart hodisalari](https://developers.facebook.com/docs/meta-pixel/reference) orqali kuzatish mumkin. Umumiy konversiya tushunchasi haqida [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/) maqolasida batafsil yozganmiz.
+Agar ko‘pchilik savatni ochib, rasmiylashtirishga o‘tmasa — muammo narx yoki yetkazib berish narxida. Agar rasmiylashtirishni boshlab, telefon raqamini kiritmasa — muammo shaklning o‘zida. Bu hodisalarni sayt analitikasida yoki Meta Pixel’ning [standart hodisalari](https://developers.facebook.com/docs/meta-pixel/reference) orqali kuzatish mumkin. Umumiy konversiya tushunchasi haqida [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/) maqolasida batafsil yozganmiz.
 
 ## Odamlar nega savatni tashlab ketadi
 

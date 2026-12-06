@@ -37,7 +37,7 @@ Kodeksning o‘zida aylanma solig‘i chegarasi yiliga 1 mlrd so‘m deb yozilga
 
 Yana uchta muhim qoida:
 
-- Aylanma solig‘i hamma uchun emas. Masalan, 2026-yildan import qiluvchilar, dori vositalari va tibbiy xizmat, zargarlik buyumlari bilan shug‘ullanuvchilar, bozorlar, auditorlik tashkilotlari va boshqa bir qator toifalar bu rejimni qo‘llay olmaydi (461-moddaning ikkinchi qismi).
+- Aylanma solig‘i hamma uchun emas. Masalan, 2026-yildan dori vositalari va tibbiy xizmat, zargarlik buyumlari bilan shug‘ullanuvchilar, bozorlar, auditorlik tashkilotlari va boshqa bir qator toifalar bu rejimni qo‘llay olmaydi (461-moddaning ikkinchi qismi).
 - Yangi ochilgan yuridik shaxs rejimni davlat ro‘yxatidan o‘tishda tanlaydi. Keyinchalik aylanma solig‘iga keyingi soliq davridan o‘tish mumkin, buning uchun soliq organini yangi davr boshlanishidan kamida 10 kun oldin xabardor qilish kerak (462-modda; Soliq qo‘mitasining [izohi](https://gov.uz/oz/soliq/news/view/183078)).
 - Yil o‘rtasida ochilgan biznes uchun chegara qolgan kunlarga mutanosib hisoblanadi (462-modda). «Yil hali uzoq» deb o‘ylab, chegarani kech payqash keng tarqalgan xato.
 

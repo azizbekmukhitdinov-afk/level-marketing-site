@@ -141,5 +141,5 @@ Yaxshi bio — 150 belgida nima, qayerda, nega siz va keyingi qadam. Ism maydoni
 ## Shu mavzuda yana
 
 - [Sotadigan Instagram profil: bio, highlights va birinchi 9 post](/blog/instagram-profil-sotadigan/)
-- [Instagram’da obunachilarni ko‘paytirish: nakrutkasiz 9 usul](/blog/instagram-obunachi-kopaytirish/)
+- [Instagramda obunachi ko‘paytirish: 9 usul, 30 kunlik reja](/blog/instagram-obunachi-kopaytirish/)
 - [Stories orqali sotuv: har kuni ishlaydigan formatlar](/blog/stories-orqali-sotuv/)

@@ -71,5 +71,5 @@ CTR — reklama qanchalik qiziqtirishini ko‘rsatadi, lekin sotuvni emas. Uni k
 ## Shu mavzuda yana
 
 - [CPM nima: 1000 ta ko‘rsatish narxi va unga nima ta’sir qiladi](/blog/cpm-nima/)
-- [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/)
+- [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/)
 - [Reklama kreativlari uchun A/B test: qanday o‘tkaziladi](/blog/kreativlar-ab-test/)

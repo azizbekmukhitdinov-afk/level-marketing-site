@@ -118,5 +118,5 @@ Ariza olib keladigan landing — bitta maqsad, aniq birinchi ekran, ishonch, jar
 ## Shu mavzuda yana
 
 - [Biznesga sayt kerakmi yoki Instagram yetarlimi](/blog/biznesga-sayt-kerakmi/)
-- [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/)
+- [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/)
 - [Kontekst reklama Toshkentda: Google va Yandex qachon kerak](/blog/kontekst-reklama-toshkent/)

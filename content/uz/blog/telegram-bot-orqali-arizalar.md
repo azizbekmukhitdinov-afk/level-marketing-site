@@ -59,7 +59,7 @@ Bot arizani yig‘di — endi u yo‘qolmasligi kerak. Biznes hajmiga qarab ucht
 | Google Sheets jadvaliga | Kichik jamoa, oddiy hisobot kerak | Barcha arizalar bir joyda, filtr va hisob | Eslatma va vazifalar yo‘q |
 | CRM tizimiga | Doimiy reklama, bir nechta menejer | Har bir ariza vazifaga aylanadi, voronka va hisobotlar | Sozlash va oylik to‘lov |
 
-Ko‘pincha eng yaxshi variant — **aralash**: ariza CRM'ga tushadi va bir vaqtning o‘zida menejerga Telegram'da bildirishnoma keladi. Qaysi CRM'ni tanlash haqida — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasida.
+Ko‘pincha eng yaxshi variant — **aralash**: ariza CRM'ga tushadi va bir vaqtning o‘zida menejerga Telegram'da bildirishnoma keladi. Qaysi CRM'ni tanlash haqida — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasida.
 
 Guruhga keladigan xabar qisqa va o‘qishga qulay bo‘lsin:
 
@@ -147,5 +147,5 @@ Level Marketing'da reklama kampaniyasini ishga tushirishda arizalar qayerga tush
 ## Shu mavzuda yana
 
 - [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [UTM-belgilar: har bir mijoz qayerdan kelganini qanday bilish](/blog/utm-belgilar/)

@@ -158,6 +158,6 @@ Agar brendingiz qanchalik tanilganini va tanilish reklamasi sizga kerakmi-yo‘q
 
 ## Shu mavzuda yana
 
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Brend pozitsiyalash: mijoz ongida o‘z o‘rningizni egallash](/blog/brend-pozitsiyalash/)
 - [Vizual uslub va aydentika: kichik biznes uchun minimum](/blog/vizual-uslub-aydentika/)

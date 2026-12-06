@@ -135,6 +135,6 @@ rubric: biznes
 
 ## Ещё по теме
 
-- [Как открыть ИП в Узбекистане: кому подходит и первые шаги](/ru/blog/kak-otkryt-ip-v-uzbekistane/)
+- [ИП в Узбекистане 2026: как быстро открыть, налоги, расчёт](/ru/blog/kak-otkryt-ip-v-uzbekistane/)
 - [Цена SMM-услуг: за что вы платите и как сравнивать предложения](/ru/blog/tsena-smm-uslug/)
 - [Личный бренд: с чего начать эксперту](/ru/blog/lichnyy-brend-s-chego-nachat/)

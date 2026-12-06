@@ -159,6 +159,6 @@ Yaxshi nom — faqat yoqadigan nom emas, balki huquqiy jihatdan toza, domen va n
 
 ## Shu mavzuda yana
 
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Brendning ovoz ohangi (tone of voice): 1 sahifalik qo‘llanma](/blog/brend-ovoz-ohangi/)
 - [Vizual uslub va aydentika: kichik biznes uchun minimum](/blog/vizual-uslub-aydentika/)

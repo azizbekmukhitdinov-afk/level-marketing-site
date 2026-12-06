@@ -21,7 +21,7 @@ CRM tanlayotgan egalar odatda tarif sahifasini ochadi: «foydalanuvchi uchun oyi
 | O‘qitish | Bir martalik + yangi xodim | Menejerlar uchun qoidalar, video yo‘riqnoma | Integrator yoki rahbar |
 | Yashirin xarajatlar | Har xil | Tarifni ko‘tarish, qo‘shimcha saqlash, tuzatishlar, xodimlar vaqti | Hammasi |
 
-Agar qaysi CRM kerakligini hali tanlamagan bo‘lsangiz, avval [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasini o‘qing. Bu yerda tanlangan tizimning haqiqiy narxini hisoblaymiz.
+Agar qaysi CRM kerakligini hali tanlamagan bo‘lsangiz, avval [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasini o‘qing. Bu yerda tanlangan tizimning haqiqiy narxini hisoblaymiz.
 
 ## Litsenziya: tarif sahifasida nima yozilmaydi
 
@@ -135,6 +135,6 @@ CRM narxi — litsenziya emas, balki litsenziya, joriy etish, integratsiyalar, o
 
 ## Shu mavzuda yana
 
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
 - [Lid formani CRM’ga ulash: 4 usul va tekshiruv ro‘yxati](/blog/lid-formani-crmga-ulash/)
 - [Telegram va CRM integratsiyasi: nimani, qanday va qanchalik tez](/blog/telegram-crm-integratsiya/)

@@ -55,7 +55,7 @@ Bu raqamni foyda bilan solishtiring. Agar bot tufayli kechasi kelgan arizalardan
 
 ## Tez o‘zini oqlaydigan integratsiyalar
 
-- **CRM: arizani tasniflash.** Yangi ariza kelishi bilan AI uni xizmat turi, hudud va shoshilinchlik bo‘yicha belgilaydi. CRM tanlash haqida — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+- **CRM: arizani tasniflash.** Yangi ariza kelishi bilan AI uni xizmat turi, hudud va shoshilinchlik bo‘yicha belgilaydi. CRM tanlash haqida — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 - **Qo‘ng‘iroq xulosasi.** Yozuv matnga aylantiriladi, AI qisqa xulosa va keyingi qadamni CRM kartochkasiga yozadi. Batafsil — [AI bilan qo‘ng‘iroq tahlili](/blog/ai-qongiroq-tahlili/).
 - **Telegram yoki sayt boti.** Tez-tez beriladigan savollarga javob va ariza yig‘ish. Bot yaratish asoslari — [Telegram bot yaratish](/blog/telegram-bot-yaratish/), AI qismi — [Telegram’da AI-javobchi](/blog/telegram-ai-javobchi/).
 - **Sharh va murojaatlarni guruhlash.** Yuzlab sharhlardan mavzular va shikoyat turlari.

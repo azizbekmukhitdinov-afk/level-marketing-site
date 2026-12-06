@@ -169,5 +169,5 @@ rubric: target
 ## Ещё по теме
 
 - [Виды рекламы: какая работает для бизнеса и когда](/ru/blog/vidy-reklamy/)
-- [Сколько стоит таргет в Узбекистане в 2026 и как посчитать бюджет](/ru/blog/skolko-stoit-target-v-uzbekistane/)
+- [Сколько стоит таргет в Узбекистане: цены и расчёт 2026](/ru/blog/skolko-stoit-target-v-uzbekistane/)
 - [Google Ads или Meta Ads: что выбрать малому бизнесу](/ru/blog/google-ads-ili-meta-ads/)

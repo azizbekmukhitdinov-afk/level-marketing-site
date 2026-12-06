@@ -135,5 +135,5 @@ Profilni tozalash — o‘chirish emas, saralash: kuchli postlar qoladi, eskirga
 ## Shu mavzuda yana
 
 - [Bo‘sh metrikalar (vanity metrics): obunachi va layk o‘rniga nima](/blog/bosh-metrikalar-vanity/)
-- [Instagram’da obunachilarni ko‘paytirish: nakrutkasiz 9 usul](/blog/instagram-obunachi-kopaytirish/)
+- [Instagramda obunachi ko‘paytirish: 9 usul, 30 kunlik reja](/blog/instagram-obunachi-kopaytirish/)
 - [Marketing auditi: pul qayerda behuda ketayotganini topish uchun chek-list](/blog/marketing-auditi/)

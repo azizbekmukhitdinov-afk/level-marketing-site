@@ -117,5 +117,5 @@ Chegirma — kuchli dori, lekin doimiy ichilsa, zaharga aylanadi. U foydani yeyd
 ## Shu mavzuda yana
 
 - [Unikal savdo taklifi (USP): raqobatchilardan qanday ajralish](/blog/unikal-savdo-taklifi/)
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)
 - [Rebrending qachon kerak va uni qanday o‘tkazish](/blog/rebrending-qachon-kerak/)

@@ -148,4 +148,4 @@ Qiyin mijoz bilan ishlash — bir martalik mahorat emas, tizim: avval his-tuyg�
 
 - [E’tirozlar bilan ishlash: «qimmat», «o‘ylab ko‘raman» va boshqa](/blog/etirozlar-bilan-ishlash/)
 - [Onlayn obro‘: sharhlarni qanday yig‘ish va salbiy sharhga javob berish](/blog/onlayn-obro-sharhlar/)
-- [Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash](/blog/mijoz-turlari/)
+- [Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval](/blog/mijoz-turlari/)

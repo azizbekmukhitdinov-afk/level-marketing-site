@@ -144,4 +144,4 @@ Yaxshi fikr — bu muammo, maqsad va bitta ro‘yxat. Yechimni dizaynerga qoldir
 
 - [Brendbuk nima: kichik biznes uchun minimal brendbuk tarkibi](/blog/brendbuk-nima/)
 - [Agentlik, frilanser yoki shtatdagi marketolog: kimni tanlash kerak](/blog/agentlik-frilanser-yoki-shtat/)
-- [Brend nima va u logotipdan nimasi bilan farq qiladi](/blog/brend-nima/)
+- [Brend nima: turlari, misollar va tayyor brend shabloni](/blog/brend-nima/)

@@ -139,7 +139,7 @@ Uchala raqam yaqin, lekin signal turlicha. Marja tizimida D bitimi (15% chegirma
 - **4.** Qoidani oy boshida o‘zgartiring, hech qachon oy o‘rtasida emas.
 - **5.** Har oy bonus hisobini menejerga jadval ko‘rinishida bering: qaysi bitim, qancha, nima uchun.
 
-Komissiya CRM’dan avtomatik hisoblansa, nizolar kamayadi. Agar CRM hali yo‘q bo‘lsa yoki unda bitim summalari yuritilmasa, boshlash nuqtasi: [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/). Komissiyani bitta ko‘rsatkichga bog‘lashdan oldin menejerlar konversiyasini ham solishtiring: [Menejerlar konversiyasi: kim arizani sotuvga aylantiradi](/blog/menejerlar-konversiyasi/).
+Komissiya CRM’dan avtomatik hisoblansa, nizolar kamayadi. Agar CRM hali yo‘q bo‘lsa yoki unda bitim summalari yuritilmasa, boshlash nuqtasi: [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/). Komissiyani bitta ko‘rsatkichga bog‘lashdan oldin menejerlar konversiyasini ham solishtiring: [Menejerlar konversiyasi: kim arizani sotuvga aylantiradi](/blog/menejerlar-konversiyasi/).
 
 ## Tez-tez uchraydigan xatolar
 
@@ -175,4 +175,4 @@ Komissiya — bu sotuv strategiyasining raqamli ko‘rinishi. Oddiy foiz soddali
 
 - [Sotuv menejeri motivatsiyasi: oklad, bonus va KPI tizimi](/blog/sotuv-menejeri-motivatsiyasi/)
 - [Sotuv bo‘limi rahbari: vazifalar, KPI va nomzodni sinash](/blog/sotuv-bolimi-rahbari/)
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)

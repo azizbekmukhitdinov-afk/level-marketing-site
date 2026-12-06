@@ -49,7 +49,7 @@ Qaror qoidasi: agar sizda takroriy xarid bo‘lsa va mijozlarning kamida bir qis
 | Tavsiya qiluvchilar | Kamida bitta do‘st olib kelgan | Sarafan — eng arzon mijoz |
 | Hamkorlar va blogerlar | Kelishilgan hamkorlik | Yangilikni oldindan ko‘radi va ulashadi |
 
-Har bir segment uchun CRM yoki oddiy jadvalda belgi qo‘ying. Ro‘yxatni qo‘lda yuritasiz, shuning uchun «kim nima sababdan qo‘shilgan» yozuvi bo‘lmasa, uch oydan keyin ro‘yxat tartibsiz bo‘lib qoladi. Mijoz turlarini ajratish haqida — [Mijoz turlari: yangi, doimiy va sodiq mijoz bilan ishlash](/blog/mijoz-turlari/).
+Har bir segment uchun CRM yoki oddiy jadvalda belgi qo‘ying. Ro‘yxatni qo‘lda yuritasiz, shuning uchun «kim nima sababdan qo‘shilgan» yozuvi bo‘lmasa, uch oydan keyin ro‘yxat tartibsiz bo‘lib qoladi. Mijoz turlarini ajratish haqida — [Mijoz turlari va mijoz kim: 5 bosqich, 6 xarakter, jadval](/blog/mijoz-turlari/).
 
 ### Odamlarni qanday yig‘ish
 

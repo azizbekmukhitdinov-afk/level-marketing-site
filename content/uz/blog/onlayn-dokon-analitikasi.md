@@ -40,7 +40,7 @@ Har bir metrikani qanday hisoblashni bir marta kelishib oling va doim bir xil fo
 | CAC | Reklama va marketing xarajati / Yangi mijozlar | Bitta yangi mijoz narxi |
 | Bekor qilish ulushi | Bekor qilingan / Barcha buyurtmalar | Tasdiqlash va yetkazib berish sifati |
 
-Konversiya haqida batafsil — [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/), CAC haqida — [Mijoz jalb qilish narxi (CAC): qanday hisoblash va qanday kamaytirish](/blog/mijoz-jalb-qilish-narxi-cac/).
+Konversiya haqida batafsil — [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/), CAC haqida — [Mijoz jalb qilish narxi (CAC): qanday hisoblash va qanday kamaytirish](/blog/mijoz-jalb-qilish-narxi-cac/).
 
 Muhim nuans: o‘rtacha chekni hisoblashda bekor qilingan buyurtmalarni chiqarib tashlang. Agar do‘koningizda naqd to‘lov ko‘p bo‘lsa, “berilgan buyurtma” va “yetkazilgan buyurtma” orasidagi farq katta bo‘lishi mumkin — haqiqiy daromad aynan yetkazilgan buyurtmalardan keladi.
 

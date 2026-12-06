@@ -15,7 +15,7 @@ rubric: smm
 
 Instagram yoki Telegram statistikasida o‘nlab raqam bor. Ularning hammasi metrika, lekin faqat bir nechtasi KPI bo‘la oladi. Farq oddiy: KPI — bu maqsadga bog‘langan, rejasi bor va natijasiga qarab qaror qabul qilinadigan ko‘rsatkich. Agar raqam o‘zgarsa-yu, siz hech narsani o‘zgartirmasangiz, u KPI emas.
 
-KPI tushunchasi haqida umumiy tushuntirish: [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/). Bu yerda esa faqat kontentga tegishli qismini olamiz.
+KPI tushunchasi haqida umumiy tushuntirish: [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/). Bu yerda esa faqat kontentga tegishli qismini olamiz.
 
 Uchta savol bilan tekshiring:
 
@@ -132,6 +132,6 @@ Yaxshi kontent KPI’si maqsadga bog‘langan, rejasi bor va qarorga olib boradi
 
 ## Shu mavzuda yana
 
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Marketing dashboard: biznes egasi uchun bir sahifalik panel](/blog/marketing-dashboard/)
 - [Bo‘sh metrikalar (vanity metrics): obunachi va layk o‘rniga nima](/blog/bosh-metrikalar-vanity/)

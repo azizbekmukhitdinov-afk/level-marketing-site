@@ -95,7 +95,7 @@ Oraliq variant ham bor: Mini App yoki sayt bilan birga ishlaydigan bot. Bu haqda
 
 - **Botni pudratchi akkauntida qoldirish.** U bilan munosabat buzilsa, bot ham, username ham unda qoladi.
 - **Faqat bepul tarifga qarab tanlash.** Foydalanuvchilar ko‘payganda narx keskin oshadi va ko‘chish allaqachon qiyin.
-- **CRM’siz ishlash.** Konstruktor bazasi CRM emas: unda mas’ul, status va keyingi qadam yo‘q. Qaysi CRM mos: [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+- **CRM’siz ishlash.** Konstruktor bazasi CRM emas: unda mas’ul, status va keyingi qadam yo‘q. Qaysi CRM mos: [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 - **Rassilkani spamga aylantirish.** Ko‘p bloklash botning obro‘siga va javoblar soniga ta’sir qiladi.
 - **Ssenariyni hech kim tekshirmasligi.** Har oy botdan o‘zingiz o‘tib ko‘ring: buzilgan tugma oylab sezilmaydi.
 

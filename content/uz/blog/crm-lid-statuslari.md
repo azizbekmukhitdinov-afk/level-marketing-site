@@ -21,7 +21,7 @@ Yaxshi statuslar to‘plami uchta savolga javob beradi:
 - Lid biz sotadigan narsaga mos keladimi (malakali)?
 - Agar sotuv bo‘lmasa — kim aybdor: reklama, mahsulot yoki sotuv?
 
-CRM tanlash bosqichida bu haqida kam o‘ylashadi, shuning uchun avval [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasini o‘qib, keyin statuslarni shu yerdagi qoidalar bo‘yicha sozlash qulay. E’tibor bering: lid statuslari va bitim bosqichlari — boshqa-boshqa narsa. Lid statuslari «bu odam bilan ishlash kerakmi?» degan savolga javob beradi, bitim bosqichlari esa malakali mijozni to‘lovgacha olib boradi. Ikkinchisi haqida [bitimlar voronkasi dizayni](/blog/bitimlar-voronkasi-dizayni/) maqolasida yozganmiz.
+CRM tanlash bosqichida bu haqida kam o‘ylashadi, shuning uchun avval [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasini o‘qib, keyin statuslarni shu yerdagi qoidalar bo‘yicha sozlash qulay. E’tibor bering: lid statuslari va bitim bosqichlari — boshqa-boshqa narsa. Lid statuslari «bu odam bilan ishlash kerakmi?» degan savolga javob beradi, bitim bosqichlari esa malakali mijozni to‘lovgacha olib boradi. Ikkinchisi haqida [bitimlar voronkasi dizayni](/blog/bitimlar-voronkasi-dizayni/) maqolasida yozganmiz.
 
 ## Statuslar to‘plami: ta’rif, kirish va chiqish
 

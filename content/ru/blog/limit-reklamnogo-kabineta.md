@@ -148,5 +148,5 @@ rubric: target
 ## Ещё по теме
 
 - [Оплата рекламы Meta из Узбекистана: карты, валюта и ошибки](/ru/blog/oplata-reklamy-meta/)
-- [Сколько стоит таргет в Узбекистане в 2026 и как посчитать бюджет](/ru/blog/skolko-stoit-target-v-uzbekistane/)
+- [Сколько стоит таргет в Узбекистане: цены и расчёт 2026](/ru/blog/skolko-stoit-target-v-uzbekistane/)
 - [Бизнес-портфолио Meta (Business Manager): создание и настройка](/ru/blog/kak-sozdat-biznes-portfolio-meta/)

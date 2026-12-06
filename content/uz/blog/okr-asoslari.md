@@ -24,7 +24,7 @@ Eng muhim qoida: asosiy natija — bu natija, vazifa emas. «Sodiqlik dasturini 
 
 ## KPI va OKR: farqi nimada
 
-Ko‘pchilik bu ikkisini aralashtiradi. KPI — biznesning doimiy «sog‘liq» ko‘rsatkichlari, OKR esa ma’lum bir chorakda nimani o‘zgartirmoqchi ekanimiz. KPI haqida batafsil [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/) maqolasida yozganmiz.
+Ko‘pchilik bu ikkisini aralashtiradi. KPI — biznesning doimiy «sog‘liq» ko‘rsatkichlari, OKR esa ma’lum bir chorakda nimani o‘zgartirmoqchi ekanimiz. KPI haqida batafsil [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/) maqolasida yozganmiz.
 
 | Mezon | KPI | OKR |
 |---|---|---|
@@ -146,6 +146,6 @@ OKR — maqsadni chorakka bo‘lingan o‘lchanadigan natijalarga aylantirish us
 
 ## Shu mavzuda yana
 
-- [KPI nima: marketing va sotuv uchun asosiy ko‘rsatkichlar](/blog/kpi-nima/)
+- [KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval](/blog/kpi-nima/)
 - [Marketing strategiyasi nima va uni qanday tuzish kerak](/blog/marketing-strategiya/)
 - [Sotuv rejasini tuzish: daromad maqsadidan arizalar soniga](/blog/sotuv-rejasi/)

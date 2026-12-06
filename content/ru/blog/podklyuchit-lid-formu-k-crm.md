@@ -145,5 +145,5 @@ weight: 1
 ## Ещё по теме
 
 - [Лиды в кабинете и в CRM не совпадают: 7 причин и сверка](/ru/blog/lidy-v-kabinete-i-crm-ne-sovpadayut/)
-- [Что такое CRM и какая подойдёт малому бизнесу](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
+- [CRM-система в Узбекистане: цены в сумах и как выбрать](/ru/blog/kakaya-crm-dlya-malogo-biznesa/)
 - [Дубли в CRM: что делать, если клиент оставил две заявки](/ru/blog/dubli-v-crm/)

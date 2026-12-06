@@ -98,7 +98,7 @@ Birinchi variant ko‘proq xarid beradi, lekin chegirma baribir qaytadigan 200 k
 
 ## CRM’da qanday o‘lchash
 
-Ikkinchi xaridni boshqarish uchun CRM’da quyidagilar bo‘lishi kerak (hali tanlamagan bo‘lsangiz — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)):
+Ikkinchi xaridni boshqarish uchun CRM’da quyidagilar bo‘lishi kerak (hali tanlamagan bo‘lsangiz — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)):
 
 | Maydon yoki hisobot | Nima uchun |
 |---|---|

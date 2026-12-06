@@ -96,6 +96,6 @@ rubric: biznes
 
 ## Ещё по теме
 
-- [На каком языке давать рекламу: узбекский, русский или оба](/ru/blog/reklama-na-uzbekskom-ili-russkom/)
+- [Реклама на узбекском или русском: закон, примеры, тест](/ru/blog/reklama-na-uzbekskom-ili-russkom/)
 - [Как пользоваться ChatGPT в бизнесе: руководство для старта](/ru/blog/kak-polzovatsya-chatgpt-v-biznese/)
 - [Как пользоваться Gemini в бизнесе: 10 практических задач](/ru/blog/kak-polzovatsya-gemini/)

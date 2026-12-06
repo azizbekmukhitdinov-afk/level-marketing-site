@@ -82,5 +82,5 @@ Marketing bo‘limi — rollar, KPI va sotuv bilan aloqa tizimi. Kichik biznes o
 ## Shu mavzuda yana
 
 - [Agentlik, frilanser yoki shtatdagi marketolog: kimni tanlash kerak](/blog/agentlik-frilanser-yoki-shtat/)
-- [Marketolog kim va nima ish qiladi: biznes egasi uchun qo‘llanma](/blog/marketolog-kim/)
+- [Marketolog kim va nima ish qiladi: vazifalari va maoshi](/blog/marketolog-kim/)
 - [Agentlik bilan KPI: shartnomada qaysi ko‘rsatkichlarni kelishish kerak](/blog/agentlik-bilan-kpi/)

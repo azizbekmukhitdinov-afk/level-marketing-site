@@ -53,7 +53,7 @@ Masofaviy jamoaning xaosi ko‘pincha bitta Telegram guruhidan boshlanadi: unda 
 
 - **Vazifalar** — faqat trekerda (Trello, Asana, Bitrix24 yoki boshqa). Chatda berilgan vazifa vazifa hisoblanmaydi.
 - **Tezkor savollar** — ish chatida, mavzular bo‘yicha bo‘lingan holda.
-- **Mijoz va lidlar** — faqat CRM’da. Qaysi CRM mos kelishi haqida: [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/).
+- **Mijoz va lidlar** — faqat CRM’da. Qaysi CRM mos kelishi haqida: [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/).
 - **Shaxsiy masalalar** (oylik, ta’til, kasallik) — rahbar bilan shaxsiy yozishmada.
 - **E’lonlar** — alohida kanalda, izohsiz.
 

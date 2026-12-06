@@ -112,6 +112,6 @@ rubric: target
 
 ## Ещё по теме
 
-- [Что такое таргет: таргетированная реклама простыми словами](/ru/blog/chto-takoe-target/)
+- [Что такое таргет простыми словами: виды, пример, расчёт](/ru/blog/chto-takoe-target/)
 - [7 видов видеорекламы: какой продаст ваш продукт](/ru/blog/vidy-videoreklamy/)
 - [Контекстная реклама в Ташкенте: когда нужны Google и Яндекс](/ru/blog/kontekstnaya-reklama-v-tashkente/)

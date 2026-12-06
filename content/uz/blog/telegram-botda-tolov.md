@@ -62,7 +62,7 @@ Qanday tovar «raqamli» hisoblanadi? Amaliy qoida: agar mijoz to‘lovdan keyin
 
 Ko‘p bizneslar provayder bergan to‘lov sahifasiga havola yuboradi. Afzalligi — tez ishga tushadi, dasturchi kam kerak. Kamchiligi — bot to‘lov bo‘lganini o‘zi bilmaydi. Provayderdan avtomatik xabar (webhook) sozlanmasa, operator har bir to‘lovni qo‘lda tekshiradi, va bu yerda xatolar va kechikishlar paydo bo‘ladi.
 
-Shuning uchun qoida: havola ishlatsangiz, provayder to‘lov haqida xabarni sizning tizimingizga (bot yoki CRM) yuborishini sozlang. To‘lov ma’lumoti buyurtma bilan birga CRM’ga tushishi kerak — tizim tanlash haqida [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/) maqolasida.
+Shuning uchun qoida: havola ishlatsangiz, provayder to‘lov haqida xabarni sizning tizimingizga (bot yoki CRM) yuborishini sozlang. To‘lov ma’lumoti buyurtma bilan birga CRM’ga tushishi kerak — tizim tanlash haqida [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/) maqolasida.
 
 ## Cheklar va hujjatlar
 

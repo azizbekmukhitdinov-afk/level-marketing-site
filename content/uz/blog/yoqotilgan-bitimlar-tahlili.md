@@ -19,7 +19,7 @@ Bundan tashqari, yo‘qotish sabablari marketing va sotuv o‘rtasidagi bahsni h
 
 ## Yo‘qotish sabablari ro‘yxati: qanday tuzish
 
-Sabablar ro‘yxati CRM’da majburiy maydon bo‘lishi kerak: menejer bitimni «yo‘qotildi» holatiga sababsiz o‘tkaza olmasin. CRM tanlash va sozlash haqida — [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/). Ro‘yxat uchun to‘rtta qoida bor:
+Sabablar ro‘yxati CRM’da majburiy maydon bo‘lishi kerak: menejer bitimni «yo‘qotildi» holatiga sababsiz o‘tkaza olmasin. CRM tanlash va sozlash haqida — [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/). Ro‘yxat uchun to‘rtta qoida bor:
 
 - **8–12 ta sabab.** Kamroq bo‘lsa, sabablar juda umumiy bo‘ladi. Ko‘proq bo‘lsa, menejerlar birinchi mos kelganini tanlay boshlaydi.
 - **Sabablar bir-birini takrorlamasin.** «Qimmat» va «byudjet yo‘q» — har xil narsa: birinchisi qiymatni tushuntira olmaslik, ikkinchisi noto‘g‘ri auditoriya.

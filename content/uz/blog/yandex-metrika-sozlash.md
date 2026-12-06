@@ -59,7 +59,7 @@ Bilib qo‘yish kerak bo‘lgan qoidalar (manba — [Yandex Metrika yordami](htt
 
 **Avtomaqsadlar.** Metrika telefon, email va messenjer havolalariga bosishni avtomatik maqsad sifatida yozishi mumkin. Yordam bo‘limiga ko‘ra, avtomaqsadlar umumiy limitga kirmaydi va tarkibiy maqsad ichida ishlatilmaydi ([avtomaqsadlar](https://yandex.com/support/metrica/ru/general/auto-goals)). Ular boshlash uchun qulay, lekin asosiy maqsadni (ariza) baribir o‘zingiz aniq sozlang.
 
-**Qaror qoidasi:** bitta asosiy maqsad (pulga eng yaqin harakat) va 2–4 ta yordamchi. «Saytda 30 soniya» yoki «2 sahifa ko‘rdi» kabi maqsadlarni Direkt strategiyasi uchun asosiy qilmang — algoritm arzon, lekin sotib olmaydigan tashriflarni qidira boshlaydi. Nima uchun aynan shunday — [Konversiya nima: qanday hisoblash va qanday oshirish](/blog/konversiya-nima/) maqolasida.
+**Qaror qoidasi:** bitta asosiy maqsad (pulga eng yaqin harakat) va 2–4 ta yordamchi. «Saytda 30 soniya» yoki «2 sahifa ko‘rdi» kabi maqsadlarni Direkt strategiyasi uchun asosiy qilmang — algoritm arzon, lekin sotib olmaydigan tashriflarni qidira boshlaydi. Nima uchun aynan shunday — [Konversiya nima: formulasi, hisoblash va oddiy misollar](/blog/konversiya-nima/) maqolasida.
 
 ## 3-qadam: Vebvizor
 

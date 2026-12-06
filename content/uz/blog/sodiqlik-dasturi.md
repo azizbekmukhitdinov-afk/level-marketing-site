@@ -96,4 +96,4 @@ Sodiqlik dasturi — mijozni qaytarishning tizimli vositasi: to‘g‘ri mexanik
 
 - [Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad](/blog/takroriy-sotuv-ltv/)
 - [Promokod marketingda: sotuvni oshirish va kanallarni o‘lchash](/blog/promokod-marketing/)
-- [CRM nima va kichik biznesga qaysi biri mos](/blog/crm-tanlash/)
+- [CRM nima: CRM tizimi qanday ishlaydi va qaysi biri mos](/blog/crm-tanlash/)
