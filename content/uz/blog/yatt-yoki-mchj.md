@@ -13,6 +13,8 @@ YaTT yoki MChJ tanlovi oddiy: bitta egasi va kichik jamoasi bor biznesga odatda 
 
 Quyidagi qoidalar 2026-yil dekabr holatiga ko‘ra. Bu umumiy ma’lumot, yuridik maslahat emas: qaror oldidan buxgalter yoki yurist bilan tekshiring.
 
+![YaTT va MChJ farqi nimada](/img/blog/illus/yatt-yoki-mchj-1.jpg 1200x675)
+
 ## YaTT va MChJ farqi nimada
 
 Asosiy farq: YaTT odamning o‘zi, MChJ esa alohida yuridik shaxs. Qolgan hamma narsa (qarz, soliq, pul olish) shundan kelib chiqadi.
@@ -70,6 +72,8 @@ Farq yiliga taxminan 46 mln, oyiga 3,9 mln so‘m. Direktorning ish haqi soliqla
 
 Endi savol aniq: himoya, sherik va kengayish huquqi sizga oyiga 3,9 mln so‘mga arziydimi? Katta qarzi yoki avansi bor biznesga arzishi mumkin, uyda ishlaydigan dizaynerga esa yo‘q.
 
+![Pulni biznesdan qanday olish mumkin](/img/blog/illus/yatt-yoki-mchj-2.jpg 1200x675)
+
 ## Pulni biznesdan qanday olish mumkin
 
 YaTTda soliqlardan keyin qolgan pul egasining o‘ziniki, alohida qaror kerak emas. MChJda pul kompaniyaniki, uni kartaga shunchaki o‘tkazib bo‘lmaydi.
@@ -113,6 +117,8 @@ To‘rtinchi savol 707-son qarordan: xodim yollagan YaTT faqat bitta manzilda is
 O‘tish vaqti beshinchi xodim emas, oltinchisi kerak bo‘lgan oydan ikki oy oldin. Yangi kompaniyaga shartnoma, bank hisobi, kassa va litsenziyalar qayta rasmiylashtiriladi, shuning uchun mavsum o‘rtasida o‘tmang.
 
 Reja sodda: avval [MChJ ochish](/blog/mchj-ochish/), keyin yangi hisob, so‘ng mijozlar bilan yangi shartnoma, oxirida YaTTni to‘xtatish yoki yopish. Reklama kabineti, sayt va to‘lov havolasidagi rekvizitlarni ham yangilang, aks holda yangi ariza ([lid nima](/blog/lid-nima/)) to‘lovi eski hisobga tushadi.
+
+![Ko‘p uchraydigan xatolar](/img/blog/illus/yatt-yoki-mchj-3.jpg 1200x675)
 
 ## Ko‘p uchraydigan xatolar
 

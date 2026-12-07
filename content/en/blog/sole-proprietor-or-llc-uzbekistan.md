@@ -13,6 +13,8 @@ Sole proprietor or LLC in Uzbekistan comes down to this: one owner with a small 
 
 The rules below are as of December 2026. This is general information, not legal advice: check your own case with an accountant or lawyer before deciding.
 
+![What is the difference between a YaTT and an MChJ](/img/blog/illus/yatt-yoki-mchj-1.jpg 1200x675)
+
 ## What is the difference between a YaTT and an MChJ
 
 A YaTT is the person; an MChJ is a separate legal entity. Everything else, from debts to taking money out, follows from that.
@@ -70,6 +72,8 @@ The gap is about 46m a year, or 3.9m so'm a month. Taxes on a director's salary 
 
 Now the question is concrete: are protection, partners and room to grow worth 3.9m so'm a month to you? For a business with large prepayments, perhaps. For a designer working from home, no.
 
+![How do you take money out of the business](/img/blog/illus/yatt-yoki-mchj-2.jpg 1200x675)
+
 ## How do you take money out of the business
 
 In a YaTT, whatever is left after tax belongs to the owner and no formal decision is needed. In an LLC the money belongs to the company, and you cannot simply send it to your own card.
@@ -113,6 +117,8 @@ Question 4 comes from [Resolution No. 707](https://lex.uz/uz/docs/-5739505): a s
 Move two months before you need a sixth employee or a partner with a share. Contracts, the bank account, the cash register and licences all have to be set up again for the new company, so avoid doing it in high season.
 
 The order is: [open the LLC](/en/blog/open-llc-uzbekistan/), open its account, sign new contracts, then pause or close the YaTT. Update the details on your site, in the ad account and on the payment link as well, or a [lead](/en/blog/what-is-a-lead/) from your new campaign will pay into the old account.
+
+![Common mistakes](/img/blog/illus/yatt-yoki-mchj-3.jpg 1200x675)
 
 ## Common mistakes
 
