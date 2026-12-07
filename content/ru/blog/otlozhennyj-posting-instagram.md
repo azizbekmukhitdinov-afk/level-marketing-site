@@ -138,4 +138,4 @@ Meta ничего не говорит о том, что у запланиров�
 
 - [Контент-план для Instagram: 30 идей на месяц](/ru/blog/kontent-plan-dlya-instagram/)
 - [Контент-план на месяц с ИИ за 1 час](/ru/blog/kontent-plan-s-ii/)
-- [Чем занимается SMM-менеджер и как его выбрать](/ru/blog/chem-zanimaetsya-smm-menedzher/)
+- [Контроль поднятых постов в Instagram: проверка раз в месяц](/ru/blog/kontrol-prodvigaemyh-postov-instagram/)

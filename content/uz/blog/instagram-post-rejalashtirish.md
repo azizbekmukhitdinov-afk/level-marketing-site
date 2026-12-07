@@ -138,4 +138,4 @@ Rejalashtirish — muntazamlikni intizomga emas, tizimga topshirish usuli. Postl
 
 - [Instagram uchun kontent-reja: oyiga 30 ta post g‘oyasi](/blog/instagram-kontent-reja/)
 - [AI bilan bir oylik kontent-reja 1 soatda](/blog/ai-bilan-kontent-reja/)
-- [SMM menejer nima qiladi va uni qanday tanlash kerak](/blog/smm-menejer-vazifalari/)
+- [Instagram’da ko‘tarilgan postlar nazorati: oylik tekshiruv](/blog/kotarilgan-postlar-nazorati/)

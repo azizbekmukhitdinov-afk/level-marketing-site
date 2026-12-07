@@ -138,4 +138,4 @@ Scheduling hands consistency to a system instead of willpower. Batch your posts 
 
 - [Instagram content plan: 30 post ideas for a month](/en/blog/instagram-content-plan/)
 - [A month's content plan with AI in one hour](/en/blog/ai-content-plan/)
-- [What an SMM manager does and how to choose one](/en/blog/what-an-smm-manager-does/)
+- [Keeping track of boosted Instagram posts: a monthly check](/en/blog/boosted-posts-monthly-check/)

@@ -152,4 +152,4 @@ Instagram settings are the cheapest work you can do before spending on ads or co
 
 - [How to create an Instagram business account: step-by-step setup](/en/blog/create-instagram-business-account/)
 - [An Instagram profile that sells: bio, highlights and the first 9 posts](/en/blog/instagram-profile-that-sells/)
-- [Instagram Close Friends for sales: building a VIP list](/en/blog/instagram-close-friends-for-sales/)
+- [Keeping track of boosted Instagram posts: a monthly check](/en/blog/boosted-posts-monthly-check/)

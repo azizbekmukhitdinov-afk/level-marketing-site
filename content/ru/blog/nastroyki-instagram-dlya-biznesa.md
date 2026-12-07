@@ -152,4 +152,4 @@ Instagram такой зависимости не объявлял. Но скач
 
 - [Как создать бизнес-аккаунт в Instagram: настройка по шагам](/ru/blog/kak-sozdat-biznes-akkaunt-instagram/)
 - [Продающий профиль Instagram: шапка, хайлайты и первые 9 постов](/ru/blog/prodayushchiy-profil-instagram/)
-- [Близкие друзья в Instagram: VIP-список для продаж](/ru/blog/blizkie-druzya-instagram-prodazhi/)
+- [Контроль поднятых постов в Instagram: проверка раз в месяц](/ru/blog/kontrol-prodvigaemyh-postov-instagram/)

@@ -152,4 +152,4 @@ Instagram sozlamalari — reklama va kontentdan oldingi eng arzon ish. 20 punktl
 
 - [Instagram biznes akkaunt ochish: qadamma-qadam sozlash](/blog/instagram-biznes-akkaunt-ochish/)
 - [Sotadigan Instagram profil: bio, highlights va birinchi 9 post](/blog/instagram-profil-sotadigan/)
-- [Instagram «Yaqin do‘stlar»: VIP mijozlarga sotuv qo‘llanmasi](/blog/yaqin-dostlar-sotuv/)
+- [Instagram’da ko‘tarilgan postlar nazorati: oylik tekshiruv](/blog/kotarilgan-postlar-nazorati/)
