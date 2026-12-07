@@ -11,6 +11,8 @@ rubric: video
 
 YouTube kanal ochish — Google akkaunt bilan YouTube’ga kirib, nom, foydalanuvchi nomi va rasm tanlash demakdir: bepul, 10 daqiqalik ish. Pul ishlashda esa bitta muhim fakt bor: 2026-yil 6-dekabr holatiga O‘zbekiston YouTube hamkorlik dasturi mamlakatlari ro‘yxatida yo‘q. Shuning uchun bu yerda daromad reklamadan emas, mijozlar va homiylardan keladi.
 
+![Qanday qilib YouTube kanal ochish: 6 qadam](/img/blog/illus/youtube-kanal-ochish-1.jpg 1200x675)
+
 ## Qanday qilib YouTube kanal ochish: 6 qadam
 
 Kompyuterda ham, telefon brauzerida ham tartib bir xil ([YouTube yordam markazi](https://support.google.com/youtube/answer/1646861?hl=en)):
@@ -76,6 +78,8 @@ Nusxa oling va qavs ichini almashtiring:
 
 Birinchi ikki qator eng muhim: qolgani «yana» tugmasi ortida yashirinadi. Vaqt belgilari esa uzun videoda kerakli joyni topishni osonlashtiradi.
 
+![YouTube’da pul ishlash: O‘zbekistonda monetizatsiya bormi](/img/blog/illus/youtube-kanal-ochish-2.jpg 1200x675)
+
 ## YouTube’da pul ishlash: O‘zbekistonda monetizatsiya bormi
 
 Yo‘q, hozircha rasmiy monetizatsiya O‘zbekistonda ishlamaydi. YouTube’ning [mamlakatlar ro‘yxatida](https://support.google.com/youtube/answer/7101720?hl=en) Qozog‘iston bor, O‘zbekiston yo‘q (2026-yil 6-dekabrda tekshirdik). 2026-yil sentabrda dasturni ishga tushirish Google bilan muhokama qilingan, lekin [sana e’lon qilinmagan](https://uz.kursiv.media/en/2026-09-23/youtube-monetisation-uzbekistan-google/).
@@ -117,6 +121,8 @@ Yuqoridagi mebel ustaxonasi 10 ta videoni telefonda oladi. Raqamlar shartli, his
 | Yalpi foyda | 4 × 4 000 000 so‘m | 16 000 000 so‘m |
 
 Bitta mijoz 1 250 000 so‘mga tushdi, sof natija 11 mln so‘m. Endi reklama daromadini taqqoslang: 5 000 ko‘rish blogerga deyarli hech narsa bermaydi. Xulosa: biznes kanaliga million ko‘rish emas, to‘g‘ri 500 kishi kerak. Ko‘rishdan arizagacha ulushni kuzatish uchun [konversiya nima](/blog/konversiya-nima/) maqolasidagi formulani oling.
+
+![Boshlovchilarning 5 xatosi](/img/blog/illus/youtube-kanal-ochish-3.jpg 1200x675)
 
 ## Boshlovchilarning 5 xatosi
 

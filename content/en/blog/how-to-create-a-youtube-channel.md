@@ -11,6 +11,8 @@ rubric: video
 
 To create a YouTube channel, sign in to YouTube with a Google account and choose a name, a handle and a picture. It is free and takes about ten minutes. Earning from it is harder in Uzbekistan: as of 6 December 2026 the country is not on the YouTube Partner Program list, so money comes from customers and sponsors.
 
+![How to create a YouTube channel in 6 steps](/img/blog/illus/youtube-kanal-ochish-1.jpg 1200x675)
+
 ## How to create a YouTube channel in 6 steps
 
 The steps are the same on a computer and in a phone browser ([YouTube Help](https://support.google.com/youtube/answer/1646861?hl=en)):
@@ -76,6 +78,8 @@ Copy it and replace the brackets:
 
 The first two lines matter most, because the rest hides behind "more".
 
+![Is YouTube monetisation available in Uzbekistan?](/img/blog/illus/youtube-kanal-ochish-2.jpg 1200x675)
+
 ## Is YouTube monetisation available in Uzbekistan?
 
 No, not officially. YouTube's [country list](https://support.google.com/youtube/answer/7101720?hl=en) includes Kazakhstan but not Uzbekistan; we checked on 6 December 2026. A launch was discussed with Google in September 2026, but [no date was given](https://uz.kursiv.media/en/2026-09-23/youtube-monetisation-uzbekistan-google/).
@@ -117,6 +121,8 @@ The same kitchen workshop films ten videos on a phone. The figures are illustrat
 | Gross profit | 4 × 4,000,000 soums | 16,000,000 soums |
 
 Each customer cost 1,250,000 soums and the workshop kept 11 million. The same 5,000 views would earn a blogger almost nothing. A business channel does not need a million views; it needs 500 of the right people per video. To track the share that becomes an enquiry, use the formula in [what is conversion rate](/en/blog/what-is-conversion-rate/).
+
+![5 beginner mistakes](/img/blog/illus/youtube-kanal-ochish-3.jpg 1200x675)
 
 ## 5 beginner mistakes
 
