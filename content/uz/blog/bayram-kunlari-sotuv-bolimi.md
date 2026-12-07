@@ -1,7 +1,8 @@
 ---
-title: Bayram kunlari sotuv bo‘limi: arizalarni yo‘qotmaslik rejasi
-description: Bayram kunlari sotuv bo‘limi qanday ishlaydi: 31-dekabr – 3-yanvar uchun navbatchilik jadvali, avtojavoblar, skript va arizalarni yo‘qotmaslik chek-listi.
+title: Bayram kunlari sotuv bo‘limi: 31-dekabr – 3-yanvar rejasi
+description: Bayram kunlari sotuv bo‘limi rejasi: 31-dekabr – 3-yanvar dam olish kunlari, 2-yanvar holati, navbatchilik jadvali, avtojavob, skript va chek-list.
 date: 2026-10-31
+updated: 2026-12-07
 slug: bayram-kunlari-sotuv-bolimi
 type: article
 tags: sotuv bo‘limi, arizalar, navbatchilik, yangi yil
@@ -9,13 +10,13 @@ key: bayram-kunlari-sotuv-bolimi
 rubric: sotuv
 ---
 
-Bayram kunlari sotuv bo‘limi ko‘pincha «hamma dam olyapti, mijoz ham» degan fikr bilan yopiladi. Lekin reklama ishlashda davom etadi, odamlar esa aynan bo‘sh kunlarda Instagram’ni ko‘proq ko‘radi va Direct’ga yozadi. Bu maqolada — 31-dekabrdan 3-yanvargacha bo‘lgan kunlarda arizalarni yo‘qotmaslik uchun 6 qadamli reja va chek-list.
+Bayram kunlari sotuv bo‘limi ko‘pincha «hamma dam olyapti, mijoz ham» degan fikr bilan yopiladi. Lekin reklama ishlashda davom etadi, odamlar esa aynan bo‘sh kunlarda Instagram’ni ko‘proq ko‘radi va Direct’ga yozadi. Bu maqolada — 31-dekabrdan 3-yanvargacha bo‘lgan kunlarda arizalarni yo‘qotmaslik uchun 6 qadamli reja va chek-list. Maqola 2026-yil 7-dekabrda yangilandi: dam olish kunlari bo‘yicha oxirgi ma’lumot va bayramgacha qolgan haftalar rejasi qo‘shildi.
 
 ![Bayram kunlari sotuv bo‘limi nega arizalarni yo‘qotadi](/img/blog/illus/bayram-kunlari-sotuv-bolimi-1.jpg 1200x675)
 
 ## Bayram kunlari sotuv bo‘limi nega arizalarni yo‘qotadi
 
-Prezidentning 2025-yil 24-dekabrdagi PF-257-son farmoniga ko‘ra, 2026-yil 31-dekabr (payshanba) barcha uchun ishlanmaydigan kun; besh kunlik haftada 12-dekabr dam olish kuni shu sanaga ko‘chirilgan ([Buxgalter.uz](https://buxgalter.uz/oz/publish/doc/text212400_2026_yil_uchun_ishlab_chiqarish_taqvimi_ish_va_bayram_kunlari)). 1-yanvar — bayram kuni, juma. Demak besh kunlik haftada ishlaydigan jamoa uchun 31-dekabrdan 3-yanvargacha ketma-ket 4 kun dam olish. 2027-yil boshi uchun qo‘shimcha dam olish kunlari bo‘yicha alohida farmon chiqishi mumkin — dekabr o‘rtasida rasmiy xabarlarni tekshiring.
+Prezidentning 2025-yil 24-dekabrdagi PF-257-son farmoniga ko‘ra, 2026-yil 31-dekabr (payshanba) barcha uchun ishlanmaydigan kun; besh kunlik haftada 12-dekabr dam olish kuni shu sanaga ko‘chirilgan ([Buxgalter.uz](https://buxgalter.uz/oz/publish/doc/text212400_2026_yil_uchun_ishlab_chiqarish_taqvimi_ish_va_bayram_kunlari)). 1-yanvar — bayram kuni, juma. Demak besh kunlik haftada ishlaydigan jamoa uchun 31-dekabrdan 3-yanvargacha ketma-ket 4 kun dam olish. Olti kunlik haftada esa 2-yanvar (shanba) hozircha oddiy ish kuni: amaldagi farmon faqat 1-yanvargacha bo‘lgan davrni qamraydi, 2-yanvar bo‘yicha qaror dekabr oxirida ma’lum bo‘lishi mumkin ([Kursiv, 2026-yil 2-dekabr](https://uz.kursiv.media/uz/2026-12-02/yangi-yil-bayramida-neca-kun-dam-olis-boladi/)).
 
 To‘rt kun — sotuv uchun uzoq muddat. Arizalar odatda uch sababga ko‘ra yo‘qoladi:
 
@@ -24,6 +25,38 @@ To‘rt kun — sotuv uchun uzoq muddat. Arizalar odatda uch sababga ko‘ra yo�
 - **Ariza qayd etilmagan.** Navbatchi telefon orqali gaplashdi, lekin CRM’ga yozmadi. 4-yanvarda hech kim bu mijozni eslamaydi.
 
 Quyidagi reja aynan shu uch muammoni yopadi.
+
+## 2026-yil dekabr holati: qaysi kun aniq, qaysi biri hali yo‘q
+
+7-dekabr holatiga ko‘ra manzara shunday. Jadvalni o‘z ish haftangiz bo‘yicha o‘qing.
+
+| Sana | Besh kunlik hafta | Olti kunlik hafta | Sotuv bo‘limi uchun |
+|---|---|---|---|
+| 12-dekabr, shanba | ish kuni (dam olish 31-dekabrga ko‘chirilgan) | ish kuni | butun jamoa joyida — jadvalni shu kuni e’lon qiling |
+| 31-dekabr, payshanba | dam olish kuni | qo‘shimcha dam olish kuni | navbatchi, qisqa smena |
+| 1-yanvar, juma | bayram | bayram | avtojavob va favqulodda aloqa |
+| 2-yanvar, shanba | odatiy dam olish kuni | hozircha ish kuni, qaror kutilmoqda | ikki variantli jadval |
+| 3-yanvar, yakshanba | dam olish kuni | dam olish kuni | navbatchi |
+| 4-yanvar, dushanba | ish kuni* | ish kuni* | qoldiqlarni yopish |
+
+*Yangi farmon boshqacha belgilamasa. 2027-yil uchun qo‘shimcha dam olish kunlari haqidagi hujjat hali e’lon qilinmagan.
+
+Bundan uchta amaliy xulosa chiqadi:
+
+- **12-dekabr — tayyorgarlik kuni.** Besh kunlik haftada bu shanba ish kuni. Jamoa to‘liq yig‘ilgan paytda navbatchilik jadvalini tasdiqlang va «bayram papkasi»ni tekshiring.
+- **2-yanvar uchun ikki variant yozing.** Do‘kon, salon yoki o‘quv markazi olti kunlik haftada ishlasa, jadvalga ikkita qator qo‘ying: «2-yanvar ish kuni bo‘lsa» va «dam olish kuni bo‘lsa». Qaror chiqqach, faqat keraksiz qatorni o‘chirasiz.
+- **Mijozga aytiladigan soatlarni ikki bosqichda e’lon qiling.** 31-dekabr va 1-yanvar grafigini hozir yozish mumkin, 2-yanvarni — qaror chiqqandan keyin. Xarita, post va avtojavob uchun tayyor matnlar — [Bayram kunlari ish vaqti](/blog/bayram-ish-vaqti-posti/) maqolasida.
+
+Bayramgacha qolgan vaqtni shunday taqsimlang:
+
+| Hafta | Nima qilinadi |
+|---|---|
+| 7–12-dekabr | O‘tgan yilgi arizalar soni, navbatchilik jadvali loyihasi, jamoaga e’lon |
+| 14–19-dekabr | Avtojavoblar sozlanadi va sinaladi, «bayram papkasi» to‘ldiriladi |
+| 21–26-dekabr | 2-yanvar bo‘yicha rasmiy xabar tekshiriladi, jadval yakunlanadi, ish vaqti mijozlarga e’lon qilinadi |
+| 28–30-dekabr | Sinov: boshqa akkauntdan yozib ko‘ring, reklama jadvali navbatchilik bilan solishtiriladi |
+
+Navbatchilik haqi qanday hisoblanishi haqida alohida yozganmiz: [Bayram kunlari ishlash haqi](/blog/bayram-kunlari-ishlash-haqi/).
 
 ## 1-qadam: bayram kunlari qancha ariza kelishini hisoblang
 
@@ -96,7 +129,7 @@ Bayramdan keyingi birinchi ish kuni tez boshlanmasa, to‘rt kunlik arizalar yan
 - Arizalarni menejerlarga teng taqsimlang: avval issiq (narx so‘ragan, model tanlagan), keyin sovuqroq.
 - Tushdan oldin — har bir arizaga birinchi javob. Tushdan keyin — takroriy aloqa.
 
-Shuningdek, reklama natijasini bayram kunlari bo‘yicha alohida ko‘ring: arizalar qaysi kunlari ko‘p kelgan, qaysilarida javob kech qolgan. Keyingi bayram rejasi uchun bu eng yaxshi ma’lumot.
+Shuningdek, reklama natijasini bayram kunlari bo‘yicha alohida ko‘ring: arizalar qaysi kunlari ko‘p kelgan, qaysilarida javob kech qolgan. Keyingi bayram rejasi uchun bu eng yaxshi ma’lumot. Bayram matni yozilgan e’lonlar 4-yanvarda ham aylanib yurmasligi uchun ularni oldindan sanaga bog‘lang — [Bayram reklamasini vaqtida o‘chirish](/blog/bayram-reklamasini-ochirish/) maqolasida qanday qilish ko‘rsatilgan. Yanvarning qolgan qismi odatda sokinroq o‘tadi: bunga tayyorgarlik — [Yanvar savdo pasayishi](/blog/yanvar-savdo-pasayishi/) maqolasida.
 
 ![Bayram oldidan chek-list](/img/blog/illus/bayram-kunlari-sotuv-bolimi-3.jpg 1200x675)
 
@@ -109,6 +142,7 @@ Shuningdek, reklama natijasini bayram kunlari bo‘yicha alohida ko‘ring: ariz
 - Navbatchida narxlar, aksiya shartlari, yetkazib berish va ish vaqti bor
 - Navbatchining vakolat chegarasi yozilgan (chegirma, qaytarish)
 - Har bir ariza CRM’ga yoziladi, smena oxirida hisobot qoldiriladi
+- Olti kunlik haftada 2-yanvar uchun ikki variantli jadval yozilgan
 - 4-yanvar uchun qoldiqlarni yopish rejasi tayyor
 - Reklama jadvali navbatchilik jadvaliga mos
 
@@ -129,6 +163,10 @@ Faqat «xabaringiz qabul qilindi» degan avtojavob kam foyda beradi. Javob vaqti
 ### Navbatchilikni masofadan tashkil qilsa bo‘ladimi?
 
 Ha, agar Direct, Telegram va CRM telefonda ochiladigan bo‘lsa. Muhimi — hisob ma’lumotlarini shaxsiy chatlarda yubormang va navbatchiga faqat kerakli kirish huquqlarini bering.
+
+### 2-yanvar ish kunimi yoki dam olish kunimi?
+
+Besh kunlik haftada 2-yanvar shanbaga to‘g‘ri keladi, ya’ni odatiy dam olish kuni. Olti kunlik haftada u hozircha ish kuni: Kursiv 2-dekabrda yozishicha, bu sana bo‘yicha qaror hali qabul qilinmagan va dekabr oxirida ma’lum bo‘lishi mumkin. Shuning uchun jadvalni ikki variantda tuzing va dekabrning uchinchi o‘n kunligida rasmiy xabarlarni tekshiring.
 
 ## Xulosa
 
