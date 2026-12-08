@@ -13,6 +13,8 @@ Sole proprietor activities in Uzbekistan are set by a closed official list, whic
 
 Information is as of December 2026. This is not legal advice: open the official text before you apply.
 
+![What can a sole proprietor do: how the rule works](/img/blog/illus/yatt-faoliyat-turlari-1.jpg 1200x675)
+
 ## What can a sole proprietor do: how the rule works
 
 The rule is simple: whatever is not listed is not allowed. [Cabinet of Ministers Resolution No. 6](https://lex.uz/ru/docs/1727492) of 7 January 2011 bars individuals from activities outside the list, and the state service centres register strictly by it.
@@ -75,6 +77,8 @@ For importing with retail sale, vegetable oil is excluded as well. So a cement y
 
 Being on the list does not replace a permit. Some work needs a licence, a permit or a notification under [Law No. 701](https://lex.uz/uz/docs/5511879). A real estate agent, for example, must be in the unified register under a [new law of 7 August 2026](https://lex.uz/ru/docs/8385395). To check your own case, read [licences and permits](/en/blog/licenses-permits-uzbekistan/).
 
+![How many activities can one YaTT have](/img/blog/illus/yatt-faoliyat-turlari-2.jpg 1200x675)
+
 ## How many activities can one YaTT have
 
 One main activity and no more than two additional ones, three in all. That is how the application form in the [registration regulation](https://lex.uz/docs/3111342) is built. It contains two limits people often miss:
@@ -123,6 +127,8 @@ Illustrative example. A tutor earns 8m so'm a month, adds translation and earns 
 | Share of revenue | 6.5% | 4.7% |
 
 The second activity barely raises the bill, because social tax is paid once per person rather than once per activity.
+
+![How the list differs from the self-employed list](/img/blog/illus/yatt-faoliyat-turlari-3.jpg 1200x675)
 
 ## How the list differs from the self-employed list
 

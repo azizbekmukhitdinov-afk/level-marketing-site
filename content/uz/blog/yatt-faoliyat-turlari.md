@@ -13,6 +13,8 @@ YaTT faoliyat turlari — yakka tartibdagi tadbirkor shug‘ullanishi mumkin bo�
 
 Ma’lumot 2026-yil dekabr holatiga ko‘ra. Bu yuridik maslahat emas: ariza oldidan rasmiy matnni oching.
 
+![YaTT faoliyat turlari 2026: qoida qanday ishlaydi](/img/blog/illus/yatt-faoliyat-turlari-1.jpg 1200x675)
+
 ## YaTT faoliyat turlari 2026: qoida qanday ishlaydi
 
 Qoida «ruxsat berilmagani mumkin emas» tamoyilida ishlaydi. Vazirlar Mahkamasining 2011-yil 7-yanvardagi [6-son qarori](https://lex.uz/uz/docs/1727490) jismoniy shaxsga ro‘yxatdan tashqari faoliyatni taqiqlaydi. Davlat xizmatlari markazi ham faqat shu ro‘yxat bo‘yicha ro‘yxatga oladi.
@@ -75,6 +77,8 @@ Import qilib sotishda shularga o‘simlik moyi ham qo‘shiladi. Demak, sement d
 
 Ro‘yxatda borligi ruxsatnomani bekor qilmaydi. Ayrim ishlar uchun litsenziya, ruxsat yoki xabarnoma alohida olinadi: asos [O‘RQ-701-son qonun](https://lex.uz/uz/docs/5511879). Masalan, rieltor [2026-yil 7-avgustdagi yangi qonun](https://lex.uz/ru/docs/8385395) bo‘yicha yagona reyestrga kirishi shart. O‘zingizga nima kerakligini topish yo‘li: [litsenziya va ruxsatnomalar](/blog/litsenziya-va-ruxsatnomalar/).
 
+![Nechta faoliyat turini tanlash mumkin](/img/blog/illus/yatt-faoliyat-turlari-2.jpg 1200x675)
+
 ## Nechta faoliyat turini tanlash mumkin
 
 Bitta asosiy va ko‘pi bilan ikkita qo‘shimcha tur, jami uchta. Bu [ro‘yxatdan o‘tkazish nizomidagi](https://lex.uz/docs/3111342) ariza shaklida yozilgan. U yerda ikkita muhim cheklov ham bor:
@@ -123,6 +127,8 @@ Shartli misol. Repetitor oyiga 8 mln so‘m ishlaydi va tarjima turini qo‘shib
 | Tushumdagi ulushi | 6,5% | 4,7% |
 
 Xulosa qiziq: ikkinchi tur soliqni deyarli oshirmaydi, chunki ijtimoiy soliq bitta odamga bir marta to‘lanadi.
+
+![O‘zini o‘zi band qilganlar ro‘yxati bilan farqi](/img/blog/illus/yatt-faoliyat-turlari-3.jpg 1200x675)
 
 ## O‘zini o‘zi band qilganlar ro‘yxati bilan farqi
 
