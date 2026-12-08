@@ -133,4 +133,4 @@ Kadrlar ro‘yxati — bu eng arzon ishlab chiqarish vositasi: u hech narsa soti
 
 - [Mobilograf kim: biznes uchun telefonda video suratga oluvchi](/blog/mobilograf-kim/)
 - [Reklama kreativlari qanday tayyorlanadi: g‘oyadan tayyor videogacha](/blog/kreativ-ishlab-chiqarish/)
-- [Mahsulot videosi: marketplace va reklama uchun 7 xato](/blog/mahsulot-videosi/)
+- [Ikki tilli rolik: bitta suratga olishdan o‘zbek va rus versiyasi](/blog/ikki-tilli-rolik/)

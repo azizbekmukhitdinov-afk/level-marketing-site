@@ -163,6 +163,6 @@ Yaxshi subtitrni tomoshabin sezmaydi — u shunchaki gapni tushunadi. Buning uch
 
 ## Shu mavzuda yana
 
-- [Reklama videosida ovoz: diktor, jonli nutq yoki musiqa](/blog/reklama-videosida-ovoz/)
+- [Ikki tilli rolik: bitta suratga olishdan o‘zbek va rus versiyasi](/blog/ikki-tilli-rolik/)
 - [Rolikni chiqarishdan oldin tekshirish: ovozsiz test va 12 band](/blog/rolikni-chiqarishdan-oldin-tekshirish/)
 - [Karaoke-subtitr: qachon ushlab turadi, qachon charchatadi](/blog/karaoke-subtitr/)

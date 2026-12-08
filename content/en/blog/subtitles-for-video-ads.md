@@ -163,6 +163,6 @@ Good subtitles go unnoticed — the viewer simply understands what is said. That
 
 ## More on this topic
 
-- [Sound in video ads: voice-over, live speech or music](/en/blog/sound-in-video-ads/)
+- [Bilingual video: Uzbek and Russian versions from one shoot](/en/blog/bilingual-video-one-shoot/)
 - [Video pre-publish checklist: the sound-off test and 12 checks](/en/blog/video-pre-publish-checklist/)
 - [Karaoke captions: when they hold viewers and when they tire](/en/blog/karaoke-captions/)

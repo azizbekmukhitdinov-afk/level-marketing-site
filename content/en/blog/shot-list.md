@@ -133,4 +133,4 @@ A shot list is the cheapest production tool there is: it costs nothing to buy, y
 
 - [What a mobile videographer does: phone video for business](/en/blog/mobile-videographer/)
 - [How ad creatives are produced: from idea to finished video](/en/blog/how-ad-creatives-are-produced/)
-- [Product video for marketplaces and ads: 7 mistakes](/en/blog/product-video-mistakes/)
+- [Bilingual video: Uzbek and Russian versions from one shoot](/en/blog/bilingual-video-one-shoot/)
