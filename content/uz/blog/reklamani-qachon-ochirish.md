@@ -111,6 +111,6 @@ Reklamani o‘chirish — oldindan yozilgan qoidalar bo‘yicha qaror. Maqsadli 
 
 ## Shu mavzuda yana
 
-- [Learning limited nima: Meta reklamasi nega beqaror ishlaydi](/blog/learning-limited-meta/)
+- [Ads Manager’da avtomatik qoidalar: 5 ta xavfsiz qoida](/blog/ads-manager-avtomatik-qoidalar/)
 - [Kreativ charchashi: reklama qachon «yonadi» va qanday almashtirish](/blog/kreativ-charchashi/)
 - [Bayram reklamasini vaqtida o‘chirish: sana, qoida, chek-list](/blog/bayram-reklamasini-ochirish/)

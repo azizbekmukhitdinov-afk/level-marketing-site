@@ -76,4 +76,4 @@ Chastota — reklama bir odamga necha marta ko‘rsatilganini aytadi. Juda past 
 
 - [Qamrov va ko‘rsatishlar: farqi nima va qaysi biri muhim](/blog/qamrov-va-korsatishlar/)
 - [Kreativ charchashi: reklama qachon «yonadi» va qanday almashtirish](/blog/kreativ-charchashi/)
-- [CTR nima: reklama bosilish darajasini hisoblash va oshirish](/blog/ctr-nima/)
+- [Ads Manager’da avtomatik qoidalar: 5 ta xavfsiz qoida](/blog/ads-manager-avtomatik-qoidalar/)

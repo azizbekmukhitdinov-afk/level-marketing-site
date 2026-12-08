@@ -111,6 +111,6 @@ rubric: target
 
 ## Ещё по теме
 
-- [«Ограниченное обучение» в Meta: почему реклама нестабильна](/ru/blog/ogranichennoe-obuchenie-meta/)
+- [Автоправила в Ads Manager: 5 безопасных правил для бизнеса](/ru/blog/avtopravila-ads-manager/)
 - [Выгорание креативов: когда реклама «выгорает» и как её менять](/ru/blog/vygoranie-kreativov/)
 - [Как вовремя выключить праздничную рекламу: даты и автоправила](/ru/blog/kak-vyklyuchit-prazdnichnuyu-reklamu/)

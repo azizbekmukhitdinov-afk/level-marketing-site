@@ -76,4 +76,4 @@ Frequency tells you how many times your ad has been shown to one person. Too low
 
 - [Reach vs impressions: what's the difference and which matters](/en/blog/reach-vs-impressions/)
 - [Creative fatigue: when ads burn out and how to replace them](/en/blog/creative-fatigue/)
-- [What is CTR: how to calculate and improve click-through rate](/en/blog/what-is-ctr/)
+- [Automated rules in Ads Manager: 5 safe rules to start with](/en/blog/ads-manager-automated-rules/)

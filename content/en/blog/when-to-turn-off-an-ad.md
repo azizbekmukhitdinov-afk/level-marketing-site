@@ -111,6 +111,6 @@ Turning off an ad is a decision made by rules written in advance. With a target 
 
 ## More on this topic
 
-- [Learning limited in Meta ads: why results are unstable](/en/blog/meta-learning-limited/)
+- [Automated rules in Ads Manager: 5 safe rules to start with](/en/blog/ads-manager-automated-rules/)
 - [Creative fatigue: when ads burn out and how to replace them](/en/blog/creative-fatigue/)
 - [Turning off holiday ads on time: end dates and automated rules](/en/blog/turning-off-holiday-ads/)

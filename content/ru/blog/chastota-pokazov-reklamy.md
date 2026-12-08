@@ -76,4 +76,4 @@ rubric: target
 
 - [Охват и показы: в чём разница и что важнее](/ru/blog/okhvat-i-pokazy/)
 - [Выгорание креативов: когда реклама «выгорает» и как её менять](/ru/blog/vygoranie-kreativov/)
-- [Что такое CTR: как посчитать и повысить кликабельность рекламы](/ru/blog/chto-takoe-ctr/)
+- [Автоправила в Ads Manager: 5 безопасных правил для бизнеса](/ru/blog/avtopravila-ads-manager/)
