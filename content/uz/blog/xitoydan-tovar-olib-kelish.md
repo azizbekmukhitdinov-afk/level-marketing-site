@@ -13,6 +13,8 @@ Xitoydan tovar olib kelish — tovarni xitoylik yetkazib beruvchidan sotib olib,
 
 Qoidalar 2026-yil dekabr holatiga ko‘ra. Bojxona stavkalari tez o‘zgaradi: to‘lashdan oldin har birini havoladagi manbada tekshiring.
 
+![Xitoydan tovar zakaz qilish tartibi: 8 qadam](/img/blog/illus/xitoydan-tovar-olib-kelish-1.jpg 1200x675)
+
 ## Xitoydan tovar zakaz qilish tartibi: 8 qadam
 
 1. **Tovar kodini toping.** Boj kodga bog‘liq. Kod bo‘yicha stavka va kerakli hujjatlar Bojxona qo‘mitasining [tarif tizimida](https://tarif.customs.uz) turadi.
@@ -65,6 +67,8 @@ Bitta «eng yaxshi» ilova yo‘q, vazifaga qarab tanlanadi. Alibaba eksport uch
 
 Har birida sotuvchi reytingidan tashqari takroriy xaridlar va suratli sharhlarga qarang. Pulni platformadan tashqariga o‘tkazsangiz, himoya yo‘qoladi.
 
+![Kargo yoki rasmiy import: qaysi yo‘l](/img/blog/illus/xitoydan-tovar-olib-kelish-2.jpg 1200x675)
+
 ## Kargo yoki rasmiy import: qaysi yo‘l
 
 Sotish uchun olib kelayotgan bo‘lsangiz, hujjatli import tanlang. «Kargo» tezroq ko‘rinadi, lekin yuk sizning nomingizga deklaratsiya qilinmasa, qo‘lingizda kirim hujjati qolmaydi.
@@ -111,6 +115,8 @@ Shartli misol. 300 ta sumka, donasi 5 dollar, chegaragacha yo‘l va sug‘urta 
 | Bir dona tannarxi | 34 389 600 ÷ 291 | taxminan 118 200 |
 
 Zavod narxi 60 000 so‘m edi, haqiqiy tannarx undan qariyb ikki baravar. 130 000 so‘mga sotsangiz, reklamaga 11 800 so‘m qoladi, bu deyarli hech narsa. 199 000 so‘mda 80 800 so‘m qoladi va reklama sig‘adi. To‘liq usul: [tannarx hisoblash](/blog/tannarx-hisoblash/).
+
+![Pulni yo‘qotmaslik uchun nima qilish kerak](/img/blog/illus/xitoydan-tovar-olib-kelish-3.jpg 1200x675)
 
 ## Pulni yo‘qotmaslik uchun nima qilish kerak
 

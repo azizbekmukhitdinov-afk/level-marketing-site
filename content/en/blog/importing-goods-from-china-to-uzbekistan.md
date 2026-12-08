@@ -13,6 +13,8 @@ Importing goods from China to Uzbekistan means buying from a Chinese supplier, c
 
 The rules are as of December 2026. Customs rates change often, so check each one at the link before paying.
 
+![How to import from China: 8 steps](/img/blog/illus/xitoydan-tovar-olib-kelish-1.jpg 1200x675)
+
 ## How to import from China: 8 steps
 
 1. **Find the HS code.** Duty depends on it. The Customs Committee's [tariff system](https://tarif.customs.uz) shows rates and documents by code.
@@ -65,6 +67,8 @@ Different tasks need different platforms. Alibaba is built for export and you ca
 
 On each, look past the rating to repeat orders and reviews with photos. Once you send money outside the platform, you lose its protection.
 
+![Cargo operator or official import](/img/blog/illus/xitoydan-tovar-olib-kelish-2.jpg 1200x675)
+
 ## Cargo operator or official import
 
 If you plan to resell, choose import with documents. A "cargo" operator looks faster, but when the shipment is not declared in your name you have no incoming paperwork.
@@ -111,6 +115,8 @@ Illustrative example. 300 bags at $5, with freight and insurance to the border o
 | Cost per unit | 34,389,600 ÷ 291 | about 118,200 |
 
 The factory price was 60,000 so'm; the real cost is nearly double. Sell at 130,000 and 11,800 is left for advertising, which is almost nothing. Sell at 199,000 and 80,800 is left, so ads fit. The full method is in [how to calculate cost price](/en/blog/how-to-calculate-cost-price/).
+
+![How not to lose your money](/img/blog/illus/xitoydan-tovar-olib-kelish-3.jpg 1200x675)
 
 ## How not to lose your money
 
