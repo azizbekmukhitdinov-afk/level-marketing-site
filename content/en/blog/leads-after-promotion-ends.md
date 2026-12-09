@@ -174,4 +174,4 @@ Leads after a promotion ends are not lost customers but warm ones: they have alr
 
 - [Replying to "How much?": 5 steps that turn a chat into a sale](/en/blog/replying-to-how-much/)
 - [Sales discount policy: who can give how much, and margin](/en/blog/sales-discount-policy/)
-- [Winning back a customer you replied to late: 3 templates](/en/blog/win-back-customer-after-late-reply/)
+- [Last-day sale reminder: who to message, when and how often](/en/blog/last-day-sale-reminder/)

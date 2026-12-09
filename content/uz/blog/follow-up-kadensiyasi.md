@@ -152,4 +152,4 @@ Kadensiya — reklamaga pul qo‘shmasdan sotuvni oshirishning eng arzon usullar
 
 - [CRM’da lid statuslari: har birining ta’rifi va o‘tish qoidasi](/blog/crm-lid-statuslari/)
 - [Bitimlar voronkasi dizayni: 3 biznes modeli uchun bosqichlar](/blog/bitimlar-voronkasi-dizayni/)
-- [Kech javob berilgan mijozni qaytarish: uzr va 3 shablon](/blog/kech-javob-berilgan-mijozni-qaytarish/)
+- [Aksiya oxirgi kuni eslatmasi: kimga, qachon va necha marta](/blog/aksiya-oxirgi-kuni-eslatmasi/)

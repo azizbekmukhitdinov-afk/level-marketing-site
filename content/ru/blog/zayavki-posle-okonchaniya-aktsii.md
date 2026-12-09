@@ -174,4 +174,4 @@ weight: 1
 
 - [Ответ на «Сколько стоит?»: 5 шагов от вопроса к продаже](/ru/blog/otvet-na-skolko-stoit/)
 - [Политика скидок в отделе продаж: кто сколько даёт и маржа](/ru/blog/politika-skidok-v-otdele-prodazh/)
-- [Как вернуть клиента, которому ответили поздно: 3 шаблона](/ru/blog/kak-vernut-klienta-kotoromu-otvetili-pozdno/)
+- [Напоминание о последнем дне акции: кому, когда и сколько раз](/ru/blog/napominanie-o-poslednem-dne-aktsii/)

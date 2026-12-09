@@ -152,4 +152,4 @@ A cadence is one of the cheapest ways to lift sales without adding ad spend. Pic
 
 - [CRM lead statuses: definitions, entry and exit rules](/en/blog/crm-lead-statuses/)
 - [CRM deal pipeline design: stages for 3 business models](/en/blog/crm-deal-pipeline-design/)
-- [Winning back a customer you replied to late: 3 templates](/en/blog/win-back-customer-after-late-reply/)
+- [Last-day sale reminder: who to message, when and how often](/en/blog/last-day-sale-reminder/)

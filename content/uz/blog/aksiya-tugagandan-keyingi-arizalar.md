@@ -174,4 +174,4 @@ Aksiya tugagandan keyin kelgan arizalar — yo‘qotilgan mijozlar emas, issiq m
 
 - [«Narxi qancha?» xabariga javob: sotuvga olib boradigan 5 qadam](/blog/narxi-qancha-javob/)
 - [Chegirma siyosati: kim qancha beradi va marjaga ta’siri](/blog/chegirma-siyosati/)
-- [Kech javob berilgan mijozni qaytarish: uzr va 3 shablon](/blog/kech-javob-berilgan-mijozni-qaytarish/)
+- [Aksiya oxirgi kuni eslatmasi: kimga, qachon va necha marta](/blog/aksiya-oxirgi-kuni-eslatmasi/)

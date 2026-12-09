@@ -152,4 +152,4 @@ rubric: sotuv
 
 - [Статусы лидов в CRM: определения и правила перехода](/ru/blog/statusy-lidov-v-crm/)
 - [Дизайн воронки сделок в CRM: этапы для 3 моделей бизнеса](/ru/blog/dizajn-voronki-sdelok-v-crm/)
-- [Как вернуть клиента, которому ответили поздно: 3 шаблона](/ru/blog/kak-vernut-klienta-kotoromu-otvetili-pozdno/)
+- [Напоминание о последнем дне акции: кому, когда и сколько раз](/ru/blog/napominanie-o-poslednem-dne-aktsii/)
