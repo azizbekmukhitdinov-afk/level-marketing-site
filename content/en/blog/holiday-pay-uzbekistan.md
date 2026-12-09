@@ -122,5 +122,5 @@ Level Marketing plans advertising and lead handling for the holiday season toget
 ## More on this topic
 
 - [The January sales slump: getting through the post-holiday lull](/en/blog/january-sales-slump/)
-- [Photo and video consent for advertising: staff and customers](/en/blog/photo-video-consent-for-advertising/)
+- [Overtime work in Uzbekistan: the 4-hour cap, pay and consent](/en/blog/overtime-work-uzbekistan/)
 - [Shift work schedule in Uzbekistan: rules for shops and cafés](/en/blog/shift-work-schedule-uzbekistan/)

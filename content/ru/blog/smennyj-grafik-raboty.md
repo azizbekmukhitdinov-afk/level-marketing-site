@@ -136,5 +136,5 @@ Level Marketing вместе с клиентами строит расписан
 ## Ещё по теме
 
 - [Первый сотрудник в бизнесе: когда, кого и сколько стоит](/ru/blog/pervyj-sotrudnik-v-biznes/)
-- [Адаптация нового сотрудника: план на день, неделю и месяц](/ru/blog/adaptaciya-novogo-sotrudnika/)
+- [Сверхурочная работа: лимит 4 часа, оплата и согласие](/ru/blog/sverhurochnaya-rabota/)
 - [KPI для сотрудников: администратор, SMM, склад и мастер](/ru/blog/kpi-dlya-sotrudnikov/)

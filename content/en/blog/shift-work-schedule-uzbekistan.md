@@ -136,5 +136,5 @@ Level Marketing plans clients' ad schedules around the opening hours of the shop
 ## More on this topic
 
 - [Hiring your first employee: when, who and what it costs](/en/blog/hiring-your-first-employee/)
-- [New employee onboarding: a day 1, week 1 and month 1 plan](/en/blog/new-employee-onboarding/)
+- [Overtime work in Uzbekistan: the 4-hour cap, pay and consent](/en/blog/overtime-work-uzbekistan/)
 - [KPIs for employees: admin, social media, warehouse and service](/en/blog/kpis-for-employees/)

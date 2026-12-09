@@ -136,5 +136,5 @@ Level Marketing mijozlari bilan reklama jadvalini do‘kon va restoranning ish s
 ## Shu mavzuda yana
 
 - [Birinchi xodimni ishga olish: qachon, kim va qancha turadi](/blog/birinchi-xodimni-ishga-olish/)
-- [Yangi xodim adaptatsiyasi: 1-kun, 1-hafta va 1-oy rejasi](/blog/yangi-xodim-adaptatsiyasi/)
+- [Ish vaqtidan tashqari ish: 4 soat chegarasi va to‘lov qoidasi](/blog/ish-vaqtidan-tashqari-ish/)
 - [Xodimlar uchun KPI: administrator, SMM va ombor uchun tizim](/blog/xodimlar-kpi-tizimi/)

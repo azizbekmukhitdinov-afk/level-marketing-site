@@ -122,5 +122,5 @@ Level Marketing mijozlari bilan bayram mavsumida reklama va arizalarni qabul qil
 ## Shu mavzuda yana
 
 - [Yanvar savdo pasayishi: bayramdan keyingi sukunatni yengish](/blog/yanvar-savdo-pasayishi/)
-- [Suratga olishga rozilik: xodim va mijoz reklamada chiqsa](/blog/suratga-olishga-rozilik/)
+- [Ish vaqtidan tashqari ish: 4 soat chegarasi va to‘lov qoidasi](/blog/ish-vaqtidan-tashqari-ish/)
 - [Smenali ish grafigi: do‘kon va restoran uchun qonun qoidalari](/blog/smenali-ish-grafigi/)
