@@ -11,6 +11,8 @@ rubric: sotuv
 
 Wholesale is selling goods in batches to someone who will resell them or use them in production. Retail is selling by the piece to a person who buys for themselves. The main difference is not quantity but purpose: a wholesale buyer earns from the goods, a retail buyer uses them.
 
+![The difference between wholesale and retail](/img/blog/illus/ulgurji-va-chakana-savdo-1.jpg 1200x675)
+
 ## The difference between wholesale and retail
 
 Wholesale and retail differ on eight points. They are two separate businesses, even when the product is the same.
@@ -46,6 +48,8 @@ There is no general wholesale licence any more: the [regulation](https://lex.uz/
 - **Special goods.** Wholesale of spirits, mineral fertilisers and medicines needs a licence; tobacco, beer and jewellery need a notification: [Law No. ZRU-701](https://lex.uz/ru/docs/5511900).
 
 This is not legal advice. For choosing a legal form, see [sole proprietor or LLC](/en/blog/sole-proprietor-or-llc-uzbekistan/).
+
+![Types of wholesale](/img/blog/illus/ulgurji-va-chakana-savdo-2.jpg 1200x675)
 
 ## Types of wholesale
 
@@ -97,6 +101,8 @@ Minimum price = (purchase cost + cost of handling an order ÷ quantity) × 1.05.
 | 1,000+ a month | Contract partner | 46,000 | 42,100 | 21 days within a limit |
 
 The delicate point: the 10–49 step is not for shops. A shop that buys at 57,000 and sells at 64,000 has a 12% markup, which won't even cover rent. From 50 units the markup is 25%, so it can work. Check your own list: the first step meant for resellers should leave them at least 20–25%.
+
+![How to move from retail to wholesale](/img/blog/illus/ulgurji-va-chakana-savdo-3.jpg 1200x675)
 
 ## How to move from retail to wholesale
 

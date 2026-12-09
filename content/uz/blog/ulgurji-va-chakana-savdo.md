@@ -11,6 +11,8 @@ rubric: sotuv
 
 Ulgurji savdo — bu tovarni qayta sotish yoki ishlab chiqarishda ishlatish uchun oladigan xaridorga partiyalab sotish. Chakana savdo esa tovarni shaxsiy ehtiyoj uchun oladigan odamga donalab sotishdir. Asosiy farq miqdorda emas, maqsadda: ulgurji xaridor tovardan pul ishlaydi, chakana xaridor uni o‘zi ishlatadi.
 
+![Ulgurji va chakana savdo farqi](/img/blog/illus/ulgurji-va-chakana-savdo-1.jpg 1200x675)
+
 ## Ulgurji va chakana savdo farqi
 
 Ulgurji va chakana savdo farqi oltita joyda ko‘rinadi: xaridor, partiya, ustama, to‘lov, sotuv usuli va pulning aylanishi. “Optom” va “dona” so‘zlari ortida ikki xil biznes turadi.
@@ -46,6 +48,8 @@ Umumiy ulgurji savdo litsenziyasi endi yo‘q: uni tartibga solgan [nizom](https
 - **Alohida tovarlar.** Kuchli alkogol, mineral o‘g‘it, dori vositalari ulgurjisi uchun litsenziya, tamaki, pivo va zargarlik buyumlari uchun xabarnoma kerak: [O‘RQ-701-son qonun](https://lex.uz/uz/docs/5511879).
 
 Bu huquqiy maslahat emas. Shakl tanlashda [YaTT yoki MChJ](/blog/yatt-yoki-mchj/) maqolasi yordam beradi.
+
+![Ulgurji savdo turlari](/img/blog/illus/ulgurji-va-chakana-savdo-2.jpg 1200x675)
 
 ## Ulgurji savdo turlari
 
@@ -97,6 +101,8 @@ Eng past narx = (kelish narxi + buyurtmaga xizmat xarajati ÷ miqdor) × 1,05. M
 | Oyiga 1 000+ | Shartnomali hamkor | 46 000 | 42 100 | Limit ichida 21 kun |
 
 Jadvaldagi nozik joy: 10–49 zinasi do‘konlar uchun emas. 57 000 ga olib 64 000 ga sotgan do‘konning ustamasi 12 foiz, u ijarani ham yopmaydi. 50 donadan boshlab ustama 25 foiz — do‘kon endi ishlay oladi. O‘z jadvalingizni tekshiring: qayta sotuvchiga mo‘ljallangan birinchi zinada ustama kamida 20–25 foiz chiqsin.
+
+![Chakanadan ulgurjiga qanday o‘tiladi](/img/blog/illus/ulgurji-va-chakana-savdo-3.jpg 1200x675)
 
 ## Chakanadan ulgurjiga qanday o‘tiladi
 
