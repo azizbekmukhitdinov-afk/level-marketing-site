@@ -147,4 +147,4 @@ Instagram обычно открывает ссылки во встроенном
 
 - [Продажи через Stories: форматы, которые работают каждый день](/ru/blog/prodazhi-cherez-stories/)
 - [UTM-метки: как узнать, откуда пришёл каждый клиент](/ru/blog/utm-metki/)
-- [Лендинг, который приносит заявки: структура по блокам](/ru/blog/lending-kotoryy-prinosit-zayavki/)
+- [Стикер обратного отсчёта в Stories: как напомнить о сроке акции](/ru/blog/stiker-obratnogo-otscheta-v-stories/)

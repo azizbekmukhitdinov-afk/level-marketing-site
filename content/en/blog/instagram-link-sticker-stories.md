@@ -147,4 +147,4 @@ The link sticker is not "just another sticker"; it is the main route to leads fr
 
 - [Selling with Stories: formats that work every day](/en/blog/selling-with-stories/)
 - [UTM tags: how to know where every customer came from](/en/blog/utm-tags/)
-- [A landing page that converts: the structure, block by block](/en/blog/landing-page-that-converts/)
+- [Instagram countdown sticker: remind followers a sale is ending](/en/blog/instagram-countdown-sticker-for-sales/)

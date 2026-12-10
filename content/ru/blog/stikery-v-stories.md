@@ -122,4 +122,4 @@ Stories живут 24 часа, затем уходят в архив. Стат�
 
 - [Продажи через Stories: форматы, которые работают каждый день](/ru/blog/prodazhi-cherez-stories/)
 - [Редактирование Stories в Instagram: что исправить за 15 минут](/ru/blog/redaktirovanie-stories-instagram/)
-- [Контент из возражений: как превратить вопросы клиентов в посты](/ru/blog/kontent-iz-vozrazheniy/)
+- [Стикер обратного отсчёта в Stories: как напомнить о сроке акции](/ru/blog/stiker-obratnogo-otscheta-v-stories/)

@@ -122,4 +122,4 @@ Stickers are the cheapest sales tool in Stories. They need no ad budget, yet the
 
 - [Selling with Stories: formats that work every day](/en/blog/selling-with-stories/)
 - [Edit Instagram Stories after posting: what you can fix in 15 min](/en/blog/edit-instagram-stories-after-posting/)
-- [Content from objections: turning customer questions into posts](/en/blog/content-from-customer-objections/)
+- [Instagram countdown sticker: remind followers a sale is ending](/en/blog/instagram-countdown-sticker-for-sales/)

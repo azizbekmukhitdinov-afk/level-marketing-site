@@ -122,4 +122,4 @@ Stikerlar — Stories’ning eng arzon sotuv vositasi: ular reklama byudjetini t
 
 - [Stories orqali sotuv: har kuni ishlaydigan formatlar](/blog/stories-orqali-sotuv/)
 - [Instagram Stories tahrirlash: 15 daqiqada nimani tuzatish mumkin](/blog/instagram-stories-tahrirlash/)
-- [E’tirozlardan kontent: mijoz savollaridan sotadigan postlar](/blog/etirozlardan-kontent/)
+- [Stories’da sanoq stikeri: aksiya muddatini qanday eslatish](/blog/stories-sanoq-stikeri/)

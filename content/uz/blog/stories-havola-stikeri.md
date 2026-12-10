@@ -147,4 +147,4 @@ Havola stikeri — «yana bitta stiker» emas, organik Stories’dan ariza olish
 
 - [Stories orqali sotuv: har kuni ishlaydigan formatlar](/blog/stories-orqali-sotuv/)
 - [UTM-belgilar: har bir mijoz qayerdan kelganini qanday bilish](/blog/utm-belgilar/)
-- [Landing sahifa: ariza olib keladigan tuzilma](/blog/landing-sahifa/)
+- [Stories’da sanoq stikeri: aksiya muddatini qanday eslatish](/blog/stories-sanoq-stikeri/)
