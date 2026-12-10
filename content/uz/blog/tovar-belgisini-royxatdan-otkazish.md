@@ -138,4 +138,4 @@ Tovar belgisi — bu byurokratiya emas, reklamaga tikilgan har bir so‘mni himo
 
 - [Biznes uchun nom qanday tanlanadi: 8 ta qoida](/blog/biznes-uchun-nom-tanlash/)
 - [Brend kapitali nima: tanilgan brend nega qimmatroq sotadi](/blog/brend-kapitali/)
-- [Kontentga mualliflik huquqi: foto va video kimniki bo‘ladi](/blog/kontent-mualliflik-huquqi/)
+- [Tovar belgisidan foydalanish: logotipni o‘zgartirsa nima bo‘ladi](/blog/tovar-belgisidan-foydalanish/)

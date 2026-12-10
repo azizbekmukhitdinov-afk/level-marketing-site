@@ -138,4 +138,4 @@ rubric: biznes
 
 - [Как выбрать название для бизнеса: 8 правил](/ru/blog/kak-vybrat-nazvanie-biznesa/)
 - [Капитал бренда: почему известный бренд продаёт дороже](/ru/blog/kapital-brenda/)
-- [Авторские права на контент: кому принадлежат фото и видео](/ru/blog/avtorskie-prava-na-kontent/)
+- [Использование товарного знака: можно ли менять логотип](/ru/blog/ispolzovanie-tovarnogo-znaka/)

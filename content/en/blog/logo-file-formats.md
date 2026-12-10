@@ -151,5 +151,5 @@ A logo isn't one picture but a system of files: a vector master, versions, colou
 ## More on this topic
 
 - [What is a brand book? A minimal brand book for small businesses](/en/blog/what-is-a-brand-book/)
-- [Visual identity: the minimum a small business needs](/en/blog/visual-identity-for-small-business/)
+- [Using a registered trademark: what if you change the logo?](/en/blog/using-a-registered-trademark/)
 - [Seasonal logo: decorating your brand for New Year safely](/en/blog/seasonal-logo/)

@@ -138,4 +138,4 @@ A trademark is not bureaucracy; it is insurance for every soum you put into adve
 
 - [How to name a business: 8 rules](/en/blog/how-to-name-a-business/)
 - [Brand equity: why a known brand can charge more](/en/blog/brand-equity/)
-- [Content copyright: who owns the photos and videos you paid for](/en/blog/content-copyright-uzbekistan/)
+- [Using a registered trademark: what if you change the logo?](/en/blog/using-a-registered-trademark/)

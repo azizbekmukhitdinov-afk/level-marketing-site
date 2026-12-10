@@ -151,5 +151,5 @@ Logotip — bu bitta rasm emas, fayllar tizimi: vektor manba, versiyalar, rang k
 ## Shu mavzuda yana
 
 - [Brendbuk nima: kichik biznes uchun minimal brendbuk tarkibi](/blog/brendbuk-nima/)
-- [Vizual uslub va aydentika: kichik biznes uchun minimum](/blog/vizual-uslub-aydentika/)
+- [Tovar belgisidan foydalanish: logotipni o‘zgartirsa nima bo‘ladi](/blog/tovar-belgisidan-foydalanish/)
 - [Mavsumiy logotip: Yangi yil uchun brendni buzmasdan bezash](/blog/mavsumiy-logotip/)
