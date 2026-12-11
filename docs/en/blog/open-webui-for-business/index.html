@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open WebUI explained: your own AI chat for a team, setup, risks — Level Marketing</title>
+<meta name="description" content="What Open WebUI is, how to install it with Docker, how it connects to Ollama and APIs, and what its licence says. A guide to one internal AI chat for staff.">
+<link rel="canonical" href="https://levelm.uz/en/blog/open-webui-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/open-webui-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/open-webui-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/open-webui-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/open-webui-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Open WebUI explained: your own AI chat for a team, setup, risks — Level Marketing">
+<meta property="og:description" content="What Open WebUI is, how to install it with Docker, how it connects to Ollama and APIs, and what its licence says. A guide to one internal AI chat for staff.">
+<meta property="og:url" content="https://levelm.uz/en/blog/open-webui-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Open WebUI explained: your own AI chat for a team, setup, risks", "description": "What Open WebUI is, how to install it with Docker, how it connects to Ollama and APIs, and what its licence says. A guide to one internal AI chat for staff.", "image": "https://levelm.uz/covers/en-open-webui-for-business.svg", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/open-webui-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/open-webui-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/open-webui-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/open-webui-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Open WebUI explained: your own AI chat for a team, setup, risks</h1>
+  <p class="meta">December 11, 2026 · 7 min read</p>
+  <img class="cover" src="/covers/en-open-webui-for-business.svg" alt="Open WebUI explained: your own AI chat for a team, setup, risks" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-open-webui-is-and-who-needs-it">What Open WebUI is and who needs it</a></li><li><a href="#what-it-can-do">What it can do</a></li><li><a href="#how-to-install-open-webui">How to install Open WebUI</a></li><li><a href="#connecting-models-ollama-openrouter-apis">Connecting models: Ollama, OpenRouter, APIs</a></li><li><a href="#three-practical-uses">Three practical uses</a></li><li><a href="#from-level-marketings-experience-an-internal-ai-chat-pays-of">From Level Marketing&#x27;s experience: an internal AI chat pays off only inside a process</a></li><li><a href="#rollout-a-7-day-plan">Rollout: a 7-day plan</a></li><li><a href="#licence-and-risks">Licence and risks</a></li><li><a href="#cost-an-illustrative-example">Cost: an illustrative example</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Open WebUI is a ChatGPT-style web interface that runs on your own server or computer. You can plug in local models through Ollama or any OpenAI-compatible API. For a company the point is simple: staff use one internal AI chat while you control users and permissions. The software is free, but someone has to install it and look after it.</p>
+<h2 id="what-open-webui-is-and-who-needs-it">What Open WebUI is and who needs it</h2>
+<p>Open WebUI is a front window to AI models. The model is not inside it: you connect Ollama, LM Studio, OpenRouter or another OpenAI-compatible API, and Open WebUI supplies the chat, users, document base and settings. The official docs describe it as a self-hosted AI platform built to run entirely offline if needed (<a href="https://docs.openwebui.com/" target="_blank" rel="noopener">docs.openwebui.com</a>).</p>
+<p>Who needs it: a company whose employees use ChatGPT from personal accounts and whose manager wants one controlled place. Who does not: a solo founder. A plain chat or <a href="/en/blog/anythingllm-for-business/">AnythingLLM Desktop</a> is enough.</p>
+<h2 id="what-it-can-do">What it can do</h2>
+<p>From the features section of the docs (December 2026), the parts that matter to a business:</p>
+<ul><li>chat with models, compare two models side by side;</li><li>Knowledge: upload documents and ask questions about them;</li><li>Models: build your own assistant from a base model, system prompt, documents and tools;</li><li>Channels and Teams: shared team chats, shared models and knowledge for a group;</li><li>users, roles, groups and permissions; sign-in through Google, Microsoft, OIDC, LDAP, SCIM;</li><li>web search, voice, image generation;</li><li>analytics: usage and token spend.</li></ul>
+<p>You do not need all of it on day one. A small team can start with chat, two or three ready-made assistants and user accounts.</p>
+<h2 id="how-to-install-open-webui">How to install Open WebUI</h2>
+<p>The official Quick Start shows three paths (<a href="https://docs.openwebui.com/" target="_blank" rel="noopener">docs.openwebui.com</a>):</p>
+<div class="table"><table><thead><tr><th>Path</th><th>For</th><th>Difficulty</th></tr></thead><tbody><tr><td>Desktop app (github.com/open-webui/desktop)</td><td>one person, trying it out</td><td>low</td></tr><tr><td>Python: <code>pip install open-webui</code>, then <code>open-webui serve</code></td><td>a technical person, quick test</td><td>medium</td></tr><tr><td>Docker</td><td>a team, permanent use</td><td>medium, needs a server</td></tr></tbody></table></div>
+<p>In plain words, the official Docker command opens the container on port 3000, keeps data in a separate volume, and takes your own secret key in the <code>WEBUI_SECRET_KEY</code> variable. Copy the command from the docs instead of retyping it. For production the docs recommend Docker or Python. There are two images: <code>:main</code> (document extraction and speech recognition built in) and a lean <code>:slim</code> (about 197 MB, other services handle those parts).</p>
+<p>The first user to sign up becomes the administrator, so log in yourself right after installing, create accounts and switch off open sign-up. Otherwise anyone who finds the server address can open an account.</p>
+<h2 id="connecting-models-ollama-openrouter-apis">Connecting models: Ollama, OpenRouter, APIs</h2>
+<p>Two main ways:</p>
+<ol><li>Local: a computer running <a href="/en/blog/ollama-for-business/">Ollama</a> or <a href="/en/blog/lm-studio-for-business/">LM Studio</a>. Data stays inside, but you need a strong GPU. For choices and costs see <a href="/en/blog/local-ai-models/">local AI models</a>.</li><li>Cloud: many models through one API such as <a href="/en/blog/openrouter-for-business/">OpenRouter</a>. The server can be modest, with no GPU, and you pay per request.</li></ol>
+<p>Many companies mix both: everyday questions go to a cheap cloud model, contracts and personal data to a local one. Write the "which data goes to which model" rule on a single page for staff.</p>
+<h2 id="three-practical-uses">Three practical uses</h2>
+<h3 id="1-a-ready-assistant-for-the-marketing-team">1. A ready assistant for the marketing team</h3>
+<p>Under Models, create a "Content assistant" and put the brand tone, banned phrases and format into the system prompt.</p>
+<p>``<code> You are the company's content assistant. Tone: simple, respectful, formal "you". Do not write unprovable claims in ads, such as "the best" or "100% guarantee". For each post: 1 headline, 3 lines of text, 1 call to action (a lead-form link). In the call to action never say "comment below", only the form link. </code>``</p>
+<p>Share this assistant with the marketing group only, and others will not see it.</p>
+<h3 id="2-an-internal-knowledge-base-for-regulations">2. An internal knowledge base for regulations</h3>
+<p>Knowledge takes internal rules, product cards and FAQs; an employee asks and gets an answer with its source. <a href="/en/blog/anythingllm-for-business/">AnythingLLM</a> does a similar job. Use Open WebUI as the chat and permissions hub, and compare both if you need deeper document work.</p>
+<h3 id="3-one-approved-entry-point-for-everyone">3. One approved entry point for everyone</h3>
+<p>The rule: work data goes into the company chat, not personal accounts. The administrator can see who used which model and when (analytics) and keeps spend under control. For a manager that is the main benefit.</p>
+<h2 id="from-level-marketings-experience-an-internal-ai-chat-pays-of">From Level Marketing's experience: an internal AI chat pays off only inside a process</h2>
+<p>Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. A few rules from that practice for anyone choosing an internal AI chat.</p>
+<p>Rule one: ask "which task" before "which tool". Our work follows 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. Each step has repeated texts and checks. An internal chat works the same way: find the step where time leaks and build an assistant for that step, rather than one general chat for everything.</p>
+<p>Rule two: AI without review is not a report. We present the monthly report in person at the client's office, so a human answers for the numbers. Apply that to the chat's output: one responsible person reads every important text and calculation.</p>
+<p>Rule three: measure. We transcribed about 3,000 of our own ad videos and compared their metrics, and the lesson was to rely on measurement, not on feelings. For the chat: after 30 days, count how many requests staff made and how many were useful in real work.</p>
+<p>If you want to tidy up sales and advertising alongside an internal AI chat, leave a request for a <a href="/en/request/">free audit</a>.</p>
+<h2 id="rollout-a-7-day-plan">Rollout: a 7-day plan</h2>
+<p>Do not open the chat to everyone at once. This order produces fewer mistakes:</p>
+<div class="table"><table><thead><tr><th>Day</th><th>Task</th><th>Result</th></tr></thead><tbody><tr><td>1</td><td>Install with Docker, create the admin account, close sign-up</td><td>a working server</td></tr><tr><td>2</td><td>Connect one model (cloud or Ollama)</td><td>first answer</td></tr><tr><td>3</td><td>Build "Content" and "Regulations" assistants</td><td>2 ready assistants</td></tr><tr><td>4</td><td>Invite 3 employees, test permissions</td><td>others' documents stay hidden</td></tr><tr><td>5</td><td>Write the confidential-data rule on one page</td><td>a staff memo</td></tr><tr><td>6</td><td>Quality test with 10 real questions</td><td>a list of errors</td></tr><tr><td>7</td><td>Decide: add the rest of the team or stop</td><td>yes or no</td></tr></tbody></table></div>
+<p>Note: on day 6, test Uzbek-language questions too. If the model is weak in Uzbek, you will have to ask staff to write in Russian or English, or move to a stronger model. Also think about backups: chat history and documents live in the volume, so copy it at least once a month.</p>
+<h2 id="licence-and-risks">Licence and risks</h2>
+<p>What the <a href="https://docs.openwebui.com/license" target="_blank" rel="noopener">licence page</a> says: code up to v0.6.5 is BSD-3; from v0.6.6 (19 April 2025) you may not alter or hide the "Open WebUI" branding, except with 50 or fewer users in 30 days, written permission from the project, or an enterprise licence. So internal use is free, and the conditions only concern swapping in your own logo. Read the full text; this is not legal advice.</p>
+<div class="table"><table><thead><tr><th>Risk</th><th>Note</th><th>How to reduce it</th></tr></thead><tbody><tr><td>No administrator</td><td>updates and security need attention</td><td>a named employee or contractor</td></tr><tr><td>Server open to the internet</td><td>outsiders may reach it</td><td>VPN or password access, close sign-up</td></tr><tr><td>Data going to the cloud</td><td>the API provider sees the text</td><td>local model for confidential work</td></tr><tr><td>Plugins</td><td>Tools and Functions run code</td><td>do not install unknown plugins, read the <a href="https://docs.openwebui.com/security" target="_blank" rel="noopener">security section</a></td></tr><tr><td>Old version</td><td>unpatched holes remain</td><td>update monthly</td></tr></tbody></table></div>
+<h2 id="cost-an-illustrative-example">Cost: an illustrative example</h2>
+<p>Illustrative example: 10 employees. Option A: a ready service at $20 per person, $200 a month. Option B: Open WebUI, a $30 server, $40 of cloud API, and 4 hours of an administrator's time. Total $70 plus 4 hours. The gap is $130, but the administrator's time and responsibility are also part of the price. Replace both figures with your own.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-is-open-webui-and-what-is-it-for">What is Open WebUI and what is it for?</h3>
+<p>It is a ChatGPT-style chat on your own server. Staff use AI in one internal place, and you control models and access.</p>
+<h3 id="is-open-webui-free">Is Open WebUI free?</h3>
+<p>The software is free, but the server, model APIs and admin time cost money. Rebranding is governed by the licence terms above.</p>
+<h3 id="how-do-i-install-open-webui-on-windows">How do I install Open WebUI on Windows?</h3>
+<p>The docs list Docker, Python and a desktop app. Check the documentation for the current list of systems and requirements.</p>
+<h3 id="how-does-it-work-with-ollama">How does it work with Ollama?</h3>
+<p>Open WebUI connects Ollama as a model source: Ollama runs the model, Open WebUI provides the chat and management.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Open WebUI is a realistic way to give a team one controlled internal AI chat, provided someone owns installation and updates. Start with two or three repeated tasks. If you want to sort out the process together, request Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ollama-for-business/">Ollama for business: run AI on your own PC, models and costs</a></li><li><a href="/en/blog/openrouter-for-business/">OpenRouter explained: one API, many AI models, fees, setup</a></li><li><a href="/en/blog/local-ai-models/">Local AI models: when a business needs them and what they cost</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/gemma-ai-for-business/">
+  <span class="thumb"><img src="/covers/en-gemma-ai-for-business.svg" alt="Gemma AI: what it is, sizes, licence and 3 business uses" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>Gemma AI: what it is, sizes, licence and 3 business uses</h3>
+  <p>What Gemma AI is, Google&#x27;s open models, Gemma 4 and its Apache 2.0 licence as of December 2026, which size fits which computer, Gemma vs Gemini and 3 practical business uses.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/zoom-ai-companion-for-business/">
+  <span class="thumb"><img src="/covers/en-zoom-ai-companion-for-business.svg" alt="Zoom AI Companion: what it is, pricing and how to turn on" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>Zoom AI Companion: what it is, pricing and how to turn on</h3>
+  <p>Zoom AI Companion explained: what it does, which Zoom plans include it, price as of December 2026, how to turn it on, where summaries appear and 3 business uses.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/zendesk-ai-for-business/">
+  <span class="thumb"><img src="/covers/en-zendesk-ai-for-business.svg" alt="Zendesk AI: AI agent pricing and who needs it (2026)" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 11, 2026 · 8 min read</span>
+  <h3>Zendesk AI: AI agent pricing and who needs it (2026)</h3>
+  <p>What Zendesk AI agents do, what each resolved ticket costs, a worked calculation in soums and who in Uzbekistan needs it or can skip it. Tables and an example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

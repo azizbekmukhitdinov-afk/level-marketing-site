@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Jules: what it is, limits and the 31 Dec 2026 shutdown — Level Marketing</title>
+<meta name="description" content="What Google Jules was: an asynchronous AI agent for GitHub. Plans and daily limits, why Google is shutting it on 31 Dec 2026, what to use instead, a PR checklist.">
+<link rel="canonical" href="https://levelm.uz/en/blog/google-jules-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-jules-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-jules-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/google-jules-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/google-jules-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Google Jules: what it is, limits and the 31 Dec 2026 shutdown — Level Marketing">
+<meta property="og:description" content="What Google Jules was: an asynchronous AI agent for GitHub. Plans and daily limits, why Google is shutting it on 31 Dec 2026, what to use instead, a PR checklist.">
+<meta property="og:url" content="https://levelm.uz/en/blog/google-jules-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Google Jules: what it is, limits and the 31 Dec 2026 shutdown", "description": "What Google Jules was: an asynchronous AI agent for GitHub. Plans and daily limits, why Google is shutting it on 31 Dec 2026, what to use instead, a PR checklist.", "image": "https://levelm.uz/covers/en-google-jules-for-business.svg", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/google-jules-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/google-jules-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/google-jules-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/google-jules-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Google Jules: what it is, limits and the 31 Dec 2026 shutdown</h1>
+  <p class="meta">December 11, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-google-jules-for-business.svg" alt="Google Jules: what it is, limits and the 31 Dec 2026 shutdown" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-google-jules-is-google-jules-ai">What Google Jules is (google jules ai)</a></li><li><a href="#jules-is-shutting-down-what-happened-and-what-to-do">Jules is shutting down: what happened and what to do</a></li><li><a href="#jules-plans-and-limits-google-jules-models-google-jules-argo">Jules plans and limits (google jules models, google jules argon)</a></li><li><a href="#google-jules-api-key-and-api-what-became-of-them">Google Jules API key and API: what became of them</a></li><li><a href="#3-jobs-to-delegate-to-this-kind-of-agent">3 jobs to delegate to this kind of agent</a></li><li><a href="#how-jules-was-set-up-environment-agentsmd-and-limits-google-">How Jules was set up: environment, AGENTS.md and limits (google jules app)</a></li><li><a href="#from-level-marketings-experience-how-a-form-bug-eats-your-le">From Level Marketing&#x27;s experience: how a form bug eats your leads</a></li><li><a href="#how-to-review-an-agents-pr-a-checklist">How to review an agent&#x27;s PR: a checklist</a></li><li><a href="#who-jules-was-for-and-what-to-do-now">Who Jules was for and what to do now</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Google Jules is an asynchronous AI agent for a project on GitHub: you write a task, it changes the code on a cloud virtual machine and leaves a ready pull request (PR). The key news: Google announced it will wind Jules down on 31 December 2026, and since 11 November it has been read-only. So this article covers two things: what Jules did, and what to use for that job now.</p>
+<h2 id="what-google-jules-is-google-jules-ai">What Google Jules is (google jules ai)</h2>
+<p>The official <a href="https://jules.google/" target="_blank" rel="noopener">jules.google</a> describes Jules as an "autonomous coding agent". It worked like this: you pick a GitHub repository and branch, write a task in plain language, Jules clones the project onto a cloud virtual machine and drafts a plan, you approve it, a diff of the changes is shown, and a PR is opened. You could also assign a task in GitHub by giving an issue the "jules" label.</p>
+<p>The difference from ordinary AI editors such as <a href="/en/blog/cursor-ai-for-business/">Cursor AI</a> is that you do not sit beside it. You hand over a task, do something else, and get a notification when it is ready. That is why it is called asynchronous.</p>
+<h2 id="jules-is-shutting-down-what-happened-and-what-to-do">Jules is shutting down: what happened and what to do</h2>
+<p>The <a href="https://jules.google/docs/changelog/" target="_blank" rel="noopener">Jules changelog</a> carries a "Jules Turndown" notice dated 29 October 2026. From it:</p>
+<ul><li>Jules will wind down on 31 December 2026;</li><li>sessions could be finished until 11 November 2026, then it is read-only until the end of the year;</li><li>the reason: Google is unifying its agentic coding efforts, and lessons from Jules shape products such as Antigravity;</li><li>your code, branches and PRs stay in GitHub, while settings, environment variables, scheduled tasks, memories and session history can be exported: <code>npm install -g @google/jules</code>, then <code>jules login</code>.</li></ul>
+<p>Today, 11 December 2026, per the notice you cannot start a new task. If Jules holds settings or history you need, export them before 31 December. A search for "google jules download" will only lead to the CLI (Jules Tools) for export; Jules itself cannot be installed anew.</p>
+<p>What to use instead: Google points people to <a href="/en/blog/google-antigravity-for-business/">Google Antigravity</a>. Other options are <a href="/en/blog/openai-codex-for-business/">OpenAI Codex</a>, <a href="/en/blog/github-copilot-for-business/">GitHub Copilot</a> and <a href="/en/blog/devin-ai-for-business/">Devin</a>. For Google's terminal agent see <a href="/en/blog/gemini-cli-for-business/">Gemini CLI</a>.</p>
+<h2 id="jules-plans-and-limits-google-jules-models-google-jules-argo">Jules plans and limits (google jules models, google jules argon)</h2>
+<p>Until the shutdown the plans page listed (<a href="https://jules.google/docs/usage-limits/" target="_blank" rel="noopener">jules.google/docs/usage-limits</a>):</p>
+<div class="table"><table><thead><tr><th>Plan</th><th>Tasks per day</th><th>Concurrent</th><th>Model</th></tr></thead><tbody><tr><td>Jules (free)</td><td>15</td><td>3</td><td>Gemini 2.5 Pro</td></tr><tr><td>Jules in Pro</td><td>100</td><td>15</td><td>higher access to newer models (from Gemini 3 Pro)</td></tr><tr><td>Jules in Ultra</td><td>300</td><td>60</td><td>priority access to newer models</td></tr></tbody></table></div>
+<p>Paid plans came through Google AI Pro and Ultra subscriptions and only for personal @gmail.com accounts. The daily limit was counted in a rolling 24-hour window.</p>
+<p>About the "google jules argon" query: the Gemini 4 Argon model appears in Antigravity's list of models for enterprise customers, and we did not find it on Jules pages. So Argon is tied to Antigravity, not to Jules.</p>
+<h2 id="google-jules-api-key-and-api-what-became-of-them">Google Jules API key and API: what became of them</h2>
+<p>In October 2025 Jules gained a REST API and a command-line tool. With an API key you could call Jules from your own system, for example when an error report arrived. Since the shutdown is announced, building new integrations makes no sense: look at the Antigravity SDK or the API of whichever new agent you choose. Treat old integrations as dead after 31 December.</p>
+<h2 id="3-jobs-to-delegate-to-this-kind-of-agent">3 jobs to delegate to this kind of agent</h2>
+<p>These three suit any asynchronous agent (Jules and its successors): the result arrives as a PR that can be checked.</p>
+<p><strong>1. A bug fix.</strong> Prompt: "The lead form shows an error when the phone is entered as '+998 90 123 45 67'. Find the cause, fix it and add a test for this case. Do not touch other files."</p>
+<p><strong>2. Writing tests.</strong> Prompt: "Write tests for the parseQueryString function in utils.js: empty string, repeated key, special characters." This is one of the example tasks given in Jules's own documentation.</p>
+<p><strong>3. A dependency update.</strong> Prompt: "Update the project's packages to the latest stable versions, run the tests and describe in the PR what changed." This is the riskiest one: an update can break the site, so check the PR against the list below.</p>
+<h2 id="how-jules-was-set-up-environment-agentsmd-and-limits-google-">How Jules was set up: environment, AGENTS.md and limits (google jules app)</h2>
+<p>To start you signed in at jules.google with a Google account, connected GitHub and chose repositories. Each task ran on a fresh virtual machine: the repo was cloned, dependencies installed, changes made. To make the project build you could supply a setup script (<a href="https://jules.google/docs/" target="_blank" rel="noopener">docs</a>). A mobile "google jules app" does not appear in the official documentation: it worked in the browser.</p>
+<p>The limits were clear:</p>
+<ul><li>long-running commands such as <code>npm run dev</code> were not supported in setup scripts, only separate install and test commands;</li><li>the agent worked best with JavaScript/TypeScript, Python, Go, Java and Rust;</li><li>an <code>AGENTS.md</code> file in the project root gave the agent rules: how to run the code and in what style to write.</li></ul>
+<p>The last point is useful today too: a one-page rules file for any agent is the same as a brief. Put in the project's purpose, the test command and a list of files that must not be touched. Without such a file every agent starts guessing.</p>
+<h2 id="from-level-marketings-experience-how-a-form-bug-eats-your-le">From Level Marketing's experience: how a form bug eats your leads</h2>
+<p>We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.</p>
+<p>Of all the bugs an agent fixes, the costliest is a bug in the lead form. Ads keep spending while leads vanish. A numeric illustration (illustrative example): at 10 leads a day and $1.50 per lead, ad spend is $15 a day. If the form is broken for 3 days, about 30 leads do not arrive and $45 of ad money is wasted, not counting lost sales. The ad specialist notices first: the lead count falls sharply.</p>
+<p>Practical rules for you:</p>
+<ul><li>After any developer or agent touches the site, send a test lead yourself and confirm it reaches the CRM or Telegram. Our rule is to reply to a client within 30 minutes, and it works only if the lead arrives.</li><li>Do not take the agent's word that "it works"; check the result. The AI assistant in our CRM reminds the team about leads with no call: a lost lead is caught by exactly this kind of control layer.</li><li>If the lead count in an ad report suddenly drops, the first thing to check is the form.</li></ul>
+<p>This is practitioner advice that holds for any coding agent. To check whether your ads and site collect leads correctly, <a href="/en/request/">leave a request for a free audit</a>.</p>
+<h2 id="how-to-review-an-agents-pr-a-checklist">How to review an agent's PR: a checklist</h2>
+<p>Even if the agent wrote "done", you or your developer should check:</p>
+<div class="table"><table><thead><tr><th>Check</th><th>Why</th></tr></thead><tbody><tr><td>Only the requested files changed</td><td>Agents sometimes touch extra things</td></tr><tr><td>Tests passed and a new one was added</td><td>"It works" is not evidence</td></tr><tr><td>No keys, passwords or tokens in the code</td><td>Jules's own docs ask you not to commit secrets</td></tr><tr><td>The site opens after package updates</td><td>An update can break the site</td></tr><tr><td>The form works on a test copy</td><td>It is the main income path</td></tr></tbody></table></div>
+<p>Jules's official FAQ says code runs in a cloud virtual machine with internet access and should be treated like a public or shared compute surface. On secrets: <a href="/en/blog/ai-data-privacy/">AI and data privacy</a>.</p>
+<h2 id="who-jules-was-for-and-what-to-do-now">Who Jules was for and what to do now</h2>
+<p>Jules was meant for a company with a site or app on GitHub and one developer: routine to the agent, hard decisions to the person. In that situation now: pick a new tool, write an <code>AGENTS.md</code> (or the equivalent rules file of your chosen agent: check) and start with a small task. On replacing developers: <a href="/en/blog/will-ai-replace-programmers/">will AI replace programmers</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="does-google-jules-still-work">Does Google Jules still work?</h3>
+<p>Per the official notice, after 11 November 2026 it is read-only, and it shuts down completely on 31 December. Do not pick it for a new project.</p>
+<h3 id="how-do-i-keep-my-data-from-jules">How do I keep my data from Jules?</h3>
+<p>Install Jules Tools (<code>npm install -g @google/jules</code>), sign in (<code>jules login</code>) and follow the official export instructions. Code, branches and PRs stay in GitHub.</p>
+<h3 id="was-jules-free">Was Jules free?</h3>
+<p>Yes, there was a free plan: 15 tasks a day, 3 at a time, Gemini 2.5 Pro. Paid plans came with Google AI Pro and Ultra.</p>
+<h3 id="what-should-i-try-instead-of-jules">What should I try instead of Jules?</h3>
+<p>Google itself points to Antigravity. Other options are Codex, GitHub Copilot and Devin. Read the price and privacy terms before choosing.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Jules was an experiment lasting about a year and a half, but the idea stays: give an agent a small, clear task and review the finished PR. The core rule does not change: the agent writes, a person reviews, and you yourself check that leads arrive. If you want to know whether your site and ads collect leads correctly, ask Level Marketing for a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/gemini-cli-for-business/">Gemini CLI: what it is, install steps and the Antigravity switch</a></li><li><a href="/en/blog/openai-codex-for-business/">OpenAI Codex for business: what it is, pricing and risks</a></li><li><a href="/en/blog/github-copilot-for-business/">GitHub Copilot for business: plans, price, measuring benefit</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/tidio-lyro-for-business/">
+  <span class="thumb"><img src="/covers/en-tidio-lyro-for-business.svg" alt="Tidio and Lyro AI: pricing, languages and when to skip it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 11, 2026 · 8 min read</span>
+  <h3>Tidio and Lyro AI: pricing, languages and when to skip it</h3>
+  <p>What Tidio and its Lyro AI agent are, plans as of December 2026, languages (Uzbek not on the list), cost of a conversation and when a Telegram button is enough.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/perplexity-comet-browser/">
+  <span class="thumb"><img src="/covers/en-perplexity-comet-browser.svg" alt="Perplexity Comet browser: what it is, price, risks and 3 tasks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>Perplexity Comet browser: what it is, price, risks and 3 tasks</h3>
+  <p>What the Perplexity Comet AI browser is, whether it is free, 3 business tasks with copyable prompts, and why agents with access to your logged-in accounts are risky.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/google-antigravity-for-business/">
+  <span class="thumb"><img src="/covers/en-google-antigravity-for-business.svg" alt="Google Antigravity: what it is, pricing, free tier and uses" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>Google Antigravity: what it is, pricing, free tier and uses</h3>
+  <p>What Google Antigravity is, free and Pro plans as of December 2026, availability in Uzbekistan, how it differs from Gemini CLI and Jules, with prompts and risks.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
