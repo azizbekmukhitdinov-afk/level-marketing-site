@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for business processes: from voice to a flowchart — Level Marketing</title>
+<meta name="description" content="AI for business processes: describe a process by voice, get steps, roles, a Mermaid flowchart and a draft procedure. Lead-to-sale example and a risk table.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-business-processes/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/biznes-jarayonlar-uchun-suniy-intellekt/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-biznes-protsessov/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-business-processes/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/biznes-jarayonlar-uchun-suniy-intellekt/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for business processes: from voice to a flowchart — Level Marketing">
+<meta property="og:description" content="AI for business processes: describe a process by voice, get steps, roles, a Mermaid flowchart and a draft procedure. Lead-to-sale example and a risk table.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-business-processes/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for business processes: from voice to a flowchart", "description": "AI for business processes: describe a process by voice, get steps, roles, a Mermaid flowchart and a draft procedure. Lead-to-sale example and a risk table.", "image": "https://levelm.uz/covers/en-ai-for-business-processes.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-business-processes/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/biznes-jarayonlar-uchun-suniy-intellekt/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/ii-dlya-biznes-protsessov/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-business-processes/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for business processes: from voice to a flowchart</h1>
+  <p class="meta">December 12, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-ai-for-business-processes.svg" alt="AI for business processes: from voice to a flowchart" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#how-to-describe-business-processes-with-ai">How to describe business processes with AI</a></li><li><a href="#ai-to-draw-business-processes-7-prompts">AI to draw business processes: 7 prompts</a></li><li><a href="#ai-for-automating-business-processes-where-to-start">AI for automating business processes: where to start</a></li><li><a href="#ai-to-model-business-processes-a-lead-to-sale-example">AI to model business processes: a lead-to-sale example</a></li><li><a href="#from-level-marketings-experience-process-procedure-and-lead-">From Level Marketing&#x27;s experience: process, procedure and lead handling</a></li><li><a href="#from-voice-to-procedure-step-by-step">From voice to procedure: step by step</a></li><li><a href="#what-a-procedure-should-look-like">What a procedure should look like</a></li><li><a href="#how-to-find-bottlenecks">How to find bottlenecks</a></li><li><a href="#where-ai-goes-wrong-with-processes">Where AI goes wrong with processes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI for business processes is a chat assistant: you describe a process by voice or text in plain words, and it builds the steps, responsible roles, a flowchart and a draft procedure. Its biggest benefit is spotting the bottleneck. Automate only a process you have checked and confirmed yourself.</p>
+<h2 id="how-to-describe-business-processes-with-ai">How to describe business processes with AI</h2>
+<p>Most owners have never written their processes down; they live in their heads. AI is the cheapest way to get them in order: record 5–7 minutes on your phone, turn it into text and give it to the chat.</p>
+<p>For voice to text, your phone's recorder or the chat's own voice mode is enough. Important: do not speak customers' names and phone numbers, contract prices or employees' personal data into the recording. Rules: <a href="/en/blog/ai-data-privacy/">AI and data privacy</a>.</p>
+<h2 id="ai-to-draw-business-processes-7-prompts">AI to draw business processes: 7 prompts</h2>
+<p>Replace the brackets with your own values.</p>
+<ul><li><strong>1. Interview.</strong> "You are a business analyst. I want to describe the [lead → sale] process. Ask me 10 clarifying questions, one at a time, and I will answer. Invent nothing beyond my answers."</li><li><strong>2. Steps.</strong> "From this text split the process into numbered steps. For each: who performs it, input and output, how long it takes. Where the text is silent, write 'unknown'."</li><li><strong>3. Mermaid flowchart.</strong> "From these steps write Mermaid flowchart code. Decision points as diamonds. Output only the code."</li><li><strong>4. Roles table.</strong> "Put the steps into a RACI table: who is responsible, who approves, who is informed."</li><li><strong>5. Bottlenecks.</strong> "From the steps and times name the 3 likeliest bottlenecks and what to measure for each."</li><li><strong>6. Draft procedure.</strong> "Write a one-page procedure from this process: purpose, who, steps, deadlines, exceptions. Plain, imperative language."</li><li><strong>7. Staff check.</strong> "Make an 8-question test on the procedure to check that a new employee understood the process."</li></ul>
+<h3 id="a-mermaid-flowchart-sample">A Mermaid flowchart sample</h3>
+<p>You can paste the code below into any editor that supports Mermaid to see the diagram:</p>
+<p>``<code> flowchart TD A[Lead from a form] --&gt; B{Contacted within 30 min?} B -- Yes --&gt; C[Qualification call] B -- No --&gt; D[Reminder to the manager] D --&gt; C C --&gt; E{Fits the budget?} E -- Yes --&gt; F[Send the offer] E -- No --&gt; G[Contact later list] F --&gt; H{Reply within 2 days?} H -- Yes --&gt; I[Contract and payment] H -- No --&gt; J[Follow-up call] </code>``</p>
+<p>For a BPMN-style diagram the sequence is the same: ask the chat for a description as swimlanes by role, and draw it in a visual tool.</p>
+<h2 id="ai-for-automating-business-processes-where-to-start">AI for automating business processes: where to start</h2>
+<p>Automation with AI means handing a step to a machine when it repeats and follows a clear rule. The table shows the priorities.</p>
+<div class="table"><table><thead><tr><th>Process step</th><th>AI help</th><th>Risk</th></tr></thead><tbody><tr><td>Notification and reminder about a lead</td><td>high: rule-based, repeating</td><td>low</td></tr><tr><td>Draft of the first reply</td><td>medium: a person approves</td><td>wrong price or promise</td></tr><tr><td>Analysis of a call recording</td><td>high: classification</td><td>confidentiality</td></tr><tr><td>Offer or contract text</td><td>medium: from a template</td><td>legal error</td></tr><tr><td>Setting prices and discounts</td><td>low</td><td>losing money</td></tr><tr><td>Settling a dispute with a customer</td><td>low</td><td>reputation</td></tr></tbody></table></div>
+<p>The rule: automate the most repetitive low-risk steps first and keep decisions about money and reputation with a person. No-code options: <a href="/en/blog/ai-business-automation/">AI business automation</a>.</p>
+<h2 id="ai-to-model-business-processes-a-lead-to-sale-example">AI to model business processes: a lead-to-sale example</h2>
+<p>The times below are an illustrative example, not research. Suppose 120 leads arrive a month.</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Now (illustrative)</th><th>Target</th></tr></thead><tbody><tr><td>Lead → first contact (including the time until the manager sees it)</td><td>3 hours</td><td>30 minutes (notification and reminder)</td></tr><tr><td>Qualification talk</td><td>15 minutes</td><td>15 minutes</td></tr><tr><td>Sending the offer</td><td>24 hours</td><td>2 hours (template and an AI draft)</td></tr><tr><td>Follow-up</td><td>random</td><td>automatic reminder after 2 days</td></tr></tbody></table></div>
+<p>Calculation: now lead → offer = 3 hours + 15 minutes + 24 hours = 27 hours 15 minutes; at target 30 minutes + 15 minutes + 2 hours = 2 hours 45 minutes. So the customer gets the offer the same day instead of the next, for each of the 120 leads.</p>
+<p>These numbers do not guarantee a sale, but shorter waiting is a factor you control. More on fast replies: <a href="/en/blog/ai-lead-response-automation/">AI lead response</a>.</p>
+<h2 id="from-level-marketings-experience-process-procedure-and-lead-">From Level Marketing's experience: process, procedure and lead handling</h2>
+<p>Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets in Meta accounts. For us a process is a chain of clear steps: brief and "point A" → strategy (plan against actual) → content → launch → optimisation → report and "point B".</p>
+<p>When handling client leads one rule matters: reply within 30 minutes. A cold lead rarely becomes a sale, so the "first contact" step in your diagram needs an exact deadline, not the word "quickly".</p>
+<p>Second fact: in our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. The lesson for you: hand the "who reminds, and when" step to a system, not a person, and leave the checking to a person.</p>
+<p>Third: we present the monthly report to the client in person at their office, and the specialists' bonus depends on the client renewing. That is also a process-design rule: at every step it is visible who is responsible and how the result is measured.</p>
+<div class="table"><table><thead><tr><th>Process element</th><th>Rule</th><th>Lesson for you</th></tr></thead><tbody><tr><td>First reply</td><td>30 minutes</td><td>write the deadline into the diagram</td></tr><tr><td>Reminder</td><td>sent by the system</td><td>do not rely on memory</td></tr><tr><td>Report</td><td>monthly, in person</td><td>put the cadence into the procedure</td></tr></tbody></table></div>
+<p>To look at your process diagram from the marketing side, <a href="/en/request/">leave a request for a free audit</a>.</p>
+<h2 id="from-voice-to-procedure-step-by-step">From voice to procedure: step by step</h2>
+<ol><li>Record 5–7 minutes on your phone: "What happens when a customer writes for the first time?" Continue each step with the word "then…".</li><li>Turn the recording into text and delete anything confidential (names, numbers, contract prices).</li><li>Give the chat the first prompt and answer its questions.</li><li>With prompts 2–3 get the steps and the diagram.</li><li>Check the diagram with the employee who performs the process: the "paper" and the real process often differ.</li><li>With prompts 5–6 get the bottlenecks and the procedure.</li><li>Work by it for two weeks, measure times, update the diagram.</li></ol>
+<h2 id="what-a-procedure-should-look-like">What a procedure should look like</h2>
+<p>A procedure from a chat comes out long and pretty, but a working procedure is short. Check this minimum:</p>
+<ul><li><strong>A purpose in one sentence.</strong> For example: "a lead is contacted in 30 minutes and gets an offer in 2 hours".</li><li><strong>One person responsible.</strong> One name or job title per step, not a "department".</li><li><strong>Deadlines in numbers.</strong> "30 minutes" instead of "quickly".</li><li><strong>Exceptions.</strong> What to do if the customer goes silent, rejects the price, or the manager is ill.</li><li><strong>A measure of the result.</strong> Which number shows the process works (for example, the share of leads answered in 30 minutes).</li><li><strong>Version and date.</strong> Review every quarter.</li></ul>
+<p>For a team writing such a document for the first time, a good order is: the chat drafts, the employee who runs the process daily corrects it, the manager approves. A procedure written without the people who perform it usually stays on the shelf.</p>
+<h2 id="how-to-find-bottlenecks">How to find bottlenecks</h2>
+<p>Give the chat the diagram and each step's time and ask: "Where is the longest wait?" But the real bottleneck shows in CRM records: the time the lead arrived, the first call, the offer. Without a CRM, write these down by hand in a simple table for two weeks. Without such numbers the chat guesses the bottleneck instead of measuring it. On metrics: <a href="/en/blog/what-is-kpi/">what is a KPI</a>.</p>
+<h2 id="where-ai-goes-wrong-with-processes">Where AI goes wrong with processes</h2>
+<ul><li><strong>Invents a step.</strong> It may add an "approval" stage you never mentioned.</li><li><strong>Forgets exceptions.</strong> Returns, disputes and delays often drop out.</li><li><strong>Guesses times.</strong> It presents unmeasured time as fact.</li><li><strong>Law and tax.</strong> A lawyer should review the legal clause of a procedure.</li><li><strong>Diagram code.</strong> Mermaid sometimes comes out with an error: if it does not render, send the error back to the chat.</li></ul>
+<p>General risks: <a href="/en/blog/ai-hallucinations/">AI hallucinations</a> and <a href="/en/blog/what-not-to-delegate-to-ai/">what not to delegate to AI</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-ai-model-business-processes">Can AI model business processes?</h3>
+<p>Yes, at draft level: it quickly gives steps, roles and diagram code. You supply the real times and exceptions, and the person who performs the process checks them.</p>
+<h3 id="which-format-is-best-for-a-process-diagram">Which format is best for a process diagram?</h3>
+<p>Mermaid code is text, so it is easy to edit. If you need formal BPMN, take the description from the chat and draw it in a visual tool.</p>
+<h3 id="does-ai-automate-the-process-by-itself">Does AI automate the process by itself?</h3>
+<p>No, the process must be clear first. On agents: <a href="/en/blog/ai-agent-for-business/">AI agents for business</a>. Automating an unclear process speeds up its errors.</p>
+<h3 id="can-i-send-customer-data-to-the-chat">Can I send customer data to the chat?</h3>
+<p>Do not enter it in an ordinary consumer chat; give an anonymised example. A company needs a rule: <a href="/en/blog/company-ai-policy/">a company AI policy</a>.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Describing a process by voice, splitting it into steps in a chat and drawing a diagram is a day's work. The harder part is measuring real numbers and checking them with the staff. Start with the most repetitive low-risk step. If you want a view of your lead-handling chain, ask for Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-business-automation/">AI business automation: 6 no-code recipes that pay back</a></li><li><a href="/en/blog/ai-lead-response-automation/">AI lead response: from form to CRM to first reply</a></li><li><a href="/en/blog/ai-agent-for-business/">AI agents for business: what they are and how they work</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/ai-photo-enhancer/">
+  <span class="thumb"><img src="/covers/en-ai-photo-enhancer.svg" alt="AI photo enhancer: what is allowed and what misleads buyers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 12, 2026 · 7 min read</span>
+  <h3>AI photo enhancer: what is allowed and what misleads buyers</h3>
+  <p>AI photo enhancer guide: upscaling, denoising, old photo restoration, what is acceptable in product photos, 7 steps, a before/after checklist and sizes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-subtitles/">
+  <span class="thumb"><img src="/covers/en-ai-for-subtitles.svg" alt="AI for subtitles: auto-captions, SRT and proofreading" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI for subtitles: auto-captions, SRT and proofreading</h3>
+  <p>AI for subtitles explained: tool types, an 8-step workflow from transcript to SRT, Uzbek and Russian errors, the two-line rule and a proofreading checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-audio-transcription/">
+  <span class="thumb"><img src="/covers/en-ai-audio-transcription.svg" alt="AI audio transcription: voice to text, prompts and consent" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI audio transcription: voice to text, prompts and consent</h3>
+  <p>AI audio transcription for voice messages, interviews, calls and lectures: tool types, an 8-step workflow, how to test Uzbek quality, prompts and consent rules.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

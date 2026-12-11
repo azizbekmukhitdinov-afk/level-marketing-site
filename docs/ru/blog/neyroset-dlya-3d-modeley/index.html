@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нейросеть для 3D моделей: из текста и фото в GLB, OBJ, STL — Level Marketing</title>
+<meta name="description" content="Нейросеть для 3D моделей из текста и одной картинки: форматы GLB, OBJ, STL, ограничения топологии и текстур, пример для мебели и когда нужен 3D-художник.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/neyroset-dlya-3d-modeley/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/3d-model-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-3d-modeley/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-3d-model-generator/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/3d-model-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Нейросеть для 3D моделей: из текста и фото в GLB, OBJ, STL — Level Marketing">
+<meta property="og:description" content="Нейросеть для 3D моделей из текста и одной картинки: форматы GLB, OBJ, STL, ограничения топологии и текстур, пример для мебели и когда нужен 3D-художник.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/neyroset-dlya-3d-modeley/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Нейросеть для 3D моделей: из текста и фото в GLB, OBJ, STL", "description": "Нейросеть для 3D моделей из текста и одной картинки: форматы GLB, OBJ, STL, ограничения топологии и текстур, пример для мебели и когда нужен 3D-художник.", "image": "https://levelm.uz/covers/ru-neyroset-dlya-3d-modeley.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/neyroset-dlya-3d-modeley/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/3d-model-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/neyroset-dlya-3d-modeley/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ai-3d-model-generator/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Нейросеть для 3D моделей: из текста и фото в GLB, OBJ, STL</h1>
+  <p class="meta">12 декабря 2026 · 7 мин чтения</p>
+  <img class="cover" src="/covers/ru-neyroset-dlya-3d-modeley.svg" alt="Нейросеть для 3D моделей: из текста и фото в GLB, OBJ, STL" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#как-работает-нейросеть-для-3d-моделей-из-текста-и-из-одной-к">Как работает нейросеть для 3D моделей: из текста и из одной картинки</a></li><li><a href="#форматы-3d-моделей-glb-obj-stl-и-для-чего-каждый">Форматы 3D моделей: GLB, OBJ, STL и для чего каждый</a></li><li><a href="#как-сделать-3d-модель-из-одной-картинки-7-шагов">Как сделать 3D модель из одной картинки: 7 шагов</a></li><li><a href="#7-промптов-для-создания-3d-моделей">7 промптов для создания 3D моделей</a></li><li><a href="#топология-и-текстуры-главные-ограничения-3d-нейросетей">Топология и текстуры: главные ограничения 3D нейросетей</a></li><li><a href="#сколько-весит-модель-для-сайта-и-зачем-low-poly">Сколько весит модель для сайта и зачем low-poly</a></li><li><a href="#для-чего-нейросети-3d-моделей-нужны-бизнесу">Для чего нейросети 3D моделей нужны бизнесу</a></li><li><a href="#чек-лист-перед-публикацией-3d-модели-на-сайте">Чек-лист перед публикацией 3D модели на сайте</a></li><li><a href="#опыт-level-marketing-3d-просмотр-в-мебели-и-интерьере">Опыт Level Marketing: 3D-просмотр в мебели и интерьере</a></li><li><a href="#когда-нужен-3d-художник">Когда нужен 3D-художник</a></li><li><a href="#пример-для-мебели-сколько-стоит-3d-для-20-товаров-условный-п">Пример для мебели: сколько стоит 3D для 20 товаров (условный пример)</a></li><li><a href="#конфиденциальность-и-права">Конфиденциальность и права</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Нейросеть для 3D моделей создаёт объект по текстовому описанию или одной картинке и отдаёт его в форматах GLB, OBJ или STL. Для витрины товара на сайте, 3D-печати или AR это быстрый черновик, но для модели с точными размерами и правильной сеткой (топологией) всё равно нужен 3D-художник.</p>
+<h2 id="как-работает-нейросеть-для-3d-моделей-из-текста-и-из-одной-к">Как работает нейросеть для 3D моделей: из текста и из одной картинки</h2>
+<p>Есть два основных способа, и они подходят для разных задач.</p>
+<div class="table"><table><thead><tr><th>Способ</th><th>Вход</th><th>Плюсы</th><th>Минусы</th></tr></thead><tbody><tr><td>Текст в 3D (text-to-3D)</td><td>Описание: «мягкое серое кресло»</td><td>Не нужна картинка, идея быстро</td><td>Форма приблизительная, размеров нет</td></tr><tr><td>Картинка в 3D (image-to-3D)</td><td>1 или несколько фото товара</td><td>Ближе к реальной вещи</td><td>Задняя и внутренняя части додумываются</td></tr></tbody></table></div>
+<p>Невидимые стороны (сзади, снизу, внутри) нейросеть достраивает сама. Это та же проблема, что и «придуманное» лицо на фото: выглядит правдоподобно, но не соответствует реальности (общие причины: <a href="/ru/blog/gallyucinacii-ai/">галлюцинации ИИ</a>). Поэтому для мебели и других вещей с точными размерами лучше давать фото с нескольких ракурсов.</p>
+<h2 id="форматы-3d-моделей-glb-obj-stl-и-для-чего-каждый">Форматы 3D моделей: GLB, OBJ, STL и для чего каждый</h2>
+<div class="table"><table><thead><tr><th>Формат</th><th>Что хранит</th><th>Где используется</th></tr></thead><tbody><tr><td>GLB (glTF)</td><td>Форма + текстура в одном файле</td><td>Сайт, AR, онлайн-просмотр</td></tr><tr><td>OBJ</td><td>Форма + отдельные материал и текстура</td><td>Редактирование, 3D-программы</td></tr><tr><td>STL</td><td>Только форма, без цвета</td><td>3D-принтер</td></tr><tr><td>FBX</td><td>Форма, материал, анимация</td><td>Игры, анимация</td></tr></tbody></table></div>
+<p>Правило: для сайта берите GLB, для печати STL, для работы с художником OBJ или FBX. Для одной модели можно запросить два-три формата, их можно конвертировать друг в друга, но текстура и цвет в STL теряются.</p>
+<h2 id="как-сделать-3d-модель-из-одной-картинки-7-шагов">Как сделать 3D модель из одной картинки: 7 шагов</h2>
+<ol><li><strong>Подготовьте фото.</strong> Белый или однотонный фон, ровный свет, предмет целиком в кадре, лёгкий ракурс сверху или прямо.</li><li><strong>Несколько ракурсов.</strong> По возможности спереди, сбоку и сзади.</li><li><strong>Создайте модель.</strong> Загрузите картинку или введите текст.</li><li><strong>Покрутите модель.</strong> Со всех сторон: дыры, лишние формы, искажённые линии.</li><li><strong>Задайте размер.</strong> Модель приходит без масштаба: введите реальные высоту, ширину и глубину вручную.</li><li><strong>Экспортируйте файл.</strong> GLB, OBJ или STL.</li><li><strong>Проверьте.</strong> Скорость загрузки на сайте, замкнутость (watertight) формы для принтера.</li></ol>
+<p>Подробнее об инструментах (цены и лицензии проверяйте на их официальных сайтах): <a href="/ru/blog/tripo-ai-dlya-biznesa/">Tripo AI что это</a>, <a href="/ru/blog/meshy-ai-dlya-biznesa/">Meshy AI что это</a>, <a href="/ru/blog/hunyuan-3d-dlya-biznesa/">Hunyuan 3D что это</a>.</p>
+<h2 id="7-промптов-для-создания-3d-моделей">7 промптов для создания 3D моделей</h2>
+<p>Общие правила: <a href="/ru/blog/kak-pisat-prompty/">как писать промпты</a>.</p>
+<ol><li>«Мягкое серое тканевое кресло на белом фоне, четыре деревянные ножки, простая форма, реалистичный материал.»</li><li>«Деревянная игрушечная машинка для детей, скруглённые углы, подходит для 3D-печати, толстые стенки.»</li><li>«Пиала для чая, традиционный стиль, без узора, гладкая поверхность, простая геометрия.»</li><li>«Преврати стул на этой картинке в 3D-модель. Заднюю часть дострой в стиле картинки.»</li><li>«Товар: свёрнутый в рулон ковёр. Простая форма, малое число полигонов, лёгкая для сайта.»</li><li>«Мягкий диван на три места, две подушки, низкая спинка, тканевая текстура.»</li><li>«Low-poly версия этой модели для сайта и телефона.»</li></ol>
+<p>Хороший промпт задаёт форму (простую), материал (ткань, дерево), фон или ракурс и избегает сложных деталей. Сложные детали (зеркала, нити, мелкие надписи) до сих пор часто ломаются.</p>
+<h2 id="топология-и-текстуры-главные-ограничения-3d-нейросетей">Топология и текстуры: главные ограничения 3D нейросетей</h2>
+<ul><li><strong>Топология.</strong> Нейросеть часто выдаёт хаотичную и очень плотную сетку. Для просмотра подходит, для анимации и дальнейшей правки неудобна.</li><li><strong>Текстура.</strong> Цвет и текстура иногда размыты или оставляют швы по краям. Логотипы и надписи искажаются.</li><li><strong>Точный размер.</strong> Модель не знает реальных миллиметров предмета.</li><li><strong>Внутреннее устройство.</strong> Ящики, механизмы, внутренние полости отсутствуют или ошибочны.</li><li><strong>3D-печать.</strong> Тонкие детали, незамкнутая форма и неправильная толщина стенок дают поломку или пустоту при печати.</li></ul>
+<h2 id="сколько-весит-модель-для-сайта-и-зачем-low-poly">Сколько весит модель для сайта и зачем low-poly</h2>
+<p>Для сайта важнее лёгкость, чем детализация. Большинство покупателей открывают страницу с телефона по мобильному интернету, и тяжёлый файл просто не загрузится: человек уйдёт раньше, чем увидит кресло. Поэтому просите у нейросети low-poly вариант, проверяйте вес GLB-файла и сравнивайте скорость страницы с 3D-моделью и без неё. Если разница заметна, оставьте на странице обычные фото, а 3D-просмотр загружайте по кнопке «Посмотреть в 3D». Так вы не потеряете покупателей, которым нужна только цена и фото.</p>
+<h2 id="для-чего-нейросети-3d-моделей-нужны-бизнесу">Для чего нейросети 3D моделей нужны бизнесу</h2>
+<div class="table"><table><thead><tr><th>Задача бизнеса</th><th>Формат</th><th>Что проверять</th></tr></thead><tbody><tr><td>3D-показ мебели на сайте</td><td>GLB</td><td>Размер файла, реальный цвет, размеры</td></tr><tr><td>Презентация интерьера, идея</td><td>GLB/OBJ</td><td>Сходство с реальной мебелью</td></tr><tr><td>Сувенир, прототип игрушки</td><td>STL</td><td>Толщина стенок, замкнутая форма</td></tr><tr><td>AR (просмотр в комнате)</td><td>GLB</td><td>Правильный масштаб</td></tr><tr><td>Модель для рекламного ролика</td><td>OBJ/FBX</td><td>Пригодность для анимации</td></tr></tbody></table></div>
+<p>Общие возможности для мебельной сферы: <a href="/ru/blog/ii-v-mebelnom-biznese/">ИИ в мебельном бизнесе</a>.</p>
+<h2 id="чек-лист-перед-публикацией-3d-модели-на-сайте">Чек-лист перед публикацией 3D модели на сайте</h2>
+<ul><li>Модель проверена со всех сторон: нет дыр, лишних форм и дублированных поверхностей.</li><li>Цвет на телефоне и мониторе совпадает с реальной вещью (оттенок ткани и дерева).</li><li>Реальные габариты (высота, ширина, глубина) совпадают с карточкой товара.</li><li>Файл GLB не замедляет сайт: проверьте на телефоне.</li><li>Надписи и логотипы читаются или убраны, искажённых букв нет.</li><li>Рядом с 3D есть обычное фото: покупатель сравнит одно с другим.</li><li>Название, цена и пометка «визуал создан с помощью ИИ» на месте.</li></ul>
+<h2 id="опыт-level-marketing-3d-просмотр-в-мебели-и-интерьере">Опыт Level Marketing: 3D-просмотр в мебели и интерьере</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте, работаем 3 года. Более 25 специалистов, более 50 проектов и свыше $600 000 рекламных бюджетов в кабинетах Meta. В мебели и интерьере у нас более 20 проектов.</p>
+<p>Средние показатели по нашим рекламным кабинетам (лид-формы, период до ноября 2026):</p>
+<div class="table"><table><thead><tr><th>Направление</th><th>Стоимость лида (среднее)</th></tr></thead><tbody><tr><td>Мебель и интерьер в целом</td><td>≈ $4,39</td></tr><tr><td>Готовая мебель и матрасы</td><td>примерно $0,2–3</td></tr><tr><td>Дизайн интерьера</td><td>самое дорогое направление</td></tr><tr><td>Сообщение в директ (мебель)</td><td>≈ $1,2</td></tr></tbody></table></div>
+<p>Это рекламные цифры, а не продажи. Практическое правило отсюда: лид по дизайну интерьера самый дорогой, значит, клиенту важно <strong>увидеть</strong> мебель до заказа. 3D-просмотр на сайте может помочь, но цвет, размер и материал обязаны совпадать с реальным изделием: если 3D-модель от нейросети выглядит иначе, доверие теряется, а дорогой лид пропадает зря.</p>
+<p>Ещё одно правило: дорогой лид нужно быстро обработать. У нас принято отвечать на заявку в течение 30 минут, а ИИ-помощник в нашей CRM напоминает команде о лидах, по которым не было звонка. Защитите рекламный бюджет, который ведёт на страницу с 3D, быстрым ответом.</p>
+<p>Из общих фактов добавим ещё два. Мы руководим рекламными бюджетами в кабинетах Meta на сумму более $600 000, поэтому хорошо видим, как быстро теряются деньги, если страница после клика выглядит не так, как реклама: заявка есть, а доверия нет. И второе: в нашей работе принят 6-шаговый процесс (бриф и точка А, стратегия, контент, запуск, оптимизация, отчёт и точка Б), а ежемесячный отчёт мы показываем клиенту лично в его офисе. Для мебельного бизнеса вывод простой: любое нововведение вроде 3D-просмотра оценивайте по числу и качеству заявок, а не по красоте картинки.</p>
+<p>О продвижении магазина мебели: <a href="/ru/blog/reklama-mebelnogo-magazina/">как продвигать мебельный магазин</a>. Бесплатный аудит для вашего бизнеса: <a href="/ru/zayavka/">оставьте заявку</a>.</p>
+<h2 id="когда-нужен-3d-художник">Когда нужен 3D-художник</h2>
+<p>Нейросеть даёт черновик, а готовый продукт делает 3D-художник. Обращайтесь к специалисту, если:</p>
+<ul><li>модель нужна для анимации, игры или большой рекламы (чистая топология);</li><li>требуются точные размеры и производственный чертёж;</li><li>искажаются логотип, надпись и сложные детали поверхности;</li><li>в AR важен точный масштаб в комнате;</li><li>одну модель нужно адаптировать под много товаров (варианты цвета и размера).</li></ul>
+<p>Порядок работы: черновик нейросети → художник чистит, перестраивает сетку, исправляет текстуру и размеры. Такой порядок может сократить время по сравнению с моделированием «с нуля». О будущем 2D- и 3D-художников: <a href="/ru/blog/zamenit-li-ii-hudozhnikov/">заменит ли ИИ художников</a>.</p>
+<h2 id="пример-для-мебели-сколько-стоит-3d-для-20-товаров-условный-п">Пример для мебели: сколько стоит 3D для 20 товаров (условный пример)</h2>
+<p>Мебельный магазин хочет 3D-просмотр для 20 товаров на сайте. Цифры иллюстративные.</p>
+<div class="table"><table><thead><tr><th>Путь</th><th>Расчёт</th><th>Итог</th></tr></thead><tbody><tr><td>Художник с нуля</td><td>20 × 4 ч × 50 000 сум</td><td>4 000 000 сум</td></tr><tr><td>Нейросеть + доработка художником</td><td>20 × (0,5 + 1,5 ч) × 50 000 сум + подписка 300 000 сум</td><td>2 300 000 сум</td></tr></tbody></table></div>
+<p>Экономия примерно 1,7 млн сум, но только на товарах, где качество модели достаточно (простые формы). Сложные товары с ящиками и механизмами всё равно моделируются с нуля. Итог зависит от ваших ставок.</p>
+<h2 id="конфиденциальность-и-права">Конфиденциальность и права</h2>
+<ul><li>Перед загрузкой фото чужого товара прочитайте условия сервиса (подробнее: <a href="/ru/blog/ai-i-konfidencialnye-dannye/">ИИ и конфиденциальные данные</a>).</li><li>Право на коммерческое использование модели зависит от тарифа. Актуальные условия проверяйте только на официальном сайте инструмента.</li><li>Не переводите в 3D и не продавайте дизайн чужого бренда: это вопрос авторских прав и товарного знака.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="можно-ли-сделать-3d-модель-из-одной-картинки">Можно ли сделать 3D модель из одной картинки?</h3>
+<p>Да, так работают инструменты «картинка в 3D». Но задняя и внутренняя части додумываются, поэтому чем больше ракурсов, тем лучше.</p>
+<h3 id="какой-формат-нужен-для-3d-принтера">Какой формат нужен для 3D-принтера?</h3>
+<p>Обычно STL (иногда OBJ). Форма должна быть замкнутой, стенки достаточно толстыми, а тонкие детали не ломкими.</p>
+<h3 id="можно-ли-использовать-модель-от-нейросети-на-сайте">Можно ли использовать модель от нейросети на сайте?</h3>
+<p>Да, в формате GLB. Файл должен быть лёгким, а цвет и размеры совпадать с реальным товаром, иначе покупатель потеряет доверие.</p>
+<h3 id="есть-ли-бесплатная-нейросеть-для-3d-моделей">Есть ли бесплатная нейросеть для 3D моделей?</h3>
+<p>Некоторые инструменты дают бесплатные кредиты или дневной лимит, но условия и право на коммерческое использование быстро меняются. Проверяйте актуальные данные на официальном сайте инструмента.</p>
+<h2 id="итог">Итог</h2>
+<p>Нейросеть для 3D моделей быстро даёт черновик из текста или картинки: хороший старт для сайта, AR или 3D-печати. Топология, текстуры, точные размеры и сложные детали остаются за 3D-художником. Главное правило: модель должна совпадать с реальным товаром, иначе пропадёт доверие. Если вам нужны реклама и поток заявок для мебели или другого товара, воспользуйтесь бесплатным аудитом Level Marketing.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/tripo-ai-dlya-biznesa/">Tripo AI что это: 3D-модель из фото, бесплатные кредиты, лицензия</a></li><li><a href="/ru/blog/meshy-ai-dlya-biznesa/">Meshy AI что это: 3D-модель, кредиты, сравнение с Tripo</a></li><li><a href="/ru/blog/hunyuan-3d-dlya-biznesa/">Hunyuan 3D что это: 3D-модель Tencent, лимиты и лицензия</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/neyroset-dlya-uluchsheniya-foto/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-uluchsheniya-foto.svg" alt="Нейросеть для улучшения фото: что можно, а что обман" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Нейросеть для улучшения фото: что можно, а что обман</h3>
+  <p>Нейросеть для улучшения качества фото: апскейл, шумоподавление, старые снимки. Что допустимо в фото товара, 7 шагов, чек-лист до/после и размеры для Ташкента.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/neyroset-dlya-subtitrov/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-subtitrov.svg" alt="Нейросеть для субтитров на видео: автосубтитры, SRT и проверка" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels и видео</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Нейросеть для субтитров на видео: автосубтитры, SRT и проверка</h3>
+  <p>Нейросеть для субтитров на видео: какие бывают типы, 8 шагов от расшифровки до SRT, ошибки в узбекском и русском, правила двух строк и чек-лист проверки.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/neyroset-dlya-rasshifrovki-audio/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-rasshifrovki-audio.svg" alt="Нейросеть для расшифровки аудио в текст: 8 шагов и промпты" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Нейросеть для расшифровки аудио в текст: 8 шагов и промпты</h3>
+  <p>Нейросеть для расшифровки аудио в текст: голосовые, интервью, звонки и лекции. Типы инструментов, проверка узбекского, промпты и согласие на запись в Ташкенте.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

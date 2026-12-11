@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for a Telegram bot: code, builder or AI replies — Level Marketing</title>
+<meta name="description" content="AI for a Telegram bot has two meanings: writing the bot&#x27;s code and a bot that answers with AI. Three routes in a table, token safety, cost per dialogue and a prompt.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-telegram-bot/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-bot-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-telegram-bota/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-telegram-bot/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/telegram-bot-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for a Telegram bot: code, builder or AI replies — Level Marketing">
+<meta property="og:description" content="AI for a Telegram bot has two meanings: writing the bot&#x27;s code and a bot that answers with AI. Three routes in a table, token safety, cost per dialogue and a prompt.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-telegram-bot/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for a Telegram bot: code, builder or AI replies", "description": "AI for a Telegram bot has two meanings: writing the bot's code and a bot that answers with AI. Three routes in a table, token safety, cost per dialogue and a prompt.", "image": "https://levelm.uz/covers/en-ai-for-telegram-bot.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-telegram-bot/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/telegram-bot-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/neyroset-dlya-telegram-bota/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-telegram-bot/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for a Telegram bot: code, builder or AI replies</h1>
+  <p class="meta">December 12, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-ai-for-telegram-bot.svg" alt="AI for a Telegram bot: code, builder or AI replies" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#ai-for-a-telegram-bot-two-different-meanings">AI for a Telegram bot: two different meanings</a></li><li><a href="#how-to-create-a-telegram-bot-with-ai-3-routes">How to create a Telegram bot with AI: 3 routes</a></li><li><a href="#botfather-and-the-token-what-telegrams-docs-say">BotFather and the token: what Telegram&#x27;s docs say</a></li><li><a href="#ai-to-write-the-bots-code-7-prompts">AI to write the bot&#x27;s code: 7 prompts</a></li><li><a href="#from-level-marketings-experience-from-the-bot-to-the-lead-fl">From Level Marketing&#x27;s experience: from the bot to the lead flow</a></li><li><a href="#ai-replies-in-the-bot-knowledge-base-and-hand-off">AI replies in the bot: knowledge base and hand-off</a></li><li><a href="#cost-per-dialogue-an-illustrative-example">Cost per dialogue: an illustrative example</a></li><li><a href="#table-step-tool-type-what-a-human-checks">Table: step, tool type, what a human checks</a></li><li><a href="#where-ai-gets-it-wrong">Where AI gets it wrong</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI for a Telegram bot does one of two jobs: (a) it writes the bot's code or scenario for you, or (b) it answers customers inside a finished bot. The first needs only a chat assistant. The second also needs a knowledge base, a rule for handing over to a human and a protected token. Both routes and their costs in Uzbekistan are below.</p>
+<h2 id="ai-for-a-telegram-bot-two-different-meanings">AI for a Telegram bot: two different meanings</h2>
+<p>People who search «AI Telegram bot» mean both things, and they work very differently.</p>
+<p><strong>(a) AI helps you build the bot.</strong> You tell a chat assistant «I need a bot with a menu, a price list and a request button», and it returns code or a scenario for a builder. The bot itself is simple: buttons, ready texts, a request form. The result is predictable and errors are rare.</p>
+<p><strong>(b) The bot answers with an AI model.</strong> A customer types a free question («how much?», «is there a slot tomorrow?») and the bot composes an answer from company data. It is convenient but riskier: the model may invent a price. The reasons are covered in <a href="/en/blog/ai-hallucinations/">AI hallucinations: why AI invents facts and how to check them</a>.</p>
+<p>For most small businesses the right setup is mixed: a simple button bot (a), plus AI answers (b) only for non-standard questions, always with a hand-off to a human.</p>
+<h2 id="how-to-create-a-telegram-bot-with-ai-3-routes">How to create a Telegram bot with AI: 3 routes</h2>
+<div class="table"><table><thead><tr><th>Route</th><th>Fits</th><th>Time</th><th>Control</th><th>Main risk</th></tr></thead><tbody><tr><td>Bot builder (no code)</td><td>Buttons, request form, simple menu</td><td>1–2 days</td><td>Medium</td><td>Plan limits of the platform</td></tr><tr><td>No-code automation + an AI step</td><td>Request → CRM → AI reply</td><td>2–5 days</td><td>Good</td><td>Broken connections, pay per step</td></tr><tr><td>Code (written by a chat assistant)</td><td>Custom logic, own data</td><td>3–10 days</td><td>Full</td><td>Leaked token, unattended server</td></tr></tbody></table></div>
+<p>Rule of thumb: if the bot only does «press a button → get a text → leave a request», a builder is enough. If it must talk to internal systems, use automation steps or code. Builder criteria are in <a href="/en/blog/no-code-telegram-bot-builders/">No-code Telegram bot builders vs a custom bot: how to choose</a>, and automation is covered in <a href="/en/blog/n8n-for-business/">n8n explained: business automation, pricing and lead → CRM flow</a>.</p>
+<h2 id="botfather-and-the-token-what-telegrams-docs-say">BotFather and the token: what Telegram's docs say</h2>
+<p>The first step is the same on every route. According to Telegram's official guide, a token is a string that authenticates your bot on the Bot API. To get one, you message @BotFather, send the <code>/newbot</code> command and follow the steps. The token can be revoked at any time through BotFather, and it should be stored like a password and shared with nobody (<a href="https://core.telegram.org/bots/tutorial" target="_blank" rel="noopener">core.telegram.org/bots/tutorial</a>).</p>
+<p>Three rules follow:</p>
+<ul><li>never post the token in a chat, in Google Docs or in a client group;</li><li>when you ask an assistant for code, keep the token out of the prompt: leave a <code>BOT_TOKEN</code> variable in the code and set the value on the server;</li><li>if the token leaks, issue a new one in BotFather straight away: the old one stops working.</li></ul>
+<p>For testing, create a separate test bot. Telegram's documentation also advises testing on another bot account so that the live bot is untouched (<a href="https://core.telegram.org/bots/features" target="_blank" rel="noopener">core.telegram.org/bots/features</a>).</p>
+<h2 id="ai-to-write-the-bots-code-7-prompts">AI to write the bot's code: 7 prompts</h2>
+<p>Build prompts with <a href="/en/blog/how-to-write-prompts/">How to write prompts: role, context, task and format</a>. A sequence that works:</p>
+<ol><li>«You are a Telegram bot developer. Language: Python, library: aiogram or python-telegram-bot. I need a <code>/start</code> command, a 4-button menu and a request form (name, phone). First show the file structure.»</li><li>«Now write only <code>main.py</code>. Read the token from the <code>BOT_TOKEN</code> environment variable.»</li><li>«When a request arrives, send a message to my personal chat (ID in an environment variable).»</li><li>«Add a short comment to each function, I am not a programmer.»</li><li>«The bot will not start. Here is the error: … Explain the cause in plain words and give the corrected part.»</li><li>«What happens if the user types text instead of a phone number? Add error handling.»</li><li>«Give me the steps to put the bot on a server: virtual server, keeping it running, a log.»</li></ol>
+<p>What a human checks: whether each library function exists in the current version (models like outdated names), whether the request really reaches you, and who notices if the bot stops.</p>
+<h2 id="from-level-marketings-experience-from-the-bot-to-the-lead-fl">From Level Marketing's experience: from the bot to the lead flow</h2>
+<p>Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. For us a bot is one piece of the lead path, so the rules below rest on ad numbers, not on how neat the scenario looks.</p>
+<p>Rule one: a bot must not lose leads. A lead should get a reply within 30 minutes, otherwise it cools down, and it was not cheap: across our ad accounts the average lead costs $1.59 in education, $0.49 in medicine and $4.39 in furniture and interior (ad numbers, not sales). If at night a bot leaves 3 of 10 requests unanswered at $1.59 per lead, you pay for the ad and the customer leaves. So the bot's first job is a fast confirmation and answers, its second is passing the request to a salesperson.</p>
+<p>Rule two: put an AI responder next to the salesperson, not instead of one. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. The takeaway for you: the bot collects the request, a human calls, and the system reminds you when no call happened. Remove any of the three links and the bot looks nice but does not sell.</p>
+<p>Rule three: moving channel subscribers into a bot works as a tactic. How to build the link and the first message is in <a href="/en/blog/move-channel-subscribers-to-telegram-bot/">Moving Telegram channel subscribers into your bot: step by step</a>.</p>
+<div class="table"><table><thead><tr><th>Bot task</th><th>Who is responsible</th><th>Check</th></tr></thead><tbody><tr><td>First reply</td><td>Bot</td><td>Reply time, text</td></tr><tr><td>Prices and terms</td><td>Bot, only from approved text</td><td>Weekly review</td></tr><tr><td>Call</td><td>Salesperson</td><td>A mark in the CRM</td></tr></tbody></table></div>
+<p>We can check whether your bot loses requests in the free audit: <a href="/en/request/">leave a request</a>.</p>
+<h2 id="ai-replies-in-the-bot-knowledge-base-and-hand-off">AI replies in the bot: knowledge base and hand-off</h2>
+<p>For route (b), define exactly what the bot relies on. The most reliable scheme: you provide 20–40 question-and-answer pairs and a price table, the model answers only from that text, and if there is no answer it says «I am passing this to a manager».</p>
+<p>A sample system instruction:</p>
+<p>``<code> You are the customer assistant of [company]. Answer only from the knowledge base below. If the base has no answer or the customer complains, write: «A manager will message you within 30 minutes» and pass the question to the manager. Never invent prices, deadlines or discounts. Keep answers to 3 sentences. Reply in the customer's language (Uzbek or Russian). </code>``</p>
+<p>Triggers for a human hand-off: words like «complaint», «refund», «payment», a phone number in the message, two «I did not understand» in a row. If customer phones and contracts could reach the model, read <a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a> first. A fuller scheme is in <a href="/en/blog/telegram-ai-assistant/">A Telegram AI assistant: replying to leads 24/7</a>.</p>
+<h2 id="cost-per-dialogue-an-illustrative-example">Cost per dialogue: an illustrative example</h2>
+<p>Cost depends on the number of tokens, so take the rate from the provider's official page and recalculate with your own figures. Illustrative example (not real prices):</p>
+<ul><li>600 dialogues a month, about 8 messages each;</li><li>assume 150 soums of AI cost per dialogue: 600 × 150 = 90,000 soums;</li><li>server or platform: 100,000 soums;</li><li>total 190,000 soums, about 317 soums per dialogue.</li></ul>
+<p>If 40 of the 600 dialogues become requests and one of those becomes a sale, judge the bot by the profit from that sale, not by the token price. The biggest expense is usually not the bot but a lead left without a reply.</p>
+<p>Mind Telegram's limit too: according to its official FAQ a bot can broadcast roughly 30 messages per second, with a paid mode for more (<a href="https://core.telegram.org/bots/faq" target="_blank" rel="noopener">core.telegram.org/bots/faq</a>). It matters for mass mailings.</p>
+<h2 id="table-step-tool-type-what-a-human-checks">Table: step, tool type, what a human checks</h2>
+<div class="table"><table><thead><tr><th>Step</th><th>Tool type</th><th>What a human checks</th></tr></thead><tbody><tr><td>Scenario</td><td>Chat assistant</td><td>The menu matches the customer's path</td></tr><tr><td>Code</td><td>Chat assistant or builder</td><td>Token, requests arrive</td></tr><tr><td>Knowledge base</td><td>Spreadsheet + AI</td><td>Prices and terms are correct</td></tr><tr><td>Replies</td><td>AI model</td><td>Read 20 dialogues a week</td></tr><tr><td>Launch</td><td>Server or platform</td><td>An alert if the bot stops</td></tr></tbody></table></div>
+<h2 id="where-ai-gets-it-wrong">Where AI gets it wrong</h2>
+<ul><li>It writes outdated or non-existent library functions: run the code and test it.</li><li>Its Uzbek can be clumsy or mixed with Russian: test with 10 real questions.</li><li>Instead of «I do not know» it makes something up: forbid answers outside the base.</li><li>It «forgets» confidentiality: never feed phone numbers or payment data to the model.</li></ul>
+<p>Call a specialist when the bot connects to a CRM, payments or accounting software, handles hundreds of dialogues a day, or stores customer data that must be kept lawfully.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-is-an-ai-bot-in-telegram">What is an AI bot in Telegram?</h3>
+<p>It is a bot that answers a customer's free-form question through an AI model, not only with buttons. It works best with a knowledge base and a hand-off to a human.</p>
+<h3 id="is-ai-enough-to-create-a-telegram-bot">Is AI enough to create a Telegram bot?</h3>
+<p>For a simple button bot, yes: you ask for the code and test it. If you need a server, token protection and a CRM link, show the result to a specialist at least once.</p>
+<h3 id="is-there-a-free-ai-for-a-telegram-bot">Is there a free AI for a Telegram bot?</h3>
+<p>Many tools have a free tier, but the terms change, so check current limits on the product's own page. In a business bot the main costs are usually the server and the AI requests.</p>
+<h3 id="what-about-personal-data-if-the-bot-collects-requests">What about personal data if the bot collects requests?</h3>
+<p>Store only what you need, restrict access and check the rules in <a href="/en/blog/ai-law-uzbekistan-business/">AI and the law in Uzbekistan: what business owners need to know</a>.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI for a Telegram bot does two things: it speeds up writing the code and automates the replies. In the first case token safety and testing decide the outcome, in the second the knowledge base and the hand-off to a human. Build in that order: simple first, AI second.</p>
+<p>Want to know whether your bot loses requests? Use Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/create-a-telegram-bot/">How to create a Telegram bot: from BotFather to your first lead</a></li><li><a href="/en/blog/no-code-telegram-bot-builders/">No-code Telegram bot builders vs a custom bot: how to choose</a></li><li><a href="/en/blog/telegram-ai-assistant/">A Telegram AI assistant: replying to leads 24/7</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/ai-photo-enhancer/">
+  <span class="thumb"><img src="/covers/en-ai-photo-enhancer.svg" alt="AI photo enhancer: what is allowed and what misleads buyers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 12, 2026 · 7 min read</span>
+  <h3>AI photo enhancer: what is allowed and what misleads buyers</h3>
+  <p>AI photo enhancer guide: upscaling, denoising, old photo restoration, what is acceptable in product photos, 7 steps, a before/after checklist and sizes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-subtitles/">
+  <span class="thumb"><img src="/covers/en-ai-for-subtitles.svg" alt="AI for subtitles: auto-captions, SRT and proofreading" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI for subtitles: auto-captions, SRT and proofreading</h3>
+  <p>AI for subtitles explained: tool types, an 8-step workflow from transcript to SRT, Uzbek and Russian errors, the two-line rule and a proofreading checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-audio-transcription/">
+  <span class="thumb"><img src="/covers/en-ai-audio-transcription.svg" alt="AI audio transcription: voice to text, prompts and consent" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI audio transcription: voice to text, prompts and consent</h3>
+  <p>AI audio transcription for voice messages, interviews, calls and lectures: tool types, an 8-step workflow, how to test Uzbek quality, prompts and consent rules.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
