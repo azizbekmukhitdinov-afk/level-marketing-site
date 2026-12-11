@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for QA testers: test cases, bug reports and autotests — Level Marketing</title>
+<meta name="description" content="AI for a QA tester and for the owner who orders a site or app: test cases from requirements, bug reports, synthetic test data, autotest drafts and a 2-week plan.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-qa-testers/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/testirovshik-uchun-suniy-intellekt/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-testirovshchika/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-qa-testers/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/testirovshik-uchun-suniy-intellekt/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for QA testers: test cases, bug reports and autotests — Level Marketing">
+<meta property="og:description" content="AI for a QA tester and for the owner who orders a site or app: test cases from requirements, bug reports, synthetic test data, autotest drafts and a 2-week plan.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-qa-testers/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for QA testers: test cases, bug reports and autotests", "description": "AI for a QA tester and for the owner who orders a site or app: test cases from requirements, bug reports, synthetic test data, autotest drafts and a 2-week plan.", "image": "https://levelm.uz/covers/en-ai-for-qa-testers.svg", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-qa-testers/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/testirovshik-uchun-suniy-intellekt/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/ii-dlya-testirovshchika/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-qa-testers/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for QA testers: test cases, bug reports and autotests</h1>
+  <p class="meta">December 11, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-ai-for-qa-testers.svg" alt="AI for QA testers: test cases, bug reports and autotests" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#ai-tools-for-testers-what-they-can-do">AI tools for testers: what they can do</a></li><li><a href="#ai-agents-for-testers-and-the-best-ai">AI agents for testers and the &quot;best&quot; AI</a></li><li><a href="#from-level-marketings-experience-what-a-broken-lead-path-cos">From Level Marketing&#x27;s experience: what a broken lead path costs</a></li><li><a href="#for-the-site-owner-an-acceptance-checklist">For the site owner: an acceptance checklist</a></li><li><a href="#table-task-tool-what-a-human-still-checks">Table: task, tool, what a human still checks</a></li><li><a href="#an-illustrative-example-time-for-one-release">An illustrative example: time for one release</a></li><li><a href="#what-not-to-give-ai">What not to give AI</a></li><li><a href="#a-2-week-start-plan">A 2-week start plan</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI for a QA tester is a helper that quickly drafts test cases from requirements, the text of a bug report, test data and a starting point for an automated test. It does not replace the tester: what is risky, how the product should behave and how to judge the result are human decisions. It also helps the owner who orders a site or app: an acceptance checklist takes an hour.</p>
+<h2 id="ai-tools-for-testers-what-they-can-do">AI tools for testers: what they can do</h2>
+<p>AI is strong at text and structure, and much of a tester's work is exactly that: read a requirement, list the scenarios, describe an error clearly. Below are six tasks with copyable prompts; general rules are in <a href="/en/blog/how-to-write-prompts/">how to write prompts</a>. The developer's side is covered in <a href="/en/blog/ai-for-programmers/">AI for programmers</a>.</p>
+<h3 id="1-test-cases-from-requirements">1. Test cases from requirements</h3>
+<p>From a spec or user story you can get a list of scenarios: the happy path, boundary values, invalid input.</p>
+<p>``<code> Below is a requirement for a feature: [text]. Build a table: No. | scenario | steps | expected result | type (positive / negative / boundary). Add at least 3 boundary values and 3 invalid-input scenarios. Put anything the requirement does not say in a separate "questions" list; do not invent rules. </code>``</p>
+<p>The most valuable part is the "questions" list: it often exposes a gap in the requirement.</p>
+<h3 id="2-smoke-and-regression-checklist">2. Smoke and regression checklist</h3>
+<p>If you know which module changed, AI will suggest the related areas. Someone who knows the product confirms the links.</p>
+<p>``<code> In the new version these changed: [module/features]. Product: [type of site/app]. Give a 15-item regression list: first the flows where money or customers are lost (sign-up, payment, order, lead form). One short line per item: "why it is risky". </code>``</p>
+<h3 id="3-bug-report-text">3. Bug report text</h3>
+<p>A good bug report is understood on the first read. You give the facts, AI gives the structure.</p>
+<p>``<code> My rough notes: [what I did, what I got, what I expected, browser/device, version]. Write a bug report: title (what and where), steps 1-2-3, actual result, expected result, environment, suggested severity. Do not invent anything that is not in the notes (version, device); if something is missing, write "to be confirmed". </code>``</p>
+<h3 id="4-test-data-synthetic-only">4. Test data: synthetic only</h3>
+<p>Never load a real customer database into AI for testing. Uzbek formats (phone, tax ID, address) are filled with made-up values.</p>
+<p>``<code> For a form test, generate 20 FICTIONAL records: first and last name (Uzbek and Russian, long and short, with an apostrophe), phone formats (+998 XX XXX XX XX, no spaces, wrong length), email, address, one very long string, one with special characters. Nothing should resemble real people or companies. </code>``</p>
+<p>Why real data does not go in: <a href="/en/blog/ai-data-privacy/">AI and data privacy</a>; the legal side: <a href="/en/blog/ai-law-uzbekistan-business/">AI and the law in Uzbekistan</a>.</p>
+<h3 id="5-an-autotest-draft">5. An autotest draft</h3>
+<p>AI sketches a skeleton test in Playwright or Cypress. Selectors and wait logic are often wrong, so you must run the code.</p>
+<p>``<code> Write a Playwright (TypeScript) test: on [page address] fill in the form, submit it and check the success message. Use data-testid selectors, no fixed sleeps. Mark in comments where you made assumptions. </code>``</p>
+<p>For code editors and agents see <a href="/en/blog/cursor-ai-for-business/">Cursor</a> and <a href="/en/blog/claude-code-for-business/">Claude Code</a>.</p>
+<h3 id="6-reading-logs-and-errors">6. Reading logs and errors</h3>
+<p>AI turns an error message or console output into plain language and suggests where to look. Remove secret keys, tokens and customer data from the log first.</p>
+<h2 id="ai-agents-for-testers-and-the-best-ai">AI agents for testers and the "best" AI</h2>
+<p>There is no "best" tool, because tasks differ. A selection table:</p>
+<div class="table"><table><thead><tr><th>Task</th><th>Tool type</th><th>Example work</th></tr></thead><tbody><tr><td>Scenarios and texts</td><td>chat assistant</td><td>test cases, bugs, checklists</td></tr><tr><td>Working with code</td><td>code editor or coding agent</td><td>autotests, selector fixes</td></tr><tr><td>Screen recording → steps</td><td>speech to text</td><td>bug steps</td></tr><tr><td>Multi-step checks</td><td>AI agent</td><td>a run along a confirmed flow</td></tr></tbody></table></div>
+<p>An AI agent (a tool that clicks through the browser itself) is not reliable yet: on the same page it may take a different path each time. If you test with an agent, record the result and confirm by hand. For the general idea, see <a href="/en/blog/ai-agent-for-business/">AI agents for business</a>. Prices and plans change quickly, so check the official sites as of December 2026.</p>
+<h2 id="from-level-marketings-experience-what-a-broken-lead-path-cos">From Level Marketing's experience: what a broken lead path costs</h2>
+<p>Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $600,000 of ad budgets in Meta accounts. We are not testers, but we know that every lead from an ad passes through a form on a site, and if the form is broken, paid advertising does not turn into money.</p>
+<p>Average lead cost across our ad accounts (lead-form ads):</p>
+<div class="table"><table><thead><tr><th>Niche</th><th>Average lead cost</th></tr></thead><tbody><tr><td>Electronics and tools stores</td><td>$0.39</td></tr><tr><td>Education</td><td>$1.59</td></tr><tr><td>B2B and production</td><td>$1.89</td></tr><tr><td>Real estate</td><td>$2.02</td></tr></tbody></table></div>
+<p>These are ad numbers, not sales. A practical rule for a site owner: if a form or call button is down for a day and a B2B campaign brings 100 leads a day, you can lose 100 × $1.89 = $189 of ad budget (an illustrative calculation). So the lead path is checked separately before launch: the form, the phone format, the success message, the lead arriving in the CRM or Telegram.</p>
+<p>The second experience is speed. We reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. A good test should cover that chain too: the lead came in, someone received it, someone replied. Page speed affects leads as well; we wrote about it in <a href="/en/blog/website-speed/">website speed</a>. If you want to walk the lead path from site to ad together, <a href="/en/request/">leave a request for a free audit</a>.</p>
+<h2 id="for-the-site-owner-an-acceptance-checklist">For the site owner: an acceptance checklist</h2>
+<p>An owner accepting a site or app does not need technical knowledge. With AI the checklist takes an hour.</p>
+<p>``<code> I am accepting a [site/app] for a [type] business. Main goal: [leads / sales / bookings]. Write an acceptance checklist in business-owner language: how it looks on a phone, the lead form, payment, page speed, Uzbek and Russian versions, error pages. For each item add "how to check" in one step. </code>``</p>
+<p>Then walk the checklist yourself on a phone and a computer, in two browsers. For design see the <a href="/en/blog/website-design-checklist/">website design checklist</a>; for price and ordering, <a href="/en/blog/website-cost/">website cost in Uzbekistan</a> and <a href="/en/blog/how-to-build-a-business-website/">how to build a business website</a>.</p>
+<h2 id="table-task-tool-what-a-human-still-checks">Table: task, tool, what a human still checks</h2>
+<div class="table"><table><thead><tr><th>Task</th><th>Tool type</th><th>What a human checks</th></tr></thead><tbody><tr><td>Test case draft</td><td>chat assistant</td><td>match with the requirement, the "questions" list</td></tr><tr><td>Regression list</td><td>chat assistant</td><td>someone who knows the product confirms the links</td></tr><tr><td>Bug report</td><td>chat assistant</td><td>version, steps, reproducibility</td></tr><tr><td>Synthetic data</td><td>chat assistant</td><td>nothing resembles real people</td></tr><tr><td>Autotest</td><td>code editor, coding agent</td><td>running the code, selectors, waits</td></tr><tr><td>Log analysis</td><td>chat assistant</td><td>secret data removed</td></tr></tbody></table></div>
+<h2 id="an-illustrative-example-time-for-one-release">An illustrative example: time for one release</h2>
+<p>Illustrative example (the numbers are made up). A tester checks 12 features in a two-week sprint.</p>
+<div class="table"><table><thead><tr><th>Work</th><th>By hand</th><th>With AI</th></tr></thead><tbody><tr><td>Test cases for 12 features (8 scenarios each)</td><td>6 h</td><td>2.5 h (draft and edit)</td></tr><tr><td>15 bug reports</td><td>3.5 h</td><td>2 h</td></tr><tr><td>A synthetic data set</td><td>1.5 h</td><td>20 min</td></tr><tr><td>3 autotests</td><td>6 h</td><td>3.5 h (with code fixes)</td></tr><tr><td>Total</td><td>17 h</td><td>about 8.5 h</td></tr></tbody></table></div>
+<p>The saved 8.5 hours are best spent on exploratory testing, meaning the scenarios AI did not think of. If an hour is worth an illustrative 150,000 soums, the saving is about 1.3 million soums; subtract the subscription. Do not assume every AI scenario is right: each one is checked against the requirement.</p>
+<h2 id="what-not-to-give-ai">What not to give AI</h2>
+<ul><li><strong>Real customer data.</strong> Do not give AI phones, names, order history or payment details for testing; synthetic records only.</li><li><strong>The final "ready to release" decision.</strong> A responsible person takes the release decision.</li><li><strong>The final check of security and payments.</strong> AI gives a draft; payment security is checked by hand and with a specialist.</li><li><strong>Claims without a source.</strong> AI may invent a bug or miss a real one (<a href="/en/blog/ai-hallucinations/">AI hallucinations</a>).</li></ul>
+<p>A general list is in <a href="/en/blog/what-not-to-delegate-to-ai/">what not to delegate to AI</a>. On the future of the profession, see <a href="/en/blog/will-ai-replace-programmers/">will AI replace programmers</a>: the conclusion for testers is similar.</p>
+<h2 id="a-2-week-start-plan">A 2-week start plan</h2>
+<div class="table"><table><thead><tr><th>Day</th><th>What you do</th></tr></thead><tbody><tr><td>1–2</td><td>Write the rule: what AI may get (requirements, synthetic data), what it may not (real data, keys)</td></tr><tr><td>3–4</td><td>A test case draft for one feature, checked against the requirement</td></tr><tr><td>5–6</td><td>A bug report template; rewrite 5 old bugs</td></tr><tr><td>7–8</td><td>A synthetic data set and a form check</td></tr><tr><td>9–11</td><td>One autotest draft; run and fix it</td></tr><tr><td>12–13</td><td>A regression list; try it on one release</td></tr><tr><td>14</td><td>Count the time: what was saved, where AI was wrong</td></tr></tbody></table></div>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-is-the-best-ai-for-a-tester">What is the best AI for a tester?</h3>
+<p>There is no single best one. For scenarios and texts a chat assistant is enough; for autotests a code editor or agent is better. When choosing, check Uzbek and Russian support, data privacy and price.</p>
+<h3 id="will-ai-replace-testers">Will AI replace testers?</h3>
+<p>AI speeds up test case drafts and report text, but knowing the product, judging risk and finding a new scenario stay with the human. Routine work shrinks, analytical work grows.</p>
+<h3 id="do-i-need-an-ai-course-for-testers">Do I need an AI course for testers?</h3>
+<p>Not necessarily: two weeks of trying the six tasks above on your own project is enough. If you pick a course, look for hands-on assignments and for how fast it is updated.</p>
+<h3 id="can-i-give-ai-real-customer-data-for-tests">Can I give AI real customer data for tests?</h3>
+<p>No. Personal data is protected by law; for tests create synthetic records. For company rules use the <a href="/en/blog/company-ai-policy/">company AI policy</a> template.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI speeds up the text side of testing: scenarios, reports, data and autotest drafts. What to trust, what to release and where the risk is stay human decisions. If you order a site or an app, check the lead path before you launch ads, and go over the site-and-ads chain in a free Level Marketing audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-programmers/">AI for programmers: tools, tests, deadlines and code privacy</a></li><li><a href="/en/blog/cursor-ai-for-business/">Cursor AI for business: what it is, pricing and risks</a></li><li><a href="/en/blog/claude-code-for-business/">Claude Code: what it is and what a non-coder can build</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/zoom-ai-companion-for-business/">
+  <span class="thumb"><img src="/covers/en-zoom-ai-companion-for-business.svg" alt="Zoom AI Companion: what it is, pricing and how to turn on" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>Zoom AI Companion: what it is, pricing and how to turn on</h3>
+  <p>Zoom AI Companion explained: what it does, which Zoom plans include it, price as of December 2026, how to turn it on, where summaries appear and 3 business uses.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/zendesk-ai-for-business/">
+  <span class="thumb"><img src="/covers/en-zendesk-ai-for-business.svg" alt="Zendesk AI: AI agent pricing and who needs it (2026)" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 11, 2026 · 8 min read</span>
+  <h3>Zendesk AI: AI agent pricing and who needs it (2026)</h3>
+  <p>What Zendesk AI agents do, what each resolved ticket costs, a worked calculation in soums and who in Uzbekistan needs it or can skip it. Tables and an example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/writesonic-for-business/">
+  <span class="thumb"><img src="/covers/en-writesonic-for-business.svg" alt="Writesonic explained: price, GEO tools and Uzbek text quality" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · December 11, 2026 · 7 min read</span>
+  <h3>Writesonic explained: price, GEO tools and Uzbek text quality</h3>
+  <p>What Writesonic is, its pricing as of December 2026 and its new focus on AI search visibility, Uzbek text quality, 3 copyable prompts and Google&#x27;s view of AI content.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
