@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for programmers: tools, tests, deadlines and code privacy — Level Marketing</title>
+<meta name="description" content="AI for programmers and for owners who hire them: code assistant vs chat, tests, review, docs, legacy code, deadline math (illustrative) and a code privacy rule.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-programmers/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dasturchi-uchun-suniy-intellekt/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-programmista/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-programmers/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/dasturchi-uchun-suniy-intellekt/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for programmers: tools, tests, deadlines and code privacy — Level Marketing">
+<meta property="og:description" content="AI for programmers and for owners who hire them: code assistant vs chat, tests, review, docs, legacy code, deadline math (illustrative) and a code privacy rule.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-programmers/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for programmers: tools, tests, deadlines and code privacy", "description": "AI for programmers and for owners who hire them: code assistant vs chat, tests, review, docs, legacy code, deadline math (illustrative) and a code privacy rule.", "image": "https://levelm.uz/covers/en-ai-for-programmers.svg", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-programmers/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/dasturchi-uchun-suniy-intellekt/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/ii-dlya-programmista/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-programmers/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for programmers: tools, tests, deadlines and code privacy</h1>
+  <p class="meta">December 11, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-ai-for-programmers.svg" alt="AI for programmers: tools, tests, deadlines and code privacy" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#ai-tools-for-programmers-in-editor-assistant-or-chat">AI tools for programmers: in-editor assistant or chat</a></li><li><a href="#best-ai-for-programmers-6-tasks-and-prompts">Best AI for programmers: 6 tasks and prompts</a></li><li><a href="#deadlines-and-estimates-what-an-owner-should-expect">Deadlines and estimates: what an owner should expect</a></li><li><a href="#from-level-marketings-experience-ai-speed-and-control">From Level Marketing&#x27;s experience: AI, speed and control</a></li><li><a href="#code-privacy-what-never-to-paste-into-ai">Code privacy: what never to paste into AI</a></li><li><a href="#without-a-programmer-vibe-coding-and-its-limit">Without a programmer: vibe coding and its limit</a></li><li><a href="#a-2-week-start-plan">A 2-week start plan</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI for programmers is a set of tools that speed up writing code, tests, review, documentation and reading old code: an in-editor assistant, a chat and agents. They give a draft, not a finished product; architecture, security and accountability stay with the developer. The main takeaway for a client: deadlines can shrink, but checking time does not disappear.</p>
+<p>The article has two readers: the developer (which tool for what) and the business owner who hires developers (how to judge deadlines, price and risk). We do not re-explain single products; we link to their reviews.</p>
+<h2 id="ai-tools-for-programmers-in-editor-assistant-or-chat">AI tools for programmers: in-editor assistant or chat</h2>
+<p>Choose by type. Product names, plans and limits change fast, so check price and features on the official site.</p>
+<div class="table"><table><thead><tr><th>Type</th><th>What it does</th><th>Good when</th><th>Risk</th></tr></thead><tbody><tr><td>In-editor assistant (autocomplete)</td><td>Continues a line or function</td><td>Daily coding, boilerplate</td><td>Accepting wrong code blindly</td></tr><tr><td>AI editor (whole-project context)</td><td>Proposes edits across several files</td><td>Refactoring, a new feature</td><td>Accepting a huge diff unread</td></tr><tr><td>Agent (terminal and files)</td><td>Does a task step by step, runs tests</td><td>A clear task, a project with tests</td><td>Permissions, secret files</td></tr><tr><td>Chat assistant</td><td>Answers questions, explains errors, gives ideas</td><td>Learning a technology, architecture talk</td><td>Pasting code into a public chat</td></tr></tbody></table></div>
+<p>On the products themselves: <a href="/en/blog/cursor-ai-for-business/">Cursor AI for business: what it is, pricing and risks</a>, <a href="/en/blog/windsurf-ai-for-business/">Windsurf AI: what it is, Devin Desktop, pricing and risks</a>, <a href="/en/blog/github-copilot-for-business/">GitHub Copilot for business: plans, price, measuring benefit</a>, <a href="/en/blog/claude-code-for-business/">Claude Code: what it is and what a non-coder can build</a> and <a href="/en/blog/openai-codex-for-business/">OpenAI Codex for business: what it is, pricing and risks</a>. We do not repeat their differences here.</p>
+<h2 id="best-ai-for-programmers-6-tasks-and-prompts">Best AI for programmers: 6 tasks and prompts</h2>
+<p>In the prompts, [brackets] are variables. Read the privacy section below before pasting code.</p>
+<h3 id="1-writing-tests">1. Writing tests</h3>
+<p>AI writes tests fast, but often only for the happy path. Ask for edge cases explicitly.</p>
+<blockquote><p>Below is [function]. Write unit tests with [language and test library]: normal case, empty input, very large value, wrong type, time zone. Add a one-line comment to each test saying what it checks. Do not change the function code.</p></blockquote>
+<p>A human checks: run the tests and deliberately break the code; the test must fail. If it does not, it is useless.</p>
+<h3 id="2-code-review">2. Code review</h3>
+<blockquote><p>Below is [diff]. Review for logic errors, security (input validation, secrets), performance, readability. For each finding: file and line, why it is a problem, a suggestion. Mark unclear points "unclear", do not guess.</p></blockquote>
+<p>A human checks: AI often "finds" problems that do not exist. Confirm every finding in the code. This is not a replacement for a colleague's review, it is a second pair of eyes.</p>
+<h3 id="3-docs-and-comments">3. Docs and comments</h3>
+<blockquote><p>Below is the code of [module]. Write a README section: what it does, how to run it, an input and output example, known limits. Do not write what is not in the code.</p></blockquote>
+<p>A human checks: run every command it lists.</p>
+<h3 id="4-understanding-legacy-code">4. Understanding legacy code</h3>
+<p>For legacy code AI is especially useful: it draws a quick "map".</p>
+<blockquote><p>Below is [old module]. Explain: main job, inputs and outputs, external dependencies, unclear places. Then propose a 5-step refactoring plan, each step small and checkable on its own.</p></blockquote>
+<p>A human checks: confirm the explanation by reading the code. Write tests before refactoring, then change.</p>
+<h3 id="5-finding-a-bug">5. Finding a bug</h3>
+<blockquote><p>Error: [text and stack trace]. Environment: [versions]. Related code: [snippet]. Name the 3 most likely causes and how to check each. Start with the likeliest.</p></blockquote>
+<p>A human checks: run a suggested fix in a separate environment first, never on production.</p>
+<h3 id="6-from-a-spec-to-tasks">6. From a spec to tasks</h3>
+<blockquote><p>Below are the client's requirements: [text]. Split into tasks: what each needs, acceptance criterion, open questions. Mark complexity S/M/L.</p></blockquote>
+<p>A human checks: send the open-questions list to the client; do not build on AI's guesses.</p>
+<h2 id="deadlines-and-estimates-what-an-owner-should-expect">Deadlines and estimates: what an owner should expect</h2>
+<p>The client's main question: "Is it faster and cheaper with AI?" The answer: some parts are faster, but the total shrinks less than it seems, because most time goes to clarifying requirements, integration, tests and fixes.</p>
+<p>Illustrative example (not a real project). A developer builds an order form with payment.</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>Before</th><th>With AI</th><th>Comment</th></tr></thead><tbody><tr><td>Clarifying requirements</td><td>6 h</td><td>6 h</td><td>AI does not replace it</td></tr><tr><td>Simple code (form, table)</td><td>12 h</td><td>6 h</td><td>Speeds up well</td></tr><tr><td>Integration (payment, API)</td><td>10 h</td><td>8 h</td><td>Must be checked against docs</td></tr><tr><td>Tests</td><td>6 h</td><td>5 h</td><td>AI drafts, you verify</td></tr><tr><td>Review and fixes</td><td>4 h</td><td>6 h</td><td>More code, more review</td></tr><tr><td>Total</td><td>38 h</td><td>31 h</td><td>≈ −18%</td></tr></tbody></table></div>
+<p>At an illustrative rate of 150,000 soums an hour, 38 hours is 5,700,000 soums and 31 hours is 4,650,000 soums, a difference of 1,050,000 soums. This holds only if the developer really masters the AI tools. The owner's rule: do not ask for the promise "twice as fast with AI"; ask for an estimate by stage and check that hours for tests and review are in it. On choosing when you order a site: <a href="/en/blog/how-to-build-a-business-website/">How to build a business website: site builder, AI or developer</a>.</p>
+<h2 id="from-level-marketings-experience-ai-speed-and-control">From Level Marketing's experience: AI, speed and control</h2>
+<p>Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 in ad budgets managed in Meta accounts. We are not a software studio, so we speak not about code quality but about what a client can see.</p>
+<p>First, the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. This is the most useful kind of AI use: repeating control that people skip. Second, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Doing it by hand was impossible; with AI it became a system, but the conclusions from the numbers are drawn by a person.</p>
+<p>A practical rule for an owner: when you order a site, bot or internal tool, first decide where you will measure the result. Across our ad accounts (lead-form ads, all periods to November 2026), a lead in B2B and production costs about $1.89 on average, in education $1.59. If a new site does not increase the number of leads, beautiful code brings no benefit.</p>
+<div class="table"><table><thead><tr><th>What you have</th><th>What to measure first</th></tr></thead><tbody><tr><td>A new site</td><td>Form opens and form submissions</td></tr><tr><td>A bot</td><td>First reply time and the share handed to an operator</td></tr><tr><td>An internal tool</td><td>How many hours it saves</td></tr></tbody></table></div>
+<p>These are ad numbers, not sales. We can check whether your site and ads turn into leads: <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="code-privacy-what-never-to-paste-into-ai">Code privacy: what never to paste into AI</h2>
+<p>Code is a company asset. The following should not reach a public chat or an ordinary account.</p>
+<ul><li>API keys, passwords, tokens, the contents of <code>.env</code>.</li><li>Customers' personal data, database dumps.</li><li>Closed code or algorithms that your client contract forbids disclosing.</li></ul>
+<p>Rules: 1) keys live in environment variables and are never sent to AI; 2) check that training on your data is switched off in the plan; 3) before sending a client's code, make sure the contract allows it; 4) check AI-written code too for secrets and obvious vulnerabilities. More: <a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a> and <a href="/en/blog/company-ai-policy/">A company AI policy: a one-page template and rules</a>.</p>
+<h2 id="without-a-programmer-vibe-coding-and-its-limit">Without a programmer: vibe coding and its limit</h2>
+<p>A founder with no IT background can build a simple calculator or an internal form with AI: <a href="/en/blog/vibe-coding-for-business/">Vibe coding for business: building tools with AI, no developer</a>. But payments, personal data and multi-user systems need a developer. On the role of AI agents in business: <a href="/en/blog/ai-agent-for-business/">AI agents for business: what they are and how they work</a>.</p>
+<h2 id="a-2-week-start-plan">A 2-week start plan</h2>
+<div class="table"><table><thead><tr><th>Day</th><th>What you do</th><th>Result</th></tr></thead><tbody><tr><td>1–2</td><td>Write the privacy rule; check no keys are in the code</td><td>A one-page rule</td></tr><tr><td>3–4</td><td>Try one assistant on a free or trial plan</td><td>First impression</td></tr><tr><td>5–6</td><td>Have tests written for one module, then break the code</td><td>A working test prompt</td></tr><tr><td>7</td><td>Week summary: hours, errors, accepted and rejected suggestions</td><td>Numbers</td></tr><tr><td>8–9</td><td>Have a piece of old code explained, confirm it yourself</td><td>A module map</td></tr><tr><td>10–11</td><td>Try the review prompt on 3 real diffs</td><td>Share of false findings</td></tr><tr><td>12</td><td>README and comments</td><td>Docs for 1 module</td></tr><tr><td>13–14</td><td>Team rule: when AI, when not; mandatory review</td><td>An internal guide</td></tr></tbody></table></div>
+<p>Over the two weeks, count the share of accepted and rejected suggestions. If you reject many, the tool does not fit your stack or the prompt is vague.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-is-the-best-ai-for-a-programmer">What is the best AI for a programmer?</h3>
+<p>There is no single best: it depends on stack, language and project size. Autocomplete suits an in-editor assistant, large edits an agent, questions a chat. Before choosing, test for two weeks on a real project and check price and limits on the official site.</p>
+<h3 id="is-there-a-free-ai-for-programmers">Is there a free AI for programmers?</h3>
+<p>Many tools have a free or trial plan, but limits and data terms depend on the plan and change often. Read the terms before working with company code; do not use a free account on closed projects.</p>
+<h3 id="will-ai-replace-programmers">Will AI replace programmers?</h3>
+<p>AI writes boilerplate and drafts, but architecture, security and accountability stay with a person. The job changes: less time writing, more time checking.</p>
+<h3 id="should-a-client-ask-whether-the-developer-uses-ai">Should a client ask whether the developer uses AI?</h3>
+<p>Yes: AI use, code ownership and data confidentiality should be written into the contract, and the estimate should show test and review hours separately.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI for programmers saves hours, but without checking it is a risk. Start with tests, a review draft and reading old code, and write the privacy rule on day one. Owners should ask for an estimate by stage and look at test and review hours. If you want to see how your site or app works for marketing, sign up for Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/cursor-ai-for-business/">Cursor AI for business: what it is, pricing and risks</a></li><li><a href="/en/blog/claude-code-for-business/">Claude Code: what it is and what a non-coder can build</a></li><li><a href="/en/blog/vibe-coding-for-business/">Vibe coding for business: building tools with AI, no developer</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/github-copilot-for-business/">
+  <span class="thumb"><img src="/covers/en-github-copilot-for-business.svg" alt="GitHub Copilot for business: plans, price, measuring benefit" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 7 min read</span>
+  <h3>GitHub Copilot for business: plans, price, measuring benefit</h3>
+  <p>GitHub Copilot plans as of December 2026, what it gives a company with 1–5 developers, how an owner measures the benefit, and which code privacy settings to turn on.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-marketers/">
+  <span class="thumb"><img src="/covers/en-ai-for-marketers.svg" alt="AI for marketers: 7 tasks, copyable prompts and a 2-week plan" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 9 min read</span>
+  <h3>AI for marketers: 7 tasks, copyable prompts and a 2-week plan</h3>
+  <p>AI for marketers in Uzbekistan: 7 working tasks, copyable prompts, a task-tool-check table and a 14-day plan to start without risking client data.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-engineers/">
+  <span class="thumb"><img src="/covers/en-ai-for-engineers.svg" alt="AI for engineers: 6 tasks, prompts and a human-check table" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 9 min read</span>
+  <h3>AI for engineers: 6 tasks, prompts and a human-check table</h3>
+  <p>AI for engineers in Uzbekistan: specs, standards lookup, calculation checks, tender documents and manual translation. 6 copyable prompts and a check table.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
