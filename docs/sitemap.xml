@@ -249,6 +249,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vn-editor-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/vn-editor-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/blog/vizitka-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/vizitka-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-vizitki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-business-cards/"/>
+</url>
 <url><loc>https://levelm.uz/blog/vizard-ai-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/vizard-ai-biznes-uchun/"/>
@@ -278,6 +284,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/video-montaj-uchun-neyroset/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-montazha-video/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-video-editing/"/>
+</url>
+<url><loc>https://levelm.uz/blog/veo-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-veo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/veo-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/blog/upscayl-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -351,6 +363,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-testirovshchika/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-qa-testers/"/>
 </url>
+<url><loc>https://levelm.uz/blog/test-tuzish-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/test-tuzish-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-testov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-making-tests/"/>
+</url>
 <url><loc>https://levelm.uz/blog/telegram-kanal-uchun-suniy-intellekt/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-kanal-uchun-suniy-intellekt/"/>
@@ -374,6 +392,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/taqdimot-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prompty-dlya-prezentacii/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/presentation-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/blog/tamirlash-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tamirlash-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-remonta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-renovation/"/>
 </url>
 <url><loc>https://levelm.uz/blog/talimda-suniy-intellekt/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -465,6 +489,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-startapa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-startups/"/>
 </url>
+<url><loc>https://levelm.uz/blog/ssenariy-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ssenariy-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-scenariya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/script-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/blog/speechify-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/speechify-biznes-uchun/"/>
@@ -482,6 +512,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sotuv-bolimi-uchun-suniy-intellekt/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-otdela-prodazh/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-sales-teams/"/>
+</url>
+<url><loc>https://levelm.uz/blog/sora-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sora-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-sora/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sora-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/blog/soch-turmagi-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/soch-turmagi-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-prichesok/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-hairstyle-try-on/"/>
 </url>
 <url><loc>https://levelm.uz/blog/snapseed-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -512,6 +554,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/shifokor-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prompty-dlya-vracha/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-prompts-for-doctors/"/>
+</url>
+<url><loc>https://levelm.uz/blog/seo-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/seo-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-seo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/seo-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/blog/sendpulse-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -560,6 +608,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/reklama-banneri-uchun-neyroset/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-bannera/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-banner-generator/"/>
+</url>
+<url><loc>https://levelm.uz/blog/referat-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/referat-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-referata/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-school-reports/"/>
 </url>
 <url><loc>https://levelm.uz/blog/reels-uchun-promptlar/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -717,11 +771,23 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/iskusstvennyy-intellekt-v-uzbekistane/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-in-uzbekistan/"/>
 </url>
+<url><loc>https://levelm.uz/blog/oquvchilar-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oquvchilar-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-shkolnikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-schoolchildren/"/>
+</url>
 <url><loc>https://levelm.uz/blog/oqituvchi-uchun-promptlar/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oqituvchi-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-uchitelya/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-teachers/"/>
+</url>
+<url><loc>https://levelm.uz/blog/oqish-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oqish-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-obucheniya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-learning/"/>
 </url>
 <url><loc>https://levelm.uz/blog/openrouter-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -765,6 +831,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/notta-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/notta-ai-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/blog/nano-banana-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nano-banana-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-nano-banana/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/nano-banana-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/blog/muhandis-uchun-suniy-intellekt/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/muhandis-uchun-suniy-intellekt/"/>
@@ -789,6 +861,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-finansista/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-finance-managers/"/>
 </url>
+<url><loc>https://levelm.uz/blog/moliya-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/moliya-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-finansov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/finance-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/blog/midjourney-uchun-promptlar/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/midjourney-uchun-promptlar/"/>
@@ -800,6 +878,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meshy-ai-biznes-uchun/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/meshy-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/meshy-ai-for-business/"/>
+</url>
+<url><loc>https://levelm.uz/blog/menyu-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/menyu-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-menyu/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-menu-design/"/>
 </url>
 <url><loc>https://levelm.uz/blog/mehmonxona-uchun-sayt/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -818,6 +902,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mcp-server-nima/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-mcp-server/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-mcp-server/"/>
+</url>
+<url><loc>https://levelm.uz/blog/matematika-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/matematika-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-matematiki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-math/"/>
 </url>
 <url><loc>https://levelm.uz/blog/marketpleys-uchun-promptlar/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -885,6 +975,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/lm-studio-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/lm-studio-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/blog/kurs-ishi-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kurs-ishi-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-kursovoy-i-diploma/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-coursework-and-thesis/"/>
+</url>
 <url><loc>https://levelm.uz/blog/krisp-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/krisp-biznes-uchun/"/>
@@ -914,6 +1010,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kopirayter-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prompty-dlya-kopiraytera/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-prompts-for-copywriters/"/>
+</url>
+<url><loc>https://levelm.uz/blog/kontent-reja-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kontent-reja-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-kontent-plana/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/content-plan-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/blog/konspekt-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/konspekt-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-konspekta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-notes-and-summaries/"/>
 </url>
 <url><loc>https://levelm.uz/blog/konditer-uchun-neyroset/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -962,6 +1070,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/klinika-smm/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/smm-dlya-kliniki/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/smm-for-clinics/"/>
+</url>
+<url><loc>https://levelm.uz/blog/kling-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kling-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-kling/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/kling-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/blog/kiyim-kiyib-korish-neyroset/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -1040,6 +1154,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ingliz-tili-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prompty-dlya-izucheniya-angliyskogo/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-prompts-for-learning-english/"/>
+</url>
+<url><loc>https://levelm.uz/blog/infografika-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/infografika-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-infografiki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-infographics/"/>
 </url>
 <url><loc>https://levelm.uz/blog/hugging-face-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -1239,11 +1359,23 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/fathom-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/fathom-ai-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/blog/excel-uchun-promptlar/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-excel/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/excel-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/blog/excel-copilot-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-copilot-biznes-uchun/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/copilot-v-excel-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/copilot-in-excel-for-business/"/>
+</url>
+<url><loc>https://levelm.uz/blog/esse-uchun-suniy-intellekt/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/esse-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-esse/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-essays/"/>
 </url>
 <url><loc>https://levelm.uz/blog/duolingo-max-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -1334,6 +1466,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/claude-artifacts-va-projects/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/claude-artifacts-i-projects/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/claude-artifacts-and-projects/"/>
+</url>
+<url><loc>https://levelm.uz/blog/chizma-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/chizma-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-chertezhey/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-technical-drawings/"/>
 </url>
 <url><loc>https://levelm.uz/blog/chatpdf-biznes-uchun/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -1455,6 +1593,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-avtosalona/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-car-dealerships/"/>
 </url>
+<url><loc>https://levelm.uz/blog/avatarka-uchun-neyroset/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/avatarka-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-avatarki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-profile-pictures/"/>
+</url>
 <url><loc>https://levelm.uz/blog/arxitektor-uchun-neyroset/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/arxitektor-uchun-neyroset/"/>
@@ -1521,6 +1665,18 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-perevodchikov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-translators/"/>
 </url>
+<url><loc>https://levelm.uz/blog/ai-targetologni-almashtiradimi/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-targetologni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-targetologov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-media-buyers/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ai-tahlilchini-almashtiradimi/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-tahlilchini-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-analitikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-analysts/"/>
+</url>
 <url><loc>https://levelm.uz/blog/ai-sotuv-menejerini-almashtiradimi/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-sotuv-menejerini-almashtiradimi/"/>
@@ -1538,6 +1694,24 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-shifokorni-almashtiradimi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-vrachey/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-doctors/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ai-repetitor/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-repetitor/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-repetitor/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-tutor/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ai-rekruter/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-rekruter/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-rekruter/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-recruiter/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ai-rassomni-almashtiradimi/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-rassomni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-hudozhnikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-artists/"/>
 </url>
 <url><loc>https://levelm.uz/blog/ai-oqituvchini-almashtiradimi/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -1562,6 +1736,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-kopirayterni-almashtiradimi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-kopirayterov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-copywriters/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ai-hr-ni-almashtiradimi/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-hr-ni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-hr/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-hr/"/>
 </url>
 <url><loc>https://levelm.uz/blog/ai-dizaynerni-almashtiradimi/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -9393,6 +9573,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-uchiteley/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-teachers/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/zamenit-li-ii-targetologov/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-targetologni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-targetologov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-media-buyers/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/zamenit-li-ii-smm-specialistov/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-smm-mutaxassisni-almashtiradimi/"/>
@@ -9429,6 +9615,18 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-kopirayterov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-copywriters/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/zamenit-li-ii-hudozhnikov/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-rassomni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-hudozhnikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-artists/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/zamenit-li-ii-hr/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-hr-ni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-hr/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-hr/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/zamenit-li-ii-dizaynera/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-dizaynerni-almashtiradimi/"/>
@@ -9440,6 +9638,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-buxgalterni-almashtiradimi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-buhgaltera/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-accountants/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/zamenit-li-ii-analitikov/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-tahlilchini-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-analitikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-analysts/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/writesonic-dlya-biznesa/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -9777,6 +9981,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/quillbot-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/quillbot-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-veo/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-veo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/veo-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/promty-dlya-uchitelya/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oqituvchi-uchun-promptlar/"/>
@@ -9789,11 +9999,29 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-targetologa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-media-buyers/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-sora/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sora-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-sora/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sora-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/promty-dlya-smm/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/smm-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-smm/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-smm/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-seo/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/seo-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-seo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/seo-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-scenariya/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ssenariy-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-scenariya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/script-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/promty-dlya-reels/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -9806,6 +10034,42 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sotuv-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-prodazh/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-sales/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-obucheniya/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oqish-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-obucheniya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-learning/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-nano-banana/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nano-banana-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-nano-banana/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/nano-banana-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-kontent-plana/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kontent-reja-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-kontent-plana/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/content-plan-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-kling/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kling-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-kling/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/kling-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-finansov/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/moliya-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-finansov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/finance-prompts/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/promty-dlya-excel/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-excel/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/excel-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/promty-dlya-dizaynera/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -10053,17 +10317,41 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-vospitatelya/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-kindergarten-teachers/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-vizitki/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/vizitka-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-vizitki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-business-cards/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-testov/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/test-tuzish-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-testov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-making-tests/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/neyroset-dlya-studentov/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/talaba-uchun-neyroset/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-studentov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-students/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-referata/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/referat-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-referata/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-school-reports/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/neyroset-dlya-primerki-odezhdy/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kiyim-kiyib-korish-neyroset/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-primerki-odezhdy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-virtual-try-on/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-prichesok/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/soch-turmagi-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-prichesok/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-hairstyle-try-on/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/neyroset-dlya-pozdravleniy/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -10083,11 +10371,53 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-montazha-video/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-video-editing/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-menyu/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/menyu-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-menyu/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-menu-design/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-matematiki/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/matematika-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-matematiki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-math/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-kursovoy-i-diploma/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kurs-ishi-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-kursovoy-i-diploma/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-coursework-and-thesis/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-konspekta/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/konspekt-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-konspekta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-notes-and-summaries/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/neyroset-dlya-konditera/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/konditer-uchun-neyroset/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-konditera/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-confectioners/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-infografiki/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/infografika-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-infografiki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-infographics/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-esse/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/esse-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-esse/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-essays/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-chertezhey/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/chizma-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-chertezhey/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-technical-drawings/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/neyroset-dlya-blogera/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -10100,6 +10430,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/reklama-banneri-uchun-neyroset/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-bannera/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-banner-generator/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/neyroset-dlya-avatarki/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/avatarka-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-avatarki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-profile-pictures/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/neyroset-dlya-arhitektora/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -10251,6 +10587,18 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-sekretar/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-secretary/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/ii-repetitor/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-repetitor/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-repetitor/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-tutor/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/ii-rekruter/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-rekruter/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-rekruter/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-recruiter/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/ii-i-professii-budushchego/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/suniy-intellekt-va-kelajak-kasblari/"/>
@@ -10299,6 +10647,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-shveynogo-proizvodstva/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-sewing-production/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/ii-dlya-shkolnikov/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oquvchilar-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-shkolnikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-schoolchildren/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/ii-dlya-sellera-marketpleysa/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/marketpleys-sotuvchisi-uchun-suniy-intellekt/"/>
@@ -10310,6 +10664,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/rezyume-uchun-suniy-intellekt/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-rezyume/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-resume/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/ii-dlya-remonta/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tamirlash-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-remonta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-renovation/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/ii-dlya-psihologa/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -18609,6 +18969,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-programmistov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-programmers/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/will-ai-replace-media-buyers/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-targetologni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-targetologov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-media-buyers/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/will-ai-replace-marketers/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-marketologni-almashtiradimi/"/>
@@ -18620,6 +18986,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-yuristni-almashtiradimi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-yuristov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-lawyers/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/will-ai-replace-hr/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-hr-ni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-hr/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-hr/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/will-ai-replace-doctors/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -18638,6 +19010,18 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-kopirayterni-almashtiradimi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-kopirayterov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-copywriters/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/will-ai-replace-artists/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-rassomni-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-hudozhnikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-artists/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/will-ai-replace-analysts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-tahlilchini-almashtiradimi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/zamenit-li-ii-analitikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/will-ai-replace-analysts/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/will-ai-replace-accountants/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -18723,6 +19107,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/vidu-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/vidu-ai-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/veo-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-veo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/veo-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/upscayl-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/upscayl-biznes-uchun/"/>
@@ -18789,6 +19179,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/speechify-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/speechify-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/sora-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sora-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-sora/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sora-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/snapseed-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/snapseed-biznes-uchun/"/>
@@ -18843,6 +19239,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/sider-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/sider-ai-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/seo-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/seo-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-seo/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/seo-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/sendpulse-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sendpulse-biznes-uchun/"/>
@@ -18854,6 +19256,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/seedream-ai-biznes-uchun/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/seedream-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/seedream-ai-for-business/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/script-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ssenariy-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-scenariya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/script-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/respond-io-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -18944,6 +19352,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/targetolog-uchun-promptlar/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-targetologa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-media-buyers/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/prompts-for-learning/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oqish-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-obucheniya/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/prompts-for-learning/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/prompts-for-designers/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19071,6 +19485,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/notta-ai-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/notta-ai-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/nano-banana-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nano-banana-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-nano-banana/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/nano-banana-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/mubert-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mubert-biznes-uchun/"/>
@@ -19154,6 +19574,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/krisp-biznes-uchun/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/krisp-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/krisp-for-business/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/kling-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kling-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-kling/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/kling-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/kiro-ai-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19347,6 +19773,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/fish-audio-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/fish-audio-for-business/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/finance-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/moliya-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-finansov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/finance-prompts/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/figma-ai-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/figma-ai-biznes-uchun/"/>
@@ -19394,6 +19826,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gozallik-saloni-target-reklama/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/target-dlya-salona-krasoty/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/facebook-ads-for-beauty-salons/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/excel-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-excel/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/excel-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/duolingo-max-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19454,6 +19892,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-copilot-biznes-uchun/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/copilot-v-excel-dlya-biznesa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/copilot-in-excel-for-business/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/content-plan-prompts/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kontent-reja-uchun-promptlar/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-kontent-plana/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/content-plan-prompts/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/consensus-ai-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19605,11 +20049,23 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prompty-dlya-video/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-video-prompts/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-tutor/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-repetitor/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-repetitor/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-tutor/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-secretary/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-kotib/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-sekretar/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-secretary/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-recruiter/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-rekruter/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-rekruter/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-recruiter/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/ai-prompts-for-realtors/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19701,6 +20157,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-v-bankah/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-in-banking/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-hairstyle-try-on/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/soch-turmagi-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-prichesok/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-hairstyle-try-on/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-greetings-for-business/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/suniy-intellekt-bilan-tabrik/"/>
@@ -19737,6 +20199,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-telegram-kanala/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-telegram-channels/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-for-technical-drawings/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/chizma-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-chertezhey/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-technical-drawings/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-for-students/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/talaba-uchun-neyroset/"/>
@@ -19761,6 +20229,18 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-shveynogo-proizvodstva/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-sewing-production/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-for-schoolchildren/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/oquvchilar-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-shkolnikov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-schoolchildren/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-school-reports/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/referat-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-referata/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-school-reports/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-for-sales-teams/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sotuv-bolimi-uchun-suniy-intellekt/"/>
@@ -19778,6 +20258,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/hisobot-uchun-suniy-intellekt/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-otchetov/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-reports/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-renovation/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tamirlash-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-remonta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-renovation/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/ai-for-qa-testers/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19803,6 +20289,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-programmista/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-programmers/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-for-profile-pictures/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/avatarka-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-avatarki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-profile-pictures/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-for-procurement-and-warehouse/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/xaridlar-va-ombor-uchun-suniy-intellekt/"/>
@@ -19815,6 +20307,24 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-nutriciologa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-nutritionists/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-for-notes-and-summaries/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/konspekt-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-konspekta/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-notes-and-summaries/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-menu-design/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/menyu-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-menyu/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-menu-design/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-math/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/matematika-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-matematiki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-math/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-for-marketplace-sellers/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/marketpleys-sotuvchisi-uchun-suniy-intellekt/"/>
@@ -19826,6 +20336,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/marketolog-uchun-suniy-intellekt/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-marketologa/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-marketers/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-making-tests/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/test-tuzish-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-testov/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-making-tests/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/ai-for-learning-english/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19851,6 +20367,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-yuvelirnyh-ukrasheniy/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-jewellery-business/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-for-infographics/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/infografika-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-infografiki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-infographics/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-for-freelancers/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/frilanser-uchun-suniy-intellekt/"/>
@@ -19869,6 +20391,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-finansista/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-finance-managers/"/>
 </url>
+<url><loc>https://levelm.uz/en/blog/ai-for-essays/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/esse-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-esse/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-essays/"/>
+</url>
 <url><loc>https://levelm.uz/en/blog/ai-for-engineers/</loc>
 <lastmod>2026-12-11</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/muhandis-uchun-suniy-intellekt/"/>
@@ -19880,6 +20408,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/analitik-uchun-suniy-intellekt/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-analiza-dannyh/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-data-analysis/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-coursework-and-thesis/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kurs-ishi-uchun-suniy-intellekt/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-kursovoy-i-diploma/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-coursework-and-thesis/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/ai-for-cosmetologists/</loc>
 <lastmod>2026-12-11</lastmod>
@@ -19910,6 +20444,12 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/call-markaz-uchun-suniy-intellekt/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ii-dlya-koll-centra/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-call-centers/"/>
+</url>
+<url><loc>https://levelm.uz/en/blog/ai-for-business-cards/</loc>
+<lastmod>2026-12-11</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/vizitka-uchun-neyroset/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-vizitki/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-business-cards/"/>
 </url>
 <url><loc>https://levelm.uz/en/blog/ai-for-bloggers/</loc>
 <lastmod>2026-12-11</lastmod>

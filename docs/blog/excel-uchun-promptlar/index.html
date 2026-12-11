@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel uchun promptlar: 22 ta tayyor prompt va formula tekshiruvi — Level Marketing</title>
+<meta name="description" content="Excel va Google Sheets uchun 22 ta tayyor prompt: XLOOKUP, SUMIFS, tozalash, pivot, reklama hisoboti (CPL, CPA), maosh va KPI jadvali, Apps Script va xatoni topish.">
+<link rel="canonical" href="https://levelm.uz/blog/excel-uchun-promptlar/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-uchun-promptlar/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/promty-dlya-excel/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/excel-prompts/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/excel-uchun-promptlar/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Excel uchun promptlar: 22 ta tayyor prompt va formula tekshiruvi — Level Marketing">
+<meta property="og:description" content="Excel va Google Sheets uchun 22 ta tayyor prompt: XLOOKUP, SUMIFS, tozalash, pivot, reklama hisoboti (CPL, CPA), maosh va KPI jadvali, Apps Script va xatoni topish.">
+<meta property="og:url" content="https://levelm.uz/blog/excel-uchun-promptlar/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Excel uchun promptlar: 22 ta tayyor prompt va formula tekshiruvi", "description": "Excel va Google Sheets uchun 22 ta tayyor prompt: XLOOKUP, SUMIFS, tozalash, pivot, reklama hisoboti (CPL, CPA), maosh va KPI jadvali, Apps Script va xatoni topish.", "image": "https://levelm.uz/covers/uz-excel-uchun-promptlar.svg", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/excel-uchun-promptlar/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/excel-uchun-promptlar/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/promty-dlya-excel/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/excel-prompts/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Excel uchun promptlar: 22 ta tayyor prompt va formula tekshiruvi</h1>
+  <p class="meta">11 dekabr 2026 · 9 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-excel-uchun-promptlar.svg" alt="Excel uchun promptlar: 22 ta tayyor prompt va formula tekshiruvi" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#excel-uchun-suniy-intellekt-jadvalni-aiga-qanday-tushuntiris">Excel uchun sun’iy intellekt: jadvalni AI’ga qanday tushuntirish kerak</a></li><li><a href="#promptlardan-oldin-nimani-jadvalga-qoymaslik-kerak">Promptlardan oldin: nimani jadvalga qo‘ymaslik kerak</a></li><li><a href="#formulalar-uchun-promptlar-vlookup-xlookup-sumifs">Formulalar uchun promptlar (VLOOKUP, XLOOKUP, SUMIFS)</a></li><li><a href="#malumotni-tozalash-uchun-promptlar">Ma’lumotni tozalash uchun promptlar</a></li><li><a href="#pivot-jadval-va-tahlil-uchun-promptlar">Pivot jadval va tahlil uchun promptlar</a></li><li><a href="#level-marketing-tajribasi-jadvaldagi-raqam-nimani-anglatadi">Level Marketing tajribasi: jadvaldagi raqam nimani anglatadi</a></li><li><a href="#reklama-hisoboti-uchun-promptlar-cpl-va-cpa">Reklama hisoboti uchun promptlar: CPL va CPA</a></li><li><a href="#maosh-va-kpi-jadvali-uchun-promptlar">Maosh va KPI jadvali uchun promptlar</a></li><li><a href="#makro-va-apps-script-qoralamalari">Makro va Apps Script qoralamalari</a></li><li><a href="#xatolarni-topish-uchun-promptlar">Xatolarni topish uchun promptlar</a></li><li><a href="#vazifa-vosita-va-inson-nimani-tekshiradi">Vazifa, vosita va inson nimani tekshiradi</a></li><li><a href="#amaliy-misol-reklama-hisoboti-40-daqiqadan-12-daqiqaga">Amaliy misol: reklama hisoboti 40 daqiqadan 12 daqiqaga</a></li><li><a href="#aiga-nimani-topshirmaslik-kerak">AI’ga nimani topshirmaslik kerak</a></li><li><a href="#5-kunlik-boshlash-rejasi">5 kunlik boshlash rejasi</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Excel uchun promptlar — bu chat-yordamchiga (ChatGPT, Gemini, Claude va boshqalar) beriladigan tayyor topshiriqlar: jadval tuzilmasini tasvirlaysiz, kerakli natijani aytasiz, u esa formula, tozalash qadamlari yoki hisobot shablonini yozib beradi. Asosiy qoida: AI formulani yozadi, to‘g‘riligini siz 3–5 qatorda qo‘lda tekshirasiz.</p>
+<h2 id="excel-uchun-suniy-intellekt-jadvalni-aiga-qanday-tushuntiris">Excel uchun sun’iy intellekt: jadvalni AI’ga qanday tushuntirish kerak</h2>
+<p>Excel uchun sun’iy intellekt jadvalni ko‘rmaydi, agar siz uni tavsiflamasangiz. Shuning uchun har bir promptda to‘rt narsa bo‘lsin: <strong>dastur</strong> (Excel yoki Google Sheets), <strong>ustunlar</strong> (harf va nom), <strong>namuna qator</strong> va <strong>kutilgan natija</strong>. Mijozning haqiqiy ismi va telefonini yozmang, o‘rniga uydirma namuna qo‘ying.</p>
+<div class="table"><table><thead><tr><th>Prompt qismi</th><th>Nimani yozasiz</th><th>Misol</th></tr></thead><tbody><tr><td>Dastur</td><td>Excel yoki Sheets, versiya</td><td>Google Sheets</td></tr><tr><td>Ustunlar</td><td>Harf, nom, turi</td><td>A — sana, B — menejer, C — summa (so‘m)</td></tr><tr><td>Namuna</td><td>2–3 uydirma qator</td><td>05.12.2026; Ali; 1 200 000</td></tr><tr><td>Natija</td><td>Nima chiqishi kerak</td><td>F2 katakda Ali’ning dekabrdagi jami summasi</td></tr><tr><td>Format</td><td>Faqat formula yoki qadamlar</td><td>Formula va 1 jumlali izoh</td></tr></tbody></table></div>
+<p>Prompt yozishning umumiy qoidalari: <a href="/blog/prompt-yozish-qoidalari/">prompt yozish qoidalari</a>. Excel’da AI’ning tarif va imkoniyatlari haqida: <a href="/blog/ai-bilan-excel-jadvallar/">AI bilan Excel va Google Sheets</a>, Microsoft’ning o‘z yordamchisi haqida: <a href="/blog/excel-copilot-biznes-uchun/">Microsoft Copilot Excel</a>.</p>
+<h2 id="promptlardan-oldin-nimani-jadvalga-qoymaslik-kerak">Promptlardan oldin: nimani jadvalga qo‘ymaslik kerak</h2>
+<p>Chatga jadval yuborishdan oldin shaxsiy ma’lumotni olib tashlang: familiya, telefon, karta raqami, pasport, maosh ro‘yxati. Formula so‘ralganda sizga 3 ta uydirma qator yetadi. Agar butun jadvalni tahlil qildirmoqchi bo‘lsangiz, ismlarni «Mijoz 1, Mijoz 2» bilan almashtiring. Tarif va sozlamalar: <a href="/blog/ai-va-maxfiy-malumotlar/">AI va maxfiy ma’lumotlar</a>.</p>
+<h2 id="formulalar-uchun-promptlar-vlookup-xlookup-sumifs">Formulalar uchun promptlar (VLOOKUP, XLOOKUP, SUMIFS)</h2>
+<p>Qavsdagi so‘zlarni o‘zingiznikiga almashtiring. Har bir prompt oxirida inson nimani tekshirishi yozilgan.</p>
+<ul><li><strong>1. Qidirish formulasi.</strong> <em>«Google Sheets’da A ustunida mahsulot kodi, B ustunida narx bor ([namuna qator]). Boshqa varaqdagi kod bo‘yicha narxni olib keladigan XLOOKUP formulasini yoz. Kod topilmasa «yo‘q» chiqsin.»</em> Tekshiring: 2–3 kodni qo‘lda toping. XLOOKUP Excel’ning yangi versiyalarida va Sheets’da ishlaydi (<a href="https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929" target="_blank" rel="noopener">Microsoft</a>, <a href="https://support.google.com/docs/answer/12405947" target="_blank" rel="noopener">Google</a>); eski Excel’da VLOOKUP so‘rang.</li><li><strong>2. VLOOKUP’dan XLOOKUP’ga.</strong> <em>«Mana mening formulam: [formula]. Uni XLOOKUP’ga aylantir va farqini 2 jumlada tushuntir.»</em> Tekshiring: natija avvalgisi bilan bir xilmi.</li><li><strong>3. Shartli yig‘indi.</strong> <em>«C ustuni — summa, B — menejer, A — sana. [Menejer ismi]ning [oy] oyidagi jami summasini beradigan SUMIFS formulasini yoz. Sana oralig‘ini alohida kataklarga qo‘y.»</em> Tekshiring: 3–4 qatorni qo‘lda qo‘shib ko‘ring.</li><li><strong>4. Bir nechta shart.</strong> <em>«[Mahsulot turi] va [filial] bo‘yicha sotuv sonini COUNTIFS bilan hisobla. Ustunlar: [tavsif].»</em></li><li><strong>5. Foiz va o‘sish.</strong> <em>«Joriy oy (B2) va o‘tgan oy (C2) tushumi bo‘yicha o‘sish foizini hisoblaydigan formula yoz. O‘tgan oy 0 bo‘lsa, xato o‘rniga bo‘sh katak chiqsin.»</em></li></ul>
+<h2 id="malumotni-tozalash-uchun-promptlar">Ma’lumotni tozalash uchun promptlar</h2>
+<p>Bu eng ko‘p vaqt tejaydigan guruh: formulani siz ham yozasiz, lekin 500 qatorni tozalash AI bilan 10 daqiqa.</p>
+<ul><li><strong>6. Ortiqcha bo‘shliq va katta-kichik harf.</strong> <em>«A ustunida ismlar bor, ba’zilarida ortiqcha bo‘shliq va harflar aralash. Ularni TRIM va PROPER bilan tozalaydigan formula yoz. Natija B ustuniga tushsin.»</em></li><li><strong>7. Telefon raqamini bir xil formatga keltirish.</strong> <em>«A ustunida telefonlar turlicha yozilgan: 90 123 45 67, +998901234567, 8-90-123-45-67. Hammasini +998XXXXXXXXX ko‘rinishiga keltiradigan formula yoz. Namuna uydirma raqamlar bilan.»</em> Tekshiring: 10 ta qatorni ko‘z bilan ko‘ring, noto‘g‘ri uzunlikdagilarni alohida belgilang.</li><li><strong>8. Takrorlarni topish.</strong> <em>«[Ustun] bo‘yicha takrorlangan qatorlarni belgilaydigan formula yoki shartli formatlash qoidasini yoz. Birinchisi qolsin, qolganlari belgilansin.»</em> Tekshiring: o‘chirishdan oldin nusxa varaq yarating.</li><li><strong>9. Matnni ustunlarga bo‘lish.</strong> <em>«A ustunida «Ali Valiyev, Toshkent, 3 ta mahsulot» kabi matn bor. Uni ism, shahar, son ustunlariga ajratadigan formula yoz.»</em></li></ul>
+<h2 id="pivot-jadval-va-tahlil-uchun-promptlar">Pivot jadval va tahlil uchun promptlar</h2>
+<ul><li><strong>10. Pivotni tushuntirish.</strong> <em>«Mening jadvalimda ustunlar: [ro‘yxat]. Qaysi savolga javob olish uchun pivot jadvalda qatorga, ustunga va qiymatga nimani qo‘yish kerak? Savol: [masalan, qaysi menejer qaysi oyda ko‘p sotgan]. Qadam-baqadam ko‘rsat, Excel’ning qaysi tugmalarini bosish kerakligini yoz.»</em></li><li><strong>11. Natijani o‘qish.</strong> <em>«Mana pivot natijasi: [uydirma yoki raqamlar, ismsiz]. 3 ta xulosa va 2 ta shubhali joyni yoz. Sabab to‘qima, faqat raqamga tayan.»</em> Tekshiring: xulosani asl jadval bilan solishtiring.</li></ul>
+<h2 id="level-marketing-tajribasi-jadvaldagi-raqam-nimani-anglatadi">Level Marketing tajribasi: jadvaldagi raqam nimani anglatadi</h2>
+<p>Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Ish jarayonimizning ikkinchi qadami — strategiya, ya’ni «reja va fakt», oylik hisobotni esa mijozning ofisida shaxsan taqdim etamiz.</p>
+<p>Shu tajribadan uchta maslahat. Birinchi: jadvalga raqam emas, <strong>savol</strong> bilan kiring. Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi ta’limda taxminan 1,59 dollar, elektronika va asbob-uskuna do‘konlarida 0,39 dollar, mebel va interyerda 4,39 dollar. Bir xil formula uchala sohada ishlaydi, ammo «yaxshi» ariza narxi har sohada boshqa, shuning uchun hisobotga soha benchmark’ini alohida ustun qilib qo‘ying. Bu — reklama raqamlari, sotuv emas.</p>
+<p>Ikkinchi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va ariza narxini solishtirganmiz. Shunga o‘xshash jadval tuzsangiz, formulani AI yozishi mumkin, lekin qaysi ustun nimani o‘lchashini o‘zingiz hal qiling. Uchinchi: bizning CRM’imizda AI yordamchi bor — u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘irog‘i yo‘q lidlar haqida eslatadi. Maslahat ham shu: AI hisoblash va tekshiruvni tezlashtirsin, qarorni esa odamga qoldiring. Yana bir narsa: hisobot uchrashuvidan oldin «fakt» ustunini kamida uch qatorda qo‘lda tekshirib chiqing, chunki formuladagi xato aynan dastlabki ma’lumot bilan solishtirganda ko‘rinadi.</p>
+<div class="table"><table><thead><tr><th>Soha</th><th>Reklama bo‘yicha o‘rtacha ariza narxi</th></tr></thead><tbody><tr><td>Elektronika va asbob-uskuna do‘konlari</td><td>$0,39</td></tr><tr><td>Ta’lim</td><td>$1,59</td></tr><tr><td>Mebel va interyer</td><td>$4,39</td></tr></tbody></table></div>
+<p>Hisobotingiz qaysi raqamni ko‘rsatmayotganini bilmoqchi bo‘lsangiz, <a href="/ariza/">bepul audit uchun ariza qoldiring</a>. Reklama hisobotini AI bilan o‘qish: <a href="/blog/ai-bilan-reklama-hisoboti-tahlili/">AI bilan reklama hisoboti tahlili</a>.</p>
+<h2 id="reklama-hisoboti-uchun-promptlar-cpl-va-cpa">Reklama hisoboti uchun promptlar: CPL va CPA</h2>
+<p>CPL — bir ariza narxi, CPA — bir harakat (masalan, sotuv) narxi. Ular qanday hisoblanishi: <a href="/blog/cpa-nima/">CPA nima</a> va <a href="/blog/lid-narxi-cpl-qanday-kamaytirish/">lid narxi (CPL)</a>.</p>
+<ul><li><strong>12. CPL ustuni.</strong> <em>«Reklama jadvalida B — sarf (so‘m), C — arizalar soni, D — kampaniya nomi. E ustuniga CPL formulasini yoz: arizalar 0 bo‘lsa «—» chiqsin.»</em></li><li><strong>13. CPA va sotuvga o‘tish.</strong> <em>«Arizalar (C), sotuvlar (D) va sarf (B) bor. Arizadan sotuvga o‘tish foizi va bir sotuv narxi (CPA) uchun formulalarni yoz.»</em></li><li><strong>14. Haftalik hisobot varag‘i.</strong> <em>«Reklama hisoboti uchun Google Sheets tuzilmasi taklif qil: varaq nomlari, ustunlar, qaysi katakda yig‘indi. Sarf, ko‘rishlar, bosishlar, arizalar, CPL, o‘tgan haftaga nisbatan o‘zgarish.»</em></li><li><strong>15. Rejaga nisbatan.</strong> <em>«Reja (F) va haqiqiy natija (G) bor. Bajarilish foizi ustuni va 90 % dan past bo‘lsa qizil rang beradigan shartli formatlash qoidasini yoz.»</em></li><li><strong>16. Anomaliya qidirish.</strong> <em>«Mana 4 haftalik CPL raqamlari: [raqamlar]. Eng keskin o‘zgargan kampaniyani toping va tekshirish uchun 3 ta savol yozing. Sabab to‘qimang.»</em></li></ul>
+<h2 id="maosh-va-kpi-jadvali-uchun-promptlar">Maosh va KPI jadvali uchun promptlar</h2>
+<p>KPI formulasi va misollar: <a href="/blog/kpi-hisoblash/">KPI hisoblash</a>. Maosh jadvaliga haqiqiy ismlarni AI’ga bermang, «Xodim 1, Xodim 2» yozing.</p>
+<ul><li><strong>17. Oklad + bonus.</strong> <em>«Oklad (B), reja (C), haqiqiy sotuv (D). Bonus: reja bajarilishi 100 % dan yuqori bo‘lsa jami sotuvning 3 %, 80–100 % bo‘lsa 1,5 %, past bo‘lsa 0. Bonus va jami maosh formulasini yoz.»</em> Tekshiring: 3 ta xodim bilan qo‘lda hisoblang. Foizlarni siz belgilaysiz, AI emas.</li><li><strong>18. KPI ballari.</strong> <em>«5 ta ko‘rsatkich, har birining vazni [%]. Har biri uchun reja va fakt ustuni bor. Yakuniy KPI ballini (0–100) hisoblaydigan formula va jadval tuzilmasi taklif qil.»</em></li></ul>
+<h2 id="makro-va-apps-script-qoralamalari">Makro va Apps Script qoralamalari</h2>
+<ul><li><strong>19. Google Sheets uchun skript.</strong> <em>«Google Apps Script’da har dushanba soat 9:00 da ‘Hisobot’ varag‘idagi oxirgi 7 kunlik yig‘indini [email manzil]ga yuboradigan skript yoz. Har qatorga izoh qo‘y.»</em> Rasmiy qo‘llanma: <a href="https://developers.google.com/apps-script" target="_blank" rel="noopener">Apps Script</a>. Tekshiring: avval o‘z nusxangizda, bo‘sh jadvalda sinab ko‘ring.</li><li><strong>20. Excel makrosi.</strong> <em>«Excel VBA makrosini yoz: ‘Sotuv’ varag‘idagi sanasi o‘tgan qatorlarni sariq rangga bo‘yasin.»</em> Tekshiring: makrolarni faqat nusxada ishlating, internetdan kelgan fayldagi makroga ishonmang.</li></ul>
+<h2 id="xatolarni-topish-uchun-promptlar">Xatolarni topish uchun promptlar</h2>
+<ul><li><strong>21. Xato xabarini tushuntirish.</strong> <em>«Formula: [formula]. Katakda #N/A (yoki #VALUE!, #REF!) chiqyapti. 3 ta ehtimoliy sababni va har birini qanday tekshirishni yoz. Mening ustunlarim: [tavsif].»</em></li><li><strong>22. Formulani audit qilish.</strong> <em>«Mana jadvalning asosiy formulalari: [formulalar]. Mantiqiy xato, diapazon siljishi va qo‘lda kiritilgan raqamni qidir. Topilgan har bir joyni katak manzili bilan yoz.»</em></li></ul>
+<h2 id="vazifa-vosita-va-inson-nimani-tekshiradi">Vazifa, vosita va inson nimani tekshiradi</h2>
+<div class="table"><table><thead><tr><th>Vazifa</th><th>Vosita turi</th><th>Inson nimani tekshiradi</th></tr></thead><tbody><tr><td>Formula yozish</td><td>Chat-yordamchi</td><td>3–5 qatorni qo‘lda hisoblash</td></tr><tr><td>Ma’lumotni tozalash</td><td>Chat-yordamchi</td><td>Nusxa varaqda 10 qatorni ko‘rish</td></tr><tr><td>Pivot tushuntirish</td><td>Chat-yordamchi</td><td>Natijani asl jadval bilan solishtirish</td></tr><tr><td>Reklama hisoboti</td><td>Chat + jadval</td><td>CPL manbasi va davri</td></tr><tr><td>Maosh va KPI</td><td>Chat-yordamchi</td><td>Foiz, shart va yakuniy summa</td></tr><tr><td>Skript va makro</td><td>Chat-yordamchi</td><td>Faqat nusxada sinash</td></tr></tbody></table></div>
+<h2 id="amaliy-misol-reklama-hisoboti-40-daqiqadan-12-daqiqaga">Amaliy misol: reklama hisoboti 40 daqiqadan 12 daqiqaga</h2>
+<p>Shartli misol, haqiqiy natija emas. Tadbirkor haftada bir marta Meta’dan chiqarilgan reklama jadvalini 5 ta kampaniya bo‘yicha yig‘adi: sarf 4 800 000 so‘m, 120 ta ariza, 18 ta sotuv.</p>
+<p>Qo‘lda: ustunlar, CPL, CPA va o‘tgan hafta bilan solishtirish taxminan 40 daqiqa. Promptlar bilan (12–16): bir marta tuzilma yaratiladi (30 daqiqa), keyin har hafta eksport yopishtiriladi, formulalar tayyor, siz faqat raqamni tekshirasiz — 12 daqiqa.</p>
+<p>Hisob: CPL = 4 800 000 ÷ 120 = <strong>40 000 so‘m</strong>. O‘tish foizi = 18 ÷ 120 = <strong>15 %</strong>. CPA = 4 800 000 ÷ 18 = <strong>266 667 so‘m</strong>. Bu raqamlarni AI bergan javob bilan bir marta hisoblagichda solishtiring: bitta noto‘g‘ri ustun hamma qarorni buzadi. Yiliga 48 hafta × 28 daqiqa = taxminan 22 soat tejash.</p>
+<h2 id="aiga-nimani-topshirmaslik-kerak">AI’ga nimani topshirmaslik kerak</h2>
+<ul><li>Mijoz va xodimlarning shaxsiy ma’lumoti: ism, telefon, karta, maosh.</li><li>Yakuniy narx va chegirma foizi: formulani AI yozadi, foizni siz belgilaysiz.</li><li>Soliq va buxgalteriya hisobi: raqamni faqat buxgalter tasdiqlaydi.</li><li>Tekshirilmagan makro: faylni buzishi yoki ma’lumotni o‘chirishi mumkin.</li></ul>
+<p>AI formulani ishonch bilan noto‘g‘ri yozishi mumkin: sababi <a href="/blog/ai-gallyutsinatsiyalari/">AI gallyutsinatsiyalari</a> maqolasida.</p>
+<h2 id="5-kunlik-boshlash-rejasi">5 kunlik boshlash rejasi</h2>
+<div class="table"><table><thead><tr><th>Kun</th><th>Nima qilamiz</th></tr></thead><tbody><tr><td>1</td><td>3 ta uydirma qator bilan 1–5-promptlarni sinang</td></tr><tr><td>2</td><td>Eng ko‘p ishlatiladigan jadvalni tozalang (6–9)</td></tr><tr><td>3</td><td>Pivot savolini yozing va natijani tekshiring (10–11)</td></tr><tr><td>4</td><td>Reklama yoki sotuv hisobotining shablonini tuzing (12–16)</td></tr><tr><td>5</td><td>Formulalar auditini o‘tkazing (22) va tekshiruv ro‘yxatini yozing</td></tr></tbody></table></div>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="excel-uchun-qaysi-neyroset-yaxshi">Excel uchun qaysi neyroset yaxshi?</h3>
+<p>Bitta eng yaxshisi yo‘q: formula va tushuntirish uchun har qanday zamonaviy chat-yordamchi yetadi. Tanlashda tarif, til va ma’lumot maxfiyligiga qarang: <a href="/blog/chatgpt-yoki-gemini/">ChatGPT yoki Gemini</a>. Natijani baribir qo‘lda tekshirasiz.</p>
+<h3 id="sheets-ichida-ai-funksiyasi-bormi">Sheets ichida AI funksiyasi bormi?</h3>
+<p>Google Sheets yordam markazida Gemini’ning jadval ichidagi imkoniyatlari tarifga bog‘liq deyilgan. Hozirgi shartni rasmiy sahifadan tekshiring. Ular matn ustunlari uchun qulay, hisob-kitob uchun esa oddiy formula ishonchliroq.</p>
+<h3 id="ai-butun-jadvalimni-tahlil-qila-oladimi">AI butun jadvalimni tahlil qila oladimi?</h3>
+<p>Katta jadvalni chatga to‘liq yuklash xavfli va aniqligi past. Yaxshisi: jadvalni qisqartiring, shaxsiy ma’lumotni olib tashlang va savol bering. Hisoblashni formulaga topshiring.</p>
+<h3 id="formula-notogri-chiqsa-nima-qilaman">Formula noto‘g‘ri chiqsa nima qilaman?</h3>
+<p>Xato xabarini, formulani va 2–3 namuna qatorni chatga yozing (21-prompt). Agar yana noto‘g‘ri bo‘lsa, formulani qadamlarga bo‘ldiring: oraliq natijani alohida katakda ko‘ring.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Excel uchun eng foydali prompt — jadvalni to‘g‘ri tasvirlagan prompt: dastur, ustunlar, namuna qator, kutilgan natija. AI yozadi, siz 3–5 qatorni qo‘lda tekshirasiz va shaxsiy ma’lumotni chatga yubormaysiz. Reklama hisoboti, KPI va maosh jadvalida vaqt tejash eng sezilarli. Hisobotingizdagi raqamlar nima demoqchi ekanini birga ko‘rishni xohlasangiz, Level Marketing’ning bepul auditiga ariza qoldiring.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/ai-bilan-excel-jadvallar/">AI bilan Excel va Google Sheets: formula, tozalash, pivot</a></li><li><a href="/blog/excel-copilot-biznes-uchun/">Microsoft Copilot Excel: tarif, til va 3 ta biznes vazifa</a></li><li><a href="/blog/google-sheets-marketolog-uchun/">Google Sheets marketolog uchun: bitta lidlar jadvali, 6 vosita</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/zargarlik-uchun-neyroset/">
+  <span class="thumb"><img src="/covers/uz-zargarlik-uchun-neyroset.svg" alt="Zargarlik uchun neyroset: eskiz, foto, tavsif va javoblar" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brend va shaxsiy brend</b> · 11 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Zargarlik uchun neyroset: eskiz, foto, tavsif va javoblar</h3>
+  <p>Zargarlik uchun neyroset: buyurtma eskizi, mahsulot foni, tavsif, bayram kontenti va Direct javoblari. 6 ta prompt, halollik qoidasi va 2 haftalik reja.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/xaridlar-va-ombor-uchun-suniy-intellekt/">
+  <span class="thumb"><img src="/covers/uz-xaridlar-va-ombor-uchun-suniy-intellekt.svg" alt="Xaridlar va ombor uchun sun’iy intellekt: 5 vazifa va promptlar" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 11 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Xaridlar va ombor uchun sun’iy intellekt: 5 vazifa va promptlar</h3>
+  <p>Kichik kompaniyada xaridlar va ombor uchun AI: yetkazuvchilarni solishtirish, so‘rov xati, talab prognozi, buyurtma nuqtasi, inventarizatsiya farqi. Promptlar va reja.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/video-montaj-uchun-neyroset/">
+  <span class="thumb"><img src="/covers/uz-video-montaj-uchun-neyroset.svg" alt="Video montaj uchun neyroset: 6 bosqich, bepul variant va subtitr" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels va video</b> · 11 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Video montaj uchun neyroset: 6 bosqich, bepul variant va subtitr</h3>
+  <p>Video montaj uchun neyroset montajning qaysi bosqichini tezlatadi: qo‘pol kesim, jimlikni olib tashlash, subtitr, klip, tovush, b-roll. O‘zbekcha subtitr sinovi bilan.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>
