@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нейросеть для прайса на услуги: структура, пакеты и промпты — Level Marketing</title>
+<meta name="description" content="Нейросеть для создания прайса на услуги в Ташкенте: структура, пакеты на 3 уровня, таблица, PDF и Telegram, промпты и расчёт цены в сумах (условный пример).">
+<link rel="canonical" href="https://levelm.uz/ru/blog/neyroset-dlya-praysa/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/prays-varaq-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-praysa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-price-lists/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/prays-varaq-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Нейросеть для прайса на услуги: структура, пакеты и промпты — Level Marketing">
+<meta property="og:description" content="Нейросеть для создания прайса на услуги в Ташкенте: структура, пакеты на 3 уровня, таблица, PDF и Telegram, промпты и расчёт цены в сумах (условный пример).">
+<meta property="og:url" content="https://levelm.uz/ru/blog/neyroset-dlya-praysa/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Нейросеть для прайса на услуги: структура, пакеты и промпты", "description": "Нейросеть для создания прайса на услуги в Ташкенте: структура, пакеты на 3 уровня, таблица, PDF и Telegram, промпты и расчёт цены в сумах (условный пример).", "image": "https://levelm.uz/covers/ru-neyroset-dlya-praysa.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/neyroset-dlya-praysa/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/prays-varaq-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/neyroset-dlya-praysa/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ai-for-price-lists/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/sotuv/">Продажи и аналитика</a></p>
+  <h1>Нейросеть для прайса на услуги: структура, пакеты и промпты</h1>
+  <p class="meta">12 декабря 2026 · 7 мин чтения</p>
+  <img class="cover" src="/covers/ru-neyroset-dlya-praysa.svg" alt="Нейросеть для прайса на услуги: структура, пакеты и промпты" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#прайс-лист-образец-структуры">Прайс-лист: образец структуры</a></li><li><a href="#что-нейросеть-делает-в-прайсе-а-что-нет">Что нейросеть делает в прайсе, а что нет</a></li><li><a href="#нейросеть-для-создания-прайса-на-услуги-8-промптов">Нейросеть для создания прайса на услуги: 8 промптов</a></li><li><a href="#пакеты-на-3-уровня-заполненный-пример-условный-пример">Пакеты на 3 уровня: заполненный пример (условный пример)</a></li><li><a href="#кто-назначает-цену-условный-расчёт-прибыли">Кто назначает цену: условный расчёт прибыли</a></li><li><a href="#опыт-level-marketing-прайс-рассрочка-и-электроника">Опыт Level Marketing: прайс, рассрочка и электроника</a></li><li><a href="#как-отправлять-прайс-клиенту">Как отправлять прайс клиенту</a></li><li><a href="#форматы-прайса-pdf-картинка-telegram">Форматы прайса: PDF, картинка, Telegram</a></li><li><a href="#типичные-ошибки-в-прайсе">Типичные ошибки в прайсе</a></li><li><a href="#как-проверить-прайс-перед-публикацией">Как проверить прайс перед публикацией</a></li><li><a href="#конфиденциальность">Конфиденциальность</a></li><li><a href="#когда-нужен-специалист">Когда нужен специалист</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Нейросеть для прайса — это ИИ-ассистент в формате чата, который упорядочивает ваши услуги, придумывает понятные названия и короткие описания и собирает пакеты. Структуру и текст он даёт. Цену нейросеть не назначает никогда: её ставите вы, исходя из своих затрат и прибыли.</p>
+<p>Ниже: образец прайс-листа, пакеты на 3 уровня, условный расчёт цены в сумах, промпты и типичные ошибки.</p>
+<h2 id="прайс-лист-образец-структуры">Прайс-лист: образец структуры</h2>
+<p>Хороший прайс с одного взгляда отвечает: что, сколько и что входит. Структура:</p>
+<div class="table"><table><thead><tr><th>Часть</th><th>Что писать</th></tr></thead><tbody><tr><td>Заголовок</td><td>Название компании, вид услуг, срок действия</td></tr><tr><td>Группы</td><td>3–6 групп (например «Основные», «Дополнительные», «Пакеты»)</td></tr><tr><td>Строка</td><td>Название услуги, описание в одну строку, цена или «от»</td></tr><tr><td>Условия</td><td>Что не входит в цену, способ оплаты, срок</td></tr><tr><td>Контакты</td><td>Телефон, Telegram, форма заявки</td></tr><tr><td>Дата</td><td>«Цены на декабрь 2026, действуют до 31 января»</td></tr></tbody></table></div>
+<p>Дату в прайсе указывают редко. Из-за этого клиент просит старую цену, и начинаются споры.</p>
+<h2 id="что-нейросеть-делает-в-прайсе-а-что-нет">Что нейросеть делает в прайсе, а что нет</h2>
+<div class="table"><table><thead><tr><th>Шаг</th><th>Тип инструмента</th><th>Что проверяет человек</th></tr></thead><tbody><tr><td>1. Список услуг</td><td>Чат-ассистент</td><td>Все ли услуги учтены, нет ли лишних</td></tr><tr><td>2. Группы и названия</td><td>Чат-ассистент</td><td>Использует ли клиент такие слова</td></tr><tr><td>3. Короткое описание</td><td>Чат-ассистент</td><td>Обещания соответствуют реальности</td></tr><tr><td>4. Цена и расчёт прибыли</td><td>Таблица (Excel, Google Таблицы)</td><td>Затраты, налоги, скидки</td></tr><tr><td>5. Пакеты на 3 уровня</td><td>Чат-ассистент и таблица</td><td>Не съедают ли пакеты друг друга</td></tr><tr><td>6. Дизайн</td><td>Редактор дизайна (шаблон)</td><td>Читаемость, цвета бренда</td></tr><tr><td>7. Формат</td><td>PDF, картинка, пост в Telegram</td><td>Открывается ли на телефоне</td></tr></tbody></table></div>
+<p>Нейросеть помогает и на шаге 4: с формулами. О работе с таблицами: <a href="/ru/blog/ai-dlya-excel-i-google-tablic/">ИИ для Excel и Google Таблиц: формулы, очистка, сводные</a>.</p>
+<h2 id="нейросеть-для-создания-прайса-на-услуги-8-промптов">Нейросеть для создания прайса на услуги: 8 промптов</h2>
+<p>Заполните [квадратные скобки]. Правила запросов: <a href="/ru/blog/kak-pisat-prompty/">Как писать промпты: роль, контекст, задача и формат</a>.</p>
+<ol><li><strong>Список.</strong> «Я владелец [тип бизнеса] в Ташкенте. Вот мои услуги: [список без порядка]. Раздели их на 4–6 групп и дай каждой понятное клиенту название. Цены не пиши.»</li><li><strong>Названия.</strong> «Замени эти названия услуг словами, которые клиент вводит в поиск. Без внутренних терминов: [названия].»</li><li><strong>Описание.</strong> «Для каждой услуги напиши описание в одну строку (до 15 слов): что получает клиент. Ничего не обещай сверх моих фактов: [факты].»</li><li><strong>Пакеты.</strong> «Собери из моих услуг пакеты на 3 уровня: Базовый, Стандарт, Расширенный. Что входит в каждый и чем отличаются. Цену не пиши, оставь ‘[цена]’.»</li><li><strong>Таблица.</strong> «Покажи пакеты таблицей: столбцы — параметр, Базовый, Стандарт, Расширенный; значения ✓ или —.»</li><li><strong>Условия.</strong> «Напиши 6 пунктов условий для прайса: что не входит, оплата, срок, отмена. Где не знаешь, ставь ‘[уточнить]’, я заполню.»</li><li><strong>Два языка.</strong> «Напиши тот же прайс на узбекском (латиница) с теми же терминами.»</li><li><strong>Проверка.</strong> «Выпиши все обещания, сроки и цифры в тексте прайса списком. Сам ничего не подтверждай.»</li></ol>
+<p>Требование «цену не пиши» стоит в промптах не случайно: нейросеть склонна подставлять «примерную цену». Это самая опасная ошибка, потому что клиент может прийти именно за этой ценой.</p>
+<h2 id="пакеты-на-3-уровня-заполненный-пример-условный-пример">Пакеты на 3 уровня: заполненный пример (условный пример)</h2>
+<p>Условный пример: сервис кондиционеров в Ташкенте. Цены иллюстративные, не реальные.</p>
+<div class="table"><table><thead><tr><th>Параметр</th><th>Базовый</th><th>Стандарт</th><th>Расширенный</th></tr></thead><tbody><tr><td>Цена</td><td>от 350 000 сум</td><td>от 650 000 сум</td><td>от 1 100 000 сум</td></tr><tr><td>Установка</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Трасса до 3 м</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Первая чистка</td><td>—</td><td>✓</td><td>✓</td></tr><tr><td>Ежегодный техосмотр</td><td>—</td><td>—</td><td>✓</td></tr><tr><td>Гарантия</td><td>6 месяцев</td><td>12 месяцев</td><td>12 месяцев</td></tr></tbody></table></div>
+<p>Три правила: пакеты различаются 2–3 пунктами, средний пакет должен быть тем, который вы хотите продавать чаще всего, а «от» ставьте там, где точной цены нет.</p>
+<h2 id="кто-назначает-цену-условный-расчёт-прибыли">Кто назначает цену: условный расчёт прибыли</h2>
+<p>Нейросеть не знает цену, потому что не знает ваших затрат, конкурентов и готовности клиента платить. Считайте так (условный пример):</p>
+<div class="table"><table><thead><tr><th>Статья</th><th>Сумма, сум</th></tr></thead><tbody><tr><td>Материалы и запчасти</td><td>180 000</td></tr><tr><td>Работа мастера (часы × ставка)</td><td>90 000</td></tr><tr><td>Дорога и сопутствующие расходы</td><td>30 000</td></tr><tr><td><strong>Себестоимость</strong></td><td><strong>300 000</strong></td></tr><tr><td>Нужная прибыль 25 %</td><td>75 000</td></tr><tr><td>Цена (себестоимость + прибыль)</td><td>375 000</td></tr><tr><td>Запись в прайсе</td><td>от 375 000 сум</td></tr></tbody></table></div>
+<p>Процент 25 % взят для условного примера: свою норму определяете вы. По налогам и скидкам посоветуйтесь с бухгалтером. Расчёт можно доверить нейросети, но результат сверяйте с калькулятором.</p>
+<p>Для писем с предложением используйте статью <a href="/ru/blog/kommercheskoe-predlozhenie-s-ai/">Коммерческое предложение с ИИ: шаблон промпта и проверка</a>.</p>
+<h2 id="опыт-level-marketing-прайс-рассрочка-и-электроника">Опыт Level Marketing: прайс, рассрочка и электроника</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте: 3 года, больше 25 специалистов, больше 50 проектов и больше $600 000 рекламных бюджетов в кабинетах Meta.</p>
+<p>По нашим рекламным кабинетам в среднем в нише электроники и инструментов один лид с лид-формы стоит около $0,39. Когда в предложении есть рассрочка, стоимость лида опускается до диапазона $0,16–0,47. Это рекламные цифры, а не продажи.</p>
+<div class="table"><table><thead><tr><th>Ниша</th><th>Цена лида (среднее)</th></tr></thead><tbody><tr><td>Магазины электроники и инструментов</td><td>$0,39</td></tr><tr><td>С предложением рассрочки</td><td>$0,16–0,47</td></tr></tbody></table></div>
+<p>Для прайса следует правило: клиента часто волнует не итоговая цена, а ежемесячный платёж. Если у вас есть рассрочка, покажите её в прайсе: «от … сум в месяц», а условия (срок, первый взнос) напишите под ценой.</p>
+<p>Кроме того, нам доверяют больше 30 брендов, а бонус специалистов, работающих с клиентами, зависит от того, продлит ли клиент сотрудничество. Поэтому мы ставим вперёд не цену, а ценность для клиента: и в прайсе под каждой позицией полезна строка «что вы получаете».</p>
+<p>Наш опыт в электронике: <a href="/ru/blog/keys-icomfort/">Кейс iComfort: продажи выросли со 100 до 700+ в месяц</a>.</p>
+<p>Второе правило про скорость: мы отвечаем на лид в течение 30 минут. Клиенту, который получил ваш прайс, не оставляйте молчание на несколько дней. Третье: отчёт мы представляем клиентам лично в офисе раз в месяц; прайс тоже пересматривайте ежемесячно и обновляйте устаревшие цены.</p>
+<p>Если нужен бесплатный аудит вашего прайса и рекламы, <a href="/ru/zayavka/">оставьте заявку</a>.</p>
+<h2 id="как-отправлять-прайс-клиенту">Как отправлять прайс клиенту</h2>
+<p>Прайс сам по себе не продаёт, важен и порядок отправки. Простая последовательность:</p>
+<ol><li>Уточните запрос клиента: какая услуга и какой объём.</li><li>Вместо всего прайса отправьте 2–3 подходящие позиции и пакет.</li><li>Под ценой укажите срок действия и условия.</li><li>Через 1–2 дня напишите ещё раз с одним вопросом: «Какой вариант вам ближе?»</li></ol>
+<p>Для шага 4 можно попросить у нейросети черновик короткого сообщения: «Клиенту отправлен прайс, 2 дня нет ответа. Напиши вежливое напоминание без давления, до 25 слов.» Но перед отправкой сами проверьте имя клиента и цены.</p>
+<h2 id="форматы-прайса-pdf-картинка-telegram">Форматы прайса: PDF, картинка, Telegram</h2>
+<div class="table"><table><thead><tr><th>Формат</th><th>Когда удобен</th><th>Заметка</th></tr></thead><tbody><tr><td>PDF</td><td>Отправка и печать</td><td>Проверьте, читается ли на телефоне</td></tr><tr><td>Картинка (1–3 шт.)</td><td>Instagram и Telegram</td><td>Шрифт не должен быть мелким</td></tr><tr><td>Пост в Telegram</td><td>Быстрое обновление</td><td>При смене цен удаляйте старый пост</td></tr><tr><td>Ссылка на Excel/Таблицы</td><td>Большой каталог</td><td>Давайте только право просмотра</td></tr></tbody></table></div>
+<p>Чем больше форматов, тем сложнее обновлять: оставьте один «главный источник» (например, таблицу) и берите остальные из него.</p>
+<h2 id="типичные-ошибки-в-прайсе">Типичные ошибки в прайсе</h2>
+<ul><li><strong>Слишком много строк.</strong> Прайс на 40 строк не читают. Оставьте 10–15 самых частых услуг, остальное «по запросу».</li><li><strong>Нет слова «от».</strong> Если точной цены нет, а «от» не стоит, возникает спор.</li><li><strong>Нет срока действия.</strong> Когда цены меняются, старый файл становится проблемой.</li><li><strong>Внутренние названия.</strong> Клиент не поймёт «пакет МТ-2».</li><li><strong>Цена, поставленная нейросетью.</strong> Никогда не публикуйте её.</li><li><strong>Не указано, что не входит.</strong> Скрытые платежи убивают доверие.</li></ul>
+<p>О том, как нейросеть выдумывает данные: <a href="/ru/blog/gallyucinacii-ai/">Галлюцинации ИИ: почему ИИ выдумывает факты и как проверять</a>.</p>
+<h2 id="как-проверить-прайс-перед-публикацией">Как проверить прайс перед публикацией</h2>
+<p>Дайте прайс прочитать человеку, который не знает ваш бизнес: коллеге или знакомому. Попросите его своими словами назвать, что входит в каждый пакет и сколько стоит самая частая услуга. Если он ошибся или задумался, значит, формулировка неясна, и править нужно именно её. Затем сверьте все цены с таблицей расчёта и проверьте, что дата действия стоит на каждой странице и в каждой версии файла.</p>
+<h2 id="конфиденциальность">Конфиденциальность</h2>
+<p>Прежде чем вводить в нейросеть себестоимость, оптовые цены и список клиентов, подумайте: это коммерческая тайна. Для прайса достаточно названий и открытых данных; расчёт себестоимости ведите в таблице сами. Подробнее: <a href="/ru/blog/ai-i-konfidencialnye-dannye/">ИИ и конфиденциальные данные: что не вводить и какой тариф</a>.</p>
+<h2 id="когда-нужен-специалист">Когда нужен специалист</h2>
+<ul><li>В каталоге 200 и больше позиций, цены часто меняются.</li><li>Нужны стратегия ценообразования, анализ конкурентов и расчёт маржи.</li><li>Прайс связан с рекламой, и стоимость лида измеряется.</li><li>Для B2B нужна отдельная оптовая и скидочная система.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="что-такое-прайс-лист">Что такое прайс-лист?</h3>
+<p>Прайс-лист — это перечень услуг или товаров с ценами. В хорошем есть условия, срок действия и контакты.</p>
+<h3 id="может-ли-нейросеть-составить-прайс">Может ли нейросеть составить прайс?</h3>
+<p>Да, структуру, названия и описания. Цену назначаете вы.</p>
+<h3 id="сколько-строк-должно-быть-в-прайсе">Сколько строк должно быть в прайсе?</h3>
+<p>Достаточно 10–15 самых частых позиций. Остальное пометьте «по запросу».</p>
+<h3 id="как-часто-обновлять-прайс">Как часто обновлять прайс?</h3>
+<p>Не реже раза в месяц и при каждой смене цен. Указывайте в прайсе срок действия.</p>
+<h2 id="итог">Итог</h2>
+<p>Нейросеть наведёт порядок в прайсе, но цена, условия и обновление остаются за вами. Цена должна выходить из себестоимости, дата должна стоять, а пакеты должны быть понятны. Если хотите разобрать прайс и рекламу вместе, запишитесь на бесплатный аудит Level Marketing: <a href="/ru/zayavka/">оставить заявку</a>.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/ai-dlya-excel-i-google-tablic/">ИИ для Excel и Google Таблиц: формулы, очистка, сводные</a></li><li><a href="/ru/blog/kommercheskoe-predlozhenie-s-ai/">Коммерческое предложение с ИИ: шаблон промпта и проверка</a></li><li><a href="/ru/blog/ai-dlya-magazina/">ИИ для магазина: описания, анализ продаж и недельный план</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/neyroset-dlya-uluchsheniya-foto/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-uluchsheniya-foto.svg" alt="Нейросеть для улучшения фото: что можно, а что обман" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Нейросеть для улучшения фото: что можно, а что обман</h3>
+  <p>Нейросеть для улучшения качества фото: апскейл, шумоподавление, старые снимки. Что допустимо в фото товара, 7 шагов, чек-лист до/после и размеры для Ташкента.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/neyroset-dlya-subtitrov/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-subtitrov.svg" alt="Нейросеть для субтитров на видео: автосубтитры, SRT и проверка" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels и видео</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Нейросеть для субтитров на видео: автосубтитры, SRT и проверка</h3>
+  <p>Нейросеть для субтитров на видео: какие бывают типы, 8 шагов от расшифровки до SRT, ошибки в узбекском и русском, правила двух строк и чек-лист проверки.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/neyroset-dlya-rasshifrovki-audio/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-rasshifrovki-audio.svg" alt="Нейросеть для расшифровки аудио в текст: 8 шагов и промпты" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Нейросеть для расшифровки аудио в текст: 8 шагов и промпты</h3>
+  <p>Нейросеть для расшифровки аудио в текст: голосовые, интервью, звонки и лекции. Типы инструментов, проверка узбекского, промпты и согласие на запись в Ташкенте.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

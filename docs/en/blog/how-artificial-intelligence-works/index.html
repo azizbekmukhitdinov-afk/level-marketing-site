@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How artificial intelligence works: plain words and 7 rules — Level Marketing</title>
+<meta name="description" content="How AI works in plain words: training, tokens, next-word prediction, the context window and hallucinations. A table: what you see, what happens inside, the rule.">
+<link rel="canonical" href="https://levelm.uz/en/blog/how-artificial-intelligence-works/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/suniy-intellekt-qanday-ishlaydi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-rabotaet-iskusstvennyy-intellekt/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-artificial-intelligence-works/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/suniy-intellekt-qanday-ishlaydi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How artificial intelligence works: plain words and 7 rules — Level Marketing">
+<meta property="og:description" content="How AI works in plain words: training, tokens, next-word prediction, the context window and hallucinations. A table: what you see, what happens inside, the rule.">
+<meta property="og:url" content="https://levelm.uz/en/blog/how-artificial-intelligence-works/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How artificial intelligence works: plain words and 7 rules", "description": "How AI works in plain words: training, tokens, next-word prediction, the context window and hallucinations. A table: what you see, what happens inside, the rule.", "image": "https://levelm.uz/covers/en-how-artificial-intelligence-works.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-artificial-intelligence-works/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/suniy-intellekt-qanday-ishlaydi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-rabotaet-iskusstvennyy-intellekt/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-artificial-intelligence-works/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>How artificial intelligence works: plain words and 7 rules</h1>
+  <p class="meta">December 12, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-how-artificial-intelligence-works.svg" alt="How artificial intelligence works: plain words and 7 rules" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#how-ai-works-four-steps">How AI works: four steps</a></li><li><a href="#how-a-neural-network-works-a-plain-description">How a neural network works: a plain description</a></li><li><a href="#why-ai-invents-facts-and-does-not-know-your-company">Why AI invents facts and does not know your company</a></li><li><a href="#table-what-you-see-what-happens-inside-the-rule">Table: what you see, what happens inside, the rule</a></li><li><a href="#a-worked-example-without-a-price-list-and-with-one">A worked example: without a price list and with one</a></li><li><a href="#a-simple-analogy-the-phone-keyboard-and-an-experienced-emplo">A simple analogy: the phone keyboard and an experienced employee</a></li><li><a href="#from-level-marketings-experience-ai-works-on-your-data">From Level Marketing&#x27;s experience: AI works on your data</a></li><li><a href="#7-rules-for-a-business-owner">7 rules for a business owner</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>An AI like a chat assistant works not by rules but by patterns learned from a huge amount of text: it splits your request into pieces (tokens) and, step by step, picks the most likely next piece to build an answer. It does not "know" the truth, so it can give a convincing but wrong answer.</p>
+<h2 id="how-ai-works-four-steps">How AI works: four steps</h2>
+<p>Text models and image models are built differently, but the general scheme is the same for a business owner.</p>
+<ol><li><strong>Training.</strong> The model "looks through" enormous volumes of text, images or code and finds the links between them. This is done once, with great computing power; afterwards the model is "frozen".</li><li><strong>The request (prompt).</strong> You write a question. The model splits it into <strong>tokens</strong>: words or parts of words.</li><li><strong>Predicting the next piece.</strong> At each step the model works out what most likely follows this text, picks one piece, appends it and repeats.</li><li><strong>The answer.</strong> The chain of pieces becomes the text you read.</li></ol>
+<p>Modern language models rest on the Transformer architecture published in 2017, which takes into account how strongly pieces of text relate to each other (<a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">the original paper, arXiv</a>). The historical context is in <a href="/en/blog/history-of-artificial-intelligence/">the history of artificial intelligence</a>.</p>
+<h2 id="how-a-neural-network-works-a-plain-description">How a neural network works: a plain description</h2>
+<p>A neural network is a multi-layer computing system. Inside are millions (in current models, billions) of numeric "weights". During training they are tuned so that the model reproduces the patterns in the examples.</p>
+<p>Three terms are enough:</p>
+<ul><li><strong>Token</strong>: a piece of text. Uzbek words often split into several tokens because of suffixes, so the same content takes a different number of tokens in different languages. If a plan or API price counts tokens, factor that in (<a href="/en/blog/ai-costs-for-business/">what AI costs a small business</a>).</li><li><strong>Context window</strong>: the amount of text the model "sees" at once: your question, earlier messages and the document you uploaded. Whatever falls outside the window does not affect the answer. The size depends on the tool, so check it on the official page.</li><li><strong>Temperature</strong>: a setting for the "randomness" of the answer. At a low value the answer is steadier and more predictable, at a high one more varied. Most chat apps do not show it; with an API it can be changed.</li></ul>
+<p>Image models work differently: they start from noise and "clean" it step by step into an image that matches the description. That is why text and exact shapes in images are often wrong; more in <a href="/en/blog/ai-images-for-business/">AI images for business</a>.</p>
+<h2 id="why-ai-invents-facts-and-does-not-know-your-company">Why AI invents facts and does not know your company</h2>
+<p>The model relies on <strong>probability</strong>, not truth. If its training data has little on something (your company, your prices, a local law), it picks the piece that looks most plausible. That is a hallucination: causes and ways to check are described in <a href="/en/blog/ai-hallucinations/">AI hallucinations</a>.</p>
+<p>A second reason: the model does not know events after its training cut-off unless the tool is connected to search. A third: your internal documents were not part of training, so you must add them to the request yourself.</p>
+<h2 id="table-what-you-see-what-happens-inside-the-rule">Table: what you see, what happens inside, the rule</h2>
+<div class="table"><table><thead><tr><th>What you see</th><th>What happens inside</th><th>Practical rule</th></tr></thead><tbody><tr><td>A confident answer that is wrong</td><td>The model picks a probable piece and does not check facts</td><td>Verify figures, dates and prices against a source</td></tr><tr><td>In a long chat it "forgot" the starting condition</td><td>The context window filled up and the old part dropped out</td><td>Repeat the key condition or start a new chat</td></tr><tr><td>A different answer to the same question each time</td><td>Randomness in choosing (temperature)</td><td>Give an exact format and an example</td></tr><tr><td>It described your company wrongly</td><td>That data was not in training</td><td>Paste the real text into the request</td></tr><tr><td>Odd phrasing in Uzbek</td><td>There may be fewer Uzbek examples</td><td>Have someone fluent read the result</td></tr><tr><td>It skipped the middle of a long document</td><td>Attention is spread unevenly over long text</td><td>Give the document in parts, ask a precise question</td></tr><tr><td>A slight rewording changed the result</td><td>The model is sensitive to every word of the request</td><td>Save a working prompt and reuse it</td></tr></tbody></table></div>
+<p>For writing requests in detail, see <a href="/en/blog/how-to-write-prompts/">how to write prompts</a>.</p>
+<h2 id="a-worked-example-without-a-price-list-and-with-one">A worked example: without a price list and with one</h2>
+<p><strong>Illustrative example.</strong> A furniture shop wants to use a chat assistant for draft replies to customers. The catalogue has 40 items.</p>
+<ul><li><strong>Attempt 1:</strong> "How much is the sofa and what discount is there?" The model does not know your shop and invents a "typical" price and discount.</li><li><strong>Attempt 2:</strong> you add a 40-line price list and the discount rule to the request and write: "Answer only from this list; if the item is not there, write 'I will pass this to a manager'."</li></ul>
+<p>In the second case the answer rests on the list, but you still check 10 random answers by hand: if one in ten is wrong, do not let the assistant write to customers directly. That simple check becomes your measure of trust.</p>
+<h2 id="a-simple-analogy-the-phone-keyboard-and-an-experienced-emplo">A simple analogy: the phone keyboard and an experienced employee</h2>
+<p>You know a phone keyboard suggests the next word. A language model is similar, only it learned from billions of examples and considers the whole text. That is why it is very good at short letters, descriptions and tables.</p>
+<p>Another analogy: the model is "an employee who has read every book but has not yet joined your company". Their general knowledge is large, but they do not know your products, prices or customers. What do you do with a new employee? You explain the task and context, show a sample and the format of the result, then check the work. Treat AI the same way.</p>
+<p>These analogies explain why the same tool works brilliantly for one person and so-so for another: the difference is not the tool but the context of the request and the habit of checking.</p>
+<h2 id="from-level-marketings-experience-ai-works-on-your-data">From Level Marketing's experience: AI works on your data</h2>
+<p>We are a marketing agency in Tashkent: more than 25 specialists (media buying, SMM, video, analytics), more than 30 brands trust us, and we have managed more than $600 000 of ad budgets in Meta accounts. The most practical conclusion from how a model works: quality depends on your data, not on the name of the tool.</p>
+<p>Two facts show it. First, we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from our own data, not from generic advice. The rule for you: a model is useful when it analyses your material; asked "in general", it answers on average.</p>
+<p>Second, the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads nobody called. Here too the AI works on real calls and leads, and a person makes the final decision. The rule: give AI your internal data and let a person confirm the result.</p>
+<p>For comparison, the average cost per lead across our ad accounts (lead-form ads, up to November 2026) is $0.49 in clinics, $1.59 in education and $4.39 in furniture and interior. These are ad numbers, not sales. They shape which data you put into the request: the same prompt gives a different result in each niche because the customer's decision differs.</p>
+<p>At the free audit we look together at where in your business AI can work on real data: <a href="/en/request/">request an audit</a>.</p>
+<h2 id="7-rules-for-a-business-owner">7 rules for a business owner</h2>
+<ol><li><strong>Check facts yourself.</strong> A price, a date, a law and a figure are confirmed by a source, not by the model.</li><li><strong>Supply the context yourself.</strong> Write the company, product and conditions into the request.</li><li><strong>State the role, task and format.</strong> A precise request gives a steady answer.</li><li><strong>Break up long chats.</strong> Repeat key conditions from time to time.</li><li><strong>Allow "I don't know".</strong> Write: "if there is no data, do not guess".</li><li><strong>Do not enter confidential data.</strong> Customer phones, contracts, price calculations do not belong on a public plan (<a href="/en/blog/ai-data-privacy/">AI and data privacy</a>).</li><li><strong>Save a working prompt.</strong> A template serves the whole team and steadies results.</li></ol>
+<p>On the different kinds of models, see <a href="/en/blog/types-of-artificial-intelligence/">types of artificial intelligence</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="does-ai-think-by-itself">Does AI think by itself?</h3>
+<p>It does not understand like a person: it computes the most likely continuation of a text. The result often looks clever, but it is pattern-finding, not thinking.</p>
+<h3 id="does-a-neural-network-search-the-internet-for-answers">Does a neural network search the internet for answers?</h3>
+<p>No, unless a search function is switched on separately. In normal mode it relies on knowledge from training, so it may not know recent events.</p>
+<h3 id="why-do-i-get-different-answers-to-the-same-question">Why do I get different answers to the same question?</h3>
+<p>There is randomness in choosing pieces. If you give an exact format, an example and limits, the answer becomes steadier.</p>
+<h3 id="does-ai-learn-from-my-data">Does AI learn from my data?</h3>
+<p>It depends on the tool and plan. Before entering confidential data, read the data-use terms on the official page.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Knowing how artificial intelligence works makes the job simpler: a model builds answers from probability, does not know your company and can be wrong. Give it context, check the result and protect confidential data. At Level Marketing's free audit we will work out where AI pays off on your marketing data.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/what-is-artificial-intelligence/">What is artificial intelligence? A plain guide for business</a></li><li><a href="/en/blog/ai-hallucinations/">AI hallucinations: why AI invents facts and how to check them</a></li><li><a href="/en/blog/how-to-write-prompts/">How to write prompts: role, context, task and format</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/types-of-artificial-intelligence/">
+  <span class="thumb"><img src="/covers/en-types-of-artificial-intelligence.svg" alt="Types of artificial intelligence: 8 kinds and business examples" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>Types of artificial intelligence: 8 kinds and business examples</h3>
+  <p>Types of AI explained for owners: narrow vs general, generative vs predictive, text, image, speech, recommendation, agents. Table with Uzbekistan business examples.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/minimax-ai-for-business/">
+  <span class="thumb"><img src="/covers/en-minimax-ai-for-business.svg" alt="MiniMax AI explained: video, voice and agent for business" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 12, 2026 · 7 min read</span>
+  <h3>MiniMax AI explained: video, voice and agent for business</h3>
+  <p>What MiniMax AI is, what Hailuo video, Speech voice and the agent do, access and payment from Uzbekistan, 3 business uses with prompts, and data risks.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/history-of-artificial-intelligence/">
+  <span class="thumb"><img src="/covers/en-history-of-artificial-intelligence.svg" alt="History of artificial intelligence: dates 1950–2022 and lessons" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 7 min read</span>
+  <h3>History of artificial intelligence: dates 1950–2022 and lessons</h3>
+  <p>History of AI in short: Turing, Dartmouth 1956, expert systems, AI winters, Deep Blue, AlexNet, the Transformer, ChatGPT. A dated timeline and what it means for business.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
