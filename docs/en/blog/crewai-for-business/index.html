@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CrewAI explained: AI agent teams, pricing and when not to use it — Level Marketing</title>
+<meta name="description" content="What CrewAI is, what agent, task and crew mean, open source versus the paid platform. 3 business scenarios, a «one prompt is enough» rule and a token cost example.">
+<link rel="canonical" href="https://levelm.uz/en/blog/crewai-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/crewai-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/crewai-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/crewai-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/crewai-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="CrewAI explained: AI agent teams, pricing and when not to use it — Level Marketing">
+<meta property="og:description" content="What CrewAI is, what agent, task and crew mean, open source versus the paid platform. 3 business scenarios, a «one prompt is enough» rule and a token cost example.">
+<meta property="og:url" content="https://levelm.uz/en/blog/crewai-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "CrewAI explained: AI agent teams, pricing and when not to use it", "description": "What CrewAI is, what agent, task and crew mean, open source versus the paid platform. 3 business scenarios, a «one prompt is enough» rule and a token cost example.", "image": "https://levelm.uz/covers/en-crewai-for-business.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/crewai-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/crewai-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/crewai-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/crewai-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>CrewAI explained: AI agent teams, pricing and when not to use it</h1>
+  <p class="meta">December 12, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-crewai-for-business.svg" alt="CrewAI explained: AI agent teams, pricing and when not to use it" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-crewai-is-and-who-makes-it">What CrewAI is and who makes it</a></li><li><a href="#what-agent-task-and-crew-mean-in-plain-words">What agent, task and crew mean, in plain words</a></li><li><a href="#crewai-pricing-open-source-and-the-platform">CrewAI pricing: open source and the platform</a></li><li><a href="#crewai-is-for-developers-not-for-owners">CrewAI is for developers, not for owners</a></li><li><a href="#3-business-scenarios">3 business scenarios</a></li><li><a href="#from-level-marketings-experience-split-the-task-into-steps-b">From Level Marketing&#x27;s experience: split the task into steps before handing it to agents</a></li><li><a href="#a-first-trial-a-one-day-plan">A first trial: a one-day plan</a></li><li><a href="#when-one-prompt-is-enough-a-decision-rule">When one prompt is enough: a decision rule</a></li><li><a href="#token-cost-one-prompt-versus-3-agents">Token cost: one prompt versus 3 agents</a></li><li><a href="#crewai-vs-langgraph-and-others">CrewAI vs LangGraph and others</a></li><li><a href="#limits-and-security">Limits and security</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>CrewAI is a Python library (framework) that assembles several AI agents into a «team», each with its own role and task. According to its official GitHub page it is MIT-licensed and needs Python 3.10 to 3.13; the company also sells a paid platform. The key point: it is a developer tool, not a ready app for an owner, and for many jobs one good prompt is enough.</p>
+<h2 id="what-crewai-is-and-who-makes-it">What CrewAI is and who makes it</h2>
+<p>The official documentation calls CrewAI a standalone Python framework with its own concepts: agents, tasks, crews, flows and tools. The repository belongs to the crewAIInc organisation. You install it with <code>uv tool install crewai</code> and create a project with <code>crewai create crew &lt;name&gt;</code> (per the GitHub README).</p>
+<p>Keep two things apart: (1) the open-source framework, which is free and runs on your own server; (2) CrewAI AMP, the company's commercial suite with managed deployment, observability and enterprise security. A developer uses the first; the second targets large companies.</p>
+<h2 id="what-agent-task-and-crew-mean-in-plain-words">What agent, task and crew mean, in plain words</h2>
+<ul><li><strong>Agent</strong>: a «worker» with a role and goal, for example a «market researcher» (tool: search) or an «editor».</li><li><strong>Task</strong>: a concrete assignment and expected result: «review 5 competitor sites, return a table».</li><li><strong>Crew</strong>: a team of several agents and their tasks.</li><li><strong>Flow</strong>: a process diagram: which step runs when, conditions and state. Per the documentation a crew can be one step inside a flow.</li></ul>
+<p>Picture a small editorial desk. The researcher collects data, the writer drafts, the checker verifies facts. Each «worker» is a separate AI request, and they pass results to one another.</p>
+<h2 id="crewai-pricing-open-source-and-the-platform">CrewAI pricing: open source and the platform</h2>
+<p>The framework itself is free. The official pricing page (crewai.com/pricing, as of December 2026) shows two plans:</p>
+<div class="table"><table><thead><tr><th>Plan</th><th>Price</th><th>What is included</th></tr></thead><tbody><tr><td>Basic</td><td>Free</td><td>50 workflow executions a month, visual editor and AI copilot, GitHub integration</td></tr><tr><td>Enterprise</td><td>Custom</td><td>SSO, role-based access, PII redaction, policies; CrewAI cloud, your own VPC or your own infrastructure; extra executions</td></tr></tbody></table></div>
+<p>Other details (price per execution, mid-tier plans) are not shown on the page, so we give no sums. If you use the open source, you pay only for the model API (calculation below).</p>
+<h2 id="crewai-is-for-developers-not-for-owners">CrewAI is for developers, not for owners</h2>
+<p>Honestly: working with CrewAI means creating a Python project, configuring keys and debugging errors. The platform's visual editor («crewai studio») lowers the entry barrier, but someone still has to check the quality of results. If you have no developer, start with <a href="/en/blog/build-an-ai-agent/">How to build an AI agent: a first no-code agent for your business</a> or with <a href="/en/blog/n8n-for-business/">n8n</a>. The general concept: <a href="/en/blog/ai-agent-for-business/">AI agents for business: what they are and how they work</a>.</p>
+<h2 id="3-business-scenarios">3 business scenarios</h2>
+<h3 id="1-content-research-draft-check">1. Content: research → draft → check</h3>
+<p>Chain: a researcher agent gathers 5 sources on a topic; a writer produces a 600-word draft; a checker compares every number and claim with the source and marks «unconfirmed». Sample checker instruction: «For every number and date in the text give a source link. If there is no source, write ‘UNCONFIRMED’. Add no new facts.» The final decision stays with a person.</p>
+<h3 id="2-lead-enrichment">2. Lead enrichment</h3>
+<p>An agent takes the company name from a lead form, finds the business type and size on its public website, another agent rates it «hot/cold» and writes the manager a short note. Be careful with personal data: take only public company information.</p>
+<h3 id="3-report-assembly">3. Report assembly</h3>
+<p>One agent takes the numbers from an ad account export, a second compares them with last month and writes 5 conclusions, a third turns them into text the client understands. Do not make the model do the arithmetic: calculate the numbers in a spreadsheet or code and leave only commentary to the model. On this topic: <a href="/en/blog/ai-ad-report-analysis/">Analysing ad reports with AI: anomalies, CPL and decisions</a>.</p>
+<h2 id="from-level-marketings-experience-split-the-task-into-steps-b">From Level Marketing's experience: split the task into steps before handing it to agents</h2>
+<p>Before assembling an agent team, fill in one table: each step, its input and its output. Level Marketing is a marketing agency in Tashkent, 3 years on the market, 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed.</p>
+<p>An example from our own work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is exactly a «chain of steps» task: transcribe → record the metrics → generalise into rules. In a chain like that every step can be measured (how many videos, which columns). Do the same with an agent team: check each agent's output separately, otherwise an error grows down the chain.</p>
+<p>Second rule: any automation around leads must serve speed. We reply to a client within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. If a «lead enrichment» agent delays the reply by half an hour, it hurts rather than helps. Across our ad accounts the average lead costs $1.89 in B2B and $1.59 in education (Meta lead-form ads, data to November 2026): a lead costs money, and delay loses it.</p>
+<p>Third: try one prompt first. If a draft comes out of one good instruction, do not pay for three agents. Which processes are worth automating we can work out together at a <a href="/en/request/">free audit</a>.</p>
+<h2 id="a-first-trial-a-one-day-plan">A first trial: a one-day plan</h2>
+<p>Before spending on agents, set aside one day. In the morning: prepare the task and 10 real inputs (say 10 topics or 10 companies) and write the «ideal result» by hand: that is your yardstick. In the afternoon: run the 10 inputs with one prompt first and compare to the ideal. Only if quality falls short, add a second step (a checker agent) and compare again.</p>
+<p>For each variant log three numbers: correct results, time per run, token spend. If three agents lift accuracy from 6 to 9 out of 10, they pay for themselves. If it goes from 8 to 9 while time doubles, the better decision is usually to improve the instruction rather than add agents.</p>
+<h2 id="when-one-prompt-is-enough-a-decision-rule">When one prompt is enough: a decision rule</h2>
+<p>An agent team is slower, costlier and harder to control. Decide with this table:</p>
+<div class="table"><table><thead><tr><th>Question</th><th>If «yes»</th><th>Verdict</th></tr></thead><tbody><tr><td>Can the task be described by one instruction and one input?</td><td>Yes</td><td>One prompt</td></tr><tr><td>Do steps need outside data (search, a database)?</td><td>Yes</td><td>One agent with a tool, or an ordinary flow (<a href="/en/blog/n8n-for-business/">n8n</a>)</td></tr><tr><td>Do steps need different «specialisms» and separate checking?</td><td>Yes</td><td>Several agents are justified</td></tr><tr><td>Does the process repeat identically every time?</td><td>Yes</td><td>Not an agent: fixed automation</td></tr><tr><td>Is the cost of a mistake high (contract, price)?</td><td>Yes</td><td>Human review is a must</td></tr></tbody></table></div>
+<p>The rule: if you can write the steps in a table and each fits into one request, you do not need agents.</p>
+<h2 id="token-cost-one-prompt-versus-3-agents">Token cost: one prompt versus 3 agents</h2>
+<p>An illustrative example (substitute your own prices): model price $1 per 1M input tokens and $4 per 1M output tokens. An article draft.</p>
+<div class="table"><table><thead><tr><th>Option</th><th>Input tokens</th><th>Output tokens</th><th>Cost per run</th></tr></thead><tbody><tr><td>One prompt</td><td>3,000</td><td>1,200</td><td>3,000 × $1/M + 1,200 × $4/M = $0.0078</td></tr><tr><td>3 agents (research → write → check)</td><td>3,000 + 3,800 + 4,600 = 11,400</td><td>800 + 800 + 400 = 2,000</td><td>0.0114 + 0.008 = $0.0194</td></tr></tbody></table></div>
+<p>For 100 drafts a month: one prompt ≈ $0.78, agents ≈ $1.94. The absolute difference is small; the point is that in an agent chain each step receives the previous result, so tokens grow quickly, and even faster with search tools. More on tokens: <a href="/en/blog/ai-api-for-business/">Using AI through an API: tokens, integrations and cost control</a>.</p>
+<h2 id="crewai-vs-langgraph-and-others">CrewAI vs LangGraph and others</h2>
+<p>«crewai vs langgraph»: both are developer tools. Comparison criteria: licence, ease of installation, control of flow and state, observability (logs), team support. For CrewAI the official site separates role-based team work from precisely controlled flows. Read the details on LangGraph in its own official documentation: we did not check it here. If you want a visual editor, look at <a href="/en/blog/dify-ai-for-business/">Dify</a> or Langflow.</p>
+<h2 id="limits-and-security">Limits and security</h2>
+<p>Agents sometimes rely on a wrong source or invent facts. A person must check every fact. The team should know that customer phone numbers and conversations are sent to a model. Do not store API keys in code, and set a spending limit in the model provider's dashboard. Text an agent pulls from the internet through a search tool can also be hostile: it may slip a hidden command to the model (prompt injection), so do not give an agent the right to pay or send messages.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-crewai-free">Is CrewAI free?</h3>
+<p>The open-source framework is free (MIT). On the official pricing page the Basic plan is free with 50 executions a month; Enterprise is custom. You pay separately for the model API.</p>
+<h3 id="do-i-need-to-code-to-use-crewai">Do I need to code to use CrewAI?</h3>
+<p>Yes, the framework runs on Python. The platform's visual editor makes it easier, but setup and checking need technical knowledge.</p>
+<h3 id="how-is-crewai-different-from-an-ordinary-chatbot">How is CrewAI different from an ordinary chatbot?</h3>
+<p>A chatbot answers one question. CrewAI runs several role-based agents in sequence, and they pass results to each other.</p>
+<h3 id="do-i-need-crewai-without-a-developer">Do I need CrewAI without a developer?</h3>
+<p>Usually not: first try one clear prompt or a tool such as n8n.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>CrewAI is a strong developer tool, but it is overkill for many small-business tasks. Split the task into steps, move to agents only if one prompt is not enough, and check the output of each step. Which process is worth automating we can work out together at a free Level Marketing audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-agent-for-business/">AI agents for business: what they are and how they work</a></li><li><a href="/en/blog/ai-api-for-business/">Using AI through an API: tokens, integrations and cost control</a></li><li><a href="/en/blog/dify-ai-for-business/">Dify AI explained: pricing, self-hosting and staff knowledge bot</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/unisender-for-business/">
+  <span class="thumb"><img src="/covers/en-unisender-for-business.svg" alt="What is Unisender: plans, AI and a welcome email chain" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 12, 2026 · 8 min read</span>
+  <h3>What is Unisender: plans, AI and a welcome email chain</h3>
+  <p>What is Unisender: free and paid plans as of December 2026, AI tools, SPF/DKIM/DMARC and a worked example of an email chain for a 2,000-contact list.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/planfix-for-business/">
+  <span class="thumb"><img src="/covers/en-planfix-for-business.svg" alt="What is Planfix: plans, free for 5 users and MCP" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>What is Planfix: plans, free for 5 users and MCP</h3>
+  <p>What Planfix is, December 2026 plans ($0–8), free plan limits, AI agents and MCP, a request → task → act pipeline for a service firm and a neutral comparison with Bitrix24.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/monday-crm-for-business/">
+  <span class="thumb"><img src="/covers/en-monday-crm-for-business.svg" alt="monday CRM explained: pricing, AI and a 12-month cost for 5 seats" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 12, 2026 · 8 min read</span>
+  <h3>monday CRM explained: pricing, AI and a 12-month cost for 5 seats</h3>
+  <p>What monday CRM is, its December 2026 prices, AI features, demo and login. A 12-month cost example for 5 seats, 3 business uses and a checklist for Uzbekistan.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
