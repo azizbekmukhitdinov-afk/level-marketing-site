@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for lab reports: structure, error calculation, charts — Level Marketing</title>
+<meta name="description" content="AI for lab reports without falsifying data: report structure, processing measurements in a spreadsheet, error calculation, 8 prompts and an illustrative worked example.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-lab-reports/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/laboratoriya-ishi-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-laboratornoy-raboty/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-lab-reports/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/laboratoriya-ishi-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for lab reports: structure, error calculation, charts — Level Marketing">
+<meta property="og:description" content="AI for lab reports without falsifying data: report structure, processing measurements in a spreadsheet, error calculation, 8 prompts and an illustrative worked example.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-lab-reports/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for lab reports: structure, error calculation, charts", "description": "AI for lab reports without falsifying data: report structure, processing measurements in a spreadsheet, error calculation, 8 prompts and an illustrative worked example.", "image": "https://levelm.uz/covers/en-ai-for-lab-reports.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-lab-reports/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/laboratoriya-ishi-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/neyroset-dlya-laboratornoy-raboty/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-lab-reports/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for lab reports: structure, error calculation, charts</h1>
+  <p class="meta">December 12, 2026 · 10 min read</p>
+  <img class="cover" src="/covers/en-ai-for-lab-reports.svg" alt="AI for lab reports: structure, error calculation, charts" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-ai-can-and-cannot-do-for-a-lab-report">What AI can and cannot do for a lab report</a></li><li><a href="#lab-report-structure">Lab report structure</a></li><li><a href="#illustrative-example-processing-measurements-and-uncertainty">Illustrative example: processing measurements and uncertainty</a></li><li><a href="#8-ready-made-prompts-for-a-lab-report">8 ready-made prompts for a lab report</a></li><li><a href="#table-step-tool-type-what-a-human-still-checks">Table: step, tool type, what a human still checks</a></li><li><a href="#from-level-marketings-experience-what-ads-for-learning-centr">From Level Marketing&#x27;s experience: what ads for learning centres cost</a></li><li><a href="#where-ai-goes-wrong-in-lab-work">Where AI goes wrong in lab work</a></li><li><a href="#privacy-what-not-to-upload">Privacy: what not to upload</a></li><li><a href="#for-business-a-learning-centre-and-a-college-teacher">For business: a learning centre and a college teacher</a></li><li><a href="#when-you-need-a-specialist-or-a-teacher">When you need a specialist or a teacher</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI for lab reports does not write the report in your place. It helps you build the structure, explains formulas, writes spreadsheet formulas, double-checks your calculation and tidies the text. It must never invent measurements: made-up data is falsification. You run the experiment and you write the conclusion in your own words.</p>
+<h2 id="what-ai-can-and-cannot-do-for-a-lab-report">What AI can and cannot do for a lab report</h2>
+<p>People search for «AI to write my lab report». But the hard part of a lab is not the text. It is measuring, calculating and understanding the result. The report only records what you did, so the useful role of AI is narrow but real.</p>
+<p>What it does well: lay out report sections to match your department's template; explain in plain words where a formula comes from; write formulas for Excel or Google Sheets (see <a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets: formulas, cleaning, pivots</a>); re-check your own calculation; fix style and spelling.</p>
+<p>What it cannot do: replace the experiment, know the readings of your instrument, see your lab manual (until you paste it) or guarantee a number is right. A model can produce a convincing but wrong figure. Why that happens: <a href="/en/blog/ai-hallucinations/">AI hallucinations: why AI invents facts and how to check them</a>.</p>
+<h2 id="lab-report-structure">Lab report structure</h2>
+<p>Most universities and colleges use similar sections, but your department's template wins. Get the template from your teacher first, then compare it with this table.</p>
+<div class="table"><table><thead><tr><th>Section</th><th>What you write</th><th>Common mistake</th></tr></thead><tbody><tr><td>Aim</td><td>1–2 sentences: what you measure or test</td><td>Writing «to study» with no object</td></tr><tr><td>Apparatus</td><td>A list with instrument precision (for example, ruler 1 mm)</td><td>Leaving out the instrument error</td></tr><tr><td>Theory</td><td>Needed formulas and what each symbol means</td><td>Copying a textbook chapter unrelated to the work</td></tr><tr><td>Procedure</td><td>What you did, in the past tense</td><td>Copying the manual word for word</td></tr><tr><td>Data table</td><td>Raw data with units</td><td>Rounding numbers too early</td></tr><tr><td>Calculation and error</td><td>Formula, substituted values, result ± uncertainty</td><td>Skipping the uncertainty</td></tr><tr><td>Graph</td><td>Axes, units, points, a fitted line if needed</td><td>Unlabelled axes</td></tr><tr><td>Conclusion</td><td>Result, its accuracy, agreement with theory</td><td>The vague «the aim was achieved»</td></tr></tbody></table></div>
+<p>A good first move: give the assistant your department's template and ask for an empty report skeleton with no numbers in it.</p>
+<h2 id="illustrative-example-processing-measurements-and-uncertainty">Illustrative example: processing measurements and uncertainty</h2>
+<p>This is an illustrative example: the numbers are made up to show the method. We find free-fall acceleration with a simple pendulum: g = 4π²L / T².</p>
+<ul><li>String length L = 0.500 m, ruler uncertainty 0.001 m.</li><li>Time for 10 oscillations measured five times: 14.1, 14.2, 14.0, 14.3, 14.1 s.</li><li>Mean: 14.14 s. One period T = 1.414 s.</li><li>Standard deviation: about 0.114 s (for 10 oscillations). Uncertainty of the mean: 0.114 / √5 ≈ 0.051 s. For one period: 0.0051 s.</li><li>g = 4 × 9.8696 × 0.500 / 1.414² ≈ 9.87 m/s².</li><li>Relative uncertainty: √(0.002² + (2 × 0.0036)²) ≈ 0.0075, so Δg ≈ 0.07.</li><li>Result: g = 9.87 ± 0.07 m/s².</li></ul>
+<p>AI does three useful things here: it explains why T is squared, it gives <code>=AVERAGE(B2:B6)</code> and <code>=STDEV.S(B2:B6)</code> for the sheet, and it checks your arithmetic. But the values 14.1 and 14.2 are yours, because you measured them. If you ask «invent pendulum measurements», you get a fake report and a false conclusion.</p>
+<p>Many departments require a Student's t factor (with a small sample the confidence interval is wider). Which method is required comes from your teacher's manual, not from a chatbot answer.</p>
+<h2 id="8-ready-made-prompts-for-a-lab-report">8 ready-made prompts for a lab report</h2>
+<p>Variables are in [square brackets]. General principles: <a href="/en/blog/how-to-write-prompts/">How to write prompts: role, context, task and format</a>.</p>
+<ol><li><strong>Skeleton.</strong> «I am doing a lab in [subject], topic [title]. Report sections per my department template: [list]. For each section give an empty heading and a one-line hint of what goes there. Do not write any numbers.»</li><li><strong>Theory.</strong> «Here is the formula: [formula]. What does each symbol mean, in what units, under which assumptions is it valid? Explain at high-school level.»</li><li><strong>Table layout.</strong> «Suggest columns for the data table for [what I measure]. Column names and units only, do not fill in values.»</li><li><strong>Formulas.</strong> «In Google Sheets my measurements are in B2:B6. Give formulas for the mean, standard deviation and uncertainty of the mean, with one sentence on each.»</li><li><strong>Check my calculation.</strong> «My calculation: [steps and numbers]. Is there an error in substitution, units or rounding? Point to the step, but I will recalculate the result myself.»</li><li><strong>Check my graph.</strong> «My graph: x axis is [what, unit], y axis is [what, unit], [N] points. What is missing: axis labels, scale, error bars? Answer as a list.»</li><li><strong>Conclusion questions.</strong> «My result: [result ± uncertainty]. Reference value: [value]. Ask me 5 questions that help me write the conclusion (does it agree with theory, where does the error come from). I will write the answers myself.»</li><li><strong>Style.</strong> «Below is my conclusion. Shorten it and remove repetition without changing the meaning. Do not add new facts.»</li></ol>
+<p>The closing phrase in prompt 8, «do not add new facts», lowers the chance that the model slips in something invented.</p>
+<h2 id="table-step-tool-type-what-a-human-still-checks">Table: step, tool type, what a human still checks</h2>
+<div class="table"><table><thead><tr><th>Step</th><th>Tool type</th><th>What a human checks</th></tr></thead><tbody><tr><td>Report skeleton</td><td>Chat assistant</td><td>Fit with the department template</td></tr><tr><td>Understanding a formula</td><td>Chat assistant</td><td>Agreement with the textbook or manual</td></tr><tr><td>Data table</td><td>Spreadsheet editor</td><td>Numbers match your lab notebook</td></tr><tr><td>Calculation formulas</td><td>Spreadsheet + chat assistant</td><td>Recalculate on a calculator</td></tr><tr><td>Uncertainty</td><td>Spreadsheet</td><td>Which method your teacher requires</td></tr><tr><td>Graph</td><td>Spreadsheet editor</td><td>Axes, units, scale</td></tr><tr><td>Conclusion</td><td>You</td><td>Result ± uncertainty, comparison with theory</td></tr><tr><td>Spelling and style</td><td>Chat assistant</td><td>Meaning did not change</td></tr></tbody></table></div>
+<p>Product names, prices and free limits change monthly, so we leave them out: the tool type solves the task, and you check the specific service on its own official site.</p>
+<h2 id="from-level-marketings-experience-what-ads-for-learning-centr">From Level Marketing's experience: what ads for learning centres cost</h2>
+<p>We are a marketing agency in Tashkent with 25+ specialists and 30+ brands that trust us. In education we have 25+ projects in our portfolio: schools, learning centres, courses and trainers. These are averages across our ad accounts (Meta lead-form ads, all periods to November 2026). They are ad numbers, not sales:</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Education</th></tr></thead><tbody><tr><td>Lead-form spend</td><td>≈ $146,000</td></tr><tr><td>Leads</td><td>≈ 92,000</td></tr><tr><td>Average cost per lead</td><td>$1.59</td></tr><tr><td>Tashkent</td><td>$1.27</td></tr><tr><td>Regions</td><td>$2.13</td></tr></tbody></table></div>
+<p>What follows for a centre owner. When the first step for a customer is free (a trial lesson, an open class, a master class), the lead gets several times cheaper. For a centre that prepares students for physics, chemistry or engineering, such a step is easy to design: «take one measurement and fill in page one of a report at a trial lesson». Language schools usually pay $2–4 per lead, so do not plan a technical centre's budget the way you plan a language school's.</p>
+<p>Second rule. In Tashkent a lead is cheaper than in the regions ($1.27 versus $2.13 in our accounts), but lead cost does not tell you how many people reach the classroom. So the message should be about the result, not the city: «in 6 weeks the student writes a report on their own».</p>
+<p>To see what leads your ads bring, start with a free audit: <a href="/en/request/">leave a request for a free audit</a>.</p>
+<h2 id="where-ai-goes-wrong-in-lab-work">Where AI goes wrong in lab work</h2>
+<ul><li><strong>Units.</strong> Millimetres get mixed with metres, grams with kilograms. Write units at every step yourself.</li><li><strong>Significant figures.</strong> The usual rules (uncertainty to one or two significant figures, result to the same decimal place) are often broken.</li><li><strong>Reference values.</strong> It may quote a wrong theoretical value. Take constants from a textbook or an official table of physical constants.</li><li><strong>Your instrument.</strong> It does not know your device's accuracy class or calibration. That is on the datasheet.</li><li><strong>Uzbek technical terms.</strong> Term translation can be inaccurate. Use the terms from your own textbook.</li><li><strong>Text in charts.</strong> Image generators distort labels and digits. Draw the chart in a spreadsheet editor.</li></ul>
+<p>More on the limits of honest use: <a href="/en/blog/ai-and-plagiarism-checkers/">AI and plagiarism checkers: how they work and what is risky</a>. We do not teach how to get around checks: if the work is yours, you have nothing to fear.</p>
+<h2 id="privacy-what-not-to-upload">Privacy: what not to upload</h2>
+<p>A student report has few secrets, but do not upload passport data, phone numbers, closed teaching materials of the department (if sharing is forbidden) or unpublished results of a research project. If you work in an industrial lab, the measurement results may be trade secrets. Details: <a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a>.</p>
+<h2 id="for-business-a-learning-centre-and-a-college-teacher">For business: a learning centre and a college teacher</h2>
+<p>Beyond personal use, the topic works for teachers and learning centres.</p>
+<p><strong>1. Report template.</strong> With AI you build a one-page template for students: sections, table columns, the uncertainty formula. Reports arrive in one structure and checking is faster.</p>
+<p><strong>2. Marking rubric.</strong> Illustrative example:</p>
+<div class="table"><table><thead><tr><th>Criterion</th><th>Points</th></tr></thead><tbody><tr><td>Aim and structure</td><td>0–2</td></tr><tr><td>Data table (units, precision)</td><td>0–2</td></tr><tr><td>Calculation and uncertainty</td><td>0–3</td></tr><tr><td>Graph</td><td>0–2</td></tr><tr><td>Conclusion in own words</td><td>0–1</td></tr></tbody></table></div>
+<p><strong>3. Draft comments.</strong> Standard remarks («uncertainty not calculated», «axes unlabelled») can be drafted with AI and then adapted to each report. Illustrative example: 25 reports × 15 minutes ≈ 6.3 hours; with a rubric and ready comments at 8 minutes each ≈ 3.3 hours. The saved time goes into talking to the student. The teacher gives the mark, not the AI, and students' work may be uploaded only where the institution's rules allow it.</p>
+<p>More: <a href="/en/blog/ai-for-education-centres/">AI in an education centre: lessons, parents and leads</a> and <a href="/en/blog/ai-in-education/">AI in education: pluses, minuses and rules for pupils</a>.</p>
+<h2 id="when-you-need-a-specialist-or-a-teacher">When you need a specialist or a teacher</h2>
+<ul><li>The lab is part of a thesis or research project and the result will be published: check the statistics with your supervisor.</li><li>The instrument gives odd values: that is a question for the lab head, not a chatbot.</li><li>The department bans AI or requires you to disclose it: the rule belongs to the teacher, so ask.</li><li>You need ads for a learning centre: that is a marketer's job.</li></ul>
+<p>For coursework and school reports the same logic applies: <a href="/en/blog/ai-for-coursework-and-thesis/">AI for coursework and thesis: plan, sources, 4-week schedule</a> and <a href="/en/blog/ai-for-school-reports/">AI for school reports and referats: honest plan, real sources</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-ai-write-my-lab-report-for-me">Can AI write my lab report for me?</h3>
+<p>It can write the text, but without your measurements the report is an empty shell. Invented data is falsification and the work can be cancelled. The right way: you measure, AI helps with structure and checking.</p>
+<h3 id="does-ai-calculate-uncertainty-correctly">Does AI calculate uncertainty correctly?</h3>
+<p>It usually gives the formula correctly but may slip in substitution or rounding. Recalculate on a calculator and ask your teacher which method is required (with or without the Student's t factor).</p>
+<h3 id="which-ai-is-best-for-lab-reports">Which AI is best for lab reports?</h3>
+<p>Naming one service would be wrong: products and plans change fast. You need a chat assistant (text and formulas) and a spreadsheet editor (calculation and graph). Before choosing, check the plan, language support and availability from Uzbekistan on the official site.</p>
+<h3 id="do-i-need-to-say-i-used-ai">Do I need to say I used AI?</h3>
+<p>That depends on your university's and department's rules. In some places it is allowed freely, in others it must be disclosed. Ask your teacher before submitting and keep the answer in writing.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI for lab reports is a helper for structure, formulas, checking and style, but the measurements, the logic of the calculation and the conclusion remain yours. For a teacher or a learning centre it saves time on templates and rubrics. And if your centre needs new students, start with a free audit from Level Marketing.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-school-reports/">AI for school reports and referats: honest plan, real sources</a></li><li><a href="/en/blog/ai-for-coursework-and-thesis/">AI for coursework and thesis: plan, sources, 4-week schedule</a></li><li><a href="/en/blog/ai-and-plagiarism-checkers/">AI and plagiarism checkers: how they work and what is risky</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/ai-photo-enhancer/">
+  <span class="thumb"><img src="/covers/en-ai-photo-enhancer.svg" alt="AI photo enhancer: what is allowed and what misleads buyers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 12, 2026 · 7 min read</span>
+  <h3>AI photo enhancer: what is allowed and what misleads buyers</h3>
+  <p>AI photo enhancer guide: upscaling, denoising, old photo restoration, what is acceptable in product photos, 7 steps, a before/after checklist and sizes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-subtitles/">
+  <span class="thumb"><img src="/covers/en-ai-for-subtitles.svg" alt="AI for subtitles: auto-captions, SRT and proofreading" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI for subtitles: auto-captions, SRT and proofreading</h3>
+  <p>AI for subtitles explained: tool types, an 8-step workflow from transcript to SRT, Uzbek and Russian errors, the two-line rule and a proofreading checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-audio-transcription/">
+  <span class="thumb"><img src="/covers/en-ai-audio-transcription.svg" alt="AI audio transcription: voice to text, prompts and consent" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI audio transcription: voice to text, prompts and consent</h3>
+  <p>AI audio transcription for voice messages, interviews, calls and lectures: tool types, an 8-step workflow, how to test Uzbek quality, prompts and consent rules.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

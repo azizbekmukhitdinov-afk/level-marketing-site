@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI schedule maker: 8 prompts for timetables and shifts — Level Marketing</title>
+<meta name="description" content="AI for school timetables and staff shift schedules: constraints as a table, clash checks, 8 copyable prompts and a worked example for a learning centre and a cafe.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-schedule-maker/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dars-jadvali-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-sostavleniya-raspisaniya/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-schedule-maker/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/dars-jadvali-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI schedule maker: 8 prompts for timetables and shifts — Level Marketing">
+<meta property="og:description" content="AI for school timetables and staff shift schedules: constraints as a table, clash checks, 8 copyable prompts and a worked example for a learning centre and a cafe.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-schedule-maker/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI schedule maker: 8 prompts for timetables and shifts", "description": "AI for school timetables and staff shift schedules: constraints as a table, clash checks, 8 copyable prompts and a worked example for a learning centre and a cafe.", "image": "https://levelm.uz/covers/en-ai-schedule-maker.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-schedule-maker/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/dars-jadvali-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/neyroset-dlya-sostavleniya-raspisaniya/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-schedule-maker/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI schedule maker: 8 prompts for timetables and shifts</h1>
+  <p class="meta">December 12, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-ai-schedule-maker.svg" alt="AI schedule maker: 8 prompts for timetables and shifts" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#which-type-of-ai-tool-you-need-for-a-schedule">Which type of AI tool you need for a schedule</a></li><li><a href="#ai-makes-a-better-schedule-when-constraints-come-as-a-table">AI makes a better schedule when constraints come as a table</a></li><li><a href="#ai-for-schedules-8-copyable-prompts">AI for schedules: 8 copyable prompts</a></li><li><a href="#checking-clashes-trust-a-formula-not-the-ai">Checking clashes: trust a formula, not the AI</a></li><li><a href="#from-level-marketings-experience-an-empty-seat-is-money-in-t">From Level Marketing&#x27;s experience: an empty seat is money, in the timetable and in ads</a></li><li><a href="#example-1-a-learning-centre-6-groups-3-teachers-2-rooms-illu">Example 1: a learning centre, 6 groups, 3 teachers, 2 rooms (illustrative)</a></li><li><a href="#example-2-a-shift-schedule-for-a-cafe-illustrative">Example 2: a shift schedule for a cafe (illustrative)</a></li><li><a href="#school-timetables-why-ai-gives-only-a-draft">School timetables: why AI gives only a draft</a></li><li><a href="#privacy">Privacy</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>An AI schedule maker is a chat assistant that takes your constraints on teachers, rooms and groups as a table and returns a draft timetable. It offers options but does not guarantee the absence of clashes: one teacher can end up in two places at once. So the master schedule lives in a spreadsheet, and AI supplies the draft.</p>
+<h2 id="which-type-of-ai-tool-you-need-for-a-schedule">Which type of AI tool you need for a schedule</h2>
+<p>A schedule is a game of constraints. AI creates an "option" and a spreadsheet "checks" it. Do not mix those roles.</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Tool type</th><th>What a human still checks</th></tr></thead><tbody><tr><td>Collecting constraints</td><td>plain spreadsheet (Excel, Google Sheets)</td><td>every teacher, room, group and time slot entered</td></tr><tr><td>Draft schedule</td><td>chat assistant</td><td>every lesson placed, the hour count is right</td></tr><tr><td>Clash check</td><td>spreadsheet formula (COUNTIFS)</td><td>no teacher, room or group booked twice</td></tr><tr><td>Manual edits</td><td>spreadsheet</td><td>teachers' personal requests, days off</td></tr><tr><td>Sending messages</td><td>chat assistant or a message template</td><td>the right time sent to the right parent or employee</td></tr></tbody></table></div>
+<p>Spreadsheet rules are in <a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets: formulas, cleaning, pivots</a>, and a sample table for a marketer is in <a href="/en/blog/google-sheets-for-marketers/">Google Sheets for marketers: 6 tools around one leads table</a>.</p>
+<h2 id="ai-makes-a-better-schedule-when-constraints-come-as-a-table">AI makes a better schedule when constraints come as a table</h2>
+<p>Schedule quality depends on one thing: how precisely the constraints are stated. "The teacher is busy" is not enough; write "Dilnoza works on Monday and Wednesday after 16:00". Split constraints into two kinds:</p>
+<div class="table"><table><thead><tr><th>Kind</th><th>Meaning</th><th>Example</th></tr></thead><tbody><tr><td>Hard (must not be broken)</td><td>one teacher, one group at a time; one room, one group; a group is not in two places</td><td>Dilnoza cannot teach two groups at 17:00</td></tr><tr><td>Hard (requirement)</td><td>room capacity, a lab or a computer room</td><td>a group of 15 will not fit a 12-seat room</td></tr><tr><td>Soft (preferable)</td><td>children tire in the second half of the day; a hard subject in the morning</td><td>maths in the first or second lesson</td></tr><tr><td>Soft (comfort)</td><td>no gaps for a teacher, days spread evenly</td><td>3 working days a week, not consecutive</td></tr></tbody></table></div>
+<p>In the prompt write hard constraints as "do not break" and soft ones as "where possible". Then the AI tells the two apart and can say which soft rule it had to break.</p>
+<h2 id="ai-for-schedules-8-copyable-prompts">AI for schedules: 8 copyable prompts</h2>
+<p>General rules are in <a href="/en/blog/how-to-write-prompts/">How to write prompts: role, context, task and format</a>. Below are eight templates. Replace the square-bracket parts with your own and paste the table as text.</p>
+<ol><li><strong>Learning centre timetable.</strong> "You build timetables for a learning centre. Here is the data (table): groups [name, lessons a week], teachers [days they work], rooms [capacity]. Hard rules: one teacher, room or group cannot be in two places at once. Return a table: day, time, group, teacher, room."</li><li><strong>School timetable draft.</strong> "Build a weekly timetable for grade 5 classes: number of lessons per subject [table]. Hard: one teacher in one class at a time. Soft: harder subjects in the first half of the day, no more than 5 lessons a day."</li><li><strong>Check.</strong> "Find the clashes in the timetable below: list the rows where one teacher, room or group is booked twice at the same time. Change nothing, list only."</li><li><strong>Fix.</strong> "Remove the clashes you found with minimal changes: move only the necessary lessons and state which lesson you moved from which time to which."</li><li><strong>Shift schedule.</strong> "Build a 4-week shift schedule for a [cafe/shop/call centre]. Opening hours [08:00–22:00], at least [2] staff per shift. Staff: [list and their days off]. Each gets [5] shifts a week. Output: an employee × day table."</li><li><strong>Cover.</strong> "[Employee] cannot work on [date]. Show 3 cover options with minimal changes to the schedule and state whose weekly shift count goes up."</li><li><strong>Personal week.</strong> "My week: [fixed commitments and times]. Add: exercise 3 times, reading 5 hours, 1 evening for family. Keep 30 minutes of rest every day. Give a table and say which requirement does not fit."</li><li><strong>Message.</strong> "Write parents a short message about a timetable change: what changed, new time [data], who to write to if it is inconvenient. Formal but warm, no more than 4 sentences."</li></ol>
+<p>Some chats do not return a long table in full: ask for a large timetable day by day.</p>
+<h2 id="checking-clashes-trust-a-formula-not-the-ai">Checking clashes: trust a formula, not the AI</h2>
+<p>AI can confidently write "no clashes", but only a formula tells you for sure whether there is double booking. Ready rule: in the sheet, columns day (C), time (D), teacher (E), room (F), group (G). Put the clash flag in column H like this:</p>
+<p>``<code> =COUNTIFS($C$2:$C$200;C2;$D$2:$D$200;D2;$E$2:$E$200;E2)&gt;1 </code>``</p>
+<p>The formula returns TRUE if a teacher appears in two rows on the same day and time. Make the same formula for room (F) and group (G). In some locale settings the parts are separated by a comma rather than a semicolon. Use conditional formatting to colour TRUE rows red: anyone opening the sheet sees the clash.</p>
+<p>Also check the total: the lesson hours a group is owed must equal the number of rows in the timetable. For staff schedules, check working-time and rest rules in the current official labour law text, and do not rely on an AI saying "this complies with the law".</p>
+<h2 id="from-level-marketings-experience-an-empty-seat-is-money-in-t">From Level Marketing's experience: an empty seat is money, in the timetable and in ads</h2>
+<p>A timetable is really a map of seats: every empty seat is lost income. For a learning centre this ties into advertising. Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, on more than 50 projects, for more than 30 brands, and managed more than $600,000 of ad budgets in Meta accounts. In education we have more than 25 projects.</p>
+<p>Averages across our ad accounts (lead-form ads, through November 2026): in education about $146,000 of spend, about 92,000 leads, an average cost per lead of $1.59.</p>
+<div class="table"><table><thead><tr><th>Indicator</th><th>Cost per lead</th></tr></thead><tbody><tr><td>Tashkent</td><td>$1.27</td></tr><tr><td>Regions</td><td>$2.13</td></tr><tr><td>Language schools</td><td>usually $2–4</td></tr></tbody></table></div>
+<p>These are ad numbers, not sales. The rules that follow for whoever owns the timetable:</p>
+<ul><li><strong>Count an empty seat in lead prices.</strong> Illustrative example: a group has 12 seats, 9 taken, 3 free. If 1 in 6 leads enrols, filling 3 seats takes 18 leads: in Tashkent 18 × $1.27 ≈ $23, in a region 18 × $2.13 ≈ $38. An unfilled group in the timetable is exactly that sum.</li><li><strong>A free first step makes a lead several times cheaper.</strong> Keep a trial lesson or master class in the timetable as a separate "free" slot: if a client books it, the main group fills up.</li><li><strong>Reply within 30 minutes.</strong> The lead's timing must meet the timetable's: to answer a parent's "which days have seats?" at once, the schedule must be current.</li></ul>
+<p>Our experience with a flow of groups is in a public case: <a href="/en/blog/case-express-school-driving-school/">Express School driving school case: from 40 to 300+ students a month</a>. To review your ads and how fast your centre's groups fill, <a href="/en/request/">leave a request for a free audit</a>.</p>
+<h2 id="example-1-a-learning-centre-6-groups-3-teachers-2-rooms-illu">Example 1: a learning centre, 6 groups, 3 teachers, 2 rooms (illustrative)</h2>
+<p>Illustrative example. Each group has 2 lessons a week (12 in total). Each room has 3 slots a day (17:00, 18:30, 20:00), 5 days a week.</p>
+<div class="table"><table><thead><tr><th>Calculation</th><th>Result</th></tr></thead><tbody><tr><td>Capacity: 2 rooms × 5 days × 3 slots</td><td>30 slots</td></tr><tr><td>Lessons needed: 6 groups × 2</td><td>12 lessons</td></tr><tr><td>Load</td><td>12 / 30 = 40%</td></tr><tr><td>Per teacher</td><td>12 / 3 = 4 lessons a week</td></tr></tbody></table></div>
+<p>Capacity is enough, so the difficulty is in the constraints: say, two teachers are free only after 17:00. Their lessons then fall into the 17:00, 18:30 and 20:00 slots and the risk of clashes rises. Time (illustrative): a timetable and its fixes by hand take about 3 hours; an AI draft, a formula check and fixes take about 1 hour. The biggest saving comes when you rebuild after talking to the teachers.</p>
+<h2 id="example-2-a-shift-schedule-for-a-cafe-illustrative">Example 2: a shift schedule for a cafe (illustrative)</h2>
+<p>Illustrative example: a cafe is open 7 days a week with 2 shifts a day (morning and evening), and each shift needs 2 staff. One employee works at most 5 shifts a week.</p>
+<ul><li>Needed: 7 days × 2 shifts × 2 staff = 28 shifts a week.</li><li>One employee: 5 shifts. 28 / 5 = 5.6, so at least 6 employees are needed.</li><li>With 5 employees 25 shifts are covered and 3 shifts stay empty.</li></ul>
+<p>This calculation is shown by plain division, not by AI, so do it yourself before asking for a schedule: if there are not enough people, no prompt will "squeeze" a schedule out. For a small call centre, shifts are covered in <a href="/en/blog/call-center-setup/">Setting up a small call center: telephony, CRM, shifts, budget</a>.</p>
+<h2 id="school-timetables-why-ai-gives-only-a-draft">School timetables: why AI gives only a draft</h2>
+<p>A school timetable is the hardest kind: many classes, many subjects, shared teachers, a sports hall, a lab, two shifts. Large schools have special timetabling programs. AI can give a draft for a small school or a learning centre, but the school administration approves the final timetable and checks the workload against official requirements. Other teacher tasks are covered in <a href="/en/blog/ai-for-teachers/">AI for Teachers: Lesson Plans, Tests and 7 Ready-Made Prompts</a> and <a href="/en/blog/ai-for-education-centres/">AI in an education centre: lessons, parents and leads</a>.</p>
+<h2 id="privacy">Privacy</h2>
+<p>For a schedule, the names of teachers and staff are enough; phone numbers and personal data are not needed. Send codes such as "T1, T2, T3" to the chat and swap them for names in your own sheet. Do not upload lists of parents and pupils. Rules: <a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-ai-make-a-school-timetable">Can AI make a school timetable?</h3>
+<p>A draft, yes, for a small school or a group of classes. The final timetable must be checked for clashes and approved by the administration. For a large school a dedicated timetabling program is more convenient.</p>
+<h3 id="how-can-ai-help-with-a-work-schedule">How can AI help with a work schedule?</h3>
+<p>By distributing shifts, finding cover options and writing messages to staff. Whether you have enough staff, check yourself with simple arithmetic.</p>
+<h3 id="will-ai-find-clashes-in-a-timetable">Will AI find clashes in a timetable?</h3>
+<p>Sometimes, but not reliably: in a long table it makes mistakes. A formula like COUNTIFS is more reliable; ask the AI for ways to fix clashes.</p>
+<h3 id="which-program-should-hold-the-schedule">Which program should hold the schedule?</h3>
+<p>A spreadsheet (Excel or Google Sheets): it stays the source of truth, and AI only makes drafts and edits.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI quickly gives a draft timetable and message texts, a formula catches clashes, and the spreadsheet stays the source of truth. For a learning centre owner, filling groups matters most: Level Marketing will review your ads and enquiries in a free audit: <a href="/en/request/">/en/request/</a>.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-education-centres/">AI in an education centre: lessons, parents and leads</a></li><li><a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets: formulas, cleaning, pivots</a></li><li><a href="/en/blog/call-center-setup/">Setting up a small call center: telephony, CRM, shifts, budget</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/ai-photo-enhancer/">
+  <span class="thumb"><img src="/covers/en-ai-photo-enhancer.svg" alt="AI photo enhancer: what is allowed and what misleads buyers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 12, 2026 · 7 min read</span>
+  <h3>AI photo enhancer: what is allowed and what misleads buyers</h3>
+  <p>AI photo enhancer guide: upscaling, denoising, old photo restoration, what is acceptable in product photos, 7 steps, a before/after checklist and sizes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-subtitles/">
+  <span class="thumb"><img src="/covers/en-ai-for-subtitles.svg" alt="AI for subtitles: auto-captions, SRT and proofreading" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI for subtitles: auto-captions, SRT and proofreading</h3>
+  <p>AI for subtitles explained: tool types, an 8-step workflow from transcript to SRT, Uzbek and Russian errors, the two-line rule and a proofreading checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-audio-transcription/">
+  <span class="thumb"><img src="/covers/en-ai-audio-transcription.svg" alt="AI audio transcription: voice to text, prompts and consent" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI audio transcription: voice to text, prompts and consent</h3>
+  <p>AI audio transcription for voice messages, interviews, calls and lectures: tool types, an 8-step workflow, how to test Uzbek quality, prompts and consent rules.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

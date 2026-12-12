@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI SQL query generator: 8 prompts and how to check errors — Level Marketing</title>
+<meta name="description" content="AI for SQL queries for non-programmers: turn a table description into a query, 8 prompts, a sample schema, JOIN errors, read-only access and no customer data.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-sql-query-generator/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sql-sorovlar-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-sql-zaprosov/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-sql-query-generator/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/sql-sorovlar-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI SQL query generator: 8 prompts and how to check errors — Level Marketing">
+<meta property="og:description" content="AI for SQL queries for non-programmers: turn a table description into a query, 8 prompts, a sample schema, JOIN errors, read-only access and no customer data.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-sql-query-generator/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI SQL query generator: 8 prompts and how to check errors", "description": "AI for SQL queries for non-programmers: turn a table description into a query, 8 prompts, a sample schema, JOIN errors, read-only access and no customer data.", "image": "https://levelm.uz/covers/en-ai-sql-query-generator.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-sql-query-generator/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/sql-sorovlar-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/neyroset-dlya-sql-zaprosov/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-sql-query-generator/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI SQL query generator: 8 prompts and how to check errors</h1>
+  <p class="meta">December 12, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-ai-sql-query-generator.svg" alt="AI SQL query generator: 8 prompts and how to check errors" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-ai-can-do-for-sql-queries">What AI can do for SQL queries</a></li><li><a href="#how-to-describe-your-database-to-ai-a-sample-schema">How to describe your database to AI: a sample schema</a></li><li><a href="#8-copyable-prompts-ai-for-sql-queries">8 copyable prompts: AI for SQL queries</a></li><li><a href="#query-examples-and-typical-errors">Query examples and typical errors</a></li><li><a href="#from-level-marketings-experience-crm-numbers-and-reporting-r">From Level Marketing&#x27;s experience: CRM numbers and reporting rules</a></li><li><a href="#sql-for-business-what-owners-and-marketers-ask">SQL for business: what owners and marketers ask</a></li><li><a href="#improving-a-query-step-by-step">Improving a query step by step</a></li><li><a href="#safety-read-only-and-no-customer-data">Safety: read-only and no customer data</a></li><li><a href="#when-to-hire-a-specialist">When to hire a specialist</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>An AI SQL query generator is a chat assistant that writes a SELECT query from a description of your tables and your question, and explains an existing query. An owner or marketer with no programming background can pull leads by source, repeat purchases and manager conversion. Send the AI only the table structure, never customer data, and run the query with read-only rights.</p>
+<h2 id="what-ai-can-do-for-sql-queries">What AI can do for SQL queries</h2>
+<p>People who search "AI to write SQL queries" usually mean: "I want a number out of my CRM database without waiting for a developer". That is possible, in the right order.</p>
+<div class="table"><table><thead><tr><th>Step</th><th>Tool type</th><th>What a human checks</th></tr></thead><tbody><tr><td>Phrasing the question ("what are we counting?")</td><td>you</td><td>"lead" and "sale" defined the same way</td></tr><tr><td>Describing the tables</td><td>you (names, columns, relations)</td><td>no confidential data in the description</td></tr><tr><td>SQL draft</td><td>chat assistant</td><td>the columns and tables really exist</td></tr><tr><td>Explanation</td><td>chat assistant</td><td>the logic matches your question</td></tr><tr><td>Running</td><td>SQL client or reporting tool, read-only rights</td><td>the number makes sense</td></tr><tr><td>Checking</td><td>by hand, on a small sample</td><td>duplicates and empty values</td></tr></tbody></table></div>
+<p>For spreadsheets and Excel, see <a href="/en/blog/ai-for-data-analysis/">AI for data analysis: cleaning, pivots and checking the maths</a> and <a href="/en/blog/excel-prompts/">Excel prompts: 22 ready-made prompts and a formula check</a>.</p>
+<h2 id="how-to-describe-your-database-to-ai-a-sample-schema">How to describe your database to AI: a sample schema</h2>
+<p>The AI cannot see your tables. It invents column names, which is the most common error. So give the schema at the start of every conversation. A sample schema (use the names from your own database):</p>
+<p>``<code> leads(id, created_at, source, campaign, manager_id, status) managers(id, name) orders(id, lead_id, amount, created_at) </code>``</p>
+<p>Here <code>source</code> is the channel (Instagram, Telegram, website), <code>status</code> is the lead status, <code>amount</code> is the order value in soums. You do not need columns with names, phones or addresses: to write a query, the AI needs the column names, not the values.</p>
+<p>To keep statuses and definitions consistent, use <a href="/en/blog/crm-lead-statuses/">CRM lead statuses: definitions, entry and exit rules</a>.</p>
+<h2 id="8-copyable-prompts-ai-for-sql-queries">8 copyable prompts: AI for SQL queries</h2>
+<p><strong>1. Role and schema.</strong></p>
+<blockquote><p>You are an SQL assistant. I am not a programmer. Here is my database structure: [the 3 lines above]. Use only these tables and columns; do not invent new names. If my question needs data that is not there, say which column is missing. Write SELECT only, never INSERT/UPDATE/DELETE.</p></blockquote>
+<p><strong>2. Leads by source.</strong></p>
+<blockquote><p>Count leads for the current month by source. Result: source, count, share in percent. Sort by count descending. Explain which date filter you used.</p></blockquote>
+<p><strong>3. Manager conversion.</strong></p>
+<blockquote><p>For each manager: how many leads they received, how many reached the status "sale", conversion in percent. Division by zero must not cause an error.</p></blockquote>
+<p><strong>4. Repeat purchases.</strong></p>
+<blockquote><p>List the leads with 2 or more orders: lead id, number of orders, total amount. Tell me what you did to avoid counting orders twice.</p></blockquote>
+<p><strong>5. Explaining an existing query.</strong></p>
+<blockquote><p>Here is a query: [code]. Explain it in plain language in 5 sentences: what it counts, which tables it joins, which period, which rows it drops. Then name 3 possible errors.</p></blockquote>
+<p><strong>6. Finding a bug.</strong></p>
+<blockquote><p>This query shows twice as many leads as I expected: [code]. Could the cause be a JOIN or duplicates? Give a corrected version and say what changed.</p></blockquote>
+<p><strong>7. Safety check.</strong></p>
+<blockquote><p>Does the query above contain anything that changes the database or loads it heavily? If so, give a safe version with LIMIT or a date filter.</p></blockquote>
+<p><strong>8. Reading the result.</strong></p>
+<blockquote><p>Here is the query result (no customer data, only totals): [table]. Write a conclusion for the owner in 5 sentences and say which numbers not to trust (small sample, date boundaries).</p></blockquote>
+<h2 id="query-examples-and-typical-errors">Query examples and typical errors</h2>
+<p>A query for prompt 2 and the schema may look like this (illustrative example; replace the names with yours):</p>
+<p>``<code>sql SELECT source, COUNT(<em>) AS leads, ROUND(100.0 * COUNT(</em>) / SUM(COUNT(*)) OVER (), 1) AS share_pct FROM leads WHERE created_at &gt;= DATE '2026-11-01' AND created_at &lt;  DATE '2026-12-01' GROUP BY source ORDER BY leads DESC; </code>``</p>
+<p>Syntax differs slightly by database type (PostgreSQL, MySQL and others): tell the AI which database you use.</p>
+<p>The most common error is duplicate rows after joining orders to leads. Illustrative example: 1,200 leads, 150 of which have 2 orders each. A plain <code>JOIN</code> with <code>COUNT(*)</code> gives 1,350, which is 150 too many. The right way: <code>COUNT(DISTINCT leads.id)</code>.</p>
+<div class="table"><table><thead><tr><th>Error</th><th>Sign</th><th>Fix</th></tr></thead><tbody><tr><td>Duplicates after JOIN</td><td>more leads than reality</td><td><code>COUNT(DISTINCT id)</code></td></tr><tr><td>Invented column</td><td>the query returns an error</td><td>pass the schema again</td></tr><tr><td>Wrong period</td><td>the last day is missing</td><td><code>&gt;= start</code> and <code>&lt; start of the next day</code></td></tr><tr><td>Empty values (NULL)</td><td>totals lower than expected</td><td><code>COALESCE</code> or check separately</td></tr><tr><td>Wrong definition</td><td>the wrong status counts as a "sale"</td><td>give the list of statuses</td></tr></tbody></table></div>
+<h2 id="from-level-marketings-experience-crm-numbers-and-reporting-r">From Level Marketing's experience: CRM numbers and reporting rules</h2>
+<p>A report whose number does not reach sales stays a story about advertising. Level Marketing is a marketing agency in Tashkent: 3 years old, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. These are our rules for working with reports from a database.</p>
+<p>First rule: ad numbers and sales are different things. Our average lead costs are figures from Meta lead-form ads, not sales. So in SQL count "lead" and "sale" as separate statuses and read them side by side: leads by source and how many of them reached a sale.</p>
+<p>Second: compare the figure with the plan. One of the six steps in our process is strategy, which means plan versus actual. Let the SQL result look like that too: "plan 300 leads a month, actual 240", not a lone figure. We present the report to the client in person in their office once a month, so numbers must not change from yesterday to today: fix the period boundaries.</p>
+<p>Third: link leads and calls. The AI assistant in our CRM checks call quality and reminds the team about leads with no call. You can pull the same list with a query: "leads from the last 24 hours with no call"; our rule is to reply to a lead within 30 minutes.</p>
+<div class="table"><table><thead><tr><th>Question</th><th>What to count in SQL</th></tr></thead><tbody><tr><td>Which source works?</td><td>leads and sales by source, separately</td></tr><tr><td>Is a manager stalling?</td><td>lead to sale conversion by manager</td></tr><tr><td>Who got no reply?</td><td>leads with no call for over 30 minutes</td></tr></tbody></table></div>
+<p>If you want to look together at how your leads and sales are counted by source, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="sql-for-business-what-owners-and-marketers-ask">SQL for business: what owners and marketers ask</h2>
+<p><strong>Leads by source.</strong> Which channel (Instagram, Telegram, website) brings leads. Use: reallocating budget. Report structure: <a href="/en/blog/crm-marketing-reports/">CRM marketing reports: 6 reports and the fields they need</a>.</p>
+<p><strong>Repeat purchases.</strong> How many days until a customer's second order. Use: choosing the moment for a reminder and a discount.</p>
+<p><strong>Manager conversion.</strong> The lead to sale share. Formula and definitions: <a href="/en/blog/what-is-conversion-rate/">What is conversion rate? How to calculate and improve it</a>. What a lead is: <a href="/en/blog/what-is-a-lead/">What is a lead? Enquiries, qualified leads and lead generation</a>.</p>
+<p>When working with numbers, do not take the AI's word, check: recount the result by hand on a small sample (say, 10 leads). If there is a difference, the query is wrong. The AI states a wrong answer just as confidently; the defence is described in <a href="/en/blog/ai-hallucinations/">AI hallucinations: why AI invents facts and how to check them</a>.</p>
+<h2 id="improving-a-query-step-by-step">Improving a query step by step</h2>
+<p>Do not ask for everything at once. This order works: first a simple query on one table, then the period, then the second table, then grouping. After each step compare the total with a number you already know from a CRM report or a manual count. If the lead count jumps after adding a JOIN, duplicates appeared, and that is the step to examine. This is easier than hunting for a bug in a 40-line query the AI gave you in one go.</p>
+<p>One more rule: ask the AI to use clear aliases and short comments in the query. A month later you or a colleague will open the file and understand what is counted and for which period.</p>
+<h2 id="safety-read-only-and-no-customer-data">Safety: read-only and no customer data</h2>
+<ol><li><strong>Read-only.</strong> Give the account that runs the query SELECT rights only. Then a faulty AI query cannot change or delete data.</li><li><strong>Test on a copy first.</strong> Connect to a reporting copy or a test database, not the live one.</li><li><strong>Do not send customer data.</strong> Names, phones, amounts and conversation text must not reach the chat. Table structure (names) is enough for the AI. Rules: <a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a>.</li><li><strong>Clean the result before sending.</strong> If you send a result in prompt 8, keep only totals: "Instagram: 410 leads", "Telegram: 290 leads".</li><li><strong>Passwords and keys.</strong> Never write a database password, API key or connection string to an AI.</li></ol>
+<h2 id="when-to-hire-a-specialist">When to hire a specialist</h2>
+<p>You need a developer or data analyst when you must write to the database (update, delete), queries are slow on big tables, several databases must be combined, a report must be sent automatically, or customers' personal data is involved. For an ordinary report the AI is enough, but do not give it the right to change the database. Boundaries of tasks: <a href="/en/blog/what-not-to-delegate-to-ai/">What not to delegate to AI: 7 costly business mistakes</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-a-non-programmer-write-sql">Can a non-programmer write SQL?</h3>
+<p>Simple report queries, yes: give a description of the tables and the AI will write a SELECT. But you must learn to check the result on a small sample, otherwise you will decide on a wrong number.</p>
+<h3 id="which-ai-is-best-for-sql-queries">Which AI is best for SQL queries?</h3>
+<p>There is no single best: a clear answer, remembering the schema and explaining errors matter. Give one prompt to 2–3 assistants and check the results on the same sample. Check plans and limits on the official site.</p>
+<h3 id="can-i-send-customer-data-from-my-database-to-an-ai">Can I send customer data from my database to an AI?</h3>
+<p>No. Send only table and column names. Names, phones and order details must not go into the chat.</p>
+<h3 id="can-an-ai-query-break-my-database">Can an AI query break my database?</h3>
+<p>If the account has write rights, yes. So give read-only rights and test on a copy first.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI writes and explains SQL fast, but it may invent column names and create duplicates in JOINs. The rules are simple: give the schema, read-only rights, no customer data, check the result by hand. To review together how your report numbers connect with sales, <a href="/en/request/">request a free Level Marketing audit</a>.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-data-analysis/">AI for data analysis: cleaning, pivots and checking the maths</a></li><li><a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a></li><li><a href="/en/blog/crm-marketing-reports/">CRM marketing reports: 6 reports and the fields they need</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/supabase-for-business/">
+  <span class="thumb"><img src="/covers/en-supabase-for-business.svg" alt="Supabase explained: pricing, security and how Lovable uses it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 7 min read</span>
+  <h3>Supabase explained: pricing, security and how Lovable uses it</h3>
+  <p>What Supabase is, why your Lovable app asks for it, December 2026 prices (Free and Pro), the row-level security mistake, keys and a 12-month cost estimate.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/prompts-for-translation/">
+  <span class="thumb"><img src="/covers/en-prompts-for-translation.svg" alt="Prompts for translation: 25 ready prompts for uz, ru, en texts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>Prompts for translation: 25 ready prompts for uz, ru, en texts</h3>
+  <p>Prompts for translation between Uzbek, Russian and English: 25 copyable prompts for ads, menus, product cards, subtitles and checks, plus an Uzbek AI error table.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/how-to-talk-to-ai/">
+  <span class="thumb"><img src="/covers/en-how-to-talk-to-ai.svg" alt="How to talk to AI: first chat, voice and 10 starter dialogues" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>How to talk to AI: first chat, voice and 10 starter dialogues</h3>
+  <p>How to talk to AI: your first chat step by step, role, context and format, voice conversation, Uzbek and Russian, what never to say and 10 ready dialogues.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
