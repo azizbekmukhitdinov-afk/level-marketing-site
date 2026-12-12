@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI for 1C: explaining errors, queries and code drafts — Level Marketing</title>
+<meta name="description" content="AI for 1C: what a chat assistant can do (explain errors, draft queries and code, write instructions) and cannot. 8 prompts for accountants and developers, plus a check table.">
+<link rel="canonical" href="https://levelm.uz/en/blog/ai-for-1c/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/1c-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-1s/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-for-1c/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/1c-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI for 1C: explaining errors, queries and code drafts — Level Marketing">
+<meta property="og:description" content="AI for 1C: what a chat assistant can do (explain errors, draft queries and code, write instructions) and cannot. 8 prompts for accountants and developers, plus a check table.">
+<meta property="og:url" content="https://levelm.uz/en/blog/ai-for-1c/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AI for 1C: explaining errors, queries and code drafts", "description": "AI for 1C: what a chat assistant can do (explain errors, draft queries and code, write instructions) and cannot. 8 prompts for accountants and developers, plus a check table.", "image": "https://levelm.uz/covers/en-ai-for-1c.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/ai-for-1c/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/1c-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/neyroset-dlya-1s/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/ai-for-1c/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AI for 1C: explaining errors, queries and code drafts</h1>
+  <p class="meta">December 12, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-ai-for-1c.svg" alt="AI for 1C: explaining errors, queries and code drafts" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#best-ai-for-1c-the-tool-types">Best AI for 1C: the tool types</a></li><li><a href="#what-ai-can-do-inside-1c-work">What AI can do inside 1C work</a></li><li><a href="#what-ai-cannot-do">What AI cannot do</a></li><li><a href="#ai-for-1c-programming-developer-prompts">AI for 1C programming: developer prompts</a></li><li><a href="#ai-for-working-in-1c-accountant-prompts">AI for working in 1C: accountant prompts</a></li><li><a href="#step-tool-type-what-a-human-checks">Step → tool type → what a human checks</a></li><li><a href="#worked-example-time-spent-on-instructions-and-queries">Worked example: time spent on instructions and queries</a></li><li><a href="#from-level-marketings-experience-1c-numbers-next-to-the-ad-r">From Level Marketing&#x27;s experience: 1C numbers next to the ad report</a></li><li><a href="#safety-what-never-goes-from-1c-into-an-ai-chat">Safety: what never goes from 1C into an AI chat</a></li><li><a href="#when-you-need-a-1c-specialist">When you need a 1C specialist</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI for 1C means a chat assistant that explains an error message, drafts queries and code, writes formulas and prepares instructions for staff. It cannot see your database or know your configuration, so every answer must be tested on a test database. Never paste your client base or access keys into a chat.</p>
+<h2 id="best-ai-for-1c-the-tool-types">Best AI for 1C: the tool types</h2>
+<p>There is no single answer to "best AI for 1C": products and plans change every month. A better question is which <em>type</em> of tool fits which task.</p>
+<div class="table"><table><thead><tr><th>Tool type</th><th>Good for</th><th>Limit</th></tr></thead><tbody><tr><td>General chat assistant</td><td>Explaining errors, drafting queries and formulas, instruction text</td><td>Cannot see your database, guesses metadata names</td></tr><tr><td>Dedicated assistant for 1C developers</td><td>Working with code, searching inside a project</td><td>Needs a developer environment and an access key; terms change</td></tr><tr><td>AI inside spreadsheets</td><td>Analysing a report exported from 1C</td><td>Works only on the exported copy</td></tr><tr><td>Automation (integrations)</td><td>Moving text or a document into 1C</td><td>Needs a developer and data-security control</td></tr></tbody></table></div>
+<p>The 1C company itself has an assistant for developers, 1C:Napernik. According to the official page <a href="https://code.1c.ai" target="_blank" rel="noopener">code.1c.ai</a>, as of December 2026 it is built into 1C:EDT (version 2025.1 or later), explains and edits code, and in agent mode works across a whole project. It needs a 1C:ITS account and an access key; the page says it is free until 1 February 2027 and names no terms after that. Whether it works from Uzbekistan and on what terms, check on the official page or with your 1C partner; we promise nothing.</p>
+<p>For the general rules of wording, see <a href="/en/blog/how-to-write-prompts/">How to write prompts: role, context, task and format</a>. What 1C is and which configurations exist for Uzbekistan is covered in <a href="/en/blog/1c-for-business/">1C in Uzbekistan: what it is, configurations, cloud and CRM link</a>.</p>
+<h2 id="what-ai-can-do-inside-1c-work">What AI can do inside 1C work</h2>
+<p>AI works with text, so it takes over only the 1C tasks that can be turned into text.</p>
+<ul><li><strong>Explain an error message.</strong> "Field not filled", "no rights", "document not posted": in plain words, with a checklist.</li><li><strong>Draft a query in the 1C query language.</strong> The structure (SELECT, GROUP BY, parameters) is usually right.</li><li><strong>Draft code.</strong> A small procedure, string handling, date arithmetic.</li><li><strong>Write an instruction for staff.</strong> The steps for "how to register a goods return".</li><li><strong>Formulas and report analysis</strong> in a spreadsheet after export.</li></ul>
+<h2 id="what-ai-cannot-do">What AI cannot do</h2>
+<p>First, it does not know your database. It cannot see register, document or attribute names: even a standard configuration may have been modified. It will confidently write a name that does not exist. More on this behaviour: <a href="/en/blog/ai-hallucinations/">AI hallucinations: why AI invents facts and how to check them</a>.</p>
+<p>Second, tax and accounting rules. It may quote an outdated rate, deadline or report form. You check that part on the official tax authority page; what is safe and what is risky is listed in <a href="/en/blog/ai-in-accounting/">AI in accounting: what is safe, what is risky and a checklist</a>.</p>
+<p>Third, responsibility. If a document is posted wrongly, you answer for it, not the AI.</p>
+<h2 id="ai-for-1c-programming-developer-prompts">AI for 1C programming: developer prompts</h2>
+<p>Replace the brackets with your data. If you have no real names, tell the AI: "do not invent names, write &lt;...&gt; instead".</p>
+<p><strong>1. Query draft.</strong> "You are an experienced 1C query-language developer. Task: [sales amount per item for a period]. I do not know the register name, so write &lt;RegisterName&gt;, parameters &amp;StartDate and &amp;EndDate. Give only the query and a 3-line comment."</p>
+<p>The skeleton looks like this (illustrative example; names in your configuration differ):</p>
+<p>``<code> SELECT Sales.Item AS Item, SUM(Sales.Amount) AS Amount FROM &lt;RegisterName&gt; AS Sales WHERE Sales.Period BETWEEN &amp;StartDate AND &amp;EndDate GROUP BY Sales.Item ORDER BY Amount DESC </code>``</p>
+<p><strong>2. Finding an error.</strong> "Here is the query and the console error: [text]. Name the cause, give the corrected version and list separately what you changed."</p>
+<p><strong>3. Explaining code.</strong> "Here is a procedure: [code]. Explain each line in plain words and point out risky places (a query inside a loop, locks)."</p>
+<p><strong>4. Speeding up.</strong> "This query runs for 40 seconds. Name 5 likely causes and how to check each." This is a list of hypotheses, not a diagnosis: you do the checking.</p>
+<h2 id="ai-for-working-in-1c-accountant-prompts">AI for working in 1C: accountant prompts</h2>
+<p><strong>5. Explaining an error.</strong> "Posting a document in 1C gave this message: [text without numbers]. Write a 5-step checklist for an accountant: what to open and what to look at."</p>
+<p><strong>6. Staff instruction.</strong> "Write an instruction for a new employee: [how to register a return from a customer]. 7 steps, each with the document name and what to click. Interface: [cloud version]. Mark anything you are unsure of as 'verify'."</p>
+<p><strong>7. Formula.</strong> "In a table exported from 1C: column A is the date, B the client, C the amount. Write a formula for monthly totals per client and the change against the previous month." More examples: <a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets: formulas, cleaning, pivots</a>.</p>
+<p><strong>8. Report reconciliation.</strong> "Below are two tables: sales from 1C and ad leads (no names, only date and count). Compare them by week and show where the gap is largest."</p>
+<h2 id="step-tool-type-what-a-human-checks">Step → tool type → what a human checks</h2>
+<div class="table"><table><thead><tr><th>Step</th><th>Tool type</th><th>What a human checks</th></tr></thead><tbody><tr><td>Understand the error text</td><td>Chat assistant</td><td>Whether the suggested step exists in your configuration</td></tr><tr><td>Query draft</td><td>Chat assistant</td><td>Register and field names; compare the total with a normal report</td></tr><tr><td>Code draft</td><td>Chat assistant or developer assistant</td><td>Run on a test database, transactions and locks</td></tr><tr><td>Instruction</td><td>Chat assistant</td><td>Every step with a screenshot</td></tr><tr><td>Tax or accounting rule</td><td>Do not trust AI</td><td>Official source, chief accountant</td></tr><tr><td>Ads versus 1C reconciliation</td><td>Spreadsheet assistant</td><td>Same period and currency</td></tr></tbody></table></div>
+<h2 id="worked-example-time-spent-on-instructions-and-queries">Worked example: time spent on instructions and queries</h2>
+<p>Illustrative example, numbers are made up. A trading company has 4 accountants and 1 developer who configures 1C. Each month brings 6 recurring errors and 3 requests for new reports.</p>
+<ul><li>Explaining an error and writing the instruction: it used to take 40 minutes each, 6 of them = 4 hours. AI draft plus checking: 15 minutes each, 1.5 hours in total.</li><li>A new report: it used to take 90 minutes each, 3 of them = 4.5 hours. Draft plus check on a test database: 50 minutes each, 2.5 hours in total.</li></ul>
+<p>Total: 8.5 hours became 4, a saving of 4.5 hours a month. At 40,000 soums an hour that is 180,000 soums a month. A small sum; the real benefit is elsewhere: an instruction is written once and a newcomer reads it without questions. The main risk is here too: one wrong instruction spreads to everybody, so it is first walked through step by step with screenshots.</p>
+<h2 id="from-level-marketings-experience-1c-numbers-next-to-the-ad-r">From Level Marketing's experience: 1C numbers next to the ad report</h2>
+<p>Level Marketing is a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Below is how to put 1C sales next to ad numbers.</p>
+<p>Across our ad accounts (lead-form ads, all periods to November 2026), B2B and production leads cost $1.89 on average ($1.33 in the regions, $2.18 in Tashkent). That is an ad number, not sales. Sales sit in your 1C database. The rule that follows: until a lead is linked to a contract and a payment in 1C, the cost per lead says nothing about profit.</p>
+<p>One more B2B observation: a call button often works better than a form. So the result of each call has to be recorded too: who, when, what was agreed. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call; it closes the gap between ads and sales but does not replace accounting in 1C.</p>
+<p>For staff instructions the rule is this: never run an AI draft for the first time on the live database. We reply to a lead within 30 minutes and present the report to the client in person at their office; the same discipline fits a 1C instruction: every step has an owner and a deadline.</p>
+<p>Our public B2B case: <a href="/en/blog/case-teh-power-tools/">TEH case: a power tools wholesaler went online, 18,661 enquiries at $0.51</a>. If you want ads and sales in one table, <a href="/en/request/">leave a request for a free audit</a>.</p>
+<h2 id="safety-what-never-goes-from-1c-into-an-ai-chat">Safety: what never goes from 1C into an AI chat</h2>
+<ul><li><strong>Client base, phone numbers, tax IDs, bank details.</strong> Do not paste them. Before uploading a report, delete the columns or replace clients with "Client-1, Client-2".</li><li><strong>Keys, passwords, API tokens, ITS key.</strong> Never type them in a chat. If you pasted one by mistake, replace the key at once.</li><li><strong>Configuration code.</strong> If it holds trade secrets, give fragments with renamed objects.</li><li><strong>Plan.</strong> Check the business plan terms and the training-on-your-data settings on the official page; details in <a href="/en/blog/ai-data-privacy/">AI and data privacy: what never to paste and which plan to use</a>.</li><li><strong>Staff rules</strong> should be written: <a href="/en/blog/company-ai-policy/">A company AI policy: a one-page template and rules</a>.</li></ul>
+<h2 id="when-you-need-a-1c-specialist">When you need a 1C specialist</h2>
+<ul><li>Posting transactions, locks, exchange setup (CRM, bank, online cash register).</li><li>Configuration updates and modified (non-standard) parts.</li><li>A report goes to the tax authority and the numbers do not match.</li><li>User rights and roles in the database.</li></ul>
+<p>On the profession's future, see <a href="/en/blog/will-ai-replace-programmers/">Will AI replace programmers? What stays and what changes</a>: drafting gets faster, responsibility stays.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="which-ai-is-best-for-1c">Which AI is best for 1C?</h3>
+<p>There is no single best one; it depends on the task. A general chat assistant is enough for explaining errors and writing instructions, while code work suits a tool connected to the developer environment. Terms change fast, so check prices and limits on the official page.</p>
+<h3 id="can-ai-create-a-document-in-1c">Can AI create a document in 1C?</h3>
+<p>Usually not: it is not connected to your database. It gives a draft of text or code, and the document is created by you or by a configured integration. The result still needs checking.</p>
+<h3 id="can-i-trust-a-query-written-by-ai">Can I trust a query written by AI?</h3>
+<p>The structure is usually right, but names and logic may be wrong. Run it on a test database and compare the total with an ordinary report.</p>
+<h3 id="can-an-accountant-upload-1c-data-to-chatgpt">Can an accountant upload 1C data to ChatGPT?</h3>
+<p>Personal and commercial data should not be uploaded. If you must, give a table without names and details and follow your company's rules.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AI saves time in 1C, but it does not know your database and does not take responsibility. Use it for explaining errors, drafts and instructions, and check every result on a test database. If you need to line up ad numbers with 1C sales, Level Marketing will run a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/1c-for-business/">1C in Uzbekistan: what it is, configurations, cloud and CRM link</a></li><li><a href="/en/blog/ai-in-accounting/">AI in accounting: what is safe, what is risky and a checklist</a></li><li><a href="/en/blog/ai-sql-query-generator/">AI SQL query generator: 8 prompts and how to check errors</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/ai-photo-enhancer/">
+  <span class="thumb"><img src="/covers/en-ai-photo-enhancer.svg" alt="AI photo enhancer: what is allowed and what misleads buyers" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 12, 2026 · 7 min read</span>
+  <h3>AI photo enhancer: what is allowed and what misleads buyers</h3>
+  <p>AI photo enhancer guide: upscaling, denoising, old photo restoration, what is acceptable in product photos, 7 steps, a before/after checklist and sizes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-subtitles/">
+  <span class="thumb"><img src="/covers/en-ai-for-subtitles.svg" alt="AI for subtitles: auto-captions, SRT and proofreading" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI for subtitles: auto-captions, SRT and proofreading</h3>
+  <p>AI for subtitles explained: tool types, an 8-step workflow from transcript to SRT, Uzbek and Russian errors, the two-line rule and a proofreading checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-audio-transcription/">
+  <span class="thumb"><img src="/covers/en-ai-audio-transcription.svg" alt="AI audio transcription: voice to text, prompts and consent" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 12, 2026 · 8 min read</span>
+  <h3>AI audio transcription: voice to text, prompts and consent</h3>
+  <p>AI audio transcription for voice messages, interviews, calls and lectures: tool types, an 8-step workflow, how to test Uzbek quality, prompts and consent rules.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
