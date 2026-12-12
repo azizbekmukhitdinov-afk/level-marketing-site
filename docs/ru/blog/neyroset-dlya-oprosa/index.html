@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нейросеть для создания опроса: вопросы и разбор ответов — Level Marketing</title>
+<meta name="description" content="Нейросеть для создания опроса пишет черновик анкеты и группирует открытые ответы, но нейтральность вопросов и выборку проверяет человек. 8 промптов и пример.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/neyroset-dlya-oprosa/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sorovnoma-uchun-neyroset/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/neyroset-dlya-oprosa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/ai-survey-generator/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/sorovnoma-uchun-neyroset/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Нейросеть для создания опроса: вопросы и разбор ответов — Level Marketing">
+<meta property="og:description" content="Нейросеть для создания опроса пишет черновик анкеты и группирует открытые ответы, но нейтральность вопросов и выборку проверяет человек. 8 промптов и пример.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/neyroset-dlya-oprosa/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Нейросеть для создания опроса: вопросы и разбор ответов", "description": "Нейросеть для создания опроса пишет черновик анкеты и группирует открытые ответы, но нейтральность вопросов и выборку проверяет человек. 8 промптов и пример.", "image": "https://levelm.uz/covers/ru-neyroset-dlya-oprosa.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/neyroset-dlya-oprosa/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/sorovnoma-uchun-neyroset/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/neyroset-dlya-oprosa/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/ai-survey-generator/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Нейросеть для создания опроса: вопросы и разбор ответов</h1>
+  <p class="meta">13 декабря 2026 · 8 мин чтения</p>
+  <img class="cover" src="/covers/ru-neyroset-dlya-oprosa.svg" alt="Нейросеть для создания опроса: вопросы и разбор ответов" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#нейросеть-для-создания-опроса-что-она-делает-хорошо">Нейросеть для создания опроса: что она делает хорошо</a></li><li><a href="#какие-типы-инструментов-нужны-для-анкеты">Какие типы инструментов нужны для анкеты</a></li><li><a href="#нейтральные-вопросы-6-типичных-ошибок">Нейтральные вопросы: 6 типичных ошибок</a></li><li><a href="#8-готовых-промптов-для-опроса">8 готовых промптов для опроса</a></li><li><a href="#пример-решение-по-62-ответам">Пример: решение по 62 ответам</a></li><li><a href="#опыт-level-marketing-что-делать-с-результатами-опроса">Опыт Level Marketing: что делать с результатами опроса</a></li><li><a href="#опрос-удовлетворённости-и-nps">Опрос удовлетворённости и NPS</a></li><li><a href="#опрос-сотрудников-и-опрос-в-telegram">Опрос сотрудников и опрос в Telegram</a></li><li><a href="#где-нейросеть-ошибается-в-опросах">Где нейросеть ошибается в опросах</a></li><li><a href="#пробный-запуск-перед-рассылкой">Пробный запуск перед рассылкой</a></li><li><a href="#как-читать-результат-чтобы-не-обмануться">Как читать результат, чтобы не обмануться</a></li><li><a href="#таблица-шагов">Таблица шагов</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Нейросеть для опроса — это чат-ассистент, который пишет черновик анкеты, предлагает шкалу ответов и группирует открытые ответы по темам. Он ускоряет работу, но нейтральность вопросов, размер выборки и выводы проверяет человек. Из плохого вопроса хороших данных не получится, и нейросеть этого не исправит.</p>
+<h2 id="нейросеть-для-создания-опроса-что-она-делает-хорошо">Нейросеть для создания опроса: что она делает хорошо</h2>
+<p>Опрос обычно начинается с чистого листа: что спросить, сколько вопросов, в каком порядке. Нейросеть уверенно справляется с четырьмя задачами:</p>
+<ol><li><strong>Вопросы из цели.</strong> По фразе «почему клиенты не возвращаются» получить 8–10 вопросов.</li><li><strong>Варианты ответов.</strong> Варианты, шкала (1–5 или 0–10), строка «другое».</li><li><strong>Чистка языка.</strong> Упростить сложное слово, разделить двойной вопрос.</li><li><strong>Группировка открытых ответов.</strong> Разложить 100 свободных текстов на 5–7 тем с примерами.</li></ol>
+<p>Чего она не решает: кого спрашивать, сколько человек достаточно, похожи ли ответившие на всех ваших клиентов и какое решение вытекает из результата. Поэтому ниже есть таблица «этап → тип инструмента → что проверяет человек».</p>
+<h2 id="какие-типы-инструментов-нужны-для-анкеты">Какие типы инструментов нужны для анкеты</h2>
+<p>Названия сервисов, тарифы и бесплатные лимиты меняются, проверяйте их на официальных сайтах.</p>
+<div class="table"><table><thead><tr><th>Тип</th><th>Задача</th><th>Пример ситуации</th></tr></thead><tbody><tr><td>Чат-ассистент</td><td>Вопросы, шкала, анализ текста</td><td>Черновик анкеты, группировка ответов</td></tr><tr><td>Конструктор форм</td><td>Сбор настоящих ответов</td><td><a href="/ru/blog/google-forms-dlya-biznesa/">Google Forms</a>, <a href="/ru/blog/surveymonkey-dlya-biznesa/">SurveyMonkey</a></td></tr><tr><td>Опрос в Telegram</td><td>Быстрый «пульс» из одного вопроса</td><td><a href="/ru/blog/opros-v-telegram-kanale/">опрос в Telegram-канале</a></td></tr><tr><td>Таблица</td><td>Подсчёт ответов, диаграммы</td><td>Google Таблицы, Excel</td></tr><tr><td>Автоматизация</td><td>Уведомление о новом ответе</td><td>Пересылка ответа в Telegram</td></tr></tbody></table></div>
+<p>У многих конструкторов форм есть свой ИИ-помощник. Его наличие и условия указаны на официальной странице сервиса, поэтому конкретных функций мы не обещаем.</p>
+<h2 id="нейтральные-вопросы-6-типичных-ошибок">Нейтральные вопросы: 6 типичных ошибок</h2>
+<p>Нейросеть охотно напишет «красивый» вопрос, но часто наводящий. Ориентируйтесь на таблицу.</p>
+<div class="table"><table><thead><tr><th>Ошибка</th><th>Плохой вопрос</th><th>Хороший вопрос</th></tr></thead><tbody><tr><td>Наводящий</td><td>«Вам понравился наш сервис?»</td><td>«Как вы оцениваете сервис? (1–5)»</td></tr><tr><td>Два вопроса в одном</td><td>«Довольны ценой и качеством?»</td><td>Отдельные вопросы про цену и качество</td></tr><tr><td>Размытое слово</td><td>«Вы часто к нам приходите?»</td><td>«Сколько раз вы были у нас за последние 3 месяца?»</td></tr><tr><td>Всё обязательное</td><td>Все открытые вопросы обязательны</td><td>1–2 открытых вопроса, необязательных</td></tr><tr><td>Нет нужного варианта</td><td>«Откуда узнали? Instagram / Telegram»</td><td>Варианты + «другое» + «не помню»</td></tr><tr><td>Разные шкалы</td><td>Где-то 1–5, где-то 1–10</td><td>Одна шкала на всю анкету</td></tr></tbody></table></div>
+<p>Чтобы проверить нейтральность, попросите нейросеть: «найди в этих вопросах наводящие слова», а потом прочитайте сами. Готовые вопросы для клиентов есть в статье <a href="/ru/blog/kak-sostavit-opros-klientov/">как составить опрос клиентов</a>.</p>
+<h2 id="8-готовых-промптов-для-опроса">8 готовых промптов для опроса</h2>
+<p>Подставьте своё в скобках. Общие правила: <a href="/ru/blog/kak-pisat-prompty/">как писать промпты</a>.</p>
+<ol><li>«Я владелец (ресторана). Цель: понять, почему клиенты не возвращаются. Напиши опрос из 8 вопросов: 5 закрытых, 2 по шкале, 1 открытый. Все нейтральные, без наводящих слов, простым языком».</li><li>«Прочитай вопросы и найди наводящие, двойные и размытые. Для каждого дай исправленный вариант: (вопросы)».</li><li>«Сформулируй вопрос NPS по шкале 0–10 и один открытый вопрос после него: «Что главное повлияло на вашу оценку?»».</li><li>«Напиши вопрос для опроса в Telegram с 4 вариантами на тему (тема). Варианты не должны пересекаться».</li><li>«Анонимный опрос сотрудников: 7 вопросов (нагрузка, руководитель, рост). Без формулировок, которые обвиняют конкретного человека».</li><li>«Разложи 60 открытых ответов на 5–7 тем. Для каждой темы: название, сколько ответов, 2 точные цитаты. Ничего не выдумывай: (ответы)».</li><li>«На основе этих ответов предложи 3 решения и покажи, на какие ответы опирается каждое. Если данных мало, так и скажи».</li><li>«Текст приглашения в опрос для Telegram: коротко, 2 минуты, без обещания награды».</li></ol>
+<p>Для анализа давайте только реальные ответы. Если там есть имена, телефоны или детали договоров, сначала уберите их: <a href="/ru/blog/ai-i-konfidencialnye-dannye/">ИИ и конфиденциальные данные</a>.</p>
+<h2 id="пример-решение-по-62-ответам">Пример: решение по 62 ответам</h2>
+<p>Цифры условные, это не исследование.</p>
+<p>Учебный центр отправил опрос 400 ученикам в Telegram. Ответили 62 человека (15,5 %). Открытый вопрос: «Почему вы ушли с курса?». Нейросеть сгруппировала ответы:</p>
+<div class="table"><table><thead><tr><th>Тема</th><th>Ответов</th><th>Доля</th></tr></thead><tbody><tr><td>Неудобное время занятий</td><td>21</td><td>34 %</td></tr><tr><td>Цена</td><td>14</td><td>23 %</td></tr><tr><td>Проблема с преподавателем</td><td>9</td><td>15 %</td></tr><tr><td>Перешёл в другой центр</td><td>8</td><td>13 %</td></tr><tr><td>Другое</td><td>10</td><td>16 %</td></tr></tbody></table></div>
+<p>Первый вывод: время и цена вместе дают 57 %. Но 62 ответа — часть из 400, и называть их «мнением всех» нельзя: отвечают обычно либо очень довольные, либо очень недовольные. Поэтому результат — гипотеза: «если открыть вечернюю группу, уйдёт меньше?». Её надо проверять небольшим тестом. О размере выборки читайте в статье <a href="/ru/blog/razmer-vyborki-dlya-testa/">размер выборки для теста</a>. Нейросеть может ошибиться и в подсчёте: пересчитайте итоги в таблице сами.</p>
+<h2 id="опыт-level-marketing-что-делать-с-результатами-опроса">Опыт Level Marketing: что делать с результатами опроса</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте: нам 3 года, у нас более 25 специалистов (таргет, SMM, видео, аналитика), более 30 брендов и более 50 проектов, а рекламные бюджеты в кабинетах Meta превысили $600 000.</p>
+<p>Из нашей практики вытекают три правила для опроса.</p>
+<p>Первое — скорость ответа. На заявку из рекламы мы отвечаем в течение 30 минут. С опросом так же: если человек ответил и долго не видит реакции, в следующий раз отвечать не станет. Правило для вас: у каждого опроса должна быть короткая благодарность и срок, когда вы расскажете о результате.</p>
+<p>Второе — цифра ради решения. Ежемесячный отчёт мы показываем клиенту лично в его офисе, поэтому цифра должна вести к действию, а не украшать слайд. После опроса составьте список: что меняется, кто отвечает, к какой дате.</p>
+<p>Третье — звонки. В нашей CRM есть ИИ-ассистент, который проверяет качество звонков отдела продаж и напоминает о лидах без звонка. Вывод для читателя: человек может написать в анкете «сервис хороший», а по телефону сказать другое. Сверяйте опрос с данными реального процесса: скоростью ответа и числом пропущенных звонков. О вопросах в форме заявки — <a href="/ru/blog/voprosy-v-lid-forme/">вопросы в лид-форме</a>.</p>
+<p>Если нужно оценить рекламу и работу с обращениями, <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>.</p>
+<h2 id="опрос-удовлетворённости-и-nps">Опрос удовлетворённости и NPS</h2>
+<p>Для опроса удовлетворённости клиентов обычно хватает трёх вопросов: общая оценка (1–5), вероятность рекомендации (0–10) и один открытый «что улучшить?». Как считать NPS, описано в статье <a href="/ru/blog/chto-takoe-nps/">что такое NPS</a>. Нейросеть полезна для группировки комментариев, а расчёт балла лучше доверить таблице.</p>
+<p>Важно, когда отправлять: опрос через 1–2 дня после услуги даёт более точные ответы, чем через 2 недели. Напомнить достаточно один раз.</p>
+<h2 id="опрос-сотрудников-и-опрос-в-telegram">Опрос сотрудников и опрос в Telegram</h2>
+<p>Для сотрудников важна анонимность: в команде из 6 человек автора ответа легко угадать, поэтому не спрашивайте должность или отдел. Опрос в Telegram рассчитан на один вопрос и 2–4 варианта: он хорош как быстрый «пульс» и не подходит для глубокого анализа. Идеи: <a href="/ru/blog/opros-v-telegram-kanale/">опрос в Telegram-канале</a>.</p>
+<h2 id="где-нейросеть-ошибается-в-опросах">Где нейросеть ошибается в опросах</h2>
+<ul><li><strong>Наводящие вопросы.</strong> Модель стремится быть любезной: «Расскажите о нашем замечательном сервисе…».</li><li><strong>Выдуманные цитаты.</strong> При группировке она может написать «мнение клиента», которого не было (<a href="/ru/blog/gallyucinacii-ai/">галлюцинации ИИ</a>). Находите каждую цитату в исходной таблице.</li><li><strong>Ошибки счёта.</strong> Проценты и суммы могут не сходиться.</li><li><strong>Узбекский язык.</strong> Могут встречаться неверные окончания, апострофы и кальки с русского: перечитайте текст.</li><li><strong>Обобщения.</strong> Вывод «клиенты хотят» из 30 ответов.</li></ul>
+<h2 id="пробный-запуск-перед-рассылкой">Пробный запуск перед рассылкой</h2>
+<p>Отправьте готовую форму 3–5 людям, похожим на ваших клиентов, и спросите только одно: на каком вопросе вы запнулись? Нейросеть этот тест не заменит: вопрос, который она назвала понятным, живой человек может понять иначе. Откройте форму на телефоне и засеките время: если больше 3 минут, сократите вопросы. В приглашении скажите, кто спрашивает, зачем и что будет с результатом: это повышает долю ответивших и сохраняет доверие. Телефон и имя спрашивайте только при необходимости.</p>
+<h2 id="как-читать-результат-чтобы-не-обмануться">Как читать результат, чтобы не обмануться</h2>
+<p>Прежде чем делать вывод, посмотрите на три вещи. Во-первых, кто ответил: если опрос был в Telegram-канале, ответили самые активные подписчики, а не все клиенты. Во-вторых, сколько человек пропустили вопрос: высокая доля пропусков часто означает, что вопрос непонятен или неприятен. В-третьих, совпадает ли ответ с поведением: если 80 % пишут «цена не важна», а продажи падают после повышения цены, верьте поведению. Просите нейросеть показать не только вывод, но и список ответов, на которые он опирается: так вы быстрее заметите натяжку.</p>
+<h2 id="таблица-шагов">Таблица шагов</h2>
+<div class="table"><table><thead><tr><th>Шаг</th><th>Тип инструмента</th><th>Что проверяет человек</th></tr></thead><tbody><tr><td>Цель и решение</td><td>Вы</td><td>Какое решение даст результат</td></tr><tr><td>Черновик вопросов</td><td>Чат-ассистент</td><td>Нейтральность, один вопрос — одна мысль</td></tr><tr><td>Шкала и порядок</td><td>Чат-ассистент</td><td>Одна шкала на всю анкету</td></tr><tr><td>Создание формы</td><td>Конструктор форм</td><td>Проверка на телефоне, не больше 5 минут</td></tr><tr><td>Рассылка</td><td>Telegram, SMS</td><td>Нужная аудитория, одно напоминание</td></tr><tr><td>Открытые ответы</td><td>Чат-ассистент</td><td>Есть ли цитаты в исходной таблице</td></tr><tr><td>Подсчёт</td><td>Таблица</td><td>Проценты и суммы проверены вручную</td></tr><tr><td>Решение</td><td>Вы</td><td>Кто, что, к какой дате</td></tr></tbody></table></div>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="сколько-вопросов-должно-быть-в-опросе">Сколько вопросов должно быть в опросе?</h3>
+<p>Для клиента 5–10 вопросов, 2–3 минуты. Чем длиннее анкета, тем меньше людей доходит до конца. К каждому вопросу задайте проверку: какое решение изменит ответ? Если такого нет, вопрос удалите.</p>
+<h3 id="может-ли-нейросеть-сама-проанализировать-результаты-опроса">Может ли нейросеть сама проанализировать результаты опроса?</h3>
+<p>Она поможет сгруппировать открытые ответы и подвести итог, но возможны ошибки счёта и выводов. Проверяйте числа в таблице и сверяйте цитаты с исходным текстом.</p>
+<h3 id="сколько-ответов-достаточно">Сколько ответов достаточно?</h3>
+<p>Зависит от размера аудитории, ожидаемой разницы и цены ошибки. 30–60 ответов показывают направление, но не дают точных процентов. Расчёт для рекламных тестов — в статье <a href="/ru/blog/razmer-vyborki-dlya-testa/">размер выборки для теста</a>.</p>
+<h3 id="есть-ли-бесплатные-сервисы-для-опросов">Есть ли бесплатные сервисы для опросов?</h3>
+<p>Есть, но условия быстро меняются. Точных тарифов на декабрь 2026 здесь нет: проверьте бесплатные лимиты на официальной странице выбранного сервиса.</p>
+<h2 id="вывод">Вывод</h2>
+<p>Нейросеть быстро даёт черновик вопросов и группы ответов, а нейтральность, выборка и решение остаются за человеком. Сначала напишите, какое решение должен подсказать опрос, проверьте анкету на 3–5 людях и найдите каждую цитату в исходной таблице. Если нужен взгляд со стороны на рекламу и работу с клиентами, запросите бесплатный аудит Level Marketing.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/kak-sostavit-opros-klientov/">Как составить опрос клиентов: шаблон из 7–10 вопросов</a></li><li><a href="/ru/blog/opros-v-telegram-kanale/">Опрос в Telegram-канале: 7 идей и как использовать результат</a></li><li><a href="/ru/blog/google-forms-dlya-biznesa/">Google Forms — что это: опрос, тест и отправка ответов в Telegram</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/yandex-forms-dlya-biznesa/">
+  <span class="thumb"><img src="/covers/ru-yandex-forms-dlya-biznesa.svg" alt="Яндекс Формы — что это: как создать опрос и тест, примеры" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 13 декабря 2026 · 7 мин чтения</span>
+  <h3>Яндекс Формы — что это: как создать опрос и тест, примеры</h3>
+  <p>Что такое Яндекс Формы, личные и бизнес-формы, как создать опрос и тест с баллами, интеграции и три примера: анкета кандидата, бриф клиента, тест сотрудника.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/surveymonkey-dlya-biznesa/">
+  <span class="thumb"><img src="/covers/ru-surveymonkey-dlya-biznesa.svg" alt="SurveyMonkey что это: бесплатный тариф, цены и анкета клиента" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 13 декабря 2026 · 8 мин чтения</span>
+  <h3>SurveyMonkey что это: бесплатный тариф, цены и анкета клиента</h3>
+  <p>SurveyMonkey что это: бесплатные лимиты и цены для команд на декабрь 2026, подтверждённые ИИ-функции, анкета клиента из 7 вопросов, расчёт NPS и размер выборки.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/prompty-dlya-deepseek/">
+  <span class="thumb"><img src="/covers/ru-prompty-dlya-deepseek.svg" alt="Промпты для DeepSeek: 30 готовых шаблонов для бизнеса и учёбы" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 13 декабря 2026 · 9 мин чтения</span>
+  <h3>Промпты для DeepSeek: 30 готовых шаблонов для бизнеса и учёбы</h3>
+  <p>Промпты для DeepSeek: когда нужен режим рассуждения, 30 готовых шаблонов для бизнеса и учёбы в Ташкенте, проверка узбекского и правила конфиденциальности.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

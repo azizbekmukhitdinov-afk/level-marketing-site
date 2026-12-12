@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude uchun promptlar: rasmiy qo‘llanma va 30 ta prompt — Level Marketing</title>
+<meta name="description" content="Claude uchun promptlar: Anthropic rasmiy qo‘llanmasi tavsiyalari (aniqlik, namuna, XML teglar, rol), uzun hujjat, jadval, xat va Claude Code uchun 30 ta tayyor prompt.">
+<link rel="canonical" href="https://levelm.uz/blog/claude-uchun-promptlar/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/claude-uchun-promptlar/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/prompty-dlya-claude/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/claude-prompts/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/claude-uchun-promptlar/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Claude uchun promptlar: rasmiy qo‘llanma va 30 ta prompt — Level Marketing">
+<meta property="og:description" content="Claude uchun promptlar: Anthropic rasmiy qo‘llanmasi tavsiyalari (aniqlik, namuna, XML teglar, rol), uzun hujjat, jadval, xat va Claude Code uchun 30 ta tayyor prompt.">
+<meta property="og:url" content="https://levelm.uz/blog/claude-uchun-promptlar/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Claude uchun promptlar: rasmiy qo‘llanma va 30 ta prompt", "description": "Claude uchun promptlar: Anthropic rasmiy qo‘llanmasi tavsiyalari (aniqlik, namuna, XML teglar, rol), uzun hujjat, jadval, xat va Claude Code uchun 30 ta tayyor prompt.", "image": "https://levelm.uz/covers/uz-claude-uchun-promptlar.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/claude-uchun-promptlar/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/claude-uchun-promptlar/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/prompty-dlya-claude/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/claude-prompts/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/#services">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Claude uchun promptlar: rasmiy qo‘llanma va 30 ta prompt</h1>
+  <p class="meta">13 dekabr 2026 · 8 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-claude-uchun-promptlar.svg" alt="Claude uchun promptlar: rasmiy qo‘llanma va 30 ta prompt" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#claude-prompting-guide-anthropic-nimani-tavsiya-qiladi">Claude prompting guide: Anthropic nimani tavsiya qiladi</a></li><li><a href="#claude-uchun-prompt-shabloni-xml-bilan">Claude uchun prompt shabloni (XML bilan)</a></li><li><a href="#claude-prompt-generator-va-prompt-kutubxonasi">Claude prompt generator va prompt kutubxonasi</a></li><li><a href="#claude-uchun-30-ta-tayyor-prompt">Claude uchun 30 ta tayyor prompt</a></li><li><a href="#level-marketing-tajribasi-prompt-bu-brif">Level Marketing tajribasi: prompt — bu brif</a></li><li><a href="#claude-projects-va-artifacts-promptlarni-saqlash">Claude Projects va Artifacts: promptlarni saqlash</a></li><li><a href="#claude-prompt-yozishdagi-6-ta-xato">Claude prompt yozishdagi 6 ta xato</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Claude uchun prompt — bu Anthropic modeliga beriladigan topshiriq matni. Anthropic’ning rasmiy qo‘llanmasi to‘rt narsani ta’kidlaydi: aniq va to‘g‘ri ko‘rsatma, kontekst, 3–5 ta namuna va XML teglar bilan tuzilma. Quyida shu tavsiyalar, ularga asoslangan 30 ta nusxa ko‘chiriladigan prompt va Claude Code, Projects hamda Artifacts bilan ishlash qoidalari bor.</p>
+<h2 id="claude-prompting-guide-anthropic-nimani-tavsiya-qiladi">Claude prompting guide: Anthropic nimani tavsiya qiladi</h2>
+<p>Anthropic hujjatlaridagi «Prompting best practices» sahifasi joriy Claude modellari uchun asosiy manba hisoblanadi (<a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices" target="_blank" rel="noopener">Prompting best practices</a>, 2026-yil dekabr holatiga). Umumiy tamoyillar bo‘limidan asosiylari:</p>
+<div class="table"><table><thead><tr><th>Texnika</th><th>Rasmiy tavsiya</th><th>Amaliy ko‘rinish</th></tr></thead><tbody><tr><td>Aniq va to‘g‘ri bo‘lish</td><td>Claude’ni kontekstni bilmaydigan yangi xodim deb tasavvur qiling; format va cheklovni yozing</td><td>«5 ta band, har biri 15 so‘zgacha»</td></tr><tr><td>Kontekst berish</td><td>Nega kerakligini tushuntirsangiz, Claude umumlashtira oladi</td><td>«Matn ovozli o‘qiladi, shuning uchun ko‘p nuqta qo‘ymang»</td></tr><tr><td>Namunalar</td><td>3–5 ta namuna; mos, xilma-xil va <code>&lt;example&gt;</code> tegida</td><td>3 ta yaxshi javob namunasi</td></tr><tr><td>XML teglar</td><td>Ko‘rsatma, kontekst, namuna va kirishni alohida teglarga o‘rang</td><td><code>&lt;instructions&gt;</code>, <code>&lt;context&gt;</code>, <code>&lt;input&gt;</code></td></tr><tr><td>Rol</td><td>Tizim ko‘rsatmasida bir jumla ham farq qiladi</td><td>«Sen B2B sotuv tahlilchisisan»</td></tr><tr><td>Uzun hujjat</td><td>Hujjatni promptning tepasiga, savolni oxiriga qo‘ying</td><td><code>&lt;documents&gt;</code> ichida, so‘rov pastda</td></tr></tbody></table></div>
+<p>Qo‘llanmada «tekshiruv testi» ham bor: promptni kontekstni bilmaydigan hamkasbingizga ko‘rsating; u adashsa, Claude ham adashadi. Uzun ma’lumotlarda so‘rovni oxiriga qo‘yish murakkab, ko‘p hujjatli kirishlarda javob sifatini oshirishi mumkinligi (sinovlarda 30 % gacha) rasmiy sahifada yozilgan.</p>
+<p>Umumiy formula ChatGPT va Claude uchun o‘xshash: <a href="/blog/prompt-yozish-qoidalari/">Prompt yozish qoidalari: rol, kontekst, vazifa va format</a>. ChatGPT bilan taqqoslash uchun: <a href="/blog/chatgpt-uchun-promptlar/">ChatGPT uchun promptlar: formula va 40 ta tayyor prompt</a>.</p>
+<h2 id="claude-uchun-prompt-shabloni-xml-bilan">Claude uchun prompt shabloni (XML bilan)</h2>
+<p>Quyidagi shablon rasmiy tavsiyalarni birlashtiradi. Qavs ichidagilarni almashtiring:</p>
+<p>``` &lt;role&gt;Sen [rol, masalan: B2B sotuv tahlilchisi]san.&lt;/role&gt; &lt;context&gt;[Vaziyat: kim, qayerda, nima uchun. Natija kim o‘qiydi.]&lt;/context&gt; &lt;documents&gt; &lt;document index="1"&gt;&lt;source&gt;[nomi]&lt;/source&gt;&lt;document_content&gt;[matn]&lt;/document_content&gt;&lt;/document&gt; &lt;/documents&gt; &lt;instructions&gt;</p>
+<ol><li>[1-qadam]</li><li>[2-qadam]</li></ol>
+<p>Agar ma’lumot yetmasa, taxmin qilma, nimani so‘rashingni yoz. &lt;/instructions&gt; &lt;format&gt;[Jadval / 5 band / 150 so‘z]&lt;/format&gt; &lt;example&gt;[Yaxshi javob namunasi]&lt;/example&gt; ```</p>
+<p>Qoida: uzun hujjatni tepaga, topshiriqni pastga qo‘ying.</p>
+<h2 id="claude-prompt-generator-va-prompt-kutubxonasi">Claude prompt generator va prompt kutubxonasi</h2>
+<p>Boshlang‘ich prompt yo‘q bo‘lsa, Anthropic rasmiy hujjatida «prompt generator» sifatida Claude Cookbook’dagi metaprompt retsepti notebook’ini ko‘rsatadi (<a href="https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener">Prompt engineering overview</a>). Oddiy ishlar uchun esa Claude’ning o‘zidan promptni yozishni so‘rash yetadi:</p>
+<p>``<code> Men [vazifa] qilmoqchiman. Natijani [kim] o‘qiydi. Shu vazifa uchun XML teglardan foydalanib prompt yoz. Avval menga yetishmayotgan 5 ta savolni ber. </code>``</p>
+<p>Prompt kutubxonasi haqida: Anthropic’ning eski kutubxona sahifasi manzili hozir «Prompting best practices» sahifasiga yo‘naltiradi, shuning uchun alohida kutubxona mavjudligiga tayanmang va joriy holatni docs.claude.com saytida tekshiring.</p>
+<h2 id="claude-uchun-30-ta-tayyor-prompt">Claude uchun 30 ta tayyor prompt</h2>
+<p>Mijoz va xodimlarning shaxsiy ma’lumotini kiritmang: <a href="/blog/ai-va-maxfiy-malumotlar/">AI va maxfiy ma’lumotlar</a>. Claude O‘zbekistonda va o‘zbek tilida qanday ishlashini hamda mintaqa mavjudligini Anthropic’ning rasmiy yordam sahifalaridan tekshiring; o‘zbekcha natijani doim o‘qib chiqing.</p>
+<h3 id="uzun-hujjatlar-bilan-16">Uzun hujjatlar bilan (1–6)</h3>
+<ol><li><code>&lt;document&gt;[shartnoma matni]&lt;/document&gt; Shu shartnomadagi to‘lov muddatlari, jarimalar va bir tomonlama bekor qilish bandlarini jadvalga yig‘: band raqami, nima deyilgan, xavf. Yuristga savollar ro‘yxatini oxirida ber.</code></li><li><code>&lt;document&gt;[hisobot]&lt;/document&gt; 10 jumlada qisqacha mazmun yoz, keyin 5 ta asosiy raqam va 3 ta xavf. Hujjatda yo‘q narsani yozma.</code></li><li><code>Quyidagi 3 hujjatni solishtir: &lt;documents&gt;[..]&lt;/documents&gt; Farqlar jadvali: mavzu, hujjat 1, hujjat 2, hujjat 3. Qarama-qarshilik bo‘lsa, alohida belgila.</code></li><li><code>&lt;document&gt;[chat yozishmasi]&lt;/document&gt; Mijozning haqiqiy talablari, e’tirozlari va va’dalarimizni ro‘yxat qil. Sana bilan.</code></li><li><code>&lt;document&gt;[qo‘ng‘iroq transkripti]&lt;/document&gt; Sotuvchi nimani to‘g‘ri qildi, nimani o‘tkazib yubordi? 3 ta kuchli va 3 ta zaif joy, iqtibos bilan.</code></li><li><code>Hujjatdan faqat [kerakli ma’lumot, masalan: narxlar va muddatlar]ni chiqar. Topilmasa «yo‘q» deb yoz. Iqtibos keltir.</code></li></ol>
+<h3 id="jadval-va-hisobot-712">Jadval va hisobot (7–12)</h3>
+<ol><li><code>Quyidagi xom ma’lumotni jadvalga aylantir: ustunlar [..]. Takrorlanuvchilarni birlashtir, bo‘sh joylarni «–» bilan to‘ldir.</code></li><li><code>Oylik hisobot: &lt;data&gt;[raqamlar]&lt;/data&gt; Tuzilma: 1) natija, 2) o‘tgan oy bilan farq, 3) sabablar (taxmin deb belgilab), 4) keyingi oy rejasi. 250 so‘zgacha.</code></li><li><code>Reklama hisoboti jadvalini tahlil qil: eng yaxshi va eng yomon 3 kampaniya, har biri uchun qaysi raqam asos bo‘lgani. Taxminni «taxmin» deb yoz.</code></li><li><code>Menga haftalik KPI jadvali tuz: [lavozim]. Ustunlar: ko‘rsatkich, maqsad, haqiqiy, farq, izoh.</code></li><li><code>Quyidagi ma’lumotdan direktor uchun 1 sahifali xulosa yoz. Birinchi qatorda qaror, keyin sabab, keyin xavf.</code></li><li><code>Raqamlarni qayta hisobla va xatolarni top: &lt;data&gt;[..]&lt;/data&gt; Har hisobni qadam-baqadam ko‘rsat.</code></li></ol>
+<h3 id="matn-va-xatlar-1318">Matn va xatlar (13–18)</h3>
+<ol><li><code>Mijozga rasmiy lekin iliq xat yoz: vaziyat &lt;context&gt;[..]&lt;/context&gt;. Mening pozitsiyam: [..]. 120 so‘zgacha, oxirida bitta aniq keyingi qadam.</code></li><li><code>Quyidagi matnni soddalashtir: &lt;input&gt;[..]&lt;/input&gt; Tilni 8-sinf o‘quvchisi tushunadigan darajaga tushir, ma’noni saqla.</code></li><li><code>Sharhga javob yoz: &lt;review&gt;[..]&lt;/review&gt; Ohang hurmatli. Kechirim so‘rash faqat xato bo‘lsa. 50 so‘z.</code></li><li><code>Instagram post: faktlar &lt;facts&gt;[..]&lt;/facts&gt; Faqat shu faktlardan foydalan. 100 so‘z, bitta savol bilan tugat.</code></li><li><code>Quyidagi matn ohangini [ishonchli, iliq]ga o‘zgartir, mazmunni o‘zgartirma: &lt;input&gt;[..]&lt;/input&gt; Nima o‘zgarganini 3 bandda yoz.</code></li><li><code>Tijorat taklifi: mijoz [..], muammo [..], yechim [..], narx [..]. Tuzilma: muammo, yechim, narx, keyingi qadam. 1 sahifa.</code></li></ol>
+<h3 id="tahlil-va-qarorlar-1924">Tahlil va qarorlar (19–24)</h3>
+<ol><li><code>[A] va [B] variantlarini solishtir. Mezonlar: narx, vaqt, xavf. Jadval va tavsiya; taxminlarni alohida yoz.</code></li><li><code>Quyidagi g‘oyaga qarshi eng kuchli 5 ta e’tiroz keltir: [g‘oya]. Har biriga qanday javob berish mumkinligini yoz.</code></li><li><code>&lt;reviews&gt;[10 ta sharh]&lt;/reviews&gt; Mavzularga ajrat, har mavzuda nechta sharh va bittadan iqtibos. Keyin 3 ta tavsiya.</code></li><li><code>Qaror oldidan «pre-mortem» qil: loyiha 3 oydan keyin muvaffaqiyatsiz bo‘ldi deb tasavvur qil. 7 ta ehtimoliy sabab va oldini olish chorasi.</code></li><li><code>Biznes g‘oyam: [..]. Tekshirilishi kerak bo‘lgan 8 ta faraz va har birini arzon tekshirish usuli. Natija jadvalda.</code></li><li><code>Quyidagi javobingizni qayta o‘qing va qaysi joylarda faktni tasdiqlay olmasligingizni belgilang.</code></li></ol>
+<h3 id="marketing-va-reklama-2527">Marketing va reklama (25–27)</h3>
+<ol><li><code>&lt;product&gt;[..]&lt;/product&gt;&lt;audience&gt;[..]&lt;/audience&gt; 10 ta Instagram reklama sarlavhasi: 8 so‘zgacha, vadasiz. Har biri uchun qaysi qo‘rquv yoki istakka tayanganini bir so‘z bilan yoz.</code></li><li><code>Reels ssenariysi: mavzu [..], 30 soniya. Jadval: vaqt, nutq, ekrandagi tasvir. Nutq og‘zaki tilda, kitobiy emas. Murojaat: lid shakli.</code></li><li><code>Raqobatchining ochiq saytidagi matnni men beraman: &lt;input&gt;[..]&lt;/input&gt; Ularning va’dalari va bizning ajralib turish joyimiz bo‘yicha 5 ta xulosa. Matnni nusxalama.</code></li></ol>
+<h3 id="claude-code-uchun-2830">Claude Code uchun (28–30)</h3>
+<ol><li><code>Bu papkadagi [fayl] nima qilishini oddiy tilda tushuntir. Hech narsani o‘zgartirma.</code></li><li><code>Google Sheets uchun skript yoz: [vazifa]. Avval reja ber, men tasdiqlagach yoz. Parol va kalitlarni kodga yozma.</code></li><li><code>Yozgan kodingni sinab ko‘r va nima ishlamayotganini ro‘yxat qil. Testni o‘tkazish uchun qiymatlarni qattiq kodlama.</code></li></ol>
+<p>Claude Code haqida batafsil: <a href="/blog/claude-code-biznes-uchun/">Claude Code nima: dasturchisiz tadbirkor nima qura oladi</a>. Kod va maxfiy kalitlar: parol, token va mijoz bazasini promptga qo‘ymang.</p>
+<h2 id="level-marketing-tajribasi-prompt-bu-brif">Level Marketing tajribasi: prompt — bu brif</h2>
+<p>Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 50 dan ortiq loyiha va 30 dan ortiq brend. Ishimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Bu tartib promptga ham o‘tadi: prompt — bu brif. Brifda A nuqtasi (vaziyat va hujjat), maqsad (B nuqtasi) va o‘lchov bo‘lmasa, na odam, na model aniq ish qila olmaydi.</p>
+<p>Uzun hujjatlar bilan ishlaydigan B2B va ishlab chiqarish bizning portfelimizda 10 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha lid narxi o‘rtacha ≈ 1,89 dollar (Toshkentda ≈ 2,18, viloyatlarda ≈ 1,33). B2B uchun ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Bu reklama raqamlari, sotuv emas.</p>
+<div class="table"><table><thead><tr><th>B2B ko‘rsatkichi</th><th>Qiymat (bizning kabinetlar)</th></tr></thead><tbody><tr><td>O‘rtacha lid narxi</td><td>≈ $1,89</td></tr><tr><td>Toshkent</td><td>≈ $2,18</td></tr><tr><td>Viloyatlar</td><td>≈ $1,33</td></tr></tbody></table></div>
+<p>Xodimlar soni va jarayon bu yerda muhim: oylik hisobotni mijozning ofisida shaxsan taqdim etamiz, mutaxassislarimizning bonusi mijoz shartnomani uzaytirishiga bog‘liq. Shuning uchun hisobot promptlari (7–12) bizga ham, sizga ham bir xil talab qo‘yadi: har bir xulosa raqamga tayansin va taxmin «taxmin» deb belgilansin. Mijoz hisobotda chiroyli gapni emas, o‘zgargan raqamni ko‘radi.</p>
+<p>Sizga undan kelib chiqadigan qoida: 1–6-promptlarda (shartnoma, hisobot, yozishma) Claude’ga qaror qildirmang, tahlil qildiring, qarorni o‘zingiz va yurist qabul qilsin. Reklama va sotuv jarayoningizni birga ko‘rib chiqishni xohlasangiz, <a href="/ariza/">bepul audit uchun ariza qoldiring</a>.</p>
+<h2 id="claude-projects-va-artifacts-promptlarni-saqlash">Claude Projects va Artifacts: promptlarni saqlash</h2>
+<p>Projects — har biri o‘z suhbat tarixi va bilim bazasiga ega ish maydonlari. Anthropic yordam sahifasiga ko‘ra ular bepul foydalanuvchilarda ham bor (bepul tarifda 5 tagacha), loyiha bo‘yicha alohida ko‘rsatma (custom instructions) o‘rnatish mumkin; RAG bilan kengaytirilgan bilim bazasi pullik tariflarda (<a href="https://support.claude.com/en/articles/9517075-what-are-projects" target="_blank" rel="noopener">What are Projects</a>, 2026-yil dekabr holatiga; joriy shartlarni o‘sha sahifadan tekshiring). Qanday ishlatilishi: <a href="/blog/claude-artifacts-va-projects/">Claude Artifacts nima: Projects bilan kalkulyator va yordamchi</a>.</p>
+<p>Loyiha ko‘rsatmasiga yozing: kim siz (soha, shahar), qaysi tilda va qaysi yozuvda javob berish, format, «ma’lumot yetmasa so‘ra», «raqamni manba bilan yoz». Keyin har promptda bu qismlarni takrorlamaysiz. Umumiy boshlang‘ich qo‘llanma: <a href="/blog/claude-dan-foydalanish/">Claude’dan foydalanish: biznes uchun amaliy qo‘llanma</a>.</p>
+<h2 id="claude-prompt-yozishdagi-6-ta-xato">Claude prompt yozishdagi 6 ta xato</h2>
+<ul><li><strong>Hujjat oxirida, savol boshida.</strong> Uzun hujjatni tepaga, savolni pastga qo‘ying.</li><li><strong>Teglarsiz aralash.</strong> Ko‘rsatma, ma’lumot va namuna bir matnda aralashsa, model adashadi.</li><li><strong>Bitta namuna.</strong> Rasmiy tavsiya 3–5 xilma-xil namuna; bittasi nusxalanib qoladi.</li><li><strong>Sababni yozmaslik.</strong> «Buni qilma» o‘rniga nega kerak emasligini yozing.</li><li><strong>Natijani tekshirmaslik.</strong> Iqtibos va raqamni manbadan solishtiring: <a href="/blog/ai-gallyutsinatsiyalari/">AI gallyutsinatsiyalari: nega AI fakt to‘qiydi va tekshiruv</a>.</li><li><strong>Maxfiy ma’lumot.</strong> Shartnoma va mijoz bazasini kiritishdan oldin tarif shartlarini o‘qing.</li></ul>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="claude-uchun-eng-yaxshi-prompt-qanday-yoziladi">Claude uchun eng yaxshi prompt qanday yoziladi?</h3>
+<p>Aniq ko‘rsatma, kontekst, 3–5 namuna va XML teglar bilan; uzun hujjat tepada, savol pastda. Bu Anthropic rasmiy qo‘llanmasining asosiy tavsiyalari.</p>
+<h3 id="claude-code-uchun-promptlar-boshqachami">Claude Code uchun promptlar boshqachami?</h3>
+<p>Tamoyil bir xil, lekin ish kod bilan bog‘liq: avval reja so‘rang, kichik qadamlarda bajartiring, parol va kalitlarni kodga yozdirmang va natijani sinab ko‘ring.</p>
+<h3 id="claudeda-prompt-kutubxonasi-bormi">Claude’da prompt kutubxonasi bormi?</h3>
+<p>Anthropic’ning eski kutubxona manzili hozir best practices sahifasiga yo‘naltiradi. Joriy holatni rasmiy hujjatlarda tekshiring.</p>
+<h3 id="claudeda-ozbek-tilida-prompt-yozsa-boladimi">Claude’da o‘zbek tilida prompt yozsa bo‘ladimi?</h3>
+<p>Ha, ammo natijada qo‘shimcha va apostrof xatolari bo‘lishi mumkin; tayyor matnni o‘zbek tilini biladigan odam o‘qib chiqsin.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Claude’da sifat prompt qoidasiga bog‘liq: tuzilma (teglar), namunalar va aniq format. 30 ta promptdan o‘zingizga kerak 3–4 tasini tanlab, Project ko‘rsatmasiga joylang. Reklama yoki sotuv jarayoningizni tahlil qilishda yordam kerak bo‘lsa, <a href="/ariza/">bepul auditga yoziling</a>.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/claude-dan-foydalanish/">Claude’dan foydalanish: biznes uchun amaliy qo‘llanma</a></li><li><a href="/blog/claude-artifacts-va-projects/">Claude Artifacts nima: Projects bilan kalkulyator va yordamchi</a></li><li><a href="/blog/claude-code-biznes-uchun/">Claude Code nima: dasturchisiz tadbirkor nima qura oladi</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/chatgpt-uchun-promptlar/">
+  <span class="thumb"><img src="/covers/uz-chatgpt-uchun-promptlar.svg" alt="ChatGPT uchun promptlar: formula va 40 ta tayyor prompt" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 13 dekabr 2026 · 8 daqiqa o‘qish</span>
+  <h3>ChatGPT uchun promptlar: formula va 40 ta tayyor prompt</h3>
+  <p>ChatGPT uchun promptlar: 6 qismli formula, sotuv, reklama, kontent, tahlil, HR, o‘qish, rasm va kundalik ishlar uchun 40 ta nusxa ko‘chiriladigan prompt.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/smm-uchun-promptlar/">
+  <span class="thumb"><img src="/covers/uz-smm-uchun-promptlar.svg" alt="SMM uchun promptlar: 25 ta tayyor prompt va tekshiruv ro‘yxati" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · 11 dekabr 2026 · 8 daqiqa o‘qish</span>
+  <h3>SMM uchun promptlar: 25 ta tayyor prompt va tekshiruv ro‘yxati</h3>
+  <p>SMM uchun promptlar: strategiya, kontent-reja, sarlavha va caption, Stories, izohlarga javob va oylik hisobot. 25 ta nusxalanadigan prompt, jadval va 2 haftalik reja.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/yandex-forms-biznes-uchun/">
+  <span class="thumb"><img src="/covers/uz-yandex-forms-biznes-uchun.svg" alt="Yandex Forms nima: so‘rovnoma, test va ariza formasi namunasi" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 13 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Yandex Forms nima: so‘rovnoma, test va ariza formasi namunasi</h3>
+  <p>Yandex Forms nima, shaxsiy va biznes versiya farqi, savol turlari, ball hisoblanadigan test, integratsiyalar va ish arizasi, brif, xodim testi uchun tayyor namuna.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>
