@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firebase explained: Spark vs Blaze pricing, push and analytics — Level Marketing</title>
+<meta name="description" content="What Firebase is, which products matter to a business owner, Spark and Blaze plans (December 2026), push, analytics and hosting examples, 8 questions for the developer.">
+<link rel="canonical" href="https://levelm.uz/en/blog/firebase-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/firebase-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/firebase-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/firebase-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/firebase-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Firebase explained: Spark vs Blaze pricing, push and analytics — Level Marketing">
+<meta property="og:description" content="What Firebase is, which products matter to a business owner, Spark and Blaze plans (December 2026), push, analytics and hosting examples, 8 questions for the developer.">
+<meta property="og:url" content="https://levelm.uz/en/blog/firebase-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Firebase explained: Spark vs Blaze pricing, push and analytics", "description": "What Firebase is, which products matter to a business owner, Spark and Blaze plans (December 2026), push, analytics and hosting examples, 8 questions for the developer.", "image": "https://levelm.uz/covers/en-firebase-for-business.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/firebase-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/firebase-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/firebase-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/firebase-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Firebase explained: Spark vs Blaze pricing, push and analytics</h1>
+  <p class="meta">December 13, 2026 · 9 min read</p>
+  <img class="cover" src="/covers/en-firebase-for-business.svg" alt="Firebase explained: Spark vs Blaze pricing, push and analytics" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-firebase-is-and-who-needs-it">What Firebase is and who needs it</a></li><li><a href="#firebase-products-in-plain-language">Firebase products in plain language</a></li><li><a href="#firebase-pricing-spark-and-blaze-as-of-december-2026">Firebase pricing: Spark and Blaze (as of December 2026)</a></li><li><a href="#3-business-tasks-on-firebase">3 business tasks on Firebase</a></li><li><a href="#firebase-console-login-and-other-questions">Firebase console, login and other questions</a></li><li><a href="#surprise-bills-budgets-and-alerts">Surprise bills: budgets and alerts</a></li><li><a href="#an-illustrative-calculation-when-the-free-limit-ends">An illustrative calculation: when the free limit ends</a></li><li><a href="#from-level-marketings-experience-connect-ad-numbers-with-app">From Level Marketing&#x27;s experience: connect ad numbers with app events</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Firebase is Google's ready-made back end for apps and websites: user sign-in, a database, push notifications, analytics and hosting in one panel. A developer does not write a server from scratch, which saves time and money. For a business owner the main question is what is free, what is paid and who watches it.</p>
+<h2 id="what-firebase-is-and-who-needs-it">What Firebase is and who needs it</h2>
+<p>Firebase is Google's set of products for Android, iOS and web apps. The official site groups them into "Build" (Auth, Firestore, Hosting, Cloud Functions, Storage) and "Run" (Cloud Messaging, Crashlytics, Analytics, App Distribution, Remote Config). Everything works in one project and is billed together: <a href="https://firebase.google.com/pricing" target="_blank" rel="noopener">Firebase pricing</a>.</p>
+<p>What Firebase is not: it is not a website builder and not "we will make the app for you". It is a developer tool. If you have a Telegram bot or an ordinary website, you may not need Firebase. If you need a mobile app, strong push notifications and in-app analytics, Firebase is often one of the first options.</p>
+<p>Use from Uzbekistan: the official pricing page does not list a separate list of countries or payment methods. The paid plan (Blaze) needs a payment card, so check in advance whether yours is accepted; the free plan (Spark) needs no card.</p>
+<h2 id="firebase-products-in-plain-language">Firebase products in plain language</h2>
+<div class="table"><table><thead><tr><th>Product</th><th>What it does</th><th>What it gives a business</th></tr></thead><tbody><tr><td>Authentication</td><td>Sign-in by phone, email, Google</td><td>Customer account, bonuses</td></tr><tr><td>Cloud Firestore</td><td>Cloud database</td><td>Orders, catalogue, bookings</td></tr><tr><td>Hosting</td><td>Hosting for static sites and web apps</td><td>Landing page, internal panel</td></tr><tr><td>Cloud Messaging (FCM)</td><td>Sending push notifications</td><td>Promotions, order status</td></tr><tr><td>Analytics</td><td>Events inside the app</td><td>Which button was tapped, where people left</td></tr><tr><td>Crashlytics</td><td>App crash reports</td><td>On which phone the app closes</td></tr><tr><td>App Distribution</td><td>Delivering test builds to testers</td><td>Checks before release</td></tr></tbody></table></div>
+<p>A similar task is solved by <a href="/en/blog/supabase-for-business/">Supabase</a> as an open-source back end. The choice depends on the developer's experience and the type of app.</p>
+<h2 id="firebase-pricing-spark-and-blaze-as-of-december-2026">Firebase pricing: Spark and Blaze (as of December 2026)</h2>
+<p>The official pricing page has two plans: Spark (no payment method needed, free limits) and Blaze (pay as you go; $300 free credit if you are eligible; Spark's no-cost usage is included in Blaze). Terms change: re-read <a href="https://firebase.google.com/pricing" target="_blank" rel="noopener">firebase.google.com/pricing</a> before paying.</p>
+<div class="table"><table><thead><tr><th>Part</th><th>No-cost limit (per the page)</th></tr></thead><tbody><tr><td>Cloud Messaging, Analytics, Crashlytics, App Distribution</td><td>No-cost</td></tr><tr><td>Authentication (email, Google, etc.)</td><td>No-cost up to 50,000 monthly active users</td></tr><tr><td>Authentication by phone (SMS)</td><td>Not available on Spark; on Blaze billed per SMS sent</td></tr><tr><td>Firestore (Standard)</td><td>1 GiB, 50,000 reads/day, 20,000 writes, 20,000 deletes</td></tr><tr><td>Hosting</td><td>10 GB storage, 360 MB traffic per day; more is paid</td></tr><tr><td>Cloud Functions, Cloud Storage</td><td>"Not applicable" in the Spark column, no-cost limits listed for Blaze</td></tr></tbody></table></div>
+<p>Two points matter most: sign-in by phone number (SMS code) requires the paid plan and payment for every SMS, and 360 MB of hosting traffic a day can run out fast even for a small landing page (see the calculation below). SMS price depends on the country; see the exact rate in the "current rates" section on the official page.</p>
+<h2 id="3-business-tasks-on-firebase">3 business tasks on Firebase</h2>
+<h3 id="1-push-notifications-for-a-shop-app">1. Push notifications for a shop app</h3>
+<p>Cloud Messaging is free. The developer connects FCM to the app, and you write a message in the Messaging section of the Firebase console, or your system (CRM, website) sends it automatically. Push types: order accepted, courier on the way, "you forgot your cart", a promotion. Rule: do not send one user more than 2–3 a week, or the app gets deleted.</p>
+<h3 id="2-app-analytics">2. App analytics</h3>
+<p>Firebase Analytics collects events inside the app: sign-up, add to cart, order. Ask the developer for 5 events: <code>sign_up</code>, <code>view_item</code>, <code>add_to_cart</code>, <code>begin_checkout</code>, <code>purchase</code>. Then you see a funnel: "100 people installed the app, 12 ordered". For the website side see <a href="/en/blog/google-analytics-4-basics/">Google Analytics 4</a>.</p>
+<h3 id="3-a-landing-page-or-internal-panel-on-hosting">3. A landing page or internal panel on Hosting</h3>
+<p>Hosting places static sites and single-page apps on a global CDN with one command (official documentation). For the developer the sequence is: <code>npm install -g firebase-tools</code>, <code>firebase login</code>, <code>firebase init hosting</code>, <code>firebase deploy</code>. A custom domain and SSL are listed for Spark too. Basics: <a href="/en/blog/what-are-domain-and-hosting/">domain and hosting</a>.</p>
+<h2 id="firebase-console-login-and-other-questions">Firebase console, login and other questions</h2>
+<p>The Firebase console is the control panel you enter with a Google Account (the "Go to console" button on firebase.google.com). The project owner should be your Google Account, and the developer is invited with a role: otherwise the app stays in their account. Turn on two-step verification in the owner's account: <a href="/en/blog/google-authenticator-for-business/">the Google Authenticator article</a>.</p>
+<p><strong>Firebase App Distribution</strong> is a tool for delivering unreleased Android and iOS builds to trusted testers; the official pricing page lists it as no-cost. Before uploading a shop app to Google Play you can hand it to testers this way: <a href="/en/blog/google-play-console-for-business/">the Google Play Console article</a>.</p>
+<p><strong>Firebase Studio.</strong> The official page says Firebase Studio is sunsetting on 22 March 2027, and since 22 June 2026 creating new workspaces and signing up are disabled; existing ones can be migrated to Google AI Studio or Google Antigravity. Apps already deployed to Firebase keep running, and core products (Firestore, Authentication and others) are not affected. So do not start a new project in Firebase Studio: <a href="https://firebase.google.com/docs/studio" target="_blank" rel="noopener">source</a>.</p>
+<p><strong>Firebase MCP</strong> is mentioned in the documentation under "AI tools, skills, &amp; MCP": a way to connect AI assistants (for example coding agents) to Firebase. A business rule: such a connection enters your project with developer rights, so use it only with a trusted developer and on a test project, not the live one.</p>
+<h2 id="surprise-bills-budgets-and-alerts">Surprise bills: budgets and alerts</h2>
+<p>According to the official "Avoid surprise bills" page: when you upgrade to Blaze the system prompts you to set up an "alerts-only" budget; it only sends emails and <strong>does not stop</strong> services. "Spend cap" budgets, which do stop a service, exist only for Firebase AI Logic, App Hosting, Cloud Functions and Extensions: at 100% of the budget the service is paused for the rest of the month.</p>
+<p>Typical causes listed are a database query with no limit (millions of results) and endless loops of Cloud Functions calling each other. Testing locally in the Emulator Suite is recommended: <a href="https://firebase.google.com/docs/projects/billing/avoid-surprise-bills" target="_blank" rel="noopener">source</a>.</p>
+<p>8 questions for the developer:</p>
+<ol><li>Whose Google Account holds the project?</li><li>Do we stay on Spark or need Blaze, and why?</li><li>If sign-in is by phone (SMS), how much will SMS cost per month?</li><li>To which email is the budget alert set, and at which threshold?</li><li>Do Firestore queries have limits?</li><li>Are Security Rules written and tested?</li><li>Are the test and live projects separate?</li><li>How do we get a backup and the code: what happens if the developer leaves?</li></ol>
+<h2 id="an-illustrative-calculation-when-the-free-limit-ends">An illustrative calculation: when the free limit ends</h2>
+<p>Illustrative example: a small shop app and one landing page.</p>
+<div class="table"><table><thead><tr><th>Part</th><th>Calculation</th><th>Result</th></tr></thead><tbody><tr><td>Firestore reads</td><td>1,500 users a day × 30 reads = 45,000</td><td>within the free 50,000</td></tr><tr><td>Firestore reads (growth)</td><td>2,500 users × 30 = 75,000</td><td>25,000 reads above the limit</td></tr><tr><td>Hosting traffic</td><td>Page 2 MB; 360 MB ÷ 2 MB</td><td>about 180 visits a day</td></tr><tr><td>Phone sign-in</td><td>1,000 new sign-ups × 1 SMS</td><td>1,000 paid SMS</td></tr></tbody></table></div>
+<p>You can see the free plan is enough for a prototype and a small app, but when ads bring traffic the limits run out fast. After 180 visits a day on Hosting you start paying (the official page lists $0.15/GB for traffic on Blaze). Prices change, so recheck with the developer against the current page.</p>
+<h2 id="from-level-marketings-experience-connect-ad-numbers-with-app">From Level Marketing's experience: connect ad numbers with app events</h2>
+<p>We are a marketing agency in Tashkent: 3 years of work, 25+ specialists and 30+ brands, and more than $600,000 of Meta ad budgets managed. For Firebase to be useful to a business it has to be read alongside ad numbers.</p>
+<p>Across our ad accounts the average lead cost (lead-form ads) is $0.39 for electronics and tools stores, $1.59 in education and $4.39 in furniture and interior. These are ad numbers, not sales. When the lead cost and the <code>purchase</code> event in the app are viewed together, the picture is clear: ads brought inexpensive leads but there is no order in the app, which means the problem is in the app or at the sales stage.</p>
+<p>Practical rules:</p>
+<ul><li>Ask the developer to name the events and write the names in a document: otherwise it is unclear what a report counts.</li><li>Ad optimisation (step 5 of our process) relies on confirmed numbers. If an event is counted wrongly, the optimisation will be wrong too.</li><li>Before pushing someone who signed up in the app but did not order, consider a personal contact: we have a rule of replying to a lead within 30 minutes, because fast contact is often stronger than an automatic message.</li><li>Besides app analytics, keep the history of communication with the customer: we have our own CRM, and its AI assistant reminds the team about leads with no call.</li></ul>
+<p>An example of a result with organic video: <a href="/en/blog/case-itops/">iTOPS case: 6 million organic views in 3 months</a>. We will review your ads and app analytics together: <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-firebase-free">Is Firebase free?</h3>
+<p>The Spark plan needs no payment method and has no-cost limits in many products. On Blaze you pay for usage, and Spark's no-cost limits are kept. Exact limits are on the official page.</p>
+<h3 id="is-firebase-studio-still-working">Is Firebase Studio still working?</h3>
+<p>According to the official documentation, Firebase Studio is sunsetting on 22 March 2027, and creating new workspaces has been disabled since 22 June 2026. Use another tool for a new project.</p>
+<h3 id="can-i-host-a-website-on-firebase-hosting">Can I host a website on Firebase Hosting?</h3>
+<p>Yes, for static and single-page sites; a custom domain and SSL are listed. Keep in mind the free limit of 360 MB of traffic per day.</p>
+<h3 id="what-is-the-difference-between-firebase-analytics-and-google">What is the difference between Firebase Analytics and Google Analytics?</h3>
+<p>Firebase Analytics collects events inside the app, while GA4 shows the website and app together. Agree the connection method with the developer.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Firebase is a ready back end for an app: push, analytics and hosting start with free limits, but phone sign-in and a large number of queries can become paid. Be the project owner yourself, set a budget alert and ask the developer the 8 questions above. If you want to combine the ad report and the app report, ask for Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/supabase-for-business/">Supabase explained: pricing, security and how Lovable uses it</a></li><li><a href="/en/blog/google-analytics-4-basics/">Google Analytics 4 basics: setup for a small business website</a></li><li><a href="/en/blog/flutterflow-for-business/">What is FlutterFlow: app cost, AI and when Telegram is enough</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/hostinger-ai-website-builder/">
+  <span class="thumb"><img src="/covers/en-hostinger-ai-website-builder.svg" alt="Hostinger AI Website Builder: price, credits, Uzbekistan" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · December 11, 2026 · 7 min read</span>
+  <h3>Hostinger AI Website Builder: price, credits, Uzbekistan</h3>
+  <p>What Hostinger AI Website Builder is, plans and AI credits as of December 2026, paying and getting a domain from Uzbekistan, the URL cloner and what you must write by hand.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-are-domain-and-hosting/">
+  <span class="thumb"><img src="/covers/en-what-are-domain-and-hosting.svg" alt="What are a domain and hosting? Costs and checklist" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 6, 2026 · 8 min read</span>
+  <h3>What are a domain and hosting? Costs and checklist</h3>
+  <p>Domain and hosting in plain words: how a site opens, how to register a .uz domain, a yearly cost table, an error guide and a message to send your contractor.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/zoom-for-business/">
+  <span class="thumb"><img src="/covers/en-zoom-for-business.svg" alt="Zoom for business: free 40-minute limit, plans and security" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 9 min read</span>
+  <h3>Zoom for business: free 40-minute limit, plans and security</h3>
+  <p>What Zoom is, the free plan&#x27;s 40-minute limit, Pro and Business prices (December 2026), webinars versus meetings, a pre-call checklist and a Meet, Teams comparison.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
