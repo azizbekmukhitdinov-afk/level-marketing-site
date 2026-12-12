@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataLens: что это и как собрать дашборд из Google Таблицы — Level Marketing</title>
+<meta name="description" content="Что такое Яндекс DataLens, с чем он работает и как за 6 шагов собрать дашборд расходов, лидов и CPL из Google Таблицы. Сравнение с Looker Studio и Power BI.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/datalens-dlya-biznesa/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/datalens-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/datalens-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/datalens-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/datalens-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DataLens: что это и как собрать дашборд из Google Таблицы — Level Marketing">
+<meta property="og:description" content="Что такое Яндекс DataLens, с чем он работает и как за 6 шагов собрать дашборд расходов, лидов и CPL из Google Таблицы. Сравнение с Looker Studio и Power BI.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/datalens-dlya-biznesa/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DataLens: что это и как собрать дашборд из Google Таблицы", "description": "Что такое Яндекс DataLens, с чем он работает и как за 6 шагов собрать дашборд расходов, лидов и CPL из Google Таблицы. Сравнение с Looker Studio и Power BI.", "image": "https://levelm.uz/covers/ru-datalens-dlya-biznesa.svg", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/datalens-dlya-biznesa/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/datalens-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/datalens-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/datalens-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/#services">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>DataLens: что это и как собрать дашборд из Google Таблицы</h1>
+  <p class="meta">12 декабря 2026 · 7 мин чтения</p>
+  <img class="cover" src="/covers/ru-datalens-dlya-biznesa.svg" alt="DataLens: что это и как собрать дашборд из Google Таблицы" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#datalens-что-это-и-кто-его-делает">DataLens: что это и кто его делает</a></li><li><a href="#сколько-стоит-datalens">Сколько стоит DataLens</a></li><li><a href="#datalens-вход-как-зайти-из-узбекистана">DataLens вход: как зайти из Узбекистана</a></li><li><a href="#datalens-ai-что-делает-нейроаналитик">DataLens AI: что делает Нейроаналитик</a></li><li><a href="#пошагово-маркетинговый-дашборд-из-google-таблицы">Пошагово: маркетинговый дашборд из Google Таблицы</a></li><li><a href="#datalens-looker-studio-и-power-bi-таблица-выбора">DataLens, Looker Studio и Power BI: таблица выбора</a></li><li><a href="#опыт-level-marketing-какие-цифры-нужны-на-дашборде">Опыт Level Marketing: какие цифры нужны на дашборде</a></li><li><a href="#как-читать-дашборд-каждую-неделю">Как читать дашборд каждую неделю</a></li><li><a href="#типичные-ошибки-при-сборке">Типичные ошибки при сборке</a></li><li><a href="#подключение-к-яндекс-метрике">Подключение к Яндекс Метрике</a></li><li><a href="#когда-datalens-не-нужен">Когда DataLens не нужен</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>DataLens — облачный BI-сервис Yandex Cloud: из таблиц, баз данных и Яндекс Метрики он собирает графики и дашборды. На странице цен Yandex Cloud сказано, что для индивидуальных пользователей он бесплатный, а команды платят за места (seat). Маркетологу он нужен прежде всего для одного: показать расходы на рекламу, лиды и цену лида на одной странице.</p>
+<h2 id="datalens-что-это-и-кто-его-делает">DataLens: что это и кто его делает</h2>
+<p>DataLens — продукт внутри Yandex Cloud (документация на yandex.cloud/ru/docs/datalens). Работа строится в три слоя: подключение (connection), датасет (dataset) и графики с дашбордом. Сначала подключаетесь к источнику, потом описываете поля (расход, лиды, кампания), потом строите графики.</p>
+<p>По официальной документации в числе подключений — Google Sheets, Яндекс Метрика, ClickHouse, PostgreSQL и файлы (CSV). Загружаемый CSV ограничен 200 МБ (на декабрь 2026, yandex.cloud/ru/docs/datalens/concepts/limits). Есть и версия с открытым исходным кодом (datalens open source): её можно поставить на свой сервер, но для этого нужен разработчик. Актуальное состояние смотрите на github.com/datalens-tech.</p>
+<h2 id="сколько-стоит-datalens">Сколько стоит DataLens</h2>
+<p>На странице цен Yandex Cloud написано: для индивидуальных пользователей DataLens бесплатен, команды платят по числу мест, каждому пользователю нужно одно место. Новым клиентам дают 15 дней пробного доступа к командным функциям, а при привязке платёжного аккаунта пробный период продлевается до 30 дней. Для приватных встроенных графиков действует лимит 2000 запросов на место в месяц.</p>
+<p>Тарифы на странице описаны моделью «места», а не названиями Community и Business, поэтому сравнивать по этим названиям мы не будем. Точная сумма и возможность оплаты из Узбекистана зависят от региона: откройте страницу цен Yandex Cloud и проверьте способы оплаты сами. Мы не обещаем, что оплата заработает.</p>
+<h2 id="datalens-вход-как-зайти-из-узбекистана">DataLens вход: как зайти из Узбекистана</h2>
+<p>Для входа в DataLens нужен аккаунт Яндекса. В Yandex Cloud создаётся организация, и один экземпляр DataLens привязан к организации или облаку. Про регистрацию и оплату именно из Узбекистана в официальных документах мы ничего определённого не нашли. Начните с бесплатного индивидуального режима, а решение по команде принимайте после проверки.</p>
+<h2 id="datalens-ai-что-делает-нейроаналитик">DataLens AI: что делает Нейроаналитик</h2>
+<p>В документации упоминается «Нейроаналитик»: он помогает анализировать данные графика. Лимиты официальные: 2000 запросов в месяц на авторизованного пользователя и 10 000 запросов в месяц на экземпляр для неавторизованных объектов (встроенные, публичные). Что именно он анализирует и на каких языках, меняется, поэтому перед использованием прочитайте документацию. Про «datalens mcp» мы не нашли официального подтверждения и не пишем.</p>
+<h2 id="пошагово-маркетинговый-дашборд-из-google-таблицы">Пошагово: маркетинговый дашборд из Google Таблицы</h2>
+<p>Цель: расход, лиды и цена лида (CPL) по кампаниям на одной странице.</p>
+<p><strong>Шаг 1. Подготовьте таблицу.</strong> В Google Таблице одна строка — один день и одна кампания:</p>
+<div class="table"><table><thead><tr><th>дата</th><th>кампания</th><th>канал</th><th>расход_usd</th><th>лиды</th></tr></thead><tbody><tr><td>2026-12-01</td><td>Kurs_A</td><td>Meta</td><td>12</td><td>9</td></tr><tr><td>2026-12-01</td><td>Kurs_B</td><td>Meta</td><td>8</td><td>3</td></tr><tr><td>2026-12-02</td><td>Kurs_A</td><td>Meta</td><td>15</td><td>11</td></tr></tbody></table></div>
+<p>Заголовки латиницей, без пробелов; в колонке один тип данных; строку «Итого» в таблицу не включайте, иначе она посчитается дважды.</p>
+<p><strong>Шаг 2. Подключение.</strong> В DataLens создайте подключение типа Google Sheets и вставьте ссылку. Права доступа к таблице настройте по требованиям на экране подключения.</p>
+<p><strong>Шаг 3. Датасет.</strong> Создайте датасет из подключения и проверьте типы полей: дата — дата, расход и лиды — числа.</p>
+<p><strong>Шаг 4. Поле CPL.</strong> Добавьте вычисляемое поле: CPL = SUM([расход_usd]) / SUM([лиды]). Важно: не считайте CPL построчно в таблице, а потом не усредняйте его. Среднее дневных CPL не равно общему CPL.</p>
+<p>Условный пример: Kurs_A за 2 дня — расход $27, лидов 20, CPL $1,35. Kurs_B — $8 и 3 лида, CPL $2,67. «Среднее» по строкам (1,33 и 2,67) даёт 2,00, а правильный общий CPL — 35/23 = $1,52.</p>
+<p><strong>Шаг 5. Графики.</strong> Хватит трёх: (а) расход и лиды по дням (линия); (б) CPL по кампаниям (столбцы); (в) итоги по каналам (таблица). Добавьте фильтры по дате и кампании.</p>
+<p><strong>Шаг 6. Дашборд.</strong> Соберите графики на дашборде, сверху поставьте три числа: общий расход, лиды, общий CPL. Поделитесь по ссылке.</p>
+<p>Логика такой сборки подробно описана в статье <a href="/ru/blog/marketingovyy-dashbord/">Маркетинговый дашборд: одна страница для собственника</a>, а работа с лидами в самой таблице — в <a href="/ru/blog/google-sheets-dlya-marketologa/">Google Таблицы для маркетолога</a>.</p>
+<h2 id="datalens-looker-studio-и-power-bi-таблица-выбора">DataLens, Looker Studio и Power BI: таблица выбора</h2>
+<div class="table"><table><thead><tr><th>Критерий</th><th>DataLens</th><th>Looker Studio</th><th>Power BI</th></tr></thead><tbody><tr><td>Разработчик</td><td>Yandex Cloud</td><td>Google</td><td>Microsoft</td></tr><tr><td>Google Sheets</td><td>есть (в официальном списке)</td><td>есть (продукт Google)</td><td>проверьте в официальном списке</td></tr><tr><td>Яндекс Метрика</td><td>есть (в официальном списке)</td><td>проверьте в официальном списке</td><td>проверьте в официальном списке</td></tr><tr><td>Модель цены</td><td>индивидуально бесплатно, команда за места</td><td>проверьте на официальной странице</td><td>проверьте на официальной странице</td></tr><tr><td>Оплата из Узбекистана</td><td>проверьте</td><td>проверьте</td><td>проверьте</td></tr></tbody></table></div>
+<p>Клетки «проверьте» оставлены намеренно: мы не смогли подтвердить их на официальных страницах, а цены и условия оплаты быстро меняются. Шаги в Looker Studio — в статье <a href="/ru/blog/otchet-v-looker-studio/">Отчёт для собственника в Looker Studio</a>, про Power BI — в <a href="/ru/blog/power-bi-copilot-dlya-biznesa/">Power BI Copilot: что это, требования, цена и 3 задачи бизнеса</a>.</p>
+<h2 id="опыт-level-marketing-какие-цифры-нужны-на-дашборде">Опыт Level Marketing: какие цифры нужны на дашборде</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте, нам 3 года: 25+ специалистов, больше 50 проектов, более $600 000 рекламных бюджетов в кабинетах Meta. Работа идёт по 6 шагам: бриф и точка А, стратегия (план и факт), контент, запуск, оптимизация, отчёт и точка Б. Ежемесячный отчёт мы представляем лично в офисе клиента. Дашборд полезен, когда показывает именно «план и факт».</p>
+<p>Цифры ниже — средние по нашим рекламным кабинетам (лид-формы), это реклама, а не продажи. Сравнивайте свой CPL с такими ориентирами:</p>
+<div class="table"><table><thead><tr><th>Ниша</th><th>Средний CPL</th></tr></thead><tbody><tr><td>Образование</td><td>$1,59</td></tr><tr><td>Клиники и медицина</td><td>$0,49</td></tr><tr><td>Мебель и интерьер</td><td>$4,39</td></tr><tr><td>Недвижимость</td><td>$2,02</td></tr></tbody></table></div>
+<p>Практические правила. Первое: разделяйте CPL по региону. По нашим кабинетам в образовании Ташкент стоит $1,27, регионы $2,13 (в медицине разницы почти нет). Общее среднее прячет две разные аудитории, поэтому добавьте в дашборд колонку «регион». Второе: цена лида — не продажа. Если CPL падает, а необработанных лидов становится больше, прибыль не растёт; добавьте в таблицу колонку «связались». Третье: ответ на заявку в течение 30 минут — наш стандарт, его тоже можно вынести на дашборд. Четвёртое: вместо множества графиков оставьте один вопрос на месяц: «сколько лидов планировали, сколько получили, откуда разница». Если после цифры не следует решение (какая кампания отключается, какая получает бюджет), график лишний.</p>
+<p>Хотите разобрать свой дашборд вместе? Оставьте заявку на <a href="/ru/zayavka/">бесплатный аудит</a>.</p>
+<h2 id="как-читать-дашборд-каждую-неделю">Как читать дашборд каждую неделю</h2>
+<p>В понедельник выделите 10 минут и отвечайте по порядку:</p>
+<ol><li>Превысил ли общий расход план? За счёт какой кампании?</li><li>Как изменился общий CPL по сравнению с прошлой неделей? Изменение более чем на 20% — повод искать причину (порог условный, задайте свой).</li><li>Где есть расход, но нет лидов? Остановить или поменять креатив.</li><li>Дошли ли лиды до отдела продаж? Сверьте с колонкой «связались».</li></ol>
+<p>Без этих четырёх вопросов дашборд никто не открывает.</p>
+<h2 id="типичные-ошибки-при-сборке">Типичные ошибки при сборке</h2>
+<ul><li>В таблице смешаны валюты: часть строк в суммах, часть в долларах. Заведите отдельную колонку «валюта» или пересчитывайте по одному курсу и подпишите его.</li><li>В названиях кампаний лишние пробелы и разный регистр: Kurs_A и kurs_a для DataLens разные значения.</li><li>Даты записаны текстом: график по дням превращается в список. Проверьте тип поля в датасете.</li><li>Дашборд открыт всем по ссылке, хотя в нём есть данные клиентов. Проверьте права доступа перед тем, как делиться.</li></ul>
+<h2 id="подключение-к-яндекс-метрике">Подключение к Яндекс Метрике</h2>
+<p>Сильная сторона DataLens — прямое подключение к Яндекс Метрике. Настройте цели в Метрике (<a href="/ru/blog/kak-nastroit-yandex-metriku/">как настроить Яндекс Метрику</a>), затем создайте подключение к счётчику и покажите лиды по источникам рядом с таблицей расходов. Чтобы соединить два источника, нужен общий ключ, например название кампании или UTM, поэтому пишите UTM-метки одинаково.</p>
+<h2 id="когда-datalens-не-нужен">Когда DataLens не нужен</h2>
+<ul><li>Если лидов 3–5 в день, хватит самой Google Таблицы.</li><li>Если вся реклама в экосистеме Google, удобнее может быть Looker Studio.</li><li>Не кладите в дашборд данные клиентов (имя, телефон): отчёту нужны только суммы. О правилах — в статье <a href="/ru/blog/baza-klientov-personalnye-dannye/">База клиентов и персональные данные: что знать предпринимателю</a>.</li></ul>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="что-такое-datalens">Что такое DataLens?</h3>
+<p>Облачный BI-сервис Yandex Cloud: собирает графики и дашборды из таблиц и баз.</p>
+<h3 id="datalens-бесплатный">DataLens бесплатный?</h3>
+<p>По странице цен — для индивидуальных пользователей бесплатный, команды платят за места. Условия проверяйте на странице.</p>
+<h3 id="есть-ли-datalens-open-source">Есть ли DataLens open source?</h3>
+<p>Да, Яндекс выпустил версию с открытым кодом; установка — задача для разработчика. Статус смотрите на github.com/datalens-tech.</p>
+<h3 id="работает-ли-с-google-таблицами">Работает ли с Google Таблицами?</h3>
+<p>Да, Google Sheets есть в официальном списке подключений.</p>
+<h2 id="итог">Итог</h2>
+<p>DataLens удобен небольшой команде: собирает расходы и лиды из Google Таблицы на одну страницу и подключается к Яндекс Метрике. Сначала правильно постройте таблицу (одна строка — один день и кампания), считайте CPL через сумму и отделяйте регион. Если хотите сверить дашборд с реальными результатами рекламы, оставьте заявку на бесплатный аудит Level Marketing.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/marketingovyy-dashbord/">Маркетинговый дашборд: одна страница для собственника</a></li><li><a href="/ru/blog/otchet-v-looker-studio/">Отчёт для собственника в Looker Studio: пошаговая сборка</a></li><li><a href="/ru/blog/power-bi-copilot-dlya-biznesa/">Power BI Copilot: что это, требования, цена и 3 задачи бизнеса</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/tableau-dlya-biznesa/">
+  <span class="thumb"><img src="/covers/ru-tableau-dlya-biznesa.svg" alt="Tableau — что это: лицензии, риск Public и 3 задачи бизнеса" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Tableau — что это: лицензии, риск Public и 3 задачи бизнеса</h3>
+  <p>Tableau — что это, чем отличаются лицензии Creator, Explorer и Viewer, чем опасен Tableau Public и когда хватит Looker Studio. Пример дашборда по воронке.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/power-bi-copilot-dlya-biznesa/">
+  <span class="thumb"><img src="/covers/ru-power-bi-copilot-dlya-biznesa.svg" alt="Power BI Copilot: что это, требования, цена и 3 задачи бизнеса" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Power BI Copilot: что это, требования, цена и 3 задачи бизнеса</h3>
+  <p>Power BI Copilot в Узбекистане: цены на декабрь 2026, какая лицензия и ёмкость нужны, язык, дашборд продаж, отчёт по рекламе и CRM, минимум модели данных и пример.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/google-forms-dlya-biznesa/">
+  <span class="thumb"><img src="/covers/ru-google-forms-dlya-biznesa.svg" alt="Google Forms — что это: опрос, тест и отправка ответов в Telegram" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 12 декабря 2026 · 7 мин чтения</span>
+  <h3>Google Forms — что это: опрос, тест и отправка ответов в Telegram</h3>
+  <p>Google Forms что это, как создать опрос и тест (quiz), лимиты 2026, возможности Gemini и готовый скрипт, который отправляет ответы формы в Telegram. Для бизнеса в Ташкенте.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>
