@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppsFlyer explained: attribution, OneLink, SKAN and pricing model — Level Marketing</title>
+<meta name="description" content="What AppsFlyer is and why an app advertiser needs it: which ad brought the install and the payment, OneLink, SKAN, the pricing model and when Firebase is enough.">
+<link rel="canonical" href="https://levelm.uz/en/blog/appsflyer-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/appsflyer-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/appsflyer-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/appsflyer-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/appsflyer-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AppsFlyer explained: attribution, OneLink, SKAN and pricing model — Level Marketing">
+<meta property="og:description" content="What AppsFlyer is and why an app advertiser needs it: which ad brought the install and the payment, OneLink, SKAN, the pricing model and when Firebase is enough.">
+<meta property="og:url" content="https://levelm.uz/en/blog/appsflyer-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AppsFlyer explained: attribution, OneLink, SKAN and pricing model", "description": "What AppsFlyer is and why an app advertiser needs it: which ad brought the install and the payment, OneLink, SKAN, the pricing model and when Firebase is enough.", "image": "https://levelm.uz/covers/en-appsflyer-for-business.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/appsflyer-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/appsflyer-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/appsflyer-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/appsflyer-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/target/">Paid ads</a></p>
+  <h1>AppsFlyer explained: attribution, OneLink, SKAN and pricing model</h1>
+  <p class="meta">December 13, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-appsflyer-for-business.svg" alt="AppsFlyer explained: attribution, OneLink, SKAN and pricing model" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-appsflyer-is-in-plain-words">What AppsFlyer is in plain words</a></li><li><a href="#why-an-app-advertiser-needs-attribution">Why an app advertiser needs attribution</a></li><li><a href="#what-onelink-and-deep-links-are">What OneLink and deep links are</a></li><li><a href="#skan-and-privacy-what-changed-on-iphone">SKAN and privacy: what changed on iPhone</a></li><li><a href="#appsflyer-pricing-the-model-on-the-official-page">AppsFlyer pricing: the model on the official page</a></li><li><a href="#ai-features">AI features</a></li><li><a href="#from-level-marketings-experience-write-down-point-b-before-t">From Level Marketing&#x27;s experience: write down point B before the ads</a></li><li><a href="#an-event-plan-what-to-ask-the-developer-for">An event plan: what to ask the developer for</a></li><li><a href="#when-you-do-not-need-appsflyer">When you do not need AppsFlyer</a></li><li><a href="#questions-for-your-developer">Questions for your developer</a></li><li><a href="#cost-per-install-versus-cost-per-paying-user-illustrative-ex">Cost per install versus cost per paying user (illustrative example)</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AppsFlyer is a mobile attribution platform (an MMP): it answers "which ad did this person come from, and what did they do in the app after installing". If you spend money advertising an app, it lets you count the cost of a paying user, not just the cost of an install. For a small app, Firebase and the Meta SDK are often enough.</p>
+<h2 id="what-appsflyer-is-in-plain-words">What AppsFlyer is in plain words</h2>
+<p>Imagine you ran ads in Instagram, Google and Telegram and by the end of the week the App Store and Google Play show 600 new installs. Which ad brought them? The store will not say. An attribution service links every install to a source (channel, campaign, creative) through code inside the app (an SDK) and tracking links.</p>
+<p>AppsFlyer is one such service (appsflyer.com). The company was founded in Israel; people searching "appsflyer careers" will find vacancies in the careers section of the official site. "AppsFlyer login" means signing in through the official site; let your own team open the working account.</p>
+<h2 id="why-an-app-advertiser-needs-attribution">Why an app advertiser needs attribution</h2>
+<p>Ad accounts (Meta, Google) show only their own data. Each credits the install to itself in its own report, so two platforms can claim the same install. Neutral attribution settles it: one install, one source.</p>
+<p>The second reason is events after the install: registration, add to cart, payment. If you see them by ad source, you count the cost of a user who actually brought money instead of the cost per install (CPI). The general idea: <a href="/en/blog/what-is-conversion-rate/">What is conversion rate? How to calculate and improve it</a>.</p>
+<h2 id="what-onelink-and-deep-links-are">What OneLink and deep links are</h2>
+<p>OneLink is AppsFlyer's single link: depending on the device it was opened on, it launches the app, sends the person to the store if the app is missing, and after installation takes them to the right screen (for example a promo page). On the official pricing page "OneLink API" appears inside the "Deep Linking Suite"; which plans include what is not visible there, so ask in a demo or the help centre.</p>
+<p>When you need it: a link in Instagram must open the app on the right screen; a QR code on print; an announcement in Telegram. Such links also work as source tags, like <a href="/en/blog/utm-tags/">UTM tags</a> on a website.</p>
+<h2 id="skan-and-privacy-what-changed-on-iphone">SKAN and privacy: what changed on iPhone</h2>
+<p>SKAdNetwork (SKAN) is Apple's privacy-oriented ad measurement system. If the user has not given permission, individuals cannot be tracked; the ad network receives an aggregated, delayed and less precise signal. That is why it is hard to know the exact source and events of iPhone installs.</p>
+<p>AppsFlyer's pricing page lists several SKAN tools (including SKAN Conversion Studio and LTV modelling), and the starting package includes "SKAdNetwork support"; which plans contain the other tools the page does not show. Practical conclusion: read iOS numbers as a trend, not as an exact figure as on Android.</p>
+<h2 id="appsflyer-pricing-the-model-on-the-official-page">AppsFlyer pricing: the model on the official page</h2>
+<p>As of December 2026 the pricing page (appsflyer.com/pricing) shows three plans:</p>
+<div class="table"><table><thead><tr><th>Plan</th><th>Terms</th></tr></thead><tbody><tr><td>Zero</td><td>Free; 12,000 free conversions in the first year ("Welcome Package"); core marketing analytics and 30 days of access to selected premium add-ons; the page states it is not suitable for apps with paid activities</td></tr><tr><td>Growth</td><td>Pay-as-you-go: after the free 12,000, $0.07 per conversion</td></tr><tr><td>Enterprise</td><td>Custom price, through a demo</td></tr></tbody></table></div>
+<p>A "conversion", as the official page defines it, is a successful install or user action that your efforts drove and AppsFlyer measured. Organic installs and actions are not counted and are free. So you pay only for ad-driven conversions. Before a contract clarify the terms, what exactly counts as a conversion (installs only, or events too) and what is paid separately. The page says nothing about payment and registration from Uzbekistan, so check.</p>
+<p>Illustrative calculation (verify against the official rule): with 2,500 ad-driven conversions a month, 2,500 × $0.07 = $175. The free 12,000 are for the first year as a whole, not per month.</p>
+<h2 id="ai-features">AI features</h2>
+<p>On the pricing page Enterprise lists "AI insights" and the Deep Linking Suite lists an "AI Link Generator", but which plans include them is not stated. The site also mentions an Agentic AI Suite, MCP and an AI Assistant, though this page does not describe them. Read what they do in AppsFlyer's documentation; MCP is a way to connect an AI agent to the service's data, so decide what permissions you are giving it before connecting.</p>
+<h2 id="from-level-marketings-experience-write-down-point-b-before-t">From Level Marketing's experience: write down point B before the ads</h2>
+<p>We are a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. 25+ specialists, 50+ projects and over $600 000 of ad budgets in Meta accounts. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. From that order comes direct advice for an app owner.</p>
+<p>First: before switching on ads, write point B as one event, "first payment" or "first order". If the event is not defined, both the attribution service and the report will show only the number of installs, which is not the number a business needs. Do not start with a big budget until the developer has added the event; run a small test first.</p>
+<p>Second: keep a plan-versus-actual pair for an app too. Before the ads start, write one line with the plan for installs, paying users and their cost, and each week put the actual next to it. Without a plan nobody can say whether $62.50 per paying user is good.</p>
+<p>Third: every figure in a report needs a source: who, from where, which event. We present the monthly report in person at the client's office, so every number must have a source underneath; let yours be the same.</p>
+<p>Fourth: contact a person who registered within 30 minutes; in app advertising too, whoever answers a request fast has the advantage. If you need a free audit of your ads, <a href="/en/request/">leave a request</a>. The basics: <a href="/en/blog/what-is-targeted-advertising/">What is targeted advertising? A plain-language guide</a>.</p>
+<h2 id="an-event-plan-what-to-ask-the-developer-for">An event plan: what to ask the developer for</h2>
+<p>Before choosing an attribution service, draw up a list of events. The table below is a starting point; adapt it to your app:</p>
+<div class="table"><table><thead><tr><th>Event</th><th>Why it is needed</th><th>Is a value sent</th></tr></thead><tbody><tr><td>Install</td><td>Source and CPI</td><td>No</td></tr><tr><td>Registration</td><td>Separate quality installs</td><td>No</td></tr><tr><td>Add to cart</td><td>Where the funnel breaks</td><td>Item price</td></tr><tr><td>First payment</td><td>Cost of a paying user</td><td>Payment amount</td></tr><tr><td>Repeat payment</td><td>Customer lifetime value</td><td>Payment amount</td></tr></tbody></table></div>
+<p>The fewer events, the easier the checking. Under the official rule the cost depends on the number of measured actions, so for each event ask in advance whether it affects the price.</p>
+<h2 id="when-you-do-not-need-appsflyer">When you do not need AppsFlyer</h2>
+<ul><li>The app is new, the budget small, one channel (for example Meta only): the Meta SDK and Firebase analytics are enough. More: <a href="/en/blog/firebase-for-business/">Firebase explained: Spark vs Blaze pricing, push and analytics</a>.</li><li>There are no paid ads yet: even the free plan is described on the page as not meant for paid activities.</li><li>The sale closes with payment on a website: then <a href="/en/blog/meta-pixel-and-conversions-api/">Meta Pixel and Conversions API: 2026 setup guide and changes</a> is enough for the site.</li><li>The app has no test version and its events are not defined: define events first.</li></ul>
+<p>If the app is only being created, what to expect: <a href="/en/blog/ai-mobile-app-builder/">AI to build a mobile app: mock-ups, no-code and real limits</a>.</p>
+<h2 id="questions-for-your-developer">Questions for your developer</h2>
+<ol><li>Which attribution SDK is installed and why that one?</li><li>Which events are sent: registration, cart, payment? Does the payment amount go with the event?</li><li>Are events named the same on Android and iOS?</li><li>Is OneLink or an equivalent set up, and what happens if the person does not have the app?</li><li>What data do we get if an iOS user did not give permission?</li><li>In whose name is the account registered and who can access it?</li><li>Are events sent back to the ad account (postback)?</li></ol>
+<h2 id="cost-per-install-versus-cost-per-paying-user-illustrative-ex">Cost per install versus cost per paying user (illustrative example)</h2>
+<p>Illustrative example: $500 spent on each of two channels.</p>
+<div class="table"><table><thead><tr><th>Metric</th><th>Channel A</th><th>Channel B</th></tr></thead><tbody><tr><td>Spend</td><td>$500</td><td>$500</td></tr><tr><td>Installs</td><td>400</td><td>200</td></tr><tr><td>Cost per install (CPI)</td><td>$1.25</td><td>$2.50</td></tr><tr><td>Paying users</td><td>8</td><td>10</td></tr><tr><td>Payer rate</td><td>2%</td><td>5%</td></tr><tr><td>Cost per paying user</td><td>$62.50</td><td>$50.00</td></tr></tbody></table></div>
+<p>Judged by CPI alone, channel A is half the price. Judged by cost per paying user, B is cheaper. The numbers are not real and show the logic; the practical conclusion is that if attribution does not tie the payment event to the source, you will grow the wrong channel. What to compare the cost with: the margin on the average payment minus the cost of a paying user must be positive. Budget planning: <a href="/en/blog/paid-ads-cost-in-uzbekistan/">Paid ads cost in Uzbekistan in 2026 and how to plan a budget</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-appsflyer-free">Is AppsFlyer free?</h3>
+<p>The Zero plan is free, with 12,000 free conversions in the first year, but the page states it is not suitable for apps with paid activities. Current terms are on appsflyer.com/pricing.</p>
+<h3 id="how-is-appsflyer-different-from-firebase">How is AppsFlyer different from Firebase?</h3>
+<p>Firebase is Google's app platform: analytics, push and more. AppsFlyer specialises in identifying the ad source. A small app may be fine with Firebase.</p>
+<h3 id="who-installs-the-appsflyer-sdk">Who installs the AppsFlyer SDK?</h3>
+<p>The developer. The owner opens the account, draws up the event list and checks the result.</p>
+<h3 id="does-appsflyer-work-in-uzbekistan">Does AppsFlyer work in Uzbekistan?</h3>
+<p>The official pricing page has no information about Uzbekistan. Ask the sales team about sign-up and payment terms.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AppsFlyer answers "who brought them", but an app that has not yet grown into it will be fine with Firebase and the Meta SDK. Choose the events first, then the service. Your ad results can be reviewed together in Level Marketing's free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/firebase-for-business/">Firebase explained: Spark vs Blaze pricing, push and analytics</a></li><li><a href="/en/blog/meta-pixel-and-conversions-api/">Meta Pixel and Conversions API: 2026 setup guide and changes</a></li><li><a href="/en/blog/utm-tags/">UTM tags: how to know where every customer came from</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/zoom-for-business/">
+  <span class="thumb"><img src="/covers/en-zoom-for-business.svg" alt="Zoom for business: free 40-minute limit, plans and security" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 9 min read</span>
+  <h3>Zoom for business: free 40-minute limit, plans and security</h3>
+  <p>What Zoom is, the free plan&#x27;s 40-minute limit, Pro and Business prices (December 2026), webinars versus meetings, a pre-call checklist and a Meet, Teams comparison.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/zoho-mail-for-business/">
+  <span class="thumb"><img src="/covers/en-zoho-mail-for-business.svg" alt="Zoho Mail for business: free plan, domain setup, info@company.uz" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 8 min read</span>
+  <h3>Zoho Mail for business: free plan, domain setup, info@company.uz</h3>
+  <p>What Zoho Mail is, Forever Free plan terms, paid plan prices, how to connect a domain with MX, SPF and DKIM. Comparison with Google Workspace and Yandex 360.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/youtube-studio-for-business/">
+  <span class="thumb"><img src="/covers/en-youtube-studio-for-business.svg" alt="YouTube Studio explained: 5 metrics, 20 minutes a week" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 13, 2026 · 8 min read</span>
+  <h3>YouTube Studio explained: 5 metrics, 20 minutes a week</h3>
+  <p>What YouTube Studio is, where to open it, how to read CTR and audience retention, how to give a team access without a password, and a weekly analytics routine.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
