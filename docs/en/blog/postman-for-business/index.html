@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postman explained: test an API request before you pay — Level Marketing</title>
+<meta name="description" content="What Postman and an API are in plain words, the free plan and prices (as of December 2026), testing Telegram sendMessage and a CRM webhook, token safety.">
+<link rel="canonical" href="https://levelm.uz/en/blog/postman-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/postman-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/postman-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/postman-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/postman-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Postman explained: test an API request before you pay — Level Marketing">
+<meta property="og:description" content="What Postman and an API are in plain words, the free plan and prices (as of December 2026), testing Telegram sendMessage and a CRM webhook, token safety.">
+<meta property="og:url" content="https://levelm.uz/en/blog/postman-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Postman explained: test an API request before you pay", "description": "What Postman and an API are in plain words, the free plan and prices (as of December 2026), testing Telegram sendMessage and a CRM webhook, token safety.", "image": "https://levelm.uz/covers/en-postman-for-business.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/postman-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/postman-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/postman-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/postman-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Postman explained: test an API request before you pay</h1>
+  <p class="meta">December 13, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-postman-for-business.svg" alt="Postman explained: test an API request before you pay" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-an-api-is-in-plain-words">What an API is, in plain words</a></li><li><a href="#what-postman-does">What Postman does</a></li><li><a href="#postman-download-web-and-desktop">Postman download: web and desktop</a></li><li><a href="#price-and-ai-as-of-december-2026">Price and AI as of December 2026</a></li><li><a href="#testing-telegram-sendmessage-in-postman">Testing Telegram sendMessage in Postman</a></li><li><a href="#testing-a-crm-or-n8n-webhook">Testing a CRM or n8n webhook</a></li><li><a href="#status-codes-a-table-for-a-marketer">Status codes: a table for a marketer</a></li><li><a href="#from-level-marketings-experience-a-test-request-is-like-chec">From Level Marketing&#x27;s experience: a test request is like checking a number in a report</a></li><li><a href="#security-what-never-to-do-with-tokens">Security: what never to do with tokens</a></li><li><a href="#who-needs-postman">Who needs Postman</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Postman is a program that sends a request to an API and shows the answer: you manually test how one program "asks" another to do something. If an integrator says "we will connect your CRM and Telegram", Postman lets you check yourself that the connection really works. No coding is needed for that.</p>
+<h2 id="what-an-api-is-in-plain-words">What an API is, in plain words</h2>
+<p>An API is the set of rules by which one program talks to another. Picture a restaurant: you (the request) tell the waiter your order, he takes it to the kitchen and brings back an answer (a dish or "we do not have that"). A Telegram bot, a CRM, an ad account and a payment system all work through such a "waiter".</p>
+<p>Every request has four parts:</p>
+<ul><li><strong>address (URL)</strong> — where the request goes;</li><li><strong>method</strong> — GET (fetch data) or POST (send data);</li><li><strong>headers</strong> — for example the access key;</li><li><strong>body</strong> — the data being sent.</li></ul>
+<p>The answer brings a status code and data. Postman helps you fill these four in as a form and read the answer.</p>
+<h2 id="what-postman-does">What Postman does</h2>
+<p>Postman is an API platform from Postman, Inc. The official site lists its parts: API Client (sending requests), collections and Collection Runner (running a set of requests in order), mock servers, monitors, Webhook Testing and more.</p>
+<p>For an owner, marketer or no-code specialist the benefit is one thing: <strong>isolating the "the connection is broken" problem without an integrator</strong>. If the complaint is "the Telegram message does not arrive", Postman lets you check separately whether the Telegram server accepts the request (answer 200) or the problem is in your integration.</p>
+<h2 id="postman-download-web-and-desktop">Postman download: web and desktop</h2>
+<p>The Postman download page offers an app for Windows (Intel and ARM), macOS (Intel and Apple silicon) and Linux. There is also "Postman web", which runs in a browser: per the documentation most tasks can be done there, but some features exist only in the desktop app (<a href="https://learning.postman.com/docs/getting-started/installation/installation-and-updates/" target="_blank" rel="noopener">learning.postman.com</a>).</p>
+<p>A simple rule: if you may install programs, take desktop; on a company PC where installation is blocked, use web. Download only from the official postman.com, never from other sites that rank for "Postman download".</p>
+<p>The official pages say nothing separate about using it from Uzbekistan or paying from there. Start with the free plan and test your payment method yourself before upgrading.</p>
+<h2 id="price-and-ai-as-of-december-2026">Price and AI as of December 2026</h2>
+<p>According to the official pricing page (<a href="https://www.postman.com/pricing/" target="_blank" rel="noopener">postman.com/pricing</a>):</p>
+<div class="table"><table><thead><tr><th>Plan</th><th>Price</th><th>AI credits</th><th>Who for</th></tr></thead><tbody><tr><td>Free</td><td>$0</td><td>100</td><td>one user, testing requests</td></tr><tr><td>Solo</td><td>$9/month (billed annually)</td><td>400 a month</td><td>working faster with AI and automation</td></tr><tr><td>Team</td><td>$19 per user/month (billed annually)</td><td>400 per user</td><td>teamwork, roles</td></tr><tr><td>Enterprise</td><td>custom</td><td>800 per user (pooled)</td><td>large organisations</td></tr></tbody></table></div>
+<p>The page offers a monthly/annual switch and the discount applies to annual billing — check the current amount on that page.</p>
+<p>On AI: the page mentions "Agent Mode" (automating API workflows with AI), the Postman MCP Server and AI credits. Features change fast, so read the official page for what consumes credits on which plan. If the built-in AI is absent or limited, an external assistant such as ChatGPT, Claude or Gemini can sit next to it: ask it to explain how to build a request from an API's documentation. Just never give it tokens or customer data.</p>
+<h2 id="testing-telegram-sendmessage-in-postman">Testing Telegram sendMessage in Postman</h2>
+<p>This is the best first exercise: no money, no risk, instant result. According to the official Telegram Bot API documentation (<a href="https://core.telegram.org/bots/api" target="_blank" rel="noopener">core.telegram.org/bots/api</a>) a message is sent with the <code>sendMessage</code> method.</p>
+<ol><li>Create a test bot through @BotFather and get its token (<a href="/en/blog/create-a-telegram-bot/">How to create a Telegram bot: from BotFather to your first lead</a>).</li><li>Write "/start" to the bot from your own account — only then can the bot message you.</li><li>In Postman create a new request, method <strong>POST</strong>, address: <code>https://api.telegram.org/bot{{BOT_TOKEN}}/sendMessage</code>.</li><li>In Body choose JSON and enter: <code>{"chat_id": "{{CHAT_ID}}", "text": "Test: a new request arrived"}</code>.</li><li>Press <strong>Send</strong>. If the answer contains <code>"ok": true</code> and the message reaches your phone, the link works.</li></ol>
+<p>If you do not know the chat ID, message the bot and call the <code>getUpdates</code> method: the value is in <code>chat.id</code>. On collecting requests through a bot see <a href="/en/blog/telegram-bot-for-leads/">Collecting leads with a Telegram bot: a guide for business</a>.</p>
+<h2 id="testing-a-crm-or-n8n-webhook">Testing a CRM or n8n webhook</h2>
+<p>A webhook is a rule: "when something happens, send the data to this address". For example, when an ad form is filled in, the data goes to your CRM or to an automation (n8n, Make).</p>
+<p>Order of the test:</p>
+<ol><li>In the automation tool get the webhook address (in n8n, the Test URL of the Webhook node).</li><li>In Postman create a <strong>POST</strong> request, paste the address and put a sample lead in the body: <code>{"name": "Test", "phone": "+998900000000", "source": "test"}</code>.</li><li>Put the workflow in test-listening mode and send from Postman.</li><li>Did the data arrive? Did the next step (CRM card, Telegram message) fire?</li></ol>
+<p>This splits "the ad form does not work" into two questions: does the request reach the webhook, or does the break come later? More on these processes: <a href="/en/blog/n8n-for-business/">n8n explained: business automation, pricing and lead → CRM flow</a>, <a href="/en/blog/make-ai-agents-for-business/">Make AI agents explained: credits, lead routing and n8n</a> and <a href="/en/blog/connect-meta-lead-form-to-crm/">Connect a Meta lead form to your CRM: 4 ways and a checklist</a>.</p>
+<h2 id="status-codes-a-table-for-a-marketer">Status codes: a table for a marketer</h2>
+<div class="table"><table><thead><tr><th>Code</th><th>Meaning</th><th>What to do</th></tr></thead><tbody><tr><td>200</td><td>success</td><td>the connection works</td></tr><tr><td>400</td><td>request built wrongly</td><td>check the JSON and field names</td></tr><tr><td>401</td><td>no access rights</td><td>the token is wrong or expired</td></tr><tr><td>404</td><td>address not found</td><td>wrong URL or webhook address (test and production differ)</td></tr><tr><td>429</td><td>too many requests</td><td>send more slowly and retry later</td></tr><tr><td>500</td><td>error on the server side</td><td>the problem is theirs — write to the integrator or the service</td></tr></tbody></table></div>
+<p>The exact error text is often in the response body — read it too, not only the code. According to Telegram's official FAQ, do not send more than one message per second to a single chat, otherwise 429 errors begin (<a href="https://core.telegram.org/bots/faq" target="_blank" rel="noopener">core.telegram.org/bots/faq</a>).</p>
+<h2 id="from-level-marketings-experience-a-test-request-is-like-chec">From Level Marketing's experience: a test request is like checking a number in a report</h2>
+<p>Level Marketing is a marketing agency in Tashkent; founder Aziz Mukhitdinov has worked in marketing for 6 years, the team has 25+ specialists and 30+ brands trust us. Every lead from an ad passes through a chain: form → CRM → manager's call. If one link breaks, ad budget is lost.</p>
+<p>Hence a practical rule: when accepting an integrator's work, trust a test lead rather than the word "it works". If the test lead you sent from Postman appeared in the CRM and the manager received a notification, accept it. The rule of replying to a lead within 30 minutes depends on the speed of this chain; note how long a test request took to reach Telegram.</p>
+<p>Another rule concerns ad numbers. Across our ad accounts the average cost per lead is $0.49 in clinics, $1.59 in education and $1.89 in B2B — these are lead-form ad numbers, not sales. If the ad account shows leads and the CRM does not, the first suspect is the webhook or the integration; find the cause with <a href="/en/blog/ad-leads-vs-crm-mismatch/">Ads Manager leads don't match your CRM: 7 causes and a check</a>.</p>
+<p>Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. But checking a connection always starts with a test request sent by a person. If you want us to check your chain, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="security-what-never-to-do-with-tokens">Security: what never to do with tokens</h2>
+<p>A token equals a password. Whoever knows a bot token can send messages in its name, and whoever knows a CRM key can see the customer database.</p>
+<ul><li>Do not type the token by hand into the URL and body: use an <strong>Environment</strong> variable (<code>{{BOT_TOKEN}}</code>) and keep secret values in Postman Vault (the documentation calls them "vault secrets").</li><li>Before sending a collection to another person, delete real token values or leave the variables empty.</li><li>Store nothing in a public workspace; choose a private one.</li><li>When sending an integrator a screenshot, cover keys in the URL and headers.</li><li>If a token leaks, reissue it at once (<code>/revoke</code> in BotFather) — the old one stops working.</li><li>For tests do not use customers' real numbers; put in an invented one.</li></ul>
+<p>Turn on 2FA in your Postman account and tie it to a company mailbox.</p>
+<h2 id="who-needs-postman">Who needs Postman</h2>
+<div class="table"><table><thead><tr><th>Situation</th><th>Needed?</th></tr></thead><tbody><tr><td>Accepting an integrator's work</td><td>yes, for test requests</td></tr><tr><td>A marketer setting up Make / n8n</td><td>yes, to check webhooks and APIs</td></tr><tr><td>An SMM who only works with Instagram content</td><td>no</td></tr><tr><td>An owner who does not code but talks to a developer</td><td>yes, 30 minutes of learning is enough</td></tr></tbody></table></div>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-postman-free">Is Postman free?</h3>
+<p>Yes, the Free plan costs $0 and gives 100 AI credits; teamwork and advanced features are on paid plans. The contents may change, so check postman.com/pricing.</p>
+<h3 id="does-postman-work-online">Does Postman work online?</h3>
+<p>Yes, there is Postman web for the browser. Per the documentation some features exist only in the desktop app, so install it for full capability.</p>
+<h3 id="why-postman-if-i-have-a-developer">Why Postman if I have a developer?</h3>
+<p>The developer writes the code and you check the result independently. Test requests quickly answer "what broke" and show the integrator the exact error.</p>
+<h3 id="what-is-postman-pat">What is "Postman PAT"?</h3>
+<p>PAT is usually read as "personal access token", a personal access key. Treat it like a password: do not paste it in a chat, a screenshot or a public collection. Check in Postman's documentation which key you actually need.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Postman replaces trust in an integrator's words with a check. Once you have tested Telegram sendMessage and a webhook, an API stops being mysterious. Protect tokens, work in test mode and verify the whole chain.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/n8n-for-business/">n8n explained: business automation, pricing and lead → CRM flow</a></li><li><a href="/en/blog/telegram-crm-integration/">Telegram CRM integration: what to send, how, and how fast</a></li><li><a href="/en/blog/make-ai-agents-for-business/">Make AI agents explained: credits, lead routing and n8n</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/twitch-for-business/">
+  <span class="thumb"><img src="/covers/en-twitch-for-business.svg" alt="What is Twitch: business use, Affiliate rules, streamer brief" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Reels and video</b> · December 13, 2026 · 8 min read</span>
+  <h3>What is Twitch: business use, Affiliate rules, streamer brief</h3>
+  <p>What Twitch is, how brands appear on it, Affiliate requirements as of December 2026, who in Uzbekistan it suits and a ready brief for streamer integrations.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/telegram-stars-for-business/">
+  <span class="thumb"><img src="/covers/en-telegram-stars-for-business.svg" alt="Telegram Stars: what they are and how a business can use them" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 13, 2026 · 9 min read</span>
+  <h3>Telegram Stars: what they are and how a business can use them</h3>
+  <p>What Telegram Stars are, what they pay for, how users buy and owners withdraw them. A paid channel, a paid post and a digital guide in a bot: illustrative maths and risks.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-for-writing-code/">
+  <span class="thumb"><img src="/covers/en-ai-for-writing-code.svg" alt="AI for writing code: what a non-programmer can build" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 11 min read</span>
+  <h3>AI for writing code: what a non-programmer can build</h3>
+  <p>AI for writing code, explained for owners and marketers: a Google Sheets script, a formula, a Telegram bot draft. Prompts, testing steps and an illustrative example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

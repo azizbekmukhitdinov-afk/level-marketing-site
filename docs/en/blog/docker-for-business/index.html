@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docker explained: containers, licence and running n8n on a server — Level Marketing</title>
+<meta name="description" content="What Docker is and why developers ask for it, the Docker Desktop licence (250 staff and $10M), running n8n on a VPS with one command, prices as of December 2026.">
+<link rel="canonical" href="https://levelm.uz/en/blog/docker-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/docker-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/docker-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/docker-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/docker-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Docker explained: containers, licence and running n8n on a server — Level Marketing">
+<meta property="og:description" content="What Docker is and why developers ask for it, the Docker Desktop licence (250 staff and $10M), running n8n on a VPS with one command, prices as of December 2026.">
+<meta property="og:url" content="https://levelm.uz/en/blog/docker-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Docker explained: containers, licence and running n8n on a server", "description": "What Docker is and why developers ask for it, the Docker Desktop licence (250 staff and $10M), running n8n on a VPS with one command, prices as of December 2026.", "image": "https://levelm.uz/covers/en-docker-for-business.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/docker-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/docker-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/docker-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/docker-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Docker explained: containers, licence and running n8n on a server</h1>
+  <p class="meta">December 13, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-docker-for-business.svg" alt="Docker explained: containers, licence and running n8n on a server" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-docker-is-and-what-a-container-is">What Docker is and what a container is</a></li><li><a href="#what-docker-changes-3-benefits-for-an-owner">What Docker changes: 3 benefits for an owner</a></li><li><a href="#docker-desktop-download-and-licence">Docker Desktop download and licence</a></li><li><a href="#price-as-of-december-2026">Price as of December 2026</a></li><li><a href="#does-docker-have-ai">Does Docker have AI?</a></li><li><a href="#running-n8n-on-a-server-with-docker">Running n8n on a server with Docker</a></li><li><a href="#from-level-marketings-experience-why-an-owner-should-not-tru">From Level Marketing&#x27;s experience: why an owner should not trust &quot;one command&quot;</a></li><li><a href="#docker-install-yourself-or-a-specialist">Docker install: yourself or a specialist</a></li><li><a href="#8-questions-for-a-developer-or-contractor">8 questions for a developer or contractor</a></li><li><a href="#docker-ordinary-hosting-and-a-vps-without-docker-compared">Docker, ordinary hosting and a VPS without Docker compared</a></li><li><a href="#security-and-privacy">Security and privacy</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Docker is a technology that packs a program together with everything it needs into one "box" (a container) and runs it the same way on any computer or server. When a developer says "we need Docker", they usually want the program to move to another server quickly and to avoid the "it works for me, not for you" problem.</p>
+<h2 id="what-docker-is-and-what-a-container-is">What Docker is and what a container is</h2>
+<p>A container is like a mobile kitchen: the stove, the dishes, the ingredients and the recipe are in one box. Wherever you ship it, the dish comes out the same. Without Docker, installing a program means a long list: Node, Python, a database, versions, all to be set up again on every server.</p>
+<p>Three basic terms:</p>
+<ul><li><strong>Image</strong> — a ready "mould" of the program and its environment; it does not change;</li><li><strong>Container</strong> — a live copy started from an image;</li><li><strong>Docker Hub</strong> — a warehouse of ready images (for example the n8n image is stored there).</li></ul>
+<p>Docker is a product of Docker, Inc.; Docker Desktop is installed on a computer (Windows, macOS), while on a server people normally install Docker Engine.</p>
+<h2 id="what-docker-changes-3-benefits-for-an-owner">What Docker changes: 3 benefits for an owner</h2>
+<ol><li><strong>Moving to another server in an hour.</strong> Hosting got more expensive or the server is slow: move the image and the data folder to a new server and start it with one command.</li><li><strong>Test and production match.</strong> What a developer checked on their computer works the same on the server.</li><li><strong>Updating and rolling back is easier.</strong> A new version broke — go back to the previous image.</li></ol>
+<p>Docker is not magic: it does not solve security, backups or monitoring by itself. A person must still be responsible for these.</p>
+<h2 id="docker-desktop-download-and-licence">Docker Desktop download and licence</h2>
+<p>Docker Desktop is downloaded from the official docker.com. The licence terms matter because some companies must buy a paid subscription. According to the official documentation (<a href="https://docs.docker.com/subscription/desktop-license/" target="_blank" rel="noopener">docs.docker.com</a>) Docker Desktop is <strong>free</strong> for:</p>
+<ul><li>small businesses — <strong>fewer than 250 employees AND annual revenue below $10 million</strong>;</li><li>personal use;</li><li>education;</li><li>non-commercial open-source projects.</li></ul>
+<p>A paid subscription is needed for professional use in larger organisations, government entities and commercial use beyond the free limits. Note that both conditions must hold at once: fewer than 250 employees and less than $10 million in revenue. Most small and medium businesses in Uzbekistan fall below that limit, but check your own situation against the official terms and with a lawyer.</p>
+<h2 id="price-as-of-december-2026">Price as of December 2026</h2>
+<p>The official pricing page (<a href="https://www.docker.com/pricing/" target="_blank" rel="noopener">docker.com/pricing</a>):</p>
+<div class="table"><table><thead><tr><th>Plan</th><th>Price</th><th>What is included</th></tr></thead><tbody><tr><td>Personal</td><td>free</td><td>Docker Desktop, Engine, Hub, Scout; 1 user; 100 Docker Hub pulls per hour; 1 private repository</td></tr><tr><td>Teams</td><td>from $15 per user/month</td><td>audit logs, Hub roles, 2+ users, unlimited pulls and private repositories</td></tr><tr><td>Business</td><td>custom</td><td>SSO, SCIM, extended security, no user cap</td></tr></tbody></table></div>
+<p>Prices change, so check the page before paying. The official page says nothing about whether payment from Uzbekistan works; test your payment method in advance.</p>
+<h2 id="does-docker-have-ai">Does Docker have AI?</h2>
+<p>Docker mentions AI on its site like this: the pricing page lists "Sandboxes", an isolated environment for AI agents that write code, and the documentation site has an "Ask Docker" assistant. These are not Docker's main job (containers) and are not needed for the core work. Docker itself is not an AI product.</p>
+<p>In practice AI helps you learn: you can ask ChatGPT, Claude or Gemini to "explain this docker-compose file in plain words". Just never send passwords, tokens or the contents of a <code>.env</code> file to an AI. On building code with AI: <a href="/en/blog/ai-for-writing-code/">AI for writing code: what a non-programmer can build</a>.</p>
+<h2 id="running-n8n-on-a-server-with-docker">Running n8n on a server with Docker</h2>
+<p>n8n is an automation tool; your own copy on your own server is usually run through Docker (<a href="/en/blog/n8n-for-business/">n8n explained</a>). According to the official documentation (<a href="https://docs.n8n.io/hosting/installation/docker/" target="_blank" rel="noopener">docs.n8n.io/hosting/installation/docker</a>) the quick-test command looks like this:</p>
+<p>``<code> docker volume create n8n_data docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n n8nio/n8n </code>``</p>
+<p>The documentation adds time-zone variables (<code>GENERIC_TIMEZONE</code>, <code>TZ</code>) to this command — replace them with your own zone. Important warnings:</p>
+<ul><li>the first line creates a "volume" for data: without it the data disappears when the container is removed;</li><li><code>--rm</code> deletes the container when it stops — this is for testing only;</li><li>the n8n documentation marks this page "outdated" and recommends the Docker Compose method for a working installation;</li><li>the documentation says self-hosting n8n needs technical knowledge, otherwise data loss and security problems are possible; if you lack experience, consider n8n Cloud.</li></ul>
+<p>Steps (overview): rent a VPS → install Docker Engine following the official guide (<a href="https://docs.docker.com/engine/install/" target="_blank" rel="noopener">docs.docker.com/engine/install</a>) → start n8n with the Compose file from the current documentation → connect a domain and HTTPS → make a backup and update plan. Docker is also used for local AI such as Ollama, but the computer requirements differ: <a href="/en/blog/ollama-for-business/">Ollama for business: run AI on your own PC, models and costs</a>.</p>
+<h2 id="from-level-marketings-experience-why-an-owner-should-not-tru">From Level Marketing's experience: why an owner should not trust "one command"</h2>
+<p>Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $600,000 of ad budgets in Meta accounts. An owner needs to dig less into technical detail, but one rule holds: a technical solution must not break the sales chain.</p>
+<p>When a lead from an ad lands in an automation, its speed matters: for the rule of replying to a lead within 30 minutes to work, the server must not "go down". So before moving automation to your own server ask yourself: if the server stops, where do leads go and who notices?</p>
+<p>Across our ad accounts the average cost per lead is $1.89 in B2B and production, $1.59 in education and $0.49 in clinics (these are lead-form ad numbers, not sales). That means every lost lead is ad money already spent. Therefore:</p>
+<ul><li>if a server is deployed, set up a daily check: a test request every morning;</li><li>a backup of the data folder must be kept elsewhere;</li><li>the administrator's access must belong to the company, not one employee.</li></ul>
+<p>Before choosing a technical solution recall the 6 steps of the process: brief and point A, strategy, content, launch, optimisation, report. The answer to "what will automation improve" comes in the first two steps. If you want to review the path from ad to lead together, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="docker-install-yourself-or-a-specialist">Docker install: yourself or a specialist</h2>
+<p>Installing Docker comes in two kinds. On a computer (for learning and tests) you install Docker Desktop: download the program and follow the installer. On a server (VPS) Docker Engine is installed through the command line, which needs SSH access to the server.</p>
+<p>A practical rule for an owner: for practice, install Docker once on your own computer — then the word "container" stops being a mystery. Hand the working server to an experienced person and accept their work with the eight questions below.</p>
+<h2 id="8-questions-for-a-developer-or-contractor">8 questions for a developer or contractor</h2>
+<ol><li>Why does this project need Docker — moving, a test environment or scale?</li><li>Where are the images stored (Docker Hub, a private registry) and who owns them?</li><li>Where is the data (database, uploaded files) and how often are backups made?</li><li>If the server goes down, how many minutes does recovery take?</li><li>Where are passwords and tokens kept (<code>.env</code>, a secrets store)?</li><li>How are updates done, by whom and when?</li><li>Who has access to the server and how is a departed employee's access closed?</li><li>Does the Docker Desktop licence apply to our company (250 employees / $10M)?</li></ol>
+<h2 id="docker-ordinary-hosting-and-a-vps-without-docker-compared">Docker, ordinary hosting and a VPS without Docker compared</h2>
+<div class="table"><table><thead><tr><th>Criterion</th><th>Docker (on a VPS)</th><th>Ordinary hosting</th><th>VPS without Docker</th></tr></thead><tbody><tr><td>Setup complexity</td><td>medium, a technical person needed</td><td>low, through a panel</td><td>high, everything by hand</td></tr><tr><td>Moving</td><td>fast: image + data</td><td>site files and database</td><td>slow, set up again</td></tr><tr><td>Running your own programs (n8n etc.)</td><td>yes</td><td>usually no</td><td>yes</td></tr><tr><td>Responsibility</td><td>yours: security, backups</td><td>largely the hoster's</td><td>fully yours</td></tr><tr><td>Best for</td><td>automation, AI tools, special apps</td><td>an ordinary site, a business card</td><td>an experienced administrator</td></tr></tbody></table></div>
+<p>An ordinary site and mail are fine on hosting: <a href="/en/blog/what-are-domain-and-hosting/">What are a domain and hosting? Costs and checklist</a>.</p>
+<h2 id="security-and-privacy">Security and privacy</h2>
+<ul><li>Take only trusted official images from Docker Hub (check the official page and the publisher).</li><li>If the server will hold customer data, check the legal requirements for storing it on lex.uz or with a lawyer.</li><li>Before opening a container's ports to the internet find out who they are open to: an n8n login without a password is dangerous.</li><li>Do not keep the administrator password in a developer's personal messenger.</li></ul>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-docker-free">Is Docker free?</h3>
+<p>The Docker Personal plan is free; Docker Desktop is also free for small businesses (fewer than 250 employees and under $10 million revenue). Otherwise a paid subscription is needed. Check the terms on the official page.</p>
+<h3 id="what-is-the-difference-between-docker-desktop-and-docker-eng">What is the difference between Docker Desktop and Docker Engine?</h3>
+<p>Docker Desktop is an app for Windows and macOS (with an interface). Servers usually run Docker Engine, whose installation guide is on docs.docker.com. The licence question mostly concerns Docker Desktop.</p>
+<h3 id="what-is-docker-hub">What is Docker Hub?</h3>
+<p>Docker Hub is a catalogue of ready images. It holds official images of n8n, databases and other programs; the pricing page lists a free-plan limit of 100 pulls per hour.</p>
+<h3 id="does-my-business-need-docker">Does my business need Docker?</h3>
+<p>If you only have a website and Instagram — no. If n8n, your own CRM or a special app runs on a server — probably yes, but a developer or administrator decides that.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>For an owner, Docker mostly means "easy to move and repeat", while technical detail stays with a specialist. Licence terms, backups and access must stay with you. To check the path from ad to lead you can ask Level Marketing for a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/n8n-for-business/">n8n explained: business automation, pricing and lead → CRM flow</a></li><li><a href="/en/blog/ollama-for-business/">Ollama for business: run AI on your own PC, models and costs</a></li><li><a href="/en/blog/what-are-domain-and-hosting/">What are a domain and hosting? Costs and checklist</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/openrouter-for-business/">
+  <span class="thumb"><img src="/covers/en-openrouter-for-business.svg" alt="OpenRouter explained: one API, many AI models, fees, setup" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>OpenRouter explained: one API, many AI models, fees, setup</h3>
+  <p>What OpenRouter is, how credits and fees work, free model limits, choosing a cheap model per task for a chatbot or n8n flow, and data policy settings.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/open-webui-for-business/">
+  <span class="thumb"><img src="/covers/en-open-webui-for-business.svg" alt="Open WebUI explained: your own AI chat for a team, setup, risks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 7 min read</span>
+  <h3>Open WebUI explained: your own AI chat for a team, setup, risks</h3>
+  <p>What Open WebUI is, how to install it with Docker, how it connects to Ollama and APIs, and what its licence says. A guide to one internal AI chat for staff.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/ai-business-automation/">
+  <span class="thumb"><img src="/covers/en-ai-business-automation.svg" alt="AI business automation: 6 no-code recipes that pay back" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 8 min read</span>
+  <h3>AI business automation: 6 no-code recipes that pay back</h3>
+  <p>AI business automation: lead → CRM → first reply, call → summary, review reply, payment reminder, document intake and weekly digest. 6 no-code recipes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
