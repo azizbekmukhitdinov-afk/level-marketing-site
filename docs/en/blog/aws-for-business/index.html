@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS for business: Free Tier, EC2, S3, Lightsail, budgets — Level Marketing</title>
+<meta name="description" content="Amazon Web Services for a small business: the cloud in plain words, EC2, S3 and Lightsail, the current Free Tier plans, Bedrock AI, budget alerts and when hosting is enough.">
+<link rel="canonical" href="https://levelm.uz/en/blog/aws-for-business/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/aws-biznes-uchun/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/aws-dlya-biznesa/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/aws-for-business/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/aws-biznes-uchun/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AWS for business: Free Tier, EC2, S3, Lightsail, budgets — Level Marketing">
+<meta property="og:description" content="Amazon Web Services for a small business: the cloud in plain words, EC2, S3 and Lightsail, the current Free Tier plans, Bedrock AI, budget alerts and when hosting is enough.">
+<meta property="og:url" content="https://levelm.uz/en/blog/aws-for-business/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=9b26672b">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AWS for business: Free Tier, EC2, S3, Lightsail, budgets", "description": "Amazon Web Services for a small business: the cloud in plain words, EC2, S3 and Lightsail, the current Free Tier plans, Bedrock AI, budget alerts and when hosting is enough.", "image": "https://levelm.uz/covers/en-aws-for-business.svg", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/aws-for-business/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/aws-biznes-uchun/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/aws-dlya-biznesa/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/aws-for-business/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/#services">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>AWS for business: Free Tier, EC2, S3, Lightsail, budgets</h1>
+  <p class="meta">December 13, 2026 · 8 min read</p>
+  <img class="cover" src="/covers/en-aws-for-business.svg" alt="AWS for business: Free Tier, EC2, S3, Lightsail, budgets" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-a-cloud-is-in-plain-words">What a cloud is, in plain words</a></li><li><a href="#the-main-aws-services-an-owner-hears-about">The main AWS services an owner hears about</a></li><li><a href="#aws-free-tier-how-it-works-now">AWS Free Tier: how it works now</a></li><li><a href="#aws-console-login-and-awsamazoncom-login">AWS Console, login and &quot;aws.amazon.com login&quot;</a></li><li><a href="#registration-and-payment-from-uzbekistan">Registration and payment from Uzbekistan</a></li><li><a href="#ai-on-aws-amazon-bedrock">AI on AWS: Amazon Bedrock</a></li><li><a href="#billing-surprises-and-budget-alerts">Billing surprises and budget alerts</a></li><li><a href="#illustrative-example-a-small-shops-server">Illustrative example: a small shop&#x27;s server</a></li><li><a href="#from-level-marketings-experience-infrastructure-should-follo">From Level Marketing&#x27;s experience: infrastructure should follow leads</a></li><li><a href="#when-ordinary-hosting-is-enough">When ordinary hosting is enough</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AWS (Amazon Web Services) is Amazon's cloud platform: you rent computing power, file storage, databases and AI models by the hour or by the gigabyte instead of buying a server. It is aimed at developers and companies with growing technical needs. A small business with an ordinary site rarely needs it, and the main risk for a newcomer is an unexpected bill.</p>
+<h2 id="what-a-cloud-is-in-plain-words">What a cloud is, in plain words</h2>
+<p>"Cloud" means someone else's servers that you use over the internet and pay for by usage. With ordinary hosting you rent a fixed package: one price per month for a site. With a cloud platform you assemble the pieces yourself (a virtual machine, a storage, a database) and the bill depends on how much you consumed.</p>
+<p>The upside is flexibility: a shop can add power for a sale and remove it a day later. The downside is that nobody stops the meter if a developer leaves a test machine switched on. If hosting itself is new to you, read <a href="/en/blog/what-are-domain-and-hosting/">Domain and hosting: what they are, costs and checklist</a> first.</p>
+<h2 id="the-main-aws-services-an-owner-hears-about">The main AWS services an owner hears about</h2>
+<div class="table"><table><thead><tr><th>Service</th><th>In plain words</th><th>Typical business use</th></tr></thead><tbody><tr><td>EC2</td><td>a virtual server you configure yourself</td><td>a web application, a bot, a backend</td></tr><tr><td>S3</td><td>storage for files, priced by volume</td><td>photos, videos, site backups</td></tr><tr><td>Lightsail</td><td>simplified servers with a fixed monthly price</td><td>a small site or application</td></tr><tr><td>RDS</td><td>a managed database (for example MySQL)</td><td>a shop or CRM database</td></tr><tr><td>Bedrock</td><td>access to AI models through AWS</td><td>an assistant inside your own product</td></tr></tbody></table></div>
+<p>Lightsail is the gentlest entry point. The official pricing page lists virtual servers from $5 per month (0.5 GB memory, 2 vCPUs, 20 GB SSD, 1 TB transfer) and says all resources are bundled into one price; data transfer beyond the plan allowance is the one variable cost (<a href="https://aws.amazon.com/lightsail/pricing/" target="_blank" rel="noopener">aws.amazon.com/lightsail/pricing</a>). As of December 2026 these are the published starting prices; check the page before you decide.</p>
+<h2 id="aws-free-tier-how-it-works-now">AWS Free Tier: how it works now</h2>
+<p>The model changed: AWS now describes a <strong>Free plan</strong> and a <strong>Paid plan</strong> at sign-up. According to the official Free Tier page and the billing documentation:</p>
+<ul><li>A new account receives $100 in credits, and up to $100 more can be earned by completing activities, so up to $200 in total.</li><li>The Free plan ends after six months or when the credits are used up, whichever comes first.</li><li>When a Free plan ends, the account closes; AWS keeps the content for 90 days, and within this period you can upgrade to the Paid plan.</li><li>The Free plan gives access to selected services only; the Paid plan gives all services at pay-as-you-go prices.</li><li>More than 30 services are "always free" within monthly usage limits.</li></ul>
+<p>Sources: <a href="https://aws.amazon.com/free/" target="_blank" rel="noopener">aws.amazon.com/free</a> and the <a href="https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier-plans.html" target="_blank" rel="noopener">billing guide "Choosing a plan"</a>. Offers change, so the page on the day you sign up is the only source to trust.</p>
+<p>An important point: the Free plan is designed so that charges do not arise while you learn, but the Paid plan bills everything above the credits. Choose the plan consciously, and do not click "upgrade" because a console banner suggested it.</p>
+<h2 id="aws-console-login-and-awsamazoncom-login">AWS Console, login and "aws.amazon.com login"</h2>
+<p>The AWS Management Console is the web control panel. Two kinds of login exist, and mixing them is a common beginner mistake:</p>
+<ul><li><strong>Root user</strong> is the email you registered with. It can do everything, including closing the account. Use it only for setup, protect it with two-factor authentication and do not give it to anyone.</li><li><strong>IAM users or roles</strong> are named accounts with limited rights. Every developer and contractor should get their own and lose it when the work ends.</li></ul>
+<p>Never send the root password to a freelancer in a messenger. If a contractor needs access, ask them which exact rights they need and create a limited user.</p>
+<h2 id="registration-and-payment-from-uzbekistan">Registration and payment from Uzbekistan</h2>
+<p>Whether an account can be opened and paid for from Uzbekistan depends on AWS's current rules for the country and the payment method, which the official pages quoted here do not list. Nothing in this article promises that registration or payment works. Check the sign-up page, the billing help and the supported payment methods on aws.amazon.com yourself, use only your own genuine details, and do not try to bypass checks. If it does not work, ordinary local or international hosting is the sensible alternative for a small business.</p>
+<h2 id="ai-on-aws-amazon-bedrock">AI on AWS: Amazon Bedrock</h2>
+<p>Amazon Bedrock is the AWS service for using AI models through an interface and API, aimed at developers who build an assistant or a document-analysis tool into their own product. The billing documentation also mentions that AWS Budgets can set a spending limit for Bedrock and block new Bedrock requests when the limit is reached (<a href="https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html" target="_blank" rel="noopener">AWS Budgets guide</a>). For an owner without a developer this is not a starting point: for answering clients or writing texts, a ready chatbot is simpler. See <a href="/en/blog/ai-api-for-business/">Using AI through an API: tokens, integrations and cost control</a>.</p>
+<h2 id="billing-surprises-and-budget-alerts">Billing surprises and budget alerts</h2>
+<p>Typical causes of a surprise bill: a test server nobody switched off, a storage bucket filled with video, traffic that exceeded the plan, a service started "to look" and forgotten.</p>
+<p>AWS Budgets lets you set a monthly cost budget and send alerts to email or Amazon SNS when actual or forecast spending approaches a threshold. The documentation warns that there is a delay between the charge and the notification, and the cost can exceed the threshold before the alert arrives. So an alert is not a brake. Checklist for day one:</p>
+<ol><li>Turn on two-factor authentication for the root user.</li><li>Create a budget of a small amount and alerts at 50%, 80% and 100%.</li><li>Write down every resource you create and its owner.</li><li>Look at the billing page every week in the first month.</li><li>Delete test resources the same day.</li></ol>
+<h2 id="illustrative-example-a-small-shops-server">Illustrative example: a small shop's server</h2>
+<p>Illustrative example: a shop wants an application server. Lightsail at $5 per month is $60 per year. A developer proposes an EC2 machine with a managed database and a load balancer "for growth"; the total is several times higher and needs someone to maintain it. At 50 orders a day the shop does not need that. The decision rule: choose the simplest package that survives your busiest day with a margin, and move up only when real traffic shows the need. Numbers here are made up to show the logic; take real prices from the official calculator.</p>
+<h2 id="from-level-marketings-experience-infrastructure-should-follo">From Level Marketing's experience: infrastructure should follow leads</h2>
+<p>Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and 30+ brands. Over more than 50 projects we have managed over $600,000 of ad budgets, and the money in every one of them is made where an ad turns into a conversation, not where the server stands. That is the lens to use for a cloud decision.</p>
+<ul><li>Estimate your lead volume first. A site that receives a few dozen leads a day runs comfortably on ordinary hosting; a cloud makes sense when traffic changes sharply or the application is custom.</li><li>Make the lead path robust before the server grows: form, notification, CRM. A lead deserves an answer within 30 minutes, the standard we keep, and a server that is up but has a broken form saves nothing.</li><li>Measure the page speed before blaming the server; heavy photos are a common culprit.</li><li>Ask the contractor to put cost alerts on every cloud account they create for you, and keep the owner login with yourself.</li></ul>
+<p>Our monthly report is presented in person in the client's office, and our 6-step process (brief, strategy, content, launch, optimisation, report) starts from the brief, that is, from what the business needs today. If you want an outside look at your site and ad funnel before you spend on infrastructure, ask for a free audit: <a href="/en/request/">apply here</a>. Related reading: <a href="/en/blog/cloudflare-for-business/">Cloudflare explained: DNS, SSL and site protection</a>.</p>
+<h2 id="when-ordinary-hosting-is-enough">When ordinary hosting is enough</h2>
+<div class="table"><table><thead><tr><th>Situation</th><th>Reasonable choice</th></tr></thead><tbody><tr><td>Business-card site or blog</td><td>shared hosting or a site builder</td></tr><tr><td>Online shop on a ready platform</td><td>hosting or the platform's own plan</td></tr><tr><td>Custom application with growing load</td><td>VPS or a cloud platform</td></tr><tr><td>Photo and video archive</td><td>cloud storage with budget alerts</td></tr><tr><td>Data for an in-house AI tool</td><td>a cloud with a developer in charge</td></tr></tbody></table></div>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-aws-free">Is AWS free?</h3>
+<p>Not entirely. According to the official page new accounts receive credits and a Free plan with a six-month limit, and some services are always free within monthly limits; beyond that you pay. Read the current terms before registering.</p>
+<h3 id="what-is-aws-academy">What is AWS Academy?</h3>
+<p>AWS Academy is a separate educational programme from AWS for schools and learners. Access rules depend on the educational institution, so check its official page; it is not a business account.</p>
+<h3 id="do-i-need-aws-for-a-small-business-site">Do I need AWS for a small business site?</h3>
+<p>Most often no. Ordinary hosting is simpler, cheaper to predict and supported by the hoster. A cloud makes sense when a developer needs custom infrastructure.</p>
+<h3 id="how-do-i-avoid-an-unexpected-bill">How do I avoid an unexpected bill?</h3>
+<p>Set a budget with alerts on the first day, keep a list of resources, delete tests and remember that an alert may arrive after the cost has passed the threshold.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>AWS is a powerful toolbox, but a small business should enter it with a developer, a budget and a clear task. Start by writing down what you need the server to do, compare it with ordinary hosting and keep the owner access in your own hands. Level Marketing offers a free audit of your site and ad funnel if you want a second opinion.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/what-are-domain-and-hosting/">Domain and hosting: what they are, costs and checklist</a></li><li><a href="/en/blog/ai-api-for-business/">Using AI through an API: tokens, integrations and cost control</a></li><li><a href="/en/blog/cloudflare-for-business/">What is Cloudflare: DNS, SSL and site protection setup</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/netlify-for-business/">
+  <span class="thumb"><img src="/covers/en-netlify-for-business.svg" alt="Netlify explained: put an AI landing page online in 10 minutes" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 9 min read</span>
+  <h3>Netlify explained: put an AI landing page online in 10 minutes</h3>
+  <p>What Netlify is, how Netlify Drop works, the free plan and credits (as of December 2026), connecting a .uz domain, forms and how it differs from Tilda.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/namecheap-for-business/">
+  <span class="thumb"><img src="/covers/en-namecheap-for-business.svg" alt="What is Namecheap: buying a domain, DNS and renewal price" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 8 min read</span>
+  <h3>What is Namecheap: buying a domain, DNS and renewal price</h3>
+  <p>What Namecheap is, how to buy a domain and point DNS to Tilda or GitHub Pages, the first-year versus renewal price gap, and a list of common mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/firebase-for-business/">
+  <span class="thumb"><img src="/covers/en-firebase-for-business.svg" alt="Firebase explained: Spark vs Blaze pricing, push and analytics" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 13, 2026 · 9 min read</span>
+  <h3>Firebase explained: Spark vs Blaze pricing, push and analytics</h3>
+  <p>What Firebase is, which products matter to a business owner, Spark and Blaze plans (December 2026), push, analytics and hosting examples, 8 questions for the developer.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
