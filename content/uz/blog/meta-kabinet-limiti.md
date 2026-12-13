@@ -148,5 +148,5 @@ Uch xil limitni ajratib olish ko‘p vaqtni tejaydi: hisob limiti — sizning to
 ## Shu mavzuda yana
 
 - [Meta reklamasi uchun to‘lov: O‘zbekistondan karta va xatolar](/blog/meta-reklama-tolovi/)
-- [Target reklama narxi O‘zbekistonda 2026: byudjet hisobi](/blog/target-reklama-narxi-ozbekistonda/)
+- [Reklama hisobi vaqt mintaqasi va valyutasi: xato va tuzatish](/blog/reklama-hisobi-vaqt-mintaqasi-valyuta/)
 - [Meta biznes portfeli (Business Manager): ochish va sozlash](/blog/meta-business-portfolio/)

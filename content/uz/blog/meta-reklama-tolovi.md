@@ -142,4 +142,4 @@ Meta reklamasining to‘lovi murakkab emas, lekin uchta narsani oldindan o‘yla
 
 - [Meta kabinet limiti: hisob, kunlik va kampaniya chegaralari](/blog/meta-kabinet-limiti/)
 - [Reklama kabineti bloklandi: nima qilish va qanday oldini olish](/blog/reklama-kabineti-bloklandi/)
-- [Reklama byudjetini oshirishdan oldin: «nolni ko‘paytirish» tuzog‘i va 7 ta tekshiruv](/blog/reklama-byudjetini-oshirishdan-oldin/)
+- [Reklama hisobi vaqt mintaqasi va valyutasi: xato va tuzatish](/blog/reklama-hisobi-vaqt-mintaqasi-valyuta/)

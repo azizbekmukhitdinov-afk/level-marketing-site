@@ -142,4 +142,4 @@ Paying for Meta ads is not complicated, but three things need planning in advanc
 
 - [Meta ad account spending limits: account, daily and campaign](/en/blog/meta-ad-account-spending-limit/)
 - [Ad account blocked: what to do and how to prevent it](/en/blog/ad-account-blocked/)
-- [Before you increase your ad budget: the "multiplying zero" trap and 7 checks](/en/blog/before-increasing-ad-budget/)
+- [Ad account time zone and currency: what they change](/en/blog/ad-account-time-zone-and-currency/)

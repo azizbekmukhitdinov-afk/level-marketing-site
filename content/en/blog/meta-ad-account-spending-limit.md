@@ -148,5 +148,5 @@ Telling the three limits apart saves a lot of time: the account limit is your br
 ## More on this topic
 
 - [Paying for Meta ads from Uzbekistan: cards, currency, failures](/en/blog/meta-ads-payment-uzbekistan/)
-- [Paid ads cost in Uzbekistan in 2026 and how to plan a budget](/en/blog/paid-ads-cost-in-uzbekistan/)
+- [Ad account time zone and currency: what they change](/en/blog/ad-account-time-zone-and-currency/)
 - [Meta business portfolio (Business Manager): setup guide](/en/blog/meta-business-portfolio-setup/)

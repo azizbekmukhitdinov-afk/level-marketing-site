@@ -142,4 +142,4 @@ Meta принимает карты международных платёжных
 
 - [Лимиты рекламного кабинета Meta: аккаунт, день и кампания](/ru/blog/limit-reklamnogo-kabineta/)
 - [Рекламный кабинет заблокирован: что делать и как не допустить](/ru/blog/reklamnyy-kabinet-zablokirovan/)
-- [Прежде чем увеличивать рекламный бюджет: ловушка «умножения нуля» и 7 проверок](/ru/blog/pered-uvelicheniem-reklamnogo-byudzheta/)
+- [Часовой пояс и валюта рекламного аккаунта: на что влияют](/ru/blog/chasovoy-poyas-i-valyuta-reklamnogo-akkaunta/)
