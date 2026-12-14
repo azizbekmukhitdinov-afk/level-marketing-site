@@ -11,6 +11,8 @@ rubric: biznes
 
 Zoom — AQShning Zoom Communications kompaniyasi yaratgan video uchrashuvlar xizmati: mijoz havola orqali kiradi, ekran ulashiladi, uchrashuv yozib olinadi. Bepul (Basic) tarifda har bir uchrashuv 40 daqiqa bilan cheklanadi va 100 kishigacha qatnashadi; pullik tariflarda uchrashuv 30 soatgacha davom etadi (rasmiy narx sahifasi, 2026-yil dekabr holatiga).
 
+![Zoom nima va kimga kerak](/img/blog/illus/zoom-biznes-uchun-1.jpg 1200x675)
+
 ## Zoom nima va kimga kerak
 
 Zoom — "uchrashuv xonasi" ko‘rinishidagi xizmat. Siz uchrashuv yaratasiz, havolani mijozga Telegram yoki SMS orqali yuborasiz, mijoz havolani bosib kiradi. Kompyuter uchun dastur ham, brauzer varianti ham bor; telefon uchun App Store va Google Play’da ilova mavjud.
@@ -63,6 +65,8 @@ Narx sahifasida Basic tarifda AI yordamida qayd (note-taking) va uchrashuv xulos
 Uchrashuvda hamma gapirishi, kamerasini yoqishi va ekran ulashishi mumkin. Vebinarda esa ma’ruzachilar (panelists) va tomoshabinlar (attendees) ajratiladi: tomoshabinlar asosan ko‘radi va tinglaydi, savolni Q&A, chat yoki so‘rovnoma orqali beradi. Zoom’ning o‘z blogiga ko‘ra vebinar katta auditoriya uchun mo‘ljallangan va alohida qo‘shimcha litsenziya sifatida sotiladi; aniq sig‘im va narxni o‘z hisobingizda yoki sotuv bo‘limida tekshiring.
 
 Qoida: 30 kishigacha va muloqot kerak bo‘lsa, oddiy uchrashuv. Yuzlab odam, siz gapirasiz, savollar tartibli kerak bo‘lsa, vebinar. Mijozlar uchun oylik ochiq dars o‘tkazadigan kichik biznes ko‘pincha 100 kishilik oddiy uchrashuvdan boshlaydi va faqat sig‘im yetmaganda vebinarga o‘tadi.
+
+![Xavfsizlik: kutish zali, parol va yozuv](/img/blog/illus/zoom-biznes-uchun-2.jpg 1200x675)
 
 ## Xavfsizlik: kutish zali, parol va yozuv
 
@@ -132,6 +136,8 @@ Namuna (shartli misol): stomatologiya klinikasi oyiga bir marta "tishlarni oqart
 | Mijoz uchun qulaylik | yuqori | juda yuqori | o‘rtacha | eng yuqori |
 
 Batafsil: [Google Meet nima: bepul limit, narx va protokol shabloni](/blog/google-meet-biznes-uchun/) va [Microsoft Teams nima: bepul tarif, narxi va ish chatlari qoidasi](/blog/microsoft-teams-biznes-uchun/). Tanlash qoidasi: mijozlaringiz Google pochtadan foydalansa Meet; uzoq trening va vebinar kerak bo‘lsa Zoom; tezkor 10 daqiqalik savol uchun Telegram.
+
+![Hisob-kitob namunasi: 5 kishilik jamoa uchun Pro](/img/blog/illus/zoom-biznes-uchun-3.jpg 1200x675)
 
 ## Hisob-kitob namunasi: 5 kishilik jamoa uchun Pro
 

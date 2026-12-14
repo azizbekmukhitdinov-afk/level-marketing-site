@@ -11,6 +11,8 @@ rubric: biznes
 
 Zoom is a video meeting service from Zoom Communications: a client joins by link, you share your screen and, if needed, record the call. On the free Basic plan each meeting is capped at 40 minutes and 100 participants; on paid plans a meeting can run up to 30 hours (official pricing page, December 2026).
 
+![What Zoom is and who needs it](/img/blog/illus/zoom-biznes-uchun-1.jpg 1200x675)
+
 ## What Zoom is and who needs it
 
 Zoom works like a meeting room: you create a meeting, send the link to the client in Telegram or SMS, and the client clicks and joins. There is a desktop program, a browser version and phone apps in the App Store and Google Play.
@@ -63,6 +65,8 @@ The pricing page lists AI note-taking and meeting summaries as 3 uses a month on
 In a meeting everybody can speak, turn on a camera and share a screen. In a webinar people are split into panelists and attendees: attendees mostly watch and listen and ask questions through Q&A, chat or polls. According to Zoom's own blog, webinars are built for large audiences and sold as a separate add-on; check exact capacity and price in your account or with sales.
 
 Rule: up to about 30 people and a dialogue needed means a regular meeting. Hundreds of people, you speak, questions in order means a webinar. A small business with a monthly open lesson usually starts with a 100-person meeting and moves to a webinar only when capacity runs out.
+
+![Security: waiting room, passcode and recording](/img/blog/illus/zoom-biznes-uchun-2.jpg 1200x675)
 
 ## Security: waiting room, passcode and recording
 
@@ -132,6 +136,8 @@ Illustrative example: a dental clinic runs a 30-minute open lesson once a month,
 | Convenience for a client | high | very high | medium | highest |
 
 More: [Google Meet for business: free limits, price, minutes template](/en/blog/google-meet-for-business/) and [Microsoft Teams explained: free plan, price and work-chat rules](/en/blog/microsoft-teams-for-business/). Selection rule: clients on Google mail, use Meet; long training and webinars, Zoom; a quick 10-minute question, Telegram.
+
+![Calculation: Pro for a 5-person team](/img/blog/illus/zoom-biznes-uchun-3.jpg 1200x675)
 
 ## Calculation: Pro for a 5-person team
 
