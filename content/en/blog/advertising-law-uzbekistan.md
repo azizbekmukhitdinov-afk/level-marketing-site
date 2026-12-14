@@ -1,7 +1,8 @@
 ---
-title: Advertising law in Uzbekistan: bans and fines in brief
-description: Uzbekistan's advertising law in plain words: misleading ads, prices in dollars, promotion rules, fines and a 10-point checklist for business owners.
+title: Advertising law in Uzbekistan 2026: bans, fines, changes
+description: The advertising law in Uzbekistan in plain language: bans, prices in dollars, promotion rules, fines, the autumn 2026 changes and a checklist for business.
 date: 2026-11-03
+updated: 2026-12-14
 slug: advertising-law-uzbekistan
 type: article
 tags: legislation, advertising, promotions, Competition Committee
@@ -9,7 +10,7 @@ key: reklama-togrisidagi-qonun
 rubric: biznes
 ---
 
-The advertising law is not only about TV and billboards: an Instagram post, a promotion in a Telegram channel and a paid blogger post are all covered by it. In this article we look at what Uzbekistan's law actually requires from a small business, the 7 most common mistakes owners make, and how large the fines are.
+The advertising law is not only about TV and billboards: an Instagram post, a promotion in a Telegram channel and a paid blogger post are all covered by it. In this article we look at what Uzbekistan's law actually requires from a small business, the 7 most common mistakes owners make, and how large the fines are. The article was updated on 14 December 2026: we added four documents adopted in autumn, the 10 November amendment to the law and two new checklist items.
 
 > This article is not legal advice. We retell the text of the law in plain language. In a complex case, talk to a lawyer.
 
@@ -17,7 +18,7 @@ The advertising law is not only about TV and billboards: an Instagram post, a pr
 
 ## Which law applies and who enforces it
 
-The current law is the Law "On Advertising" No. ZRU-776 of 7 June 2022. It came into force in September 2022 and has been amended several times since ([lex.uz](https://lex.uz/en/docs/6052631)). It is enforced by the Committee for the Development of Competition and Protection of Consumer Rights.
+The current law is the Law "On Advertising" No. ZRU-776 of 7 June 2022. It came into force in September 2022 and has been amended several times since ([lex.uz](https://lex.uz/en/docs/6052631)). The latest amendment is Law No. ZRU-1187 of 10 November 2026; there is a separate section on it below. It is enforced by the Committee for the Development of Competition and Protection of Consumer Rights.
 
 The checks are real. According to Kun.uz, in the first half of 2026 the committee reviewed more than 13,500 ads and found violations in almost 6,000 of them ([Kun.uz](https://kun.uz/news/2026/08/26/reklama-bozorida-minglab-qonunbuzilishlar-aniqlandi)). The same year brought news of fines for banks, construction companies and bloggers.
 
@@ -79,6 +80,57 @@ Article 18: whatever form an ad takes, people must be able to recognise it as ad
 
 Advertising products and services without the required certificates, licences or permits is prohibited (Art. 16). If your activity is licensed, you must show the document to the ad producer and distributor on request (Art. 12). Medicines, dietary supplements, energy drinks, alcohol, tobacco and financial services have their own articles in the law (Art. 34–46). If you run a clinic, a pharmacy or a shop selling on installments, read them separately.
 
+## The autumn 2026 changes: 4 documents
+
+In the second half of 2026 the advertising rules were updated four times. The law itself changed once; the rest are presidential and government resolutions. All four affect small business.
+
+| In force from | Document | What changed | Who is affected |
+|---|---|---|---|
+| 15 October 2026 | Cabinet of Ministers Resolution No. 563 | A sign on the building a business occupies is no longer outdoor advertising and needs no advertising site passport | Shops, cafes, salons, clinics |
+| 1 November 2026 | Presidential Resolution PP-265, clause 11 | Advertising SMS only with written or electronic consent; advertising calls and messages are banned from 18:00 to 09:00 | Any business that messages its customer base |
+| 10 November 2026 | Law No. ZRU-1187 | Three additions to the Law "On Advertising"; the main one is a warning in loan ads (from 11 February 2027) | Anyone advertising a loan or a microloan |
+| 1 January 2027 | Presidential Resolution PP-294 | A new procedure for installment service operators; misleading information about fees and markups in ads is banned | Shops that sell in installments |
+
+### What changed in the law itself
+
+Law No. ZRU-1187 was signed on 10 November 2026 and came into force on the day of official publication ([lex.uz](https://lex.uz/acts/8579573), text in Uzbek). It makes three changes:
+
+1. **Social information became wider.** Raising insurance literacy was added to the definition of social information in Article 5.
+2. **Who can issue social information.** In Article 20, authorised bodies in their sectors were added next to individuals and legal entities.
+3. **A warning in loan ads.** Article 43 got a new part: an ad for a loan, including a microloan, must carry a warning that failing to meet debt obligations may lead to financial risks. The warning takes at least ten percent of the main area and time of the ad.
+
+The first two points hardly touch an ordinary shop or clinic. The third one matters: it takes effect three months after the law came into force. How much space 10 percent is on a banner and in a video, and how to prepare a template, is covered in our article on the [loan advertising risk warning](/en/blog/loan-advertising-risk-warning-uzbekistan/).
+
+### What to do now
+
+- **Signs.** If you pay for a passport for the sign above your door, check the new procedure: [storefront signs and outdoor ads](/en/blog/storefront-sign-outdoor-advertising-uzbekistan/).
+- **SMS.** Check that you have consent for every number in the base and what time your messages go out: [SMS advertising rules](/en/blog/sms-advertising-rules-uzbekistan/).
+- **Loans.** If your ad offers a loan or a microloan, prepare a template with the warning before February.
+- **Installments.** Next to "from … a month", write the overpayment and the final price.
+- **Promotions.** Publish the terms before your New Year giveaways start: [Instagram giveaway rules](/en/blog/instagram-giveaway-rules-uzbekistan/).
+
+## From Level Marketing's experience: where a creative meets the law
+
+Level Marketing is a marketing agency in Tashkent. We have been working for three years, have run more than 50 projects and have managed over $600,000 of ad budgets in Meta ad accounts. Our work has six steps: brief, strategy, content, launch, optimisation and report. The place to check a creative against the law is between content and launch, before it is uploaded to the ad account. Fixing it later costs more: a running ad has to be stopped and redrawn.
+
+In our experience, the legal requirements come up most often in three niches. The figures below are the average cost per lead across our ad accounts (Meta lead forms). They are ad numbers, not sales.
+
+| Niche | Average cost per lead | Which requirement comes up most |
+|---|---|---|
+| Electronics and tools stores | $0.39 | Installments: overpayment and final price |
+| Real estate and construction | $2.02 | Prices in ads only in soums |
+| Clinics and medicine | $0.49 | Licence and the rules for medical service ads |
+
+Three practical rules follow from this:
+
+- **Installments are a strong offer, so state them openly.** In electronics stores, with an installment offer the cost per lead in our accounts went down to $0.16–0.47. This is exactly the offer the new requirements target. Put the overpayment and the final price into the creative template from the start, not into a footnote.
+- **If the price depends on the exchange rate, give it after the form.** In real estate the habit of putting a dollar figure on the banner is strong. The safe way is a price in soums, or "the manager will tell you the price" plus a lead form.
+- **Get the licence ready at the brief stage.** In a clinic ad the document may be requested (Article 12). If a copy is already in the folder, the launch is not delayed.
+
+How ads and the sales team worked together in an electronics store is described on the page [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+
+If you want us to look at your ads from both sides, results and rules, [leave a request](/en/request/) for a free audit.
+
 ![How large the fines are](/img/blog/illus/reklama-togrisidagi-qonun-2.jpg 1200x675)
 
 ## How large the fines are
@@ -130,6 +182,8 @@ The law has no separate rule for social media posts. If you advertise to a Russi
 8. Are your licence and certificates at hand?
 9. Is there Uzbek text?
 10. Are the creative and the contract saved in the archive?
+11. If there is an installment or loan offer, are the overpayment, the final price and the warning shown?
+12. If an advertising SMS goes out, is there consent for every number and is the time between 09:00 and 18:00?
 
 ## Questions and answers
 
@@ -144,6 +198,9 @@ The advertiser is liable for the content unless it is proven that the producer o
 
 **Is a repost giveaway a lottery?**
 Under Article 21 it is not, as long as the prize fund does not come from participants' money or ticket sales and the promotion is purely for advertising. You still have to publish the terms in advance.
+
+**What changed in the law in 2026?**
+On 10 November, Law No. ZRU-1187 made three additions. The main one for business is a warning in loan and microloan ads that takes at least 10 percent of the area and time. The requirement applies from 11 February 2027. The rules on signs, SMS and installments were changed by separate resolutions.
 
 **How long should advertising materials be kept?**
 Three years from the day the ad last ran, and if there is a dispute, until it is resolved (Art. 15).

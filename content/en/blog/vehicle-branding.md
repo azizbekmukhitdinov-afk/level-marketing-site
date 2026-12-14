@@ -68,7 +68,7 @@ This is not legal advice; check the current procedure before placing anything.
 - **No foreign-currency prices.** Article 16 bans showing prices in foreign currency in advertising. If you put a price on the vehicle, use soums only.
 - **Windows and lights.** Never cover headlights, lights or the number plate. Before applying film to windows, check the current traffic rules.
 
-Other bans on ad wording: [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/).
+Other bans on ad wording: [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/).
 
 ## Cost logic and an illustrative example
 

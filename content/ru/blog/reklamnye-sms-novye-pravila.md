@@ -182,5 +182,5 @@ rubric: biznes
 ## Ещё по теме
 
 - [Предупреждение в рекламе кредитов: правило 10% и сроки](/ru/blog/preduprezhdenie-v-reklame-kreditov/)
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)
 - [База клиентов и персональные данные: что знать предпринимателю](/ru/blog/baza-klientov-personalnye-dannye/)

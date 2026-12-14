@@ -191,7 +191,7 @@ Tekshiruv: javoblarni yopiq daftaringizga yozing, chatga emas.
 Quyidagi psixolog reklamasini ko‘rib chiq va xavfli iboralarni belgila: kafolat, davolash va’dasi, oldin-keyin, mijoz hikoyasi, qo‘rqitish: [matn]. Huquqiy xulosa bermagin, faqat shubhali jumlalar ro‘yxati.
 ```
 
-Tekshiruv: Meta qoidalari va amaldagi reklama talablarini rasmiy manbadan tekshiring: [Psixolog reklamasi: 10 ta tayyor reklama matni namunasi](/blog/psixolog-reklamasi/) va [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/).
+Tekshiruv: Meta qoidalari va amaldagi reklama talablarini rasmiy manbadan tekshiring: [Psixolog reklamasi: 10 ta tayyor reklama matni namunasi](/blog/psixolog-reklamasi/) va [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/).
 
 **20. AI javobini tekshirish**
 

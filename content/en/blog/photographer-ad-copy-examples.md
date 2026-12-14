@@ -116,7 +116,7 @@ Measure the result not by the cost of an enquiry but by the cost of a booked sho
 - **A child's photo without permission.** Using photos of children and newborns in ads requires the parents' consent, and for photos of any client ask permission separately.
 - **Text that does not match the picture.** Do not write "natural photos" under a heavily retouched image.
 
-For the general rules of advertising see [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/) and the [Meta ad standards](https://transparency.meta.com/policies/ad-standards/). Check current requirements in the official sources yourself.
+For the general rules of advertising see [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/) and the [Meta ad standards](https://transparency.meta.com/policies/ad-standards/). Check current requirements in the official sources yourself.
 
 ## Questions and answers
 

@@ -148,7 +148,7 @@ Look at where your clients reply. Most are used to writing in Instagram Direct, 
 
 ### Can I use before and after photos in ads?
 
-For lash extensions before and after is usually safer, because it is not about health. But take written permission for any photo with a client's face, and read the advertising rules in [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/).
+For lash extensions before and after is usually safer, because it is not about health. But take written permission for any photo with a client's face, and read the advertising rules in [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/).
 
 ## Conclusion
 

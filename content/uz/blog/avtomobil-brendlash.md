@@ -68,7 +68,7 @@ Bu yuridik maslahat emas — joylashtirishdan oldin amaldagi tartibni tekshiring
 - **Narx valyutada emas.** 16-modda reklamada narxni chet el valyutasida ko‘rsatishni taqiqlaydi. Mashinada narx yozsangiz — faqat so‘mda.
 - **Oyna va chiroqlar.** Faralar, chiroqlar va davlat raqamini yopmang. Oynalarga plyonka qo‘yishdan oldin amaldagi yo‘l harakati qoidalarini tekshiring.
 
-Reklama matni bo‘yicha boshqa taqiqlar: [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/).
+Reklama matni bo‘yicha boshqa taqiqlar: [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/).
 
 ## Narx mantiqi va shartli misol
 

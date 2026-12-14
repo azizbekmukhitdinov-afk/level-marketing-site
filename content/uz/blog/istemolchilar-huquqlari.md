@@ -152,4 +152,4 @@ Iste’molchilar huquqlari qonuni sotuvchidan uchta narsani talab qiladi: aniq m
 
 - [Onlayn do‘kon qaytarish siyosati: qonun, jarayon va ma’lumot](/blog/onlayn-dokon-qaytarish-siyosati/)
 - [Kafolat marketingi: kafolatni sotuv vositasiga aylantirish](/blog/kafolat-marketingi/)
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)

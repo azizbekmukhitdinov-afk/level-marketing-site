@@ -67,7 +67,7 @@ Half of an inspection is spent finding paperwork. Keep one physical folder and o
 | Advertising | Terms of current promotions, price tags, ad layouts | Marketer |
 | Personal data | Consent text in lead forms, who manages the database | Marketer or IT |
 
-The last two rows are the ones people forget. For example, under the currency regulation law, prices for goods and services in Uzbekistan are set only in soums, and pegging prices to a foreign currency is not allowed ([lex.uz](https://lex.uz/docs/4562846), Art. 9). An Instagram post with a price in "$" can fall under this rule. We covered other advertising requirements in [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/) and customer database rules in [Customer database and personal data in Uzbekistan: a guide](/en/blog/customer-database-personal-data-uzbekistan/).
+The last two rows are the ones people forget. For example, under the currency regulation law, prices for goods and services in Uzbekistan are set only in soums, and pegging prices to a foreign currency is not allowed ([lex.uz](https://lex.uz/docs/4562846), Art. 9). An Instagram post with a price in "$" can fall under this rule. We covered other advertising requirements in [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/) and customer database rules in [Customer database and personal data in Uzbekistan: a guide](/en/blog/customer-database-personal-data-uzbekistan/).
 
 ## Inspection day: a 7-step routine
 
@@ -132,6 +132,6 @@ You cannot avoid inspections, but you can manage them: the QR code is in place, 
 
 ## More on this topic
 
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)
 - [Customer database and personal data in Uzbekistan: a guide](/en/blog/customer-database-personal-data-uzbekistan/)
 - [Business SOPs: how to write them and keep them alive](/en/blog/business-sops/)

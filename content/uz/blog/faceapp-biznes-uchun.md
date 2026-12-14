@@ -40,7 +40,7 @@ Biznes uchun xulosa: yuz — shaxsiy ma’lumot. Mijoz, bemor yoki xodim rasmi q
 | Qo‘ldagi mahsulot | faqat rang tuzatish | dolzarb emas |
 | O‘yin kampaniya (“60 yoshda qanday ko‘rinasiz”) | — | mumkin, o‘yin sifatida aniq belgilab |
 
-Jadvaldagi qoida: retush qilingan profil rasmi — uslub tanlovi; retush qilingan natija rasmi — yolg‘on va’da. O‘zbekistonda reklama qonun bilan tartibga solinadi, joriy qoidani tekshiring; qisqacha: [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/). Hech bir ilovani yuridik maslahat deb qabul qilmang.
+Jadvaldagi qoida: retush qilingan profil rasmi — uslub tanlovi; retush qilingan natija rasmi — yolg‘on va’da. O‘zbekistonda reklama qonun bilan tartibga solinadi, joriy qoidani tekshiring; qisqacha: [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/). Hech bir ilovani yuridik maslahat deb qabul qilmang.
 
 Profil rasmi uchun amaliy sinov: odam bilan bir marta uchrashgan uch kishiga ko‘rsating. “Bu o‘zingizga o‘xshaydi” desa — joyida. Ikkilansa — ortiqcha retush qilgansiz va birinchi uchrashuvda ishonchni yo‘qotasiz.
 

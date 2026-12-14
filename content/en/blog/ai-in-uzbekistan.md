@@ -92,7 +92,7 @@ If you do not know where to start with AI in your business, [request a free audi
 4. **Days 10-12.** Have a person check the result: numbers, dates, law references. Why this matters: [AI hallucinations](/en/blog/ai-hallucinations/).
 5. **Days 13-14.** Count the outcome: time saved and errors. Decide whether to continue or stop.
 
-If you use AI-made content in advertising, ordinary advertising rules apply: [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/).
+If you use AI-made content in advertising, ordinary advertising rules apply: [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/).
 
 ## What we do not know yet
 

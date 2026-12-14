@@ -118,7 +118,7 @@ Natijani bitta yozilish narxi emas, band qilingan syomka narxi bilan o‘lchang.
 - **Bola rasmini ruxsatsiz qo‘yish.** Chaqaloq va bolalar suratlarini reklamada ishlatish uchun ota-onaning roziligi kerak, mijoz suratlari uchun ham ruxsat so‘rang.
 - **Natija rasmisiz yoki rasm matn bilan mos emas.** Matnda «tabiiy kadrlar» deb yozib, rasmda qattiq ishlov berilgan fotoni qo‘ymang.
 
-Reklama qoidalari haqida umumiy ma’lumot uchun [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/) maqolasiga va Meta’ning [reklama standartlariga](https://transparency.meta.com/policies/ad-standards/) qarang. Joriy talablarni rasmiy manbalarda o‘zingiz tekshiring.
+Reklama qoidalari haqida umumiy ma’lumot uchun [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/) maqolasiga va Meta’ning [reklama standartlariga](https://transparency.meta.com/policies/ad-standards/) qarang. Joriy talablarni rasmiy manbalarda o‘zingiz tekshiring.
 
 ## Savol-javob
 

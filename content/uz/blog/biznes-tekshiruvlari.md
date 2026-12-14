@@ -67,7 +67,7 @@ Tekshiruvning yarmi hujjatlarni topishga ketadi. Bitta jismoniy papka va bitta b
 | Reklama | Amaldagi aksiyalar shartlari, narx yorliqlari, reklama maketlari | Marketolog |
 | Shaxsiy ma’lumotlar | Lid formalardagi rozilik matni, bazani kim yuritishi | Marketolog yoki IT |
 
-Oxirgi ikki qator ko‘pincha unutiladi. Masalan, valyuta qonuniga ko‘ra O‘zbekiston hududida tovar va xizmat narxlari faqat so‘mda belgilanadi va narxni chet el valyutasiga bog‘lash taqiqlanadi ([lex.uz](https://lex.uz/docs/4562846), 9-modda). Instagram’dagi «$» belgisi bilan narx ko‘rsatilgan post ham bunga tushishi mumkin. Reklamaga oid boshqa talablarni [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/) maqolasida, mijozlar bazasi bo‘yicha talablarni [Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun](/blog/mijozlar-bazasi-shaxsiy-malumotlar/) maqolasida yozganmiz.
+Oxirgi ikki qator ko‘pincha unutiladi. Masalan, valyuta qonuniga ko‘ra O‘zbekiston hududida tovar va xizmat narxlari faqat so‘mda belgilanadi va narxni chet el valyutasiga bog‘lash taqiqlanadi ([lex.uz](https://lex.uz/docs/4562846), 9-modda). Instagram’dagi «$» belgisi bilan narx ko‘rsatilgan post ham bunga tushishi mumkin. Reklamaga oid boshqa talablarni [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/) maqolasida, mijozlar bazasi bo‘yicha talablarni [Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun](/blog/mijozlar-bazasi-shaxsiy-malumotlar/) maqolasida yozganmiz.
 
 ## Tekshiruv kuni: 7 qadamli tartib
 
@@ -132,6 +132,6 @@ Tekshiruvdan qochib bo‘lmaydi, lekin uni boshqarish mumkin: QR-kod joyida, pap
 
 ## Shu mavzuda yana
 
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun](/blog/mijozlar-bazasi-shaxsiy-malumotlar/)
 - [Biznes reglamentlari: qanday yozish va jonli saqlash](/blog/biznes-reglamentlari/)

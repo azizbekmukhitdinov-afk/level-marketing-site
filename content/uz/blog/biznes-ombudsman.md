@@ -119,7 +119,7 @@ Ombudsman yagona yo‘l emas, ko‘pincha parallel ishlatiladi:
 - **Yuqori organ.** Qarorni chiqargan organning yuqori turuvchi organiga shikoyat.
 - **Sud.** Davlat organi qarorini sudda nizolash. Ombudsman ham tadbirkor manfaatida sudga davlat boji to‘lamasdan murojaat qila oladi.
 - **Shartnomalar.** Kontragentlar bilan nizolar ombudsman vakolatiga kirmaydi, shuning uchun himoya shartnomada boshlanadi. [AI bilan shartnoma tekshirish: xavfli bandlar, yuristga savollar](/blog/ai-bilan-shartnoma-tekshirish/) shu haqda.
-- **Profilaktika.** Reklama va mijozlar ma’lumotlari bilan bog‘liq talablarni oldindan bajarish nazorat bilan to‘qnashuvni kamaytiradi: [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/).
+- **Profilaktika.** Reklama va mijozlar ma’lumotlari bilan bog‘liq talablarni oldindan bajarish nazorat bilan to‘qnashuvni kamaytiradi: [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/).
 
 Murojaat faqat rasmiy kanallar orqali yuboriladi. Joriy manzil va elektron qabulxonani rasmiy davlat saytlari orqali tekshiring. «Ombudsman orqali kafolatli hal qilamiz» deb pul so‘raydigan vositachilardan ehtiyot bo‘ling.
 

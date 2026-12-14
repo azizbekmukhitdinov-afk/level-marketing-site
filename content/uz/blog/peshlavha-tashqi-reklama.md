@@ -145,6 +145,6 @@ Level Marketing’da biz mijozlar bilan reklamani boshlashdan oldin oflayn va on
 
 ## Shu mavzuda yana
 
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [SMS reklama yangi qoidalari: 1-noyabr 2026 dan biznes nima qiladi](/blog/sms-reklama-yangi-qoidalar/)
 - [Ochilishdan oldin marketing: biznes birinchi kundan mijozli bo‘lishi uchun 60 kunlik reja](/blog/ochilishdan-oldin-marketing/)

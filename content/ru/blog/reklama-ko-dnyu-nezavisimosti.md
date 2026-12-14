@@ -129,6 +129,6 @@ rubric: brend
 
 ## Ещё по теме
 
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)
 - [Политика скидок в отделе продаж: кто сколько даёт и маржа](/ru/blog/politika-skidok-v-otdele-prodazh/)
 - [Аудит единства бренда: проверка всех точек контакта](/ru/blog/audit-edinstva-brenda/)

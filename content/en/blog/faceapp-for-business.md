@@ -40,7 +40,7 @@ What follows for a business: a face is personal data. Do not upload photos of cl
 | Product held in hand | colour fix only | not relevant |
 | Fun campaign ("what would you look like at 60") | n/a | acceptable, clearly labelled as a game |
 
-The rule behind the table: a retouched profile photo is a style choice; a retouched result photo is a false promise. Uzbekistan regulates advertising by law, so check the current rules; the short version is here: [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/). Do not treat any app as legal advice.
+The rule behind the table: a retouched profile photo is a style choice; a retouched result photo is a false promise. Uzbekistan regulates advertising by law, so check the current rules; the short version is here: [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/). Do not treat any app as legal advice.
 
 A practical test for a profile photo: show it to three people who met the person once. If they say "that looks like you", it is fine. If they hesitate, you over-retouched, and the first meeting will cost you trust.
 

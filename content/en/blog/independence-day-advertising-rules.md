@@ -129,6 +129,6 @@ Independence Day is a chance for a brand to show respect and sincerity, not an e
 
 ## More on this topic
 
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)
 - [Sales discount policy: who can give how much, and margin](/en/blog/sales-discount-policy/)
 - [Brand consistency audit: checking every touchpoint](/en/blog/brand-consistency-audit/)

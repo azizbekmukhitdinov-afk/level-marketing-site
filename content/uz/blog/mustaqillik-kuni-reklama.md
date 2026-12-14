@@ -129,6 +129,6 @@ Mustaqillik kuni — brend uchun hurmat va samimiyatni ko‘rsatish imkoni, savd
 
 ## Shu mavzuda yana
 
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [Chegirma siyosati: kim qancha beradi va marjaga ta’siri](/blog/chegirma-siyosati/)
 - [Brend izchilligi auditi: barcha aloqa nuqtalarini tekshirish](/blog/brend-izchilligi-auditi/)

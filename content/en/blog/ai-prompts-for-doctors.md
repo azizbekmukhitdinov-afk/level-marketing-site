@@ -189,7 +189,7 @@ Check: every medical fact on a slide has a source.
 Review this ad text and mark possible problems: guarantee, comparison, "best", before/after, drug claims: [text]. Draw no legal conclusions; give only a list of doubtful phrases.
 ```
 
-Check: verify the current requirements for medical advertising in official sources: [Medical services advertising in Uzbekistan: rules and checklist](/en/blog/medical-advertising-rules-uzbekistan/) and [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/). Rules can change.
+Check: verify the current requirements for medical advertising in official sources: [Medical services advertising in Uzbekistan: rules and checklist](/en/blog/medical-advertising-rules-uzbekistan/) and [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/). Rules can change.
 
 **19. Check an AI answer**
 

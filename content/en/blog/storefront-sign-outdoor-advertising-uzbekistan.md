@@ -145,6 +145,6 @@ At Level Marketing, before launching ads we make a client's offline and online "
 
 ## More on this topic
 
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)
 - [SMS advertising rules in Uzbekistan from 1 November 2026](/en/blog/sms-advertising-rules-uzbekistan/)
 - [Marketing before you open: a 60-day plan so the business opens with customers](/en/blog/marketing-before-opening/)

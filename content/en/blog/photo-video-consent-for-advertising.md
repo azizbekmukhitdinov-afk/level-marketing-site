@@ -163,6 +163,6 @@ At Level Marketing, before a shoot day we go through the list of who will be in 
 
 ## More on this topic
 
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)
 - [Customer database and personal data in Uzbekistan: a guide](/en/blog/customer-database-personal-data-uzbekistan/)
 - [Holiday pay in Uzbekistan: a short guide for employers](/en/blog/holiday-pay-uzbekistan/)

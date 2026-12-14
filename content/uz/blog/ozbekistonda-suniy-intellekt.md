@@ -92,7 +92,7 @@ Biznesingizda AI qayerdan boshlanishini bilmasangiz, [bepul audit uchun ariza qo
 4. **10–12-kun.** Natijani odam tekshirsin: raqam, sana, qonun havolasi. Nega bu zarur: [AI gallyutsinatsiyalari](/blog/ai-gallyutsinatsiyalari/).
 5. **13–14-kun.** Natijani hisoblang: tejalgan vaqt va xato. Davom ettirish yoki to‘xtatishni hal qiling.
 
-Reklamada AI kontentidan foydalansangiz, oddiy reklama qoidalari amal qiladi: [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/).
+Reklamada AI kontentidan foydalansangiz, oddiy reklama qoidalari amal qiladi: [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/).
 
 ## Nimani hali bilmaymiz
 

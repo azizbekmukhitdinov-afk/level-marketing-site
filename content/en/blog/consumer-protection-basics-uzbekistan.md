@@ -152,4 +152,4 @@ The consumer protection law asks three things of a seller: accurate information,
 
 - [Online store returns policy: the law, the process and the data](/en/blog/ecommerce-returns-policy/)
 - [Warranty marketing: turning your guarantee into a sales tool](/en/blog/warranty-marketing/)
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)

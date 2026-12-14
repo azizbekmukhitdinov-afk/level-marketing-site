@@ -137,4 +137,4 @@ rubric: target
 
 - [Рекламный кабинет заблокирован: что делать и как не допустить](/ru/blog/reklamnyy-kabinet-zablokirovan/)
 - [Аудитория Advantage+: когда широкий таргет работает, а когда нет](/ru/blog/advantage-plus-auditoriya/)
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)

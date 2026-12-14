@@ -109,5 +109,5 @@ rubric: biznes
 ## Ещё по теме
 
 - [База клиентов и персональные данные: что знать предпринимателю](/ru/blog/baza-klientov-personalnye-dannye/)
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)
 - [Что такое искусственный интеллект: простыми словами для бизнеса](/ru/blog/chto-takoe-iskusstvennyy-intellekt/)

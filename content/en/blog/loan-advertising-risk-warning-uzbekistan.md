@@ -145,6 +145,6 @@ At Level Marketing we build mandatory elements like this into the creative templ
 
 ## More on this topic
 
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)
 - [SMS advertising rules in Uzbekistan from 1 November 2026](/en/blog/sms-advertising-rules-uzbekistan/)
 - [Storefront Signs and Outdoor Ads in Uzbekistan: 2026 Rules](/en/blog/storefront-sign-outdoor-advertising-uzbekistan/)

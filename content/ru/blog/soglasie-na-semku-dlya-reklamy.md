@@ -163,6 +163,6 @@ rubric: biznes
 
 ## Ещё по теме
 
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)
 - [База клиентов и персональные данные: что знать предпринимателю](/ru/blog/baza-klientov-personalnye-dannye/)
 - [Оплата работы в праздничные дни: памятка предпринимателю](/ru/blog/oplata-raboty-v-prazdnichnye-dni/)

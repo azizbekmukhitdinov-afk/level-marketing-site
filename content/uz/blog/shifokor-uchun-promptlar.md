@@ -189,7 +189,7 @@ Tekshiruv: har slayddagi tibbiy fakt manbasi bor-yo‘qligini tekshiring.
 Quyidagi reklama matnini ko‘rib chiq va ehtimoliy muammolarni belgila: kafolat, solishtirish, «eng yaxshi», oldin-keyin, dori va’dasi: [matn]. Huquqiy xulosa chiqarma, faqat shubhali jumlalar ro‘yxatini ber.
 ```
 
-Tekshiruv: tibbiy reklamaga qo‘yilgan hozirgi talablarni rasmiy manbadan tekshiring: [Tibbiy xizmatlar reklamasi: klinika uchun qoidalar va chek-list](/blog/tibbiy-reklama-qoidalari/) va [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/). Qoidalar o‘zgarishi mumkin.
+Tekshiruv: tibbiy reklamaga qo‘yilgan hozirgi talablarni rasmiy manbadan tekshiring: [Tibbiy xizmatlar reklamasi: klinika uchun qoidalar va chek-list](/blog/tibbiy-reklama-qoidalari/) va [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/). Qoidalar o‘zgarishi mumkin.
 
 **19. AI javobini tekshirish**
 

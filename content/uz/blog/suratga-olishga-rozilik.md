@@ -163,6 +163,6 @@ Level Marketing’da suratga olish kunidan oldin kadrda kimlar bo‘lishini mijo
 
 ## Shu mavzuda yana
 
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun](/blog/mijozlar-bazasi-shaxsiy-malumotlar/)
 - [Bayram kunlari ishlash haqi: tadbirkor uchun qisqa qo‘llanma](/blog/bayram-kunlari-ishlash-haqi/)

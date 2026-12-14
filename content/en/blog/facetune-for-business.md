@@ -39,7 +39,7 @@ Safe limits for an expert's or master's photo:
 - Skin texture: keep pores visible; smooth only a little.
 - Face shape, eyes, nose, jaw, age: no.
 
-For before/after photos in beauty, cosmetology, dentistry and medicine: no edits at all, not even light correction. Those images are proof of a result, and editing them makes the advertising misleading. See the short overview of the local rules in [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/) and confirm the current text before you publish. This is not legal advice.
+For before/after photos in beauty, cosmetology, dentistry and medicine: no edits at all, not even light correction. Those images are proof of a result, and editing them makes the advertising misleading. See the short overview of the local rules in [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/) and confirm the current text before you publish. This is not legal advice.
 
 ## Facetune for business: 3 uses
 

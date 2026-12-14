@@ -137,4 +137,4 @@ Maxsus reklama toifasi — jarima emas, balki boshqacha ishlash qoidasi. Moliya,
 
 - [Reklama kabineti bloklandi: nima qilish va qanday oldini olish](/blog/reklama-kabineti-bloklandi/)
 - [Advantage+ auditoriya: keng target qachon ishlaydi va qachon yo‘q](/blog/advantage-plus-auditoriya/)
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)

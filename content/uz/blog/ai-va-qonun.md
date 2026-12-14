@@ -109,5 +109,5 @@ O‘zbekistonda 2026-yildan AI uchun alohida qoidalar bor: zarar yetkazmaslik, m
 ## Shu mavzuda yana
 
 - [Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun](/blog/mijozlar-bazasi-shaxsiy-malumotlar/)
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [Sun’iy intellekt nima: tadbirkor uchun oddiy tilda](/blog/suniy-intellekt-nima/)

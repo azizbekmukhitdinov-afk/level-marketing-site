@@ -145,6 +145,6 @@ Level Marketing’da kreativ tayyorlashda bunday majburiy elementlarni shablonga
 
 ## Shu mavzuda yana
 
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [SMS reklama yangi qoidalari: 1-noyabr 2026 dan biznes nima qiladi](/blog/sms-reklama-yangi-qoidalar/)
 - [Peshlavha va tashqi reklama: 2026-yildan pasport qachon kerak](/blog/peshlavha-tashqi-reklama/)

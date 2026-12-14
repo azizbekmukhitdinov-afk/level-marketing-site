@@ -39,7 +39,7 @@ Ekspert yoki usta rasmi uchun xavfsiz chegaralar:
 - Teri tuzilishi: g‘ovaklar ko‘rinib tursin, ozgina tekislang.
 - Yuz shakli, ko‘z, burun, jag‘, yosh: yo‘q.
 
-Go‘zallik, kosmetologiya, stomatologiya va tibbiyotdagi oldin/keyin rasmlari uchun: umuman tahrir yo‘q, yengil tuzatish ham. Bu rasmlar natija isboti, tahrir esa reklamani aldamchi qiladi. Mahalliy qoidalarning qisqa tavsifi: [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/). Nashrdan oldin joriy matnni tekshiring; bu yuridik maslahat emas.
+Go‘zallik, kosmetologiya, stomatologiya va tibbiyotdagi oldin/keyin rasmlari uchun: umuman tahrir yo‘q, yengil tuzatish ham. Bu rasmlar natija isboti, tahrir esa reklamani aldamchi qiladi. Mahalliy qoidalarning qisqa tavsifi: [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/). Nashrdan oldin joriy matnni tekshiring; bu yuridik maslahat emas.
 
 ## Facetune biznes uchun: 3 ta vazifa
 

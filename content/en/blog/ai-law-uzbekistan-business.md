@@ -109,5 +109,5 @@ Since 2026, Uzbekistan has specific rules for AI: do no harm, don't leave import
 ## More on this topic
 
 - [Customer database and personal data in Uzbekistan: a guide](/en/blog/customer-database-personal-data-uzbekistan/)
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)
 - [What is artificial intelligence? A plain guide for business](/en/blog/what-is-artificial-intelligence/)

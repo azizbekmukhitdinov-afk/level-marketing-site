@@ -182,5 +182,5 @@ Level Marketing'da reklama kampaniyalarini sozlashda arizalar va rozilik qayerda
 ## Shu mavzuda yana
 
 - [Kredit reklamasida ogohlantirish: 10 foiz qoidasi va muddat](/blog/kredit-reklamasida-ogohlantirish/)
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun](/blog/mijozlar-bazasi-shaxsiy-malumotlar/)

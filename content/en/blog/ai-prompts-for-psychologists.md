@@ -191,7 +191,7 @@ Check: write the answers in a private notebook, not in the chat.
 Review this psychologist ad and mark risky wording: guarantee, a cure promise, before/after, a client story, scare tactics: [text]. Draw no legal conclusions; give only a list of doubtful phrases.
 ```
 
-Check: verify Meta's rules and current advertising requirements in official sources: [Psychologist ad copy: 10 ready-to-use text examples](/en/blog/psychologist-ad-copy-examples/) and [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/).
+Check: verify Meta's rules and current advertising requirements in official sources: [Psychologist ad copy: 10 ready-to-use text examples](/en/blog/psychologist-ad-copy-examples/) and [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/).
 
 **20. Check an AI answer**
 

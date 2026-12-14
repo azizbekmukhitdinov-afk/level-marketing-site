@@ -148,7 +148,7 @@ Mijozlaringiz qayerda javob beradi, shunga qarab. Ko‘pchilik Instagram Direct�
 
 ### Natijadan oldin–keyin rasmlarni reklamada ishlatish mumkinmi?
 
-Kiprik ulashda «oldin–keyin» odatda xavfsizroq, chunki u salomatlik haqida emas. Lekin mijoz yuzi ko‘ringan rasmga yozma ruxsat oling, reklama qoidalarini esa [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/) maqolasida o‘qing.
+Kiprik ulashda «oldin–keyin» odatda xavfsizroq, chunki u salomatlik haqida emas. Lekin mijoz yuzi ko‘ringan rasmga yozma ruxsat oling, reklama qoidalarini esa [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/) maqolasida o‘qing.
 
 ## Xulosa
 

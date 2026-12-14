@@ -119,7 +119,7 @@ The ombudsman is not the only route, and the routes are often used in parallel:
 - **Higher authority.** Complain to the body above the one that made the decision.
 - **Court.** Challenge the state body's decision in court. The ombudsman can also go to court for a business without paying state duty.
 - **Contracts.** Disputes with counterparties are outside the ombudsman's remit, so protection starts with the contract. See [Reviewing contracts with AI: risky clauses and lawyer questions](/en/blog/ai-contract-review/).
-- **Prevention.** Meeting advertising and customer data requirements in advance reduces clashes with regulators: [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/).
+- **Prevention.** Meeting advertising and customer data requirements in advance reduces clashes with regulators: [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/).
 
 Submit complaints only through official channels. Check the current address and online reception on official government websites. Be wary of intermediaries who ask for money to "guarantee a result through the ombudsman".
 

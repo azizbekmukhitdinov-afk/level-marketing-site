@@ -152,4 +152,4 @@ rubric: sotuv
 
 - [Политика возврата в интернет-магазине: закон, процесс, данные](/ru/blog/politika-vozvrata-v-internet-magazine/)
 - [Гарантия как маркетинг: как превратить гарантию в продажи](/ru/blog/garantiya-kak-marketing/)
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)

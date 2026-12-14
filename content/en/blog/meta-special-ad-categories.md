@@ -137,4 +137,4 @@ A special ad category is not a penalty, just different rules. In financial, job 
 
 - [Ad account blocked: what to do and how to prevent it](/en/blog/ad-account-blocked/)
 - [Advantage+ audience: when broad targeting works and when not](/en/blog/advantage-plus-audience/)
-- [Advertising law in Uzbekistan: bans and fines in brief](/en/blog/advertising-law-uzbekistan/)
+- [Advertising law in Uzbekistan 2026: bans, fines, changes](/en/blog/advertising-law-uzbekistan/)

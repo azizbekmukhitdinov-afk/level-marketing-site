@@ -144,6 +144,6 @@ Dori va BFQ reklamasida asosiy qoida oddiy: mahsulot haqida gapiring, davolanish
 
 ## Shu mavzuda yana
 
-- [Reklama to‘g‘risidagi qonun: taqiqlar va jarimalar qisqacha](/blog/reklama-togrisidagi-qonun/)
+- [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](/blog/reklama-togrisidagi-qonun/)
 - [Klinika va stomatologiya uchun marketing: ishonchni qanday qozonish](/blog/klinika-marketing/)
 - [SMS reklama yangi qoidalari: 1-noyabr 2026 dan biznes nima qiladi](/blog/sms-reklama-yangi-qoidalar/)

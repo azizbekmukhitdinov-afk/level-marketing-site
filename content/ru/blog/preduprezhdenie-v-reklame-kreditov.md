@@ -145,6 +145,6 @@ rubric: biznes
 
 ## Ещё по теме
 
-- [Закон о рекламе в Узбекистане: запреты и штрафы коротко](/ru/blog/zakon-o-reklame-uzbekistan/)
+- [Закон о рекламе в Узбекистане 2026: запреты и штрафы](/ru/blog/zakon-o-reklame-uzbekistan/)
 - [Рекламные SMS: новые правила с 1 ноября 2026 и что делать бизнесу](/ru/blog/reklamnye-sms-novye-pravila/)
 - [Вывеска и наружная реклама: когда нужен паспорт с 2026 года](/ru/blog/vyveska-naruzhnaya-reklama/)
