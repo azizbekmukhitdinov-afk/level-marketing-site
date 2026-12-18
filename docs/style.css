@@ -259,3 +259,14 @@ body.lm-open { overflow: hidden; }
 .lead-form .opt:has(input:checked) { border-color: var(--accent); background: #fff; }
 @media (max-width: 520px) { .lm-modal { align-items: flex-start; } .lm-box { padding: 22px 18px; } }
 .lm-box h2 { padding-right: 44px; }
+
+/* service pages */
+.svc h3 a { color: inherit; text-decoration: none; }
+.svc h3 a:hover { color: var(--accent); }
+.svc .svc-more { margin-top: 14px; }
+.svc .svc-more a { font-weight: 700; text-decoration: none; }
+.svc-actions { margin-top: 32px; }
+.svc-text { padding-top: 0; }
+.svc-text .prose { max-width: 760px; }
+.svc-text .prose h2:first-child { margin-top: 0; }
+.block > .crumbs { margin-bottom: 22px; }

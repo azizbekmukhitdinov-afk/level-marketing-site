@@ -14,6 +14,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from i18n import CLIENTS, LANG_NAMES, LANG_SHORT, LANGS, LEAD, PREFIX, PRIVACY, RUBRICS, T, TEAM
+from services import HOME_CARD, HUB, SERVICES
 
 RUBRIC_NAMES = dict(RUBRICS)
 
@@ -273,7 +274,7 @@ def page(lang, title, desc, path, body, alts=None, schema=None, og_type="website
   <div class="langs">{langs}</div>
   <button class="burger" type="button" aria-label="{t['menu']}" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <nav id="menu">
-    <a href="{p}/#services">{t['nav_services']}</a>
+    <a href="{p}{HUB[lang]['path']}">{t['nav_services']}</a>
     <a href="{p}{t['cases_path']}">{t['nav_cases']}</a>
     <a href="{p}/#team">{t['nav_team']}</a>
     <a href="{p}/blog/">{t['nav_blog']}</a>
@@ -426,7 +427,10 @@ def home(lang, posts):
     cases = [x for x in posts if x.kind == "case"][:6]
     articles = [x for x in posts if x.kind != "case"][:3]
     stats = "".join(f'<div class="stat"><b>{a}</b><span>{b}</span></div>' for a, b in t["stats"])
-    services = "".join(f'<div class="svc"><h3>{a}</h3><p>{b}</p></div>' for a, b in t["services"])
+    svc_link = {i: svc_path(lang, sid) for sid, i in HOME_CARD.items()}
+    services = "".join(
+        f'<div class="svc"><h3>{f"<a href={chr(34)}{svc_link[i]}{chr(34)}>{a}</a>" if i in svc_link else a}</h3><p>{b}</p></div>'
+        for i, (a, b) in enumerate(t["services"]))
     steps = "".join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in t["process"])
     why = "".join(f'<div class="why"><h3>{a}</h3><p>{b}</p></div>' for a, b in t["why"])
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in t["faq"])
@@ -444,7 +448,7 @@ def home(lang, posts):
   <div class="actions"><a class="btn" href="{cta}" data-lead>{t['cta']}</a><a class="btn ghost" href="{p}{t['cases_path']}">{t['hero_cta2']}</a></div>
   <div class="stats">{stats}</div>
 </div></section>
-<section class="wrap block" id="services"><h2>{t['services_h']}</h2><div class="grid3">{services}</div></section>
+<section class="wrap block" id="services"><div class="head"><h2>{t['services_h']}</h2><a href="{p}{HUB[lang]['path']}">{HUB[lang]['all']} →</a></div><div class="grid3">{services}</div></section>
 <section class="wrap block" id="cases"><div class="head"><h2>{t['cases_h']}</h2>{f'<a href="{p}{t["cases_path"]}">{t["cases_all"]} →</a>' if cases else ''}</div>{cases_html}</section>
 {clients_block(lang)}
 <section class="wrap block"><h2>{t['why_h']}</h2><div class="grid3">{why}</div></section>
@@ -607,6 +611,113 @@ def privacy_page(lang):
     return page(lang, P["title"], P["desc"], PREFIX[lang] + P["path"], body, privacy_alts())
 
 
+# ---------- service pages (commercial queries) ----------
+
+SVC = {x["id"]: x for x in SERVICES}
+
+
+def svc_path(lang, sid):
+    return PREFIX[lang] + SVC[sid][lang]["path"]
+
+
+def svc_alts(sid):
+    return {l: svc_path(l, sid) for l in LANGS}
+
+
+def hub_alts():
+    return {l: PREFIX[l] + HUB[l]["path"] for l in LANGS}
+
+
+def faq_schema(pairs):
+    return {"@context": "https://schema.org", "@type": "FAQPage",
+            "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}
+
+
+def crumbs_schema(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(items)]}
+
+
+def svc_fill(text, lang, by_key):
+    def post(m):
+        if m.group(1) not in by_key:
+            raise ValueError(f"services.py: no post with key {m.group(1)} in {lang}")
+        return by_key[m.group(1)].path
+    text = re.sub(r"\{a:([\w-]+)\}", post, text)
+    text = re.sub(r"\{svc:([\w-]+)\}", lambda m: svc_path(lang, m.group(1)), text)
+    return text.replace("{lead}", contact_link(lang))
+
+
+def svc_tail(lang, faq, faq_h):
+    t = T[lang]
+    steps = "".join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in t["process"])
+    why = "".join(f'<div class="why"><h3>{a}</h3><p>{b}</p></div>' for a, b in t["why"])
+    faq_html = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in faq)
+    return f"""<section class="band"><div class="wrap block"><h2>{t['process_h']}</h2><ol class="steps">{steps}</ol></div></section>
+<section class="wrap block"><h2>{t['why_h']}</h2><div class="grid3">{why}</div></section>
+<section class="wrap block faq"><h2>{faq_h}</h2>{faq_html}</section>
+<section class="final"><div class="wrap"><h2>{t['final_h']}</h2><p>{t['final_p']}</p><a class="btn" href="{contact_link(lang)}" data-lead>{t['cta']}</a></div></section>"""
+
+
+def service_page(lang, sid, by_key):
+    t, H, s, x = T[lang], HUB[lang], SVC[sid], SVC[sid][lang]
+    p, cta, path = PREFIX[lang], contact_link(lang), svc_path(lang, sid)
+    ticks = "".join(f"<li>{html.escape(i)}</li>" for i in x["ticks"])
+    incl = "".join(f'<div class="svc"><h3>{html.escape(a)}</h3><p>{html.escape(b)}</p></div>' for a, b in x["incl"])
+    body_html, _ = markdown(svc_fill(x["body"], lang, by_key))
+    cases = [by_key[k] for k in s["cases"] if k in by_key]
+    arts = [by_key[k] for k in s["articles"] if k in by_key]
+    body = f"""
+<section class="hero"><div class="wrap">
+  <p class="kicker">{x['kicker']}</p>
+  <h1>{html.escape(x['h1'])}</h1>
+  <p class="lead">{html.escape(x['lead'])}</p>
+  <ul class="ticks">{ticks}</ul>
+  <div class="actions svc-actions"><a class="btn" href="{cta}" data-lead>{t['cta']}</a><a class="btn ghost" href="{p}{H['path']}">{H['all']}</a></div>
+</div></section>
+<section class="wrap block"><p class="crumbs"><a href="{p}/">{SITE['name']}</a> / <a href="{p}{H['path']}">{H['crumb']}</a></p>
+<h2>{x['incl_h']}</h2><div class="grid3">{incl}</div></section>
+<section class="wrap block svc-text"><div class="prose">{body_html}</div></section>
+{f'<section class="wrap block"><div class="head"><h2>{H["cases_h"]}</h2><a href="{p}{t["cases_path"]}">{t["cases_all"]} →</a></div><div class="cards">{"".join(card(c) for c in cases)}</div></section>' if cases else ''}
+{svc_tail(lang, x['faq'], H['faq_h'])}
+{f'<section class="wrap block"><h2>{H["articles_h"]}</h2><div class="cards">{"".join(card(a) for a in arts)}</div></section>' if arts else ''}
+"""
+    service = {"@context": "https://schema.org", "@type": "Service", "name": x["h1"], "serviceType": x["name"],
+               "description": x["desc"], "url": BASE + path, "areaServed": {"@type": "City", "name": "Tashkent"},
+               "provider": {"@type": "ProfessionalService", "name": SITE["name"], "url": BASE + p + "/",
+                            "telephone": SITE["contacts"].get("phone", ""), "logo": BASE + "/logo.png"}}
+    crumbs = crumbs_schema([(SITE["name"], p + "/"), (H["crumb"], p + H["path"]), (x["name"], path)])
+    return page(lang, x["title"], x["desc"], path, body, svc_alts(sid), [service, faq_schema(x["faq"]), crumbs],
+                og_image="/img/clients-wall.jpg")
+
+
+def services_hub(lang, by_key):
+    t, H = T[lang], HUB[lang]
+    p, cta = PREFIX[lang], contact_link(lang)
+    cards = "".join(
+        f'<div class="svc"><h3><a href="{svc_path(lang, s["id"])}">{html.escape(s[lang]["name"])}</a></h3>'
+        f'<p>{html.escape(s[lang]["card"])}</p><p class="svc-more"><a href="{svc_path(lang, s["id"])}">{H["more"]} →</a></p></div>'
+        for s in SERVICES)
+    linked = set(HOME_CARD.values())
+    cards += "".join(f'<div class="svc"><h3>{a}</h3><p>{b}</p></div>' for i, (a, b) in enumerate(t["services"]) if i not in linked)
+    cases = [by_key[k] for k in ("keys-teh", "keys-icomfort", "keys-chorsu-gold") if k in by_key]
+    body = f"""
+<section class="hero"><div class="wrap">
+  <p class="kicker">{H['kicker']}</p>
+  <h1>{html.escape(H['h1'])}</h1>
+  <p class="lead">{html.escape(H['lead'])}</p>
+  <div class="actions"><a class="btn" href="{cta}" data-lead>{t['cta']}</a><a class="btn ghost" href="{p}{t['cases_path']}">{t['hero_cta2']}</a></div>
+</div></section>
+<section class="wrap block"><h2>{H['list_h']}</h2><div class="grid3">{cards}</div></section>
+{f'<section class="wrap block"><div class="head"><h2>{H["cases_h"]}</h2><a href="{p}{t["cases_path"]}">{t["cases_all"]} →</a></div><div class="cards">{"".join(card(c) for c in cases)}</div></section>' if cases else ''}
+{clients_block(lang)}
+{svc_tail(lang, t['faq'], t['faq_h'])}
+"""
+    crumbs = crumbs_schema([(SITE["name"], p + "/"), (H["crumb"], p + H["path"])])
+    return page(lang, H["title"], H["desc"], p + H["path"], body, hub_alts(), [org_schema(lang), faq_schema(t["faq"]), crumbs],
+                og_image="/img/clients-wall.jpg")
+
+
 def rubric_path(lang, slug):
     return f"{PREFIX[lang]}/rubric/{slug}/"
 
@@ -746,6 +857,8 @@ def sitemap(posts, by_key):
         ({l: PREFIX[l] + T[l]["cases_path"] for l in LANGS}, None),
         (lead_alts(), None),
         (privacy_alts(), None),
+        (hub_alts(), None),
+        *[(svc_alts(x["id"]), None) for x in SERVICES],
     ]
     used = set.intersection(*({x.rubric for x in posts[l] if x.kind != "case"} for l in LANGS))
     groups += [({l: rubric_path(l, r) for l in LANGS}, None) for r, _ in RUBRICS if r in used]
@@ -802,6 +915,9 @@ def main():
         write(f"{p}/rss.xml", rss(lang, posts[lang]))
         write(p + LEAD[lang]["path"], lead_page(lang))
         write(p + PRIVACY[lang]["path"], privacy_page(lang))
+        write(p + HUB[lang]["path"], services_hub(lang, by_key[lang]))
+        for sv in SERVICES:
+            write(svc_path(lang, sv["id"]), service_page(lang, sv["id"], by_key[lang]))
         for x in posts[lang]:
             write(x.path, article(x, by_key, posts[lang]))
             if not x.image:
