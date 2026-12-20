@@ -188,7 +188,9 @@ section{padding:26px 0}
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     var n = f.phone.value.replace(/\D/g, '');
-    if (n.length < 9 || (n.indexOf('998') === 0 && n.length !== 12)) {
+    while (n.length > 12 && n.indexOf('998') === 0) n = n.slice(3); // prefix typed or pasted twice
+    if (n.length === 9 && f.phone.value.trim()[0] !== '+') n = '998' + n;
+    if (n.length < 10 || (n.indexOf('998') === 0 && n.length !== 12)) {
       f.phone.setCustomValidity('Telefon raqamini to‘liq kiriting'); f.phone.reportValidity(); return;
     }
     // Same fields as /ariza/: Make puts niche, utm_term, utm_campaign and page into the lead's notes in Level CRM,
@@ -196,7 +198,7 @@ section{padding:26px 0}
     // Call order for the operators: the bigger the monthly budget, the sooner the call.
     var bi = f.budget.selectedIndex, rank = bi >= 3 ? '1-NAVBAT' : bi === 2 ? '2-navbat' : '3-navbat';
     var d = new URLSearchParams({
-      name: f.elements.name.value, phone: f.phone.value,
+      name: f.elements.name.value, phone: '+' + n,
       niche: rank + ' | Byudjet: ' + f.budget.value + ' | Aylanma: ' + f.turnover.value + ' | ' + f.biz.value + ' | Hudud: ' + f.region.value,
       hp: f.hp.value, source: 'Sayt target', utm_source: g('utm_source'),
       utm_campaign: [g('utm_source'), g('utm_medium'), g('utm_campaign'), g('utm_content')].filter(Boolean).join(' / '),
