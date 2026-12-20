@@ -154,6 +154,7 @@ document.querySelectorAll('#menu a').forEach(function (a) {
   var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
   if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
   else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
   var keep = {};
   if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
   try {
