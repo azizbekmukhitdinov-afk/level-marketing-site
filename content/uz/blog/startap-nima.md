@@ -1,7 +1,9 @@
 ---
-title: Startap nima: bosqichlari, misollar va 1 betlik reja
-description: Startap nima, oddiy biznesdan farqi, 5 bosqichi, O‘zbekistonda grant va investitsiya olish yo‘llari (2026) hamda to‘ldirilgan 1 betlik startap reja shabloni.
+title: Startap nima: bosqichlari, grant olish va 1 betlik reja
+description: Startap nima: oddiy biznesdan farqi, 5 bosqich, O‘zbekistonda 2026-yil grantlari, to‘ldirilgan 1 betlik reja, suhbat savollari va so‘mdagi hisob.
 date: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: startap-nima
 type: article
 tags: startap, startap loyiha, investitsiya, MVP, IT Park
@@ -9,7 +11,7 @@ key: startap-nima
 rubric: biznes
 ---
 
-Startap — bu yangi mahsulot uchun takrorlanadigan va tez o‘sadigan biznes modelini izlayotgan yosh kompaniya yoki jamoa. Oddiy biznesdan farqi shundaki, u tayyor retsept bilan emas, tekshirilmagan taxmin bilan boshlanadi. Model topilsa, startap kompaniyaga aylanadi, topilmasa yopiladi yoki yo‘nalishini o‘zgartiradi.
+Startap — bu yangi mahsulot uchun takrorlanadigan va tez o‘sadigan biznes modelini izlayotgan yosh kompaniya yoki jamoa. Oddiy biznesdan farqi shundaki, u tayyor retsept bilan emas, tekshirilmagan taxmin bilan boshlanadi. Model topilsa, startap kompaniyaga aylanadi, topilmasa yopiladi yoki yo‘nalishini o‘zgartiradi. Quyida bosqichlar, pul manbalari va to‘ldirilgan reja.
 
 ## Startap nima degani: uchta belgi
 
@@ -20,6 +22,20 @@ Startap (inglizcha start-up, «ishga tushirish») — yoshi emas, vazifasi bilan
 - **Vaqt chegarasi.** Pul tugaguncha javob topish kerak. Shu muddat runway deyiladi.
 
 Uchalasi bo‘lsa — startap. Bittasi yetishmasa, ehtimol, sizda yaxshi kichik biznes bor va unga startap usullari kerak emas.
+
+### Sizning g‘oyangiz startapmi: 5 ta savol
+
+Har savolga «ha» yoki «yo‘q» deb javob bering.
+
+| Savol | «Ha» bo‘lsa nimani bildiradi |
+|---|---|
+| Mijoz buni sotib olishi hali isbotlanmaganmi? | Sinov kerak |
+| Mijozlar 10 baravar ko‘paysa, xarajat 10 baravar oshmaydimi? | Tez o‘sish mumkin |
+| Bir xil mahsulot boshqa shaharda ham sotiladimi? | Bozor bir mahalla bilan cheklanmagan |
+| Daromadsiz necha oy chidashni bilasizmi? | Vaqt chegarasi bor |
+| Javob noto‘g‘ri chiqsa, yo‘nalishni o‘zgartira olasizmi? | Siz taxminni sinayapsiz |
+
+4–5 ta «ha» — startap usullari (suhbat, MVP, grant) sizga mos. 2 ta va undan kam bo‘lsa, odatiy [biznes-reja](/blog/biznes-reja-namuna/) foydaliroq: unda talab ma’lum, hisoblash kerak bo‘lgani — sotuv va xarajat.
 
 ## Startap va oddiy biznes farqi
 
@@ -62,6 +78,23 @@ Eng ma’lum o‘zbek misoli — Uzum. U [2024-yilda mamlakatning birinchi yakka
 
 Har birida bitta savol: mijoz hozir bu ishni qog‘oz, Telegram guruh yoki qo‘ng‘iroq bilan qilyaptimi? Qilayotgan bo‘lsa, muammo bor. Qilmayotgan bo‘lsa, ehtimol, unga kerak emas.
 
+## Level Marketing tajribasi: taxminni reklama bilan sinash
+
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Startap uchun bu yerdagi eng foydali narsa — bitta arizaning taxminiy narxi: u bilan sinov byudjetini oldindan chamalash mumkin.
+
+Reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi:
+
+| Yo‘nalish | O‘rtacha ariza narxi | Toshkent va viloyat |
+|---|---|---|
+| Ta’lim (maktab, kurs, o‘quv markazi) | 1,59 $ | 1,27 $ / 2,13 $ |
+| B2B va ishlab chiqarish | 1,89 $ | 2,18 $ / 1,33 $ |
+
+Bular reklama raqamlari, sotuv emas, va yangi mahsulotingiz uchun kafolat ham emas. Lekin reja tuzishda nol nuqta bo‘ladi. Masalan, B2B g‘oya uchun 100 dollarlik sinov o‘rtacha narxda taxminan 50 ta arizaga to‘g‘ri keladi; sizda ariza 3–4 barobar qimmat chiqsa, avval taklifni qayta ko‘ring.
+
+Amaliy qoidalarimiz uchta. B2B’da forma o‘rniga «Qo‘ng‘iroq qilish» tugmasini ham sinang: ko‘pincha yaxshiroq ishlaydi. Ta’limda bepul birinchi qadam (sinov darsi) ariza narxini bir necha barobar pasaytiradi — startapda buning o‘xshashi bepul sinov hafta. Arizaga 30 daqiqa ichida javob bering, aks holda reklama narxini emas, o‘z sustligingizni o‘lchaysiz. Agentlik tomondan yana bir kuzatuv: biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyada to‘xtatish, oxirigacha ko‘rish va ariza narxi bo‘yicha solishtirganmiz. Startapda ham shunday qiling: bitta taklifning ikki-uch xil boshlanishini sinab, qaysi muammo odamlarni to‘xtatishini ko‘ring. Bu suhbatlarga qo‘shimcha dalil bo‘ladi, ularning o‘rnini bosmaydi.
+
+Sinov rejasini [bepul auditda](/ariza/) birga ko‘rib chiqishimiz mumkin.
+
 ## Startap loyiha uchun pul: O‘zbekistonda qayerdan olinadi
 
 O‘zbekistonda startap loyiha uchun asosiy davlat hujjati — [Prezidentning 2026-yil 11-fevraldagi PQ-59-son qarori](https://lex.uz/docs/8046204). U yordamni bosqichlarga bo‘ladi (2026-yil dekabr holatiga).
@@ -79,6 +112,31 @@ Bundan tashqari, 2026-yil 27-avgustdagi [PF-175-son farmonga](https://gov.uz/ru/
 Qarorga ko‘ra, 2026-yil 1-apreldan startaplar Yagona elektron platformada ro‘yxatdan o‘tadi: akseleratsiya, o‘qish va patent xarajatlarini qoplash shu ro‘yxatga bog‘liq. Shuning uchun birinchi amaliy qadam — platformada ro‘yxatdan o‘tish.
 
 Bu pullar tanlov orqali beriladi va shartlari o‘zgarib turadi. Eng ishonchli birinchi investor baribir mijoz: unga hujjat ham, ulush ham kerak emas. Boshqa dasturlar ro‘yxati [grant va subsidiyalar](/blog/biznes-subsidiyalar/) maqolasida.
+
+## Mijoz bilan suhbat: 7 ta tayyor savol
+
+Birinchi bosqich dalili aynan shu suhbatdan chiqadi. Mahsulotni ko‘rsatmang va «sizga yoqadimi?» deb so‘ramang: xushmuomala odam «ha» deydi. O‘tmishdagi aniq voqeani so‘rang.
+
+1. Oxirgi marta bu muammo qachon bo‘ldi? Gapirib bering.
+2. O‘shanda nima qildingiz?
+3. Bu sizga qancha vaqt yoki pulga tushdi?
+4. Hal qilish uchun nimani sinab ko‘rgansiz?
+5. O‘sha usulda nima yoqmadi?
+6. Hozir shunga biror narsaga pul to‘layapsizmi?
+7. Sizdek muammosi bor yana kim bilan gaplashsam bo‘ladi?
+
+Javoblarni jadvalga yozing: ism, faoliyat, muammoni o‘zi aytdimi (ha/yo‘q), hozirgi yechim, sarflaydigan puli. 15 suhbatdan keyin naqsh ko‘rinadi.
+
+### Ikki haftalik sinov jadvali
+
+| Kunlar | Ish | Natija |
+|---|---|---|
+| 1–5 | 15 ta suhbat | Muammo tasdiqlandi yoki yo‘q |
+| 6–7 | Taklifni bitta jumlada yozish va narx qo‘yish | Sodda sahifa yoki forma |
+| 8–12 | Suhbatdoshlar va kichik reklama orqali taklif | Arizalar soni |
+| 13–14 | Avans so‘rash | To‘lagan mijozlar soni |
+
+Oxirgi qator eng muhimi: hech kim oldindan to‘lamasa, dastur yozishga o‘tmang.
 
 ## Startap reja: 1 betlik shablon
 
@@ -105,6 +163,34 @@ Misoldagi jamoa oyiga 14 mln so‘m sarflaydi va 2 mln so‘m topadi. 60 ÷ (14 
 Agar hozir 7 ta mijoz bo‘lsa va har oy yana 5 tadan qo‘shilsa, besh oydan keyin 32 ta bo‘ladi: pul yetmaydi. Demak, bugun hal qilish kerak: oyiga 9 ta mijoz olish, narxni oshirish yoki xarajatni kamaytirish. Bu hisobsiz jamoa muammoni to‘rtinchi oyda, kech biladi.
 
 Sinovda reklama ishlatsangiz, ikki ko‘rsatkichni yozib boring: bitta ariza narxi va to‘lovga [konversiya](/blog/konversiya-nima/). [Lid nima](/blog/lid-nima/) ekanini jamoa bilan oldindan kelishing: botga kirgan novvoy hali lid emas, sinovga rozi bo‘lgani lid.
+
+## Bitta mijoz foydalimi: so‘mda hisob
+
+Runway pul qachon tugashini ko‘rsatadi, lekin o‘sish foydalimi-yo‘qmi — buni aytmaydi. Shu xizmat uchun shartli hisob:
+
+| Ko‘rsatkich | Hisob | Natija |
+|---|---|---|
+| Oylik obuna | narx | 290 000 so‘m |
+| Mijozga xizmat xarajati | server, yordam | 40 000 so‘m |
+| Oylik yalpi foyda | 290 000 − 40 000 | 250 000 so‘m |
+| Mijoz jalb qilish narxi (CAC) | 10 ariza × 25 000 + sotuvchi vaqti 150 000 | 400 000 so‘m |
+| Qoplanish muddati | 400 000 ÷ 250 000 | 1,6 oy |
+| Mijozning umri | oyiga 8% ketadi: 1 ÷ 0,08 | 12,5 oy |
+| Mijoz keltiradigan foyda (LTV) | 250 000 × 12,5 | 3 125 000 so‘m |
+
+LTV ÷ CAC ≈ 7,8. Yuqoridagi bosqichlar jadvalida talab qilingan 3 baravardan katta, demak o‘sishga pul tikish mumkin. Lekin ketish 8% emas, 30% bo‘lsa, mijoz o‘rtacha 3,3 oy qoladi, LTV 833 000 so‘mga tushadi va nisbat 2 ga yaqinlashadi: avval mijozlar nima uchun ketayotganini aniqlash kerak. Formulalar batafsil: [unit-iqtisodiyot](/blog/unit-ekonomika/) maqolasida.
+
+### Grantga ariza berishdan oldin tayyor turadigan narsalar
+
+Tanlov shartlari har xil, shuning uchun e’lonning o‘zini o‘qing. Lekin quyidagilar deyarli har qanday suhbatda so‘raladi:
+
+- muammo va suhbatlar natijasi (sonlar bilan);
+- ishlaydigan eng sodda namuna yoki qo‘lda ko‘rsatilgan xizmat;
+- birinchi to‘lovlar yoki yozma qiziqish;
+- jamoa: kim nima qiladi va haftasiga necha soat;
+- pul nimaga sarflanadi va qaysi ko‘rsatkichga olib boradi.
+
+Rasmiy manbalar: [PQ-59 matni](https://lex.uz/docs/8046204) va [PF-175 haqida xabar](https://gov.uz/ru/rishton/news/view/223825). Ariza yig‘ayotgan «vositachi» oldindan pul so‘rasa, ehtiyot bo‘ling va shartni rasmiy e’londan tekshiring.
 
 ## Startapni to‘xtatib qo‘yadigan 4 xato
 

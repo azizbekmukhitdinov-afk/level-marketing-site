@@ -2,12 +2,13 @@
 title: Lid nima: turlari, lid narxi va 100 ta liddan sotuv hisobi
 description: Lid nima: oddiy ta’rif, lid va mijoz farqi, issiq, iliq va sovuq lid belgilari, CPL formulasi, 100 ta liddan sotuv hisobi va birinchi qo‘ng‘iroq shabloni.
 date: 2026-11-11
-updated: 2026-12-06
+updated: 2026-12-23
 slug: lid-nima
 type: article
 tags: lid, ariza, target, sotuv
 key: lid-nima
 rubric: target
+cohort: quality
 ---
 
 Lid (inglizcha lead) — bu mahsulotingizga qiziqib, kontaktini qoldirgan odam yoki kompaniya: forma to‘ldirgan, Direct’ga yozgan yoki qo‘ng‘iroq qilgan. Lid hali mijoz emas, u potensial xaridor. O‘zbekistonda lid ko‘pincha «ariza» deyiladi. Masalan, reklamadagi formaga ismi va telefonini yozgan odam — lid, pul to‘lagach u mijozga aylanadi.
@@ -58,7 +59,7 @@ Manbani har bir lidga yozing. Aks holda oy oxirida qaysi kanalga pul qo‘shishn
 
 ## Lid generatsiya nima
 
-Lid generatsiya (lidogeneratsiya) — lidlarni tizimli va bashorat qilinadigan sonda olish jarayoni. To‘rt qismi bor: taklif, uni ko‘rsatadigan kanal, kontakt yig‘iladigan joy va birinchi javob beradigan odam. Shulardan bittasi bo‘lmasa, qolgan uchtasining puli behuda ketadi.
+Lid generatsiya (lidogeneratsiya, ba’zan «lead generation») — lidlarni tizimli va bashorat qilinadigan sonda olish jarayoni. To‘rt qismi bor: taklif, uni ko‘rsatadigan kanal, kontakt yig‘iladigan joy va birinchi javob beradigan odam. Shulardan bittasi bo‘lmasa, qolgan uchtasining puli behuda ketadi.
 
 Eng ko‘p unutiladigani — to‘rtinchisi. Reklama juma kuni kechqurun yoqiladi, dam olish kunlari 40 ta ariza tushadi, dushanba kuni odamlar formani to‘ldirganini eslamaydi. Kontakt evaziga nima berish mumkinligi — [lid-magnit](/blog/lid-magnit/) maqolasida.
 
@@ -81,6 +82,36 @@ Yolg‘iz bu raqam hech narsani hal qilmaydi. Shartli misolda bir xil byudjetli 
 B reklamada lid 2,5 barobar qimmat, mijoz esa ikki barobar arzon. Faqat CPLga qaragan odam A ni qoldirib, foydalisini o‘chirgan bo‘lardi. Shu tuzoq haqida — [arzon lid tuzog‘i](/blog/arzon-lid-tuzogi/).
 
 Sohangizda lid taxminan qancha turishini bilmoqchi bo‘lsangiz, reklama kabinetlarimizdagi raqamlar [lid narxi sohalar bo‘yicha](/blog/lid-narxi-sohalar-boyicha/) jadvalida.
+
+## Level Marketing tajribasi: lid narxi sohaga qarab qancha farq qiladi
+
+Biz Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlari orqali boshqarilgan 600 000 dollardan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha lid-forma reklamalarining o‘rtacha narxi. Bu sotuv emas, ariza narxi.
+
+| Soha | O‘rtacha lid narxi | Amaliy xulosa |
+|---|---|---|
+| Ta’lim | $1,59 | Toshkentda $1,27, viloyatlarda $2,13; bepul sinov darsi lidni bir necha barobar arzonlashtiradi |
+| Klinika va tibbiyot | $0,49 | Toshkent va viloyatda farq deyarli yo‘q, xizmatga qarab $0,15–3 |
+| Mebel va interyer | $4,39 | interyer dizayni eng qimmati; Direct xabari taxminan $1,2 |
+| Ulgurji va ishlab chiqarish | $1,89 | ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi |
+
+Bu jadvaldan uch qoida chiqadi. Birinchisi: o‘z lid narxingizni boshqa soha bilan emas, o‘z sohangiz va hududingiz bilan solishtiring. Ikkinchisi: auditoriyani faqat Toshkent bilan cheklash ko‘p sohalarda lidni qimmatlashtiradi, tibbiyot bundan istisno. Uchinchisi: arzon lidni yaxshi lid deb o‘ylamang, yuqoridagi 100 ta lid hisobidagidek yakuniy mijoz narxini sanang.
+
+Bizda arizaga 30 daqiqa ichida javob berish tartibi bor, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Siz ham CRM’da «javobsiz lid» ro‘yxatini har kuni ko‘ring. Misol uchun B2B sohasida [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) bilan tanishing. Lidlaringiz qaysi bosqichda yo‘qolayotganini aniqlash uchun [bepul auditga ariza qoldiring](/ariza/).
+
+## Lid holatlarini qanday nomlash
+
+Jamoa bir xil so‘zlarni ishlatmasa, hisobot yolg‘on chiqadi. Google Analytics’da ham lid yo‘li uchun tayyor hodisalar bor ([rasmiy ro‘yxat](https://support.google.com/analytics/answer/9267735)). Ularni oddiy tilga o‘girib, CRM bosqichlariga moslang:
+
+| Google Analytics hodisasi | CRM’dagi holat |
+|---|---|
+| generate_lead | yangi ariza |
+| working_lead | menejer bog‘lanyapti |
+| qualify_lead | sifatli lid |
+| disqualify_lead | mos emas, sababi yozilgan |
+| close_convert_lead | mijoz bo‘ldi |
+| close_unconvert_lead | sotib olmadi, sababi yozilgan |
+
+Sayt yoki CRM ulanmagan bo‘lsa ham, shu olti holatni Google Sheets’da ishlatsa bo‘ladi.
 
 ## Lid sifatini qanday baholash
 
@@ -113,6 +144,12 @@ Lid kelgach, birinchi qo‘ng‘iroqning maqsadi sotish emas, keyingi qadamni be
 Oxirgi savolda «kelasizmi?» emas, ikkita aniq vaqt bor: odam «yo‘q» deyish o‘rniga tanlaydi.
 
 Javob bo‘lmasa, uch kun davomida turli vaqtda uch marta qo‘ng‘iroq qiling va bitta xabar yozing. Ko‘tarmaslik sabablari — [lidlar telefon ko‘tarmaydi](/blog/lidlar-telefon-kotarmaydi/). «O‘ylab ko‘raman» deganlar uchun alohida reja bor — [14 kunlik qayta aloqa](/blog/oylab-koraman-mijoz/).
+
+## Lid forma sifatini oshirish
+
+Meta lid-formasida ikki tur bor: ko‘proq arizalarga mo‘ljallangan variant va yuborishdan oldin ma’lumotni tasdiqlash qadami qo‘shilgan [«Higher Intent» turi](https://www.facebook.com/business/help/252352181957512/). Ikkinchisi bexosdan yuborilgan arizalarni kamaytirishi mumkin, lekin lid soni ham kamayishi mumkin. Google Ads’da ham reklama ichida [lid formasi](https://support.google.com/google-ads/answer/9423234) mavjud. Qaysi biri foydaliligini lid narxi emas, mijoz narxi bilan hal qiling.
+
+Telefon va ism shaxsga doir ma’lumot hisoblanadi: ularni yig‘ishda rozilik so‘rang va [«Shaxsga doir ma’lumotlar to‘g‘risida»gi qonun](https://lex.uz/docs/4396428) talablarini hisobga oling.
 
 ## Lidlar jadvali: tayyor namuna
 

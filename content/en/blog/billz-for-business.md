@@ -1,7 +1,8 @@
 ---
 title: What is BILLZ: retail software for shops, prices and reports
-description: What BILLZ is, its plans in soums as of December 2026, which reports a marketer needs from it and 10 demo questions. Plus an honest note on AI.
+description: What BILLZ is, its plans in soums as of December 2026, which reports a marketer needs from it and 10 demo questions. Plus how to connect it to Claude or ChatGPT.
 date: 2026-12-12
+updated: 2026-12-23
 slug: billz-for-business
 type: article
 tags: BILLZ, retail software, inventory, loyalty programme, Uzbekistan
@@ -9,7 +10,7 @@ key: billz-biznes-uchun
 rubric: sotuv
 ---
 
-BILLZ is an Uzbek retail automation program for shops: cash desk, stock, a customer base, a loyalty programme and reports in one system. On the official site (billz.io) plans are priced in soums, from 99,000 to 999,000 soums a month as of December 2026. The site does not advertise built-in AI, so you add AI from outside, working on exports from the program.
+BILLZ is an Uzbek retail automation program for shops: cash desk, stock, a customer base, a loyalty programme and reports in one system. On the official site (billz.io) plans are priced in soums, from 99,000 to 999,000 soums a month as of December 2026. AI comes from outside: BILLZ documents an official connection to assistants such as Claude and ChatGPT, or you can work on exports from the program.
 
 ## What BILLZ is and what it gives a shop in Tashkent
 
@@ -44,9 +45,9 @@ A detail that is easy to miss: Lite caps you at 500 customers and 50 products. I
 
 The pricing page lists these integrations: stock balance sync with an online store and with a Telegram bot, the UDS loyalty system, and Payme, Click and Apelsin payments.
 
-We found no clear information on fiscalisation, marketplaces or an API on the main page. Ask about these at the demo (question list below).
+We found no clear information on fiscalisation or marketplaces on the main page; the API has its own [developer documentation](https://docs.billz.io/). Ask about these at the demo (question list below).
 
-The honest word on AI: the official site does not advertise built-in artificial intelligence in BILLZ. You hand the sales analysis to outside tools (ChatGPT, Gemini, Claude) through an exported table. We cover this in [AI for procurement and warehouse: 5 tasks and prompts](/en/blog/ai-for-procurement-and-warehouse/).
+On AI: BILLZ publishes a guide to [connecting Claude, ChatGPT and other assistants](https://docs.billz.io/mcp/) to your shop data. The other route is to hand the sales analysis to an outside tool through an exported table. We cover this in [AI for procurement and warehouse: 5 tasks and prompts](/en/blog/ai-for-procurement-and-warehouse/).
 
 ## Which BILLZ data a marketer needs
 
@@ -122,7 +123,7 @@ No. It is for shop sales and customer cards; leads from ads, calls and deals nee
 
 ### Does BILLZ have AI?
 
-We found no confirmed AI features on the official site. They may have appeared since, so ask the manager.
+BILLZ documents an official [connection to AI assistants](https://docs.billz.io/mcp/), including Claude and ChatGPT. Ask the manager which plan and access rights you need for it.
 
 ## Conclusion
 

@@ -1,7 +1,9 @@
 ---
-title: my.soliq.uz nima: shaxsiy kabinet, xizmatlar va oylik tekshiruv
-description: my.soliq.uz nima, qanday xizmatlar bor (STIR, qarz ma’lumotnomasi, hisob-faktura), Soliq ilovasi va buxgalter bilan ishlaganda egasi har oy tekshiradigan ro‘yxat.
+title: my.soliq.uz nima: kabinet, xizmatlar va 25 daqiqalik nazorat
+description: my.soliq.uz nima va nima qiladi: kabinet, STIR, qarz ma’lumotnomasi, AI SOLIQ, so‘mdagi solishtirish misoli va buxgalterga tayyor oylik xabar.
 date: 2026-12-13
+updated: 2026-12-23
+cohort: quality
 slug: my-soliq-uz-biznes-uchun
 type: article
 tags: my.soliq.uz, soliq kabineti, STIR, Soliq ilovasi, tadbirkor
@@ -9,15 +11,30 @@ key: my-soliq-uz-biznes-uchun
 rubric: biznes
 ---
 
-my.soliq.uz — Davlat soliq qo‘mitasining jismoniy va yuridik shaxslar uchun elektron soliq xizmatlari platformasi: u yerda soliq to‘lovchi sifatida ro‘yxatdan o‘tish, STIR olish va boshqa interaktiv xizmatlardan foydalanish mumkin. Saytning o‘zida sarlavha "Elektron soliq xizmatlari" deb yozilgan. Tadbirkor uchun bu — buxgalter ishini egasi ko‘zi bilan tekshiradigan joy.
+my.soliq.uz — Davlat soliq qo‘mitasining elektron soliq xizmatlari platformasi: jismoniy shaxs, YaTT va korxona shaxsiy kabinetda o‘z ma’lumotlarini ko‘radi, ma’lumotnoma oladi, ariza yuboradi va hisob-fakturalar bilan ishlaydi. Tadbirkor uchun eng muhimi — buxgalter ishini o‘z ko‘zi bilan tekshirish imkoni.
 
-Maqolada faqat rasmiy manbalarda tasdiqlangan narsalar bor: my.soliq.uz, soliq.uz va gov.uz’dagi Davlat soliq qo‘mitasi sahifalari. Soliq maslahati berilmaydi: stavka, muddat va hisobot masalalarida buxgalteringizga va soliq.uz’ga murojaat qiling.
+Bu mustaqil qo‘llanma, soliq organining sahifasi emas. Unda rasmiy manbalarda tasdiqlangan narsalar bor: my.soliq.uz, gov.uz’dagi qo‘mita sahifalari va lex.uz. Soliq maslahati berilmaydi: stavka, muddat va hisobot masalalarini buxgalteringiz bilan hal qiling.
+
+## Qisqa javob: qayerdan nima qilasiz
+
+| Vazifa | Qayerda | Kim bajaradi |
+|---|---|---|
+| Qarz yoki ortiqcha to‘lovni ko‘rish | my.soliq.uz kabineti | egasi ko‘radi, buxgalter tushuntiradi |
+| Qarz yo‘qligi haqida ma’lumotnoma | interaktiv xizmatlar | egasi yoki buxgalter |
+| Hisob-fakturalar | kabinet yoki operator xizmati | buxgalter |
+| Keshbek, ijara shartnomasi | Soliq mobil ilovasi | jismoniy shaxs |
+| Korxona holati bo‘yicha AI tahlil | ai.soliq.uz | egasi va buxgalter |
+| Muammo yoki shikoyat | 1198 yoki +998 71 244-98-98 | istalgan kishi |
+
+Telefon raqamlari qo‘mitaning [gov.uz sahifasida](https://gov.uz/oz/soliq) ishonch telefoni sifatida berilgan.
 
 ## my.soliq.uz kirish va shaxsiy kabinet
 
 my.soliq.uz shaxsiy kabinet — soliq to‘lovchining o‘z ma’lumotlari va xizmatlari ochiladigan bo‘lim. Kirish usullari bo‘yicha aniq ro‘yxatni faqat saytning kirish sahifasida ko‘rasiz, chunki ular vaqt o‘tishi bilan o‘zgaradi. Davlat soliq qo‘mitasining 2020-yilgi e’lonida mobil ilovada shaxsiy kabinetga ERI yoki pasportdagi JShShIR (PINFL) orqali kirish aytilgan; bugungi holat boshqacha bo‘lishi mumkin.
 
-Muhim: gov.uz’dagi rasmiy sahifa elektron soliq xizmatlari portaliga my3.soliq.uz manzili bilan ham havola beradi. Shuning uchun "to‘g‘ri manzil" masalasida qat’iy bo‘ling: soliq.uz saytidan o‘tib kiring, xabardagi havoladan emas. Kirish ma’lumotlari (OneID bilan bog‘liq masalalar) uchun [OneID nima: kirish, ro‘yxatdan o‘tish va tadbirkor xavfsizligi](/blog/oneid-biznes-uchun/) maqolasiga qarang; my.soliq.uz’ga aynan qaysi usul bilan kirishni sayt o‘zi ko‘rsatadi.
+Muhim yangilik: qo‘mitaning [2026-yil 3-iyundagi e’loniga](https://gov.uz/oz/soliq/news/view/172890) ko‘ra, my.soliq.uz va my3.soliq.uz bitta platformaga birlashtirildi, shaxsiy kabinet va ma’lumotlar saqlanadi, qayta ro‘yxatdan o‘tish talab qilinmaydi. Eski xatcho‘plar o‘rniga my.soliq.uz’ni saqlang.
+
+[Shaxsiy kabinetdan foydalanish nizomiga](https://lex.uz/docs/-3331962) ko‘ra, kabinetga soliq to‘lovchining elektron raqamli imzosi (ERI) bilan yagona identifikatsiya tizimi orqali kiriladi. Kirish qadamlari, E-IMZO va xatolar alohida yozilgan: [Soliq uz kirish](/blog/soliq-uz-kirish/). Identifikatsiya tizimi haqida: [OneID nima](/blog/oneid-biznes-uchun/).
 
 ## Qanday xizmatlar bor
 
@@ -47,7 +64,17 @@ YaTT yoki MChJ ochayotgan bo‘lsangiz, ro‘yxatdan o‘tish tartibi alohida: [
 
 "Soliq" — Davlat soliq qo‘mitasining rasmiy mobil ilovasi. 2024-yil fevral oyidagi gov.uz sahifasi ilovada eng ko‘p ishlatiladigan xizmatlarni sanagan: soliq to‘lash, ijara shartnomasini ro‘yxatga olish, o‘zini o‘zi band qilganni ro‘yxatga olish, keshbek, "Soliq hamkor" va ish haqi ma’lumotlari. Ro‘yxatdan o‘tganlar soni haqidagi 2025-yil avgustdagi xabarda 12 milliondan ortiq foydalanuvchi aytilgan.
 
-Rasmiy ogohlantirishga ko‘ra ilovani noma’lum manbalardan yuklab olmang. Faqat App Store yoki Google Play’dagi rasmiy sahifadan o‘rnating va nashriyotchi nomini tekshiring. Yuridik shaxslar uchun ilovada "Soliq biznes" xizmati qo‘shilgani haqida xabarlar bor; ilovadagi joriy imkoniyatlarni ilovaning o‘zida ko‘ring.
+Rasmiy ogohlantirishga ko‘ra ilovani noma’lum manbalardan yuklab olmang. Faqat App Store yoki Google Play’dagi rasmiy sahifadan o‘rnating va nashriyotchi nomini tekshiring. iPhone uchun [Soliq ilovasi](https://apps.apple.com/uz/app/soliq/id1518038410) App Store’da bor. O‘rnatish qadamlari: [Soliq uz yuklab olish](/blog/soliq-uz-yuklab-olish/). Yuridik shaxslar uchun ilovada "Soliq biznes" xizmati qo‘shilgani haqida xabarlar bor; ilovadagi joriy imkoniyatlarni ilovaning o‘zida ko‘ring.
+
+## AI SOLIQ: kabinetdan tashqari yangi vosita
+
+2026-yil 30-iyulda qo‘mita [ai.soliq.uz platformasini](https://gov.uz/oz/soliq/news/view/199439) e’lon qildi. E’londa uchta yo‘nalish sanalgan:
+
+- **AI Korxona** — korxonaning soliq holatini tahlil qiladi, muammoli joylar va ehtimoliy sabablarini ko‘rsatadi;
+- **AI Imtiyoz** — faoliyatga tegishli imtiyozlarni va qo‘llash shartlarini tushuntiradi;
+- **AI Hisobot** — qaysi hisobotlar, qaysi muddatda topshirilishi va kechikkanlarini ko‘rsatadi.
+
+Buni buxgalter o‘rniga emas, savol tayyorlash uchun ishlating: sun’iy intellekt javobini qaror qilishdan oldin mutaxassis bilan tekshiring. Kim qanday kirishi platformaning o‘zida ko‘rsatiladi.
 
 ## Tadbirkor har oy nimani tekshiradi
 
@@ -66,7 +93,7 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, jamoada 2
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lead-forma reklamalari, 2026-yil noyabrgacha):
 
-| Niche | O‘rtacha lid narxi |
+| Soha | O‘rtacha lid narxi |
 |---|---|
 | Ta’lim | $1,59 |
 | B2B va ishlab chiqarish | $1,89 |
@@ -74,7 +101,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lead-forma reklamalari, 
 
 Bular reklama raqamlari: ular sotuvga ham, soliq bazasiga ham teng emas. Reklama hisoboti «ariza qanchaga tushdi» degan savolga javob beradi, «biznes qancha topdi» degan savolga emas.
 
-Egasi uchun amaliy qoida: reklama sarfi, lidlar soni, sotuv va soliq hisoboti — to‘rt xil jadval, ularni bir-biriga "moslashtirmang". Oyiga bir marta to‘rtovini yonma-yon qo‘ying: reklamaga qancha ketdi, qancha lid keldi, qanchasi sotuvga aylandi, buxgalteriyada qanday ko‘rindi. Farq katta bo‘lsa, savol buxgalterga yoki sotuv bo‘limiga boradi, reklamaga emas. Shuni ham eslang: lidga 30 daqiqa ichida javob berilmasa, eng arzon lid ham sotuvga aylanmaydi — farq ko‘pincha shu yerda yashiringan.
+Egasi uchun amaliy maslahat: reklama sarfi, lidlar soni, sotuv va soliq hisoboti — to‘rt xil jadval, ularni bir-biriga «moslashtirmang». Oyiga bir marta to‘rtovini yonma-yon qo‘ying: reklamaga qancha ketdi, qancha lid keldi, qanchasi sotuvga aylandi, buxgalteriyada qanday ko‘rindi. Farq katta bo‘lsa, savol avval buxgalterga yoki sotuv bo‘limiga beriladi. Lidga 30 daqiqa ichida javob berilmasa, eng arzon lid ham sotuvga aylanmasligi mumkin, farq ko‘pincha shu yerda yashiringan bo‘ladi.
 
 Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz va 6 bosqichli tartibda ishlaymiz: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Raqamlaringizni shu tartibda ko‘rib chiqmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
@@ -89,6 +116,10 @@ Egasi texnik tafsilotni bilishi shart emas, lekin to‘g‘ri savol berishi kera
 | Kabinetga kimning ERI kaliti bilan kiriladi? | Kirish nazorati |
 | Hisob-fakturalar sonida farq bormi? | Sizning hisobingiz bilan solishtirish |
 | Menga nima qaror qilish kerak? | Qarorni egasi qiladi, hisobni buxgalter |
+
+Buxgalterga yuboriladigan tayyor xabar, nusxalab oling:
+
+> Assalomu alaykum. O‘tgan oy bo‘yicha qisqa javob bering: 1) kabinetda qarz yoki ortiqcha to‘lov bormi, summasi qancha; 2) qaysi hisobotlar topshirildi, qaysilari qoldi va muddati; 3) hisob-fakturalar soni va summasi bizning hisobimizga mos keladimi; 4) mendan qanday qaror kerak. Javobni ertangi kun oxirigacha yozing.
 
 Javobni yozma (messenjerda matn ko‘rinishida) olib qo‘ying: keyingi oyda taqqoslash oson bo‘ladi. Parol, SMS-kod yoki ERI kalitini bu yozishmaga qo‘shmang.
 
@@ -112,6 +143,15 @@ Shartli misol: do‘kon, 1 buxgalter. Egasi oyning 5-kuni:
 - 10 daqiqa: o‘z hisobi bo‘yicha chiqarilgan 42 ta hisob-fakturani kabinetdagi 41 ta bilan solishtiradi — 1 ta farq topiladi;
 - 5 daqiqa: farqni buxgalterga yozadi va javob sanasini belgilaydi.
 
+Summa bo‘yicha ham solishtiring. Shartli hisob:
+
+| Ko‘rsatkich | O‘z hisobingiz | Kabinet | Farq |
+|---|---|---|---|
+| Hisob-fakturalar soni | 42 | 41 | 1 |
+| Umumiy summa | 186 500 000 so‘m | 181 700 000 so‘m | 4 800 000 so‘m |
+
+Farq bitta hujjat summasiga teng bo‘lsa, qidiruv oson: o‘z ro‘yxatingizdan 4 800 000 so‘mlik fakturani toping va uning holatini ko‘ring — yuborilmagan, qabul qilinmagan yoki rad etilgan bo‘lishi mumkin. Farq bitta summaga to‘g‘ri kelmasa, bir nechta hujjat yoki sana chegarasi (bir oyda yozilib, boshqa oyda qabul qilingan) sabab bo‘lishi mumkin. Xulosani buxgalter chiqaradi.
+
 Natija: muammo oy oxirida emas, boshida ko‘rinadi. Raqamlar shartli; sizning hajmingiz boshqacha bo‘ladi.
 
 ## Eng ko‘p uchraydigan xatolar
@@ -131,6 +171,10 @@ Portal xizmatlarining narxi har bir xizmat sahifasida ko‘rsatiladi; umumiy "be
 ### my.soliq.uz faktura qayerda?
 
 Elektron hisobvaraq-fakturalar rasmiy sayt menyusida alohida bo‘lim sifatida ko‘rsatilgan. Qaysi tartib sizga mos ekanini buxgalter va soliq.uz bilan aniqlang; Didox kabi xizmatlar haqida yuqoridagi maqolaga qarang.
+
+### my3.soliq.uz nima bo‘ldi?
+
+U my.soliq.uz bilan birlashtirildi: eski manzil yangilangan platformaga olib boradi, kabinet ma’lumotlari saqlanadi.
 
 ### Soliq ilovasiga kirish uchun nima kerak?
 
@@ -155,9 +199,9 @@ Bu reja bir soatdan ko‘p vaqt olmaydi, lekin keyingi oylarda "buxgalter nima q
 ## Rasmiy manbalar
 
 - my.soliq.uz — Davlat soliq qo‘mitasining elektron soliq xizmatlari portali;
-- soliq.uz — qo‘mitaning rasmiy sayti, ilovalar va aloqa kanallari;
-- gov.uz — qo‘mitaning interaktiv xizmatlari sahifasi va ilova haqidagi xabarlar;
-- lex.uz — qonun hujjatlari matni (stavka va muddatlar uchun faqat shu manba yoki buxgalter).
+- [gov.uz/oz/soliq](https://gov.uz/oz/soliq) — qo‘mita sahifasi, xizmatlar va ishonch telefonlari;
+- [kabinetlarni birlashtirish haqidagi e’lon](https://gov.uz/oz/soliq/news/view/172890) va [AI SOLIQ e’loni](https://gov.uz/oz/soliq/news/view/199439);
+- [shaxsiy kabinetdan foydalanish nizomi](https://lex.uz/docs/-3331962) — lex.uz.
 
 ## Xulosa
 

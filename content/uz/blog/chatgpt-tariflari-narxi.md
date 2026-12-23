@@ -1,141 +1,165 @@
 ---
-title: ChatGPT narxi: Free, Go, Plus, Pro va Business tariflari
-description: ChatGPT narxi 2026-yil dekabr holatiga: Go, Plus, Pro va Business tariflari, O‘zbekistondan to‘lov, 5 kishilik jamoa uchun hisob-kitob va tarif tanlash jadvali.
+title: ChatGPT narxi so‘mda: Go, Plus, Pro va Business tariflari
+description: ChatGPT narxi so‘mda: Go, Plus, Pro va Business tariflari 2026-yil dekabrda, O‘zbekistondan to‘lov, 5 kishilik jamoa hisobi va tarif tanlash jadvali.
 date: 2026-12-10
+updated: 2026-12-23
 slug: chatgpt-tariflari-narxi
 type: article
 tags: ChatGPT narxi, ChatGPT Plus, ChatGPT Go, AI tarif, ChatGPT Business
 key: chatgpt-tariflari-narxi
 rubric: biznes
+cohort: quality
 ---
 
-ChatGPT narxi tarifga bog‘liq: Free bepul, Go AQShda oyiga 8 dollar, Plus oyiga 20 dollar, Business esa har bir xodim uchun oyiga 20–25 dollar (standart o‘rindiq). Pro eng yuqori tarif bo‘lib, narxi alohida sahifada ko‘rsatiladi. Bu maqola 2026-yil dekabr holatiga rasmiy sahifalardan olingan ma’lumotlarga tayanadi; narxlar o‘zgarishi mumkin, to‘lovdan oldin [chatgpt.com/pricing](https://chatgpt.com/pricing) sahifasini tekshiring.
+ChatGPT narxi oyiga: Free bepul, Go $5 (Toshkentdan ochilgan rasmiy sahifada), Plus $20, Pro $100 dan $500 gacha, Business esa har bir o‘rindiqqa $20–25. So‘mda Plus taxminan 241 000 so‘m (23.12.2026 dagi Markaziy bank kursi bo‘yicha). To‘lashdan oldin [chatgpt.com/pricing](https://chatgpt.com/pricing) sahifasini tekshiring.
 
 ## ChatGPT tariflari: qisqacha jadval
 
-Quyidagi jadvalda AQSh dollaridagi ro‘yxat narxlari berilgan. Mahalliy valyutadagi narx faqat ayrim bozorlarda bo‘ladi, ko‘p mamlakatlarda hisob dollarda yuritiladi.
+So‘mdagi summalar [Markaziy bankning](https://cbu.uz/uz/arkhiv-kursov-valyut/) 2026-yil 23-dekabrdagi kursi bilan hisoblangan: 1 dollar = 12 058,04 so‘m, yaxlitlangan. Bankingiz o‘z konvertatsiya kursi va komissiyasini qo‘shishi mumkin.
 
-| Tarif | Narx (oyiga) | Kimga mo‘ljallangan | Eng muhim farqi |
+| Tarif | Narx (oyiga) | So‘mda (taxminan) | Kimga mo‘ljallangan |
 |---|---|---|---|
-| Free | 0 | sinab ko‘rish | cheklangan fayl, rasm, ovoz, chuqur izlanish |
-| Go | AQShda $8 | kundalik yengil ish | bepulga nisbatan ancha ko‘p xabar, fayl va rasm; reklama ko‘rsatilishi mumkin |
-| Plus | $20 | tadbirkor, marketolog | kengaytirilgan fikrlash modellari, loyihalar, maxsus GPT’lar |
-| Pro | rasmiy sahifada “dan” narxi bilan | har kuni og‘ir ishlaydiganlar | eng yuqori limitlar |
-| Business | har o‘rindiqqa $25 (oylik to‘lov) yoki $20 (yillik) | jamoa | ish maydoni, ma’lumotlar o‘qitishga ishlatilmaydi |
-| Enterprise | sotuv bo‘limi bilan kelishiladi | yirik kompaniya | shartnoma, hisob-faktura, nazorat |
+| Free | $0 | 0 | sinab ko‘rish |
+| Go | $5 | 60 300 | kundalik yengil ish |
+| Plus | $20 | 241 200 | tadbirkor, marketolog |
+| Pro 100 | $100 | 1 205 800 | har kuni ko‘p ishlaydigan mutaxassis |
+| Pro 200 | $200 | 2 411 600 | og‘ir, uzoq vazifalar |
+| Pro 500 | $500 | 6 029 000 | eng katta hajm |
+| Business (standart) | $20 yillik, $25 oylik, har o‘rindiqqa | 241 200 – 301 500 | jamoa |
+| Enterprise | sotuv bo‘limi bilan kelishiladi | — | yirik kompaniya |
 
-Manbalar: [Go haqida e’lon](https://openai.com/index/introducing-chatgpt-go), [Plus yordam sahifasi](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus), [Business yordam sahifasi](https://help.openai.com/en/articles/8792828-what-is-chatgpt-business).
+Go narxi haqida muhim izoh. OpenAI [Go e’lonida](https://openai.com/index/introducing-chatgpt-go) AQSh narxi $8 deb yozilgan, biz esa rasmiy narxlar sahifasini Toshkentdan ochganda Go yonida $5 turganini ko‘rdik. Narx mamlakatga qarab farq qilishi mumkin, shuning uchun sizga ko‘rinadigan yakuniy summa to‘lov oynasidagi summadir.
+
+## ChatGPT Free: bepul tarifda nima bor
+
+Bepul tarifda kundalik matnli suhbatlar cheklanmagan deb ko‘rsatilgan (suiiste’molga qarshi qoidalar amal qiladi). Cheklov fayl yuklab ishlash, rasm yaratish, ovozli suhbat, chuqur izlanish (Deep Research) va xotirada. Free va Go’da reklama chiqishi mumkin ([reklama va maxfiylik sahifasi](https://help.openai.com/en/articles/20001047-ads-and-privacy-controls-in-chatgpt)). Bepul tarifning o‘zi haqida batafsil: [ChatGPT bepul: limitlar va imkoniyatlar](/blog/chatgpt-bepul/).
 
 ## ChatGPT Go narxi va ChatGPT Go vs Plus
 
-ChatGPT Go AQShda oyiga 8 dollar turadi va bepul tarifga qaraganda ko‘proq xabar, fayl yuklash va rasm yaratish imkonini beradi. OpenAI e’loniga ko‘ra, Go ChatGPT ishlaydigan barcha mamlakatlarda mavjud, narx ayrim bozorlarda mahalliylashtiriladi.
+[Go yordam sahifasiga](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go) ko‘ra, Go bepul tarifdagi hamma narsaga qo‘shimcha ravishda vositalar, rasm yaratish, fayl yuklash va ma’lumot tahlili bo‘yicha yuqoriroq limit, uzunroq xotira, loyihalar va maxsus GPT’larni beradi. U ChatGPT ishlaydigan barcha mamlakatlarda mavjud, hisob har oy avtomatik yechiladi.
 
-Go va Free’da kundalik matnli suhbatlar deyarli cheklanmagan, ammo yordam sahifasida aytilishicha, Go’da og‘ir fikrlash modellari qatoriga hamma eski va yangi modellar kirmaydi. Shuningdek, Go foydalanuvchilariga reklama ko‘rsatilishi sinovdan o‘tkazilmoqda; Plus, Pro, Business va Enterprise reklamasiz bo‘lishi e’lon qilingan. Reklama haqida batafsil: [ChatGPT’da reklama: qanday ishlaydi va biznesga kerakmi](/blog/chatgpt-reklama/).
+| Savol | Go | Plus |
+|---|---|---|
+| Narx | $5 | $20 |
+| Ilg‘or fikrlash modellari | yo‘q yoki cheklangan | bor |
+| Deep Research | cheklangan | kengaytirilgan |
+| Reklama | chiqishi mumkin | yo‘q |
+| Loyiha va rejalashtirilgan vazifalar | bor, limit bilan | kengaytirilgan |
 
-Go va Plus farqini bitta jumlada aytsak: Go — "ko‘proq bepul", Plus — "ish quroli". Agar siz haftasiga bir-ikki marta matn tahrir qilsangiz, Go yetadi. Agar har kuni tahlil, katta fayl, loyihalar va jadvallar bilan ishlasangiz, Plus’ga o‘ting.
+Qisqasi: Go — "bepuldan ko‘proq", Plus — "ish quroli". Haftada bir-ikki marta matn tahrir qilsangiz, Go yetadi. Har kuni jadval, hujjat va tahlil bilan ishlasangiz, Plus’ni oling.
 
 ## ChatGPT Plus narxi va nimalar kiradi
 
-ChatGPT Plus narxi oyiga 20 dollar; yillik to‘lov yoki bir necha oyni oldindan to‘lash taklif qilinmaydi. [Rasmiy yordam sahifasi](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) Plus’ga quyidagilarni kiritadi:
+ChatGPT Plus narxi oyiga 20 dollar, faqat oylik to‘lanadi. [Plus yordam sahifasi](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) va narxlar sahifasiga ko‘ra unga quyidagilar kiradi:
 
-- yuqori talab paytida ustuvor kirish;
-- yuqori xabar limitlari va kengroq model tanlovi (ro‘yxat o‘zgarib turadi);
-- murakkab rejalashtirish va tahlil uchun kengaytirilgan fikrlash;
+- yuqori yuklama paytida ustuvor kirish va tezroq javob;
+- Free’dan yuqori limitlar va ilg‘or fikrlash modellari;
 - ovozli suhbat, rasm yaratish, fayl yuklash va tahlil;
-- chuqur izlanish (Deep Research), mavjud bo‘lgan joylarda.
+- kengaytirilgan Deep Research, loyihalar va rejalashtirilgan vazifalar;
+- Codex’ga kengroq kirish va "dots" deb ataladigan faol yordamchi (18 yoshdan katta, qo‘llab-quvvatlanadigan hududlarda).
 
-API ishlatilishi Plus’ga kirmaydi, u alohida hisoblanadi. Ya’ni Plus obunasi bilan o‘z saytingizga bot ulab bo‘lmaydi: bu uchun API kaliti va alohida to‘lov kerak. Loyihalar va maxsus GPT’larni jamoa uchun qanday qurish haqida: [ChatGPT Projects va GPT’lar](/blog/chatgpt-loyihalar-va-gpts/).
+API Plus’ga kirmaydi va alohida to‘lanadi: Plus obunasi bilan saytingizga bot ulab bo‘lmaydi. Loyihalar va maxsus GPT’larni jamoa uchun sozlash: [ChatGPT Projects va GPT’lar](/blog/chatgpt-loyihalar-va-gpts/).
 
 ## ChatGPT Pro narxi: kimga kerak
 
-ChatGPT Pro — yakka foydalanuvchi uchun eng yuqori tarif: unda eng ko‘p chuqur izlanish, uzun sessiyalar va yuqori limitlar bor. Rasmiy narxlar sahifasida Pro bir nechta daraja bilan “dan” narxida ko‘rsatiladi, aniq summani faqat o‘sha sahifadan oling. Bu yerda taxmin qilmaymiz: tarif tuzilishi bir necha oy ichida o‘zgargan.
+Pro uch darajada sotiladi: $100, $200 va $500 ([Pro darajalari haqida](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers)). Uchalasida ilg‘or modellar, Deep Research, rasm yaratish va fayl yuklash bor. Asosiy farq — haftalik foydalanish hajmi va eng tez rejimga (Ultrafast) kirish: Pro 100 da u yo‘q. Narxlar sahifasida Pro tarifiga API uchun oylik kredit ham ko‘rsatilgan ($500 gacha, shartlari bor).
 
-Qoida oddiy. Plus’da limitga haftasiga bir necha marta tiralib qolmasangiz, Pro sizga kerak emas. Limitga tirallish — tarifni oshirish uchun yagona haqiqiy signal. “Sifati yaxshiroq bo‘lsa kerak” degan fikr buning sababi emas.
+Amaliy qoida: Plus limitiga haftasiga bir necha marta tiralmasangiz, Pro kerak emas. "Qimmat bo‘lsa, javobi yaxshiroq bo‘ladi" degan fikr yetarli sabab emas. Pro’ga o‘tsangiz, avval $100 darajasidan boshlang va bir oy davomida Settings → Usage bo‘limida sarfni kuzating.
 
 ## ChatGPT Business, Enterprise va o‘rindiq hisobi
 
-ChatGPT Business — jamoa tarifi. Yordam sahifasiga ko‘ra standart o‘rindiq oylik to‘lovda $25, yillik to‘lovda oyiga $20; Premium o‘rindiq (yuqori limitlar bilan) mos ravishda $125 va $100. Eng muhimi: OpenAI Business ish maydoni ma’lumotlarida modellarni o‘qitmasligini yozadi.
+[Business yordam sahifasiga](https://help.openai.com/en/articles/8792828-chatgpt-business-overview) ko‘ra, standart o‘rindiq oylik to‘lovda $25, yillik to‘lovda oyiga $20; Premium o‘rindiq $125 va $100. Ish maydonini bitta o‘rindiq bilan ham ochish mumkin, narx mamlakat va valyutaga qarab farq qilishi mumkin. OpenAI Business ish maydoni ma’lumotlarida modellarni o‘qitmaydi.
 
-Shartli misol: sotuv bo‘limida 5 kishi. Shartli kurs 1 dollar = 12 500 so‘m.
+Shartli misol: sotuv bo‘limida 5 kishi.
 
-| Variant | Hisob | Oyiga | So‘mda (shartli) |
+| Variant | Hisob | Oyiga | So‘mda |
 |---|---|---|---|
-| 5 ta Plus, har kim o‘zi uchun | 5 × $20 | $100 | 1 250 000 |
-| Business, yillik | 5 × $20 | $100 | 1 250 000 |
-| Business, oylik | 5 × $25 | $125 | 1 562 500 |
-| 2 Business + 3 Go | 2×$25 + 3×$8 | $74 | 925 000 |
+| 5 ta Plus, har kim o‘zi uchun | 5 × $20 | $100 | 1 205 800 |
+| Business, yillik to‘lov | 5 × $20 | $100 | 1 205 800 |
+| Business, oylik to‘lov | 5 × $25 | $125 | 1 507 300 |
+| 2 ta Plus + 3 ta Go | 2 × $20 + 3 × $5 | $55 | 663 200 |
 
-Plus bilan yillik Business narxi bir xil chiqadi, lekin Business’da markaziy boshqaruv va ma’lumotlar siyosati bor. Xodimlar shaxsiy akkauntda mijoz ma’lumotini yuborsa, nazorat yo‘qoladi. Qaysi ma’lumotni umuman kiritmaslik kerakligi haqida: [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/).
+Yillik Business Plus bilan bir xil chiqadi, lekin butun yil uchun to‘lov oldindan olinadi: 5 o‘rindiqqa $1 200, ya’ni taxminan 14,5 million so‘m. Evaziga bitta hisob, rollar va ma’lumot siyosatini olasiz. Arzon aralash variantda mijoz ma’lumoti shaxsiy akkauntlarda qoladi — bu xavfni hisobga oling: [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/).
 
 ## ChatGPT obuna narxi: O‘zbekistondan to‘lov va sotib olish
 
-O‘zbekiston OpenAI’ning [qo‘llab-quvvatlanadigan mamlakatlar ro‘yxatida](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) bor, ya’ni ChatGPT’dan foydalanish mumkin. Lekin ChatGPT Plus sotib olish alohida masala: [Go haqidagi yordam sahifasi](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go)ga ko‘ra, to‘lov dollarda olinadi, usullar mamlakatga qarab farq qiladi, obunani Apple App Store yoki Google Play orqali ham rasmiylashtirish mumkin. O‘zbekiston bo‘yicha qaysi usul ishlashini sahifa yozmaydi.
+O‘zbekiston [qo‘llab-quvvatlanadigan mamlakatlar ro‘yxatida](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries) bor. Saytda to‘lov bank kartasi bilan amalga oshiriladi. [Ko‘p valyutali hisob-kitob ro‘yxatida](https://help.openai.com/en/articles/10421635-multicurrency-billing) so‘m yo‘q, shuning uchun to‘lov oynasidagi valyuta va summani tekshiring. Mobil ilovadan obuna bo‘lsangiz, to‘lovni Apple yoki Google hisoblaydi.
 
-Shuning uchun amaliy tartib:
+1. chatgpt.com’ga o‘z akkauntingiz bilan kiring.
+2. Profil menyusida **Upgrade plan** tugmasini bosib, tarifni tanlang.
+3. To‘lov oynasida yakuniy summa, valyuta va soliqni o‘qing.
+4. Kartangiz xalqaro onlayn to‘lovga ochiqligini bankdan tekshiring.
+5. Chekni saqlang: hisob-fakturalar Settings → Billing bo‘limida chiqadi.
 
-1. Avval Free akkauntda ish jarayonini sinang, to‘lovni keyin o‘ylang.
-2. Obuna sahifasida to‘lov usuli ko‘rinsa, kartangiz xalqaro onlayn to‘lovga ruxsat berganini bankingizdan tasdiqlang.
-3. Kompaniya uchun to‘layotgan bo‘lsangiz, buxgalter bilan valyuta to‘lovi va hujjatlarni kelishing; Business/Enterprise’da hisob-faktura imkoniyati rasmiy sahifada alohida eslatiladi.
-4. Obunani sizga “o‘z nomingizga” sotib beruvchi uchinchi shaxslarga akkaunt ma’lumotini bermang.
+Akkaunt ma’lumotini "obunani o‘zim olib beraman" deydigan vositachilarga bermang.
 
-To‘lov bilan bog‘liq muammo bo‘lsa, [OpenAI yordam markazi](https://help.openai.com) javobiga tayaning, forumlardagi uchinchi tomon “yechimlari”ga emas.
+## Obunani bekor qilish va pulni qaytarish
 
-## Level Marketing tajribasi: AI xarajatini natija bilan o‘lchash
+[Bekor qilish tartibi](https://help.openai.com/en/articles/7232927-canceling-your-chatgpt-subscription): qayerda olgan bo‘lsangiz, o‘sha yerda bekor qilasiz. Saytda Settings → Billing → **Cancel**; iPhone’da Settings → ismingiz → Subscriptions; Android’da Google Play obunalari. Ilovani o‘chirish obunani to‘xtatmaydi.
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, jamoamizda 25+ mutaxassis bor va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. AI’ga obuna narxini ham xuddi reklama kabi ko‘ramiz: oyiga necha dollar chiqdi va u qancha soatni yoki qancha lidni tejadi.
+Bekor qilish o‘tgan to‘lovni qaytarmaydi. [Qaytarish qoidasiga](https://help.openai.com/en/articles/7232895-how-do-i-request-a-refund-for-my-chatgpt-subscription) ko‘ra to‘lovlar odatda qaytarilmaydi; deyarli ishlatilmagan shaxsiy obuna uchun yechilgandan keyin 7 kun ichida murojaat qilsa, ko‘rib chiqilishi mumkin.
 
-Bizning amaliyotdan uchta qoida:
+## Level Marketing tajribasi: obunani reklama xarajati kabi hisoblang
 
-- **Avval vazifa, keyin tarif.** Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Siz ham bitta real vazifani oling va Free’da qayerda to‘xtashini ko‘ring.
-- **Sinov muddati 2 hafta.** Bu muddatda tarif narxi emas, tejalgan soat muhim. Soat narxi lid narxiga o‘xshaydi: o‘zingizning qiymatingizni tushunish uchun hisoblang.
-- **Inson tekshiruvi qoladi.** O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, lekin qaror odamda.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada har bir dollardan nima qaytganini so‘raymiz. AI obunasiga ham shu savolni berishni maslahat beramiz.
 
-| Savol | Qanday hisoblash kerak |
+Solishtirish uchun bir o‘lchov. Meta lid-forma reklamalarimizda o‘quv markazlari uchun bitta lidning o‘rtacha narxi $1,59 chiqqan. Demak, bitta Plus obunasi ($20) taxminan 12–13 ta liddan iborat byudjetga teng. Bu savdo emas, faqat reklama raqami, lekin savolni aniq qiladi: obuna shu pulni ish vaqtida qoplaydimi?
+
+Ikki haftalik sinov uchun jadval:
+
+| Nimani yozib boring | Qanday o‘qiladi |
 |---|---|
-| Tarif o‘zini oqlaydimi? | tejalgan soat × xodim soat narxi − obuna narxi |
-| Limit yetyaptimi? | haftasiga necha marta “limit tugadi” chiqdi |
-| Kim foydalanyapti? | oyiga 4 martadan kam kirgan o‘rindiqni yopishni o‘ylab ko‘ring |
+| AI bilan bajarilgan vazifalar soni | haftasiga 5 tadan kam bo‘lsa, Free yetadi |
+| Tejalgan soat × xodimning soatlik narxi | obuna narxidan katta bo‘lsa, tarif o‘zini oqlaydi |
+| "Limit tugadi" xabari necha marta chiqdi | tez-tez chiqsa, yuqori tarifni ko‘ring |
+| Qayta ishlash kerak bo‘lgan javoblar | ko‘p bo‘lsa, muammo tarifda emas, so‘rovda |
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadi: lid narxi niyaga qarab 0,4 dollardan 4 dollargacha farq qiladi, shuning uchun “o‘rtacha” raqamga emas, o‘z jamoangiz soatiga tayaning. AI obunasi sizning marketingingizda qayerda pul tejashini bilmoqchi bo‘lsangiz, [bepul audit](/ariza/)ga ariza qoldiring.
+Sinovni qaysi ishdan boshlashni ham oldindan tanlang. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxini solishtirganmiz. Shunday takrorlanadigan ishlar — qo‘ng‘iroq yoki video matnini saralash, bir xil savollarga javob qoralamasi — obunaning foydasini o‘lchashga eng qulay: oldin necha soat ketganini bilasiz. Bir martalik "qiziq savol"lar bo‘yicha tarif tanlab bo‘lmaydi.
+
+Mijozga ketadigan matn va raqamni baribir odam tekshiradi: AI qoralama beradi, javobgarlik sizda qoladi. Marketingingizda AI qayerda pul tejashini birga ko‘rish uchun [bepul audit](/ariza/)ga ariza qoldiring.
 
 ## ChatGPT tarifini qanday tanlash kerak
-
-Tanlash jadvali quyidagicha. Bu qoidalar rasmiy ma’lumot emas, amaliy tavsiya.
 
 | Sizning holatingiz | Tarif |
 |---|---|
 | Faqat sinab ko‘rmoqdaman | Free |
-| Haftada bir-ikki matn, tarjima, javob | Go yoki Free |
+| Haftada bir-ikki matn, tarjima, javob | Free yoki Go |
 | Har kuni tahlil, fayl, kontent-reja | Plus |
-| Plus limiti haftasiga bir necha marta tugayapti | avval ish taqsimotini qayta ko‘ring, keyin Pro |
-| 3 va undan ortiq xodim, mijoz ma’lumoti bor | Business |
-| Shartnoma, nazorat, SSO talab qilinadi | Enterprise |
+| Plus limiti haftada bir necha marta tugayapti | ishni qayta taqsimlang, keyin Pro 100 |
+| Jamoa mijoz ma’lumoti bilan ishlaydi | Business |
+| Shartnoma, hisob-faktura bo‘yicha to‘lov, qattiq nazorat | Enterprise |
 
-Qo‘shimcha xarajatlar haqida: [AI xarajatlari: kichik biznesga sun’iy intellekt qanchaga tushadi](/blog/ai-xarajatlari/). ChatGPT’dan tashqari variantlar bilan solishtirish uchun: [AI vositalari taqqoslash](/blog/ai-vositalari-taqqoslash/).
+Boshqa xizmatlar bilan solishtirish: [Claude narxi so‘mda](/blog/claude-narxi/) va [Gemini narxi](/blog/gemini-narxi/). API va boshqa yashirin xarajatlar: [AI xarajatlari](/blog/ai-xarajatlari/).
 
-Yangi obunachilar uchun yana bir kuzatuv: ChatGPT’da vazifani avtomatik bajaradigan “agent” rejimlari tarifga qarab o‘zgargan; ularning hozirgi holati [ChatGPT agent rejimi](/blog/chatgpt-agent-rejimi/) maqolasida.
+## Narx hisoblashdagi 5 ta xato
+
+1. Faqat dollardagi narxga qarash. Bank kursi, komissiya va soliq yakuniy summani o‘zgartiradi.
+2. Yillik Business’ni "oyiga $20" deb o‘ylab, bir yillik summa oldindan yechilishini unutish.
+3. Bitta Plus akkauntini butun jamoaga bo‘lish: tarix va mijoz ma’lumoti aralashadi.
+4. API xarajati obunaga kiradi deb o‘ylash. U alohida hisoblanadi.
+5. Ilovani o‘chirib, obuna to‘xtadi deb hisoblash.
 
 ## Savol-javob
 
 ### ChatGPT bepulmi?
 
-Ha, Free tarif bor, lekin xabar, fayl, rasm va chuqur izlanish bo‘yicha cheklangan. Kundalik matnli suhbatlar deyarli cheklanmagan, biroq suiiste’molga qarshi himoya qoidalari amal qiladi.
+Ha, Free tarif bor. Matnli suhbat keng ochiq, fayl, rasm, ovoz va Deep Research esa cheklangan.
 
 ### ChatGPT Go va Plus orasida nimani tanlash kerak?
 
-Yengil yozuv, tarjima va javoblar uchun Go yetadi. Tahlil, katta fayllar, loyihalar va murakkab fikrlash uchun Plus kerak. Go’da reklama ko‘rsatilishi mumkin.
+Yengil yozuv va tarjima uchun Go yetadi. Tahlil, katta fayllar va murakkab fikrlash uchun Plus kerak.
 
-### Jamoa uchun bir akkaunt bo‘lishsa bo‘ladimi?
+### Jamoa uchun bir akkauntni bo‘lishsa bo‘ladimi?
 
-Bunday qilmang: sozlamalar va tarix aralashadi, xavfsizlik pasayadi. Har kimga alohida o‘rindiq yoki Business ish maydoni yaxshiroq.
+Bunday qilmang. Har kimga alohida akkaunt yoki Business ish maydonida alohida o‘rindiq oching.
 
-### ChatGPT obunasini bekor qilsa bo‘ladimi?
+### ChatGPT obunasini yillik to‘lasa bo‘ladimi?
 
-Ha, Go, Plus va Pro oylik; joriy davr oxirigacha tarif ishlaydi. Yuqori tarifdan Go’ga o‘tganda eski to‘lov qaytarilmaydi. Tafsilot: [yordam sahifasi](https://help.openai.com/en/articles/11989085-what-is-chatgpt-pro).
+Go, Plus va Pro oylik. Yillik to‘lov Business va Enterprise’da bor.
 
 ## Xulosa
 
-ChatGPT narxini bitta raqamga keltirib bo‘lmaydi: Go ($8) — yengil, Plus ($20) — asosiy ish quroli, Business — jamoa, Pro — haqiqiy limitga tiralganlar uchun. Eng arzon yo‘l: Free’da bitta real vazifani sinash, keyin Plus’ga o‘tish. Marketingingizda AI qayerda foyda berishini birga ko‘rishni xohlasangiz, Level Marketing’ning bepul auditiga murojaat qiling.
+Yengil ish uchun Free yoki Go, har kunlik ish uchun Plus, jamoa uchun Business. Pro faqat limitga haqiqatan tiralganlarga kerak. Avval bitta real vazifani bepul tarifda sinang, keyin to‘lang. Narxlar tez o‘zgaradi: bu yerdagi raqamlar 2026-yil 23-dekabr holatiga.
 
 ## Shu mavzuda yana
 

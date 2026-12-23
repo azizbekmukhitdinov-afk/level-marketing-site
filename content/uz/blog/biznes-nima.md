@@ -1,12 +1,14 @@
 ---
-title: Biznes nima: turlari, foyda formulasi va 5 savollik test
-description: Biznes nima, biznes turlari jadvali, 2026-yil noyabrdan amal qilayotgan kichik biznes mezonlari, foyda formulasi va boshlashdan oldingi 5 savol so‘mdagi misol bilan.
+title: Biznes nima: turlari, foyda formulasi va namuna
+description: Biznes nima degani, biznes turlari jadvali, so‘mda foyda hisobi, 1 varaqlik biznes pasporti namunasi, kichik biznes mezonlari va boshlashdan oldingi 5 savol.
 date: 2026-12-06
 slug: biznes-nima
 type: article
 tags: biznes, biznes turlari, kichik biznes, tadbirkorlik, foyda
 key: biznes-nima
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
 Biznes — bu foyda olish uchun o‘z tavakkali va mulkiy javobgarligi ostida muntazam tovar yoki xizmat sotish faoliyati. Uning uch belgisi bor: pul to‘laydigan mijoz, takrorlanadigan jarayon va barcha xarajatlardan, jumladan egasining ish haqidan keyin qoladigan foyda. Uchinchisi bo‘lmasa, bu hali biznes emas, o‘zingiz yaratgan ish o‘rni.
@@ -47,6 +49,28 @@ Xulosa: egasi biznesdan emas, koordinatorlik ishidan pul topyapti. Koordinator b
 
 Bu hisobni o‘zingiznikiga moslash uchun [unit-ekonomika](/blog/unit-ekonomika/) qo‘llanmasidan foydalaning.
 
+## Biznes namunasi: 1 varaqlik biznes pasporti
+
+Biznes namunasi — faoliyatingiz bitta varaqda: kimga, nima, qancha va qayerdan. Quyidagi jadvalni nusxalab, o‘ng ustunni o‘zingiznikiga almashtiring. Misol sifatida yuqoridagi uy tozalash xizmati to‘ldirilgan (shartli misol).
+
+| Qator | To‘ldirilgan namuna | Sizniki |
+|---|---|---|
+| Mijoz | 2–4 xonali uyda yashaydigan band oila | … |
+| Muammo | Dam olish kuni tozalashga ketadi | … |
+| Taklif | Kelishilgan soatda umumiy tozalash | … |
+| O‘rtacha chek | 450 000 so‘m | … |
+| Bitta sotuv xarajati | 240 000 so‘m | … |
+| Oylik doimiy xarajat | 5 000 000 so‘m | … |
+| Zararsizlik nuqtasi | 24 buyurtma (egasi o‘zi qabul qilsa) | … |
+| Mijoz qayerdan keladi | Instagram reklamasi, tanishlar tavsiyasi | … |
+| To‘xtash sharti | 15 mln so‘m yo‘qotish yoki 1-aprel | … |
+
+24 buyurtma qayerdan chiqdi: 5 000 000 ÷ 210 000 ≈ 23,8. Koordinator yollansa, bu raqam 39 ga chiqadi. Shuning uchun pasportni ikki marta to‘ldiring: hozirgi holat uchun va siz ishdan chiqib ketgan holat uchun.
+
+### Foyda bor, lekin pul yo‘q: nega shunday bo‘ladi
+
+Foyda hisobda, pul esa kassada bo‘ladi, va ular bir kunda uchrashmaydi. Shartli misol: tozalash xizmati ofis bilan 6 000 000 so‘mlik shartnoma tuzdi, to‘lov 30 kundan keyin. Xodimlarga esa har haftada pul kerak. Hisobotda oy foydali, kassa bo‘sh. Shu sababli har dushanba uchta raqamni yozing: kassadagi pul, shu haftada tushadigan pul va shu haftada to‘lanadigan pul. Uchinchisi birinchi ikkisining yig‘indisidan katta bo‘lsa, yangi buyurtmadan oldin avans yoki to‘lov muddatini kelishing.
+
 ## Biznes turlari: misollar bilan jadval
 
 Biznes turlari faoliyatiga ko‘ra to‘rtta: savdo, xizmat, ishlab chiqarish va elektron biznes. Ularni nomi emas, pul qayerda «muzlab» qolishi ajratadi.
@@ -80,6 +104,26 @@ Kichik biznes — yillik jami daromadi 10 mlrd so‘mgacha bo‘lgan tadbirkorli
 
 Qonunning o‘zi aytadi: bu toifalar davlat yordami va statistika uchun. Soliq rejimi boshqa qoidalar bilan belgilanadi, shuning uchun mikrofirma bo‘lish o‘z-o‘zidan soliqni kamaytirmaydi.
 
+## Level Marketing tajribasi: g‘oya bilan birga mijoz narxini ham tekshiring
+
+Biz Toshkentdagi marketing agentligimiz: 3 yilda 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet. Biznes turini tanlashda eng ko‘p unutiladigan qator — bitta ariza qancha turishi. Bizning reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi sohaga qarab bir necha baravar farq qiladi:
+
+| Soha | Bitta arizaning o‘rtacha narxi |
+|---|---|
+| Elektronika va asbob do‘konlari | $0,39 |
+| Klinika va tibbiyot | $0,49 |
+| Ta’lim | $1,59 |
+| B2B va ishlab chiqarish | $1,89 |
+| Mebel va interyer | $4,39 |
+
+Bu reklama raqamlari, sotuv emas. Amaliy qoida: biznes pasportiga «bitta mijoz reklamada qancha turadi» qatorini qo‘shing. Masalan, ariza 2 dollar bo‘lib, har 10 arizadan bittasi sotib olsa, mijoz taxminan 20 dollarga tushadi. Bu summa bitta sotuvdan qoladigan puldan katta bo‘lsa, biznes ko‘p sotgan sari ko‘p yo‘qotadi.
+
+Ikkinchi qoida: arizaga 30 daqiqa ichida javob bering. O‘zimiz shunday ishlaymiz. Javob kechiksa, arzon ariza ham qimmatga aylanadi.
+
+Yana bir kuzatuv: hududni ham biznes raqamlari bilan birga tanlang. Kabinetlarimizda faqat Toshkentga qaratilgan reklama ko‘p sohalarda butun respublikaga qaratilganidan qimmatroq chiqadi, masalan kurslarda 1,58 va 0,55 dollar. Tibbiyot bundan mustasno. Lekin arzon ariza o‘sha hududga xizmat ko‘rsata olsangizgina foydali: ishingiz bitta tumanda bo‘lsa, uzoqdagi mijoz pul keltirmaydi. Ta’lim sohasida bepul birinchi qadam (sinov darsi yoki master-klass) arizani bir necha baravar arzonlashtiradi. O‘z sohangizda ham shunday kichik sinov taklifini o‘ylab ko‘ring: mijozga boshlash oson, sizga esa talabni ko‘rsatadi.
+
+B2B yo‘nalishida reklama qanday ko‘rinishini [ulgurji asboblar bo‘yicha keysimizda](/blog/keys-teh-elektr-asboblar/) ko‘rishingiz mumkin. O‘z sohangizdagi raqamlarni birga chamalash uchun [bepul auditga yoziling](/ariza/).
+
 ## Biznes va o‘zini o‘zi band qilish farqi
 
 O‘zini o‘zi band qilgan odam o‘z vaqtini sotadi, biznes egasi esa tizimni sotadi. Ikkalasi ham qonuniy va foydali, faqat chegarasi boshqa.
@@ -92,6 +136,30 @@ O‘zini o‘zi band qilgan odam o‘z vaqtini sotadi, biznes egasi esa tizimni 
 | Boshlash uchun pul | Deyarli kerak emas | Odatda kerak |
 
 Ko‘pchilik birinchisidan boshlaydi va bu to‘g‘ri: talab arzon tekshiriladi. Maqom va soliqlar [o‘zini o‘zi band qilish](/blog/ozini-ozi-band-qilish/) maqolasida, keyingi qadam esa [YaTT yoki MChJ](/blog/yatt-yoki-mchj/) tanlovida yozilgan.
+
+## Qaysi biznesdan boshlash: qaror jadvali
+
+Tanlov qo‘lingizdagi narsaga bog‘liq, modadagi g‘oyaga emas.
+
+| Sizda nima bor | Boshlash uchun mos tur | Birinchi tekshiruv |
+|---|---|---|
+| Ko‘nikma bor, pul kam | Xizmat: ta’mirlash, repetitorlik, buxgalteriya | 10 ta pulli buyurtma |
+| Pul bor, ko‘nikma kam | Tajribali odam bilan savdo nuqtasi | Sherik yoki boshqaruvchi topildimi |
+| Sex yoki uskuna bor | Ishlab chiqarish, B2B buyurtma | 3 ta kompaniyadan yozma so‘rov |
+| Auditoriya bor | Onlayn savdo yoki kurs | 20 ta oldindan to‘lov |
+| Hech biri yo‘q | Avval shu sohada ishlab ko‘rish | Mijoz nima uchun pul to‘lashini ko‘rish |
+
+## Biznesni rasmiylashtirish: ro‘yxatdan o‘tish va litsenziya
+
+Qonunning [13-moddasiga](https://lex.uz/docs/2006789) ko‘ra tadbirkorlik subyektlari «bir darcha» tamoyili bo‘yicha ro‘yxatdan o‘tkaziladi. Buning rasmiy portali — [birdarcha.uz](https://birdarcha.uz). Ayrim faoliyat turlari esa litsenziyasiz mumkin emas (14-modda), ro‘yxat va arizalar [license.gov.uz](https://license.gov.uz) tizimida.
+
+Ro‘yxatdan o‘tishdan oldin uchta savolga javob toping:
+
+1. Faoliyatingiz litsenziya yoki ruxsatnoma talab qiladimi?
+2. Yakka tartibda ishlaysizmi yoki sherik bormi? Qonunga ko‘ra yakka tartibdagi tadbirkorlik yuridik shaxs tashkil etmasdan yuritiladi.
+3. Qaysi soliq rejimi sizga to‘g‘ri keladi? Buni [soliq rejimini tanlash](/blog/soliq-rejimini-tanlash/) maqolasidan boshlab, buxgalter bilan tekshiring.
+
+Stavka va tartiblar o‘zgaradi, shuning uchun to‘lovdan oldin rasmiy saytdagi amaldagi qoidani ko‘ring.
 
 ## Biznes g‘oya, biznes reja va biznes loyiha: farqi nima
 
@@ -128,6 +196,17 @@ Har savolga raqam bilan javob yozing. Ikkitasiga javob topilmasa, pul sarflamang
 | 5. Qaysi sanada va qancha yo‘qotganda to‘xtayman? | «To‘xtamayman» | 1-aprel yoki 15 mln so‘m |
 
 Beshinchi savol eng kam beriladi va eng ko‘p pul tejaydi. Chegara oldindan yozilmasa, odam «yana bir oy» deb davom etaveradi.
+
+## Yangi biznesdagi 6 ta xato
+
+- **Aylanmani foyda deb hisoblash.** Kassadan uyga olingan pul ham xarajat.
+- **O‘z maoshini hisobga qo‘shmaslik.** Natijada biznes faqat egasi bepul ishlagani uchun tirik turadi.
+- **Zaxirani talabdan oldin olish.** Avval 10 ta sotuv, keyin ombor.
+- **Narxni qo‘shnidan ko‘chirish.** Qo‘shnining ijarasi va xarid narxi siznikidan boshqa.
+- **Reklamani taklifsiz yoqish.** Nima, kimga va nega hozir ekanligi aytilmasa, ariza qimmatlashadi.
+- **Arizaga kech javob berish.** Pul reklamaga ketdi, mijoz esa boshqa joydan oldi.
+
+Formulaning chegarasi ham bor: u bir oylik rasm beradi, mavsumni ko‘rsatmaydi. Sotuv yil davomida o‘zgarsa, kuchli va sust oyni alohida hisoblang.
 
 ## Savol-javob
 

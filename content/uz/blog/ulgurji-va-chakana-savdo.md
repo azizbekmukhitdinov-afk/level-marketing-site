@@ -1,12 +1,14 @@
 ---
-title: Ulgurji savdo nima: chakana savdodan farqi va narx jadvali
-description: Ulgurji savdo nima, chakana savdodan farqi, 2026-yildagi qoidalar, qaysi biri foydali — hisob-kitob so‘mda va tayyor ulgurji narx zinasi shabloni.
+title: Ulgurji savdo nima: chakanadan farqi, hisob va narx zinasi
+description: Ulgurji savdo nima va chakanadan qanday farq qiladi: jadval, so‘mda foyda hisobi, narx zinasi, do‘konga xabar shabloni va shartnoma ro‘yxati.
 date: 2026-12-06
 slug: ulgurji-va-chakana-savdo
 type: article
 tags: ulgurji savdo, chakana savdo, narx belgilash, marja, B2B
 key: ulgurji-va-chakana-savdo
 rubric: sotuv
+updated: 2026-12-23
+cohort: quality
 ---
 
 Ulgurji savdo — bu tovarni qayta sotish yoki ishlab chiqarishda ishlatish uchun oladigan xaridorga partiyalab sotish. Chakana savdo esa tovarni shaxsiy ehtiyoj uchun oladigan odamga donalab sotishdir. Asosiy farq miqdorda emas, maqsadda: ulgurji xaridor tovardan pul ishlaydi, chakana xaridor uni o‘zi ishlatadi.
@@ -86,6 +88,40 @@ Mijozlar qarzi shunday chiqdi: oylik tushum 188 mln, uning 60 foizi o‘rtacha 2
 
 Qaror qoidasi: ulgurjiga o‘tishdan oldin “qancha sotaman” emas, “necha kunda pulim qaytadi” deb hisoblang. Ustama bilan marjani adashtirmaslik uchun [marja va ustama](/blog/marja-va-ustama/) jadvalidan, qarzni yuritish uchun [debitor va kreditor qarz](/blog/debitor-va-kreditor-qarz/) maqolasidan foydalaning.
 
+## Qaysi savdo turi sizga mos: qaror jadvali
+
+Ulgurjiga o‘tish «ko‘proq sotaman» degan istakdan emas, to‘rtta shartdan boshlanadi. Quyidagi jadvalda o‘zingizni belgilang.
+
+| Savol | Chakana davom etsin | Ulgurjiga tayyor |
+|---|---|---|
+| Ombor | Tovar do‘kon ichida zo‘rg‘a sig‘adi | 2–3 oylik zaxira uchun joy bor |
+| Aylanma pul | Bir necha oylik zaxiraga yetmaydi | Qarzga berilgan pulsiz ham 1 oy ishlay olasiz |
+| Ta’minot | Bitta kichik yetkazib beruvchi | Katta partiyada barqaror narx beradigan manba |
+| Hujjat | Shartnoma va hisob-faktura yuritilmaydi | Shartnoma, hisob va qarz daftari bor |
+| Sotuvchi | Faqat vitrinada | Mijozga chiqib boradigan yoki qo‘ng‘iroq qiladigan odam |
+
+O‘ng ustundan uchtadan kam belgi chiqsa, avval mayda ulgurjidan boshlang: bir-ikki do‘konga oldindan to‘lov bilan yuboring va natijani o‘lchang.
+
+## Level Marketing tajribasi: ulgurji va B2B reklamasi
+
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Meta reklama kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bor: lid-forma reklamasiga taxminan $37 000 sarflanib, taxminan 20 000 ariza olingan. O‘rtacha bir ariza narxi (CPL) $1,89.
+
+| Auditoriya | O‘rtacha ariza narxi |
+|---|---|
+| Viloyatlar | $1,33 |
+| Toshkent | $2,18 |
+| Umumiy B2B va ishlab chiqarish | $1,89 |
+
+Bu reklama raqamlari, sotuv emas. Amaliy xulosa uchta. Birinchidan, ulgurji xaridor qidirsangiz, viloyatlarni faqat «uzoq» deb chiqarib tashlamang: u yerda ariza ko‘pincha arzonroq chiqadi. Ikkinchidan, B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chunki do‘kon egasi narx va partiyani darhol so‘raydi. Uchinchidan, arizaga 30 daqiqa ichida javob bering: bu bizning ish qoidamiz, ulgurji mijoz esa boshqa sotuvchiga ham yozgan bo‘lishi mumkin.
+
+Reklama matnida partiya va to‘lov shartini ochiq yozing, masalan «50 donadan». Shunda chakana xaridor arizalar ichida kamroq chiqadi va menejer vaqtini tejaydi.
+
+Ishni uch hafta davomida shunday tekshiring: har bir arizaga kim, qachon qo‘ng‘iroq qilganini, qancha partiya so‘raganini va nega rad etganini yozib boring. Arizalar arzon, lekin hammasi donalab olmoqchi bo‘lsa, matn va auditoriya noto‘g‘ri. Arizalar kam, ammo do‘konlardan kelsa, bu yaxshi belgi: ulgurjida bitta doimiy mijoz o‘nlab chakana xarididan qimmatroq bo‘lishi mumkin. Shuning uchun baholashda faqat ariza narxiga emas, birinchi va takroriy buyurtmalar soniga qarang.
+
+Ulgurji elektr asboblari sotuvchisi bilan ishlagan misol: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/).
+
+Ulgurji mijoz oqimini tekshirib chiqishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+
 ## Ulgurji narx zinasi: tayyor shablon
 
 Narx zinasi — miqdor oshgani sari narx pasayadigan jadval. Har bir zinada ikkita chegara bor: pastdan sizning eng past narxingiz, yuqoridan qayta sotuvchi ishlay oladigan narx.
@@ -114,6 +150,43 @@ O‘tish olti qadamdan iborat va birinchi ikkitasi pul talab qilmaydi:
 4. **Limit qo‘ying.** Birinchi uchta buyurtma oldindan to‘lov, keyin oylik xaridning yarmigacha nasiya. Undan oldin [kontragentni tekshirish](/blog/kontragentni-tekshirish/) shart.
 5. **10 ta nuqtaga namuna bering** va ikki haftadan keyin qayta buyurtmani sanang. 10 tadan 4 tasi qaytarsa, tovar ulgurjiga tayyor.
 6. **Alohida odam qo‘ying.** Do‘kon sotuvchisi ulgurji mijozga qo‘ng‘iroq qilmaydi: uning ish kuni vitrina oldida o‘tadi.
+
+## Ulgurji mijozga taklif: tayyor xabar shabloni
+
+Do‘kon egasi uzun matn o‘qimaydi. Unga narx, minimal partiya, to‘lov va yetkazish kerak. Quyidagi shablonni ko‘chirib, qavslarni to‘ldiring:
+
+- Assalomu alaykum, [ism]. [Kompaniya] dan [ism] yozyapman.
+- [Tovar] ni [shahar/tuman] do‘konlariga partiyalab beramiz.
+- Minimal buyurtma: [son] dona yoki [summa] so‘mdan.
+- Narx zinasi: [50 dona — narx], [200 dona — narx].
+- To‘lov: birinchi buyurtma oldindan, keyin [shart].
+- Yetkazish: [kun] ichida, [bepul chegara].
+- Namuna uchun [1 quti] yuboramizmi?
+
+To‘ldirilgan misol (shartli): «Assalomu alaykum, Rustam aka. Nurli Savdo’dan Dilnoza yozyapman. Elektr kabellarini Chilonzor va Sergeli do‘konlariga partiyalab beramiz. Minimal buyurtma 50 dona. 50–199 dona — 51 000 so‘m, 200 donadan — 47 000 so‘m. Birinchi buyurtma oldindan to‘lov. Yetkazish 2 kunda. Namuna uchun bitta quti yuboraylikmi?»
+
+Xabar oxirida bitta aniq savol qoldiring: «qiziqsangiz yozing» emas, «namuna yuboraylikmi». Javob kelmasa, uch kundan keyin bir marta eslating.
+
+## Ulgurji shartnomada nimalar yozilishi kerak
+
+Bu ro‘yxat yurist o‘rnini bosmaydi, lekin kelishmovchilikning ko‘pi shu bandlardan chiqadi:
+
+1. Tovar nomi, miqdori, narxi va narxni o‘zgartirish tartibi.
+2. Minimal partiya va yetkazish muddati, kim olib borishi va kim to‘lashi.
+3. To‘lov muddati va nasiya limiti: summa hamda kun.
+4. Nuqsonli tovarni qaytarish muddati va tartibi.
+5. Kechikkan to‘lov uchun shartlar va yangi yukni to‘xtatish qoidasi.
+6. Qabul qilgan shaxs imzosi: «yuk topshirildi» hujjati.
+
+## Ulgurji savdoda eng ko‘p xatolar
+
+| Xato | Oqibati | To‘g‘ri yo‘l |
+|---|---|---|
+| Hammaga bitta ulgurji narx | katta xaridor boshqaga ketadi, kichigi arzon oladi | narx zinasi |
+| Limitsiz nasiya | pul tovar ortidan qaytmaydi | yozma limit, oldindan to‘lov |
+| Faqat bitta yirik mijoz | ketsa, tushum keskin kamayadi | mijoz ulushini kuzating, bittasi 30 foizdan oshsa, yangisini qidiring |
+| Narxni chakana e’lonida ko‘rsatish | oddiy xaridor chakana narxni rad etadi | prays faqat tekshirilgan mijozga |
+| Qarzni yodda saqlash | muddat o‘tib ketadi | haftalik qarz jadvali |
 
 ## Savol-javob
 
