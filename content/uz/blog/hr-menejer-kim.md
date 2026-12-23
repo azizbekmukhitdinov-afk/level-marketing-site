@@ -1,12 +1,14 @@
 ---
-title: HR nima va HR menejer kim: vazifalari, KPI, chek-list
-description: HR nima, HR menejer nima ish qiladi va kadrlar bo‘limidan farqi. Ichida: nechta xodimda HR kerakligi hisobi, 5 ta KPI va HR’siz ega uchun oylik chek-list.
+title: HR nima va HR menejer kim: vazifalari, KPI, namuna
+description: HR menejer — xodimlarni topadigan va saqlab qoladigan mutaxassis. Ichida: vazifalar, 5 ta KPI, vakansiya namunasi, 90 kunlik reja va so‘mda HR hisobi.
 date: 2026-12-06
 slug: hr-menejer-kim
 type: article
 tags: HR, HR menejer, xodimlar, kadrlar bo‘limi, kasb
 key: hr-menejer-kim
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
 HR — bu kompaniyada odamlar bilan ishlash tizimi (inglizcha human resources, «inson resurslari»): xodimni topish, moslashtirish, o‘qitish, baholash va ushlab qolish. HR menejer shu tizimga javob beradi: kerakli odam kerakli kunda ishga chiqishi va yaxshi xodim ketib qolmasligi uning asosiy natijasidir. Hujjat yuritish — ishning faqat bir qismi.
@@ -70,6 +72,20 @@ Chegaralar: 60 soatgacha — HR shart emas, 60–120 soat — yarim stavka, 120 
 
 Pul bilan tekshiramiz (shartli misol). HR okladi 8 mln so‘m va ustidan 12% ijtimoiy soliq — 8,96 mln so‘m. Ega hozir bu ishga 71 soat sarflayapti: 8 960 000 ÷ 71 ≈ 126 000 so‘m. Demak, bir soatingizda 126 ming so‘mdan ko‘p foyda keltira olsangiz, HR allaqachon arzonga tushadi.
 
+Stavka manbasi: [gov.uz tushuntirishi](https://gov.uz/oz/advice/590/document/3144) umumiy to‘lovchilar uchun ijtimoiy soliqni 12% deb ko‘rsatadi; imtiyozli toifalarda boshqacha bo‘lishi mumkin.
+
+## Level Marketing tajribasi: natijaga bog‘langan bonus va tezlik
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Bizda HR xizmati sotilmaydi, lekin jamoa bilan ishlashda ikkita tartib HR savollariga to‘g‘ridan-to‘g‘ri tegishli.
+
+Birinchisi: mutaxassisning bonusi mijoz shartnomani davom ettirishiga bog‘liq. Ya’ni haq bajarilgan harakat soniga emas, saqlanib qolgan natijaga to‘lanadi. HR uchun aynan shu mantiq: rekruterga «e’lon joylandi» yoki «10 ta suhbat o‘tkazildi» uchun emas, xodim sinovdan o‘tib, 90 kundan keyin ishlayotgani uchun mukofot bering.
+
+Ikkinchisi: muddat oldindan kelishilgan bo‘ladi. Lidga 30 daqiqa ichida javob beramiz, Reels’ni 48 soatda tayyorlaymiz. Nomzod bilan ham shunday qiling: rezyumega necha soatda javob berilishi, suhbatdan keyin qaror necha kunda aytilishi yozib qo‘yilsin. Yuqoridagi voronkada odamlar ko‘pincha shu ikki oraliqda yo‘qoladi.
+
+Amaliy qadam sifatida ikki ustunli jadval oching: chapda bosqich (rezyume, suhbat, sinov kuni, taklif), o‘ngda javob muddati va mas’ul odam. Haftada bir marta muddati o‘tgan qatorlarni ko‘ring. Bunday jadval dasturdan oldin kerak: tartib bo‘lmasa, har qanday tizim kechikishni faqat qayd etib boradi. Bir oydan keyin qaysi bosqich eng ko‘p cho‘zilayotgani ko‘rinadi va HR yordamchisi kerakligini shu raqam bilan asoslaysiz.
+
+Uchinchi nuqta reklama bilan bog‘liq. Vakansiya e’loni ham taklif: unda maosh oralig‘i, manzil, jadval va birinchi oydagi vazifa ko‘rinmasa, byudjet qo‘shish nomzod sifatini o‘zgartirmaydi. Avval matnni tuzating, keyin pul tiking. Reklama va sotuv jarayoningizni ham shunday tekshirtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+
 ## HR menejer KPI’lari: 5 ta ko‘rsatkich
 
 HR ishini «jamoa ahil» degan his bilan emas, beshta raqam bilan baholang ([KPI nima](/blog/kpi-nima/)).
@@ -99,6 +115,56 @@ Yollash ham sotuv kabi voronka: har bosqichda odam kamayadi va HR qaysi joyda yo
 | Ishga olinganlar | 1 | 33% | Taklif: maosh, jadval, rahbar |
 
 Ko‘p biznes birinchi qatorni kuchaytiradi, ya’ni yana bitta e’longa pul to‘laydi. Holbuki 40 nomzoddan 8 tasi kelgan bo‘lsa, 32 kishi yo‘lda yo‘qolgan: ularga kech javob berilgan. Bu yerda reklama emas, telefon yordam beradi.
+
+## HR menejer vakansiyasi: nusxa olinadigan e’lon namunasi
+
+Qavs ichini o‘z ma’lumotingiz bilan to‘ldiring. Namuna ataylab raqam va muddat bilan yozilgan: shunda nomzod ishni tasavvur qiladi.
+
+```
+Lavozim: HR menejer
+Kompaniya: [nomi], [soha], [xodim soni] kishi, [manzil]
+Nima uchun ochildi: [yiliga N kishi ketyapti / N ta vakansiya yopilmayapti]
+Vazifalar:
+- oyiga [N] ta vakansiyani [N] kun ichida yopish
+- har yangi xodimga 30 kunlik moslashuv rejasi
+- har oy 5 ta KPI bo‘yicha qisqa hisobot
+- shartnoma va buyruqlarni buxgalter bilan vaqtida rasmiylashtirish
+90 kundan keyin kutilgan natija: [aniq 2 ta raqam]
+Talablar: suhbat o‘tkaza olish, jadval bilan ishlash, o‘zbek va rus tillari
+Maosh: [..] – [..] so‘m, sinov muddati [..] oy
+Ariza: [shakl havolasi], javob [..] ish kuni ichida
+```
+
+## Yangi HR menejerning birinchi 90 kuni
+
+Birinchi oyda HR’dan yangi dastur emas, holat tasviri kerak.
+
+| Davr | Nima qiladi | Sizga nima topshiradi |
+|---|---|---|
+| 1–30-kun | Xodimlar ro‘yxati va shartnomalarni ko‘radi, rahbarlar bilan gaplashadi | Muddati o‘tgan hujjatlar va 3 ta asosiy muammo |
+| 31–60-kun | Eng zarur vakansiya voronkasini yuritadi, moslashuv rejasini yozadi | Har bosqichdagi nomzodlar soni |
+| 61–90-kun | 5 ta KPI bo‘yicha boshlang‘ich qiymatni o‘lchaydi | Keyingi chorak rejasi va byudjeti |
+
+90-kuni bitta savol bering: «Qaysi raqam o‘zgardi va nega?» Javobda faqat o‘tkazilgan tadbirlar bo‘lsa, maqsadni qayta kelishing.
+
+## Shtatdagi HR, yarim stavka yoki tashqi rekruter
+
+| Vaziyat | Mos yechim | Nimaga ehtiyot bo‘lish kerak |
+|---|---|---|
+| Yiliga bir-ikki marta bitta odam kerak | Ega o‘zi, chek-list bilan | Suhbatni shoshib o‘tkazish |
+| Bir vaqtda 3–5 ta bir xil vakansiya | Tashqi rekruter yoki agentlik | Kafolat muddati va to‘lov sharti yozilsin |
+| Vakansiya kam, lekin odamlar tez ketyapti | Yarim stavkadagi HR generalist | Rekruter bu muammoni yechmaydi |
+| 50 dan ortiq xodim, doimiy yollash | Shtatdagi HR | Unga qaror huquqi va rahbar vaqti kerak |
+
+## HR ishida 5 ta ko‘p uchraydigan xato
+
+1. **Lavozim profili yo‘q.** Rahbar «yaxshi sotuvchi» deydi, HR esa boshqacha tushunadi. Uchta majburiy talab va uchta vazifani yozib tasdiqlating.
+2. **Har suhbatda boshqa savol.** Nomzodlarni solishtirib bo‘lmaydi. Bir xil 6–8 savol va 1–5 ball ishlating.
+3. **Birinchi kun tayyor emas.** Stol, kirish huquqi va mas’ul odam oldindan belgilanmasa, yangi xodim taassuroti shu kuni buziladi.
+4. **Ketgan xodim bilan gaplashilmaydi.** Sabab yozilmasa, o‘sha o‘rin yana bo‘shaydi.
+5. **HR’ga javobgarlik bor, vakolat yo‘q.** Maosh va jadvalni o‘zgartira olmaydigan HR faqat xabar yetkazadi.
+
+Formula chegarasini ham yodda tuting: u soatni hisoblaydi, ishning og‘irligini emas. Mavsumiy yollash yoki filial ochish oyida yuk bir necha baravar oshishi mumkin.
 
 ## HR menejerni ishga olishda 3 ta savol
 

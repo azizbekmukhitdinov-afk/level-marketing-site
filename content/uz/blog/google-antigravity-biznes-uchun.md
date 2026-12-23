@@ -1,19 +1,21 @@
 ---
-title: Google Antigravity nima: narxi, bepul tarif va biznes uchun 3 ish
-description: Google Antigravity nima, 2026-yil dekabr holatiga bepul va Pro tarif, O‘zbekistonda mavjudligi, Gemini CLI va Jules bilan farqi. Promptlar va xavflar.
+title: Google Antigravity nima: narxi va tayyor topshiriq
+description: Google Antigravity — AI agentlar platformasi. Bepul va Pro tarif, telefon ilovasi, O‘zbekistonda mavjudligi, tayyor topshiriq shabloni va obuna hisobi.
 date: 2026-12-11
+updated: 2026-12-23
 slug: google-antigravity-biznes-uchun
 type: article
 tags: Google Antigravity, AI agent, Gemini, AI kod muharriri, dasturlash
 key: google-antigravity-biznes-uchun
 rubric: biznes
+cohort: quality
 ---
 
 Google Antigravity — bu Google’ning «agent-first» dasturlash platformasi: siz vazifa berasiz, bir nechta AI agent parallel ishlaydi, kod yozadi, brauzerda tekshiradi va natijani hisobot ko‘rinishida topshiradi. 2026-yil dekabr holatiga bepul tarif bor va O‘zbekiston rasmiy mavjud davlatlar ro‘yxatida turibdi. Tadbirkor uchun bu prototip, landing va ma’lumotlar skripti uchun vosita, lekin agent buyruq ishga tushiradi, shuning uchun nazorat shart.
 
 ## Google Antigravity nima va u nimadan iborat
 
-Rasmiy [antigravity.google](https://antigravity.google/) saytida u «agentic development platform» deb ataladi. Bu bitta dastur emas, besh yuza: Antigravity App (bir nechta agentni parallel boshqarish markazi), CLI (terminal), IDE (to‘liq kod muharriri), IDE kengaytmalari va Python SDK. Dasturlar macOS, Windows, Linux va Googlebook uchun beriladi. Android uchun yuklab olish variantini rasmiy saytda topmadik: «antigravity google android» deb qidirsangiz, boshqa sayt chiqishi mumkin, ehtiyot bo‘ling.
+Rasmiy [antigravity.google](https://antigravity.google/) saytida u «agentic development platform» deb ataladi. Bu bitta dastur emas, besh yuza: Antigravity App (bir nechta agentni parallel boshqarish markazi), CLI (terminal), IDE (to‘liq kod muharriri), IDE kengaytmalari va Python SDK. Kompyuter dasturlari macOS, Windows, Linux va Googlebook uchun beriladi, telefon uchun esa Android va iOS ilovalari chiqqan. Telefon ilovasi vazifa berish va ishni kuzatish uchun; fayllar va talablar haqida [Antigravity yuklab olish](/blog/antigravity-yuklab-olish/) yo‘riqnomasida yozganmiz.
 
 Asosiy g‘oya: agent faqat kod qatorini to‘ldirmaydi, u vazifani qismlarga bo‘ladi, reja tuzadi (implementation plan), bajaradi va «artefakt» qoldiradi: reja, qilingan ishlar bayoni (walkthrough), ekran suratlari. Siz kodni emas, shu artefaktlarni ko‘rib chiqasiz.
 
@@ -35,14 +37,21 @@ Jules’ni to‘xtatish haqidagi rasmiy xabarda Google bu tajriba Antigravity ka
 
 | Tarif | Kimga | Nima beradi |
 |---|---|---|
-| Individual, $0 | shaxsiy akkaunt | app, CLI, IDE kengaytmalari, SDK; haftalik yangilanadigan boshlang‘ich kvota; model Gemini 4 Hydrogen |
-| Google AI Pro | har kuni ishlaydigan | har 5 soatda yangilanadigan kvota, yuqori haftalik limit, Gemini 4 Neon, Carbon, Hydrogen, Orchestrator, Claude Sonnet 5.5 va Opus 5.5 (thinking) |
-| Google AI Ultra | agentlar bilan eng ko‘p ishlaydigan | eng yuqori kvota, to‘liq hamkor modellar |
-| Gemini Enterprise | tashkilot | Standard/Plus tariflar o‘rin uchun $30 dan, yoki foydalanganingizcha to‘lash |
+| Individual, $0 | shaxsiy akkaunt | app, CLI, IDE kengaytmalari, SDK; haftalik yangilanadigan boshlang‘ich kvota; Gemini Helium va Gemini Hydrogen modellari |
+| Google AI Pro, AQSh narxi $19,99/oy | har kuni ishlaydigan | har 5 soatda yangilanadigan kvota, yuqori haftalik limit, Gemini Neon, Carbon, Helium, Hydrogen, Orchestrator, Claude Sonnet 5.5 va Opus 5.5 (thinking) |
+| Google AI Ultra, $99,99 dan | agentlar bilan eng ko‘p ishlaydigan | eng yuqori kvota, to‘liq hamkor modellar |
+| Gemini Team | 200 o‘ringacha jamoa | Standard o‘rin uchun $20/oydan (yillik to‘lovda), Premium $100 dan; hududlar cheklangan |
+| Gemini Enterprise | yirik tashkilot | o‘rin soni cheklanmagan, Google Cloud shartlari bilan |
 
-Pro va Ultra’ning oylik narxi Antigravity sahifasida ko‘rsatilmagan; u Google AI tariflari sahifasida turadi, shuning uchun raqam keltirmaymiz: to‘lashdan oldin o‘zingiz tekshiring. Kvotalar vazifa murakkabligiga qarab o‘zgaradi, sinov foydalanuvchilariga limit pastroq bo‘lishi mumkin.
+O‘zbekiston uchun Google’ning o‘zbekcha obuna sahifasida Google AI Pro oyiga 239 880 so‘m deb ko‘rsatilgan; hamma tariflar [Gemini narxi](/blog/gemini-narxi/) maqolasida jadval qilingan. To‘lov oynasidagi yakuniy summani tekshiring. Kvotalar vazifa murakkabligiga qarab o‘zgaradi, sinov davridagi foydalanuvchilarga limit pastroq bo‘lishi mumkin.
 
-Muhim detal: Google Workspace (kompaniya domenidagi, masalan, you@company.uz) akkauntlariga Pro/Ultra tarif kirmaydi. Ular cheklangan boshlang‘ich kvota oladi; ko‘proq kerak bo‘lsa, shaxsiy akkaunt, Google Cloud’da «pay as you go» yoki Gemini Enterprise tanlanadi ([FAQ](https://antigravity.google/docs/faq)).
+Muhim detal: Google Workspace (kompaniya domenidagi, masalan, you@company.uz) akkauntlariga Pro/Ultra tarif kirmaydi. Ular cheklangan boshlang‘ich kvota oladi; ko‘proq kerak bo‘lsa, administrator Gemini Team tarifi yoki «pay as you go» hisobini yoqadi ([FAQ](https://antigravity.google/docs/faq)).
+
+### Obuna o‘zini oqlaydimi: so‘mda hisob
+
+Formula: **oylik narx ÷ bir soatlik ish qiymati = obuna har oy tejashi kerak bo‘lgan soat**.
+
+Shartli misol: skript va prototiplarni o‘zi yig‘adigan xodimning bir soati kompaniyaga 60 000 so‘mga tushadi. 239 880 ÷ 60 000 ≈ 4 soat. Demak, Pro oyiga kamida 4 soat ishni haqiqatan qisqartirsa, puli qaytadi. Tekshirish va tuzatishga ketgan vaqtni ham ayiring: agent bilan 1 soatda qilingan ish yana 40 daqiqa tekshiruv talab qilsa, tejam shunga kamayadi. Avval bepul tarifda ikki hafta yozib boring: qaysi vazifa, qancha vaqt oldin va keyin.
 
 ## Antigravity google O‘zbekistonda ishlaydimi va qanday yuklab olinadi (antigravity google download)
 
@@ -59,6 +68,21 @@ Yuklab olish: saytdagi Download bo‘limidan, faqat rasmiy domen orqali. O‘zbe
 **Hisob (shartli misol).** Kampaniya A: sarf $1 200, lid 600, lid narxi $2,00. Kampaniya B: sarf $900, lid 180, lid narxi $5,00. Skript B’ni qimmat deb ko‘rsatadi. Lekin lid narxi hali sotuv emas: B kampaniya sifatli lid keltirayotgan bo‘lishi mumkin. Shuning uchun natijani CRM’dagi holat bilan solishtiring.
 
 **3. Formani brauzerda tekshirish.** Agent brauzerni o‘zi boshqara oladi (browser use). Prompt: «Saytimizdagi ariza formasini sinov ma’lumot bilan to‘ldiring va “Rahmat” sahifasi chiqishini tekshiring. Real telefon raqam kiritmang. Boshqa saytlarga kirmang.» Brauzer uchun ruxsat etilgan va taqiqlangan saytlar ro‘yxati (allowlist/denylist) sozlanadi: uni yoqing.
+
+## Topshiriq shabloni: nusxalab, to‘ldiring
+
+Agentdan yomon natija chiqishining asosiy sababi — chala topshiriq. Quyidagi shablonni o‘zingizga moslang:
+
+```
+Maqsad: [bitta gapda natija, masalan: arizalar jadvalidan haftalik hisobot]
+Kirish: [qaysi papka, qaysi fayllar, ustun nomlari]
+Chiqish: [fayl nomi, format, qaysi ustunlar]
+Taqiq: asl fayllarni o‘zgartirma; internetdan paket o‘rnatishdan oldin so‘ra; hech narsani joylashtirma (deploy qilma)
+Tekshiruv: [men qo‘lda solishtiradigan 3 ta raqam]
+Tartib: avval reja ko‘rsat, tasdiqimni kut
+```
+
+To‘ldirilgan misol: «Maqsad: qo‘ng‘iroq qilinmagan arizalar ro‘yxati. Kirish: leads papkasidagi arizalar.csv (sana, telefon, manba, holat). Chiqish: kutayotganlar.csv, eng eskisi tepada. Taqiq: asl faylga tegma. Tekshiruv: jami qatorlar soni, bo‘sh holatlar soni, eng eski sana.» Sinov uchun telefon raqamlari o‘rniga o‘ylab topilgan raqamlar qo‘ying.
 
 ## Level Marketing tajribasi: katta ma’lumotni agentga ishonib topshirishdan oldin
 
@@ -91,6 +115,18 @@ Agent faqat matn yozmaydi: terminalda buyruq bajaradi, fayllarni o‘zgartiradi,
 
 Antigravity’da Claude modellari ham bor, lekin faqat pullik tarifda. Qiyoslash uchun: [Cursor AI](/blog/cursor-ai-biznes-uchun/) alohida muharrir, Antigravity esa agentlarni boshqarish markazi; umumiy tushunchalar haqida [AI-agent nima](/blog/ai-agent-nima/) maqolasida yozganmiz.
 
+## Ko‘p uchraydigan 5 xato
+
+| Xato | Oqibati | To‘g‘ri yo‘l |
+|---|---|---|
+| «Sayt yasab ber» deb bir gap yozish | taxmin qilingan matn va narxlar | shablondagi kabi kirish va chiqishni yozing |
+| Rejani o‘qimay tasdiqlash | keraksiz fayllar, ortiqcha paketlar | implementation plan’ga izoh qoldiring |
+| Butun diskni ochib berish | maxfiy fayl agent ko‘rinishiga tushadi | har loyihaga alohida papka |
+| «Tayyor» degan xabarga ishonish | forma ariza yubormaydi | o‘zingiz sinov arizasi qoldiring |
+| Kvotani bitta katta vazifaga sarflash | ish yarmida to‘xtaydi | vazifani 3–4 bosqichga bo‘ling |
+
+Cheklovlarni ham bilib qo‘ying: agent o‘zbekcha matnda xato qilishi mumkin, biznesingiz qoidalarini o‘zi bilmaydi va natija uchun javobgarlik sizda qoladi.
+
 ## Kimga kerak, kimga kerak emas
 
 | Holat | Xulosa |
@@ -108,7 +144,7 @@ Ha, shaxsiy akkaunt uchun $0 tarif bor: haftalik yangilanadigan boshlang‘ich k
 
 ### Antigravity Android’da bormi?
 
-Rasmiy saytda macOS, Windows, Linux va Googlebook uchun yuklab olish ko‘rsatilgan, Android uchun yo‘q. Kompyuterda ishlating.
+Ha. Rasmiy yuklab olish sahifasida Google Play ilovasi (Android 14 va undan yangi) hamda iPhone, iPad uchun App Store ilovasi (iOS 26 va undan yangi) ko‘rsatilgan.
 
 ### Antigravity Gemini CLI’ning o‘rnini bosdimi?
 
@@ -117,6 +153,14 @@ Google’ning bayonotiga ko‘ra, bepul foydalanuvchilar va Google AI Pro/Ultra 
 ### Dasturlashni bilmasam ham ishlata olamanmi?
 
 Prototip uchun ha, lekin natijani sinab ko‘rish va xavfsizlikni baholash uchun dasturchi kerak bo‘ladi. Agent «tayyor» desa ham, ariza yuborilishini o‘zingiz tekshiring.
+
+## Rasmiy manbalar
+
+- [Tariflar sahifasi](https://antigravity.google/pricing)
+- [Savol-javoblar va davlatlar ro‘yxati](https://antigravity.google/docs/faq)
+- [Yuklab olish va tizim talablari](https://antigravity.google/download)
+
+Kirishda xato chiqsa, [Antigravity kirish](/blog/antigravity-kirish/) sahifasiga qarang.
 
 ## Xulosa
 

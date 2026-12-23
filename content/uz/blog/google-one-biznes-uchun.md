@@ -1,15 +1,19 @@
 ---
 title: Google One nima: tariflar, narx va Workspace’dan farqi (2026)
-description: Google One nima beradi: 15 GB bepul hajm, 30 GB, 100 GB va Google AI Pro tariflari, O‘zbekiston narxlari, oila ulashuvi va 5 kishilik jamoa uchun GB hisobi.
+description: Google One narxi O‘zbekistonda: 30 GB — 10 680, 100 GB — 23 880, 5 TB — 239 880 so‘m. Qaysi tarif kerakligini jadval va 5 kishilik jamoa hisobidan bilib oling.
 date: 2026-12-13
 slug: google-one-biznes-uchun
 type: article
 tags: Google One, bulutli xotira, Google AI Pro, Workspace, obuna
+updated: 2026-12-23
+cohort: quality
 key: google-one-biznes-uchun
 rubric: biznes
 ---
 
-Google One nima? Bu Google hisobingizdagi xotirani kengaytiradigan obuna: u Gmail, Google Drive va Google Photos uchun umumiy hajmni oshiradi, ba’zi tariflarda esa Google’ning sun’iy intellekt vositalarini ham beradi. Bu **shaxsiy hisob** uchun xizmat, kompaniya boshqaruvi uchun emas: biznesda asosiy savol, qachon Google One yetadi va qachon Google Workspace kerak.
+Google One — Google hisobingiz xotirasini oshiradigan pullik obuna: hajm Gmail, Drive va Photos uchun umumiy. Bepul 15 GB ustiga O‘zbekistonda 30 GB (oyiga 10 680 so‘m), 100 GB (23 880 so‘m) yoki 5 TB (239 880 so‘m) olish mumkin. Kompaniya boshqaruvi uchun esa Google Workspace kerak.
+
+Bu maqola mustaqil qo‘llanma: narxlar 2026-yil dekabrda rasmiy sahifadan tekshirilgan.
 
 ## Google One nima beradi va kim uchun
 
@@ -32,6 +36,18 @@ Sahifada yillik to‘lovda «16 foizgacha tejash» ham ko‘rsatilgan va «istal
 
 Ikki ogohlantirish: narxlar va tariflar nomi tez-tez o‘zgaradi, mamlakatga qarab farq qiladi; sahifada ko‘rgan narxni o‘z hisobingizdagi «Storage» bo‘limida qayta tekshiring. To‘lov O‘zbekistondan ishlashiga biz kafolat bermaymiz: to‘lov usulini obuna qilishdan oldin o‘zingiz sinab ko‘ring.
 
+## Qaysi tarifni tanlash kerak: qaror jadvali
+
+| Sizdagi holat | Tavsiya | Nega |
+|---|---|---|
+| Band hajm 15 GB dan kam | to‘lamang | bepul hajm yetadi |
+| 15–30 GB, faqat o‘zingiz | Lite | eng arzon yo‘l, lekin oila bilan ulashilmaydi |
+| 30–100 GB yoki oilaga ham kerak | Basic | 5 kishigacha ulashiladi |
+| 100 GB dan ko‘p: video va surat arxivi | avval tozalang, keyin 5 TB | narx o‘n baravar qimmat |
+| Kompaniyada 2 va undan ortiq xodim | Workspace | hisoblar admin nazoratida |
+
+Band hajmni bilish uchun [one.google.com/storage](https://one.google.com/storage) sahifasida o‘z hisobingiz bilan qarang.
+
 ## Google One pricing: qancha to‘laysiz va nimani solishtirish kerak
 
 «Narx» faqat oylik summa emas. Solishtirish uchun uchta savol:
@@ -42,11 +58,15 @@ Ikki ogohlantirish: narxlar va tariflar nomi tez-tez o‘zgaradi, mamlakatga qar
 
 Misol: yiliga hisoblasak, Basic 23 880 × 12 = 286 560 so‘m, Google AI Pro 239 880 × 12 = 2 878 560 so‘m (oylik to‘lovda, chegirmasiz). Farq katta, shuning uchun 100 GB dan ortiq kerak bo‘lsa, birinchi navbatda **tozalash** mumkinligini ko‘ring, keyin tarif tanlang.
 
+Yillik to‘lov haqida: sahifada «16 foizgacha» tejash yozilgan. Eng yuqori chegirma bilan hisoblaganda Basic yiliga taxminan 240 700 so‘mdan kam bo‘lmaydi (286 560 × 0,84), aniq yillik summani to‘lov oynasida ko‘rasiz. Hajm kerakligiga ishonchingiz komil bo‘lmasa, avval oylik to‘lovni oling: bir yil oldindan to‘lab, ikki oydan keyin Workspace’ga o‘tish ortiqcha xarajat bo‘ladi.
+
 ## Google One family: oila ulashuvi va kompaniya
 
 Tariflar sahifasida Basic va Google AI Pro uchun «5 kishigacha bilan ulashish» imkoni ko‘rsatilgan. Bu oila uchun qulay: bitta to‘lov, bir necha odam. Kompaniya uchun esa bu **yomon xususiyat**: xodimlar sizning shaxsiy hisobingizga bog‘lanadi, ularning yozishmalari va suratlari bilan xotira aralashadi, ketganda esa ajratish qiyin.
 
 Qoida: oila ulashuvi — oila uchun, xodimlar uchun emas. Jamoaga alohida hisoblar (Workspace) kerak, quyida bu haqda.
+
+Texnik shartlar ([oila ulashuvi yordami](https://support.google.com/googleone/answer/9004015)): oila guruhini 18 yoshdan katta odam tuzadi, taklif qilinganlar u bilan bir mamlakatda yashashi kerak. A’zolar umumiy hajmni sarflaydi, lekin bir-birining fayllarini ruxsatsiz ko‘ra olmaydi. 30 GB li Lite tarifini ulashib bo‘lmaydi.
 
 ## Google One student va Google One AI
 
@@ -101,9 +121,22 @@ Google Workspace — kompaniya uchun alohida xizmat: o‘z domeningizdagi pochta
 
 Qoida: kompaniyada 2 kishidan ko‘p ishlasa, Google One o‘rniga Workspace’ni ko‘ring. Apple foydalanuvchilari uchun o‘xshash savol [iCloud nima: bepul 5 GB, iCloud+ narxi va biznes uchun himoya](/blog/icloud-biznes-uchun/) da muhokama qilingan.
 
+## Xotira to‘lsa nima bo‘ladi
+
+[Google yordamiga](https://support.google.com/googleone/answer/9312312) ko‘ra, limitdan oshganda:
+
+- Drive’ga yangi fayl yuklab bo‘lmaydi, ko‘p amallar cheklanadi (yuklab olish va o‘chirish qoladi);
+- Photos’ga zaxira to‘xtaydi;
+- Gmail’da xat yuborish va qabul qilishga ta’sir qiladi;
+- Docs, Sheets, Slides’da yangi fayl yaratib bo‘lmaydi.
+
+Ikki yil davomida limitdan yuqori qolsangiz, ma’lumot o‘chirilishi mumkin; Google kamida 3 oy oldin ogohlantiradi. Sotuvchi uchun eng xavfli joyi pochta: buyurtma xati kelmay qolsa, mijoz sababini bilmaydi.
+
+Yashirin yuk — **Android’dagi WhatsApp zaxirasi**: u ham Google xotirasini egallaydi ([xotirani boshqarish](https://support.google.com/googleone/answer/6374270)). Ish WhatsApp’i katta bo‘lsa, tozalashni shundan boshlang, lekin zaxirani o‘chirish qaytmas amal ekanini unutmang.
+
 ## Google One subscription: bekor qilish va xavfsizlik
 
-Obuna Google hisobi orqali boshqariladi; sahifada «istalgan vaqtda bekor qilish» mumkinligi aytilgan. Bekor qilgach, hajm 15 GB ga qaytadi; saqlangan ma’lumot undan ko‘p bo‘lsa, yangi yuklash va xat qabul qilish cheklanishi mumkin, aniq oqibatlarni Google yordamida tekshiring. Shuning uchun bekor qilishdan oldin keraksiz ma’lumotni tozalang yoki muhim fayllarni boshqa joyga ko‘chiring.
+Obuna Google hisobi orqali boshqariladi; sahifada «istalgan vaqtda bekor qilish» mumkinligi aytilgan. Bekor qilgach, hajm 15 GB ga qaytadi; saqlangan ma’lumot undan ko‘p bo‘lsa, yuqoridagi cheklovlar ishga tushadi. Shuning uchun bekor qilishdan oldin keraksiz ma’lumotni tozalang yoki muhim fayllarni boshqa joyga ko‘chiring.
 
 Hisobingiz xavfsizligi uchun 2 bosqichli tekshiruvni yoqing: sizning Google hisobingiz pochta, Drive, Meet va ko‘pincha reklama kabinetlariga kirish kaliti. Batafsil: [Biznes akkaunt xavfsizligi: Instagram va Telegram himoyasi](/blog/biznes-akkaunt-xavfsizligi/).
 
@@ -136,6 +169,10 @@ Yo‘q. Google One — shaxsiy hisob xotirasi, Workspace — kompaniya uchun bos
 ### Google One’ni jamoa bilan ulashish mumkinmi?
 
 Tariflar sahifasida Basic va Google AI Pro uchun 5 kishigacha ulashish ko‘rsatilgan, lekin kompaniya xodimlari uchun Workspace to‘g‘riroq.
+
+### Google One xotirasi to‘lib qolsa, fayllar darhol o‘chadimi?
+
+Yo‘q. Avval yuklash va pochta cheklanadi; o‘chirish ikki yil limitdan yuqori qolgandan keyin mumkin, ogohlantirish bilan.
 
 ## Xulosa
 

@@ -28,7 +28,7 @@ Kod yoki xat bir necha daqiqada kelmasa, spam papkasini ko‘ring. Umumiy kompyu
 
 ## Telefonda Qwen’ga kirish
 
-1. Ilovaning hozirgi nomi **Qwen Studio** (avval Qwen Chat deb atalgan).
+1. Do‘konlarda ikkita ilova bor: **Qwen Studio** (avvalgi Qwen Chat) va rasmiy yuklab olish sahifasi hozir olib boradigan **Qwen - Alibaba AI Assistant**. Farqi: [Qwen yuklab olish](/blog/qwen-yuklab-olish/).
 2. Android’da Google Play’da ishlab chiqaruvchi **Alibaba Cloud** ekanini tekshiring.
 3. iPhone’da App Store sahifasida sotuvchi sifatida NTH Power Global Tech Singapore Pte. Ltd. ko‘rsatilgan (O‘zbekiston do‘koni, 2026-yil dekabr); iOS 16 yoki yangisi kerak. Shubha bo‘lsa, ilovani o‘rnatmay brauzerda chat.qwen.ai’dan foydalaning.
 4. Ilovada kompyuterda tanlagan usulingizni takrorlang.

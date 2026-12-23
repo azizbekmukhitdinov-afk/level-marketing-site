@@ -2,6 +2,7 @@
 title: Google Translate for Uzbek: quality, errors and a check routine
 description: How well Google Translate handles Uzbek, voice and camera modes, typical errors in business texts and a checklist to run before you publish a translation.
 date: 2026-12-10
+updated: 2026-12-23
 slug: google-translate-uzbek-language
 type: article
 tags: Google Translate, Uzbek language, translation, AI tools, quality check
@@ -46,7 +47,7 @@ This list shows risk areas, not measured statistics.
 The Google Translate help centre has sections on voice translation ("Translate by speech"), image and camera translation, documents and websites, handwriting and "Live translate". Important limits:
 
 - Camera: the help says accuracy depends on how clear the text is; small or stylised fonts translate badly.
-- "Live translate" (real-time translation in headphones) is tied to Pixel phones in the help; Uzbek is not in the offline pair list.
+- "Live translate" (live speech translation) works on phones and tablets with or without headphones, and Uzbek is on the language list, according to [Google's help page](https://support.google.com/translate/answer/6142474). The offline version is only for Pixel 9, 10 and 11; Uzbek is not in the offline pair list.
 - Offline: if a language does not appear in the download menu, it cannot be downloaded.
 
 A practical rule: use voice translation at a meeting to understand, but confirm agreements and prices in writing.

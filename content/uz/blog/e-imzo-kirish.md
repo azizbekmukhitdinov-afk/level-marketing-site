@@ -52,7 +52,7 @@ ERI uchun amaliy tartib: kimda qaysi kalit borligini, muddati qachon tugashini v
 | Kalit ro‘yxati bo‘sh | Modul ishlamayapti yoki fayl boshqa papkada | Dasturni ishga tushiring, `.pfx` faylni `DSKEYS`ga qo‘ying |
 | Sayt «xatolik» beradi | Modul eskirgan | Rasmiy sahifadan yangisini o‘rnating |
 | Parol qabul qilinmaydi | Klaviatura tili yoki katta harf | Lotin raskladkasini va Caps Lock’ni tekshiring |
-| Parol unutilgan | Kalit paroli tiklanadi | e-imzo.soliq.uz’dagi «ERI Parolini olish» tugmasidan foydalaning |
+| Parol unutilgan | O‘zingiz o‘rnatgan parolni tiklab bo‘lmaydi | Avval e-imzo.soliq.uz’dagi «ERI Parolini olish» xizmatini sinang: parol telefon raqamiga yuboriladi. Yordam bermasa, yangi ERI oling |
 | Sertifikat muddati tugagan | Kalit amal qilmaydi | Yangi kalit oling |
 | Boshqa yordam kerak | — | Markaz raqami: +998 (71) 202-32-32 (saytda ko‘rsatilgan) |
 

@@ -1,7 +1,9 @@
 ---
-title: Sun’iy intellekt kurslari: qanday tanlash, 10 savol va reja
-description: Sun’iy intellekt kurslari Toshkentda va onlayn: kim uchun qaysi format, kursga qadar 10 savol, rasmiy «5 million AI yetakchi» dasturi va 4 haftalik mustaqil reja.
+title: Sun’iy intellekt kurslari: bepul variantlar va tanlash jadvali
+description: Sun’iy intellekt kurslari: bepul boshlash joylari, aileaders.uz dasturi, pullik kursni 14 ballik jadval bilan baholash, sotuvchiga xat namunasi va reja.
 date: 2026-12-11
+updated: 2026-12-23
+cohort: quality
 slug: suniy-intellekt-kurslari
 type: article
 tags: AI kurslari, o‘qitish, sun’iy intellekt, jamoa, biznes
@@ -9,7 +11,7 @@ key: suniy-intellekt-kurslari
 rubric: biznes
 ---
 
-Sun’iy intellekt kursi — bu ChatGPT, Gemini kabi vositalar bilan ishlashni o‘rgatuvchi dars yoki dastur. Yaxshi kursni narxi yoki shov-shuvi emas, uch narsa ajratadi: sizning kasbingiz uchun amaliy topshiriqlar, o‘quvchining o‘z ishidan chiqqan natijasi va dars tugagach nima o‘zgarishini aytib bera olishi. Quyida tanlash qoidalari va tekshiruv savollari bor.
+Sun’iy intellekt kurslari orasidan tanlashni bepul materialdan boshlang: davlatning aileaders.uz platformasi va ochiq onlayn darslar asoslarni beradi. Pullik kurs o‘z ish vazifangiz tekshiruvchi bilan mashq qilinsa arziydi. Quyida bepul variantlar, 14 ballik baholash jadvali, sotuvchiga yuboriladigan xat namunasi va 4 haftalik reja bor.
 
 ## Sun’iy intellekt kurslari: kim uchun qaysi format kerak
 
@@ -34,6 +36,17 @@ Toshkentda oflayn va onlayn kurslar ko‘p, shuning uchun muhimi format emas, na
 - **Bepul darslar** (YouTube, rasmiy hujjatlar) nazariyani yaxshi beradi. Ular sizga tekshiruvchi, tayyor shablon va muddat bermaydi, shuning uchun intizom o‘zingizdan chiqadi.
 - **Tilni tekshiring.** Ko‘p vositalar ingliz tilida kuchli. O‘zbekcha matn sifatini kurs oldidan o‘zingiz sinab ko‘ring, buning usuli [O‘zbek tilidagi AI xizmatlar](/blog/ozbek-tilidagi-ai-xizmatlar/) maqolasida.
 
+## Bepul sun’iy intellekt kurslari: nimadan boshlash mumkin
+
+| Manba | Nima beradi | Nimani tekshirish kerak |
+|---|---|---|
+| [aileaders.uz](https://aileaders.uz/) | «5 million AI yetakchi» loyihasining asosiy platformasi, xalqaro kompaniyalar kurslari | Ro‘yxatdan o‘tish shartlari, kurs tili, sertifikat |
+| [Elements of AI](https://www.elementsofai.com/) | Mutaxassis bo‘lmaganlar uchun bepul kirish kursi | Tillar ro‘yxati (o‘zbekcha borligini va’da qilmaymiz) |
+| [Google AI Essentials](https://grow.google/ai-essentials/) | 10 soatgacha mo‘ljallangan amaliy asoslar | Joriy to‘lov sharti: Coursera’da pullik bo‘lishi mumkin |
+| Vosita hujjatlari | O‘zingiz ishlatadigan chatning imkoniyat va cheklovlari | Sana: eski qo‘llanma adashtiradi |
+
+Bepul materialning kamchiligi bitta: sizning ishingizni hech kim tekshirmaydi. Shu bo‘shliqni ichki «ustoz» bilan yopish mumkin: jamoada bir kishi haftada yarim soat ajratib, qilingan topshiriqlarni ko‘rib chiqsin.
+
 ## 5 million sun’iy intellekt: bu dastur nima va kim uchun
 
 «5 million AI yetakchi» — davlat loyihasi. 2025-yil 28-noyabrda Toshkentdagi xalqaro AI forumida e’lon qilingan; O‘zbekiston Tashqi ishlar vazirligi saytidagi xabarga ko‘ra, u BAA bilan hamkorlikdagi «Bir million dasturchi» loyihasining davomi sifatida taqdim etilgan ([gov.uz xabari](https://gov.uz/en/mfa/news/view/106354)).
@@ -44,11 +57,13 @@ Xabarda 2030-yilgacha quyidagilarni o‘qitish rejalashtirilgani yozilgan:
 - 150 000 o‘qituvchi;
 - 100 000 davlat xodimi.
 
-Shuningdek, AI ko‘nikmalari maktablarda va «Kelajak» markazlarida o‘qitilishi, har yili maktablar o‘rtasida g‘oyalar tanlovi o‘tkazilishi va 14 hudud g‘oliblariga AI laboratoriya berilishi aytilgan. Xuddi shu manbada ajratilgan mablag‘ 100 million dollar deb ko‘rsatilgan.
+Loyiha huquqiy jihatdan Vazirlar Mahkamasining [2025-yil 31-dekabrdagi 849-son qarori](https://lex.uz/docs/7963118) bilan mustahkamlangan. Unda har yili milliy tanlov o‘tkazilishi va g‘oliblarga, jumladan, 500 nafar yoshga noutbuk, 100 nafar o‘qituvchiga 1 000 dollar ekvivalentida pul mukofoti berilishi ko‘zda tutilgan. Bu mukofot kursni tugatgan har kimga emas, tanlov g‘oliblariga tegishli.
 
-Tadbirkor uchun muhim xulosa: dastur asosan o‘quvchilar, talabalar, o‘qituvchilar va davlat xodimlariga mo‘ljallangan. Xabarda oddiy kompaniya xodimi uchun ro‘yxatdan o‘tish tartibi ko‘rsatilmagan. Shuning uchun dasturga qo‘shilish shartlarini yangilangan rasmiy sahifalardan o‘zingiz tekshiring; biz ro‘yxatdan o‘tish havolasi yoki sana va’da qilmaymiz. Maktabda o‘qiyotgan farzandingiz yoki jamoangizdagi yosh xodim uchun esa bu yaxshi bepul boshlanish bo‘lishi mumkin.
+Davlatning [AI.gov.uz sahifasi](https://ai.gov.uz/public-site/en/5-million-ii-liderov) asosiy o‘quv manbai sifatida aileaders.uz’ni ko‘rsatadi va 2026-yil oktyabrida Raqamli texnologiyalar vazirligi u yerda Amazon Web Services’ning bepul kurslari joylanganini ma’lum qilganini yozadi: mashina o‘rganishi asoslari (rahbar va mutaxassislar uchun), generativ AI loyihasini rejalashtirish, AI yechimlari xavfsizligi va so‘rov tuzish asoslari. Tadbirkorga birinchi ikkitasi va so‘rov tuzish darsi foydali bo‘lishi mumkin.
 
-Boshqa rasmiy dasturlar ham bo‘lishi mumkin. Ularni faqat gov.uz, vazirlik yoki universitetning o‘z sahifasidan oling: nomi o‘xshash, lekin pullik reklama bo‘lgan sahifalar ko‘p.
+Cheklov ham bor: loyiha birinchi navbatda o‘quvchilar, talabalar, o‘qituvchilar va davlat xodimlariga qaratilgan. Xususiy kompaniya xodimi uchun shartlarni platformaning o‘zida tekshiring. Boshqa birovning nomidan ro‘yxatdan o‘tmang va faqat rasmiy manzilni oching: nomi o‘xshash pullik sahifalar uchraydi.
+
+Qonunchilikdagi umumiy yo‘nalish [AI strategiyasi (PQ-358)](https://lex.uz/docs/7158604) hujjatida belgilangan.
 
 ## Kursdan oldin 10 ta savol
 
@@ -68,6 +83,26 @@ Kurs sotuvchisiga bu savollarni yozma ravishda bering. Javob berishdan qochish h
 | 10 | Pulni qaytarish shartlari qanday? | Yozma shartnoma | Og‘zaki va’da |
 
 Eng kuchli signal — 8-savol. AI vositalari har oy o‘zgaradi, shu sabab daromad kafolati beradigan kurs ishonchsiz: u sizning biznesingizni bilmaydi.
+
+## Kursni 14 balda baholash jadvali
+
+Har bir mezonga 0, 1 yoki 2 ball qo‘ying. Ikki-uch kursni yonma-yon solishtirsangiz, reklama matni emas, faktlar gapiradi.
+
+| Mezon | 0 ball | 2 ball |
+|---|---|---|
+| Vazifaga moslik | umumiy «AI asoslari» | sizning kasbingiz vazifalari |
+| Amaliyot | faqat tomosha | har darsda topshiriq |
+| Tekshiruv | yo‘q | o‘qituvchi izoh beradi |
+| Xavfsizlik | gapirilmaydi | alohida dars va qoida |
+| Til | faqat begona tildagi misollar | o‘zbek yoki rus tilida sinov |
+| Narx shaffofligi | qo‘shimcha to‘lovlar yashirin | kurs va obunalar oldindan yozilgan |
+| Qaytarish | og‘zaki | yozma shart |
+
+11–14 ball — sinab ko‘rishga arziydi. 7–10 ball — savollarga yozma javob oling. 7 dan past bo‘lsa, bepul materialdan boshlash ma’qul. Chegaralar bizning taklifimiz, rasmiy standart emas.
+
+### Kurs sotuvchisiga xat namunasi
+
+> Assalomu alaykum! Men [kasb/soha] bo‘yicha ishlayman va kursdan keyin [aniq vazifa, masalan haftalik hisobot] tezroq tayyorlanishini xohlayman. Dastur, har darsdagi topshiriq, kim tekshirishi, qaysi pullik obunalar kerakligi, jami narx va pulni qaytarish shartini yozib yuboring. Sinov darsi bormi?
 
 ## Hisob-kitob: kurs sizga arziydimi (shartli misol)
 
@@ -123,6 +158,13 @@ Jamoani o‘rgatishda kurs sotib olishdan oldin ichki qoida yozing. Uch qatlam y
 
 Bu bosqichlar bo‘yicha batafsil 30 kunlik reja [Jamoani AI’ga o‘rgatish](/blog/jamoani-ai-ga-orgatish/) maqolasida. Kursni faqat shundan keyin tanlang: unda nima yetishmayotganini aniq bilasiz. Marketolog uchun [Sun’iy intellekt marketingda](/blog/suniy-intellekt-marketingda/) maqolasi ham foydali, nima topshirilib, nima qolishi aniq ko‘rinadi.
 
+## Kurs tanlashda ko‘p uchraydigan xatolar
+
+- **Vositani o‘rganish, ishni emas.** «20 ta neyroset» ro‘yxati bir oydan keyin eskiradi, vazifani qismlarga bo‘lish ko‘nikmasi qoladi.
+- **Butun jamoani birdan yozdirish.** Avval bir kishi o‘qib, ichkarida ko‘rsatsin.
+- **O‘lchovsiz boshlash.** Kursgacha vazifa necha daqiqa olishini yozmasangiz, keyin foydasini isbotlay olmaysiz.
+- **Sertifikatni natija deb bilish.** U qatnashganingizni bildiradi, ishingiz tezlashganini emas.
+
 ## Xulosa
 
 Kursni sotib olishdan oldin vazifani, o‘lchovni va xavfsizlik qoidasini yozing. Keyin 10 savol bilan sotuvchini tekshiring. Davlat dasturlarini faqat rasmiy sahifadan o‘qing. Agar jamoangizda AI joriy etish yoki reklamangiz uchun yordam kerak bo‘lsa, Level Marketing’dan bepul audit so‘rang.
@@ -135,7 +177,7 @@ Narxlar kursga, davomiylikka va ustozga qarab juda farq qiladi, shuning uchun ya
 
 ### «5 million sun’iy intellekt» dasturiga oddiy tadbirkor qo‘shila oladimi?
 
-Rasmiy xabarda asosiy auditoriya sifatida o‘quvchilar, talabalar, o‘qituvchilar va davlat xodimlari ko‘rsatilgan. Tadbirkor uchun ro‘yxatdan o‘tish shartlarini rasmiy sahifalardan tekshiring; bu maqolada sana yoki havola va’da qilinmaydi.
+Rasmiy xabarda asosiy auditoriya sifatida o‘quvchilar, talabalar, o‘qituvchilar va davlat xodimlari ko‘rsatilgan. Tadbirkor uchun shartlarni aileaders.uz platformasining o‘zida tekshiring.
 
 ### Kursni tugatgach sertifikat ish topishga yetadimi?
 

@@ -2,6 +2,7 @@
 title: Google Translate o‘zbek tilida: sifat, xatolar va tekshiruv
 description: Google Translate o‘zbekchani qanchalik yaxshi tarjima qiladi, ovozli va kamera rejimlari, biznes matnidagi tipik xatolar va nashrdan oldingi tekshiruv ro‘yxati.
 date: 2026-12-10
+updated: 2026-12-23
 slug: google-translate-ozbek-tili
 type: article
 tags: Google Translate, o‘zbek tili, tarjima, AI vositalari, tekshiruv
@@ -46,7 +47,7 @@ Bu ro‘yxat — xavf sohalari, o‘lchangan statistika emas.
 Google Translate yordam markazida ovozli tarjima (“Translate by speech”), rasm va kamera tarjimasi, hujjat va veb-sayt tarjimasi, qo‘lda yozish va “Live translate” bo‘limlari bor. Muhim cheklovlar:
 
 - Kamera: yordam markazi aniqligi matn tiniqligiga bog‘liqligini yozadi: mayda yoki bezakli shrift xato beradi.
-- “Live translate” (naushnikdagi jonli tarjima) yordam sahifasida Pixel telefonlari bilan bog‘langan; oflayn juftliklar ro‘yxatida o‘zbek yo‘q.
+- “Live translate” (jonli nutq tarjimasi) [yordam sahifasiga](https://support.google.com/translate/answer/6142474) ko‘ra telefon va planshetda naushnik bilan ham, naushniksiz ham ishlaydi, tillar ro‘yxatida o‘zbek bor. Oflayn varianti faqat Pixel 9, 10 va 11 uchun; oflayn juftliklar ro‘yxatida o‘zbek yo‘q.
 - Oflayn: til yuklab olish menyusida chiqmasa, uni yuklab bo‘lmaydi.
 
 Amaliy qoida: mijoz bilan uchrashuvda ovozli tarjimani “tushunish” uchun ishlating, ammo kelishuv va narxni yozma tasdiqlang.

@@ -1,7 +1,9 @@
 ---
 title: YaTT faoliyat turlari 2026: ro‘yxat, taqiqlar va soliq
-description: YaTT faoliyat turlari 2026: 93 bandli rasmiy ro‘yxat guruhlarda, 18 kasb bo‘yicha «mumkin yoki yo‘q» jadvali, taqiqlar, yangi tur qo‘shish tartibi va soliq.
+description: YaTTga nima mumkin, nima yo‘q: 93 bandli ro‘yxat, 18 kasb jadvali, taqiqlar, import qiluvchining solig‘i, tur qo‘shish tartibi va so‘mdagi hisob (2026).
 date: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: yatt-faoliyat-turlari
 type: article
 tags: YaTT, faoliyat turlari, biznes ochish, soliq, ruxsatnoma
@@ -88,6 +90,26 @@ Bitta asosiy va ko‘pi bilan ikkita qo‘shimcha tur, jami uchta. Bu [ro‘yxat
 
 Bu xato ko‘p uchraydi. Odam Xitoydan kiyim olib kelib, o‘zi surat olib bermoqchi bo‘ladi. Uchinchi tomonga foto xizmati sotish uchun esa import turi bilan foto turi bitta YaTTda birga turmaydi.
 
+## Level Marketing tajribasi: faoliyat turi tanlangach, mijoz qancha turadi
+
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. YaTT ochayotgan odam ko‘pincha band raqamini uzoq o‘ylaydi, mijoz qayerdan kelishini esa keyinga qoldiradi. Holbuki ikkinchi savol pulingizga ko‘proq ta’sir qiladi.
+
+Meta’dagi lid-forma reklamalari bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar:
+
+| YaTT yo‘nalishiga yaqin nisha | Bitta lidning o‘rtacha narxi |
+|---|---|
+| Ta’lim: kurs, o‘quv markazi, trener | $1.59 |
+| Tayyor mebel va interyer | $4.39 |
+| Parda va uy tekstili | $1.17 |
+
+Bu reklama raqamlari, sotuv emas. Repetitorlik yoki to‘garak ochayotganlar uchun muhim kuzatuv: bepul sinov darsi yoki master-klass taklif qilinsa, lid bir necha baravar arzonlashadi. Toshkentda ta’lim lidi $1.27, viloyatlarda $2.13 atrofida chiqqan.
+
+Amaliy maslahatimiz: arizadan oldin oyiga nechta mijoz kerakligini yozib qo‘ying. Keyin lid narxi va lidlardan necha foizi sotib olishi haqida ehtiyotkor taxmin qiling. Hisob chiqmasa, muammo faoliyat turida emas, narx yoki taklifda. Ekspert sifatida o‘z nomingiz bilan ishlasangiz, [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasini ko‘ring.
+
+Jamoamizda target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Yangi loyihada biz ham shu tartibda boramiz: avval hozirgi holat, keyin reja, kontent, ishga tushirish va raqamlarni solishtirish. Yangi ochilgan YaTTga ham shuni tavsiya qilamiz: reklamaga pul tikishdan oldin bitta aniq taklif va bitta aniq mijoz turini tanlang. Kelgan har bir arizaga 30 daqiqa ichida javob bering, aks holda reklama puli behuda ketadi.
+
+Qaysi kanaldan boshlashni aniq bilmasangiz, [bepul auditga ariza qoldiring](/ariza/): sahifangiz va taklifingizni ko‘rib chiqamiz.
+
 ## Faoliyat turini qanday qo‘shish yoki o‘zgartirish
 
 Yangi tur YaTTni qayta ro‘yxatdan o‘tkazish arizasi bilan qo‘shiladi. Uyda 15 daqiqa vaqt ajrating:
@@ -113,8 +135,10 @@ To‘ldirilgan misol: «Men do‘konlar uchun Instagram sahifa yuritmoqchiman: p
 
 YaTTda soliq endi faoliyat turiga bog‘liq emas. Avval har bir turga alohida qat’iy summa bor edi, u 2026-yil 1-yanvardan [bekor qilingan](https://lex.uz/docs/7681524). Hozir ikkita to‘lov qoldi ([Soliq kodeksi](https://lex.uz/uz/docs/4674902), 408 va 467-moddalar):
 
-- aylanma solig‘i: tushumning 1 foizi;
-- ijtimoiy soliq: oyiga kamida 1 BHM, ya’ni [440 000 so‘m](https://lex.uz/docs/-8283656).
+- aylanma solig‘i: yillik daromad 1 mlrd so‘mgacha bo‘lsa, tushumning 1 foizi;
+- ijtimoiy soliq: oyiga kamida 1 BHM, ya’ni [440 000 so‘m](https://lex.uz/docs/-8283656), keyingi oyning 15-sanasigacha.
+
+Muhim istisno: Soliq kodeksining 461-moddasiga ko‘ra, tovar **import qiladigan** YaTTga aylanma solig‘i qo‘llanilmaydi (2026-yil 1-yanvardan). Ya’ni 5-bandni tanlasangiz, quyidagi 1 foizlik hisob sizga to‘g‘ri kelmaydi: umumiy soliqlarni, jumladan QQSni, arizadan oldin soliq organi bilan aniqlang. Daromad bir yil ichida 1 mlrd so‘mdan oshsa ham YaTT QQS va daromad solig‘iga o‘tadi. Rejimlar farqi: [soliq rejimini tanlash](/blog/soliq-rejimini-tanlash/).
 
 Shartli misol. Repetitor oyiga 8 mln so‘m ishlaydi va tarjima turini qo‘shib, yana 4 mln so‘m oladi.
 
@@ -128,6 +152,17 @@ Shartli misol. Repetitor oyiga 8 mln so‘m ishlaydi va tarjima turini qo‘shib
 
 Xulosa qiziq: ikkinchi tur soliqni deyarli oshirmaydi, chunki ijtimoiy soliq bitta odamga bir marta to‘lanadi.
 
+Yana bitta shartli misol: kichik daromadda ulush qanday o‘zgaradi.
+
+| Oylik tushum | Yillik tushum | 1% soliq | Ijtimoiy soliq | Tushumdagi ulushi |
+|---|---|---|---|---|
+| 3 mln | 36 mln | 0,36 mln | 5,28 mln | 15,7% |
+| 8 mln | 96 mln | 0,96 mln | 5,28 mln | 6,5% |
+| 20 mln | 240 mln | 2,4 mln | 5,28 mln | 3,2% |
+| 50 mln | 600 mln | 6 mln | 5,28 mln | 1,9% |
+
+Oyiga 3 mln so‘mlik ishda qat’iy ijtimoiy soliq og‘ir seziladi. Bunday bosqichda avval o‘zini o‘zi band qilish ro‘yxatini tekshirib ko‘ring. Shu maqomda kamida olti oy ishlagan odam keyin YaTT ochsa, ro‘yxatdan o‘tish uchun davlat boji olinmaydi: bu [davlat boji qonunida](https://lex.uz/ru/docs/4680944) yozilgan.
+
 ![O‘zini o‘zi band qilganlar ro‘yxati bilan farqi](/img/blog/illus/yatt-faoliyat-turlari-3.jpg 1200x675)
 
 ## O‘zini o‘zi band qilganlar ro‘yxati bilan farqi
@@ -135,6 +170,26 @@ Xulosa qiziq: ikkinchi tur soliqni deyarli oshirmaydi, chunki ijtimoiy soliq bit
 Bu ikki boshqa ro‘yxat. O‘zini o‘zi band qilganlar uchun turlar soni 2026-yildan 112 tadan [72 taga qisqardi](https://gov.uz/oz/soliq/news/view/112855). Repetitorlik, tikuvchilik, sartaroshlik, uy tozalash va avtomobil ta’miri undan chiqdi va YaTTga o‘tdi.
 
 Agar siz shu ishlar bilan eski maqomda yurgan bo‘lsangiz, [amaldagi ro‘yxatni](https://gov.uz/oz/pj/sections/view/2080) oching va maqomni almashtiring. Batafsil: [o‘zini o‘zi band qilish](/blog/ozini-ozi-band-qilish/).
+
+## Uchta vaziyat: qaror qanday qabul qilinadi
+
+**Uyda tort pishirib, Instagram orqali sotmoqchisiz.** 38-band mos keladi, lekin qadoqlash uskunasisiz. Kelajakda qadoqlangan mahsulotni do‘konlarga yetkazib bermoqchi bo‘lsangiz, bu allaqachon boshqa ish: shaklni oldindan MChJ bilan solishtiring.
+
+**Do‘konlarga SMM va reklama qilib bermoqchisiz.** Asosiy tur sifatida 52-bandni, qo‘shimcha sifatida 35 va 48-bandlarni olish mantiqiy: reklama, video va dizayn. Mijoz yuridik shaxs bo‘lsa, shartnomada ko‘rsatiladigan xizmat nomi tanlagan bandlaringizga mos kelsin.
+
+**Xorijdan telefon aksessuarlari olib kelmoqchisiz.** 5-band yolg‘iz tanlanadi va aylanma solig‘i qo‘llanilmaydi. Ta’mirlash xizmatini ham qo‘shmoqchi bo‘lsangiz, bitta YaTTda ikkalasi birga bo‘lmaydi.
+
+## Arizadan oldin 7 savol
+
+1. Ishingiz ro‘yxatdagi qaysi bandga so‘zma-so‘z mos keladi?
+2. Sotadigan tovarlaringiz orasida istisno qilingani yo‘qmi?
+3. Tovarni o‘zingiz chegaradan olib kirasizmi?
+4. Litsenziya, ruxsatnoma yoki xabarnoma kerakmi?
+5. Yillik tushum 1 mlrd so‘mdan oshishi mumkinmi?
+6. Sherik yoki investor bormi? Bo‘lsa, MChJ qulayroq.
+7. Xodim yollaysizmi? Har bir xodim bilan mehnat shartnomasi tuziladi va soliq majburiyati qo‘shiladi.
+
+Birinchi beshtasiga aniq javob bersangiz, ariza bir urinishda o‘tadi.
 
 ## Savol-javob
 
