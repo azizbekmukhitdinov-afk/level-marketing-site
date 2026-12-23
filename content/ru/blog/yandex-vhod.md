@@ -1,7 +1,8 @@
 ---
-title: Яндекс вход: аккаунт, Go, Маркет и работа в Узбекистане
-description: Яндекс вход — через официальный id.yandex.uz. Шаги на компьютере и телефоне, приложения Go, Маркет, Еда и Яндекс Про для курьеров, таблица проблем и фальшивые сайты.
+title: Яндекс вход: аккаунт, Go, Еда и работа в Узбекистане
+description: Яндекс вход — через официальный id.yandex.uz. Шаги на компьютере и телефоне, приложения Go, Еда и Яндекс Про для курьеров, таблица проблем и фальшивые сайты.
 date: 2026-12-23
+updated: 2026-12-23
 slug: yandex-vhod
 type: article
 tags: Яндекс, Яндекс ID, вход, Яндекс Go
@@ -35,7 +36,7 @@ cohort: reach
 |---|---|
 | Настройки аккаунта | [id.yandex.uz](https://id.yandex.uz) |
 | Такси и доставка | Приложение Яндекс Go, [go.yandex](https://go.yandex/ru_uz/) |
-| Покупки | [market.yandex.uz](https://market.yandex.uz) |
+| Покупки | Лавка и Магазины внутри Yandex Go (раздел Маркета [закрыт 10 ноября 2026](https://www.spot.uz/en/2026/11/06/yandex-market-close/)) |
 | Заказ еды | [eda.yandex.uz](https://eda.yandex.uz) |
 | Стать водителем или курьером | Приложение Яндекс Про, [pro.yandex.com/uz-uz](https://pro.yandex.com/uz-uz/tashkent) |
 | Заказы ресторана | [vendor.yandex.uz](https://vendor.yandex.uz), подробнее — [Яндекс Eats](/ru/blog/yandex-eats-dlya-biznesa/) |
@@ -93,7 +94,7 @@ Level Marketing — маркетинговое агентство в Ташке�
 
 ### Как войти в кабинет продавца Яндекс Маркета?
 
-Для продавцов в Узбекистане порядок другой — смотрите [Яндекс Маркет для продавца](/ru/blog/yandex-market-dlya-biznesa/).
+Market Yandex Go в Узбекистане закрыт 10 ноября 2026 года. Что делать продавцу — в статье [Яндекс Маркет для продавца](/ru/blog/yandex-market-dlya-biznesa/).
 
 ### Можно ли войти по QR-коду?
 

@@ -2,6 +2,7 @@
 title: PixVerse AI nima: bepul kredit, narx va tijorat foydalanish
 description: PixVerse AI — matn va rasmdan video yaratuvchi xizmat: bepul kreditlar, watermark, pullik rejalar, tijorat qoidasi, 3 ta biznes ish va Kling, Hailuo, Pika bilan farqi.
 date: 2026-12-11
+updated: 2026-12-23
 slug: pixverse-ai-biznes-uchun
 type: article
 tags: PixVerse AI, AI video, rasmdan video, Reels, AI vositalar
@@ -9,7 +10,7 @@ key: pixverse-ai-biznes-uchun
 rubric: video
 ---
 
-PixVerse AI — matn yoki rasmdan qisqa video yaratadigan va effektlar beradigan AI video generator. Uchinchi tomon sharhlariga ko‘ra, bepul rejada kunlik kreditlar bor, lekin videoda watermark chiqadi va bepul natijani reklamada ishlatish tijorat uchun ruxsat etilmaydi. Rasmiy narx sahifasini biz ocha olmadik, shuning uchun raqamlarni to‘lashdan oldin saytda tekshiring.
+PixVerse AI — matn yoki rasmdan qisqa video yaratadigan va effektlar beradigan AI video generator. Bepul rejada boshlang‘ich va kunlik kreditlar bor, pullik rejalar oyiga $10 dan boshlanadi (rasmiy sahifa, 2026-yil oktabr). Sharhlarga ko‘ra, bepul videoda watermark chiqadi va uni reklamada ishlatish mumkin emas.
 
 ## PixVerse AI nima va nima uchun ishlatiladi
 
@@ -21,27 +22,27 @@ Rasmdan video mavzusi haqida umumiy tushuncha uchun [Fotodan video: neyroset bil
 
 ## PixVerse AI free: bepul kreditlar va watermark
 
-Bu yerda halol bo‘lamiz: PixVerse’ning rasmiy narx sahifasi bizga ochilmadi (403 xato), shuning uchun quyidagi raqamlar uchinchi tomon sharhlaridan olingan va o‘zgargan bo‘lishi mumkin. To‘lashdan oldin saytdagi joriy shartlarni o‘qing.
+Kredit va narxlar PixVerse’ning [rasmiy ma’lumot sahifasidan](https://pixverse.ai/en/ai-info-page) olingan (2026-yil 19-oktabrda yangilangan). Klip narxi va bepul reja sifati haqidagi raqamlar esa uchinchi tomon sharhlaridan, ular o‘zgargan bo‘lishi mumkin.
 
-Sharhlarga ko‘ra:
+Bepul (Basic) reja:
 
-- ro‘yxatdan o‘tganda bir martalik 90 kredit va har kuni 60 kredit beriladi; kunlik kreditlar ertasiga saqlanmaydi;
-- 5 soniyalik past sifatli klip taxminan 25 kredit turadi, yangi modellar esa ancha qimmat (175 kreditdan boshlab);
-- bepul rejada video watermark bilan chiqadi va sifat 540p atrofida cheklanadi;
-- bepul natija tijorat uchun mo‘ljallanmagan.
+- 60 ta boshlang‘ich va kuniga 30 ta kredit beriladi; kunlik kreditlar ertasiga saqlanmaydi;
+- sharhlarga ko‘ra, 5 soniyalik past sifatli klip taxminan 25 kredit turadi, yangi modellar esa ancha qimmat (175 kreditdan boshlab);
+- sharhlarga ko‘ra, bepul rejada video watermark bilan chiqadi va sifat 540p atrofida cheklanadi;
+- sharhlarga ko‘ra, bepul natija tijorat uchun mo‘ljallanmagan.
 
-Shartli hisob (sharhlardagi raqamlar bo‘yicha): kuniga 60 kredit ÷ 25 kredit ≈ 2 ta qisqa klip. Oyiga ≈ 60 klip, lekin ular past sifatli va watermarkli, ya’ni reklama uchun emas, sinov uchun.
+Shartli hisob: kuniga 30 kredit ÷ 25 kredit ≈ 1 ta qisqa klip. Oyiga ≈ 30 klip, lekin ular past sifatli va watermarkli, ya’ni reklama uchun emas, sinov uchun.
 
 ## PixVerse AI narxi va tijorat foydalanish
 
-Sharhlarda pullik rejalar taxminan Standard $10, Pro $30 va Premium $60 oyiga deb ko‘rsatiladi, yillik to‘lovda arzonroq. Bu aniq rasmiy raqam emas. Pullik reja watermarkni olib tashlaydi va sifatni 1080p gacha ko‘taradi.
+Oylik to‘lovda Standard $10, Pro $30, Premium $60; yillik to‘lovda oyiga $8, $24 va $48 ga tushadi. Standard watermarksiz va 720p gacha, Pro va undan yuqorisi 4K gacha sifat beradi, lekin har bir modelning o‘z cheklovi bor.
 
-| Reja | Taxminiy narx | Nima beradi |
+| Reja | Oylik narx | Nima beradi |
 |---|---|---|
-| Free | $0 | kunlik kredit, watermark, tijoratga yo‘q |
-| Standard | ≈ $10/oy | watermarksiz, ko‘proq kredit |
-| Pro | ≈ $30/oy | yuqori sifat, ko‘p kredit |
-| Premium | ≈ $60/oy | eng ko‘p kredit |
+| Basic (bepul) | $0 | 60 boshlang‘ich + kuniga 30 kredit |
+| Standard | $10 | watermarksiz, 720p gacha, 1 200 kredit |
+| Pro | $30 | 4K gacha, 6 000 kredit |
+| Premium | $60 | 4K gacha, 15 000 kredit |
 
 Eng muhim qoida — tijorat huquqi. Sharhlarga ko‘ra, tijorat foydalanishga faqat pullik rejada yaratilgan videolar uchun ruxsat bor va u PixVerse’ning o‘z modellariga tegishli; boshqa modellar o‘z qoidalariga ega bo‘lishi mumkin. Aniq matn uchun PixVerse’ning foydalanish shartlarini o‘qing va reklama videosini yuklashdan oldin buni saqlab qo‘ying.
 
@@ -100,7 +101,7 @@ Eng yaxshi usul: bitta mahsulot rasmini to‘rtala xizmatda bepul sinab, eng yax
 
 ## Bir oylik kredit rejasi: shartli misol
 
-Aytaylik, do‘koningizda 4 ta mahsulot bor va har biri uchun 3 ta variant yaratmoqchisiz. Jami 12 ta klip. Sharhlardagi eng arzon 25 kreditlik klipda bu 12 × 25 = 300 kredit, ya’ni kuniga 60 kreditli bepul reja bilan 5 kunda bajariladi. Agar yangi model (175 kredit atrofida) kerak bo‘lsa, 12 × 175 = 2 100 kredit: bu bepul rejaga sig‘maydi va pullik reja kerak bo‘ladi. Bu hisob shartli va narxlar o‘zgaradi.
+Aytaylik, do‘koningizda 4 ta mahsulot bor va har biri uchun 3 ta variant yaratmoqchisiz. Jami 12 ta klip. Sharhlardagi eng arzon 25 kreditlik klipda bu 12 × 25 = 300 kredit, ya’ni 60 boshlang‘ich va kuniga 30 kreditli bepul reja bilan taxminan 10 kunda bajariladi. Agar yangi model (175 kredit atrofida) kerak bo‘lsa, 12 × 175 = 2 100 kredit: bu bepul rejaga sig‘maydi va pullik reja kerak bo‘ladi. Bu hisob shartli va narxlar o‘zgaradi.
 
 Shundan qoida: avval arzon model bilan g‘oyani tanlang, keyin faqat eng yaxshi variantni qimmat modelda qayta yarating. Shunda kreditlar behuda ketmaydi.
 
@@ -126,7 +127,7 @@ Yana bir foydali odat: har bir tayyor kadr yoniga so‘rovni va modelni yozib qo
 
 ### PixVerse AI bepulmi?
 
-Sharhlarga ko‘ra bepul reja bor: kunlik kreditlar, lekin watermark bilan va tijoratsiz. Joriy shartlarni saytda tekshiring.
+Ha, bepul reja bor: 60 boshlang‘ich va kuniga 30 kredit. Sharhlarga ko‘ra, video watermark bilan chiqadi va tijorat uchun mo‘ljallanmagan. Joriy shartlarni saytda tekshiring.
 
 ### PixVerse videosini reklamada ishlatsa bo‘ladimi?
 

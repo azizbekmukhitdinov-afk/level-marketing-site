@@ -2,6 +2,7 @@
 title: Grok Imagine nima: narx, video va biznes uchun 3 ish
 description: Grok Imagine — xAI’ning rasm va qisqa video vositasi: 2026-yil dekabr holatida API narxi, ovozli video, O‘zbekiston bo‘yicha ogohlantirish va tayyor prompt.
 date: 2026-12-12
+updated: 2026-12-23
 slug: grok-imagine-biznes-uchun
 type: article
 tags: grok imagine, xai, ai video, reels, sun’iy intellekt
@@ -25,7 +26,7 @@ Amalda bu degani: bitta suratdan 6–10 soniyalik «jonlangan» kadr olasiz. To�
 
 ## Grok Imagine bepulmi va narxi qancha
 
-Grok Imagine bepulmi — rasmiy manbada bepul limit sonini topa olmadik. Uchinchi tomon sharhlarida «kuniga bir necha kredit» deyilgan, lekin ular bir-biriga mos kelmaydi, shuning uchun raqam keltirmaymiz. Pullik tariflar (SuperGrok va X obunasi) 2026-yil oktyabrda qayta qurilgani haqida ikkinchi darajali manbalar yozadi; narxlar manbalarda har xil. To‘lashdan oldin grok.com va X ilovasidagi tarif sahifasini o‘zingiz oching.
+[Rasmiy narx jadvaliga](https://grok.com/pricing) ko‘ra (2026-yil dekabr), bepul rejada rasm yaratish cheklangan, video yaratish esa kirmaydi. Video Premium rejasidan boshlanadi: oyiga $30 (soliqlarsiz). Bepul rasmlarning aniq soni e’lon qilinmagan.
 
 Aniq narx faqat API’da rasmiy hujjatda bor (2026-yil dekabr holatiga, [docs.grok.com](https://docs.grok.com/docs/models/grok-imagine-video)):
 
@@ -118,7 +119,7 @@ Qaysi vositani tanlashni test hal qiladi: bitta mahsulot suratini to‘rtalasiga
 
 ### Grok Imagine bepulmi?
 
-Rasmiy manbada bepul limit sonini tasdiqlay olmadik; uni grok.com/imagine ichida ko‘rasiz. API pullik: video 1.5 uchun 0,08 $/soniya.
+Qisman: bepul rejada rasm cheklangan miqdorda bor, video yo‘q (grok.com/pricing). Rasmlarning aniq soni e’lon qilinmagan. API pullik: video 1.5 uchun 0,08 $/soniya.
 
 ### Grok Imagine video O‘zbekistondan ishlaydimi?
 

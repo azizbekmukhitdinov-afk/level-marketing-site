@@ -2,6 +2,7 @@
 title: Manus AI nima: biznes uchun agent, kreditlar va tekshiruv tartibi
 description: Manus AI nima, nimaga yaraydi, narx haqida qanday ehtiyot bo‘lish kerak (2026-yil dekabr holatiga) va tadqiqot natijasini 10 daqiqada tekshirish ro‘yxati.
 date: 2026-12-10
+updated: 2026-12-23
 slug: manus-ai-biznes-uchun
 type: article
 tags: Manus AI, AI agent, tadqiqot, hisobot, AI vositalari
@@ -9,19 +10,19 @@ key: manus-ai-biznes-uchun
 rubric: biznes
 ---
 
-Manus AI — bu avtonom AI agent: siz vazifani yozasiz («5 ta raqobatchining narxini taqqosla va hisobot tuz»), agent esa o‘zi qadamlarni rejalaydi, internetda qidiradi, fayl yaratadi va tayyor natija beradi. Oddiy chatdan farqi shu: u savolga javob emas, butun ishni bajarishga urinadi. Narx kredit hisobida, aniq summani rasmiy sahifada tekshiring.
+Manus AI — bu avtonom AI agent: siz vazifani yozasiz («5 ta raqobatchining narxini taqqosla va hisobot tuz»), agent esa o‘zi qadamlarni rejalaydi, internetda qidiradi, fayl yaratadi va tayyor natija beradi. Oddiy chatdan farqi shu: u savolga javob emas, butun ishni bajarishga urinadi. Bepul reja kuniga 300 kredit beradi, Pro oyiga $20 dan boshlanadi (2026-yil dekabr holatiga).
 
 ## Manus AI nima va oddiy chatdan farqi
 
 Oddiy chat (ChatGPT, Gemini, Claude) bitta so‘rovga bitta javob beradi. Manus esa uzun vazifani qadamlarga bo‘lib, ular orasida o‘zi qaror qiladi: qidiradi, sahifalarni ochadi, jadval yig‘adi, hujjat yozadi. Shuning uchun u «ko‘p soatlik ish» bo‘yicha qiziq, lekin xuddi shu sababdan xato ham uzun zanjirga aylanishi mumkin: bitta noto‘g‘ri manba butun hisobotni buzadi.
 
-Rasmiy sayt manus.im bo‘lib, sahifa pastida «© 2026 Manus AI» ko‘rsatilgan; saytda alohida «Team plan» va startaplar uchun dastur ham bor. Kompaniya egaligi bo‘yicha ochiq xabarlar bir-biriga mos kelmaydi: 2025-yil dekabrda Meta kompaniyani sotib olishini e’lon qilgani yozilgan (taxminan $2 mlrd), keyingi oylar haqidagi xabarlar esa turlicha. Shuning uchun «Manus kimniki va kelajakda qanday xizmat ko‘rsatadi» degan savolni har safar yangi manbalardan tekshiring ([TechRadar xabari](https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race)).
+Rasmiy sayt manus.im bo‘lib, sahifa pastida «© 2026 Manus AI» ko‘rsatilgan; saytda alohida «Team plan» va startaplar uchun dastur ham bor. 2025-yil dekabrda Meta kompaniyani sotib olishi e’lon qilingan edi ([TechRadar xabari](https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race)). 2026-yil 1-sentabrda esa Manus mustaqil faoliyatini rasman tiklaganini va uni asoschilar jamoasi boshqarishini yozdi ([Manus blogi](https://manus.im/blog/manus-resumes-independent-operations)).
 
 ## Manus AI narxi va kreditlar: 2026-yil dekabr holatiga
 
-Halol aytamiz: rasmiy narx sahifasi ([manus.im/pricing](https://manus.im/pricing)) bizning so‘rovimizda tarif nomlari va summalarni ko‘rsatmadi, shuning uchun aniq raqamni tasdiqlay olmadik. Ochiq manbalarda narxlar bir-biriga mos kelmaydi: bir manbada oyiga taxminan $19–20 dan $199–200 gacha, boshqasida alohida bepul daraja va kunlik kreditlar yoziladi. Shu sababli bu maqolada aniq summa keltirmaymiz.
+Manus yordam markaziga ko‘ra ([rasmiy maqola](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)), Free reja $0 turadi va kuniga 300 kredit beradi. Pro oyiga $20 dan (4 000 kreditdan) boshlanadi, keyingi daraja $40 (8 000 kreditdan); yillik to‘lovda 17% chegirma bor. Jamoalar uchun alohida Team rejasi mavjud. To‘lashdan oldin joriy summani [manus.im/pricing](https://manus.im/pricing) sahifasida ko‘ring.
 
-Ochiq manbalarga ko‘ra Manus kredit bilan ishlaydi. Murakkab vazifa (ko‘p qidiruv, kod, fayl) ko‘proq kredit sarflaydi, oddiy vazifa kamroq. Narx haqida qaror qilishdan oldin quyidagilarni o‘zingiz tekshiring:
+Manus kredit bilan ishlaydi. Murakkab vazifa (ko‘p qidiruv, kod, fayl) ko‘proq kredit sarflaydi, oddiy vazifa kamroq. Narx haqida qaror qilishdan oldin quyidagilarni o‘zingiz tekshiring:
 
 | Savol | Qayerdan tekshirish |
 |---|---|
@@ -33,7 +34,7 @@ Ochiq manbalarga ko‘ra Manus kredit bilan ishlaydi. Murakkab vazifa (ko‘p qi
 
 ### Manus AI bepulmi
 
-Manus’ning bepul darajasi bo‘lishi haqida ochiq manbalar yozadi, lekin biz uni rasmiy sahifada tasdiqlay olmadik. Bepul kreditlar bo‘lsa ham, ular odatda sinab ko‘rish uchun: 2–3 haqiqiy vazifa bilan sifatni baholang va kredit sarfini yozib boring.
+Ha, bepul reja bor: kuniga 300 kredit, bir vaqtda 1 ta vazifa. Bu odatda sinab ko‘rish uchun yetadi: 2–3 haqiqiy vazifa bilan sifatni baholang va kredit sarfini yozib boring.
 
 ### Kredit sarfini nazorat qilish (shartli misol)
 
@@ -113,7 +114,7 @@ Vazifani o‘zi qadamlarga bo‘lib bajaradigan avtonom AI agent: qidiradi, fayl
 
 ### Manus AI qancha turadi?
 
-Kredit hisobida. Biz rasmiy sahifada aniq summalarni tasdiqlay olmadik, ochiq manbalarda taxminan $19–20 dan $199–200 gacha deyiladi: manus.im/pricing’ni tekshiring.
+Bepul reja $0 (kuniga 300 kredit), Pro oyiga $20 dan. Bu 2026-yil dekabr holatiga Manus yordam markazidagi narxlar; to‘lashdan oldin manus.im/pricing’ni tekshiring.
 
 ### Manus AI ishonchlimi?
 
@@ -121,7 +122,7 @@ Natija tekshiruvsiz ishonchli emas. Har bir raqamni manba orqali tasdiqlang; tek
 
 ### Manus kimniki?
 
-2025-yil dekabrda Meta sotib olishni e’lon qilgan, keyingi vaziyat haqidagi xabarlar turlicha. Joriy holatni yangi manbalardan tekshiring.
+2025-yil dekabrda Meta sotib olishni e’lon qilgan edi. 2026-yil 1-sentabrda Manus mustaqil faoliyatini tiklaganini rasman yozdi, kompaniyani asoschilar jamoasi boshqaradi.
 
 ## Shu mavzuda yana
 

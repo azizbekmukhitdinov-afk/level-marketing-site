@@ -2,6 +2,7 @@
 title: Threads biznes uchun: kerakmi va qanday boshlash
 description: Threads nima va biznesga kerakmi: Instagram bilan bog‘liqlik, qanday kontent ishlaydi, kimga mos, Threads’dagi reklama joylashuvi va 30 kunlik sinov rejasi.
 date: 2026-11-17
+updated: 2026-12-23
 slug: threads-biznes-uchun
 type: article
 tags: Threads, Meta, SMM, kontent
@@ -20,7 +21,7 @@ Threads — Meta’ning matnli ijtimoiy tarmog‘i, 2023-yilda Instagram akkaunt
 | Muloqot | Izoh va Direct | Muhokama, javoblar zanjiri |
 | Kimga ko‘proq mos | Vizual mahsulotlar | Ekspertlar, fikr va bilim |
 
-Threads Instagram akkaunti bilan ochiladi — alohida ro‘yxatdan o‘tish shart emas.
+Threads odatda Instagram akkaunti bilan ochiladi; Meta yordam sahifasiga ko‘ra, Facebook akkaunti bilan ham kirish mumkin.
 
 ## Kimga mos
 

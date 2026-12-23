@@ -1,15 +1,19 @@
 ---
-title: Udemy nima: kurs tanlash, narx, qaytarish va 3 vazifa
-description: Udemy nima, narxi qanday, 30 kunlik qaytarish, O‘zbekistondan to‘lov va 6 mezonli kurs tanlash jadvali. Xodimlar uchun o‘qish rejasi namunasi bilan.
+title: Udemy nima: narx, qaytarish va kurs tanlash jadvali
+description: Udemy nima: kurs narxi va obuna farqi, 30 kun ichida qaytarish, O‘zbekistondan to‘lov, 6 mezonli tanlash jadvali va xodim uchun o‘qish rejasi namunasi.
 date: 2026-12-12
 slug: udemy-biznes-uchun
 type: article
 tags: udemy, onlayn kurslar, xodimlarni o‘qitish, kurs tanlash, biznes
 key: udemy-biznes-uchun
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
-Udemy — bu mustaqil o‘qituvchilar o‘z video kurslarini sotadigan xalqaro onlayn bozor. Kursni bir marta sotib olasiz va muddatsiz ko‘rasiz, yoki obuna orqali ko‘p kurslarga kirasiz. Biznes egasi uchun Udemy xodimdagi aniq ko‘nikma bo‘shlig‘ini (Excel, dizayn, reklama kabineti) arzon yopish usuli, lekin diplom emas, amaliyot beradi.
+Udemy (udemy.com) — mustaqil mualliflar video kurs sotadigan onlayn bozor. Alohida kursni bir marta sotib olasiz yoki obuna olasiz; ko‘pchilik kurslarni 30 kun ichida qaytarish mumkin. 2026-yil 11-maydan Udemy Coursera bilan bitta kompaniya, lekin sayt va akkauntlar hozircha alohida ishlayapti.
+
+Biznes egasi uchun bu xodimdagi aniq ko‘nikma bo‘shlig‘ini (Excel, dizayn, reklama kabineti) arzon yopish usuli. Diplom bermaydi, amaliyot beradi. Quyida narx mantig‘i, qaytarish tartibi, to‘lov, 6 mezonli tanlash jadvali va so‘mdagi hisob bor. Sahifa mustaqil qo‘llanma, Udemy’ning rasmiy sayti emas.
 
 ## Udemy nima va kim chiqaradi
 
@@ -19,39 +23,63 @@ Platformada ikkita alohida mahsulot bor. Birinchisi — oddiy bozor: kursni soti
 
 Muhim farq: Udemy sertifikati davlat hujjati emas va ko‘pchilik ish beruvchi uchun diplom o‘rnini bosmaydi. Uning qiymati — siz nimani o‘rganganingiz va ishda qo‘llay olishingizda.
 
+### Coursera bilan birlashish: xaridor uchun nima o‘zgardi
+
+Kompaniyalar [rasmiy e’londa](https://blog.coursera.org/coursera-and-udemy-are-now-one-company-creating-the-worlds-most-comprehensive-skills-platform/) birlashuv kuni narx, kirish va obunalar o‘zgarmasligini, kurslar hozircha Udemy’da, Coursera kurslari Coursera’da qolishini yozgan. Sotib olingan kurs va sertifikatlar saqlanadi. Keyinchalik umumiy katalog va yangi vositalar va’da qilingan, aniq sana aytilmagan. Demak, bugun Udemy’da sotib olish tartibi avvalgidek, lekin yirik xarid yoki yillik obuna oldidan yordam markazida yangi shartlar chiqqan-chiqmaganini ko‘ring.
+
 ## Udemy narxi: bir martalik xarid yoki obuna
 
-Udemy’da kurs uchun to‘lashning ikki yo‘li bor: alohida kursni sotib olish yoki Personal Plan obunasi. Aniq summalar mamlakat, kurs va aksiyaga qarab o‘zgaradi, shuning uchun bu maqolada raqam keltirmayman — joriy narxni kurs sahifasida va udemy.com tarif sahifasida o‘zingiz ko‘ring (2026-yil dekabr holatiga).
+Udemy’da kurs uchun to‘lashning ikki asosiy yo‘li bor: alohida kursni sotib olish yoki Personal Plan obunasi. Jamoalar uchun alohida Team Plan va Enterprise tariflari bor. Summalar mamlakat, valyuta, kurs va aksiyaga qarab o‘zgaradi, shuning uchun bu yerda aniq raqam keltirmayman: joriy narxni [tariflar sahifasida](https://www.udemy.com/pricing/) va kurs sahifasida ko‘ring (2026-yil dekabr holatiga). Yordam markaziga ko‘ra Personal Plan hamma foydalanuvchiga ham taklif qilinmaydi.
+
+Ikki yo‘lning eng muhim farqi — kurs kimda qoladi:
+
+| Savol | Alohida kurs | Obuna (Personal Plan) |
+|---|---|---|
+| To‘lov | Bir marta | Davriy, oylik yoki yillik |
+| Kirish muddati | Odatda muddatsiz (platforma shartlari bilan) | To‘langan davr oxirigacha |
+| Qaytarish | Ko‘p kurslarda 30 kun | 30 kunlik kafolat yo‘q |
+| Qachon mos | Bitta aniq vazifa | Bir necha yo‘nalish, muntazam o‘qish |
+
+«Muddatsiz» so‘zi shartsiz degani emas: [yordam markazida](https://support.udemy.com/hc/en-us/articles/229603708-Lifetime-Access) yozilishicha, kirish akkaunt tartibda bo‘lishiga va Udemy kursga litsenziyasini saqlab turishiga bog‘liq. Muhim fayl va shablonlarni o‘zingizda saqlang.
 
 Qaror qoidasi oddiy:
 
-- **Bitta aniq vazifa** (masalan, «Excel’da svod jadvallar») — alohida kurs. To‘lov bir marta, kurs muddatsiz qoladi.
-- **Jamoa bir necha yo‘nalishni o‘rganadi** va soatiga ko‘p vaqt ajrata oladi — obunani ko‘rib chiqing, lekin obuna bekor qilinganda kirish ham to‘xtashini hisobga oling.
-- **Kompaniya bo‘ylab 5–10 dan ortiq o‘quvchi** — Udemy Business shartlarini so‘rang, narxni sotuv bo‘limidan oling.
+- **Bitta aniq vazifa** (masalan, «Excel’da svod jadvallar») — alohida kurs.
+- **Jamoa bir necha yo‘nalishni o‘rganadi** va soat ajratadi — obunani ko‘rib chiqing, bekor qilinganda kirish to‘xtashini hisobga oling.
+- **Kompaniya bo‘ylab bir necha o‘quvchi** — [Udemy Business](https://business.udemy.com/team/) shartlarini so‘rang: minimal va maksimal o‘rinlar soni hududga qarab farq qiladi.
 
 ### Chegirmalar mantig‘i
 
-Udemy kurs sahifalarida ko‘pincha eski narx chizilgan va pastroq joriy narx ko‘rsatiladi. Amaliy qoida: yig‘ilgan kurslar ro‘yxatini (wishlist) tuzing, bir-ikki hafta kuzating va narxni solishtiring, keyin sotib oling. Aksiya shartlari sahifaning o‘zida yoziladi — qo‘shimcha kupon kodlarini uchinchi saytlardan izlamang: ular ko‘pincha eskirgan yoki firibgarlik bo‘ladi.
+Udemy kurs sahifalarida ko‘pincha eski narx chizilgan va pastroq joriy narx ko‘rsatiladi. Amaliy maslahat: kerakli kurslarni wishlist’ga yig‘ing, bir-ikki hafta kuzating, keyin sotib oling. Aksiya shartlari sahifaning o‘zida yoziladi — kupon kodlarini uchinchi saytlardan izlamang, ular ko‘pincha eskirgan yoki firibgarlik bo‘ladi. «Arzon Udemy akkaunti» va torrent kurslarni ham sotib olmang va yuklamang: akkaunt yopilishi yoki qurilmaga zararli fayl tushishi mumkin.
 
-## Udemy O‘zbekistonda ishlaydimi
+## Udemy O‘zbekistonda ishlaydimi: to‘lov va til
 
-Sayt O‘zbekistondan ochiladi va kurslarni ko‘rish mumkin, ammo to‘lov masalasi har bir egada alohida: xalqaro to‘lovlarni qabul qiladigan karta kerak. Kartangiz qabul qilinishi bank va platformaga bog‘liq — to‘lov usullari ro‘yxati o‘zgarib turadi. Tekshirish tartibi: akkaunt oching, savatga bitta arzon kurs qo‘shing va to‘lov bosqichida sizning kartangiz qabul qilinishini ko‘ring. Karta o‘tmasa, kursni sotib olish uchun boshqa yo‘lni topishdan oldin, bepul kurslardan boshlang.
+Udemy [to‘lov usullari](https://support.udemy.com/hc/en-us/articles/360000165907-Payment-methods-on-Udemy) sahifasida Visa, MasterCard, American Express, JCB, Discover kabi xalqaro kartalar va ko‘pchilik mamlakatlarda PayPal ko‘rsatilgan; mavjud usullar akkauntdagi mamlakatga bog‘liq. Uzcard va Humo bu ro‘yxatda ko‘rsatilmagan, shuning uchun xalqaro karta tayyorlang. O‘zbekiston bo‘yicha alohida tasdiq yo‘q.
 
-Til haqida: kurslarning katta qismi ingliz tilida, rus tilida ham ko‘p kurs bor. O‘zbek tilidagi kurslar kam. Subtitr tilini kurs sahifasidagi «Subtitles» ro‘yxatidan tekshiring; avtomatik subtitr sifati har xil.
+Tekshirish tartibi:
+
+1. udemy.com’da akkaunt oching.
+2. Savatga bitta arzon kurs qo‘shing.
+3. To‘lov bosqichida ko‘rinadigan usullar va valyutani tekshiring.
+4. Karta o‘tmasa, avval bankingizdan xalqaro onlayn to‘lov yoqilganini so‘rang; vaqtincha bepul kurslardan boshlang.
+
+Til haqida: kurslarning katta qismi ingliz tilida, rus tilida ham kurs bor, o‘zbek tilidagilari kam. Subtitr tilini kurs sahifasidagi «Subtitles» ro‘yxatidan tekshiring; avtomatik subtitr sifati har xil.
 
 ## Udemy kursini qaytarish: 30 kun qoidasi
 
-Udemy yordam markazida yozilishicha, ko‘pchilik alohida kurslar sotib olingandan keyin 30 kun ichida qaytariladi; so‘rov «Purchase history» bo‘limidagi kurs nomi ostidan yuboriladi. Obunalar bu 30 kunlik kafolatga kirmaydi. Pul odatda xarid qilingan usulga qaytadi, ba’zan kredit ko‘rinishida. Batafsil shartlar: [Udemy refund policy](https://support.udemy.com/hc/en-us/articles/360050856093-Udemy-s-refund-policy).
+[Udemy’ning qaytarish siyosatiga](https://support.udemy.com/hc/en-us/articles/360050856093-Udemy-s-refund-policy) ko‘ra, shartlarga mos alohida kurslarni xarid qilingan kundan 30 kun ichida qaytarish mumkin. So‘rov odatda «Purchase history» bo‘limidan yuboriladi ([qadamlar](https://support.udemy.com/hc/en-us/articles/229604248-How-to-refund-a-course)). Obunaga bu kafolat tegishli emas. Pul ko‘pincha xarid usuliga qaytadi, ba’zan kredit ko‘rinishida. iPhone yoki Android ilovasi ichida olingan obuna uchun Apple yoki Google’ga murojaat qilinadi.
 
-Amaliy xulosa: kursni sotib olgan kuni birinchi 2–3 darsni ko‘ring va o‘qituvchi uslubi, ovoz sifati, misollar o‘zingizning vazifangizga mosligini tekshiring. Mos kelmasa, 30 kun tugamasdan qaytaring.
+Amaliy maslahat: kursni sotib olgan kuni birinchi 2–3 darsni ko‘ring va ovoz sifati, misollar o‘z vazifangizga mosligini tekshiring. Mos kelmasa, muddat tugamasdan qaytaring.
 
-## Udemy’da sun’iy intellekt: nima tasdiqlangan
+## Udemy’da sun’iy intellekt: AI Assistant nima qiladi
 
-Udemy’ning ichki AI funksiyalari rasmiy sahifada ko‘rsatilmagan, shuning uchun maqolaga kiritilmagan — joriy imkoniyatlarni udemy.com yordam markazida ko‘ring. Lekin kursdan foyda olish uchun tashqi AI (ChatGPT, Claude, Gemini) yaxshi ishlaydi. Misol:
+Udemy’ning [AI Assistant savol-javob sahifasiga](https://support.udemy.com/hc/en-us/articles/27554582323863-Udemy-AI-Assistant-Frequently-Asked-Questions) ko‘ra, kurs pleyerida yordamchi bor: dars mazmunini qisqartiradi va murakkab tushunchani tushuntiradi. U hamma kursda ishlamaydi — faqat muallifi Udemy’ning GenAI dasturida qatnashgan va til qo‘llab-quvvatlanadigan kurslarda. O‘zbek tilida ishlashiga umid qilmang.
 
-> Men Excel’da hisobotlarni qo‘lda yig‘aman. Quyida kursning dars ro‘yxati. Mening vazifam: har oy 5 ta filial savdosini bitta jadvalda jamlash. Qaysi darslarni birinchi ko‘rishim kerak, qaysilarini o‘tkazib yuborsam bo‘ladi? 14 kunlik reja tuzing, har kun 45 daqiqa.
+Kursdan tashqarida ChatGPT, Claude yoki Gemini ham yordam beradi. Misol:
 
-Mijoz yoki kompaniya ma’lumotlarini (narxlar, mijoz ro‘yxati) AI’ga joylamang: dars ro‘yxati va umumiy vazifa tavsifi yetarli.
+> Men Excel’da hisobotlarni qo‘lda yig‘aman. Quyida kursning dars ro‘yxati. Vazifam: har oy 5 ta filial savdosini bitta jadvalda jamlash. Qaysi darslarni birinchi ko‘rishim kerak, qaysilarini o‘tkazib yuborsam bo‘ladi? 14 kunlik reja tuzing, har kun 45 daqiqa.
+
+Mijozlar ro‘yxati va ichki narxlarni AI’ga joylamang: dars ro‘yxati va vazifa tavsifi yetarli.
 
 ## Udemy bilan 3 vazifa
 
@@ -71,7 +99,7 @@ Agentlik yoki frilanserga topshirishdan oldin 3–4 soatlik kurs bilan vositanin
 
 ### 3. O‘z kursingizni joylash
 
-Agar ekspert bo‘lsangiz, kursni Udemy’da sotish mumkin. Daromad ulushi sotuv manbaiga bog‘liq: Udemy yordam markazida yozilishicha, o‘qituvchi o‘z kuponi yoki havolasi orqali kelgan o‘quvchidan 97% oladi, bozor orqali kelganda esa ulush ancha past ([Instructor revenue share](https://support.udemy.com/hc/articles/229605008-Instructor-revenue-share)). Demak, kurs sotuvining katta qismi sizning reklamangizga bog‘liq. Onlayn kurs yaratish bosqichlari: [Onlayn kurs yaratish uchun sun’iy intellekt: 6 bosqich](/blog/onlayn-kurs-yaratish-uchun-suniy-intellekt/).
+Agar ekspert bo‘lsangiz, kursni Udemy’da sotish mumkin. Daromad ulushi sotuv manbaiga bog‘liq: Udemy yordam markazida yozilishicha, o‘qituvchi o‘z kuponi yoki havolasi orqali kelgan o‘quvchidan 97% oladi, bozor orqali kelganda ulush ancha past, obuna daromadi esa tomosha qilingan daqiqalar bo‘yicha taqsimlanadi ([Instructor revenue share](https://support.udemy.com/hc/articles/229605008-Instructor-revenue-share)). Demak, kurs sotuvining katta qismi sizning reklamangizga bog‘liq. Onlayn kurs yaratish bosqichlari: [Onlayn kurs yaratish uchun sun’iy intellekt: 6 bosqich](/blog/onlayn-kurs-yaratish-uchun-suniy-intellekt/).
 
 ## Level Marketing tajribasi: o‘quv mahsulotini sotishda nima ishlaydi
 
@@ -118,6 +146,31 @@ Shartli misol (raqamlar illustrativ). Menejerning oyligi 6 000 000 so‘m, oyda 
 
 Asosiy xulosa: kursning narxi kichik, asosiy xarajat xodimning vaqti. Shu sababli kursdan oldin natijani yozib qo‘ying: «hisobot 40 daqiqada tayyor bo‘ladi».
 
+## Xodim uchun o‘qish rejasi: nusxa oladigan namuna
+
+Kurs sotib olishdan oldin shu qisqa varaqni to‘ldiring va xodim bilan kelishib oling. Ichidagi qiymatlar shartli misol:
+
+| Band | Namuna |
+|---|---|
+| Vazifa | Oylik savdo hisobotini 5 filialdan bitta jadvalga yig‘ish |
+| Hozirgi holat | Qo‘lda, haftasiga 3 soat |
+| Kutilgan natija | 40 daqiqada tayyor bo‘ladigan jadval |
+| O‘qish vaqti | Seshanba va payshanba, 1 soatdan |
+| Muddat | 5 hafta |
+| Dalil | Ishlayotgan fayl va 10 daqiqalik ko‘rsatish |
+| Tekshiruv | 3-haftada qisqa suhbat |
+
+Uch hafta ichida birorta dars ochilmasa, 30 kunlik muddatni o‘tkazib yubormang: sababini so‘rang va kerak bo‘lsa kursni qaytaring.
+
+## Udemy’da ko‘p uchraydigan xatolar
+
+| Xato | Sabab | Nima qilish |
+|---|---|---|
+| Chegirma uchun 10 ta kurs olish | Vaqt hisobga olinmagan | Bitta kursni tugatib, keyin keyingisini oling |
+| Faqat reytingga qarash | Eski kurs ham baland reytingli bo‘ladi | Yangilanish sanasini tekshiring |
+| Kursni ilovadan obuna qilish | Qaytarish do‘kon orqali | Shartni to‘lovdan oldin o‘qing |
+| Sertifikatni natija deb bilish | Amaliyot tekshirilmagan | Ish namunasini so‘rang |
+
 ## Udemy, Coursera, Stepik va YouTube
 
 | Mezon | Udemy | Coursera | Stepik | YouTube |
@@ -149,7 +202,7 @@ Xavf bor, shuning uchun o‘qishni aniq natija bilan bog‘lang: kursni tugatib,
 
 ## Xulosa
 
-Udemy — arzon va tez ko‘nikma olish yo‘li, agar kursni mezonlar bo‘yicha tanlasangiz, 30 kun ichida sinab ko‘rsangiz va natijani oldindan belgilasangiz. Muammo odatda kursda emas, o‘qish vaqtini ishga aylantirmaslikda. Agar o‘z kursingizni sotmoqchi bo‘lsangiz, reklamasi muhim; Level Marketing’ning bepul auditi bu yerda yordam beradi.
+Udemy — nisbatan arzon va tez ko‘nikma olish yo‘li, agar kursni mezonlar bo‘yicha tanlasangiz, 30 kun ichida sinab ko‘rsangiz va natijani oldindan belgilasangiz. Muammo odatda kursda emas, o‘qish vaqtini ishga aylantirmaslikda. Agar o‘z kursingizni sotmoqchi bo‘lsangiz, reklamasi muhim; Level Marketing’ning bepul auditi bu yerda yordam beradi.
 
 ## Shu mavzuda yana
 

@@ -1,15 +1,19 @@
 ---
-title: PowerPoint nima: bepul onlayn versiya, Copilot va 10 slayd
-description: PowerPoint nima va bepulmi: veb-versiya, Copilot, PDFga saqlash, 10 slaydli tijorat taklifi tuzilmasi va 24 slaydni 10 taga qisqartirish namunasi.
+title: PowerPoint nima: bepul versiya, narxi va 10 slaydli taklif
+description: PowerPoint nima va bepulmi: veb-versiya, obuna narxi so‘mda, Copilot, PDFga saqlash va 10 slaydli tijorat taklifi shabloni namuna bilan.
 date: 2026-12-13
+updated: 2026-12-23
 slug: powerpoint-biznes-uchun
 type: article
 tags: powerpoint, taqdimot, tijorat taklifi, copilot, slayd
 key: powerpoint-biznes-uchun
 rubric: biznes
+cohort: quality
 ---
 
-PowerPoint — Microsoft tayyorlagan taqdimot dasturi: slaydlar yig‘iladi, mijozga ekranda ko‘rsatiladi yoki PDF qilib yuboriladi. Veb-versiyasi brauzerda bepul ochiladi, kompyuterdagi to‘liq ilova va Copilot esa Microsoft 365 obunasi bilan keladi (2026-yil dekabr holatiga). Quyida: nima bepul, nima pullik, AI nimani qila oladi va 10 slaydli tijorat taklifi qanday tuziladi.
+PowerPoint — Microsoft’ning taqdimot dasturi: slaydlarda matn, rasm va jadval yig‘ilib, mijozga ekranda ko‘rsatiladi yoki PDF qilib yuboriladi. [Veb-versiyasi](https://powerpoint.cloud.microsoft/) Microsoft hisobi bilan bepul ochiladi. Kompyuterdagi to‘liq ilova va Designer Microsoft 365 obunasi bilan keladi (2026-yil dekabr holatiga).
+
+Quyida: nima bepul va nima pullik, narx so‘mda, PDF qilish, shablon sozlash va 10 slaydli tijorat taklifi.
 
 ## PowerPoint onlayn bepulmi
 
@@ -23,19 +27,51 @@ Pullik tomoni boshqa. Microsoft’ning rasmiy yordam sahifasida yozilishicha, De
 | PowerPoint (Microsoft 365 obunasi) | kompyuter, telefon, brauzer | obuna | Designer; Copilot imkoniyatlari tarifga bog‘liq |
 | Microsoft 365 Premium | 1–6 kishi | obuna | rasmiy sahifaga ko‘ra, desktop PowerPoint’da Copilot bor, lekin AI faqat obuna egasiga ochiq va limitlar bor |
 
-Narxlarni bu yerda keltirmaymiz: Microsoft rasmiy narx sahifasini sizning mintaqangiz uchun [microsoft.com/microsoft-365](https://www.microsoft.com/microsoft-365) manzilida ko‘rish kerak. O‘zbekistondan to‘lov (xalqaro karta) ishlashiga ham kafolat bermaymiz — obuna olishdan oldin buni tekshiring.
+## PowerPoint narxi: obuna so‘mda qancha
+
+Microsoft’ning [AQSh narx sahifasida](https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products) Microsoft 365 Personal (bir kishi) oyiga 9,99 yoki yiliga 99,99 dollar. Sahifada birinchi yil uchun 69,99 dollarlik vaqtinchalik taklif ham turibdi. So‘mda (Markaziy bankning 2026-yil 23-dekabr kursi: 1 dollar = 12 058 so‘m, taxminiy):
+
+| To‘lov | Dollar | Taxminan so‘mda |
+|---|---|---|
+| Oylik | 9,99 | 120 000 |
+| Yillik | 99,99 | 1 206 000 |
+| Birinchi yil (vaqtinchalik taklif) | 69,99 | 844 000 |
+
+O‘zbekistonda narx va to‘lov oynasi boshqacha chiqishi mumkin; bank kartangiz o‘z kursida konvertatsiya qiladi. Xalqaro to‘lov ishlashiga kafolat bermaymiz: obunadan oldin tekshiring.
+
+**Obuna o‘zini oqlaydimi (shartli hisob).** Yillik 1 206 000 so‘m oyiga taxminan 100 000 so‘m. Agar xodimning bir soati 50 000 so‘mga tushsa, desktop dastur oyiga 2 soat tejasa, xarajat qoplanadi. Oyda bir marta 5 slaydli taklif qilsangiz, bepul veb-versiya yetarli.
+
+## Qaysi variantni tanlash
+
+| Vaziyat | Tavsiya |
+|---|---|
+| Vaqti-vaqti bilan KP yoki hisobot | bepul veb-versiya |
+| Har hafta taqdimot, brend shabloni kerak | Personal obunasi, desktop ilova |
+| Ko‘p kishilik oila yoki kichik guruh | Family yoki Premium rejalari shartlarini solishtiring |
+| Kompaniyada ish hisobi bor | administratordan so‘rang, ikkinchi marta to‘lamang |
+
+## PowerPoint’da taqdimot qanday yaratiladi
+
+1. Brauzerda powerpoint.cloud.microsoft’ni oching va Microsoft hisobi bilan kiring.
+2. Bo‘sh taqdimot yoki shablonni tanlang.
+3. Avval 10 ta slayd sarlavhasini yozing, keyin rasm va raqam qo‘shing.
+4. Har slaydda bitta fikr qoldiring.
+5. **Slide Show** rejimida boshidan oxirigacha ko‘rib chiqing.
+6. PDF qilib, telefonda ochib tekshiring.
+
+## PowerPoint o‘zbek tilida
+
+Microsoft’ning [til ro‘yxatiga](https://support.microsoft.com/en-us/office/languages/what-languages-is-office-available-in) ko‘ra, Office interfeysida o‘zbek (lotin) tili Windows’dagi Microsoft 365 va Office 2021, veb-ilovalar va Android ilovalarida bor; Mac va iOS uchun ko‘rsatilmagan. Interfeys tili — bu Copilot tili emas.
 
 ## PowerPoint yuklab olish: qayerdan va nimadan ehtiyot bo‘lish kerak
 
-«PowerPoint skachat» deb qidirilganda tepaga «bepul to‘liq versiya» va’da qiladigan saytlar chiqadi. Ularni ochmang: buzilgan o‘rnatuvchi fayllar odatda virus yoki akkaunt o‘g‘irlaydigan dastur bilan keladi.
-
-To‘g‘ri yo‘llar uchta: (1) brauzerda bepul veb-versiya; (2) Microsoft 365 obunasi va rasmiy o‘rnatuvchi; (3) kompaniya allaqachon litsenziya olgan bo‘lsa, administrator bergan hisob. Biznes uchun buzilgan nusxa mijoz fayllarini xavf ostiga qo‘yadi — bu kichik tejamdan qimmatroq.
+Rasmiy yo‘llar, Windows va Mac talablari hamda telefon ilovalari [PowerPoint yuklab olish](/blog/powerpoint-yuklab-olish/) maqolasida. Qisqa qoida: «bepul to‘liq versiya» va’da qiladigan saytdan fayl olmang, buzilgan o‘rnatuvchi bilan mijoz fayllarini xavf ostiga qo‘yasiz.
 
 ## PowerPoint AI: Copilot nima qiladi
 
 Microsoft taqdimot yaratuvchi sahifasida Copilot imkoniyatlari ko‘rsatilgan: mavzu bo‘yicha taqdimot loyihasi, biriktirilgan Word, Excel yoki PDF fayldan slaydlar, spiker eslatmalari va taqdimotni 40 dan ortiq tilga tarjima qilish. Shu sahifada «AI taqdimot yaratuvchi imkoniyatlari mos Microsoft 365 tariflarida bor» deyiladi, aniq funksiyalar tarif va litsenziyaga qarab farq qiladi.
 
-O‘zbek tili haqida rasmiy sahifada hech narsa aytilmagan, shuning uchun Copilot o‘zbekcha slayd yozishi mumkin deb hisoblamang: natijani sinab ko‘ring va qo‘lda tahrirlang. Kerakli joyda tashqi AI yordam beradi: ChatGPT, Claude yoki Gemini bilan avval matn rejasini yozib, keyin slaydga qo‘yish mumkin. Bu haqida [AI bilan taqdimot](/blog/ai-bilan-taqdimot/) maqolasida, tayyor AI xizmati uchun esa [Gamma AI](/blog/gamma-ai-biznes-uchun/) sharhida yozganmiz. Microsoft’ning boshqa AI imkoniyatlari: [Microsoft Copilot biznes uchun](/blog/copilot-dan-foydalanish/).
+Microsoft’ning [Copilot tillari ro‘yxatida](https://support.microsoft.com/en-us/microsoft-365-copilot/supported-languages-for-microsoft-365-copilot) o‘zbek tili yo‘q, shuning uchun o‘zbekcha slayd sifatiga tayanmang: rus yoki ingliz tilida sinang, o‘zbekcha matnni qo‘lda tahrirlang. Kerakli joyda tashqi AI yordam beradi: ChatGPT, Claude yoki Gemini bilan avval matn rejasini yozib, keyin slaydga qo‘yish mumkin. Bu haqida [AI bilan taqdimot](/blog/ai-bilan-taqdimot/) maqolasida, tayyor AI xizmati uchun esa [Gamma AI](/blog/gamma-ai-biznes-uchun/) sharhida yozganmiz. Microsoft’ning boshqa AI imkoniyatlari: [Microsoft Copilot biznes uchun](/blog/copilot-dan-foydalanish/).
 
 AI’ga mijoz ma’lumotlarini (narx, shartnoma raqami, telefon) qo‘yishdan oldin kompaniyangiz qoidasini va Microsoft hisobingiz turini tekshiring: ish hisobi va shaxsiy hisobning maxfiylik shartlari boshqacha.
 
@@ -88,13 +124,25 @@ Natija: 10 slayd. Rasmlarni «Compress Pictures» bilan siqib, PDF taxminan 31 M
 
 «PowerPoint templates» deb qidirsangiz, minglab tayyor shablon chiqadi. Biznes uchun ular ko‘pincha bir xil muammo beradi: begona ranglar, boshqa tildagi shriftlar va siz ishlatmaydigan slaydlar. Yaxshisi, bir marta o‘z shablonni yig‘ish.
 
-1. **Slide Master** (View → Slide Master) ochilib, brend ranglari va ikkita shrift kiritiladi: sarlavha va matn uchun.
+1. Kompyuter ilovasida **View → Slide Master** ni oching va brend ranglari hamda ikkita shriftni kiriting: sarlavha va matn uchun. Veb-versiyada [Slide Master yo‘q](https://support.microsoft.com/en-us/powerpoint/where-s-the-slide-master): faylni desktop ilovada ochasiz.
 2. Faqat to‘rtta maket qoldiriladi: sarlavha, matn, rasm + matn, raqam.
 3. Logotip faqat master’da qo‘yiladi, har slaydda emas.
 4. O‘zbek harflari tekshiriladi: o‘, g‘, ma’lumot so‘zlarini yozib ko‘ring.
 5. Fayl «shablon» nomi bilan saqlanadi va nusxa ustida ishlanadi.
 
 Tayyor stok shablonlardan foydalanayotgan bo‘lsangiz, ularning litsenziyasini ham tekshiring: ba’zilari faqat shaxsiy foydalanishga ruxsat beradi.
+
+## PowerPoint’ni PDF qilish va hajmini kichraytirish
+
+[Microsoft ko‘rsatmasi](https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files) bo‘yicha:
+
+| Qayerda | Yo‘l |
+|---|---|
+| Windows | File → Export → Create PDF/XPS Document; kichikroq fayl uchun «Minimum size» |
+| Mac | File → Save As yoki File → Export, format sifatida PDF |
+| Veb | File → Export → Download as PDF |
+
+Fayl katta bo‘lsa, rasmni tanlab **Picture Format → Compress Pictures** bilan [siqing](https://support.microsoft.com/en-us/powerpoint/reduce-the-file-size-of-your-powerpoint-presentations). Siqishdan oldin asl faylning nusxasini saqlang.
 
 ## Mijozga yuborishdan oldin tekshiruv ro‘yxati
 
@@ -120,6 +168,8 @@ Shu tajribadan uchta qoida chiqadi:
 | Ta’lim | $1.59 |
 | Klinika va tibbiyot | $0.49 |
 | B2B va ishlab chiqarish | $1.89 |
+
+B2B taklifida dalil sifatida [TEH keysi](/blog/keys-teh-elektr-asboblar/) kabi ochiq misol ko‘rsatish mumkin: ulgurji sotuvchi uchun ham slayd mijoz tilida boshlanishi kerak. Bu fikr videoga ham mos keladi: avval bitta g‘oya, keyin bezak.
 
 Taqdimotingiz uchun sotuvga yo‘naltirilgan tekshiruvni xohlasangiz, bepul audit uchun [ariza qoldiring](/ariza/): hozirgi taklif va reklamangizdagi bo‘sh joylarni birga ko‘ramiz.
 
@@ -149,7 +199,7 @@ Batafsil: [Google Slides](/blog/google-slides-biznes-uchun/) va [Canva](/blog/ca
 
 ### PowerPoint bepulmi?
 
-Brauzerdagi veb-versiya bepul, Microsoft hisobi bilan ochiladi. Kompyuterdagi to‘liq ilova, Designer va Copilot imkoniyatlari Microsoft 365 obunasiga bog‘liq.
+Brauzerdagi veb-versiya bepul, Microsoft hisobi bilan ochiladi. Kompyuterdagi to‘liq ilova va Designer Microsoft 365 obunasiga bog‘liq; Copilot imkoniyati ham tarifga qarab farq qiladi.
 
 ### PowerPoint’ni PDF qilib qanday saqlash mumkin?
 
@@ -157,7 +207,7 @@ Microsoft taqdimotni PDF sifatida, elektron pochta orqali yoki OneDrive havolasi
 
 ### PowerPoint AI o‘zbek tilida ishlaydimi?
 
-Rasmiy sahifada o‘zbek tili uchun va’da yo‘q. Rus va ingliz tilida sinab ko‘ring; o‘zbekcha matn uchun natijani qo‘lda tahrirlash kerak bo‘ladi.
+Copilot’ning rasmiy tillari ro‘yxatida o‘zbek tili yo‘q. Rus va ingliz tilida sinab ko‘ring; o‘zbekcha matn uchun natijani qo‘lda tahrirlash kerak bo‘ladi.
 
 ### Jamoa bilan bitta taqdimotda qanday ishlash mumkin?
 

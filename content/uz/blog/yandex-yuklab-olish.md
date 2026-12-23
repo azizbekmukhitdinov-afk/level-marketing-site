@@ -2,6 +2,7 @@
 title: Yandex yuklab olish: qaysi ilova sizga kerak
 description: Yandex yuklab olish: Browser, Yandex Start, Go, Maps, Music, Games va boshqalar. Google Play va App Store’dagi ishlab chiqaruvchi nomlari, talablar va soxta APK.
 date: 2026-12-23
+updated: 2026-12-23
 slug: yandex-yuklab-olish
 type: article
 tags: yandex yuklab olish, Yandex, ilova, brauzer
@@ -67,7 +68,7 @@ Reklama va mijoz arizalari bo‘yicha yordam kerak bo‘lsa, [bepul auditga yozi
 ## Yandex Plus, Market va taksi
 
 - **Yandex Plus** alohida ilova emas, obuna: u [plus.yandex.uz](https://plus.yandex.uz/) da boshqariladi.
-- **Yandex Market** O‘zbekistonda Market Yandex Go sifatida market.yandex.uz saytida ishlaydi; sotuvchilar uchun [Yandex Market qo‘llanmasi](/blog/yandex-market-biznes-uchun/).
+- **Yandex Market** O‘zbekistonda (Market Yandex Go) 2026-yil 10-noyabrda [yopilgan](https://www.spot.uz/en/2026/11/06/yandex-market-close/); sotuvchilar uchun variantlar — [Yandex Market maqolasida](/blog/yandex-market-biznes-uchun/).
 - **Yandex taxi** — bu Yandex Go; o‘rnatish va eski versiya haqida alohida: [Yandex Go yuklab olish](/blog/yandex-go-yuklab-olish/).
 - **Alisa AI** chat ilovasi alohida: [Alisa yuklab olish](/blog/yandex-alisa-yuklab-olish/).
 - **Yandex Games** brauzerda ham ochiladi: [yandex.com/games](https://yandex.com/games/).

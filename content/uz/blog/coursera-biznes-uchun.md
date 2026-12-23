@@ -2,6 +2,7 @@
 title: Coursera nima: tadbirkor uchun kurslar, sertifikat va narx
 description: Coursera nima, bepul kurslar va pullik sertifikat farqi, Coursera Plus narxi, 8 ta foydali yo‘nalish jadvali va kursni oxirigacha yetkazish qoidalari.
 date: 2026-12-12
+updated: 2026-12-23
 slug: coursera-biznes-uchun
 type: article
 tags: Coursera, onlayn kurslar, sertifikat, xodimlarni o‘qitish, tadbirkor
@@ -13,7 +14,7 @@ Coursera — dunyoning yetakchi universitetlari va kompaniyalari (Google, IBM, M
 
 ## Coursera nima va qanday ishlaydi
 
-Coursera kurslarni universitetlar va kompaniyalar bilan hamkorlikda yaratadi. Ro‘yxatdan o‘tgach video-darslar, o‘qish materiallari, testlar va amaliy topshiriqlar bilan o‘qiysiz. Platformada alohida kurslar, bir necha kursdan iborat ixtisoslik (Specialization) va kasbiy sertifikatlar (Professional Certificate) bor. Coursera for Business sahifasida platforma 20 600 dan ortiq kurs, 1 400 dan ortiq ixtisoslik va 165 dan ortiq kasbiy sertifikatni taklif qilishini yozadi ([coursera.org/business](https://www.coursera.org/business)); bu raqamlar vaqt o‘tishi bilan o‘zgaradi.
+Coursera kurslarni universitetlar va kompaniyalar bilan hamkorlikda yaratadi. Ro‘yxatdan o‘tgach video-darslar, o‘qish materiallari, testlar va amaliy topshiriqlar bilan o‘qiysiz. Platformada alohida kurslar, bir necha kursdan iborat ixtisoslik (Specialization) va kasbiy sertifikatlar (Professional Certificate) bor. Coursera for Business sahifasida platforma 20 600 dan ortiq kurs, 1 400 dan ortiq ixtisoslik va 165 dan ortiq kasbiy sertifikatni taklif qilishini yozadi ([coursera.org/business](https://www.coursera.org/business)); bu raqamlar vaqt o‘tishi bilan o‘zgaradi. 2026-yil 11-maydan Coursera va Udemy bitta kompaniya ([Coursera blogi](https://blog.coursera.org/coursera-and-udemy-are-now-one-company-creating-the-worlds-most-comprehensive-skills-platform/)); birlashish kunida kurslarga kirish va narxlar o‘zgarmagani aytilgan.
 
 Qidiruvda «coursera org login» deb yozganlar kirish sahifasini qidiradi: kirish rasmiy coursera.org sayti orqali bo‘ladi. «Coursera uz» yoki «coursera uzbekistan» deb qidirilganda esa asosiy savol — platforma O‘zbekistondan ishlaydimi va qanday to‘lanadi: bu holatni ro‘yxatdan o‘tishda va to‘lov bosqichida shaxsan tekshiring, chunki to‘lov usullari va mintaqaviy narxlar o‘zgarib turadi.
 

@@ -1,7 +1,9 @@
 ---
-title: Miro AI nima: biznes uchun voronka, flowchart va narxlar
-description: Miro AI nima, 2026-yil dekabr narxlari, kredit hisobi, stikerlarni klasterlash va flowchart yaratish, o‘zbek tilidagi ishlatish bo‘yicha tayyor prompt namunalari.
+title: Miro AI nima: narxi, kreditlar va voronka uchun prompt
+description: Miro AI nima, 2026-yil dekabr narxlari so‘mda, kredit hisobi, sotuv voronkasi uchun tayyor prompt, mijoz yo‘li jadvali va xatolar ro‘yxati. Namuna bilan.
 date: 2026-12-10
+updated: 2026-12-23
+cohort: quality
 slug: miro-ai-biznes-uchun
 type: article
 tags: miro ai, flowchart, voronka, customer journey, ai vositalari
@@ -9,7 +11,7 @@ key: miro-ai-biznes-uchun
 rubric: biznes
 ---
 
-Miro AI — bu Miro onlayn doskasiga o‘rnatilgan sun’iy intellekt vositalari: u matn tavsifidan diagramma va flowchart chizadi, stikerlarni mavzu yoki kayfiyat bo‘yicha guruhlaydi va doskadagi materialdan xulosa tayyorlaydi. Jamoa bilan sotuv voronkasi yoki mijoz yo‘lini chizadigan biznes uchun foydali. Narxlar 2026-yil dekabr holatiga keltirilgan.
+Miro AI — bu Miro onlayn doskasidagi sun’iy intellekt: u matn tavsifidan flowchart chizadi, stikerlarni guruhlaydi va xulosa yozadi. Bepul tarifda ham sinash mumkin, Starter $8, Business $20 (a’zo boshiga, yillik to‘lovda). Quyida kredit hisobi, so‘mdagi narx va voronka uchun tayyor prompt.
 
 ## Miro AI nima va nimalarni qiladi
 
@@ -21,18 +23,39 @@ Bizda tasdiqlanmagan narsa: Miro AI o‘zbek tilidagi matnni qanchalik yaxshi tu
 
 ## Miro AI narxi: 2026-yil dekabr holatiga
 
-Narxlar miro.com/pricing sahifasidan olingan; ular o‘zgarishi mumkin, to‘lashdan oldin sahifani qayta tekshiring.
+Narxlar [miro.com/pricing](https://miro.com/pricing/) sahifasidan olingan, kreditlar qoidasi [Miro yordam markazidan](https://help.miro.com/hc/en-us/articles/19756209116178-Miro-AI-credits). So‘mda qiymat taxminiy: Markaziy bankning 23.12.2026 kursi 1 $ = 12 058,04 so‘m.
 
-| Tarif | Narx (har bir a’zo uchun) | Tahrirlanadigan doskalar | AI kredit |
-|---|---|---|---|
-| Free | $0 | 3 ta | cheklangan sinov (FAQ: oyiga 10 kredit) |
-| Starter | $8 / oy, yillik to‘lovda | cheksiz | a’zo boshiga oyiga 25 |
-| Business | $20 / oy, yillik to‘lovda | cheksiz | a’zo boshiga oyiga 50, AI workflow va agentlar ham kiradi |
-| Enterprise | kelishuv bo‘yicha, 30 a’zodan | cheksiz | oyiga 2 500 dan, butun tashkilotga umumiy |
+| Tarif | Narx (a’zo boshiga, yillik to‘lovda) | So‘mda oyiga | Doskalar | AI kredit |
+|---|---|---|---|---|
+| Free | $0 | 0 | 3 ta tahrirlanadigan | oyiga 25 (yordam markazi) |
+| Starter | $8 / oy | ≈ 96 000 | cheksiz | a’zo boshiga 25 |
+| Business | $20 / oy | ≈ 241 000 | cheksiz | a’zo boshiga 50 |
+| Enterprise | kelishuv bo‘yicha, 30 a’zodan | — | cheksiz | tarifga qarab |
 
-Yillik to‘lov oylik to‘lovga nisbatan 20 % tejaydi. Sahifaga ko‘ra 25 kredit taxminan 12 ta hujjat xulosasi yoki 5 ta diagramma/jadvalga yetadi, 50 kredit esa taxminan 10 ta prototip ekrani yoki slaydga.
+Bepul tarif krediti bo‘yicha Miro sahifalari bir-biriga mos emas: yordam markazida 25, narx sahifasidagi savol-javobda 10. Shuning uchun aniq songa tayanmang. Yillik to‘lov oylikdan 20 % arzon.
 
-Shartli misol: 6 kishilik jamoa Starter olsa, yiliga hisob-kitob $8 × 6 × 12 = $576, kredit esa har kimda alohida: 6 × 25 = 150 kredit, ya’ni oyiga taxminan 30 ta diagramma. Business’da narx $20 × 6 × 12 = $1 440.
+### Miro AI kreditlari qanday sarflanadi
+
+Kreditlar butun jamoa uchun umumiy hisobda: a’zo soni bo‘yicha hisoblanadi, lekin hamma bir joydan sarflaydi. Ular har oy yangilanadi va keyingi oyga o‘tmaydi.
+
+| Amal | Kredit |
+|---|---|
+| Diagramma yoki flowchart | 5 |
+| Jadval | 5 |
+| Hujjat (Doc) | 2 |
+| Rasm | 3 |
+| Sidekick bilan ishlash | 2 |
+| Prototip ekrani yoki slayd | har biri 5 |
+| Matn yoki bitta stiker | 1 |
+| Fonni olib tashlash | 1 |
+
+Qayta generatsiya yana kredit oladi, natijani bekor qilsangiz ham qaytmaydi. Kredit tugasa, AI amallari yangilanishgacha to‘xtaydi; Starter va Business’da administrator qo‘shimcha paket olishi mumkin.
+
+### So‘mda hisob: 6 kishilik jamoa
+
+Shartli misol. Starter: $8 × 6 × 12 = $576, ya’ni yiliga ≈ 6,95 million so‘m. Umumiy kredit oyiga 6 × 25 = 150, bu 30 ta diagramma (150 ÷ 5). Business: $20 × 6 × 12 = $1 440, ≈ 17,36 million so‘m, kredit esa 300 (60 ta diagramma).
+
+Haftada ikki marta voronka tahrirlaydigan jamoaga diagrammalar uchun Starter krediti ortib qoladi; Business’ni faqat AI workflow va agentlar, ikki tomonlama integratsiyalar kerak bo‘lsa oling ([Business tarifi](https://help.miro.com/hc/en-us/articles/33274850111762-Business-plan)).
 
 ## Miro AI flowchart: sotuv jarayonini 10 daqiqada chizish
 
@@ -40,8 +63,8 @@ Miro AI flowchart — oddiy tildagi tavsifdan blok-sxema yaratish: har bir qadam
 
 Ish tartibi:
 
-1. Doskada AI diagramma vositasini oching.
-2. Jarayonni raqamli qadamlar bilan yozing (pastdagi namunaga qarang).
+1. Yaratish panelining ustidagi **Create with AI** ni bosing, keyin Sidekicks kutubxonasida **Formats → Diagram or mindmap** ni tanlang.
+2. Diagramma turini tanlang va jarayonni raqamli qadamlar bilan yozing (pastdagi namunaga qarang), so‘ng Enter.
 3. Chiqqan sxemani jamoa bilan tekshiring: AI ko‘pincha “lid yo‘qoldi” kabi tarmoqlarni qoldirib ketadi.
 4. Har bir qutiga mas’ul odam va muddat stikerini yopishtiring.
 
@@ -49,11 +72,23 @@ Tayyor prompt namunasi (o‘zingizning raqamlaringizga almashtiring):
 
 > Oyna ishlab chiqaruvchi kompaniya uchun flowchart chiz. Qadamlar: 1) Instagram reklamasidan forma to‘ldiriladi; 2) menejer 30 daqiqa ichida qo‘ng‘iroq qiladi; 3) javob bermasa, 2 soatdan keyin yana qo‘ng‘iroq va Telegram xabari; 4) javob bersa, o‘lchovga uchrashuv belgilanadi; 5) o‘lchovdan keyin taklif yuboriladi; 6) 3 kunda javob bo‘lmasa, eslatma. Har bir qaror uchun “ha/yo‘q” tarmog‘ini ko‘rsat.
 
+Natija tahrirlanadigan Mermaid diagrammasi bo‘lib tushadi. «Bitta qadam qo‘sh» deb yozsangiz, u yangidan chizmasdan shu sxemani o‘zgartiradi ([Miro yordami](https://help.miro.com/hc/en-us/articles/28782102127890-Miro-AI-with-Diagrams-and-mindmaps)). Qog‘ozda chizilgan sxemangiz bo‘lsa, rasmini doskaga yuklab, **Convert to → Diagram** orqali tahrirlanadigan shaklga o‘tkazish mumkin (beta funksiya).
+
+### Uchta tayyor prompt
+
+> O‘quv markazi uchun flowchart: reklama → forma → qo‘ng‘iroq → sinov darsi → shartnoma. Har bosqichda «kelmadi» tarmog‘ini qo‘sh.
+
+> Mebel buyurtmasi jarayoni: ariza, o‘lchov, loyiha, avans, ishlab chiqarish, o‘rnatish. Har bosqichga mas’ul va muddat ustunini qo‘sh.
+
+> Klinikaga yozilish: Telegram yoki qo‘ng‘iroq, vaqt tanlash, eslatma 1 kun oldin, kelmasa qayta yozish taklifi.
+
 Natijani sotuv bo‘limiga ko‘rsating: odatda yig‘ilishda birinchi marta “aslida bu qadamni hech kim bajarmayapti” degan joy topiladi. Lid bilan ishlash qoidalari uchun [lid nima](/blog/lid-nima/) maqolasiga qarang.
 
 ## Miro AI bilan stikerlarni klasterlash: mijoz so‘rovi tahlili
 
 Klasterlash — doskadagi o‘nlab stikerni mazmuniga qarab guruhlash. Miro yordam markazida ikki usul bor: kalit so‘zlar bo‘yicha va kayfiyat bo‘yicha. Har bir guruhga nom berish ham mumkin.
+
+Buning uchun stikerlarni belgilab, **Miro AI → Cluster** ni bosing va **By keywords** yoki **By sentiment** ni tanlang ([stikerlar bo‘yicha qo‘llanma](https://help.miro.com/hc/en-us/articles/28781881506834-Miro-AI-with-Sticky-notes)). Qog‘ozdagi stikerlar rasmidan tahrirlanadigan stikerlar ham yaratiladi.
 
 Misol: siz 40 ta mijozdan “nima uchun bizdan olmadingiz?” deb so‘radingiz va javoblarni stikerga yozdingiz. Klasterlash natijasi shartli ravishda shunday bo‘lishi mumkin:
 
@@ -70,6 +105,16 @@ Qoida: AI guruhlaydi, qaror qabul qilmaydi. Har bir klasterni o‘zingiz o‘qib
 
 Customer journey map — mijoz reklamani ko‘rishdan takroriy xaridgacha o‘tadigan bosqichlar xaritasi. Miro’da u qatorlar (bosqich, mijoz harakati, his-tuyg‘u, bizning javobimiz) bo‘yicha jadval ko‘rinishida quriladi.
 
+Tayyor shablon (mebel do‘koni uchun shartli namuna):
+
+| Bosqich | Mijoz nima qiladi | Nimadan xavotirda | Bizning javobimiz | O‘lchov |
+|---|---|---|---|---|
+| Reklamani ko‘rdi | formani to‘ldiradi | narx yashirinmi | narx oralig‘i e’londa | ariza narxi |
+| Birinchi aloqa | qo‘ng‘iroqni kutadi | unutishadimi | 30 daqiqada qo‘ng‘iroq | javob vaqti |
+| O‘lchov | uyiga chaqiradi | sifat | tayyor ishlar rasmlari | o‘lchovga kelganlar |
+| Taklif | solishtiradi | muddat | yozma muddat va kafolat | shartnoma ulushi |
+| Yetkazishdan keyin | tavsiya qiladi | xizmat | 2 haftada qo‘ng‘iroq | takroriy buyurtma |
+
 AI undan qoralama yasashi mumkin, lekin mazmunni real mijoz so‘zlaridan olish kerak. Yaxshi tartib: avval 5–10 ta haqiqiy suhbat yoki qo‘ng‘iroqdan iboralarni stikerga yozing, keyin AI’dan ularni bosqichlarga ajratishni so‘rang. Shunda xarita taxminga emas, mijoz gapiga tayanadi. Konversiyani bosqichma-bosqich o‘lchash uchun [konversiya nima](/blog/konversiya-nima/) maqolasidagi formuladan foydalaning.
 
 ## Level Marketing tajribasi: doskadan reklama natijasigacha
@@ -84,19 +129,22 @@ Sxema chizish o‘zi lid keltirmaydi, buni reklama kabinetlaridagi raqamlar ko�
 | Klinika va tibbiyot (15 dan ortiq loyiha) | $0,49 |
 | Mebel va interer | $4,39 |
 
-Bu reklama raqamlari, sotuv emas. Ulardan amaliy qoida chiqadi: voronkada eng qimmat joy reklama emas, lid va birinchi qo‘ng‘iroq orasidagi vaqt. Shuning uchun biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Ta’limda bepul birinchi qadam (sinov dars, master-klass) lid narxini bir necha baravar tushirgan; buni voronka sxemasida alohida qadam sifatida chizish kerak.
+Bu reklama raqamlari, sotuv emas. Ulardan amaliy qoida chiqadi: lid uchun pul to‘langan, endi u sovimasligi kerak, shuning uchun sxemada birinchi qo‘ng‘iroq alohida quti bo‘lsin. Biz lidga 30 daqiqa ichida javob beramiz. Ta’limda bepul birinchi qadam (sinov dars, master-klass) lid narxini bir necha baravar tushirgan; buni ham sxemada alohida qadam qilib chizing.
 
-Miro kabi vositada sxemani chizganingizda, biz tavsiya qiladigan tekshiruv: har bir strelka ustiga muddat va mas’ul yozing. Bizning CRM’imizdagi AI yordamchi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida eslatadi, ya’ni sxemadagi “qo‘ng‘iroq” qutisi haqiqatan bajarilishini nazorat qilamiz. Ta’lim niyasida namuna sifatida [Express School avtomaktabi keysi: oyiga 40 tadan 300+ o‘quvchiga](/blog/keys-express-school-avtomaktab/) sahifasini ko‘ring. Voronkangizni birga tahlil qilish uchun [bepul audit](/ariza/) so‘rang.
+Mebel kabi lidi qimmat sohada har bir yo‘qolgan ariza og‘irroq seziladi, shuning uchun “javob yo‘q” tarmog‘ini albatta qo‘shing. Har bir strelka ustiga muddat va mas’ul yozishni maslahat beramiz. Bizning CRM’imizdagi AI yordamchi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida eslatadi. Ta’lim sohasidagi namuna uchun [Express School avtomaktabi keysi: oyiga 40 tadan 300+ o‘quvchiga](/blog/keys-express-school-avtomaktab/) sahifasini ko‘ring. Voronkangizni birga tahlil qilish uchun [bepul audit](/ariza/) so‘rang.
 
 ## Miro AI bepulmi: qaysi tarif kimga mos
 
-Bepul tarif sinash uchun yetarli: 3 ta tahrirlanadigan doska va cheklangan AI. Bir marta voronka chizib, jamoaga ko‘rsatish uchun shu yetadi.
+Bepul tarif sinash uchun yetarli: 3 ta tahrirlanadigan doska va oylik cheklangan kredit. Bir marta voronka chizib, jamoaga ko‘rsatish uchun shu yetadi.
 
-- **Free:** yakka tadbirkor, bitta voronka yoki bitta journey map uchun.
-- **Starter:** 3–10 kishilik jamoa, doskalar soni cheklanmagan, AI qisman. Oyiga 25 kredit — haftasiga 1–2 diagramma.
-- **Business:** AI workflow va agentlar kerak bo‘lsa. Sahifada bu funksiyalar Business va Enterprise’da kiritilgani ko‘rsatilgan.
+| Vaziyat | Tarif | Sababi |
+|---|---|---|
+| Yakka tadbirkor, bitta voronka | Free | 3 doska va bir necha diagramma yetadi |
+| 3–10 kishi, doimiy doskalar | Starter | doskalar cheksiz, kredit umumiy |
+| AI workflow, agent, integratsiyalar kerak | Business | 14 kunlik bepul sinov bor |
+| Katta tashkilot, SSO talabi | Enterprise | 30 a’zodan |
 
-Free tarifdagi kredit miqdori sahifaning jadvalida “cheklangan sinov”, FAQ’da esa 10 kredit deb yozilgan; shuning uchun aniq raqamga tayanmang.
+Sinov muddatida qo‘shimcha kredit sotib olib bo‘lmaydi; to‘lovdan oldin uchta haqiqiy vazifani sinab ko‘ring.
 
 ## Cheklovlar va maxfiylik
 
@@ -105,15 +153,27 @@ Free tarifdagi kredit miqdori sahifaning jadvalida “cheklangan sinov”, FAQ�
 - **Modellar o‘zgaradi.** Yordam markazidagi jadvallarda AI funksiyalari qaysi model bilan ishlashi turlicha ko‘rsatilgan va vaqt o‘tishi bilan almashadi; natija sifati ham o‘zgarishi mumkin.
 - **Tekshirish shart.** AI chizgan sxema ishonchli ko‘rinadi, lekin real jarayonni bilmaydi.
 
+## AI chizgan sxemani tekshirish: besh savol
+
+| Savol | Nima uchun muhim |
+|---|---|
+| Har qadamning mas’uli bormi? | egasiz qadam bajarilmaydi |
+| Javob berish muddati yozilganmi? | lid kutib qoladi |
+| «Javob yo‘q» tarmog‘i bormi? | arizalar shu yerda yo‘qoladi |
+| Lid CRM’ga qayerda tushadi? | hisob shundan boshlanadi |
+| Sxema haqiqiy ishga mos keladimi? | istakni emas, bor jarayonni chizing |
+
+Bitta savolga «yo‘q» bo‘lsa, promptni aniqlashtirib qayta ishlang. Eng ko‘p uchraydigan xatolar: jarayonni bitta jumlada so‘rash, AI chizgan sxemani tekshirmay ko‘rsatish va 20 dan ortiq qadamli ulkan sxema yasash. Bitta doskada bitta jarayon qoldiring.
+
 ## Miro AI kimga kerak
 
-Kerak: bir nechta odam birga jarayon chizadigan, voronka va mijoz yo‘lini ko‘rinadigan qilmoqchi bo‘lgan jamoalar. Kerak emas: hisobot, jadval yoki matn tayyorlash uchun; buning uchun boshqa vositalar yaxshiroq ([AI vositalari taqqoslash: biznes uchun qaysi biri qaysi vazifaga](/blog/ai-vositalari-taqqoslash/)). Narxlarni boshqa AI xarajatlari bilan solishtirish uchun [AI xarajatlari: kichik biznesga sun’iy intellekt qanchaga tushadi](/blog/ai-xarajatlari/) maqolasidan foydalaning.
+Kerak: bir nechta odam birga jarayon chizadigan, voronka va mijoz yo‘lini ko‘rinadigan qilmoqchi bo‘lgan jamoalar. Kerak emas: asosiy ishingiz hisobot yoki uzun matn bo‘lsa; buning uchun boshqa vositalar qulayroq ([AI vositalari taqqoslash: biznes uchun qaysi biri qaysi vazifaga](/blog/ai-vositalari-taqqoslash/)). Narxlarni boshqa AI xarajatlari bilan solishtirish uchun [AI xarajatlari: kichik biznesga sun’iy intellekt qanchaga tushadi](/blog/ai-xarajatlari/) maqolasidan foydalaning.
 
 ## Savol-javob
 
 ### Miro AI bepulmi?
 
-Qisman. Free tarifda 3 ta tahrirlanadigan doska va cheklangan AI sinovi bor; Starter $8 va Business $20 (har bir a’zo uchun, yillik to‘lovda, 2026-yil dekabr holatiga).
+Qisman. Free tarifda 3 ta tahrirlanadigan doska va cheklangan AI krediti bor; Starter $8 va Business $20 (har bir a’zo uchun, yillik to‘lovda, 2026-yil dekabr holatiga).
 
 ### Miro AI o‘zbek tilida ishlaydimi?
 
@@ -125,7 +185,7 @@ Ikkalasi uchun ham: tavsifdan flowchart yaratadi, stikerlarni guruhlaydi va jara
 
 ### Kreditlar tugasa nima bo‘ladi?
 
-Narx sahifasida bu haqda aniq qoida topilmadi; to‘lashdan oldin Miro yordam markazida kredit shartlarini o‘qing.
+AI amallari keyingi yangilanishgacha to‘xtaydi. Starter va Business’da administrator qo‘shimcha kredit sotib olishi mumkin; Free’da avval tarifni oshirish kerak.
 
 ## Xulosa
 

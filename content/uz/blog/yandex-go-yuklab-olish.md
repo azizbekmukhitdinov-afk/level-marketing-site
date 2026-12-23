@@ -2,6 +2,7 @@
 title: Yandex Go yuklab olish: telefonga rasmiy ilova
 description: Yandex Go yuklab olish: Google Play va App Store’dagi rasmiy ilova, o‘rnatish, yangilash, joy va tizim talablari, kompyuterda nima qilish hamda soxta APK belgilari.
 date: 2026-12-23
+updated: 2026-12-23
 slug: yandex-go-yuklab-olish
 type: article
 tags: yandex go yuklab olish, yandex go ilovasi, taksi, yetkazib berish
@@ -16,7 +17,7 @@ Bu mustaqil qo‘llanma, Yandex’ning rasmiy sahifasi emas. Bu yerda kirish sha
 
 ## Ilova nima uchun va u kimga kerak
 
-Yandex Go — yo‘lovchi va buyurtmachi uchun ilova: mashina chaqirish, yuk yoki hujjat jo‘natish. Google Play tavsifiga ko‘ra, uning ichida «Market Yandex Go» bo‘limi ham bor, ya’ni «market yandex go yuklab olish» deb qidirsangiz, alohida ilova shart emas. Haydovchi va kuryerlar uchun esa boshqa dastur — Yandex Pro kerak; qanday kirish tartibi [Yandex Go kirish](/blog/yandex-go-kirish/) maqolasida yozilgan.
+Yandex Go — yo‘lovchi va buyurtmachi uchun ilova: mashina chaqirish, yuk yoki hujjat jo‘natish. «Market yandex go yuklab olish» deb qidirsangiz: Market bo‘limi O‘zbekistonda 2026-yil 10-noyabrda [yopilgan](https://www.spot.uz/en/2026/11/06/yandex-market-close/), ilovada Lavka va Magaziny qolgan. Haydovchi va kuryerlar uchun esa boshqa dastur — Yandex Pro kerak; qanday kirish tartibi [Yandex Go kirish](/blog/yandex-go-kirish/) maqolasida yozilgan.
 
 ## Qaysi do‘kondan olish mumkin
 

@@ -1,6 +1,6 @@
 ---
-title: 1688 nima: Xitoy ulgurji sayti, agent va tannarx hisobi
-description: 1688.com O‘zbekistonlik importyorlar uchun: Xitoyning ichki ulgurji sayti, tovar kartochkasini o‘qish, agent nega kerak va partiya tannarxi hisobi dollarda.
+title: 1688 nima: Xitoy ulgurji sayti, agent va so‘mda tannarx
+description: 1688.com nima va O‘zbekistondan qanday xarid qilinadi: kartochkani o‘qish, agentga xitoycha tayyor xabar, 500 donalik partiya tannarxi so‘mda va xatolar.
 date: 2026-12-13
 updated: 2026-12-23
 slug: 1688-biznes-uchun
@@ -8,9 +8,21 @@ type: article
 tags: 1688, Xitoy, ulgurji savdo, agent, import, tannarx
 key: 1688-biznes-uchun
 rubric: sotuv
+cohort: quality
 ---
 
 1688.com — Xitoy ichidagi xaridorlar uchun Alibaba Group’ga tegishli ulgurji sayt; guruhning o‘z sahifalarida u ichki ulgurji marketpleys deb nomlangan. Interfeysi xitoycha, narxlar yuanda, sotuvchilar Xitoy ichida yetkazadi. Shu sababli xorijiy biznes odatda xitoycha manzili, xitoycha to‘lov yo‘li bor va sotuvchi bilan gaplasha oladigan xarid agenti yoki kargo kompaniyasi orqali sotib oladi. 2026-yilda xalqaro ilova ham bor, lekin O‘zbekistonga yetkazishi tasdiqlanmagan.
+
+## 1688dan O‘zbekistonga xarid: qaysi yo‘l sizga mos
+
+| Vaziyat | Mos yo‘l | Nima tekshiriladi |
+|---|---|---|
+| Xitoy tilini bilmaysiz, birinchi partiya | Xarid agenti | Komissiya va ombor ko‘rigi yozma |
+| Sotuvchiga o‘zingiz to‘lay olasiz, faqat yuk kerak | Kargo kompaniyasi | Xitoydagi ombor manzili va tarif |
+| Ilovada manzilingiz qabul qilinadi | 1688 xalqaro ilovasi | To‘lov, yetkazish narxi, qaytarish sharti |
+| Eksport hujjati va sotuvchi bilan shartnoma muhim | Alibaba.com | Trade Assurance shartlari |
+
+Xalqaro ilova iPhone’da [App Store](https://apps.apple.com/uz/app/id507097717)’da (iOS 13 va yangiroq, ishlab chiquvchi Hangzhou AliBaba Advertising), Android’da [Google Play](https://play.google.com/store/apps/details?id=com.alibaba.wireless)’da. Do‘kon tavsifida 10 dan ortiq tilda real vaqt tarjimasi, rasm bo‘yicha qidiruv va sotuvchi bilan chat borligi yozilgan. Tarjima qulaylik beradi, lekin o‘lcham, material va muddatni raqam bilan qayta tasdiqlating.
 
 ## 1688 China: bu qanday sayt va kimga mo‘ljallangan
 
@@ -60,6 +72,24 @@ Rasm bo‘yicha qidiruv tovar fotosi bor va manbasi kerak bo‘lganda foydali: 1
 6. Katta buyurtmadan oldin butun zanjirni sinash uchun kichik birinchi buyurtma.
 7. Yo‘qolgan yoki noto‘g‘ri tovar holati uchun shartnoma yoki hech bo‘lmasa yozma shartlar.
 
+## Agentga yuboriladigan tayyor xabar (xitoycha)
+
+Quyidagi matnni nusxalab, mahsulot havolasi va miqdorni almashtiring. Javoblarni yozma saqlang.
+
+> 您好！我想采购这个产品：[链接]。数量：500件，颜色：[颜色]。请告诉我：单价、起订量、现货数量、生产和发货时间、每箱尺寸和重量。可以先买样品吗？
+
+Tarjimasi: «Salom! Shu mahsulotni olmoqchiman: [havola]. Miqdor 500 dona, rang [rang]. Narx, minimal partiya, ombordagi qoldiq, ishlab chiqarish va jo‘natish muddati, har bir quti o‘lchami va og‘irligini ayting. Avval namuna olsa bo‘ladimi?»
+
+Javobni olgach, ikkinchi xabar bilan sharhlardagi shikoyatlarni so‘rang: qanday nuqson bo‘lgan va qayta ishlab berishadimi.
+
+## Ko‘p uchraydigan xatolar
+
+- Kartochkadagi narxni tannarx deb hisoblash: yuk va bojxona keyin qo‘shiladi.
+- Quti o‘lchamini so‘ramaslik: yengil, lekin hajmli tovarda yuk hajm bo‘yicha hisoblanishi mumkin.
+- Namunasiz katta partiya buyurtma qilish.
+- Rang va o‘lchamni rasm bo‘yicha tanlash, variant kodini yozmaslik.
+- Agentga pulni bir o‘tkazmada, hujjatsiz berish.
+
 ## Xavflar: sifat, qaytarish va himoya
 
 - **Sifat.** Sotuvchilar xitoylik do‘konlarga sotadi, ular ko‘pincha farqlarga chidamli. Namuna va aynan sizning partiyangiz fotosini so‘rang.
@@ -69,20 +99,20 @@ Rasm bo‘yicha qidiruv tovar fotosi bor va manbasi kerak bo‘lganda foydali: 1
 
 ## Hisob-kitob namunasi: 500 donalik partiya tannarxi
 
-Shartli misol: barcha raqamlar ixtiyoriy.
+Kurs — Markaziy bankning 2026-yil 23-dekabrdagi kursi: 1 AQSh dollari 12 058 so‘m, 1 yuan 1 798 so‘m ([cbu.uz](https://cbu.uz/uz/arkhiv-kursov-valyut/)). Yuan narxi, komissiya, og‘irlik va stavkalar shartli misol; so‘mdagi summalar taxminiy.
 
-| Modda | Hisob | USD |
-|---|---|---|
-| 1688dagi tovar | 500 × 9 yuan = 4 500 yuan, shartli 1 yuan = 0,14 USD | 630 |
-| Agent komissiyasi (shartli 5%) | 630 × 5% | 32 |
-| Xitoy ichidagi yetkazish | 150 yuan | 21 |
-| Xalqaro yuk tashish | 175 kg × 4,50 | 788 |
-| Bojxona to‘lovi va QQS (shartli 1 471 dan 25%) | | 368 |
-| Sertifikatlash va laboratoriya (shartli) | | 300 |
-| **Jami** | | **2 139** |
-| **Dona tannarxi** | 2 139 / 500 | **4,28** |
+| Modda | Hisob | USD | So‘mda (taxminan) |
+|---|---|---|---|
+| 1688dagi tovar | 500 × 9 yuan = 4 500 yuan | 671 | 8,09 mln |
+| Agent komissiyasi (shartli 5%) | 671 × 5% | 34 | 0,41 mln |
+| Xitoy ichidagi yetkazish | 150 yuan | 22 | 0,27 mln |
+| Xalqaro yuk tashish | 175 kg × 4,50 (shartli) | 788 | 9,50 mln |
+| Bojxona to‘lovi va QQS (shartli 1 515 dan 25%) | | 379 | 4,57 mln |
+| Sertifikatlash va laboratoriya (shartli) | | 300 | 3,62 mln |
+| **Jami** | | **2 194** | **26,46 mln** |
+| **Dona tannarxi** | 2 194 / 500 | **4,39** | **≈ 52 900** |
 
-Kartochkada 9 yuan, taxminan 1,26 USD turgan edi, dona tannarxi esa 4,28 chiqdi, ya’ni uch baravardan ko‘p. Shartli kurs 1 dollar = 12 500 so‘m bo‘lsa, bu dona uchun taxminan 53 500 so‘m. Tanlashdan oldin xuddi shu tovar uchun Alibaba.com’da ham shunday hisob qiling: 1688 narxi past bo‘lishi mumkin, ammo agent bilan va Trade Assurance’siz; Alibaba.com narxi yuqoriroq, ammo yo‘li sodda bo‘lishi mumkin. 25 foiz — o‘rin to‘ldiruvchi, stavka emas: amaldagi qoidalarni bojxonadan aniqlang. Butun yo‘l [Xitoydan tovar olib kelish: tartibi, bojxona va hisob](/blog/xitoydan-tovar-olib-kelish/) maqolasida, dona uchun marja esa [Marketpleys unit-ekonomikasi: komissiya, logistika va foyda](/blog/marketpleys-unit-ekonomikasi/) maqolasida.
+Kartochkada 9 yuan, taxminan 16 200 so‘m turgan edi, dona tannarxi esa 52 900 so‘m atrofida chiqdi, ya’ni uch baravardan ko‘p. Agar siz 90 000 so‘mga sotsangiz, bir donadan reklama, soliq va ijaragacha 37 100 so‘m qoladi; reklamaga bir sotuvga 20 000 so‘m ketsa, qoldiq 17 100 so‘m. Shu sababli narxni yakuniy tannarxdan qo‘ying. Tanlashdan oldin xuddi shu tovar uchun Alibaba.com’da ham shunday hisob qiling: 1688 narxi past bo‘lishi mumkin, ammo agent bilan; Alibaba.com narxi yuqoriroq, ammo yo‘li sodda bo‘lishi mumkin. 25 foiz — o‘rin to‘ldiruvchi, stavka emas: amaldagi qoidalarni [bojxona qo‘mitasi](https://customs.uz/) yoki brokerdan aniqlang. Butun yo‘l [Xitoydan tovar olib kelish: tartibi, bojxona va hisob](/blog/xitoydan-tovar-olib-kelish/) maqolasida, dona uchun marja esa [Marketpleys unit-ekonomikasi: komissiya, logistika va foyda](/blog/marketpleys-unit-ekonomikasi/) maqolasida.
 
 ## Level Marketing tajribasi: kargo kelganda ish endi boshlanadi
 

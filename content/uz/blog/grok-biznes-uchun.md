@@ -2,6 +2,7 @@
 title: Grok biznes uchun: nima qiladi, narxi va chegaralari
 description: Grok biznes uchun: xAI chatboti X ichida nima qiladi, 2026-yil dekabr holatida API narxi, rasm vositasi, tariflar bo‘yicha ogohlantirish va 3 ta tayyor prompt.
 date: 2026-12-10
+updated: 2026-12-23
 slug: grok-biznes-uchun
 type: article
 tags: grok, xai, ai chat, bozor tadqiqoti, sun’iy intellekt
@@ -21,7 +22,7 @@ Eslatma: «grokking algorithms» — boshqa narsa, algoritmlar haqidagi kitob; G
 
 ## Grok bepulmi va tariflari qancha
 
-Bepul darajada Grok’dan cheklangan miqdorda foydalanish mumkin, ammo cheklov va tarif tuzilmasi tez o‘zgaradi. Ikkinchi darajali manbalarga ko‘ra, xAI 2026-yil oktyabrda obuna tuzilmasini qayta qurgan: yangi mijozlar eski SuperGrok tarifini endi sotib ololmaydi, ularning o‘rniga X obunasi ostida bir necha daraja (Free, Plus, Premium, Super, Ultra) paydo bo‘lgan. Narxlar manbalarda bir-biriga mos kelmaydi, shuning uchun bu yerda aniq summa keltirmaymiz: to‘lovdan oldin x.ai va X ilovasidagi tarif sahifasini o‘zingiz ko‘ring.
+Bepul darajada Grok’dan cheklangan miqdorda foydalanish mumkin, ammo cheklov va tarif tuzilmasi tez o‘zgaradi. [Rasmiy narx sahifasida](https://grok.com/pricing) 2026-yil dekabr holatiga beshta daraja bor: Free $0, Plus $8, Premium $30, Super $100 va Ultra $200 (oyiga, soliqlarsiz). Bepul darajada chat va rasm yaratish cheklangan, video yaratish Premium’dan boshlanadi. Batafsil: [Grok bepul](/blog/grok-bepul/).
 
 Qoida: avval bepul darajada 2 hafta sinang; faqat u yetmasa pullik darajaga o‘ting.
 

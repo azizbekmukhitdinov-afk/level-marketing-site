@@ -111,4 +111,4 @@ Telefon uchun — rasmiy do‘kon, kompyuter uchun — `shedevrum.ai`. Tijoratda
 
 - [Shedevrum nima: Yandex AI, Pro narxi va tijoriy foydalanish](/blog/shedevrum-biznes-uchun/)
 - [Neyroset bilan rasm yaratish: biznes uchun qoidalar va promptlar](/blog/neyroset-bilan-rasm/)
-- [Yandex kirish: akkauntga, Go, Market va ishga kirish](/blog/yandex-kirish/)
+- [Yandex kirish: akkauntga, Go, Eats va ishga kirish](/blog/yandex-kirish/)

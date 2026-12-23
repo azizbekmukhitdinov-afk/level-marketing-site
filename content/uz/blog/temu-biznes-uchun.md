@@ -2,6 +2,7 @@
 title: Temu nima: O‘zbekistonda holati va do‘kon egasi uchun xulosa
 description: Temu nima, kimga tegishli, O‘zbekistonda ishlaydimi va mahalliy do‘kon egasi arzon narxlar bosimiga qanday javob beradi: shartli hisob, jadval va qadamlar.
 date: 2026-12-13
+updated: 2026-12-23
 slug: temu-biznes-uchun
 type: article
 tags: temu, marketplace, narx raqobati, bojxona, onlayn do‘kon
@@ -9,7 +10,7 @@ key: temu-biznes-uchun
 rubric: sotuv
 ---
 
-Temu — Xitoyning PDD Holdings kompaniyasiga tegishli onlayn marketpleys: tovarlar asosan Xitoydan to‘g‘ridan-to‘g‘ri xaridorga jo‘natiladi va narxlar juda past. O‘zbekistonda Temu’ga kirish 2025-yil mart oyidan cheklangan, so‘nggi rasmiy xabar 2026-yil martiga tegishli. Mahalliy do‘kon egasi uchun muhim savol Temu’dan buyurtma berish emas, mijoz uning narxini ko‘rib kelganda nima deyish.
+Temu — Xitoyning PDD Holdings kompaniyasiga tegishli onlayn marketpleys: tovarlar asosan Xitoydan to‘g‘ridan-to‘g‘ri xaridorga jo‘natiladi va narxlar juda past. O‘zbekistonda Temu’ga kirish 2025-yil mart oyidan cheklangan, 2026-yil 17-dekabrda NAPP blok saqlanayotganini aytdi. Mahalliy do‘kon egasi uchun muhim savol Temu’dan buyurtma berish emas, mijoz uning narxini ko‘rib kelganda nima deyish.
 
 ## Temu nima va kimga tegishli
 
@@ -19,7 +20,7 @@ Marketpleysning o‘z saytidagi shartlar (qaytarish, kafolat) mamlakatga bog‘l
 
 ## Temu O‘zbekistonda ishlaydimi
 
-2026-yil dekabr holatiga topilgan eng so‘nggi rasmiy ma’lumot 2026-yil martiga tegishli. Kun.uz xabariga ko‘ra, Istiqbolli loyihalar milliy agentligi (NAPP) Temu platformasi bloklangan, to‘liq ishlashni davom ettirish uchun u soliq qarzini to‘lashi kerak, qarz taxminan 46 mlrd so‘m deb nomlangan ([kun.uz](https://kun.uz/en/news/2026/03/19/chinese-marketplace-temu-faces-uzs-46-billion-tax-bill-to-resume-operations-in-uzbekistan)).
+Yo‘q, 2026-yil dekabr holatiga Temu bloklangan. 17-dekabrdagi matbuot anjumanida NAPP vakili Temu bilan muzokaralar maslahatdan nariga o‘tmaganini aytdi ([tafs.uz](https://tafs.uz/en/2026/12/17/napp-talks-with-temu-have-not-gone-beyond-consultations-aliexpress-charges-vat-but-payments-are-not-possible)). Mart oyida Kun.uz yozishicha, Istiqbolli loyihalar milliy agentligi (NAPP) Temu platformasi bloklangan, to‘liq ishlashni davom ettirish uchun u soliq qarzini to‘lashi kerak, qarz taxminan 46 mlrd so‘m deb nomlangan ([kun.uz](https://kun.uz/en/news/2026/03/19/chinese-marketplace-temu-faces-uzs-46-billion-tax-bill-to-resume-operations-in-uzbekistan)).
 
 Fon: 2024-yil oxirida kiritilgan elektron tijorat qoidalari xorijiy platformalardan O‘zbekistonda yuridik shaxs sifatida ro‘yxatdan o‘tishni talab qiladi. Temu yuridik shaxs va soliq ro‘yxatidan o‘tgan, lekin ro‘yxatdan oldingi davr uchun soliqlar to‘lanmagani sabab blok saqlanib qolgan ([daryo.uz](https://daryo.uz/en/2025/03/04/chinese-e-commerce-platform-temu-to-face-restrictions-in-uzbekistan-starting-mar-1211433/)). Shu bilan birga bir xil manbada platforma blokini aylanib o‘tib buyurtma beruvchilar xavfga duch kelishi va ko‘p buyurtmalar yetkazilmasligi aytilgan.
 
@@ -111,7 +112,7 @@ Temu va shunga o‘xshash saytlarda arzon tovarni topib, uni qimmatroq qayta sot
 
 ### Temu O‘zbekistonda ishlaydimi?
 
-Topilgan so‘nggi rasmiy ma’lumotga ko‘ra (2026-yil mart) platforma bloklangan va soliq qarzini to‘lashi kerak. Joriy holatni NAPP va Soliq qo‘mitasi e’lonlaridan tekshiring.
+Yo‘q. 2026-yil 17-dekabr holatiga platforma bloklangan, NAPP’ga ko‘ra muzokaralar maslahat bosqichida. Joriy holatni NAPP va Soliq qo‘mitasi e’lonlaridan tekshiring.
 
 ### Temu kimga tegishli?
 

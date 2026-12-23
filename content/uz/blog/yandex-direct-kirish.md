@@ -100,6 +100,6 @@ Yo‘q. Direct — reklama kampaniyalari kabineti, Yandex Biznes — alohida xiz
 
 ## Shu mavzuda yana
 
-- [Yandex kirish: akkauntga, Go, Market va ishga kirish](/blog/yandex-kirish/)
+- [Yandex kirish: akkauntga, Go, Eats va ishga kirish](/blog/yandex-kirish/)
 - [Yandex Direct strategiyalari: maqsad va ma’lumotga qarab tanlash](/blog/yandex-direkt-strategiyalari/)
 - [Yandex ro‘yxatdan o‘tish: akkaunt va pochta ochish](/blog/yandex-royxatdan-otish/)

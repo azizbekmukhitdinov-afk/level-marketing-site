@@ -2,6 +2,7 @@
 title: Qwen AI nima: bepul chat, o‘zbek tili va ochiq modellar
 description: Qwen AI — Alibaba chatbot. 2026-yil dekabr holatiga narx, o‘zbekcha sifat, ochiq modellar, API xarajati hisobi va biznes uchun tayyor promptlar.
 date: 2026-12-10
+updated: 2026-12-23
 slug: qwen-biznes-uchun
 type: article
 tags: Qwen, AI chat, Alibaba, sun’iy intellekt, biznes uchun AI
@@ -35,7 +36,7 @@ Har biri uchun 1 dan 5 gacha baho qo‘ying. O‘rtacha 4 dan past bo‘lsa, Qwe
 
 ## Qwen AI bepulmi va qancha turadi
 
-Qwen chat narxi: sahifada ko‘rinmadi, Alibaba uni bepul deb e’lon qilgan; API esa token uchun pul olinadi. Alibaba Cloud yordam sahifasiga ko‘ra, Qwen3.7-Plus uchun Singapur (xalqaro) hududida 256 ming tokengacha kirishda 1 million token uchun 0,40 dollar kirish va 1,60 dollar chiqish narxi belgilangan. Kontekst oynasi — 1 million token.
+Qwen chatining bepul rejimi bor, rasmiy ilovada pullik darajalar ham sotiladi: Lite $4, Plus $19, Pro $99 ([App Store](https://apps.apple.com/uz/app/id6757738627), batafsil: [Qwen narxi](/blog/qwen-narxi/)). API esa token uchun pul olinadi. Alibaba Cloud yordam sahifasiga ko‘ra, Qwen3.7-Plus uchun Singapur (xalqaro) hududida 256 ming tokengacha kirishda 1 million token uchun 0,40 dollar kirish va 1,60 dollar chiqish narxi belgilangan. Kontekst oynasi — 1 million token.
 
 | Yo‘l | Narx (2026-yil dekabr) | Kim uchun |
 |---|---|---|
@@ -112,7 +113,7 @@ Boshqa vositalar bilan solishtirish uchun [AI vositalari taqqoslash](/blog/ai-vo
 
 ### Qwen AI bepulmi?
 
-Alibaba chatni iste’molchilar uchun bepul deb e’lon qilgan, lekin chat sahifasida narx ko‘rsatilmagan. API pullik: Qwen3.7-Plus uchun 1 million token uchun $0,40 kirish va $1,60 chiqish (Singapur, xalqaro hudud, 2026-yil dekabr).
+Chatning bepul rejimi bor, ilovada Lite ($4), Plus ($19) va Pro ($99) darajalari ham sotiladi. API pullik: Qwen3.7-Plus uchun 1 million token uchun $0,40 kirish va $1,60 chiqish (Singapur, xalqaro hudud, 2026-yil dekabr).
 
 ### Qwen O‘zbekistondan ishlaydimi?
 

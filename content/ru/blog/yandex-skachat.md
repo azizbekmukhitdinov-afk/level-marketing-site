@@ -2,6 +2,7 @@
 title: Яндекс скачать: какое приложение выбрать
 description: Яндекс скачать официально: Браузер, Yandex Start, Go, Карты, Музыка, Игры. Разработчики в Google Play и App Store, требования, установка на ПК и защита от фейков.
 date: 2026-12-23
+updated: 2026-12-23
 slug: yandex-skachat
 type: article
 tags: яндекс скачать, Яндекс, приложение, браузер
@@ -67,7 +68,7 @@ cohort: reach
 ## Yandex Plus, Market и такси
 
 - **Yandex Plus** — не приложение, а подписка; управляется на [plus.yandex.uz](https://plus.yandex.uz/).
-- **Яндекс Маркет** в Узбекистане работает как Market Yandex Go на market.yandex.uz; продавцам — [разбор Маркета](/ru/blog/yandex-market-dlya-biznesa/).
+- **Яндекс Маркет** в Узбекистане (Market Yandex Go) [закрыт 10 ноября 2026](https://www.spot.uz/en/2026/11/06/yandex-market-close/); варианты для продавцов — [в статье о Маркете](/ru/blog/yandex-market-dlya-biznesa/).
 - **Яндекс Такси** — это Yandex Go; установка и версии отдельно: [Yandex Go скачать](/ru/blog/yandex-go-skachat/).
 - **Алиса AI** — отдельный чат: [Алиса скачать](/ru/blog/yandex-alisa-skachat/).
 - **Яндекс Игры** открываются и в браузере: [yandex.com/games](https://yandex.com/games/).

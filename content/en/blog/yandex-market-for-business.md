@@ -1,7 +1,8 @@
 ---
-title: Yandex Market for sellers: how it works in Uzbekistan
-description: Yandex Market in Uzbekistan: market.yandex.uz, Market Yandex Go, seller terms, FBY/FBS/DBS models, product card basics and a criteria table vs Uzum, Wildberries and Ozon.
+title: Yandex Market in Uzbekistan: closed, options for sellers
+description: Yandex Market in Uzbekistan (Market Yandex Go) closed on 10 November 2026. What stays in Yandex Go, how the service worked and how to compare Uzum, Wildberries and Ozon.
 date: 2026-12-13
+updated: 2026-12-23
 slug: yandex-market-for-business
 type: article
 tags: Yandex Market, Market Yandex Go, marketplace, seller, Uzbekistan
@@ -9,7 +10,9 @@ key: yandex-market-biznes-uchun
 rubric: sotuv
 ---
 
-Yandex Market is Yandex's marketplace; in Uzbekistan it runs as Market Yandex Go on market.yandex.uz and in a mobile app. According to its terms of use, the operator is YGO UB LLC in Tashkent, sellers are independent entrepreneurs or legal entities, and the sale is concluded directly between seller and buyer (as of December 2026).
+Yandex Market no longer works in Uzbekistan: Yandex closed its local version, Market Yandex Go, on 10 November 2026 ([Spot](https://www.spot.uz/en/2026/11/06/yandex-market-close/)). Orders placed before that date were to be delivered. Yandex Go keeps two express services, Lavka and Magaziny (Stores), and Yandex invited Market partners to consider them. The sections on Market Yandex Go below describe how it worked before the closure; use the comparison criteria to choose another marketplace.
+
+Yandex Market is Yandex's marketplace; in Uzbekistan it ran as Market Yandex Go on market.yandex.uz and in a mobile app. According to its terms of use, the operator was YGO UB LLC in Tashkent, sellers are independent entrepreneurs or legal entities, and the sale is concluded directly between seller and buyer.
 
 ## Yandex Market vs Market Yandex Go: what is the difference
 
@@ -22,7 +25,7 @@ Two conclusions for a seller:
 - The help of Russian Yandex Market (yandex.ru/support/marketplace) is written for Russia and does not mention Uzbekistan. Do not carry its rules and tariffs over.
 - You are the owner of the goods and the responsible party. The seller answers for quality, warranty and the relationship with the buyer.
 
-## Yandex Market seller in Uzbekistan: how to become one
+## Yandex Market seller in Uzbekistan: how it worked before closure
 
 For registration steps, the document list and review time, use only the official route: the seller section on market.yandex.uz and the personal account. Under the terms, a seller is an entrepreneur or a legal entity; see the exact document list in the seller account.
 
@@ -111,10 +114,10 @@ This is not a ranking, just criteria and where to check them.
 
 | Criterion | Market Yandex Go | Uzum Market | Wildberries | Ozon |
 |---|---|---|---|---|
-| Operator in Uzbekistan | YGO UB LLC, Tashkent (per the terms) | [seller guide](/en/blog/selling-on-uzum-market/) | [article](/en/blog/wildberries-in-uzbekistan/) | [article](/en/blog/ozon-in-uzbekistan/) |
-| Who can sell | entrepreneur or legal entity | see article | see article | see article |
-| Commission | not stated in the terms; see the account | see article | see article | see article |
-| Ad tools | check the account | [Uzum Market ads: tools, budget and measuring by margin](/en/blog/uzum-market-ads/) | see article | see article |
+| Status in Uzbekistan | closed since 10 November 2026 | [seller guide](/en/blog/selling-on-uzum-market/) | [article](/en/blog/wildberries-in-uzbekistan/) | [article](/en/blog/ozon-in-uzbekistan/) |
+| Who can sell | nobody: closed | see article | see article | see article |
+| Commission | no longer applies | see article | see article | see article |
+| Ad tools | no longer apply | [Uzum Market ads: tools, budget and measuring by margin](/en/blog/uzum-market-ads/) | see article | see article |
 
 Selection rule: test one product on two or three platforms for a month and record net margin and return share for each. One or two platforms you control beat five you do not.
 
@@ -122,23 +125,23 @@ Selection rule: test one product on two or three platforms for a month and recor
 
 ### Does Yandex Market work in Uzbekistan?
 
-Yes: the official terms of use say Market Yandex Go runs on market.yandex.uz and in the app, and the operator is YGO UB LLC in Tashkent.
+No. Market Yandex Go closed on 10 November 2026 ([Spot](https://www.spot.uz/en/2026/11/06/yandex-market-close/)). Lavka and Magaziny remain in Yandex Go.
 
 ### What do I need to become a Yandex Market seller in Uzbekistan?
 
-Under the terms, a seller is an entrepreneur or a legal entity. See the document list and review process in the seller account.
+New sellers can no longer join Market Yandex Go. For express delivery, ask Yandex about Magaziny; for marketplace sales, compare Uzum, Wildberries and Ozon.
 
 ### How much is the commission?
 
-The terms of use do not state it. Russian Yandex Market tariffs cannot be applied in Uzbekistan; take the exact percentage from the account.
+Market Yandex Go no longer accepts orders, so its tariffs do not apply. Russian Yandex Market tariffs are for Russia; for another marketplace take the exact percentage from its seller account.
 
 ### Yandex Market or Uzum Market: which to choose?
 
-Fill in the criteria table and run a one-month test on commission, delivery, returns and net margin.
+Yandex Market is closed in Uzbekistan. Check Uzum, Wildberries and Ozon with the criteria table and run a one-month test on commission, delivery, returns and net margin.
 
 ## Conclusion
 
-Market Yandex Go is a separate service in Uzbekistan: commissions and models are not openly stated in the official terms, so calculate from the figures in the seller account. Use a marketplace as an extra channel and keep your own customer base. If you want to review your sales channels together, ask Level Marketing for a free audit.
+Market Yandex Go closed on 10 November 2026, so move the range to another channel and recalculate the price with that platform's commission and delivery. Use a marketplace as an extra channel and keep your own customer base. If you want to review your sales channels together, ask Level Marketing for a free audit.
 
 ## More on this topic
 

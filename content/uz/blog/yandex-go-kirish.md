@@ -2,6 +2,7 @@
 title: Yandex Go kirish: ilova, haydovchi va biznes kabineti
 description: Yandex Go kirish telefon raqam va SMS kod orqali ilovada bo‘ladi. Haydovchilar uchun Yandex Pro, kompaniyalar uchun business.go.yandex kabineti: qadamlar va xatolar.
 date: 2026-12-23
+updated: 2026-12-23
 slug: yandex-go-kirish
 type: article
 tags: Yandex Go, Yandex Go kirish, ro‘yxatdan o‘tish, Yandex Pro, taksi
@@ -19,7 +20,7 @@ Biz Yandex emasmiz: bu mustaqil yo‘riqnoma, login, kod va to‘lov ma’lumoti
 | Maqsad | Qayerdan kiriladi |
 |---|---|
 | Taksi chaqirish, yetkazib berish, ovqat | Yandex Go ilovasi |
-| Market (Market Yandex Go) | Yandex Go ilovasidagi Market bo‘limi yoki [market.yandex.uz](https://market.yandex.uz) |
+| Market (Market Yandex Go) | 2026-yil 10-noyabrda yopilgan; ilovada Lavka va Magaziny qolgan |
 | Haydovchi yoki kuryer bo‘lib ishlash | Yandex Pro ilovasi |
 | Xodimlar uchun korporativ taksi | [business.go.yandex](https://business.go.yandex/uz_uz), “Kirish” |
 | Pochta, hisob sozlamalari | [Yandex kirish](/blog/yandex-kirish/) qo‘llanmasi |
@@ -36,7 +37,7 @@ Raqam bilan ro‘yxatdan o‘tgan bo‘lsangiz, alohida parol o‘ylab topishing
 
 ## Market Yandex Go kirish
 
-“Market Yandex Go” — O‘zbekistondagi Yandex Market nomi. Xaridor uchun alohida hisob ochish shart emas: Yandex Go’ga kirgan raqamingiz bilan ilovadagi Market bo‘limini oching yoki brauzerda market.yandex.uz ga kiring. Sotuvchi bo‘lish butunlay boshqa jarayon, u [Yandex Market sotuvchi uchun](/blog/yandex-market-biznes-uchun/) maqolasida yozilgan.
+“Market Yandex Go” O‘zbekistonda 2026-yil 10-noyabrda yopilgan ([spot.uz](https://www.spot.uz/en/2026/11/06/yandex-market-close/)), shuning uchun yangi buyurtma berib bo‘lmaydi. Tezkor yetkazish uchun Yandex Go ichida Lavka va Magaziny bo‘limlari qolgan: ularga o‘sha raqamingiz bilan kirasiz. Sotuvchilar uchun variantlar [Yandex Market sotuvchi uchun](/blog/yandex-market-biznes-uchun/) maqolasida yozilgan.
 
 ## Yandex Go ishga kirish: haydovchi va kuryer
 
@@ -91,7 +92,7 @@ Ha, asosiy yo‘l telefon raqami va bir martalik kod. To‘liq Yandex ID ochgan 
 
 ### Yandex Go’ni kompyuterdan ishlatsa bo‘ladimi?
 
-Xizmat asosan mobil ilova uchun. Kompyuterdan korporativ kabinet va Market sayti ochiladi.
+Xizmat asosan mobil ilova uchun. Kompyuterdan korporativ kabinet ochiladi.
 
 ### Bitta raqamda yo‘lovchi va haydovchi bo‘lsa bo‘ladimi?
 
@@ -103,6 +104,6 @@ Avval vazifangizni aniqlang: buyurtma berish, ishlash yoki kompaniya kabineti. H
 
 ## Shu mavzuda yana
 
-- [Yandex kirish: akkauntga, Go, Market va ishga kirish](/blog/yandex-kirish/)
+- [Yandex kirish: akkauntga, Go, Eats va ishga kirish](/blog/yandex-kirish/)
 - [Yandex Go biznes uchun: korporativ taksi va yetkazib berish](/blog/yandex-go-biznes-uchun/)
 - [Yandex ro‘yxatdan o‘tish: akkaunt va pochta ochish](/blog/yandex-royxatdan-otish/)

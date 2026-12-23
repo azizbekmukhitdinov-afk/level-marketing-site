@@ -1,7 +1,8 @@
 ---
-title: Yandex kirish: akkauntga, Go, Market va ishga kirish
-description: Yandex kirish uchun rasmiy manzil id.yandex.uz. Telefon va kompyuterda qadamlar, Go, Market, Eats va Pro kuryer ilovalari, muammo jadvali va soxta sayt belgilari.
+title: Yandex kirish: akkauntga, Go, Eats va ishga kirish
+description: Yandex kirish uchun rasmiy manzil id.yandex.uz. Telefon va kompyuterda qadamlar, Go, Eats va Pro kuryer ilovalari, muammo jadvali va soxta sayt belgilari.
 date: 2026-12-23
+updated: 2026-12-23
 slug: yandex-kirish
 type: article
 tags: Yandex, Yandex ID, kirish, Yandex Go
@@ -35,7 +36,7 @@ Bolalar akkaunti va Yandex 360 biznes akkauntiga raqam orqali kirib bo‘lmaydi 
 |---|---|
 | Akkaunt sozlamalari | [id.yandex.uz](https://id.yandex.uz) |
 | Taksi va yetkazib berish | Yandex Go ilovasi, [go.yandex](https://go.yandex/ru_uz/) |
-| Xarid | [market.yandex.uz](https://market.yandex.uz) |
+| Xarid | Yandex Go ichidagi Lavka va Magaziny (Market bo‘limi [2026-yil 10-noyabrda yopilgan](https://www.spot.uz/en/2026/11/06/yandex-market-close/)) |
 | Ovqat buyurtmasi | [eda.yandex.uz](https://eda.yandex.uz) |
 | Haydovchi yoki kuryer bo‘lish | Yandex Pro ilovasi, [pro.yandex.com/uz-uz](https://pro.yandex.com/uz-uz/tashkent) |
 | Restoran buyurtmalari | [vendor.yandex.uz](https://vendor.yandex.uz), batafsil [Yandex Eats](/blog/yandex-eats-biznes-uchun/) |
@@ -93,7 +94,7 @@ Odatda telefon raqami bilan kiriladi va shu raqam Yandex ID bilan bog‘lanadi. 
 
 ### Yandex Market sotuvchi kabinetiga qanday kiriladi?
 
-O‘zbekistonda sotuvchilar uchun tartib boshqacha — [Yandex Market sotuvchi uchun](/blog/yandex-market-biznes-uchun/) maqolasiga qarang.
+Market Yandex Go O‘zbekistonda 2026-yil 10-noyabrda yopilgan. Sotuvchi endi nima qilishi — [Yandex Market sotuvchi uchun](/blog/yandex-market-biznes-uchun/) maqolasiga qarang.
 
 ### Kuryer ishiga kirish bepulmi?
 

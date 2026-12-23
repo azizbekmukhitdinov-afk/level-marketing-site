@@ -1,144 +1,192 @@
 ---
-title: Yandex Market sotuvchi uchun: O‘zbekistonda Market Yandex Go
-description: Yandex Market O‘zbekistonda qanday ishlaydi: market.yandex.uz, Market Yandex Go operatori, sotuvchi shartlari, kartochka tuzish, taqqoslash jadvali va tekshiruv ro‘yxati.
+title: Yandex Market O‘zbekistonda yopildi: sotuvchi nima qiladi
+description: Market Yandex Go 2026-yil 10-noyabrda yopildi. Sobiq sotuvchi uchun buyurtma, qaytarilgan tovar va hisob, boshqa maydonchalar va so‘mda foyda hisobi.
 date: 2026-12-13
+updated: 2026-12-23
 slug: yandex-market-biznes-uchun
 type: article
 tags: Yandex Market, Market Yandex Go, marketpleys, onlayn savdo, sotuvchi
 key: yandex-market-biznes-uchun
 rubric: sotuv
+cohort: quality
 ---
 
-Yandex Market — Yandex kompaniyasining marketpleysi; O‘zbekistonda u Market Yandex Go nomi bilan market.yandex.uz saytida va mobil ilovada ishlaydi. Foydalanish shartlariga ko‘ra xizmat operatori — Toshkentdagi "YGO UB" MChJ, sotuvchilar esa mustaqil tadbirkorlar yoki yuridik shaxslar: tovar sotuvchiniki, savdo sotuvchi bilan xaridor o‘rtasida tuziladi (2026-yil dekabr holatiga).
+Yandex Market O‘zbekistonda **Market Yandex Go** nomi bilan ishlagan va **2026-yil 10-noyabrda yopilgan**: yangi sotuvchi bo‘lib ulanib bo‘lmaydi ([Gazeta](https://www.gazeta.uz/oz/2026/11/05/market-yandex-go/), [Spot](https://www.spot.uz/en/2026/11/06/yandex-market-close/)). Yandex Go’da tez yetkazadigan «Do‘konlar» va Lavka qoldi. Sobiq sotuvchi qoldiq va hisob-kitobni yopadi, keyin boshqa kanalga o‘tadi.
 
-## Yandex Market va Market Yandex Go: farqi nimada
+Bu agentlikning mustaqil qo‘llanmasi, Yandex’ning sahifasi emas. Login, parol yoki to‘lov so‘ramaymiz.
 
-"Yandex market" deb qidirganda ikki xil narsa chiqadi. Birinchisi — Rossiya marketpleysi (market.yandex.ru): "yandex market ru" so‘rovi shuni anglatadi. Ikkinchisi — O‘zbekiston uchun alohida xizmat: "yandex market uz" va "yandex market uzbekistan" so‘rovlari shu sahifaga olib boradi.
+## Nima yopildi va nima qoldi
 
-Rasmiy foydalanish shartlari ([yandex.com/legal/market_termsofuse_uz](https://yandex.com/legal/market_termsofuse_uz/uz/)) bo‘yicha Market Yandex Go — tovarlarni qidirish, takliflarni solishtirish, yetkazib berishni buyurtma qilish va tovarni oldindan band qilish xizmati. Xizmat o‘zini sotuvchi deb hisoblamaydi: u maydon vazifasini bajaradi.
+Yandex Uzbekistan matbuot xizmati aytishicha, uzoq muddatda yetkazib beriladigan tovarlar vitrinasi — Market — 10-noyabrgacha ishlagan. Shu sanagacha rasmiylashtirilgan buyurtmalar qayta ishlanib yetkazilishi, qo‘llab-quvvatlash xizmati esa foydalanuvchi va hamkorlarga yordam berishda davom etishi va’da qilingan.
 
-Sotuvchi uchun bundan ikki xulosa chiqadi:
+| Xizmat | Holati (kompaniya ma’lumoti) |
+|---|---|
+| Market Yandex Go vitrinasi | 10-noyabrda to‘xtatildi |
+| «Do‘konlar» | ishlaydi, hamkorlar soni 500 ga yetgan |
+| Lavka | ishlaydi, 10 ta darkstor |
 
-- Rossiya Marketining yordam sahifalari (yandex.ru/support/marketplace) Rossiya uchun yozilgan: ularda O‘zbekiston tilga olinmaydi. Ulardagi qoida va tariflarni O‘zbekistonga ko‘chirmang.
-- Mahsulot egasi va javobgar — siz. Sifat, kafolat va xaridor bilan munosabat uchun sotuvchi javob beradi.
+Market 2025-yil aprelida Toshkentda ishga tushgan, o‘sha yozda to‘qqiz hududga kengaygan edi. Demak bir yarim yildan sal ko‘proq ishladi.
 
-## Yandex market seller: O‘zbekistonda sotuvchi bo‘lish
+Eslatma: internetda hali ham ulanish qo‘llanmalari, sotuvchi sahifasi va tarif jadvallari turibdi. Ular yopilgan xizmatga tegishli va yangi sotuvchi uchun amal qilmaydi. «Yandex Market’ga ulab beraman» deb pul so‘raydiganlarga ishonmang.
 
-Sotuvchi sifatida ro‘yxatdan o‘tish tartibi, hujjatlar va tasdiqlash muddati haqida aniq qadamlar uchun faqat rasmiy yo‘lni ishlating: market.yandex.uz saytidagi sotuvchilar uchun bo‘lim va shaxsiy kabinet. Rasmiy foydalanish shartlariga ko‘ra sotuvchi tadbirkor yoki yuridik shaxs bo‘lishi kerak; aniq hujjatlar ro‘yxatini sotuvchi kabinetida ko‘ring.
+## Yandex market seller: sobiq hamkor nima qilishi kerak
 
-Yandexning dasturchilar uchun rasmiy hujjatida ([Yandex Go Market sotuvchilari uchun API](https://yandex.com/dev/market/partner-api/doc/en/market-yandex-go-sellers)) O‘zbekiston sotuvchilari uchun alohida qoidalar bor: so‘rovlarda .ru o‘rniga .net domeni ishlatiladi, narxlar milliy valyutada yuboriladi. Bu sizga ma’lum xulosa beradi: platforma O‘zbekiston sotuvchisi uchun alohida texnik kontur sifatida qurilgan; ombor dasturingiz yoki 1C uni qo‘llab-quvvatlaydimi, dasturchidan so‘rang.
+Kompaniya sotuvchilar uchun alohida yopilish tartibini ochiq e’lon qilganini topmadik. Shuning uchun quyidagi ro‘yxatni tekshiruv sifatida ishlating va noaniq joyni hamkorlar qo‘llab-quvvatlash xizmatidan yozma so‘rang.
 
-## Ish modellari: FBY, FBS, DBS nimani anglatadi
+1. **Buyurtmalar.** 10-noyabrgacha rasmiylashtirilganlari yetkazilishi kerak. Har birining yakuniy holatini kabinetda tekshiring: yetkazilgan, bekor qilingan yoki qaytarilgan.
+2. **Qaytarilgan va olinmagan tovar.** [Yordam markazidagi e’longa](https://yandex.uz/support/market-yandex-go/partner/uz/introduction/models) ko‘ra, Toshkentda FBS bo‘yicha olib ketilmaganlar 1-dekabrdan UzPost saralash markaziga o‘tkaziladi va **2027-yil 30-yanvargacha** saqlanadi, keyin utilizatsiya qilinadi.
+3. **UzPost’dan olish.** Jo‘natma raqami, SMS’dagi kod va hujjat kerak: YaTT uchun pasport (vakil bo‘lsa ishonchnoma ham), MChJ uchun pasport va rahbarni ko‘rsatuvchi reyestr ko‘chirmasi yoki buyruq. SMS kelmagan bo‘lsa, darhol qo‘llab-quvvatlashga yozing.
+4. **Ombordagi eski qoldiq (FBY).** Toshkent omboridagi tovarlar 17-avgustdan UzPost omboriga ko‘chirilgan va 30 kun saqlanishi aytilgan. Shunday tovaringiz bo‘lgan-u olmagan bo‘lsangiz, taqdirini qo‘llab-quvvatlashdan so‘rang.
+5. **Pul.** Kabinetdagi to‘lovlarni bank ko‘chirmasi bilan solishtiring. Jo‘natuvchi «YGO UB» MChJ deb ko‘rsatiladi. Yopilishdan keyingi to‘lov muddati e’lon qilinmagan, qarzdorlik bo‘lsa yozma murojaat qiling.
+6. **Hujjatlar.** Dalolatnomalar, elektron hisob-fakturalar va topshiriq ijrosi hisobotlarini kabinetdan yuklab saqlang. Buxgalter bilan solishtiring; kabinetga kirish keyin ham saqlanishiga kafolat yo‘q.
+7. **Didox’dagi agent maqomi.** Uni bekor qilish yoki qoldirishni buxgalter va qo‘llab-quvvatlash bilan kelishib hal qiling.
 
-Rossiya Marketining rasmiy yordami to‘rt modelni sanaydi ([yandex.ru/support/marketplace/introduction/models](https://yandex.ru/support/marketplace/introduction/models.html)); bu sahifa O‘zbekistonni eslatmaydi, lekin atamalar sotuvchilar orasida umumiy.
+Qo‘llab-quvvatlash kabinet ichida: [partner.market.yandex.uz](https://partner.market.yandex.uz/). Murojaatda do‘kon nomi, buyurtma raqami va summani yozing, javobni saqlang.
 
-| Model | Tovar qayerda | Kim yetkazadi | Kimga qulay |
-|---|---|---|---|
-| FBY | Market omborida | Market | doimiy aylanma, ko‘p buyurtma |
-| FBS | sizning omboringizda | Market kuryerlari | omboringiz bor, yetkazishni topshirmoqchi |
-| Express | sizning omboringizda | hamkor kuryer | tez yetkazish (Rossiya sahifasida: ayrim aholi punktlarida) |
-| DBS | sizda | siz o‘zingiz | o‘z kuryeringiz bor |
+### Qo‘llab-quvvatlashga yozish namunasi
 
-Matbuotda (masalan, spot.uz) O‘zbekistonda FBY va FBS modellari borligi yozilgan: FBY da Toshkent va Toshkent viloyatida ertasi kuni yetkazish, FBS da 2–5 kun. Bu ommaviy axborot vositalari ma’lumoti, rasmiy shart emas; amaldagi modellar, hududlar va muddatlarni sotuvchi kabinetidan tekshiring.
+Quyidagi matnni nusxalab, qavs ichini to‘ldiring:
 
-## Komissiya va narx: nega raqam keltirilmaydi
+> Assalomu alaykum. Do‘konimiz: (do‘kon nomi), STIR yoki JShShIR: (raqam). Market Yandex Go yopilishi munosabati bilan quyidagilarni yozma tasdiqlashingizni so‘raymiz: 1) yetkazilgan, lekin to‘lanmagan buyurtmalar ro‘yxati va to‘lov sanasi; 2) qaytarilgan tovar qayerda va qachongacha saqlanadi; 3) yakuniy dalolatnoma va elektron hisob-faktura qachon beriladi; 4) kabinetga kirish qachongacha ochiq.
 
-Foydalanish shartlarida sotuvchidan olinadigan komissiya yoki foiz ko‘rsatilmagan. Rossiya Marketining komissiyalari haqidagi maqolalar O‘zbekistonga tegishli emas. Shuning uchun bu yerda foizlar yo‘q: shartnoma imzolashdan oldin sotuvchi kabinetidagi tarif sahifasidan quyidagilarni yozib oling:
+Javob kelmasa, shu murojaat raqami va sanasini yozib qo‘ying va takror yozing. Nizo chiqsa, shartnoma matni va yozishmalar dalil bo‘ladi, shuning uchun ularni alohida papkada saqlang.
 
-1. Tovar toifasi bo‘yicha komissiya foizi.
-2. Yetkazish, saqlash, qaytarish uchun alohida to‘lovlar.
-3. To‘lovni sotuvchiga o‘tkazish muddati.
-4. Jarima va qaytarilgan tovar shartlari.
+### Solishtirish jadvali
 
-Shartli misol (haqiqiy tarif emas): tovar 200 000 so‘m, tannarx 120 000, komissiya + logistika 25 %. Platforma ulushi 50 000 so‘m, sizda 30 000 so‘m qoladi, ya’ni 15 %. Agar marja 15 % dan kam bo‘lsa, bu toifada sotish zarar. Haqiqiy foizni qo‘yib, har bir tovar uchun hisoblab chiqing.
+Buxgalterga beriladigan oddiy jadval, har buyurtma bir qator:
 
-## Yandex market promokod: nimani bilish kerak
+| Ustun | Nima yoziladi |
+|---|---|
+| Buyurtma raqami | kabinetdagi raqam |
+| Holati | yetkazilgan, bekor, qaytarilgan |
+| Narx | siz qo‘ygan narx |
+| Ushlanma | komissiya va xizmatlar |
+| Bankka tushgan | ko‘chirmadagi summa va sana |
+| Farq | narx minus ushlanma minus tushgan |
 
-"Yandex market promokod" so‘rovi xaridorlar uchun. Sotuvchi sifatida siz uchun muhim jihat bor: aksiya va chegirmalar narxga ta’sir qiladi, shuning uchun marjani aksiya narxida ham hisoblang. Promokodni faqat ilovaning yoki saytning o‘zidan oling; uchinchi tomon "promokod" saytlari rasmiy emas. Aksiyalarda qatnashish shartlarini kabinetda o‘qing.
+Farqi nol bo‘lmagan qatorlar qo‘llab-quvvatlashga yuboriladigan ro‘yxat bo‘ladi.
 
-## Tovar kartochkasi asoslari
+## «Do‘konlar» va Lavka: tez yetkazish varianti
 
-Kartochkani platformadagi aniq talablar bo‘yicha to‘ldiring; quyida umumiy amaliyot (rasmiy qoida emas):
+Yandex tez yetkazishga qiziqqan Market hamkorlariga «Do‘konlar» yoki Lavka bilan hamkorlikni ko‘rib chiqishni taklif qilgan. Kompaniya ma’lumotiga ko‘ra Yandex Go’da oziq-ovqat, elektronika, kosmetika, uy buyumlari 15 daqiqadan yetkaziladi.
 
-- **Nomi**: toifa + brend + asosiy xususiyat (masalan, "Choynak 1,7 l, zanglamaydigan po‘lat").
-- **Rasm**: oq yoki toza fon, kamida 3–5 rakurs, o‘lcham va qadoq bilan.
-- **Tavsif**: faydasi, material, o‘lcham, komplektatsiya, kafolat.
-- **Xususiyatlar**: platforma so‘ragan maydonlarni to‘liq to‘ldiring: ular qidiruv filtrlari uchun kerak.
-- **Narx va qoldiq**: qoldiq yangilanishi kechiksa, buyurtma bekor bo‘ladi.
+Bu Market’ning o‘rnini to‘liq bosmaydi. Tez yetkazish uchun tovar xaridorga yaqin joyda, qoldiq aniq va buyurtma tez yig‘ilishi kerak. O‘zbekiston uchun ulanish shartlari, komissiya va ariza sahifasining ochiq rasmiy matnini topmadik, shuning uchun raqam keltirmaymiz: ularni kompaniyadan yozma so‘rang va shartnomani o‘qing. So‘raydigan savollar:
 
-Sun’iy intellekt: Yandex Market uchun rasmiy AI-funksiyalar sotuvchi uchun tasdiqlanmagan, shuning uchun ular haqida va’da berilmaydi. Tashqi AI (ChatGPT, Claude, Gemini) tavsif qoralamasi, o‘lchamlarni jadvalga solish va rasm uchun g‘oyalarda yordam beradi. Tayyor yo‘riqnoma: [Uzum Market kartochkasi AI bilan: rasm, tavsif va xatolar](/blog/uzum-kartochka-ai/) maqolasidagi promptlar Yandex kartochkasi uchun ham yaraydi. Haftalik reja: [Marketpleys sotuvchisi uchun sun’iy intellekt: haftalik reja](/blog/marketpleys-sotuvchisi-uchun-suniy-intellekt/).
+- qaysi toifadagi tovar va nechta savdo nuqtasi qabul qilinadi;
+- komissiya, reklama va qaytarish to‘lovlari qancha;
+- pul qachon va qaysi hisobga o‘tadi;
+- qoldiqni qanday integratsiya qilish kerak.
 
-## Minimal narx formulasi: sotuv narxini qanday hisoblash
+## Rossiyadagi Yandex Market’da sotsa bo‘ladimi
 
-Marketpleysda narxni "raqobatchidan arzon" qilib emas, formuladan chiqarib qo‘ying:
+«Yandex market ru» deb qidiriladigan market.yandex.ru alohida Rossiya marketpleysi. Uning [rasmiy yordam sahifasida](https://yandex.ru/support/marketplace/ru/introduction/partners) sotuvchi sifatida yuridik shaxslar, yakka tadbirkorlar va o‘zini o‘zi band qilganlar ko‘rsatilgan, talablar esa Rossiya kodlari (OKVED) va soliq reyestri bilan bog‘liq. O‘zbekiston sotuvchilari uchun tartib bu sahifada aytilmagan. Eksport qilmoqchi bo‘lsangiz, Rossiya platformasi qo‘llab-quvvatlash xizmatidan rasmiy javob oling; vositachi va ijaraga olingan akkauntdan foydalanmang.
 
-**Minimal narx = (tannarx + qadoq + yetkazish ulushi) ÷ (1 − komissiya − reklama ulushi − maqsadli foyda)**
+## Boshqa maydonchalar: qayerga o‘tish
 
-Shartli misol (haqiqiy tarif emas): tannarx 120 000 so‘m, qadoq 5 000, yetkazish ulushi 10 000, komissiya 15 %, qaytarishlar zaxirasi 5 %, maqsadli foyda 15 %. Maxraj: 1 − 0,15 − 0,05 − 0,15 = 0,65. Surat: 135 000. Minimal narx ≈ 207 700 so‘m. Agar raqobatchi 190 000 so‘mda sotsa, siz narxni tushirmaysiz: tannarxni kamaytirasiz yoki boshqa tovarga o‘tasiz. Komissiya va yetkazish ulushini kabinetdagi real qiymatlar bilan almashtiring.
+| Maydoncha | Nimadan boshlash |
+|---|---|
+| Uzum Market | [sotuvchining birinchi qadamlari](/blog/uzum-market-sotuvchi/), [reklama va marja](/blog/uzum-market-reklama/) |
+| Ozon | [O‘zbekistonda Ozon](/blog/ozon-ozbekistonda/) |
+| Wildberries | [O‘zbekistonda Wildberries](/blog/wildberries-ozbekistonda/) |
+| O‘z kanalingiz | Telegram, Instagram, o‘z sayt |
 
-## Boshlashdan oldin tekshiruv ro‘yxati
+Tanlashda uchta savolga javob bering: xaridoringiz o‘sha yerda bormi, komissiya va yetkazishdan keyin foyda qoladimi, qaytarishni kim qanday hisoblaydi. Tovar kartochkasini ko‘chirishda [Uzum Market kartochkasi AI bilan](/blog/uzum-kartochka-ai/) qo‘llanmasidagi tuzilma yordam beradi.
 
-1. Faoliyat shakli (YaTT yoki MChJ) va soliq rejimi buxgalter bilan kelishilgan.
-2. Sotuvchi kabinetidagi shartnoma matni to‘liq o‘qilgan, komissiya va jarimalar yozib olingan.
-3. Tovar sertifikati yoki zarur ruxsatnomalar bor (toifa talab qilsa).
-4. Har bir tovar uchun minimal narx hisoblangan.
-5. Ombor qoldig‘i dasturda yuritiladi va yangilanishi tez.
-6. Rasmlar tayyor: kamida 3–5 ta rakurs.
-7. Qaytarish va kafolat qoidasi yozib qo‘yilgan.
-8. Xaridorlarga javob beradigan odam belgilangan.
-9. Birinchi oy uchun 3–5 tovar tanlangan, 50 tasi emas.
-10. Natijani baholash kuni belgilangan: sof marja, qaytarish foizi, buyurtma soni.
+## So‘mda foyda hisobi: har qanday marketpleys uchun
 
-Bu ro‘yxat rasmiy talab emas, amaliy tartib: rasmiy talablar kabinetda.
+**Minimal narx = (tannarx + qadoq + yetkazish) ÷ (1 − komissiya − to‘lov haqi − maqsadli foyda)**
 
-## Level Marketing tajribasi: marketpleys va o‘z reklamangiz o‘rtasidagi tanlov
+Shartli misol, stavkalar taxminiy va hech bir platformaniki emas: tannarx 180 000 so‘m, qadoq 5 000, yetkazish 10 000, komissiya 20 %, to‘lov haqi 1 %, maqsadli foyda 15 %.
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Elektronika va asbob-uskuna do‘konlari bilan ham ishlaymiz; ularning tajribasi marketpleysga chiqmoqchi bo‘lgan sotuvchi uchun foydali.
+Surat: 180 000 + 5 000 + 10 000 = 195 000. Maxraj: 1 − 0,20 − 0,01 − 0,15 = 0,64. Minimal narx ≈ 305 000 so‘m.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta, lid-forma reklamasi; bu reklama raqamlari, sotuv emas) elektronika va asbob do‘konlarida bitta lid narxi taxminan 0,39 dollar. Muddatli to‘lov taklifi bo‘lsa lid narxi 0,16–0,47 dollargacha tushadi. Toshkent bo‘yicha asbob do‘konlarida lid narxi 0,68 dollar, butun mamlakat bo‘yicha 0,45 dollar. Sotuvchi uchun qoidalar:
+Tekshiramiz, narx 305 000 so‘m bo‘lsa:
+
+| Qator | Summa |
+|---|---|
+| Xaridor to‘lagan | 305 000 |
+| Komissiya 20 % | 61 000 |
+| To‘lov haqi 1 % | 3 050 |
+| Yetkazish, qadoq, tannarx | 195 000 |
+| Qoladi (soliq va reklamagacha) | 45 950 |
+
+Komissiya 20 % emas, 25 % bo‘lsa, narx 195 000 ÷ 0,59 ≈ 330 500 so‘m bo‘lishi kerak. Har platforma uchun o‘z stavkasini qo‘yib, alohida hisoblang. Aksiya narxida ham tekshiring.
+
+## Level Marketing tajribasi: bitta maydonchaga bog‘lanib qolmaslik
+
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz.
+
+Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta, lid-forma reklamasi; bu reklama raqamlari, sotuv emas) elektronika va asbob do‘konlarida bitta lid taxminan 0,39 dollar turadi. Muddatli to‘lov taklifi bo‘lsa, lid narxi 0,16–0,47 dollargacha tushadi. Asbob do‘konlarida Toshkent uchun lid 0,68 dollar, butun mamlakat uchun 0,45 dollar.
+
+Market Yandex Go’ning yopilishi bir narsani ko‘rsatadi: maydoncha qarori sizga bog‘liq emas. Shuning uchun maslahatimiz:
 
 | Qaror | Qoida |
 |---|---|
-| Kanalni tanlash | marjani har bir kanal uchun alohida hisoblang: komissiya va yetkazish kiritilgan holda |
-| Muddatli to‘lov | o‘z sahifangizdagi muddatli to‘lov taklifini alohida sinab ko‘ring |
-| Auditoriya | Toshkent va butun mamlakatni alohida kampaniyalarda taqqoslang |
+| Kanallar | marketpleys yoniga o‘z sahifangiz va mijozlar bazasini qo‘ying |
+| Mijoz aloqasi | takroriy xaridor bilan platforma qoidalari ruxsat bergan yo‘lda bog‘laning |
+| Tovar ma’lumoti | rasm, tavsif va narxlarni o‘zingizda ham saqlang |
+| Javob | arizaga 30 daqiqa ichida javob bering |
 
-Bitta kanalga tayanmang: marketpleys shartlari o‘zgarishi mumkin (masalan, foydalanish shartlarida xizmat yetkazish narxlarini bir tomonlama o‘zgartira olishi yozilgan), o‘z mijozlar bazangiz esa sizniki bo‘lib qoladi. Mijozlar bilan aloqa qilish qoidalarini platforma shartlaridan tekshiring. Elektronika do‘koni bo‘yicha ochiq keys: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). O‘z savdo kanallaringizni tekshirtirish uchun [bepul audit](/ariza/) so‘rang.
+Amalda shunday qiling: bitta hafta davomida yangi kanaldagi har bir so‘rovni manbasi bilan yozib boring, oxirida qaysi kanal nechta savdo va qancha foyda berganini solishtiring. Arzon lid hali sotuv degani emas, shuning uchun qarorni foydaga qarab qabul qiling.
 
-## Yandex Market, Uzum Market, Wildberries va Ozon: mezonlar bo‘yicha taqqoslash
+Elektronika do‘koni bo‘yicha ochiq keys: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Yopilgan kanal o‘rnini nima bilan to‘ldirishni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 
-Bu jadval reyting emas: mezonlar va qayerdan tekshirishni ko‘rsatadi.
+## 12-dekabrdan kuchga kirgan qoidalar
 
-| Mezon | Market Yandex Go | Uzum Market | Wildberries | Ozon |
-|---|---|---|---|---|
-| O‘zbekistondagi operator | "YGO UB" MChJ, Toshkent (shartlarda) | [sotuvchi qo‘llanmasi](/blog/uzum-market-sotuvchi/) | [maqola](/blog/wildberries-ozbekistonda/) | [maqola](/blog/ozon-ozbekistonda/) |
-| Sotuvchi kim bo‘lishi mumkin | tadbirkor yoki yuridik shaxs | maqolada | maqolada | maqolada |
-| Komissiya | shartlarda ko‘rsatilmagan; kabinetda | maqolada | maqolada | maqolada |
-| Reklama vositalari | kabinetda tekshiring | [Uzum Market’da reklama: vositalar, byudjet va marja hisobi](/blog/uzum-market-reklama/) | maqolada | maqolada |
+Qaysi maydonchani tanlasangiz ham, [ORQ-1173-sonli qonun](https://lex.uz/ru/docs/8473237) amal qiladi:
 
-Tanlash qoidasi: bitta tovarni ikki-uch maydonda bir oy sinab ko‘ring, har biri bo‘yicha sof marja va qaytarish foizini yozib boring. Ko‘p bo‘lsa-da, nazorat qila oladigan 1–2 ta maydon yaxshiroq.
+- elektron tijorat hisob-kitoblari alohida bank hisobvarag‘i orqali (YaTT uchun alohida elektron hamyon ham mumkin);
+- shartnoma bo‘yicha nizolarda asosiy javobgarlik sotuvchida, operator subsidiar javob beradi;
+- platforma sotuvchining litsenziya va ruxsatnomalarini tekshiradi.
+
+Aniq tartibni bankingiz va buxgalter bilan tekshiring.
+
+## Yandex market promokod haqida
+
+Market vitrinasi yopilgani uchun unga mo‘ljallangan promokodlarni qidirishdan foyda yo‘q. Telegram yoki saytlardagi «Yandex Market promokod» takliflari login yoki karta ma’lumoti so‘rasa, sahifani yoping.
+
+## Ko‘chishda ko‘p uchraydigan xatolar
+
+| Xato | Oqibati | To‘g‘ri yo‘l |
+|---|---|---|
+| Hujjatlarni keyinga qoldirish | kabinet yopilsa, isbot qolmaydi | hozir yuklab oling |
+| Butun assortimentni bir kunda ko‘chirish | qoldiq chalkashadi | 3–5 tovardan boshlang |
+| Eski narxni ko‘chirib qo‘yish | yangi komissiyada zarar | narxni qaytadan hisoblang |
+| Bitta yangi maydonchaga o‘tish | yana bir xil xavf | o‘z kanalingizni parallel yuriting |
+| Kartochkani nusxalab tashlash | talablar mos kelmaydi | har platforma talabini o‘qing |
+
+Xaridorlaringizga qisqa e’lon qiling: endi qayerdan buyurtma berish mumkinligi va kafolat bo‘yicha kimga yozish kerakligi. Kafolat muddati tugamagan tovarlar bo‘yicha javobgarlik sizda qoladi, shuning uchun murojaat kanalini ochiq tuting.
+
+## 30 kunlik o‘tish rejasi
+
+| Muddat | Ish |
+|---|---|
+| 1–3-kun | buyurtma, qaytarish va to‘lovlarni solishtirish, hujjatlarni saqlash |
+| 4–7-kun | UzPost’dagi tovarni olish, ochiq savollarni yozma yuborish |
+| 8–14-kun | yangi kanal tanlash va har bir tovarga minimal narx hisoblash |
+| 15–30-kun | 3–5 tovar bilan sinov, sof marja va qaytarishni yozib borish |
 
 ## Savol-javob
 
 ### Yandex Market O‘zbekistonda ishlaydimi?
 
-Ha: rasmiy foydalanish shartlarida Market Yandex Go xizmati market.yandex.uz saytida va mobil ilovada ishlashi, operator esa Toshkentdagi "YGO UB" MChJ ekani yozilgan.
+Yo‘q. Market Yandex Go vitrinasi 2026-yil 10-noyabrda yopilgan.
 
-### Yandex Market’da sotuvchi bo‘lish uchun nima kerak?
+### Yandex Go’dan tovar buyurtma qilsa bo‘ladimi?
 
-Foydalanish shartlariga ko‘ra sotuvchi tadbirkor yoki yuridik shaxs. Hujjatlar ro‘yxati va tasdiqlash jarayonini sotuvchi kabinetidan tekshiring.
+Ha, kompaniya «Do‘konlar» va Lavka orqali tez yetkazish davom etishini aytgan.
 
-### Komissiya qancha?
+### Sobiq sotuvchi pulini qanday oladi?
 
-Foydalanish shartlarida komissiya ko‘rsatilmagan. Rossiya Marketining tariflarini O‘zbekistonga qo‘llab bo‘lmaydi; aniq foizni kabinetdan oling.
+Kabinetdagi to‘lovlarni tekshiring va farq bo‘lsa qo‘llab-quvvatlashga yozing. Yopilishdan keyingi alohida tartibni ochiq manbada topmadik.
 
-### Yandex Market bilan Uzum Market o‘rtasida qaysini tanlash kerak?
+### Qaytgan tovarimni qayerdan olaman?
 
-Mezonlar jadvalini to‘ldiring va bir oylik sinov o‘tkazing: platforma ulushi, yetkazish, qaytarish va sof marja bo‘yicha.
+Toshkentda FBS qaytarishlari UzPost’ga o‘tkazilgan, saqlash muddati 2027-yil 30-yanvargacha. Kod SMS’da keladi.
 
 ## Xulosa
 
-Market Yandex Go — O‘zbekistonda ishlaydigan alohida xizmat, uning komissiyasi va modellari rasmiy shartlarda ochiq ko‘rsatilmagan, shuning uchun hisobni sotuvchi kabinetidagi raqamlar bilan qiling. Marketpleysni qo‘shimcha kanal sifatida ishlating, o‘z mijoz bazangizni esa saqlab qoling. Savdo kanallaringizni birga ko‘rib chiqish uchun Level Marketing’ning bepul auditiga yozing.
+Market Yandex Go yopildi. Avval eski hisobni yoping: tovar, pul, hujjat. Keyin foydani hisoblab, ikki kanalda kichik sinov qiling. Rejani birga tuzish uchun Level Marketing’ning bepul auditiga yozing.
 
 ## Shu mavzuda yana
 

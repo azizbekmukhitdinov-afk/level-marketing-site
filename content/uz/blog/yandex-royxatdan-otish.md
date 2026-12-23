@@ -45,7 +45,7 @@ Qisman. Istalgan boshqa pochtangiz (masalan, Gmail) bilan soddalashtirilgan akka
 
 ## Yandex Go, Taxi va Market uchun
 
-Yo‘lovchi yoki xaridor uchun alohida Yandex Taxi ro‘yxati shart emas: [Yandex Go](https://go.yandex/ru_uz/) ilovasini o‘rnatib, telefon raqamingiz va SMS kod bilan kirasiz. Market’da ham shu Yandex ID ishlaydi. Sotuvchi yoki haydovchi bo‘lish boshqa jarayon: sotuvchilar uchun [Yandex Market tartibi](/blog/yandex-market-biznes-uchun/), haydovchi va kuryerlar uchun Yandex Pro.
+Yo‘lovchi yoki xaridor uchun alohida Yandex Taxi ro‘yxati shart emas: [Yandex Go](https://go.yandex/ru_uz/) ilovasini o‘rnatib, telefon raqamingiz va SMS kod bilan kirasiz. Market bo‘limi O‘zbekistonda 2026-yil 10-noyabrda [yopilgan](https://www.spot.uz/en/2026/11/06/yandex-market-close/). Sotuvchi yoki haydovchi bo‘lish boshqa jarayon: sotuvchilar uchun [Yandex Market o‘rniga variantlar](/blog/yandex-market-biznes-uchun/), haydovchi va kuryerlar uchun Yandex Pro.
 
 ## Level Marketing tajribasi: biznes akkauntini kim ochsin
 
@@ -102,6 +102,6 @@ Pochta va ish uchun to‘liq akkaunt oching, shunchaki sharh yozish uchun raqam 
 
 ## Shu mavzuda yana
 
-- [Yandex kirish: akkauntga, Go, Market va ishga kirish](/blog/yandex-kirish/)
+- [Yandex kirish: akkauntga, Go, Eats va ishga kirish](/blog/yandex-kirish/)
 - [Yandex 360 nima: biznes uchun pochta, Disk, Telemost va narx](/blog/yandex-360-biznes-uchun/)
 - [Yandex Go biznes uchun: korporativ taksi va yetkazib berish](/blog/yandex-go-biznes-uchun/)

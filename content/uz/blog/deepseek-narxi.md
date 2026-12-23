@@ -2,6 +2,7 @@
 title: DeepSeek narxi: chat bepulmi, API qancha turadi
 description: DeepSeek narxi 2026-yil dekabr holatida: chat bepul, API tokenlari narxi dollar va so‘mda, Toshkent vaqti bilan qimmat soatlar, hisob-kitob va to‘lov.
 date: 2026-12-23
+updated: 2026-12-23
 slug: deepseek-narxi
 type: article
 tags: deepseek narxi, deepseek api, tokenlar, sun’iy intellekt
@@ -22,7 +23,7 @@ Bu mustaqil qo‘llanma, DeepSeek kompaniyasining sahifasi emas. API kaliti va k
 | API (dasturga ulash) | token bo‘yicha, oldindan to‘ldirilgan balans | dasturchi, biznes integratsiyasi |
 | DeepSeek Harness (ochiq kodli agent) | kodi bepul (MIT), model so‘rovlari tanlangan API bo‘yicha | dasturchilar |
 
-Rasmiy ilova App Store’da «bepul» deb tavsiflangan. Bepul rejimning chegaralari va farqi haqida alohida maqolada yozamiz; bu yerda to‘lov masalasi.
+Rasmiy ilova App Store’da «bepul» deb tavsiflangan. Bepul rejim chegaralari [DeepSeek bepul](/blog/deepseek-bepul/) maqolasida; bu yerda to‘lov masalasi.
 
 ## API narxi: dollar va so‘mda
 

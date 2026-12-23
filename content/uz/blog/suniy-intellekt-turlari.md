@@ -1,15 +1,17 @@
 ---
 title: Sun’iy intellekt turlari: 8 tur, misollar va qaysi biri kerak
-description: Sun’iy intellekt turlari: tor va umumiy AI, generativ va bashoratchi, matn, rasm, nutq, tavsiya, agent. O‘zbekiston biznesi uchun misollar jadvali va tanlash qoidasi.
+description: Sun’iy intellekt turlari: 8 ta tur jadvalda, vazifaga qarab tanlash, so‘mda tejash hisobi va nusxa olinadigan shablon. O‘zbekiston biznesi uchun misollar.
 date: 2026-12-12
+updated: 2026-12-23
 slug: suniy-intellekt-turlari
 type: article
 tags: sun’iy intellekt, AI turlari, generativ AI, biznes, neyroset
 key: suniy-intellekt-turlari
 rubric: biznes
+cohort: quality
 ---
 
-Sun’iy intellekt turlari ikki usulda bo‘linadi: imkoniyat darajasi bo‘yicha (tor, umumiy va kuchli AI) va vazifa bo‘yicha (matn, rasm, nutq, tavsiya, prognoz, agent). Bugun amalda ishlaydigan hamma narsa — tor AI: u bitta turdagi ishni yaxshi bajaradi, lekin boshqa sohada ojiz. Tadbirkorga vazifa bo‘yicha bo‘linish foydaliroq.
+Sun’iy intellekt turlari ikki usulda bo‘linadi: imkoniyat darajasi bo‘yicha (tor, umumiy va kuchli AI) va vazifa bo‘yicha (matn, rasm, nutq, tavsiya, prognoz, agent). Bugun amalda ishlaydigan hamma narsa — tor AI: u bitta turdagi ishni yaxshi bajaradi, lekin boshqa sohada ojiz. Vazifa bo‘yicha 8 ta asosiy tur bor: matn, rasm, video, nutq, tavsiya, kompyuter ko‘rishi, prognoz va agent. Tadbirkorga aynan shu bo‘linish foydaliroq.
 
 ## Sun’iy intellekt turlari: ikki xil bo‘linish
 
@@ -46,6 +48,35 @@ Generativ AI **yangi** kontent yaratadi: matn, rasm, ovoz. Bashoratchi AI esa **
 
 Amaliy farq: generativ AI xato qilsa, chiroyli lekin noto‘g‘ri matn chiqadi — buni odam o‘qib topadi. Bashoratchi AI xato qilsa, xato raqam ichida yashirinadi va uni faqat ma’lumotni solishtirib topasiz. Shuning uchun birinchisini tekshirish osonroq, ikkinchisi esa toza ma’lumot va o‘lchov talab qiladi. Generativ AI nega xato qilishi haqida [AI gallyutsinatsiyalari](/blog/ai-gallyutsinatsiyalari/) maqolasida yozganmiz.
 
+## Vazifadan turga: tanlash jadvali
+
+«Qaysi AI turi kerak?» degan savolga chapdagi ustundan javob toping. Chegara ustuni — ishni boshlashdan oldin o‘qiladigan qism.
+
+| Sizning vazifangiz | Kerakli tur | Kirishga nima kerak | Qachon boshlamaslik kerak |
+|---|---|---|---|
+| Mijozga javob va tavsif yozish | Matn | mahsulot ma’lumoti, narx, ohang namunasi | narx va shartlar yozib qo‘yilmagan bo‘lsa |
+| Qo‘ng‘iroqlarni tekshirish | Nutq + matn | yozuvlar, baholash mezoni | suhbatni yozishga rozilik va tartib bo‘lmasa |
+| Banner va post uchun vizual | Rasm | brend ranglari, haqiqiy mahsulot surati | mahsulot shaklini AI «o‘ylab topishi» mumkin bo‘lsa |
+| Omborga qancha tovar olish | Prognoz | bir necha oylik sotuv jadvali | ma’lumot daftar va xotirada bo‘lsa |
+| «Yana nima taklif qilamiz?» | Tavsiya | xarid tarixi | xaridlar soni juda kam bo‘lsa |
+| So‘rovni qabul qilib, yozib, javob berish | Agent | yozilgan jarayon, ruxsatlar, nazoratchi odam | xato narxi yuqori bo‘lsa (to‘lov, shartnoma) |
+
+Bir qatorda ikki tur uchrashi normal. Masalan, qo‘ng‘iroq tahlili avval nutqni matnga aylantiradi, keyin matn modeli uni mezon bo‘yicha baholaydi.
+
+### Nusxa olinadigan shablon: vazifa kartasi
+
+Vosita izlashdan oldin shu kartani to‘ldiring. Bo‘sh qolgan qator — hali tayyor emas degan belgi.
+
+- **Vazifa (bitta jumla):** …
+- **AI turi:** matn / rasm / video / nutq / tavsiya / ko‘rish / prognoz / agent
+- **Hozir kim bajaradi va haftasiga necha soat:** …
+- **AI nimani oladi (kirish):** …
+- **Kim tekshiradi va nimani:** …
+- **Muvaffaqiyat o‘lchovi:** …
+- **Qaysi ma’lumotni vositaga bermaymiz:** …
+
+**To‘ldirilgan misol (shartli).** Vazifa: mahsulot tavsifi yozish. Tur: matn. Hozir: menejer, haftasiga 3 soat. Kirish: o‘lcham, mato, narx, ikki namuna tavsif. Tekshiradi: menejer — o‘lcham, mato, narx. O‘lchov: 30 ta tavsif 1 soatda, qaytarilgan xatolar soni. Berilmaydi: mijozlar telefoni.
+
 ## Kichik biznesga qaysi turlar kerak
 
 «Sun’iy intellekt imkoniyatlari va turlari» ro‘yxati uzun, lekin kichik biznes uchun deyarli har kuni foydali bo‘ladigan uchtasi bor: matn, nutq va tayyor platforma algoritmlari.
@@ -62,6 +93,19 @@ Amaliy farq: generativ AI xato qilsa, chiroyli lekin noto‘g‘ri matn chiqadi 
 Bu taxminiy hisob: haftasiga taxminan 4–5 soat tejaladi, lekin har bir natijani baribir odam ko‘rib chiqadi. Agar tekshiruvni hisobga olmasangiz, tejash o‘ylanganidan kam bo‘ladi.
 
 **Hozircha kerak emas:** video generatsiya (agar mahsulotingiz haqiqiy suratda yaxshi ko‘rinsa), maxsus prognoz modellari (kamida bir necha oylik toza sotuv ma’lumoti bo‘lmasa) va mustaqil agentlar (jarayon yozilmagan bo‘lsa).
+
+## So‘mda hisob: AI qachon o‘zini oqlaydi
+
+Yuqoridagi do‘kon misolini pulga aylantiramiz. Barcha raqamlar **shartli** — o‘zingiznikini qo‘ying.
+
+- Menejer oyligi: 5 000 000 so‘m, oyiga 168 ish soati. Bir soat ≈ 29 800 so‘m.
+- Haftada tejaladigan vaqt: tavsiflar 2 soat, jadval tahlili 1 soat 20 daqiqa, 10 ta qo‘ng‘iroq yozuvi 2 soat 50 daqiqa. Jami ≈ 6 soat.
+- Tekshirish va tuzatishga ketadigan vaqt: ≈ 1,5 soat. Sof tejash ≈ 4,5 soat.
+- Oyiga: 4,5 × 4,3 hafta ≈ 19 soat × 29 800 ≈ **566 000 so‘m**.
+- Vosita obunasi oyiga 20 dollar deb olsak, Markaziy bankning 2026-yil 23-dekabrdagi [kursi](https://cbu.uz/uz/arkhiv-kursov-valyut/) (1 $ = 12 058 so‘m) bo‘yicha ≈ 241 000 so‘m.
+- Farq: ≈ **325 000 so‘m** foyda.
+
+Formula bitta: (tejalgan soat − tekshirish soati) × soat narxi − obuna narxi. Natija manfiy chiqsa, bepul tarifda qoling yoki vazifani o‘zgartiring. Tejalgan vaqt pulga aylanishi uchun u boshqa ishga, masalan mijozlarga qo‘ng‘iroqqa sarflanishi kerak.
 
 ## Sun’iy intellekt imkoniyatlari: har bir tur nimaga qodir emas
 
@@ -94,7 +138,7 @@ Reklama platformalaridagi «tavsiya va prognoz» turi allaqachon ichida ishlaydi
 | Ta’lim | $1,59 |
 | Mebel va interer | $4,39 |
 
-Bu reklama raqamlari, sotuv emas. Ammo ular bitta narsani ko‘rsatadi: bir xil platforma algoritmi bilan ham mebel interer lidi tibbiyot lidiga nisbatan o‘n barobar qimmat bo‘lishi mumkin. Demak, «qaysi AI turi» deb so‘ramasdan oldin, o‘z nishingizdagi lid narxini bilib oling.
+Bu reklama raqamlari, sotuv emas. Ammo ular bitta narsani ko‘rsatadi: bir xil platforma algoritmi bilan ham mebel interer lidi tibbiyot lidiga nisbatan qariyb to‘qqiz barobar qimmat bo‘lishi mumkin. Demak, «qaysi AI turi» deb so‘ramasdan oldin, o‘z nishingizdagi lid narxini bilib oling.
 
 Ikkinchi qoida — ichki ishlar uchun. Bizning CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI yordamchi bor. Shuningdek, o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook va ushlab turish ko‘rsatkichlari hamda lid narxini solishtirganmiz — shundan video uzunligi va hook qoidalarimiz chiqqan. Xulosa: AI turini ma’lumotingiz bor joyga qo‘ying — qo‘ng‘iroqlar, reklamalar, murojaatlar.
 
@@ -117,6 +161,13 @@ Vositalarni vazifa bo‘yicha solishtirish uchun [AI vositalari taqqoslash](/blo
 - **Prognoz modelini ma’lumotsiz so‘rash.** Ikki hafta sotuv bo‘yicha model qurib bo‘lmaydi.
 - **Generativ natijani tekshirmay chiqarish.** Raqam, sana, narx va qonuniy da’volarni odam solishtiradi.
 - **Hamma narsani bir vositaga tiqish.** Matn uchun yaxshi vosita rasm uchun yaxshi bo‘lishi shart emas.
+
+## Manbalar va rasmiy ta’rif
+
+- Iqtisodiy hamkorlik tashkiloti (OECD) [ta’rifi](https://oecd.ai/en/wonk/ai-system-definition-update) bo‘yicha AI tizimi — kirgan ma’lumotdan bashorat, kontent, tavsiya yoki qaror kabi natijalar qanday chiqarilishini xulosa qiladigan mashina tizimi. Yuqoridagi turlar shu natijalarga mos keladi.
+- O‘zbekistonda [PQ-358-sonli qaror](https://lex.uz/uz/docs/-7158604) (2024-yil 14-oktabr) bilan sun’iy intellekt texnologiyalarini 2030-yilgacha rivojlantirish strategiyasi tasdiqlangan.
+
+«Tor», «umumiy» va «kuchli AI» — keng ishlatiladigan tushunchalar, ularning chegarasi turli manbalarda turlicha chiziladi.
 
 ## Savol-javob
 
