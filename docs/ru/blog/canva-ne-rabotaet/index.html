@@ -94,7 +94,15 @@ document.querySelectorAll('#menu a').forEach(function (a) {
 <ul><li><a href="/ru/blog/canva-vhod/">Canva вход в аккаунт и регистрация: официальный сайт</a></li><li><a href="/ru/blog/canva-skachat/">Canva скачать: на компьютер и телефон с официального сайта</a></li><li><a href="/ru/blog/canva-dlya-biznesa/">Canva для бизнеса: Brand Kit, шаблоны и порядок в команде</a></li></ul></div>
   <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
 </article>
-<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/photoshop-skachat/">
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/yandex-skachat/">
+  <span class="thumb"><img src="/covers/ru-yandex-skachat.svg" alt="Яндекс скачать: какое приложение выбрать" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
+  <h3>Яндекс скачать: какое приложение выбрать</h3>
+  <p>Яндекс скачать официально: Браузер, Yandex Start, Go, Карты, Музыка, Игры. Разработчики в Google Play и App Store, требования, установка на ПК и защита от фейков.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/photoshop-skachat/">
   <span class="thumb"><img src="/covers/ru-photoshop-skachat.svg" alt="Photoshop скачать: официально на компьютер и телефон" loading="lazy" width="600" height="315"></span>
   <span class="card-body">
   <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
@@ -108,14 +116,6 @@ document.querySelectorAll('#menu a').forEach(function (a) {
   <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
   <h3>Kimi не работает: статус сервера, ошибки и лимиты</h3>
   <p>Kimi не работает: как читать официальную страницу статуса, что значат «Kimi is a little tired», красный кружок, лимит 5 часов и кредиты, чем заменить на время.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a><a class="card" href="/ru/blog/elevenlabs-ne-rabotaet/">
-  <span class="thumb"><img src="/covers/ru-elevenlabs-ne-rabotaet.svg" alt="ElevenLabs не работает: ошибки, причины и решения" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
-  <h3>ElevenLabs не работает: ошибки, причины и решения</h3>
-  <p>ElevenLabs не работает? Статус сервиса, ошибка Unusual activity, кончились кредиты, код 429, платёж не проходит и странный голос: что делать по шагам.</p>
   <span class="more">Читать →</span>
   </span>
 </a></div></section>
@@ -145,6 +145,7 @@ document.querySelectorAll('#menu a').forEach(function (a) {
   if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
   else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
   else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
   var keep = {};
   if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
   try {

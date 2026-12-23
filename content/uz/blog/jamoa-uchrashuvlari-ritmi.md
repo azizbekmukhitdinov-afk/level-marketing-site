@@ -1,7 +1,9 @@
 ---
-title: Jamoa uchrashuvlari ritmi: kunlik, haftalik, oylik va choraklik
-description: Kichik kompaniya uchun uchrashuvlar tizimi: kunlik, haftalik, oylik va choraklik yig‘ilishlar, kun tartibi, davomiylik, qatnashchilar va qarorlar jurnali.
+title: Jamoa uchrashuvlari ritmi: jadval, kun tartibi va shablon
+description: Jamoa uchrashuvlari ritmi: kunlik, haftalik, oylik va choraklik yig‘ilish kun tartibi, tayyor taklif shabloni, 4 haftalik joriy etish va so‘mda hisob.
 date: 2026-12-01
+updated: 2026-12-23
+cohort: quality
 slug: jamoa-uchrashuvlari-ritmi
 type: article
 tags: boshqaruv, jamoa, uchrashuvlar, rejalashtirish
@@ -9,7 +11,7 @@ key: jamoa-uchrashuvlari-ritmi
 rubric: biznes
 ---
 
-Kichik biznesda ikki xil muammo uchraydi: yo uchrashuv umuman yo‘q va hamma narsa egasining telefoni orqali hal bo‘ladi, yoki uchrashuvlar shunchalik ko‘pki, ishlashga vaqt qolmaydi. Ikkala holatda ham sabab bitta — ritm yo‘q. Bu maqolada 10–50 kishilik kompaniya uchun to‘rt darajali uchrashuvlar tizimini, har birining kun tartibi va davomiyligini, hamda keraksiz yig‘ilishlarni qisqartirish qoidalarini ko‘rib chiqamiz.
+Jamoa uchrashuvlari ritmi — bu yig‘ilishlarning doimiy jadvali: kunlik 10–15 daqiqa (to‘siqlar), haftalik 45–60 daqiqa (raqamlar va ustuvorliklar), oylik 90–120 daqiqa (reja va fakt), chorakda yarim kun (strategiya). Har biriga kun tartibi, qatnashchi va qaror yoziladi. Quyida tayyor shablonlar va joriy etish rejasi bor.
 
 ## Nega aynan ritm kerak
 
@@ -78,6 +80,24 @@ Oddiy tuzilma: xodimning savollari (10 daqiqa), ish va ko‘rsatkichlar (10 daqi
 
 Rahbarga 8 tadan ortiq bevosita bo‘ysunuvchi bo‘lsa, 1:1 ni oyiga bir marta qiling yoki bir qismini bo‘lim rahbarlariga topshiring.
 
+## Level Marketing tajribasi: marketing raqamlari uchrashuvga tayyor keladi
+
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ishimizning muntazam nuqtasi bor: oylik hisobot mijozning ofisida shaxsan taqdim etiladi. Bu tashqi hamkor bilan uchrashuv ritmiga misol: sana oldindan ma’lum, raqamlar tayyor, savollar bir joyda.
+
+Ikki faktni uchrashuvlarga ko‘chirish mumkin. Birinchisi: lidga 30 daqiqada javob berish bizning standartimiz. Demak javobsiz lidlar oylik uchrashuvni kutmasligi kerak, ular kunlik stend-apda ko‘riladi. Ikkinchisi: 6 bosqichli ish jarayonimiz (nuqta A, strategiya, kontent, ishga tushirish, optimallashtirish, nuqta B) reja va faktni bir xil tilda muhokama qilishga yordam beradi.
+
+Uchrashuv uchun marketing blokiga uchta savol yetarli:
+
+| Savol | Qayerdan olinadi | Kim javob beradi |
+|---|---|---|
+| Nechta lid keldi va narxi qancha? | reklama kabineti | targetolog yoki agentlik |
+| Nechtasiga o‘z vaqtida javob berildi? | CRM | sotuv rahbari |
+| Keyingi hafta nimani sinaymiz? | kelishuv jurnali | marketolog |
+
+Masalan, marketing blokini shunday o‘tkazing: targetolog oldingi haftadagi lidlar sonini va narxini bitta qatorda aytadi, sotuv rahbari javobsiz qolganlarini sanaydi, so‘ng bitta sinov tanlanadi — yangi video, boshqa auditoriya yoki forma savoli. Sinovga mas’ul va natija sanasi qo‘yiladi. Keyingi yig‘ilish aynan shu qatorni ochishdan boshlanadi. Blok 10 daqiqadan oshsa, odatda raqamlar oldindan tayyorlanmagan bo‘ladi. Uchrashuvda reklama sozlamalarini muhokama qilmang: buni mutaxassislar alohida hal qiladi, rahbarlarga natija va keyingi qadam kerak.
+
+Muhim: reklama narxi sotuv emas. Arizalar arzonlashsa-yu, sotuv o‘smasa, muammo keyingi bosqichda bo‘lishi mumkin. Shu sababli marketing va sotuv bir stolda o‘tirishi ma’qul. Agar marketing raqamlaringiz qaysi ko‘rinishda bo‘lishi kerakligini birga aniqlashni istasangiz, [bepul auditga ariza](/ariza/) qoldiring.
+
 ## Qarorlar jurnali
 
 Ko‘p uchrashuvlarning asosiy muammosi — qaror qabul qilinadi, lekin unutiladi. Har bir yig‘ilishdan keyin bitta jadvalga qator qo‘shing:
@@ -112,6 +132,51 @@ Yangi tizim arzonroq bo‘lishidan tashqari, tezroq: to‘siqlar bir haftada ema
 - **Uchrashuvsiz kun.** Haftada bir kun (masalan, payshanba) ichki uchrashuvlarsiz — chuqur ish uchun.
 - **Har chorakda audit.** Barcha takrorlanuvchi uchrashuvlar ro‘yxatini oling va har biri uchun so‘rang: bu bo‘lmasa nima yo‘qoladi?
 
+## Tayyor taklif shabloni
+
+Uchrashuv chaqirayotganda shu matnni nusxa oling va to‘ldiring:
+
+- **Mavzu:** Haftalik yig‘ilish, 05-hafta
+- **Vaqt:** dushanba, 10:00–11:00 (kechikuvchi kutilmaydi)
+- **Qatnashchilar:** sotuv rahbari, marketolog, omborchi, egasi
+- **Oldindan tayyorlash:** juma 18:00 gacha raqamlarni umumiy jadvalga kiriting
+- **Kun tartibi:** 1) reja va fakt, 2) o‘tgan hafta vazifalari, 3) «dostavka kechikishi» masalasi, 4) keyingi hafta ustuvorliklari
+- **Kutilayotgan qaror:** kechikishni kim va qachongacha hal qiladi
+
+Kun tartibi oxirida «boshqa savollar» bandi bo‘lsa, unga 5 daqiqadan ortiq bermang.
+
+## Uchrashuv kerakmi: qaror jadvali
+
+| Holat | Nima qilish |
+|---|---|
+| Faqat xabar berish kerak | yozma xabar yuboring |
+| Bitta odam javob bera oladi | shaxsan so‘rang |
+| 2–3 variantdan tanlash kerak | 30 daqiqalik qisqa uchrashuv |
+| Nizo yoki sezgir mavzu | yuzma-yuz suhbat |
+| Takrorlanadigan hisobot | dashboard va haftalik yig‘ilish |
+
+## Ritmni 4 haftada joriy etish
+
+1. **1-hafta:** hozirgi uchrashuvlar ro‘yxatini tuzing, har birining davomiyligi va natijasini yozing.
+2. **2-hafta:** bitta haftalik yig‘ilish va qarorlar jurnalini boshlang, boshqalarini hozircha qoldiring.
+3. **3-hafta:** kerak bo‘lgan bo‘limlarda 15 daqiqalik kunlik yig‘ilish qo‘shing; takrorlanadigan yig‘ilishlarni bekor qiling.
+4. **4-hafta:** oylik reja/fakt sanasini taqvimga qo‘ying va jamoadan bitta savol so‘rang: nima ortiqcha?
+
+Hamma narsani birdan o‘zgartirmang: bir haftada bitta o‘zgarish odat bo‘lishiga imkon beradi.
+
+## Ko‘p uchraydigan xatolar
+
+| Xato | Belgisi | Tuzatish |
+|---|---|---|
+| Raqamlar yig‘ilishda hisoblanadi | birinchi 20 daqiqa jadval izlash | 24 soat oldin to‘ldirilsin |
+| Muhokama tugamaydi | har safar o‘sha mavzu | mas’ul va muddat belgilang |
+| Egasi hammasini o‘zi gapiradi | xodimlar jim | savol bering, keyin javob bering |
+| Qaror yozilmaydi | kelasi haftada «biz nima degandik?» | jurnal oxirgi 5 daqiqada to‘ldiriladi |
+
+## Tashqi manbalar nima deydi
+
+[Scrum qo‘llanmasida](https://scrumguides.org/scrum-guide.html) kunlik yig‘ilish 15 daqiqa, har ish kuni bir vaqt va bir joyda o‘tkaziladi. Microsoft’ning [Work Trend Index tadqiqotida](https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday) Microsoft 365 foydalanuvchilari ish vaqtida har ikki daqiqada uchrashuv, xat yoki xabar bilan bo‘linishi qayd etilgan. Bu o‘zbek kichik biznesi haqidagi o‘lchov emas, lekin yo‘nalishni ko‘rsatadi: rejalashtirilmagan uzilishlarni kamaytirish uchun belgilangan vaqt kerak.
+
 ## Savol-javob
 
 ### 5–7 kishilik jamoaga ham bu tizim kerakmi?
@@ -132,7 +197,7 @@ Qoidani kiriting: raqamlar va hisobot yig‘ilishdan 24 soat oldin umumiy jadval
 
 ## Xulosa
 
-Uchrashuvlar ritmi — kompaniyaning yurak urishi: kunlik yig‘ilish to‘siqlarni, haftalik raqamlarni, oylik reja va faktni, choraklik strategiyani ko‘rsatadi. Har bir darajaning o‘z kun tartibi, vaqti va qatnashchilari bo‘lsa, yig‘ilishlar soni kamayadi, qarorlar esa tezlashadi. Level Marketing har oy mijoz ofisida hisobot taqdimotini o‘tkazadi — biz ham aynan shunday muntazam ritmda ishlaymiz. Marketing raqamlaringiz haftalik yig‘ilishga tayyor bo‘lishini istasangiz, bepul auditga yoziling.
+Uchrashuvlar ritmi — kompaniyaning yurak urishi: kunlik yig‘ilish to‘siqlarni, haftalik raqamlarni, oylik reja va faktni, choraklik strategiyani ko‘rsatadi. Har bir darajaning o‘z kun tartibi, vaqti va qatnashchilari bo‘lsa, yig‘ilishlar soni kamayadi, qarorlar esa tezlashadi. Marketing raqamlaringiz haftalik yig‘ilishga tayyor bo‘lishini istasangiz, bepul auditga yoziling.
 
 ## Shu mavzuda yana
 

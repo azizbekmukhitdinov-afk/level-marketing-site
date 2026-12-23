@@ -2,6 +2,7 @@
 title: Kandinsky AI nima: rasm va video, litsenziya va kirish
 description: Kandinsky AI nima, 2026-yil dekabr holatiga qaysi versiyalari bor, MIT litsenziya nimani anglatadi, O‘zbekistondan kirish masalasi va rus tilidagi promptlar.
 date: 2026-12-10
+updated: 2026-12-23
 slug: kandinsky-biznes-uchun
 type: article
 tags: kandinsky, ai rasm, ai video, litsenziya, sber
@@ -37,11 +38,11 @@ Bu modellar ochiq: kod va og‘irliklar MIT litsenziyasi ostida. Shuning uchun o
 
 Aniq javob bera olmaymiz. Rasmiy bosh sahifa bepul tarif bor-yo‘qligini va limitlarini yozmaydi: «Sinash» tugmasi va «Kirish va limitlar» havolasi bor, tafsilot yo‘q. Rus ommaviy axborot manbalari xizmatni bepul deb yozgan, lekin bu ikkilamchi manba va limitlar o‘zgarishi mumkin.
 
-Boshqa yo‘l: GigaChat chatida rasm chizish mumkinligini Sber o‘zining yordam sahifasida yozadi, chat esa «limitsiz bepul» deb e’lon qilingan ([giga.chat/help](https://giga.chat/help)). Qaysi Kandinsky versiyasi ishlashini u sahifa aytmaydi. GigaChat haqida: [GigaChat biznes uchun: Sber AI, tariflar va kirish imkoni](/blog/gigachat-biznes-uchun/).
+Boshqa yo‘l: GigaChat chatida rasm chizish mumkinligini Sber o‘zining yordam sahifasida yozadi, chat esa «limitsiz bepul» deb e’lon qilingan ([giga.chat/help](https://giga.chat/help)). Lekin Rossiyadan tashqarida bu yo‘l cheklangan: [Sber yo‘riqnomasiga](https://giga.chat/help/articles/how-to-start-work-with-gigachat) ko‘ra, Rossiya IP-manzili va Rossiya SIM-kartasiga bog‘langan Sber ID kerak. GigaChat haqida: [GigaChat biznes uchun: Sber AI, tariflar va kirish imkoni](/blog/gigachat-biznes-uchun/).
 
 ## Kandinsky O‘zbekistondan ishlaydimi
 
-Tasdiqlay olmadik. Rasmiy sahifalarda mamlakatlar ro‘yxati yo‘q. GigaChat’ga Sber ID orqali kiriladi, u telefon raqamiga bog‘liq, +998 raqamlari qabul qilinishi haqida rasmiy ma’lumot topmadik.
+Tasdiqlay olmadik. Rasmiy sahifalarda mamlakatlar ro‘yxati yo‘q. GigaChat bo‘yicha javob aniqroq: [Sber yo‘riqnomasi](https://giga.chat/help/articles/how-to-start-work-with-gigachat) Rossiyadan tashqarida Rossiya IP-manzili va Sber ID’ni talab qiladi, Sber ID esa Rossiya operatori SIM-kartasi bilan ochiladi. +998 raqami bilan GigaChat’ga umid qilmagan ma’qul.
 
 Qoida: avval 15 daqiqalik sinov. Saytni oching, o‘z raqamingiz yoki pochtangiz bilan ro‘yxatdan o‘ting, bitta rasm yarating. Chiqmasa, bu vositani rejadan chiqaring. VPN’ga tayangan jarayon qurmang: bir kuni yopiladi.
 

@@ -2,6 +2,7 @@
 title: 1688.com for business: buying via an agent, landed cost
 description: 1688.com explained for Uzbek importers: a Chinese domestic wholesale site, how to read a product card, why you need an agent, and a landed-cost example in USD.
 date: 2026-12-13
+updated: 2026-12-23
 slug: 1688-for-business
 type: article
 tags: 1688, China, wholesale, buying agent, import, landed cost
@@ -9,7 +10,7 @@ key: 1688-biznes-uchun
 rubric: sotuv
 ---
 
-1688.com is a wholesale website for buyers inside China, run by Alibaba Group; Alibaba's own pages list it as its domestic wholesale marketplace. Its interface is in Chinese, goods are priced in yuan and sellers deliver inside China. A foreign business therefore usually buys through a buying agent or a cargo company that has a Chinese address, a Chinese payment route and can speak to the seller.
+1688.com is a wholesale website for buyers inside China, run by Alibaba Group; Alibaba's own pages list it as its domestic wholesale marketplace. Its interface is in Chinese, goods are priced in yuan and sellers deliver inside China. A foreign business therefore usually buys through a buying agent or a cargo company that has a Chinese address, a Chinese payment route and can speak to the seller. There is also an international app, but delivery to Uzbekistan is not confirmed.
 
 ## 1688 China: what the site is and who it is for
 
@@ -30,7 +31,7 @@ Search variants such as "1688 website", "1688 in Russian", "1688 app" and "1688.
 | Delivery to Uzbekistan | Not directly: agent or cargo | Supplier arranges export | Platform arranges |
 | Buyer protection | Own system in Chinese: ask the agent how it works | Trade Assurance on eligible orders | Platform buyer protection |
 
-Trade Assurance is a programme of Alibaba.com. The official page states that it applies to orders paid through that site, so do not assume the same guarantee on 1688. Which protections apply to an order is something the agent should explain in writing before payment.
+As of December 2026 the picture is twofold. The international 1688 app, in its [official store listing](https://play.google.com/store/apps/details?id=com.alibaba.wireless), promises Trade Assurance on every order, payment in 26 currencies and shipping to 18+ countries. It does not say whether Uzbekistan is included, so check your address in the app. For an order placed through an agent or on the Chinese site, do not assume this protection: the agent should explain in writing, before payment, which guarantees apply.
 
 ## How to read a 1688 product card
 
@@ -119,7 +120,7 @@ Account, payment and delivery requirements are set by the site and its sellers, 
 
 ### Does Trade Assurance apply to 1688?
 
-Trade Assurance is described on Alibaba.com as applying to orders paid through Alibaba.com. For 1688, ask the agent which protections apply to your order and get the answer in writing.
+The listing of the international 1688 app says every order is protected by Trade Assurance. If you order through an agent or on the Chinese site, ask which protections apply to your order and get the answer in writing.
 
 ## Conclusion
 

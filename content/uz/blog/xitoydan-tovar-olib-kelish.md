@@ -1,7 +1,9 @@
 ---
-title: Xitoydan tovar olib kelish: tartibi, bojxona va hisob
-description: Xitoydan tovar olib kelish tartibi: yetkazib beruvchini tekshirish, namuna, to‘lov, boj va QQS, 300 sumkalik tannarx hisobi va xitoylik sotuvchiga tayyor xat.
+title: Xitoydan tovar olib kelish: tartib, boj va tannarx hisobi
+description: Xitoydan tovar olib kelish 8 qadamda: boj va QQS, ikki tannarx hisobi (sumka va ko‘ylak), sotuvchiga tayyor inglizcha xat va to‘lovdan oldingi ro‘yxat.
 date: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: xitoydan-tovar-olib-kelish
 type: article
 tags: Xitoy, import, bojxona, tannarx, onlayn savdo
@@ -36,7 +38,7 @@ Arzon tovar har doim ham arzon tushmaydi: ayrim kodlarda boj foizda emas, donaga
 | Elektr isitish jihozi (8516, ko‘pi) | 10% | $0,40 |
 | Sumka, ryukzak (4202) | 20% | $0,80 |
 | Erkaklar ko‘ylagi (6205) | 20%, kamida $1,5 | $1,50 |
-| Ayollar ko‘ylagi (6204 guruhi) | 20%, kamida $3 | $3,00 |
+| Paxta va sintetik ayollar ko‘ylagi (6204) | 20%, kamida $3 | $3,00 |
 | Poyabzal (6402–6405) | 20%, kamida juftiga $3 | $3,00 |
 
 Ko‘ryapsizmi? 4 dollarlik ko‘ylakda haqiqiy boj 20% emas, 75%. 20 dollarlik ko‘ylakda esa 20% ning o‘zi, 4 dollar. Shuning uchun kiyim va poyabzalda eng arzonini emas, o‘rta narxdagisini hisoblab ko‘ring.
@@ -66,6 +68,22 @@ Sakkiz savolga aniq javob bergan sotuvchi bilan davom eting. Faqat narx yozgan s
 Bitta «eng yaxshi» ilova yo‘q, vazifaga qarab tanlanadi. Alibaba eksport uchun qurilgan va inglizcha yozishma mumkin. 1688 Xitoyning ichki ulgurji bozori: narx pastroq, lekin xitoycha muloqot va vositachi kerak bo‘ladi. Taobao dona xarid va namuna uchun qulay.
 
 Har birida sotuvchi reytingidan tashqari takroriy xaridlar va suratli sharhlarga qarang. Pulni platformadan tashqariga o‘tkazsangiz, himoya yo‘qoladi.
+
+## Level Marketing tajribasi: tovar yo‘ldaligida sotuvni tayyorlash
+
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, Meta reklama kabinetlarimiz orqali 600 ming dollardan ortiq byudjet o‘tgan. Ulgurji va ishlab chiqarish loyihalarida ko‘radigan raqamlar Xitoydan tovar olib keladigan tadbirkorga ham foydali: ular partiyani buyurtma qilishdan oldin reklama xarajatini chamalashga yordam beradi.
+
+| Yo‘nalish (lid-forma) | O‘rtacha lid narxi |
+|---|---|
+| Elektronika va asbob-uskuna do‘konlari | $0,39 |
+| B2B va ishlab chiqarish | $1,89 |
+| Mebel va interyer | $4,39 |
+
+Bular kabinetlarimiz bo‘yicha o‘rtacha reklama ko‘rsatkichlari, sotuv emas. B2B loyihalarida hududlarda lid $1,33, Toshkentda $2,18 chiqqan, shuning uchun ulgurji partiya sotsangiz, faqat poytaxtni nishonga olmang. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi $0,16–0,47 oralig‘iga tushgan.
+
+Amaliy maslahatimiz: tannarx jadvaliga «bitta sotuvga reklama» degan qator qo‘shing. Sinov reklamasida bitta murojaat qanchaga tushishini va nechta murojaatdan bittasi sotib olishini yozib boring. Shu ikki son bo‘lmasa, 300 dona tovar buyurtma qilish taxminga aylanadi. Murojaatga 30 daqiqa ichida javob bering: kechikkan javob arzon lidni ham behudaga chiqaradi.
+
+Ulgurji sotuvchi onlaynga qanday chiqqanini [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) sahifasida ko‘ring. O‘z tovaringiz bo‘yicha reklama va arizalar tartibini tekshirtirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 
 ![Kargo yoki rasmiy import: qaysi yo‘l](/img/blog/illus/xitoydan-tovar-olib-kelish-2.jpg 1200x675)
 
@@ -116,6 +134,35 @@ Shartli misol. 300 ta sumka, donasi 5 dollar, chegaragacha yo‘l va sug‘urta 
 
 Zavod narxi 60 000 so‘m edi, haqiqiy tannarx undan qariyb ikki baravar. 130 000 so‘mga sotsangiz, reklamaga 11 800 so‘m qoladi, bu deyarli hech narsa. 199 000 so‘mda 80 800 so‘m qoladi va reklama sig‘adi. To‘liq usul: [tannarx hisoblash](/blog/tannarx-hisoblash/).
 
+### Ikkinchi hisob: arzon ko‘ylak va eng kam boj
+
+Sumkada boj foizda olindi. Endi donasi 4 dollarlik paxtali ayollar ko‘ylagini shu shartlarda hisoblaymiz: 300 dona, yo‘l 450 dollar. Bunday ko‘ylakda boj 20%, lekin donasiga kamida 3 dollar.
+
+| Band | Hisob | So‘m |
+|---|---|---|
+| Tovar | 300 × $4 | 14 400 000 |
+| Tashish, sumkadagi kabi | $450 | 5 400 000 |
+| Boj, eng kam summa | 300 × $3 | 10 800 000 |
+| QQS, 12% | 30,6 mln × 12% | 3 672 000 |
+| Rasmiylashtirish yig‘imi | 1 BHM | 440 000 |
+| Broker, shahar ichida tashish | shartli | 2 500 000 |
+| Jami | | 37 212 000 |
+| Bir dona tannarxi | 37 212 000 ÷ 291 | taxminan 127 900 |
+
+Sumkadan arzon tovar qimmatroq tushdi: zavod narxi 48 000 so‘m, tannarx esa qariyb 2,7 baravar. Yetkazib beruvchi tanlaganda aynan shu hisobni har bir model uchun takrorlang. Kurs shartli; Markaziy bankning 2026-yil 23-dekabrdagi kursi 1 dollar uchun 12 058 so‘m edi.
+
+### Sotuv narxini tanlash jadvali
+
+Sumka misolida (tannarx 118 200) bitta sotuvga reklama 50 000 so‘mga tushadi deb shartli olaylik:
+
+| Sotuv narxi | Tannarxdan keyin | Reklamadan keyin | Xulosa |
+|---|---|---|---|
+| 130 000 | 11 800 | −38 200 | Zarar |
+| 160 000 | 41 800 | −8 200 | Hali ham zarar |
+| 199 000 | 80 800 | 30 800 | Ishlaydi, lekin ijara va ish haqi hali ayirilmagan |
+
+Narx bozorda o‘tmasa, reklamani emas, tovarni yoki yetkazib beruvchini almashtirish kerak.
+
 ![Pulni yo‘qotmaslik uchun nima qilish kerak](/img/blog/illus/xitoydan-tovar-olib-kelish-3.jpg 1200x675)
 
 ## Pulni yo‘qotmaslik uchun nima qilish kerak
@@ -124,6 +171,33 @@ Zavod narxi 60 000 so‘m edi, haqiqiy tannarx undan qariyb ikki baravar. 130 00
 - **Hujjatni saqlang.** 2026-yil 1-sentabrdan invoys bo‘yicha, shartnomasiz importda oldindan to‘lash taqiqi [bekor qilingan](https://lex.uz/uz/docs/-8444993), lekin yozma kelishuv baribir himoya qiladi.
 - **Yuk oldidan video so‘rang.** Qutini ochish, son va rang ko‘rinsin.
 - **Faqat yo‘qotishga tayyor summadan boshlang.** Birinchi partiya bu o‘qish to‘lovi.
+
+## Birinchi partiya uchun tekshiruv ro‘yxati
+
+Pul o‘tkazishdan oldin har bir bandga «ha» deya olishingiz kerak:
+
+- Tovar kodi aniq va stavka tarif tizimida ko‘rilgan.
+- Sertifikat va «Asl belgisi» talabi aniqlangan.
+- Namuna qo‘lda: o‘lcham, material, qadoq tekshirilgan.
+- Sotuvchidan yozma javob bor: narx, muddat, brak sharti.
+- Tannarx boj, QQS, yig‘im va brak bilan hisoblangan.
+- Bozordagi narx tannarx va reklamani yopadi.
+- Ro‘yxatdan o‘tgan YaTT yoki MChJ bor.
+- Yuk yo‘qolsa yoki kechiksa nima bo‘lishi kelishilgan.
+
+## Ko‘p uchraydigan xatolar
+
+| Xato | Nimaga olib keladi | Qanday oldini olish |
+|---|---|---|
+| Faqat zavod narxiga qarash | Tovar sotilsa ham pul qolmaydi | To‘liq tannarx jadvali |
+| Namunasiz partiya buyurtma qilish | O‘lcham va sifat mos kelmaydi | Avval 1–2 dona namuna |
+| Tovar kodini sotuvchi aytganiga ishonish | Bojxonada boj boshqacha chiqadi | Kodni o‘zingiz yoki broker bilan tekshiring |
+| Pulni platformadan tashqariga o‘tkazish | Nizo bo‘lsa himoya yo‘q | Hujjatli to‘lov, bo‘lib to‘lash |
+| Tovar kelgach reklama boshlash | Ombor to‘la, mijoz yo‘q | Yo‘ldaligida oldindan so‘rov yig‘ish |
+
+## Rasmiy manbalar
+
+Stavka va tartiblarni faqat rasmiy joydan tekshiring: [tarif tizimi](https://tarif.customs.uz), boj stavkalari [PQ-3818](https://lex.uz/ru/docs/3802366), jismoniy shaxslar uchun bojsiz me’yorlar [VMQ 244](https://lex.uz/uz/docs/7484114) (kurerlik jo‘natmasida 200 dollar, pochtada 100 dollar) va rasmiylashtirish yig‘imlari [VMQ 55](https://lex.uz/uz/docs/-7357270).
 
 ## Savol-javob
 

@@ -2,6 +2,7 @@
 title: Kandinsky AI for business: image and video, licence, access
 description: What Kandinsky AI is in December 2026, versions 5.0 and 6.5, the MIT licence, access from Uzbekistan, free limits and English prompts for business visuals.
 date: 2026-12-10
+updated: 2026-12-23
 slug: kandinsky-for-business
 type: article
 tags: kandinsky, ai images, ai video, licence, sber
@@ -37,11 +38,11 @@ The models are open: code and weights under the MIT licence. That is why people 
 
 We cannot answer exactly. The official home page does not say whether there is a free plan or what the limits are: there is a "Try" button and an "Access and limits" link, with no details. Russian media call the service free, but that is a secondary source and limits can change.
 
-Another route: Sber says in its help pages that GigaChat can draw pictures, and the chat is declared free "without limits" ([giga.chat/help](https://giga.chat/help)). The help does not say which Kandinsky version powers it. More on GigaChat: [GigaChat for business: Sber's AI, plans and access](/en/blog/gigachat-for-business/).
+Another route: Sber says in its help pages that GigaChat can draw pictures, and the chat is declared free "without limits" ([giga.chat/help](https://giga.chat/help)). Outside Russia this route is restricted, though: [Sber's guide](https://giga.chat/help/articles/how-to-start-work-with-gigachat) asks for a Russian IP address and a Sber ID tied to a Russian SIM card. More on GigaChat: [GigaChat for business: Sber's AI, plans and access](/en/blog/gigachat-for-business/).
 
 ## Does Kandinsky work online from Uzbekistan
 
-We could not confirm it. The official pages carry no list of countries. GigaChat signs in through Sber ID, which is tied to a phone number, and we found no official statement on whether +998 numbers are accepted.
+We could not confirm it. The official pages carry no list of countries. GigaChat is clearer: outside Russia [Sber's guide](https://giga.chat/help/articles/how-to-start-work-with-gigachat) requires a Russian IP address and Sber ID, and Sber ID needs a SIM card from a Russian operator. Do not count on GigaChat with a +998 number.
 
 The rule: run a 15-minute test first. Open the site, register with your own number or email, make one image. If it fails, take the tool out of the plan. Do not build a process on a VPN: one day it will close.
 

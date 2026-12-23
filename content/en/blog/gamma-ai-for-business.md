@@ -2,6 +2,7 @@
 title: Gamma AI for business: presentations, proposals and pitch decks
 description: What Gamma AI is, plans and credits as of December 2026, the watermark on the free plan, a copyable commercial-proposal prompt, PPTX and PDF export, privacy and limits.
 date: 2026-12-10
+updated: 2026-12-23
 slug: gamma-ai-for-business
 type: article
 tags: gamma ai, ai presentations, commercial proposal, pitch deck, ai tools
@@ -19,20 +20,20 @@ A project has a permanent link and can be published as a web page on a gamma.sit
 
 ## Gamma AI pricing (as of December 2026)
 
-An important caveat: Gamma's official pricing page did not open when we checked, so see [gamma.app/pricing](https://gamma.app/pricing) before paying. The table rests on third-party 2026 reviews, which disagree in places ([Activepieces review](https://www.activepieces.com/blog/gamma-pricing-2026-plans-credits-and-limits.md), [eesel.ai review](https://www.eesel.ai/en/blog/gamma-pricing)):
+The prices below are in-app purchases of the [official Gamma app in the US App Store](https://apps.apple.com/us/app/gamma-ai-slides-design/id6768404578) as of December 2026. The website may charge differently, so check [gamma.app/pricing](https://gamma.app/pricing) before paying.
 
 | Plan | Price (approx., per month) | AI credits | Note |
 |---|---|---|---|
 | Free | $0 | 400, once | Gamma mark on export |
-| Plus | $9 (yearly) to $12 (monthly) | 1,000–1,500 | sources disagree on credits |
-| Pro | $18 (yearly) to $25 (monthly) | 4,000 | API and premium models |
-| Ultra | $90–100 | 20,000 | most advanced models |
+| Plus | $12 monthly, $107.99 a year (about $9 a month) | 1,500 | no mark on export |
+| Pro | $25 monthly, $214.99 a year (about $18 a month) | 4,000 | password, custom domain |
+| Ultra | $100 monthly | 20,000 | most advanced models |
 
 Per the official guide, PPTX and PDF export is available on all plans including free; on Free the export has the "Made with Gamma" mark, on paid plans it does not. Images use credits: one review puts it at 2–8 credits per image, so 10 images could cost 20–80 credits. The figure "about 50 credits per deck" is that author's estimate; measure the real cost on your first deck.
 
 ## Is Gamma AI free
 
-You can start free, but the 400 credits are granted once and do not renew. An export with the mark is unfit for a commercial proposal you send to a client: that needs a paid plan. For a small business Plus is usually enough; API access is on Pro and above.
+You can start free, but the 400 credits are granted once and do not renew. An export with the mark is unfit for a commercial proposal you send to a client: that needs a paid plan. For a small business Plus is usually enough; You can create an API key on any plan, including Free: usage is limited by your credits and plan limits ([Gamma docs](https://developers.gamma.app/get-started/access-and-pricing)).
 
 ## A prompt for a commercial proposal
 
@@ -46,7 +47,7 @@ Illustrative example: an education centre offers advertising to a client. Text: 
 
 ## From Level Marketing's experience: presentations and proposals
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $600,000 of ad budgets in Meta accounts. Every month we present the report in person at the client's office, so building presentations is daily work for us.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $600,000 of ad budgets in Meta accounts. Every month we present the report in person at the client's office, so a clear presentation matters to us.
 
 A practical observation: the strength of a presentation lies in structure and numbers, not design. We follow six steps: brief and "point A" → strategy (plan versus actual) → content → launch → optimisation → report and "point B". A presentation is built the same way: current position first, then the plan, then the result. AI speeds up assembly, but we take the numbers ourselves from the ad account.
 

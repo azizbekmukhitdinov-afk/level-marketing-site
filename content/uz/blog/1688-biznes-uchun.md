@@ -2,6 +2,7 @@
 title: 1688 nima: Xitoy ulgurji sayti, agent va tannarx hisobi
 description: 1688.com O‘zbekistonlik importyorlar uchun: Xitoyning ichki ulgurji sayti, tovar kartochkasini o‘qish, agent nega kerak va partiya tannarxi hisobi dollarda.
 date: 2026-12-13
+updated: 2026-12-23
 slug: 1688-biznes-uchun
 type: article
 tags: 1688, Xitoy, ulgurji savdo, agent, import, tannarx
@@ -9,7 +10,7 @@ key: 1688-biznes-uchun
 rubric: sotuv
 ---
 
-1688.com — Xitoy ichidagi xaridorlar uchun Alibaba Group’ga tegishli ulgurji sayt; guruhning o‘z sahifalarida u ichki ulgurji marketpleys deb nomlangan. Interfeysi xitoycha, narxlar yuanda, sotuvchilar Xitoy ichida yetkazadi. Shu sababli xorijiy biznes odatda xitoycha manzili, xitoycha to‘lov yo‘li bor va sotuvchi bilan gaplasha oladigan xarid agenti yoki kargo kompaniyasi orqali sotib oladi.
+1688.com — Xitoy ichidagi xaridorlar uchun Alibaba Group’ga tegishli ulgurji sayt; guruhning o‘z sahifalarida u ichki ulgurji marketpleys deb nomlangan. Interfeysi xitoycha, narxlar yuanda, sotuvchilar Xitoy ichida yetkazadi. Shu sababli xorijiy biznes odatda xitoycha manzili, xitoycha to‘lov yo‘li bor va sotuvchi bilan gaplasha oladigan xarid agenti yoki kargo kompaniyasi orqali sotib oladi. 2026-yilda xalqaro ilova ham bor, lekin O‘zbekistonga yetkazishi tasdiqlanmagan.
 
 ## 1688 China: bu qanday sayt va kimga mo‘ljallangan
 
@@ -30,7 +31,7 @@ Bir xil fabrika ko‘pincha ikkala saytda ham joylashadi, shuning uchun 1688 «a
 | O‘zbekistonga yetkazish | To‘g‘ridan-to‘g‘ri yo‘q: agent yoki kargo | Yetkazib beruvchi eksportni tashkil qiladi | Platforma tashkil qiladi |
 | Xaridor himoyasi | Xitoycha o‘z tizimi: agentdan qanday ishlashini so‘rang | Mos buyurtmalar uchun Trade Assurance | Platforma xaridor himoyasi |
 
-Trade Assurance — Alibaba.com dasturi. Rasmiy sahifada u shu sayt orqali to‘langan buyurtmalarga amal qilishi aytilgan, shuning uchun 1688da ham xuddi shunday kafolat bor deb o‘ylamang. Buyurtma uchun qaysi himoyalar amal qilishini agent to‘lovdan oldin yozma tushuntirishi kerak.
+2026-yil dekabr holatiga vaziyat ikki xil. 1688’ning xalqaro ilovasi [do‘kondagi rasmiy tavsifida](https://play.google.com/store/apps/details?id=com.alibaba.wireless) har bir buyurtma Trade Assurance bilan himoyalanishini, 26 valyutada to‘lov va 18 dan ortiq mamlakatga yetkazish borligini yozadi. O‘zbekiston ro‘yxatda bor-yo‘qligi aytilmagan, shuning uchun ilovada manzilingizni kiritib tekshiring: [1688 ro‘yxatdan o‘tish](/blog/1688-royxatdan-otish/). Agent orqali yoki xitoycha saytda qilingan buyurtmada bu himoya bor deb o‘ylamang: qaysi himoya amal qilishini agent to‘lovdan oldin yozma tushuntirsin.
 
 ## 1688 tovar kartochkasini qanday o‘qish
 
@@ -119,7 +120,7 @@ Akkaunt, to‘lov va yetkazish talablarini sayt va sotuvchilar belgilaydi, sotuv
 
 ### Trade Assurance 1688da amal qiladimi?
 
-Trade Assurance Alibaba.com’da shu sayt orqali to‘langan buyurtmalarga amal qilishi tasvirlangan. 1688 bo‘yicha buyurtmangiz uchun qaysi himoyalar amal qilishini agentdan so‘rang va javobni yozma oling.
+1688’ning xalqaro ilovasi tavsifida har bir buyurtma Trade Assurance bilan himoyalanadi deyilgan. Agent orqali yoki xitoycha saytda qilingan buyurtma uchun qaysi himoyalar borligini agentdan so‘rang va javobni yozma oling.
 
 ## Xulosa
 

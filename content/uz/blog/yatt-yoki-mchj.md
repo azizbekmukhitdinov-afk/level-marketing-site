@@ -1,12 +1,14 @@
 ---
-title: YaTT yoki MChJ: farqi, soliqlari va 5 vaziyatda tanlov
-description: YaTT yoki MChJ: javobgarlik, soliq, xodim, hisobot va pul olish bo‘yicha jadval, 600 mln so‘mlik hisob, 5 vaziyat va 7 savollik test. 2026-yil dekabr holatiga.
+title: YaTT yoki MChJ: farqi, soliqlari, hisob-kitob va qaror jadvali
+description: YaTT yoki MChJ tanlovi: javobgarlik, soliq va xodim farqi, 300 mln–1,2 mlrd so‘m hisobi, 5 vaziyat, 7 savollik test va to‘ldiriladigan varaq. 2026-yil dekabr.
 date: 2026-12-06
 slug: yatt-yoki-mchj
 type: article
 tags: YaTT, MChJ, biznes ochish, soliq, javobgarlik
 key: yatt-yoki-mchj
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
 YaTT yoki MChJ tanlovi oddiy: bitta egasi va kichik jamoasi bor biznesga odatda YaTT, sherikli yoki qarz xavfi katta biznesga MChJ mos. YaTT 1% aylanma solig‘i to‘laydi, lekin qarzga shaxsiy mol-mulki bilan javob beradi. MChJ ishtirokchisi faqat qo‘shgan hissasi doirasida xavf qiladi, soliq va hisobot esa ko‘proq.
@@ -72,6 +74,18 @@ Farq yiliga taxminan 46 mln, oyiga 3,9 mln so‘m. Direktorning ish haqi soliqla
 
 Endi savol aniq: himoya, sherik va kengayish huquqi sizga oyiga 3,9 mln so‘mga arziydimi? Katta qarzi yoki avansi bor biznesga arzishi mumkin, uyda ishlaydigan dizaynerga esa yo‘q.
 
+### Tushum o‘zgarsa farq qancha bo‘ladi
+
+Bu ham shartli misol: xarajat tushumning 60 foizi, buxgalter xizmati yiliga 24 mln so‘m, MChJ 4% aylanma solig‘ida, qolgan foyda to‘liq dividend qilib olinadi.
+
+| Yillik tushum | YaTT egasining qo‘lida | MChJ egasining qo‘lida | Yillik farq |
+|---|---|---|---|
+| 300 mln | 111,72 mln | 79,8 mln | 31,9 mln |
+| 600 mln | 228,72 mln | 182,4 mln | 46,3 mln |
+| 1,2 mlrd | 462,72 mln | 387,6 mln | 75,1 mln |
+
+Tushum oshgan sari farq ham o‘sadi, chunki MChJ stavkasi yuqoriroq. Chakana savdodagi MChJ uchun stavka joyga qarab 1 foizgacha tushishi mumkin, u holda farq ancha kichik bo‘ladi. Jadvalni o‘z xarajatingiz va buxgalterning haqiqiy narxi bilan qayta hisoblang.
+
 ![Pulni biznesdan qanday olish mumkin](/img/blog/illus/yatt-yoki-mchj-2.jpg 1200x675)
 
 ## Pulni biznesdan qanday olish mumkin
@@ -81,6 +95,24 @@ YaTTda soliqlardan keyin qolgan pul egasining o‘ziniki, alohida qaror kerak em
 MChJ egasi pulni ikki yo‘l bilan oladi: ish haqi yoki dividend. Dividend har chorakda, yarim yilda yoki yilda bir marta umumiy yig‘ilish qarori bilan taqsimlanadi va 60 kun ichida to‘lanadi (qonunning 26-moddasi). Ustav kapitali to‘liq kiritilmagan bo‘lsa, foyda taqsimlash mumkin emas (27-modda).
 
 Har hafta biznesdan pul olib turadigan egaga bu tartib og‘irlik qiladi. Foyda bilan hisobdagi pul farqini [pul oqimi hisoboti](/blog/pul-oqimi-hisoboti/) ko‘rsatadi.
+
+## Level Marketing tajribasi: shakl reklama va sotuvga qanday ta’sir qiladi
+
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz. Huquqiy shaklni biz tanlamaymiz, lekin yangi biznes marketingga kelganda qaysi savollar yana ko‘tarilishini ko‘rsatib bera olamiz.
+
+Birinchisi: ariza qayerga tushadi va kim javob beradi. Bizning amaliyotimizda lidga javob 30 daqiqa ichida beriladi. YaTTda telefonni ko‘pincha egasining o‘zi ko‘taradi, MChJda menejer. Ikkalasida ham ish akkaunti, raqam va to‘lov rekvizitlari biznesga tegishli bo‘lsin, aks holda shakl almashganda hammasi qayta yig‘iladi.
+
+Ikkinchisi: reklama byudjeti shakldan qat’i nazar bir xil hisoblanadi. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha ariza narxi:
+
+| Soha | O‘rtacha ariza narxi |
+|---|---|
+| Ta’lim | $1,59 |
+| Ko‘chmas mulk va qurilish | $2,02 |
+| B2B va ishlab chiqarish | $1,89 |
+
+Bu reklama ko‘rsatkichlari, sotuv emas. Amaliy qoida: shaklni tanlashdan oldin bitta mijoz qancha foyda keltirishini hisoblang. MChJ uchun yiliga qo‘shimcha xarajat nechta qo‘shimcha mijoz bilan qoplanishini bilsangiz, qaror his-tuyg‘udan raqamga o‘tadi. B2B bo‘lsa, ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
+
+Shaxsiy xizmat sotadigan bo‘lsangiz, ariza oqimi shaxsga bog‘lanishi mumkin: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/). Birinchi mijozlarni qayerdan olish kerakligini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 
 ## YaTT yoki MChJ: 5 vaziyatda nima tanlash
 
@@ -111,6 +143,22 @@ Har bir «ha» uchun bir ball yozing:
 Natija: 1–4-savollardan bittasiga «ha» bo‘lsa, MChJ deyarli majburiy. Faqat 5–7-savollarga «ha» bo‘lsa, narxni hisoblab qaror qiling. Hammasi «yo‘q» bo‘lsa, YaTT yetadi.
 
 To‘rtinchi savol 707-son qarordan: xodim yollagan YaTT faqat bitta manzilda ishlaydi ([qaror matni](https://lex.uz/uz/docs/-5739505)).
+
+## Uchinchi variant: o‘zini o‘zi band qilish
+
+Kichik xizmatlar uchun YaTT va MChJdan tashqari yana bir yo‘l bor. O‘zini o‘zi band qilgan shaxs alohida ro‘yxatdagi faoliyatlar bilan shug‘ullanadi va xodim yollamaydi. Tushumingiz kichik, o‘zingiz yakka ishlasangiz, avval shu maqomni solishtiring: [o‘zini o‘zi band qilish](/blog/ozini-ozi-band-qilish/). Xodim yoki ro‘yxatda yo‘q faoliyat kerak bo‘lgan zahoti YaTT yoki MChJga qaytasiz.
+
+## Qaror varag‘i: nusxa olib to‘ldiring
+
+Sheriklaringiz yoki buxgalter bilan 15 daqiqada to‘ldiring:
+
+> Faoliyat turi (ro‘yxatdagi nomi): ______ · Egalari soni: ______ · 12 oyda kerak bo‘ladigan xodimlar: ______ · Manzillar soni: ______ · Yillik tushum rejasi: ______ so‘m · Xarajat: ______ so‘m · Eng katta qarz yoki avans: ______ so‘m · QQSli hisob-faktura so‘raydigan mijozlar ulushi: ______ % · YaTT soliqlari va hisoboti: ______ · MChJ soliqlari va hisoboti: ______ · Farq oyiga: ______ so‘m
+
+Varaq nimani ko‘rsatadi: birinchi to‘rt qator majburiy cheklovlarni tekshiradi, qolganlari esa pulni. Cheklovga tushsangiz, narxni solishtirishning hojati yo‘q.
+
+## Bu hisob nimani o‘z ichiga olmaydi
+
+Jadvallar soddalashtirilgan. Ularda ish haqi soliqlari, QQS, litsenziya to‘lovlari, bank xizmati va mahalliy yig‘imlar yo‘q. Ayrim faoliyatlar uchun imtiyozlar bo‘lishi mumkin. Ro‘yxatdan o‘tishdan oldin joriy stavkani [my.soliq.uz](https://my.soliq.uz) yoki buxgalterdan tekshiring.
 
 ## YaTTdan MChJga qachon o‘tish kerak
 

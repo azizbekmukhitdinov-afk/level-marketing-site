@@ -2,6 +2,7 @@
 title: Kimi AI nima: taqdimot, tarif va maxfiylik biznes uchun
 description: Kimi AI 2026-yil dekabr holatiga: kim yaratgan, taqdimot (Slides) imkoniyati, tariflar, o‘zbek tili va ma’lumotlar Xitoyda saqlanishi haqida ogohlantirish.
 date: 2026-12-10
+updated: 2026-12-23
 slug: kimi-ai-biznes-uchun
 type: article
 tags: Kimi AI, Moonshot AI, AI taqdimot, sun’iy intellekt, maxfiylik
@@ -27,17 +28,16 @@ Kimi’ning taqdimoti — qoralama. U mantiq va tuzilmani tez beradi, ammo raqam
 
 Kimi AI bepulmi? Veb-chat sinab ko‘rish uchun ochiq deb yozishadi, ammo bepul reja limitlari rasmiy yordam sahifasida topilmadi: ular tez-tez o‘zgaradi, hisobingizda ko‘ring. Pullik tariflar haqida rasmiy ma’lumot:
 
-| Tarif | Oyiga (Xitoy rejalari, yuan) | Nimani o‘z ichiga oladi (rasmiy sahifa) |
-|---|---|---|
-| Go | ¥49 | oddiy hujjatlar, taqdimotlar, Deep Research, veb-sayt joylash |
-| Plus | ¥99 | Kimi Code va Agent Swarm |
-| Pro | ¥199 | ko‘proq kredit, Goal Mode |
-| Max | ¥699 | yanada ko‘p kredit, agent vazifalarining parallelligi |
-| Ultra | ¥1 399 | eng ko‘p kredit, rejalashtirilgan vazifalar |
+| Tarif | Oyma-oy | Yiliga (bir to‘lovda) | Nimani o‘z ichiga oladi (rasmiy sahifa) |
+|---|---|---|---|
+| Plus | $19 | $180 | Kimi Code, tadqiqot, ofis vazifalari, Agent Swarm |
+| Pro | $39 | $372 | ko‘proq kredit, Goal Mode, alohida Kimi Claw |
+| Max | $99 | $948 | yanada ko‘p kredit, agent vazifalarining parallelligi |
+| Ultra | $199 | $1 908 | eng ko‘p agent krediti, 25 tagacha rejalashtirilgan vazifa |
 
-Manba: [Kimi yordam markazi](https://www.kimi.com/en-cn/help/membership/membership-pricing), sahifa sanasi 2026-yil 19-oktyabr. Muhim: bu narxlar Xitoy rejalari uchun va yuanda. Chet eldan dollar narxlari boshqa bo‘lishi mumkin va bir necha uchinchi tomon sharhlarida eski tarif nomlari (Moderato, Allegro va hokazo) uchraydi; ular rasmiy sahifada tasdiqlanmadi. To‘lashdan oldin [kimi.com](https://www.kimi.com/) dagi joriy tarif sahifasini oching.
+Manba: [Kimi yordam markazi](https://www.kimi.ai/help/membership/membership-pricing), 2026-yil dekabrda tekshirildi. Bu xalqaro tariflar, dollarda. Eski nomlar (Moderato, Allegretto, Allegro, Vivace) faqat avvalgi obunachilarda qolgan. Tariflar so‘mda va obunani bekor qilish: [Kimi narxi](/blog/kimi-narxi/). To‘lashdan oldin joriy tarif sahifasini oching.
 
-Yuanni so‘mga o‘girish uchun to‘lov kunidagi kursdan foydalaning. Kartadan to‘lov O‘zbekistondan ishlashiga kafolat bera olmaymiz: rasmiy ma’lumot topmadik.
+Dollarni so‘mga o‘girish uchun to‘lov kunidagi kursdan foydalaning. Kartadan to‘lov O‘zbekistondan ishlashiga kafolat bera olmaymiz: rasmiy ma’lumot topmadik.
 
 ## Kimi AI o‘zbek va rus tilida: qanchalik yaxshi
 
@@ -55,7 +55,7 @@ Amaliy qoida: Kimi’ga yuklaydigan hamma narsani «ommaga ochiq bo‘lishi mumk
 
 ## Level Marketing tajribasi: taqdimot va tijorat taklifi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, ya’ni taqdimot — bizning kundalik ishimiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Shu tajribadan uch qoida. Birinchi: AI slaydlarni tayyorlaydi, ammo raqamni sizning hisobotingizdan qo‘lda olasiz — taqdimotdagi bitta noto‘g‘ri raqam ishonchni buzadi. Ikkinchi: slaydda bitta fikr — bitta slayd; AI ko‘pincha bir slaydga besh gap sig‘diradi. Uchinchi: mijoz uchun taqdimotning oxirida har doim aniq keyingi qadam bo‘lsin: so‘rov, ariza yoki uchrashuv.
 

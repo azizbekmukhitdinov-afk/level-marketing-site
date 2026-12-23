@@ -2,6 +2,8 @@
 title: Frilanser kim, frilans nima: ish topish, soliq, shartnoma
 description: Frilanser kim va frilans nima: talabgir kasblar, birinchi buyurtma rejasi, soatbay narx formulasi, O‘zbekistonda soliq va valyuta qoidalari, shartnoma namunasi.
 date: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: frilanser-kim
 type: article
 tags: frilanser, frilans, freelancer, masofaviy ish, o‘zini o‘zi band qilish
@@ -67,6 +69,22 @@ Shartli hisob: 80 ta xabardan 10 ta javob, 4 ta suhbat, 1 ta buyurtma chiqsa, bu
 
 Xalqaro birjada ro‘yxatdan o‘tishdan oldin pul yechish sozlamalarini oching: O‘zbekiston banki qo‘llanishini birinchi buyurtmadan oldin bilib olish kerak, keyin emas.
 
+## Level Marketing tajribasi: natijani va’da qilishdan oldin nichani so‘rang
+
+Biz Toshkentdagi marketing agentligimiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyihada 600 000 dollardan ko‘proq reklama byudjeti boshqarilgan. Reklama yoki SMM sotadigan frilanser uchun shu tajribadan eng foydali xulosa: bir xil xizmat turli sohada butunlay boshqa natija beradi. Meta’dagi lead-forma reklamalarimiz bo‘yicha kabinetlarimizdagi o‘rtacha lid narxi shunday:
+
+| Soha | O‘rtacha lid narxi |
+|---|---|
+| Tibbiyot va klinikalar | 0,49 $ |
+| Ta’lim va o‘quv markazlari | 1,59 $ |
+| Mebel va interyer | 4,39 $ |
+
+Bu reklama raqamlari, sotuv emas. Ammo ulardan amaliy qoida chiqadi: mijozga «lidi 1 dollar bo‘ladi» deb so‘z bermang. Avval sohani, shaharni va taklifni so‘rang, keyin kichik test byudjet bilan haqiqiy narxni o‘lchang. Masalan, ta’limda bepul sinov darsi lidni bir necha barobar arzonlashtirishi mumkin, mebelda esa interyer dizayni eng qimmat yo‘nalish.
+
+Ikkinchi qoida tezlik haqida. O‘zimizda lidga 30 daqiqa ichida javob berish va Reels’ni 48 soatda tayyorlash mezon. Frilanser ham buyurtmachiga javob muddatini oldindan aytsa, ishonch tez o‘sadi. Uchinchisi: hisobotni raqam bilan bering, «ishladik» degan so‘z bilan emas.
+
+Shaxsiy brend qanday buyurtma olib kelishini [shaxsiy brend keysi](/blog/keys-shaxsiy-brend/) sahifasida ko‘ring. Agar biznesingizga bitta frilanser yetmay qolsa, [bepul auditga ariza qoldiring](/ariza/).
+
 ## Frilanser qancha so‘rashi kerak: formula
 
 Soatbay narx = (kerakli oylik daromad + xarajatlar) ÷ (1 − soliq) ÷ to‘lanadigan soatlar.
@@ -95,6 +113,36 @@ Quyidagi qoidalar 2026-yil dekabr holatiga. Bu yuridik maslahat emas, harakatdan
 - **Shartnomasiz ishlash.** Chet ellik buyurtmachi bilan qog‘oz kontrakt shart emas: oferta, elektron yozishma yoki invoys yetadi.
 
 Ro‘yxatdan o‘tish qadamlari va YaTT bilan taqqoslash [o‘zini o‘zi band qilish](/blog/ozini-ozi-band-qilish/) qo‘llanmasida.
+
+## Frilanser maoshi: oyiga qancha topadi
+
+Frilanserda maosh yo‘q, tushum bor: u buyurtmalar soni, o‘rtacha chek va sotiladigan soatlarga bog‘liq. Shuning uchun «o‘rtacha frilanser maoshi» degan raqamga ishonmang, o‘zingiznikini hisoblang. Shartli misol: oyiga 101 000 so‘mlik stavkada.
+
+| Senariy | To‘lanadigan soat | Tushum | 1% soliqdan keyin |
+|---|---|---|---|
+| Boshlanish | 30 | 3 030 000 so‘m | 2 999 700 so‘m |
+| Barqaror | 90 | 9 090 000 so‘m | 8 999 100 so‘m |
+| To‘la band | 120 | 12 120 000 so‘m | 11 998 800 so‘m |
+
+Bu summalardan dastur, internet va ta’til uchun zaxira hali ayirilmagan. 30 soatdan 90 soatga o‘tish esa mahoratdan ko‘ra ko‘proq mijoz oqimiga bog‘liq.
+
+## Qaysi maqomni tanlash: o‘zini o‘zi band, YaTT yoki MChJ
+
+| Vaziyat | Mos variant |
+|---|---|
+| Faoliyatingiz o‘zini o‘zi band ro‘yxatida bor, yakka ishlaysiz | O‘zini o‘zi band qilish |
+| Yo‘nalish ro‘yxatda yo‘q yoki yordamchi yollamoqchisiz | YaTT |
+| Sherik bor, yirik mijozlar yuridik shaxs talab qiladi | MChJ |
+
+Batafsil taqqoslash [YaTT yoki MChJ](/blog/yatt-yoki-mchj/) maqolasida.
+
+## Boshlovchi frilanserning ko‘p uchraydigan xatolari
+
+- **Hamma narsani sotish.** «SMM, dizayn, sayt, video» ro‘yxati ishonch bermaydi. Bitta mahsulotni aniq qiling.
+- **Narxni mijoz aytganiga moslash.** Avval o‘z stavkangizni hisoblang, keyin hajmni kamaytirib narxni tushiring.
+- **Og‘zaki kelishuv.** Telegram’dagi bitta xabar ham yo‘qdan yaxshi: natija, muddat, narx va tuzatishlar soni yozilsin.
+- **Parollarni yuborish yoki olish.** Instagram va reklama kabinetiga faqat alohida rol orqali kiring.
+- **Portfoliosiz birja.** Avval 3 ta namuna, keyin ro‘yxatdan o‘tish.
 
 ## Frilans aldovmi: 5 ta xavf belgisi
 

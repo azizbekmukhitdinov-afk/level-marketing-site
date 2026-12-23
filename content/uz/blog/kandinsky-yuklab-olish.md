@@ -2,6 +2,7 @@
 title: Kandinsky yuklab olish: ilova bormi va qanday foydalaniladi
 description: Kandinsky yuklab olish bo‘yicha javob: telefon uchun alohida rasmiy ilova topilmadi. Veb-studiya, GigaChat, kompyuterga ochiq modellar va soxta APK belgilari.
 date: 2026-12-23
+updated: 2026-12-23
 slug: kandinsky-yuklab-olish
 type: article
 tags: Kandinsky, yuklab olish, neyroset, rasm yaratish, GigaChat
@@ -10,7 +11,7 @@ rubric: biznes
 cohort: reach
 ---
 
-Kandinsky yuklab olish uchun telefonga mo‘ljallangan alohida rasmiy ilovani biz [rasmiy saytda](https://kandinskylab.ai) topmadik. Foydalanish uchun [Kandinsky Studio](https://kandinskylab.pro) veb-versiyasi yoki Sber’ning [GigaChat](https://giga.chat) xizmati bor; kompyuterga esa faqat dasturchilar uchun ochiq modellar yuklanadi.
+Kandinsky yuklab olish uchun telefonga mo‘ljallangan alohida rasmiy ilovani biz [rasmiy saytda](https://kandinskylab.ai) topmadik. Foydalanish uchun [Kandinsky Studio](https://kandinskylab.pro) veb-versiyasi bor (Sber’ning [GigaChat](https://giga.chat) xizmati Rossiyadan tashqarida cheklangan); kompyuterga esa faqat dasturchilar uchun ochiq modellar yuklanadi.
 
 Bu mustaqil qo‘llanma, Kandinsky Lab yoki Sber sahifasi emas. APK havolalarini bermaymiz va akkaunt ma’lumotingizni so‘ramaymiz.
 
@@ -28,14 +29,14 @@ Android’da brauzer menyusidagi «Bosh ekranga qo‘shish», iPhone’da «Ulas
 | Vazifangiz | Mos yo‘l |
 |---|---|
 | Bir-ikki rasm kerak, telefon qo‘lda | brauzerda studiya |
-| Rasm bilan birga matn ham yozdirmoqchisiz | GigaChat chati |
+| Rasm bilan birga matn ham yozdirmoqchisiz | GigaChat chati, agar Rossiyada bo‘lsangiz va Rossiya raqamingiz bo‘lsa |
 | Rus yoki ingliz tilida so‘rov yozasiz | ikkalasi ham bo‘ladi |
 | O‘z serveringizga qo‘shmoqchisiz | ochiq modellar yoki rasmiy API |
 | Mijoz ma’lumotini ishlatmoqchisiz | hech qaysisiga yuklamang, avval shartlarni o‘qing |
 
 ## GigaChat orqali
 
-Sber GigaChat rasm chiza oladi. Uning [yordam maqolasida](https://giga.chat/help/articles/how-to-generate-images) veb-versiya, Telegram-bot, VK bot va MAX messenjeri sanalgan, rasm modeli sifatida esa Kandinsky 3.1 yozilgan. Sayt yangilanishi mumkin, joriy versiyani o‘sha yerdan tekshiring. O‘zbekiston raqami bilan kirish rasman tasdiqlanmagan. Batafsil: [GigaChat biznes uchun](/blog/gigachat-biznes-uchun/).
+Sber GigaChat rasm chiza oladi. Uning [yordam maqolasida](https://giga.chat/help/articles/how-to-generate-images) veb-versiya, Telegram-bot, VK bot va MAX messenjeri sanalgan, rasm modeli sifatida esa Kandinsky 3.1 yozilgan. Sayt yangilanishi mumkin, joriy versiyani o‘sha yerdan tekshiring. O‘zbekistondan bu yo‘l deyarli yopiq: [Sber yo‘riqnomasiga](https://giga.chat/help/articles/how-to-start-work-with-gigachat) ko‘ra, Rossiyadan tashqarida Rossiya IP-manzili va Sber ID kerak, Sber ID uchun esa Rossiya operatorining SIM-kartasi talab qilinadi. Cheklovni aylanib o‘tishni maslahat bermaymiz, studiyadan foydalaning. Batafsil: [GigaChat biznes uchun](/blog/gigachat-biznes-uchun/).
 
 ## Kompyuterga: ochiq modellar
 

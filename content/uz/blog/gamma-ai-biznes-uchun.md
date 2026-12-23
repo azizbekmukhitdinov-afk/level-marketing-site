@@ -2,6 +2,7 @@
 title: Gamma AI biznes uchun: taqdimot, tijorat taklifi va pitch deck
 description: Gamma AI nima, 2026-yil dekabr tariflari va kreditlar, bepul tarifdagi belgi, tijorat taklifi uchun tayyor so‘rov, PPTX va PDF eksport, maxfiylik va cheklovlar.
 date: 2026-12-10
+updated: 2026-12-23
 slug: gamma-ai-biznes-uchun
 type: article
 tags: gamma ai, ai taqdimot, tijorat taklifi, pitch deck, sun’iy intellekt
@@ -19,20 +20,20 @@ Loyiha doimiy havolaga ega, uni gamma.site subdomenida veb-sahifa qilib e’lon 
 
 ## Gamma AI narxi va kreditlari (2026-yil dekabr holatiga)
 
-Muhim ogohlantirish: Gamma’ning rasmiy narx sahifasi bizning so‘rovimizga ochilmadi, shuning uchun narxlarni to‘lashdan oldin [gamma.app/pricing](https://gamma.app/pricing) da tekshiring. Quyidagi jadval 2026-yilgi uchinchi tomon sharhlariga asoslangan va manbalar bir-biridan farq qiladi ([Activepieces sharhi](https://www.activepieces.com/blog/gamma-pricing-2026-plans-credits-and-limits.md), [eesel.ai sharhi](https://www.eesel.ai/en/blog/gamma-pricing)):
+Quyidagi narxlar — [Gamma rasmiy ilovasining AQSh App Store sahifasidagi](https://apps.apple.com/us/app/gamma-ai-slides-design/id6768404578) xaridlar, 2026-yil dekabr holatiga. Saytda narx boshqacha bo‘lishi mumkin, to‘lashdan oldin [gamma.app/pricing](https://gamma.app/pricing) ni oching. Tariflar so‘mda: [Gamma narxi](/blog/gamma-narxi/).
 
 | Tarif | Narx (taxminan, oyiga) | AI-kredit | Izoh |
 |---|---|---|---|
 | Free | $0 | 400, bir martalik | eksportda Gamma belgisi |
-| Plus | $9 (yillik) — $12 (oylik) | 1 000–1 500 | manbalar kredit sonida kelishmaydi |
-| Pro | $18 (yillik) — $25 (oylik) | 4 000 | API va premium modellar |
-| Ultra | $90–100 | 20 000 | eng ilg‘or modellar |
+| Plus | oyma-oy $12, yiliga $107,99 (oyiga $9 atrofida) | 1 500 | eksport belgisiz |
+| Pro | oyma-oy $25, yiliga $214,99 (oyiga $18 atrofida) | 4 000 | parol, o‘z domeni |
+| Ultra | oyma-oy $100 | 20 000 | eng ilg‘or modellar |
 
 Rasmiy yo‘riqnomaga ko‘ra, PPTX va PDF eksport bepul tarifda ham bor, bepul eksportda «Made with Gamma» belgisi chiqadi, pullik tariflarda yo‘q. Rasmlar kredit yeydi: bir sharhda har bir rasm 2–8 kredit, ya’ni 10 rasmli taqdimot 20–80 kredit. Bir taqdimot taxminan 50 kredit deb taxmin qilingan, lekin bu muallifning bahosi; birinchi taqdimotda real sarfni o‘zingiz o‘lchang.
 
 ## Gamma AI bepulmi
 
-Ha, boshlash uchun bepul, lekin 400 kredit tugagach qayta to‘lanmaydi. Bepul eksport belgili bo‘ladi, ya’ni mijozga yuboriladigan tijorat taklifi uchun yaramaydi: belgisiz variant uchun pullik tarif (yoki taqdimotni Gamma havolasi orqali ko‘rsatish) kerak. Kichik biznes uchun Plus odatda yetadi; API faqat Pro va undan yuqorida.
+Ha, boshlash uchun bepul, lekin 400 kredit tugagach qayta to‘lanmaydi. Bepul eksport belgili bo‘ladi, ya’ni mijozga yuboriladigan tijorat taklifi uchun yaramaydi: belgisiz variant uchun pullik tarif (yoki taqdimotni Gamma havolasi orqali ko‘rsatish) kerak. Kichik biznes uchun Plus odatda yetadi; API kalitini istalgan tarifda, jumladan Free’da ham ochish mumkin: sarf kreditlar va tarif limitlari bilan cheklanadi ([Gamma hujjatlari](https://developers.gamma.app/get-started/access-and-pricing)).
 
 ## Tijorat taklifi uchun tayyor so‘rov
 
@@ -46,7 +47,7 @@ Shartli misol: o‘quv markaz mijozga reklama xizmati taklif qilyapti. Matn: mua
 
 ## Level Marketing tajribasi: taqdimot va taklif tayyorlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Har oy mijoz ofisida shaxsan hisobot taqdim etamiz, shuning uchun taqdimot yig‘ish bizga kundalik ish.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Har oy mijoz ofisida shaxsan hisobot taqdim etamiz, shuning uchun tushunarli taqdimot biz uchun muhim.
 
 Amaliy kuzatuvimiz: taqdimotning kuchi dizaynda emas, tuzilmada va raqamlarda. Biz mijozga 6 qadamli jarayon bo‘yicha boramiz: brif va «A nuqta» → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va «B nuqta». Taqdimot ham shunday: avval holat, keyin reja, keyin natija. AI buni tezlashtiradi, lekin raqamlarni biz o‘zimiz kabinetdan olamiz.
 

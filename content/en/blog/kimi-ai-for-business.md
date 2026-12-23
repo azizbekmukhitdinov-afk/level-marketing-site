@@ -2,6 +2,7 @@
 title: Kimi AI: slides, plans and privacy for business in 2026
 description: Kimi AI as of December 2026: who makes it, Slides presentations, plans, Russian and Uzbek language, and a warning on where your data is stored. Cost example in soums.
 date: 2026-12-10
+updated: 2026-12-23
 slug: kimi-ai-for-business
 type: article
 tags: Kimi AI, Moonshot AI, AI presentation, chatbot, data privacy
@@ -27,17 +28,16 @@ A Kimi presentation is a draft. It gives logic and structure fast, but numbers, 
 
 Is Kimi AI free? The web chat is described as open for trying, but the free plan's limits were not found on the official help page: they change often, so check your own account. For paid plans the official data is:
 
-| Plan | Per month (China plans, yuan) | What is included (official page) |
-|---|---|---|
-| Go | ¥49 | everyday documents, presentations, Deep Research, website deployment |
-| Plus | ¥99 | Kimi Code and Agent Swarm |
-| Pro | ¥199 | more credits, Goal Mode |
-| Max | ¥699 | even more credits, parallel agent tasks |
-| Ultra | ¥1,399 | maximum credits, scheduled tasks |
+| Plan | Monthly | Yearly (one payment) | What is included (official page) |
+|---|---|---|---|
+| Plus | $19 | $180 | Kimi Code, research, office tasks, Agent Swarm |
+| Pro | $39 | $372 | more credits, Goal Mode, a dedicated Kimi Claw |
+| Max | $99 | $948 | even more credits, parallel agent tasks |
+| Ultra | $199 | $1,908 | the most agent credits, up to 25 scheduled tasks |
 
-Source: [Kimi help centre](https://www.kimi.com/en-cn/help/membership/membership-pricing), page dated 19 October 2026. Important: these prices are for China plans and in yuan. Dollar prices abroad may differ, and several third-party reviews use older plan names (Moderato, Allegro and others) that we could not confirm on the official page. Before paying, open the current plans page on [kimi.com](https://www.kimi.com/).
+Source: [Kimi help centre](https://www.kimi.ai/help/membership/membership-pricing), checked in December 2026. These are the international plans in US dollars. The older names (Moderato, Allegretto, Allegro, Vivace) remain only for existing subscribers. Before paying, open the current plans page.
 
-Convert yuan to soums at the rate on payment day. We cannot promise that card payment works from Uzbekistan: we found no official statement.
+Convert dollars to soums at the rate on payment day. We cannot promise that card payment works from Uzbekistan: we found no official statement.
 
 ## Kimi AI in Russian and Uzbek: test the quality
 
@@ -55,7 +55,7 @@ Practical rule: treat everything you upload to Kimi as "possibly visible to outs
 
 ## From Level Marketing's experience: presentations and proposals
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, 30+ brands, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We present the monthly report to the client in person at their office, so presentations are our daily work.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, 30+ brands, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We present the monthly report to the client in person at their office.
 
 Three rules come out of that practice. First: AI builds the slides, but you take every number from your own report by hand; one wrong figure destroys trust. Second: one idea per slide, while AI often squeezes five sentences into one. Third: a client presentation always ends with a concrete next step: a request, an application or a meeting.
 
