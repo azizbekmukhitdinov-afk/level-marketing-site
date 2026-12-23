@@ -1,31 +1,33 @@
 ---
-title: Tahrirchi nima: o‘zbekcha matnni tekshirish tartibi va namuna
-description: Tahrirchi nima, tahrirchi.uz nega Tilmoch’ga olib boradi, o‘zbekcha reklama matnini xatosiz chiqarish uchun tayyor tekshiruv jadvali va ChatGPT uchun prompt.
+title: Tahrirchi nima: o‘zbekcha matn tekshirish va tayyor jadval
+description: Tahrirchi nima va tahrirchi.uz nega Tilmoch’ga olib boradi. O‘zbekcha matnni tekshirish uchun jadval, ChatGPT prompti va so‘mdagi hisob namunasi.
 date: 2026-12-12
 slug: tahrirchi-biznes-uchun
 type: article
 tags: tahrirchi, o‘zbekcha matn, imlo tekshiruvi, Tilmoch, reklama matni
 key: tahrirchi-biznes-uchun
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
-Tahrirchi — o‘zbek tili uchun sun’iy intellekt vositalarini yaratuvchi O‘zbekiston kompaniyasi (Tahrirchi MCHJ) nomi. 2026-yil dekabr holatiga tahrirchi.uz manzili Tilmoch xizmatiga (tilmoch.ai) yo‘naltiriladi, ya’ni mijozlar bilan ishlaydigan asosiy mahsulot bugun Tilmoch nomi ostida turibdi. Quyida bundan biznes nima oladi va o‘zbekcha matnni qanday tekshirish kerakligi yozilgan.
+Tahrirchi — o‘zbek tili uchun sun’iy intellekt vositalari yaratadigan O‘zbekiston jamoasi (Tahrirchi MCHJ). 2026-yil dekabr holatiga tahrirchi.uz manzili Tilmoch xizmatiga (tilmoch.ai) yo‘naltiradi. Matnni tekshirish uchun avval imloni dasturdan o‘tkazing, keyin narx, sana va nomlarni asl hujjat bilan qo‘lda solishtiring.
 
 ## Tahrirchi va Tilmoch: bugun nima bor
 
 Tahrirchi matnlarni tahrirlash vositasi sifatida tanilgan, keyinroq shu jamoa Tilmoch tarjimonini chiqardi. Ikkala nomni ham qidiruvda birga yozishadi: «tahrirchi uz», «tahrirchi tarjimon», «tahrirchi bot». Bu so‘rovlarning ko‘pi bitta joyga olib keladi.
 
-Biz tekshirib ko‘rgan narsa: tahrirchi.uz manziliga kirsangiz, server doimiy yo‘naltirish (301) bilan tilmoch.ai saytiga o‘tkazadi. Tilmoch.ai saytining o‘zi avtomatik so‘rovlarni himoya bilan to‘sadi, shuning uchun tariflarni u yerdan o‘qiy olmadik. Tilmoch ilovasining App Store sahifasida (ishlab chiqaruvchi: Tahrirchi MCHJ) quyidagilar sanalgan:
+Biz tekshirib ko‘rgan narsa: tahrirchi.uz manziliga kirsangiz, server doimiy yo‘naltirish (301) bilan tilmoch.ai saytiga o‘tkazadi. Tilmoch ilovasining App Store sahifasida u «Tahrirchi jamoasining mahsuloti» deb yozilgan, mualliflik huquqi Tahrirchi MCHJ’da ko‘rsatilgan. Sahifada quyidagilar sanalgan:
 
-- matn tarjimasi va tarjima tarixi;
-- PDF va DOCX hujjatni 10 MB gacha tarjima qilish (joylashuv saqlanadi, natija DOCX bo‘ladi);
-- «Sayqal» — tarjimani tabiiyroq qilib cilalash;
-- o‘zbek (eski lotin, kirill, yangi lotin), rus va ingliz tillarini qo‘llaydigan klaviatura, oflayn avtotuzatish bilan;
+- matn tarjimasi, so‘zga muqobil variantlar va tarjima tarixi;
+- PDF va DOCX hujjatni 10 MB gacha tarjima qilish (ko‘rinish saqlanadi, PDF natijasi DOCX bo‘ladi);
+- «Sayqal» — tarjimani ravonroq qilish;
+- o‘zbek (lotin, kirill), rus va ingliz klaviaturasi, internetsiz avtotuzatish, rus harflarida yozilgan o‘zbekcha so‘zni tuzatish;
 - ovozdan matnga o‘tkazish.
 
-Ilova App Store’da bepul ko‘rsatilgan. Word plagini, Telegram boti, API va alohida imlo-tekshiruv sahifasi borligini biz tasdiqlay olmadik: ularni sotib olishdan oldin tilmoch.ai saytida yoki jamoaning o‘zidan so‘rab aniqlang. Narxni ham shu yerdan oling, bizda rasmiy raqam yo‘q.
+Ilova App Store’da bepul ko‘rsatilgan, yordam uchun t.me/tahrirchi_yordam havolasi berilgan. Word plagini, API va korporativ narxni biz tasdiqlay olmadik: sotib olishdan oldin jamoadan so‘rang. Tarjima sifatini o‘lchash jadvali alohida maqolada: [Tilmoch AI: o‘zbekcha tarjima va sifatni sinash](/blog/tilmoch-ai-biznes-uchun/).
 
-Manbalar: [tahrirchi.uz yo‘naltirishi](https://tahrirchi.uz), [Tilmoch App Store sahifasi](https://apps.apple.com/uy/app/tilmoch/id6739621237).
+Manbalar: [tahrirchi.uz yo‘naltirishi](https://tahrirchi.uz), [Tilmoch App Store sahifasi](https://apps.apple.com/uz/app/tilmoch/id6739621237).
 
 ## Tahrirchi bot va Word: bor-yo‘qligini qanday tekshirish mumkin
 
@@ -35,7 +37,7 @@ Qidiruvda «tahrirchi word» va «tahrirchi bot» ko‘p yoziladi. Shu sabab uch
 2. Telegram botni faqat saytda yozilgan havola orqali oching, nomi o‘xshash botlarga matn tashlamang.
 3. Word plagin bo‘lsa, u Microsoft AppSource’da chiqaruvchi nomi bilan turishi kerak.
 
-Bunday havola topilmasa, funksiya yo‘q deb hisoblang va matnni bepul ilova yoki quyidagi usul bilan tekshiring.
+Jamoaning yordam kanali (t.me/tahrirchi_yordam) imlo tekshiradigan bot degani emas. Bunday havola topilmasa, funksiya yo‘q deb hisoblang va matnni bepul ilova yoki quyidagi usul bilan tekshiring.
 
 ## O‘zbekcha reklama matnini nashrdan oldin tekshirish
 
@@ -89,9 +91,22 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, j
 
 Bundan amaliy qoida kelib chiqadi. Shartli hisob: lid narxi $2 bo‘lsa, 100 lid uchun $200 ketadi; matndagi xato yoki noto‘g‘ri narx sabab har o‘ninchi odam ishonchini yo‘qotsa, bu har 100 lidda taxminan $20 yo‘qotish. Shu sababli biz nashrdan oldin uch narsani tekshirishni tavsiya qilamiz: raqamlar, havola va birinchi jumla. Reklama matnini hamisha ovoz chiqarib o‘qing va ikki odamga ko‘rsating.
 
+Kichik jamoaga shu raqamlardan chiqadigan tartib: e’londa bitta narx, bitta muddat va bitta harakat chaqiruvi qoldiring, matnning o‘zbekcha va ruscha nusxasini yonma-yon solishtiring, keyin ariza tushadigan havolani telefonda o‘zingiz bosib ko‘ring. Arizalar tushganda javob tezligi ham muhim: biz mijozga 30 daqiqa ichida javob beramiz. Xatosiz matn kech javobni qoplamaydi.
+
 Shuningdek, biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz, shuning uchun reklamaning birinchi jumlasiga alohida e’tibor beramiz. Ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi, shuning uchun postni shu taklif bilan boshlang.
 
 Til tanlash haqida alohida maqolamiz bor: [Reklama tili: o‘zbekcha, ruscha yoki ikkalasi](/blog/reklama-tili-ozbek-yoki-rus/). Matnlaringizni biz bilan bepul auditdan o‘tkazmoqchi bo‘lsangiz, [ariza qoldiring](/ariza/): mijozga 30 daqiqa ichida javob beramiz.
+
+## Hisob: tekshiruv qancha turadi
+
+Shartli misol, raqamlarni o‘zingiznikiga almashtiring. Oyiga 20 ta post, har birini ikkinchi odam 10 daqiqa tekshiradi: jami 200 daqiqa, taxminan 3,3 soat. Xodimning bir soati 40 000 so‘m bo‘lsa, oylik xarajat taxminan 133 000 so‘m.
+
+| Holat | Hisob (shartli) | Natija |
+|---|---|---|
+| Tekshiruv bilan | 3,3 soat × 40 000 so‘m | 133 000 so‘m |
+| Xato narx bilan chiqqan reklama | 2 kunlik byudjet 300 000 so‘m + qayta montaj 150 000 so‘m | 450 000 so‘m |
+
+Ya’ni bitta jiddiy xatoning oldini olish bir necha oylik tekshiruvni qoplaydi. Eng ko‘p uchraydigan to‘rt xato: eski narx postda qolib ketadi; o‘ va g‘ o‘rniga oddiy tirnoq aralash yoziladi; ruschadan so‘zma-so‘z ko‘chirilgan jumla; havola ishlamaydi.
 
 ## Tahrirchi tarjima: kirill hujjatni lotinga o‘tkazish
 

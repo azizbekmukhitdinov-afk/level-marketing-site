@@ -1,12 +1,14 @@
 ---
-title: Feedback nima: turlari, SBI modeli va 10 tayyor ibora
-description: Feedback nima degani va u tanqiddan nimasi bilan farq qiladi: turlari jadvali, SBI modeli, xodimga aytish uchun 10 tayyor ibora va 15 daqiqalik suhbat rejasi.
+title: Feedback nima: ma’nosi, turlari, SBI va 10 tayyor ibora
+description: Feedback nima — ish natijasi haqidagi fikr-mulohaza. Turlari, SBI modeli, xodimga 10 tayyor ibora, qaror jadvali va nusxa olinadigan yozma shablon.
 date: 2026-12-06
+updated: 2026-12-23
 slug: feedback-nima
 type: article
 tags: feedback, jamoa, boshqaruv, fikr-mulohaza
 key: feedback-nima
 rubric: biznes
+cohort: quality
 ---
 
 Feedback — bu odamga uning ishi yoki xulqi qanday natija berganini aytish: nima yaxshi chiqdi, nimani o‘zgartirish kerak. O‘zbekchada «fikr-mulohaza», «qayta aloqa» yoki «teskari aloqa» deyiladi, ba’zan «fidbek» deb yoziladi. Quyida turlari, SBI modeli va xodimga aytish uchun 10 ta tayyor ibora bor.
@@ -82,6 +84,16 @@ Iboralar SBI bo‘yicha yozilgan, kvadrat qavsdagi joyni o‘zingiznikiga almash
 
 Ikki ibora maqtovga oid. Rahbar odatda xatoni batafsil, yutuqni bir so‘z bilan aytadi. Aksincha qiling: «barakalla» takrorlanmaydi, chunki odam nima uchun ekanini bilmaydi.
 
+## Level Marketing tajribasi: fikrni raqam bilan aytish
+
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoada 25 dan ortiq mutaxassis bor: targetologlar, SMM, video va analitika. Tajribamizdan kelib chiqqan maslahat: feedback suhbatini «menimcha» bilan emas, ko‘rsatkich bilan boshlang.
+
+Uchta aniq misol. Birinchidan, o‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqdik: matnini yozib oldik va har birida hook rate, hold rate hamda lid narxini solishtirdik. Shunday raqam bo‘lsa, montajchiga «video zerikarli» demaysiz — tomoshabin qaysi soniyada ketganini ko‘rsatasiz. Bu SBI’dagi «B» qadami: kamera yozgan narsa. Ikkinchidan, lidga 30 daqiqada javob berish qoidamiz bor. Aniq chegara bor joyda «sekin ishlayapsiz» degan bahs qolmaydi. Uchinchidan, o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi.
+
+Feedback kompaniya ichida ham pulga bog‘lanishi mumkin: mutaxassislarimizning bonusi mijoz shartnomani davom ettirishiga bog‘liq. Oylik hisobotni esa mijozning ofisiga borib, yuzma-yuz topshiramiz — savol va e’tiroz o‘sha yerda aytiladi.
+
+Sizga amaliy qoida: suhbatdan oldin bitta o‘lchanadigan fakt toping. Fakt yo‘q bo‘lsa, avval o‘lchashni yo‘lga qo‘ying, keyin baho bering. Sotuv va natija bir-biriga qanday bog‘lanishini [Express School keysi](/blog/keys-express-school-avtomaktab/)da ko‘rishingiz mumkin. Arizalarga javob berish jarayonini birga tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
+
 ## 15 daqiqalik suhbat rejasi
 
 1. **1-daqiqa.** Mavzu: «Kechagi mijoz haqida gaplashmoqchiman, maqsad — qaytarilmasligi».
@@ -105,6 +117,28 @@ Suhbat tanbeh bilan boshlansa, Sardor bu sababni bilmay qolardi va muammo takror
 
 Qachon aytish: salbiyini 24–48 soat ichida va yakkama-yakka, ijobiysini darhol va jamoa oldida. Jahlingiz chiqqan bo‘lsa, ertaga qoldiring. Suhbat uslubini xodimga moslash haqida — [liderlik uslublari](/blog/liderlik-uslublari/).
 
+## Qaysi holatda qaysi shakl: qaror jadvali
+
+| Holat | Shakl | Muddat | Nima qilmaslik kerak |
+|---|---|---|---|
+| Kichik xato, birinchi marta | Og‘zaki, 2 daqiqa, yakkama-yakka | Shu kuni | Yig‘ilishga olib chiqish |
+| Xato takrorlandi | 15 daqiqalik suhbat va yozma kelishuv | 48 soat ichida | Eski xatolarni to‘plab aytish |
+| Yaxshi natija | Jamoa oldida, sababi bilan | Darhol | «Barakalla» bilan cheklanish |
+| Mijoz shikoyati | Avval yozuv yoki chatni ko‘ring, keyin suhbat | Shu kuni | Mijoz so‘zini tekshirmay ayblov qilish |
+| Qasddan qoidabuzarlik, o‘g‘irlik, haqorat | Feedback emas: ichki tartib va yurist | Darhol | SBI bilan «yumshatish» |
+
+So‘nggi qator — usulning chegarasi. SBI xulqni tuzatish uchun; intizomiy yoki huquqiy masalada u rasmiy tartib o‘rnini bosmaydi.
+
+## Yozma feedback shabloni (nusxa oling)
+
+Suhbatdan keyin xodimga shu ko‘rinishda bitta xabar yuboring:
+
+> Bugungi suhbat bo‘yicha. Vaziyat: [sana, joy]. Nima bo‘ldi: [ko‘rilgan harakat]. Ta’siri: [oqibat, raqam]. Kelishdik: [kim nima qiladi] — [sana]gacha. Tekshiramiz: [sana, soat].
+
+To‘ldirilgan ko‘rinishi (shartli misol): «Bugungi suhbat bo‘yicha. Vaziyat: 22-dekabr, tushlik vaqti. Nima bo‘ldi: uchta qo‘ng‘iroq javobsiz qoldi. Ta’siri: ikki mijozga qayta yetib bo‘lmadi. Kelishdik: tushlikda telefon Madinaga o‘tadi — ertadan. Tekshiramiz: juma, 17:00».
+
+Qanchalik tez-tez? Gallup 2021-yilda AQShdagi 13 490 nafar to‘liq stavkali xodim orasida o‘tkazgan so‘rovda, o‘tgan hafta mazmunli feedback olganini aytganlarning [80 foizi ishga to‘liq jalb bo‘lgan](https://www.gallup.com/workplace/357764/fast-feedback-fuels-performance.aspx). Bu O‘zbekiston raqami emas, lekin «yiliga bir marta» yetmasligini ko‘rsatadi.
+
 ## Feedback berishdagi xatolar
 
 - **«Buterbrod»: maqtov — tanqid — maqtov.** Xodim yo faqat maqtovni eshitadi, yo har maqtovdan keyin zarba kutadi. Ijobiy va konstruktiv fikrni alohida kunlarda ayting.
@@ -122,6 +156,8 @@ Mijoz feedbacki — xaridorning mahsulot va xizmat haqidagi bahosi. Uni xodimnik
 - **Qachon:** xizmatdan keyin 24 soat ichida.
 - **Nechta savol:** ikkita. «0 dan 10 gacha, bizni tanishingizga tavsiya qilasizmi?» va «Nega shu baho?»
 - **Keyin:** 0–6 bergan mijozga shu kuni qo‘ng‘iroq; 9–10 bergan mijozdan xaritada sharh so‘rash.
+
+[NPS usulida](https://www.netpromotersystem.com/about/measuring-your-net-promoter-score/) 9–10 bergan mijoz «targ‘ibotchi», 0–6 bergan «norozi» hisoblanadi. Indeks = targ‘ibotchilar foizi − norozilar foizi. Shartli misol: 50 javobdan 30 tasi 9–10, 10 tasi 0–6 bo‘lsa, NPS = 60 − 20 = 40.
 
 Baho qanday hisoblanishi — [NPS nima](/blog/nps-nima/); savollar ro‘yxati va yig‘ish kanallari — [mijozlardan fikr-mulohaza yig‘ish](/blog/mijoz-fikrini-yigish/).
 

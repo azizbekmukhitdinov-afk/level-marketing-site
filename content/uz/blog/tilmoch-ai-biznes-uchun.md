@@ -1,7 +1,9 @@
 ---
-title: Tilmoch AI: o‘zbekcha tarjima, sifatni sinash jadvali va namuna
-description: Tilmoch AI nima, qaysi tillar va hujjat tarjimasi bor, narxni qayerdan tekshirish kerak. Tarjima sifatini 5 jumlada sinash jadvali va tayyor test matnlari.
+title: Tilmoch AI tarjimon: yuklab olish va o‘zbekcha sifat testi
+description: Tilmoch AI qayerdan yuklanadi, qaysi tillar, klaviatura va fayl tarjimasi bor. 5 jumlalik sifat testi, tahrir shabloni va so‘mda hisob bilan qaror jadvali.
 date: 2026-12-12
+updated: 2026-12-23
+cohort: quality
 slug: tilmoch-ai-biznes-uchun
 type: article
 tags: Tilmoch, AI tarjimon, o‘zbekcha tarjima, mahsulot kartochkasi, hujjat tarjimasi
@@ -9,11 +11,20 @@ key: tilmoch-ai-biznes-uchun
 rubric: biznes
 ---
 
-Tilmoch — Tahrirchi MCHJ jamoasi yaratgan, o‘zbek va boshqa turkiy tillar uchun mo‘ljallangan sun’iy intellektli tarjima xizmati. App Store tavsifiga ko‘ra u matn va PDF/DOCX hujjatlarni tarjima qiladi, 2026-yil dekabr holatiga 13 ta tilni qo‘llaydi. Bu maqolada nimasi tasdiqlangani, qayerini tekshirish kerakligi va tarjimani o‘z matningizda sinash tartibi bor.
+Tilmoch — Tahrirchi jamoasining o‘zbek va boshqa turkiy tillar uchun sun’iy intellektli tarjimoni. U [App Store](https://apps.apple.com/uy/app/tilmoch-tarjima-klaviatura/id6739621237) va [Google Play](https://play.google.com/store/apps/details?id=com.tahrirchi.tilmoch) orqali bepul yuklanadi, matn, ovoz va PDF/DOCX hujjatlarni tarjima qiladi, 2026-yil dekabr holatiga 13 ta tilni qo‘llaydi. Sifatini quyidagi 5 jumlalik test bilan tekshiring.
+
+## Tilmoch yuklab olish: telefon va kompyuter
+
+1. iPhone yoki iPad’da App Store’ni oching va «Tilmoch: tarjima, klaviatura» ilovasini toping. Talab: iOS 15 yoki yangiroq.
+2. Android’da Google Play’dagi «Tilmoch: tarjima, klaviatura» sahifasini oching, ishlab chiqaruvchi nomi Tahrirchi bo‘lsin.
+3. Kompyuterda rasmiy sayt tilmoch.ai’ni brauzerda oching. App Store’ga ko‘ra ilova M1 yoki yangiroq chipli Mac’da ham o‘rnatiladi (macOS 12+), lekin Apple uni Mac uchun tekshirmagan.
+4. Klaviatura kerak bo‘lsa, ilovadagi ko‘rsatma bo‘yicha telefon sozlamalarida yoqing. Ekrandagi nomlar qurilmaga qarab farq qilishi mumkin.
+
+Begona saytlardagi APK fayllarni o‘rnatmang: ilova rasmiy do‘konlarda bor.
 
 ## Tilmoch nima va uni kim yaratgan
 
-Tilmoch ilovasining App Store sahifasida ishlab chiqaruvchi sifatida Tahrirchi MCHJ ko‘rsatilgan. Tahrirchi manzili (tahrirchi.uz) bugun tilmoch.ai saytiga yo‘naltiriladi, shuning uchun qidiruvda «tilmoch tahrirchi» ikki nom bir jamoaga tegishli ekanini bildiradi. Tahrirchi haqida batafsil: [Tahrirchi nima: o‘zbekcha matnni tekshirish tartibi va namuna](/blog/tahrirchi-biznes-uchun/).
+Tilmoch ilovasining App Store sahifasida mualliflik huquqi egasi sifatida Tahrirchi MCHJ, tavsifida esa «Tahrirchi jamoasi mahsuloti» deb ko‘rsatilgan. Tahrirchi manzili (tahrirchi.uz) bugun tilmoch.ai saytiga yo‘naltiriladi, shuning uchun qidiruvda «tilmoch tahrirchi» ikki nom bir jamoaga tegishli ekanini bildiradi. Tahrirchi haqida batafsil: [Tahrirchi nima: o‘zbekcha matnni tekshirish tartibi va namuna](/blog/tahrirchi-biznes-uchun/).
 
 Tilmoch.ai saytining o‘zi avtomatik so‘rovlarni to‘sadi, shuning uchun tariflar va API shartlarini u yerdan o‘qiy olmadik. Quyida faqat App Store sahifasida yozilganlar bor, qolganini rasmiy saytda tekshiring.
 
@@ -26,11 +37,13 @@ Boshqa imkoniyatlari (App Store bo‘yicha):
 - PDF va DOCX hujjat tarjimasi, 10 MB gacha; joylashuv saqlanadi, natija DOCX;
 - ikki model: tez va kontekstni hisobga oladigan;
 - «Sayqal» — tarjimani tabiiyroq qiladigan bosqich;
-- ovozdan matnga o‘tkazish va klaviatura ichida tarjima.
+- ovozdan matnga o‘tkazish va klaviatura ichida tarjima;
+- o‘zbekcha lotin, kirill, yangi alifbo, rus va ingliz klaviaturasi, internetsiz ishlaydigan avtotuzatish;
+- har bir so‘z uchun muqobil variantlar va tarjimalar tarixi.
 
 Tilmoch ilovasi App Store’da bepul deb ko‘rsatilgan. API, korporativ tarif va hujjat hajmi bo‘yicha chegaralarni tilmoch.ai saytidan yoki jamoadan so‘rang: ommaviy manbada rasmiy narx topilmadi. Jamoa mijozlar uchun alohida yechimlar taklif qilishini 2024-yilgi sharh maqolada ham yozishgan (reklama belgisi bilan), lekin raqam berilmagan.
 
-Manbalar: [Tilmoch App Store sahifasi](https://apps.apple.com/uy/app/tilmoch/id6739621237), [tahrirchi.uz yo‘naltirishi](https://tahrirchi.uz).
+Manbalar: [Tilmoch App Store sahifasi](https://apps.apple.com/uy/app/tilmoch-tarjima-klaviatura/id6739621237), [Google Play sahifasi](https://play.google.com/store/apps/details?id=com.tahrirchi.tilmoch), [tahrirchi.uz yo‘naltirishi](https://tahrirchi.uz).
 
 ## Tilmoch sifatli tarjima qiladimi: sinash usuli
 
@@ -116,9 +129,47 @@ Qaysi vazifani mashinaga, qaysini odamga berishni [AI tarjimonni almashtiradimi:
 
 Ballarni qo‘shib, quyidagicha qaror qiling: har bir turdagi matn bo‘yicha 8–10 ball bo‘lsa, shu turni mashina tarjimasiga topshirib, tez tekshiruv qoldiring; 5–7 ball bo‘lsa, mashina qoralama beradi, tahrir odam qo‘lida; 5 balldan past bo‘lsa, shu turni boshqa vositaga yoki tarjimonga bering. Sinovni har yarim yilda takrorlang: modellar yangilanib turadi, natija o‘zgarishi mumkin. Sinov natijalarini jadvalda saqlang, shunda jamoadagi yangi odam qaysi matn turi uchun qaysi vosita yaroqliligini bilib oladi.
 
+## So‘mda hisob: tarjima qancha vaqtni tejaydi (shartli misol)
+
+Do‘kon oyiga 40 ta mahsulot kartochkasini o‘zbekchaga o‘tkazadi. Barcha raqamlar shartli, o‘rniga o‘z vaqt o‘lchovingiz va ish haqingizni qo‘ying.
+
+| Ko‘rsatkich | Qo‘lda | Tilmoch + tahrir |
+|---|---|---|
+| Bitta kartochkaga vaqt | 10 daqiqa | 3 daqiqa |
+| 40 ta kartochka | 400 daqiqa | 120 daqiqa |
+| Muharrir soati | 40 000 so‘m | 40 000 so‘m |
+| Oylik xarajat | ≈ 266 667 so‘m | 80 000 so‘m |
+
+Farq oyiga taxminan 186 667 so‘m va 280 daqiqa. Formula: (qo‘lda daqiqa − tahrirli daqiqa) × kartochka soni ÷ 60 × soatlik haq. Tahrir 3 daqiqada tugamasa, foyda kamayadi: avval 5 ta kartochkada vaqtni o‘lchang. Pullik tarif olsangiz, uning narxini shu farqdan ayiring.
+
+## Nusxa olish uchun shablon: tarjimani tekshirish topshirig‘i
+
+```
+Matn turi: [reklama / kartochka / mijozga javob]
+Kim o‘qiydi: [mijoz, hudud, yosh]
+Ohang: [rasmiy «siz» / do‘stona]
+O‘zgarmaydigan so‘zlar: [brend, model, atamalar]
+Tekshiring: narx, sana, muddat, chegirma foizi
+Natija: tuzatilgan matn + nima o‘zgargani (1–2 qator)
+```
+
+Shablonni muharrirga yoki menejerga matn bilan birga yuboring. Shunda u nimani tekshirishni biladi.
+
+## Ko‘p uchraydigan xatolar va chegaralar
+
+| Xato | Oqibati | Nima qilish kerak |
+|---|---|---|
+| Uzun, chalkash asl matn | Ma’no aralashadi | Jumlalarni qisqartiring |
+| Narx va sanani tekshirmaslik | Mijozga noto‘g‘ri va’da | Asl matn bilan yonma-yon solishtiring |
+| 10 MB dan katta fayl | Hujjat sig‘maydi | Faylni qismlarga bo‘ling |
+| PDF’ni aynan PDF holida kutish | Natija DOCX bo‘lib chiqadi | DOCX’ni tekshirib, keyin PDF qiling |
+| Bir marta sinab xulosa qilish | Matn turiga qarab sifat farq qiladi | Har tur matnni alohida sinang |
+
+Aniq aytib bo‘lmaydigan narsalar: korporativ narx, API shartlari, so‘rovlar chegarasi va internetsiz tarjima. App Store tavsifida internetsiz ishlashi aytilgani klaviatura takliflari va avtotuzatishdir, tarjima emas.
+
 ## Maxfiylik
 
-Shartnoma, narx ro‘yxati, mijoz ma’lumotini onlayn xizmatga yuklashdan oldin uning maxfiylik siyosatini o‘qing. App Store sahifasida ishlab chiqaruvchi aloqa ma’lumoti, foydalanuvchi kontenti va identifikatorlarni yig‘ishi ko‘rsatilgan (Apple bu belgilarni tekshirmagan). Nozik hujjatda ismlar va summalarni vaqtincha belgi bilan almashtiring.
+Shartnoma, narx ro‘yxati, mijoz ma’lumotini onlayn xizmatga yuklashdan oldin uning maxfiylik siyosatini o‘qing. App Store sahifasida ishlab chiqaruvchi aloqa ma’lumoti, ovoz yozuvi va boshqa kontent hamda identifikatorlar bilan ishlashi ko‘rsatilgan (Apple bu belgilarni tekshirmagan). Nozik hujjatda ismlar va summalarni vaqtincha belgi bilan almashtiring.
 
 ## Savol-javob
 

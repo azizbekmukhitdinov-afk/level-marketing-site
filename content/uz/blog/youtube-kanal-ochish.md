@@ -1,7 +1,9 @@
 ---
-title: YouTube kanal ochish: telefonda qadamlar, pul ishlash, reja
-description: YouTube kanal ochish telefon va kompyuterda: 6 qadam, sozlash jadvali, birinchi 10 ta video rejasi (to‘ldirilgan namuna) va O‘zbekistonda monetizatsiya holati.
+title: YouTube kanal ochish: 6 qadam, sozlash va 10 videolik reja
+description: Telefonda YouTube kanal ochish: 6 qadam, sozlash jadvali, to‘ldirilgan 10 videolik reja, tavsif shabloni va O‘zbekistonda pul ishlash bo‘yicha aniq javob.
 date: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: youtube-kanal-ochish
 type: article
 tags: YouTube, video, kanal ochish, monetizatsiya
@@ -9,7 +11,7 @@ key: youtube-kanal-ochish
 rubric: video
 ---
 
-YouTube kanal ochish — Google akkaunt bilan YouTube’ga kirib, nom, foydalanuvchi nomi va rasm tanlash demakdir: bepul, 10 daqiqalik ish. Pul ishlashda esa bitta muhim fakt bor: 2026-yil 6-dekabr holatiga O‘zbekiston YouTube hamkorlik dasturi mamlakatlari ro‘yxatida yo‘q. Shuning uchun bu yerda daromad reklamadan emas, mijozlar va homiylardan keladi.
+YouTube kanal ochish — Google akkaunt bilan YouTube’ga kirib, nom, foydalanuvchi nomi va rasm tanlash demakdir: bepul, 10 daqiqalik ish. Pul ishlashda esa bitta muhim fakt bor: 2026-yil 23-dekabr holatiga O‘zbekiston YouTube hamkorlik dasturi mamlakatlari ro‘yxatida yo‘q. Shuning uchun bu yerda daromad reklamadan emas, mijozlar va homiylardan keladi.
 
 ![Qanday qilib YouTube kanal ochish: 6 qadam](/img/blog/illus/youtube-kanal-ochish-1.jpg 1200x675)
 
@@ -49,6 +51,22 @@ Parolni SMM xodimiga bermang. Studio’dagi Settings → Permissions orqali takl
 
 O‘lchamlar [brending sahifasidan](https://support.google.com/youtube/answer/10456525?hl=en). Yangi kanal 15 daqiqagacha video yuklay oladi, uzunroq video uchun akkauntni SMS yoki avtomatik qo‘ng‘iroq bilan [tasdiqlash kerak](https://support.google.com/youtube/answer/71673?hl=en).
 
+## Level Marketing tajribasi: kanalni videolar soni emas, savollar tanlaydi
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni transkript qilib, birinchi soniyalardagi e’tibor, videoda qolish va lid narxini solishtirganmiz. Videoning boshlanishi va uzunligi haqidagi qoidalarimiz shundan chiqqan. Bu reklama videolari, YouTube qidiruvi emas, lekin kanal uchun ham bitta amaliy xulosa bor: tomoshabin birinchi gapda o‘z savolini eshitishi kerak, sizning tanishtiruvingizni emas.
+
+Reklama kabinetlarimizdagi (Meta lid-forma) o‘rtacha lid narxlari mavzuni tanlashda foydali mo‘ljal beradi:
+
+| Soha | O‘rtacha lid narxi | Kanal uchun xulosa |
+|---|---|---|
+| Ta’lim | $1.59 | Bepul sinov darsi taklifi lidni arzonlashtiradi: videoda ham bepul birinchi qadamni taklif qiling |
+| Mebel va interyer | $4.39 | Qaror uzoq o‘ylanadi: narx va material haqidagi uzun videolar kerak |
+| Qurilish va ko‘chmas mulk | $2.02 | Viloyatda lid qimmatroq: manzil va shaharni videoda aniq ayting |
+
+Bular reklama raqamlari, savdo emas, va YouTube kanali natijasiga kafolat emas. Lekin qayerda mijoz qimmatroq bo‘lsa, o‘sha yerda savolga javob beradigan video uzoqroq ishlashi mantiqli. Organik video qanday ko‘rinishini [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) sahifasida o‘qishingiz mumkin.
+
+Kanal uchun tartib oddiy: avval mijoz savollarini yig‘ing, keyin reja tuzing va rejani faktga solishtiring. Kanalingiz uchun birinchi o‘nta mavzuni birga saralamoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
+
 ## Birinchi 10 ta video rejasi: to‘ldirilgan namuna
 
 Birinchi videolarni «kompaniyamiz haqida» rolikdan boshlamang: uni hech kim qidirmaydi. Mijoz xariddan oldin beradigan savollarni videoga aylantiring — ular yillab qidiruvdan ko‘rish yig‘adi.
@@ -82,9 +100,9 @@ Birinchi ikki qator eng muhim: qolgani «yana» tugmasi ortida yashirinadi. Vaqt
 
 ## YouTube’da pul ishlash: O‘zbekistonda monetizatsiya bormi
 
-Yo‘q, hozircha rasmiy monetizatsiya O‘zbekistonda ishlamaydi. YouTube’ning [mamlakatlar ro‘yxatida](https://support.google.com/youtube/answer/7101720?hl=en) Qozog‘iston bor, O‘zbekiston yo‘q (2026-yil 6-dekabrda tekshirdik). 2026-yil sentabrda dasturni ishga tushirish Google bilan muhokama qilingan, lekin [sana e’lon qilinmagan](https://uz.kursiv.media/en/2026-09-23/youtube-monetisation-uzbekistan-google/).
+Yo‘q, hozircha rasmiy monetizatsiya O‘zbekistonda ishlamaydi. YouTube’ning [mamlakatlar ro‘yxatida](https://support.google.com/youtube/answer/7101720?hl=en) Qozog‘iston bor, O‘zbekiston yo‘q (2026-yil 23-dekabrda tekshirdik). 2026-yil sentabrda dasturni ishga tushirish Google bilan muhokama qilingan, lekin [sana e’lon qilinmagan](https://uz.kursiv.media/en/2026-09-23/youtube-monetisation-uzbekistan-google/).
 
-Ro‘yxat o‘zgarsa, [dastur talablari](https://support.google.com/youtube/answer/72851?hl=en) shunday:
+Ro‘yxat o‘zgarsa, [dastur talablari](https://support.google.com/youtube/answer/72851?hl=en) quyidagicha. Diqqat: YouTube 2027-yil 1-fevraldan hamkorlik dasturiga o‘zgarishlar kiritishini e’lon qilgan, shuning uchun ariza berishdan oldin sahifani qayta o‘qing:
 
 | Talab | Uzun video yo‘li | Shorts yo‘li |
 |---|---|---|
@@ -106,6 +124,17 @@ Bu yo‘l xavfli. Kanal sozlamasida mamlakatni AQSH qilib qo‘yish sizni dastur
 - **Kurs, konsultatsiya, yopiq guruh.**
 
 Muntazam daromad chiqsa, maqomni rasmiylashtiring: [YaTT ochish](/blog/yatt-ochish/) tartibi alohida maqolada.
+
+## Uzun video, Shorts yoki ikkalasi: tanlash jadvali
+
+| Vaziyat | Nimadan boshlash | Sababi |
+|---|---|---|
+| Qimmat mahsulot, mijoz uzoq o‘ylaydi (mebel, ta’mir, klinika) | Haftasiga 1 uzun video | Ishonch va narx tushuntirishi uchun vaqt kerak |
+| Arzon, tez olinadigan mahsulot | Haftasiga 3 ta Shorts | Qaror tez, tanilish muhimroq |
+| Vaqt kam, bitta odam suratga oladi | Oyiga 2 uzun video va ulardan parchalar | Bir material ikki marta ishlaydi |
+| Instagram’da Reels allaqachon bor | O‘sha roliklarni Shorts’ga qo‘ying, yangisini uzun formatda oling | Qo‘shimcha xarajatsiz sinov |
+
+Ikki oydan keyin [YouTube Studio](/blog/youtube-studio-biznes-uchun/)’da qaysi mavzu qidiruvdan ko‘rish olayotganini tekshiring va keyingi o‘ntalik rejani shunga qarab tuzing.
 
 ## Shartli misol: kanal qachon o‘zini oqlaydi
 

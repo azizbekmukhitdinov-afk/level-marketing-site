@@ -1,15 +1,19 @@
 ---
-title: Moodle nima: o‘quv markazi uchun narx, o‘rnatish va AI
-description: Moodle nima, u haqiqatan bepulmi va o‘quv markazi uchun qancha turadi: hosting, administrator, MoodleCloud, o‘zbek tili, AI va GetCourse bilan hisob-kitob jadvali.
+title: Moodle nima: o‘quv markazi uchun narx, o‘rnatish, TZ namunasi
+description: Moodle — bepul ochiq kodli LMS. O‘quv markazi uchun so‘mdagi yillik hisob, server talablari, o‘rnatish bosqichlari va tayyor texnik topshiriq namunasi.
 date: 2026-12-12
 slug: moodle-biznes-uchun
 type: article
+updated: 2026-12-23
+cohort: quality
 tags: Moodle, LMS, onlayn kurs, o‘quv markazi, masofaviy ta’lim
 key: moodle-biznes-uchun
 rubric: biznes
 ---
 
-Moodle — bu ochiq kodli o‘quv platforma (LMS): dastur bepul, lekin uni serverga o‘rnatish, sozlash va yuritish pullik ish. Unda kurs, dars materiali, test, topshiriq va baho bir joyda bo‘ladi. Biznes uchun asosiy savol "Moodle bepulmi?" emas, balki "uni kim yuritadi va bu menga qancha turadi?" degani.
+Moodle — bu ochiq kodli o‘quv platforma (LMS): dasturning o‘zi bepul, lekin server, o‘rnatish va yuritish pullik. O‘quv markazida u kurs, test, topshiriq va baholarni bir joyga yig‘adi. Pastdagi shartli hisobda 120 o‘quvchili markazga birinchi yil taxminan 23,6 million so‘m chiqadi.
+
+Shuning uchun asosiy savol “Moodle bepulmi?” emas, balki “uni kim yuritadi va bu menga qancha turadi?”. Quyida javob: hisob, talablar, o‘rnatish tartibi va ijrochiga beriladigan topshiriq namunasi.
 
 ## Moodle nima va kim yaratgan
 
@@ -22,6 +26,8 @@ Moodle "tayyor sayt" emas, konstruktor ham emas. Bu sizning serveringizda ishlay
 Moodle login — bu bitta umumiy sayt emas. Har bir tashkilotning o‘z Moodle manzili bor, shuning uchun talaba o‘z universitetining sahifasiga kiradi. Qidiruv takliflarida "moodle uwed", "moodle uwed uz", "moodle tma uz", "moodle bmu" kabi so‘zlar chiqishi shuni ko‘rsatadi: O‘zbekistonda Moodle ko‘pincha universitet nomi bilan birga qidiriladi. Bu bizning qidiruv takliflaridan olingan kuzatuv, rasmiy statistika emas.
 
 Biznes uchun xulosa shunday: o‘quvchingiz sizning Moodle manzilingizni eslab qolishi kerak. Qisqa domen (masalan, `kurs.sizningmarka.uz`), login sahifasida yo‘riqnoma va Telegram’dagi yordam havolasi — bu kirish bilan bog‘liq murojaatlarning katta qismini yopadi.
+
+Talaba sifatida universitet tizimiga kirmoqchi bo‘lsangiz, rasmiy manzillar va parolni tiklash tartibi [Moodle kirish](/blog/moodle-kirish/) maqolasida.
 
 ## Moodle bepulmi: narx qayerdan paydo bo‘ladi
 
@@ -40,12 +46,69 @@ MoodleCloud tariflari foydalanuvchi soniga qarab o‘zgaradi, joriy narxni faqat
 
 Quyidagi raqamlar shartli misol, o‘z hisobingizni haqiqiy takliflar bilan tekshiring.
 
-- Hosting: oyiga 30 dollar → yiliga 360 dollar.
-- Birinchi sozlash va dizayn: 40 soat × 10 dollar = 400 dollar.
-- Yuritish: oyiga 10 soat × 10 dollar = 100 dollar → yiliga 1 200 dollar.
-- Jami birinchi yil: 360 + 400 + 1 200 = 1 960 dollar, ya’ni oyiga taxminan 163 dollar.
+So‘mga Markaziy bankning 2026-yil 23-dekabrdagi [kursi](https://cbu.uz/uz/arkhiv-kursov-valyut/) bo‘yicha o‘tkazildi: 1 dollar = 12 058 so‘m.
 
-Agar tayyor platformaning tarifi oyiga 100 dollar bo‘lsa (shartli), yil uchun 1 200 dollar va sozlash uchun yana 100 dollar chiqadi: 1 300 dollar. Moodle bu holatda arzon emas. U qachon foydali? Platforma sizniki bo‘lishi, o‘zingizga kerakli plaginlar va ma’lumot ustidan to‘liq nazorat kerak bo‘lsa.
+| Xarajat | Hisob | Dollarda | So‘mda (taxminan) |
+|---|---|---|---|
+| Hosting | 30 $ × 12 oy | 360 | 4,34 mln |
+| Birinchi sozlash va dizayn | 40 soat × 10 $ | 400 | 4,82 mln |
+| Yuritish | 10 soat × 10 $ × 12 oy | 1 200 | 14,47 mln |
+| **Birinchi yil jami** | | **1 960** | **23,63 mln** |
+
+Oyiga bu taxminan 1,97 million so‘m. Tayyor platforma oyiga 100 dollar va sozlash 100 dollar bo‘lsa (shartli), yil 1 300 dollar, ya’ni taxminan 15,68 million so‘m chiqadi. Farq 7,96 million so‘mga yaqin, Moodle foydasiga emas.
+
+Eng katta qator server emas, yuritayotgan odamning vaqti. O‘quvchi soni ham natijani o‘zgartiradi. Xarajat o‘zgarmaydi deb olsak (shartli):
+
+| O‘quvchi soni | Bir o‘quvchiga yiliga | Bir o‘quvchiga oyiga |
+|---|---|---|
+| 30 | ≈ 788 ming so‘m | ≈ 66 ming so‘m |
+| 120 | ≈ 197 ming so‘m | ≈ 16 ming so‘m |
+| 500 | ≈ 47 ming so‘m | ≈ 4 ming so‘m |
+
+Amalda katta oqim uchun kuchliroq server va ko‘proq yordam vaqti kerak bo‘ladi, shuning uchun oxirgi qator haqiqatda qimmatroq chiqadi.
+
+Moodle qachon foydali? Platforma sizniki bo‘lishi, maxsus plaginlar va ma’lumot ustidan nazorat kerak bo‘lsa, yoki o‘quvchilar ko‘p va texnik odamingiz bor bo‘lsa.
+
+## Moodle o‘rnatish: server talablari va 8 qadam
+
+Rasmiy [Moodle 5.3 relizi](https://moodledev.io/general/releases/5.3) sahifasidagi minimal talablar:
+
+| Komponent | Kamida |
+|---|---|
+| PHP | 8.3.0, faqat 64-bit; 8.4 ham mos |
+| PHP sozlamalari | sodium kengaytmasi, max_input_vars 5000 yoki undan katta |
+| Ma’lumotlar bazasi | PostgreSQL 17, MySQL 8.4, MariaDB 11.4 yoki SQL Server 2019 |
+| Eski saytni yangilash | 4.4 yoki undan yangi versiyadan |
+
+Arzon umumiy hosting bu talablarga javob bermasligi mumkin, shuning uchun to‘lashdan oldin PHP va baza versiyasini so‘rang. Tartib odatda shunday:
+
+1. Domen oling va kurs uchun poddomen ajrating.
+2. Talabga mos server tanlang.
+3. LTS versiyani [rasmiy yuklab olish sahifasidan](https://download.moodle.org/releases/latest/) oling.
+4. Baza va ma’lumotlar papkasini yarating, papka veb-ildizdan tashqarida bo‘lsin.
+5. O‘rnatuvchini ishga tushiring va HTTPS yoqing.
+6. Rejalashtirilgan vazifalarni (cron) va pochta yuborishni sozlang: ularsiz bildirishnomalar ishlamaydi.
+7. O‘zbek va rus til paketlarini o‘rnating.
+8. Zaxira nusxani yoqing va uni bir marta qayta tiklab sinang.
+
+Aniq ekranlar versiyaga qarab farq qilishi mumkin. “Moodle yuklab olish” deganda ikki xil narsa nazarda tutiladi: server dasturi (yuqoridagi havola) va telefon uchun [Moodle ilovasi](https://download.moodle.org/mobile/).
+
+## Ijrochiga tayyor texnik topshiriq (nusxa oling)
+
+Quyidagi matnni to‘ldirib, 2–3 ta ijrochiga yuboring. Takliflarni bir xil shart bo‘yicha solishtirasiz.
+
+- **Markaz:** nomi, yo‘nalishi, filiallar soni.
+- **Foydalanuvchilar:** jami ___ o‘quvchi, bir vaqtda ___ kishi.
+- **Kurslar:** birinchi bosqichda ___ ta, har birida video, topshiriq, test.
+- **Tillar:** o‘zbek, rus.
+- **To‘lov:** platforma ichida kerak / alohida qabul qilinadi.
+- **Video:** qayerda saqlanadi (serverda yoki video xizmatida).
+- **Egalik:** domen, server, administrator akkaunti markaz nomida.
+- **Zaxira:** qanchada bir, qayerga, tiklash sinovi kim tomonidan.
+- **Yordam:** javob berish muddati, oyiga ___ soat.
+- **Topshirish:** yo‘riqnoma va bitta o‘qituvchi uchun 2 soatlik o‘rgatish.
+
+Namuna to‘ldirilgan qator: “120 o‘quvchi, bir vaqtda 40 kishi, 4 kurs, to‘lov alohida, video alohida xizmatda, javob muddati bir ish kuni” (shartli).
 
 ## Moodle’da o‘zbek tili, mobil ilova va sun’iy intellekt
 
@@ -58,6 +121,10 @@ Agar tayyor platformaning tarifi oyiga 100 dollar bo‘lsa (shartli), yil uchun 
 **AI.** Moodle 4.5 versiyasidan boshlab tizimda AI quyi tizimi bor: administrator sozlamalarda sun’iy intellekt provayderini ulaydi (rasmiy hujjatlarga ko‘ra boshlang‘ich provayderlar OpenAI va Azure AI), shundan keyin matn yaratish va kurs mazmunini qisqartirish kabi amallar yoqiladi ([AI subsystem — MoodleDocs](https://docs.moodle.org/405/en/AI_subsystem)). Ular odatda sozlamalardan yoqilgandagina ishlaydi va tashqi xizmat uchun alohida to‘lov, API kaliti kerak. O‘quvchi ma’lumotini tashqi xizmatga yuborishdan oldin shaxsiy ma’lumot siyosatingizni tekshiring. Aniq imkoniyatlar versiyaga bog‘liq, shuning uchun o‘z versiyangizning hujjatini o‘qing.
 
 O‘zbekistondan ishlashi haqida: Moodle’ni o‘z serveringizga qo‘ysangiz, ish platformaning ruxsatiga emas, serveringizga bog‘liq. AI provayderlarining mintaqada ishlashini esa alohida tekshirish kerak.
+
+## O‘quvchi ma’lumoti va qonun
+
+[“Shaxsga doir ma’lumotlar to‘g‘risida”gi qonun](https://lex.uz/docs/4396419) o‘quvchi ma’lumotini yig‘adigan markazga ham tegishli. 2026-yil 26-martdagi o‘zgartirishdan keyin 27¹-moddaga ko‘ra O‘zbekistonda majburiy saqlanadigan ro‘yxatga biometrik, genetik va telekom xizmati foydalanuvchilari ma’lumotlari kiradi; boshqa ma’lumot chet elda muayyan shartlar bajarilsa saqlanishi mumkin. Server joyini tanlashdan oldin o‘z holatingizni yurist bilan tekshiring. Ortiqcha ma’lumot (masalan, pasport nusxasi) so‘ramang va voyaga yetmaganlar uchun ota-ona roziligini o‘ylab qo‘ying.
 
 ## Moodle’da 3 ta biznes stsenariy
 
@@ -88,6 +155,10 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha: ta’limda lid-forma orqali bitta 
 
 Bundan amaliy qoida kelib chiqadi: platforma tanlashdan oldin birinchi bepul qadamni tayyorlang. Sinov darsi yoki ochiq master-klass lidni bir necha barobar arzonlashtiradi, shuning uchun uni Moodle’da ham "ochiq kurs"ga aylantirsangiz bo‘ladi: bitta kirish darsi, ro‘yxatdan o‘tish formasi va undan keyin pullik kursga havola. Platformaning o‘zi lidni olib kelmaydi, uni reklama va taklif olib keladi.
 
+Ikkinchi qoida — ariza tezligi. O‘zimizda lidga 30 daqiqa ichida javob berishni me’yor qilganmiz. Markazda ham sinov darsiga yozilgan odam shu muddatda qo‘ng‘iroq yoki xabar olsin, platformaga login esa dars kunigacha yuborilsin. Aks holda reklamaga ketgan pul platforma eshigida yo‘qoladi.
+
+Har hafta to‘rtta raqamni bitta jadvalda ko‘ring: ariza, sinov darsiga kelgan, Moodle’ga birinchi marta kirgan, to‘lagan. Qaysi bosqichda eng ko‘p odam yo‘qolsa, avval shuni tuzating. Platformani almashtirish odatda bu jadvaldan keyin o‘ylanadigan ish.
+
 Telegram auditoriyasi bilan boshlangan onlayn kurslar bo‘yicha ochiq keysimiz: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/).
 
 Platformangiz tayyor bo‘lsa, kursga o‘quvchi olib keladigan tizimni birga ko‘rib chiqamiz: [bepul audit uchun ariza qoldiring](/ariza/).
@@ -104,6 +175,16 @@ Platformangiz tayyor bo‘lsa, kursga o‘quvchi olib keladigan tizimni birga ko
 | Ma’lumot qayerda | sizning serveringizda | platforma serverida |
 
 Qoida: kursni sotish va to‘lov kerak bo‘lsa — tayyor SaaS, masalan [GetCourse](/blog/getcourse-biznes-uchun/) yoki [Skillspace](/blog/skillspace-biznes-uchun/). O‘rgatish jarayoni, testlar, ichki akademiya va ma’lumot nazorati muhim bo‘lsa — Moodle. Agar sizga oddiygina uy vazifasi va ball kerak bo‘lsa, [Google Classroom](/blog/google-classroom-biznes-uchun/) yengilroq variant.
+
+## Ko‘p uchraydigan xatolar va Moodle cheklovlari
+
+- **Administratorsiz ishga tushirish.** Yangilanmagan sayt xavfsizlik teshigiga aylanadi.
+- **Videoni serverga yuklash.** Disk va internet tez to‘ladi; video xizmatidan havola qo‘shish odatda yengilroq.
+- **Zaxirani sinamaslik.** Tiklanmagan nusxa nusxa emas.
+- **Kurslarni fayl omboriga aylantirish.** PDF to‘plami dars emas: har modulda qisqa test yoki topshiriq bo‘lsin.
+- **Ko‘p plagin o‘rnatish.** Har biri yangilashni murakkablashtiradi.
+
+Cheklovlar ham bor: tayyor sotuv voronkasi yo‘q, ko‘rinishni moslash vaqt oladi, o‘qituvchi interfeysga o‘rganishi kerak.
 
 ## Moodle’ni boshlashdan oldin 6 savol
 

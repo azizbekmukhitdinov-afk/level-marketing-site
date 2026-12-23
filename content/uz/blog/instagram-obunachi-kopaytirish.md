@@ -1,13 +1,14 @@
 ---
 title: Instagramda obunachi ko‘paytirish: 9 usul, 30 kunlik reja
-description: Instagramda obunachi ko‘paytirish: nakrutkasiz 9 usul, 30 kunlik tayyor reja, o‘sishni hisoblash formulasi va bepul obunachi va’da qiladigan sayt, botlar xavfi.
+description: Instagramda obunachi ko‘paytirish: nakrutkasiz 9 usul, 30 kunlik reja, tayyor bio va Reels shablonlari, so‘mda reklama hisobi va botlar xavfi.
 date: 2026-11-11
-updated: 2026-12-06
+updated: 2026-12-23
 slug: instagram-obunachi-kopaytirish
 type: article
 tags: Instagram, obunachilar, SMM, Reels
 key: instagram-obunachi-kopaytirish
 rubric: smm
+cohort: quality
 ---
 
 Instagramda obunachi ko‘paytirish uchun uchta ish birga qilinadi: yangi odamlarga yetadigan Reels chiqariladi, profil 5 soniyada tushunarli qilinadi va yangi kelganlarga qaytish sababi beriladi. Haftasiga 3–4 ta Reels va tayyor profil bilan o‘sishni 30 kunda o‘lchash mumkin. Nakrutka va bepul obunachi botlari raqamni oshiradi, lekin mijoz bermaydi.
@@ -33,6 +34,18 @@ Zaif joyingizni toping:
 - qamrov bor, profilga o‘tish kam → video odamni kimligingizga qiziqtirmayapti;
 - o‘tish bor, obuna kam → muammo profilda.
 
+## Qaysi usuldan boshlash kerak: qaror jadvali
+
+| Hozirgi holat | Birinchi qadam | Keyinroq |
+|---|---|---|
+| Sahifa yangi, post kam | Profil va 9 ta asosiy post | Haftasiga 3 ta Reels |
+| Postlar bor, qamrov kam | Videoning birinchi 3 soniyasi va mavzu | Collab post |
+| Qamrov bor, obuna kam | Bio, mahkamlangan postlar, seriya | Saqlanadigan karusel |
+| Do‘konga odam keladi, sahifa sust | Kassada QR-kod | Xaridor videolari |
+| Organik o‘sish bor, tezlashtirish kerak | Eng yaxshi videoga reklama | Ariza maqsadli kampaniya |
+
+Bir vaqtda hammasini boshlamang. Bitta qatorni tanlang, ikki hafta bajaring, keyin raqamni solishtiring.
+
 ## Obunachi ko‘paytirishning 9 usuli
 
 ### 1. Profilni 5 soniyada tushunarli qiling
@@ -57,7 +70,7 @@ O‘lcham jadvali, narx ro‘yxati, «qanday tanlash» karuseli — odam saqlayd
 
 ### 6. Hamkor bilan Collab post qiling
 
-Bitta post ikkala sahifada ham chiqadi. Raqobatchi emas, auditoriyasi bir xil biznesni tanlang: to‘yxona va vizajist, sport zal va sog‘lom taom. [Bloger](/blog/bloger-kim/) bilan ishlasangiz, obunachi soniga emas, shahringizdagi tomoshabin ulushiga qarang.
+Hamkor taklifni qabul qilsa, post ikkala profilda ham chiqadi va uning obunachilari lentasiga tushadi; post egasi siz bo‘lib qolasiz ([yordam markazi](https://help.instagram.com/291200585956732)). Raqobatchi emas, auditoriyasi bir xil biznesni tanlang: to‘yxona va vizajist, sport zal va sog‘lom taom. [Bloger](/blog/bloger-kim/) bilan ishlasangiz, obunachi soniga emas, shahringizdagi tomoshabin ulushiga qarang.
 
 ### 7. Xaridorlarni obunachiga aylantiring
 
@@ -88,6 +101,55 @@ O‘ng ustundagi har bir g‘oyada davomi bor. Yangi mavzu o‘ylaganda o‘zing
 
 Videoning oxirida obuna so‘rashning ham farqi bor. «Obuna bo‘ling» degan gap sababsiz. «Ertaga shu oshxonaning narxini qismma-qism ochaman» degan gapning o‘zi obunaga chaqiriq bo‘ladi.
 
+## Tayyor shablonlar: bio, Reels va javob
+
+**Bio shabloni** (kvadrat qavs ichini o‘zingizga moslang):
+
+> [Kasb yoki mahsulot] | [shahar yoki tuman]
+> [Mijoz nima oladi, bir qatorda]
+> [Isbot: ish vaqti, tajriba yoki yetkazish sharti]
+> Narx va yozilish uchun — havolada
+
+To‘ldirilgan shartli misol:
+
+> Kelin liboslari ijarasi | Toshkent, Chilonzor
+> O‘lchamingizga moslab beramiz
+> Dushanbadan shanbagacha, 10:00–19:00
+> Narx va band qilish — havolada
+
+**Reels ssenariysi** (20–30 soniya):
+
+| Soniya | Ekranda | Aytiladigan gap |
+|---|---|---|
+| 0–3 | Natija yoki muammo yaqindan | «Bu oshxona 20 million so‘mdan qimmat ko‘rinadi. Sababi shu» |
+| 3–15 | Jarayon yoki taqqoslash | 2–3 ta aniq tafsilot |
+| 15–22 | Xato va to‘g‘ri variant | «Ko‘pchilik bu yerda adashadi» |
+| 22–30 | Keyingi qism va chaqiriq | «Ertaga narxini ochaman, obuna bo‘ling» |
+
+**Narx so‘ragan izohga javob:** «[Ism], narx o‘lchamga bog‘liq: [dan] so‘mdan. Direct’ga o‘lchamni yozing, aniq hisob beramiz». Narxni yashirish o‘rniga chegarasini ayting: shunda odam profilga o‘tadi.
+
+## Reels’ni avval sinash: Trial reels
+
+Instagram’da «sinov» Reels’i bor: video avval obuna bo‘lmaganlarga ko‘rsatiladi. [Yordam markazi](https://help.instagram.com/1013292530224018)ga ko‘ra, akkaunt ochiq bo‘lishi, professional akkauntda kamida 200, shaxsiyda kamida 1 000 obunachi bo‘lishi kerak. Ilgari joylangan kontent aniqlansa, qamrov cheklanishi mumkin, shuning uchun yangi video qiling.
+
+Amalda shunday ishlating: bitta mavzuga ikki xil boshlanish suratga oling, ikkalasini sinov sifatida joylang va 24 soatdan keyin ko‘rsatkichni solishtiring. Yutganini hammaga ulashing. Qo‘shimcha — [Instagram Trial Reels](/blog/instagram-trial-reels/).
+
+## Qamrov to‘satdan tushsa: tavsiyalarni tekshiring
+
+Obunachi bo‘lmaganlar sizni asosan tavsiyalardan topadi: Reels, «Qiziqarli» bo‘limi va tavsiya etilgan akkauntlar. Instagram tavsiya qilinadigan kontentga oddiy qoidalardan qat’iyroq talab qo‘yadi ([yordam markazi](https://help.instagram.com/313829416281232)). Sozlamalardagi **Akkaunt holati** bo‘limida cheklov bor-yo‘qligini ko‘ring. Cheklov bo‘lsa, avval o‘shani hal qiling, keyin ko‘proq video qiling: [akkaunt holati va apellyatsiya](/blog/instagram-akkaunt-holati/).
+
+## Level Marketing tajribasi: obunachini sotuvdan ajratib o‘lchaymiz
+
+Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. O‘zimizning taxminan 3 000 ta reklama videomizni o‘rganganmiz: ularni matnga o‘girib, hook rate (birinchi soniyalarda to‘xtaganlar), hold rate (oxirigacha qolganlar) va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu yerdan chiqqan.
+
+Bu reklama videolari bo‘yicha kuzatuv, lekin organik sahifa uchun ham foydali tartib beradi: videoni «yoqdi» deb emas, raqam bilan baholang. Boshida ketib qolishsa, birinchi kadrni almashtiring. O‘rtasida ketishsa, qisqartiring. Ko‘rishadi-yu profilga o‘tishmasa, videoda kimligingiz va nima sotayotganingiz ko‘rinmayapti.
+
+Ishimizda Reels 48 soatda tayyorlanadi. Bundan chiqadigan maslahat: g‘olib mavzu topilsa, davomini bir oy keyin emas, shu haftaning o‘zida suratga oling, auditoriya hali eslab turadi. Lidga esa 30 daqiqa ichida javob beramiz. Obunachi ko‘payib, Direct javobsiz tursa, o‘sishning foydasi yo‘qoladi.
+
+Ishimiz 6 qadamdan iborat: brif va A nuqta, reja va fakt bo‘yicha strategiya, kontent, ishga tushirish, optimallashtirish, B nuqta bilan hisobot. O‘z sahifangizda soddaroq qiling: boshlashdan oldin obunachi, obuna bo‘lmaganlarga qamrov va o‘tgan oydagi so‘rovlar sonini yozib qo‘ying. Bu boshlang‘ich nuqta bo‘lmasa, bir oydan keyin solishtiradigan narsa qolmaydi.
+
+Uchinchi qoida: obunachi soni hisobotda birinchi qatorda turmasin. Birinchi qatorda ariza va suhbatlar, obunachi esa ularga olib boruvchi ko‘rsatkich bo‘lsin. Targetsiz o‘sishga misol sifatida [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) sahifasini o‘qing. Sahifangizda qaysi bo‘g‘in to‘sqinlik qilayotganini birga ko‘rish uchun [bepul audit uchun ariza qoldiring](/ariza/).
+
 ## 30 kunlik reja: noldan boshlaganlar uchun
 
 | Kunlar | Ish | Tayyor bo‘lishi kerak |
@@ -102,6 +164,34 @@ Videoning oxirida obuna so‘rashning ham farqi bor. «Obuna bo‘ling» degan g
 | 29–30 | Formuladagi uchta raqamni qayta hisoblash | Keyingi oy rejasi |
 
 Videoga vaqt yetmasa, [kontent-meyker](/blog/kontent-meyker-kim/) bir kunda oylik zaxirani olib berishi mumkin.
+
+## Haftalik tekshiruv jadvali: nimani yozib borish kerak
+
+Har dushanba 15 daqiqa ajrating. Raqamlarni Instagram’ning professional panelidan oling.
+
+| Raqam | Nimani ko‘rsatadi | Tushsa nima qilish |
+|---|---|---|
+| Obuna bo‘lmaganlarga qamrov | Video yangi odamga yetyaptimi | Mavzu va birinchi kadrni o‘zgartirish |
+| Profilga o‘tishlar | Video sizga qiziqtirdimi | Videoda o‘zingiz va mahsulotni ko‘rsatish |
+| Yangi obunalar | Profil ishontirdimi | Bio va birinchi 9 postni ko‘rish |
+| Obunani bekor qilishlar | Kutilgan narsa berilyaptimi | Mavzudan chetga chiqmaslik |
+| Direct so‘rovlari | Auditoriya xaridormi | Taklif va narxni aniqroq yozish |
+
+Bir hafta bitta narsani o‘zgartiring. Bir yo‘la bio, mavzu va vaqtni almashtirsangiz, nima ishlaganini bilmaysiz.
+
+## Obunachi uchun reklama: so‘mda hisoblash
+
+Quyidagi raqamlar shartli, narx kafolati emas. Kafe profilga tashrif reklamasiga 600 000 so‘m sarfladi.
+
+| Qadam | Hisob | Natija |
+|---|---|---|
+| Profilga tashrif narxi | 600 000 / 1 500 tashrif | 400 so‘m |
+| Obuna bo‘lish 8% | 1 500 × 8% | 120 obunachi |
+| Bir obunachi narxi | 600 000 / 120 | 5 000 so‘m |
+| Kelib xarid qilgani 10% | 120 × 10% | 12 mijoz |
+| Bir mijoz narxi | 600 000 / 12 | 50 000 so‘m |
+
+Endi solishtiring: bitta mijozdan qoladigan foyda 50 000 so‘mdan kam bo‘lsa, takroriy xaridsiz bu reklama o‘zini oqlamaydi. Profil obunaga aylantirishi 8% emas, 3% bo‘lsa, 45 obunachi keladi va narx taxminan 13 300 so‘mga chiqadi. Shuning uchun reklamadan oldin profil tuzatiladi. Batafsil: [obunachi uchun reklama](/blog/instagram-obunachi-uchun-reklama/).
 
 ## Instagram obunachi ko‘paytirish sayti, boti va dasturi: ishlaydimi
 
@@ -157,6 +247,14 @@ Aniq muddat yo‘q, u mavzu va qamrovga bog‘liq. Formuladan hisoblang: oyiga 1
 ### Nakrutka qilingan obunachilarni o‘chirish kerakmi?
 
 Ha, agar ular ko‘pchilikni tashkil qilsa. Kuniga oz-ozdan tozalang — [profilni tozalash](/blog/instagram-profilni-tozalash/). Yangi sahifa ochish faqat haqiqiy mijozlar deyarli bo‘lmasa mantiqli.
+
+### Haftada nechta video kerak?
+
+Qat’iy norma yo‘q. Sifatni tushirmay davom ettira oladigan sonni tanlang; ko‘p bizneslar uchun 3 tadan boshlash qulay.
+
+### Sahifani yopiq qilib turish o‘sishga ta’sir qiladimi?
+
+Ha. Yopiq sahifaning postlarini begona odam ko‘rmaydi va sinov Reels’i ham ochiq akkaunt talab qiladi.
 
 ### Reklama orqali obunachi yig‘ish foydalimi?
 

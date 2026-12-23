@@ -1,15 +1,25 @@
 ---
-title: ChatGPT o‘zbek tilida: qanday ishlaydi va xatolarni yo‘qotish
-description: ChatGPT o‘zbek tilida yoza oladimi? Qaysi xatolar uchraydi, interfeys tili, yaxshiroq natija uchun 8 ta prompt va biznes uchun tekshiruv jadvali.
+title: ChatGPT o‘zbek tilida: kirish, tayyor prompt va tekshiruv
+description: ChatGPT o‘zbek tilida qanday ishlatiladi: rasmiy manzil, nusxa oladigan bosh prompt, 8 ta tuzatish so‘rovi, xatolar jadvali va tekshiruv narxi hisobi.
 date: 2026-12-13
 slug: chatgpt-ozbek-tilida
 type: article
 tags: ChatGPT, o‘zbek tili, prompt, AI matn, tahrir
 key: chatgpt-ozbek-tilida
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
-ChatGPT o‘zbek tilini tushunadi va o‘zbekcha matn yozadi, lekin xatosiz emas: qo‘shimchalar, tutuq belgisi, lotin va kirill aralashuvi hamda ruscha yoki inglizcha kalkalar tez-tez uchraydi. Chat ichida “o‘zbek tilida javob ber” desangiz bo‘ladi, ammo ilovaning menyu tili sifatida o‘zbek tili rasmiy ro‘yxatda ko‘rsatilmagan. Biznes matnini e’lon qilishdan oldin uni o‘zbek tilini yaxshi biladigan odam o‘qib chiqishi shart.
+ChatGPT o‘zbek tilida ishlaydi: [chatgpt.com](https://chatgpt.com) saytini yoki rasmiy ilovani oching va savolni o‘zbekcha yozing, alohida o‘zbekcha versiya kerak emas. Menyu tillari ro‘yxatida o‘zbek tili yo‘q. Javobda qo‘shimcha, apostrof va kalka xatolari uchraydi, shuning uchun biznes matnini e’lon qilishdan oldin odam tekshirishi shart.
+
+## ChatGPT o‘zbekcha: boshlash uchun tayyor bosh prompt
+
+Yangi suhbat boshida quyidagini nusxalab yuboring va qavslarni to‘ldiring:
+
+> Sen o‘zbek tilida yozadigan muharrirsan. Faqat lotin yozuvida yoz, o‘ va g‘ harflarini to‘g‘ri yoz, ruscha so‘z aralashtirma. Mening biznesim: [soha, shahar]. O‘quvchi: [kim]. Vazifa: [post, javob, e’lon]. Uzunlik: [gaplar soni]. Narx, sana va aksiya shartini faqat men bergan ma’lumotdan ol: [ma’lumot]. Ma’lumot yetmasa, o‘ylab topma, savol ber.
+
+To‘ldirilgan namuna (shartli misol): “Mening biznesim: ingliz tili markazi, Toshkent. O‘quvchi: farzandi 8–12 yoshli ota-onalar. Vazifa: sinov darsiga taklif posti. Uzunlik: 5 gap. Ma’lumot: sinov darsi bepul, shanba kuni soat 11:00, yozilish havola orqali.”
 
 ## ChatGPT o‘zbek tilida yoza oladimi
 
@@ -38,6 +48,29 @@ Quyidagi xatolar eng ko‘p uchraydi; matnni o‘qiyotganda aynan shularni qidir
 | To‘qilgan faktlar | mavjud bo‘lmagan so‘z, qonun yoki narx | har bir faktni manbadan tekshirish, [AI gallyutsinatsiyalari](/blog/ai-gallyutsinatsiyalari/) |
 
 Eng xavfli xato — ishonchli ko‘rinadigan, lekin noto‘g‘ri fakt. Gap shakli to‘g‘ri bo‘lsa ham raqam, sana yoki qonun so‘zi to‘qilgan bo‘lishi mumkin.
+
+## Qaysi vazifani ChatGPT’ga berish mumkin: qaror jadvali
+
+| Vazifa | ChatGPT roli | Tekshiruv darajasi |
+|---|---|---|
+| Post g‘oyasi, reja, sarlavha variantlari | asosiy yordamchi | tanlab olish kifoya |
+| Instagram posti, mijozga javob | qoralama | to‘liq o‘qish |
+| Reklama matni, narx va aksiya | qoralama | o‘qish va raqamlarni solishtirish |
+| Ruschadan o‘zbekchaga tarjima | birinchi variant | ikki tilni biladigan odam |
+| Shartnoma, rasmiy xat, tibbiy matn | faqat tuzilma | mutaxassis yozadi va tasdiqlaydi |
+
+Qoida oddiy: xato qancha qimmatga tushsa, ChatGPT’ning ulushi shuncha kichik bo‘ladi.
+
+## Yomon va yaxshilangan javob namunasi
+
+Quyidagi jumlalar shartli misol: ular ChatGPT’dan olingan iqtibos emas, tahrirda uchraydigan xatolarni ko‘rsatish uchun tuzilgan.
+
+| Qoralama | Tuzatilgan variant | Nima tuzatildi |
+|---|---|---|
+| Bizning markazimizda skidka bor | Markazimizda chegirma bor | ruscha so‘z va ortiqcha olmosh |
+| Instagram da bizga yozing | Instagram’da bizga yozing | qo‘shimcha ajralib qolgan |
+| Sizning farzandingiz uchun eng zo‘r imkoniyat | Farzandingiz 8–12 yoshdami? Shanba kuni bepul sinov darsi | bo‘sh maqtov o‘rniga aniq taklif |
+| Darsga yozilishingiz mumkin bo‘ladi | Darsga yoziling | cho‘zilgan qurilma |
 
 ## ChatGPT’dan yaxshi o‘zbekcha matn olish: 8 ta prompt
 
@@ -115,6 +148,21 @@ Aytaylik, til o‘rgatish markazi 6 ta Instagram post matnini ChatGPT’dan olad
 | Raqam va aksiya shartini tasdiqlash | 5 daqiqa |
 
 Jami taxminan 50 daqiqa, birinchi marta. Keyingi haftada namuna va lug‘at tayyor bo‘lgani uchun 35 daqiqa atrofida bo‘lishi mumkin. Qo‘lda yozishga ketadigan vaqt bilan solishtirib, o‘zingiz qaror qiling; muhimi, sifat nazorati qadami tushirib qoldirilmaydi.
+
+## Tekshiruv qancha turadi: so‘mda hisob
+
+Hamma narsa shartli misol: muharrirning bir soatlik ishi 60 000 so‘m deb oling va o‘z stavkangizni qo‘ying.
+
+- Formula: matnlar soni × bir matnni tekshirish daqiqasi ÷ 60 × soatlik stavka.
+- Oyiga 40 ta post, har biriga 6 daqiqa: 40 × 6 = 240 daqiqa, ya’ni 4 soat.
+- 4 × 60 000 = 240 000 so‘m.
+- Agar tayyor lug‘at va namunalar tekshiruvni 4 daqiqaga tushirsa: 160 daqiqa, taxminan 160 000 so‘m.
+
+Demak, shu shartli misolda lug‘at tuzishga sarflangan bir soat birinchi oyda o‘zini qoplaydi. Tekshiruvni butunlay olib tashlash esa tejash emas: noto‘g‘ri narx yozilgan bitta reklama mijoz bilan bahsga olib keladi.
+
+## ChatGPT’ni yuklab olish va kirish
+
+Ilova kerak bo‘lsa, qadamlar [ChatGPT yuklab olish](/blog/chatgpt-yuklab-olish/) maqolasida, hisob ochish esa [ChatGPT ro‘yxatdan o‘tish va kirish](/blog/chatgpt-royxatdan-otish/) sahifasida. “Uzbekcha versiya” deb tarqatiladigan begona fayllarni o‘rnatmang.
 
 ## Qachon mutaxassisga murojaat qilish kerak
 
