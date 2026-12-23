@@ -2,6 +2,7 @@
 title: Hailuo AI biznes uchun: mahsulot fotosidan video va byudjet
 description: Hailuo AI nima, fotodan video (image to video) qanday ishlaydi, 3 ta tayyor prompt, kredit byudjetini hisoblash, O‘zbekistondagi cheklovlar va maxfiylik.
 date: 2026-12-10
+updated: 2026-12-23
 slug: hailuo-ai-biznes-uchun
 type: article
 tags: Hailuo AI, MiniMax, fotodan video, AI video, neyroset
@@ -9,7 +10,7 @@ key: hailuo-ai-biznes-uchun
 rubric: video
 ---
 
-Hailuo AI — xitoylik MiniMax kompaniyasining AI video generatori: matn yoki fotosurat beriladi, javobda bir necha soniyalik qisqa video chiqadi. Tadbirkor uchun asosiy foydasi — mahsulot suratini jonlantirish va Reels uchun qisqa kadr (B-roll) olish. Muhim ogohlantirish: 2026-yil dekabr holatiga rasmiy narx sahifasi bizga ochilmadi, shuning uchun tarif narxlarini yozmaymiz — to‘lashdan oldin sahifani o‘zingiz tekshiring.
+Hailuo AI — xitoylik MiniMax kompaniyasining AI video generatori: matn yoki fotosurat beriladi, javobda bir necha soniyalik qisqa video chiqadi. Tadbirkor uchun asosiy foydasi — mahsulot suratini jonlantirish va Reels uchun qisqa kadr (B-roll) olish. 2026-yil dekabr holatiga Standard tarifi oyiga $14,99 (vaqtincha $7,99) va 1 000 kredit beradi; to‘lashdan oldin [narx sahifasini](https://hailuoai.video/pricing) tekshiring.
 
 ## Hailuo AI nima
 
@@ -19,7 +20,7 @@ Natija — soniyalar bilan o‘lchanadigan klip, to‘liq reklama roligi emas. U
 
 ## Hailuo AI narxi va kreditlar: nimani tekshirish kerak
 
-Hailuo narxi kredit tizimiga asoslangan: har bir klip tanlangan model, uzunlik va sifatga qarab kredit sarflaydi. 2026-yil dekabr holatiga rasmiy tarif sahifasi (hailuoai.video/pricing) oddiy so‘rov bilan ochilmadi, uchinchi tomon sharhlari esa tarif narxlarini turlicha yozadi. Shuning uchun aniq summalarni keltirmaymiz.
+Hailuo narxi kredit tizimiga asoslangan: har bir klip tanlangan model, uzunlik va sifatga qarab kredit sarflaydi. 2026-yil dekabr holatiga Standard oyiga $14,99 (vaqtinchalik taklif $7,99) va 1 000 kredit beradi; bepul yuklab olingan videoda suv belgisi bo‘ladi, pullikda yo‘q ([narxlar](https://hailuoai.video/pricing), [to‘lov qoidalari](https://hailuoai.video/doc/payment-policy.html)). Yuqori tariflar qimmatroq.
 
 Obuna oldidan sahifada quyidagilarni tekshiring:
 
@@ -109,7 +110,7 @@ Bitta «yo‘q» ham bo‘lsa, klipni qayta yasang yoki oddiy kadr bilan almasht
 ## Savol-javob
 
 ### Hailuo AI bepulmi?
-Rasmiy saytida bepul boshlash imkoniyati bo‘lishi mumkin, lekin aniq kredit va shartlarni biz tasdiqlay olmadik. Ro‘yxatdan o‘tgach, hisobingizdagi kredit va suv belgisi qoidasini ko‘ring.
+Bepul boshlash mumkin, lekin yuklab olingan videoda suv belgisi bo‘ladi ([to‘lov qoidalari](https://hailuoai.video/doc/payment-policy.html)). Ro‘yxatdan o‘tgach, kredit qoldig‘ini ko‘ring.
 
 ### Hailuo AI image to video qanday ishlaydi?
 Fotosurat yuklaysiz, harakatni ingliz tilida yozasiz, xizmat bir necha soniyalik klip chiqaradi. Mahsulot shakli o‘zgarmaganini tekshirmay ishlatmang.

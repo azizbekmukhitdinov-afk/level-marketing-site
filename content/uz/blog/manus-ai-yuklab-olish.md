@@ -2,6 +2,7 @@
 title: Manus AI yuklab olish: telefon va kompyuterga o‘rnatish
 description: Manus AI yuklab olish: App Store va Google Play’dagi rasmiy ilova, Windows va Mac dasturi, talablar, bepul kreditlar hamda soxta APK’dan saqlanish.
 date: 2026-12-23
+updated: 2026-12-23
 slug: manus-ai-yuklab-olish
 type: article
 tags: Manus AI, AI agent, ilova yuklab olish, Manus Studio
@@ -61,7 +62,7 @@ Qidiruvdagi «Manus phone number» ko‘pincha boshqa narsa: kompaniyaning alohi
 
 ## Bepul nima beradi
 
-Yordam markaziga ko‘ra, Free tarifda kuniga 300 kredit yangilanadi, bir vaqtda 1 ta vazifa bajariladi. Kunlik kredit keyingi kunga o‘tmaydi. Pro tarifi oyiga $20 dan boshlanadi ([narxlar](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)); to‘lashdan oldin manus.im/pricing sahifasini tekshiring.
+Yordam markaziga ko‘ra, Free tarifda kuniga 300 kredit yangilanadi, bir vaqtda 1 ta vazifa bajariladi. Bir oyda kunlik kredit 1 500 dan oshmaydi va faqat Manus 2.0 Lite rejimida ishlatiladi ([yordam sahifasi](https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed)). Kunlik kredit keyingi kunga o‘tmaydi. Pro tarifi oyiga $20 dan boshlanadi ([narxlar](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)); to‘lashdan oldin manus.im/pricing sahifasini tekshiring.
 
 Manus nima ish qila olishi va natijani qanday tekshirish kerakligi [Manus AI nima](/blog/manus-ai-biznes-uchun/) maqolasida.
 
@@ -98,7 +99,7 @@ Rossiya App Store’ida biz tekshirgan paytda ilova ro‘yxatda topilmadi. Minta
 
 ### Manus AI bepulmi?
 
-Ilova bepul yuklanadi. Free tarifda kunlik 300 kredit bor, ko‘proq uchun pullik tarif kerak.
+Ilova bepul yuklanadi. Free tarifda kunlik 300 kredit (oyiga 1 500 gacha) bor, ko‘proq uchun pullik tarif kerak.
 
 ### Manus AI kompyuterga yuklab olish mumkinmi?
 

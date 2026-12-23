@@ -2,6 +2,7 @@
 title: Kiro AI: what it is, spec-driven coding, pricing and free tier
 description: What Kiro AI is, how its specs (requirements, design, tasks) work, price and free tier as of December 2026, a filled spec example for a lead form, and risks.
 date: 2026-12-11
+updated: 2026-12-23
 slug: kiro-ai-for-business
 type: article
 tags: Kiro AI, spec-driven development, AI code editor, AWS, software for business
@@ -56,7 +57,7 @@ Download: kiro.dev has installers for macOS, Windows and Linux, and the CLI inst
 
 Sign-in: GitHub, Google, AWS Builder ID or an organisation account. According to the docs you do not need an AWS account. About the "kiro ai api key" query: an API key exists for CI and headless runs; an ordinary user does not need one.
 
-Does it work from Uzbekistan? We found neither a ban nor a confirmation in the official documentation, so we promise nothing. Start by signing in on the free tier, and check that your card is accepted before subscribing. There is no official word on Uzbek language support: write tasks in English or Russian to be safe.
+Does it work from Uzbekistan? The [official FAQ](https://kiro.dev/faq/) lists Uzbekistan among the countries whose billing address can buy a paid plan (sign-in via social login or AWS Builder ID). Model availability can vary by country. Start by signing in on the free tier, and check that your card is accepted before subscribing. There is no official word on Uzbek language support: write tasks in English or Russian to be safe.
 
 ## 3 jobs for a business owner
 

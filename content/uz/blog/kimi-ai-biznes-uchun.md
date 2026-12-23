@@ -26,7 +26,7 @@ Kimi’ning taqdimoti — qoralama. U mantiq va tuzilmani tez beradi, ammo raqam
 
 ## Kimi AI narxi va bepul reja
 
-Kimi AI bepulmi? Veb-chat sinab ko‘rish uchun ochiq deb yozishadi, ammo bepul reja limitlari rasmiy yordam sahifasida topilmadi: ular tez-tez o‘zgaradi, hisobingizda ko‘ring. Pullik tariflar haqida rasmiy ma’lumot:
+Kimi AI bepulmi? Ha, bepul reja bor: unda 2 ta loyiha, loyiha fayllari uchun 500 MB joy va 2 ta rejalashtirilgan vazifa beriladi ([loyihalar](https://www.kimi.ai/help/features/project), [rejalashtirilgan vazifalar](https://www.kimi.ai/help/features/scheduled-tasks), 2026-yil dekabr). Kredit miqdori bu sahifalarda ko‘rsatilmagan, hisobingizda ko‘ring. Pullik tariflar haqida rasmiy ma’lumot:
 
 | Tarif | Oyma-oy | Yiliga (bir to‘lovda) | Nimani o‘z ichiga oladi (rasmiy sahifa) |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Kerak: ochiq hujjatlar va maqolalar bilan ishlaydigan marketolog, taqdimotni tez
 
 ### Kimi AI bepulmi?
 
-Veb-chatni bepul sinab ko‘rish mumkin deb yozishadi, lekin limitlari rasmiy yordam sahifasida ko‘rsatilmagan. Slides va Deep Research eng arzon pullik tarifdan boshlab ko‘rsatilgan.
+Ha, bepul reja bor: 2 ta loyiha, 500 MB joy va 2 ta rejalashtirilgan vazifa. Slides va Deep Research eng arzon pullik tarifdan boshlab ko‘rsatilgan.
 
 ### Kimi AI taqdimot qilishni biladimi?
 

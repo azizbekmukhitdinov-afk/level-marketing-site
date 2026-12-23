@@ -2,6 +2,7 @@
 title: DaVinci Resolve nima: bepul va Studio farqi, Reels va subtitr
 description: DaVinci Resolve nima, bepul versiya va Studio ($295) farqi, 2026-yil dekabr holatiga AI vositalar, Reels yig‘ish va intervyuda rang tenglashtirish.
 date: 2026-12-12
+updated: 2026-12-23
 slug: davinci-resolve-biznes-uchun
 type: article
 tags: DaVinci Resolve, video montaj, rang korreksiyasi, Reels, subtitr
@@ -53,7 +54,12 @@ Avtomatik subtitr haqida: sahifada Resolve’ning "Subtitles and Closed Captioni
 
 ## Tizim talablari: kompyuteringiz yetadimi
 
-Resolve CapCut yoki Filmora’dan og‘irroq. Aniq talablar (video xotira, RAM, drayver) versiya bilan o‘zgaradi va Blackmagic yordam sahifasida yoziladi; rasmiy bosh sahifada ular ko‘rsatilmagan. Yuklashdan oldin o‘sha sahifada tekshiring. Umumiy qoida: zaif noutbukda 1080p loyiha ham sekin ishlashi mumkin, shuning uchun avval bepul versiyani o‘rnatib, o‘z klipingizda sinab ko‘ring.
+Resolve CapCut yoki Filmora’dan og‘irroq. [DaVinci Resolve 21.2.2 rasmiy readme fayliga](https://www.blackmagicdesign.com/support/readme/11690d9607014e7584a3818a6d69d955) ko‘ra minimal talablar:
+
+- **Mac:** macOS 15 Sequoia yoki yangiroq, Apple Silicon protsessor, 8 GB operativ xotira (Fusion bilan 16 GB);
+- **Windows:** Windows 10 Creators Update, 16 GB operativ xotira (Fusion bilan 32 GB), kamida 4 GB video xotirali o‘rnatilgan yoki alohida videokarta (OpenCL 1.2 yoki CUDA 12.8).
+
+Bu minimal chegara: zaif noutbukda 1080p loyiha ham sekin ishlashi mumkin, shuning uchun avval bepul versiyani o‘rnatib, o‘z klipingizda sinab ko‘ring.
 
 ## O‘rganish qiyinligi: halol baho
 

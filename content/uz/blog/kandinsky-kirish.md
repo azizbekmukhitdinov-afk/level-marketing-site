@@ -2,6 +2,7 @@
 title: Kandinsky kirish: rasmiy sayt va ro‘yxatdan o‘tish
 description: Kandinsky kirish: Kandinsky Studio’da pochta yoki Yandex orqali kirish qadamlari, ro‘yxatdan o‘tishdagi xatolar, GigaChat cheklovi va soxta saytlar belgilari.
 date: 2026-12-23
+updated: 2026-12-23
 slug: kandinsky-kirish
 type: article
 tags: Kandinsky, kirish, neyroset, rasm yaratish, ro‘yxatdan o‘tish
@@ -11,6 +12,8 @@ cohort: reach
 ---
 
 Kandinsky kirish uchun rasmiy manzil — [Kandinsky Studio](https://kandinskylab.pro): sahifada kirish (interfeys rus tilida: «Voyti») tugmasini bosing, so‘ng elektron pochta va parol bilan yoki Yandex tugmasi («Voyti cherez Yandeks») orqali kiring. Akkaunt yo‘q bo‘lsa, shu oynadan ro‘yxatdan o‘tiladi. Modellar haqidagi bosh sahifa — [kandinskylab.ai](https://kandinskylab.ai).
+
+**Muhim cheklov:** [Kandinsky Studio’ning foydalanuvchi shartnomasi](https://kandinskylab.pro/terms) va [ofertasi](https://kandinskylab.pro/offer) foydalanuvchini Rossiya fuqarosi (shartnomada Rossiyada ro‘yxatdan o‘tgan kompaniya ham) deb belgilaydi, shartnoma bo‘yicha foydalanish esa faqat notijorat maqsadda. Shuning uchun O‘zbekistondagi biznesga Studio’ni ish uchun tavsiya qilmaymiz: MIT litsenziyali ochiq modellardan yoki [boshqa rasm vositalaridan](/blog/neyroset-bilan-rasm/) foydalaning.
 
 Bu Level Marketing’ning mustaqil qo‘llanmasi, Kandinsky Lab yoki Sber sahifasi emas. Bizga parol, kod yoki to‘lov ma’lumoti yubormang. Tugma nomlari 2026-yil 23-dekabrdagi sayt matnlari bo‘yicha berilgan, ekran farq qilishi mumkin.
 
@@ -57,9 +60,9 @@ Hal bo‘lmasa, studiya interfeysida ko‘rsatilgan info.studio@kandinskylab.ai 
 
 ## Level Marketing tajribasi: ish akkaunti va birinchi sinov
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Yangi neyrosetni ishga qo‘shayotgan tadbirkorga maslahatimiz oddiy: akkauntni xodimning shaxsiy pochtasiga emas, kompaniya pochtasiga oching. Xodim ketsa, tayyor rasmlar va so‘rovlar tarixi siz bilan qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Yangi neyrosetni ishga qo‘shayotgan tadbirkorga maslahatimiz oddiy: avval shartlarni o‘qing, keyin akkaunt oching. Kandinsky Studio shartlari O‘zbekistondagi biznes ishiga to‘g‘ri kelmaydi, shuning uchun ish vazifasi uchun boshqa vositani tanlang.
 
-Birinchi kuni bitta real vazifani sinang, masalan, aksiya posti uchun fon. Uch xil so‘rov yozib, qaysi natijani mijozga ko‘rsatishga uyalmasligingizni belgilang. Mahsulotning o‘zini chizdirmang, haqiqiy suratini ishlating.
+Tanlagan vositangizda birinchi kuni bitta real vazifani sinang, masalan, aksiya posti uchun fon. Uch xil so‘rov yozib, qaysi natijani mijozga ko‘rsatishga uyalmasligingizni belgilang. Mahsulotning o‘zini chizdirmang, haqiqiy suratini ishlating.
 
 Biz o‘z reklama videolarimizning taxminan 3 000 tasini tahlil qilganmiz, hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Chiroyli rasm o‘zi sotmaydi: unga aniq taklif kerak. Reklamangizdagi taklif va vizualni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 
@@ -76,7 +79,7 @@ Studiya akkauntida so‘rovlaringiz va tayyor ishlaringiz saqlanadi, shuning uch
 
 ## Kirgandan keyin nima qilish kerak
 
-Birinchi so‘rovda obyekt, fon, yorug‘lik va uslubni yozing, masalan: «shirinlik do‘koni uchun iliq fon, yog‘och stol, ertalabki yorug‘lik, yozuvsiz». Matnni rasmga keyin dizayn dasturida qo‘shgan ma’qul. Tijorat maqsadida ishlatishdan oldin studiyaning foydalanish shartlarini o‘qing. Ko‘proq: [Kandinsky AI nima](/blog/kandinsky-biznes-uchun/) va [neyroset bilan rasm yaratish](/blog/neyroset-bilan-rasm/).
+Birinchi so‘rovda obyekt, fon, yorug‘lik va uslubni yozing, masalan: «shirinlik do‘koni uchun iliq fon, yog‘och stol, ertalabki yorug‘lik, yozuvsiz». Matnni rasmga keyin dizayn dasturida qo‘shgan ma’qul. Studiya natijasini reklama va boshqa tijorat maqsadida ishlatmang: shartnoma bunga yo‘l qo‘ymaydi. Ko‘proq: [Kandinsky AI nima](/blog/kandinsky-biznes-uchun/) va [neyroset bilan rasm yaratish](/blog/neyroset-bilan-rasm/).
 
 ## Savol-javob
 

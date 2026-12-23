@@ -2,6 +2,7 @@
 title: Suno AI biznes uchun: reklama musiqasi, litsenziya va xavflar
 description: Suno AI nima, 2026-yil dekabr tariflari, bepul va pullik litsenziya farqi, jingl va fon musiqasi uchun tayyor so‘rov, mualliflik huquqi xavflari va tekshiruv ro‘yxati.
 date: 2026-12-10
+updated: 2026-12-23
 slug: suno-ai-biznes-uchun
 type: article
 tags: suno ai, ai musiqa, reklama, jingl, litsenziya
@@ -108,7 +109,7 @@ Ha, Free tarif kuniga 50 kredit beradi, lekin qo‘shiqlar tijoriy maqsadda ishl
 
 ### Suno AI music’ni yuklab olish (download) mumkinmi?
 
-Pullik tariflarda qo‘shiqlarni yuklab olish va qo‘shimcha yuklab olish paketlarini sotib olish mumkin; bepul tarifda esa yuklab olish ko‘rsatilmagan. Cheklovlar o‘zgarishi mumkin, tariflar sahifasini tekshiring.
+Pullik tariflarda har oy yuklab olish mumkin. Bepul hisobda butun muddatga 7 tagacha sinov yuklab olish bor, faqat shaxsiy foydalanish uchun ([Suno yordami](https://help.suno.com/en/articles/13926401)); 2026-yil 3-sentabrdan ochilgan hisoblarga ular faqat vaqti-vaqti bilan beriladi ([e’lon](https://suno.com/blog/suno-updates-tos)).
 
 ### Suno bilan yaratilgan qo‘shiqqa kim egalik qiladi?
 

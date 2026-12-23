@@ -2,6 +2,7 @@
 title: Runway AI nima: reklama videosi uchun narx va kreditlar
 description: Runway AI nima, bepulmi, Gen-4.5 videosi qancha kredit sarflaydi va reklamada ishlatsa bo‘ladimi: 2026-yil dekabr narxlari, 3 ta prompt va xarajat hisobi.
 date: 2026-12-10
+updated: 2026-12-23
 slug: runway-ai-biznes-uchun
 type: article
 tags: Runway AI, AI video, neyroset, reklama videosi, b-roll
@@ -21,7 +22,7 @@ Biznes uchun asosiy foyda — qisqa, b-roll (qo‘shimcha kadr) turidagi klip: m
 
 Bepul reja bor, lekin kam: 125 ta bir martalik kredit, 5 GB xotira va tanlangan modellar. Bu taxminan 10 soniya Gen-4.5 yoki 20 soniya Gen-4 Turbo videosi, ya’ni sinash uchun. Kredit har oy yangilanmaydi.
 
-Suv belgisi haqida: narx sahifasida “watermark yo‘q” faqat Standard rejada alohida yozilgan; bepul reja uchun sahifa jim. Mustaqil sharhlarda bepul videolarda Runway belgisi bo‘lishi aytiladi, shuning uchun reklama uchun pullik rejani oling. O‘zbekistondan kirish va to‘lov kartasi haqida rasmiy ma’lumot topa olmadim, avval bepul akkauntni sinang.
+Suv belgisi haqida: bepul rejada yaratilgan videoda Runway belgisi bo‘ladi, u Standard va undan yuqori rejalarda olib tashlanadi ([Runway yordami](https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details)), shuning uchun reklama uchun pullik rejani oling. O‘zbekistondan kirish va to‘lov kartasi haqida rasmiy ma’lumot topa olmadim, avval bepul akkauntni sinang.
 
 ## Runway AI narxi va kreditlar (2026-yil dekabr holatiga)
 

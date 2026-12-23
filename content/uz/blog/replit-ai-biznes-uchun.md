@@ -2,6 +2,7 @@
 title: Replit AI nima: promptdan ilova yaratish, narx, chegaralar
 description: Replit AI nima, 2026-yil dekabr holatiga Core va Pro narxlari, ichki dastur uchun 3 ta prompt, hosting xarajati va xavflar. Shartli xarajat hisobi bilan.
 date: 2026-12-10
+updated: 2026-12-23
 slug: replit-ai-biznes-uchun
 type: article
 tags: Replit AI, Replit Agent, ichki dastur, AI ilova yaratish, kodsiz dasturlash
@@ -19,9 +20,9 @@ Replit AI app builder va Replit AI website builder so‘rovlari uchun qisqa javo
 
 Rasmiy sahifada ogohlantirish bor: Agent katta til modellariga asoslangan, uning xatti-harakati ehtimoliy, ya’ni ba’zan xato qiladi. Bu qoidani o‘zingiz ham eslab qoling.
 
-## Replit AI narxi va bepul rejim
+## Replit AI narxi va bepul variant
 
-Replit AI free savoliga javob: bepul rejim (Free Mode) bor, uning ichida chat va loyihalar limiti chegaralangan. 2026-yil dekabr holatiga [replit.com/pricing](https://replit.com/pricing) sahifasida quyidagilar ko‘rsatilgan:
+Yangi foydalanuvchi uchun Replit doimiy bepul emas: 2026-yil noyabridan bepul Starter rejasi yangilarga yopilgan, shartga mos kelganlarga Replit Core’ning 3 kunlik sinovi beriladi ([rasmiy hujjat](https://docs.replit.com/billing/plans/starter-plan)). Free Mode — tarif ichida limit bilan beriladigan agent ishi, alohida bepul reja emas. 2026-yil dekabr holatiga [replit.com/pricing](https://replit.com/pricing) sahifasida quyidagilar ko‘rsatilgan:
 
 | Tarif | Narx (oyiga) | Yillik to‘lovda | Asosiy imkoniyat |
 |---|---|---|---|
@@ -35,7 +36,7 @@ Hosting alohida hisoblanadi: [hujjatlarga](https://docs.replit.com/billing/about
 
 ## Replit AI O‘zbekistondan ishlaydimi
 
-Replit AI login va to‘lov O‘zbekistondan ishlashi haqida rasmiy bayonot topilmadi, shuning uchun va’da bermaymiz. Avval bepul hisob oching, kichik ilova yasab ko‘ring, to‘lov kartangiz qabul qilinishini esa obuna qilishdan oldin sinab tekshiring.
+Replit AI login va to‘lov O‘zbekistondan ishlashi haqida rasmiy bayonot topilmadi, shuning uchun va’da bermaymiz. Sizga 3 kunlik Core sinovi taklif qilinsa, shu muddatda kichik ilova yasab ko‘ring va kartangiz qabul qilinishini tekshiring.
 
 O‘zbek tilidagi so‘rovlarni agent qanchalik yaxshi tushunishi rasmiy hujjatda yozilmagan: o‘zingiz sinang va kerak bo‘lsa vazifani rus yoki ingliz tilida yozing. Rus tilidagi interfeys («Replit AI ruscha» deb qidiriladi) qo‘llab-quvvatlanishini ham rasmiy hujjatdan tekshiring.
 
@@ -119,7 +120,7 @@ Umumiy qoida: [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/).
 
 ### Replit AI bepulmi?
 
-Bepul rejim bor, lekin chat va loyiha chegaralangan. Kuchliroq modellar va ko‘proq foydalanish uchun Core ($20) yoki Pro ($100) kerak bo‘ladi; tafsilotlar replit.com/pricing’da.
+Yangi foydalanuvchilar uchun yo‘q: Starter 2026-yil noyabridan ularga yopilgan, shartga mos kelganlarga 3 kunlik Core sinovi qoladi. Doimiy ishlash uchun Core ($20) yoki Pro ($100) kerak; tafsilotlar replit.com/pricing’da.
 
 ### Replit Agent saytni ham yasay oladimi?
 

@@ -1,7 +1,9 @@
 ---
-title: ZoodMall nima: ZoodPay va sotuvchi uchun tekshiruv ro‘yxati
-description: ZoodMall va ZoodPay nima, 2026-yil dekabrda rasmiy manzillar nimani ko‘rsatadi, muddatli to‘lov o‘rtacha chekni qanday o‘zgartiradi va sotuvchi chek-listi.
+title: ZoodMall nima: hozir ishlaydimi va do‘kon uchun ZOOD
+description: ZoodMall ishlaydimi: zoodmall.uz boshqa saytga olib boradi, rasmiy ZOOD ilovasi O‘zbekistonda bor. ZOOD Business, komissiya hisobi va sotuvchi chek-listi.
 date: 2026-12-13
+updated: 2026-12-23
+cohort: quality
 slug: zoodmall-biznes-uchun
 type: article
 tags: zoodmall, zoodpay, muddatli to‘lov, marketpleys, sotuvchi
@@ -9,7 +11,7 @@ key: zoodmall-biznes-uchun
 rubric: sotuv
 ---
 
-ZoodMall — Zood guruhiga tegishli onlayn marketpleys, ZoodPay esa shu guruhning «hozir ol, keyin bo‘lib to‘la» xizmati: xaridorga xaridni qismlarga bo‘lib to‘lash imkonini beradi. Bu ikki nom tez-tez aralashtiriladi. 2026-yil dekabr holatiga zoodmall.uz manzili endi marketpleysni ochmaydi, shuning uchun sotuvchi reja tuzishdan oldin hammasini rasmiy sahifalardan tekshirishi kerak.
+ZoodMall — Zood guruhining onlayn savdo nomi, ZoodPay esa shu guruhning bo‘lib to‘lash xizmati. 2026-yil dekabrda eski zoodmall.uz manzili marketpleysni ochmaydi, lekin rasmiy «ZOOD: Buy Now, Pay Later» ilovasi O‘zbekistonda ishlashini va do‘konlar uchun ZOOD Business ilovasi borligini do‘konlardagi sahifalar ko‘rsatadi.
 
 ## ZoodMall va ZoodPay nima
 
@@ -22,30 +24,44 @@ Do‘kon egasi uchun farq amaliy:
 
 ## «ZoodMall ishlamayapti»: rasmiy manzillar hozir nimani ko‘rsatadi
 
-Odamlar «zoodmall ishlamayapti», «zoodmall uz» va «zoodmall telefon» deb qidiradi, chunki eslab qolgan xizmatni topish qiyin. 2026-yil 13-dekabrda manzara shunday edi:
+Odamlar «zoodmall ishlamayapti», «zoodmall uz» va «zoodmall telefon» deb qidiradi, chunki eslab qolgan xizmatni topish qiyin. 2026-yil 23-dekabrda manzara shunday edi:
 
 | Manzil | Nima bo‘ladi |
 |---|---|
-| zoodmall.uz | infoedu.uz ga yo‘naltiradi — marketpleysga aloqasi yo‘q ta’lim yangiliklari sayti |
-| zoodmall.com | intl.zoodmall.com ga yo‘naltiradi — xalqaro manzil |
-| zoodpay.com | Muddatli to‘lov xizmatining manzili; mercant bo‘limini saytning o‘zidan ko‘ring |
+| zoodmall.uz | infoedu.uz ga yo‘naltiradi — marketpleysga aloqasi yo‘q ta’lim sayti |
+| zoodmall.com | zood.biz ga yo‘naltiradi, sayt avval brauzerni tekshiradi |
+| intl.zoodmall.com, zoodpay.com | brauzer tekshiruvi sahifasi; ichidagi matnni avtomatik o‘qib bo‘lmadi |
 
-Demak, o‘zbekcha manzil endi vitrina emas. Maqola marketpleys yopilgan yoki O‘zbekistondan ishlaydi, deb da’vo qilmaydi: O‘zbekistondagi xaridor va sotuvchi uchun mavjudlik o‘zgarishi mumkin, iqtibos keltirsa bo‘ladigan rasmiy e’lon esa topilmadi. Telefon kerak bo‘lsa, uni faqat rasmiy sahifalardan yoki ilovalar do‘konidagi rasmiy ilova sahifasidan oling, ma’lumotnoma yoki messenjerda kimdir yuborgan kontaktdan emas. To‘lov brendlarining soxta «qo‘llab-quvvatlash» raqamlari ko‘p.
+Demak, o‘zbekcha domen endi vitrina emas, ammo bu xizmat yopilgan degani emas. Eng ishonchli tirik belgi — ilovalar do‘konidagi rasmiy sahifalar. Telefon kerak bo‘lsa, uni faqat rasmiy saytdagi aloqa bo‘limidan yoki ilova ichidan oling, messenjerda kimdir yuborgan kontaktdan emas. To‘lov brendlarining soxta «qo‘llab-quvvatlash» raqamlari ko‘p.
+
+## ZOOD ilovasi: qaysi biri kimga
+
+Bir nechta o‘xshash nom bor, shuning uchun ishlab chiquvchini tekshiring: rasmiy ilovalar **OrientSwiss** nomidan chiqqan.
+
+| Ilova | Kim uchun | Do‘kon sahifasida yozilgani |
+|---|---|---|
+| ZOOD: Buy Now, Pay Later | xaridor | 12 oygacha bo‘lib to‘lash, ZOOD Card, faqat O‘zbekiston, Pokiston va Livanda ([Google Play](https://play.google.com/store/apps/details?id=com.zoodel.kz), [App Store](https://apps.apple.com/uz/app/zood-buy-now-pay-later/id1281450163)) |
+| ZOOD Business | do‘kon | QR kod, tranzaksiyalar, qaytarish, xodim va do‘kon boshqaruvi ([Google Play](https://play.google.com/store/apps/details?id=com.zoodmall.merchant)) |
+| Zood Pay Merchant | sub-distributor | mobil hisob to‘ldirish sotuvi; bo‘lib to‘lash ilovasi emas |
+
+2026-yil dekabrda Google Play’da xaridor ilovasining so‘nggi yangilanishi 6-noyabr 2025, do‘kon ilovasiniki 16-iyul 2025 deb turibdi. Ya’ni ilova sahifasi bor, lekin bir yildan beri yangilanmagan: hamkorlik boshlashdan oldin xizmat javob berayotganini o‘zingiz tekshiring.
 
 ## Do‘kon uchun ZoodPay: rasmiy nima ma’lum
 
-2021-yildagi nashrlar Texnomart tarmog‘idagi bo‘lib to‘lashni tasvirlaydi: narx uch teng qismga bo‘lingan, birinchisi xaridda, qolganlari 30 va 60 kundan keyin, xaridor uchun qo‘shimcha foizsiz ([Spot.uz, 2021-yil mart](https://www.spot.uz/ru/2021/03/15/texnomart)). Bu mahsulot qanday ko‘ringanining tarixiy misoli, bugungi shartlar emas.
+[ZOOD Business sahifasiga](https://play.google.com/store/apps/details?id=com.zoodmall.merchant) ko‘ra jarayon shunday: xaridor do‘kondagi QR kodni skanerlaydi, ZOOD ilovasida xarid limiti so‘raydi, darhol qaror oladi, keyin ilovadagi kodni skanerlab xarid qiladi. Tavsifda «xaridor bo‘lib to‘laydi, ZoodPay esa sizga oldindan va to‘liq to‘laydi» deyilgan. Bu provayderning o‘z ta’rifi: komissiya foizi, pul tushish muddati va qaytarish tartibi unda yo‘q.
 
-Qaror qilishdan oldin sotuvchi provayderdan yozma ravishda olishi kerak bo‘lgan narsalar:
+2021-yilgi nashrlar Texnomart tarmog‘idagi bo‘lib to‘lashni ham tasvirlaydi: narx uch teng qismga bo‘lingan, qolganlari 30 va 60 kundan keyin ([Spot.uz, 2021-yil mart](https://www.spot.uz/ru/2021/03/15/texnomart)). Bu tarix, bugungi shartlar emas. Sotuvchi uchun savollar sahifasi rasmiy saytda [zood.biz/ru/merchants-faq](https://www.zood.biz/ru/merchants-faq) manzilida turadi.
 
-1. Shartnoma tomoni kim: guruh kompaniyasi yoki mahalliy yuridik shaxs.
-2. Mercant komissiyasi: muddatli to‘lovdagi har bir sotuvdan foiz yoki qat’iy summa.
-3. Do‘kon pulni qachon oladi: o‘sha kunmi yoki xaridor to‘lagan sari.
-4. Xaridor to‘lamasa, xavfni kim ko‘taradi.
-5. Qaytarish va bekor qilishda nima bo‘ladi.
-6. Qaysi shaharlar va xaridor guruhlari qabul qilinadi.
+Imzolashdan oldin yozma oling:
 
-Provayder bu bandlarni e’lon qilmasa, ular shartnomada hal bo‘ladi va hech bir blog sizga foizni aytmasligi kerak. Shu sababli bu maqola ham uni keltirmaydi.
+1. Shartnoma tomoni kim va u qaysi yuridik shaxs.
+2. Mercant komissiyasi: har sotuvdan foiz yoki qat’iy summa.
+3. «Oldindan va to‘liq» to‘lov amalda qaysi kuni hisobingizga tushadi.
+4. Xaridor to‘lamasa, xavf butunlay provayderdami.
+5. Qaytarish va bekor qilishda pul kimdan qaytadi.
+6. Qaysi shahar va xaridor guruhlari qabul qilinadi.
+
+Provayder bandlarni e’lon qilmasa, ular shartnomada hal bo‘ladi va hech bir blog sizga foizni aytmasligi kerak. Shu sababli bu maqola ham uni keltirmaydi.
 
 ## Muddatli to‘lov o‘rtacha chekni qanday o‘zgartiradi: misol
 
@@ -62,6 +78,10 @@ Bu shartli misol, raqamlar o‘ylab topilgan; o‘zingiznikini qo‘ying. Do‘k
 | Xizmat narxidan keyingi tushum | 16 000 000 | 23 782 000 |
 
 Mantiq shunday: muddatli to‘lov ikki ish qiladi. Ko‘proq odam sotib olishga qaror qiladi (konversiya) va xaridor qimmatroq modelni oladi (chek). Narxi — komissiya. Qoida oddiy: yangi sotuvlardan qo‘shimcha yalpi marja muddatli to‘lovdagi barcha sotuvlarga tushadigan komissiyadan katta bo‘lsa, u o‘zini oqlaydi. Marja 20 % va komissiya 6 % bo‘lsa, marjaning uchdan biri komissiyaga ketadi, shuning uchun avval bitta tovar guruhida sinab ko‘ring.
+
+### Komissiya qachon marjani yeb qo‘yadi
+
+Yuqoridagi jadvalda yalpi marja 20 % bo‘lsin (shartli). Muddatli to‘lovsiz marja 16 000 000 × 20 % = 3 200 000 so‘m. U bilan: 25 300 000 × 20 % − 1 518 000 = 3 542 000 so‘m, ya’ni foyda atigi 342 000 so‘m ko‘p. Chegaraviy komissiya: (5 060 000 − 3 200 000) ÷ 25 300 000 ≈ 7,4 %. Komissiya shundan yuqori bo‘lsa, ushbu misolda muddatli to‘lov pul olib kelmaydi, garchi tushum o‘ssa ham. Hisob hamma sotuv muddatli to‘lovda, deb faraz qiladi; aralash bo‘lsa, komissiyani faqat shu sotuvlardan oling.
 
 ## Muddatli to‘lovni sinash: 4 haftalik reja
 
@@ -85,7 +105,7 @@ Ro‘yxat ZoodMall, Uzum, xorijiy va mahalliy maydonlar uchun ham mos. Joylashti
 
 ## Level Marketing tajribasi: muddatli to‘lov va ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yoshda, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari reklama raqamlari bo‘yicha eng yaxshi bilgan nishalarimizdan biri.
+Level Marketing — Toshkentdagi marketing agentligi, uch yoshda, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari reklama kabinetlarimizda alohida ko‘rinadigan yo‘nalish.
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlari (5+ loyiha) lid-forma reklamasiga taxminan $12 000 sarflab, taxminan 30 000 ta ariza oldi, o‘rtacha bir ariza $0,39. Shu kabinetlarda reklamaga muddatli to‘lov taklifi qo‘shilganda ariza narxi $0,16–0,47 oralig‘igacha tushgan. Bu reklama raqamlari (murojaat narxi), sotuv emas.
 
@@ -99,7 +119,7 @@ Reklama va arizalar bilan ishlash birga sozlanganda elektronika do‘koni qanday
 
 ## Yonida sun’iy intellekt qayerda yordam beradi
 
-ZoodMall ham, ZoodPay ham iqtibos keltirsa bo‘ladigan AI funksiyalarini e’lon qilmaydi, shuning uchun bu yerda ular da’vo qilinmaydi. Tashqi yordamchi (ChatGPT, Claude yoki Gemini) yonida uch vazifada foydali: reklama uchun muddatli to‘lov taklifi matnini yozish, uzun shartnomani o‘qib savollar ro‘yxatini tuzish, tovar ro‘yxatini yuklashga tayyorlash. Yordamchi bilan chatga xaridorlar telefonini va bank ma’lumotini qo‘ymang; faqat shaxsni ko‘rsatmaydigan namunalarni bering.
+Bu maqola ZOOD ilovalarida AI funksiyasi bor, deb da’vo qilmaydi. Tashqi yordamchi (ChatGPT, Claude yoki Gemini) yonida uch vazifada foydali: reklama uchun muddatli to‘lov taklifi matnini yozish, uzun shartnomani o‘qib savollar ro‘yxatini tuzish, tovar ro‘yxatini yuklashga tayyorlash. Yordamchi bilan chatga xaridorlar telefonini va bank ma’lumotini qo‘ymang; faqat shaxsni ko‘rsatmaydigan namunalarni bering.
 
 ## O‘zbekistondagi biznes uchun 3 ta aniq qo‘llanish
 
@@ -121,15 +141,15 @@ Muddatli to‘lov, cheki bir-ikki million so‘mdan yuqori do‘konlarga mos: el
 
 ### ZoodMall hozir O‘zbekistonda ishlaydimi?
 
-zoodmall.uz manzili hozir begona saytga yo‘naltiradi, shuning uchun u marketpleysga kirish emas. Xalqaro manzil — intl.zoodmall.com va guruhning rasmiy sahifalari. Skrinshotga yoki boshqa odamning xabariga tayanmang; rasmiy sayt va ilovaning rasmiy sahifasini tekshiring.
+zoodmall.uz begona saytga yo‘naltiradi, lekin ZOOD ilovasining do‘kon sahifasi uni O‘zbekistonda ishlaydi, deb yozadi. Akkauntingizda limit berilishi va mahsulot borligini ilovada tekshiring.
 
 ### ZoodMall telefon raqami qanday?
 
-Kontaktni faqat xizmatning rasmiy saytidan yoki rasmiy ilovadan oling. Ijtimoiy tarmoqdagi post yoki notanish odam xabaridagi raqam karta ma’lumotini yoki «garov» so‘raydigan firibgarga tegishli bo‘lishi mumkin.
+Tasdiqlangan raqamni bu maqola keltirmaydi. Kontaktni faqat zood.biz’dagi aloqa bo‘limidan yoki rasmiy ilovadan oling; notanish odam yuborgan raqam karta ma’lumotini yoki «garov» so‘raydigan firibgarga tegishli bo‘lishi mumkin.
 
 ### Do‘kon ZoodPay’ni qanday ulaydi?
 
-Boshlang‘ich nuqta — zoodpay.com dagi mercantlar bo‘limi; mercantlarni provayderning o‘zi ko‘rib chiqadi va shartlarni o‘zi belgilaydi. Komissiya, to‘lov muddati va xavf taqsimotini yozma so‘rang, shartnomani esa buxgalteringiz o‘qisin.
+Boshlang‘ich nuqta — ZOOD Business ilovasi va zood.biz’dagi sotuvchilar savollari. Mercantni provayder ko‘rib chiqadi. Komissiya, to‘lov muddati va xavf taqsimotini yozma so‘rang, shartnomani buxgalteringiz o‘qisin.
 
 ### Muddatli to‘lov har doim sotuvni oshiradimi?
 
@@ -137,7 +157,7 @@ Yo‘q. Muammo bir martalik to‘lov hajmida bo‘lganda, masalan kir yuvish mas
 
 ## Xulosa
 
-ZoodMall va ZoodPay — ikki xil narsa: marketpleys va to‘lov usuli. Ikkalasidan biriga rejalashdan oldin u sizga mavjudligiga ishonch hosil qiling, komissiya va to‘lov shartlarini o‘qing va muddatli to‘lovni bitta tovar guruhida sinang. Taklif va uni sotadigan reklamaga ikkinchi nigoh kerak bo‘lsa, Level Marketing bepul audit taklif qiladi.
+ZoodMall va ZoodPay — ikki xil narsa: savdo nomi va to‘lov usuli. Ikkalasidan biriga rejalashdan oldin u sizga mavjudligiga ishonch hosil qiling, komissiya va to‘lov shartlarini o‘qing va muddatli to‘lovni bitta tovar guruhida sinang. Taklif va uni sotadigan reklamaga ikkinchi nigoh kerak bo‘lsa, Level Marketing bepul audit taklif qiladi.
 
 ## Shu mavzuda yana
 

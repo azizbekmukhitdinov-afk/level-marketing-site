@@ -2,6 +2,7 @@
 title: Leonardo AI for business: tokens, plans and product-shot prompts
 description: What Leonardo AI is, how tokens are spent, plan prices (Free, Essential, Premium, Ultimate), ready prompts for product shots and Instagram carousels, costs in soums.
 date: 2026-12-10
+updated: 2026-12-23
 slug: leonardo-ai-for-business
 type: article
 tags: Leonardo AI, AI image generator, AI plans, Instagram content
@@ -19,12 +20,12 @@ Important: the official page itself would not open for us (a 403 error), so the 
 
 ## Leonardo AI free: tokens and plans
 
-A free version exists: according to reviews it gives 150 tokens a day, which do not carry over. On the free plan your creations are public and commercial rights are limited. For business work you need a paid plan.
+A free version exists: according to reviews it gives 150 tokens a day, which do not carry over. According to [Leonardo's help center](https://intercom.help/leonardo-ai/en/articles/8044018-can-i-use-the-images-i-create-commercially), commercial use is allowed on every plan, including Free. On free generations Leonardo.Ai owns the image and you get a non-exclusive licence; with paid ones you own it. Free users can also turn on [Private Mode](https://intercom.help/leonardo-ai/en/articles/8044029-private-public-images).
 
 | Plan | Price per month | Tokens | Note |
 |---|---|---|---|
-| Free | $0 | 150 a day | public creations, limited commercial rights |
-| Essential | $12 | 8,500 | private generation |
+| Free | $0 | 150 a day | commercial use allowed; Leonardo owns free generations |
+| Essential | $12 | 8,500 | you own paid generations |
 | Premium | $30 | 25,000 | unused tokens roll over |
 | Ultimate | $60 | 60,000 | unlimited "relaxed" mode for Motion video models |
 
@@ -119,7 +120,7 @@ If 3 of the 5 are ready on the first or second attempt and gave a result in ads,
 
 ## Limits and privacy
 
-- **On the free plan your creations are public** (according to reviews). Do not make a client's product or a new collection there.
+- **Check privacy.** Public creations are visible to others and may be used to train models. Keep Private Mode on for a client's product or a new collection ([help](https://intercom.help/leonardo-ai/en/articles/8044029-private-public-images)).
 - **Token use cannot be predicted in advance.** Every attempt, including a bad one, spends tokens.
 - **Text and hands** can still go wrong. Compare the product with the original.
 - **Real people.** Do not upload photos of customers or staff without permission: [AI and the law in Uzbekistan: what business owners need to know](/en/blog/ai-law-uzbekistan-business/).
@@ -140,7 +141,7 @@ Other tools: [AI tools comparison for business: which tool for which task](/en/b
 
 ### Is Leonardo AI free?
 
-A free plan exists (150 tokens a day according to reviews), but creations are public and commercial rights are limited. For business, take a paid plan.
+There is a free plan (150 tokens a day according to reviews). Commercial use is allowed on it too, but Leonardo.Ai owns free generations and your licence is non-exclusive ([help](https://intercom.help/leonardo-ai/en/articles/8044018-can-i-use-the-images-i-create-commercially)). If you need ownership, take a paid plan.
 
 ### How do I log in to Leonardo AI?
 

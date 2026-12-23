@@ -1,12 +1,14 @@
 ---
-title: Rasm uchun promptlar: ChatGPT va Gemini uchun 25 ta shablon
-description: Rasm uchun promptlar: ChatGPT va Gemini’da foto yaratish va tahrirlash formulasi, 25 ta tayyor shablon (portret, mahsulot, taom, interyer) va yuzni saqlash qoidasi.
+title: Rasm uchun promptlar: 25 ta tayyor shablon, nusxalab oling
+description: Rasm uchun promptlar: ChatGPT va Gemini uchun 25 ta tayyor shablon, 6 blokli formula, zaif promptni tuzatish misoli va natija yoqmaganda aytiladigan jumlalar.
 date: 2026-12-11
+updated: 2026-12-23
 slug: rasm-uchun-promptlar
 type: article
 tags: rasm uchun prompt, chatgpt, gemini, nano banana, ai foto
 key: rasm-uchun-promptlar
 rubric: brend
+cohort: quality
 ---
 
 Rasm uchun prompt — bu sun’iy intellektga rasmni qanday yaratish yoki tahrirlash kerakligini aytadigan matn: nima tasvirlanadi, qayerda, qanday yorug‘likda, qaysi kamera va kayfiyatda. Fotoni o‘zgartirsangiz, nimaga tegmaslik kerakligini ham yozing. Quyida formula va ChatGPT hamda Gemini uchun 25 ta tayyor shablon.
@@ -37,6 +39,47 @@ Amaliy qoida: fotoni yuklang va birinchi jumlada vazifani yozing («Faqat fonni 
 Gemini’dagi rasm modeli «Nano Banana» deb ataladi; 2026-yil dekabr holatiga eng yangisi — Nano Banana 3. Google uni bitta obyektni ajratib tahrirlashga yaxshi deb ta’riflaydi. Bepul foydalanuvchilarga limit bor va tarifga bog‘liq, aniq sonni rasmiy sahifadan tekshiring. Batafsil: [Nano Banana biznes uchun: rasm, mahsulot foto va promptlar](/blog/nano-banana-biznes-uchun/).
 
 Ikkala xizmatda ham o‘zbek tilida prompt yozish mumkin, lekin rasm ichidagi o‘zbekcha yozuv (ayniqsa o‘ va g‘) xato chiqishi mumkin. Yozuvni o‘zingiz Canva’da qo‘shing.
+
+## Zaif prompt va kuchli prompt: to‘ldirilgan misol
+
+Shartli misol: kichik do‘kon qo‘lda tikilgan sumkani reklama qilmoqchi.
+
+**Zaif variant:** `Sumka uchun chiroyli reklama rasmi qil.`
+
+Model sumkaning rangini, shaklini va fonini o‘zi o‘ylab topadi. Natijada reklamada mijoz oladigan mahsulot emas, boshqa sumka chiqadi.
+
+**Kuchli variant** (nusxalab, qavslarni o‘zgartiring):
+
+`Yuklangan fotodagi sumkaga tegma: shakli, rangi, tikuvi va logotipi aynan o‘sha qolsin. Fonni [och yog‘och stol] bilan almashtir. Yorug‘lik: chapdagi derazadan yumshoq kunduzgi nur. Kadr: yaqin plan, orqa fon biroz xira. Kayfiyat: iliq, sokin. Matn, narx va yangi buyumlar qo‘shma. Format 4:5.`
+
+Farq uzunlikda emas. Kuchli promptda model taxmin qiladigan joy qolmagan: nima saqlanadi, nima o‘zgaradi va rasm qayerga qo‘yiladi.
+
+## ChatGPT yoki Gemini: qaysi ishga qaysi biri
+
+Ikkalasi ham rasm yaratadi va yuklangan fotoni o‘zgartiradi. Farq ko‘proq tahrirlash tugmalarida. Quyidagi jadval 2026-yil dekabr holatiga, rasmiy yordam sahifalari bo‘yicha.
+
+| Vazifa | ChatGPT | Gemini |
+|---|---|---|
+| Bir joyni ko‘rsatib o‘zgartirish | kompyuterda «Comment», telefonda «Edit» | «Select»: obyekt yoki odamni belgilash |
+| Ortiqcha narsani o‘chirish | telefonda «Remove» cho‘tkasi | «Erase» cho‘tkasi |
+| Formatni o‘zgartirish | «Resize» | «Resize» |
+| Bepul tarifda | rasm yaratish bor, limit tarifga bog‘liq | yuklab olish o‘lchami 1K |
+
+Tahrirlash uchun yoshingiz 18 dan katta bo‘lishi haqidagi shart Gemini yordam sahifasida alohida yozilgan. ChatGPT’da belgilangan joydan tashqari qismlar ham o‘zgarib ketishi mumkinligini OpenAI o‘zi ogohlantiradi, shuning uchun natijani asl foto bilan yonma-yon solishtiring.
+
+Rasmiy manbalar: [ChatGPT’da rasmlar](https://help.openai.com/en/articles/11084440-images-in-chatgpt), [Gemini’da rasm yaratish va tahrirlash](https://support.google.com/gemini/answer/14286560).
+
+## Qaysi format qayerga: promptga qo‘shiladigan bitta qator
+
+| Qayerda ishlatiladi | Yoziladigan format | Kompozitsiya qatori |
+|---|---|---|
+| Instagram lentasi | 4:5 | mahsulot markazda, chetlarida joy |
+| Stories va Reels muqovasi | 9:16 | tepa va past qismida muhim narsa bo‘lmasin |
+| Marketpleys kartochkasi | 1:1 yoki maydon talabi bo‘yicha | oq fon, butun mahsulot kadrda |
+| Sayt bosh qismi | 16:9 | matn uchun chapda bo‘sh joy |
+| Telegram post | 4:5 yoki 1:1 | yozuvsiz, narxni postda yozing |
+
+Marketpleys talablari har maydonda boshqacha, shuning uchun o‘lchamni sotuvchi kabinetidan tekshiring.
 
 ## Rasm uchun tayyor promptlar: 25 ta shablon
 
@@ -112,9 +155,9 @@ Farq ≈ 1 mln so‘m, lekin shart: mahsulot suratini siz o‘zingiz telefonda o
 
 Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
 
-Foto va AI bo‘yicha amaliyotimizdan to‘rt qoida.
+Foto va AI’ni reklamada ishlatish bo‘yicha to‘rt maslahat.
 
-1. **Rasm reklamaning bir qismi.** Taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib tahlil qilganmizda ko‘rdik: e’tiborni ushlab turadigan narsa chiroyli kadr emas, aniq taklif. Foto taklifni qo‘llab-quvvatlaydi, o‘rnini bosmaydi.
+1. **Rasm reklamaning bir qismi.** Taxminan 3 000 ta o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz, shuning uchun fotoni ham chiroyiga emas, raqamlarga qarab baholashni maslahat beramiz. Foto taklifni qo‘llab-quvvatlaydi, o‘rnini bosmaydi.
 2. **Tezlik tartibdan keladi.** Biz Reels’ni 48 soatda tayyorlaymiz. Rasmda ham tezlik kerak bo‘lsa, yuqoridagi promptlarni jamoaviy hujjatga yig‘ib, har biriga ishlagan variantni yozib borishni tavsiya qilamiz.
 3. **Fotoni haqiqiy odamga bog‘lang.** Shaxsiy brendda ishonchni yuz beradi. Biz bu yo‘nalishdagi tajribani [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida yig‘ganmiz. AI esa fon, yorug‘lik va yordamchi kadrlarni tezlashtiradi.
 4. **Natijani raqam bilan o‘lchang.** Foto variantlarini reklamada sinab, lid narxini solishtiring. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lead-form reklamalari, 2026-yil noyabrgacha): ta’lim $1,59, tibbiyot $0,49, mebel va interyer $4,39. Bular reklama raqamlari, sotuv emas.
@@ -122,6 +165,21 @@ Foto va AI bo‘yicha amaliyotimizdan to‘rt qoida.
 CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlarini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi, lidga 30 daqiqa ichida javob beramiz. Chiroyli rasm lid olib keladi, javob esa uni mijozga aylantiradi.
 
 Rasmlaringiz reklamada nima beryapti — [bepul audit uchun ariza qoldiring](/ariza/).
+
+## Natija yoqmadimi: tuzatuvchi jumlalar
+
+Promptni boshidan yozish shart emas. Shu suhbatda bitta aniq jumla yozing. Har safar faqat bitta narsani o‘zgartirsangiz, nima yordam berganini bilasiz.
+
+| Muammo | Nusxalab yoziladigan jumla |
+|---|---|
+| Yuz o‘xshamay qoldi | `Asl fotodagi yuzga qayt, faqat fonni o‘zgartir.` |
+| Mahsulot rangi boshqacha | `Mahsulot rangini asl fotodagidek qil, boshqa hech narsaga tegma.` |
+| Rasm sun’iy ko‘rinadi | `Tekstura va soyalarni tabiiy qil, terini silliqlama.` |
+| Fon diqqatni tortadi | `Fonni soddalashtir va xiraroq qil.` |
+| Matn uchun joy yo‘q | `Obyektni o‘ngga sur, chap uchdan bir qism bo‘sh qolsin.` |
+| Ortiqcha buyum paydo bo‘ldi | `[Buyum]ni olib tashla, qolgani o‘zgarmasin.` |
+
+Uch-to‘rt tuzatishdan keyin rasm buzila boshlasa, yangi suhbat oching va asl fotoni qayta yuklang. Ketma-ket tahrirlar mayda xatolarni to‘playdi. Ishlagan jumlani shablon yoniga yozib qo‘ying: keyingi mahsulotda vaqt tejaladi.
 
 ## Rasm uchun prompt yozishdagi xatolar
 

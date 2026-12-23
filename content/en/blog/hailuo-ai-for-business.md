@@ -2,6 +2,7 @@
 title: Hailuo AI for business: product photo to video and credit budget
 description: What Hailuo AI is, how image to video works, 3 copyable prompts, a credit budget calculation, limits for users in Uzbekistan and data privacy cautions.
 date: 2026-12-10
+updated: 2026-12-23
 slug: hailuo-ai-for-business
 type: article
 tags: Hailuo AI, MiniMax, image to video, AI video, business
@@ -9,7 +10,7 @@ key: hailuo-ai-biznes-uchun
 rubric: video
 ---
 
-Hailuo AI is an AI video generator from the Chinese company MiniMax: you give it text or a photo and get back a short clip of a few seconds. For a business the main use is animating a product photo and getting a short cutaway (B-roll) for Reels. One important caveat: as of December 2026 the official pricing page did not load for us in a verifiable form, so we do not quote plan prices. Check the page yourself before paying.
+Hailuo AI is an AI video generator from the Chinese company MiniMax: you give it text or a photo and get back a short clip of a few seconds. For a business the main use is animating a product photo and getting a short cutaway (B-roll) for Reels. As of December 2026 the Standard plan is $14.99 a month (limited-time $7.99) with 1,000 credits; check the [pricing page](https://hailuoai.video/pricing) before paying.
 
 ## What Hailuo AI is
 
@@ -19,7 +20,7 @@ The result is a clip measured in seconds, not a finished ad. You assemble it in 
 
 ## Hailuo AI pricing and credits: what to check
 
-Hailuo pricing is built on credits: each clip spends credits depending on the model, length and quality. As of December 2026 the official plans page (hailuoai.video/pricing) did not open with a plain request, and third-party reviews quote plan prices differently. That is why we give no exact sums.
+Hailuo pricing is built on credits: each clip spends credits depending on the model, length and quality. As of December 2026 Standard costs $14.99 a month (limited-time offer $7.99) and gives 1,000 credits; free downloads carry a watermark, paid ones do not ([pricing](https://hailuoai.video/pricing), [payment policy](https://hailuoai.video/doc/payment-policy.html)). Higher plans cost more.
 
 Before subscribing, check these on the page:
 
@@ -97,7 +98,7 @@ The fifth step is skipped most often, and a pretty clip feels like it "worked". 
 ## Questions and answers
 
 ### Is Hailuo AI free?
-The official site may offer a free start, but we could not confirm the exact credits and terms. After signing up, check your credit balance and the watermark rule.
+You can start free, but free downloads carry a watermark ([payment policy](https://hailuoai.video/doc/payment-policy.html)). After signing up, check your credit balance.
 
 ### How does Hailuo AI image to video work?
 You upload a photo, describe the motion in English, and the service returns a clip of a few seconds. Do not use the result without checking that the product's shape is unchanged.

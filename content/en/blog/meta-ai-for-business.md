@@ -2,6 +2,7 @@
 title: Meta AI for business: Instagram, WhatsApp, availability
 description: What Meta AI is, whether it works in Uzbekistan, language support and price as of December 2026. SMM prompts and a worked ad-report review for business owners.
 date: 2026-12-10
+updated: 2026-12-23
 slug: meta-ai-for-business
 type: article
 tags: Meta AI, Instagram, WhatsApp, SMM, AI assistant
@@ -24,7 +25,7 @@ The main features shown on that page:
 - a daily briefing if you connect email and calendar
 - for business users: connecting an Instagram professional account, Meta Ads Manager and Google Workspace
 
-The page shows no price and we saw no paid-plan table. As of December 2026, check in your app what is open to you. Source: [Meta AI official page](https://ai.meta.com/get-meta-ai/).
+Everyday use of Meta AI stays free. The paid Meta One plans give higher AI usage: Core $7.99 and Premium $19.99 a month; they are rolling out gradually, so check what your app offers. Source: [Meta's announcement](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/).
 
 ## Does Meta AI work in Uzbekistan
 
@@ -127,7 +128,7 @@ To compare with other tools: [AI tools comparison for business](/en/blog/ai-tool
 
 ### Is Meta AI free?
 
-The official page shows no price and we saw no paid-plan table. As of December 2026 check the terms in your own app.
+Everyday use of Meta AI stays free. The paid Meta One plans give higher AI usage: Core $7.99 and Premium $19.99 a month; they are rolling out gradually, so check what your app offers.
 
 ### How do I download Meta AI?
 

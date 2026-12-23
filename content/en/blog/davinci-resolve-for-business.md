@@ -2,6 +2,7 @@
 title: DaVinci Resolve explained: free vs Studio, Reels and colour
 description: What DaVinci Resolve is, how the free version differs from Studio at $295, which AI tools exist as of December 2026, and how to build Reels and interviews.
 date: 2026-12-12
+updated: 2026-12-23
 slug: davinci-resolve-for-business
 type: article
 tags: DaVinci Resolve, video editing, colour grading, Reels, captions
@@ -53,7 +54,12 @@ On automatic captions: the page lists Subtitles and Closed Captioning and "text 
 
 ## System requirements: will your computer cope
 
-Resolve is heavier than CapCut or Filmora. Exact requirements (video memory, RAM, drivers) change by version and are published on Blackmagic's support pages; the main official page does not list them. Check them before downloading. General advice: on a weak laptop even a 1080p project can lag, so install the free version first and test it on your own footage.
+Resolve is heavier than CapCut or Filmora. Minimum requirements from the [official DaVinci Resolve 21.2.2 readme](https://www.blackmagicdesign.com/support/readme/11690d9607014e7584a3818a6d69d955):
+
+- **Mac:** macOS 15 Sequoia or later, an Apple Silicon computer, 8 GB of memory (16 GB when using Fusion);
+- **Windows:** Windows 10 Creators Update, 16 GB of memory (32 GB when using Fusion), an integrated or discrete GPU with at least 4 GB of VRAM (OpenCL 1.2 or CUDA 12.8).
+
+This is the floor: on a weak laptop even a 1080p project can lag, so install the free version first and test it on your own footage.
 
 ## Learning curve: an honest view
 

@@ -2,6 +2,7 @@
 title: Taplink nima: Instagram uchun havola sahifasi va 5 xato
 description: Taplink nima, nimalar qiladi, qachon yetarli va qachon landing kerak. Salon, o‘quv markazi va do‘kon uchun sahifa tuzilmasi, 5 xato va hisob-kitob misoli.
 date: 2026-12-12
+updated: 2026-12-23
 slug: taplink-biznes-uchun
 type: article
 tags: taplink, instagram bio, havola sahifasi, mini-landing, lid forma
@@ -21,7 +22,7 @@ Arizalar haqida sayt shuni aytadi: yangi ariza haqida xabar messenjer va pochtag
 
 ## Taplink narxi va to‘lov: nimasi tasdiqlangan, nimasi yo‘q
 
-Taplink’ning rasmiy xalqaro yordam sahifasida (taplink.at) uch tarif nomi uchraydi: Basic (bepul), Pro va Business. Ko‘p havolali sahifa bepul tarifda ham mavjud, lekin qaysi funksiya qaysi tarifga kirishini (piksel, o‘z domen, CRM, to‘lov qabul qilish) rasmiy narx sahifasidan tasdiqlay olmadik: sahifa dinamik yuklanadi va matn bermadi.
+Taplink’ning rasmiy xalqaro yordam sahifasida (taplink.at) uch tarif nomi uchraydi: Basic (bepul), Pro va Business. Ko‘p havolali sahifa bepul tarifda ham mavjud, ammo «Messenjerlar» va «Ijtimoiy tarmoqlar» bloklari unga [kirmaydi](https://taplink.ru/help/faq/common/plans/428.html). Pullik tarifning minimal muddati Rossiyadan tashqarida [3 oy](https://taplink.ru/help/faq/common/plans/196.html). Boshqa funksiyalar qaysi tarifga kirishini (piksel, o‘z domen, CRM, to‘lov qabul qilish) rasmiy narx sahifasidan tasdiqlay olmadik: sahifa dinamik yuklanadi va matn bermadi.
 
 Shuning uchun aniq narx yozmaymiz. Qaror qilishdan oldin o‘zingiz [taplink.cc/prices](https://taplink.cc/prices) sahifasida tekshiring:
 
@@ -30,7 +31,7 @@ Shuning uchun aniq narx yozmaymiz. Qaror qilishdan oldin o‘zingiz [taplink.cc/
 - o‘z domeningizni ulash mumkinmi;
 - narx qaysi valyutada ko‘rsatilgan va O‘zbekistondan qaysi karta bilan to‘lash mumkin.
 
-Oxirgi nuqta alohida: Taplink MDH bozoriga qaratilgan xizmat, O‘zbekiston kartasi bilan to‘lash imkoniyatini rasmiy manbada topa olmadik. Imkoniyatni va‘da qilmaymiz: avval bepul tarifda sahifa yig‘ing, to‘lov bosqichiga yetganda kartangiz o‘tishini ko‘ring.
+Oxirgi nuqta alohida: Taplink MDH bozoriga qaratilgan xizmat, O‘zbekiston kartasi bilan to‘lash imkoniyatini rasmiy manbada topa olmadik. Imkoniyatni va‘da qilmaymiz: avval bepul tarifda (messenjer bloklarisiz) sahifa yig‘ing, to‘lov bosqichiga yetganda kartangiz o‘tishini ko‘ring.
 
 AI funksiyalari: rasmiy bosh sahifada Taplink ichidagi AI yordamchi haqida gap yo‘q, shuning uchun u bor deb yozmaymiz. Matnlarni tayyorlashda tashqi AI yordam berishi mumkin, masalan [prompt yozish qoidalari](/blog/prompt-yozish-qoidalari/) bo‘yicha ChatGPT yoki Gemini bilan.
 
@@ -120,7 +121,7 @@ Instagram bio matni va tugmalar uchun tayyor shablonlar: [Instagram bio namunala
 
 ### Taplink bepulmi?
 
-Rasmiy yordam sahifasida Basic nomli bepul tarif ko‘rsatilgan, qo‘shimcha imkoniyatlar Pro va Business tariflarida. Qaysi funksiya qaysi tarifda ekanini hamda narxni [taplink.cc/prices](https://taplink.cc/prices) sahifasida joriy holatda tekshiring.
+Rasmiy yordam sahifasida Basic nomli bepul tarif ko‘rsatilgan, qo‘shimcha imkoniyatlar Pro va Business tariflarida. Messenjer va ijtimoiy tarmoq bloklari bepul tarifga [kirmaydi](https://taplink.ru/help/faq/common/plans/428.html), pullik tarif Rossiyadan tashqarida kamida [3 oyga](https://taplink.ru/help/faq/common/plans/196.html) to‘lanadi. Qolgan funksiyalar qaysi tarifda ekanini hamda narxni [taplink.cc/prices](https://taplink.cc/prices) sahifasida joriy holatda tekshiring.
 
 ### Taplink’ga O‘zbekistondan kirish va to‘lash mumkinmi?
 

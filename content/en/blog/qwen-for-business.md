@@ -2,6 +2,7 @@
 title: Qwen AI for business: free chat, open models, limits
 description: Qwen AI by Alibaba as of December 2026: chat and API prices, Uzbek and Russian quality, open models, a token cost calculation and prompts for Uzbekistan.
 date: 2026-12-10
+updated: 2026-12-23
 slug: qwen-for-business
 type: article
 tags: Qwen, AI chatbot, Alibaba, AI for business, open models
@@ -15,7 +16,7 @@ Qwen AI (pronounced "chwen") is the AI chatbot and model family from China's Ali
 
 Qwen is the model brand of Alibaba's team. It has three faces: a chat in the browser and apps (chat.qwen.ai), a paid API through Alibaba Cloud, and open models on Hugging Face. They are different products with different prices, privacy and abilities.
 
-As of December 2026 the chat page shows a model selector with Qwen3.7-Plus and an automatic mode. You need to sign up and accept the terms. We did not see a price table on the page itself: Alibaba has promoted the chat as free for consumers, but check the current terms in the app.
+As of December 2026 the chat page shows a model selector with Qwen3.7-Plus and an automatic mode. You need to sign up and accept the terms. The chat has a free mode, and the official app also sells paid levels (prices below).
 
 Qwen3.7-Plus is a closed model: its weights are not published and it is reached through Alibaba Cloud Model Studio. The open line is separate. For example Qwen4-35B-A3B on Hugging Face is released under the Apache 2.0 licence, and its model card carries an update dated 7 December 2026.
 
@@ -35,11 +36,11 @@ Score each from 1 to 5. If the average is below 4, use Qwen for Russian and Engl
 
 ## How much Qwen AI costs: chat, API and open models
 
-The chat price is not shown on the page, while the API is paid. Alibaba Cloud's documentation lists Qwen3.7-Plus in the Singapore (International) scope at $0.40 per million input tokens and $1.60 per million output tokens for inputs up to 256K tokens. The context window is 1 million tokens.
+The chat has a free mode, and the official app sells Lite ($4), Plus ($19) and Pro ($99) levels ([App Store](https://apps.apple.com/uz/app/id6757738627)). The API is paid separately. Alibaba Cloud's documentation lists Qwen3.7-Plus in the Singapore (International) scope at $0.40 per million input tokens and $1.60 per million output tokens for inputs up to 256K tokens. The context window is 1 million tokens.
 
 | Route | Price (December 2026) | Best for |
 |---|---|---|
-| chat.qwen.ai | sign-up; check the price in the app | one user, trials |
+| chat.qwen.ai and app | free mode; in the app Lite $4, Plus $19, Pro $99 | one user, trials |
 | Alibaba Cloud API (Qwen3.7-Plus) | $0.40 input / $1.60 output per 1M tokens | developers, automation |
 | Open models (Hugging Face) | Apache 2.0 licence, but the server is yours | sensitive data, technical team |
 
@@ -112,7 +113,7 @@ To compare with other tools see [AI tools comparison for business](/en/blog/ai-t
 
 ### Is Qwen AI free?
 
-Alibaba promotes the chat as free for consumers, but the page shows no price. The API is paid: for Qwen3.7-Plus $0.40 per 1M input and $1.60 per 1M output tokens (Singapore, International, December 2026).
+The chat has a free mode, and the official app sells Lite ($4), Plus ($19) and Pro ($99) levels ([App Store](https://apps.apple.com/uz/app/id6757738627)). The API is paid: for Qwen3.7-Plus $0.40 per 1M input and $1.60 per 1M output tokens (Singapore, International, December 2026).
 
 ### Does Qwen work in Uzbekistan?
 

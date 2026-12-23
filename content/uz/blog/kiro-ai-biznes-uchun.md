@@ -84,7 +84,7 @@ Yuklab olish: kiro.dev saytida macOS, Windows va Linux uchun o‘rnatuvchi bor; 
 
 Kirish usullari: GitHub, Google, AWS Builder ID yoki tashkilot hisobi. Hujjatda aytilishicha, AWS akkaunti shart emas. «Kiro AI API key» so‘rovi haqida: API kalit CI va headless (interfeyssiz) ishga tushirish uchun mavjud, oddiy foydalanuvchiga u kerak emas.
 
-O‘zbekistondan ishlashi haqida: biz rasmiy hujjatda taqiq ham, ruxsat ham topmadik, shuning uchun va’da bermaymiz. Avval bepul tarifda kirib ko‘ring. Pullik tarif uchun kartangiz qabul qilinishini obuna qilishdan oldin tekshiring. O‘zbek tilida ishlashi haqida rasmiy ma’lumot yo‘q: topshiriqni ingliz yoki rus tilida yozish ishonchliroq.
+O‘zbekistondan ishlashi haqida: [rasmiy savol-javob sahifasida](https://kiro.dev/faq/) O‘zbekiston pullik tarifni sotib olish mumkin bo‘lgan to‘lov manzili mamlakatlari ro‘yxatida bor (ijtimoiy tarmoq yoki AWS Builder ID orqali kirganda). Modellar to‘plami mamlakatga qarab farq qilishi mumkin. Avval bepul tarifda kirib ko‘ring. Pullik tarif uchun kartangiz qabul qilinishini obuna qilishdan oldin tekshiring. O‘zbek tilida ishlashi haqida rasmiy ma’lumot yo‘q: topshiriqni ingliz yoki rus tilida yozish ishonchliroq.
 
 ## Birinchi haftada xavfsiz ishlash sozlamalari
 

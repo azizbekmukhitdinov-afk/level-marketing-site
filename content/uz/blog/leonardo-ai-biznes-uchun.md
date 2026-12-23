@@ -2,6 +2,7 @@
 title: Leonardo AI: tokenlar, tariflar va mahsulot rasmi uchun prompt
 description: Leonardo AI nima, tokenlar qanday sarflanadi, tariflar narxi (Free, Essential, Premium, Ultimate), mahsulot rasmi va Instagram karusel uchun tayyor promptlar.
 date: 2026-12-10
+updated: 2026-12-23
 slug: leonardo-ai-biznes-uchun
 type: article
 tags: Leonardo AI, rasm generatsiyasi, AI tariflari, Instagram kontent
@@ -19,12 +20,12 @@ Muhim: sahifaning o‘zi yopiq, bizning vositalarimiz uni ochmadi (403 xato), sh
 
 ## Leonardo AI free: tokenlar va tariflar
 
-Leonardo AI free versiya bor: sharhlarga ko‘ra kuniga 150 token beradi, ular ertasiga o‘tmaydi. Bepul rejada ishlar boshqalarga ochiq ko‘rinadi va tijorat huquqlari cheklangan. Biznes ishi uchun pullik tarif kerak.
+Leonardo AI free versiya bor: sharhlarga ko‘ra kuniga 150 token beradi, ular ertasiga o‘tmaydi. [Leonardo yordam markaziga](https://intercom.help/leonardo-ai/en/articles/8044018-can-i-use-the-images-i-create-commercially) ko‘ra, tijorat maqsadida foydalanishga barcha tariflarda, Free’da ham ruxsat bor. Bepul generatsiyalar Leonardo.Ai’ga tegishli bo‘ladi, sizga eksklyuziv bo‘lmagan litsenziya beriladi; pullik generatsiyalar sizniki. [Private Mode](https://intercom.help/leonardo-ai/en/articles/8044029-private-public-images) bepul foydalanuvchilarda ham bor.
 
 | Tarif | Narx (oyiga) | Tokenlar | Izoh |
 |---|---|---|---|
-| Free | $0 | 150 / kun | ishlar ochiq, tijorat huquqi cheklangan |
-| Essential | $12 | 8 500 | yopiq generatsiya |
+| Free | $0 | 150 / kun | tijoratga ruxsat; bepul generatsiya Leonardo’niki |
+| Essential | $12 | 8 500 | pullik generatsiya sizniki |
 | Premium | $30 | 25 000 | tokenlarni keyingi oyga o‘tkazish (rollover) |
 | Ultimate | $60 | 60 000 | Motion videolari uchun cheksiz «relaxed» rejim |
 
@@ -119,7 +120,7 @@ Agar 5 tadan 3 tasi birinchi yoki ikkinchi urinishda tayyor bo‘lsa va reklamad
 
 ## Cheklovlar va maxfiylik
 
-- **Bepul rejada ishlaringiz ochiq** ko‘rinadi (sharhlarga ko‘ra). Mijoz mahsuloti yoki yangi kolleksiyani bepul rejada yaratmang.
+- **Maxfiylikni tekshiring.** Ochiq ishlar boshqalarga ko‘rinadi va model o‘qitishda ishlatilishi mumkin. Mijoz mahsuloti yoki yangi kolleksiya uchun Private Mode yoqilgan bo‘lsin ([yordam](https://intercom.help/leonardo-ai/en/articles/8044029-private-public-images)).
 - **Token sarfi oldindan noaniq.** Har bir urinish token yeydi, yomon natijalar ham.
 - **Rasmdagi yozuv va qo‘llar** hali ham xato qilishi mumkin. Mahsulotni original bilan solishtiring.
 - **Haqiqiy odamlar.** Ruxsatsiz mijoz yoki xodim suratini yuklamang: [AI va qonun: tadbirkor bilishi kerak bo‘lgan qoidalar](/blog/ai-va-qonun/).
@@ -140,7 +141,7 @@ Boshqa vositalar bilan: [AI vositalari taqqoslash: biznes uchun qaysi biri qaysi
 
 ### Leonardo AI bepulmi?
 
-Bepul reja bor (sharhlarga ko‘ra kuniga 150 token), lekin ishlar ochiq va tijorat huquqi cheklangan. Biznes uchun pullik tarifni olish ma’qul.
+Bepul reja bor (sharhlarga ko‘ra kuniga 150 token). Unda tijoratga ham ruxsat bor, lekin bepul generatsiyalar Leonardo.Ai’ga tegishli va litsenziyangiz eksklyuziv emas ([yordam](https://intercom.help/leonardo-ai/en/articles/8044018-can-i-use-the-images-i-create-commercially)). Egalik huquqi kerak bo‘lsa, pullik tarif oling.
 
 ### Leonardo AI login qanday qilinadi?
 

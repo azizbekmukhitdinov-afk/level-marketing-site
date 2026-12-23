@@ -2,6 +2,7 @@
 title: Photomath va Gauth AI nima: ota-ona va repetitor uchun qo‘llanma
 description: Photomath va Gauth AI nima, bepul va pullik tomoni, nusxa ko‘chirishni qanday sezish va o‘quv markazi uyga vazifani bunday ilovalarga qarshi qanday tuzishi.
 date: 2026-12-12
+updated: 2026-12-23
 slug: photomath-va-gauth-ai
 type: article
 tags: Photomath, Gauth AI, uyga vazifa, repetitor, o‘quv markazi
@@ -15,7 +16,7 @@ Photomath va Gauth AI — masalaning rasmini olib, uning yechimini qadamma-qadam
 
 Photomath — matematik misol yoki masalaning rasmini olsangiz, yechimni qadamlar bilan va ba’zan bir necha usulda ko‘rsatadigan ilova. Rasmiy sayt photomath.com bo‘yicha u boshlang‘ich matematikadan kollej darajasigacha (algebra, geometriya, trigonometriya, statistika, hisob) bilan ishlaydi, shuningdek, "aqlli kalkulyator" bor.
 
-Narx (2026-yil dekabr holatiga, rasmiy sahifa): "Basic" reja bepul ($0) va qadamli tushuntirishlarni o‘z ichiga oladi; oylik pullik reja $9,99 (sinov muddati bilan). Sahifada pullik rejaning bepuldan farqi aniq yozilmagan, shuning uchun obuna olishdan oldin ilova ichidagi tavsifni o‘qing. Sahifada web-versiya haqida gap yo‘q: ilova Google Play va App Store orqali tarqatiladi.
+Narx (2026-yil dekabr holatiga, rasmiy sahifa): "Basic" reja bepul ($0) va qadamli tushuntirishlarni o‘z ichiga oladi; oylik pullik reja $9,99 (sinov muddati bilan). Pullik Photomath Plus animatsion darslar, chuqurroq tushuntirish va maslahatlar qo‘shadi, simvolli matematikaning asosiy qadamli yechimlari esa bepul qoladi ([Photomath yordam sahifasi](https://support.google.com/photomath/answer/14330572)). Sahifada web-versiya haqida gap yo‘q: ilova Google Play va App Store orqali tarqatiladi.
 
 Google bu kompaniyani sotib olishini 2022-yil mayida e’lon qilgan; keyingi yillarda ilova Google nomi ostida chiqa boshlagan. Ilova qancha tilni qo‘llashini va o‘zbek tili bor-yo‘qligini o‘zingiz App Store yoki Google Play dagi tavsifdan tekshiring.
 
@@ -114,7 +115,7 @@ Biznes egasi uchun Photomath asosiy vosita emas, lekin oddiy hisoblar (foiz, pro
 
 ### Photomath bepulmi?
 
-Rasmiy sahifaga ko‘ra "Basic" reja bepul ($0), oylik pullik reja $9,99 (2026-yil dekabr holatiga). Farqini ilova ichida tekshiring.
+Rasmiy sahifaga ko‘ra "Basic" reja bepul ($0), oylik pullik reja $9,99 (2026-yil dekabr holatiga). Plus animatsion darslar, chuqurroq tushuntirish va maslahatlar qo‘shadi; asosiy qadamli yechimlar bepul.
 
 ### Photomath web-versiyasi yoki kompyuter uchun bormi?
 

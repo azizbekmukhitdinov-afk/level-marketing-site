@@ -2,6 +2,7 @@
 title: HeyGen biznes uchun: narx, o‘zbekcha dublyaj va rozilik
 description: HeyGen nima, 2026-yil dekabr narxlari, o‘zbek va rus tilida dublyaj sinovi, 3 ta tayyor prompt, avatar uchun rozilik va maxfiylik qoidalari tadbirkor uchun.
 date: 2026-12-10
+updated: 2026-12-23
 slug: heygen-biznes-uchun
 type: article
 tags: HeyGen, AI avatar, video dublyaj, neyroset, video
@@ -78,14 +79,14 @@ Avatar skripti oddiy gap bilan yoziladi. Quyidagi shablonlarni nusxalab, [qavs] 
 
 ## Dublyaj sinovi: 30 daqiqalik reja
 
-Sinovni bepul tarifda (oyiga 3 video, 1 daqiqagacha) qiling. Shartli misol: 30 soniyalik o‘zbekcha video, unda narx, telefon va ism bor.
+Sinovni bepul tarifda (oyiga 3 video, 1 daqiqagacha) faqat baholash uchun qiling: natija notijorat va model o‘qitishga ishlatilishi mumkin ([shartlar](https://www.heygen.com/terms)), shuning uchun mijoz ma’lumotini yuklamang. Shartli misol: 30 soniyalik o‘zbekcha video, unda narx, telefon va ism bor.
 
 1. Videoda aniq raqamlarni aytib yozing: «290 000 so‘m», «+998 90 123 45 67», «Dilnoza».
 2. Rus tiliga dublyaj qiling va ovozli natijani o‘zbek yoki rus tilini biladigan xodimga eshittiring.
 3. Ball qo‘ying: raqamlar to‘g‘rimi (0–2), ismlar (0–2), urg‘u (0–2), labning mosligi (0–2), umumiy ishonch (0–2).
 4. 8–10 ball bo‘lsa, ishchi videoda ishlating; 5–7 bo‘lsa, faqat ichki material uchun; 4 va pastda — ishlatmang.
 
-Hisob-kitob (shartli, 1 $ ≈ 12 000 so‘m deb): Creator $29 ≈ 348 000 so‘m/oy. Agar oyiga 4 tadan kam video kerak bo‘lsa, bepul tarif va haftada bitta sinov yetarli bo‘lishi mumkin; 10+ video bo‘lsa, pullik tarif mantiqli.
+Hisob-kitob (shartli, 1 $ ≈ 12 000 so‘m deb): Creator $29 ≈ 348 000 so‘m/oy. Agar oyiga 4 tadan kam video kerak bo‘lsa ham, bepul tarif faqat sinov uchun, biznes videosini e’lon qilish uchun emas; 10+ video bo‘lsa, pullik tarif mantiqli.
 
 ## Cheklovlar, rozilik va maxfiylik
 
@@ -108,7 +109,7 @@ Avatar videoni reklamaga yoki sahifaga qo‘yishdan oldin tekshiring:
 ## Savol-javob
 
 ### HeyGen bepulmi?
-Bepul tarif bor: oyiga 3 ta video, 1 daqiqagacha, suv belgisi bilan (2026-yil dekabr holatiga). Reklamada ishlatish uchun belgisiz pullik tarif kerak bo‘ladi.
+Bepul tarif bor: oyiga 3 ta video, 1 daqiqagacha, suv belgisi bilan (2026-yil dekabr holatiga). Reklama uchun pullik tarif kerak: [HeyGen shartlariga](https://www.heygen.com/terms) ko‘ra (2026-yil 22-dekabrdan kuchda) bepul tarif videosi faqat shaxsiy, notijorat foydalanish uchun, bepul tarifdagi materiallar esa model o‘qitishda ishlatilishi mumkin.
 
 ### HeyGen o‘zbek tilida gapiradimi?
 Yordam sahifasida «Uzbek (Latin, Uzbekistan)» video tarjima tillari ro‘yxatida ko‘rsatilgan. Sifatini 30 soniyalik sinov bilan tekshiring: raqamlar va ismlarni alohida eshiting.

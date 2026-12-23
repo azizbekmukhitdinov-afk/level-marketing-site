@@ -1,7 +1,9 @@
 ---
-title: Smartup nima: savdo agentlari, ombor va ERP kimga kerak
-description: Smartup nima, SFA, DMS va FIN modullari, mobil agent ilovasi, narx modeli va AI imkoniyatlari (2026-yil dekabr). Qachon ERP, qachon CRM va ombor dasturi yetadi.
+title: Smartup nima: modullar, narxi so‘mda va kimga kerak
+description: Smartup nima va narxi qancha: 5 kishiga oyiga 1 000 000 so‘mdan (dekabr 2026). Modullar, joriy etish paketlari, 12 kishilik hisob va qachon CRM yetadi.
 date: 2026-12-12
+updated: 2026-12-23
+cohort: quality
 slug: smartup-biznes-uchun
 type: article
 tags: Smartup, ERP, distribyutsiya, savdo agentlari, debitor qarz
@@ -9,15 +11,15 @@ key: smartup-biznes-uchun
 rubric: biznes
 ---
 
-Smartup — O‘zbekistonda ishlab chiqarilgan ERP va savdo avtomatlashtirish platformasi, asosan distribyutorlar va tez aylanadigan tovarlar (FMCG) savdosi uchun: dala agentlari ilovasi, ombor, moliya va xodimlar hisobi. Narx ochiq e’lon qilinmagan: ishlab chiquvchi uni obuna, foydalanuvchi litsenziyalari va modullarga qarab hisoblaydi (2026-yil dekabr holatiga).
+Smartup — O‘zbekistonda ishlab chiqarilgan ERP va savdo avtomatlashtirish platformasi, asosan distribyutorlar va tez aylanadigan tovarlar (FMCG) savdosi uchun: dala agentlari ilovasi, ombor, moliya va xodimlar hisobi. Narxi 5 foydalanuvchigacha oyiga 1 000 000 so‘mdan boshlanadi, QQSsiz; modullar va ishga tushirish alohida (2026-yil dekabr holatiga).
 
 ## Smartup nima va uni kim ishlab chiqargan
 
-App Store’dagi «Smartup ERP» ilovasida ishlab chiquvchi sifatida Green White Solutions (Toshkent) ko‘rsatilgan; ilova tavsifi uni distribyutsiya, ishlab chiqarish, trade-marketing, ombor va moliyaviy hisobni qamrab oluvchi bulutli dastur deb ataydi, tillari — ingliz, rus, o‘zbek ([App Store](https://apps.apple.com/app/id1531868864)). smartup.online — tizimga kirish sahifasi; mahsulot tavsifi va narx modeli vendor saytida (smartup.uz) berilgan.
+App Store’dagi «Smartup SFA» (avval «Smartup ERP») ilovasida ishlab chiquvchi sifatida Green White Solutions (Toshkent) ko‘rsatilgan; ilova tavsifi uni distribyutsiya, ishlab chiqarish, trade-marketing, ombor va moliyaviy hisobni qamrab oluvchi bulutli dastur deb ataydi, tillari — ingliz, rus, o‘zbek ([App Store](https://apps.apple.com/app/id1531868864)). smartup.online — tizimga kirish sahifasi; mahsulot tavsifi va narxlar vendor saytida ([smartup24.com](https://www.smartup24.com/uz/)) berilgan. U yerdagi ma’lumotga ko‘ra, Smartup brendi Smartup Holding Limited’ga tegishli, dasturchi Green White Solutions 2012-yildan ishlaydi.
 
 Vendor saytiga ko‘ra mahsulot qatori: SFA (dala savdosi), DMS (distribyutorlar bilan ishlash), FIN (moliyaviy boshqaruv), B2B Marketplace va do‘konlar uchun POS. Mijoz o‘z ERP’sini (saytda 1C va SAP misol qilingan) saqlab, Smartup’ni ustiga ulashi yoki Smartup’ning o‘z ERP va buxgalteriya yadrosidan foydalanishi mumkin.
 
-Muhim: saytdagi «800 dan ortiq kompaniya» kabi raqamlar vendorning o‘z ma’lumoti, mustaqil tekshiruvdan o‘tmagan. Bu maqolada ularni qaror asosi qilib olmaymiz.
+Muhim: saytdagi «800 dan ortiq mijoz» kabi raqamlar vendorning o‘z ma’lumoti, mustaqil tekshiruvdan o‘tmagan. Bu maqolada ularni qaror asosi qilib olmaymiz.
 
 ## Smartup modullari va nima uchun ishlatiladi
 
@@ -29,28 +31,49 @@ Muhim: saytdagi «800 dan ortiq kompaniya» kabi raqamlar vendorning o‘z ma’
 | Xodimlar | Shtat jadvali, KPI asosida maosh | KPI bilan ishlaydigan jamoa |
 | Trade-marketing | Do‘konlar so‘rovi va auditi, tijorat jihozi nazorati | FMCG ishlab chiqaruvchi |
 
-Ilova kartasiga ko‘ra implementatsiya 3–7 kun deyilgan, vendor saytida esa birinchi ishlab chiqarish hajmi «4 haftadan» boshlanadi. Ikkala raqam ham vendordan, shartnomada o‘z muddatingizni yozib qo‘ying.
+Ilova kartasiga ko‘ra implementatsiya 3–7 kun deyilgan, narx sahifasidagi ishga tushirish paketlarida esa 5 ish kunidan 30 kungacha kuzatuv ko‘rsatilgan. Ikkala raqam ham vendordan, shartnomada o‘z muddatingizni yozib qo‘ying.
 
-## Smartup narxi: nima uchun summa yo‘q
+## Smartup narxi qancha
 
-Smartup narxi qancha? Ochiq tarif jadvali yo‘q. Vendor saytiga ko‘ra narx asosiy obuna, foydalanuvchi litsenziyalari va yoqilgan modullardan tuziladi, implementatsiya alohida baholanadi; yakuniy summa dala jamoasi hajmi va integratsiya murakkabligiga bog‘liq va jarayoningizni ko‘rib chiqqach hisoblanadi.
+Vendorning [narx sahifasida](https://www.smartup24.com/uz/pricing/) 2026-yil dekabr holatiga ochiq preyskurant bor. Narxlar QQSsiz, O‘zbekistonda to‘lov so‘mda qabul qilinadi, birinchi shartnoma kamida 3 oyga to‘lanadi.
 
-Taklif olayotganda quyidagini yozdirib oling:
+| Tarif | Kimga | Oylik narx |
+|---|---|---|
+| Start | 5–9 foydalanuvchi, faqat Smartup SFA | 5 kishigacha 1 000 000 so‘m, keyin har biriga 200 000 |
+| Business | 10 kishidan, modullar ulanadi | 10 kishiga 2 000 000 so‘m, keyin har biriga 200 000 |
+| Enterprise | individual xizmat | kelishuv asosida |
+
+Business’da 6 oyga to‘lasangiz 7%, 12 oyga to‘lasangiz 15% chegirma bor. Start’da muddat chegirmasi yo‘q, lekin vendor 2027-yil 31-martgacha aksiya e’lon qilgan: 6 yoki 12 oyga to‘lovda bepul oylar beriladi. Shartini sahifadan tekshiring.
+
+Business’da ayrim modullar alohida: Markirovka oyiga 2 000 000 so‘m, ishlab chiqarish 750 000, Telegram 500 000, yetkazish marshrutlari (TMS) 10 mashina uchun 2 500 000 so‘mdan. Javonni tanish uchun bir martalik loyiha to‘lovi va har bir foto uchun haq bor. Claude yoki ChatGPT’ni ma’lumotlarga ulash foydalanuvchilar narxiga 20% qo‘shadi (100 kishidan 15%). FIN va Voice AI kabi modullar so‘rov bo‘yicha hisoblanadi.
+
+Ishga tushirish bir marta to‘lanadi: eng kichik paket 2 000 000 so‘m (8 soat ish), ikkinchisi 6 000 000, uchinchisi 14 000 000, mijoz hududiga chiqiladigani 30 000 000 so‘m.
+
+### 12 kishilik jamoa uchun hisob
+
+Shartli misol: 12 foydalanuvchi, Business, modulsiz, 2-paket, 12 oylik to‘lov.
+
+| Qator | Hisob | Summa |
+|---|---|---|
+| Oylik obuna | 2 000 000 + 2 × 200 000 | 2 400 000 so‘m |
+| 15% chegirma bilan | 2 400 000 × 0,85 | 2 040 000 so‘m |
+| 12 oy | 2 040 000 × 12 | 24 480 000 so‘m |
+| Ishga tushirish, 2-paket | bir marta | 6 000 000 so‘m |
+| Birinchi yil jami | QQSsiz | 30 480 000 so‘m |
+
+Shartnomada yana nimani yozdirish kerak:
 
 | Qator | Nimani aniqlash kerak |
 |---|---|
-| Obuna | Oylik yoki yillik, nimaga bog‘liq |
-| Litsenziya | Agent va ofis xodimi narxi farqi |
-| Modullar | Qaysi biri asosiy paketda |
-| Implementatsiya | Bir martalik summa va muddat |
-| Qo‘llab-quvvatlash | Ish vaqti, javob muddati (ilova kartasida dush–juma 8:00–19:00, shanba 9:00–18:00) |
-| Integratsiya | 1C, onlayn kassa, ESF |
+| Modullar | Qaysi biri hisobga kirgan |
+| Qo‘llab-quvvatlash | Ish vaqti va javob muddati (ilova kartasida dush–juma 8:00–19:00, shanba 9:00–18:00) |
+| Integratsiya | 1C, onlayn kassa, ESF va dorabotka narxi |
 
-Jami xarajatni hisoblash usuli [CRM narxi](/blog/crm-narxi/) maqolasida: litsenziya, joriy etish va 12 oylik umumiy xarajat.
+Jami xarajatni boshqa tizimlar bilan solishtirish usuli [CRM narxi](/blog/crm-narxi/) maqolasida.
 
 ## Smartup’da sun’iy intellekt bormi
 
-Vendor saytida AI imkoniyatlari sanalgan: polkani tanib olish (AI Shelf Recognition), ovozli AI (Voice AI), Perfect Store ijrosi va Telegram orqali B2B buyurtma boti. Bular vendorning o‘z tavsifi: demoda o‘z do‘kon rasmlaringiz va o‘zbekcha nutqingiz bilan tekshiring, o‘zbek tilida aniqlik qanday ekanini so‘rang.
+Vendor saytida AI imkoniyatlari sanalgan: polkani tanib olish (AI Shelf Recognition), ovozli AI (Voice AI) va boshqalar; do‘konlar uchun Telegram orqali buyurtma moduli ham bor. Voice AI o‘zbek tilini ham qo‘llashi aytilgan, sifati esa mijoz materialida tekshiriladi. Bular vendorning o‘z tavsifi: demoda o‘z do‘kon rasmlaringiz va o‘zbekcha nutqingiz bilan tekshiring, o‘zbek tilida aniqlik qanday ekanini so‘rang.
 
 Tashqi AI’dan hisobotni tahlil qilishda foydalaning. Mijoz nomlarini yashirib, jadvalni yuboring:
 
@@ -76,7 +99,7 @@ Shartli misol, raqamlar o‘ylab topilgan.
 
 Samarqand 75%: 25% orqada. Agent boshiga fakt: Toshkentda 880 / 12 ≈ 73 mln, Samarqandda 300 / 5 = 60 mln. Farq agent soni emas, ehtimol qamrov yoki tovar yo‘qligi. Shuni aniqlash uchun tizimda «tashrif qilingan do‘konlar» va «buyurtmasiz tashriflar» hisoboti kerak. ERP aynan shuni beradi, oddiy Excel’da esa bu bir haftaga cho‘ziladi.
 
-## Level Marketing tajribasi: ERP o‘rniga avval lidlar tartibi
+## Level Marketing tajribasi: ERP lidlar tartibining o‘rnini bosmaydi
 
 Biz, Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligimiz; 3 yilda 50 dan ortiq loyiha olib bordik, ulardan 10 dan ortig‘i ulgurji va ishlab chiqarish kompaniyalari.
 
@@ -137,17 +160,17 @@ Oxirgi savol eng foydalisi: bu javobni vendor emas, sizning o‘rningizdagi odam
 O‘zbekistonda ishlab chiqarilgan ERP va savdo avtomatlashtirish platformasi: dala agentlari, ombor, moliya, xodimlar va trade-marketing modullari bor.
 
 ### Smartup narxi qancha?
-Ochiq tarif yo‘q: vendor obuna, foydalanuvchi litsenziyalari, modullar va implementatsiyadan hisoblaydi. Aniq summa uchun demo so‘rang.
+Start va Business’da minimal paket oyiga 1 000 000 so‘m (5 foydalanuvchi), har bir keyingisi 200 000 so‘m, QQSsiz. Modullar va ishga tushirish alohida.
 
 ### Smartup’ni telefonda ishlatish mumkinmi?
-Ha, App Store’da Smartup ERP ilovasi bor, tillari ingliz, rus va o‘zbek. Agent ilovasi vendor saytiga ko‘ra internetsiz ham ishlaydi.
+Ha, App Store’da Smartup SFA ilovasi bor, tillari ingliz, rus va o‘zbek. Agent ilovasi vendor saytiga ko‘ra internetsiz ham ishlaydi.
 
 ### Smartup’da AI bormi?
-Vendor saytida polkani tanish, ovozli AI va Telegram buyurtma boti sanalgan. Ularni demoda sinab ko‘ring.
+Vendor saytida polkani tanish va ovozli AI sanalgan. Ularni demoda sinab ko‘ring.
 
 ## Xulosa
 
-Smartup kichik do‘kon uchun emas: u agentlar, ombor va qarzni bitta tizimda yuritadigan distribyutor uchun. Buyurtmalar kam bo‘lsa, CRM va oddiy ombor dasturi arzonroq va tezroq. Tizim tanlashdan oldin jarayonni yozing va narxni yozma taklifda oling. Lidlar va savdo voronkangizni tekshirtirmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga murojaat qiling.
+Smartup kichik do‘kon uchun emas: u agentlar, ombor va qarzni bitta tizimda yuritadigan distribyutor uchun. Buyurtmalar kam bo‘lsa, CRM va oddiy ombor dasturi arzonroq va tezroq. Tizim tanlashdan oldin jarayonni yozing va yakuniy narxni yozma taklifda oling. Lidlar va savdo voronkangizni tekshirtirmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga murojaat qiling.
 
 ## Shu mavzuda yana
 

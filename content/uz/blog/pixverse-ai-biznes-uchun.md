@@ -10,7 +10,7 @@ key: pixverse-ai-biznes-uchun
 rubric: video
 ---
 
-PixVerse AI — matn yoki rasmdan qisqa video yaratadigan va effektlar beradigan AI video generator. Bepul rejada boshlang‘ich va kunlik kreditlar bor, pullik rejalar oyiga $10 dan boshlanadi (rasmiy sahifa, 2026-yil oktabr). Sharhlarga ko‘ra, bepul videoda watermark chiqadi va uni reklamada ishlatish mumkin emas.
+PixVerse AI — matn yoki rasmdan qisqa video yaratadigan va effektlar beradigan AI video generator. Bepul rejada boshlang‘ich va kunlik kreditlar bor, pullik rejalar oyiga $10 dan boshlanadi (rasmiy sahifa, 2026-yil oktabr). Rasmiy shartlarga ko‘ra, bepul natija faqat notijorat foydalanish uchun, ya’ni uni reklamaga qo‘yib bo‘lmaydi; sharhlarga ko‘ra, unda watermark ham chiqadi.
 
 ## PixVerse AI nima va nima uchun ishlatiladi
 
@@ -29,7 +29,7 @@ Bepul (Basic) reja:
 - 60 ta boshlang‘ich va kuniga 30 ta kredit beriladi; kunlik kreditlar ertasiga saqlanmaydi;
 - sharhlarga ko‘ra, 5 soniyalik past sifatli klip taxminan 25 kredit turadi, yangi modellar esa ancha qimmat (175 kreditdan boshlab);
 - sharhlarga ko‘ra, bepul rejada video watermark bilan chiqadi va sifat 540p atrofida cheklanadi;
-- sharhlarga ko‘ra, bepul natija tijorat uchun mo‘ljallanmagan.
+- [rasmiy shartlarga](https://pixverse.ai/en/terms-of-service) ko‘ra, bepul natijadan faqat notijorat maqsadda foydalanish mumkin.
 
 Shartli hisob: kuniga 30 kredit ÷ 25 kredit ≈ 1 ta qisqa klip. Oyiga ≈ 30 klip, lekin ular past sifatli va watermarkli, ya’ni reklama uchun emas, sinov uchun.
 
@@ -44,7 +44,7 @@ Oylik to‘lovda Standard $10, Pro $30, Premium $60; yillik to‘lovda oyiga $8,
 | Pro | $30 | 4K gacha, 6 000 kredit |
 | Premium | $60 | 4K gacha, 15 000 kredit |
 
-Eng muhim qoida — tijorat huquqi. Sharhlarga ko‘ra, tijorat foydalanishga faqat pullik rejada yaratilgan videolar uchun ruxsat bor va u PixVerse’ning o‘z modellariga tegishli; boshqa modellar o‘z qoidalariga ega bo‘lishi mumkin. Aniq matn uchun PixVerse’ning foydalanish shartlarini o‘qing va reklama videosini yuklashdan oldin buni saqlab qo‘ying.
+Eng muhim qoida — tijorat huquqi. [PixVerse shartlariga](https://pixverse.ai/en/terms-of-service) ko‘ra, tijoriy foydalanishga faqat pullik xizmat (obuna yoki kredit paketi) orqali va PixVerse’ning o‘z modellarida yaratilgan videolar uchun ruxsat bor; uchinchi tomon modellari o‘z egalarining qoidalariga bo‘ysunadi. Reklama videosini yuklashdan oldin bu shartni saqlab qo‘ying.
 
 Narx dollarda; 12 500 so‘m/dollar kursida $10 taxminan 125 000 so‘m. O‘zbekistondan to‘lov va ro‘yxatdan o‘tish mumkinligi bo‘yicha rasmiy ma’lumot topmadik: avval bepul rejada sinang.
 
@@ -127,11 +127,11 @@ Yana bir foydali odat: har bir tayyor kadr yoniga so‘rovni va modelni yozib qo
 
 ### PixVerse AI bepulmi?
 
-Ha, bepul reja bor: 60 boshlang‘ich va kuniga 30 kredit. Sharhlarga ko‘ra, video watermark bilan chiqadi va tijorat uchun mo‘ljallanmagan. Joriy shartlarni saytda tekshiring.
+Ha, bepul reja bor: 60 boshlang‘ich va kuniga 30 kredit. Shartlarga ko‘ra, bepul video tijorat huquqi bermaydi; sharhlarga ko‘ra, unda watermark ham bo‘ladi.
 
 ### PixVerse videosini reklamada ishlatsa bo‘ladimi?
 
-Sharhlarga ko‘ra, faqat pullik rejada yaratilgan videolar uchun tijorat ruxsati bor. Aniq qoidani foydalanish shartlarida o‘qing.
+Faqat pullik xizmat orqali PixVerse’ning o‘z modellarida yaratilgan videolardan tijorat maqsadida foydalanish mumkin ([shartlar](https://pixverse.ai/en/terms-of-service)).
 
 ### PixVerse AI mod nima?
 

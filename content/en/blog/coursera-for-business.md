@@ -2,6 +2,7 @@
 title: Coursera: what it is, Coursera Plus price, courses for business
 description: What Coursera is, free audit versus paid certificate, Coursera Plus price, a table of 8 useful course directions for a small business and rules to finish a course.
 date: 2026-12-12
+updated: 2026-12-23
 slug: coursera-for-business
 type: article
 tags: Coursera, online courses, certificate, staff training, business owner
@@ -13,7 +14,7 @@ Coursera is an online learning platform that hosts courses from leading universi
 
 ## What Coursera is and how it works
 
-Coursera builds courses together with universities and companies. After signing up you learn from video lessons, reading material, quizzes and practical assignments. The platform has single courses, Specializations made of several courses and Professional Certificates. On its Coursera for Business page the platform states a catalogue of more than 20,600 courses, more than 1,400 specializations and more than 165 Professional Certificates ([coursera.org/business](https://www.coursera.org/business)); these figures change over time.
+Coursera builds courses together with universities and companies. After signing up you learn from video lessons, reading material, quizzes and practical assignments. The platform has single courses, Specializations made of several courses and Professional Certificates. On its Coursera for Business page the platform states a catalogue of more than 20,600 courses, more than 1,400 specializations and more than 165 Professional Certificates ([coursera.org/business](https://www.coursera.org/business)); these figures change over time. Since 11 May 2026 Coursera and Udemy have been one company ([Coursera blog](https://blog.coursera.org/coursera-and-udemy-are-now-one-company-creating-the-worlds-most-comprehensive-skills-platform/)); access to courses and prices did not change on the day of the merger.
 
 People type «coursera org login» to find the sign-in: always log in on the official coursera.org site. Searches like «coursera uzbekistan» or «coursera uz» mostly hide one question: does the platform work from Uzbekistan and how do you pay. Check this yourself at sign-up and at checkout, because payment methods and regional prices change.
 

@@ -2,6 +2,7 @@
 title: ElevenLabs for business: voiceover, dubbing and voice cloning
 description: What ElevenLabs does, its plans as of December 2026, how Uzbek sounds, three business workflows with prompts, and the consent rules for cloning a voice.
 date: 2026-12-10
+updated: 2026-12-23
 slug: elevenlabs-for-business
 type: article
 tags: elevenlabs, ai voice, dubbing, video, ai tools
@@ -101,7 +102,7 @@ The official help centre lists Uzbek (uz) for Eleven v3 and v4, but not for Mult
 
 ### Is ElevenLabs free?
 
-The Free plan gives 10,000 credits a month (~10 minutes) without a card. The pricing page lists a commercial licence from Starter ($6).
+The Free plan gives 10,000 credits a month (~10 minutes) without a card. It has no commercial licence and requires attribution; the licence comes with paid plans, from Starter ($6) ([ElevenLabs help](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)).
 
 ### What is the ElevenLabs API key for?
 

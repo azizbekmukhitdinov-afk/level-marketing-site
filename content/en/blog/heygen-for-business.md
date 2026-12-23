@@ -2,6 +2,7 @@
 title: HeyGen for business: pricing, Uzbek dubbing test and consent
 description: HeyGen for business in Uzbekistan: plans as of December 2026, a test for Uzbek and Russian dubbing, 3 copyable prompts, consent for avatars and data privacy.
 date: 2026-12-10
+updated: 2026-12-23
 slug: heygen-for-business
 type: article
 tags: HeyGen, AI avatar, video dubbing, AI video, business
@@ -78,14 +79,14 @@ An avatar script is written in plain language. Copy the templates and replace th
 
 ## A 30-minute dubbing test
 
-Run the test on the free plan (3 videos per month, up to 1 minute). Illustrative example: a 30-second Uzbek video containing a price, a phone number and a name.
+Run the test on the free plan (3 videos per month, up to 1 minute), for evaluation only: the output is non-commercial and may be used for model training ([terms](https://www.heygen.com/terms)), so do not upload client data. Illustrative example: a 30-second Uzbek video containing a price, a phone number and a name.
 
 1. Say exact data in the video: "290,000 soums", "+998 90 123 45 67", "Dilnoza".
 2. Dub it into Russian and have an employee who knows both languages listen.
 3. Score it: numbers correct (0–2), names (0–2), stress (0–2), lip match (0–2), overall trust (0–2).
 4. 8–10 points: usable in a working video; 5–7: internal material only; 4 or below: do not use.
 
-Calculation (illustrative, at $1 ≈ 12,000 soums): Creator at $29 ≈ 348,000 soums a month. With fewer than 4 videos a month the free plan and one test a week may be enough; with 10+ videos a paid plan makes sense.
+Calculation (illustrative, at $1 ≈ 12,000 soums): Creator at $29 ≈ 348,000 soums a month. With fewer than 4 videos a month the free plan is enough only for trials, not for publishing business videos; with 10+ videos a paid plan makes sense.
 
 ## Limits, consent and data privacy
 
@@ -98,7 +99,7 @@ Data: the script, voice and face you upload go to the service's servers. Do not 
 ## Questions and answers
 
 ### Is HeyGen free?
-There is a free plan: 3 watermarked videos per month, up to 1 minute (as of December 2026). For ads without a watermark you need a paid plan.
+There is a free plan: 3 watermarked videos per month, up to 1 minute (as of December 2026). Ads need a paid plan: under [HeyGen's terms](https://www.heygen.com/terms) (effective 22 December 2026), Free plan videos are for personal, non-commercial use only, and Free plan content may be used to train models.
 
 ### Does HeyGen speak Uzbek?
 The help article lists "Uzbek (Latin, Uzbekistan)" among video translation languages. Check quality with a 30-second test and listen to numbers and names separately.

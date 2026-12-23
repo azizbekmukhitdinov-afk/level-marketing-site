@@ -10,7 +10,9 @@ key: kandinsky-biznes-uchun
 rubric: brend
 ---
 
-Kandinsky is a family of Russian AI models from Kandinsky Lab that generate images and video from text; Sber released the 5.0 generation in 2025. As of December 2026 the official site lists 6.5 versions, and the open 5.0 models carry the MIT licence. Access from Uzbekistan is not officially confirmed, so test it first.
+Kandinsky is a family of Russian AI models from Kandinsky Lab that generate images and video from text; Sber released the 5.0 generation in 2025. As of December 2026 the official site lists 6.5 versions, and the open 5.0 models carry the MIT licence. The web studio is not open to everyone.
+
+**Important limit:** the [Kandinsky Studio user agreement](https://kandinskylab.pro/terms) and [offer](https://kandinskylab.pro/offer) define the user as a Russian citizen (the agreement also covers Russian legal entities), and use under the agreement is non-commercial only. So we do not recommend the Studio for business work by readers in Uzbekistan: use the MIT-licensed open models or another image tool such as [GPT Image](/en/blog/gpt-image-for-business/).
 
 ## What Kandinsky is and which versions exist
 
@@ -44,18 +46,20 @@ Another route: Sber says in its help pages that GigaChat can draw pictures, and 
 
 We could not confirm it. The official pages carry no list of countries. GigaChat is clearer: outside Russia [Sber's guide](https://giga.chat/help/articles/how-to-start-work-with-gigachat) requires a Russian IP address and Sber ID, and Sber ID needs a SIM card from a Russian operator. Do not count on GigaChat with a +998 number.
 
-The rule: run a 15-minute test first. Open the site, register with your own number or email, make one image. If it fails, take the tool out of the plan. Do not build a process on a VPN: one day it will close.
+The rule: read the [agreement](https://kandinskylab.pro/terms) before you register. A site that opens does not give you the right to use it. Do not build a process on a VPN.
 
 ## Commercial use of Kandinsky: the licence
 
 There are two separate questions here; do not mix them:
 
 1. **Open models (5.0).** The official GitHub page states the MIT licence. It allows use of the code and weights, including in commercial products. It is not a guarantee that any image you generate can be used anywhere: third-party rights (a logo, a famous person's face) are a separate matter.
-2. **The web service (Studio, GigaChat).** Terms of use sit in a separate document. We could not find them, so read the Studio or GigaChat terms before using an image in advertising and keep a screenshot.
+2. **The web service (Studio).** The [user agreement](https://kandinskylab.pro/terms) allows personal, non-commercial use of Studio only, so its output cannot go into ads. GigaChat has its own terms; read them separately.
 
 Local rules: [AI and the law in Uzbekistan: what business owners need to know](/en/blog/ai-law-uzbekistan-business/).
 
 ## Three business uses and prompts
+
+For these jobs use not Studio but the MIT open models (with a developer) or another tool whose terms allow commercial use.
 
 Kandinsky is built with Russian concepts in mind and, per the official information, accepts Russian and English prompts; Uzbek is not announced. Add any lettering yourself.
 
@@ -94,11 +98,11 @@ An illustrative example (we count time, not money). You need 12 Stories backgrou
 - 2 minutes per attempt including prompt edits: 96 minutes, about 1.6 hours.
 - A designer drawing each from scratch at 20 minutes: 240 minutes = 4 hours.
 
-That is about 2.5 times faster, and before any text is added. Adding text, resizing and checking stay human work. So it is right to treat AI as a helper that frees a designer's time, not a replacement: the designer keeps the brand rules and AI prepares the background. We do not know Studio's limits, so check whether 48 generations fit the free allowance. Other costs: [What AI costs a small business: seats, API and hidden costs](/en/blog/ai-costs-for-business/).
+That is about 2.5 times faster, and before any text is added. Adding text, resizing and checking stay human work. So it is right to treat AI as a helper that frees a designer's time, not a replacement: the designer keeps the brand rules and AI prepares the background. Check whether 48 generations fit the limit of the tool you choose. Other costs: [What AI costs a small business: seats, API and hidden costs](/en/blog/ai-costs-for-business/).
 
-## A 15-minute test plan for Kandinsky
+## A 15-minute test plan for an image tool
 
-1. Open the official site from your own network (no VPN) and try to register.
+1. Check that the terms allow use from your country and for commercial purposes, then register without a VPN (Kandinsky Studio does not fit business work).
 2. Give one simple prompt: a glass of tea on a white background. The result should arrive within a minute.
 3. Repeat the same prompt three times and look at stability.
 4. Ask for one 5-second video and judge how natural the motion is.
@@ -138,11 +142,11 @@ The open generation of November 2025: Image Lite, Video Lite, Video Pro, MIT lic
 
 ### Will Kandinsky open in Uzbekistan?
 
-No official data; run the 15-minute test.
+The Studio agreement defines the user as a Russian citizen or a Russian legal entity. The open models can run on your own server.
 
 ## Conclusion
 
-Kandinsky is interesting for Russian prompts and open models, but access from Uzbekistan, limits and web-service terms are unconfirmed. Try it for backgrounds, b-roll and sketches, and do not trust it with the product itself. Level Marketing's free audit can go through your visuals and ads.
+Kandinsky is interesting for Russian prompts and open models, but the Studio terms do not fit a business in Uzbekistan. For work choose the open models or another tool, and do not trust AI with the product itself. Level Marketing's free audit can go through your visuals and ads.
 
 ## More on this topic
 

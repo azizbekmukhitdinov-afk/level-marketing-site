@@ -2,6 +2,7 @@
 title: Runway AI: pricing and credits for ad video in 2026
 description: What Runway AI is, whether it is free, how many credits Gen-4.5 uses and if you can use it in ads. December 2026 prices, three prompts and a clip cost calculation.
 date: 2026-12-10
+updated: 2026-12-23
 slug: runway-ai-for-business
 type: article
 tags: Runway AI, AI video, video ads, b-roll, image to video
@@ -21,7 +22,7 @@ For business the main use is short inserts (b-roll): a product close-up, atmosph
 
 There is a free plan, but a modest one: 125 one-time credits, 5 GB of storage and a selection of models. That is roughly 10 seconds of Gen-4.5 or 20 seconds of Gen-4 Turbo: enough to try it. Credits do not refresh every month.
 
-On watermarks: the pricing page lists "no watermarks" explicitly only for Standard; it says nothing about Free. Third-party reviews report a Runway mark on free videos, so use a paid plan for ads. I found no official information about access from Uzbekistan or card payment, so test a free account first.
+On watermarks: videos made on the Free plan carry a Runway watermark, and Standard or higher removes it ([Runway help](https://help.runwayml.com/hc/en-us/articles/50404627334547-Free-plan-details)), so use a paid plan for ads. I found no official information about access from Uzbekistan or card payment, so test a free account first.
 
 ## Runway AI pricing and credits (December 2026)
 

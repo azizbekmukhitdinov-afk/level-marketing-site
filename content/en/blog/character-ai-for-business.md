@@ -1,7 +1,8 @@
 ---
 title: Character AI: what it is, age rules, bankruptcy and brand lessons
-description: What Character AI is, why teenagers use it, its age rules, the October 2026 bankruptcy and Disney deal. What parents and businesses should know, with a persona template.
+description: What Character AI is, why teenagers use it, its age rules, the 2026 bankruptcy and the court-approved sale. What parents and businesses should know, with a persona template.
 date: 2026-12-11
+updated: 2026-12-23
 slug: character-ai-for-business
 type: article
 tags: Character AI, AI chatbot, brand voice, safety, teenagers
@@ -9,7 +10,7 @@ key: character-ai-biznes-uchun
 rubric: biznes
 ---
 
-Character AI (c.ai) is an AI service where you chat with "characters" made by you or by other users. On 12 October 2026 the company filed for Chapter 11 bankruptcy in the US and agreed to sell its assets to Disney. Below is what a business and a parent should know.
+Character AI (c.ai) is an AI service where you chat with "characters" made by you or by other users. On 12 October 2026 the company filed for Chapter 11 bankruptcy in the US and on 17 December 2026 the court approved the sale of the platform to Smirks and Pangs Acquisition for over $32 million. Below is what a business and a parent should know.
 
 ## What Character AI is (character ai chat, character ai site)
 
@@ -31,13 +32,14 @@ Timeline (per Wikipedia and its sources):
 | December 2024 | a separate model for under-18s, filters, a reminder after 60 minutes, a "this is AI" notice |
 | October 2025 | free-form chatting with characters announced to end for under-18 users from 25 November 2025 |
 | July 2026 | c.ai Series launched, microdramas made with AI |
-| 12 October 2026 | Chapter 11 bankruptcy; per Reuters, part of the assets is being sold to Disney for $20 million |
+| 12 October 2026 | Chapter 11 bankruptcy filing |
+| 17 December 2026 | court approves the sale: the platform goes to Smirks and Pangs (over $32 million), Disney gets a $20 million non-exclusive licence to certain intellectual property |
 
-In its filing the company cited high costs, potential litigation liabilities and regulatory engagement (Reuters and CNBC reports of 13 October 2026, via Wikipedia's references). Whether the service is running now, what happens to user data and how Disney will continue it, we found no confirmed information. Read official announcements before signing in.
+In its filing the company cited high costs, potential litigation liabilities and regulatory engagement (Reuters and CNBC reports of 13 October 2026, via Wikipedia's references). According to the [company's announcement](https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/), the new owner keeps running the service under the Character.ai name and most users keep their accounts and chat history; under-18 accounts and data are not transferred. Disney does not get the platform itself.
 
 ## Price and download (character ai download)
 
-The paid plan was announced in 2023 at $9.99 a month; we could not confirm the current price, so see the official page. Get the app only from Google Play, the App Store or the official site. APK files offered for "download old version" or "free download" can be malware that steals passwords and accounts. Now that the service is changing after bankruptcy the danger is higher: more fake "new" versions appear.
+Messaging is unlimited on the free plan; the cheaper paid plan (c.ai) lite costs $4.99 a month, with regional differences ([official post](https://blog.character.ai/new-styles-new-plan/)). The full c.ai+ plan was announced in 2023 at $9.99 a month. Get the app only from Google Play, the App Store or the official site. APK files offered for "download old version" or "free download" can be malware that steals passwords and accounts. Now that the service is changing owner the danger is higher: more fake "new" versions appear.
 
 On Russian and Uzbek: the service is described as multilingual (31 languages on Wikipedia), but quality in Uzbek is not guaranteed. We also could not confirm access from Uzbekistan, so test sign-in yourself at the official address. A search such as "character ai reddit" gives user discussions: treat them as opinions, not confirmed facts.
 
@@ -112,11 +114,11 @@ It is an AI service where users create characters and chat with them. It is made
 
 ### Can under-18s use Character AI?
 
-In October 2025 the company announced that from 25 November 2025 users under 18 would no longer be able to chat freely with characters. Check the current rule on the official site, because the company announced bankruptcy in October 2026.
+In October 2025 the company announced that from 25 November 2025 users under 18 would no longer be able to chat freely with characters. The new owner says confirmed under-18 users will lose access to the app altogether in the coming weeks ([owner's FAQ](https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/)).
 
 ### Is Character AI free?
 
-The core service is free, and the paid plan cost $9.99 a month in 2023. We could not confirm the current price, so see the official page.
+Yes: messaging is unlimited on the free plan. (c.ai) lite costs $4.99 a month (price varies by region), and c.ai+ is the higher plan ([official post](https://blog.character.ai/new-styles-new-plan/)).
 
 ### Can I create a brand character in Character AI?
 
@@ -124,7 +126,7 @@ Technically yes, but the business value is small: no integrations and an unclear
 
 ## Conclusion
 
-Character AI grew as an entertainment service, but costs and legal risk brought it to bankruptcy in October 2026. For parents: know which AI companions your child talks to. For a brand: take the persona template, but build customer work on a business bot and a person. If you want to know whether your reply system brings enquiries, ask for Level Marketing's free audit.
+Character AI grew as an entertainment service, but costs and legal risk brought it to bankruptcy in October 2026, and in December the court approved its sale to a new owner. For parents: know which AI companions your child talks to. For a brand: take the persona template, but build customer work on a business bot and a person. If you want to know whether your reply system brings enquiries, ask for Level Marketing's free audit.
 
 ## More on this topic
 

@@ -1,7 +1,9 @@
 ---
-title: CPI nima: ilova o‘rnatilishi narxi va undan keyingi metrikalar
-description: CPI nima: mobil ilova o‘rnatilishi narxi formulasi, unga nima ta’sir qiladi, nega o‘rnatish hali foydalanuvchi emas va o‘rnatishdan keyin qaysi metrikalarni kuzatish kerak.
+title: CPI nima: formula, so‘mda maksimal CPI va keyingi metrikalar
+description: CPI nima: ilova o‘rnatilishi narxi formulasi, so‘mda maksimal CPI hisobi, haftalik hisobot shabloni va o‘rnatishdan keyin qaysi raqamlarni ko‘rish kerak.
 date: 2026-11-30
+updated: 2026-12-23
+cohort: quality
 slug: cpi-nima
 type: article
 tags: CPI, mobil ilova, reklama ko‘rsatkichlari, target
@@ -9,7 +11,7 @@ key: cpi-nima
 rubric: target
 ---
 
-**CPI (cost per install)** — bu reklama orqali mobil ilovaning bitta o‘rnatilishi qanchaga tushganini ko‘rsatadigan ko‘rsatkich. U ilovani reklama qilishga ketgan sarfni o‘rnatishlar soniga bo‘lish orqali hisoblanadi. Yetkazib berish, taksi, bank, onlayn ta’lim va do‘kon ilovalari uchun CPI asosiy reklama raqamlaridan biri. Lekin o‘rnatish — bu hali mijoz emas: ilovani yuklab olgan odamlarning bir qismi uni bir marta ham ochmaydi. Quyida CPI’ni qanday hisoblash, unga nima ta’sir qilishi va o‘rnatishdan keyin qaysi raqamlar haqiqiy natijani ko‘rsatishini ko‘rib chiqamiz.
+**CPI (cost per install)** — bu reklama orqali mobil ilovaning bitta o‘rnatilishi qanchaga tushganini ko‘rsatadigan ko‘rsatkich: **CPI = reklama sarfi ÷ reklamadan kelgan o‘rnatishlar**. Masalan, 3 000 dollar sarflab 3 000 o‘rnatish olsangiz, CPI 1 dollar. Yetkazib berish, taksi, bank, onlayn ta’lim va do‘kon ilovalari uchun CPI asosiy reklama raqamlaridan biri. Lekin o‘rnatish — bu hali mijoz emas: ilovani yuklab olgan odamlarning bir qismi uni bir marta ham ochmaydi. Quyida CPI’ni qanday hisoblash, unga nima ta’sir qilishi va o‘rnatishdan keyin qaysi raqamlar haqiqiy natijani ko‘rsatishini ko‘rib chiqamiz.
 
 ## Formula va o‘rnatish qanday sanaladi
 
@@ -41,6 +43,8 @@ Ya’ni o‘rnatish narxi uchta bo‘g‘indan iborat: ko‘rsatish narxi ([CPM]
 
 Ko‘p hollarda eng arzon yaxshilanish — do‘kon sahifasi. Reklama «5 daqiqada yetkazib beramiz» desa-yu, skrinshotlarda faqat menyu va ro‘yxatdan o‘tish ekrani bo‘lsa, odam o‘rnatmasdan chiqib ketadi va pul bosishga ketgan bo‘ladi.
 
+Apple reklama natijasini foydalanuvchini kuzatmasdan sanash uchun [AdAttributionKit](https://developer.apple.com/documentation/adattributionkit) kabi vositalarni beradi: tizim umumlashtirilgan «postback» yuboradi, har bir odamni ko‘rsatmaydi. iOS hisobotida shuni hisobga oling.
+
 ## Nega o‘rnatish ≠ foydalanuvchi
 
 Ilova biznesi o‘rnatishdan emas, ilovada qilinadigan harakatlardan pul topadi: buyurtma, to‘lov, obuna. Shuning uchun CPI’dan keyin quyidagi zanjirni kuzating:
@@ -69,6 +73,42 @@ Oxirgi qatorga alohida e’tibor bering: ruxsat etilgan CPI ham, boshqa har qand
 
 Faqat CPI’ga qarasangiz, B manba 40% arzonroq ko‘rinadi va byudjetni unga o‘tkazish istagi paydo bo‘ladi. Lekin birinchi buyurtma narxi bo‘yicha A manba uch baravar samaraliroq. Agar birinchi buyurtmadan qoladigan foyda va keyingi buyurtmalar hisobga olinib, bitta mijozga 20 dollargacha sarflash mumkin bo‘lsa, B manba zarar keltiradi. A manbaning CPI’si 1,5 dollarga ko‘tarilsa ham, birinchi buyurtma narxi 20 dollar atrofida bo‘lib, limitda qoladi.
 
+## Level Marketing tajribasi: arzon raqam hali natija emas
+
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Ilova o‘rnatilishi bo‘yicha o‘z o‘rtacha raqamimiz yo‘q, shuning uchun uni bu yerda o‘ylab topmaymiz. Quyidagilar lid formali reklamaga tegishli, lekin mantiq ilovaga ham mos keladi.
+
+Kabinetlarimizda Toshkent bo‘yicha auditoriya ko‘p nishalarda butun mamlakatga qaraganda qimmat chiqadi. Masalan, ta’lim sohasida o‘rtacha lid Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar, ya’ni bu yerda teskari manzara; kurslar uchun esa butun mamlakat 0,55, faqat Toshkent 1,58 dollar. Xulosa: geografiyani taxmin qilmang, alohida guruhlarda sinab ko‘ring. Ilova faqat ayrim shaharlarda ishlasa, o‘sha shahardagi o‘rnatishlar narxini alohida hisoblang, mamlakat bo‘yicha arzon CPI sizga foyda bermaydi.
+
+Ikkinchi amaliy qoida: hisobot uchta narxdan iborat bo‘lsin: o‘rnatish, ro‘yxatdan o‘tish, birinchi buyurtma. Qaysi manba arzon o‘rnatish bersa ham, qarorni uchinchi ustunga qarab qabul qilishni maslahat beramiz. Bu B2C’dagi lid va sotuv farqiga o‘xshaydi.
+
+Uchinchi qoida reklama kreativi haqida. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilib, hook va video uzunligi qoidalarimizni chiqarganmiz. Ilova reklamasida ham avval birinchi soniyalarda haqiqiy ekran va aniq foydani ko‘rsating, keyin bezak qo‘shing. Arizalarga biz 30 daqiqada javob beramiz; ilovada ham ro‘yxatdan o‘tgan, lekin buyurtma bermagan foydalanuvchiga tez eslatma yuborish imkoni bo‘lsa, undan foydalaning.
+
+Kampaniyangiz yoki uning o‘rniga sayt va botdagi voronkani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
+
+## Qancha CPI to‘lash mumkin: so‘mda hisob
+
+Maksimal CPI mijozdan keladigan foydadan orqaga hisoblanadi. **Shartli misol** (sizning raqamlaringiz boshqacha bo‘ladi):
+
+| Qadam | Hisob | Natija |
+|---|---|---|
+| Bitta buyurtmadan qoladigan marja | chek va xarajatlardan | 90 000 so‘m |
+| Mijoz umri davomidagi buyurtmalar | 6 ta | 540 000 so‘m marja |
+| Mijoz uchun to‘lash mumkin bo‘lgan qism | marjaning uchdan biri | 180 000 so‘m |
+| O‘rnatganlardan birinchi buyurtma ulushi | 7,5% | |
+| Maksimal CPI | 180 000 × 0,075 | **13 500 so‘m** |
+
+13 500 so‘m 2026-yil 23-dekabrdagi [Markaziy bank kursi](https://cbu.uz/uz/arkhiv-kursov-valyut/) (1 dollar = 12 058,04 so‘m) bilan taxminan 1,12 dollar. Ulush 7,5% dan 5% ga tushsa, maksimal CPI 9 000 so‘mga tushadi. Demak, ilovaning birinchi ekrani yaxshilansa, siz o‘rnatish uchun ko‘proq to‘lay olasiz. Uchdan bir nisbati qoida emas, boshlang‘ich tanlov: naqd pulingiz tez qaytishi kerak bo‘lsa, kichikroq oling.
+
+### Nusxa oladigan haftalik hisobot shabloni
+
+| Manba | Sarf, so‘m | O‘rnatish | CPI | Ro‘yxat | Birinchi buyurtma | Buyurtma narxi | 7-kun retensiyasi |
+|---|---|---|---|---|---|---|---|
+| Meta | | | = sarf ÷ o‘rnatish | | | = sarf ÷ buyurtma | |
+| Google | | | | | | | |
+| Organik | 0 | | — | | | — | |
+
+Ustunlar har hafta bir xil manbadan olinsin, aks holda haftalarni solishtirib bo‘lmaydi.
+
 ## Amalda qanday o‘lchash
 
 - **Reklama kabinetlari.** Meta’da ilovani reklama qilish uchun [ilova reklamasi maqsadi](https://www.facebook.com/business/help/1438417719786914) mavjud; Google’da ilova kampaniyalari [o‘rnatish yoki ilova ichidagi harakatlarga](https://support.google.com/google-ads/answer/6247380) optimallashtirilishi mumkin. Kabinetdagi CPI — platformaning o‘z hisobi.
@@ -83,6 +123,15 @@ Tizimga nimani optimallashtirishni ham siz tanlaysiz. Agar hajm yetarli bo‘lsa
 Kabinet o‘ziga bog‘lagan har bir o‘rnatish ham reklama tufayli bo‘lmagan bo‘lishi mumkin. Odam ilovani do‘stidan eshitgan, keyin tasodifan reklamani ko‘rib, uni bosib o‘rnatgan — kabinet buni o‘z natijasi deb hisoblaydi. Shuning uchun reklama CPI’si haqiqiy qo‘shimcha o‘rnatish narxidan arzonroq ko‘rinadi.
 
 Oddiy tekshiruv: do‘kondagi umumiy kunlik yuklab olishlarni reklamadan oldingi va reklama davridagi haftalar bilan solishtiring. Shartli misol: reklamasiz kuniga 200 ta yuklab olish bo‘lgan, reklama bilan 450 ta bo‘ldi, kabinet esa 350 ta o‘rnatishni o‘ziga yozdi. Haqiqiy qo‘shimcha o‘sish — 250 ta, demak kunlik sarf 350 dollar bo‘lsa, haqiqiy CPI 1 dollar emas, 1,4 dollar. Byudjetni oshirish haqida qarorni shu «qo‘shimcha» CPI bo‘yicha qabul qilish xavfsizroq.
+
+## Ishga tushirishdan oldingi tekshiruv
+
+1. Ilovada birinchi ochilish, ro‘yxatdan o‘tish va buyurtma hodisalari yuboriladimi? Telefonda sinab ko‘ring.
+2. CPI qaysi manbadan olinishini yozib qo‘ying: kabinet, do‘kon yoki ilova analitikasi.
+3. Maksimal CPI va to‘xtatish chegarasini oldindan hisoblang.
+4. Do‘kon sahifasidagi skrinshotlar reklama va’dasi bilan mos keladimi?
+5. Android va iOS uchun alohida guruh yoki alohida hisobot bormi?
+6. Google ilova kampaniyalarida o‘rganish davrida ko‘p o‘zgartirish qilmang: rasmiy [yordam maqolasi](https://support.google.com/google-ads/answer/6247380) 100 ta konversiyaga yetguncha ayrim sozlamalarni o‘zgartirmaslikni tavsiya qiladi.
 
 ## Qaror qoidalari
 

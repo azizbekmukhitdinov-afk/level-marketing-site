@@ -13,6 +13,8 @@ cohort: reach
 
 Kandinsky yuklab olish uchun telefonga mo‘ljallangan alohida rasmiy ilovani biz [rasmiy saytda](https://kandinskylab.ai) topmadik. Foydalanish uchun [Kandinsky Studio](https://kandinskylab.pro) veb-versiyasi bor (Sber’ning [GigaChat](https://giga.chat) xizmati Rossiyadan tashqarida cheklangan); kompyuterga esa faqat dasturchilar uchun ochiq modellar yuklanadi.
 
+**Muhim cheklov:** [Kandinsky Studio’ning foydalanuvchi shartnomasi](https://kandinskylab.pro/terms) va [ofertasi](https://kandinskylab.pro/offer) foydalanuvchini Rossiya fuqarosi (shartnomada Rossiyada ro‘yxatdan o‘tgan kompaniya ham) deb belgilaydi, shartnoma bo‘yicha foydalanish esa faqat notijorat maqsadda. Shuning uchun O‘zbekistondagi biznesga Studio’ni ish uchun tavsiya qilmaymiz: MIT litsenziyali ochiq modellardan yoki [boshqa rasm vositalaridan](/blog/neyroset-bilan-rasm/) foydalaning.
+
 Bu mustaqil qo‘llanma, Kandinsky Lab yoki Sber sahifasi emas. APK havolalarini bermaymiz va akkaunt ma’lumotingizni so‘ramaymiz.
 
 ## Telefonda: o‘rnatmasdan ishlatish
@@ -28,7 +30,7 @@ Android’da brauzer menyusidagi «Bosh ekranga qo‘shish», iPhone’da «Ulas
 
 | Vazifangiz | Mos yo‘l |
 |---|---|
-| Bir-ikki rasm kerak, telefon qo‘lda | brauzerda studiya |
+| Bir-ikki rasm kerak, telefon qo‘lda | studiya (faqat Rossiya foydalanuvchisi, shaxsiy maqsad); biznesga boshqa vosita |
 | Rasm bilan birga matn ham yozdirmoqchisiz | GigaChat chati, agar Rossiyada bo‘lsangiz va Rossiya raqamingiz bo‘lsa |
 | Rus yoki ingliz tilida so‘rov yozasiz | ikkalasi ham bo‘ladi |
 | O‘z serveringizga qo‘shmoqchisiz | ochiq modellar yoki rasmiy API |
@@ -36,7 +38,7 @@ Android’da brauzer menyusidagi «Bosh ekranga qo‘shish», iPhone’da «Ulas
 
 ## GigaChat orqali
 
-Sber GigaChat rasm chiza oladi. Uning [yordam maqolasida](https://giga.chat/help/articles/how-to-generate-images) veb-versiya, Telegram-bot, VK bot va MAX messenjeri sanalgan, rasm modeli sifatida esa Kandinsky 3.1 yozilgan. Sayt yangilanishi mumkin, joriy versiyani o‘sha yerdan tekshiring. O‘zbekistondan bu yo‘l deyarli yopiq: [Sber yo‘riqnomasiga](https://giga.chat/help/articles/how-to-start-work-with-gigachat) ko‘ra, Rossiyadan tashqarida Rossiya IP-manzili va Sber ID kerak, Sber ID uchun esa Rossiya operatorining SIM-kartasi talab qilinadi. Cheklovni aylanib o‘tishni maslahat bermaymiz, studiyadan foydalaning. Batafsil: [GigaChat biznes uchun](/blog/gigachat-biznes-uchun/).
+Sber GigaChat rasm chiza oladi. Uning [yordam maqolasida](https://giga.chat/help/articles/how-to-generate-images) veb-versiya, Telegram-bot, VK bot va MAX messenjeri sanalgan, rasm modeli sifatida esa Kandinsky 3.1 yozilgan. Sayt yangilanishi mumkin, joriy versiyani o‘sha yerdan tekshiring. O‘zbekistondan bu yo‘l deyarli yopiq: [Sber yo‘riqnomasiga](https://giga.chat/help/articles/how-to-start-work-with-gigachat) ko‘ra, Rossiyadan tashqarida Rossiya IP-manzili va Sber ID kerak, Sber ID uchun esa Rossiya operatorining SIM-kartasi talab qilinadi. Cheklovni aylanib o‘tishni maslahat bermaymiz. Batafsil: [GigaChat biznes uchun](/blog/gigachat-biznes-uchun/).
 
 ## Kompyuterga: ochiq modellar
 
@@ -53,7 +55,7 @@ Sber GigaChat rasm chiza oladi. Uning [yordam maqolasida](https://giga.chat/help
 
 ## Level Marketing tajribasi: vosita emas, natija
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Kichik biznesga amaliy maslahatimiz: rasm generatorini o‘rnatishga kun sarflamang. Avval brauzerda bitta real vazifani sinang: chegirma posti foni yoki Stories uchun kayfiyat rasmi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Kichik biznesga amaliy maslahatimiz: rasm generatorini o‘rnatishga kun sarflamang. Ish uchun shartlari tijoratga ruxsat beradigan vositani tanlang va bitta real vazifani sinang: chegirma posti foni yoki Stories uchun kayfiyat rasmi.
 
 Mahsulotning o‘zini AI chizdirmang: shakl, rang va yozuv buzilishi mumkin, mijoz esa keltirilgan tovarni rasm bilan solishtiradi. Biz o‘z reklama videolarimizning taxminan 3 000 tasini tahlil qilganmiz va birinchi soniyada aniq narsa ko‘rsatish qoidasi shundan chiqqan. Litsenziya, versiyalar va biznes promptlari [Kandinsky AI nima](/blog/kandinsky-biznes-uchun/) maqolasida. Reklama vizuallaringizni ko‘rib chiqishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 
@@ -87,7 +89,7 @@ Natija yoqmasa, hammasini emas, bitta qismni o‘zgartiring va variantlarni yonm
 
 ## Rasmni reklamaga qo‘yishdan oldin
 
-Yuklab olingan rasm avtomatik ravishda reklamaga tayyor degani emas. Uni telefonda to‘liq o‘lchamda ko‘ring: qo‘llar, yuzlar va mayda yozuvlarda xato qoladi. Begona logotip, mashhur odam yuzi yoki boshqa brend qadog‘i tushgan bo‘lsa, ishlatmang. Studiya yoki GigaChat’ning tijoriy foydalanish shartlarini o‘qing va o‘sha kunning skrinshotini saqlang: keyin savol chiqsa, qaysi shartga rozi bo‘lganingiz ko‘rinadi.
+Yuklab olingan rasm avtomatik ravishda reklamaga tayyor degani emas. Uni telefonda to‘liq o‘lchamda ko‘ring: qo‘llar, yuzlar va mayda yozuvlarda xato qoladi. Begona logotip, mashhur odam yuzi yoki boshqa brend qadog‘i tushgan bo‘lsa, ishlatmang. Studiya rasmini reklamaga qo‘ymang: shartnoma faqat notijorat foydalanishga ruxsat beradi. Boshqa xizmatda tijoriy shartlarni o‘qing va o‘sha kunning skrinshotini saqlang: keyin savol chiqsa, qaysi shartga rozi bo‘lganingiz ko‘rinadi.
 
 ## Savol-javob
 

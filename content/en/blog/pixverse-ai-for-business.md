@@ -2,6 +2,7 @@
 title: PixVerse AI explained: free credits, prices and commercial use
 description: PixVerse AI turns text and photos into video: free credits, watermark, paid plans, commercial-use terms, 3 business uses and how it compares with Kling, Hailuo and Pika.
 date: 2026-12-11
+updated: 2026-12-23
 slug: pixverse-ai-for-business
 type: article
 tags: PixVerse AI, AI video, image to video, Reels, AI tools
@@ -9,7 +10,7 @@ key: pixverse-ai-biznes-uchun
 rubric: video
 ---
 
-PixVerse AI is an AI video generator that turns text or a photo into a short clip with ready-made effects. According to third-party reviews, the free plan has daily credits, but videos carry a watermark and free output may not be used commercially. We could not open the official pricing page, so check the figures on the site before paying.
+PixVerse AI is an AI video generator that turns text or a photo into a short clip with ready-made effects. The free plan has starting and daily credits, and paid plans start at $10 a month (official page, October 2026). Under the official terms, free output is non-commercial, so it cannot go into ads; according to reviews it also carries a watermark.
 
 ## What PixVerse AI is and what a business uses it for
 
@@ -21,29 +22,29 @@ For the general idea see [Photo-to-video AI: bringing product photos to life](/e
 
 ## PixVerse AI free: credits and the watermark
 
-To be honest: PixVerse's official pricing page did not open for us (a 403 error), so the numbers below come from third-party reviews and may have changed. Read the current terms on the site before paying.
+Credits and prices are taken from [PixVerse's official information page](https://pixverse.ai/en/ai-info-page) (updated 19 October 2026). The cost of one clip and the free-plan quality come from third-party reviews and may have changed.
 
-According to the reviews:
+The free plan (Basic):
 
-- sign-up gives 90 one-time credits and 60 credits every day; the daily credits do not carry over;
-- a short 5-second low-quality clip costs about 25 credits, and newer models cost far more (from 175 credits);
-- on the free plan the video carries a watermark and quality is capped at about 540p;
-- free output is not meant for commercial use.
+- gives 60 starting credits and 30 credits every day; the daily credits do not carry over;
+- according to reviews, a short 5-second low-quality clip costs about 25 credits, and newer models cost far more (from 175 credits);
+- according to reviews, on the free plan the video carries a watermark and quality is capped at about 540p;
+- under the [official terms](https://pixverse.ai/en/terms-of-service), free output is for non-commercial use only.
 
-Illustrative calculation from the review figures: 60 daily credits ÷ 25 credits is about 2 short clips. That is about 60 clips a month, but low quality and watermarked: for testing, not for ads.
+Illustrative calculation: 30 daily credits ÷ 25 credits is about 1 short clip. That is about 30 clips a month, but low quality and watermarked: for testing, not for ads.
 
 ## PixVerse AI pricing and commercial use
 
-Reviews put the paid plans at roughly $10 (Standard), $30 (Pro) and $60 (Premium) a month, cheaper on annual billing. These are not official figures. A paid plan removes the watermark and raises quality to 1080p.
+On monthly billing Standard costs $10, Pro $30 and Premium $60; on annual billing this works out to $8, $24 and $48 a month. Standard gives watermark-free video up to 720p, Pro and higher go up to 4K, but each model has its own limits.
 
-| Plan | Approximate price | What it gives |
+| Plan | Price per month | What it gives |
 |---|---|---|
-| Free | $0 | daily credits, watermark, no commercial use |
-| Standard | about $10/month | no watermark, more credits |
-| Pro | about $30/month | higher quality, many credits |
-| Premium | about $60/month | the most credits |
+| Basic (free) | $0 | 60 starting + 30 credits a day |
+| Standard | $10 | no watermark, up to 720p, 1,200 credits |
+| Pro | $30 | up to 4K, 6,000 credits |
+| Premium | $60 | up to 4K, 15,000 credits |
 
-The key rule is commercial rights. According to the reviews, commercial use is allowed only for videos made on a paid plan and applies to PixVerse's own models; other models may have their own rules. Read the exact wording in PixVerse's terms of use and save it before you run an ad.
+The key rule is commercial rights. Under [PixVerse's terms](https://pixverse.ai/en/terms-of-service), commercial use is allowed only for videos made with paid services (a subscription or credit pack) and only with PixVerse's own models; third-party models follow their owners' rules. Save the wording before you run an ad.
 
 Prices are in dollars; at 12,500 soums to the dollar, $10 is about 125,000 soums. We found no official information on whether sign-up and payment work from Uzbekistan: try the free plan first.
 
@@ -98,7 +99,7 @@ The best method: test one product photo free in all four services and pick the b
 
 ## A month's credit plan: an illustrative example
 
-Say your shop has 4 products and you want 3 variants of each: 12 clips. At the cheapest review figure of 25 credits per clip that is 12 × 25 = 300 credits, which the free plan's 60 daily credits covers in 5 days. If you need a newer model (about 175 credits), 12 × 175 = 2,100 credits: the free plan cannot cover that and you would need a paid plan. The calculation is illustrative and prices change.
+Say your shop has 4 products and you want 3 variants of each: 12 clips. At the cheapest review figure of 25 credits per clip that is 12 × 25 = 300 credits, which the free plan's 60 starting and 30 daily credits cover in about 10 days. If you need a newer model (about 175 credits), 12 × 175 = 2,100 credits: the free plan cannot cover that and you would need a paid plan. The calculation is illustrative and prices change.
 
 The rule that follows: pick the idea on a cheap model first, then recreate only the best variant on an expensive one.
 
@@ -122,11 +123,11 @@ The rule that follows: pick the idea on a cheap model first, then recreate only 
 
 ### Is PixVerse AI free?
 
-According to reviews there is a free plan: daily credits, but with a watermark and without commercial rights. Check the current terms on the site.
+Yes, there is a free plan: 60 starting and 30 daily credits. Free videos give no commercial rights under the terms; according to reviews they also carry a watermark.
 
 ### Can I use PixVerse videos in ads?
 
-According to reviews, only videos made on a paid plan carry commercial rights. Read the exact rule in the terms of use.
+Only videos made with paid services on PixVerse's own models may be used commercially ([terms](https://pixverse.ai/en/terms-of-service)).
 
 ### What is PixVerse AI mod?
 

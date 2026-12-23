@@ -2,6 +2,7 @@
 title: Lovable AI for business: build a site or app, prices
 description: What Lovable AI is, what it costs as of December 2026, whether it works from Uzbekistan, and how to build a landing page or client portal by chat: prompts and limits.
 date: 2026-12-10
+updated: 2026-12-23
 slug: lovable-ai-for-business
 type: article
 tags: lovable ai, website builder, ai tools, landing page, no-code app
@@ -29,7 +30,7 @@ Pricing is by credits, not seats: a workspace can have unlimited members. From t
 | Business | from $50 (100 credits a month) | team features; credits cost more than on Pro |
 | Enterprise | by agreement | for large organisations |
 
-Hosting a published app on Lovable is free, but the database itself (Cloud: data, traffic, storage) is metered separately. Prices change fast, so check [lovable.dev/pricing](https://lovable.dev/pricing) before paying.
+Hosting a published app on Lovable is free, but the database itself (Cloud: data, traffic, storage) is metered separately; Free, Pro and Business include monthly grants for it (20 Cloud credits and 4 AI credits, [plans page](https://docs.lovable.dev/introduction/subscription-plans)). Prices change fast, so check [lovable.dev/pricing](https://lovable.dev/pricing) before paying.
 
 For orientation in soums: $25 is about 310,000 soums (update at the current rate). That is usually enough for a month of work on one small landing page, but every edit spends credits.
 
@@ -109,7 +110,7 @@ If your page is ready and you want to connect it to advertising, [leave a reques
 
 - **Credits run out fast.** Every edit uses credits. Move in small steps rather than asking for everything in one giant prompt.
 - **Mistakes happen.** AI may claim a feature exists when it does not. Click every button and run every form yourself. We wrote about this in [AI hallucinations](/en/blog/ai-hallucinations/).
-- **Privacy.** Lovable states SOC 2 Type II and ISO 27001:2022 certifications, but the docs do not say outright whether user data is used to train models: read the "data opt-out" page and the privacy policy. Do not upload real client lists, passport or payment data to a prototype ([AI and data privacy](/en/blog/ai-data-privacy/)).
+- **Privacy.** Lovable states SOC 2 Type II and ISO 27001:2022 certifications, and since 9 September 2026 data from Free and Pro plans may be used to train its models; you can opt out in your account settings ([data opt-out](https://docs.lovable.dev/features/business/data-opt-out)). Do not upload real client lists, passport or payment data to a prototype ([AI and data privacy](/en/blog/ai-data-privacy/)).
 - **Personal data.** A form collects personal data, so you need a [privacy policy](/en/blog/website-privacy-policy-uzbekistan/).
 - **Speed and SEO.** Check [website speed](/en/blog/website-speed/) before publishing.
 

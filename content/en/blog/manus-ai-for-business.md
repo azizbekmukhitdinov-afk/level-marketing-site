@@ -2,6 +2,7 @@
 title: Manus AI explained: business agent, credits and checks
 description: What Manus AI is, what it is good for, how to treat its price as of December 2026, and a 10-minute checklist for verifying agent research, with a prompt.
 date: 2026-12-10
+updated: 2026-12-23
 slug: manus-ai-for-business
 type: article
 tags: Manus AI, AI agent, research, reports, AI tools
@@ -9,19 +10,19 @@ key: manus-ai-biznes-uchun
 rubric: biznes
 ---
 
-Manus AI is an autonomous AI agent: you write a task ("compare the prices of 5 competitors and build a report") and the agent plans the steps, searches the web, creates files and hands back a finished result. Unlike an ordinary chat, it tries to do the whole job, not just answer a question. Pricing is in credits; check exact sums on the official page.
+Manus AI is an autonomous AI agent: you write a task ("compare the prices of 5 competitors and build a report") and the agent plans the steps, searches the web, creates files and hands back a finished result. Unlike an ordinary chat, it tries to do the whole job, not just answer a question. The free plan gives 300 credits a day (up to 1,500 a month) and Pro starts at $20 a month (as of December 2026).
 
 ## What Manus AI is and how it differs from a chat
 
 An ordinary chat (ChatGPT, Gemini, Claude) gives one answer to one request. Manus splits a long task into steps and decides between them itself: it searches, opens pages, builds a table, writes a document. That makes it interesting for "many-hour" work, but for the same reason a mistake can become a long chain: one wrong source spoils the entire report.
 
-The official site is manus.im, the footer shows "© 2026 Manus AI", and the site has a separate "Team plan" and a startups programme. Public reports about ownership disagree: in December 2025 it was reported that Meta announced it would buy the company (about $2 billion), and reports about the months after conflict. So re-check "who owns Manus and how the service will continue" with fresh sources each time ([TechRadar report](https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race)).
+The official site is manus.im, the footer shows "© 2026 Manus AI", and the site has a separate "Team plan" and a startups programme. In December 2025 it was announced that Meta would buy the company ([TechRadar report](https://www.techradar.com/pro/meta-buys-manus-for-usd2-billion-to-power-high-stakes-ai-agent-race)). On 1 September 2026 Manus officially said it had resumed independent operations and that its founding team leads the company ([Manus blog](https://manus.im/blog/manus-resumes-independent-operations)).
 
 ## Manus AI pricing and credits as of December 2026
 
-To be honest: the official pricing page ([manus.im/pricing](https://manus.im/pricing)) did not show plan names and sums when we checked, so we could not confirm exact figures. Public sources disagree: one says roughly $19–20 to $199–200 a month, another describes a separate free level with daily credits. So this article gives no specific sums.
+According to the Manus help centre ([official article](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)), the Free plan costs $0 and gives 300 credits a day. Free users get at most 1,500 daily credits a month, and daily credits work only in Manus 2.0 Lite mode ([daily credits help](https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed)). Pro starts at $20 a month (from 4,000 credits), the next step is $40 (from 8,000 credits), and annual billing gives a 17% discount. Teams have a separate Team plan. Check the current sum at [manus.im/pricing](https://manus.im/pricing) before paying.
 
-According to public sources Manus runs on credits. A complex task (lots of search, code, files) spends more credits, a simple one fewer. Before you decide, check yourself:
+Manus runs on credits. A complex task (lots of search, code, files) spends more credits, a simple one fewer. Before you decide, check yourself:
 
 | Question | Where to check |
 |---|---|
@@ -33,11 +34,11 @@ According to public sources Manus runs on credits. A complex task (lots of searc
 
 ### Is Manus AI free
 
-Public sources mention a free level, but we could not confirm it on the official page. Even if free credits exist, they are usually for trying: judge quality on 2–3 real tasks and log the credit use.
+Yes, there is a free plan: 300 credits a day, up to 1,500 a month, in Manus 2.0 Lite, and 1 task at a time. That is usually enough for trying: judge quality on 2–3 real tasks and log the credit use.
 
 ### Controlling credit use (illustrative example)
 
-Say the first task used 120 credits, the second 300, the third 90: an average of 170. At 20 such tasks a month you would need about 3,400 credits. The numbers are illustrative; keep your own record. Rule: set a credit cap per task in advance and split a long task into 2–3 short ones, so you notice sooner that the agent took a wrong turn.
+Say the first task used 120 credits, the second 300, the third 90: an average of 170. At 20 such tasks a month you would need about 3,400 credits, more than the Free plan's 1,500 monthly daily-credit cap. The numbers are illustrative; keep your own record. Rule: set a credit cap per task in advance and split a long task into 2–3 short ones, so you notice sooner that the agent took a wrong turn.
 
 ## What Manus is useful for in business
 
@@ -109,7 +110,7 @@ An autonomous AI agent that splits a task into steps itself: it searches, create
 
 ### How much does Manus AI cost?
 
-It is counted in credits. We could not confirm exact sums on the official page; public sources say roughly $19–20 to $199–200 a month, so check manus.im/pricing.
+The Free plan is $0 (300 credits a day, up to 1,500 a month) and Pro starts at $20 a month. These are the Manus help centre prices as of December 2026; check manus.im/pricing before paying.
 
 ### Can you trust Manus AI?
 
@@ -117,7 +118,7 @@ Not without checking. Confirm each figure at its source; the checklist is above.
 
 ### Who owns Manus?
 
-In December 2025 Meta announced a purchase and later reports disagree. Check the current state with fresh sources.
+In December 2025 it was announced that Meta would buy the company. On 1 September 2026 Manus officially said it had resumed independent operations, led by its founding team.
 
 ## More on this topic
 

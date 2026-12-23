@@ -26,7 +26,7 @@ A Kimi presentation is a draft. It gives logic and structure fast, but numbers, 
 
 ## Kimi AI free and pricing
 
-Is Kimi AI free? The web chat is described as open for trying, but the free plan's limits were not found on the official help page: they change often, so check your own account. For paid plans the official data is:
+Is Kimi AI free? Yes, there is a free plan: 2 projects, 500 MB of project storage and 2 scheduled tasks ([projects](https://www.kimi.ai/help/features/project), [scheduled tasks](https://www.kimi.ai/help/features/scheduled-tasks), December 2026). The amount of credits is not stated on those pages, so check your account. For paid plans the official data is:
 
 | Plan | Monthly | Yearly (one payment) | What is included (official page) |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Suits: a marketer working with public documents, a sales manager who needs a qui
 
 ### Is Kimi AI free?
 
-The web chat is described as free to try, but its limits are not shown on the official help page. Slides and Deep Research appear in the official table from the cheapest paid plan up.
+Yes, there is a free plan: 2 projects, 500 MB and 2 scheduled tasks. Slides and Deep Research appear in the official table from the cheapest paid plan up.
 
 ### Can Kimi AI make presentations?
 

@@ -56,7 +56,7 @@ Bitta generatsiya narxi ham endi rasmiy sahifada bor (o‘zgarishi mumkinligi al
 | Veo 3.1 Lite, 4–8 soniya, 720p | 10 kredit (Ultra uchun 5) |
 | 720p yoki 1080p ga kattalashtirish (Plus, Pro, Ultra) | 10 soniyagacha 0 kredit |
 
-Demak, bepul 50 kredit kuniga 720p sifatda ikkita 8 soniyalik Omni Flash klipiga (48 kredit) yoki beshta Veo 3.1 Lite klipiga yetadi. Foydalanilmagan kreditlar keyingi davrga o‘tmaydi.
+Demak, bepul 50 kredit kuniga 720p sifatda ikkita 8 soniyalik Omni Flash klipiga (48 kredit) yoki beshta Veo 3.1 Lite klipiga yetadi. Foydalanilmagan kreditlar keyingi davrga o‘tmaydi. Tirband soatlarni ham hisobga oling: Toshkent vaqti bilan taxminan 19:00–22:00 da (14:00–17:00 UTC) obunasiz video yaratib bo‘lmasligi mumkin.
 
 ### 15 soniyalik reklama necha kredit turadi
 

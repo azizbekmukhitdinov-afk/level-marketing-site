@@ -2,6 +2,7 @@
 title: Ozon in Uzbekistan: selling locally, to Russia and via FBO
 description: How Ozon works in Uzbekistan: selling to local buyers and to Russia, FBO vs FBS, payouts in soums, documents and who it suits, plus a checklist before you start.
 date: 2026-12-01
+updated: 2026-12-23
 slug: ozon-in-uzbekistan
 type: article
 tags: Ozon, marketplace, ecommerce, export, FBO
@@ -17,7 +18,7 @@ Ozon launched direct sales in Uzbekistan in November 2023. In October 2024 the p
 
 In September 2026 the first fulfilment centre, over 7,000 square metres, opened in Tashkent. According to Ozon's announcement ([published on Spot.uz as sponsored content](https://www.spot.uz/ru/2026/09/17/ozon/)):
 
-- FBO sales fees start at 3% depending on the category, and logistics starts at 1,736 soums per unit;
+- FBO logistics starts at 1,736 soums per unit (September announcement); the sales fee starts at 2% depending on the category ([seller.ozon.uz](https://seller.ozon.uz/), December 2026);
 - storage at the Tashkent warehouse is free until 1 September 2027;
 - payouts are in soums to an account at any Uzbek bank, every three days after a sale;
 - the seller signs a contract with Ozon's Uzbek legal entity.

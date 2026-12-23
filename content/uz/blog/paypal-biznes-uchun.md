@@ -1,15 +1,17 @@
 ---
-title: PayPal O‘zbekistonda: tasdiqlangan holat va muqobillar
-description: PayPal O‘zbekistonda: PayPal rasmiy sahifalari nimani tasdiqlaydi, nima noaniq va chet eldan qonuniy to‘lov olish yo‘llari. SWIFT invoys ro‘yxati bilan.
+title: PayPal O‘zbekistonda 2026: rasmiy ro‘yxatlar va muqobillar
+description: PayPal O‘zbekistonda ishlaydimi: PayPalning uchta rasmiy jadvalida O‘zbekiston yo‘q. Markaziy Osiyo solishtiruvi, SWIFT hisobi so‘mda va invoys shabloni.
 date: 2026-12-13
 slug: paypal-biznes-uchun
 type: article
 tags: PayPal, to‘lovlar, O‘zbekiston, SWIFT, frilans, eksport
 key: paypal-biznes-uchun
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
-PayPal O‘zbekistonda ishlaydimi degan savolga faqat PayPalning o‘z rasmiy sahifasi javob bera oladi, u esa o‘zgarib turadi. PayPalning Payouts xizmati hujjatlarida O‘zbekiston qo‘llab-quvvatlanadigan davlatlar qatorida yo‘q va O‘zbekistondagi biznes PayPal orqali pul qabul qila olishi hech qayerda rasman kafolatlanmagan. Pul oqimini bugun tekshirib ko‘rsa bo‘ladigan usullarga tayanib rejalashtiring.
+PayPalning dasturchilar uchun uchta rasmiy ro‘yxatida (sotuvchilarni ulash, Payouts va davlat kodlari) O‘zbekiston yo‘q (2026-yil dekabr). Demak, O‘zbekistondagi biznes PayPal orqali pul qabul qila olishi rasman tasdiqlanmagan. Pulni bank o‘tkazmasi (SWIFT), mahalliy to‘lov tizimlari yoki platforma to‘lovi orqali rejalashtiring.
 
 ## PayPal Uzbekistan: rasmiy sahifalar nimani ko‘rsatadi
 
@@ -20,6 +22,31 @@ Ikkinchi rasmiy manba — PayPalning dasturchilar uchun hujjatlari. Payouts uchu
 PayPalning o‘zbek tilidagi sahifalari ham bor (paypal.com/uz/...), lekin mahalliylashtirilgan sahifa barcha xizmatlar mavjudligini isbotlamaydi. Mavjudlik — alohida yozma tasdiq, boshqa hech narsa emas.
 
 Uchinchi tomon bloglari ko‘pincha «O‘zbekistondan yuborish mumkin, qabul qilish mumkin emas» deb yozadi. Bunday matnlar kamdan-kam hollarda PayPalga havola qiladi va sanasi yo‘q. Biznes qarori uchun ularga tayanmang.
+
+## Uchta rasmiy ro‘yxat: Markaziy Osiyo bilan solishtirish
+
+Bloglardan farqli ravishda bu jadvalni o‘zingiz tekshira olasiz: har bir ustun PayPalning o‘z sahifasidan.
+
+| Davlat | Sotuvchilarni ulash jadvali | Payouts (ommaviy to‘lov) | Davlat kodlari ro‘yxati |
+|---|---|---|---|
+| O‘zbekiston | yo‘q | yo‘q | yo‘q |
+| Qozog‘iston | bor | bor: yuborish, qabul qilish, yechish | bor |
+| Qirg‘iziston | bor, «faqat yuborish» | yo‘q | bor |
+| Tojikiston | bor, «faqat yuborish» | yo‘q | bor |
+| Turkmaniston | bor, «faqat yuborish» | yo‘q | bor |
+
+Manbalar: [Seller onboarding, Country eligibility](https://developer.paypal.com/platforms/seller-onboarding), [Payouts: Countries and supported features](https://developer.paypal.com/payouts/supported-features), [Country codes](https://developer.paypal.com/api/rest/reference/country-codes/).
+
+Ikki narsani to‘g‘ri o‘qing. Birinchidan, «faqat yuborish» belgisini PayPal to‘lov integratsiyalari uchun izohlaydi: bunday davlatdagi sotuvchi pul qabul qila olmaydi. O‘zbekiston esa bu belgi bilan ham ko‘rsatilmagan. Ikkinchidan, bular dasturchilar hujjati: shaxsiy hisob ochish mumkinligi haqida hech narsa isbotlamaydi va inkor ham qilmaydi. Sahifa ochilishi yoki saytda o‘zbekcha-lokal manzil (paypal.com/uz) mavjudligi ham pul qabul qilish imkonini bildirmaydi.
+
+## Qaror jadvali: sizga PayPal kerakmi
+
+| Savol | Javob «ha» bo‘lsa | Javob «yo‘q» bo‘lsa |
+|---|---|---|
+| Kompaniyangiz PayPal rasman qo‘llaydigan davlatda ro‘yxatdan o‘tganmi? | O‘sha davlat hisobi va shartlariga tayaning | Keyingi savol |
+| Mijoz kompaniyami, hisob-faktura qabul qiladimi? | SWIFT invoys | Keyingi savol |
+| Mijoz jismoniy shaxs, chet elda, kartada to‘laydimi? | O‘zbekistondagi bank yoki provayderdan xalqaro ekvayring so‘rang | Keyingi savol |
+| Ish platforma orqali topiladimi? | Platformaning O‘zbekistonga rasmiy yechib olish usulini tekshiring | SWIFT va bank maslahati |
 
 ## PayPal ro‘yxatdan o‘tish va «kulrang» hisoblar: nega kerak emas
 
@@ -41,7 +68,7 @@ Biznes uchun zarar komissiyada emas, to‘xtab qolishda: reklama kampaniyasi pay
 | Shartnomali eksportchi | Hujjatli yirik summalarni olish | Shartnoma va SWIFT invoys, valyuta nazoratini bankdan aniqlang: [Kichik biznes uchun birinchi eksport: qadamlar va xatolar](/blog/eksport-asoslari/) |
 | Xorijiy yetkazib beruvchiga to‘laydigan importyor | Chet elga pul yuborish | O‘z bankingiz orqali o‘tkazma; buyurtmadan oldin amaldagi qoidalarni bankdan so‘rang |
 
-Yana bir transchegaraviy xizmat — Payoneer — shu turkumdagi alohida maqolada yoritilgan. Qoida o‘sha: sizda aynan nima ishlashini faqat rasmiy davlatlar ro‘yxati va bankingiz tasdiqlaydi.
+Yana bir transchegaraviy xizmat — Payoneer — [Payoneer biznes uchun](/blog/payoneer-biznes-uchun/) maqolasida yoritilgan. Qoida o‘sha: sizda aynan nima ishlashini faqat rasmiy davlatlar ro‘yxati va bankingiz tasdiqlaydi.
 
 ## PayPal login va PayPal account: agar hisobingiz allaqachon bo‘lsa
 
@@ -61,6 +88,18 @@ Shartli misol, raqamlar real amaliyotdan emas. Toshkentdagi frilanser dizayner y
 Mijoz SHA (taqsimlangan) opsiyasi bilan to‘lasa, dizayner taxminan 500 − 15 − 10 = 475 USD oladi, o‘z bank komissiyasini mijoz to‘laydi. OUR opsiyasida (to‘lovchi hamma komissiyani o‘ziga oladi) dizayner to‘liq 500 USD oladi; BEN opsiyasida (hamma komissiya oluvchida) taxminan 455 USD. Bu SWIFTdagi komissiyani taqsimlashning uchta standart opsiyasi, shuning uchun kerakli variantni invoysga to‘g‘ridan-to‘g‘ri yozib qo‘yish mumkin. Bankingiz ularni qanday qayta ishlashini va nima ushlab qolishini so‘rang.
 
 Misolda OUR va BEN farqi 45 USD, ya’ni hisobning 9 foizi. Kichik hisobda bu ishdan olingan marjadan ko‘p, shuning uchun kichik summalarda narxni oshiring, bir nechta hisobni bitta to‘lovga jamlang yoki platforma orqali to‘lovni tanlang.
+
+### Xuddi shu misol so‘mda
+
+Markaziy bankning 23.12.2026 kursi: 1 dollar = 12 058,04 so‘m ([cbu.uz](https://cbu.uz/uz/)). Bankingizning konvertatsiya kursi boshqacha bo‘ladi, bu faqat taxmin.
+
+| Variant | Qo‘lga tegadigan dollar | Taxminan so‘mda |
+|---|---|---|
+| OUR | 500 | 6 029 000 |
+| SHA | 475 | 5 728 000 |
+| BEN | 455 | 5 486 000 |
+
+Teskari formula ham foydali: qo‘lingizga aniq summa tegishi kerak bo‘lsa, BEN’da hisob = kerakli summa + barcha komissiyalar. Masalan, 500 dollar olish uchun 500 + 20 + 15 + 10 = 545 dollarlik hisob yozasiz. SHA’da esa mijoz o‘z bankini o‘zi to‘laydi, shuning uchun 500 + 15 + 10 = 525 dollar yetadi (komissiyalar shartli).
 
 ## Xalqaro to‘lov uchun invoys ro‘yxati
 
@@ -98,6 +137,16 @@ Sizga bundan nima kelib chiqadi:
 - Reklamani ishga tushirishdan oldin to‘lov savollariga kim javob berishini hal qiling va unga yuqoridagi invoys shablonini bering.
 
 Ulgurji sotuvchi onlayn kanalni qanday qurganini [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) maqolasida o‘qing. Reklamadan to‘lov bosqichigacha bo‘lgan voronkangizni ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
+
+## Tez-tez uchraydigan xatolar
+
+- «paypal.com/uz ochildi, demak ishlaydi» deb reklamada PayPal qabul qilishni va’da qilish.
+- Qarindosh yoki tanishning chet eldagi hisobiga mijoz pulini tushirish: kompaniya hisobida iz qolmaydi, nizo chiqsa himoya yo‘q.
+- Invoysda komissiya opsiyasini yozmaslik va keyin kam summani ko‘rib, mijoz bilan tortishish.
+- Valyuta va shartnoma hujjatlarini pul kelgandan keyin izlash.
+- «PayPal hisobini ochib beraman» degan xizmatga pasport va pul berish.
+
+Hisob ochish haqida [PayPal ro‘yxatdan o‘tish](/blog/paypal-royxatdan-otish/), mavjud hisobga kirish haqida [PayPal kirish](/blog/paypal-kirish/) sahifasida alohida yozilgan.
 
 ## Savol-javob
 

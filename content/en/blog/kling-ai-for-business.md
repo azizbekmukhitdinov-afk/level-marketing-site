@@ -2,6 +2,7 @@
 title: Kling AI: prices, credits and video for business
 description: Kling AI as of December 2026: Standard, Pro, Premier and Ultra+ prices, credits, commercial use, an image-to-video prompt for products and a worked cost example.
 date: 2026-12-10
+updated: 2026-12-23
 slug: kling-ai-for-business
 type: article
 tags: Kling AI, AI video, image to video, video ads, artificial intelligence
@@ -9,7 +10,7 @@ key: kling-ai-biznes-uchun
 rubric: video
 ---
 
-Kling AI is a service that turns text or a photo into a short video. As of December 2026 it has a free Basic plan and four paid ones: Standard ($10), Pro ($37), Premier ($207) and Ultra+ ($619) per month. Commercial use and watermark removal are listed only for the paid plans. Below: prices, credit maths and a ready prompt.
+Kling AI is a service that turns text or a photo into a short video. As of December 2026 it has a free Basic plan and four paid ones: Standard ($10), Pro ($37), higher Premier and Ultra tiers, whose prices differ between Kling's own pages. Commercial use and watermark removal are listed only for the paid plans. Below: prices, credit maths and a ready prompt.
 
 ## What Kling AI does: video from a photo or text
 
@@ -28,6 +29,8 @@ How much does Kling AI cost? Prices are in dollars per month, with credits insid
 | Pro | $37 | $32.56 | 3,000 | $0.87 |
 | Premier | $207 | $181.99 | 18,000 (8K–38K selectable) | $0.81 |
 | Ultra+ | $619 | $544.99 | 57,000 | $0.76 |
+
+Note on the higher tiers: Kling's own [July 2026 article](https://kling.ai/blog/kling-video-3-0-credit-cost-guide) shows Premier at a $92 list price for 8,000 credits and Ultra at $180 for 26,000, unlike the Premier and Ultra+ rows above. Check the price and credits on the membership page in your account before buying.
 
 Source: [kling.ai/app/membership](https://kling.ai/app/membership/membership-plan). Prices move with promotions, so reopen the page before you pay.
 

@@ -2,6 +2,7 @@
 title: Ideogram biznes uchun: matnli rasm, narx va cheklovlar
 description: Ideogram nima, 2026-yil dekabrdagi narxlari va bepul rejim holati, o‘zbekcha lotin matn bilan sinov rejasi. Banner uchun tayyor prompt va xarajat hisobi.
 date: 2026-12-10
+updated: 2026-12-23
 slug: ideogram-biznes-uchun
 type: article
 tags: ideogram, ai rasm, banner, reklama kreativi, sun’iy intellekt
@@ -24,7 +25,7 @@ Ideogram AI free haqida eski maqolalar «haftasiga 10 yoki 30 kredit» deb yozad
 | Variant | Nima beradi |
 |---|---|
 | Pay as you go | $10 dan kredit, 1 kredit = 1 sent, obunasiz; ishlatilmagan kredit bir yil saqlanadi |
-| Plus, Pro, Team | oylik obuna, oyiga ma’lum kredit (masalan, Plus uchun sahifada $24 kredit ko‘rsatilgan); narxni sahifadan ko‘ring |
+| Plus, Pro, Team | oylik obuna, oyiga ma’lum kredit; Plus oyiga $20 (yillik to‘lovda $16), oyiga $24 lik kredit beriladi ([tariflar](https://ideogram.ai/pricing)) |
 | Eski bepul akkaunt | haftalik kredit, barcha rasmlar ommaviy |
 | Enterprise | kelishuv asosida |
 

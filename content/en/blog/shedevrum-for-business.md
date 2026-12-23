@@ -2,6 +2,7 @@
 title: Shedevrum AI: Pro price and commercial use of Yandex images
 description: What Shedevrum from Yandex is, its free features and Pro subscription as of December 2026, commercial-use rules, access from Uzbekistan and ready prompts.
 date: 2026-12-10
+updated: 2026-12-23
 slug: shedevrum-for-business
 type: article
 tags: shedevrum, yandex, ai images, ai video, commercial use
@@ -21,7 +22,7 @@ One point matters: Shedevrum works like a social network. Created images appear 
 
 ## Shedevrum's free features
 
-The free app can make images, texts and (per the help) video. In the free version a prompt returns two image variants; the official page gives no daily limit, so we do not quote exact figures.
+The free app can make images, texts and (per the help) video. In the free version a prompt returns two image variants; the [App Store description](https://apps.apple.com/ru/app/id1671837122) says the number of generations is unlimited.
 
 The help is direct about restrictions: prompts about specific people, politics, religion, violence and adult content may be blocked. So "a portrait of our director" or an ad with a celebrity will not work here.
 

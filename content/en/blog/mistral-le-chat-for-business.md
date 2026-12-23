@@ -2,6 +2,7 @@
 title: Le Chat Mistral: plans, privacy and business use
 description: Le Chat Mistral (Mistral AI) as of December 2026: Free, Pro $14.99 and Team $24.99 plans, the privacy opt-out, Uzbek language and a team cost calculation.
 date: 2026-12-10
+updated: 2026-12-23
 slug: mistral-le-chat-for-business
 type: article
 tags: Le Chat, Mistral AI, AI chatbot, data privacy, AI for business
@@ -9,7 +10,7 @@ key: mistral-le-chat-biznes-uchun
 rubric: biznes
 ---
 
-Le Chat Mistral is the AI chat from France's Mistral AI. As of December 2026 the official pricing page lists Free ($0), Pro ($14.99 a month), Team ($24.99 per user a month) and Enterprise (contact sales); on Free, Pro and Team you can opt out of having your data used for training. Check access from Uzbekistan and Uzbek quality yourself.
+Le Chat Mistral is the AI chat from France's Mistral AI. As of December 2026 the official pricing page lists Free ($0), Pro ($14.99 a month), Max ($74.99 a month), Team ($24.99 per user a month) and Enterprise (contact sales); on Free, Pro and Team you can opt out of having your data used for training. Check access from Uzbekistan and Uzbek quality yourself.
 
 ## What Le Chat Mistral is and why the name seems to shift
 
@@ -25,6 +26,7 @@ As of December 2026, per the official pricing page:
 |---|---|---|
 | Free | $0 | limited messages, web searches and coding sessions; basic image generation; 100+ connectors |
 | Pro | $14.99/month, excluding taxes | higher limits, faster replies, spreadsheets and slides, better images; up to 40x more images than Free |
+| Max | $74.99/month, excluding taxes | 5x Pro usage, priority at peak times |
 | Team | $24.99/user/month, excluding taxes | high limits, 30GB per user, domain verification, data export |
 | Enterprise | contact sales | private deployment, audit logs, SAML SSO |
 
@@ -106,7 +108,7 @@ To compare prices with other services see [what AI costs a small business](/en/b
 
 ### Is Le Chat Mistral free?
 
-Yes, there is a Free plan at $0, but messages, searches and coding sessions are limited. Pro is $14.99 a month and Team is $24.99 per user a month, excluding taxes (December 2026).
+Yes, there is a Free plan at $0, but messages, searches and coding sessions are limited. Pro is $14.99 a month, Max $74.99, and Team is $24.99 per user a month, excluding taxes (December 2026).
 
 ### Are Le Chat and Vibe the same thing?
 

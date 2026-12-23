@@ -2,6 +2,7 @@
 title: MiniMax AI nima: video, ovoz va agent biznes uchun
 description: MiniMax AI nima, Hailuo video, Speech ovoz va agent nimaga yaraydi, O‘zbekistondan kirish va to‘lov, 3 ta ish, tayyor prompt hamda ma’lumot xavfsizligi.
 date: 2026-12-12
+updated: 2026-12-23
 slug: minimax-ai-biznes-uchun
 type: article
 tags: MiniMax AI, Hailuo, AI video, AI ovoz, neyroset
@@ -30,7 +31,7 @@ O‘zbekistondan ochilishi, ro‘yxatdan o‘tish va bank kartasi bilan to‘lov
 - pullik tarifni faqat sinov natijasi sizga yoqqandan keyin oling;
 - to‘lov usuli ishlamasa, uchinchi tomon «sotuvchilari»dan akkaunt sotib olmang.
 
-Narx haqida: saytning bosh sahifasida summa ko‘rsatilmagan, tariflar alohida sahifada. Uchinchi tomon sharhlari bir xil narx yozmaydi: ba’zilari oyiga taxminan 8 dollardan, boshqalari 15 dollardan boshlanadi deydi. Shuning uchun biz aniq summa yozmaymiz — joriy narxni rasmiy tarif sahifasida ko‘ring. Kredit odatda keyingi oyga o‘tmaydi, shuning uchun «bir oylik sinov» deb rejalashtiring.
+Narx haqida: [MiniMax Code rasmiy sahifasida](https://code.minimax.io/about) agent tariflari ko‘rsatilgan: Go — $22, Explore — $55, Build — $132, Scale — $200. To‘lov davri va tarkibini to‘lashdan oldin tekshiring; MiniMax’ning boshqa mahsulotlari alohida to‘lanadi. Kredit odatda keyingi oyga o‘tmaydi, shuning uchun «bir oylik sinov» deb rejalashtiring.
 
 ## MiniMax AI video: nima qila oladi va nimasi cheklangan
 
@@ -64,7 +65,7 @@ Reklama videongizni qayerdan boshlashni bilmasangiz, [bepul auditga ariza qoldir
 
 ## MiniMax Agent: tadqiqot va sayt qoralamasi
 
-Agent mahsulotlari (MiniMax Code, Hailuo Agent) chat emas, balki vazifani bosqichlarga bo‘lib bajaradigan yordamchi. Rasmiy agent sahifasida bo‘limlar nomi ko‘rinadi (plaginlar, skill’lar, rejalashtirilgan vazifalar), lekin batafsil tavsif va narx ochiq ko‘rsatilmagan — sinab ko‘rishdan oldin o‘zingiz tekshiring.
+Agent mahsulotlari (MiniMax Code, Hailuo Agent) chat emas, balki vazifani bosqichlarga bo‘lib bajaradigan yordamchi. MiniMax Code tariflari $22 dan boshlanadi ([rasmiy sahifa](https://code.minimax.io/about)); tarifga nima kirishini to‘lashdan oldin tekshiring.
 
 Amaliy ish: landing sahifa qoralamasi. Prompt namunasi:
 

@@ -2,6 +2,7 @@
 title: Threads for business: do you need it and how to start
 description: What Threads is and whether your business needs it: the Instagram link, content that works, who it suits, ads on Threads and a 30-day test plan.
 date: 2026-11-17
+updated: 2026-12-23
 slug: threads-for-business
 type: article
 tags: Threads, Meta, SMM, content
@@ -20,7 +21,7 @@ Threads is Meta's text-based social network, launched in 2023 on top of Instagra
 | Interaction | Comments and DMs | Discussions, reply chains |
 | Best suited to | Visual products | Experts, opinions and knowledge |
 
-You open Threads with your Instagram account — no separate sign-up needed.
+You usually open Threads with your Instagram account; according to Meta's help centre you can also use a Facebook account.
 
 ## Who it suits
 

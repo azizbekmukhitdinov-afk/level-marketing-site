@@ -2,6 +2,7 @@
 title: Poe AI explained: many models in one subscription, points, price
 description: What Poe AI is, how compute points are spent, subscription prices, paying from Uzbekistan, when an aggregator is cheaper than separate plans, and privacy.
 date: 2026-12-11
+updated: 2026-12-23
 slug: poe-ai-for-business
 type: article
 tags: Poe, AI aggregator, chatbot, AI pricing, business
@@ -39,7 +40,7 @@ Check exact figures only on the official page, poe.com/subscription_plans. Plans
 
 ## Buying Poe AI: paying from Uzbekistan
 
-The real problem behind the query "poe ai buy" is payment. Poe takes international cards (Visa/Mastercard) or payment through the Apple and Google stores. We have no confirmation that you can pay directly with Uzcard or Humo cards. We also found no official statement that Poe works in Uzbekistan, so we do not say "it will definitely work".
+The real problem behind the query "poe ai buy" is payment. Poe takes international cards (Visa/Mastercard) or payment through the Apple and Google stores. We have no confirmation that you can pay directly with Uzcard or Humo cards. Before paying, check the country and payment terms in [Poe's subscription FAQ](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs); an app subscription is billed through the App Store or Google Play.
 
 Recommendation: first open a free account and check whether the site loads from Uzbekistan. Then test your payment method. Do not buy through someone else's card or unknown "resellers": you can lose both access and money.
 
@@ -134,7 +135,7 @@ There is a free plan, but the daily point limit is small. Exact terms are on poe
 
 ### Does Poe work in Uzbekistan?
 
-We found no official confirmation. Check the site on a free account and make sure you have a payment method.
+Check the current country terms in [Poe's subscription FAQ](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs), try the site on a free account and make sure your payment method works.
 
 ### Which models are in Poe?
 

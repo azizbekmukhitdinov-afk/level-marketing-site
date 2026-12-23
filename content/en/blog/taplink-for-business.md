@@ -2,6 +2,7 @@
 title: What is Taplink: a link-in-bio page for Instagram and 5 mistakes
 description: What Taplink is and does, what to check before paying, a page structure for a salon, learning centre or store, 5 mistakes, and when a landing page is better.
 date: 2026-12-12
+updated: 2026-12-23
 slug: taplink-for-business
 type: article
 tags: taplink, link in bio, instagram, mini landing page, lead form
@@ -21,7 +22,7 @@ For requests, the site says you get notifications in messengers and by email and
 
 ## Pricing and payment from Uzbekistan: what is confirmed and what is not
 
-Taplink's international help centre ([taplink.at](https://taplink.at/en/help/faq/common/plans/)) mentions three plans: Basic (free), Pro and Business. Which feature sits on which plan (pixel, custom domain, CRM, payments) we could not confirm from the official pricing page: it loads dynamically and returned no text. Third-party reviews disagree on currency and terms, so we give no prices here.
+Taplink's international help centre ([taplink.at](https://taplink.at/en/help/faq/common/plans/)) mentions three plans: Basic (free), Pro and Business. The "Messengers" and "Social networks" blocks are [not included in the free plan](https://taplink.ru/help/faq/common/plans/428.html). Outside Russia the minimum paid term is [3 months](https://taplink.ru/help/faq/common/plans/196.html). Which other features sit on which plan (pixel, custom domain, CRM, payments) we could not confirm from the official pricing page: it loads dynamically and returned no text. Third-party reviews disagree on currency and terms, so we give no prices here.
 
 Before paying, check [taplink.cc/prices](https://taplink.cc/prices) for:
 
@@ -30,7 +31,7 @@ Before paying, check [taplink.cc/prices](https://taplink.cc/prices) for:
 - whether you can connect your own domain;
 - the currency of the price and whether a card issued in Uzbekistan works.
 
-The last point deserves its own line: the service is aimed at CIS markets, but we found no official statement about paying with an Uzbek bank card, and we promise nothing. Build the page on the free plan and test your card at the payment step.
+The last point deserves its own line: the service is aimed at CIS markets, but we found no official statement about paying with an Uzbek bank card, and we promise nothing. Build the page on the free plan (without messenger blocks) and test your card at the payment step.
 
 We saw no AI features in the official description, so we do not claim any. Button labels and descriptions can be drafted in an external AI tool: see [how to write prompts](/en/blog/how-to-write-prompts/).
 
@@ -120,7 +121,7 @@ Ready-made texts for the bio and buttons: [Instagram bio examples](/en/blog/inst
 
 ### Is Taplink free?
 
-The official help lists a free Basic plan, with extras on Pro and Business. Which feature is on which plan, and the price, you should check on [taplink.cc/prices](https://taplink.cc/prices) on the day you buy.
+The official help lists a free Basic plan, with extras on Pro and Business. Messenger and social-network blocks are [not in the free plan](https://taplink.ru/help/faq/common/plans/428.html), and outside Russia a paid plan is bought for at least [3 months](https://taplink.ru/help/faq/common/plans/196.html). Which plan has the other features, and the price, you should check on [taplink.cc/prices](https://taplink.cc/prices) on the day you buy.
 
 ### Can I sign up and pay for Taplink from Uzbekistan?
 

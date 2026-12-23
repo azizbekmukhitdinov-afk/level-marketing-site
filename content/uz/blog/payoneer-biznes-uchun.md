@@ -1,15 +1,27 @@
 ---
 title: Payoneer nima: O‘zbekiston, komissiya va tekshiruv ro‘yxati
-description: Payoneer nima, kimga mo‘ljallangan, O‘zbekiston haqida rasmiy sahifalar nima deydi, komissiya qanday ko‘rsatilgan va hisobga tayanishdan oldin 8 qadamli tekshiruv.
+description: Payoneer O‘zbekistonda: rasmiy yordam markazida PayPal cheklovi, yillik haq sharti va qabul haqlari. So‘mda hisob va hisob ochishdan oldin 8 tekshiruv.
 date: 2026-12-13
+updated: 2026-12-23
 slug: payoneer-biznes-uchun
 type: article
 tags: Payoneer, xalqaro to‘lov, frilanser, eksport, to‘lov qabul qilish
 key: payoneer-biznes-uchun
 rubric: biznes
+cohort: quality
 ---
 
-Payoneer — chet eldagi mijozlardan to‘lov qabul qilish va chet elga to‘lov yuborish uchun mo‘ljallangan moliyaviy platforma. Uning saytida o‘zi shunday ta’riflanadi: global biznes uchun to‘lov, korporativ karta va aylanma mablag‘ yechimlari. Frilanserlar, onlayn sotuvchilar va eksportchilar uchun mo‘ljallangan; ammo mamlakat bo‘yicha mavjudlik hisobni ochish paytida aniqlanadi.
+Payoneer — chet eldagi mijozlar va platformalardan to‘lov qabul qilish xizmati. O‘zbekistonda ro‘yxatdan o‘tgan hisoblar Payoneer yordam markazida alohida tilga olingan: ularga PayPal orqali to‘lab bo‘lmaydi va yillik haq sharti qo‘llanadi. Arizaning tasdiqlanishi har kimga alohida hal qilinadi.
+
+Bu mustaqil qo‘llanma, Payoneer sahifasi emas. Qisqa xulosa:
+
+| Savol | Rasmiy manbada nima bor (2026-yil dekabr) |
+|---|---|
+| O‘zbekiston hisoblari bormi | yordam sahifalarida mamlakat sifatida ko‘rsatilgan |
+| To‘lovchi PayPal bilan to‘lay oladimi | yo‘q, O‘zbekiston hisoblari uchun mumkin emas |
+| Yillik haq | 29,95 USD, 12 oyda 6 000 USD dan kam tushsa |
+| Qabul usullari haqi | usulga qarab 0 dan 3,99 % gacha (ba’zan +0,49 USD) |
+| So‘mga yechish haqi | hisobingizdagi **Fees** bo‘limida tekshiriladi |
 
 ## Payoneer nima va kimga mo‘ljallangan
 
@@ -26,18 +38,30 @@ Do‘stlar va oila o‘rtasidagi shaxsiy o‘tkazmalar qo‘llab-quvvatlanmaslig
 
 ## Payoneer O‘zbekiston: rasmiy sahifalar nima deydi
 
-Qisqa va halol javob: Payoneer’ning rasmiy sahifalari O‘zbekiston haqida aniq «ha» yoki «yo‘q» demaydi, shuning uchun hisob ochish mumkinmi, qaysi yechish usullari borligini faqat ro‘yxatdan o‘tish paytida bilib olasiz.
+Payoneer yordam markazi O‘zbekistonni alohida shartlari bor mamlakat sifatida ko‘rsatadi. Lekin bu har bir arizachiga hisob ochiladi degani emas: tasdiqlash individual.
 
-Aniq nima yozilgan:
+**1. PayPal cheklovi.** [To‘lov so‘rovi haqidagi yordam sahifasida](https://payoneer.custhelp.com/app/answers/detail/a_id/12280) aytilishicha, hisobingiz O‘zbekistonda ro‘yxatdan o‘tgan bo‘lsa, to‘lovchilardan PayPal orqali pul ololmaysiz. Shu ro‘yxatda boshqa bir qator davlatlar ham bor. Demak, mijozingiz faqat PayPal ishlatsa, bu yo‘l ishlamaydi. PayPal tomoni haqida: [PayPal ro‘yxatdan o‘tish](/blog/paypal-royxatdan-otish/).
 
-- Bosh sahifa va asosiy mahsulot sahifalarida O‘zbekiston nomi uchramaydi, mamlakatlar ro‘yxati berilmagan; faqat «190+ mamlakat va hudud» deyiladi.
-- Tariflar sahifasida ([Pricing](https://www.payoneer.com/pricing/)) mamlakat tanlash menyusi yo‘q, O‘zbekiston tilga olinmagan. Unda ko‘rsatilgan narxlar «standart taxmin» ekani va mamlakat, hisob turi yoki aksiyaga qarab boshqa haq qo‘llanishi mumkinligi aytilgan.
-- Mamlakatlar bo‘yicha qo‘llanmalar bo‘limida ([Country Guides](https://www.payoneer.com/resources/country-guides/)) ko‘rinadigan qo‘llanmalar qatorida O‘zbekiston ko‘rsatilmagan (bo‘lim uzun, shuning uchun ro‘yxatni o‘zingiz ko‘rib chiqing).
-- Payoneer saytida O‘zbekiston nomli sahifa ham bor ([payoneer.com/payments/uzbekistan](https://www.payoneer.com/payments/uzbekistan/)), ammo uning matni umumiy: «190+ mamlakat va hudud» va «mahsulotlar hamma joyda bir xil taklif etilmaydi» degan jumlalar bor, O‘zbekiston uchun hisob ochish yoki yechish usullari haqida alohida ma’lumot berilmagan.
-- Payoneer maqolasida: mavjudlik joylashuvga bog‘liq, «hisob ochishdan oldin joriy shartlarni o‘z joyingiz uchun tekshiring».
-- Mahsulotlar mavjudligi mijozning individual muvofiqligiga ham bog‘liq ekani yozilgan, ya’ni hisobni ochish tasdiqlash jarayonidan o‘tadi.
+**2. Yillik haq sharti.** [Yillik haq sahifasidagi](https://payoneer.custhelp.com/app/answers/detail/a_id/43738) mamlakat jadvalida O‘zbekiston uchun 12 oyda 6 000 USD dan kam tushum bo‘lsa 29,95 USD olinishi yozilgan (jadvaldagi sana 23.02.2026).
 
-Bundan chiqadigan amaliy xulosa: «Payoneer O‘zbekistonda ishlaydi» yoki «ishlamaydi» deb ishonch bilan yozib bo‘lmaydi. Ro‘yxatdan o‘tish sahifasida mamlakatingizni tanlab, Payoneer o‘zi nima deyishini ko‘ring, savol bo‘lsa Payoneer yordam markaziga murojaat qiling. Hisobni boshqa shaxs yoki boshqa mamlakat nomiga ochish bilan cheklovni aylanib o‘tishga urinmang: bunday hisoblar bloklanishi va mablag‘ qotib qolishi mumkin; biz bunday yo‘llarni tavsiya qilmaymiz.
+**3. To‘lov so‘rovi darrov ochilmasligi mumkin.** Yordam markaziga ko‘ra, ayrim mamlakatlardagi mijozlar avval jami kamida 5 000 USD tushum olgan bo‘lishi kerak. O‘sha mamlakatlar ro‘yxati sahifada ochiq ko‘rsatilmagan, shuning uchun hisobingizdagi to‘lov so‘rovi bo‘limidan tekshiring.
+
+Mahsulot sahifalarida shartlar mamlakatga qarab farq qilishi aytilgan; 13-dekabr tekshiruvida umumiy [O‘zbekiston sahifasida](https://www.payoneer.com/payments/uzbekistan/) ham alohida yechish usullari ko‘rsatilmagan edi. Hisobni boshqa odam yoki boshqa mamlakat nomiga ochib cheklovni aylanib o‘tishga urinmang: bunday hisob bloklanishi va mablag‘ qotib qolishi mumkin.
+
+## Pul qanday keladi: usullar va haqlar
+
+Payoneer yordam sahifasidagi jadval bo‘yicha mijoz sizga quyidagicha to‘lashi mumkin. Haq hisobingizga va kelishuvga qarab farq qiladi; aniq raqam **Fees** bo‘limida.
+
+| Usul | Kim to‘lay oladi | Haq | Muddat (taxminan) |
+|---|---|---|---|
+| Kredit yoki debet karta | butun dunyo | 3,99 % gacha, ayrim mamlakatlarda +0,49 USD | 2 kalendar kun |
+| ACH (AQSh bankidan) | faqat AQSh | 1 % | 5 ish kuni |
+| Bevosita bank o‘tkazmasi | faqat Buyuk Britaniya | bepul | 1–3 ish kuni |
+| Mahalliy bank o‘tkazmasi | AQSh, YeI, Britaniya kompaniyalari | 1 % gacha | 1–3 ish kuni |
+| Payoneer balansidan | Payoneer egalari | bepul | 2 soat |
+| PayPal | faqat AQSh to‘lovchisi | — | O‘zbekiston hisobi uchun mavjud emas |
+
+So‘rov yuborishdan oldin ma’lumot va hujjat so‘raladi: shaxsni tasdiqlovchi hujjat, faoliyat tavsifi, sayt yoki ijtimoiy profil. Ko‘rib chiqish odatda 4 ish kunigacha davom etadi. Xizmat faqat bizneslar o‘rtasidagi to‘lov uchun va qo‘llab-quvvatlanadigan sohalarga: dizayn, dasturlash, matn va tarjima, marketing, konsalting va boshqalar. Dori, kosmetika, sigaret kabi sohalar taqiqlangan ro‘yxatda.
 
 ## Payoneer nima uchun ishlatiladi
 
@@ -53,7 +77,7 @@ Frilans platformalari haqida: [Upwork nima: komissiya, to‘lov va frilanser yol
 
 ## Payoneer komissiyasi: rasmiy sahifada nima ko‘rsatilgan
 
-Payoneer tariflari sahifasida yechish bo‘limida quyidagilar bor (bu raqamlar umumiy ko‘rsatma, O‘zbekiston uchun alohida emas):
+13-dekabr tekshiruvida Payoneer tariflari sahifasining yechish bo‘limida quyidagilar ko‘rsatilgan edi (bu raqamlar umumiy ko‘rsatma, O‘zbekiston uchun alohida emas):
 
 | Amal | Sahifadagi ko‘rsatkich |
 |---|---|
@@ -64,9 +88,20 @@ Payoneer tariflari sahifasida yechish bo‘limida quyidagilar bor (bu raqamlar u
 
 Sahifada bu «standart taxmin» deyilgan va mamlakat bo‘yicha farq qilishi mumkin. Shuning uchun hisobingizdagi yechish oynasida ko‘rsatilgan haqqa tayaning.
 
-### Shartli hisob misoli
+### Shartli hisob misoli so‘mda
 
-Shartli misol: frilanser chet ellik mijozga 1 000 USD hisob-faktura yubordi. Agar yechish haqi sahifadagi 1,2–4 % oralig‘ida bo‘lsa, bu 12 dan 40 USD gacha: 1 000 × 0,012 = 12 va 1 000 × 0,04 = 40. Farq 28 USD yoki hisob-fakturaning 2,8 foiz punkti. Bundan tashqari, boshqa vositachilar va bank haqlari bo‘lishi mumkin. Haqiqiy raqam hisobingizdagi oynada chiqadi, shuning uchun narxni belgilashda ishchi zaxira qoldiring.
+Shartli misol: dizayner chet ellik mijozga 1 000 USD hisob-faktura yubordi. Markaziy bankning 23.12.2026 kursida 1 $ ≈ 12 058 so‘m, ya’ni 1 000 USD ≈ 12,06 mln so‘m (bank kursi boshqacha bo‘lishi mumkin).
+
+| Bosqich | Arzon holat | Qimmat holat |
+|---|---|---|
+| Qabul haqi | 10 USD (ACH, 1 %) | 40,39 USD (karta, 3,99 % + 0,49) |
+| Qoldiq | 990 USD | 959,61 USD |
+| Yechishda 2 % deb olsak | 970,20 USD | 940,42 USD |
+| So‘mda taxminan | 11,70 mln | 11,34 mln |
+
+2 % — faqat misol uchun olingan taxmin, O‘zbekiston uchun e’lon qilingan tarif emas. Farq taxminan 360 ming so‘m. Shu sababli qabul usulini mijoz bilan oldindan kelishing.
+
+Yillik haqni ham hisobga oling. Shartli misol: yil davomida 3 000 USD tushum olgan frilanser 29,95 USD to‘laydi, bu taxminan 361 ming so‘m yoki tushumning 1 foizi. 6 000 USD va undan ko‘p tushumda bu haq olinmaydi. Haq ro‘yxatdan o‘tgandan 12 oy keyingina olinishi mumkin va balansdan yechiladi.
 
 ## Payoneer yoki bank SWIFT: qaysi biri qachon mos
 
@@ -77,7 +112,7 @@ Bu ikki yo‘l bir-birini almashtirmaydi: har birining o‘z vazifasi bor. Quyid
 | Kim to‘lov yuboradi | platforma yoki xaridor Payoneer orqali | xaridor o‘z bankidan |
 | Nima kerak | tasdiqlangan hisob | bank rekvizitlari va shartnoma |
 | Qachon qulay | platformadan muntazam kichik tushumlar | yirik bitta hisob-faktura |
-| Asosiy xavf | mamlakat bo‘yicha mavjudlik noaniq | bank haqlari va muddat |
+| Asosiy xavf | yillik haq va tasdiqlash | bank haqlari va muddat |
 | Qaror kimda | Payoneer tasdiqlashi | sizning bankingiz |
 
 Amaliy qoida: eng yomon holatni oldindan hisoblab qo‘ying. Agar yechish usuli mamlakatingiz uchun ochilmasa, daromadingiz shu hisobga bog‘liq bo‘lib qolmasligi kerak.
@@ -91,7 +126,7 @@ Payoneer ro‘yxatdan o‘tishda biznes yoki faoliyat haqida ma’lumot so‘ray
 - mijoz yoki platforma bilan shartnoma, hisob-faktura namunasi yoki profil havolasi;
 - bank hisobi, u o‘z nomingizda (yoki kompaniyangiz nomida) bo‘lgani ma’qul; talabni ro‘yxatdan o‘tishda tekshiring.
 
-Tasdiqlash muddati sahifalarda ko‘rsatilmagan, shuning uchun to‘lov muddati yaqin loyiha uchun hisob ochishni oxirgi kunga qoldirmang.
+Yordam markazida ko‘rib chiqish odatda 4 ish kunigacha deyilgan, lekin qo‘shimcha hujjat so‘ralishi mumkin, shuning uchun to‘lov muddati yaqin loyiha uchun hisob ochishni oxirgi kunga qoldirmang.
 
 ## Payoneer login, sign up va yordam
 
@@ -130,11 +165,15 @@ Payoneer’ning asosiy sahifalarida AI imkoniyatlari tasdiqlanmagan, shuning uch
 
 ### Payoneer O‘zbekistonda ishlaydimi?
 
-Rasmiy sahifalar bu savolga aniq javob bermaydi. Mamlakatingizni ro‘yxatdan o‘tish paytida tanlab, Payoneer’ning o‘z javobini ko‘ring.
+Yordam markazi O‘zbekistonda ro‘yxatdan o‘tgan hisoblar uchun shartlar yozgan (PayPal cheklovi, yillik haq). Arizangiz tasdiqlanishi individual, buni ro‘yxatdan o‘tishda bilasiz.
+
+### Payoneer’ga PayPal’dan pul olsa bo‘ladimi?
+
+O‘zbekistonda ro‘yxatdan o‘tgan hisob uchun yo‘q, yordam sahifasi shunday yozadi.
 
 ### Payoneer bepulmi?
 
-Haq mahsulot va amal turiga bog‘liq: tariflar sahifasida yechish uchun qiymatlar berilgan, ammo ular mamlakatga qarab farq qilishi mumkin. Aniq narxni hisobingizda ko‘ring.
+Yo‘q. Qabul qilish usuliga qarab haq 0 dan 3,99 % gacha, yillik haq esa 6 000 USD dan kam tushumda 29,95 USD. Aniq narxni hisobingizda ko‘ring.
 
 ### Payoneer’da hisobni boshqa odam nomiga ochsam bo‘ladimi?
 
@@ -150,7 +189,7 @@ Bu sizning faoliyat turingiz va qonunchilikka bog‘liq. Buxgalteringiz yoki sol
 
 ## Xulosa
 
-Payoneer — xalqaro to‘lov platformasi, ammo O‘zbekiston bo‘yicha mavjudlikni rasmiy sahifalar aniq ko‘rsatmaydi. Hisob ochishdan oldin shartlarni ro‘yxatdan o‘tish paytida tekshiring, valyuta nazorati va soliq savollarini bank va buxgalter bilan hal qiling, zaxira to‘lov yo‘lini oldindan rejalashtiring. Chet elga sotish uchun mijoz oqimini tekshirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Payoneer o‘zbekistonlik frilanser uchun ko‘rib chiqishga arziydigan yo‘l, lekin uchta narsani oldindan hisoblang: PayPal ishlamaydi, 6 000 USD dan kam tushumda yillik 29,95 USD bor, qabul haqi usulga qarab farq qiladi. Yechish usullari va haqini hisob ichidan tekshiring, valyuta nazorati va soliq savollarini bank va buxgalter bilan hal qiling. Chet elga sotish uchun mijoz oqimini tekshirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Shu mavzuda yana
 

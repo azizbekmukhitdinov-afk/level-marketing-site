@@ -2,6 +2,7 @@
 title: Ideogram for business: text in images, pricing, limits
 description: What Ideogram is, its prices and free-plan status in December 2026, and how it handles Uzbek Latin text. A banner prompt formula, a test plan and a cost example.
 date: 2026-12-10
+updated: 2026-12-23
 slug: ideogram-for-business
 type: article
 tags: ideogram, ai images, banners, ad creatives, ai tools
@@ -24,7 +25,7 @@ Older reviews describe Ideogram AI free as 10 or 30 credits a week. The official
 | Option | What you get |
 |---|---|
 | Pay as you go | credits from $10, 1 credit = 1 cent, no subscription; unused credits last a year |
-| Plus, Pro, Team | a monthly subscription with a credit allowance (the page shows $24 in credits a month for Plus); see the page for prices |
+| Plus, Pro, Team | a monthly subscription with a credit allowance; Plus is $20 a month ($16 on yearly billing) with $24 in credits a month ([pricing](https://ideogram.ai/pricing)) |
 | Older free account | weekly credits, all images public |
 | Enterprise | by agreement |
 

@@ -2,6 +2,7 @@
 title: Meta AI nima: Instagram va WhatsApp’da biznes uchun
 description: Meta AI nima, O‘zbekistonda ishlaydimi, o‘zbek tili va narx haqida 2026-yil dekabr holatiga ma’lumot. SMM uchun promptlar va reklama hisobotini tahlil qilish misoli.
 date: 2026-12-10
+updated: 2026-12-23
 slug: meta-ai-biznes-uchun
 type: article
 tags: Meta AI, Instagram, WhatsApp, SMM, sun’iy intellekt
@@ -24,7 +25,7 @@ Sahifada ko‘rsatilgan asosiy imkoniyatlar:
 - kunlik xulosa, agar pochta va kalendarni ulasangiz
 - biznes foydalanuvchilar uchun Instagram professional akkaunt, Meta Ads Manager va Google Workspace’ni ulash
 
-Narx sahifada ko‘rsatilmagan, pullik tarif jadvalini ko‘rmadik. 2026-yil dekabr holatiga ilovada nima ochiq ekanini o‘zingiz ko‘ring. Manba: [Meta AI rasmiy sahifasi](https://ai.meta.com/get-meta-ai/).
+Meta AI’dan kundalik foydalanish bepul. Pullik Meta One rejalari AI limitini oshiradi: Core — oyiga $7,99, Premium — oyiga $19,99; ular bosqichma-bosqich ochilmoqda, shuning uchun ilovangizda nima borligini tekshiring. Manba: [Meta e’loni](https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/).
 
 ## Meta AI O‘zbekistonda ishlaydimi
 
@@ -127,7 +128,7 @@ Boshqa vositalarga qiyoslash: [AI vositalari taqqoslash](/blog/ai-vositalari-taq
 
 ### Meta AI bepulmi?
 
-Rasmiy sahifada narx ko‘rsatilmagan va biz pullik tarif jadvalini ko‘rmadik. 2026-yil dekabr holatiga ilovangizdagi shartlarni o‘zingiz tekshiring.
+Meta AI’dan kundalik foydalanish bepul. Pullik Meta One rejalari AI limitini oshiradi: Core — oyiga $7,99, Premium — oyiga $19,99; ular bosqichma-bosqich ochilmoqda, shuning uchun ilovangizda nima borligini tekshiring.
 
 ### Meta AI’ni qanday yuklab olish mumkin?
 

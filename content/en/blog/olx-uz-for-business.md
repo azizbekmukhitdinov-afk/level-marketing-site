@@ -2,6 +2,7 @@
 title: OLX.uz for Business: Ad Template and Cost per Call
 description: OLX.uz for a business seller in Uzbekistan: selling goods, services and hiring, a ready ad template, a photo checklist, a cost-per-call example and fraud-safety rules.
 date: 2026-12-12
+updated: 2026-12-23
 slug: olx-uz-for-business
 type: article
 tags: OLX, classified ads, sales, small business, fraud
@@ -17,7 +18,7 @@ Below: what the platform itself says about business use, three ways to use it, a
 
 OLX.uz is a classified-ads website and mobile app: the buyer browses a category or searches, then calls or messages the seller. Unlike a feed ad, the person arrives already intending to buy, so an enquiry here is "warm".
 
-In the help centre (help.olx.uz) the business-related sections are titled: "Opportunities for business", "Paid services" (types of services, terms of use and payment, promotions), "OLX rules" (listing rules, rules by category, the one-item rule, blocks and removals) and "Safety". As of December 2026 the public pages do not list package names or prices. You will see the price in your own account when you post, so check it there.
+In the help centre (help.olx.uz) the business-related sections are titled: "Opportunities for business", "Paid services" (types of services, terms of use and payment, promotions), "OLX rules" (listing rules, rules by category, the one-item rule, blocks and removals) and "Safety". The help centre describes the [Start, Premium and Mega packages](https://help.olx.uz/ru/knowledge_base/art/169/cat/35/x) and [free listing limits by category](https://help.olx.uz/ru/knowledge_base/art/178/cat/37/prilozenie-3---limiti-obyjavlenij), which differ for business and private sellers. You will see the price in your own account when you post.
 
 | What | Where to check |
 |---|---|

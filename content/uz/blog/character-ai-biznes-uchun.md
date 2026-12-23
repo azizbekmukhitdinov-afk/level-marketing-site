@@ -1,7 +1,8 @@
 ---
 title: Character AI nima: yosh cheklovi, narx va brend uchun saboq
-description: Character AI nima, nega o‘smirlar ishlatadi, yosh cheklovlari, 2026-yil oktyabrdagi bankrotlik va Disney bitimi. Ota-ona va brend uchun qoidalar, persona shabloni.
+description: Character AI nima, nega o‘smirlar ishlatadi, yosh cheklovlari, 2026-yilgi bankrotlik va sud tasdiqlagan sotuv. Ota-ona va brend uchun qoidalar, persona shabloni.
 date: 2026-12-11
+updated: 2026-12-23
 slug: character-ai-biznes-uchun
 type: article
 tags: Character AI, AI chatbot, brend ovozi, xavfsizlik, o‘smirlar
@@ -9,7 +10,7 @@ key: character-ai-biznes-uchun
 rubric: biznes
 ---
 
-Character AI (c.ai) — foydalanuvchi o‘zi yaratgan yoki boshqalar yaratgan “personajlar” bilan yozishib suhbatlashadigan sun’iy intellekt xizmati. 2026-yil 12-oktyabrda kompaniya AQShda Chapter 11 bankrotlik arizasini bergan va aktivlarini Disney’ga sotishga kelishgan. Biznes va ota-ona nimani bilishi kerak, quyida.
+Character AI (c.ai) — foydalanuvchi o‘zi yaratgan yoki boshqalar yaratgan “personajlar” bilan yozishib suhbatlashadigan sun’iy intellekt xizmati. 2026-yil 12-oktyabrda kompaniya AQShda Chapter 11 bankrotlik arizasini bergan, 2026-yil 17-dekabrda esa sud platformani Smirks and Pangs Acquisition kompaniyasiga 32 million $ dan ortiq narxda sotishni tasdiqladi. Biznes va ota-ona nimani bilishi kerak, quyida.
 
 ## Character AI nima (character ai chat, character ai sayt)
 
@@ -31,13 +32,14 @@ Voqealar tartibi (Vikipediya va uning manbalari bo‘yicha):
 | 2024-yil dekabr | 18 yoshgacha uchun alohida model, filtrlar, 60 daqiqadan keyin eslatma, “bu AI” ogohlantirishi |
 | 2025-yil oktyabr | 18 yoshgacha foydalanuvchilarga personaj bilan erkin suhbat 2025-yil 25-noyabrdan taqiqlanishi e’lon qilindi |
 | 2026-yil iyul | c.ai Series, AI bilan yasalgan mikrodramalar ishga tushirildi |
-| 2026-yil 12-oktyabr | Chapter 11 bankrotlik; Reuters yozishicha, aktivlarning bir qismi Disney’ga 20 million $ ga sotiladi |
+| 2026-yil 12-oktyabr | Chapter 11 bankrotlik arizasi |
+| 2026-yil 17-dekabr | sud sotuvni tasdiqladi: platforma Smirks and Pangs’ga o‘tadi (32 million $ dan ortiq), Disney ayrim intellektual mulkka 20 million $ lik eksklyuziv bo‘lmagan litsenziya oladi |
 
-Bankrotlik arizasida kompaniya sababni “yuqori xarajat, potentsial sud ishlari va tartibga soluvchi organlar bilan munosabat” deb ko‘rsatgan (Reuters va CNBC 2026-yil 13-oktyabrdagi xabarlari, Vikipediya havolalari orqali). Xizmat hozir ishlayaptimi, foydalanuvchi ma’lumotlari nima bo‘ladi va Disney uni qanday davom ettiradi, bu haqida biz tasdiqlangan ma’lumot topa olmadik. Saytga kirishdan oldin rasmiy e’lonlarni o‘qing.
+Bankrotlik arizasida kompaniya sababni “yuqori xarajat, potentsial sud ishlari va tartibga soluvchi organlar bilan munosabat” deb ko‘rsatgan (Reuters va CNBC 2026-yil 13-oktyabrdagi xabarlari, Vikipediya havolalari orqali). [Kompaniya e’loniga](https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/) ko‘ra, yangi ega xizmatni Character.ai nomi bilan davom ettiradi va ko‘pchilik foydalanuvchida hisob hamda suhbat tarixi saqlanadi; 18 yoshgacha foydalanuvchilarning hisob va ma’lumotlari o‘tkazilmaydi. Platformaning o‘zi Disney’ga o‘tmaydi.
 
 ## Character AI narxi va yuklab olish (character ai skachat)
 
-Pullik obuna 2023-yilda oyiga 9,99 $ bo‘lib e’lon qilingan; joriy narxni biz tasdiqlay olmadik, rasmiy sahifadan ko‘ring. Ilovani faqat Google Play, App Store yoki rasmiy sayt orqali oling. “Eski versiyani yuklab olish” (APK) va “bepul yuklab olish” deb tarqatiladigan fayllar parol va akkaunt o‘g‘irlaydigan zararli dastur bo‘lishi mumkin. Bu ayniqsa xizmat bankrotlikdan keyin o‘zgarayotgan paytda xavfli: soxta “yangi” versiyalar ko‘payadi.
+Bepul rejada xabar yozish cheklanmagan; arzonroq (c.ai) lite obunasi oyiga 4,99 $, narx mintaqaga qarab farq qiladi ([rasmiy e’lon](https://blog.character.ai/new-styles-new-plan/)). To‘liq c.ai+ obunasi 2023-yilda 9,99 $ bo‘lib e’lon qilingan. Ilovani faqat Google Play, App Store yoki rasmiy sayt orqali oling. “Eski versiyani yuklab olish” (APK) va “bepul yuklab olish” deb tarqatiladigan fayllar parol va akkaunt o‘g‘irlaydigan zararli dastur bo‘lishi mumkin. Bu ayniqsa xizmat egasi almashayotgan paytda xavfli: soxta “yangi” versiyalar ko‘payadi.
 
 Ruscha va o‘zbekcha ishlashi bo‘yicha: xizmat ko‘p tilli bo‘lgani aytiladi (Vikipediyada 31 til), lekin o‘zbek tilida sifati kafolatlanmagan. O‘zbekistondan kirish mumkinligini ham tasdiqlay olmadik.
 
@@ -112,11 +114,11 @@ Bu foydalanuvchi personajlar yaratib, ular bilan yozishib suhbatlashadigan AI xi
 
 ### Character AI 18 yoshgacha mumkinmi?
 
-Kompaniya 2025-yil oktyabrda 18 yoshgacha foydalanuvchilarga personaj bilan erkin suhbatni 2025-yil 25-noyabrdan to‘xtatishini e’lon qilgan. Hozirgi qoidani rasmiy saytdan tekshiring, chunki kompaniya 2026-yil oktyabrda bankrotlik e’lon qilgan.
+Kompaniya 2025-yil oktyabrda 18 yoshgacha foydalanuvchilarga personaj bilan erkin suhbatni 2025-yil 25-noyabrdan to‘xtatishini e’lon qilgan. Yangi ega ma’lum qilishicha, yaqin haftalarda 18 yoshga to‘lmagani tasdiqlangan foydalanuvchilar ilovaga kirishni butunlay yo‘qotadi ([yangi eganing javoblari](https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/)).
 
 ### Character AI bepulmi?
 
-Asosiy xizmat bepul, pullik obuna esa 2023-yilda oyiga 9,99 $ bo‘lgan. Joriy narxni tasdiqlay olmadik, rasmiy sahifadan ko‘ring.
+Ha, bepul rejada xabar yozish cheklanmagan. (c.ai) lite oyiga 4,99 $ (mintaqaga qarab farq qiladi), c.ai+ esa yuqori reja ([rasmiy e’lon](https://blog.character.ai/new-styles-new-plan/)).
 
 ### Brend uchun Character AI’da personaj yaratsa bo‘ladimi?
 
@@ -124,7 +126,7 @@ Texnik jihatdan ha, lekin biznes uchun foydasi kam: integratsiya yo‘q, kelajak
 
 ## Xulosa
 
-Character AI o‘yin-kulgi xizmati sifatida o‘sdi, lekin xarajat va sud ishlari tufayli 2026-yil oktyabrda bankrotlikka keldi. Ota-onaga: bolaning AI-suhbatdoshlari haqida biling. Brendga: personaj shablonini oling, lekin mijoz bilan ishni biznes chatbot va odam bilan quring. Javob tizimingiz lid keltirayotganini bilmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yozing.
+Character AI o‘yin-kulgi xizmati sifatida o‘sdi, lekin xarajat va sud ishlari tufayli 2026-yil oktyabrda bankrotlikka keldi, dekabrda esa sud uni yangi egaga sotishni tasdiqladi. Ota-onaga: bolaning AI-suhbatdoshlari haqida biling. Brendga: personaj shablonini oling, lekin mijoz bilan ishni biznes chatbot va odam bilan quring. Javob tizimingiz lid keltirayotganini bilmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga yozing.
 
 ## Shu mavzuda yana
 

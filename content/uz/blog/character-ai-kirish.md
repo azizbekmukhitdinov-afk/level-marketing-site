@@ -2,6 +2,7 @@
 title: Character AI kirish: rasmiy sayt, ilova va yosh cheklovi
 description: Character AI kirish: rasmiy character.ai manzili va ilova, telefon hamda kompyuterda qadamlar, kirmaslik sabablari, 18 yosh cheklovi va soxta saytni tanish.
 date: 2026-12-23
+updated: 2026-12-23
 slug: character-ai-kirish
 type: article
 tags: Character AI, AI chatbot, kirish, xavfsizlik
@@ -83,7 +84,7 @@ Suhbat tarixi va o‘z personajlaringiz uchun hisob kerak deb hisoblang. Hisobsi
 
 ### Character AI ro‘yxatdan o‘tish uchun necha yosh kerak?
 
-App Store va Google Play’da ilova 18+ deb belgilangan. 18 yoshgacha foydalanuvchilar uchun chat 2025-yil noyabrdan yopilgan.
+App Store va Google Play’da ilova 18+ deb belgilangan. 18 yoshgacha foydalanuvchilar uchun chat 2025-yil noyabrdan yopilgan, [yangi eganing ma’lumotiga](https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/) ko‘ra esa yaqin haftalarda ular ilovaga kirishni butunlay yo‘qotadi.
 
 ### Character AI kirish havolasini botdan olsa bo‘ladimi?
 

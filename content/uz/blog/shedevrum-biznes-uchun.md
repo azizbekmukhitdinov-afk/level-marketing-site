@@ -2,6 +2,7 @@
 title: Shedevrum nima: Yandex AI, Pro narxi va tijoriy foydalanish
 description: Shedevrum nima, 2026-yil dekabr holatiga bepul imkoniyatlari, Pro obuna narxi, tijorat shartlari, O‘zbekistondan foydalanish va biznes uchun tayyor promptlar.
 date: 2026-12-10
+updated: 2026-12-23
 slug: shedevrum-biznes-uchun
 type: article
 tags: shedevrum, yandex, ai rasm, ai video, tijoriy foydalanish
@@ -21,7 +22,7 @@ Muhim: Shedevrum — ijtimoiy tarmoqqa o‘xshash joy. Yaratilgan rasmlar lentad
 
 ## Shedevrum bepul imkoniyatlari
 
-Bepul ilovada rasm yaratish, yozuv va (yordam sahifasiga ko‘ra) video format mavjud. Bepul versiyada har so‘rovga ikkita rasm variant beriladi; rasmiy sahifa kundalik chegara raqamini yozmaydi, shuning uchun limit haqida aniq gapira olmaymiz.
+Bepul ilovada rasm yaratish, yozuv va (yordam sahifasiga ko‘ra) video format mavjud. Bepul versiyada har so‘rovga ikkita rasm variant beriladi; [App Store’dagi tavsifda](https://apps.apple.com/ru/app/id1671837122) generatsiyalar soni cheklanmagani yozilgan.
 
 Cheklovlar haqida rasmiy sahifa aytadi: aniq odamlar, siyosat, din, zo‘ravonlik va 18+ mavzulardagi so‘rovlar bloklanishi mumkin. Ya’ni «bizning direktor portreti» yoki mashhur odam bilan reklama bu yerda ishlamaydi.
 

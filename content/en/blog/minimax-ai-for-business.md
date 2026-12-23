@@ -2,6 +2,7 @@
 title: MiniMax AI explained: video, voice and agent for business
 description: What MiniMax AI is, what Hailuo video, Speech voice and the agent do, access and payment from Uzbekistan, 3 business uses with prompts, and data risks.
 date: 2026-12-12
+updated: 2026-12-23
 slug: minimax-ai-for-business
 type: article
 tags: MiniMax AI, Hailuo, AI video, AI voice, neural network
@@ -30,7 +31,7 @@ We found no official confirmation that the service opens from Uzbekistan, accept
 - buy a paid plan only after a successful test;
 - do not buy accounts from resellers if payment fails.
 
-About price: the home page shows no amounts; plans live on a separate page. Third-party reviews quote different numbers: some say entry plans start around 8 dollars a month, others around 15. So we do not print a figure. Check the current one on the official pricing page. Credits usually do not roll over to the next month, so plan a one-month experiment.
+About price: the [official MiniMax Code page](https://code.minimax.io/about) lists these agent plans: Go $22, Explore $55, Build $132, Scale $200. Check the billing period and what is included before paying; other MiniMax products are priced separately. Credits usually do not roll over to the next month, so plan a one-month experiment.
 
 ## MiniMax AI video: what it does and where it stops
 
@@ -64,7 +65,7 @@ If you do not know where to start with video, [request a free audit](/en/request
 
 ## MiniMax Agent: research and a website draft
 
-Agent products (MiniMax Code, Hailuo Agent) are not chats but helpers that complete a task in steps. The official agent page shows section names (plugins, skills, scheduled tasks), but a detailed description and price are not shown, so check them yourself before paying.
+Agent products (MiniMax Code, Hailuo Agent) are not chats but helpers that complete a task in steps. MiniMax Code plans start at $22 ([official page](https://code.minimax.io/about)); check what the plan includes before paying.
 
 A practical task: a landing page draft. Sample prompt:
 

@@ -2,6 +2,7 @@
 title: ElevenLabs biznes uchun: ovoz, dublyaj va klonlash qoidalari
 description: ElevenLabs nima, 2026-yil dekabr narxlari, o‘zbek tilida ovoz sifati, 3 ta tayyor ish usuli va ovozni klonlashda rozilik qoidalari. Reklama ovozi uchun xarajat hisobi.
 date: 2026-12-10
+updated: 2026-12-23
 slug: elevenlabs-biznes-uchun
 type: article
 tags: elevenlabs, ai ovoz, dublyaj, video, sun’iy intellekt
@@ -29,7 +30,7 @@ Tariflar kreditlarga asoslangan: rasmiy sahifada 10 000 kredit taxminan 10 daqiq
 | Pro | $99 | 600 000 / ~600 | Instant + Professional | bor |
 | Scale | $299 | 1,8 mln / ~1 800 | Instant + 3 Professional | bor |
 
-Bepul tarifda tijoriy foydalanish sahifada belgilanmagan, shuning uchun reklama uchun pullik tarifdan boshlang va shartlarni o‘qing. Avtomatik dublyaj daqiqasiga 2 000–3 000 kredit sarflaydi, ya’ni Starter’dagi 30 000 kredit atigi 10–15 daqiqalik dublyajga yetadi. Narxlar va chegirmalar o‘zgaradi: to‘lashdan oldin sahifani qayta tekshiring.
+Bepul tarif tijoriy litsenziya bermaydi va ElevenLabs’ni manba sifatida ko‘rsatishni talab qiladi ([yordam sahifasi](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform)), shuning uchun reklamaga pullik tarif oling va shartlarni o‘qing. Avtomatik dublyaj daqiqasiga 2 000–3 000 kredit sarflaydi, ya’ni Starter’dagi 30 000 kredit atigi 10–15 daqiqalik dublyajga yetadi. Narxlar va chegirmalar o‘zgaradi: to‘lashdan oldin sahifani qayta tekshiring.
 
 ## O‘zbek tilida sifat: nimani tekshirish kerak
 

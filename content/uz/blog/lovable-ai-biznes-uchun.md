@@ -2,6 +2,7 @@
 title: Lovable AI nima: biznes uchun sayt va ilova, narxi
 description: Lovable AI nima, narxi qancha (2026-yil dekabr holatiga), o‘zbek tilida ishlaydimi va landing yoki mijozlar kabinetini suhbat orqali yasash: promptlar va chegaralar.
 date: 2026-12-10
+updated: 2026-12-23
 slug: lovable-ai-biznes-uchun
 type: article
 tags: lovable ai, sayt yasash, ai vositalari, landing, kodsiz ilova
@@ -29,7 +30,7 @@ Narx kredit bilan o‘lchanadi, o‘rindiq bilan emas: ishchi maydonda a’zolar
 | Business | $50 dan (100 kredit/oy) | jamoalar uchun qo‘shimcha imkoniyatlar; kredit narxi Pro’dan yuqori |
 | Enterprise | kelishuv asosida | yirik tashkilotlar uchun |
 
-Tayyor ilovani Lovable’da joylashtirish bepul, lekin bazaning o‘zi (Cloud: ma’lumot, trafik, xotira) alohida hisoblanadi. Narxlar tez o‘zgaradi, to‘lashdan oldin [lovable.dev/pricing](https://lovable.dev/pricing) sahifasini tekshiring.
+Tayyor ilovani Lovable’da joylashtirish bepul, lekin bazaning o‘zi (Cloud: ma’lumot, trafik, xotira) alohida hisoblanadi; Free, Pro va Business tariflarida buning uchun oylik grant bor (20 Cloud va 4 AI krediti, [tariflar sahifasi](https://docs.lovable.dev/introduction/subscription-plans)). Narxlar tez o‘zgaradi, to‘lashdan oldin [lovable.dev/pricing](https://lovable.dev/pricing) sahifasini tekshiring.
 
 Taxminiy hisob: $25 taxminan 310 000 so‘m (kursni o‘zingiz yangilang). Bu bir oylik bitta kichik landing ustida ishlash uchun odatda yetadi, lekin har bir tuzatish kredit sarflaydi.
 
@@ -109,7 +110,7 @@ Sahifangiz tayyor bo‘lsa va reklama bilan bog‘lamoqchi bo‘lsangiz, [bepul 
 
 - **Kreditlar tez tugaydi.** Har bir o‘zgartirish kredit oladi. Bitta katta promptda ko‘p narsa so‘ragandan ko‘ra, kichik qadamlar bilan boring.
 - **Xatolar bo‘ladi.** AI mavjud bo‘lmagan funksiyani “bor” deb yozishi mumkin. Har bir tugma va formani o‘zingiz bosib ko‘ring. Bu haqda [AI gallyutsinatsiyalari](/blog/ai-gallyutsinatsiyalari/) maqolasida yozganmiz.
-- **Maxfiylik.** Lovable SOC 2 Type II va ISO 27001:2022 sertifikatlarini e’lon qiladi, lekin hujjatda modelni foydalanuvchi ma’lumoti bilan o‘qitish-o‘qitmasligi aniq yozilmagan: “data opt-out” sahifasi va maxfiylik siyosatini o‘qing. Haqiqiy mijoz ro‘yxati, passport va to‘lov ma’lumotlarini prototipga yuklamang ([AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/)).
+- **Maxfiylik.** Lovable SOC 2 Type II va ISO 27001:2022 sertifikatlarini e’lon qiladi, 2026-yil 9-sentabrdan esa Free va Pro tariflari ma’lumotlari modellarini o‘qitishda ishlatilishi mumkin; buni hisob sozlamalarida o‘chirib qo‘yish mumkin ([data opt-out](https://docs.lovable.dev/features/business/data-opt-out)). Haqiqiy mijoz ro‘yxati, passport va to‘lov ma’lumotlarini prototipga yuklamang ([AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/)).
 - **Ariza ma’lumotlari qonuni.** Forma shaxsiy ma’lumot yig‘adi: [maxfiylik siyosati](/blog/maxfiylik-siyosati-sayt/) sahifasi kerak.
 - **Tezlik va SEO.** Tayyor sahifani yuklashdan oldin [sayt tezligi](/blog/sayt-tezligi/) bo‘yicha tekshiring.
 

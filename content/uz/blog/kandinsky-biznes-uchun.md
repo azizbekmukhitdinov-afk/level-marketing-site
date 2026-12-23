@@ -10,7 +10,9 @@ key: kandinsky-biznes-uchun
 rubric: brend
 ---
 
-Kandinsky — Kandinsky Lab jamoasi yaratgan, matndan rasm va video yasaydigan rus AI model oilasi; 5.0 avlodini Sber chiqargan. 2026-yil dekabr holatiga rasmiy saytda 6.5 versiyalari ko‘rsatilgan, ochiq 5.0 modellari esa MIT litsenziyasi bilan chiqarilgan. O‘zbekistondan kirish rasman tasdiqlanmagan: avval sinab ko‘ring.
+Kandinsky — Kandinsky Lab jamoasi yaratgan, matndan rasm va video yasaydigan rus AI model oilasi; 5.0 avlodini Sber chiqargan. 2026-yil dekabr holatiga rasmiy saytda 6.5 versiyalari ko‘rsatilgan, ochiq 5.0 modellari esa MIT litsenziyasi bilan chiqarilgan. Veb-studiya esa hamma uchun ochiq emas.
+
+**Muhim cheklov:** [Kandinsky Studio’ning foydalanuvchi shartnomasi](https://kandinskylab.pro/terms) va [ofertasi](https://kandinskylab.pro/offer) foydalanuvchini Rossiya fuqarosi (shartnomada Rossiyada ro‘yxatdan o‘tgan kompaniya ham) deb belgilaydi, shartnoma bo‘yicha foydalanish esa faqat notijorat maqsadda. Shuning uchun O‘zbekistondagi biznesga Studio’ni ish uchun tavsiya qilmaymiz: MIT litsenziyali ochiq modellardan yoki [boshqa rasm vositalaridan](/blog/neyroset-bilan-rasm/) foydalaning.
 
 ## Kandinsky nima va uning versiyalari
 
@@ -44,18 +46,20 @@ Boshqa yo‘l: GigaChat chatida rasm chizish mumkinligini Sber o‘zining yordam
 
 Tasdiqlay olmadik. Rasmiy sahifalarda mamlakatlar ro‘yxati yo‘q. GigaChat bo‘yicha javob aniqroq: [Sber yo‘riqnomasi](https://giga.chat/help/articles/how-to-start-work-with-gigachat) Rossiyadan tashqarida Rossiya IP-manzili va Sber ID’ni talab qiladi, Sber ID esa Rossiya operatori SIM-kartasi bilan ochiladi. +998 raqami bilan GigaChat’ga umid qilmagan ma’qul.
 
-Qoida: avval 15 daqiqalik sinov. Saytni oching, o‘z raqamingiz yoki pochtangiz bilan ro‘yxatdan o‘ting, bitta rasm yarating. Chiqmasa, bu vositani rejadan chiqaring. VPN’ga tayangan jarayon qurmang: bir kuni yopiladi.
+Qoida: ro‘yxatdan o‘tishdan oldin [shartnomani](https://kandinskylab.pro/terms) o‘qing. Saytning ochilishi foydalanish huquqini bermaydi. VPN’ga tayangan jarayon qurmang.
 
 ## Kandinsky va tijorat maqsadida foydalanish
 
 Bu yerda ikki xil savol bor, ularni aralashtirmang:
 
 1. **Ochiq modellar (5.0).** Rasmiy GitHub sahifasida litsenziya — MIT. Bu kod va og‘irliklardan, jumladan tijoriy mahsulotlarda foydalanishga ruxsat beradi. Bu litsenziya «yaratilgan har bir rasmni istalgan joyda ishlatish» kafolati emas: uchinchi shaxs huquqlari (logotip, mashhur odam yuzi) alohida masala.
-2. **Veb-xizmat (Studio, GigaChat).** Foydalanish shartlari alohida hujjat. Biz ularni topa olmadik, shuning uchun reklamada ishlatishdan oldin Studio yoki GigaChat shartlarini o‘qing va skrinshot saqlang.
+2. **Veb-xizmat (Studio).** [Foydalanuvchi shartnomasi](https://kandinskylab.pro/terms) Studio’dan faqat shaxsiy, notijorat maqsadda foydalanishga ruxsat beradi, natijani reklamada ishlatib bo‘lmaydi. GigaChat’ning o‘z shartlari bor, ularni alohida o‘qing.
 
 Mahalliy qonunchilik: [AI va qonun: tadbirkor bilishi kerak bo‘lgan qoidalar](/blog/ai-va-qonun/).
 
 ## Biznes uchun 3 ta ish va rus tilidagi promptlar
+
+Quyidagi ishlar uchun Studio’ni emas, ochiq MIT modellarni (dasturchi bilan) yoki tijoratga ruxsat beradigan boshqa vositani ishlating.
 
 Kandinsky rus tilidagi tushunchalarni yaxshi tushunishi uchun yaratilgan va rasmiy ma’lumotga ko‘ra rus hamda ingliz promptlarini qo‘llaydi; o‘zbekcha prompt e’lon qilinmagan. Quyida ingliz tilidagi namunalar; rus tilidagi variantlar rus versiyasida. Natijadagi yozuvlarni baribir o‘zingiz qo‘shing.
 
@@ -94,23 +98,23 @@ Shartli misol (narx emas, vaqt). Oyiga 12 ta Stories foni kerak.
 - Har urinishga prompt tahriri bilan 2 daqiqa: 96 daqiqa ≈ 1,6 soat.
 - Dizayner nol dan chizsa, har biriga 20 daqiqa: 240 daqiqa = 4 soat.
 
-Demak vaqt taxminan 2,5 baravar tejaladi, lekin bu matn qo‘shilmagan holda. Matn qo‘shish, o‘lcham moslash va tekshiruv hamon odam ishi. Shuning uchun AI’ni dizayner o‘rniga emas, uning vaqtini bo‘shatadigan yordamchi sifatida ko‘rish to‘g‘ri: dizayner brend qoidalarini saqlaydi, AI esa foni tayyorlaydi. Qo‘shimcha: Studio limitlari bizga noma’lum, shuning uchun 48 generatsiya bepul chegaraga sig‘ishini tekshiring. Boshqa xarajatlar: [AI xarajatlari: kichik biznesga sun’iy intellekt qanchaga tushadi](/blog/ai-xarajatlari/).
+Demak vaqt taxminan 2,5 baravar tejaladi, lekin bu matn qo‘shilmagan holda. Matn qo‘shish, o‘lcham moslash va tekshiruv hamon odam ishi. Shuning uchun AI’ni dizayner o‘rniga emas, uning vaqtini bo‘shatadigan yordamchi sifatida ko‘rish to‘g‘ri: dizayner brend qoidalarini saqlaydi, AI esa foni tayyorlaydi. Qo‘shimcha: tanlagan vositangizda 48 generatsiya limitga sig‘ishini tekshiring. Boshqa xarajatlar: [AI xarajatlari: kichik biznesga sun’iy intellekt qanchaga tushadi](/blog/ai-xarajatlari/).
 
 ## Kandinsky va boshqa rasm vositalari
 
 | Vosita | Kuchli tomoni | Eslatma |
 |---|---|---|
-| Kandinsky | rus tilidagi prompt, ochiq modellar | kirish va limitlar noaniq |
+| Kandinsky | rus tilidagi prompt, ochiq modellar | Studio faqat Rossiya foydalanuvchilariga va notijorat |
 | Midjourney | estetika | [Midjourney biznes uchun: tariflar, 3 ish va chegaralar](/blog/midjourney-biznes-uchun/) |
 | Ideogram | rasmdagi yozuv | [Ideogram biznes uchun: matnli rasm, narx va cheklovlar](/blog/ideogram-biznes-uchun/) |
 
 Umumiy tanlash: [AI vositalari taqqoslash: biznes uchun qaysi biri qaysi vazifaga](/blog/ai-vositalari-taqqoslash/).
 
-## Kandinsky’ni sinash tartibi: 15 daqiqalik reja
+## Vositani sinash tartibi: 15 daqiqalik reja
 
-Quyidagi ketma-ketlik «ishlaydimi?» savoliga javob beradi va pul sarflatmaydi:
+Bu reja ish uchun tanlanayotgan vositaga mos (Kandinsky Studio biznes ishiga to‘g‘ri kelmaydi):
 
-1. Rasmiy saytga o‘z tarmog‘ingizdan kiring (VPN’siz) va ro‘yxatdan o‘tishga urinib ko‘ring.
+1. Shartlar sizning mamlakatingizdan va tijorat maqsadida foydalanishga ruxsat berishini tekshiring, keyin VPN’siz ro‘yxatdan o‘ting.
 2. Bitta oddiy prompt bering: oq fonda choy stakani. Natija 1 daqiqada chiqishi kerak.
 3. Xuddi shu promptni uch marta takrorlang va natijalar barqarorligini ko‘ring.
 4. Bitta videoni 5 soniyaga so‘rab, harakat tabiiyligini baholang.
@@ -128,7 +132,7 @@ Beshta bandning birortasi bajarilmasa, vositani ish rejasiga kiritmang. Hammasi 
 
 ### Kandinsky AI bepulmi?
 
-Rasmiy bosh sahifa limit va tarifni yozmaydi; ikkilamchi manbalar bepul deydi. O‘zingiz sinab ko‘ring.
+Ochiq modellar litsenziyasi bepul. Studio’ning bepul foydalanishi esa shaxsiy, notijorat maqsad va Rossiya foydalanuvchilari uchun.
 
 ### Kandinsky video qiladimi?
 
@@ -140,11 +144,11 @@ Ha, rasmiy sahifada 6.5 va 6.0 Video versiyalari ko‘rsatilgan; 5.0 Video Pro i
 
 ### Kandinsky O‘zbekistonda ochiladimi?
 
-Rasmiy ma’lumot topilmadi; 15 daqiqalik sinov o‘tkazing.
+Studio shartnomasi foydalanuvchini Rossiya fuqarosi yoki Rossiya kompaniyasi deb belgilaydi. Ochiq modellarni o‘z serveringizda ishlatish mumkin.
 
 ## Xulosa
 
-Kandinsky rus tilidagi promptlar va ochiq modellar uchun qiziq, lekin O‘zbekistondan kirish, limitlar va veb-xizmat shartlari tasdiqlanmagan. Fon, b-roll va eskiz uchun sinab ko‘ring, mahsulotning o‘ziga ishonmang. Vizual va reklamangizni Level Marketing’ning bepul auditida ko‘rib chiqamiz.
+Kandinsky rus tilidagi promptlar va ochiq modellar uchun qiziq, lekin Studio shartlari O‘zbekistondagi biznesga mos emas. Ish uchun ochiq modellar yoki boshqa vositani tanlang, mahsulotning o‘ziga AI’ni ishonmang. Vizual va reklamangizni Level Marketing’ning bepul auditida ko‘rib chiqamiz.
 
 ## Shu mavzuda yana
 

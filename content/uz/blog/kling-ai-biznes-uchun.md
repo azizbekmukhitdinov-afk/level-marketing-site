@@ -2,6 +2,7 @@
 title: Kling AI: narxlar, kreditlar va biznes uchun video
 description: Kling AI 2026-yil dekabr holatiga: Standard, Pro, Premier va Ultra+ narxi, kreditlar, tijorat huquqi, mahsulot rasmidan video uchun prompt va so‘mdagi hisob-kitob.
 date: 2026-12-10
+updated: 2026-12-23
 slug: kling-ai-biznes-uchun
 type: article
 tags: Kling AI, AI video, rasmdan video, reklama videosi, sun’iy intellekt
@@ -9,7 +10,7 @@ key: kling-ai-biznes-uchun
 rubric: video
 ---
 
-Kling AI — matn yoki rasmdan qisqa video yasaydigan sun’iy intellekt xizmati. 2026-yil dekabr holatiga u bepul Basic rejani va to‘rtta pullik tarifni taklif qiladi: Standard ($10), Pro ($37), Premier ($207) va Ultra+ ($619) oyiga. Tijorat maqsadida foydalanish va suv belgisini olib tashlash faqat pullik tariflarda berilgan. Quyida narx, kredit hisobi va tayyor prompt.
+Kling AI — matn yoki rasmdan qisqa video yasaydigan sun’iy intellekt xizmati. 2026-yil dekabr holatiga u bepul Basic rejani va to‘rtta pullik tarifni taklif qiladi: Standard ($10), Pro ($37) hamda yuqori Premier va Ultra (ularning narxi Kling’ning turli sahifalarida har xil ko‘rsatilgan). Tijorat maqsadida foydalanish va suv belgisini olib tashlash faqat pullik tariflarda berilgan. Quyida narx, kredit hisobi va tayyor prompt.
 
 ## Kling AI nima qiladi: rasmdan va matndan video
 
@@ -28,6 +29,8 @@ Kling AI qancha turadi? Narx oyiga dollarda, kreditlar bilan beriladi. Quyidagi 
 | Pro | $37 | $32,56 | 3 000 | $0,87 |
 | Premier | $207 | $181,99 | 18 000 (8K–38K tanlanadi) | $0,81 |
 | Ultra+ | $619 | $544,99 | 57 000 | $0,76 |
+
+Yuqori tariflar haqida: [Kling’ning 2026-yil iyuldagi maqolasida](https://kling.ai/blog/kling-video-3-0-credit-cost-guide) Premier asosiy narxi $92 va 8 000 kredit, Ultra esa $180 va 26 000 kredit deb ko‘rsatilgan, bu yuqoridagi Premier va Ultra+ qatorlaridan farq qiladi. Sotib olishdan oldin o‘z hisobingizdagi obuna sahifasida narx va kreditni tekshiring.
 
 Manba: [kling.ai/app/membership](https://kling.ai/app/membership/membership-plan). Narxlar aksiyalar bilan o‘zgaradi, to‘lashdan oldin sahifani qayta tekshiring.
 

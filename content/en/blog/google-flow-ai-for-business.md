@@ -2,6 +2,7 @@
 title: Google Flow AI: what it is, credits and product ads in Tashkent
 description: Google Flow AI explained: is it available in Uzbekistan, free credits and plans, how to build a product ad scene by scene, with prompt examples. December 2026.
 date: 2026-12-11
+updated: 2026-12-23
 slug: google-flow-ai-for-business
 type: article
 tags: Google Flow, Veo, AI video, product ads, credits
@@ -46,7 +47,7 @@ Flow runs on credits. They are deducted when a generation starts, and if it fail
 
 Unused credits do not carry over. How many credits one clip costs depends on the model and mode; you see this in the app, so calculate it like this: *credits needed = scenes × attempts × cost of one generation*.
 
-Illustrative example: a 5-scene ad with 3 attempts per scene is 15 generations. If the app shows, say, 20 credits per generation, that is 300 credits: a third of a Pro month. The free 50 credits fit only 2–3 generations a day. The 20 credits are an illustrative number; take the real price from the app.
+Illustrative example: a 5-scene ad with 3 attempts per scene is 15 generations. If the app shows, say, 20 credits per generation, that is 300 credits: a third of a Pro month. The free 50 credits fit only 2–3 generations a day. Without a subscription you may also be unable to generate video at peak hours, roughly 14:00–17:00 UTC (19:00–22:00 in Tashkent) ([Flow help](https://support.google.com/flow/answer/16526234?hl=en)). The 20 credits are an illustrative number; take the real price from the app.
 
 ## From Level Marketing's experience: AI clips and real footage
 

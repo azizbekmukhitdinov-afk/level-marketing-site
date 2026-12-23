@@ -2,6 +2,7 @@
 title: Grok Imagine for business: price, video and 3 uses
 description: Grok Imagine is xAI's image and short-video tool with sound: December 2026 API prices, the Uzbekistan access caveat, brand-safety risks and ready prompts.
 date: 2026-12-12
+updated: 2026-12-23
 slug: grok-imagine-for-business
 type: article
 tags: grok imagine, xai, ai video, reels, ai tools
@@ -9,7 +10,7 @@ key: grok-imagine-biznes-uchun
 rubric: video
 ---
 
-Grok Imagine is a tool from Elon Musk's company xAI that turns text or a photo into images and short videos, with sound: effects, ambience and dialogue are generated together with the picture. As of December 2026 the API model `grok-imagine-video-1.5` costs 0.08 dollars per second of video. Stable access from Uzbekistan is not officially confirmed, so test it on a free account first.
+Grok Imagine is a tool from Elon Musk's company xAI that turns text or a photo into images and short videos, with sound: effects, ambience and dialogue are generated together with the picture. As of December 2026 the API model `grok-imagine-video-1.5` costs 0.08 dollars per second of video. Stable access from Uzbekistan is not officially confirmed, so test sign-in on a free account first.
 
 ## What Grok Imagine is and who makes it
 
@@ -25,7 +26,7 @@ In practice you get one "brought to life" shot of 6–10 seconds from a photo. Y
 
 ## Is Grok Imagine free and what does it cost
 
-We could not find an official number for the free limit. Third-party reviews say "a few credits a day", but they disagree, so we do not quote them. Secondary sources say xAI and X restructured their subscriptions in October 2026, and the prices in those sources differ. Before paying, open the plan page on grok.com and in the X app.
+According to the [official pricing table](https://grok.com/pricing) (December 2026), image generation on the free plan is limited and video is not included. Video is available from the Premium plan: $30 a month before taxes. The exact number of free images is not published.
 
 Exact prices exist only for the API, in the official docs (as of December 2026, [docs.grok.com](https://docs.grok.com/docs/models/grok-imagine-video)):
 
@@ -118,7 +119,7 @@ A test decides the choice: give the same product photo to all four and compare t
 
 ### Is Grok Imagine free?
 
-We could not confirm the number of free generations from official sources; see grok.com/imagine. The API is paid: $0.08 per second for video 1.5.
+Partly: the free plan has limited images and no video (grok.com/pricing). The exact number of images is not published. The API is paid: $0.08 per second for video 1.5.
 
 ### Does Grok Imagine work from Uzbekistan?
 

@@ -18,7 +18,7 @@ Ozon O‘zbekistonda to‘g‘ridan-to‘g‘ri savdoni 2023-yil noyabrida boshl
 
 2026-yil sentabrda Toshkentda 7 ming kv. metrdan katta birinchi fulfilment markazi ochildi. Ozon e’loniga ko‘ra ([Spot.uz’da e’lon qilingan, reklama materiali](https://www.spot.uz/ru/2026/09/17/ozon/)):
 
-- FBO modelida sotish komissiyasi kategoriyaga qarab 3% dan boshlanadi, logistika bir dona uchun 1 736 so‘mdan (sentabr e’loni; joriy stavkani seller.ozon.uz’da tekshiring);
+- FBO modelida logistika bir dona uchun 1 736 so‘mdan (sentabr e’loni); sotish komissiyasi kategoriyaga qarab 2% dan boshlanadi ([seller.ozon.uz](https://seller.ozon.uz/), 2026-yil dekabr);
 - Toshkentdagi omborda saqlash 2027-yil 1-sentabrgacha bepul;
 - pul so‘mda, istalgan O‘zbekiston bankiga, sotuvdan keyin har uch kunda o‘tkaziladi;
 - sotuvchi Ozon’ning O‘zbekistondagi yuridik shaxsi bilan shartnoma tuzadi.

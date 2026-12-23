@@ -2,6 +2,7 @@
 title: Freepik AI nima: Magnific, narx va reklama litsenziyasi
 description: Freepik AI endi Magnific nomi ostida: nima qiladi, kreditlar va narxlar 2026-yil dekabr holatiga, reklama litsenziyasi, 3 ta prompt va xarajat hisobi.
 date: 2026-12-10
+updated: 2026-12-23
 slug: freepik-ai-biznes-uchun
 type: article
 tags: Freepik AI, Magnific, neyroset, AI video, upscaler
@@ -33,7 +34,7 @@ Biznes uchun asosiy 3 ta imkoniyat: mahsulot sahnasi yaratish, eski yoki past si
 | Plus | 25,50 € (oldin 34 €) | 600 000 | ~9 230 rasm yoki ~272 video |
 | Pro | 62,25 € (oldin 83 €) | 1 500 000 | ~23 076 rasm yoki ~681 video |
 
-Eslatma: sahifada chegirma ko‘rsatilgan (“oldin” narxlar), u o‘zgarishi mumkin; oylik to‘lov narxi va bepul reja bu sahifada ko‘rinmadi. Kreditlar bir yil amal qiladi, oylik yangilanish yo‘q — bu ish usulini o‘zgartiradi: yilning boshida pul to‘laysiz, kreditni o‘zingiz taqsimlaysiz. Plus va Pro’da 30 dan ortiq modelda “Relax” rejimi bor, unda ba’zi generatsiyalar kreditsiz.
+Eslatma: sahifada chegirma ko‘rsatilgan (“oldin” narxlar), u o‘zgarishi mumkin; oylik to‘lov narxi bu sahifada ko‘rinmadi. Bepul reja ham bor: kuniga 10 ta stok yuklab olish, faqat shaxsiy foydalanish uchun va manba ko‘rsatish sharti bilan, ya’ni reklamaga yaramaydi ([narx sahifasidagi savol-javob](https://www.magnific.com/pricing)). Kreditlar bir yil amal qiladi, oylik yangilanish yo‘q — bu ish usulini o‘zgartiradi: yilning boshida pul to‘laysiz, kreditni o‘zingiz taqsimlaysiz. Plus va Pro’da 30 dan ortiq modelda “Relax” rejimi bor, unda ba’zi generatsiyalar kreditsiz.
 
 ### Bitta videoning narxini hisoblash
 
@@ -101,7 +102,7 @@ Yana bir foydali amaliyot: har bir material uchun faylga model, sana va prompt y
 2026-yil 28-aprelidan Magnific. freepik.com Magnific’ga yo‘naltiriladi, xizmatlar o‘sha yerda.
 
 ### Freepik AI bepulmi?
-Narx sahifasida bepul reja ko‘rsatilmagan. Bepul rejim bor-yo‘qligini ro‘yxatdan o‘tishda tekshiring, bu yerda va’da bermayman.
+Bepul reja bor (kuniga 10 ta stok yuklab olish), lekin u faqat shaxsiy foydalanish uchun va manba ko‘rsatishni talab qiladi. Biznes reklamasi uchun pullik tarif kerak.
 
 ### Freepik AI rasmlarini reklamada ishlatsa bo‘ladimi?
 Narx sahifasi uchala pullik rejada tijorat litsenziyasini ko‘rsatadi. Aniq model va stok-material shartlarini alohida o‘qing.

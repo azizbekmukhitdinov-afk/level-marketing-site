@@ -2,6 +2,7 @@
 title: Le Chat Mistral: narx, maxfiylik va biznesga mosligi
 description: Le Chat Mistral (Mistral AI) 2026-yil dekabr holatiga: Free, Pro $14,99, Team $24,99 narxlari, maxfiylik sozlamasi, o‘zbek tili va jamoa uchun hisob-kitob.
 date: 2026-12-10
+updated: 2026-12-23
 slug: mistral-le-chat-biznes-uchun
 type: article
 tags: Le Chat, Mistral AI, AI chat, maxfiylik, biznes uchun AI
@@ -9,7 +10,7 @@ key: mistral-le-chat-biznes-uchun
 rubric: biznes
 ---
 
-Le Chat Mistral — fransuz Mistral AI kompaniyasining sun’iy intellekt chati. 2026-yil dekabr holatiga rasmiy narx sahifasida Free ($0), Pro (oyiga $14,99), Team (foydalanuvchi uchun oyiga $24,99) va Enterprise (kelishuv bo‘yicha) rejalari bor; Free, Pro va Team’da o‘qitishga ma’lumot berishni o‘chirib qo‘yish mumkin. O‘zbekistondan kirish va o‘zbekcha sifatini o‘zingiz tekshiring.
+Le Chat Mistral — fransuz Mistral AI kompaniyasining sun’iy intellekt chati. 2026-yil dekabr holatiga rasmiy narx sahifasida Free ($0), Pro (oyiga $14,99), Max (oyiga $74,99), Team (foydalanuvchi uchun oyiga $24,99) va Enterprise (kelishuv bo‘yicha) rejalari bor; Free, Pro va Team’da o‘qitishga ma’lumot berishni o‘chirib qo‘yish mumkin. O‘zbekistondan kirish va o‘zbekcha sifatini o‘zingiz tekshiring.
 
 ## Le Chat Mistral nima va nega nomi o‘zgargan ko‘rinadi
 
@@ -25,6 +26,7 @@ Mistral AI — Yevropa kompaniyasi, ya’ni AQSh yoki Xitoy emas. Bu maxfiylik h
 |---|---|---|
 | Free | $0 | cheklangan xabar, veb-qidiruv va kod seanslari; oddiy rasm yaratish; 100+ konnektor |
 | Pro | $14,99/oy, soliqsiz | ko‘proq limit, tezroq javob, jadval va slayd, kuchliroq rasm; Free’dan 40 baravargacha ko‘p rasm |
+| Max | $74,99/oy, soliqsiz | Pro’dan 5 baravar ko‘p foydalanish, tirband paytda ustuvorlik |
 | Team | $24,99/foydalanuvchi/oy, soliqsiz | yuqori limit, har bir foydalanuvchiga 30 GB, domen tasdig‘i, ma’lumotni eksport qilish |
 | Enterprise | kelishuv bo‘yicha | xususiy joylashtirish, audit jurnali, SAML SSO |
 
@@ -106,7 +108,7 @@ Narx jihatidan boshqa xizmatlar bilan solishtirish uchun [AI xarajatlari](/blog/
 
 ### Le Chat Mistral bepulmi?
 
-Ha, Free reja bor: $0, lekin xabar, qidiruv va kod seanslari cheklangan. Pro — oyiga $14,99, Team — foydalanuvchi uchun oyiga $24,99, soliqsiz (2026-yil dekabr).
+Ha, Free reja bor: $0, lekin xabar, qidiruv va kod seanslari cheklangan. Pro — oyiga $14,99, Max — $74,99, Team — foydalanuvchi uchun oyiga $24,99, soliqsiz (2026-yil dekabr).
 
 ### Le Chat Mistral va Vibe bir narsami?
 

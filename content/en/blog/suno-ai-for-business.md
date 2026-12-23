@@ -2,6 +2,7 @@
 title: Suno AI for business: ad music, licence by plan and risks
 description: What Suno AI is, its plans as of December 2026, free vs paid commercial licence, a copyable jingle prompt, copyright risks and a checklist before you use a track in ads.
 date: 2026-12-10
+updated: 2026-12-23
 slug: suno-ai-for-business
 type: article
 tags: suno ai, ai music, advertising, jingle, licence
@@ -104,7 +105,7 @@ Yes, Free gives 50 credits a day, but the songs cannot be used commercially. You
 
 ### Can I download Suno AI music?
 
-Paid plans include downloads and extra download packs; the pricing page lists no downloads for Free. Limits change, so check the pricing page.
+Paid plans include monthly downloads. Free accounts get up to 7 lifetime trial downloads, for personal use only ([Suno help](https://help.suno.com/en/articles/13926401)); accounts created from 3 September 2026 may only occasionally receive them ([announcement](https://suno.com/blog/suno-updates-tos)).
 
 ### Who owns a song made in Suno?
 

@@ -2,6 +2,7 @@
 title: Veo 3.1 endi Gemini Omni: biznes uchun narx va imkoniyat
 description: Veo 3.1 o‘rnini Gemini ilovasida Gemini Omni egalladi. 2026-yil dekabr holatiga Google AI obuna narxi so‘mda, tovushli video, API holati va reklama uchun tayyor prompt.
 date: 2026-12-10
+updated: 2026-12-23
 slug: veo-biznes-uchun
 type: article
 tags: Veo 3.1, Gemini Omni, Google AI, AI video, reklama videosi
@@ -30,7 +31,7 @@ Manba: [gemini.google/overview/video-generation](https://gemini.google/overview/
 
 Veo 3 Gemini ilovasida — endi Gemini Omni. Dasturchilar uchun ham o‘zgarish bor: Gemini API hujjatida «Veo 3.1 Preview Gemini API’da o‘chirilgan» deb yozilgan va uning o‘rniga `gemini-omni-1.2-flash` modeli ko‘rsatilgan: u 3 dan 15 soniyagacha video, mahalliy audio va 6 tagacha referens rasm bilan ishlaydi ([hujjat](https://ai.google.dev/gemini-api/docs/video)). Ya’ni Veo 3.1’ga API orqali bog‘langan bot yoki xizmatingiz bo‘lsa, uni yangilash kerak.
 
-Flow — Google’ning alohida video studiyasi (labs.google/flow). Uning hozirgi tarifi va kredit tizimi haqida rasmiy sahifadan to‘liq ma’lumot ololmadik: ba’zi uchinchi tomon saytlarida Flow’da eski rejimlar 5-dekabrda o‘chirilgani yozilgan, biz buni tasdiqlay olmadik. Flow’dan foydalansangiz, sahifasidagi joriy shartlarni o‘qing.
+Flow — Google’ning alohida video studiyasi (labs.google/flow). Obunali va obunasiz hammaga kuniga 50 Flow krediti beriladi; Veo 3.1 Lite klipi 10 kredit turadi (Ultra uchun 5). Tirband soatlarda obunasiz video yaratilmasligi mumkin ([Google’ning kredit sahifasi](https://support.google.com/flow/answer/16526234?hl=en)).
 
 ## Gemini Omni narxi: Google AI obunasi O‘zbekistonda
 
@@ -114,7 +115,7 @@ Rasmiy Gemini sahifasiga ko‘ra, Gemini ilovasida Veo o‘rniga Gemini Omni kel
 
 ### Veo 3 Flow nima?
 
-Flow — Google’ning video studiyasi. Hozirgi tarif va kredit shartlarini rasmiy sahifasidan tekshiring: biz ularni tasdiqlay olmadik.
+Flow — Google’ning video studiyasi. U kredit bilan ishlaydi: hammaga kuniga 50 kredit, Veo 3.1 Lite klipiga 10 kredit ([Google yordami](https://support.google.com/flow/answer/16526234?hl=en)).
 
 ### Gemini Omni reklama uchun mos keladimi?
 

@@ -10,7 +10,7 @@ key: manus-ai-biznes-uchun
 rubric: biznes
 ---
 
-Manus AI — bu avtonom AI agent: siz vazifani yozasiz («5 ta raqobatchining narxini taqqosla va hisobot tuz»), agent esa o‘zi qadamlarni rejalaydi, internetda qidiradi, fayl yaratadi va tayyor natija beradi. Oddiy chatdan farqi shu: u savolga javob emas, butun ishni bajarishga urinadi. Bepul reja kuniga 300 kredit beradi, Pro oyiga $20 dan boshlanadi (2026-yil dekabr holatiga).
+Manus AI — bu avtonom AI agent: siz vazifani yozasiz («5 ta raqobatchining narxini taqqosla va hisobot tuz»), agent esa o‘zi qadamlarni rejalaydi, internetda qidiradi, fayl yaratadi va tayyor natija beradi. Oddiy chatdan farqi shu: u savolga javob emas, butun ishni bajarishga urinadi. Bepul reja kuniga 300 kredit (oyiga ko‘pi bilan 1 500) beradi, Pro oyiga $20 dan boshlanadi (2026-yil dekabr holatiga).
 
 ## Manus AI nima va oddiy chatdan farqi
 
@@ -20,7 +20,7 @@ Rasmiy sayt manus.im bo‘lib, sahifa pastida «© 2026 Manus AI» ko‘rsatilga
 
 ## Manus AI narxi va kreditlar: 2026-yil dekabr holatiga
 
-Manus yordam markaziga ko‘ra ([rasmiy maqola](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)), Free reja $0 turadi va kuniga 300 kredit beradi. Pro oyiga $20 dan (4 000 kreditdan) boshlanadi, keyingi daraja $40 (8 000 kreditdan); yillik to‘lovda 17% chegirma bor. Jamoalar uchun alohida Team rejasi mavjud. To‘lashdan oldin joriy summani [manus.im/pricing](https://manus.im/pricing) sahifasida ko‘ring.
+Manus yordam markaziga ko‘ra ([rasmiy maqola](https://help.manus.im/en/articles/11711111-what-is-the-current-membership-pricing-for-manus)), Free reja $0 turadi va kuniga 300 kredit beradi. Bepul rejada kunlik kreditlar oyiga 1 500 dan oshmaydi va faqat Manus 2.0 Lite rejimida ishlatiladi ([kunlik kreditlar bo‘yicha yordam](https://help.manus.im/en/articles/11985189-what-should-i-do-if-my-daily-refresh-credits-have-not-refreshed)). Pro oyiga $20 dan (4 000 kreditdan) boshlanadi, keyingi daraja $40 (8 000 kreditdan); yillik to‘lovda 17% chegirma bor. Jamoalar uchun alohida Team rejasi mavjud. To‘lashdan oldin joriy summani [manus.im/pricing](https://manus.im/pricing) sahifasida ko‘ring.
 
 Manus kredit bilan ishlaydi. Murakkab vazifa (ko‘p qidiruv, kod, fayl) ko‘proq kredit sarflaydi, oddiy vazifa kamroq. Narx haqida qaror qilishdan oldin quyidagilarni o‘zingiz tekshiring:
 
@@ -34,11 +34,11 @@ Manus kredit bilan ishlaydi. Murakkab vazifa (ko‘p qidiruv, kod, fayl) ko‘pr
 
 ### Manus AI bepulmi
 
-Ha, bepul reja bor: kuniga 300 kredit, bir vaqtda 1 ta vazifa. Bu odatda sinab ko‘rish uchun yetadi: 2–3 haqiqiy vazifa bilan sifatni baholang va kredit sarfini yozib boring.
+Ha, bepul reja bor: kuniga 300 kredit, oyiga 1 500 gacha, Manus 2.0 Lite rejimida, bir vaqtda 1 ta vazifa. Bu odatda sinab ko‘rish uchun yetadi: 2–3 haqiqiy vazifa bilan sifatni baholang va kredit sarfini yozib boring.
 
 ### Kredit sarfini nazorat qilish (shartli misol)
 
-Aytaylik, birinchi vazifa 120 kredit, ikkinchisi 300, uchinchisi 90 sarfladi — o‘rtacha 170 kredit. Agar siz oyiga 20 ta shunday vazifa topshirsangiz, taxminan 3 400 kredit kerak. Raqamlar shartli, o‘z hisobingizni yuriting. Qoida: bitta vazifa uchun kredit chegarasini oldindan belgilang va uzun vazifani 2–3 kichikka bo‘ling: agent adashganini erta ko‘rasiz.
+Aytaylik, birinchi vazifa 120 kredit, ikkinchisi 300, uchinchisi 90 sarfladi — o‘rtacha 170 kredit. Agar siz oyiga 20 ta shunday vazifa topshirsangiz, taxminan 3 400 kredit kerak — bu bepul rejadagi oylik 1 500 kunlik kredit chegarasidan ko‘p. Raqamlar shartli, o‘z hisobingizni yuriting. Qoida: bitta vazifa uchun kredit chegarasini oldindan belgilang va uzun vazifani 2–3 kichikka bo‘ling: agent adashganini erta ko‘rasiz.
 
 ## Manus AI biznesda nima uchun foydali
 
@@ -114,7 +114,7 @@ Vazifani o‘zi qadamlarga bo‘lib bajaradigan avtonom AI agent: qidiradi, fayl
 
 ### Manus AI qancha turadi?
 
-Bepul reja $0 (kuniga 300 kredit), Pro oyiga $20 dan. Bu 2026-yil dekabr holatiga Manus yordam markazidagi narxlar; to‘lashdan oldin manus.im/pricing’ni tekshiring.
+Bepul reja $0 (kuniga 300 kredit, oyiga 1 500 gacha), Pro oyiga $20 dan. Bu 2026-yil dekabr holatiga Manus yordam markazidagi narxlar; to‘lashdan oldin manus.im/pricing’ni tekshiring.
 
 ### Manus AI ishonchlimi?
 

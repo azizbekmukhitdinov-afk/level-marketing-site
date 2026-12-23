@@ -2,6 +2,7 @@
 title: Freepik AI for business: Magnific, pricing and ad licence
 description: Freepik AI is now Magnific: what it does, plan prices and credits as of December 2026, the licence for ads, three prompts and a cost calculation.
 date: 2026-12-10
+updated: 2026-12-23
 slug: freepik-ai-for-business
 type: article
 tags: Freepik AI, Magnific, AI video, upscaler, AI images
@@ -33,7 +34,7 @@ From the [official pricing page](https://www.magnific.com/pricing), annual billi
 | Plus | €25.50 (was €34) | 600,000 | ~9,230 images or ~272 videos |
 | Pro | €62.25 (was €83) | 1,500,000 | ~23,076 images or ~681 videos |
 
-Caveats: the page shows a discount ("was" prices) that may change; monthly-billing prices and a free plan are not visible on it. Credits last a year with no monthly reset: you pay up front and spread usage yourself. Plus and Pro have a Relax mode: some generations on 30+ models cost no credits.
+Caveats: the page shows a discount ("was" prices) that may change; monthly-billing prices are not visible on it. There is also a Free plan: 10 stock downloads a day, personal use only and with attribution, so it does not fit ads ([pricing page FAQ](https://www.magnific.com/pricing)). Credits last a year with no monthly reset: you pay up front and spread usage yourself. Plus and Pro have a Relax mode: some generations on 30+ models cost no credits.
 
 ### What one video costs
 
@@ -101,7 +102,7 @@ One more useful habit: for every asset record the model, date and prompt. If a q
 Magnific, since 28 April 2026. freepik.com redirects to magnific.com, where the services live.
 
 ### Is Freepik AI free?
-The pricing page lists no free plan. Check at sign-up; I will not promise it.
+There is a Free plan (10 stock downloads a day), but it is for personal use only and requires attribution. For business ads you need a paid plan.
 
 ### Can I use the images in ads?
 The page shows a commercial licence on all three paid plans. Read the terms for the specific model and for stock separately.

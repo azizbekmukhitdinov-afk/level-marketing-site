@@ -2,6 +2,7 @@
 title: Google Flow yuklab olish: telefon ilovasi va kompyuter
 description: Google Flow yuklab olish: Android va iPhone uchun rasmiy ilova bor, kompyuter dasturi esa yo‘q. Talablar, bepul kreditlar, o‘rnatish qadamlari va soxta APK.
 date: 2026-12-23
+updated: 2026-12-23
 slug: google-flow-yuklab-olish
 type: article
 tags: Google Flow, Google Flow yuklab olish, AI video, ilova
@@ -62,7 +63,7 @@ Qoida oddiy: ilovada yasalgan videoni reklamaga qo‘yishdan oldin ovozsiz ham t
 
 ## Bepulmi: kreditlar qisqacha
 
-Flow’ni obunasiz ham ishlatish mumkin: har kuni 50 kredit beriladi va ishlatilmagani keyingi kunga o‘tmaydi. [Kreditlar sahifasiga](https://support.google.com/flow/answer/16526234) ko‘ra, Omni Flash modelida 720p video soniyasiga 3 kredit, 360p esa 1 kredit turadi.
+Flow’ni obunasiz ham ishlatish mumkin: har kuni 50 kredit beriladi va ishlatilmagani keyingi kunga o‘tmaydi. Tirband soatlarda, Toshkent vaqti bilan taxminan 19:00–22:00 da, obunasiz video yaratilmasligi mumkin. [Kreditlar sahifasiga](https://support.google.com/flow/answer/16526234) ko‘ra, Omni Flash modelida 720p video soniyasiga 3 kredit, 360p esa 1 kredit turadi.
 
 | Video (10 soniya) | Narxi | 50 kunlik kreditga nechta |
 |---|---|---|

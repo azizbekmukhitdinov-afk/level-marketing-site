@@ -2,6 +2,7 @@
 title: Poe AI nima: bitta obuna ichida ko‘p model, ball va narx
 description: Poe AI nima, hisoblash ballari qanday sarflanadi, narx, O‘zbekistondan to‘lov, qachon bitta obuna arzon, o‘z botingizni yaratish va maxfiylik xavflari.
 date: 2026-12-11
+updated: 2026-12-23
 slug: poe-ai-biznes-uchun
 type: article
 tags: Poe, AI aggregator, chatbot, AI narxi, biznes
@@ -39,7 +40,7 @@ Aniq raqamlarni faqat rasmiy sahifa — poe.com/subscription_plans’da tekshiri
 
 ## Poe AI qanday sotib olinadi: O‘zbekistondan to‘lov
 
-“Poe ai sotib olish” so‘rovining asl muammosi — to‘lov. Poe xalqaro kartalar (Visa/Mastercard) yoki Apple/Google do‘kon to‘lovi orqali pul oladi. O‘zbekiston kartalari (Uzcard, Humo) bilan to‘g‘ridan to‘g‘ri to‘lash mumkinmi, bizda tasdiq yo‘q. Bundan tashqari, Poe’ning O‘zbekistonda ishlashi haqida rasmiy bayonot topa olmadik, shuning uchun “albatta ishlaydi” demaymiz.
+“Poe ai sotib olish” so‘rovining asl muammosi — to‘lov. Poe xalqaro kartalar (Visa/Mastercard) yoki Apple/Google do‘kon to‘lovi orqali pul oladi. O‘zbekiston kartalari (Uzcard, Humo) bilan to‘g‘ridan to‘g‘ri to‘lash mumkinmi, bizda tasdiq yo‘q. To‘lashdan oldin mamlakat va to‘lov shartlarini [Poe’ning obuna bo‘yicha savol-javob sahifasida](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) tekshiring; ilovadagi obuna App Store yoki Google Play orqali to‘lanadi.
 
 Tavsiya: avval bepul hisob ochib, saytga o‘zbek IP’dan kira olasizmi, tekshiring. Keyin to‘lov usulingizni sinang. Boshqa birovning kartasi yoki noma’lum “qayta sotuvchilar” orqali sotib olmang: hisob bloklanishi va pul yo‘qolishi xavfi bor.
 
@@ -134,7 +135,7 @@ Bepul reja bor, lekin kunlik ball limiti kichik. Aniq shartlar poe.com’da.
 
 ### Poe O‘zbekistonda ishlaydimi?
 
-Rasmiy tasdiqni topa olmadik. Bepul hisobda saytni sinab ko‘ring va to‘lov usulingiz bor-yo‘qligini tekshiring.
+Mamlakatlar bo‘yicha joriy shartlarni [Poe’ning obuna bo‘yicha savol-javob sahifasida](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) ko‘ring, bepul hisobda saytni sinang va to‘lov usulingiz o‘tishini tekshiring.
 
 ### Poe qaysi modellarni beradi?
 

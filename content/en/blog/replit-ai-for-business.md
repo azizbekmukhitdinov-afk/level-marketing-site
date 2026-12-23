@@ -2,6 +2,7 @@
 title: Replit AI for business: apps from a prompt, pricing, limits
 description: What Replit AI and Agent are, Core and Pro pricing as of December 2026, three prompts for internal tools, hosting costs and risks. With an illustrative cost calculation.
 date: 2026-12-10
+updated: 2026-12-23
 slug: replit-ai-for-business
 type: article
 tags: Replit AI, Replit Agent, internal tools, AI app builder, no-code development
@@ -19,9 +20,9 @@ A short answer to "replit ai app builder" and "replit ai website builder": yes, 
 
 The official page carries a caveat: Agent runs on large language models and its behaviour is probabilistic, meaning it sometimes makes mistakes. Keep that rule in mind yourself.
 
-## Replit AI pricing: is there a free mode
+## Replit AI pricing: is there a free option
 
-You can use Replit AI for free: there is a free mode (Free Mode), but chat and the number of projects are limited. As of December 2026, [replit.com/pricing](https://replit.com/pricing) shows this:
+For a new user Replit is not permanently free: since November 2026 the free Starter plan is closed to new builders, and if you are eligible you get a 3-day free trial of Replit Core ([official docs](https://docs.replit.com/billing/plans/starter-plan)). Free Mode is agent work included in plans, with limits, not a separate free plan. As of December 2026, [replit.com/pricing](https://replit.com/pricing) shows this:
 
 | Plan | Price per month | If billed yearly | Main points |
 |---|---|---|---|
@@ -35,7 +36,7 @@ Hosting is counted separately: according to the [docs](https://docs.replit.com/b
 
 ## Does Replit AI work from Uzbekistan
 
-We found no official statement on whether Replit AI sign-in and payment work in Uzbekistan, so we promise nothing. Create a free account first, build a small app, and test whether your card is accepted before you subscribe.
+We found no official statement on whether Replit AI sign-in and payment work in Uzbekistan, so we promise nothing. If you are offered the 3-day Core trial, build a small app during it and check that your card is accepted.
 
 How well Agent understands Uzbek is not stated in the documentation: test it yourself and, if needed, write the task in Russian or English. Check support for a Russian interface (a common search is "Replit AI in Russian") in the documentation too.
 
@@ -119,7 +120,7 @@ If the agent answers one question at great length, split the task into short ste
 
 ### Is Replit AI free?
 
-There is a free mode, but chat and projects are limited. For stronger models and more usage you need Core ($20) or Pro ($100); details are on replit.com/pricing.
+Not for new users: the Starter plan closed to them in November 2026, leaving a 3-day Core trial for those eligible. For regular use you need Core ($20) or Pro ($100); details are on replit.com/pricing.
 
 ### Can Replit Agent build websites?
 

@@ -2,6 +2,7 @@
 title: OLX.uz biznes uchun: e’lon shabloni va bir qo‘ng‘iroq narxi
 description: OLX.uz biznes uchun nima beradi: tovar, xizmat va ishchi qidirish, tayyor e’lon matni, foto chek-list, bir qo‘ng‘iroq narxi misoli va firibgarlikdan himoya.
 date: 2026-12-12
+updated: 2026-12-23
 slug: olx-uz-biznes-uchun
 type: article
 tags: OLX, e’lon, sotuv, kichik biznes, firibgarlik
@@ -17,7 +18,7 @@ Pastda platformaning o‘zi nimani yozishini, biznes uchun uch xil foydalanishni
 
 OLX.uz — e’lonlar sayti va mobil ilova: xaridor kategoriya yoki qidiruv orqali e’lon topadi va sotuvchiga qo‘ng‘iroq qiladi yoki yozadi. Do‘kon yoki internet-reklama kabi emas: bu yerda odam allaqachon sotib olishga tayyor holda keladi, shuning uchun so‘rov «issiq» bo‘ladi.
 
-Yordam markazida (help.olx.uz) biznesga tegishli bo‘limlar nomlari quyidagicha ko‘rinadi: «Biznes uchun imkoniyatlar», «Pullik xizmatlar» (xizmat turlari, foydalanish va to‘lov shartlari, aksiyalar), «OLX qoidalari» (e’lon joylash qoidalari, kategoriya bo‘yicha qoidalar, «bitta tovar» qoidasi, bloklash va o‘chirish) hamda «Xavfsizlik». 2026-yil dekabr holatiga ochiq sahifada aniq paket nomlari va narxlari ko‘rsatilmagan. Narxni o‘zingizning akkauntingizda, e’lonni joylashtirayotganda ko‘rasiz, shuning uchun uni yangi hisobda tekshiring.
+Yordam markazida (help.olx.uz) biznesga tegishli bo‘limlar nomlari quyidagicha ko‘rinadi: «Biznes uchun imkoniyatlar», «Pullik xizmatlar» (xizmat turlari, foydalanish va to‘lov shartlari, aksiyalar), «OLX qoidalari» (e’lon joylash qoidalari, kategoriya bo‘yicha qoidalar, «bitta tovar» qoidasi, bloklash va o‘chirish) hamda «Xavfsizlik». Yordam markazida [Start, Premium va Mega paketlari](https://help.olx.uz/ru/knowledge_base/art/169/cat/35/x) hamda [kategoriyalar bo‘yicha bepul e’lon limitlari](https://help.olx.uz/ru/knowledge_base/art/178/cat/37/prilozenie-3---limiti-obyjavlenij) tavsiflangan, biznes va jismoniy shaxs uchun ular farq qiladi. Narxni o‘zingizning akkauntingizda, e’lonni joylashtirayotganda ko‘rasiz, shuning uchun uni yangi hisobda tekshiring.
 
 | Nima | Qayerda tekshirish |
 |---|---|

@@ -2,6 +2,7 @@
 title: What is Temu: status in Uzbekistan and what shops should do
 description: What Temu is, who owns it, whether it works in Uzbekistan and how a local shop answers its low prices: an illustrative calculation, a reply table and steps.
 date: 2026-12-13
+updated: 2026-12-23
 slug: temu-for-business
 type: article
 tags: temu, marketplace, price competition, customs, online shop
@@ -9,7 +10,7 @@ key: temu-biznes-uchun
 rubric: sotuv
 ---
 
-Temu is an online marketplace owned by China's PDD Holdings: goods mostly ship directly from China and prices are very low. In Uzbekistan access to Temu has been restricted since March 2025, and the latest official information found dates from March 2026. For a local shop owner the question is not how to order from it, but what to say to a customer who has already seen a Temu price.
+Temu is an online marketplace owned by China's PDD Holdings: goods mostly ship directly from China and prices are very low. In Uzbekistan access to Temu has been restricted since March 2025, and on 17 December 2026 the National Agency for Prospective Projects (NAPP) confirmed that the block remains. For a local shop owner the question is not how to order from it, but what to say to a customer who has already seen a Temu price.
 
 ## What Temu is and who owns it
 
@@ -19,7 +20,7 @@ The terms on the site itself (returns, guarantees) depend on the country. For Uz
 
 ## Does Temu work in Uzbekistan
 
-The latest official statement found dates from March 2026, so the position as of December 2026 must be checked. According to Kun.uz, the National Agency for Prospective Projects (NAPP) said the Temu platform is blocked and cannot resume normal operations until it settles its tax arrears; the sum named is about 46 billion soums ([kun.uz](https://kun.uz/en/news/2026/03/19/chinese-marketplace-temu-faces-uzs-46-billion-tax-bill-to-resume-operations-in-uzbekistan)).
+No, as of December 2026 Temu is blocked. At a press conference on 17 December a NAPP representative said talks with Temu had not gone beyond consultations ([tafs.uz](https://tafs.uz/en/2026/12/17/napp-talks-with-temu-have-not-gone-beyond-consultations-aliexpress-charges-vat-but-payments-are-not-possible)). In March, according to Kun.uz, NAPP said the Temu platform is blocked and cannot resume normal operations until it settles its tax arrears; the sum named is about 46 billion soums ([kun.uz](https://kun.uz/en/news/2026/03/19/chinese-marketplace-temu-faces-uzs-46-billion-tax-bill-to-resume-operations-in-uzbekistan)).
 
 Background: e-commerce rules introduced in late 2024 require foreign platforms to register a legal entity in Uzbekistan. Temu registered a legal entity and a tax number, but the block stayed because of unpaid taxes for the period before registration ([daryo.uz](https://daryo.uz/en/2025/03/04/chinese-e-commerce-platform-temu-to-face-restrictions-in-uzbekistan-starting-mar-1211433/)). The same Kun.uz report says that people ordering around the block face risks and many orders are not delivered.
 
@@ -111,7 +112,7 @@ The idea of finding a cheap item on Temu and reselling it for more is attractive
 
 ### Does Temu work in Uzbekistan?
 
-According to the latest official information found (March 2026) the platform is blocked and must settle its tax arrears. Check the current status in NAPP and Tax Committee announcements.
+No. As of 17 December 2026 the platform is blocked and, according to NAPP, talks have not gone beyond consultations. Check the current status in NAPP and Tax Committee announcements.
 
 ### Who owns Temu?
 
@@ -127,7 +128,7 @@ Limits change; check the current value at customs.uz and lex.uz.
 
 ## Conclusion
 
-Temu is a source of price pressure, but its operation in Uzbekistan is not officially confirmed and keeps changing. A shop owner should win not on price but on speed, guarantee, service and instalments, and show this clearly in ads. To go through your own offer together, use Level Marketing's free audit.
+Temu is a source of price pressure, but it is blocked in Uzbekistan (as of 17 December 2026). A shop owner should win not on price but on speed, guarantee, service and instalments, and show this clearly in ads. To go through your own offer together, use Level Marketing's free audit.
 
 ## More on this topic
 

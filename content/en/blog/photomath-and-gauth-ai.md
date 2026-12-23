@@ -2,6 +2,7 @@
 title: Photomath and Gauth AI: Guide for Parents, Tutors, Centres
 description: What Photomath and Gauth AI do, free vs paid, how to spot copying, and how a learning centre can build homework that these apps cannot shortcut.
 date: 2026-12-12
+updated: 2026-12-23
 slug: photomath-and-gauth-ai
 type: article
 tags: Photomath, Gauth AI, homework, tutors, learning centres
@@ -15,7 +16,7 @@ Photomath and Gauth AI are apps that show a step-by-step solution from a photo o
 
 Photomath is an app that shows the solution to a photographed problem step by step, sometimes in several ways. According to the official site photomath.com it covers maths from elementary school to college (algebra, geometry, trigonometry, statistics, calculus) and has a smart calculator.
 
-Price as of December 2026 per the official page: the Basic plan is free ($0) and includes step-by-step explanations; the monthly paid plan costs $9.99 (with a trial). The page does not spell out what the paid plan adds, so read the description inside the app before subscribing. A web version is not mentioned: the app is distributed through Google Play and the App Store.
+Price as of December 2026 per the official page: the Basic plan is free ($0) and includes step-by-step explanations; the monthly paid plan costs $9.99 (with a trial). The paid Photomath Plus adds animated tutorials, deeper explanations and hints, while core step-by-step solutions to symbolic maths stay free ([Photomath help](https://support.google.com/photomath/answer/14330572)). A web version is not mentioned: the app is distributed through Google Play and the App Store.
 
 Google announced it would acquire the company in May 2022, and the app later started appearing under Google's name. Check the App Store or Google Play description to see how many languages are supported and whether Uzbek is among them.
 
@@ -114,7 +115,7 @@ For a business owner Photomath is not a core tool, but it can be a quick check o
 
 ### Is Photomath free?
 
-Per the official page the Basic plan is free ($0) and the monthly paid plan is $9.99 (as of December 2026). See the app for how they differ.
+Per the official page the Basic plan is free ($0) and the monthly paid plan is $9.99 (as of December 2026). Plus adds animated tutorials, deeper explanations and hints; core step-by-step solutions stay free.
 
 ### Is there an online or desktop Photomath?
 

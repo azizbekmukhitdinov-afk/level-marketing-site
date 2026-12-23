@@ -2,6 +2,7 @@
 title: Grok for business: what it does, prices and limits
 description: Grok for business: what the xAI chatbot does inside X, API prices as of December 2026, its image tool, a warning about plan changes and 3 copy-ready marketing prompts.
 date: 2026-12-10
+updated: 2026-12-23
 slug: grok-for-business
 type: article
 tags: grok, xai, ai chat, market research, ai for business
@@ -21,7 +22,7 @@ Do not confuse it with "Grokking Algorithms", a book about algorithms that has n
 
 ## Is Grok free, and what are the plans
 
-You can use Grok in a limited way on the free level, but limits and plan structure change quickly. According to secondary sources, xAI rebuilt its subscriptions in October 2026: new customers can no longer buy the old SuperGrok, and several levels (Free, Plus, Premium, Super, Ultra) appeared under the X subscription. Prices differ between sources, so we do not quote exact sums: check the plan pages on x.ai and in the X app before paying.
+You can use Grok in a limited way on the free level, but limits and plan structure change quickly. As of December 2026 the [official pricing page](https://grok.com/pricing) shows five levels: Free $0, Plus $8, Premium $30, Super $100 and Ultra $200 (per month, before taxes). On the free level chat and image generation are limited, and video generation starts at Premium.
 
 Rule: test the free level for two weeks and move to a paid one only if it was not enough.
 
@@ -136,7 +137,7 @@ It is xAI's chatbot: it works in the X app, on grok.com and through an API, gene
 
 ### Is Grok free?
 
-There is a free level, but a limited one; the structure of paid plans reportedly changed in October 2026, so see the official page for prices.
+There is a free level, but a limited one. Paid plans start at $8 a month (grok.com/pricing, December 2026); check the official page before paying.
 
 ### How much does the Grok API cost?
 
