@@ -1,15 +1,17 @@
 ---
 title: Ads Manager’da avtomatik qoidalar: 5 ta xavfsiz qoida
-description: Ads Manager’da avtomatik qoidalar kichik biznes uchun: sarf, ariza narxi va chastota bo‘yicha 5 ta xavfsiz qoida, haftalik tekshiruv jadvali va qoidalar jurnali.
+description: Ads Manager’da avtomatik qoidalar: yaratish tartibi, 5 ta tayyor xavfsiz qoida, so‘mdagi hisob, qaror jadvali va qoidalar jurnali namunasi.
 date: 2026-12-08
+updated: 2026-12-23
 slug: ads-manager-avtomatik-qoidalar
 type: article
 tags: target reklama, meta ads, ads manager, avtomatik qoidalar
 key: ads-manager-avtomatik-qoidalar
 rubric: target
+cohort: quality
 ---
 
-Reklama kabinetini kuniga uch marta ochib tekshirish — tadbirkorning ishi emas. Lekin umuman qaramaslik ham xavfli: bitta e’lon dam olish kunlari byudjetning yarmini arizasiz sarflab qo‘yishi mumkin. Ads Manager’da avtomatik qoidalar shu ikki chekka o‘rtasidagi yechim: kabinet o‘zini o‘zi tekshiradi va muammo chiqsa, sizga xabar beradi yoki e’lonni to‘xtatadi. Bu maqolada kichik byudjet uchun beshta xavfsiz qoida, ularni tekshirish jadvali va qoidalar jurnali bor.
+Ads Manager’da avtomatik qoidalar — reklama ko‘rsatkichlarini siz o‘rningizda tekshiradigan «agar — unda» buyruqlari: shart bajarilsa, Meta e’lonni o‘chiradi yoki xabar yuboradi. Kichik biznesga beshta qoida yetadi: kunlik sarf xabari, sarf chegarasi, arizasiz e’lonni o‘chirish, qimmat ariza va chastota haqida ogohlantirish.
 
 ![Avtomatik qoida nimadan iborat](/img/blog/illus/ads-manager-avtomatik-qoidalar-1.jpg 1200x675)
 
@@ -29,6 +31,22 @@ Uchta texnik jihatni oldindan bilgan yaxshi. Ular Meta’ning dasturchilar uchun
 3. **«Bugun» reklama hisobining vaqt mintaqasi bo‘yicha yarim tundan boshlanadi.** Hisob boshqa vaqt mintaqasida ochilgan bo‘lsa, «bugungi sarf» siz kutgan soatda nolga qaytmaydi.
 
 Qoidalar kabinetning «Barcha vositalar» menyusidagi «Avtomatik qoidalar» bo‘limida yoki kampaniyalar jadvali ustidagi «Qoidalar» tugmasida turadi. Tugma nomlari interfeys tiliga qarab farq qilishi mumkin.
+
+## Avtomatik qoida qanday yaratiladi
+
+Kompyuterda ishlash qulayroq: jadval, shartlar va tekshiruv tarixi bir ekranda ko‘rinadi.
+
+1. Ads Manager’ni oching va to‘g‘ri reklama hisobi tanlanganini tekshiring.
+2. «Qoidalar» (Rules) tugmasidan yangi qoida yaratishni tanlang. Bitta yoki bir nechta kampaniyaga tegishli qoida uchun avval ularni jadvalda belgilang.
+3. Qo‘lda sozlanadigan (custom) qoidani tanlang va unga tushunarli nom bering.
+4. Qo‘llanish darajasini belgilang: kampaniya, ad set yoki e’lon.
+5. Amalni tanlang: o‘chirish, yoqish, xabarnoma, byudjet yoki stavkani o‘zgartirish.
+6. Shartlarni va ular hisoblanadigan davrni kiriting.
+7. Tekshiruv jadvali va xabar oluvchilarni belgilab, saqlang.
+
+Saqlashdan oldin interfeys qoidaga hozir nechta obyekt tushishini ko‘rsatsa, unga qarang: o‘nlab e’lon chiqsa, shart juda keng yozilgan. Ochilgan qoidalarni ko‘rish va o‘chirib turish tartibi Meta yordam markazidagi [faol qoidalarni boshqarish](https://www.facebook.com/business/help/455596985737625) sahifasida.
+
+Dasturchilar hujjatida yana bir cheklov bor: bitta qoidadagi barcha ko‘rsatkichlar [bitta davr bo‘yicha hisoblanadi](https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-rules/overview/evaluation-spec). «Bugungi sarf» va «7 kunlik ariza narxi»ni bir qoidaga qo‘shib bo‘lmaydi — ikkita qoida oching. O‘sha hujjatga ko‘ra, «oxirgi 7 kun» davrining bugunni o‘z ichiga oladigan va olmaydigan turlari bor, shuning uchun tanlov yonidagi izohni o‘qing.
 
 ## Nega «xavfsiz» qoidadan boshlash kerak
 
@@ -103,7 +121,50 @@ Chastota — bir odam reklamangizni o‘rtacha necha marta ko‘rgani. U ko‘ta
 
 **Davr.** «Bugun» — sarf chegaralari uchun. Ariza narxi va chastota uchun kamida 7 kun oling: bir kunlik raqam juda tebranadi.
 
-**Jadval.** Uzluksiz tekshiruv faqat sarf chegarasi kabi shoshilinch qoidalarga kerak. Qolganlariga kuniga bir marta yetarli — aks holda bir xil xabarnoma kun bo‘yi kelaveradi va siz ularni o‘qimay qo‘yasiz.
+**Jadval.** Uzluksiz tekshiruv faqat sarf chegarasi kabi shoshilinch qoidalarga kerak. U soniyama-soniya ishlamaydi: [jadvalli qoidalar hujjatida](https://developers.facebook.com/documentation/ads-commerce/marketing-api/ad-rules/guides/scheduled-based-rules) bu tartib taxminan har yarim soatda tekshirish deb ta’riflangan. Qolganlariga kuniga bir marta yetarli — aks holda bir xil xabarnoma kun bo‘yi kelaveradi va siz ularni o‘qimay qo‘yasiz.
+
+## Level Marketing tajribasi: chegara qayerdan olinadi
+
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Shu tajribadan bitta xulosa: qoidadagi chegara internetdan ko‘chirilmaydi, u nisha va hududga qarab chiqadi.
+
+Lead-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha ariza narxi (2026-yil noyabrgacha):
+
+| Nisha | O‘rtacha lid narxi | Qoida uchun xulosa |
+|---|---|---|
+| Ta’lim | $1,59 | Toshkentda $1,27, hududlarda $2,13 — bitta chegara ikkalasiga to‘g‘ri kelmaydi |
+| Klinika va tibbiyot | $0,49 | Xizmat turiga qarab $0,15 dan $3 gacha |
+| B2B va ishlab chiqarish | $1,89 | Hududlarda $1,33, Toshkentda $2,18 |
+| Mebel va interer | $4,39 | Interer dizayni eng qimmati, tayyor mebel ancha arzon |
+
+Bu raqamlar reklama arizasiga tegishli, sotuvga emas. Shuning uchun maslahatimiz: avval o‘z kabinetingizdagi oxirgi oylar narxini ko‘ring, keyin maqsadni sotuv bo‘limi bilan kelishing va qoidani shundan hisoblang. Turli xizmatlar bitta kampaniyada bo‘lsa, ularga umumiy chegara qo‘ymang — qimmat, lekin foydali yo‘nalish o‘chib qoladi.
+
+Chegarani belgilashda hududni ham hisobga oling. Kabinetlarimizda ko‘p nishalarda faqat Toshkentga sozlangan auditoriya butun respublikaga qaraganda qimmatroq chiqadi, tibbiyot esa istisno. Shuning uchun Toshkent va viloyatlar alohida ad set bo‘lsa, ularga alohida chegarali qoida qo‘ying. Aks holda bitta umumiy raqam Toshkent ad set’ini bekorga «qimmat» deb belgilaydi, hududdagisida esa haqiqiy muammoni kech ko‘rsatadi.
+
+Ikkinchi tomoni: qoida arizaga kim qo‘ng‘iroq qilganini bilmaydi. Biz lidga 30 daqiqa ichida javob berishga intilamiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Kabinetingiz va chegaralaringizni birga ko‘rib chiqish uchun [bepul audit uchun ariza](/ariza/) qoldiring.
+
+## So‘mdagi hisob: sarf chegarasi qancha pulni saqlaydi
+
+**Shartli misol.** Kurs — 2026-yil 23-dekabr holatiga Markaziy bank kursi, [1 $ = 12 058 so‘m](https://cbu.uz/uz/arkhiv-kursov-valyut/json/USD/). Rejadagi kunlik byudjet 20 dollar (241 160 so‘m), chegara 30 dollar (361 740 so‘m). Juma kechqurun kimdir byudjetga 20 o‘rniga 200 dollar yozib qo‘ydi.
+
+| Holat | Bir kunda taxminiy sarf | So‘mda |
+|---|---|---|
+| Qoida yo‘q, xato dushanbada topiladi (3 kun) | $600 gacha | 7 234 800 |
+| Chegara qoidasi bor, birinchi kuni to‘xtaydi | taxminan $30–35 | 361 740 – 422 030 |
+
+Farq — taxminan 6,8 million so‘m. Ortiqcha 5 dollar ikki tekshiruv orasida sarflanib ulgurishi mumkin bo‘lgan summa uchun olingan zaxira; haqiqiy sarf kun davomida notekis bo‘ladi.
+
+Boshqa chegaralar so‘mda: maqsadli ariza $3 — 36 174 so‘m, arizasiz e’lon chegarasi $9 — 108 522 so‘m, qimmat ariza signali $6 — 72 348 so‘m. Kabinet dollarda bo‘lsa, qoidaga dollar yoziladi; so‘mdagi ustun egasiga hisobotni tushunarli qiladi.
+
+## Qaror jadvali: o‘chirish kerakmi yoki faqat xabar
+
+| Vaziyat | Qoida amali | Keyingi qadam |
+|---|---|---|
+| Kunlik sarf rejadan 1,5 baravar oshdi | O‘chirish + xabar | Byudjet maydonini tekshirish |
+| Sarf 3 ariza puliga teng, ariza yo‘q | O‘chirish + xabar | Kreativ va formani ko‘rish |
+| 7 kunlik ariza narxi maqsaddan 2 baravar qimmat | Xabar | Odam sifatni va sababni tekshiradi |
+| Chastota 3 dan oshdi | Xabar | Yangi kreativ tayyorlash |
+| Ariza narxi juda arzon | Xabar, byudjet o‘zgarmaydi | Sotuv bo‘limidan sifatni so‘rash |
+| Ariza keladi, lekin hech kim javob bermayapti | Qoida yordam bermaydi | CRM va mas’ul xodim |
 
 ## Tekshiruv jadvali va qoidalar jurnali
 
@@ -157,7 +218,7 @@ Xabarnoma qoidalari — yo‘q. O‘chiradigan qoidalar esa ehtiyot talab qiladi
 
 ## Xulosa
 
-Ads Manager’da avtomatik qoidalar — targetologning o‘rnini bosadigan narsa emas, balki qo‘riqchi. Beshta qoidadan boshlang: ikkitasi sarfni kuzatadi, bittasi arizasiz e’lonni o‘chiradi, ikkitasi ariza narxi va chastota haqida xabar beradi. Byudjetni oshirish va e’lonni qayta yoqishni odamga qoldiring. Har hafta qoidalar nima qilganini ko‘ring va jurnalga yozing. Level Marketing’da biz har bir yangi kabinetda avval sarf chegarasi va xabarnoma qoidalarini ochamiz, chegaralarni esa mijoz bilan kelishilgan maqsadli ariza narxidan hisoblaymiz.
+Ads Manager’da avtomatik qoidalar — targetologning o‘rnini bosadigan narsa emas, balki qo‘riqchi. Beshta qoidadan boshlang: ikkitasi sarfni kuzatadi, bittasi arizasiz e’lonni o‘chiradi, ikkitasi ariza narxi va chastota haqida xabar beradi. Byudjetni oshirish va e’lonni qayta yoqishni odamga qoldiring. Har hafta qoidalar nima qilganini ko‘ring va jurnalga yozing. Yangi kabinetda birinchi navbatda sarf chegarasi va xabarnoma qoidalarini ochishni maslahat beramiz, chegaralarni esa kelishilgan maqsadli ariza narxidan hisoblang.
 
 ## Shu mavzuda yana
 

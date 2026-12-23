@@ -1,15 +1,17 @@
 ---
-title: Google Flow AI nima: video, kreditlar va mahsulot reklamasi
-description: Google Flow AI nima, O‘zbekistonda ishlaydimi, bepul kreditlar va tariflar, mahsulot reklamasini sahna-sahna yig‘ish va prompt namunasi, 2026-yil dekabr.
+title: Google Flow AI nima: bepul kreditlar va reklama hisobi
+description: Google Flow AI — matn yoki rasmdan video yasaydi. O‘zbekistonda ishlaydi, kuniga 50 kredit bepul. Bitta klip narxi, 15 soniyalik reklama hisobi va promptlar.
 date: 2026-12-11
+updated: 2026-12-23
 slug: google-flow-ai-biznes-uchun
 type: article
 tags: Google Flow, Veo, AI video, mahsulot reklamasi, kreditlar
 key: google-flow-ai-biznes-uchun
 rubric: video
+cohort: quality
 ---
 
-Google Flow — Google Labs’ning Veo modeli asosidagi AI video vositasi: matn yoki rasmdan qisqa klip yasaysiz, sahnalarni ketma-ketlikka yig‘asiz va montaj qilasiz. 2026-yil dekabr holatiga Google’ning yordam sahifasida O‘zbekiston qo‘llab-quvvatlanadigan mamlakatlar ro‘yxatida bor, foydalanuvchi 18 yoshdan katta bo‘lishi kerak, interfeys tili esa ingliz tili.
+Google Flow — Google’ning matn yoki rasmdan video yasaydigan AI vositasi: qisqa kliplar yaratasiz, sahnalarni ketma-ketlikka yig‘asiz va tahrirlaysiz. O‘zbekistonda rasman ishlaydi (18 yoshdan), obunasiz har kuni 50 kredit beriladi. Manzili — [flow.google.com](https://flow.google.com/), mobil ilovasi ham bor.
 
 *Narx va limitlar tez-tez o‘zgaradi: raqamlarni qaror qilishdan oldin Google’ning rasmiy sahifalaridan qayta tekshiring.*
 
@@ -19,7 +21,7 @@ Flow Google Labs’ning tajriba mahsuloti: 2025-yil mayida Veo 3 bilan birga e�
 
 Eng kuchli tahrir imkoniyatlari uchun Google kompyuterda Chromium asosidagi brauzerdan foydalanishni tavsiya qiladi. Flow’ni telefondan to‘liq ishlatishni kutmang.
 
-Hozirgi modellar tariflar sahifasida Veo 3.1 va yangi Gemini Omni Flash sifatida ko‘rsatiladi. Veo nomi o‘zgargani haqida batafsil: [Veo 3.1 endi Gemini Omni: biznes uchun narx va imkoniyat](/blog/veo-biznes-uchun/).
+Kredit narxlari sahifasida hozir ikkita video modeli ko‘rsatilgan: Omni Flash 1.2 va Veo 3.1 Lite ([Google yordami](https://support.google.com/flow/answer/16526234?hl=en)). Veo nomi o‘zgargani haqida batafsil: [Veo 3.1 endi Gemini Omni: biznes uchun narx va imkoniyat](/blog/veo-biznes-uchun/).
 
 ## O‘zbekistonda Google Flow ishlaydimi (google flow ai skachat)
 
@@ -28,9 +30,9 @@ Google’ning “Where you can use Flow” sahifasida Flow kompyuter versiyasi v
 - foydalanuvchi 18 yoshdan katta bo‘lishi va yoshi tasdiqlanishi kerak;
 - mintaqangiz qo‘llab-quvvatlanishi kerak. Google VPN yordam bermasligini alohida yozadi;
 - ba’zi imkoniyatlar Google AI obunasini talab qiladi;
-- qo‘llab-quvvatlanadigan til sifatida sahifada ingliz tili ko‘rsatilgan. Promptni inglizcha yozish eng ishonchli yo‘l; o‘zbekcha prompt natijasini o‘zingiz sinab ko‘ring.
+- qo‘llab-quvvatlanadigan tillar ro‘yxatida o‘zbek tili ham bor, ammo Google eng yaxshi natija uchun promptni inglizcha yozishni tavsiya qiladi. Interfeys tili Google akkaunt sozlamasidan tanlanadi.
 
-“Skachat” qidirayotganlar uchun: Flow alohida dastur emas, brauzerdagi xizmat (mobil ilova ham bor). Noma’lum saytlardan “Flow yuklab olish” fayllarini o‘rnatmang: rasmiy kirish — Google Labs sahifasi.
+“Skachat” qidirayotganlar uchun: Flow brauzerda ishlaydi, telefon uchun “Google Flow” mobil ilovasi ham bor. Uni faqat Google’ning rasmiy sahifasidagi havola yoki telefon do‘koni orqali o‘rnating; boshqa saytlardagi APK fayllariga tegmang. Brauzer versiyasi Chrome yoki Edge’da, kompyuterda eng yaxshi ishlaydi.
 
 ## Narx va kreditlar: bepul variant bormi (google flow ai bepul)
 
@@ -38,23 +40,43 @@ Flow kredit bilan ishlaydi: har bir generatsiya boshlanganda kredit yechiladi, a
 
 | Tarif | Kredit | Izoh |
 |---|---|---|
-| Obunasiz | har kuni 50 kredit | asosiy video yaratish va tahrir |
-| Google AI Plus | oyiga 200 | kengaytirilgan imkoniyat |
-| Google AI Pro | oyiga 1 000 | to‘liq tajriba |
-| Google AI Ultra | eng katta paket | miqdori manbalarda har xil, Google’ning joriy sahifasida tekshiring |
-| Ba’zi Workspace tariflari | har kuni 50 kredit | qo‘shimcha to‘lovsiz |
+| Obunasiz | har kuni 50 | asosiy video yaratish va tahrir |
+| Google AI Plus | oyiga 200 | Flow’ning to‘liq imkoniyatlari |
+| Google AI Pro | oyiga 1 000 | to‘liq imkoniyat, kattaroq paket |
+| Google AI Ultra (100 $) | oyiga 10 000 | 4K gacha kattalashtirish |
+| Google AI Ultra (200 $) | oyiga 25 000 | eng katta paket |
+| Mos Workspace tariflari | har kuni 50 | qo‘shimcha to‘lovsiz |
 
-Foydalanilmagan kreditlar keyingi oyga o‘tmaydi. Bitta klip necha kredit turishi model va rejimga bog‘liq: bu raqamni ilovaning o‘zida ko‘rasiz, shuning uchun hisobni shunday qiling: *kredit kerak = sahnalar soni × urinishlar soni × bitta generatsiya narxi*.
+Bitta generatsiya narxi ham endi rasmiy sahifada bor (o‘zgarishi mumkinligi alohida yozilgan):
 
-Shartli misol: 5 sahnali reklama, har sahna uchun o‘rtacha 3 urinish: 15 generatsiya. Agar ilova bitta generatsiyaga, deylik, 20 kredit ko‘rsatsa, bu 300 kredit: Pro oylik paketining uchdan bir qismi. Bepul 50 kreditga esa kuniga 2–3 ta generatsiya sig‘adi, xolos. 20 kredit shartli raqam; real narxni ilovadan oling.
+| Model va rejim | Narx |
+|---|---|
+| Omni Flash 1.2, 360p | 1 kredit / soniya (10 soniyagacha) |
+| Omni Flash 1.2, 720p | 3 kredit / soniya (10 soniyagacha) |
+| Veo 3.1 Lite, 4–8 soniya, 720p | 10 kredit (Ultra uchun 5) |
+| 720p yoki 1080p ga kattalashtirish (Plus, Pro, Ultra) | 10 soniyagacha 0 kredit |
+
+Demak, bepul 50 kredit kuniga 720p sifatda ikkita 8 soniyalik Omni Flash klipiga (48 kredit) yoki beshta Veo 3.1 Lite klipiga yetadi. Foydalanilmagan kreditlar keyingi davrga o‘tmaydi.
+
+### 15 soniyalik reklama necha kredit turadi
+
+Shartli reja: 4 ta AI sahna (beshinchisi real surat), har biriga 3 urinish, har klip 8 soniya.
+
+| Usul | Hisob | Jami |
+|---|---|---|
+| Hammasi 720p, Omni Flash | 12 klip × 24 | 288 kredit |
+| Qoralama 360p, tanlangani kattalashtiriladi (pullik tarif) | 12 klip × 8 + 0 | 96 kredit |
+| Veo 3.1 Lite | 12 klip × 10 | 120 kredit |
+
+Ikkinchi usul uch baravar tejaydi: avval arzon qoralamada kompozitsiya va harakatni tekshirasiz, faqat yaxshi variantni kattalashtirasiz. So‘mda taxmin: Ultra 100 $ paketida bitta kredit 0,01 $, 2026-yil 23-dekabrdagi [Markaziy bank kursi](https://cbu.uz/uz/arkhiv-kursov-valyut/) (1 $ = 12 058 so‘m) bo‘yicha taxminan 121 so‘m. Shunda 288 kredit ≈ 34 700 so‘m. Bu faqat shu paket ichidagi ulush, obunaning O‘zbekistondagi narxi emas.
 
 ## Level Marketing tajribasi: AI klip va real kadr
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet. Bu reklama byudjeti, sotuv natijasi emas.
 
-Video bo‘yicha asosiy tajribamiz: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi qoidalarimiz shu yerdan chiqqan; ular [Meta video reklama metrikalari](/blog/meta-video-metrikalari/) maqolasida. Xulosa Flow uchun ham shu: AI klip chiroyli bo‘lishi mumkin, lekin reklamani uni birinchi soniyalardagi ushlab turish va keyingi ko‘rishlar baholaydi, generatsiyaning o‘zi emas.
+Video bo‘yicha asosiy tajribamiz: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi qoidalarimiz shu yerdan chiqqan; ko‘rsatkichlarning ma’nosi [Meta video reklama metrikalari](/blog/meta-video-metrikalari/) maqolasida. Flow uchun xulosa shunday: AI klip chiroyli bo‘lishi mumkin, lekin reklamani birinchi soniyalardagi ushlab turish va keyin kelgan arizalar baholaydi, generatsiyaning o‘zi emas.
 
-Reels’larni biz 48 soatda tayyorlaymiz, shuning uchun “tez” degani bizga begona emas. Flow bu tezlikni oshirishi mumkin, ayniqsa suratga olish qiyin sahnalarda: tabiat, mavhum fon, mahsulot atrofidagi effektlar. Ammo real mahsulot (qadoq, yorliq, rang) uchun bizning tavsiyamiz: haqiqiy suratni asos qiling, AI klipni xom material sifatida ishlating va real kadrlar bilan aralashtiring. Mijoz AI videodan boshqa narsa olsa, ishonch yo‘qoladi.
+Reels’larni biz 48 soatda tayyorlaymiz. Flow bu tezlikka yordam berishi mumkin, ayniqsa suratga olish qiyin sahnalarda: tabiat, mavhum fon, mahsulot atrofidagi effektlar. Ammo real mahsulot (qadoq, yorliq, rang) uchun maslahatimiz: haqiqiy suratni asos qiling, AI klipni yordamchi material sifatida ishlating. Mijoz rolikdagidan boshqa narsa olsa, ishonch yo‘qoladi.
 
 | Vazifa | AI klip (Flow) | Real suratga olish |
 |---|---|---|
@@ -62,7 +84,7 @@ Reels’larni biz 48 soatda tayyorlaymiz, shuning uchun “tez” degani bizga b
 | Mahsulotning aniq ko‘rinishi | xavfli | shart |
 | Mijoz fikri, ekspert | yaramaydi | shart |
 
-Reklama g‘oyangiz bor, lekin qaysi formatdan boshlashni bilmasangiz, [bepul audit](/ariza/) ga yoziling. Organik videoning real natijasi uchun [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) maqolasini o‘qing.
+Sinov tartibi sifatida bir xil taklif va bir xil matn bilan ikki rolik tayyorlang: birida boshlanish AI kadr, ikkinchisida real kadr. Ikkalasining hook rate va ariza narxini yonma-yon qarang va qarorni did bo‘yicha emas, raqam bo‘yicha qiling. Organik video nima bera olishini [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) sahifasidan ko‘ring. Formatni birga tanlash uchun [bepul auditga yoziling](/ariza/).
 
 ## Mahsulot reklamasini sahna-sahna yig‘ish (google flow ai creative studio)
 
@@ -123,15 +145,15 @@ Bitta “yo‘q” bo‘lsa, klipni qayta ishlang. Ikki tilli versiya kerak bo�
 
 ### Google Flow AI bepulmi?
 
-Obunasiz har kuni 50 kredit beriladi, bu asosiy imkoniyatlarga yetadi. To‘liq tajriba va katta paket uchun Google AI Plus, Pro yoki Ultra kerak. Raqamlarni Google sahifasida tekshiring.
+Obunasiz har kuni 50 kredit beriladi: bu sinab ko‘rish va qisqa kliplar uchun yetadi. 1080p ga kattalashtirish va katta paketlar Google AI Plus, Pro yoki Ultra’da.
 
 ### Google Flow O‘zbekistonda ishlaydimi?
 
-Google’ning rasmiy sahifasida O‘zbekiston qo‘llab-quvvatlanadigan mamlakatlar ro‘yxatida. Yosh 18+, interfeys ingliz tilida; VPN kerak emas va yordam ham bermaydi.
+Ha, Google’ning rasmiy ro‘yxatida O‘zbekiston bor, yosh chegarasi 18. Qo‘llab-quvvatlanmaydigan hududda VPN yordam bermasligini Google alohida yozgan.
 
 ### O‘zbekcha prompt yozsam bo‘ladimi?
 
-Rasmiy qo‘llab-quvvatlanadigan til ingliz tili. Inglizcha prompt ishonchliroq, o‘zbekcha natijani o‘zingiz sinab ko‘ring.
+O‘zbek tili qo‘llab-quvvatlanadigan tillar ro‘yxatida, lekin Google inglizcha promptni tavsiya qiladi. Sahna tavsifini inglizcha yozib, ekrandagi matnni montajda o‘zbekcha qo‘shish qulayroq.
 
 ### Flow bilan tayyor reklama chiqaradimi?
 

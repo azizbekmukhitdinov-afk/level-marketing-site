@@ -1,8 +1,9 @@
 ---
 title: KPI nima: KPI tizimi, turlari, formulasi va tayyor jadval
-description: KPI nima degani: oddiy ta’rif, KPI tizimi va turlari, bajarilish formulasi, menejer bonusi so‘mda hisoblangan misol, lavozimlar uchun tayyor KPI jadvali.
+description: KPI nima: oddiy ta’rif, formula va so‘mda hisoblangan bonus, to‘ldirilgan KPI kartasi, qaysi vaziyatda qaysi ko‘rsatkich va O‘zbekiston mehnat qoidalari.
 date: 2026-11-11
-updated: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: kpi-nima
 type: article
 tags: KPI, ko‘rsatkichlar, boshqaruv, marketing
@@ -58,6 +59,25 @@ Xodimda KPI bir nechta bo‘lsa, har biriga **vazn** beriladi. Shartli misol: so
 
 Bonus: 3 000 000 × 89% = 2 670 000 so‘m. Oylik: 4 000 000 + 2 670 000 = **6 670 000 so‘m**. Pastki chegara, oshirib bajarish va Excel formulalari — [KPI hisoblash](/blog/kpi-hisoblash/) maqolasida.
 
+## KPI kartasi namunasi (to‘ldirilgan)
+
+Har bir ko‘rsatkich uchun bitta karta yozing. Quyidagisini nusxalab, o‘z raqamlaringizni qo‘ying (shartli misol):
+
+| Maydon | To‘ldirilgan misol |
+|---|---|
+| Ko‘rsatkich nomi | 15 daqiqada javob berilgan arizalar ulushi |
+| Nima uchun kerak | ariza sovib, raqobatchiga ketib qolmasin |
+| Formula | 15 daqiqada javob berilganlar ÷ barcha arizalar × 100% |
+| Manba | CRM yoki arizalar jadvalidagi vaqt ustuni |
+| Boshlang‘ich nuqta | 55% (oxirgi 4 hafta) |
+| Reja | 80% (yil oxirigacha) |
+| Tekshirish kuni | har dushanba 10:00 |
+| Mas’ul | sotuv bo‘limi rahbari |
+| Reja bajarilmasa | sababni aniqlash: navbat, smena yoki bildirishnoma |
+| Qachon bekor qilinadi | ikki oy ketma-ket 95% dan yuqori bo‘lsa |
+
+Oxirgi ikki qator ko‘p jadvallarda yo‘q, holbuki KPI qaror uchun kerak: yomon chiqsa nima qilamiz va qachon bu raqamni kuzatishni to‘xtatamiz.
+
 ## KPI tizimi nima
 
 KPI tizimi — ko‘rsatkichlar, ularning vazni, hisob manbai, tekshirish kuni va bonus qoidasi bitta tartibga bog‘langan boshqaruv usuli. Bitta raqamni devorga yozib qo‘yish tizim emas. Tizimda beshta savolga javob bor:
@@ -90,6 +110,43 @@ KPI tayyor ro‘yxatdan emas, pul maqsadidan orqaga hisoblab topiladi. Shartli m
 Endi har kimning KPIsi o‘zidan o‘zi chiqdi: targetologga 250 ta ariza, administratorga 40% yozilish va 80% kelish, shifokorga 1,5 mln so‘m o‘rtacha chek. Tushum 120 mln bo‘lmasa, qaysi bo‘g‘in uzilgani shu zahoti ko‘rinadi va aybdor izlashga hojat qolmaydi.
 
 Shu usul bilan hisoblab, 80% kelish ulushini 90% ga chiqarish qo‘shimcha reklamasiz 10 ta bemor berishini ham ko‘rasiz.
+
+## Level Marketing tajribasi: reklama KPIsini qanday o‘qiymiz
+
+Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. KPI bizda ham kundalik ish qismi.
+
+Birinchi misol o‘zimizdan: mutaxassislarimiz bonusi mijoz shartnomani uzaytirishiga bog‘langan. Ya’ni xodim «post chiqdi» yoki «reklama yoqildi» bilan emas, mijoz qolishga arziydigan natija olishiga qiziqadi. Hisobotni oyda bir marta mijoz ofisida shaxsan taqdim etamiz.
+
+Ikkinchisi: lid narxiga reja qo‘yishda sohaga qarab boshlang. Kabinetlarimiz bo‘yicha lead-forma reklamasining o‘rtacha lid narxi (2026-yil noyabrigacha):
+
+| Soha | O‘rtacha lid narxi |
+|---|---|
+| Klinikalar va tibbiyot | $0.49 |
+| Ta’lim | $1.59 |
+| B2B va ishlab chiqarish | $1.89 |
+| Mebel va interyer | $4.39 |
+
+Bu reklama raqami, sotuv emas va kafolat ham emas: xizmat turi, hudud va taklif uni bir necha barobar o‘zgartiradi. Amaliy xulosa: hamma soha uchun bitta «arzon lid» rejasini qo‘ymang, avval o‘z soha oralig‘ingizni toping, keyin lid sifatini CRM bosqichi bilan tekshiring.
+
+Uchinchisi: javob tezligi. Bizning me’yorimiz — arizaga 30 daqiqa ichida javob. O‘z CRM’imizdagi AI yordamchi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, chunki qo‘ng‘iroq qilinmagan ariza hisobotda «lid» bo‘lib turaveradi, pul esa kelmaydi.
+
+Yo‘nalishga oid misol: [avtomaktab keysi](/blog/keys-express-school-avtomaktab/). O‘z KPI ro‘yxatingizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
+
+## Qaysi vaziyatda qaysi KPI: qaror jadvali
+
+| Sizdagi muammo | Kuzatiladigan KPI | Nimaga qaramaslik kerak |
+|---|---|---|
+| Ariza kam | ariza soni va ariza narxi | layk va qamrov |
+| Ariza ko‘p, sotuv kam | konversiya va javob tezligi | arizalar umumiy sonining o‘zi |
+| Sotuv bor, foyda yo‘q | marja va ROMI | tushumning o‘zi |
+| Mijoz bir marta kelib ketadi | takroriy xarid ulushi | faqat yangi mijozlar soni |
+| Xodimlar bo‘sh yoki ortiqcha band | bajarilgan buyurtma ÷ ish soati | ofisda o‘tirgan vaqt |
+
+Bir vaqtda bitta asosiy muammoni tanlang: besh yo‘nalishni birdan yaxshilaydigan jadval yo‘q.
+
+## Sayt uchun KPI: qaysi harakatni sanash kerak
+
+Saytda KPI ko‘rish soni emas, biznes uchun muhim harakat: ariza yuborish, qo‘ng‘iroq tugmasini bosish, to‘lov. Google Analytics’da bunday hodisani «key event» deb belgilaysiz, shundan keyin uni qaysi kanal ko‘proq keltirayotgani ko‘rinadi ([Google yordam sahifasi](https://support.google.com/analytics/answer/9267568?hl=en)). Avval harakatni tanlang, keyin hisoblagichni sozlang.
 
 ## Yaxshi KPI belgilari
 
@@ -139,6 +196,16 @@ Kichik biznesga beshtasi yetadi: ariza soni, ariza narxi, konversiya, sotuvlar s
 | Bitta sotuv narxi | 500 000 so‘m | 617 000 so‘m | Qimmat |
 
 Reklama arizani rejadan arzon olib kelyapti, ya’ni muammo sotuv bosqichida. Shu jadvalsiz ega odatda teskari qaror qiladi: «reklama ishlamayapti» deb byudjetni kesadi. Pudratchi bilan qaysi raqamlarni kelishish — [agentlik bilan KPI](/blog/agentlik-bilan-kpi/).
+
+## O‘zbekistonda KPI bonusi va jarima: qonun nima deydi
+
+Mehnat kodeksining [252-moddasiga](https://lex.uz/docs/6257288) ko‘ra, mehnatga haq to‘lash tizimida nazarda tutilgan mukofot — oldindan belgilangan ko‘rsatkich va shartlarga erishishga undash uchun beriladigan, ish haqi tarkibiga kiradigan to‘lov. Amalda bu degani: KPI shartlarini oldindan, yozma ko‘rinishda belgilang va xodimni tanishtiring.
+
+Jarima boshqa narsa. Shu kodeksning 312-moddasida jarima mehnat intizomini buzganlik uchun intizomiy chora sifatida ko‘rsatilgan va o‘rtacha oylik ish haqining 30 foizidan oshmaydi (ichki tartib qoidalarida ayrim holatlar uchun 50 foizgacha nazarda tutilishi mumkin). «Reja bajarilmadi — jarima» deb yozishdan oldin yurist bilan maslahatlashing. Matn 2026-yil dekabr holatiga; amaldagi tahrirni lex.uz’da tekshiring. Bu yuridik maslahat emas.
+
+## KPI nimani ko‘rsatmaydi
+
+KPI sababni aytmaydi: konversiya tushganini ko‘rsatadi, nima uchunligini suhbat yozuvi va mijozlar bilan gaplashib bilasiz. Kichik sonlarda foiz aldaydi: 5 ta arizadan 1 ta sotuv 20%, 2 ta bo‘lsa 40%, bu trend emas. Mavsum ham ta’sir qiladi, shuning uchun o‘tgan oy bilan emas, o‘tgan yilning shu davri bilan ham solishtiring.
 
 ## Ko‘p uchraydigan xatolar
 

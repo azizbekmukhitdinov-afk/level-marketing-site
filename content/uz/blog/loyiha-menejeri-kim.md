@@ -1,7 +1,9 @@
 ---
 title: Loyiha menejeri kim: vazifalari va loyiha pasporti namunasi
-description: Loyiha menejeri kim va nima ish qiladi: 5 bosqichdagi vazifalar, Gantt va kanban, to‘ldirilgan loyiha pasporti, product va akkaunt menejerdan farqi, maoshi.
+description: Loyiha menejeri — ishni muddat va byudjetda yakunlaydigan odam. Tayyor pasport, xavflar ro‘yxati, holat xati shabloni va tezlashtirish hisobi.
 date: 2026-12-06
+updated: 2026-12-23
+cohort: quality
 slug: loyiha-menejeri-kim
 type: article
 tags: loyiha menejeri, proyekt menejer, loyihani boshqarish, kasb, biznes
@@ -58,6 +60,20 @@ Loyiha pasporti — loyihaning maqsadi, chegarasi, byudjeti va mas’ullari yozi
 
 Eng foydali qator — «Loyihaga kirmaydi». Byudjet ko‘pincha katta xatodan emas, «shu bilan birga buni ham qilib yuboring» degan o‘nta kichik istakdan oshadi.
 
+## Xavflar ro‘yxati: to‘ldirilgan namuna
+
+Xavf — hali sodir bo‘lmagan, lekin sodir bo‘lsa rejani buzadigan voqea. Har birining ehtimoli va zarari 1 dan 3 gacha baholanadi, ko‘paytmasi 6 va undan katta bo‘lsa, oldindan chora ko‘riladi. Shartli misol, o‘sha qahvaxona:
+
+| Xavf | Ehtimol × zarar | Belgisi | Oldindan chora | Kim kuzatadi |
+|---|---|---|---|---|
+| Uskuna kechikadi | 2 × 3 = 6 | 4-haftada jo‘natma tasdig‘i yo‘q | ikkinchi yetkazuvchidan narx olish | PM |
+| Ijara cho‘ziladi | 2 × 3 = 6 | 1-hafta oxirida imzo yo‘q | parallel ikkinchi joy ko‘rish | ega |
+| Barista topilmaydi | 3 × 2 = 6 | 6-haftada 2 tadan kam nomzod | e’lonni 3-haftada chiqarish | filial boshlig‘i |
+| Usta boshqa ishga ketadi | 1 × 3 = 3 | haftalik ish grafigi buziladi | shartnomada muddat va jarima | PM |
+| Ochilish kuni mijoz kam | 2 × 2 = 4 | oldindan yozilganlar yo‘q | sinov kunlari va reklama | marketolog |
+
+Ro‘yxat bir marta yozilib, tortmaga solib qo‘yilmaydi. Payshanba kungi tekshiruvda har bir qatorga bitta savol beriladi: belgi ko‘rindimi?
+
 ## Gantt yoki kanban: qaysi vosita kerak
 
 Gantt jadvali ishlarning vaqt bo‘yicha bog‘liqligini ko‘rsatadi, kanban doskasi esa har bir vazifa qaysi bosqichda turganini. Qoida: bir ish kechiksa keyingisi ham suriladigan loyihaga (qurilish, ochilish, tadbir) Gantt kerak. Vazifalar mustaqil bo‘lsa (kontent, saytdagi tuzatishlar), kanban yetadi. Dastur tanlash uchun [vazifa nazorati dasturlari](/blog/vazifa-nazorati-dasturlari/) sharhini oching, 10–15 ishli loyihaga oddiy jadval ham yetadi.
@@ -85,6 +101,23 @@ Shartli misol. Bir haftalik kechikish 12 mln so‘m turadi: 3,5 mln ijara va 8,5
 
 Jadvalsiz ega ikkala taklifga ham «tezroq bo‘lsin» deb rozi bo‘lardi. Loyiha menejerining foydasi shu yerda: u pulni faqat muddatni haqiqatan qisqartiradigan ishga sarflaydi.
 
+## Level Marketing tajribasi: marketing loyihasini qanday boshqaramiz
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Ish jarayonimiz olti qadamdan iborat, va uni loyiha menejerining tiliga o‘girsangiz, tayyor shablon chiqadi:
+
+| Bizning qadam | PM tilida | Amaliy qoida |
+|---|---|---|
+| Brif, A nuqta | boshlang‘ich holat | hozirgi raqamni yozmasdan maqsad qo‘ymang |
+| Strategiya | reja | reja bilan fakt yonma-yon turadigan jadval |
+| Kontent | ishlab chiqarish | har ishga sana: bizda Reels 48 soatda tayyor bo‘ladi |
+| Ishga tushirish | bajarish | kim nimani yoqishini oldindan kelishing |
+| Optimizatsiya | nazorat | o‘zgarishni raqamga qarab qiling |
+| Hisobot, B nuqta | yopish | natijani A nuqta bilan solishtiring |
+
+Ikki odatni o‘z loyihangizga ham olish mumkin. Birinchisi: oylik hisobot mijoz ofisida yuzma-yuz taqdim etiladi, shunda savollar o‘sha yerning o‘zida beriladi va javobsiz qolmaydi. Ikkinchisi: mutaxassisning bonusi mijoz shartnomani uzaytirishiga bog‘liq, ya’ni «vazifani bajardim» emas, «natija kerakmi» degan savol muhim. O‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi: eslatma odamning xotirasiga emas, tizimga yuklanadi.
+
+Agentlik bilan ishlasangiz, bizga ham, boshqasiga ham shu savolni bering: loyihani kim yuritadi va u nimaga javob beradi ([rollar va 7 ta savol](/blog/agentlikda-loyihani-kim-yuritadi/)). Reklama bilan bog‘liq loyihangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
+
 ## Loyiha menejeri, product menejer va akkaunt menejer farqi
 
 | | Loyiha menejeri | Product menejer | Akkaunt menejer |
@@ -107,6 +140,27 @@ Uchta ko‘rsatkich yetadi ([KPI nima](/blog/kpi-nima/) maqolasida batafsil):
 1. **Muddat:** reja sanasida yopilgan bosqichlar ulushi.
 2. **Byudjet:** haqiqiy xarajat ÷ reja × 100%.
 3. **O‘zgarishlar:** yozma tasdiqlangan istaklar ulushi. 100% bo‘lishi kerak.
+
+## Haftalik holat xati: nusxa oladigan shablon
+
+Uzun hisobot o‘qilmaydi. Juma kuni egaga quyidagicha yozing:
+
+> Loyiha: ___ . Holat: yashil / sariq / qizil. Reja sanasi: ___, hozirgi taxmin: ___. Shu haftada bajarildi: ___. Kechikmoqda: ___ (sababi, necha kun). Sizdan qaror kerak: A variant ___ (narxi, muddati), B variant ___. Javob muddati: ___.
+
+Ranglar uchun qoida oldindan kelishiladi: **yashil** — sana o‘zgarmadi; **sariq** — kechikish zaxira ichida; **qizil** — ochilish sanasi suriladi yoki byudjet 105 foizdan oshadi. Rang kayfiyatga qarab tanlanmaydi. Shartli misol: uskuna 3 kun kechiksa va D ishida zaxira yo‘q bo‘lsa, bu sariq emas, qizil.
+
+## Proyekt menejer bo‘lish: ko‘nikma va birinchi 30 kun
+
+Ish uchun to‘rtta ko‘nikma hal qiladi: ishni mayda qismlarga bo‘lish, raqam bilan gapirish, noqulay xabarni vaqtida aytish va yozma qayd qilish. Dasturlarni bir haftada o‘rganish mumkin, bu to‘rttasini esa loyihada orttirasiz.
+
+| Hafta | Mashq | Natija |
+|---|---|---|
+| 1 | bitta kichik ish tanlab, pasport yozing | bir sahifalik hujjat |
+| 2 | ishlarni ketma-ketlikka tering, zaxirani hisoblang | jadval va kritik yo‘l |
+| 3 | har juma holat xati yuboring | xat yozish odati |
+| 4 | yoping va reja bilan faktni solishtiring | xulosa: nima kechikdi, nega |
+
+Xalqaro sertifikat istasangiz, PMI tashkilotining boshlovchilar uchun [CAPM](https://www.pmi.org/certifications/certified-associate-capm) va tajribalilar uchun [PMP](https://www.pmi.org/certifications/project-management-pmp) dasturlari bor. PMP rahbarlik tajribasini talab qiladi. Talablar, imtihon tili va narxi o‘zgaradi: ariza oldidan rasmiy sahifadan tekshiring. Sertifikat o‘zi ish olib bermaydi, lekin umumiy atamalarni tartibga soladi.
 
 ## Kichik biznesga loyiha menejeri qachon kerak
 

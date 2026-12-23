@@ -1,12 +1,14 @@
 ---
-title: Franshiza nima: royalti, qoplanish hisobi, 12 tekshiruv
-description: Franshiza nima va qanday ishlaydi, pausal badal va royalti, turlari, O‘zbekiston qonuni, so‘mda qoplanish hisobi va franshiza sotib olishdan oldin 12 tekshiruv.
+title: Franshiza nima: royalti, qoplanish hisobi va 12 tekshiruv
+description: Franshiza nima va qanday ishlaydi: pausal badal va royalti, so‘mda qoplanish hisobi, ro‘yxatdan o‘tkazish tartibi, xatga shablon va 12 tekshiruv.
 date: 2026-12-06
+updated: 2026-12-23
 slug: franshiza-nima
 type: article
 tags: franshiza, royalti, pausal badal, franchayzi, biznes
 key: franshiza-nima
 rubric: biznes
+cohort: quality
 ---
 
 Franshiza — bu boshqa kompaniyaning brendi, texnologiyasi va ish tartibidan haq evaziga foydalanib, o‘z pulingizga biznes ochish huquqi. Brend egasi franchayzer, uni sotib olgan tadbirkor franchayzi deyiladi. Franchayzi odatda bir martalik pausal badal va har oy royalti to‘laydi, foyda ham, zarar ham esa o‘ziniki bo‘ladi.
@@ -68,6 +70,25 @@ Bu savolni kamdan-kam odam beradi, vaholanki hisobi bitta. Royalti va fondsiz o�
 
 Demak, [brend](/blog/brend-nima/) sizga oyiga kamida 27 mln so‘m, ya’ni 14% ortiq tushum olib kelishi kerak. Agar u mahallangizda tanilmagan bo‘lsa, siz brendga emas, qo‘llanmaga pul to‘layapsiz.
 
+## Level Marketing tajribasi: franshiza nuqtasiga mijoz qayerdan keladi
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Franshiza hisobida eng kam asoslangan qator odatda «mahalliy reklama» bo‘ladi: u ko‘z bilan qo‘yiladi.
+
+Quyida reklama kabinetlarimiz bo‘yicha lid-forma orqali kelgan bitta arizaning o‘rtacha narxi (2026-yil noyabrgacha). Bu reklama raqamlari, sotuv emas.
+
+| Yo‘nalish | Bitta arizaning o‘rtacha narxi |
+|---|---|
+| Ta’lim (markaz, kurs) | 1,59 dollar |
+| Klinika va tibbiyot | 0,49 dollar |
+| B2B va ishlab chiqarish | 1,89 dollar |
+| Mebel va interyer | 4,39 dollar |
+
+Bundan amaliy xulosa: bir xil byudjet turli sohada butunlay boshqa oqim beradi. Ta’limda bepul sinov darsi yoki master-klass arizani bir necha barobar arzonlashtiradi. Ovqatlanish bo‘yicha ishlaganmiz, lekin ishonchli o‘rtacha raqamimiz yo‘q, shuning uchun kafe uchun narxni taxmin qilmang: kichik sinov reklamasi bilan o‘zingiz o‘lchang.
+
+Franchayzerdan uch narsani oldindan so‘rang: reklama materiallari kimniki, hududingizdagi arizalar kimga tushadi va reklama kabineti kimning nomida bo‘ladi. Ariza kelgach, 30 daqiqa ichida javob berish — bizning amaliyotimizdagi me’yor; franshiza nuqtasida ham shundan boshlang.
+
+Hududingizdagi talab va arizalar yo‘lini birga hisoblash uchun [bepul auditga yoziling](/ariza/).
+
 ## Franshiza yoki o‘z biznesingiz: qaysi biri
 
 Franshiza tajribangiz kam va brend hududda tanilgan bo‘lsa foydali, aks holda o‘z biznesingiz arzonroq.
@@ -93,6 +114,43 @@ O‘zbekistonda franshiza «kompleks tadbirkorlik litsenziyasi (franshizing)» d
 - **Chiqish.** Muddatsiz shartnomadan olti oy oldin ogohlantirib chiqish mumkin (871-modda).
 
 Bu yuridik maslahat emas: imzodan oldin yuristga ko‘rsating. Bandma-band tahlil — [franshiza shartnomasi](/blog/franshiza-shartnomasi/) maqolasida.
+
+## Franshiza shartnomasini ro‘yxatdan o‘tkazish
+
+Franshiza shartnomasi Davlat xizmatlari markazi yoki Yagona interaktiv davlat xizmatlari portali orqali ro‘yxatdan o‘tkaziladi. Tartib [Vazirlar Mahkamasining 346-son qarori bilan tasdiqlangan reglamentda](https://lex.uz/docs/6080481) belgilangan (2026-yil dekabr holatiga):
+
+| Nima | Qoida |
+|---|---|
+| Yig‘im | Bazaviy hisoblash miqdorining uchdan biri |
+| Portal orqali topshirilsa | Shu summaning 90 foizi |
+| Ko‘rib chiqish muddati | Hujjatlar tushganidan boshlab 1 ish kuni |
+| Rad etilsa | Kamchilikni tuzatib, 3 oy ichida yig‘imsiz qayta topshirish mumkin; to‘langan yig‘im qaytarilmaydi. Reglament ilovasidagi xabarnoma shaklida 5 ish kuni ko‘rsatilgan, shuning uchun kechiktirmang |
+
+Shartnomani o‘zgartirish va muddatidan oldin bekor qilish ham ro‘yxatga olinadi (Fuqarolik kodeksining 870–871-moddalari). Ro‘yxatsiz shartnomaga pausal badal to‘lamang: avval hujjat, keyin pul.
+
+### Franchayzer shartnoma bo‘yicha nima berishi shart
+
+Kodeksning 866-moddasiga ko‘ra franchayzer texnik va tijorat hujjatlarini topshirishi, siz va xodimlaringizga yo‘l-yo‘riq berishi, doimiy texnik va maslahat yordami ko‘rsatishi, jumladan xodimlarni o‘qitishga ko‘maklashishi shart. Shartnomada bular «kerak bo‘lsa» deb emas, soat, sana va mas’ul odam bilan yozilsin. To‘lov shakli esa erkin: bir martalik yoki davriy summa, tushumdan ulush, tovarga ustama (865-modda).
+
+## Hisobni o‘z raqamingiz bilan qayta qiling
+
+Yuqoridagi qoplanish jadvalini beshta qatorga qisqartirish mumkin. Nusxalab, bo‘sh joylarni to‘ldiring:
+
+1. Jami investitsiya (badal, ta’mir, uskuna, birinchi xarid, ochilish reklamasi, uch oylik zaxira) = ____ so‘m.
+2. Kutilayotgan oylik tushum = ____ so‘m.
+3. Tushumga bog‘liq xarajatlar ulushi (tannarx, royalti, fond, soliq) = ____ %.
+4. Doimiy xarajatlar (ijara, maosh, kommunal, reklama) = ____ so‘m.
+5. Oylik foyda = tushum × (100% − 3-qator) − 4-qator. Qoplanish = 1-qator ÷ oylik foyda.
+
+Foyda manfiy yoki nolga yaqin chiqsa, qoplanishni hisoblashning ma’nosi yo‘q: avval ijara yoki tannarx masalasini hal qiling. Hisobning cheklovi ham bor: u mavsumni, ochilishdan keyingi sekin oylarni va kredit foizini o‘z ichiga olmaydi. Kredit olsangiz, oylik to‘lovni 4-qatorga qo‘shing.
+
+### Franshiza olishda ko‘p uchraydigan xatolar
+
+- **Badalni franshiza narxi deb o‘ylash.** Ta’mir va zaxira odatda undan ancha katta.
+- **Zaxirasiz ochilish.** Birinchi oylarda rejaga yetmaslik oddiy hol.
+- **Royaltini foydadan deb tushunish.** Tushumdan olinsa, zararli oyda ham to‘laysiz.
+- **Joyni shartnomadan keyin qidirish.** Ijara narxi butun hisobni o‘zgartiradi.
+- **Tovar belgisini tekshirmaslik.** Huquqi rasmiylashtirilmagan nom uchun pul to‘lash xavfli.
 
 ## Franshiza sotib olish: 12 ta tekshiruv
 

@@ -1,12 +1,14 @@
 ---
-title: Menejer kim: vazifalari, turlari va lavozim namunasi
-description: Menejer kim va nima ish qiladi: 5 vazifasi, darajalari, 10 xil menejer jadvali, lider va egadan farqi. Ichida: qaror chegarasi va lavozim vazifalari namunasi.
+title: Menejer kim: vazifalari, turlari va tayyor lavozim namunasi
+description: Menejer kim va nima ish qiladi: 5 vazifa, 10 xil menejer, bir kunlik ish jadvali, suhbat savollari, qaror chegarasi va nusxalanadigan lavozim vazifalari namunasi.
 date: 2026-12-06
 slug: menejer-kim
 type: article
 tags: menejer, menejment, boshqaruv, lavozim, jamoa
 key: menejer-kim
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
 Menejer — bu natijaga boshqa odamlar va resurslar orqali erishadigan xodim: u maqsad qo‘yadi, ishni taqsimlaydi, jamoani yo‘naltiradi, natijani tekshiradi va kelishilgan doirada o‘zi qaror qabul qiladi. O‘zbekistonda qo‘l ostida odami yo‘q mutaxassisni ham, masalan sotuv yoki ofis xodimini, «menejer» (menedjer, manager) deb atashadi.
@@ -34,6 +36,29 @@ Lavozim nomi emas, vakolat menejer qiladi. Uchta savolga «ha» bo‘lsa — men
 3. **Odam yoki byudjetni boshqaradimi?** Kimning vaqtini yoki qaysi pulni taqsimlaydi?
 
 Javoblar «yo‘q, yo‘q, yo‘q» bo‘lsa, bu yaxshi ijrochi yoki koordinator. Undan rahbar natijasini kutish adolatsizlik.
+
+## Menejer nima ish qiladi: bir ish kuni misoli
+
+Menejer kuni uch qismdan iborat: ertalab rejani taqsimlaydi, kunduzi to‘siqlarni olib tashlaydi, kechqurun natijani solishtiradi. Quyida 6 kishilik do‘kon menejeri uchun shartli jadval.
+
+| Vaqt | Ish | Chiqishi |
+|---|---|---|
+| 09:00–09:15 | Kechagi raqam va bugungi reja | Har sotuvchining kunlik maqsadi |
+| 09:15–11:00 | Vitrina, qoldiq, yetkazib beruvchi | Tugayotgan 5 tovarga buyurtma |
+| 11:00–13:00 | Zalda: sotuvchiga yordam, e’tirozlarni kuzatish | 2 ta yozma kuzatuv |
+| 14:00–15:00 | Shikoyat, qaytarish, javobsiz qo‘ng‘iroqlar | Har holatga javobgar va muddat |
+| 15:00–16:00 | Bitta xodim bilan suhbat | Bitta kelishilgan ko‘nikma |
+| 17:30–18:00 | Tushum, kassa, ertangi reja | Egaga 5 satrli xabar |
+
+Egaga yuboriladigan kechki xabar shabloni:
+
+- Tushum: [___] so‘m, rejaning [__]% i.
+- Arizalar va cheklar soni: [__] / [__].
+- Bugungi muammo va ko‘rilgan chora: [___].
+- Egadan kerak qaror: [ha yoki yo‘q savoli, muddat bilan].
+- Ertangi asosiy vazifa: [___].
+
+Oxirgidan oldingi qator muhim: egaga «nima qilamiz?» emas, tayyor variant yuboriladi. Masalan: «Yetkazib beruvchi 3 kun kechikadi, boshqasidan 8% qimmatiga olaymi? Javob soat 12 gacha kerak».
 
 ## Menejer darajalari
 
@@ -65,6 +90,26 @@ O‘zbekiston kompaniyalarida eng ko‘p uchraydigan menejerlar va ularni nima b
 | Maktab yoki o‘quv markazi menejeri | Qabul, jadval, to‘lov, ota-ona | Guruh to‘lishi, qarzdorlik |
 
 Jadvaldagi oxirgi ustunsiz vakansiya yozmang: raqamsiz menejer «band», lekin natijasi ko‘rinmaydi.
+
+## Level Marketing tajribasi: menejer ishini raqam va muddatga bog‘lash
+
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi. Menejer haqidagi savolga bizning javobimiz darslikdagidan ko‘ra ish tartibidan chiqadi.
+
+Birinchisi — muddat lavozim tavsifida turishi kerak. Bizda arizaga 30 daqiqa ichida javob beriladi, Reels 48 soatda tayyorlanadi. «Tez javob bering» degan talabni tekshirib bo‘lmaydi, «30 daqiqa» ni esa tekshirish mumkin. Do‘kon menejeriga ham shunday yozing: shikoyatga qachongacha javob, buyurtma qaysi qoldiqda beriladi.
+
+Ikkinchisi — mas’ullik natijaga bog‘lansin. Mutaxassisimizning bonusi mijoz hamkorlikni uzaytirishiga bog‘liq, oylik hisobot esa mijoz ofisida shaxsan taqdim etiladi. Menejeringizga ham shunga o‘xshash bitta «uzoq» ko‘rsatkich bering: qaytib kelgan mijozlar ulushi yoki jamoada qolgan xodimlar.
+
+Uchinchisi — nazorat xotiraga tayanmasin. O‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+
+| Vazifa turi | Menejerga yoziladigan shakl |
+|---|---|
+| Ariza | 30 daqiqa ichida birinchi javob |
+| Ish bosqichi | Brif → reja → bajarish → hisobot, har birida egasi |
+| Oy yakuni | Reja va haqiqat bitta sahifada |
+
+Jadvalni bugun to‘ldirishdan boshlang: menejeringizning uchta vazifasini oling va har biriga muddat, dalil va tekshiradigan odamni yozing. Dalili yo‘q vazifa odatda bajarilgan-bajarilmagani noma’lum vazifadir.
+
+Menejer arizalarni ushlab qolyaptimi yoki yo‘qotyaptimi, bilmasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Menejer, lider va biznes egasi farqi
 
@@ -131,6 +176,34 @@ Menejer maoshi oklad va [KPI](/blog/kpi-nima/) bonusidan iborat bo‘lgani ma’
 | **Jami** | **100%** | | **103%** |
 
 Bonus: 3 mln × 1,03 = 3,09 mln so‘m, jami hisoblangan maosh — **9,09 mln so‘m**. Solishtirish uchun: rasmiy ma’lumotga ko‘ra, 2026-yil yanvar–sentabrda Toshkent shahrida o‘rtacha hisoblangan ish haqi 12 300,8 ming so‘m bo‘lgan, kichik biznessiz ([Milliy statistika qo‘mitasi](https://stat.uz/img/press-relizlar/ish_haqi_lotin_mediana_bilan_p89943.pdf)). Formulani o‘z lavozimingizga moslash — [KPI hisoblash](/blog/kpi-hisoblash/).
+
+## Menejer tanlashda 6 ta suhbat savoli
+
+Yaxshi nomzod umumiy so‘z bilan emas, voqea va raqam bilan javob beradi. Har javobga 0, 1 yoki 2 ball qo‘ying.
+
+| Savol | Kuchli javob | Zaif javob |
+|---|---|---|
+| Oxirgi ishingizda qaysi raqamga javob bergansiz? | Aniq ko‘rsatkich va uning o‘zgarishi | «Hamma ishga» |
+| Reja bajarilmagan oyni aytib bering | Sababni ajratadi va o‘z ulushini tan oladi | Faqat mavsum yoki xodimlar aybdor |
+| Xodim uch marta kechiksa? | Suhbat, qoida, muddat, keyin oqibat | «Jarima» yoki «indamayman» |
+| Ikki vazifa bir vaqtda shoshilinch | Ta’siriga qarab tartiblaydi va egani ogohlantiradi | Ikkalasini birga boshlaydi |
+| Vazifani qanday topshirasiz? | Kim, nima, qachon, natija ko‘rinishi | «Aytaman, qiladi» |
+| Birinchi oyda nima qilasiz? | Kuzatadi, o‘lchaydi, keyin o‘zgartiradi | Birinchi kunidan hammani almashtiradi |
+
+9 balldan yuqori — sinov muddatiga chaqiring; 6–8 ball — amaliy topshiriq bering; 6 dan past — davom ettirmang. Bu shkala shartli, o‘z lavozimingizga moslang. Sotuv yo‘nalishi uchun batafsil tartib — [sotuv menejerini ishga olish](/blog/sotuv-menejerini-ishga-olish/).
+
+## Yangi menejerning birinchi 30 kuni
+
+Birinchi oyda menejerdan inqilob emas, aniq manzara kutiladi.
+
+| Hafta | Nima qiladi | Egaga nima topshiradi |
+|---|---|---|
+| 1 | Har xodim bilan suhbat, jarayonni kuzatish | Kim nima qiladi: bir sahifalik ro‘yxat |
+| 2 | 3 ta asosiy raqamni har kuni yozib borish | Boshlang‘ich holat jadvali |
+| 3 | Bitta eng katta to‘siqni tuzatish | Oldingi va keyingi raqam |
+| 4 | Haftalik yig‘ilish va qaror chegarasini sinash | Keyingi 2 oy rejasi |
+
+Oy oxirida uch savol bering: raqamlar har kuni yozildimi, egaga keladigan mayda qo‘ng‘iroqlar kamaydimi, jamoa vazifa va muddatni biladimi. Ikkitasiga javob «yo‘q» bo‘lsa, avval vakolat berilganini tekshiring: ko‘pincha muammo odamda emas, chegara yozilmaganida.
 
 ## Yangi menejerning 4 ta xatosi
 

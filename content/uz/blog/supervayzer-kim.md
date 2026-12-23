@@ -1,12 +1,14 @@
 ---
 title: Supervayzer kim: vazifalari, KPI va tekshiruv varaqasi
-description: Supervayzer kim va vazifalari: ish haftasi, nechta xodimga bitta supervayzer kerak, 20 ballik qo‘shma tashrif varaqasi, KPI formulalari va ROP’dan farqi.
+description: Supervayzer kim va nima ish qiladi: vazifalar, jamoa me’yori hisobi, to‘ldirilgan 20 ballik varaqa, KPI va maosh misoli, lavozim yo‘riqnomasi namunasi.
 date: 2026-12-06
+updated: 2026-12-23
 slug: supervayzer-kim
 type: article
 tags: supervayzer, sotuv bo‘limi, KPI, nazorat, jamoa
 key: supervayzer-kim
 rubric: sotuv
+cohort: quality
 ---
 
 Supervayzer — bu 5–10 kishilik jamoani (savdo vakillari, sotuvchilar yoki operatorlar) har kuni boshqaradigan, ish joyida o‘qitadigan va natijasini tekshiradigan quyi bo‘g‘in rahbari. Inglizcha supervisor — «nazorat qiluvchi». Quyida vazifalari, jamoa me’yori hisobi, 20 ballik tekshiruv varaqasi va KPI jadvali bor.
@@ -85,6 +87,42 @@ Uch qoida varaqani ishlatadi:
 
 Operator yoki sotuvchi uchun varaqani almashtiring: «qoldiqni sanadi» o‘rniga «ehtiyoj savolini berdi».
 
+## Level Marketing tajribasi: supervayzer nazorat qiladigan narsa — javobsiz qolgan mijoz
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq boshqarilgan reklama byudjeti. Mijoz arizasi jamoaga kelib tushgach nima bo‘lishi biz uchun reklamaning davomi: ariza javobsiz qolsa, unga ketgan pul ham ketadi.
+
+Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid formalari, 2026-yil noyabrgacha) buni raqam bilan ko‘rsatadi:
+
+| Soha | Bitta lid | 20 ta javobsiz lid qiymati |
+|---|---|---|
+| Ta’lim markazlari | $1,59 | ≈ $32 |
+| B2B va ishlab chiqarish | $1,89 | ≈ $38 |
+| Mebel va interyer | $4,39 | ≈ $88 |
+
+Bu reklama xarajati, yo‘qotilgan sotuv emas — u odatda ancha katta. Shundan supervayzer uchun amaliy qoida: kunlik tekshiruvga «bugun qaysi ariza qo‘ng‘iroqsiz qoldi» savolini qo‘shing va uni odam nomi bilan yoping. Bizda arizaga 30 daqiqa ichida javob berish tartibi bor, o‘z CRM tizimimizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. CRM bo‘lmasa ham, shu ikki narsani jadvalda yuritish mumkin: ariza vaqti va birinchi qo‘ng‘iroq vaqti.
+
+Arizalar yetarlimi va ular qayerda yo‘qolayotganini birga ko‘rmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
+
+### To‘ldirilgan varaqa namunasi
+
+Shartli misol: savdo vakili Jasur, chorshanba, 9 ta do‘kondan bittasi.
+
+| Mezon | Ball | Supervayzer yozgan fakt |
+|---|---|---|
+| 1. Tarix va maqsad | 2 | «Oxirgi buyurtma 12 kun oldin, bugun yangi sharbat» |
+| 2. Qaror qabul qiluvchi | 2 | Egasini chaqirtirdi |
+| 3. Qoldiq | 0 | Javonga qaramay buyurtma so‘radi |
+| 4. Qarz | 1 | Buyurtmadan keyin eslatdi |
+| 5. Tayyor raqam | 1 | «Nechta olasiz?» deb so‘radi |
+| 6. Yangi tur | 2 | Bitta sharbatni tatib ko‘rsatdi |
+| 7. E’tiroz | 1 | «Qimmat»ga javoban darhol chegirma aytdi |
+| 8. Javon | 0 | Tartiblamadi |
+| 9. Summa va sana | 2 | Aniq aytdi |
+| 10. Dasturga kiritish | 2 | Joyida |
+| **Jami** | **13** | Haftalik mavzu: qoldiqni sanash |
+
+13 ball — o‘rta zona. Supervayzer to‘rtta kamchilikning hammasini aytmaydi: 3-mezonni tanlaydi, chunki qoldiq sanalmasa, tayyor raqam ham, javon ham chiqmaydi.
+
 ## Supervayzer KPI ko‘rsatkichlari
 
 Supervayzer jamoaning yig‘indisi bilan emas, taqsimoti bilan baholanadi:
@@ -123,6 +161,31 @@ Eng kuchli sotuvchini ko‘tarish ikki tomonlama yo‘qotish bo‘lishi mumkin: 
 3. 4-haftada ikkalasining balli kamida 3 ga o‘sdimi va samarali tashrifi oshdimi?
 
 O‘ssa — rahbar. Faqat o‘z sotuvi o‘ssa — u yulduz, uni yuqori foiz bilan o‘z joyida saqlang.
+
+## Supervayzer lavozimi hujjatda qanday yoziladi
+
+O‘zbekistonda «Supervayzer» rasmiy lavozimlar klassifikatorida bor: Vazirlar Mahkamasining [795-sonli qarori](https://lex.uz/ru/docs/3372827) ilovasida bir nechta yozuv uchraydi — «Supervayzer» (oliy ta’lim talab qiladi), «Supervayzer (o‘rta malakali)» (o‘rta maxsus ta’lim), «Nomer fondi supervayzeri» va sotsiologik so‘rov tashkilotchisi. Kodlari har xil, savdo yo‘nalishi alohida ajratilmagan. Shuning uchun shartnomaga yozishdan oldin kadrlar mutaxassisi bilan qaysi kod ishingizga mos ekanini tanlang (2026-yil dekabr holatiga ko‘ra).
+
+Mehnat kodeksidan supervayzer uchun uchta amaliy nuqta ([lex.uz](https://lex.uz/docs/6257291)):
+
+| Masala | Qoida | Modda |
+|---|---|---|
+| Shartnomada nima bo‘lishi shart | Ish joyi va mehnat funksiyasi (lavozim, ish turi) | 104 |
+| Yangi olingan xodimga sinov | Uch oygacha (rahbarlarning ayrim toifalari uchun olti oy), shartnomaga yoziladi | 129–130 |
+| Ish vaqti | Haftasiga 40 soatdan oshmaydi | 182 |
+
+Shu sababli yuqoridagi hafta jadvali 40 soatga tuzilgan: supervayzer kechqurun hisobot yozib o‘tirsa, bu qo‘shimcha ish bo‘lib to‘planadi. Murakkab holatda yurist bilan maslahatlashing.
+
+## Birinchi 30 kun: yangi supervayzer rejasi
+
+| Hafta | Nima qiladi | Hafta oxirida natija |
+|---|---|---|
+| 1 | Har xodim bilan bir kundan yuradi, baho aytmaydi | Har biriga boshlang‘ich ball |
+| 2 | Bitta umumiy zaif mezonni tanlaydi, ertalab mashq qiladi | Jamoaning o‘rtacha balli |
+| 3 | Zaif 3 xodim bilan ikki martadan chiqadi | Ball dinamikasi |
+| 4 | Rahbarga bir sahifalik hisobot: raqam, sabab, so‘rov | Keyingi oy rejasi |
+
+Birinchi haftada qoida o‘zgartirmang: avval jamoa hozir qanday ishlayotganini yozib oling, aks holda o‘sishni nima bilan solishtirishni bilmaysiz.
 
 ## Supervayzer lavozim yo‘riqnomasi: namuna
 

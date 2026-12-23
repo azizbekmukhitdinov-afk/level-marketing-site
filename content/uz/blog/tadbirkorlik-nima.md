@@ -1,12 +1,14 @@
 ---
-title: Tadbirkorlik nima: turlari, shakllari va 2026-yil qoidalari
-description: Tadbirkorlik nima degani: qonundagi ta’rif, turlari va shakllari, subyektlarning 2026-yil noyabrdagi yangi toifalari, risk hisobi va boshlash uchun 7 qadam.
+title: Tadbirkorlik nima: turlari, shakllari va 1 varaqli reja
+description: Tadbirkorlik nima degani: sodda javob, turlari, shakllari, 2026-yil noyabrdagi yangi toifalar, so‘mda risk hisobi va to‘ldirilgan 1 varaqli reja namunasi.
 date: 2026-12-06
 slug: tadbirkorlik-nima
 type: article
 tags: tadbirkorlik nima, tadbirkorlik turlari, tadbirkorlik subyektlari, YaTT, MChJ
 key: tadbirkorlik-nima
 rubric: biznes
+updated: 2026-12-23
+cohort: quality
 ---
 
 Tadbirkorlik — bu daromad (foyda) olish uchun o‘z tavakkali va mulkiy javobgarligi ostida, qonun doirasida yuritiladigan tashabbuskor faoliyat. Oddiy tilda: g‘oya sizniki, pul va xavf sizniki, foyda ham sizniki. O‘zbekistonda tadbirkor YaTT, oilaviy korxona, MChJ va boshqa shakllarda ishlaydi, buning uchun davlat ro‘yxatidan o‘tadi.
@@ -87,6 +89,21 @@ Oilaviy tadbirkorlik — oila a’zolari foyda olish uchun o‘z tavakkali bilan
 
 Kapitali kam odamga odatda xizmat ko‘rsatish osonroq: omborda pul qotmaydi, birinchi mijoz oldindan to‘lashi mumkin. Moliyaviy tadbirkorlik ko‘pincha litsenziya talab qiladi.
 
+## Level Marketing tajribasi: yangi biznesda birinchi arizalar
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ortiq loyiha va 600 000 dollardan oshiq reklama byudjeti. Yangi tadbirkor uchun eng foydali raqamimiz — bitta ariza qancha turishi. Quyidagilar Meta reklama kabinetlarimizdagi lid-forma reklamalari bo‘yicha o‘rtacha qiymat; bu ariza narxi, sotuv emas.
+
+| Soha | O‘rtacha ariza narxi | Hisobga oling |
+|---|---|---|
+| Ta’lim | $1,59 | Toshkentda $1,27, viloyatlarda $2,13 |
+| Tibbiyot va klinikalar | $0,49 | xizmat turiga qarab $0,15–3 |
+| Mebel va interyer | $4,39 | interyer dizayni eng qimmati |
+| Ishlab chiqarish va B2B | $1,89 | viloyatlarda $1,33, Toshkentda $2,18 |
+
+Bundan uchta amaliy xulosa chiqadi. Birinchisi: sohalar orasidagi farq bir necha baravar, shuning uchun tanishingizning «ariza arzon tushyapti» degani sizning hisobingizga asos bo‘lmaydi. Ikkinchisi: bepul birinchi qadam (sinov darsi, master-klass) ta’limda arizani bir necha baravar arzonlashtiradi, demak taklifingizni reklamadan oldin o‘ylang. Uchinchisi: arizaga javob beradigan odam va vaqtni oldindan belgilang — biz o‘z ishimizda 30 daqiqa ichida javob beramiz.
+
+Sinov byudjetini yo‘qotish chegarasining ichiga yozing. Ta’lim sohasida o‘rtacha narxda 100 dollar taxminan 60 ta ariza degani, ammo sizning natijangiz boshqacha chiqishi mumkin. Taklif va reklama rejasini ishga tushirishdan oldin tekshirib olmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+
 ## Tadbirkorning huquq va majburiyatlari
 
 Qonunning 8- va 9-moddalari qisqacha:
@@ -121,6 +138,39 @@ O‘z raqamlaringiz uchun: [zararsizlik nuqtasi](/blog/zararsizlik-nuqtasi/).
 7. **Birinchi 20 mijoz.** Har birini yozib boring: qayerdan bildi, nega sotib oldi. Bu [lid](/blog/lid-nima/) manbalarining birinchi jadvali bo‘ladi.
 
 Ko‘pchilik beshinchi qadamdan boshlaydi: ro‘yxatdan o‘tadi, logotip chizdiradi, keyin mijoz qidiradi. Yuqoridagi tartibda eng katta xavf — hech kim sotib olmasligi — birinchi haftada tekshiriladi.
+
+## Tadbirkorlik rejasi namunasi: 1 varaqda
+
+Uzun biznes-rejadan oldin shu varaqni to‘ldiring. O‘ng ustun yuqoridagi qandolatxona misolida to‘ldirilgan (shartli).
+
+| Savol | To‘ldirilgan namuna |
+|---|---|
+| Kimga sotaman | Mahallamdagi tug‘ilgan kun qiladigan oilalar |
+| Qanday muammoni yechaman | Buyurtma tort vaqtida va kelishilgan bezakda keladi |
+| Narx | 180 000 so‘m, 50% oldindan |
+| Bitta sotuvdan qoladigani | 78 200 so‘m |
+| Oylik doimiy xarajat | 1 600 000 so‘m |
+| Zararsizlik | 21 ta tort |
+| Mijoz qayerdan keladi | Tanishlar, Instagram, mahalla guruhi |
+| Yo‘qotish chegarasi | 3 000 000 so‘m yoki 30 kun |
+| To‘xtash belgisi | 30 kunda 10 tadan kam buyurtma |
+| Shakl | O‘zini o‘zi band yoki YaTT (ro‘yxatdan tekshiriladi) |
+
+Bo‘sh varaq uchun chap ustunni ko‘chiring. Ikki qatorni to‘ldira olmasangiz, pul tikishga hali erta: avval shu javoblarni mijozlardan toping.
+
+Foyda hisobiga o‘z ish haqingizni ham qo‘shing. Misoldagi oyiga 40 ta tort 40 × 78 200 = 3 128 000 so‘m beradi, doimiy xarajatdan keyin 1 528 000 so‘m qoladi. Har tortga 4 soat ketsa, bu 160 soat ish, ya’ni soatiga taxminan 9 500 so‘m. Demak, narxni oshirish, tannarxni kamaytirish yoki qimmatroq buyurtma qidirish kerak.
+
+## Boshlovchi tadbirkorning 5 xatosi
+
+| Xato | Oqibati | Nima qilish kerak |
+|---|---|---|
+| Avval ijara, keyin mijoz | Har oy xarajat, tushum yo‘q | Uchta oldindan buyurtma, keyin joy |
+| Tushumni foyda deb o‘ylash | Tovar puli sarflanib ketadi | Tannarx va soliqni alohida yozish |
+| Hammaga sotish | Reklama sochiladi | Bitta aniq mijoz guruhi |
+| Qarz bilan sinov | Xavf savdodan kattaroq | Sinovni yo‘qotishga tayyor pul bilan qilish |
+| Sherik bilan og‘zaki kelishuv | Ulush va qaror bo‘yicha janjal | Boshidanoq yozma shartnoma |
+
+Bu maqolaning chegarasi ham bor: u faoliyatingizga litsenziya, sertifikat yoki maxsus ruxsat kerakligini aniqlab bermaydi. Oziq-ovqat, tibbiyot, ta’lim va qurilishda talablar alohida, ularni ro‘yxatdan o‘tishdan oldin tekshiring.
 
 ## Savol-javob
 
