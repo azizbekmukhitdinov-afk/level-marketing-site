@@ -2,7 +2,7 @@
 title: Runway AI: pricing and credits for ad video in 2026
 description: What Runway AI is, whether it is free, how many credits Gen-4.5 uses and if you can use it in ads. December 2026 prices, three prompts and a clip cost calculation.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: runway-ai-for-business
 type: article
 tags: Runway AI, AI video, video ads, b-roll, image to video
@@ -35,7 +35,7 @@ From the [official pricing page](https://runway.com/pricing), in US dollars:
 | Pro | 35 | 28 | 2,250 | 100 GB |
 | Max | 95 | 76 | 9,500 | 500 GB |
 
-On Standard and Pro unused credits do not roll over; on Max up to one month rolls over. Per the page, spend is: Gen-4.5 12 credits per second (5 seconds = 60), Gen-4 Turbo 6, Aleph 2.0 28, Kling 4.0 (1080p) 23.6. Images: Gen-4 Image 8 credits, Gen-4 Image Turbo 2.
+On Standard and Pro unused credits do not roll over; on Max up to one month rolls over. Per the page, spend is: Gen-4.5 12 credits per second (5 seconds = 60), Gen-4 Turbo 6, Aleph 2.0 28, Kling 4.5 Preview (1080p) 24.6. Images: Gen-4 Image 8 credits, Gen-4 Image Turbo 2.
 
 ### The real price of a 5-second clip
 

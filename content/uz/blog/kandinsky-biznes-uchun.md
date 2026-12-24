@@ -2,7 +2,7 @@
 title: Kandinsky AI nima: rasm va video, litsenziya va kirish
 description: Kandinsky AI nima, 2026-yil dekabr holatiga qaysi versiyalari bor, MIT litsenziya nimani anglatadi, O‘zbekistondan kirish masalasi va rus tilidagi promptlar.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: kandinsky-biznes-uchun
 type: article
 tags: kandinsky, ai rasm, ai video, litsenziya, sber
@@ -34,7 +34,7 @@ Veb-interfeys — Kandinsky Studio (kandinskylab.pro), shuningdek REST API bor. 
 
 «Kandinsky 5.0» — 2025-yil noyabrda chiqarilgan avlod. Rasmiy [GitHub sahifasi](https://github.com/ai-forever/Kandinsky-5)ga ko‘ra, unga uchta model kiradi: Image Lite (6B, 1K rasmlar), Video Lite (2B) va Video Pro (19B). Video Pro «ingliz va rus tilidagi promptlardan HD video» yaratadi. Ya’ni o‘zbekcha prompt rasman e’lon qilinmagan.
 
-Bu modellar ochiq: kod va og‘irliklar MIT litsenziyasi ostida. Shuning uchun odamlar «Kandinsky 5.0» deb qidiradi: dasturchilar uni o‘z serverida ishga tushira oladi. Oddiy tadbirkorga bu kerak emas: kompyuter kartasi, sozlash va mutaxassis talab qilinadi. Veb-demo GitHub sahifasida ko‘rsatilmagan; Video Lite uchun beta sinov Telegram-bot orqali berilgani yozilgan.
+Bu modellar ochiq: kod va og‘irliklar MIT litsenziyasi ostida. 2026-yil 6-oktabrda jamoa [Kandinsky 6.0 Video](https://github.com/kandinskylab/kandinsky-6) modellarini ham ochdi: ular ovozli 5 soniyalik video yaratadi. Shuning uchun odamlar «Kandinsky 5.0» deb qidiradi: dasturchilar uni o‘z serverida ishga tushira oladi. Oddiy tadbirkorga bu kerak emas: kompyuter kartasi, sozlash va mutaxassis talab qilinadi. Veb-demo GitHub sahifasida ko‘rsatilmagan; Video Lite uchun beta sinov Telegram-bot orqali berilgani yozilgan.
 
 ## Kandinsky bepulmi
 

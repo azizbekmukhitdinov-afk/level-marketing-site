@@ -2,6 +2,7 @@
 title: Midjourney uchun promptlar: 25 ta tayyor prompt va parametrlar
 description: Midjourney uchun promptlar: tuzilishi, parametrlar jadvali va mahsulot, taom, interyer, fon va banner uchun 25 ta tayyor prompt. Har biri uchun tekshiruv ro‘yxati.
 date: 2026-12-11
+updated: 2026-12-24
 slug: midjourney-uchun-promptlar
 type: article
 tags: midjourney, prompt, ai rasm, reklama vizuali, brend
@@ -41,6 +42,8 @@ Parametr nomlari va qiymatlari versiyalar bilan o‘zgaradi. Quyidagi ro‘yxat 
 | `--style raw` | «go‘zallashtirish»ni kamaytiradi | haqiqiyroq mahsulot va foto uslubi |
 | `--sref` | uslub namunasi (rasm havolasi) | butun lenta uchun bir xil ko‘rinish |
 | `--oref` | obyekt yoki shaxs shakli namunasi | faqat o‘zingizning yoki roziligi bor odamning rasmi bilan |
+
+`--oref` (Omni Reference) V7 versiyasi uchun chiqarilgan. Yangi versiyalarda u ishlamasligi mumkin: rasm bo‘yicha o‘zgartirish vazifasi tahrirlash modeliga o‘tgan. Xato chiqsa, `--v 7` bilan sinang yoki saytdagi tahrirlash bo‘limidan foydalaning.
 
 Tarif narxlari va Stealth rejimi haqida [Midjourney biznes uchun](/blog/midjourney-biznes-uchun/) maqolasida yozganmiz; bu yerda faqat promptlarga e’tibor qaratamiz.
 

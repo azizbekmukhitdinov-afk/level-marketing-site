@@ -2,7 +2,7 @@
 title: Runway AI nima: reklama videosi uchun narx va kreditlar
 description: Runway AI nima, bepulmi, Gen-4.5 videosi qancha kredit sarflaydi va reklamada ishlatsa bo‘ladimi: 2026-yil dekabr narxlari, 3 ta prompt va xarajat hisobi.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: runway-ai-biznes-uchun
 type: article
 tags: Runway AI, AI video, neyroset, reklama videosi, b-roll
@@ -35,7 +35,7 @@ Suv belgisi haqida: bepul rejada yaratilgan videoda Runway belgisi bo‘ladi, u 
 | Pro | 35 | 28 | 2 250 | 100 GB |
 | Max | 95 | 76 | 9 500 | 500 GB |
 
-Standard va Pro’da ishlatilmagan kredit keyingi oyga o‘tmaydi, Max’da bir oylikkacha o‘tadi. Narx sahifasi bo‘yicha sarf: Gen-4.5 — soniyasiga 12 kredit (5 soniya = 60), Gen-4 Turbo — soniyasiga 6, Aleph 2.0 — 28, Kling 4.0 (1080p) — 23,6. Rasm: Gen-4 Image — 8 kredit, Gen-4 Image Turbo — 2 kredit.
+Standard va Pro’da ishlatilmagan kredit keyingi oyga o‘tmaydi, Max’da bir oylikkacha o‘tadi. Narx sahifasi bo‘yicha sarf: Gen-4.5 — soniyasiga 12 kredit (5 soniya = 60), Gen-4 Turbo — soniyasiga 6, Aleph 2.0 — 28, Kling 4.5 Preview (1080p) — 24,6. Rasm: Gen-4 Image — 8 kredit, Gen-4 Image Turbo — 2 kredit.
 
 ### 5 soniyalik klipning haqiqiy narxi
 

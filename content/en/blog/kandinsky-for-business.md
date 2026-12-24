@@ -2,7 +2,7 @@
 title: Kandinsky AI for business: image and video, licence, access
 description: What Kandinsky AI is in December 2026, versions 5.0 and 6.5, the MIT licence, access from Uzbekistan, free limits and English prompts for business visuals.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: kandinsky-for-business
 type: article
 tags: kandinsky, ai images, ai video, licence, sber
@@ -34,7 +34,7 @@ The web interface is Kandinsky Studio (kandinskylab.pro), and there is also a RE
 
 "Kandinsky 5.0" is the November 2025 generation. According to the [official GitHub page](https://github.com/ai-forever/Kandinsky-5) it contains three models: Image Lite (6B, 1K images), Video Lite (2B) and Video Pro (19B). Video Pro generates HD video from English and Russian prompts. Uzbek prompts are not officially announced.
 
-The models are open: code and weights under the MIT licence. That is why people search for "Kandinsky 5.0": developers can run it on their own server. An ordinary business owner does not need that: it takes a graphics card, setup and a specialist. The GitHub page lists no web demo; beta testing of Video Lite is mentioned through a Telegram bot.
+The models are open: code and weights under the MIT licence. On 6 October 2026 the team also opened the [Kandinsky 6.0 Video](https://github.com/kandinskylab/kandinsky-6) models, which generate 5-second clips with sound. That is why people search for "Kandinsky 5.0": developers can run it on their own server. An ordinary business owner does not need that: it takes a graphics card, setup and a specialist. The GitHub page lists no web demo; beta testing of Video Lite is mentioned through a Telegram bot.
 
 ## Kandinsky free: how much can you generate
 

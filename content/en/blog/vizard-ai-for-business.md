@@ -2,6 +2,7 @@
 title: Vizard AI review: long videos to Shorts, prices, Uzbek test
 description: What Vizard AI does, its free and paid plans as of December 2026, how to test Uzbek and Russian captions and a 6-step flow for cutting a webinar into Reels.
 date: 2026-12-11
+updated: 2026-12-24
 slug: vizard-ai-for-business
 type: article
 tags: vizard ai, reels, shorts, ai video editing, captions
@@ -19,7 +20,7 @@ Cutting 8 clips out of a 45-minute webinar by hand usually takes 3–4 hours. Th
 
 ## Vizard AI free: what 60 credits cover
 
-According to the official pricing page (vizard.ai/pricing), the free plan gives 60 credits a month. Export is 720p, up to 10 minutes long; uploads are up to 60 minutes and 1 GB. Videos are stored for only 3 days, and the watermark stays.
+According to the official pricing page (vizard.ai/pricing), the free plan gives 60 credits a month. Export is 720p, up to 10 minutes long; uploads are up to 60 minutes and 1 GB. Videos are stored for only 3 days. Per the pricing page, clips cut from a long video (Vizard Clipping) have no watermark, while AI-made videos (Vizard Agent) do.
 
 Conclusion: the free plan is for trying, not for a clip you hand to a client or run as an ad. About the search "vizard ai premium apk": do not download cracked APK files. If your phone has an ad account and Telegram open, that is a real risk. Use only the official site or an official app store.
 
@@ -30,7 +31,7 @@ There are two paid plans, Creator and Business.
 | Feature | Free | Creator | Business |
 |---|---|---|---|
 | Monthly credits | 60 | 600 to 6,200 (your choice) | 600 to 6,200 |
-| Watermark | yes | no | no |
+| Watermark | none on clips, yes on Agent videos | no | no |
 | Export | 720p, up to 10 min | 4K, any length | 4K, any length |
 | Upload | 60 min, 1 GB | 10 hours, 30 GB | 10 hours, 30 GB |
 | Storage | 3 days | 100 GB | unlimited (while subscribed) |
@@ -112,7 +113,7 @@ If the webinar mentions client names, phone numbers or internal prices, think be
 
 ### Is Vizard AI free?
 
-There is a free plan: 60 credits a month, 720p export and a watermark. Enough for trials, not for working clips.
+There is a free plan: 60 credits a month, 720p export, a watermark only on Vizard Agent videos. Enough for trials, not for working clips.
 
 ### Where can I download Vizard AI?
 

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel qanday ishlatiladi: formulalar, jadval va namuna — Level Marketing</title>
+<meta name="description" content="Excel qanday ishlatiladi: birinchi jadval, SUM va SUMIF formulalari, filtr, PDF va CSV’ga saqlash. So‘mda to‘ldirilgan savdo jadvali namunasi bilan.">
+<link rel="canonical" href="https://levelm.uz/blog/excel-qanday-ishlatiladi/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-excel/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/excel-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Excel qanday ishlatiladi: formulalar, jadval va namuna — Level Marketing">
+<meta property="og:description" content="Excel qanday ishlatiladi: birinchi jadval, SUM va SUMIF formulalari, filtr, PDF va CSV’ga saqlash. So‘mda to‘ldirilgan savdo jadvali namunasi bilan.">
+<meta property="og:url" content="https://levelm.uz/blog/excel-qanday-ishlatiladi/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Excel qanday ishlatiladi: formulalar, jadval va namuna", "description": "Excel qanday ishlatiladi: birinchi jadval, SUM va SUMIF formulalari, filtr, PDF va CSV’ga saqlash. So‘mda to‘ldirilgan savdo jadvali namunasi bilan.", "image": "https://levelm.uz/covers/uz-excel-qanday-ishlatiladi.svg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/excel-qanday-ishlatiladi/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/excel-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-polzovatsya-excel/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Excel qanday ishlatiladi: formulalar, jadval va namuna</h1>
+  <p class="meta">24 dekabr 2026 · 7 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-excel-qanday-ishlatiladi.svg" alt="Excel qanday ishlatiladi: formulalar, jadval va namuna" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#excel-qanday-dastur">Excel qanday dastur</a></li><li><a href="#excel-qanday-ishga-tushiriladi">Excel qanday ishga tushiriladi</a></li><li><a href="#excelda-birinchi-jadval-6-qadam">Excel’da birinchi jadval: 6 qadam</a></li><li><a href="#tayyor-namuna-savdo-jadvali-shartli-misol">Tayyor namuna: savdo jadvali (shartli misol)</a></li><li><a href="#narxlar-royxatidan-avtomatik-olish">Narxlar ro‘yxatidan avtomatik olish</a></li><li><a href="#level-marketing-tajribasi-hisobot-jadvali-nima-uchun-kerak">Level Marketing tajribasi: hisobot jadvali nima uchun kerak</a></li><li><a href="#nusxa-oladigan-shablon-lidlar-jadvali">Nusxa oladigan shablon: lidlar jadvali</a></li><li><a href="#saralash-filtr-va-pivot">Saralash, filtr va pivot</a></li><li><a href="#excelni-pdf-csv-va-wordga-otkazish">Excel’ni PDF, CSV va Word’ga o‘tkazish</a></li><li><a href="#kataklarni-birlashtirish-va-ruscha-menyu">Kataklarni birlashtirish va ruscha menyu</a></li><li><a href="#qaysi-vositani-qachon-tanlash">Qaysi vositani qachon tanlash</a></li><li><a href="#kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</a></li><li><a href="#tekshirib-oling-5-daqiqalik-royxat">Tekshirib oling: 5 daqiqalik ro‘yxat</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Excel — Microsoft’ning jadval dasturi: ma’lumot katakka yoziladi, formula esa uni o‘zi hisoblaydi. Ishlatish tartibi oddiy: yangi kitob oching, birinchi qatorga sarlavhalarni yozing, har bir sotuvni alohida qatorga kiriting, <code>=</code> bilan boshlanadigan formula qo‘ying va faylni saqlang. Quyida tayyor savdo jadvali namunasi bor.</p>
+<h2 id="excel-qanday-dastur">Excel qanday dastur</h2>
+<p>Excel fayli «kitob» (workbook), ichidagi har bir varaq «list» deyiladi. Varaq ustunlar (A, B, C) va qatorlar (1, 2, 3) kesishmasidagi kataklardan iborat, masalan B3. Katakda matn, son yoki formula bo‘ladi. Bitta varaqqa 1 048 576 qator va 16 384 ustun sig‘adi (<a href="https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files" target="_blank" rel="noopener">Microsoft ma’lumoti</a>), lekin biznes jadvali odatda bundan ancha kichik.</p>
+<p>Excel Microsoft 365 obunasi va Office 2024 tarkibida keladi; brauzer versiyasi Microsoft akkaunt bilan ishlaydi. Google Sheets’da ham tamoyil bir xil: <a href="/blog/google-sheets-marketolog-uchun/">Google Sheets marketolog uchun</a>.</p>
+<h2 id="excel-qanday-ishga-tushiriladi">Excel qanday ishga tushiriladi</h2>
+<div class="table"><table><thead><tr><th>Qurilma</th><th>Qanday ochiladi</th></tr></thead><tbody><tr><td>Windows</td><td>Start menyusida <strong>Excel</strong> deb yozing va oching</td></tr><tr><td>Mac</td><td>Applications papkasidan Excel</td></tr><tr><td>Brauzer</td><td>excel.cloud.microsoft manziliga kirib, Microsoft akkaunt bilan</td></tr><tr><td>Telefon</td><td>Google Play yoki App Store’dagi Microsoft Excel ilovasi</td></tr></tbody></table></div>
+<p>Dastur yo‘q bo‘lsa, <a href="/blog/excel-yuklab-olish/">Excel yuklab olish</a>, kirishda muammo bo‘lsa <a href="/blog/excel-kirish/">Excel kirish</a> maqolasi bor. Ochilgach, <strong>File → New → Blank workbook</strong> orqali bo‘sh kitob yarating (<a href="https://support.microsoft.com/en-us/excel/basic-tasks-in-excel" target="_blank" rel="noopener">Microsoft’ning asosiy vazifalar sahifasi</a>). Menyu tili ruscha bo‘lsa, shu bandlar ruscha nom bilan turadi, joylashuvi o‘zgarmaydi.</p>
+<h2 id="excelda-birinchi-jadval-6-qadam">Excel’da birinchi jadval: 6 qadam</h2>
+<ol><li><strong>A1 dan boshlang</strong> va bitta qatorga sarlavhalarni yozing: Sana, Mahsulot, Soni, Narx, Summa, Sotuvchi, Manba.</li><li><strong>Har bir sotuv — bitta qator.</strong> Sarlavha va ma’lumot orasida bo‘sh qator qoldirmang.</li><li>Kiritib bo‘lgach <strong>Enter</strong> (pastga) yoki <strong>Tab</strong> (o‘ngga) bosing.</li><li>Summa ustuniga formula yozing va pastga torting.</li><li><strong>View → Freeze Panes → Freeze Top Row</strong> bilan sarlavhani qotiring.</li><li><strong>Ctrl+S</strong> (Mac’da Command+S) bilan saqlang. Fayl nomiga sana va mazmunni yozing: «savdo-2026-12».</li></ol>
+<p>Jadvalni belgilab <strong>Ctrl+T</strong> bossangiz, u «table» bo‘ladi: filtr tugmalari paydo bo‘ladi va yangi qator qo‘shilganda formula ko‘pincha o‘zi davom etadi.</p>
+<h2 id="tayyor-namuna-savdo-jadvali-shartli-misol">Tayyor namuna: savdo jadvali (shartli misol)</h2>
+<div class="table"><table><thead><tr><th>Qator</th><th>Sana</th><th>Mahsulot</th><th>Soni</th><th>Narx</th><th>Summa</th><th>Sotuvchi</th><th>Manba</th></tr></thead><tbody><tr><td>2</td><td>01.12</td><td>Choynak</td><td>2</td><td>120 000</td><td>240 000</td><td>Aziza</td><td>Instagram</td></tr><tr><td>3</td><td>01.12</td><td>Piyola to‘plami</td><td>1</td><td>180 000</td><td>180 000</td><td>Bekzod</td><td>Do‘kon</td></tr><tr><td>4</td><td>02.12</td><td>Choynak</td><td>1</td><td>120 000</td><td>120 000</td><td>Bekzod</td><td>Instagram</td></tr><tr><td>5</td><td>03.12</td><td>Lagan</td><td>3</td><td>90 000</td><td>270 000</td><td>Aziza</td><td>Telegram</td></tr><tr><td>6</td><td>03.12</td><td>Choynak</td><td>2</td><td>120 000</td><td>240 000</td><td>Aziza</td><td>Do‘kon</td></tr></tbody></table></div>
+<p>Ustunlar: A sana, B mahsulot, C soni, D narx, E summa, F sotuvchi, G manba. E2 katakka <code>=C2*D2</code> yozing, so‘ng katakning o‘ng pastki burchagidagi kichik kvadratni E6 gacha torting. Excel formulani har qatorga moslab ko‘chiradi.</p>
+<p>Endi hisoblaymiz (rus yoki Yevropa hudud sozlamasida vergul o‘rniga nuqtali vergul <code>;</code> yoziladi):</p>
+<div class="table"><table><thead><tr><th>Savol</th><th>Formula</th><th>Natija</th></tr></thead><tbody><tr><td>Jami savdo qancha</td><td><code>=SUM(E2:E6)</code></td><td>1 050 000 so‘m</td></tr><tr><td>Instagram’dan qancha</td><td><code>=SUMIF(G2:G6,"Instagram",E2:E6)</code></td><td>360 000 so‘m</td></tr><tr><td>Aziza qancha sotdi</td><td><code>=SUMIF(F2:F6,"Aziza",E2:E6)</code></td><td>750 000 so‘m</td></tr><tr><td>Choynak necha marta sotilgan</td><td><code>=COUNTIF(B2:B6,"Choynak")</code></td><td>3</td></tr><tr><td>O‘rtacha bitta sotuv</td><td><code>=AVERAGE(E2:E6)</code></td><td>210 000 so‘m</td></tr><tr><td>200 mingdan kattami</td><td><code>=IF(E2&gt;=200000,"Katta","Oddiy")</code></td><td>Katta</td></tr></tbody></table></div>
+<p>Agar Azizaga savdodan 5% mukofot bo‘lsa (shartli stavka): <code>=SUMIF(F2:F6,"Aziza",E2:E6)<em>5%</code> 37 500 so‘mni beradi. Stavkani alohida katakka, masalan J1 ga yozib <code>=...</em>$J$1</code> qilsangiz, uni bir joyda o‘zgartirasiz. <code>$</code> belgisi katakni qotiradi; Windows’da formulada <strong>F4</strong> tugmasi uni qo‘yadi.</p>
+<h2 id="narxlar-royxatidan-avtomatik-olish">Narxlar ro‘yxatidan avtomatik olish</h2>
+<p>Narxni har safar qo‘lda yozmaslik uchun ikkinchi varaqqa «Narxlar» jadvali tuzing: A ustunda mahsulot, B ustunda narx. Keyin D2 ga:</p>
+<p><code>=XLOOKUP(B2,Narxlar!A:A,Narxlar!B:B)</code></p>
+<p>XLOOKUP <a href="https://support.microsoft.com/en-us/excel/functions/xlookup-function" target="_blank" rel="noopener">Excel 2016 va 2019’da yo‘q</a>. Eski versiyada <code>=VLOOKUP(B2,Narxlar!A:B,2,FALSE)</code> ishlating. Ruscha interfeysda funksiyalar ruscha nom bilan yoziladi, shuning uchun formulani yozayotganda chiqadigan tavsiyalar ro‘yxatidan tanlang.</p>
+<h2 id="level-marketing-tajribasi-hisobot-jadvali-nima-uchun-kerak">Level Marketing tajribasi: hisobot jadvali nima uchun kerak</h2>
+<p>Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Jarayonimiz olti bosqichdan iborat: A nuqta (hozirgi holat), strategiyada reja va fakt, kontent, ishga tushirish, optimallashtirish va B nuqtadagi hisobot. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.</p>
+<p>Bundan amaliy qoida chiqadi: jadvalda faqat «jami savdo» bo‘lmasin, manba ustuni bo‘lsin. Yuqoridagi misoldagi <strong>Manba</strong> ustuni Instagram, do‘kon va Telegram’ni ajratadi. Reklama puli qayerda qaytayotganini shu ustun ko‘rsatadi. Reja ustunini ham qo‘shing: reja yonida fakt turmasa, raqam «yaxshi» yoki «yomon» ekanini bilmaysiz.</p>
+<p>Reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar, elektronika do‘konlarida 0,39 dollar. Bu sotuv emas, reklama raqamlari. Jadvalga lid soni va sarfni ham yozing, lid narxi <code>=Sarf/Lidlar</code> bo‘ladi, keyin qaysi lid sotuvga aylanganini alohida belgilang. Ko‘rsatkichlar mantig‘ini <a href="/blog/kpi-nima/">KPI nima</a> va <a href="/blog/konversiya-nima/">konversiya nima</a> maqolalarida o‘qing.</p>
+<p>Yana bir odat: sotuvchi bilan jadvalni haftada bir marta birga ko‘ring. «Qaysi manbadan ko‘p yozishdi, qaysi biri sotib oldi, kimga qayta qo‘ng‘iroq qilinmadi» degan uchta savol yetadi. Lidga 30 daqiqa ichida javob berish bizning qoidamiz, shuning uchun jadvalda ham «Javob vaqti» ustunini tavsiya qilamiz: yozgan va javob berilgan vaqt orasidagi farq sotuvga ta’sir qiladigan narsani ko‘rsatadi. Bonuslarni mijozning davom etishiga bog‘lagan jamoamizda hisobot shunchaki chiroyli bo‘lishi emas, qaror chiqarishi kerak.</p>
+<p>Organik videoning natijasi qanday ko‘rinishini <a href="/blog/keys-itops/">iTOPS keysida</a> ko‘rishingiz mumkin. Jadvalingizdagi raqamlar nimani aytayotganini birga ko‘rib chiqamiz: <a href="/ariza/">bepul auditga ariza qoldiring</a>.</p>
+<h2 id="nusxa-oladigan-shablon-lidlar-jadvali">Nusxa oladigan shablon: lidlar jadvali</h2>
+<p>Savdo jadvali tayyor bo‘lgach, reklamadan keladigan mijozlar uchun ikkinchi varaq oching. Sarlavhalarni shu tartibda yozing:</p>
+<div class="table"><table><thead><tr><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead><tbody><tr><td>Sana</td><td>Ism</td><td>Telefon</td><td>Manba</td><td>Holat</td><td>Keyingi qadam</td><td>Summa</td></tr></tbody></table></div>
+<p>Holat ustuniga faqat bir xil so‘zlar yozilsin: Yangi, Qo‘ng‘iroq qilindi, Uchrashuv, Sotildi, Rad. Buning uchun ustunni belgilab <strong>Data → Data Validation</strong>, turini «List» qilib shu so‘zlarni kiriting: sotuvchi erkin matn yozolmaydi va filtr to‘g‘ri ishlaydi. Keyin quyidagilar tayyor:</p>
+<ul><li>jami lid: <code>=COUNTA(B2:B500)</code>;</li><li>sotilgan: <code>=COUNTIF(E2:E500,"Sotildi")</code>;</li><li>sotuv konversiyasi: <code>=COUNTIF(E2:E500,"Sotildi")/COUNTA(B2:B500)</code> va katakni foiz formatiga o‘tkazing.</li></ul>
+<p>Shartli misol: oyda 200 lid, 24 ta sotuv bo‘lsa konversiya 12%. Reklamaga 2 400 000 so‘m ketgan bo‘lsa, bitta lid 12 000 so‘m, bitta mijoz 100 000 so‘mga tushadi. Shu uch raqam keyingi oy byudjet qarorini beradi. Telefon raqamlari bor faylga kirishni cheklang va begonaga ulashmang.</p>
+<h2 id="saralash-filtr-va-pivot">Saralash, filtr va pivot</h2>
+<ul><li><strong>Saralash:</strong> ustundagi bitta katakni tanlab, <strong>Data → Sort</strong> (A→Z yoki Z→A). Butun jadval belgilanganini tekshiring, aks holda qatorlar aralashib ketadi.</li><li><strong>Filtr:</strong> <strong>Data → Filter</strong>. Sarlavhadagi o‘qdan masalan faqat «Instagram» qatorlarini qoldiring.</li><li><strong>Pivot jadval:</strong> ma’lumotni belgilab <strong>Insert → PivotTable</strong>, so‘ng maydonlardan «Sotuvchi»ni Rows’ga, «Summa»ni Values’ga torting. Ma’lumot qo‘shilsa, <strong>Refresh</strong> bosing (<a href="https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data" target="_blank" rel="noopener">Microsoft qo‘llanmasi</a>).</li></ul>
+<h2 id="excelni-pdf-csv-va-wordga-otkazish">Excel’ni PDF, CSV va Word’ga o‘tkazish</h2>
+<div class="table"><table><thead><tr><th>Kerak</th><th>Yo‘l</th></tr></thead><tbody><tr><td>PDF</td><td><strong>File → Save As</strong> (yoki Save a copy) → turi <strong>PDF</strong></td></tr><tr><td>CSV</td><td><strong>File → Save As</strong> → turi <strong>CSV UTF-8</strong>, faqat bitta varaq saqlanadi</td></tr><tr><td>Word</td><td>jadvalni belgilab <strong>Ctrl+C</strong>, Word’da <strong>Ctrl+V</strong></td></tr><tr><td>XML</td><td><strong>Save As</strong> ro‘yxatidan XML turini tanlash</td></tr></tbody></table></div>
+<p>PDF uchun avval <strong>File → Print</strong> oynasida bitta betga sig‘ishini ko‘ring (<a href="https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps" target="_blank" rel="noopener">Microsoft: PDF saqlash</a>). PDF’ga o‘tkazganda varaqlar orasidagi ichki havolalar yo‘qoladi. CSV’da formula va bezak saqlanmaydi, shuning uchun asl .xlsx faylni ham qoldiring. Kirill va o‘zbek harflari buzilmasligi uchun aynan UTF-8 turini tanlang.</p>
+<h2 id="kataklarni-birlashtirish-va-ruscha-menyu">Kataklarni birlashtirish va ruscha menyu</h2>
+<p>Birlashtirish: kataklarni belgilab <strong>Home → Merge &amp; Center</strong>. Diqqat: faqat yuqori chap katakdagi matn qoladi, qolganlari o‘chadi (<a href="https://support.microsoft.com/en-us/excel/get-started/merge-and-unmerge-cells-in-excel" target="_blank" rel="noopener">rasmiy ogohlantirish</a>). Ma’lumot jadvalida birlashtirmang: saralash va filtr buziladi. Sarlavhani o‘rtaga qo‘yish uchun «Center Across Selection» sozlamasi xavfsizroq.</p>
+<p>Menyu tilini o‘zgartirish: <strong>File → Options → Language</strong>, «Office display language» bo‘limida kerakli tilni qo‘shib, <strong>Set as Preferred</strong> qiling va dasturni qayta oching (<a href="https://support.microsoft.com/en-us/office/languages/change-the-language-office-uses-in-its-menus-and-proofing-tools" target="_blank" rel="noopener">Microsoft</a>). Mac va telefonda menyu odatda qurilma tiliga ergashadi.</p>
+<h2 id="qaysi-vositani-qachon-tanlash">Qaysi vositani qachon tanlash</h2>
+<div class="table"><table><thead><tr><th>Vazifa</th><th>Eng qulay yo‘l</th></tr></thead><tbody><tr><td>Bitta odam hisoblaydi</td><td>Excel fayli</td></tr><tr><td>Bir necha sotuvchi bir vaqtda yozadi</td><td>brauzer versiyasi yoki Google Sheets</td></tr><tr><td>Mijozlar va qo‘ng‘iroqlar ko‘paydi</td><td>CRM, chunki jadval eslatmaydi</td></tr><tr><td>Formula yozib berish kerak</td><td>AI yordamchi, natijani tekshirib</td></tr></tbody></table></div>
+<p>Promptlar: <a href="/blog/excel-uchun-promptlar/">Excel uchun promptlar</a>, AI bilan jadval tozalash: <a href="/blog/ai-bilan-excel-jadvallar/">AI bilan Excel va Google Sheets</a>. Sotuv hisobotining tayyor shakli <a href="/blog/sotuv-hisobotlari/">sotuv bo‘limi hisobotlarida</a> bor.</p>
+<h2 id="kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</h2>
+<div class="table"><table><thead><tr><th>Alomat</th><th>Sabab</th><th>Yechim</th></tr></thead><tbody><tr><td>Formula matn bo‘lib ko‘rinadi</td><td>katak matn formatida yoki <code>=</code> yo‘q</td><td>formatni General qilib qayta yozing</td></tr><tr><td><code>#####</code></td><td>ustun tor</td><td>ustunni kengaytiring</td></tr><tr><td><code>#VALUE!</code></td><td>son o‘rnida matn</td><td>katakdagi bo‘sh joy va harflarni tozalang</td></tr><tr><td>SUM kam chiqadi</td><td>sonlar matn sifatida saqlangan</td><td>ularni songa aylantiring</td></tr><tr><td>Summa o‘zgarmayapti</td><td>hisoblash qo‘lda rejimida</td><td>Formulas → Calculation Options → Automatic</td></tr></tbody></table></div>
+<p>Protyagivaniye, nusxalash yoki formula ishlamasa, <a href="/blog/excel-ishlamayapti/">Excel ishlamayapti</a> maqolasiga qarang.</p>
+<h2 id="tekshirib-oling-5-daqiqalik-royxat">Tekshirib oling: 5 daqiqalik ro‘yxat</h2>
+<ol><li>Har bir ustunda bitta turdagi ma’lumot bormi (sana, son, matn)?</li><li>Jami summa bitta qatorni qo‘lda hisoblash bilan mos keladimi?</li><li>Filtr yoqib qo‘yilganini unutmadingizmi?</li><li>Faylning nusxasi boshqa joyda (bulut yoki fleshka) bormi?</li><li>Mijoz telefonlari bor faylni kimga yuborayotganingizni tekshirdingizmi?</li></ol>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="excel-qanday-ishlatiladi-noldan-qayerdan-boshlayman">Excel qanday ishlatiladi, noldan qayerdan boshlayman?</h3>
+<p>Sarlavhalar, 5 qator ma’lumot, <code>=C2*D2</code> va <code>=SUM()</code> bilan boshlang. Shu uchtasi aksar oddiy hisobga yetadi.</p>
+<h3 id="excel-dasturi-bepulmi">Excel dasturi bepulmi?</h3>
+<p>Brauzer versiyasi Microsoft akkaunt bilan bepul; kompyuter dasturi odatda pullik obuna yoki litsenziya talab qiladi.</p>
+<h3 id="excel-jadvalni-pdf-qilish-mumkinmi">Excel jadvalni PDF qilish mumkinmi?</h3>
+<p>Ha, File → Save As va turini PDF tanlang.</p>
+<h3 id="excelda-formula-nega-ishlamaydi">Excel’da formula nega ishlamaydi?</h3>
+<p>Ko‘pincha katak matn formatida, <code>=</code> qolib ketgan yoki vergul o‘rniga <code>;</code> kerak bo‘ladi.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/excel-uchun-promptlar/">Excel uchun promptlar: 22 ta tayyor prompt va formula tekshiruvi</a></li><li><a href="/blog/ai-bilan-excel-jadvallar/">AI bilan Excel va Google Sheets: formula, tozalash, pivot</a></li><li><a href="/blog/excel-yuklab-olish/">Excel yuklab olish: rasmiy yo‘l, Windows, Mac va telefon</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/excel-yuklab-olish/">
+  <span class="thumb"><img src="/covers/uz-excel-yuklab-olish.svg" alt="Excel yuklab olish: rasmiy yo‘l, Windows, Mac va telefon" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 23 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Excel yuklab olish: rasmiy yo‘l, Windows, Mac va telefon</h3>
+  <p>Excel yuklab olish faqat rasmiy manbadan: Microsoft 365 yoki Office 2024, telefonda Google Play va App Store. Narxlar, bepul veb-versiya, Windows 7 va 2010 haqida.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/excel-kirish/">
+  <span class="thumb"><img src="/covers/uz-excel-kirish.svg" alt="Excel kirish: onlayn, kompyuter va telefonda Excel’ga kirish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 23 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Excel kirish: onlayn, kompyuter va telefonda Excel’ga kirish</h3>
+  <p>Excel kirish: rasmiy manzil excel.cloud.microsoft, Microsoft akkaunt bilan bepul kirish, kompyuter va telefonda qadamlar, muammolar jadvali va soxta fayl belgilari.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/byudjet-uchun-neyroset/">
+  <span class="thumb"><img src="/covers/uz-byudjet-uchun-neyroset.svg" alt="Byudjet uchun neyroset: toifalar, jadval formulasi va 8 ta prompt" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 12 dekabr 2026 · 8 daqiqa o‘qish</span>
+  <h3>Byudjet uchun neyroset: toifalar, jadval formulasi va 8 ta prompt</h3>
+  <p>Byudjet uchun neyroset: bank ko‘chirmasidan xarajat toifalari, AI yozgan jadval formulalari, oylik tahlil promptlari va marketing byudjeti reja-fakt misoli.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

@@ -2,6 +2,7 @@
 title: Vizard AI nima: uzun videodan Shorts va Reels, narx va sinov
 description: Vizard AI nima, 2026-yil dekabr holatiga bepul va pullik tarif, o‘zbekcha subtitr sinovi va vebinardan Reels kesish uchun 6 qadamli tartib.
 date: 2026-12-11
+updated: 2026-12-24
 slug: vizard-ai-biznes-uchun
 type: article
 tags: vizard ai, reels, shorts, ai montaj, subtitr
@@ -19,7 +20,7 @@ Qo‘lda 45 daqiqalik vebinardan 8 ta klip kesish odatda 3–4 soat oladi. Xizma
 
 ## Vizard AI bepul: 60 kredit nimaga yetadi
 
-Rasmiy narx sahifasiga ko‘ra (vizard.ai/pricing) bepul tarifda oyiga 60 kredit beriladi. Eksport 720p, eksport uzunligi 10 daqiqagacha, yuklanadigan video 60 daqiqagacha va 1 GB gacha. Video xizmatda atigi 3 kun saqlanadi, logotip (watermark) olib tashlanmaydi.
+Rasmiy narx sahifasiga ko‘ra (vizard.ai/pricing) bepul tarifda oyiga 60 kredit beriladi. Eksport 720p, eksport uzunligi 10 daqiqagacha, yuklanadigan video 60 daqiqagacha va 1 GB gacha. Video xizmatda atigi 3 kun saqlanadi. Narx sahifasiga ko‘ra, uzun videodan kesilgan kliplarda (Vizard Clipping) suv belgisi yo‘q, AI yaratgan videolarda (Vizard Agent) esa bor.
 
 Xulosa: bepul tarif sinash uchun yaxshi, lekin mijozga topshiriladigan yoki reklamaga qo‘yiladigan klip uchun yaramaydi. Tez-tez qidiriladigan «vizard ai premium apk skachat» so‘rovi bo‘yicha: buzilgan (crack) APK fayllarni yuklamang. Telefoningizda reklama kabineti va Telegram ochiq bo‘lsa, bu jiddiy xavf. Faqat rasmiy sayt yoki rasmiy do‘kondan foydalaning.
 
@@ -30,7 +31,7 @@ Pullik tariflar ikkita: Creator va Business.
 | Imkoniyat | Free | Creator | Business |
 |---|---|---|---|
 | Oylik kredit | 60 | 600 dan 6 200 gacha (tanlovga qarab) | 600 dan 6 200 gacha |
-| Watermark | bor | yo‘q | yo‘q |
+| Watermark | kliplarda yo‘q, Agent videolarida bor | yo‘q | yo‘q |
 | Eksport | 720p, 10 daqiqagacha | 4K, har qanday uzunlik | 4K, har qanday uzunlik |
 | Yuklash | 60 daqiqa, 1 GB | 10 soat, 30 GB | 10 soat, 30 GB |
 | Saqlash | 3 kun | 100 GB | cheksiz (obuna davomida) |
@@ -126,7 +127,7 @@ Vebinarda mijozlarning ismi, telefon raqami yoki ichki narx aytilgan bo‘lsa, v
 
 ### Vizard AI bepulmi?
 
-Bepul tarif bor: oyiga 60 kredit, 720p eksport va watermark. Sinash uchun yetadi, ish klipi uchun yetmaydi.
+Bepul tarif bor: oyiga 60 kredit, 720p eksport, suv belgisi faqat Vizard Agent videolarida. Sinash uchun yetadi, ish klipi uchun yetmaydi.
 
 ### Vizard AI’ni qanday yuklab olish mumkin?
 

@@ -2,6 +2,7 @@
 title: Kandinsky bepul: kimga ruxsat va tijoratda qayerda to‘xtaydi
 description: Kandinsky bepulmi: veb-studiya shartlari uni Rossiya fuqarolari va notijorat foydalanish uchun belgilaydi. MIT ochiq modellar, API va GigaChat yo‘llari.
 date: 2026-12-23
+updated: 2026-12-24
 slug: kandinsky-bepul
 type: article
 tags: Kandinsky bepul, Kandinsky AI, rasm yaratish, neyroset, litsenziya
@@ -103,7 +104,7 @@ Rasmiy sahifada bepul tarif ko‘rsatilmagan, kalit so‘rov orqali beriladi.
 
 ### Video ham bepulmi?
 
-Video ham ballar bilan hisoblanadi; ochiq 5.0 video modellarini esa o‘z serveringizda ishlatish mumkin.
+Video ham ballar bilan hisoblanadi; ochiq 5.0 va [6.0](https://github.com/kandinskylab/kandinsky-6) video modellarini esa o‘z serveringizda ishlatish mumkin.
 
 ## Shu mavzuda yana
 

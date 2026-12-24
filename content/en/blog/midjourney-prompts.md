@@ -2,6 +2,7 @@
 title: Midjourney prompts: 25 ready-to-use prompts and parameters
 description: Midjourney prompts for business: prompt anatomy, a parameter table and 25 ready prompts for products, food, interiors, backgrounds and banners, with a check after each group.
 date: 2026-12-11
+updated: 2026-12-24
 slug: midjourney-prompts
 type: article
 tags: midjourney, prompts, ai images, ad visuals, brand
@@ -41,6 +42,8 @@ Parameter names and values change with versions. The list below is based on the 
 | `--style raw` | reduces the default "beautifying" | more realistic product and photo look |
 | `--sref` | style reference (an image link) | one look across the whole feed |
 | `--oref` | reference for an object or person's form | only with your own photo or a person who consented |
+
+`--oref` (Omni Reference) was made for V7. It may not work in newer versions, where the edit model handles work from a reference image. If you get an error, try `--v 7` or the editing section on the site.
 
 Plans and Stealth mode are covered in [Midjourney for business: plans, 3 uses and limits](/en/blog/midjourney-for-business/); here we stay with prompts.
 

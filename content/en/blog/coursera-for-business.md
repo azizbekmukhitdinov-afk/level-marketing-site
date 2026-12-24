@@ -1,8 +1,8 @@
 ---
 title: Coursera: what it is, Coursera Plus price, courses for business
-description: What Coursera is, free audit versus paid certificate, Coursera Plus price, a table of 8 useful course directions for a small business and rules to finish a course.
+description: What Coursera is, free preview versus paid certificate, Coursera Plus price, a table of 8 useful course directions for a small business and rules to finish a course.
 date: 2026-12-12
-updated: 2026-12-23
+updated: 2026-12-24
 slug: coursera-for-business
 type: article
 tags: Coursera, online courses, certificate, staff training, business owner
@@ -10,7 +10,7 @@ key: coursera-biznes-uchun
 rubric: biznes
 ---
 
-Coursera is an online learning platform that hosts courses from leading universities and companies such as Google, IBM and Meta. The materials of many courses can be viewed for free, while the certificate and graded assignments are usually paid. For a business owner it is not a way to collect a «diploma» but a way to learn a specific skill fast: Excel, analytics, project management, marketing basics.
+Coursera is an online learning platform that hosts courses from leading universities and companies such as Google, IBM and Meta. The first module of many courses can be previewed for free, while the later modules and the certificate are usually paid. For a business owner it is not a way to collect a «diploma» but a way to learn a specific skill fast: Excel, analytics, project management, marketing basics.
 
 ## What Coursera is and how it works
 
@@ -20,9 +20,9 @@ People type «coursera org login» to find the sign-in: always log in on the off
 
 ## Coursera free courses: what is free and what is paid
 
-You need to be precise about Coursera's free courses. Many courses offer an audit mode: you watch the materials, but graded assignments and the certificate may be locked. Audit is not switched on for every course, so read the condition on the course page. If you need a certificate, you pay for the course or for a subscription.
+You need to be precise about Coursera's free courses. According to [Coursera support](https://www.coursera.support/s/article/learner-000002293?language=en_US), most courses offer a Preview: the first module is open for free, the later modules and the certificate are locked. It replaced the old audit mode. Preview is not available for every course, so read the condition on the course page. If you need a certificate, you pay for the course or for a subscription.
 
-A decision rule: if you want knowledge, audit first. A certificate only makes sense when you must show it to someone: a partner, an employer, a tender.
+A decision rule: if you want knowledge, preview the first module first. A certificate only makes sense when you must show it to someone: a partner, an employer, a tender.
 
 ## Coursera certificate: who needs one
 
@@ -108,13 +108,13 @@ An illustrative calculation for a business owner. Take an annual subscription of
 | Finished 1 course | $160 | like buying the course alone |
 | Finished nothing | infinite | money lost |
 
-A subscription pays off only if you finish at least two courses. So audit for free first to see which course you need, and pay afterwards. For comparison with a similar platform, [Stepik for business](/en/blog/stepik-for-business/) is useful.
+A subscription pays off only if you finish at least two courses. So preview the first module for free to see which course you need, and pay afterwards. For comparison with a similar platform, [Stepik for business](/en/blog/stepik-for-business/) is useful.
 
 ## Questions and answers
 
 ### Is Coursera free?
 
-Partly. Many courses have an audit mode, while the certificate and graded assignments are usually paid. See the exact conditions on each course page.
+Partly. In many courses the first module is free to preview, while the later modules and the certificate are usually paid. See the exact conditions on each course page.
 
 ### How much is Coursera Plus?
 
@@ -130,7 +130,7 @@ Sometimes, but results persuade more: a project, a report or a decision made. Sh
 
 ## Conclusion
 
-Used properly, Coursera is a tool for learning a specific skill fast: audit for free first, choose one course, build a weekly schedule and test what you learn in the business straight away. If you need help making sense of your ad and sales numbers, Level Marketing runs a free audit.
+Used properly, Coursera is a tool for learning a specific skill fast: preview for free first, choose one course, build a weekly schedule and test what you learn in the business straight away. If you need help making sense of your ad and sales numbers, Level Marketing runs a free audit.
 
 ## More on this topic
 

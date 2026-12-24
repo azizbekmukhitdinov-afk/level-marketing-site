@@ -2,7 +2,7 @@
 title: Coursera nima: tadbirkor uchun kurslar, sertifikat va narx
 description: Coursera nima, bepul kurslar va pullik sertifikat farqi, Coursera Plus narxi, 8 ta foydali yo‘nalish jadvali va kursni oxirigacha yetkazish qoidalari.
 date: 2026-12-12
-updated: 2026-12-23
+updated: 2026-12-24
 slug: coursera-biznes-uchun
 type: article
 tags: Coursera, onlayn kurslar, sertifikat, xodimlarni o‘qitish, tadbirkor
@@ -10,7 +10,7 @@ key: coursera-biznes-uchun
 rubric: biznes
 ---
 
-Coursera — dunyoning yetakchi universitetlari va kompaniyalari (Google, IBM, Meta va boshqalar) kurslarini joylaydigan onlayn ta’lim platformasi. Kurs materiallarini ko‘pincha bepul ko‘rish mumkin, sertifikat va baholanadigan topshiriqlar esa odatda pullik. Tadbirkor uchun bu «diplom olish» emas, aniq ko‘nikmani — Excel, tahlil, loyiha boshqaruvi, marketing asoslari — tez o‘rganish vositasi.
+Coursera — dunyoning yetakchi universitetlari va kompaniyalari (Google, IBM, Meta va boshqalar) kurslarini joylaydigan onlayn ta’lim platformasi. Ko‘p kurslarning birinchi modulini bepul ko‘rish mumkin, keyingi modullar va sertifikat esa odatda pullik. Tadbirkor uchun bu «diplom olish» emas, aniq ko‘nikmani — Excel, tahlil, loyiha boshqaruvi, marketing asoslari — tez o‘rganish vositasi.
 
 ## Coursera nima va qanday ishlaydi
 
@@ -20,9 +20,9 @@ Qidiruvda «coursera org login» deb yozganlar kirish sahifasini qidiradi: kiris
 
 ## Coursera free courses: bepul nima, pullik nima
 
-Coursera’ning bepul kurslari haqida to‘g‘ri tushuncha kerak. Ko‘pgina kurslarda tinglash (audit) rejimi bor: materiallarni ko‘rasiz, lekin baholanadigan topshiriqlar va sertifikat yopiq bo‘lishi mumkin. Bu rejim har bir kurs uchun yoqilgan bo‘lmasligi mumkin, shuning uchun kurs sahifasida shartni ko‘ring. Sertifikat kerak bo‘lsa, kursga yoki obunaga to‘laysiz.
+Coursera’ning bepul kurslari haqida to‘g‘ri tushuncha kerak. [Coursera yordam markazi](https://www.coursera.support/s/article/learner-000002293?language=en_US) bo‘yicha ko‘p kurslarda Preview (ko‘rib chiqish) bor: birinchi modul bepul ochiladi, keyingi modullar va sertifikat yopiq. U eski «audit» rejimi o‘rnini egallagan. Preview har bir kursda bo‘lmasligi mumkin, shuning uchun kurs sahifasida shartni ko‘ring. Sertifikat kerak bo‘lsa, kursga yoki obunaga to‘laysiz.
 
-Qaror qoidasi: bilim kerak bo‘lsa, avval bepul tinglang. Sertifikat faqat uni kimgadir ko‘rsatish kerak bo‘lsa (hamkor, ish beruvchi, tender) mantiqli.
+Qaror qoidasi: bilim kerak bo‘lsa, avval birinchi modulni bepul ko‘ring. Sertifikat faqat uni kimgadir ko‘rsatish kerak bo‘lsa (hamkor, ish beruvchi, tender) mantiqli.
 
 ## Coursera sertifikat (coursera sertifikat) kimga kerak
 
@@ -77,7 +77,7 @@ Ro‘yxatdan o‘tgan kuni mukammal reja tuzishga urinmang. 30 daqiqada quyidagi
 
 1. Bitta muammoni yozing: «hisobotni tushunmayman», «reklama natijasini baholay olmayman».
 2. Qidiruvga muammoga yaqin ko‘nikmani yozing va 3 ta kursni oching.
-3. Har bir kursda tinglash imkoniyati, davomiyligi va tilini ko‘ring.
+3. Har bir kursda bepul Preview bor-yo‘qligi, davomiyligi va tilini ko‘ring.
 4. Birinchi video darsni ko‘ring va ikkinchi kursga o‘tishdan oldin bir kun kuting.
 5. Birini tanlang va kalendarga 6 haftalik jadval yozing.
 
@@ -120,13 +120,13 @@ Shartli misol (tadbirkor uchun hisob). Yillik obuna $160 deb olamiz (narxni o‘
 | 1 kursni tugatdi | $160 | kurs alohida sotib olinganidek |
 | Hech narsani tugatmadi | cheksiz | pul yo‘qotildi |
 
-Obuna faqat kamida 2 ta kursni oxirigacha yetkazsangiz foyda beradi. Shuning uchun avval bepul tinglab, qaysi kurs kerakligini aniqlang, so‘ng to‘lang. O‘rganish ketma-ketligi uchun [Stepik biznes uchun](/blog/stepik-biznes-uchun/) maqolasidagi shunga o‘xshash platforma bilan solishtirish ham foydali.
+Obuna faqat kamida 2 ta kursni oxirigacha yetkazsangiz foyda beradi. Shuning uchun avval birinchi modulni bepul ko‘rib, qaysi kurs kerakligini aniqlang, so‘ng to‘lang. O‘rganish ketma-ketligi uchun [Stepik biznes uchun](/blog/stepik-biznes-uchun/) maqolasidagi shunga o‘xshash platforma bilan solishtirish ham foydali.
 
 ## Savol-javob
 
 ### Coursera bepulmi?
 
-Qisman. Ko‘pgina kurslarda tinglash rejimi bor, sertifikat va baholanadigan topshiriqlar esa odatda pullik. Aniq shartni har bir kurs sahifasida ko‘ring.
+Qisman. Ko‘pgina kurslarda birinchi modul bepul ochiladi, keyingi modullar va sertifikat esa odatda pullik. Aniq shartni har bir kurs sahifasida ko‘ring.
 
 ### Coursera Plus qancha turadi?
 
@@ -142,7 +142,7 @@ Ba’zan ha, lekin ko‘proq natija ko‘rsatadi: loyiha, hisobot yoki qarori. S
 
 ## Xulosa
 
-Coursera tadbirkor uchun to‘g‘ri ishlatilsa, aniq ko‘nikmani tez o‘rganish vositasi: avval bepul tinglang, bitta kursni tanlang, haftalik jadval tuzing va o‘rganganingizni biznesda sinab ko‘ring. Reklama va sotuv raqamlaringizni tushunishda yordam kerak bo‘lsa, Level Marketing bepul audit o‘tkazib beradi.
+Coursera tadbirkor uchun to‘g‘ri ishlatilsa, aniq ko‘nikmani tez o‘rganish vositasi: avval birinchi modulni bepul ko‘ring, bitta kursni tanlang, haftalik jadval tuzing va o‘rganganingizni biznesda sinab ko‘ring. Reklama va sotuv raqamlaringizni tushunishda yordam kerak bo‘lsa, Level Marketing bepul audit o‘tkazib beradi.
 
 ## Shu mavzuda yana
 

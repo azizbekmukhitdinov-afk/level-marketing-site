@@ -2,7 +2,7 @@
 title: Facebook kirish: akkauntga kirish va profilni tiklash
 description: Facebook kirish: rasmiy sayt facebook.com, telefon va kompyuterda qadamlar, parol yoki pochta yo‘qolsa tiklash, buzilgan profil va soxta sahifalardan himoya.
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 slug: facebook-kirish
 type: article
 tags: facebook kirish, facebook akkaunt, parolni tiklash, xavfsizlik
@@ -103,7 +103,7 @@ Email ishlasa, u orqali tiklang. Ikkalasi ham yo‘q bo‘lsa, yuqoridagi «No l
 
 Ha, istalgan brauzerda facebook.com orqali.
 
-## Facebook orqali Instagramga kirish qanday?
+### Facebook orqali Instagramga kirish qanday?
 
 Instagram kirish ekranida Facebook bilan davom etishni tanlang. Akkauntlar Accounts Center’da bog‘langan bo‘lishi kerak.
 

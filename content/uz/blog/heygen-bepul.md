@@ -2,6 +2,7 @@
 title: HeyGen bepulmi: oyiga 3 video, suv belgisi va shartlar
 description: HeyGen bepul tarifi: oyiga 3 ta video, har biri 1 daqiqagacha, suv belgisi bilan. Tijoriy huquq yo‘qligi, ma’lumot shartlari va pullik tarif qachon kerak.
 date: 2026-12-23
+updated: 2026-12-24
 slug: heygen-bepul
 type: article
 tags: HeyGen bepul, AI avatar, video yaratish, suv belgisi, HeyGen free
@@ -10,7 +11,7 @@ rubric: biznes
 cohort: reach
 ---
 
-Ha, HeyGen bepul: [heygen.com](https://www.heygen.com/pricing) sahifasidagi Free tarifi karta so‘ramaydi, oyiga 3 ta video beradi, har biri 1 daqiqagacha. Videoda suv belgisi qoladi, natijani esa reklama yoki mijoz ishi uchun ishlatib bo‘lmaydi. Bepul tarif — sinov maydoni, ish quroli emas.
+Ha, HeyGen bepul: [heygen.com](https://www.heygen.com/pricing) sahifasidagi Free tarifi karta so‘ramaydi, oyiga 3 tagacha video beradi, har biri 1 daqiqagacha. Videoda suv belgisi qoladi, natijani esa reklama yoki mijoz ishi uchun ishlatib bo‘lmaydi. Bepul tarif — sinov maydoni, ish quroli emas.
 
 Bu mustaqil qo‘llanma, HeyGen sahifasi emas. Ma’lumotlar rasmiy narx sahifasi va foydalanish shartlaridan, 2026-yil dekabr holatiga.
 
@@ -18,7 +19,7 @@ Bu mustaqil qo‘llanma, HeyGen sahifasi emas. Ma’lumotlar rasmiy narx sahifas
 
 Narx sahifasida Free uchun quyidagilar yozilgan:
 
-- oyiga 3 ta video, suv belgisi bilan;
+- oyiga 3 tagacha video, suv belgisi bilan ([yordam markazi](https://help.heygen.com/en/articles/15125761-credit-based-pricing-plans-subscriptions-explained) hududga qarab 1–3 ta deydi, aniq sonni akkauntingizda ko‘ring);
 - har bir video 1 daqiqagacha;
 - Avatar 6 va Video Agent’ga kirish;
 - 1 ta shaxsiy (o‘z yuzingizdan) video avatar va 500 dan ortiq tayyor diktor;

@@ -2,7 +2,7 @@
 title: Payoneer nima: O‘zbekiston, komissiya va tekshiruv ro‘yxati
 description: Payoneer O‘zbekistonda: rasmiy yordam markazida PayPal cheklovi, yillik haq sharti va qabul haqlari. So‘mda hisob va hisob ochishdan oldin 8 tekshiruv.
 date: 2026-12-13
-updated: 2026-12-23
+updated: 2026-12-24
 slug: payoneer-biznes-uchun
 type: article
 tags: Payoneer, xalqaro to‘lov, frilanser, eksport, to‘lov qabul qilish
@@ -126,7 +126,7 @@ Payoneer ro‘yxatdan o‘tishda biznes yoki faoliyat haqida ma’lumot so‘ray
 - mijoz yoki platforma bilan shartnoma, hisob-faktura namunasi yoki profil havolasi;
 - bank hisobi, u o‘z nomingizda (yoki kompaniyangiz nomida) bo‘lgani ma’qul; talabni ro‘yxatdan o‘tishda tekshiring.
 
-Yordam markazida ko‘rib chiqish odatda 4 ish kunigacha deyilgan, lekin qo‘shimcha hujjat so‘ralishi mumkin, shuning uchun to‘lov muddati yaqin loyiha uchun hisob ochishni oxirgi kunga qoldirmang.
+[Yordam markazida](https://payoneer.custhelp.com/app/answers/detail/a_id/33959) ariza odatda 3 ish kuni ichida ko‘rib chiqiladi deyilgan, lekin qo‘shimcha hujjat so‘ralishi mumkin, shuning uchun to‘lov muddati yaqin loyiha uchun hisob ochishni oxirgi kunga qoldirmang.
 
 ## Payoneer login, sign up va yordam
 

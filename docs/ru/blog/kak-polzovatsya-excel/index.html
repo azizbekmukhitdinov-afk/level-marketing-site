@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как пользоваться Excel: формулы, таблица и пример в сумах — Level Marketing</title>
+<meta name="description" content="Как пользоваться Excel: первая таблица, СУММ и СУММЕСЛИ, фильтр, сохранение в PDF и CSV, объединение ячеек. Готовый пример таблицы продаж в сумах.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-polzovatsya-excel/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-excel/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/excel-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как пользоваться Excel: формулы, таблица и пример в сумах — Level Marketing">
+<meta property="og:description" content="Как пользоваться Excel: первая таблица, СУММ и СУММЕСЛИ, фильтр, сохранение в PDF и CSV, объединение ячеек. Готовый пример таблицы продаж в сумах.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-polzovatsya-excel/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться Excel: формулы, таблица и пример в сумах", "description": "Как пользоваться Excel: первая таблица, СУММ и СУММЕСЛИ, фильтр, сохранение в PDF и CSV, объединение ячеек. Готовый пример таблицы продаж в сумах.", "image": "https://levelm.uz/covers/ru-kak-polzovatsya-excel.svg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-polzovatsya-excel/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/excel-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-polzovatsya-excel/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как пользоваться Excel: формулы, таблица и пример в сумах</h1>
+  <p class="meta">24 декабря 2026 · 8 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-polzovatsya-excel.svg" alt="Как пользоваться Excel: формулы, таблица и пример в сумах" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#что-такое-excel-и-как-устроена-таблица">Что такое Excel и как устроена таблица</a></li><li><a href="#как-открыть-excel-на-компьютере-и-телефоне">Как открыть Excel на компьютере и телефоне</a></li><li><a href="#как-пользоваться-excel-новичку-6-шагов">Как пользоваться Excel новичку: 6 шагов</a></li><li><a href="#готовый-пример-таблица-продаж-условные-данные">Готовый пример: таблица продаж (условные данные)</a></li><li><a href="#как-подставлять-цену-из-прайса">Как подставлять цену из прайса</a></li><li><a href="#опыт-level-marketing-зачем-таблице-столбец-источник">Опыт Level Marketing: зачем таблице столбец «Источник»</a></li><li><a href="#шаблон-для-копирования-таблица-заявок">Шаблон для копирования: таблица заявок</a></li><li><a href="#сортировка-фильтр-и-сводная-таблица">Сортировка, фильтр и сводная таблица</a></li><li><a href="#как-перевести-excel-в-pdf-csv-и-word">Как перевести Excel в PDF, CSV и Word</a></li><li><a href="#как-объединить-ячейки-и-включить-русский-язык">Как объединить ячейки и включить русский язык</a></li><li><a href="#excel-онлайн-таблица-или-crm">Excel, онлайн-таблица или CRM</a></li><li><a href="#горячие-клавиши-которые-экономят-время">Горячие клавиши, которые экономят время</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#проверка-перед-отправкой">Проверка перед отправкой</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Excel — программа Microsoft для таблиц: вы вводите данные в ячейки, а формулы считают за вас. Чтобы начать, создайте новую книгу, в первой строке напишите заголовки, каждую продажу заносите отдельной строкой, формулу начинайте со знака <code>=</code> и сохраняйте файл. Ниже готовый пример таблицы продаж в сумах.</p>
+<h2 id="что-такое-excel-и-как-устроена-таблица">Что такое Excel и как устроена таблица</h2>
+<p>Файл Excel называется книгой, внутри неё листы. Лист состоит из ячеек на пересечении столбцов (A, B, C) и строк (1, 2, 3), например B3. В ячейке лежит текст, число или формула. На одном листе помещается 1 048 576 строк и 16 384 столбца (<a href="https://support.microsoft.com/en-us/excel/get-started/import-or-export-text-txt-or-csv-files" target="_blank" rel="noopener">Microsoft</a>), но обычной компании нужно намного меньше.</p>
+<p>Excel входит в Microsoft 365 и Office 2024, а веб-версия открывается с аккаунтом Microsoft. В Google Таблицах принцип тот же: <a href="/ru/blog/google-sheets-dlya-marketologa/">Google Таблицы для маркетолога</a>.</p>
+<h2 id="как-открыть-excel-на-компьютере-и-телефоне">Как открыть Excel на компьютере и телефоне</h2>
+<div class="table"><table><thead><tr><th>Устройство</th><th>Как открыть</th></tr></thead><tbody><tr><td>Windows</td><td>в меню «Пуск» набрать <strong>Excel</strong></td></tr><tr><td>Mac</td><td>из папки «Программы»</td></tr><tr><td>Браузер</td><td>excel.cloud.microsoft и вход в аккаунт Microsoft</td></tr><tr><td>Телефон</td><td>приложение Microsoft Excel из Google Play или App Store</td></tr></tbody></table></div>
+<p>Если программы нет, поможет статья <a href="/ru/blog/excel-skachat/">Excel скачать</a>, если не получается войти — <a href="/ru/blog/excel-vhod/">Excel вход</a>. Новую книгу создайте через <strong>Файл → Создать → Пустая книга</strong> (<a href="https://support.microsoft.com/en-us/excel/basic-tasks-in-excel" target="_blank" rel="noopener">основные задачи в Excel</a>). В английском интерфейсе это File → New → Blank workbook.</p>
+<h2 id="как-пользоваться-excel-новичку-6-шагов">Как пользоваться Excel новичку: 6 шагов</h2>
+<ol><li><strong>Начните с A1:</strong> заголовки в одну строку — Дата, Товар, Кол-во, Цена, Сумма, Продавец, Источник.</li><li><strong>Одна продажа — одна строка.</strong> Не оставляйте пустых строк между заголовком и данными.</li><li>Подтверждайте ввод <strong>Enter</strong> (вниз) или <strong>Tab</strong> (вправо).</li><li>В столбце «Сумма» напишите формулу и протяните вниз.</li><li>Закрепите шапку: <strong>Вид → Закрепить области → Закрепить верхнюю строку</strong>.</li><li>Сохраните <strong>Ctrl+S</strong> (на Mac Command+S), в имени укажите содержание и месяц: «prodazhi-2026-12».</li></ol>
+<p>Выделите таблицу и нажмите <strong>Ctrl+T</strong> — получится «умная» таблица с фильтрами, формула в новых строках чаще всего продолжится сама.</p>
+<h2 id="готовый-пример-таблица-продаж-условные-данные">Готовый пример: таблица продаж (условные данные)</h2>
+<div class="table"><table><thead><tr><th>Строка</th><th>Дата</th><th>Товар</th><th>Кол-во</th><th>Цена</th><th>Сумма</th><th>Продавец</th><th>Источник</th></tr></thead><tbody><tr><td>2</td><td>01.12</td><td>Чайник</td><td>2</td><td>120 000</td><td>240 000</td><td>Азиза</td><td>Instagram</td></tr><tr><td>3</td><td>01.12</td><td>Набор пиал</td><td>1</td><td>180 000</td><td>180 000</td><td>Бекзод</td><td>Магазин</td></tr><tr><td>4</td><td>02.12</td><td>Чайник</td><td>1</td><td>120 000</td><td>120 000</td><td>Бекзод</td><td>Instagram</td></tr><tr><td>5</td><td>03.12</td><td>Ляган</td><td>3</td><td>90 000</td><td>270 000</td><td>Азиза</td><td>Telegram</td></tr><tr><td>6</td><td>03.12</td><td>Чайник</td><td>2</td><td>120 000</td><td>240 000</td><td>Азиза</td><td>Магазин</td></tr></tbody></table></div>
+<p>Столбцы: A дата, B товар, C количество, D цена, E сумма, F продавец, G источник. В E2 напишите <code>=C2*D2</code>, затем потяните маленький квадрат в правом нижнем углу ячейки до E6: Excel сам подставит свою строку.</p>
+<p>Теперь отчёт. В русских региональных настройках аргументы разделяют точкой с запятой:</p>
+<div class="table"><table><thead><tr><th>Вопрос</th><th>Формула</th><th>Результат</th></tr></thead><tbody><tr><td>Всего продано</td><td><code>=СУММ(E2:E6)</code></td><td>1 050 000 сумов</td></tr><tr><td>Из Instagram</td><td><code>=СУММЕСЛИ(G2:G6;"Instagram";E2:E6)</code></td><td>360 000</td></tr><tr><td>Продажи Азизы</td><td><code>=СУММЕСЛИ(F2:F6;"Азиза";E2:E6)</code></td><td>750 000</td></tr><tr><td>Сколько раз чайник</td><td><code>=СЧЁТЕСЛИ(B2:B6;"Чайник")</code></td><td>3</td></tr><tr><td>Средняя продажа</td><td><code>=СРЗНАЧ(E2:E6)</code></td><td>210 000</td></tr><tr><td>Крупная ли первая</td><td><code>=ЕСЛИ(E2&gt;=200000;"Крупная";"Обычная")</code></td><td>Крупная</td></tr></tbody></table></div>
+<p>В английской версии это SUM, SUMIF, COUNTIF, AVERAGE, IF. Бонус Азизы 5% (условная ставка): <code>=СУММЕСЛИ(F2:F6;"Азиза";E2:E6)*5%</code> даст 37 500 сумов. Лучше вписать ставку в отдельную ячейку, например J1, и умножать на <code>$J$1</code>: знак <code>$</code> закрепляет адрес, в Windows его ставит клавиша <strong>F4</strong>.</p>
+<h2 id="как-подставлять-цену-из-прайса">Как подставлять цену из прайса</h2>
+<p>Чтобы не набирать цену вручную, на втором листе «Прайс» сделайте список: A — товар, B — цена. Тогда в D2:</p>
+<p><code>=ПРОСМОТРX(B2;Прайс!A:A;Прайс!B:B)</code></p>
+<p>ПРОСМОТРX <a href="https://support.microsoft.com/en-us/excel/functions/xlookup-function" target="_blank" rel="noopener">нет в Excel 2016 и 2019</a>. Там используйте <code>=ВПР(B2;Прайс!A:B;2;ЛОЖЬ)</code>.</p>
+<h2 id="опыт-level-marketing-зачем-таблице-столбец-источник">Опыт Level Marketing: зачем таблице столбец «Источник»</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте: 3 года, 25+ специалистов, более $600 000 рекламных бюджетов в кабинетах Meta. Мы работаем по шести этапам: точка А, стратегия с планом и фактом, контент, запуск, оптимизация и отчёт в точке Б. Ежемесячный отчёт показываем лично, в офисе клиента.</p>
+<p>Отсюда правило: в таблице должен быть не только итог, но и источник. Столбец «Источник» в примере разделяет Instagram, магазин и Telegram и показывает, где возвращаются деньги за рекламу. Добавьте и плановые цифры: без плана рядом с фактом непонятно, хорошо это или плохо.</p>
+<p>Средняя цена заявки по нашим рекламным кабинетам (лид-формы Meta): образование $1,59, мебель и интерьер $4,39, магазины электроники $0,39. Это показатели рекламы, а не продаж. Записывайте в таблицу расход и число заявок, цена заявки будет <code>=Расход/Заявки</code>, а отдельно отмечайте, какие заявки стали продажами. Логика показателей — в статьях <a href="/ru/blog/kak-rasschitat-kpi/">Как рассчитать KPI</a> и <a href="/ru/blog/chto-takoe-konversiya/">Что такое конверсия</a>.</p>
+<p>Ещё одна привычка: раз в неделю смотреть таблицу вместе с продавцом и задавать три вопроса — откуда больше пишут, кто купил, кому не перезвонили. Отвечать на заявку в течение 30 минут — наше правило, поэтому мы советуем добавить столбец «Время ответа». Бонус наших специалистов зависит от того, продлил ли клиент работу, так что отчёт должен приводить к решению, а не просто красиво выглядеть. Как может выглядеть результат органического видео, показывает <a href="/ru/blog/keys-itops/">кейс iTOPS</a>. Разберём ваши цифры вместе: <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>.</p>
+<h2 id="шаблон-для-копирования-таблица-заявок">Шаблон для копирования: таблица заявок</h2>
+<p>Для клиентов из рекламы сделайте отдельный лист с такими заголовками:</p>
+<div class="table"><table><thead><tr><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr></thead><tbody><tr><td>Дата</td><td>Имя</td><td>Телефон</td><td>Источник</td><td>Статус</td><td>Следующий шаг</td><td>Сумма</td></tr></tbody></table></div>
+<p>В «Статусе» пусть будут только одинаковые слова: Новый, Позвонили, Встреча, Продано, Отказ. Выделите столбец, откройте <strong>Данные → Проверка данных</strong>, выберите тип «Список» и перечислите эти слова: продавец не напишет своё, и фильтр будет работать. Формулы:</p>
+<ul><li>всего заявок: <code>=СЧЁТЗ(B2:B500)</code>;</li><li>продаж: <code>=СЧЁТЕСЛИ(E2:E500;"Продано")</code>;</li><li>конверсия: <code>=СЧЁТЕСЛИ(E2:E500;"Продано")/СЧЁТЗ(B2:B500)</code>, ячейке задайте процентный формат.</li></ul>
+<p>Условный пример: за месяц 200 заявок и 24 продажи — конверсия 12%. При расходе 2 400 000 сумов заявка обходится в 12 000, клиент в 100 000 сумов. Эти три числа решают, что делать с бюджетом в следующем месяце. Файл с телефонами клиентов не пересылайте посторонним.</p>
+<h2 id="сортировка-фильтр-и-сводная-таблица">Сортировка, фильтр и сводная таблица</h2>
+<ul><li><strong>Сортировка:</strong> выделите одну ячейку в столбце, <strong>Данные → Сортировка</strong>. Проверьте, что захвачена вся таблица, иначе строки перемешаются.</li><li><strong>Фильтр:</strong> <strong>Данные → Фильтр</strong>, по стрелке в шапке оставьте, например, только Instagram.</li><li><strong>Сводная таблица:</strong> выделите данные, <strong>Вставка → Сводная таблица</strong>, «Продавец» перетащите в строки, «Сумму» в значения. После новых строк нажмите <strong>Обновить</strong> (<a href="https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data" target="_blank" rel="noopener">инструкция Microsoft</a>).</li></ul>
+<h2 id="как-перевести-excel-в-pdf-csv-и-word">Как перевести Excel в PDF, CSV и Word</h2>
+<div class="table"><table><thead><tr><th>Что нужно</th><th>Как сделать</th></tr></thead><tbody><tr><td>PDF</td><td><strong>Файл → Сохранить как</strong> (или «Сохранить копию»), тип <strong>PDF</strong></td></tr><tr><td>CSV</td><td><strong>Файл → Сохранить как</strong>, тип <strong>CSV UTF-8</strong>, сохраняется только один лист</td></tr><tr><td>Word</td><td>выделить таблицу, <strong>Ctrl+C</strong>, в Word <strong>Ctrl+V</strong></td></tr><tr><td>XML</td><td>выбрать тип XML в списке «Сохранить как»</td></tr></tbody></table></div>
+<p>Перед PDF проверьте в <strong>Файл → Печать</strong>, помещается ли таблица на страницу (<a href="https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps" target="_blank" rel="noopener">сохранение в PDF</a>). Внутренние ссылки между листами в PDF теряются. CSV не сохраняет формулы и оформление, поэтому держите и исходный .xlsx, а чтобы кириллица не превратилась в знаки, берите именно UTF-8.</p>
+<h2 id="как-объединить-ячейки-и-включить-русский-язык">Как объединить ячейки и включить русский язык</h2>
+<p>Выделите ячейки и нажмите <strong>Главная → Объединить и поместить в центре</strong>. Учтите: останется только текст левой верхней ячейки, остальные удалятся (<a href="https://support.microsoft.com/en-us/excel/get-started/merge-and-unmerge-cells-in-excel" target="_blank" rel="noopener">предупреждение Microsoft</a>). В таблице данных объединять не стоит: ломаются сортировка и фильтр. Для заголовка безопаснее выравнивание «по центру выделения».</p>
+<p>Чтобы перевести Excel на русский: <strong>Файл → Параметры → Язык</strong>, в разделе «Язык интерфейса Office» добавьте русский, отметьте <strong>Сделать предпочитаемым</strong> и перезапустите программу (<a href="https://support.microsoft.com/en-us/office/languages/change-the-language-office-uses-in-its-menus-and-proofing-tools" target="_blank" rel="noopener">инструкция</a>). На телефоне и Mac меню обычно следует языку устройства.</p>
+<h2 id="excel-онлайн-таблица-или-crm">Excel, онлайн-таблица или CRM</h2>
+<div class="table"><table><thead><tr><th>Задача</th><th>Что удобнее</th></tr></thead><tbody><tr><td>Считает один человек</td><td>файл Excel</td></tr><tr><td>Несколько продавцов пишут одновременно</td><td>веб-версия или Google Таблицы</td></tr><tr><td>Много клиентов и звонков</td><td>CRM: таблица не напоминает</td></tr><tr><td>Нужна сложная формула</td><td>ИИ-помощник, с проверкой результата</td></tr></tbody></table></div>
+<p>Готовые запросы: <a href="/ru/blog/promty-dlya-excel/">Промты для Excel</a>, очистка данных с ИИ: <a href="/ru/blog/ai-dlya-excel-i-google-tablic/">ИИ для Excel и Google Таблиц</a>. Шаблоны отчётности — в статье <a href="/ru/blog/otchety-otdela-prodazh/">Отчёты отдела продаж</a>.</p>
+<h2 id="горячие-клавиши-которые-экономят-время">Горячие клавиши, которые экономят время</h2>
+<div class="table"><table><thead><tr><th>Клавиши (Windows)</th><th>Что делают</th></tr></thead><tbody><tr><td>Ctrl+Z</td><td>отменить последнее действие</td></tr><tr><td>Ctrl+F</td><td>найти в таблице имя или номер</td></tr><tr><td>Ctrl+T</td><td>превратить диапазон в таблицу</td></tr><tr><td>Ctrl+Shift+L</td><td>включить или убрать фильтр</td></tr><tr><td>F2</td><td>редактировать ячейку, не стирая</td></tr><tr><td>F4</td><td>закрепить адрес в формуле</td></tr><tr><td>Ctrl+Home</td><td>вернуться в начало листа</td></tr></tbody></table></div>
+<p>На Mac вместо Ctrl обычно Command, а часть сочетаний отличается: проверьте в меню рядом с командой. Начните с отмены, поиска и фильтра — они нужны каждый день, остальное придёт по мере работы. Если формула выдаёт странный результат, дважды щёлкните по ячейке и посмотрите, какие диапазоны подсвечены: чаще всего ошибка в том, что захвачены не те строки.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<div class="table"><table><thead><tr><th>Признак</th><th>Причина</th><th>Решение</th></tr></thead><tbody><tr><td>Формула показывается как текст</td><td>ячейка в текстовом формате или нет <code>=</code></td><td>выбрать формат «Общий» и ввести заново</td></tr><tr><td><code>#####</code></td><td>узкий столбец</td><td>расширить столбец</td></tr><tr><td><code>#ЗНАЧ!</code></td><td>вместо числа текст</td><td>убрать пробелы и буквы</td></tr><tr><td>СУММ меньше ожидаемой</td><td>числа сохранены как текст</td><td>преобразовать в числа</td></tr><tr><td>Итог не меняется</td><td>ручной режим расчёта</td><td>Формулы → Параметры вычислений → Автоматически</td></tr></tbody></table></div>
+<p>Если не протягивается формула или не вставляется, смотрите <a href="/ru/blog/excel-ne-rabotaet/">Excel не работает</a>.</p>
+<h2 id="проверка-перед-отправкой">Проверка перед отправкой</h2>
+<ol><li>В каждом столбце данные одного типа (дата, число, текст)?</li><li>Итог совпадает, если пересчитать одну строку вручную?</li><li>Не забыт ли включённый фильтр?</li><li>Есть ли копия файла в другом месте?</li><li>Кому вы отправляете файл с телефонами клиентов?</li></ol>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="как-пользоваться-excel-с-нуля">Как пользоваться Excel с нуля?</h3>
+<p>Начните с заголовков, пяти строк данных, <code>=C2*D2</code> и <code>=СУММ()</code>. Этого хватает для большинства простых расчётов.</p>
+<h3 id="как-excel-сохранить-в-pdf">Как Excel сохранить в PDF?</h3>
+<p>Файл → Сохранить как и тип PDF.</p>
+<h3 id="как-excel-перевести-на-русский-язык">Как Excel перевести на русский язык?</h3>
+<p>Файл → Параметры → Язык, добавьте русский и сделайте его предпочитаемым.</p>
+<h3 id="как-в-excel-объединить-ячейки">Как в Excel объединить ячейки?</h3>
+<p>Выделите их и нажмите «Объединить и поместить в центре», но помните, что лишний текст удалится.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/promty-dlya-excel/">Промты для Excel: 22 готовых промпта и проверка формул</a></li><li><a href="/ru/blog/ai-dlya-excel-i-google-tablic/">ИИ для Excel и Google Таблиц: формулы, очистка, сводные</a></li><li><a href="/ru/blog/excel-skachat/">Excel скачать: официально для Windows, Mac и телефона</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/excel-vhod/">
+  <span class="thumb"><img src="/covers/ru-excel-vhod.svg" alt="Excel вход: онлайн, на компьютере и на телефоне" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
+  <h3>Excel вход: онлайн, на компьютере и на телефоне</h3>
+  <p>Excel вход: официальный адрес excel.cloud.microsoft, бесплатный вход с аккаунтом Microsoft, шаги на компьютере и телефоне, таблица проблем и поддельные файлы.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/excel-skachat/">
+  <span class="thumb"><img src="/covers/ru-excel-skachat.svg" alt="Excel скачать: официально для Windows, Mac и телефона" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
+  <h3>Excel скачать: официально для Windows, Mac и телефона</h3>
+  <p>Excel скачать безопасно: Microsoft 365 или Office 2024, на телефоне Google Play и App Store. Цены, бесплатная веб-версия, что с Windows 7, Excel 2010 и активацией.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/neyroset-dlya-vedeniya-byudzheta/">
+  <span class="thumb"><img src="/covers/ru-neyroset-dlya-vedeniya-byudzheta.svg" alt="Нейросеть для ведения бюджета: категории, формулы и 8 промптов" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 12 декабря 2026 · 9 мин чтения</span>
+  <h3>Нейросеть для ведения бюджета: категории, формулы и 8 промптов</h3>
+  <p>Нейросеть для ведения бюджета: категории расходов из выписки, формулы для таблиц от ИИ, промпты для итогов месяца и план-факт маркетингового бюджета.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>
