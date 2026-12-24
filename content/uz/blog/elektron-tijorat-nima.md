@@ -1,7 +1,9 @@
 ---
-title: Elektron tijorat nima: turlari, qonun va 30 kunlik reja
-description: Elektron tijorat nima, 6 ta turi, 2026-yil 12-dekabrdan o‘zgaradigan qonun talablari, buyurtma foydasi hisobi so‘mda va do‘konni ishga tushirishning 30 kunlik rejasi.
+title: Elektron tijorat nima: turlari, yangi qonun va oferta namunasi
+description: Elektron tijorat nima, 6 ta turi, 12-dekabr 2026 dan kuchdagi qonun talablari, tayyor oferta namunasi, foyda hisobi so‘mda va 30 kunlik ishga tushirish rejasi.
 date: 2026-12-06
+updated: 2026-12-24
+cohort: quality
 slug: elektron-tijorat-nima
 type: article
 tags: elektron tijorat, onlayn savdo, onlayn do‘kon, marketpleys, qonunchilik
@@ -34,21 +36,67 @@ Marketpleys tez boshlash uchun qulay, lekin xaridorning telefon raqami sizga o�
 
 ## Elektron tijorat to‘g‘risidagi qonun nimani talab qiladi
 
-O‘zbekistonda asosiy hujjat — O‘RQ-792-son [“Elektron tijorat to‘g‘risida”gi qonun](https://lex.uz/uz/docs/6213382). 2026-yil sentabrida qabul qilingan O‘RQ-1173-son qonun unga katta o‘zgartirish kiritdi va u **2026-yil 12-dekabrdan** kuchga kiradi. Yangi ta’rif kengroq: elektron tijorat endi savdo maydoniga bog‘lanmagan, axborot texnologiyalari yordamida shartnoma tuzish munosabatlari sifatida tushuntiriladi.
+O‘zbekistonda asosiy hujjat — O‘RQ-792-son [“Elektron tijorat to‘g‘risida”gi qonun](https://lex.uz/uz/docs/6213382). 2026-yil sentabrida qabul qilingan O‘RQ-1173-son qonun unga katta o‘zgartirish kiritdi va u **2026-yil 12-dekabrdan kuchda**. Yangi ta’rif kengroq: elektron tijorat endi savdo maydoniga bog‘lanmagan, axborot texnologiyalari yordamida shartnoma tuzish munosabatlari sifatida tushuntiriladi.
 
 Sotuvchi uchun 2026-yil dekabr holatiga eng amaliy talablar:
 
 | Talab | Modda | Do‘konda nima qilinadi |
 |---|---|---|
 | Yuridik shaxs va YaTT ulgurji ham, chakana ham, o‘zini o‘zi band qilgan shaxs chakana sota oladi | 8 | Sotishdan oldin maqomni rasmiylashtirish |
-| Ofertada nom, manzil, e-mail, telefon, narx, to‘lov va yetkazish shartlari bo‘ladi; 12-dekabrdan qaytarish tartibi ham | 16 | “Ommaviy oferta” sahifasini yangilash |
+| Ofertada nom, manzil, e-mail, telefon, narx, to‘lov va yetkazish shartlari bo‘ladi; 12-dekabrdan boshlab qaytarish tartibi ham | 16 | “Ommaviy oferta” sahifasini yangilash |
 | Shartnoma shartlari davlat tilida, kerak bo‘lsa boshqa tilda ham | 21 | Faqat ruscha oferta yetarli emas |
 | Elektron to‘lovda virtual kassa cheki xaridorga yuboriladi | 23 | Chek SMS, e-mail yoki kabinetga borishini sinash |
 | 12-dekabrdan hisob-kitob faqat alohida bank hisobvarag‘i orqali (YaTT va o‘zini o‘zi band qilganlarda elektron hamyon ham mumkin) | 23 | Bank bilan alohida hisob haqida gaplashish |
 | Muddat yozilmagan bo‘lsa, yetkazish 30 kundan oshmaydi | 25 | Har shahar bo‘yicha muddatni yozish |
-| Pul o‘z vaqtida qaytarilmasa, har kun uchun 1% penya | 27 | Qaytarish muddatini real belgilash |
+| Pul o‘z vaqtida qaytarilmasa, har kun uchun 1% penya (summadan oshmaydi) | 27 | Qaytarish muddatini real belgilash |
 
 Bu ro‘yxat huquqiy maslahat emas: soliq va kassa masalasini buxgalteringiz bilan tekshiring. Oferta matni bo‘yicha alohida qo‘llanma — [saytdagi ommaviy oferta](/blog/ommaviy-oferta-sayt/).
+
+## Xaridorning huquqlari: almashtirish va pul qaytarish
+
+Qonunning 25–27-moddalari do‘kon uchun eng ko‘p bahs tug‘diradigan joylarni tartibga soladi. Operator shu qoidalarni bilsin:
+
+| Vaziyat | Qonunda nima deyilgan | Do‘konda nima qilinadi |
+|---|---|---|
+| Tovarda ishlab chiqarish nuqsoni bor | 7 kun ichida o‘xshash tovarga almashtirish, qo‘shimcha tekshiruv kerak bo‘lsa 20 kun | Nuqson suratini so‘rash, sanani yozish |
+| O‘xshash tovar yo‘q | da’vo kelgan paytdan bir oy ichida almashtirish yoki shartnomani bekor qilib zararni qoplash | Zaxira modelni oldindan belgilash |
+| Tovar namuna yoki tavsifga mos emas | xaridor almashtirish yoki pulni qaytarishni talab qila oladi | Kartochkadagi o‘lcham va rangni aniq yozish |
+| Pul qaytariladi | to‘lov qaysi shaklda bo‘lsa, o‘sha shaklda (kelishuv bo‘lmasa), xarajat sotuvchida | Kartaga qaytarish tartibini yozib qo‘yish |
+
+Qadoq ochilgani yoki tovarni tekshirish uchun ko‘rilgani o‘z-o‘zidan shartnomani bekor qilish huquqidan mahrum qilmaydi. Almashtirish yoki qaytarish talabi tovar ishlatilmagan, shikastlanmagan, qadog‘i bilan qaytgan va sotib olingani tasdiqlansa qondiriladi. Aniq vaziyat bo‘yicha huquqshunos bilan maslahatlashing: bu yerda qonunning qisqa bayoni.
+
+## Oferta namunasi: nusxa olib to‘ldiring
+
+16-modda oferta elektron hujjat bo‘lishini va ichida nimalar turishi kerakligini sanaydi. Quyidagi shablonni o‘z ma’lumotingiz bilan to‘ldiring va yuristga ko‘rsating:
+
+- **Sotuvchi:** «[Nom]», YaTT/MChJ, manzil: [manzil], e-mail: [e-mail], telefon: [raqam].
+- **Litsenziya:** [faoliyat litsenziya talab qilsa: raqami, muddati, bergan organ].
+- **Shartnoma tuzilishi:** xaridor [sayt / Telegram bot] orqali buyurtma beradi va «Qabul qilaman» tugmasini bosadi; akseptni [muddat] ichida qaytarib olish mumkin.
+- **O‘zgartirish tartibi:** shartlar buyurtmadan oldin e’lon qilinadi, o‘zgartirish [qanday kelishiladi].
+- **Narx:** har bir tovar sahifasida so‘mda ko‘rsatiladi.
+- **To‘lov:** [karta / havola / yetkazishda naqd].
+- **Yetkazish:** Toshkent — [kun], viloyatlar — [kun]; kechiksa [nima qilinadi].
+- **Qaytarish:** nuqsonli tovar 7 kun ichida almashtiriladi, pul [shakl va muddat]da qaytariladi.
+- **Qo‘shimcha shartlar:** [agar alohida hujjat bo‘lsa, havola].
+
+Ofertaning davlat tilidagi nusxasi bo‘lsin, ruscha nusxa unga qo‘shimcha. Matn yozish bo‘yicha alohida maqola: [saytdagi ommaviy oferta](/blog/ommaviy-oferta-sayt/).
+
+## Level Marketing tajribasi: onlayn do‘konda reklama qayerga tiqiladi
+
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Elektronika va asbob do‘konlari bo‘yicha portfelimizda 5 dan ortiq loyiha bor: kabinetlarimiz bo‘yicha forma orqali bitta ariza o‘rtacha $0,39 turgan, bo‘lib to‘lash taklif qilinganda $0,16–0,47 gacha tushgan.
+
+| Auditoriya | Asbob do‘konida ariza narxi |
+|---|---|
+| Faqat Toshkent | $0,68 |
+| Butun mamlakat | $0,45 |
+
+Amaliy xulosa: yetkazib bera olsangiz, birinchi kampaniyani faqat poytaxtga qisib qo‘ymang, lekin viloyat bo‘yicha muddatni ofertada halol yozing. Bular reklama raqamlari, sotuv emas: arizaga 30 daqiqada javob bermasangiz, arzon ariza ham buyurtmaga aylanmaydi. Shu yo‘nalishda ochiq keysimiz: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/).
+
+Onlayn do‘kon uchun ishlash tartibimiz oltita qadamdan iborat: boshlang‘ich nuqtani aniqlash, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot. Do‘kon egasi uchun bundan chiqadigan qoida oddiy: reklamani yoqishdan oldin bugungi buyurtma soni, o‘rtacha chek va olib qolish ulushini yozib qo‘ying. Aks holda bir oydan keyin reklama yordam berdimi yoki yo‘qmi, ayta olmaysiz.
+
+Kontent haqida ham maslahat: taxminan 3 000 o‘z reklama videomizni tahlil qilganmiz va videoning birinchi soniyalari hamda ariza narxiga alohida qaraymiz. Kichik do‘konda ham bir tovarni ikki-uch xil boshlanish bilan suratga olib, ariza narxini solishtiring.
+
+Do‘koningiz reklamasi va arizaga javob jarayonini birga ko‘ramizmi? [Bepul auditga ariza qoldiring](/ariza/).
 
 ## Boshlash uchun nima kerak
 
@@ -80,6 +128,18 @@ Elektron savdoda foydani ko‘pincha reklama narxi emas, tovarni olib qolish ulu
 
 Maosh, ijara va soliq hali ayirilmagan. Olib qolish 10 foiz punktga oshgani natijani 80 foizga ko‘tardi. Klikni 10 foizga arzonlashtirish esa qoldiqni atigi 2 352 000 so‘mga yetkazardi. Shuning uchun byudjetni oshirishdan oldin rad etish sabablarini yoping: bu haqda [yetkazib berishda naqd to‘lov](/blog/naqd-tolov-yetkazib-berishda/) maqolasida yozganmiz.
 
+## Ariza kelgandan keyin nima qilinadi
+
+Onlayn buyurtma — tayyor sotuv emas. Quyidagi ketma-ketlikni operator uchun yozib qo‘ying:
+
+1. Buyurtmaga 15 daqiqa ichida javob bering, ism bilan murojaat qiling.
+2. Tovar, soni, manzil va jami summani qayta aytib tasdiqlang.
+3. To‘lov usuli va yetkazish kunini aniqlang, chek qayerga borishini ayting.
+4. Jo‘natilgan kuni xabar yuboring.
+5. Olib ketilmagan buyurtmaning sababini bitta so‘z bilan jadvalga yozing: narx, muddat, sifat yoki «qiziqmadi».
+
+Oy oxirida sabablarni sanang: eng ko‘p takrorlangan bittasini tuzatish reklamaga pul qo‘shishdan foydaliroq bo‘ladi.
+
 ## Elektron savdo ko‘rsatkichlari
 
 Boshlanishida beshta raqam yetadi, ularni har dushanba bitta qatorga yozing:
@@ -91,6 +151,18 @@ Boshlanishida beshta raqam yetadi, ularni har dushanba bitta qatorga yozing:
 - **Qayta xarid** = 60 kunda ikkinchi marta olganlar ÷ jami xaridorlar × 100%.
 
 Misolda buyurtma narxi qoldirilgan 120 taga bo‘linsa 50 000 so‘m, to‘langan 96 taga bo‘linsa 62 500 so‘m. Birinchi raqam bilan reja tuzgan do‘kon reklama xarajatini 20 foizga kam hisoblab qo‘yadi.
+
+## Qaysi kanaldan boshlash: qaror jadvali
+
+| Sizda nima bor | Birinchi kanal | Sababi |
+|---|---|---|
+| Tayyor talab, narxi taqqoslanadigan tovar | marketpleys | xaridor qidiruvi shu yerda, sayt kerak emas |
+| Instagram’da obunachilar va savollar | Telegram bot yoki do‘kon sahifasi | baza o‘zingizda qoladi |
+| Katta chek, maslahat talab qiladigan tovar | sayt yoki katalog + menejer | oferta va narx ochiq turadi |
+| Ulgurji mijozlar | katalog-sayt va qo‘ng‘iroq | B2B’da shartnoma va hisob-faktura muhim |
+| Hali talabni bilmaysiz | 10 ta mahsulot bilan qo‘lda sotuv | pul sarflamasdan sinaysiz |
+
+Bir kanal barqaror ishlamaguncha ikkinchisini ochmang.
 
 ## 30 kunlik reja
 
@@ -131,9 +203,13 @@ Internet-banking sotuv emas, to‘lov vositasi. Xaridor bank ilovasidan pul o‘
 
 Doimiy ravishda foyda uchun sotsangiz — ha. Qonunga ko‘ra, sotuvchi elektron tijoratni davlat ro‘yxatidan o‘tgan paytdan boshlab yurita oladi. Kichik hajmda eng yengil shakl — o‘zini o‘zi band qilish, lekin u faqat chakana savdoga mos.
 
+## Cheklovlar va rasmiy manbalar
+
+Bu maqola sharhdir, huquqiy yoki soliq maslahati emas. Qonun davlat xaridlari va litsenziyali birja bitimlariga tatbiq etilmaydi. Soliq stavkasi va kassa talablarini buxgalter yoki soliq organidan so‘rang. Asosiy manbalar: [qonunning o‘zbekcha matni](https://lex.uz/uz/docs/6213382) va [ruscha matni](https://lex.uz/ru/docs/6213428). Qonun o‘zgarishi mumkin, shuning uchun ofertani yiliga bir marta tekshiring.
+
 ## Xulosa
 
-Elektron tijorat — chiroyli sayt emas, uzilmaydigan buyurtma zanjiri. Avval bitta buyurtmadan qancha qolishini hisoblang, 12-dekabrdagi qonun talablariga oferta va hisob raqamini moslang, keyin reklamaga pul qo‘shing. Reklama kabinetingiz yoki sahifangiz pulni qayerda yo‘qotayotganini bilmoqchi bo‘lsangiz, Level Marketing bepul audit qiladi: saytda ariza qoldiring.
+Elektron tijorat — chiroyli sayt emas, uzilmaydigan buyurtma zanjiri. Avval bitta buyurtmadan qancha qolishini hisoblang, 12-dekabrdan kuchdagi qonun talablariga oferta va hisob raqamini moslang, keyin reklamaga pul qo‘shing. Reklama kabinetingiz yoki sahifangiz pulni qayerda yo‘qotayotganini bilmoqchi bo‘lsangiz, Level Marketing bepul audit qiladi: saytda ariza qoldiring.
 
 ## Shu mavzuda yana
 

@@ -2,6 +2,7 @@
 title: Lid narxi sohalar bo‘yicha: O‘zbekiston jadvali 2026
 description: Lid narxi O‘zbekistonda sohalar bo‘yicha: ta’lim, klinika, mebel, B2B, texnika va ko‘chmas mulk. Mijozlarimiz reklama kabinetlaridagi raqamlar va byudjet hisobi.
 date: 2026-12-06
+updated: 2026-12-24
 slug: lid-narxi-sohalar-boyicha
 type: article
 tags: lid narxi, CPL, target, reklama byudjeti, statistika
@@ -9,7 +10,7 @@ key: lid-narxi-sohalar-boyicha
 rubric: target
 ---
 
-Lid narxi O‘zbekistonda sohaga qarab o‘rtacha 0,39 dollardan 5,26 dollargacha: texnika do‘konlarida eng arzon, mebel va interyerda eng qimmat. Ta’limda lid taxminan 1,90, klinikalarda 0,48, B2B’da 1,89, ko‘chmas mulkda 2,02 dollar turadi. Bu — Level Marketing mijozlarining reklama kabinetlaridan olingan o‘z ma’lumotimiz, 2026-yil noyabrgacha.
+Lid narxi O‘zbekistonda sohaga qarab o‘rtacha 0,39 dollardan 4,39 dollargacha: texnika do‘konlarida eng arzon, mebel va interyerda eng qimmat. Ta’limda lid taxminan 1,59, klinikalarda 0,49, B2B’da 1,89, ko‘chmas mulkda 2,02 dollar turadi. Bu — Level Marketing mijozlarining reklama kabinetlaridan olingan o‘z ma’lumotimiz, 2026-yil noyabrgacha.
 
 ## Lid qancha turadi: sohalar jadvali
 
@@ -18,12 +19,12 @@ Lid narxi O‘zbekistonda sohaga qarab o‘rtacha 0,39 dollardan 5,26 dollargach
 | Soha | O‘rtacha lid narxi, $ | Ichidagi farq, $ |
 |---|---|---|
 | Elektronika va asbob-uskuna do‘konlari | ~0,39 | Muddatli to‘lov bilan 0,16–0,47 |
-| Klinikalar va tibbiyot | ~0,48 | Xizmatga qarab 0,15–3,0 |
+| Klinikalar va tibbiyot | ~0,49 | Xizmatga qarab 0,15–3,0 |
+| Ta’lim | ~1,59 | Til maktablari 3,4–3,8; bepul birinchi qadamli kurslar 0,4–1,0 |
 | Stomatologiya (tanlanma kichik) | ~1,71 | — |
 | B2B va ishlab chiqarish | ~1,89 | 1,05–4,5 |
-| Ta’lim | ~1,90 | Til maktablari 3,4–3,8; bepul birinchi qadamli kurslar 0,4–1,0 |
 | Ko‘chmas mulk | ~2,02 | Butun mamlakat bo‘yicha 1,29 |
-| Mebel va interyer | ~5,26 | Interyer dizayni ~7,2; tayyor mebel 1–3 |
+| Mebel va interyer | ~4,39 | Interyer dizayni ~7,2; tayyor mebel 1–3 |
 
 Jadvalni o‘qishda bitta narsaga e’tibor bering: soha ichidagi farq sohalar orasidagi farqdan katta bo‘lishi mumkin. Klinikada lid 0,15 ham, 3 dollar ham bo‘ladi. Demak, «bizning sohada lid qancha» degan savol yetarli emas, «qaysi xizmatga va qanday taklif bilan» deb so‘rash kerak. Atama o‘zi yangi bo‘lsa, avval [lid nima](/blog/lid-nima/) maqolasini ko‘ring.
 
@@ -55,12 +56,12 @@ Chunki sizga lid emas, sotuv kerak. **Bitta sotuv narxi = lid narxi ÷ lidning s
 | Soha (lid narxi) | 2% sotib olsa | 5% sotib olsa | 10% sotib olsa |
 |---|---|---|---|
 | Texnika do‘koni (0,39) | $19,5 | $7,8 | $3,9 |
-| Klinika (0,48) | $24 | $9,6 | $4,8 |
+| Klinika (0,49) | $24,5 | $9,8 | $4,9 |
+| Ta’lim (1,59) | $79,5 | $31,8 | $15,9 |
 | Stomatologiya (1,71) | $85,5 | $34,2 | $17,1 |
 | B2B (1,89) | $94,5 | $37,8 | $18,9 |
-| Ta’lim (1,90) | $95 | $38 | $19 |
 | Ko‘chmas mulk (2,02) | $101 | $40,4 | $20,2 |
-| Mebel va interyer (5,26) | $263 | $105,2 | $52,6 |
+| Mebel va interyer (4,39) | $219,5 | $87,8 | $43,9 |
 
 Konversiya ustunlari — oddiy arifmetika, bizning statistika emas. O‘zingiznikini CRM’dan oling: [konversiya nima](/blog/konversiya-nima/) maqolasida hisoblash tartibi bor.
 
@@ -133,7 +134,7 @@ Eng yaxshi me’yor — o‘zingizning oxirgi uch oyingiz. Uni tuzish yo‘li: [
 
 ### O‘zbekistonda o‘rtacha lid narxi qancha?
 
-Yagona o‘rtacha foydasiz: bizning ma’lumotda sohalar o‘rtachasi 0,39 dan 5,26 dollargacha. O‘z sohangiz qatoriga qarang.
+Yagona o‘rtacha foydasiz: bizning ma’lumotda sohalar o‘rtachasi 0,39 dan 4,39 dollargacha. O‘z sohangiz qatoriga qarang.
 
 ### Target narxi va lid narxi bir narsami?
 

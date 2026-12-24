@@ -2,7 +2,7 @@
 title: Poe AI explained: many models in one subscription, points, price
 description: What Poe AI is, how compute points are spent, subscription prices, paying from Uzbekistan, when an aggregator is cheaper than separate plans, and privacy.
 date: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-24
 slug: poe-ai-for-business
 type: article
 tags: Poe, AI aggregator, chatbot, AI pricing, business
@@ -135,7 +135,7 @@ There is a free plan, but the daily point limit is small. Exact terms are on poe
 
 ### Does Poe work in Uzbekistan?
 
-Check the current country terms in [Poe's subscription FAQ](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs), try the site on a free account and make sure your payment method works.
+Yes, subscriptions are available. [Poe's official country table](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) marks Uzbekistan for the App Store and Google Play, but not for the poe.com website (checked 24 December 2026). So subscribe in the phone app. Which cards the store accepts depends on your Apple or Google account.
 
 ### Which models are in Poe?
 

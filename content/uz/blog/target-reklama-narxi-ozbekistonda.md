@@ -1,16 +1,17 @@
 ---
-title: Target reklama narxi O‘zbekistonda 2026: byudjet hisobi
-description: Target reklama qancha turadi: reklama byudjeti, targetolog xizmati va kontent. Oylik byudjetni ariza narxidan hisoblash va test byudjetini topish usuli.
+title: Target reklama narxi O‘zbekistonda 2026: ariza va byudjet
+description: Target reklama narxi O‘zbekistonda: soha bo‘yicha ariza narxi, so‘mda oylik byudjet, ruxsat etilgan eng yuqori ariza narxi formulasi va tayyor shablon.
 date: 2026-10-22
-updated: 2026-11-23
+updated: 2026-12-24
 slug: target-reklama-narxi-ozbekistonda
 type: article
 tags: target reklama, byudjet, meta ads
 key: target-reklama-narxi-ozbekistonda
 rubric: target
+cohort: quality
 ---
 
-"Target reklama qancha turadi?" — tadbirkorlardan eng ko‘p eshitiladigan savol. Halol javob: bitta universal narx yo‘q. Lekin byudjet qaysi qismlardan iboratligini va uni o‘z biznesingiz uchun qanday hisoblashni bilsangiz, reklamaga qancha pul ajratish kerakligini aniq aytishingiz mumkin bo‘ladi.
+Target reklama narxi O‘zbekistonda uch qismdan iborat: reklama byudjeti, mutaxassis xizmati va kontent. Byudjet = kerakli arizalar soni × ariza narxi. Bizning reklama kabinetlarimizda Meta lid-forma arizasi sohaga qarab o‘rtacha 0,39 dan 4,39 dollargacha tushgan. Quyida hisob so‘mda.
 
 ![Target reklama xarajatlari nimadan iborat](/img/blog/illus/target-reklama-narxi-ozbekistonda-1.jpg 1200x675)
 
@@ -25,6 +26,23 @@ Ko‘pchilik faqat targetolog xizmati narxini so‘raydi, ammo umumiy xarajat uc
 | Kontent | Video, fotosurat, dizayn, montaj | Videograf, dizayner yoki agentlikka |
 
 Reklama byudjeti va xizmat narxini aralashtirmaslik muhim: yaxshi mutaxassis reklama byudjetini qanday sarflashni hal qiladi, lekin uning o‘rnini bosmaydi.
+
+## Soha bo‘yicha ariza narxi
+
+Quyidagi raqamlar bizning reklama kabinetlarimiz bo‘yicha o‘rtacha: Meta (Instagram va Facebook) lid-forma reklamasi, 2026-yil noyabrgacha bo‘lgan davr. Ularga xizmat va suratga olish narxi kirmaydi va bular sotuv emas, ariza narxi.
+
+| Soha | O‘rtacha ariza narxi | Nimani hisobga olish kerak |
+|---|---|---|
+| Elektronika va asbob do‘konlari | $0,39 | muddatli to‘lov bilan $0,16–0,47 |
+| Klinika va tibbiyot | $0,49 | xizmat turiga qarab $0,15–3 |
+| Pardalar, uy tekstili | $1,17 | Toshkentda $0,81 |
+| Ta’lim | $1,59 | Toshkent $1,27, viloyatlar $2,13; til kurslari odatda $2–4 |
+| Stomatologiya | $1,71 | ma’lumot kam, ehtiyot bo‘ling |
+| B2B va ishlab chiqarish | $1,89 | viloyatlar $1,33, Toshkent $2,18 |
+| Ko‘chmas mulk va qurilish | $2,02 | butun mamlakat $1,29, viloyatlar $2,75 |
+| Mebel va interyer | $4,39 | interyer dizayni eng qimmat, tayyor mebel $0,2–3 |
+
+Jadval mo‘ljal, va’da emas: mahsulot, taklif va video boshqacha bo‘lsa, narx ham boshqa chiqadi. Sohalar bo‘yicha alohida tahlil [lid narxi sohalar bo‘yicha](/blog/lid-narxi-sohalar-boyicha/) maqolasida.
 
 ## Reklama byudjetini qanday hisoblash kerak
 
@@ -41,6 +59,16 @@ Formula oddiy:
 
 **Misol (shartli raqamlar bilan):** mebel do‘koniga oyiga 20 ta yangi xaridor kerak, 10 ta arizadan 2 tasi sotib oladi (20%), ariza narxi testda 3 dollar chiqdi. Demak, 20 ÷ 0,2 = 100 ta ariza kerak, 100 × 3 = 300 dollar reklama byudjeti. Agar o‘rtacha chek 400 dollar bo‘lsa, 300 dollarlik reklama 8000 dollarlik sotuv olib keladi — bunday hisob-kitob byudjetni oshirish kerakmi yoki yo‘qligini aniq ko‘rsatadi.
 
+### Eng yuqori ruxsat etilgan ariza narxi
+
+Byudjet hisobidan oldin chegarani toping: arizaga bundan ko‘p to‘lasangiz, zarar qilasiz.
+
+> Chegara ariza narxi = bitta sotuvdan yalpi foyda × arizadan sotuvga konversiya × reklamaga beriladigan ulush
+
+**Shartli misol:** o‘rtacha chek 2 400 000 so‘m, yalpi foyda 40%, ya’ni 960 000 so‘m. 10 arizadan 1 tasi sotib oladi (10%). Foydaning yarmini reklamaga berishga tayyorsiz. Chegara: 960 000 × 0,1 × 0,5 = 48 000 so‘m. 12 000 so‘mlik kurs bilan bu 4 dollar. Testda ariza 7 dollar chiqsa, avval video, taklif yoki sotuvni tuzating, byudjetni oshirmang.
+
+Kurs hisobda soddalik uchun yaxlitlangan: Markaziy bankning [24.12.2026 kursi](https://cbu.uz/uz/arkhiv-kursov-valyut/) 1 dollar uchun 12 064,88 so‘m.
+
 Ariza narxini qanday hisoblash va kamaytirish haqida [CPL bo‘yicha qo‘llanmada](/blog/lid-narxi-cpl-qanday-kamaytirish/) batafsil yozganmiz.
 
 ## Ariza narxiga nimalar ta'sir qiladi
@@ -52,6 +80,21 @@ Bir xil byudjet turli bizneslarda butunlay boshqa natija beradi. Asosiy omillar:
 - **Geografiya.** Faqat Toshkent yoki butun O‘zbekiston — auditoriya hajmi va narx farq qiladi.
 - **Kreativ sifati.** Kuchli video va aniq taklif ariza narxini bir necha barobar o‘zgartirishi mumkin.
 - **Mavsum.** Bayramlar oldidan va mavsumiy cho‘qqilarda reklama ko‘rsatish qimmatlashadi.
+
+## Level Marketing tajribasi: hisobni byudjetdan emas, ariza yo‘lidan boshlaymiz
+
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz va 50 dan ortiq loyihada qatnashganmiz. Byudjetni hisoblashda to‘rt narsaga qarashni maslahat beramiz.
+
+- **Geografiya.** Ko‘p sohada faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq: asbob do‘konida $0,68 va $0,45, kurslarda $1,58 va $0,55. Tibbiyot istisno. Yetkazib bera olsangiz, viloyatni ham sinab ko‘ring.
+- **Birinchi qadam.** Ta’limda bepul sinov darsi yoki master-klass taklifi arizani bir necha barobar arzonlashtiradi. Ya’ni byudjetni oshirishdan oldin taklifni o‘zgartirish arzonroq.
+- **Tezlik.** Arizaga 30 daqiqa ichida javob berish bizning ish tartibimiz. Arzon ariza kechikib ko‘rilsa, hisobdagi konversiya ishlamaydi.
+- **Kreativ.** O‘z reklama videolarimizning taxminan 3 000 tasini tahlil qilib, hook rate, hold rate va ariza narxini solishtirganmiz: video byudjet qadar muhim.
+
+**Sohadan kelib chiqib o‘qing.** Jadvaldagi o‘rtacha son — boshlang‘ich mo‘ljal, byudjet rejasida uni ehtiyot zaxirasi bilan oling: hisobda bir yarim barobar qimmatroq variantni ham sanab chiqing. Agar o‘sha holatda ham bitta mijoz foyda bersa, testni boshlash mumkin. Faqat eng arzon variantda foydali chiqayotgan reja esa birinchi qimmat haftadayoq buziladi. B2B’da esa ko‘pincha lid-formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, buni alohida sinab ko‘ring. Mebelda direktga yozish taxminan $1,2 ga tushgan, ya’ni ariza formasidan boshqa yo‘l ham bor.
+
+Elektronikada muddatli to‘lov taklifi arizani $0,16–0,47 gacha tushirgan: to‘lov sharti ham reklama xarajatining bir qismi.
+
+Misol uchun, avtomaktab ishini [Express School keysida](/blog/keys-express-school-avtomaktab/) ko‘rishingiz mumkin. Jarayonimiz brifdan boshlanadi, keyin reja va fakt solishtiriladi, oy oxirida hisobotni mijoz ofisida taqdim etamiz. O‘z sohangiz bo‘yicha raqamlarni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Minimal byudjet bilan boshlash mumkinmi
 
@@ -68,6 +111,18 @@ Muhim farq: bu minimum — reklama **ko‘rsatila boshlashi** uchun chegara, **o
 **Shartli misol:** ariza narxi 3 dollar, har bir kreativga 20 ta ariza kerak, 3 ta kreativ sinaladi. 3 × 20 × 3 = 180 dollar. Bu summani bir-ikki haftaga bo‘lib sarflaysiz. Agar byudjet bundan ancha kam bo‘lsa, kreativlar sonini kamaytiring (3 o‘rniga 2), auditoriyani kengaytirmang.
 
 Byudjet yetmaganda kabinet “Cheklangan o‘rganish” holatiga tushishi mumkin — sababi va yechimi [Learning limited maqolasida](/blog/learning-limited-meta/). Byudjet umuman sarflanmasa — [bu tekshiruv ro‘yxati](/blog/reklama-byudjeti-sarflanmayapti/) yordam beradi. Natijani baholayotganda [atributsiya oynasini](/blog/meta-atributsiya-oynasi/) hisobga oling: ariza bir necha kundan keyin ham hisobga tushishi mumkin.
+
+## Qaysi byudjet bilan boshlash: qaror jadvali
+
+| Vaziyat | Nima qilish kerak |
+|---|---|
+| Avval hech reklama qilmagansiz | Test byudjeti: 2–3 video, 1–2 hafta, bitta auditoriya |
+| Test o‘tdi, ariza narxi chegaradan past | Byudjetni bosqichma-bosqich oshiring |
+| Ariza arzon, sotuv yo‘q | Byudjetni to‘xtating, savol va qo‘ng‘iroqlarni tekshiring |
+| Ariza chegaradan qimmat | Avval video va taklifni almashtiring |
+| Menejerlar ulgurmayapti | Byudjetni oshirmang, javob tartibini tuzing |
+
+Meta yordamiga ko‘ra, reklama guruhi oxirgi muhim o‘zgarishdan keyingi haftada taxminan 50 ta optimizatsiya natijasi to‘play olmasa, «Learning limited» holati chiqishi mumkin ([rasmiy tushuntirish](https://www.facebook.com/business/help/269269737396981)). Bu jarima emas, ammo byudjetni juda ko‘p guruhga bo‘lmaslikka sabab. Kunlik byudjet esa o‘rtacha hisoblanadi: ayrim kunlarda sarf ko‘proq chiqishi mumkin, haftada esa kunlik byudjetning 7 barobaridan oshmaydi ([kunlik byudjet haqida](https://www.facebook.com/business/help/190490051321426)).
 
 ## Targetolog xizmati narxi qanday shakllanadi
 
@@ -95,6 +150,19 @@ Qaysi model bo‘lishidan qat'i nazar, nimaga pul to‘layotganingizni aniqlang:
 | Kontent: video, montaj, dizayn | $100 | 14% |
 | **Jami** | **$700** | 100% |
 
+Shu misolning so‘mdagi ko‘rinishi (1 dollar = 12 000 so‘m):
+
+| Modda | So‘mda |
+|---|---|
+| Reklama byudjeti | 4 800 000 |
+| Targetolog xizmati | 2 400 000 |
+| Kontent | 1 200 000 |
+| **Jami** | **8 400 000** |
+
+Ariza narxi 2 dollar bo‘lsa, 400 dollarlik byudjet 200 ariza beradi. Kabinet bo‘yicha har biri 24 000 so‘m, barcha xarajat bilan esa 8 400 000 ÷ 200 = 42 000 so‘m. Qarorni aynan shu to‘liq narxga qarab qabul qiling.
+
+Bu shartli raqamlar, agentligimizning narx ro‘yxati emas.
+
 Ko‘p tadbirkorlar faqat reklama byudjetini hisoblaydi va qolgan xarajatlarni unutadi. Bitta mijoz narxini hisoblaganda barcha moddalarni qo‘shing — bu haqda [ROMI](/blog/romi-hisoblash/) maqolasida.
 
 ![Kontent narxi: nimaga pul ketadi](/img/blog/illus/target-reklama-narxi-ozbekistonda-2.jpg 1200x675)
@@ -120,6 +188,25 @@ Meta'da reklama kabineti valyutasi tanlanadi va to‘lov odatda karta orqali ama
 
 Ariza narxi bir necha hafta davomida maqsaddan barqaror past bo‘lsa, sotuv bo‘limi qo‘shimcha arizalarni qabul qila olsa va ROMI musbat bo‘lsa. Byudjetni bosqichma-bosqich oshiring — keskin oshirish natijani beqaror qilishi mumkin.
 
+## Nusxa oling: byudjet hisobi shabloni
+
+```
+Oyiga kerakli mijoz soni: ____
+Arizadan sotuvga konversiya (%): ____
+O‘rtacha chek (so‘m): ____
+Yalpi foyda (%): ____
+Kutilayotgan ariza narxi ($): ____
+Kerakli arizalar = mijozlar ÷ konversiya
+Reklama byudjeti = arizalar × ariza narxi
+Chegara ariza narxi = foyda (so‘m) × konversiya × reklamaga ulush
+Targetolog xizmati (so‘m): ____
+Kontent (so‘m): ____
+Jami oylik xarajat: ____
+Bitta mijozning narxi = jami ÷ mijozlar soni
+```
+
+Uni targetologga yuboring va har bir qatorni kim hisoblashini kelishib oling. Konversiyani bilmasangiz, o‘tgan oydagi arizalar va sotuvlar sonini sanang.
+
 ## Ko‘p uchraydigan xatolar
 
 - Faqat reklama byudjetini hisoblab, kontent va xizmat narxini unutish.
@@ -137,7 +224,7 @@ Ariza narxi bir necha hafta davomida maqsaddan barqaror past bo‘lsa, sotuv bo�
 | Ta'lim va tibbiyot | Ko‘pincha yuqori | Bir necha hafta | Ishonch, mutaxassis kontenti |
 | Ko‘chmas mulk, B2B | Yuqori | Oylar | Saralash, uzun voronka |
 
-Bu raqamlar emas, yo‘nalish: aniq ariza narxini faqat o‘z testingiz ko‘rsatadi.
+Bu yo‘nalish, aniq son emas: o‘z arizangiz narxini faqat o‘z testingiz ko‘rsatadi.
 
 ![Reklamadan oldin nima tayyor bo‘lishi kerak](/img/blog/illus/target-reklama-narxi-ozbekistonda-3.jpg 1200x675)
 
@@ -181,7 +268,7 @@ Arizalar ham kamayadi. Barcha kampaniyalarni teng qisqartirmang — eng kuchsizl
 
 ## Xulosa
 
-Target reklama narxi — bu reklama byudjeti, mutaxassis xizmati va kontentning yig‘indisi. Byudjetni kerakli mijozlar soni, konversiya va ariza narxidan kelib chiqib hisoblasangiz, reklama "xarajat" emas, oldindan bashorat qilinadigan investitsiyaga aylanadi. Level Marketing'da brifdan keyin aynan shu hisobni birga qilamiz va kutilayotgan ariza narxini oldindan aytamiz.
+Target reklama narxi — bu reklama byudjeti, mutaxassis xizmati va kontentning yig‘indisi. Byudjetni kerakli mijozlar soni, konversiya va ariza narxidan kelib chiqib hisoblasangiz, reklama "xarajat" emas, oldindan bashorat qilinadigan investitsiyaga aylanadi. O‘z raqamlaringiz bilan hisoblab ko‘rmoqchi bo‘lsangiz, Level Marketing bepul auditga taklif qiladi.
 
 ## Shu mavzuda yana
 

@@ -1,15 +1,17 @@
 ---
-title: PR nima: kichik va o‘rta biznes uchun jamoatchilik bilan aloqa
-description: PR nima va u reklamadan nimasi bilan farq qiladi: OAV, Telegram kanallar, tadbirlar, ekspert izohlari va inqiroz paytidagi xabarlar uchun amaliy reja.
+title: PR nima: turlari, misollar, press-reliz namunasi va reja
+description: PR nima va reklamadan farqi: turlari, tayyor press-reliz namunasi, bir oylik reja, so‘mda byudjet hisobi va inqirozda birinchi 24 soat tartibi.
 date: 2026-11-27
+updated: 2026-12-24
 slug: pr-nima
 type: article
 tags: PR, jamoatchilik bilan aloqa, brend, obro‘
 key: pr-nima
 rubric: brend
+cohort: quality
 ---
 
-**PR nima** degan savolga ko‘p tadbirkor «gazetada maqola chiqarish» yoki «blogerga pul berib maqtatish» deb javob beradi. Aslida PR — kompaniya haqida odamlar nima o‘ylashini boshqarish ishi: kim gapiradi, qayerda, qanday so‘zlar bilan va muammo bo‘lganda qanday javob beriladi. Bu maqolada PR’ni kichik va o‘rta biznes tilida tushuntiramiz: kanallar, reja, ekspert izohi, inqiroz va natijani o‘lchash.
+**PR nima?** PR (public relations, jamoatchilik bilan aloqa) — kompaniya haqida boshqalar nima deyishi va o‘ylashini boshqarish ishi: jurnalist, kanal muallifi, mijoz va ekspert orqali. Reklamada o‘zingiz gapirasiz va joy uchun to‘laysiz, PR’da ishonch yig‘asiz. Quyida turlari, press-reliz namunasi, oylik reja va byudjet hisobi.
 
 ## PR nima: oddiy ta’rif
 
@@ -38,6 +40,19 @@ PR va brend bir-biriga bog‘liq. Brend — mijoz ongidagi tasavvur, PR esa shu 
 Muhim nuqta: Telegram kanalda pul to‘lab chiqarilgan post — PR emas, reklama. «Reklama to‘g‘risida»gi qonunning 18-moddasiga ko‘ra reklama qanday shaklda bo‘lmasin, uni reklama sifatida tanib olish mumkin bo‘lishi kerak — batafsil [qonun haqidagi maqolada](/blog/reklama-togrisidagi-qonun/). Pullik joylashni qanday tanlash va o‘lchash esa [Telegram kanallarda reklama](/blog/telegram-kanallarda-reklama/) maqolasida.
 
 > PR reklamani almashtirmaydi: reklama bugungi arizani olib keladi, PR esa ertangi ishonchni yig‘adi.
+
+## PR turlari: misollar bilan
+
+| PR turi | Kim bilan gaplashamiz | Shartli misol |
+|---|---|---|
+| OAV bilan ishlash | jurnalistlar, biznes saytlar | Namangandagi fabrika birinchi eksport partiyasi haqida xabar beradi |
+| Ekspert PR | kanal va podkast auditoriyasi | yurist ijarachilar uchun o‘zgarishni tushuntiradi |
+| Mijoz PR’i | xaridorlar | klinika xaritadagi har bir sharhga shu kuni javob beradi |
+| Asoschi PR’i | obunachilar, hamkorlar | tarmoq egasi yangi filial qanday ochilganini yozadi |
+| Ichki PR | xodimlar | jamoa yangilikni Instagram’dan oldin eshitadi |
+| Inqiroz PR’i | janjalni ko‘rgan hamma | birinchi soatlarda halol bayonot |
+
+«Oq» PR ochiq va halol, «qora» PR esa raqibga qarshi yolg‘on gap tarqatish. Ikkinchisiga yaqinlashmang: obro‘ga putur yetkazuvchi ma’lumot tarqatgan shaxsga da’vo qilish mumkin, tor bozorda manba ham tez topiladi.
 
 ## O‘zbekistonda PR kanallari
 
@@ -84,6 +99,22 @@ Jurnalist yoki kanal sizga «yaxshi kompaniya» bo‘lganingiz uchun emas, qiziq
 
 Har bir sabab uchun bitta savolga javob bering: «Buni o‘qigan odam nimani biladi yoki nimaga hayron qoladi?» Javob topilmasa, bu reklama posti, PR sababi emas.
 
+## Level Marketing tajribasi: PR reklama ortidagi ikkinchi qavat
+
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. PR agentligi emasmiz, lekin reklama va obro‘ga birga qarashni maslahat beramiz: e’lonni ko‘rgan odam ariza qoldirishdan oldin kompaniya nomini qidirib ko‘rishi mumkin. U yerda hech narsa topilmasa yoki faqat eski shikoyat chiqsa, reklama puli qiyinroq ishlaydi.
+
+Shundan uchta amaliy maslahat:
+
+- reklamani yoqishdan oldin brend nomini Google, xaritalar va Telegram’da o‘zingiz qidirib ko‘ring;
+- ekspert yoki asoschi yuzini ko‘rsating: shaxsiy brend yuristlar, shifokorlar va ekspertlarda qanday ishlaganini [shaxsiy brend keyslarida](/blog/keys-shaxsiy-brend/) ko‘rsatganmiz;
+- yaxshi izoh olish uchun xizmat sifatini tartibga soling: yangi lidga biz 30 daqiqa ichida javob beramiz, javobsiz qolgan ariza esa salbiy sharhga aylanishi mumkin.
+
+O‘z videolarimizdan yana bir saboq: biz 3 000 ga yaqin reklama videomizni tahlil qilib, birinchi soniyalar va ushlab qolishni lid narxi bilan solishtirganmiz. PR materiali ham shunday: birinchi jumlada raqam yoki hodisa bo‘lmasa, o‘quvchi ketadi.
+
+Bitta oddiy odat ham PR’ga yordam beradi. Har oyda rahbar bilan hisobot ko‘rilganda «mijozlar nimani so‘rayapti va nimadan norozi» degan ikki savolga javob yozing. Biz o‘z mijozlarimizga oylik hisobotni ofisida shaxsan taqdim etamiz va shunday uchrashuv axborot sababini topish uchun qulay payt: eng ko‘p takrorlangan savol ertangi ekspert izohiga, eng ko‘p uchragan shikoyat esa xizmatdagi tuzatishga aylanadi.
+
+Reklama va ochiq ma’lumotlaringiz bir-biriga mos kelishini tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
+
 ## Kichik biznes uchun PR rejasi: 6 qadam
 
 ### 1. Maqsadni bir jumlada yozing
@@ -109,6 +140,54 @@ Bir papkada: kompaniya haqida qisqa matn, logotip, rahbar surati, mahsulot surat
 ### 6. Oylik ritm o‘rnating
 
 Oyiga kamida bitta axborot sababi va bitta chiqish. Kichik bo‘lsa ham doimiy ritm bir martalik katta maqoladan ko‘ra ko‘proq foyda beradi.
+
+## Bir oylik PR rejasi: tayyor shablon
+
+Egasi yoki marketolog oyiga 6–8 soat ajratsa, shu jadval yetadi.
+
+| Hafta | Ish | Natija |
+|---|---|---|
+| 1 | maqsad va uchta asosiy xabarni yozish | bir sahifa |
+| 1 | 20 ta kanal va nashr ro‘yxati | jadval: mavzu, muallif, aloqa |
+| 2 | press-kit va spiker tayyorlash | bitta papka, bitta odam |
+| 3 | bitta axborot sababi va 10 ta shaxsiy xat | 1–2 chiqish |
+| 4 | sharhlarga javob, eslatmalarni yozish | yarim sahifalik hisobot |
+
+## PR byudjeti: so‘mda hisob namunasi
+
+Quyidagi raqamlar shartli misol, bozor narxi emas. Toshkentdagi kichik klinika uchun:
+
+| Xarajat | Hisob | So‘m |
+|---|---|---|
+| Rahbar vaqti | 4 soat × 100 000 | 400 000 |
+| Marketolog vaqti | 8 soat × 50 000 | 400 000 |
+| Surat va press-kit | bir martalik | 300 000 |
+| Ochiq eshiklar kuni | choy va materiallar | 400 000 |
+| **Jami oyiga** | | **1 500 000** |
+
+Natijani ham so‘mga o‘girib ko‘ring. Aytaylik, oy davomida 6 kishi «sizni kanaldagi maqoladan eshitdim» dedi, 2 tasi mijoz bo‘ldi va har birining o‘rtacha foydasi 900 000 so‘m. Foyda 1 800 000 so‘m, xarajatdan 300 000 so‘m ortiq. Bu hisobda uzoq muddatli ishonch hisoblanmagan, shuning uchun bir oylik natijaga qarab PR’ni yopib qo‘ymang.
+
+## Qaysi vaziyatda PR, qaysisida reklama
+
+| Vaziyat | Asosiy vosita |
+|---|---|
+| Bu hafta ariza kerak | reklama |
+| Mahsulot qimmat va mijoz uzoq o‘ylaydi | PR + reklama |
+| Yangi turdagi xizmat, odamlar tushunmaydi | ekspert PR’i |
+| Salbiy video tarqaldi | inqiroz PR’i, reklamani vaqtincha qayta ko‘rish |
+| Filial ochilyapti | tadbir va mahalliy kanallar |
+
+## Press-reliz namunasi: to‘ldirilgan
+
+Shartli misol, bo‘sh joylarga o‘z ma’lumotingizni qo‘ying:
+
+- **Sarlavha:** Chilonzordagi stomatologiya 500 nafar birinchi sinf o‘quvchisining tishini bepul ko‘radi.
+- **Birinchi abzats:** 10–25 avgust kunlari N klinikasi 6–7 yoshli bolalarni bepul ko‘rikdan o‘tkazadi. Yozilish: telefon raqami.
+- **Tafsilot:** o‘tgan yili shifokorlar 1 200 bolani qabul qilgan, har ikkinchisida ota-ona bilmagan karies topilgan.
+- **Iqtibos:** «Sut tishini davolash doimiy tish sog‘lom chiqishi uchun kerak. Ko‘rik yetti daqiqa oladi», — deydi shifokor.
+- **Kompaniya haqida:** ikki qator, sayt, aloqa uchun ism va telefon.
+
+Xatga qo‘shimcha: «Maktabga tayyorgarlik haqida yozgansiz, bolalar tishi bo‘yicha yangi raqamlarimiz bor, surat ham yuboraman».
 
 ## Press-reliz va jurnalistga xat
 
@@ -185,6 +264,8 @@ Bitta chiqish bir necha kun ichida trafik va qo‘ng‘iroq berishi mumkin, leki
 ## Xulosa
 
 PR — boshqalar siz haqingizda gapirishi uchun sabab va sharoit yaratish. Reklama bugungi arizani beradi, PR esa ertangi ishonchni yig‘adi: OAV va Telegram kanallar, ekspert izohlari, tadbirlar, asoschi va mijozlar orqali. Maqsadni yozing, axborot sabablari ro‘yxatini tuzing, spiker va press-kitni tayyorlang, inqiroz rejasini oldindan yozing va natijani eslatmalar hamda brend qidiruvi bilan o‘lchang.
+
+Ta’riflar va qoidalar uchun manbalar: [PRSA: PR haqida](https://www.prsa.org/about/all-about-pr), [«Reklama to‘g‘risida»gi qonun](https://lex.uz/docs/6052633) va brend qidiruvini kuzatish uchun [Google Search Console](https://search.google.com/search-console/about).
 
 Level Marketing bepul audit paytida reklamangiz va kompaniya haqidagi ochiq ma’lumotlar bir-birini qo‘llab-quvvatlayotganini ham ko‘rib chiqishi mumkin.
 

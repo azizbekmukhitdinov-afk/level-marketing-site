@@ -1,7 +1,8 @@
 ---
 title: Didox for business: e-invoices, signing and first steps
-description: What Didox is, which documents it handles, signing with an electronic key, API access and what to check in its tariff as of December 2026. Steps, tables, AI prompts.
+description: What Didox is, which documents it handles, signing with an electronic key, API access and official per-document tariffs as of December 2026. Steps, tables, AI prompts.
 date: 2026-12-12
+updated: 2026-12-24
 slug: didox-for-business
 type: article
 tags: Didox, electronic document flow, e-invoice, E-IMZO, Uzbekistan
@@ -9,7 +10,7 @@ key: didox-biznes-uchun
 rubric: biznes
 ---
 
-Didox (didox.uz) is an electronic document exchange service in Uzbekistan: you sign invoices and other primary documents with an electronic digital signature and send them to a counterparty without paper. The official site describes it as free for most enterprises. Its tariff page is not readable as plain text, so this article gives no sums: check the price in your account (as of December 2026).
+Didox (didox.uz) is an electronic document exchange service in Uzbekistan: you sign invoices and other primary documents with an electronic digital signature and send them to a counterparty without paper. Up to 10 outgoing documents a month are free; above that a document costs 350–800 soums ([official tariffs](https://didox.uz/tariffs), December 2026).
 
 ## What Didox is and who makes it
 
@@ -24,9 +25,19 @@ From the app listing and the official API documentation, these are confirmed:
 
 Contracts and powers of attorney: we could not confirm them on the official site, but [buxgalter.uz](https://buxgalter.uz/publish/doc/text168282_kak_zaklyuchit_dogovor_v_elektronnoy_forme_testiruem_novyy_funkcional) reports that Didox supports electronic contracts and powers of attorney. The counterparty's operator must support contracts too. Open those sections in your own account before you build a process on them.
 
-## How much Didox costs: what to check
+## How much Didox costs: official tariffs
 
-We cannot quote a reliable figure because the tariff page was not readable. The site describes the service as free for most enterprises, and numbers on third-party sites may be out of date.
+The price depends on how many documents you send in a month. The [tariff page](https://didox.uz/tariffs) showed this in December 2026:
+
+| Outgoing documents a month | Price per document |
+|---|---|
+| up to 10 | 0 soums |
+| 11–100 | 800 soums |
+| 101–1,000 | 500 soums |
+| more than 1,000 | 400 soums |
+| more than 10,000 | 350 soums |
+
+Once you pass a threshold, the new price applies to all documents of that month, so 101 documents (50,500 soums) cost less than 100 (80,000 soums). Deleted and rejected documents count too. Tariffs change, so open the page again before you pay.
 
 Write down from your account or from support:
 
@@ -70,7 +81,7 @@ One important detail: Didox's API needs a partner token issued by an account man
 
 ## Does Didox have AI?
 
-The official sources (site description, app listing, API docs) mention no AI features, so we do not promise any. Put AI next to the service: ChatGPT, Claude or Gemini can check the text before you send it.
+Yes, in a separate paid service: Tuzuk reviews contracts and points out risks and disputed wording. The tariff page lists its Standart plan at 199,000 soums (December 2026). You can also check a text in ChatGPT, Claude or Gemini before you send it. For an important deal, still ask a lawyer.
 
 **Prompt 1: review a contract draft.** Remove tax IDs, bank accounts and prices first:
 
@@ -110,7 +121,7 @@ This is an illustrative example, use your own numbers. A wholesale company proce
 | Per month | 300 × 15 = 4,500 minutes = 75 hours | 300 × 3 = 900 minutes = 15 hours |
 | Difference | | 60 hours |
 
-Multiply 60 hours by the cost of an employee hour and compare it with the Didox tariff. If the tariff is free for you, the sum is simple. Above all, a late document means late money, as a buyer sometimes holds payment until the document is signed. More in [accounts receivable and payable](/en/blog/accounts-receivable-and-payable/).
+Multiply 60 hours by the cost of an employee hour and compare it with the Didox tariff: 300 documents cost 150,000 soums (300 × 500). Above all, a late document means late money, as a buyer sometimes holds payment until the document is signed. More in [accounts receivable and payable](/en/blog/accounts-receivable-and-payable/).
 
 ## Data safety
 
@@ -136,7 +147,7 @@ If you have not chosen a tax regime yet, start with [choosing a tax regime in Uz
 A service where invoices and other primary documents are signed with an electronic key and sent electronically. It has a web account and a mobile app.
 
 ### Is Didox free?
-The site says it is free for most enterprises. Ask support or check your account for the exact limit and price.
+Up to 10 outgoing documents a month are free. From the 11th, a document costs 800 soums, and larger volumes cost less per document.
 
 ### Do I need an electronic key for Didox?
 Yes, sign-in and document signing go through E-IMZO. The API also has password login, but documents are still signed with the key.

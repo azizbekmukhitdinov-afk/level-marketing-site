@@ -2,6 +2,7 @@
 title: Cost per lead in Uzbekistan by industry: 2026 data
 description: Cost per lead in Uzbekistan by industry: education, clinics, furniture, B2B, electronics and real estate. Our own ad-account data plus a budget formula.
 date: 2026-12-06
+updated: 2026-12-24
 slug: cost-per-lead-by-industry-uzbekistan
 type: article
 tags: cost per lead, CPL, paid ads, ad budget, Uzbekistan
@@ -9,7 +10,7 @@ key: lid-narxi-sohalar-boyicha
 rubric: target
 ---
 
-Cost per lead in Uzbekistan averages from $0.39 to $5.26 depending on the industry: electronics shops pay the least, furniture and interior businesses the most. A lead costs about $1.90 in education, $0.48 in clinics, $1.89 in B2B and $2.02 in real estate. These are Level Marketing's own figures from client ad accounts up to November 2026.
+Cost per lead in Uzbekistan averages from $0.39 to $4.39 depending on the industry: electronics shops pay the least, furniture and interior businesses the most. A lead costs about $1.59 in education, $0.49 in clinics, $1.89 in B2B and $2.02 in real estate. These are Level Marketing's own figures from client ad accounts up to November 2026.
 
 ## Cost per lead by industry: the table
 
@@ -18,12 +19,12 @@ Cost per lead in Uzbekistan averages from $0.39 to $5.26 depending on the indust
 | Industry | Average cost per lead, $ | Range inside, $ |
 |---|---|---|
 | Electronics and tools shops | ~0.39 | 0.16–0.47 with instalments |
-| Clinics and medicine | ~0.48 | 0.15–3.0 by service |
+| Clinics and medicine | ~0.49 | 0.15–3.0 by service |
+| Education | ~1.59 | Language schools 3.4–3.8; courses with a free first step 0.4–1.0 |
 | Dentistry (small sample) | ~1.71 | — |
 | B2B and production | ~1.89 | 1.05–4.5 |
-| Education | ~1.90 | Language schools 3.4–3.8; courses with a free first step 0.4–1.0 |
 | Real estate | ~2.02 | 1.29 across the whole country |
-| Furniture and interior | ~5.26 | Interior design ~7.2; ready furniture 1–3 |
+| Furniture and interior | ~4.39 | Interior design ~7.2; ready furniture 1–3 |
 
 Notice that the spread inside one industry can be wider than the gap between industries. A medical lead can cost $0.15 or $3. So "what does a lead cost in my industry?" is half a question. Ask: for which service, and with what first step? If the term is new to you, start with [what is a lead](/en/blog/what-is-a-lead/).
 
@@ -55,12 +56,12 @@ Because you need a sale, not an enquiry. **Cost per sale = cost per lead ÷ lead
 | Industry (cost per lead) | 2% buy | 5% buy | 10% buy |
 |---|---|---|---|
 | Electronics shop (0.39) | $19.5 | $7.8 | $3.9 |
-| Clinic (0.48) | $24 | $9.6 | $4.8 |
+| Clinic (0.49) | $24.5 | $9.8 | $4.9 |
+| Education (1.59) | $79.5 | $31.8 | $15.9 |
 | Dentistry (1.71) | $85.5 | $34.2 | $17.1 |
 | B2B (1.89) | $94.5 | $37.8 | $18.9 |
-| Education (1.90) | $95 | $38 | $19 |
 | Real estate (2.02) | $101 | $40.4 | $20.2 |
-| Furniture and interior (5.26) | $263 | $105.2 | $52.6 |
+| Furniture and interior (4.39) | $219.5 | $87.8 | $43.9 |
 
 The conversion columns are arithmetic, not our statistics. Take your own rate from your CRM; the method is in [what is conversion rate](/en/blog/what-is-conversion-rate/).
 
@@ -127,7 +128,7 @@ Your best norm is your own last three months. Here is how to build it: [marketin
 
 ### What is the average cost per lead in Uzbekistan?
 
-A single average is no use: in our data, industry averages run from $0.39 to $5.26. Read the row for your industry.
+A single average is no use: in our data, industry averages run from $0.39 to $4.39. Read the row for your industry.
 
 ### Is the cost of targeted ads the same as cost per lead?
 

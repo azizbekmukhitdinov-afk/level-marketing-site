@@ -2,7 +2,7 @@
 title: Poe AI nima: bitta obuna ichida ko‘p model, ball va narx
 description: Poe AI nima, hisoblash ballari qanday sarflanadi, narx, O‘zbekistondan to‘lov, qachon bitta obuna arzon, o‘z botingizni yaratish va maxfiylik xavflari.
 date: 2026-12-11
-updated: 2026-12-23
+updated: 2026-12-24
 slug: poe-ai-biznes-uchun
 type: article
 tags: Poe, AI aggregator, chatbot, AI narxi, biznes
@@ -40,7 +40,7 @@ Aniq raqamlarni faqat rasmiy sahifa — poe.com/subscription_plans’da tekshiri
 
 ## Poe AI qanday sotib olinadi: O‘zbekistondan to‘lov
 
-“Poe ai sotib olish” so‘rovining asl muammosi — to‘lov. Poe xalqaro kartalar (Visa/Mastercard) yoki Apple/Google do‘kon to‘lovi orqali pul oladi. O‘zbekiston kartalari (Uzcard, Humo) bilan to‘g‘ridan to‘g‘ri to‘lash mumkinmi, bizda tasdiq yo‘q. To‘lashdan oldin mamlakat va to‘lov shartlarini [Poe’ning obuna bo‘yicha savol-javob sahifasida](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) tekshiring; ilovadagi obuna App Store yoki Google Play orqali to‘lanadi.
+“Poe ai sotib olish” so‘rovining asl muammosi — to‘lov. Poe xalqaro kartalar (Visa/Mastercard) yoki Apple/Google do‘kon to‘lovi orqali pul oladi. O‘zbekiston kartalari (Uzcard, Humo) bilan to‘g‘ridan to‘g‘ri to‘lash mumkinmi, bizda tasdiq yo‘q. [Poe’ning rasmiy jadvaliga](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) ko‘ra, O‘zbekistonda obuna App Store va Google Play orqali mavjud; poe.com saytidagi to‘lov mamlakat uchun belgilanmagan.
 
 Tavsiya: avval bepul hisob ochib, saytga o‘zbek IP’dan kira olasizmi, tekshiring. Keyin to‘lov usulingizni sinang. Boshqa birovning kartasi yoki noma’lum “qayta sotuvchilar” orqali sotib olmang: hisob bloklanishi va pul yo‘qolishi xavfi bor.
 
@@ -135,7 +135,7 @@ Bepul reja bor, lekin kunlik ball limiti kichik. Aniq shartlar poe.com’da.
 
 ### Poe O‘zbekistonda ishlaydimi?
 
-Mamlakatlar bo‘yicha joriy shartlarni [Poe’ning obuna bo‘yicha savol-javob sahifasida](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) ko‘ring, bepul hisobda saytni sinang va to‘lov usulingiz o‘tishini tekshiring.
+Ha, obuna mavjud. [Poe’ning rasmiy mamlakatlar jadvalida](https://help.poe.com/hc/en-us/articles/19945140063636-Poe-Subscriptions-FAQs) O‘zbekiston App Store va Google Play uchun belgilangan, poe.com sayti uchun esa belgi yo‘q (2026-yil 24-dekabrda tekshirildi). Demak, obunani telefondagi ilova orqali olish kerak. Do‘kon qaysi kartani qabul qilishi Apple yoki Google hisobingizga bog‘liq.
 
 ### Poe qaysi modellarni beradi?
 

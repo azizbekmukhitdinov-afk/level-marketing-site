@@ -1,155 +1,209 @@
 ---
-title: Didox nima: hujjat almashinuvi, ERI va birinchi hisob-faktura
-description: Didox nima, qanday hujjatlar bilan ishlaydi, ERI bilan kirish, API va 2026-yil dekabr holatida nimani tekshirish kerak. Qadamlar, jadval va tayyor so‘rovlar.
+title: Didox nima: tarif, ERI va birinchi hisob-faktura
+description: Didox nima: rasmiy tariflar so‘mda, 100 va 101 ta hujjat orasidagi farq, ERI bilan kirish, birinchi hisob-faktura namunasi va 2026-yil dekabr holati.
 date: 2026-12-12
 slug: didox-biznes-uchun
 type: article
-tags: Didox, elektron hujjat almashinuvi, elektron hisob-faktura, ERI, E-IMZO
+tags: Didox, elektron hujjat almashinuvi, elektron hisob-faktura, ERI, Didox tarifi
 key: didox-biznes-uchun
 rubric: biznes
+cohort: quality
+updated: 2026-12-24
 ---
 
-Didox (didox.uz) — O‘zbekistonda elektron hujjat almashinuvi xizmati: u orqali hisob-faktura va boshqa birlamchi hujjatlarni ERI bilan imzolab, kontragentga qog‘ozsiz yuborasiz. Rasmiy saytda xizmat «ko‘pchilik korxonalar uchun bepul» deb yozilgan. Tarif jadvalini sayt ochiq ko‘rsatmagani uchun bu maqolada summa yo‘q — narxni kabinetda tekshiring (2026-yil dekabr holatiga).
+Didox nima? Bu [didox.uz](https://didox.uz) manzilidagi elektron hujjat almashinuvi xizmati: hisob-faktura va boshqa birlamchi hujjatlarni ERI bilan imzolab, kontragentga qog‘ozsiz yuborasiz. Oyiga 10 tagacha chiquvchi hujjat bepul, undan keyin har bir hujjat 350–800 so‘m turadi ([rasmiy tariflar](https://didox.uz/tariffs), 2026-yil dekabr holatiga).
+
+Bu mustaqil qo‘llanma, Didox’ning sahifasi emas. Parol, ERI kaliti yoki SMS-kodni bizga yubormang.
 
 ## Didox nima va uni kim ishlab chiqargan
 
-Didox — elektron hujjat almashinuvi operatori kabi ishlaydigan veb-xizmat va mobil ilova. App Store’dagi ilova kartasida ishlab chiquvchi sifatida Venkon Group LLC ko‘rsatilgan, ta’rif esa «hisob-fakturalar va boshqa birlamchi hujjatlarni elektron almashing» deb boshlanadi ([App Store](https://apps.apple.com/uz/app/didox-mobile/id1560122378)).
+Didox — veb-kabinet va mobil ilova ko‘rinishidagi elektron hujjat almashinuvi operatori. Ilova kartalarida ishlab chiqaruvchi sifatida Venkon Group LLC ko‘rsatilgan ([App Store](https://apps.apple.com/uz/app/didox-mobile/id1560122378), [Google Play](https://play.google.com/store/apps/details?id=uz.didox.mobile)). Google Play’da ilova 50 mingdan ortiq marta yuklab olingan, oxirgi yangilanish 2026-yil 22-dekabrda.
 
-Ilova kartasi va rasmiy API hujjatiga qarab quyidagilar tasdiqlangan:
+Rasmiy sahifalar va ilova tavsifiga ko‘ra xizmatda:
 
-- hisob-faktura (ESF), gibrid hisob-faktura (dori-darmon varianti ham), TTN va «erkin» hujjatlar;
-- ERI bilan imzolash: E-IMZO ilovasi orqali, so‘nggi versiyalarda esa ilovaning o‘zida;
-- Dipay: Uzcard kartalarini qo‘shish va o‘tkazma tarixi (ilova kartasida);
-- interfeys tili — ruscha va o‘zbekcha (API hujjatida `ru` va `uz` lokalizatsiyasi bor).
+- elektron hisob-faktura (ESF), gibrid hisob-faktura, TTN va «erkin» hujjatlar;
+- ERI bilan imzolash: E-IMZO orqali yoki yangi versiyalarda ilovaning o‘zida;
+- Uzcard kartalarini qo‘shish va o‘tkazmalar tarixi (Dipay);
+- veb-kabinetda rus va o‘zbek tilidagi interfeys;
+- Tuzuk xizmati: shartnomani tekshirish va O‘zbekiston qonunchiligi bo‘yicha AI-chat.
 
-Shartnoma va ishonchnoma haqida: rasmiy saytdan tasdiqni ololmadik, [buxgalter.uz](https://buxgalter.uz/publish/doc/text168282_kak_zaklyuchit_dogovor_v_elektronnoy_forme_testiruem_novyy_funkcional) esa Didox’da elektron shartnoma va ishonchnoma tuzish mumkinligini yozadi. Shartnoma ikkala tomonning operatorida ham yoqilgan bo‘lishi kerak. Ishga tushirishdan oldin kabinetda bu bo‘limlarni o‘zingiz ochib ko‘ring.
+## Didox narxi: rasmiy tarif jadvali
 
-## Didox narxi: nimani tekshirish kerak
+Didox narxi oyiga yuborgan chiquvchi hujjatlaringiz soniga bog‘liq. Tarif [didox.uz/tariffs](https://didox.uz/tariffs) sahifasida, 2026-yil dekabr holatiga shunday:
 
-Didox narxi qancha, degan savolga ishonchli raqam berolmaymiz: tarif sahifasi ochiq matn sifatida o‘qilmadi. Saytning o‘z tavsifida «ko‘pchilik korxonalar uchun bepul» deyilgan, boshqa saytlardagi tarif raqamlari esa eskirgan bo‘lishi mumkin.
-
-Shuning uchun kabinetda quyidagini yozib oling:
-
-| Savol | Nega muhim |
+| Oyiga chiquvchi hujjat | Bitta hujjat narxi |
 |---|---|
-| Oyiga nechta chiquvchi hujjat bepul? | Hajmingiz limitdan oshsa, narx boshlanadi |
-| Limitdan keyin bitta hujjat necha so‘m? | Oyiga 300 hujjatda har so‘m sezilarli |
-| Kiruvchi hujjatni imzolash pullikmi? | Xaridorlar ko‘p bo‘lsa, ko‘p kiruvchi hujjat bo‘ladi |
-| API va ERP integratsiyasi alohida to‘lanadimi? | 1C yoki ombor dasturi bilan bog‘lasangiz |
+| 10 tagacha | 0 so‘m |
+| 11–100 | 800 so‘m |
+| 101–1 000 | 500 so‘m |
+| 1 000 dan ortiq | 400 so‘m |
+| 10 000 dan ortiq | 350 so‘m |
+
+Uchta qoidani yodda tuting. Birinchisi: chegaradan o‘tsangiz, yangi narx oyning **barcha** hujjatlariga qo‘llanadi. Ikkinchisi: o‘chirilgan va rad etilgan hujjatlar ham sanaladi. Uchinchisi: Rossiyadagi hamkor bilan almashinadigan «noformal» hujjat alohida, 20 600 so‘mdan hisoblanadi va kiruvchisi ham pullik.
+
+Qo‘shimcha xizmatlar ham bor: reklamani 30 kunga o‘chirish 5 000 so‘m, alohida menejer bilan ishlash oyiga 100 000 so‘m, shartnomani yuridik tekshirish (Tuzuk, Standart) 199 000 so‘m. Tariflar o‘zgarishi mumkin, to‘lashdan oldin sahifani qayta oching.
+
+## Hisob-kitob: 100 ta va 101 ta hujjat orasidagi farq
+
+Narx butun oyga qo‘llangani uchun chegarada g‘alati holat chiqadi. Bu rasmiy tarifdan hisoblangan misol:
+
+| Oyiga hujjat | Hisob | Jami |
+|---|---|---|
+| 11 | 11 × 800 | 8 800 so‘m |
+| 100 | 100 × 800 | 80 000 so‘m |
+| 101 | 101 × 500 | 50 500 so‘m |
+| 300 | 300 × 500 | 150 000 so‘m |
+| 1 000 | 1 000 × 500 | 500 000 so‘m |
+| 1 001 | 1 001 × 400 | 400 400 so‘m |
+
+Ya’ni 100 ta hujjat 101 tasidan qimmatroq. Oy oxirida hajmingiz 90–100 atrofida bo‘lsa, keyingi oy hujjatlarini sun’iy ko‘paytirish shart emas, lekin narxni buxgalter bilan shu jadval bo‘yicha rejalashtiring. Yillik hisob: oyiga 300 hujjat bilan 1,8 million so‘m.
 
 ## Birinchi hisob-faktura: qadam-baqadam
 
-Interfeys vaqt o‘tishi bilan o‘zgaradi, shuning uchun mantiqni eslab qoling.
+Ekrandagi tugmalar versiyaga qarab farq qilishi mumkin, chunki biz shaxsiy kabinetga kirib tekshirmadik. Mantiq shunday:
 
-1. **ERI tayyorlang.** Direktor yoki vakolatli xodimning kaliti E-IMZO’da bo‘lishi kerak. Kalitsiz xizmatga kirib bo‘lmaydi.
-2. **Didox’da ro‘yxatdan o‘ting.** didox.uz’da tashkilot STIR’i bilan ERI orqali kiring va xizmat shartlarini (oferta) qabul qiling.
-3. **Kontragentni toping.** Uning STIR’i bo‘yicha qidiring. Kontragent ham elektron hujjat almashinuvida bo‘lishi kerak.
-4. **Hujjatni to‘ldiring.** Tovar nomi, IKPU kodi, o‘lchov birligi, miqdor, narx, QQS. Qatorlarni bitta fayldan yuklash mumkin bo‘lsa, Excel shablonidan foydalaning.
-5. **ERI bilan imzolab yuboring.** Hujjat holatini kabinetda ko‘rasiz: yuborildi, imzolandi yoki rad etildi.
-6. **Rad etilsa.** Sababni o‘qing, xatoni to‘g‘rilab yangi hujjat yuboring. Qoidalar va muddatlar uchun [elektron hisob-faktura haqidagi maqolani](/blog/elektron-hisob-faktura/) va soliq xizmatining rasmiy ko‘rsatmasini oching.
+1. **ERI tayyorlang.** Kalit direktor yoki vakolatli xodimda bo‘lsin. Olish tartibi va narxi: [elektron raqamli imzo](/blog/elektron-raqamli-imzo/).
+2. **didox.uz’da kiring yoki ro‘yxatdan o‘ting.** Tashkilot STIR’i va ERI kerak bo‘ladi, ofertani o‘qib qabul qiling.
+3. **Kontragentni toping.** STIR bo‘yicha qidiring. U ham elektron hujjat almashinuvida bo‘lishi kerak.
+4. **Hujjatni to‘ldiring.** Quyidagi namunaga qarang.
+5. **ERI bilan imzolab yuboring.** Holatni kabinetda kuzating: yuborildi, imzolandi yoki rad etildi.
 
-QQS bilan bog‘liq qatorlarda xato qilmaslik uchun [QQS asoslari](/blog/qqs-asoslari/) maqolasidagi hisob misolini ko‘ring.
+### To‘ldirilgan namuna (shartli)
 
-## Kiruvchi shartnomani imzolash
+| Maydon | Namuna |
+|---|---|
+| Sotuvchi | «Misol Savdo» MChJ, STIR 000000000 |
+| Xaridor | «Namuna Qurilish» MChJ, STIR 111111111 |
+| Shartnoma | № 12, 2026-yil 1-dekabr |
+| Tovar | Kabel VVG 3×2,5 |
+| IKPU kodi | tasnif.soliq.uz’dan tovarga mos kod |
+| Miqdor va narx | 200 metr × 9 000 = 1 800 000 so‘m |
+| QQS 12% | 216 000 so‘m |
+| Jami | 2 016 000 so‘m |
 
-Kontragent sizga shartnoma yuborsa, kabinetda «kiruvchi» bo‘limida ko‘rinadi. Imzolashdan oldin uchta narsani tekshiring: tomonlar rekvizitlari, to‘lov muddati va jarima bandi, imzolovchining vakolati. Ishonchli kontragentmi, degan savol uchun [kontragentni tekshirish ro‘yxati](/blog/kontragentni-tekshirish/) tayyor.
+Raqamlar va rekvizitlar shartli. Stavka va to‘lovchi maqomini [QQS asoslari](/blog/qqs-asoslari/) maqolasidan tekshiring; QQS to‘lamaydigan sotuvchi summani QQS bilan ko‘rsatmaydi.
 
-## Didox va boshqa operatorlar: qaysi mezon bo‘yicha tanlanadi
-
-O‘zbekistonda boshqa operatorlar ham bor, ularning joriy ro‘yxatini soliq xizmatidan so‘rang. Brend nomi bo‘yicha emas, mezon bo‘yicha taqqoslang:
-
-| Mezon | Didox bo‘yicha tasdiqlangan | Operatordan so‘rang |
-|---|---|---|
-| Hujjat turlari | ESF, gibrid ESF, TTN, erkin hujjat | Shartnoma, ishonchnoma, dalolatnoma bormi |
-| ERI | E-IMZO, ilovada imzolash | Qaysi kalit turlari ishlaydi |
-| Til | Ruscha, o‘zbekcha | Texnik yordam vaqti |
-| API | Bor, sherik tokeni kerak | Test muhiti, narxi |
-| Mobil ilova | iOS ilovasi bor (App Store) | Android versiyasi, barqarorlik, sharhlar |
-
-Muhim nuqta: Didox API’dan foydalanish uchun sherik tokeni kerak va u hisob menejeri orqali beriladi ([API hujjati](https://api-docs.didox.uz)). Ya’ni «ERP’ni ulaymiz» deganda avval vendordan ruxsat so‘raysiz.
-
-## Didox’da sun’iy intellekt bormi
-
-Rasmiy manbalarda (sayt tavsifi, ilova kartasi, API hujjati) AI funksiyalari haqida gap yo‘q. Shuning uchun «Didox AI» degan narsani va’da qilmaymiz. AI’ni xizmatning yoniga qo‘yasiz: ChatGPT, Claude yoki Gemini hujjatni yuborishdan oldin tekshiradi.
-
-**1-so‘rov: shartnoma loyihasini tekshirish.** Maxfiy ma’lumotni (STIR, hisob raqam, narx) olib tashlab yuboring:
-
-> Quyida O‘zbekistonda yetkazib berish shartnomasi loyihasi (ma’lumotlar yashirilgan). Menga ro‘yxat ber: to‘lov muddati aniqmi, jarima va kechikish bandi bormi, qabul qilish tartibi yozilganmi, nizo hal qilish joyi ko‘rsatilganmi. Har bir kamchilik uchun bitta jumla taklif yoz. Huquqiy maslahat emas, tekshiruv ro‘yxati.
-
-**2-so‘rov: hujjat qatorlarini solishtirish.** Buyurtma va hisob-faktura qatorlarini jadval qilib bering va ikkalasidagi nom, miqdor va narx farqini toping. Natijani baribir o‘zingiz ko‘zdan kechirasiz.
+Xaridor hisob-fakturani 10 kalendar kun ichida tasdiqlashi yoki sababini yozib rad etishi kerak; javobsiz qolgani tasdiqlangan hisoblanadi. Bu va boshqa qoidalar [elektron hisob-faktura](/blog/elektron-hisob-faktura/) maqolasida rasmiy havolalar bilan yozilgan.
 
 ## Level Marketing tajribasi: hujjat tezligi B2B savdosining bir qismi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha, Meta reklama byudjetlarida $600 000 dan ko‘p boshqarilgan. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. B2B va ishlab chiqarishda 10 dan ortiq loyihamiz bor.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi) B2B va ishlab chiqarishda $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bular reklama raqamlari, sotuv emas. Shundan amaliy xulosa: B2B’da lidni olish arzon, uni shartnomaga aylantirish esa jarayon tezligiga bog‘liq.
+Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma orqali kelgan bitta lidning o‘rtacha narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bular reklama raqamlari, sotuv emas. Amaliy xulosa: B2B’da lid nisbatan arzon, uni shartnomaga aylantirish esa jarayon tezligiga bog‘liq.
 
-Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Hujjat uchun ham shu mantiq ishlaydi: xaridor «ha» desa, shartnoma va hisob-faktura o‘sha kuni ketishi kerak. Qog‘ozli kurerni kutish — mijozning fikri sovib qoladigan joy. Elektron almashinuvga o‘tgan kompaniya taklifga qo‘shib shuni ham ayta oladi: «Shartnomani bugun ERI bilan imzolaymiz».
+Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Hujjatda ham shu mantiq ishlaydi: xaridor «ha» desa, shartnoma va hisob-faktura o‘sha kuni ketsin. Qog‘ozli kurerni kutish — qaror sovib qoladigan joy. Taklifnomaga bitta jumla qo‘shing: «Shartnomani bugun ERI bilan imzolaymiz».
 
-Ikkinchi amaliy tavsiya: B2B’da forma o‘rniga ko‘pincha qo‘ng‘iroq tugmasi yaxshi ishlaydi. Qo‘ng‘iroqdan keyin menejer hujjat yuborish uchun xaridorning STIR’ini so‘rashi kerak, shuning uchun skriptga «STIR va hujjat oladigan elektron manzil» savolini kiriting.
+Ikkinchi maslahat: B2B’da forma o‘rniga ko‘pincha qo‘ng‘iroq tugmasi yaxshi ishlaydi. Menejer skriptiga «STIR va hujjat oladigan elektron manzilingiz?» savolini kiriting, shunda suhbatdan keyin hujjat darhol tayyorlanadi.
 
-Ulgurji savdoga reklama bo‘yicha ochiq misolimiz: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Bepul auditda sizning B2B voronkangizni ko‘rib chiqamiz: [/ariza/](/ariza/).
+B2B’da nima kuzatishni ham aytamiz. Haftada bir marta uchta sonni yozib boring:
 
-## Shartli misol: elektron hujjat qancha vaqt tejaydi
+| Ko‘rsatkich | Nima ko‘rsatadi |
+|---|---|
+| Lid → tijorat taklifi (soat) | menejer qanchalik tez javob beradi |
+| Taklif → imzolangan shartnoma (kun) | hujjat va narx bosqichidagi to‘siq |
+| Hisob-faktura → to‘lov (kun) | pul qayerda ushlanib qolyapti |
 
-Bu shartli misol, o‘z raqamlaringizni qo‘ying. Ulgurji kompaniya oyiga 300 ta hujjat (hisob-faktura, TTN, dalolatnoma) rasmiylashtiradi.
+Elektron almashinuv bu sonlardan ikkinchisi va uchinchisini qisqartirishi mumkin, birinchisini esa faqat tartib qisqartiradi. O‘sha uch raqamsiz reklama byudjetini oshirish shoshqaloqlik: avval qayerda vaqt ketayotganini ko‘ring. Reklamadan kelgan har bir lidning manbasini hujjatda ham belgilab qo‘ying, shunda oy oxirida qaysi kanal shartnoma keltirgani ko‘rinadi.
+
+Ulgurji savdo uchun ochiq misol: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Bepul auditda B2B voronkangizni ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
+
+## Kiruvchi shartnomani imzolash
+
+Kontragent shartnoma yuborsa, u kabinetning kiruvchi hujjatlarida ko‘rinadi. Imzolashdan oldin rekvizit, to‘lov muddati, jarima bandi va imzolovchining vakolatini tekshiring. Kompaniyaning o‘ziga ishonch uchun [kontragentni tekshirish ro‘yxati](/blog/kontragentni-tekshirish/) tayyor.
+
+## Didox’da sun’iy intellekt bormi
+
+Ha. Didox’ning veb-kabinetida **Tuzuk** nomli AI bo‘limi bor: shartnoma yuklanadi, u umumiy huquqiy xavflar yoki soliq qoidalari bo‘yicha tahlil beradi, yana O‘zbekiston qonunchiligi bo‘yicha savolga chat-bot javob beradi. Tizimning o‘zida «Tuzuk xato qilishi mumkin, manbalarni tekshiring» degan ogohlantirish bor. Tahlil — yurist o‘rnini bosmaydi.
+
+Umumiy chatbot (ChatGPT, Claude, Gemini) bilan tekshirsangiz, avval STIR, hisob raqam va narxlarni o‘chiring. Tayyor so‘rov:
+
+> Quyida O‘zbekistonda yetkazib berish shartnomasi loyihasi, ma’lumotlar yashirilgan. Tekshiruv ro‘yxati ber: to‘lov muddati aniqmi, kechikish jarimasi bormi, qabul qilish tartibi yozilganmi, nizo qayerda hal qilinadi. Har kamchilikka bitta jumlali taklif yoz. Bu yuridik maslahat emas.
+
+## Vaqt tejash: shartli misol
+
+O‘z raqamlaringizni qo‘ying. Ulgurji kompaniya oyiga 300 ta hujjat rasmiylashtiradi.
 
 | Ko‘rsatkich | Qog‘ozda | Elektron |
 |---|---|---|
-| Bitta hujjatga ketadigan vaqt | 15 daqiqa (chop etish, imzo, kuryer) | 3 daqiqa |
-| Oyiga | 300 × 15 = 4 500 daqiqa = 75 soat | 300 × 3 = 900 daqiqa = 15 soat |
-| Farq | | 60 soat |
+| Bitta hujjatga | 15 daqiqa (chop etish, imzo, kuryer) | 3 daqiqa |
+| Oyiga | 300 × 15 = 4 500 daqiqa (75 soat) | 300 × 3 = 900 daqiqa (15 soat) |
 
-60 soatni xodimning bir soatlik narxiga ko‘paytiring va Didox tarifi bilan solishtiring. Agar tarif sizga bepul bo‘lsa, hisob oddiy. Muhimi, hujjatning kechikishi pul kechikishi: ba’zan xaridor hujjat imzolanmaguncha to‘lovni ushlab turadi. Bu haqda [debitor va kreditor qarz](/blog/debitor-va-kreditor-qarz/) maqolasida.
+Farq 60 soat. Uni buxgalterning bir soatlik narxiga ko‘paytirib, tarif bilan solishtiring: 300 hujjatga Didox 150 000 so‘m turadi. Soatiga 30 000 so‘m deb olsak (shartli), 60 soat 1 800 000 so‘mlik ish vaqti. Kechikkan hujjat pulni ham kechiktiradi: ba’zi xaridorlar imzosiz to‘lamaydi. Bu haqda [debitor va kreditor qarz](/blog/debitor-va-kreditor-qarz/) maqolasida.
 
-## Marketolog Didox’dan nima oladi
+## Hisob-fakturalar jurnali marketologga nima beradi
 
-Hisob-fakturalar jurnali — savdoning eng aniq ro‘yxati. Eksport yoki kabinet ro‘yxatidan uchta jadval chiqadi:
+Bu savdoning eng aniq ro‘yxati, lekin ko‘pincha faqat soliq uchun ochiladi. Oyda bir marta uchta jadval tuzing:
 
-- **Kim nechta marta olgan.** Oyiga bir martadan ko‘p olgan xaridorlar — sodiq mijozlar. Ularga alohida taklif qiling, reklamaga pul sarflamang.
-- **Qaysi mijoz yo‘qolgan.** Oldin har oy olgan, so‘nggi 60 kunda olmagan xaridorlar qo‘ng‘iroq ro‘yxatiga tushadi.
-- **O‘rtacha hujjat summasi.** Bu [o‘rtacha chek](/blog/ortacha-chek-aov/) bilan bir xil mantiq: summani hujjat soniga bo‘lasiz.
+- **Kim necha marta olgan.** Bir oyda bir necha marta olgan xaridorlarga alohida taklif qiling, ularni qayta reklama bilan sotib olish shart emas.
+- **Kim yo‘qoldi.** Oldin har oy olgan, so‘nggi 60 kunda olmagan kompaniyalar qo‘ng‘iroq ro‘yxatiga tushsin.
+- **O‘rtacha hujjat summasi.** Summani hujjat soniga bo‘ling; mantiq [o‘rtacha chek](/blog/ortacha-chek-aov/) bilan bir xil.
 
 Faqat o‘z mijozlaringiz ma’lumotidan foydalaning va uni begona xizmatlarga yuklamang.
 
-## Ma’lumot xavfsizligi
+## Operatorni qaysi mezon bo‘yicha tanlash
 
-- ERI kalitini xodimlar o‘rtasida almashmang: kalit egasi hujjat uchun javob beradi.
-- Xodim ketganda kabinetdagi vakolatini o‘chiring.
-- AI’ga hujjat yuborganda STIR, hisob raqam va narxlarni yashiring.
-- Hujjat nusxalarini o‘z arxivingizga ham saqlang.
+Soliq qo‘mitasining [ro‘yxatida](https://gov.uz/oz/soliq/pages/elektron-hisobvaraq-fakturalar) boshqa operatorlar ham bor. Brendni emas, mezonni solishtiring:
 
-## Kimga Didox kerak
+| Mezon | Didox’da | Boshqa operatordan so‘rang |
+|---|---|---|
+| Bepul hajm | 10 tagacha chiquvchi | Nechta bepul |
+| Narx hisobi | Chegaradan o‘tsa barchasiga qo‘llanadi | Faqat ortiqchasigami |
+| Integratsiya | API bor, sherik tokeni kerak | Buxgalteriya dasturi bilan ulanish |
+| Mobil ilova | iOS va Android | Qaysi tizimlar |
+
+API uchun sherik tokeni hisob menejeridan olinadi, sinov muhiti ham bor ([api-docs.didox.uz](https://api-docs.didox.uz)). 1C yoki ombor dasturini ulashdan oldin shu savolni bering.
+
+## Ko‘p uchraydigan xatolar
+
+- Chegaradan o‘tishni hisobga olmaslik va oy oxirida kutilmagan summa ko‘rish.
+- Xato hujjatni o‘chirib, qaytadan yuborish: o‘chirilgani ham tarifda sanaladi.
+- IKPU kodini tovarga mos bo‘lmagan qilib tanlash.
+- Kiruvchi hujjatlarni haftalab ochmaslik: 10 kunda javob bermasangiz, tasdiqlangan bo‘ladi.
+- ERI kalitini xodimlar o‘rtasida almashish. Xodim ketsa, kabinetdagi vakolatini o‘chiring.
+
+Soxta saytdan ehtiyot bo‘ling: manzil didox.uz ekanini tekshiring, «Didox»ning nomidan kelgan xabardagi havoladan kirmang, kalit parolini hech kimga aytmang.
+
+## Ishga tushirishdan oldingi bir haftalik reja
+
+| Kun | Ish | Natija |
+|---|---|---|
+| 1 | ERI kalitlari va vakolatlarni tekshirish | kim imzolashi aniq |
+| 2 | didox.uz’da tashkilot sifatida kirish | rekvizitlar to‘g‘ri |
+| 3 | 2–3 kontragent bilan sinov hujjati | almashinuv ishlayapti |
+| 4 | IKPU kodlari ro‘yxatini tayyorlash | qatorlarni tez to‘ldirasiz |
+| 5 | oyiga hujjat sonini sanash va tarifni hisoblash | byudjet aniq |
+
+Sinov uchun real, lekin kichik summali hujjatni tanlang va kontragent bilan oldindan kelishing.
+
+## Didox sizga kerakmi
 
 | Holat | Xulosa |
 |---|---|
-| QQS to‘lovchi, ESF muntazam chiqaradi | Kerak: bu asosiy ish |
-| Oyiga 5–10 ta hujjat, bitta operatorda | Yetarli, avval bepul limitni tekshiring |
-| Xaridorlari boshqa operatorda | Aniqlang: ular sizga ulana oladimi |
-| Ombor va kassa avtomatizatsiyasi kerak | Didox emas, [BILLZ](/blog/billz-biznes-uchun/) yoki [REGOS](/blog/regos-biznes-uchun/) kabi dastur, Didox unga ulanadi |
-
-Soliq rejimini hali tanlamagan bo‘lsangiz, avval [soliq rejimini tanlash](/blog/soliq-rejimini-tanlash/) maqolasiga qarang: ESF majburiyati rejimga bog‘liq.
+| Oyiga 10 tagacha hujjat | Bepul hajm yetadi |
+| 100 ga yaqin hujjat | 101 chegarasini tekshirib rejalang |
+| Xaridorlaringiz boshqa operatorda | Ular bilan almashinuvni sinab ko‘ring |
+| Ombor va kassa ham kerak | Avtomatlashtirish dasturi alohida tanlanadi, masalan [BILLZ](/blog/billz-biznes-uchun/) |
 
 ## Savol-javob
 
-### Didox nima?
-Didox — hisob-faktura va boshqa birlamchi hujjatlarni ERI bilan imzolab elektron almashadigan xizmat. Veb-kabinet va mobil ilovasi bor.
-
 ### Didox bepulmi?
-Saytning o‘z tavsifida «ko‘pchilik korxonalar uchun bepul» deyilgan. Aniq limit va narxni kabinetda yoki yordam xizmatidan so‘rang.
+Oyiga 10 tagacha chiquvchi hujjat uchun ha. Undan ko‘pida hajmga qarab bitta hujjat 350–800 so‘m, noformal hujjat 20 600 so‘m.
 
-### Didox’ga ERI kerakmi?
-Ha, kirish va imzolash ERI (E-IMZO) orqali. API hujjatida parol bilan kirish ham bor, lekin hujjat imzosi baribir ERI bilan.
+### Didox’ga kirish uchun ERI kerakmi?
+Ha, hujjatni imzolash uchun ERI shart. API hujjatida parol bilan kirish ham bor, lekin u imzoni almashtirmaydi.
 
-### Didox API’ni qanday olaman?
-Sherik tokeni kerak, uni hisob menejeridan so‘raysiz. Sinov muhiti ham bor ([api-docs.didox.uz](https://api-docs.didox.uz)).
+### Didox Android telefonda ishlaydimi?
+Ha, Google Play’da Didox ilovasi (Venkon Group LLC) bor, iPhone uchun App Store’da ham.
+
+### Didox’da shartnomani AI bilan tekshirsa bo‘ladimi?
+Tuzuk bo‘limi shartnomani tahlil qiladi, pullik tarif bor. Muhim bitimlarni yurist ham ko‘rsin.
 
 ## Xulosa
 
-Didox hujjat aylanishini tezlashtiradi, lekin bu marketing emas, savdo jarayonining qismi. Tarif, kontragent operatori va hujjat turlarini sinab ko‘rmasdan va’da bermang. Savdo voronkangizning qayerida to‘xtashini ko‘rmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga murojaat qiling.
+Didox hujjat aylanishini tezlashtiradi. Tarif jadvalidagi chegaralarni bilsangiz, oylik summani oldindan rejalaysiz, kiruvchi hujjatlarni esa haftada ikki marta ko‘rib turing. Mijoz keladigan voronka qayerda to‘xtashini ko‘rmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga murojaat qiling.
 
 ## Shu mavzuda yana
 
-- [Elektron hisob-faktura: kim, qachon va qanday rasmiylashtiradi](/blog/elektron-hisob-faktura/)
-- [QQS asoslari: kim to‘laydi, stavka va hisob-kitob misoli](/blog/qqs-asoslari/)
-- [ERP nima: CRM va 1C’dan farqi, modullar, talablar shabloni](/blog/erp-nima/)
+- [Elektron hisob-faktura: kim beradi, muddat va namuna 2026](/blog/elektron-hisob-faktura/)
+- [Elektron raqamli imzo (ERI): olish, saqlash va xavfsizlik](/blog/elektron-raqamli-imzo/)
+- [Kontragentni tekshirish: bitimdan oldin 15 daqiqalik ro‘yxat](/blog/kontragentni-tekshirish/)
