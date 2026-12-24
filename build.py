@@ -310,6 +310,18 @@ document.querySelectorAll('#menu a').forEach(function (a) {{
 """
 
 
+def social_links():
+    """Our other public pages: Telegram channel, Facebook, YouTube, LinkedIn."""
+    c = SITE["contacts"]
+    out = []
+    if c.get("telegram_channel"):
+        out.append(("Telegram kanal", "https://t.me/" + c["telegram_channel"].lstrip("@")))
+    for label, key in (("Facebook", "facebook"), ("YouTube", "youtube"), ("LinkedIn", "linkedin")):
+        if c.get(key):
+            out.append((label, c[key]))
+    return out
+
+
 def footer_contacts(lang):
     c = SITE["contacts"]
     links = []
@@ -317,6 +329,8 @@ def footer_contacts(lang):
         links.append(f'<a href="{tg_url()}" target="_blank" rel="noopener">Telegram</a>')
     if c.get("instagram"):
         links.append(f'<a href="https://instagram.com/{c["instagram"].lstrip("@")}" target="_blank" rel="noopener">Instagram</a>')
+    for label, url in social_links():
+        links.append(f'<a href="{url}" target="_blank" rel="noopener">{label}</a>')
     if c.get("phone"):
         tel = re.sub(r"[^\d+]", "", c["phone"])
         links.append(f'<a href="tel:{tel}">{html.escape(c["phone"])}</a>')
@@ -391,6 +405,7 @@ def org_schema(lang):
         s["geo"] = {"@type": "GeoCoordinates", "latitude": SITE["geo"]["lat"], "longitude": SITE["geo"]["lon"]}
         s["hasMap"] = yandex_map_url()
     same = [u for u in (tg_url(), "https://instagram.com/" + c["instagram"].lstrip("@") if c.get("instagram") else "") if u]
+    same += [u for _, u in social_links()]
     if same:
         s["sameAs"] = same
     return s
