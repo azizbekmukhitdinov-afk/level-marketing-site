@@ -186,7 +186,7 @@ Do‘konning o‘zi bepul. Ayrim ilovalar, ichki xaridlar va obunalar pullik; na
 
 ### Play Market tilini qanday o‘zgartiraman?
 
-Google akkaunt sozlamalarida tilni almashtiring: do‘kon shu tildan foydalanadi.
+Telefon sozlamalarida tizim tilini almashtiring: ilovalar qurilma tilidan foydalanadi. Google akkauntidagi til faqat veb-xizmatlarga ta’sir qiladi ([Google yordami](https://support.google.com/accounts/answer/32047)).
 
 ### Bitta xaridni ikkinchi telefonda ishlatsa bo‘ladimi?
 

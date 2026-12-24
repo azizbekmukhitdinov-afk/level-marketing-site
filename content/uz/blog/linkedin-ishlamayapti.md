@@ -41,7 +41,7 @@ Sahifa qotib qolsa, doimiy «texnik ishlar» yozuvi chiqsa yoki manzil satrida r
 ## Telefonda: ilova ochilmasa
 
 1. App Store yoki Google Play’da LinkedIn’ga yangilanish bor-yo‘qligini ko‘ring ([rasmiy tartib](https://www.linkedin.com/help/linkedin/answer/a518693)).
-2. Telefon tizimini yangilang. LinkedIn iOS 13 va Android 6 dan eski tizimlarni qo‘llab-quvvatlamasligini yozgan; hozirgi talabni do‘kondagi sahifada tekshiring.
+2. Telefon tizimini yangilang. iPhone uchun [App Store](https://apps.apple.com/uz/app/linkedin/id288429040) 2026-yil dekabrda kamida iOS 18.0 talab qiladi; Android talabini Google Play sahifasida tekshiring.
 3. Ilovani yopib, telefonni o‘chirib yoqing.
 4. Kirishda davom etsa, ilovani o‘chirib qayta o‘rnating.
 5. Vaqtincha mobil brauzerda linkedin.com orqali ishlang. Brauzerda JavaScript va cookie yoqilgan bo‘lsin.

@@ -29,7 +29,7 @@ Ilova o‘rnatilmagan bo‘lsa, rasmiy do‘kon havolalari va soxta fayllar haqi
 
 ## Payme qanday ochiladi: birinchi kirish
 
-1. Ilovani oching yoki payme.uz’ga kiring va telefon raqamingizni yozing.
+1. Ilovani oching va telefon raqamingizni yozing. 2026-yil 24-dekabrda [payme.uz/login](https://payme.uz/login/) sahifasida kirish faqat ilovada deb yozilgan, bosh sahifada esa raqam maydoni hali bor. Brauzer kirgizmasa, ilovadan foydalaning ([Payme kirish](/blog/payme-kirish/)).
 2. Ro‘yxatdan o‘tsangiz, parol o‘ylab toping.
 3. SMS bilan kelgan kodni kiriting.
 4. PIN-kod qo‘ying.
@@ -176,7 +176,7 @@ Kartangizni ilovaga bog‘laysiz, to‘lov yoki o‘tkazmada pul shu kartadan ye
 
 ### Payme qanday ochiladi?
 
-Ilovani yoki payme.uz’ni ochib telefon raqamingizni kiriting, SMS-kodni yozing va parol qo‘ying.
+Ilovani ochib telefon raqamingizni kiriting, SMS-kodni yozing va parol qo‘ying.
 
 ### Payme nasiya qanday ishlatiladi?
 

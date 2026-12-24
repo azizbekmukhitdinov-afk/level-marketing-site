@@ -7,6 +7,7 @@ type: article
 tags: Adobe Photoshop, retush, banner, PSD, Canva
 key: adobe-photoshop-biznes-uchun
 rubric: brend
+updated: 2026-12-24
 ---
 
 Adobe Photoshop — bu rastr tasvirlar, ya’ni fotosuratlar va piksel grafikasi muharriri: retush, fonni almashtirish, banner va maket yig‘ish uchun. U qatlamlar bilan ishlaydi, shuning uchun har bir element alohida tahrirlanadi. Bepul versiyasi yo‘q, faqat sinov muddati bor; narx 2026-yil dekabr holatiga Adobe sahifasidan olingan.
@@ -21,7 +22,7 @@ Faqat Generative Fill haqida alohida maqolamiz bor: [Photoshop AI: Generative Fi
 
 ## Photoshop narxi (2026-yil dekabr holatiga)
 
-Narxni Adobe’ning [Photoshop sahifasi](https://www.adobe.com/products/photoshop.html) bo‘yicha tekshirdik. Narx mamlakat, soliq va aksiyaga bog‘liq; sahifada “Special pricing on select plans” belgisi bor. Bizga ochilgan sahifada Photoshop yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 AQSH dollari edi. Sizniki boshqacha bo‘lishi mumkin.
+Narxni Adobe’ning [Photoshop sahifasi](https://www.adobe.com/products/photoshop.html) bo‘yicha tekshirdik. Narx mamlakat, soliq va aksiyaga bog‘liq; sahifada “Special pricing on select plans” belgisi bor. Bizga ochilgan sahifada Photoshop yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 AQSH dollari edi. AQSH [tariflar sahifasida](https://www.adobe.com/products/photoshop/plans.html) esa 22,99 dollar, shuning uchun o‘z ekraningizdagi summaga qarang.
 
 | Reja | Nimalar kiradi | Narx |
 |---|---|---|

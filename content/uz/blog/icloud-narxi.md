@@ -58,7 +58,7 @@ Joydan tashqari iCloud+ Private Relay, «Hide My Email», o‘z domeningizdagi p
 
 Bandlar iOS versiyasiga qarab farq qiladi: eskiroqlarida **Subscriptions** yoki **Upgrade to iCloud+**. Kompyuterda (Mac yoki Windows) ham akkaunt sozlamalaridan o‘zgartiriladi.
 
-To‘lov kredit yoki debet karta hamda Apple Account balansi bilan amalga oshiriladi; sovg‘a kartalari iCloud+ uchun qabul qilinmaydi. Muayyan o‘zbek kartasi o‘tishini oldindan va’da qilmaymiz — tekshirib ko‘ring.
+O‘zbekiston uchun Apple [to‘lov usullari ro‘yxatida](https://support.apple.com/en-us/111741) faqat kredit va debet kartalarni ko‘rsatadi. Muayyan o‘zbek kartasi o‘tishini oldindan va’da qilmaymiz — tekshirib ko‘ring.
 
 ## Obunani bekor qilish
 
@@ -92,7 +92,7 @@ Avval band joyni ko‘ring: Settings → ismingiz → iCloud. Shartli hisob: 70 
 | Muammo | Sabab | Nima qilish |
 |---|---|---|
 | «Xotira deyarli to‘ldi» | zaxira va fotolar | keraksizini o‘chiring yoki tarifni oshiring |
-| To‘lov o‘tmayapti | kartani bank yoki Apple qabul qilmadi | kartani va Apple Account balansini tekshiring |
+| To‘lov o‘tmayapti | kartani bank yoki Apple qabul qilmadi | karta sozlamalari va qoldig‘ini tekshiring |
 | Pul ketdi, joy oshmadi | boshqa Apple Account | qaysi akkauntda olganingizni tekshiring |
 | «Ortiqcha to‘lov» haqida shubhali xat | fishing | havolaga bosmang, sozlamalarni o‘zingiz oching |
 

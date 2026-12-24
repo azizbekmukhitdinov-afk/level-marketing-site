@@ -5,10 +5,10 @@ date: 2026-12-13
 slug: google-one-biznes-uchun
 type: article
 tags: Google One, bulutli xotira, Google AI Pro, Workspace, obuna
-updated: 2026-12-23
 cohort: quality
 key: google-one-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Google One — Google hisobingiz xotirasini oshiradigan pullik obuna: hajm Gmail, Drive va Photos uchun umumiy. Bepul 15 GB ustiga O‘zbekistonda 30 GB (oyiga 10 680 so‘m), 100 GB (23 880 so‘m) yoki 5 TB (239 880 so‘m) olish mumkin. Kompaniya boshqaruvi uchun esa Google Workspace kerak.
@@ -58,7 +58,7 @@ Band hajmni bilish uchun [one.google.com/storage](https://one.google.com/storage
 
 Misol: yiliga hisoblasak, Basic 23 880 × 12 = 286 560 so‘m, Google AI Pro 239 880 × 12 = 2 878 560 so‘m (oylik to‘lovda, chegirmasiz). Farq katta, shuning uchun 100 GB dan ortiq kerak bo‘lsa, birinchi navbatda **tozalash** mumkinligini ko‘ring, keyin tarif tanlang.
 
-Yillik to‘lov haqida: sahifada «16 foizgacha» tejash yozilgan. Eng yuqori chegirma bilan hisoblaganda Basic yiliga taxminan 240 700 so‘mdan kam bo‘lmaydi (286 560 × 0,84), aniq yillik summani to‘lov oynasida ko‘rasiz. Hajm kerakligiga ishonchingiz komil bo‘lmasa, avval oylik to‘lovni oling: bir yil oldindan to‘lab, ikki oydan keyin Workspace’ga o‘tish ortiqcha xarajat bo‘ladi.
+Yillik to‘lov haqida: sahifada Basic yiliga 239 880 so‘m (oylik to‘lovga nisbatan 46 680 so‘m tejaladi), Lite 107 880, Google AI Pro 2 399 880 so‘m ([Google One tariflari](https://one.google.com/about/plans), 2026-yil dekabr). Hajm kerakligiga ishonchingiz komil bo‘lmasa, avval oylik to‘lovni oling: bir yil oldindan to‘lab, ikki oydan keyin Workspace’ga o‘tish ortiqcha xarajat bo‘ladi.
 
 ## Google One family: oila ulashuvi va kompaniya
 

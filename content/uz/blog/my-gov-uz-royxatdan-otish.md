@@ -8,6 +8,7 @@ tags: my.gov.uz, OneID, ro‘yxatdan o‘tish, JShShIR, davlat xizmatlari
 key: my-gov-uz-royxatdan-otish
 rubric: biznes
 cohort: reach
+updated: 2026-12-24
 ---
 
 My gov uz ro‘yxatdan o‘tish uchun [my.gov.uz](https://my.gov.uz/uz) saytida **Kirish** → **Ro‘yxatdan o‘tish** tugmasini bosing, pasportingizga bog‘langan telefon raqamini kiriting, SMS kodini tasdiqlang va login-parol o‘ylab toping. Akkaunt OneID tizimida ochiladi va boshqa davlat saytlarida ham ishlaydi.
@@ -90,7 +91,7 @@ Manzil my.gov.uz yoki id.egov.uz bo‘lishi shart. «Ro‘yxatdan o‘tkazib ber
 
 ### My gov uz ro‘yxatdan o‘tish login qanday tanlanadi?
 
-Uni o‘zingiz o‘ylab topasiz. Unutsangiz, telefon raqami va JShShIR bilan SMS orqali tiklanadi.
+my.gov.uz orqali ochsangiz, o‘zingiz o‘ylab topasiz; id.egov.uz saytida [OneID ro‘yxatdan o‘tish](/blog/oneid-royxatdan-otish/) yo‘lida esa login va parol SMS’da keladi. Unutsangiz, telefon raqami va JShShIR bilan SMS orqali tiklanadi.
 
 ### My gov uz ro‘yxatdan o‘tish milliy sertifikat uchun yetarlimi?
 

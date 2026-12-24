@@ -44,7 +44,7 @@ Kartada **SMS-xabarnoma** yoqilgan bo‘lishi kerak; u bankda yoki infokioskda u
 
 ## Payme uz yuklab olish: Windows 10 va kompyuter
 
-Kompyuter uchun o‘rnatiladigan rasmiy dasturni Payme’ning yuklab olish sahifalarida topmadik. Kompyuterda brauzer orqali payme.uz veb-kabinetidan foydalaning: manzilni o‘zingiz yozing. Yordam sahifalarida veb-versiyada karta qo‘shish, parolni tiklash va sozlamalar tartibi ko‘rsatilgan.
+Kompyuter uchun o‘rnatiladigan rasmiy dasturni Payme’ning yuklab olish sahifalarida topmadik. 2026-yil 24-dekabrda [payme.uz/login](https://payme.uz/login/) sahifasida kirish faqat ilovada deb yozilgan, bosh sahifada esa raqam maydoni hali bor. Brauzer kirgizmasa, ilovadan foydalaning ([Payme kirish](/blog/payme-kirish/)). Yordam sahifalarida veb-versiya tartibi hali ham ko‘rsatilgan.
 
 «Payme.exe» yoki kompyuter uchun arxiv taklif qiladigan saytlardan fayl olmang.
 

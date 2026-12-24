@@ -7,6 +7,7 @@ type: article
 tags: Adobe Photoshop, retouching, banner, PSD, Canva
 key: adobe-photoshop-biznes-uchun
 rubric: brend
+updated: 2026-12-24
 ---
 
 Adobe Photoshop is an editor for raster images, meaning photographs and pixel graphics: retouching, background replacement, building banners and layouts. It works in layers, so each element is edited separately. There is no free version, only a trial period; the price below comes from Adobe's page as of December 2026.
@@ -21,7 +22,7 @@ We already have a separate article about Generative Fill alone: [Photoshop AI: G
 
 ## Photoshop price (December 2026)
 
-We checked the price on Adobe's [Photoshop page](https://www.adobe.com/products/photoshop.html). It depends on country, tax and promotions, and the page carries a "Special pricing on select plans" banner. On the page we saw, Photoshop on the annual plan billed monthly was US$10.29 a month including VAT. Yours may differ.
+We checked the price on Adobe's [Photoshop page](https://www.adobe.com/products/photoshop.html). It depends on country, tax and promotions, and the page carries a "Special pricing on select plans" banner. On the page we saw, Photoshop on the annual plan billed monthly was US$10.29 a month including VAT. The US [plans page](https://www.adobe.com/products/photoshop/plans.html) shows US$22.99, so go by the amount on your own screen.
 
 | Plan | What is included | Price |
 |---|---|---|

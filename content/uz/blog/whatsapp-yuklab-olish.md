@@ -8,6 +8,7 @@ tags: WhatsApp, yuklab olish, Android, iPhone, kompyuter
 key: whatsapp-yuklab-olish
 rubric: biznes
 cohort: reach
+updated: 2026-12-24
 ---
 
 WhatsApp yuklab olish bepul va eng to‘g‘ri yo‘l — rasmiy [whatsapp.com/download](https://www.whatsapp.com/download) sahifasi: u yerdan telefoningizga mos do‘konga o‘tasiz. Android’da ilova nomi «WhatsApp Messenger», iPhone’da «WhatsApp Messenger», ishlab chiqaruvchisi WhatsApp LLC. Kompyuter uchun Windows va Mac versiyalari bor.
@@ -69,7 +70,7 @@ Do‘kon yoki xizmat uchun WhatsApp o‘rnatayotgan bo‘lsangiz, maslahatimiz: 
 
 ## Soxta WhatsApp’ni qanday tanish mumkin
 
-«WhatsApp Gold», «GB WhatsApp», «FM WhatsApp», «WhatsApp Plus» kabi ilovalar rasmiy emas. [WhatsApp yordam markazi](https://faq.whatsapp.com/1217634902127718) bunday ilovalar xizmat shartlarini buzishini, akkaunt vaqtincha yoki butunlay bloklanishi mumkinligini va ular zararli dastur olib yurishi mumkinligini ogohlantiradi.
+«WhatsApp Gold», «GB WhatsApp», «FM WhatsApp», «WhatsApp Plus» kabi ilovalar rasmiy emas. [WhatsApp yordam markazi](https://faq.whatsapp.com/1217634902127718) bunday ilovalar xizmat shartlarini buzishini, akkaunt vaqtincha yoki butunlay bloklanishi mumkinligini va ular zararli dastur olib yurishi mumkinligini ogohlantiradi. «WhatsApp Plus» APK’sini shu nomdagi rasmiy pullik [obuna](https://faq.whatsapp.com/1442805697640853/) bilan adashtirmang: obuna faqat oddiy ilovaning ichida olinadi.
 
 Tekshirish ro‘yxati:
 

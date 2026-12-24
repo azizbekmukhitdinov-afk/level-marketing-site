@@ -7,6 +7,7 @@ type: article
 tags: Krea AI, photo enhancer, mood board, AI plans
 key: krea-ai-biznes-uchun
 rubric: brend
+updated: 2026-12-24
 ---
 
 Krea AI is a browser platform for generating images, drawing in real time, sharpening and enlarging existing photos with an enhancer, and making video. A free plan exists, but a commercial licence comes only with paid plans. For a business the main gain is lifting the quality of raw photos and building a mood board fast.
@@ -20,7 +21,7 @@ The two most useful tools:
 - **Real time:** you draw a simple shape or sketch and the picture changes at once. Handy for mood boards and ideas.
 - **Enhancer and upscaling:** make an existing photo sharper and larger. Useful for catalogues, banners and print.
 
-People search for "Krea AI agent", but we did not see such a tool on the official pricing page, so we do not confirm it.
+People search for "Krea AI agent", and as of December 2026 Krea Agent is listed in the menu of the [official site](https://www.krea.ai/pricing). We have not tested it ourselves.
 
 ## Krea AI free: what the free plan gives
 

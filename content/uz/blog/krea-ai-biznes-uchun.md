@@ -7,6 +7,7 @@ type: article
 tags: Krea AI, rasm sifatini oshirish, moodboard, AI tarifi
 key: krea-ai-biznes-uchun
 rubric: brend
+updated: 2026-12-24
 ---
 
 Krea AI — brauzerdagi platforma: rasm yaratish, real vaqt rejimida chizish, mavjud fotoni enhancer bilan yaxshilash va kattalashtirish, shuningdek video. Bepul reja bor, lekin tijorat litsenziyasi pullik tariflarda. Biznes uchun asosiy foyda: xom foto sifatini oshirish va moodboard’ni tez yig‘ish.
@@ -20,7 +21,7 @@ Eng foydali ikkita vosita:
 - **Real vaqt (realtime):** siz oddiy shakl yoki eskiz chizasiz, rasm shu zahoti o‘zgarib boradi. Moodboard va g‘oya uchun qulay.
 - **Enhancer va upscaling:** mavjud fotoni aniqroq va kattaroq qiladi. Katalog, banner va bosma material uchun foydali.
 
-«Krea AI agent» deb so‘rashadi, lekin rasmiy tarif sahifasida bunday vosita ko‘rinmadi, shuning uchun biz uni tasdiqlamaymiz.
+«Krea AI agent» deb so‘rashadi, 2026-yil dekabrda Krea Agent [rasmiy sayt](https://www.krea.ai/pricing) menyusida bor. Uning imkoniyatlarini biz sinab ko‘rmaganmiz.
 
 ## Krea AI free: bepul reja nimalarni beradi
 
