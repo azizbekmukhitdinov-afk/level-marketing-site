@@ -2,6 +2,7 @@
 title: Hugging Face for business: AI models, Spaces and prices
 description: Hugging Face is a platform for AI models and demo apps. What an owner should know: free Spaces, finding Uzbek models, PRO price, licences and token risks.
 date: 2026-12-11
+updated: 2026-12-24
 slug: hugging-face-for-business
 type: article
 tags: Hugging Face, AI models, Spaces, open models, licence
@@ -27,7 +28,7 @@ The platform is useful if:
 
 Spaces let you test a model on an open page. You type text or upload audio and see the result at once. Nothing to install, and many Spaces open without registration.
 
-According to the pricing page (December 2026), Spaces on CPU Basic and ZeroGPU are free, CPU Upgrade costs $0.03 an hour (about $22 a month) and NVIDIA T4 small costs $0.40 an hour ([Hugging Face pricing](https://huggingface.co/pricing)). In other words you can host your own demo page for free or for a few dollars a month.
+According to the pricing page (December 2026), Spaces on CPU Basic and ZeroGPU are free, CPU Upgrade costs $0.03 an hour (about $22 a month) and NVIDIA T4 small costs $0.40 an hour ([Hugging Face pricing](https://huggingface.co/pricing)). Creating your own Space has separate rules: per the [docs](https://huggingface.co/docs/hub/spaces-overview), static pages are free for everyone, Gradio and Docker Spaces need a PRO or team plan, and a free personal account can host up to 2 Gradio Spaces on ZeroGPU.
 
 An important warning: a file you upload to a public Space may become visible to others. Do not upload client contracts, passports or internal reports to someone else's Space. Test only on open, illustrative or specially prepared data.
 
@@ -49,7 +50,7 @@ Hugging Face's pricing page (December 2026):
 
 | Plan | Price | What it gives |
 |---|---|---|
-| Free account | $0 | use models and public Spaces, a CPU Basic Space |
+| Free account | $0 | use models and public Spaces, a static Space, up to 2 Gradio Spaces on ZeroGPU |
 | PRO | $9 a month | more storage, $2 of inference credits a month, larger ZeroGPU quota |
 | Team | $20 a month per user | SSO, audit log, access control |
 | CPU Upgrade for a Space | $0.03 an hour | a stronger CPU |

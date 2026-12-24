@@ -2,6 +2,7 @@
 title: Google Classroom nima: repetitor va o‘quv markazi uchun 7 qadam
 description: Google Classroom nima, qanday kiriladi va guruhga qanday ulanadi: repetitor va o‘quv markazi uchun 7 qadamli birinchi sinf, uy vazifasi jadvali va Moodle bilan taqqoslash.
 date: 2026-12-12
+updated: 2026-12-24
 slug: google-classroom-biznes-uchun
 type: article
 tags: Google Classroom, o‘quv markazi, repetitor, uy vazifasi, onlayn dars
@@ -43,7 +44,7 @@ Muhim nuqta: o‘quvchi sinfdan o‘zi chiqib ketsa, uning baholari o‘chadi. S
 
 Classroom’ning asosiy imkoniyatlari ta’lim akkauntlari uchun bepul. Google’ning rasmiy [tahrirlar taqqoslash sahifasi](https://edu.google.com/workspace-for-education/editions/compare-editions/)ga ko‘ra, Education Fundamentals nusxasiga Classroom, Meet, Docs, Forms va "Gemini for Education" kiradi, Education Plus esa kengaytirilgan imkoniyatlarni qo‘shadi. Google o‘z e’lonida Classroom’dagi Gemini asboblari Workspace for Education akkauntli o‘qituvchilarga bepul berilishini yozgan ([Gemini in Classroom](https://blog.google/products-and-platforms/products/education/classroom-ai-features/)).
 
-Nimani o‘zingiz tekshirishingiz kerak: sinfdagi o‘quvchilar soni chegarasi, shaxsiy Google akkauntda Gemini bormi-yo‘qmi, va Workspace for Education’ga markazingiz mos kelishi (u akkreditatsiyalangan ta’lim muassasasi uchun). Bu shartlar o‘zgarib turadi, shuning uchun 2026-yil dekabr holatiga ularni Google’ning joriy sahifalaridan tasdiqlang, va O‘zbekistondan ishlashini o‘z akkauntingizda sinab ko‘ring.
+Nimani o‘zingiz tekshirishingiz kerak: sinfdagi o‘quvchilar soni chegarasi, shaxsiy Google akkauntda Gemini bormi-yo‘qmi, va Workspace for Education’ga markazingiz mos kelishi (u akkreditatsiyalangan ta’lim muassasasi uchun; [Google qoidasiga](https://support.google.com/a/answer/134628) ko‘ra repetitorlik dasturlari, til maktablari va tijorat ta’lim kompaniyalari mos kelmaydi). Bu shartlar o‘zgarib turadi, shuning uchun 2026-yil dekabr holatiga ularni Google’ning joriy sahifalaridan tasdiqlang, va O‘zbekistondan ishlashini o‘z akkauntingizda sinab ko‘ring.
 
 ## Classroom’da 3 ta biznes stsenariy
 
@@ -61,7 +62,7 @@ Yangi sotuvchilar uchun 5 ta qisqa vazifa: skript o‘qish, mijoz bilan rolli o�
 
 ## Ota-onalar bilan aloqa
 
-Google’ning aytishicha, maxfiylik qonunlari sababli ota-ona sinfga yoki o‘quvchining topshirig‘iga kira olmaydi, ammo o‘qituvchi ruxsat bersa, ota-ona elektron pochtaga xulosa (guardian email summary) olishi mumkin ([Classroom yordam](https://support.google.com/edu/classroom/answer/6072460)). Amalda ko‘p ota-ona Telegram’da yozishni afzal ko‘radi. Shuning uchun ish tartibi shunday: Classroom — o‘quvchi uchun, Telegram guruhi — ota-onaga haftalik 3 qatorli xulosa uchun.
+Google’ning aytishicha, maxfiylik qonunlari sababli ota-ona sinfga yoki o‘quvchining topshirig‘iga kira olmaydi, ammo o‘qituvchi ruxsat bersa, ota-ona elektron pochtaga xulosa (guardian email summary) olishi mumkin ([Classroom yordam](https://support.google.com/edu/classroom/answer/6072460)). Bu imkoniyat maktab (Education) akkauntlarida bor, shaxsiy Gmail’da [mavjud emas](https://support.google.com/edu/classroom/answer/7300976). Amalda ko‘p ota-ona Telegram’da yozishni afzal ko‘radi. Shuning uchun ish tartibi shunday: Classroom — o‘quvchi uchun, Telegram guruhi — ota-onaga haftalik 3 qatorli xulosa uchun.
 
 ### Hisob-kitob: 4 guruh, haftalik tejam (shartli misol)
 

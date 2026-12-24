@@ -2,7 +2,7 @@
 title: Veo 3.1 теперь Gemini Omni: цена и возможности для бизнеса
 description: Veo 3.1 в приложении Gemini заменила Gemini Omni. На декабрь 2026: цены подписки Google AI в сумах, видео со звуком, статус API и готовые промпты для рекламы.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: veo-dlya-biznesa
 type: article
 tags: Veo 3.1, Gemini Omni, Google AI, ИИ-видео, рекламное видео
@@ -31,7 +31,7 @@ Veo 3.1 — предыдущая видеомодель Google: короткий
 
 Veo 3 в Gemini — теперь Gemini Omni. Изменения затронули и разработчиков: в документации Gemini API написано, что Veo 3.1 Preview в Gemini API отключён, а вместо него указана модель `gemini-omni-1.2-flash`: видео от 3 до 15 секунд, встроенный звук, до 6 референсных изображений ([документация](https://ai.google.dev/gemini-api/docs/video)). Если ваш бот или сервис подключён к Veo 3.1 через API, его нужно обновить.
 
-Flow — отдельная видеостудия Google (labs.google/flow). Всем даётся 50 кредитов Flow в день, с подпиской и без неё; клип Veo 3.1 Lite стоит 10 кредитов (для Ultra — 5). В часы пик без подписки видео может не генерироваться ([справка Google о кредитах](https://support.google.com/flow/answer/16526234?hl=en)).
+Flow — отдельная видеостудия Google ([flow.google.com](https://flow.google.com)). Всем даётся 50 кредитов Flow в день, с подпиской и без неё; клип Veo 3.1 Lite стоит 10 кредитов (для Ultra — 5). В часы пик без подписки видео может не генерироваться ([справка Google о кредитах](https://support.google.com/flow/answer/16526234?hl=en)).
 
 ## Цена Gemini Omni: подписка Google AI в Узбекистане
 

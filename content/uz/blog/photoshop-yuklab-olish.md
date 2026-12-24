@@ -2,6 +2,7 @@
 title: Photoshop yuklab olish: kompyuter va telefon uchun rasmiy yo‘l
 description: Photoshop yuklab olish faqat Adobe orqali: kompyuterda 7 kunlik bepul sinov va Creative Cloud, telefonda bepul ilova. Qadamlar, talablar va soxta fayl xavfi.
 date: 2026-12-23
+updated: 2026-12-24
 slug: photoshop-yuklab-olish
 type: article
 tags: Photoshop, yuklab olish, Adobe, Creative Cloud, dizayn
@@ -78,7 +79,7 @@ Tadbirkorga amaliy qoida: Photoshop sotib olishdan oldin bir oyda nechta banner 
 
 ## Kompyutersiz va bepul variantlar
 
-Brauzerda ishlaydigan Photoshop ham Adobe tarifiga kiradi. Umuman pul sarflamoqchi bo‘lmasangiz, PSD faylni brauzerda ochadigan [Photopea](/blog/photopea-biznes-uchun/) yoki tayyor shablonli [Canva](/blog/canva-yuklab-olish/) bor. Narx va imkoniyatlar solishtiruvi: [Photoshop nima](/blog/adobe-photoshop-biznes-uchun/).
+Brauzerdagi Photoshop Adobe tariflariga kiradi; uni bepul boshlash haqida Adobe sahifalari turlicha yozadi, tafsiloti [Photoshop bepulmi](/blog/photoshop-bepul/) maqolasida. Umuman pul sarflamoqchi bo‘lmasangiz, PSD faylni brauzerda ochadigan [Photopea](/blog/photopea-biznes-uchun/) yoki tayyor shablonli [Canva](/blog/canva-yuklab-olish/) bor. Narx va imkoniyatlar solishtiruvi: [Photoshop nima](/blog/adobe-photoshop-biznes-uchun/).
 
 ## «Bepul Photoshop» nega xavfli
 

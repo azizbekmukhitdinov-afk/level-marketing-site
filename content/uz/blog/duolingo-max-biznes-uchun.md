@@ -2,6 +2,7 @@
 title: Duolingo Max nima: narx, Super farqi va til maktabi uchun xulosa
 description: Duolingo Max — AI bilan suhbat va rolli o‘yin beradigan tarif. 2026-yil dekabr holatiga narxi, nega to‘xtatilayotgani va til maktabi ilovaga qarshi qanday turishi.
 date: 2026-12-11
+updated: 2026-12-24
 slug: duolingo-max-biznes-uchun
 type: article
 tags: Duolingo Max, til maktabi, AI repetitor, Duolingo Super, ingliz tili
@@ -51,7 +52,7 @@ Jadvalni qaror uchun emas, yo‘nalish uchun o‘qing: Duolingo funksiyalarni oy
 Aniq javob yo‘q, shuning uchun va’da bermaymiz. Sharhlar Max 188 mamlakatda mavjud deydi, lekin mavjudlik til kursiga, qurilmaga va akkauntga bog‘liq. Uchta narsani o‘zingiz tekshiring:
 
 - O‘zbekiston akkauntida obuna sahifasi ko‘rinadimi;
-- kerakli kurs (masalan, o‘zbek tilida so‘zlovchilar uchun ingliz tili) Video Call’ni qo‘llaydimi;
+- kerakli kurs (o‘zbek tilidan kurs rasmiy ro‘yxatda yo‘q; masalan, rus tilidan ingliz tili) Video Call’ni qo‘llaydimi;
 - to‘lov usuli: obuna App Store yoki Google Play orqali olinadi, O‘zbekistondagi kartalar bilan ishlashini oldindan bilib bo‘lmaydi.
 
 Buzilgan (mod, «pro apk») versiyalarni o‘rnatmang: akkaunt va qurilma xavfi bor.
@@ -127,7 +128,7 @@ Raqamlarni yozib boring: aynan shu ko‘rsatkichlar ota-onaga «ilova bizga xala
 ## Chegaralar
 
 - **Aniq ma’lumot yo‘q.** Max to‘xtatilishi tafsilotlari asosan ikkinchi darajali manbalardan; ilovadagi sahifani tekshiring.
-- **Til.** Duolingo’da o‘zbek tili kursi va uning imkoniyatlari ingliz yoki ispan kursi bilan teng bo‘lmasligi mumkin.
+- **Til.** Duolingo’ning kurslar ro‘yxatida o‘zbek tili yo‘q (2026-yil dekabr); boshqa kurslarda ham imkoniyatlar ingliz yoki ispan kursidan farq qilishi mumkin.
 - **AI xatosi.** Lily noto‘g‘ri tuzilma aytishi yoki xatoni sezmasligi mumkin.
 - **Maxfiylik.** Mikrofon orqali suhbat Duolingo serverlariga boradi; bolalar uchun ota-ona roziligi kerak.
 

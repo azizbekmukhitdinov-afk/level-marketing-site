@@ -2,6 +2,7 @@
 title: Picsart AI nima: biznes uchun rasm, video va tariflar
 description: Picsart AI nima, bepul va pullik tarif farqi 2026-yil dekabr holatiga, do‘kon Instagrami uchun 3 ta ish jarayoni va tayyor promptlar, litsenziya cheklovlari.
 date: 2026-12-11
+updated: 2026-12-24
 slug: picsart-ai-biznes-uchun
 type: article
 tags: Picsart, Picsart AI, rasm tahrirlash, Instagram do‘kon, AI vositalar
@@ -40,7 +41,7 @@ Rasmiy narxlar sahifasida (picsart.com/pricing) ikki asosiy pullik tarif ko‘ri
 
 | Tarif | Yillik to‘lovda | Oylik to‘lovda | Nima beradi |
 |---|---|---|---|
-| Pro | $10,5/oy (yillik hisob) | $15/oy | Barcha tahrir vositalari, fon va ob’ektni olib tashlash, 50 tagacha rasmni birdan tahrirlash, 100 GB bulut, 3+ brend kit |
+| Pro | $10,5/oy (yillik hisob; 24-dekabrda aksiya bilan $7,35) | $15/oy | Barcha tahrir vositalari, fon va ob’ektni olib tashlash, 50 tagacha rasmni birdan tahrirlash, 100 GB bulut, 3+ brend kit |
 | Ultra | $30/oy (sayt "intro price" deb yozgan, odatiy $75) | — | Pro’dan 5 barobar ko‘p AI kredit, 100 tagacha rasm bulk, 10+ brend kit, jamoa o‘rinlari |
 
 Narxlar aksiya bilan o‘zgarib turadi: sahifada "Ultra yearly 50% off" taklifi taymer bilan ko‘rinardi. Shu sababli to‘lashdan oldin saytdagi joriy narxni qarang. Bepul akkaunt ham bor: Picsart’ning o‘z sahifalarida AI Extender uchun "cheklangan miqdordagi bepul urinish" deyilgan. Bepul tarifning aniq limiti saytda raqam bilan ko‘rsatilmagan, shuning uchun uni o‘zingiz sinab bilasiz.

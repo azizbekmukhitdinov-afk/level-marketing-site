@@ -2,6 +2,7 @@
 title: Truecaller for business: spam label, unlisting and call rules
 description: Truecaller for business: why your sales number shows as spam, how to unlist or verify it through official pages, and 6 calling rules with a worked example.
 date: 2026-12-13
+updated: 2026-12-24
 slug: truecaller-for-business
 type: article
 tags: truecaller, spam calls, caller ID, sales calls, business number
@@ -21,7 +22,7 @@ The Uzbek language is not something to assume: check in the app settings which i
 
 ## How a number gets into the Truecaller base
 
-Truecaller works on community data. According to its own privacy materials, the base is built from the phone books of users who allowed the app to read contacts, and from reports where users mark a number as spam. This is why a number that you never registered anywhere can still carry a name or a label.
+Truecaller works on community data. Names and labels come from what users report, including numbers they mark as spam. Sources disagree about contacts: the [Google Play page](https://play.google.com/store/apps/details?id=com.truecaller) says the phone book is not uploaded, while older press reviews wrote that contacts did reach the database. Check the privacy policy of the version you install for the current rules. This is why a number that you never registered anywhere can still carry a name or a label.
 
 For a company this means three things:
 

@@ -2,6 +2,7 @@
 title: Pika AI nima: rasmdan video, tariflar, kredit va litsenziya
 description: Pika AI nima, rasmdan qisqa video yaratish, Pikaffects va Pikaframes, 2026-yil dekabr holatiga tariflar, kredit hisobi, tijoriy litsenziya, ilova va tayyor prompt.
 date: 2026-12-10
+updated: 2026-12-24
 slug: pika-ai-biznes-uchun
 type: article
 tags: Pika AI, AI video, rasmdan video, Reels, kredit
@@ -64,7 +65,7 @@ Qoidalar: bitta harakat, «no text» (yozuvni keyin qo‘shasiz), mahsulot shakl
 
 ## Pika AI ilovasi: telefonga qanday yuklab olinadi
 
-Rasmiy sayt iPhone uchun «Pika — AI Video» ilovasini (Mellis, Inc.) ko‘rsatadi. Android ilovasi haqida sahifada ma’lumot yo‘q. Android’da xizmatdan brauzer orqali foydalaning. Noma’lum «skachat» saytlaridan APK yuklamang — bu xavfli; faqat rasmiy do‘kondagi ilovani oling.
+Rasmiy sayt iPhone uchun «Pika — AI Video» ilovasini (Mellis, Inc.) ko‘rsatadi. Android ilovasi faqat [pika.art/download](https://pika.art/download) sahifasida beriladi: Pika uni Google Play’ga chiqarmasligini yozgan, u yerdagi «Pika» boshqa ishlab chiqaruvchiniki. Noma’lum «skachat» saytlaridan APK yuklamang; ishonchingiz bo‘lmasa, brauzerdan foydalaning.
 
 ## Pika AI O‘zbekistonda ishlaydimi va o‘zbek tilini tushunadimi
 
@@ -120,7 +121,7 @@ Montaj, subtitr va effekt uchun CapCut kabi muharrir yetadi. Pika esa mavjud bo�
 
 ### Pika AI’ni qanday yuklab olaman?
 
-iPhone uchun rasmiy ilova bor. Android ilovasi sahifada ko‘rsatilmagan, brauzerdan foydalaning. Rasmiy bo‘lmagan yuklash saytlaridan saqlaning.
+iPhone uchun rasmiy ilova bor. Android ilovasi Google Play’da emas, pika.art/download sahifasida beriladi; brauzer ham ishlaydi. Rasmiy bo‘lmagan yuklash saytlaridan saqlaning.
 
 ### Bepul reja bilan reklama qilsa bo‘ladimi?
 
@@ -128,7 +129,7 @@ Tijoriy litsenziya Free rejada ko‘rsatilmagan, shuning uchun biz bunga maslaha
 
 ## Xulosa
 
-Pika AI — qisqa b-roll va rasmdan jonli kadr uchun tez va nisbatan arzon yo‘l, lekin «oyiga $10» to‘liq videoni bildirmaydi: kredit va urinishlarni hisoblab ko‘ring. Tijoriy ish uchun pullik tarif oling, Android uchun brauzerdan foydalaning, matn va logotipni montajda qo‘shing. Video va reklamangiz uchun Level Marketing’ning bepul auditidan foydalaning.
+Pika AI — qisqa b-roll va rasmdan jonli kadr uchun tez va nisbatan arzon yo‘l, lekin «oyiga $10» to‘liq videoni bildirmaydi: kredit va urinishlarni hisoblab ko‘ring. Tijoriy ish uchun pullik tarif oling, Android ilovasini faqat pika.art’dan oling, matn va logotipni montajda qo‘shing. Video va reklamangiz uchun Level Marketing’ning bepul auditidan foydalaning.
 
 ## Shu mavzuda yana
 

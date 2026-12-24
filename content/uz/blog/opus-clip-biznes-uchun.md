@@ -2,6 +2,7 @@
 title: Opus Clip nima: uzun videodan Reels kesish va narxlari
 description: Opus Clip nima, 2026-yil dekabr narxlari, bepul tarif chegaralari, virality score nimaga ishonmaslik kerak va 45 daqiqalik vebinardan klip tanlash jadvali.
 date: 2026-12-10
+updated: 2026-12-24
 slug: opus-clip-biznes-uchun
 type: article
 tags: opus clip, reels, uzun video, ai montaj, qisqa video
@@ -28,7 +29,7 @@ Rasmiy sahifada (opus.pro/pricing) quyidagilar ko‘rsatilgan:
 | Pro | $29 / oy | 100 GB xotira, cheksiz MP4 eksport, 4 tagacha o‘rin, Zapier |
 | Business | kelishuv asosida | API, SSO, cheksiz o‘rin |
 
-Sahifada har bir tarif uchun daqiqa yoki kredit miqdori aniq ko‘rsatilmagan, shuning uchun “oyiga 10 soat” kabi raqam yozmaymiz: hisobga kirib o‘zingiz ko‘ring. Bepul tarifda mahalliy video 10 GB gacha, 1080p gacha va har kuni bitta klip bepul.
+Hozir sahifada kreditlar ham yozilgan: bepul tarifda oyiga 60, Starter’da 150 kredit, yillik Pro’da 12 oyga 3 600. Bepul tarifda suv belgisi bor, tahrir yo‘q va klipni 3 kundan keyin eksport qilib bo‘lmaydi; batafsil: [Opus Clip bepulmi](/blog/opus-clip-bepul/). Bepul tarifda mahalliy video 10 GB gacha, 1080p gacha va har kuni bitta klip bepul.
 
 ## Opus Clip free: bepul tarif nimaga yetadi
 
@@ -132,7 +133,7 @@ Bepul tarif bor, lekin klipda suv belgisi bo‘ladi va virality score yoqilmaydi
 
 ### Opus Clip narxi qancha?
 
-2026-yil dekabr holatiga Starter $15, Pro $29 oyiga; Business kelishuv bilan. Kredit hajmini hisobda ko‘ring.
+2026-yil dekabr holatiga Starter $15, Pro $29 oyiga; Business kelishuv bilan. Starter’da oyiga 150 kredit.
 
 ### Opus Clip o‘zbek tilini tushunadimi?
 

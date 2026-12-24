@@ -2,7 +2,7 @@
 title: Veo 3.1 is now Gemini Omni: price and options for business
 description: Gemini Omni replaced Veo 3.1 in the Gemini app. As of December 2026: Google AI plan prices in soums, video with sound, API status and ready ad prompts for business.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: veo-for-business
 type: article
 tags: Veo 3.1, Gemini Omni, Google AI, AI video, video ads
@@ -31,7 +31,7 @@ Source: [gemini.google/overview/video-generation](https://gemini.google/overview
 
 Veo 3 in Gemini is now Gemini Omni. Developers are affected too: the Gemini API documentation says the Veo 3.1 Preview in the Gemini API has been shut down and points to `gemini-omni-1.2-flash`, which makes 3 to 15 second video with native audio and up to 6 reference images ([documentation](https://ai.google.dev/gemini-api/docs/video)). If your bot or service calls Veo 3.1 through the API, it needs updating.
 
-Flow is Google's separate video studio (labs.google/flow). Everyone gets 50 Flow credits a day, with or without a subscription, and a Veo 3.1 Lite clip costs 10 credits (5 for Ultra subscribers). At peak hours generating video may need a subscription ([Google's credit page](https://support.google.com/flow/answer/16526234?hl=en)).
+Flow is Google's separate video studio ([flow.google.com](https://flow.google.com)). Everyone gets 50 Flow credits a day, with or without a subscription, and a Veo 3.1 Lite clip costs 10 credits (5 for Ultra subscribers). At peak hours generating video may need a subscription ([Google's credit page](https://support.google.com/flow/answer/16526234?hl=en)).
 
 ## Gemini Omni price: Google AI plans in Uzbekistan
 

@@ -2,6 +2,7 @@
 title: Synthesia for business: pricing, training videos, languages
 description: What Synthesia is, plans as of December 2026 (free and paid), avatar videos for training and onboarding, a minutes calculation, a copyable prompt and limits.
 date: 2026-12-10
+updated: 2026-12-24
 slug: synthesia-for-business
 type: article
 tags: Synthesia, AI avatar, training video, onboarding, AI video
@@ -9,7 +10,7 @@ key: synthesia-biznes-uchun
 rubric: video
 ---
 
-Synthesia is a platform that turns text into videos with an AI avatar; its main niche is corporate training and internal videos. You write the script and the avatar reads it on screen: no camera, studio or editor needed. As of December 2026 the free plan gives up to 10 minutes of video a month and paid plans start at $19. Uzbek support is not confirmed on the official pages, so check the language before you commit.
+Synthesia is a platform that turns text into videos with an AI avatar; its main niche is corporate training and internal videos. You write the script and the avatar reads it on screen: no camera, studio or editor needed. As of December 2026 the free plan gives up to 10 minutes of video a month and paid plans start at $19. Uzbek is in the official language list, but listen to the voice quality before you commit.
 
 ## What Synthesia is and who it suits
 
@@ -32,9 +33,9 @@ The page sometimes carries temporary promotions (for example, a discount on the 
 
 ## Does it work in Uzbek?
 
-Synthesia states 140+ languages for voices and avatars and 70+ for dubbing and translation. At the time of writing, though, we could not see a confirmed list with Uzbek or Russian on the official pages. Its updates mention Kazakh as a newly added language, which does not mean Uzbek exists.
+Synthesia states 140+ languages for voices and avatars and 70+ for dubbing and translation. The [supported languages page](https://docs.synthesia.io/docs/supported-languages) includes Uzbek. That does not guarantee good pronunciation; we have not tested the quality.
 
-What to do: look up Uzbek and Russian on the [languages page](https://www.synthesia.io/features/languages) and listen to a 30-second text on the free plan. If there is no Uzbek voice, a stopgap is to produce the training video in Russian or English and add Uzbek subtitles. Also check beforehand whether you can pay with an international card from Uzbekistan.
+What to do: look up Uzbek and Russian on the [languages page](https://www.synthesia.io/features/languages) and listen to a 30-second text on the free plan. If the Uzbek voice does not suit you, a stopgap is to produce the training video in Russian or English and add Uzbek subtitles. Also check beforehand whether you can pay with an international card from Uzbekistan.
 
 ## From Level Marketing's experience: a training video is a hold-rate question
 
@@ -73,7 +74,7 @@ Decision rule: if the course is built once and you are not in a hurry, Starter i
 
 ## Limits, consent and data privacy
 
-The first limit is language: if an Uzbek voice is not confirmed, a person must check translation quality and pronunciation. The second is tone: the avatar reads in a formal manner, so write the script in spoken style. The third is upkeep: when a process or price changes, the old video goes stale.
+The first limit is language: a person must check Uzbek translation quality and pronunciation. The second is tone: the avatar reads in a formal manner, so write the script in spoken style. The third is upkeep: when a process or price changes, the old video goes stale.
 
 Consent: for a personal avatar, film only yourself or a person who agreed in writing; settle in the contract what happens to an employee's face and voice after they leave. More: [Photo and video consent for advertising: staff and customers](/en/blog/photo-video-consent-for-advertising/).
 
@@ -98,7 +99,7 @@ There is a free Basic plan: 500 credits a month, about 10 minutes of video, with
 It can be used, but its strength is training and explainer videos. In advertising a real person or real product footage usually earns more trust; run a test first.
 
 ### Does Synthesia support Uzbek?
-We could not see Uzbek confirmed on the official pages. Check the languages page and listen to a free test; if it is not confirmed, use Russian or English.
+Yes, Uzbek is on the language list in the Synthesia docs. Listen to a 30-second test on the free plan; if the quality does not suit you, use Russian or English.
 
 ### How is it different from HeyGen?
 HeyGen lists dubbing and translation including Latin-script Uzbek, while Synthesia is built around the workflow of making training videos. Comparison: [HeyGen for business: pricing, Uzbek dubbing test and consent](/en/blog/heygen-for-business/).

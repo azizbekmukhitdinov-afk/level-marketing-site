@@ -2,12 +2,12 @@
 title: VN editor nima: bepul montaj, subtitr va Reels uchun qadamlar
 description: VN editor nima, kompyuterga qanday yuklanadi, Pro bormi, qanday eksport qilinadi. Gapiruvchi odam Reels’i uchun 10 qadamli tayyor reja va CapCut bilan taqqoslash.
 date: 2026-12-11
+updated: 2026-12-24
 slug: vn-editor-biznes-uchun
 type: article
 tags: vn editor, video montaj, reels, subtitr, telefonda montaj
 key: vn-editor-biznes-uchun
 rubric: video
-updated: 2026-12-24
 ---
 
 VN editor (VN Video Editor) — telefon va kompyuter uchun bepul video montaj dasturi: ko‘p qatlamli taymlayn, keyframe, tayyor shablonlar va avtomatik subtitr bilan. Rasmiy saytida u suv belgisiz (watermark’siz) ishlashi aytilgan. Kichik biznes uchun bu — qo‘shimcha to‘lovsiz Reels, Stories va YouTube Shorts yig‘ishning real yo‘li.
@@ -31,7 +31,7 @@ Bu ro‘yxat rasmiy sahifadagi tavsif, 2026-yil dekabr holatiga. Ilova tez yangi
 
 Rasmiy sayt dasturni «bepul, suv belgisiz» deb tasvirlaydi. Ilova do‘konlaridagi sharhlarda esa ba’zan loyiha o‘rtasida suv belgisi chiqqani haqida shikoyatlar uchraydi. Biz bunday holatni tekshira olmadik, shuning uchun amaliy qoida: **birinchi real videongizni oxirigacha eksport qiling va natijani ko‘ring**, keyin ishga ko‘chiring.
 
-Rasmiy saytda Pro haqida ma’lumot yo‘q, lekin [App Store kartochkasida](https://apps.apple.com/uz/app/id1343581380) VN Pro xaridlari bor: 2,79 va 23,49 USD (2026-yil dekabr, davri yozilmagan). Narxni o‘zingiz ilova ichidagi «obuna» bo‘limida va App Store / Google Play kartochkasida ko‘ring: narx mamlakatga qarab o‘zgaradi. Uzbekistondan to‘lov qilish mumkinligi ham kafolatlanmaydi — avval bepul imkoniyatlar sizga yetishini tekshiring.
+VN Pro nimalar berishi [rasmiy yordam sahifasida](https://vlognow.me/help/others/vn-pro-benefits/) yozilgan, narxi esa [App Store kartochkasida](https://apps.apple.com/uz/app/id1343581380) ko‘rinadi: 2,79 va 23,49 USD (2026-yil dekabr, davri yozilmagan). Narxni o‘zingiz ilova ichidagi «obuna» bo‘limida va App Store / Google Play kartochkasida ko‘ring: narx mamlakatga qarab o‘zgaradi. Uzbekistondan to‘lov qilish mumkinligi ham kafolatlanmaydi — avval bepul imkoniyatlar sizga yetishini tekshiring.
 
 ## VN editor for PC: kompyuterga yuklab olish
 

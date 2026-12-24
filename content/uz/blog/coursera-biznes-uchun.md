@@ -42,7 +42,7 @@ Yana bir imkoniyat — moliyaviy yordam (financial aid): platformada ayrim kursl
 
 **3. Analitik yo‘li.** Excel, SQL va tahlil bo‘yicha kurslar CRM va reklama hisobotini o‘zingiz o‘qishga yordam beradi. Kichik biznesda bir analitik kerak bo‘lsa, shu yo‘nalishdan boshlang.
 
-Coursera for Teams: sahifada «Upskilling up to 499 employees» uchun Coursera for Teams taklif qilinadi ([coursera.org/business](https://www.coursera.org/business)); shartlarni sotuv bo‘limidan aniqlang.
+Coursera for Teams: sahifada «Upskilling up to 499 employees» uchun Coursera for Teams taklif qilinadi ([coursera.org/business](https://www.coursera.org/business)); [Coursera Plus sahifasida](https://www.coursera.org/courseraplus) esa chegara 125 xodim, shuning uchun shartlarni sotuv bo‘limidan aniqlang.
 
 ## 8 ta foydali yo‘nalish jadvali
 

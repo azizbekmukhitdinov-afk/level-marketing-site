@@ -2,7 +2,7 @@
 title: Le Chat Mistral: plans, privacy and business use
 description: Le Chat Mistral (Mistral AI) as of December 2026: Free, Pro $14.99 and Team $24.99 plans, the privacy opt-out, Uzbek language and a team cost calculation.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: mistral-le-chat-for-business
 type: article
 tags: Le Chat, Mistral AI, AI chatbot, data privacy, AI for business
@@ -14,7 +14,7 @@ Le Chat Mistral is the AI chat from France's Mistral AI. As of December 2026 the
 
 ## What Le Chat Mistral is and why the name seems to shift
 
-Le Chat is Mistral AI's chat product for individuals and teams. The pricing page now presents it as Vibe (web, mobile, CLI and IDE), while "Le Chat" remains in the app store listing names. The page does not explain how the two names relate, so we treat it as one product and suggest searching the app store for "Le Chat".
+Le Chat is Mistral AI's chat product for individuals and teams. It is now called Vibe: the [official page](https://mistral.ai/products/vibe/) describes it as formerly Le Chat (web, mobile, CLI and IDE). In the app store, check both the name and that the developer is Mistral AI.
 
 Mistral AI is a European company, not a US or Chinese one. In privacy conversations that is often the headline argument, but a company's home country alone does not tell you where your data is stored. The pricing page does not state where the consumer service is hosted; read the terms and the Trust Center.
 
@@ -112,7 +112,7 @@ Yes, there is a Free plan at $0, but messages, searches and coding sessions are 
 
 ### Are Le Chat and Vibe the same thing?
 
-The official pricing page calls the product Vibe, while "Le Chat" remains in the app store names. The page does not explain the link, so search the App Store or Google Play under the Mistral AI name.
+Yes. On its [Vibe page](https://mistral.ai/products/vibe/) Mistral says the product was formerly Le Chat. Search the App Store or Google Play under the Mistral AI name.
 
 ### How do I log in to Le Chat Mistral?
 

@@ -2,6 +2,7 @@
 title: Photoshop скачать: официально на компьютер и телефон
 description: Photoshop скачать легально: 7 дней бесплатно на компьютере через Creative Cloud и приложение на Android и iPhone. Шаги, системные требования и чем опасен кряк.
 date: 2026-12-23
+updated: 2026-12-24
 slug: photoshop-skachat
 type: article
 tags: Photoshop, скачать, Adobe, Creative Cloud, дизайн
@@ -78,7 +79,7 @@ Level Marketing — агентство из Ташкента, которому 3
 
 ## Бесплатные альтернативы
 
-Если платить не хочется, PSD открывается прямо в браузере через [Photopea](/ru/blog/photopea-dlya-biznesa/), а простые посты удобно собирать по шаблонам — см. [Canva скачать](/ru/blog/canva-skachat/). Веб-версия самого Photoshop входит в тарифы Adobe. Сколько стоит подписка и что выбрать, разобрано в статье [Adobe Photoshop что это](/ru/blog/adobe-photoshop-dlya-biznesa/).
+Если платить не хочется, PSD открывается прямо в браузере через [Photopea](/ru/blog/photopea-dlya-biznesa/), а простые посты удобно собирать по шаблонам — см. [Canva скачать](/ru/blog/canva-skachat/). Веб-версия самого Photoshop входит в тарифы Adobe; можно ли начать в ней бесплатно, страницы Adobe пишут по-разному, подробности в статье [Photoshop бесплатно](/ru/blog/photoshop-besplatno/). Сколько стоит подписка и что выбрать, разобрано в статье [Adobe Photoshop что это](/ru/blog/adobe-photoshop-dlya-biznesa/).
 
 ## Чем опасна «бесплатная полная версия»
 

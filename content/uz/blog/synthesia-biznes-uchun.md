@@ -2,6 +2,7 @@
 title: Synthesia biznes uchun: narx, o‘quv videolar va til tekshiruvi
 description: Synthesia nima, 2026-yil dekabr narxlari (bepul va pullik), xodimlar o‘qitish va onboarding uchun avatar video, 10 daqiqalik hisob, tayyor prompt va cheklovlar.
 date: 2026-12-10
+updated: 2026-12-24
 slug: synthesia-biznes-uchun
 type: article
 tags: Synthesia, AI avatar, o‘quv video, onboarding, neyroset
@@ -9,7 +10,7 @@ key: synthesia-biznes-uchun
 rubric: video
 ---
 
-Synthesia — matndan AI avatar bilan video yasaydigan platforma, asosan korporativ o‘quv va ichki videolar uchun mo‘ljallangan. Siz matn yozasiz, avatar uni ekranda o‘qiydi; kamera, studiya va montajchi kerak emas. 2026-yil dekabr holatiga bepul tarif oyiga 10 daqiqagacha video beradi, pullik tariflar $19 dan boshlanadi. O‘zbek tili rasmiy sahifada tasdiqlanmagan — tilni oldindan tekshiring.
+Synthesia — matndan AI avatar bilan video yasaydigan platforma, asosan korporativ o‘quv va ichki videolar uchun mo‘ljallangan. Siz matn yozasiz, avatar uni ekranda o‘qiydi; kamera, studiya va montajchi kerak emas. 2026-yil dekabr holatiga bepul tarif oyiga 10 daqiqagacha video beradi, pullik tariflar $19 dan boshlanadi. O‘zbek tili rasmiy hujjatdagi ro‘yxatda bor, lekin ovoz sifatini oldindan eshitib ko‘ring.
 
 ## Synthesia nima va kim uchun
 
@@ -32,9 +33,9 @@ Sahifada vaqtinchalik aksiyalar bo‘ladi (masalan, birinchi oy uchun chegirma);
 
 ## O‘zbek tilida ishlaydimi
 
-Synthesia 140+ tilda ovoz va avatar, 70+ tilda dublyaj va tarjima beradi, deb yozadi. Biroq ushbu maqola yozilgan paytda rasmiy sahifalarda o‘zbek yoki rus tili aniq tasdiqlangan ro‘yxat biz uchun ochiq emas edi. Yangilanishlarda yaqin til sifatida qozoq tili qo‘shilgani yozilgan, bu esa o‘zbekcha mavjudligini bildirmaydi.
+Synthesia 140+ tilda ovoz va avatar, 70+ tilda dublyaj va tarjima beradi, deb yozadi. [Qo‘llab-quvvatlanadigan tillar hujjatida](https://docs.synthesia.io/docs/supported-languages) o‘zbek tili ham bor. Ro‘yxatda borligi talaffuz sifati yaxshi degani emas, biz uni sinab ko‘rmaganmiz.
 
-Nima qilish kerak: [tillar sahifasi](https://www.synthesia.io/features/languages)da o‘zbek va rus tilini o‘zingiz qidiring va bepul tarifda 30 soniyalik matn bilan eshitib ko‘ring. Agar o‘zbek ovozi bo‘lmasa, o‘quv videoni rus yoki ingliz tilida chiqarib, o‘zbekcha subtitr qo‘shish — vaqtinchalik yechim. O‘zbekistondan to‘lov (xalqaro karta) imkoniyatini ham oldindan tekshiring.
+Nima qilish kerak: [tillar sahifasi](https://www.synthesia.io/features/languages)da o‘zbek va rus tilini o‘zingiz qidiring va bepul tarifda 30 soniyalik matn bilan eshitib ko‘ring. Agar o‘zbek ovozi sizga ma’qul kelmasa, o‘quv videoni rus yoki ingliz tilida chiqarib, o‘zbekcha subtitr qo‘shish — vaqtinchalik yechim. O‘zbekistondan to‘lov (xalqaro karta) imkoniyatini ham oldindan tekshiring.
 
 ## Level Marketing tajribasi: o‘qitish videosi — hold rate savoli
 
@@ -73,7 +74,7 @@ Qaror qoidasi: kurs bir marta yasalsa va shoshilmasangiz, Starter arzonroq. Ko�
 
 ## Cheklovlar, rozilik va maxfiylik
 
-Birinchi cheklov — til: o‘zbekcha ovoz tasdiqlanmagan bo‘lsa, tarjima sifati va talaffuzni inson tekshirishi shart. Ikkinchisi — ohang: avatar tantanali o‘qiydi, shuning uchun skriptni og‘zaki uslubda yozing. Uchinchisi — yangilash: dastur yoki narx o‘zgarsa, eski video eskiradi.
+Birinchi cheklov — til: o‘zbekcha tarjima sifati va talaffuzni inson tekshirishi shart. Ikkinchisi — ohang: avatar tantanali o‘qiydi, shuning uchun skriptni og‘zaki uslubda yozing. Uchinchisi — yangilash: dastur yoki narx o‘zgarsa, eski video eskiradi.
 
 Rozilik: shaxsiy avatar uchun faqat o‘zingiz yoki yozma roziligi bor odamni suratga oling; xodimning yuzi va ovozini ishdan ketganidan keyin ishlatish masalasini shartnomada belgilang. Batafsil: [Suratga olishga rozilik: xodim va mijoz reklamada chiqsa](/blog/suratga-olishga-rozilik/).
 
@@ -104,7 +105,7 @@ Bepul Basic tarif bor: 500 kredit/oy, taxminan 10 daqiqa video, suv belgisi bila
 Yaraydi, ammo asosiy kuchi o‘quv va tushuntirish videolari. Reklamada jonli odam yoki real mahsulot kadrlari odatda ko‘proq ishonch beradi; avval sinov qiling.
 
 ### Synthesia o‘zbek tilini qo‘llaydimi?
-Rasmiy sahifalarda biz o‘zbek tilini tasdiqlangan holda ko‘rmadik. Tillar sahifasini tekshiring va bepul tarifda sinab ko‘ring; tasdiqlanmasa, rus yoki ingliz tilidan foydalaning.
+Ha, o‘zbek tili Synthesia hujjatidagi tillar ro‘yxatida bor. Bepul tarifda 30 soniyalik matn bilan eshitib ko‘ring; sifati yoqmasa, rus yoki ingliz tilidan foydalaning.
 
 ### HeyGen bilan farqi nima?
 HeyGen dublyaj va tarjimani o‘zbek lotin tilida e’lon qilgan, Synthesia esa o‘quv videolar ish jarayoniga qaratilgan. Taqqoslash: [HeyGen biznes uchun: narx, o‘zbekcha dublyaj va rozilik](/blog/heygen-biznes-uchun/).

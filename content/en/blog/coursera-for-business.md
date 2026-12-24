@@ -42,7 +42,7 @@ Another option is financial aid: for some courses you can apply to reduce or rem
 
 **3. The analyst path.** Courses on Excel, SQL and analytics help you read CRM and ad reports yourself. If a small business needs even one analyst, start in this direction.
 
-Coursera for Teams: the business page offers Coursera for Teams for companies upskilling up to 499 employees ([coursera.org/business](https://www.coursera.org/business)); confirm the terms with their sales team.
+Coursera for Teams: the business page offers Coursera for Teams for companies upskilling up to 499 employees ([coursera.org/business](https://www.coursera.org/business)); the [Coursera Plus page](https://www.coursera.org/courseraplus) says up to 125, so confirm the terms with their sales team.
 
 ## Table: 8 directions useful to a small business
 

@@ -2,6 +2,7 @@
 title: Photoroom nima: mahsulot fotosi, fon olib tashlash va tarif
 description: Photoroom nima, fonni olib tashlash va AI fon, ommaviy ishlov, 2026-yil dekabr holatiga Pro, Max, Ultra tariflari va 240 mahsulotli katalog uchun hisob-kitob.
 date: 2026-12-10
+updated: 2026-12-24
 slug: photoroom-biznes-uchun
 type: article
 tags: Photoroom, fonni olib tashlash, mahsulot fotosi, Uzum katalogi, AI rasm
@@ -31,7 +32,7 @@ Muhim: AI fon yaratganda mahsulotning o‘zi o‘zgarmaganini tekshiring (shakl,
 
 ## Photoroom narxi va tariflari (2026-yil dekabr holatiga)
 
-Rasmiy narxlar sahifasida (photoroom.com/pricing) hozir uchta pullik reja ko‘rsatilgan: Pro, Max va Ultra, yillik to‘lov bilan, hamda Enterprise (narx kelishuv bilan). Yillik to‘lovga «88 foizgacha tejash» deb yozilgan. Sahifaning ochiq qismida dollar narxlari ko‘rsatilmagan, shuning uchun narxni o‘zingiz tekshiring: uni bu yerda taxmin qilib yozmaymiz.
+Rasmiy narxlar sahifasida (photoroom.com/pricing) hozir uchta pullik reja ko‘rsatilgan: Pro, Max va Ultra, yillik to‘lov bilan, hamda Enterprise (narx kelishuv bilan). Yillik to‘lovga «88 foizgacha tejash» deb yozilgan. Yillik to‘lovda oyiga Pro $7,50, Max $20,99, Ultra $82,50 (2026-yil 24-dekabr); narx mamlakatga qarab farq qilishi mumkin.
 
 | Reja | AI kreditlar / oy | Eksport / oy | Qo‘shimcha |
 |---|---|---|---|
@@ -42,7 +43,7 @@ Rasmiy narxlar sahifasida (photoroom.com/pricing) hozir uchta pullik reja ko‘r
 
 Qo‘shimcha ma’lumot: Pro, Max va Ultra’da 50 tagacha foydalanuvchi o‘rni bor; har bir saqlangan rasm 1 eksport hisoblanadi; limitning 80 va 100 foizida xabar keladi, limit tugasa eksport keyingi hisob davrigacha to‘xtaydi. API alohida rejalar bo‘yicha sotiladi va rasmiy sahifada «1 000 sinov chaqiruvi/oy» sinov rejimi tilga olingan.
 
-Bepul versiya haqida: Photoroom yordam markazida bepul rejada ommaviy eksport yo‘qligi ko‘rsatilgan edi, lekin joriy narxlar sahifasida bepul reja ro‘yxatda ko‘rinmadi. Ilovani yuklab, hisobingizdagi joriy imkoniyatni o‘zingiz tekshiring. Ommaviy ishlov qaysi rejalarga kirishi ham rasmiy jadvalda yozilmagan; sotib olishdan oldin yordam markazi yoki ilovadagi shartni o‘qing.
+Bepul versiya haqida: u bor, lekin [faqat shaxsiy, notijorat foydalanish uchun](https://help.photoroom.com/en/articles/12523455-free-accounts-and-commercial-use): do‘kon katalogi va reklama uchun pullik tarif kerak. [Eksport chegarasi](https://help.photoroom.com/en/articles/15284788-export-limit) haftasiga 25 ta va oyiga 100 ta. Batafsil: [Photoroom bepulmi](/blog/photoroom-bepul/). Ommaviy ishlov qaysi rejalarga kirishi ham rasmiy jadvalda yozilmagan; sotib olishdan oldin yordam markazi yoki ilovadagi shartni o‘qing.
 
 ## O‘zbekistondan ishlaydimi va o‘zbekcha interfeys bormi
 
@@ -105,11 +106,11 @@ Studiya bilan taqqoslash (shartli): studiyada bir rasm 15 000 so‘m deb olsak, 
 
 ### Photoroom bepulmi?
 
-Bepul variant bo‘lishi mumkin, lekin joriy narxlar sahifasida ko‘rinmadi. Ilovani yuklab, hisobingizdagi limitni tekshiring. Pullik rejalar Pro, Max va Ultra.
+Bepul reja bor, lekin u faqat shaxsiy, notijorat foydalanish uchun va haftasiga 25 ta eksport beradi. Pullik rejalar Pro, Max va Ultra.
 
 ### Photoroom Pro qancha turadi?
 
-Rasmiy sahifaning ochiq qismida dollar narxi ko‘rinmadi. Narxni photoroom.com/pricing sahifasidan oling; biz taxminiy raqam yozmaymiz.
+2026-yil 24-dekabrda yillik to‘lov bilan oyiga Pro $7,50, Max $20,99, Ultra $82,50. Joriy narxni photoroom.com/pricing sahifasida tekshiring.
 
 ### Photoroom bilan ommaviy ishlov bormi?
 

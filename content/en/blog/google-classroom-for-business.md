@@ -2,6 +2,7 @@
 title: What is Google Classroom: 7 steps for tutors and training centres
 description: What is Google Classroom, how to sign in and add students: a 7-step first class for tutors and training centres in Tashkent, a time-saving calculation and a Moodle comparison.
 date: 2026-12-12
+updated: 2026-12-24
 slug: google-classroom-for-business
 type: article
 tags: Google Classroom, training centre, tutor, homework, online lessons
@@ -43,7 +44,7 @@ One nuance: if a student unenrols themselves from a class, their grades are remo
 
 The core Classroom features are free for education accounts. According to Google's official [editions comparison page](https://edu.google.com/workspace-for-education/editions/compare-editions/), Education Fundamentals includes Classroom, Meet, Docs, Forms and "Gemini for Education", while Education Plus adds advanced capabilities. Google announced that its Gemini tools in Classroom are free for educators with Workspace for Education accounts ([Gemini in Classroom](https://blog.google/products-and-platforms/products/education/classroom-ai-features/)).
 
-What to check yourself: any limit on class size, whether Gemini is available in a personal Google Account, and whether your centre qualifies for Workspace for Education (it is meant for accredited educational institutions). Terms change, so confirm them on Google's current pages as of December 2026 and test access from Uzbekistan on your own account.
+What to check yourself: any limit on class size, whether Gemini is available in a personal Google Account, and whether your centre qualifies for Workspace for Education (it is meant for accredited educational institutions; under [Google’s rules](https://support.google.com/a/answer/134628) tutoring programmes, language schools and for-profit education companies are not eligible). Terms change, so confirm them on Google's current pages as of December 2026 and test access from Uzbekistan on your own account.
 
 ## 3 ways to use Classroom in business
 
@@ -61,7 +62,7 @@ For new sales staff, 5 short tasks: read the script, record a role-play with a c
 
 ## Communicating with parents
 
-Google says that because of privacy laws parents cannot access Classroom or a student's assignments, but with the teacher's permission they can receive an email summary (guardian email summary) ([Classroom help](https://support.google.com/edu/classroom/answer/6072460)). In practice most parents prefer Telegram. So the routine is: Classroom for the student, a Telegram group for parents with a weekly 3-line summary.
+Google says that because of privacy laws parents cannot access Classroom or a student's assignments, but with the teacher's permission they can receive an email summary (guardian email summary) ([Classroom help](https://support.google.com/edu/classroom/answer/6072460)). The feature exists for school (Education) accounts and is [not available](https://support.google.com/edu/classroom/answer/7300976) with a personal Gmail. In practice most parents prefer Telegram. So the routine is: Classroom for the student, a Telegram group for parents with a weekly 3-line summary.
 
 ### The maths: 4 groups, weekly saving (illustrative example)
 

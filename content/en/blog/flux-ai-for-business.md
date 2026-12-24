@@ -2,6 +2,7 @@
 title: Flux AI for business: image models, API prices, product shots
 description: What Flux AI is, where to use it, API prices as of December 2026, a ready product-scene prompt and a cost calculation for 600 catalogue images in soums.
 date: 2026-12-10
+updated: 2026-12-24
 slug: flux-ai-for-business
 type: article
 tags: Flux AI, AI image generator, product photos, AI costs
@@ -21,7 +22,7 @@ You will meet Flux in three ways:
 
 - Black Forest Labs' own platform (FLUX Studio and the API);
 - third-party apps: many image services built Flux in and sell it under their own subscription;
-- open weights: for running on your own server, which needs a separate licence for commercial use.
+- open weights: for running on your own server, with a licence that depends on the model: [FLUX.2 klein 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) is under Apache 2.0 and free for commercial use, while others may need a separate licence.
 
 ## Flux AI image generator pricing as of December 2026
 
@@ -29,8 +30,8 @@ API pricing is per image, depending on size, with no subscription. The official 
 
 | Model | 1K image (≈1 MP) | Note |
 |---|---|---|
-| FLUX 3.1 Image Fast | $0.015 | 50 % promotion until 17 December |
-| FLUX 3.1 Image Quality | $0.03 | 4K costs $0.28 |
+| FLUX 3.1 Image Fast | $0.015 | full price; 25 % off until 31 December |
+| FLUX 3.1 Image Quality | $0.03 | 4K costs $0.28; 25 % off until 31 December |
 | FLUX 3 Image Klein | $0.009 | cheapest, for drafts |
 | FLUX.2 [pro] | $0.03 | first megapixel, next $0.015 |
 | FLUX.2 [max] | $0.07 | first megapixel |
@@ -143,7 +144,7 @@ There is no single answer: test both on 5 images of your own product. Flux has t
 
 ### Can I run Flux on my own server?
 
-Open weights exist, but commercial use needs a licence from Black Forest Labs. Read the terms on the official site.
+Open weights exist, but the terms depend on the model: FLUX.2 klein 4B is under Apache 2.0 and open for business use, others may need a licence from Black Forest Labs. Read the terms on the official site.
 
 ## Conclusion
 

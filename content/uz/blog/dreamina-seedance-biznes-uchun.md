@@ -2,12 +2,12 @@
 title: Dreamina Seedance nima: kreditlar, narx va biznes uchun video
 description: Dreamina Seedance 2.0 2026-yil dekabr holatiga: bepul kunlik kreditlar, nimani tekshirish kerak, mahsulot rasmidan video prompt’i va so‘mdagi hisob-kitob.
 date: 2026-12-10
+updated: 2026-12-24
 slug: dreamina-seedance-biznes-uchun
 type: article
 tags: Dreamina, Seedance, AI video, rasmdan video, reklama videosi
 key: dreamina-seedance-biznes-uchun
 rubric: video
-updated: 2026-12-24
 ---
 
 Dreamina — CapCut jamoasining sun’iy intellekt platformasi: matn, rasm, video va audiodan rasm hamda video yasaydi. Seedance — shu platformadagi video modeli. 2026-yil dekabr holatiga rasmiy sahifa Seedance 2.0 ni «butun dunyoda ishlaydi» deb ko‘rsatadi va bepul kunlik kreditlarni va’da qiladi, lekin kredit miqdori va tarif narxlarini sahifa ochiq yozmaydi.
@@ -32,7 +32,7 @@ Dreamina’da video bilan birga boshqa vositalar ham ko‘rsatilgan: tasvirni qi
 
 Dreamina Seedance 2.0 qisman bepul: rasmiy sahifa «free daily credits», ya’ni bepul kunlik kreditlarni tilga oladi, lekin miqdorini yozmaydi. Uchinchi tomon sharhlarida AQSh akkauntlari uchun kuniga 120 kredit deyiladi va boshqa mintaqalarda boshqacha bo‘lishi aytiladi; buni tasdiqlay olmadik. O‘zbekistondan ro‘yxatdan o‘tganingizda kunlik kredit miqdorini hisobingizning o‘zida ko‘rasiz.
 
-Bepul rejimda odatda ikki cheklov bo‘ladi: yuklab olingan videoda suv belgisi chiqishi mumkin va navbat sekinroq. Aniq shartlar (suv belgisi, tijorat huquqi) uchun Dreamina’ning foydalanish shartlarini o‘qing: sahifada tijorat huquqi haqida alohida band topilmadi.
+Bepul rejimda odatda ikki cheklov bo‘ladi: yuklab olingan videoda suv belgisi chiqishi mumkin va navbat sekinroq. Aniq shartlar (suv belgisi, tijorat huquqi) uchun Dreamina’ning foydalanish shartlarini o‘qing: [shartlarda](https://dreamina.capcut.com/clause/dreamina-terms-of-service) xizmat umuman shaxsiy, notijorat foydalanish uchun berilishi yozilgan.
 
 Amaliy qoida: bepul kreditni **sinash** uchun ishlating — prompt qanday ishlashini, mahsulotingiz shakli buzilmasligini tekshirish. Tayyor reklama sifatida bepul, suv belgili klipni qo‘ymang.
 
@@ -125,7 +125,7 @@ Rasmiy sahifa Seedance 2.0 «butun dunyoda» ochiq deydi va cheklovlar ro‘yxat
 
 ### Dreamina klipini reklamaga qo‘yish mumkinmi?
 
-Tijorat huquqi haqida sahifada aniq band topmadik. Reklamaga qo‘yishdan oldin foydalanish shartlarini va tarifingiz huquqlarini tekshiring; suv belgili klipni qo‘ymang.
+Dreamina [shartlarida](https://dreamina.capcut.com/clause/dreamina-terms-of-service) xizmat umuman shaxsiy, notijorat foydalanish uchun deyilgan, tijorat uchun qo‘shimcha shartlar bo‘lishi mumkin. Reklamaga qo‘yishdan oldin foydalanish shartlarini va tarifingiz huquqlarini tekshiring; suv belgili klipni qo‘ymang.
 
 ## Xulosa
 

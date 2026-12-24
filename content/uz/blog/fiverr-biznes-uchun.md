@@ -2,6 +2,7 @@
 title: Fiverr nima: narx, komissiya va sotuvchini tanlash tartibi
 description: Fiverr nima, biznes uchun qanchaga tushadi va O‘zbekistondan ishlatish mumkinmi. 100 dollarlik gigning to‘liq narxi, sotuvchi tanlash jadvali va brif shabloni.
 date: 2026-12-12
+updated: 2026-12-24
 slug: fiverr-biznes-uchun
 type: article
 tags: Fiverr, frilans, ovoz berish, video montaj, buyurtma
@@ -19,7 +20,7 @@ Murakkab, uzoq muddatli loyihalarda (masalan, sayt ishlab chiqish yoki oylik SMM
 
 ## Fiverr narxi: komissiya va 100 dollarlik gigning to‘liq qiymati
 
-Fiverr narxi qancha degan savolga bitta javob yo‘q: gig narxi sotuvchida, ustiga platforma xizmat to‘lovi qo‘shiladi. Fiverr yordam markazidagi to‘lov bo‘limiga ko‘ra, xaridor standart xizmat to‘lovi buyurtma summasining 5,5 foizini tashkil etadi, kichik buyurtmalarga esa qo‘shimcha belgilangan to‘lov qo‘shiladi (200 dollargacha buyurtmalar uchun 3,50 dollar). Sotuvchidan platforma odatda 20 foiz oladi. Bu sonlar o‘zgarib turadi, shuning uchun aniq summani to‘lov oynasida ko‘ring va [Fiverr yordam markazi](https://help.fiverr.com/hc/en-us/articles/360050216133-Paying-for-orders-extras-or-custom-offers) sahifasi bilan solishtiring (2026-yil dekabr holatiga).
+Fiverr narxi qancha degan savolga bitta javob yo‘q: gig narxi sotuvchida, ustiga platforma xizmat to‘lovi qo‘shiladi. Fiverr yordam markazidagi to‘lov bo‘limiga ko‘ra, xaridor standart xizmat to‘lovi buyurtma summasining 5,5 foizini tashkil etadi, kichik buyurtmalarga esa qo‘shimcha belgilangan to‘lov qo‘shiladi (200 dollargacha buyurtmalar uchun 3,50 dollar; Fiverr’ning [boshqa yordam sahifasida](https://help.fiverr.com/hc/en-us/articles/360010558038-How-Fiverr-works-for-clients) 100 dollargacha 3 dollar deyilgan). Sotuvchidan platforma odatda 20 foiz oladi. Bu sonlar o‘zgarib turadi, shuning uchun aniq summani to‘lov oynasida ko‘ring va [Fiverr yordam markazi](https://help.fiverr.com/hc/en-us/articles/360050216133-Paying-for-orders-extras-or-custom-offers) sahifasi bilan solishtiring (2026-yil dekabr holatiga).
 
 Quyida shartli misol, ya’ni illustrativ hisob. Siz 100 dollarlik gig sotib olasiz:
 

@@ -2,6 +2,7 @@
 title: Picsart AI for business: photo and video tools and plans
 description: What Picsart AI is, how free and paid plans differ as of December 2026, three workflows for a shop's Instagram with copyable prompts, and licence limits.
 date: 2026-12-11
+updated: 2026-12-24
 slug: picsart-ai-for-business
 type: article
 tags: Picsart, Picsart AI, photo editor, Instagram shop, AI tools
@@ -40,7 +41,7 @@ The official pricing page (picsart.com/pricing) shows two main paid plans:
 
 | Plan | Billed yearly | Billed monthly | What is included |
 |---|---|---|---|
-| Pro | $10.5 per month (paid for the year) | $15 per month | All editor features, background and object removal, bulk edit up to 50 images, 100 GB cloud, 3+ brand kits |
+| Pro | $10.5 per month (paid for the year; $7.35 on promotion on 24 December) | $15 per month | All editor features, background and object removal, bulk edit up to 50 images, 100 GB cloud, 3+ brand kits |
 | Ultra | $30 per month (the site calls it an intro price, regular $75) | — | 5 times the AI credits of Pro, bulk edit up to 100 images, 10+ brand kits, team seats |
 
 Prices depend heavily on promotions: the page showed a countdown for "50% off yearly Ultra". Check the current price on the site before paying. A free account exists: Picsart's own pages say the image extender offers "a limited amount of free tries". The free-plan limits are not given as numbers on the site, so you learn them by trying.

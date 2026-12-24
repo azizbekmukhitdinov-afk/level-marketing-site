@@ -42,7 +42,7 @@ Coursera Plus — одна подписка на множество курсов
 
 **3. Путь аналитика.** Курсы по Excel, SQL и аналитике помогут самому читать отчёты по CRM и рекламе. Если в малом бизнесе нужен хотя бы один аналитик, начинайте с этого направления.
 
-Coursera for Teams: на странице для бизнеса предлагают Coursera for Teams для компаний, которые развивают до 499 сотрудников ([coursera.org/business](https://www.coursera.org/business)); условия уточняйте в отделе продаж.
+Coursera for Teams: на странице для бизнеса предлагают Coursera for Teams для компаний, которые развивают до 499 сотрудников ([coursera.org/business](https://www.coursera.org/business)); на [странице Coursera Plus](https://www.coursera.org/courseraplus) указано до 125, поэтому условия уточняйте в отделе продаж.
 
 ## Таблица: 8 направлений, полезных малому бизнесу
 

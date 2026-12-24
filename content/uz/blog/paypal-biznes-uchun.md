@@ -2,12 +2,12 @@
 title: PayPal O‘zbekistonda 2026: rasmiy ro‘yxatlar va muqobillar
 description: PayPal O‘zbekistonda ishlaydimi: PayPalning uchta rasmiy jadvalida O‘zbekiston yo‘q. Markaziy Osiyo solishtiruvi, SWIFT hisobi so‘mda va invoys shabloni.
 date: 2026-12-13
+updated: 2026-12-24
 slug: paypal-biznes-uchun
 type: article
 tags: PayPal, to‘lovlar, O‘zbekiston, SWIFT, frilans, eksport
 key: paypal-biznes-uchun
 rubric: biznes
-updated: 2026-12-23
 cohort: quality
 ---
 
@@ -19,7 +19,7 @@ Tekshirsa bo‘ladigan narsadan boshlaymiz. PayPal davlatlar bo‘yicha mavjudli
 
 Ikkinchi rasmiy manba — PayPalning dasturchilar uchun hujjatlari. Payouts uchun «Countries and supported features» sahifasi jadvalni shu gap bilan boshlaydi: «The following table lists countries eligible for payouts and their available feature sets». 2026-yil dekabr holatiga bu jadvalda O‘zbekiston yo‘q (developer.paypal.com/payouts/supported-features). Muhim izoh: Payouts — ommaviy to‘lov yuboradigan bizneslar uchun mahsulot, shuning uchun jadval oddiy hisoblarni tasvirlamaydi. U faqat O‘zbekiston PayPalning o‘zi shu mahsulotni va’da qilgan davlatlar qatorida emasligini ko‘rsatadi.
 
-PayPalning o‘zbek tilidagi sahifalari ham bor (paypal.com/uz/...), lekin mahalliylashtirilgan sahifa barcha xizmatlar mavjudligini isbotlamaydi. Mavjudlik — alohida yozma tasdiq, boshqa hech narsa emas.
+PayPalda paypal.com/uz/... manzilli sahifalar ham bor (matni inglizcha chiqishi mumkin), lekin bunday manzil barcha xizmatlar mavjudligini isbotlamaydi. Mavjudlik — alohida yozma tasdiq, boshqa hech narsa emas.
 
 Uchinchi tomon bloglari ko‘pincha «O‘zbekistondan yuborish mumkin, qabul qilish mumkin emas» deb yozadi. Bunday matnlar kamdan-kam hollarda PayPalga havola qiladi va sanasi yo‘q. Biznes qarori uchun ularga tayanmang.
 

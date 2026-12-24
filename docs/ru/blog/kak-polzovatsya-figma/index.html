@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как пользоваться Figma: первый макет по шагам с примером — Level Marketing</title>
+<meta name="description" content="Как пользоваться Figma: файл, фрейм, текст, Auto layout, компоненты и экспорт по шагам, пример поста с ценой в сумах, горячие клавиши и частые ошибки.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-polzovatsya-figma/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/figma-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-figma/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/figma-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как пользоваться Figma: первый макет по шагам с примером — Level Marketing">
+<meta property="og:description" content="Как пользоваться Figma: файл, фрейм, текст, Auto layout, компоненты и экспорт по шагам, пример поста с ценой в сумах, горячие клавиши и частые ошибки.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-polzovatsya-figma/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться Figma: первый макет по шагам с примером", "description": "Как пользоваться Figma: файл, фрейм, текст, Auto layout, компоненты и экспорт по шагам, пример поста с ценой в сумах, горячие клавиши и частые ошибки.", "image": "https://levelm.uz/covers/ru-kak-polzovatsya-figma.svg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-polzovatsya-figma/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/figma-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-polzovatsya-figma/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как пользоваться Figma: первый макет по шагам с примером</h1>
+  <p class="meta">24 декабря 2026 · 8 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-polzovatsya-figma.svg" alt="Как пользоваться Figma: первый макет по шагам с примером" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#figma-как-работать-с-экраном">Figma: как работать с экраном</a></li><li><a href="#как-начать-работать-в-figma">Как начать работать в Figma</a></li><li><a href="#горячие-клавиши">Горячие клавиши</a></li><li><a href="#пример-пост-с-ценой-для-instagram-за-20-минут">Пример: пост с ценой для Instagram за 20 минут</a></li><li><a href="#auto-layout-когда-он-нужен">Auto layout: когда он нужен</a></li><li><a href="#компоненты-одно-изменение-везде">Компоненты: одно изменение везде</a></li><li><a href="#опыт-level-marketing-макеты-под-тест-рекламы">Опыт Level Marketing: макеты под тест рекламы</a></li><li><a href="#сетка-шрифты-и-настройки-макета">Сетка, шрифты и настройки макета</a></li><li><a href="#как-сохранить-картинку-и-экспортировать">Как сохранить картинку и экспортировать</a></li><li><a href="#доступ-комментарии-история-и-прототип">Доступ, комментарии, история и прототип</a></li><li><a href="#частые-ошибки-и-ограничения">Частые ошибки и ограничения</a></li><li><a href="#план-освоения-на-неделю">План освоения на неделю</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#что-дальше">Что дальше</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Как пользоваться Figma: откройте на figma.com (или в приложении) файл Design, нажмите <strong>F</strong> и нарисуйте фрейм, добавьте текст (<strong>T</strong>), фигуры (<strong>R</strong>, <strong>O</strong>) и фото, повторяющиеся блоки превратите в компоненты и сохраните результат через <strong>Export</strong> в PNG или JPG. Ниже разбор каждого шага и готовый пример для бизнеса в Узбекистане.</p>
+<p>Figma работает в браузере, поэтому начать можно без установки. Если аккаунта ещё нет, помогут статьи <a href="/ru/blog/figma-registratsiya/">Figma регистрация</a> и <a href="/ru/blog/figma-vhod/">Figma вход</a>, а приложение берите по <a href="/ru/blog/figma-skachat/">официальному пути</a>. Интерфейс только на иностранных языках, русского и узбекского нет, поэтому названия кнопок ниже английские.</p>
+<h2 id="figma-как-работать-с-экраном">Figma: как работать с экраном</h2>
+<div class="table"><table><thead><tr><th>Часть</th><th>Для чего</th></tr></thead><tbody><tr><td>Левая панель</td><td>страницы (Pages) и список слоёв (Layers)</td></tr><tr><td>Центр (canvas)</td><td>бесконечное рабочее поле</td></tr><tr><td>Панель инструментов</td><td>фрейм, фигуры, текст, рука и другое</td></tr><tr><td>Правая панель</td><td>настройки выбранного слоя: размер, цвет, шрифт, экспорт</td></tr></tbody></table></div>
+<p>Если что-то «не меняется», сначала проверьте, выделен ли слой: правая панель показывает настройки только того, что выбрано.</p>
+<h2 id="как-начать-работать-в-figma">Как начать работать в Figma</h2>
+<ol><li>В списке файлов откройте <strong>Drafts</strong> и создайте файл <strong>Design</strong>. Можно набрать <code>figma.new</code> в адресной строке (<a href="https://help.figma.com/hc/en-us/articles/30926129986199" target="_blank" rel="noopener">официальный урок</a>).</li><li>Щёлкните по названию и переименуйте: например, «Акция, январь».</li><li>Нажмите <strong>F</strong> и выберите готовый размер справа (телефон, десктоп, соцсети) или протяните рамку мышью (<a href="https://help.figma.com/hc/en-us/articles/360041539473" target="_blank" rel="noopener">про фреймы</a>).</li><li>Добавьте внутрь текст, прямоугольник и фото.</li><li>Чтобы увидеть всё поле, нажмите <strong>Shift + 1</strong>, чтобы приблизить выбранное — <strong>Shift + 2</strong>.</li></ol>
+<h3 id="фрейм-или-группа">Фрейм или группа</h3>
+<p>Фрейм — контейнер с заданным вами размером: пост, баннер, экран телефона. Группа объединяет слои, а её размер подстраивается под содержимое. Для экспорта и Auto layout обычно нужен фрейм (<a href="https://help.figma.com/hc/en-us/articles/360039832054" target="_blank" rel="noopener">различия</a>). Простое правило: готовый материал всегда делайте фреймом.</p>
+<h2 id="горячие-клавиши">Горячие клавиши</h2>
+<div class="table"><table><thead><tr><th>Действие</th><th>Windows</th><th>Mac</th></tr></thead><tbody><tr><td>Фрейм / текст</td><td>F / T</td><td>F / T</td></tr><tr><td>Прямоугольник / эллипс</td><td>R / O</td><td>R / O</td></tr><tr><td>Дубликат</td><td>Ctrl + D</td><td>⌘ + D</td></tr><tr><td>Сгруппировать</td><td>Ctrl + G</td><td>⌘ + G</td></tr><tr><td>Добавить Auto layout</td><td>Shift + A</td><td>Shift + A</td></tr><tr><td>Создать компонент</td><td>Ctrl + Alt + K</td><td>⌥ + ⌘ + K</td></tr><tr><td>Разместить изображение</td><td>Ctrl + Shift + K</td><td>⇧ + ⌘ + K</td></tr><tr><td>Экспортировать всё</td><td>Ctrl + Shift + E</td><td>⇧ + ⌘ + E</td></tr><tr><td>Сохранить версию</td><td>Ctrl + Alt + S</td><td>⌘ + ⌥ + S</td></tr></tbody></table></div>
+<p>Полный список открывается сочетанием <strong>Ctrl/Control + Shift + ?</strong> (<a href="https://help.figma.com/hc/en-us/articles/360040328653" target="_blank" rel="noopener">клавиатура в Figma</a>).</p>
+<h2 id="пример-пост-с-ценой-для-instagram-за-20-минут">Пример: пост с ценой для Instagram за 20 минут</h2>
+<p>Условный пример: мебельный магазин в Ташкенте, пост 1080 × 1350 (4:5). Цифры замените своими.</p>
+<div class="table"><table><thead><tr><th>Слой</th><th>Текст или размер</th><th>Настройка</th></tr></thead><tbody><tr><td>Фрейм</td><td>1080 × 1350</td><td>фон тёплый белый</td></tr><tr><td>Фото</td><td>1080 × 760, сверху</td><td>Fill → Image, <strong>Ctrl + Shift + K</strong></td></tr><tr><td>Заголовок</td><td>«Новая кухня за 12 дней»</td><td>72–84 px, жирный</td></tr><tr><td>Цена</td><td>«от 2 900 000 сум за метр»</td><td>56 px, акцентный цвет</td></tr><tr><td>Условие</td><td>«Замер бесплатно. До 31 января»</td><td>32 px</td></tr><tr><td>Кнопка</td><td>«Оставить заявку»</td><td>Auto layout, скруглённые углы</td></tr><tr><td>Логотип</td><td>левый нижний угол</td><td>отступ 64 px</td></tr></tbody></table></div>
+<p>Порядок действий:</p>
+<ol><li>Создайте фрейм и впишите размер вручную в правой панели.</li><li>Загрузите фото. Слишком крупное (больше 4096 px по стороне) Figma уменьшит сама (<a href="https://help.figma.com/hc/en-us/articles/360040028034" target="_blank" rel="noopener">про изображения</a>).</li><li>Заголовок, цену и условие напишите отдельными текстовыми слоями (<strong>T</strong>).</li><li>Выделите «Оставить заявку» и нажмите <strong>Shift + A</strong>: получится кнопка, которая растягивается под длину текста. Задайте внутренние отступы 24 и 40 px и цвет фона.</li><li>Оставьте по краям 64 px и выровняйте тексты по одной линии.</li><li>Экспортируйте (как — ниже).</li></ol>
+<p>Всё, что меняется (цену, дату, условие), держите отдельными слоями: в следующей акции вы перепишете только их.</p>
+<h2 id="auto-layout-когда-он-нужен">Auto layout: когда он нужен</h2>
+<p>Auto layout сам расставляет элементы внутри фрейма по направлению, промежуткам и отступам: удлинился текст — растянулась и кнопка. Есть три потока: вертикальный, горизонтальный и сетка (<a href="https://help.figma.com/hc/en-us/articles/360040451373" target="_blank" rel="noopener">гайд по Auto layout</a>). Размер задаётся как <strong>Hug</strong> (по содержимому), <strong>Fill</strong> (заполнить родителя) или <strong>Fixed</strong> (фиксированный).</p>
+<div class="table"><table><thead><tr><th>Задача</th><th>Что выбрать</th></tr></thead><tbody><tr><td>Кнопка, ценник</td><td>горизонтальный, Hug</td></tr><tr><td>Колонка: заголовок, цена, условие</td><td>вертикальный, промежуток 16–24 px</td></tr><tr><td>Карточки товаров</td><td>grid</td></tr><tr><td>Свободная композиция, декор поверх фото</td><td>без Auto layout</td></tr></tbody></table></div>
+<p>Убрать: <strong>Alt + Shift + A</strong> (на Mac <strong>⌥ + ⇧ + A</strong>).</p>
+<h2 id="компоненты-одно-изменение-везде">Компоненты: одно изменение везде</h2>
+<p>Кнопку, ценовой блок или подвал с логотипом, которые повторяются, сделайте компонентом (<strong>Ctrl + Alt + K</strong>). Есть главный компонент и его копии (instance): правка главного обновляет копии (<a href="https://help.figma.com/hc/en-us/articles/360038662654" target="_blank" rel="noopener">о компонентах</a>). Текст внутри копии можно менять, поэтому в каждом посте своя цена, а оформление единое.</p>
+<p>Расчёт (условный): 12 постов в месяц, без шаблона по 40 минут, с шаблоном из компонентов по 10. Экономия 12 × 30 = 360 минут, то есть 6 часов. При ставке дизайнера 60 000 сум за час это 360 000 сум в месяц. Подставьте свою ставку и своё число постов.</p>
+<h2 id="опыт-level-marketing-макеты-под-тест-рекламы">Опыт Level Marketing: макеты под тест рекламы</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте, ему 3 года: в команде более 25 специалистов, нам доверяют более 30 брендов. Мы расшифровали около 3 000 собственных рекламных видео и сравнивали удержание в первые секунды со стоимостью лида. Переносить выводы о видео на статичный баннер напрямую нельзя, но подход тот же: менять одно и смотреть на результат.</p>
+<p>Здесь Figma удобна. Советуем: на одно предложение готовьте три варианта и различайте только один элемент, например заголовок. Фото, цвет и цена остаются прежними. Разложите три фрейма рядом в одном файле и впишите в названия акцию и дату. Запустите их в рекламе и оставьте тот, что приносит заявки, а не тот, что красивее выглядит. В следующем месяце от победителя сделайте ещё два.</p>
+<p>Ещё один практический совет для небольшого бизнеса: заводите файл на почте компании, а не в личном аккаунте одного человека. Если дизайнер сменится, шаблоны и логотип останутся у вас. Внутри удобно держать три страницы: «Шаблоны», «В работе» и «Архив». Под новую акцию копируйте фрейм из шаблонов на рабочую страницу. Когда реклама остановлена, переносите вариант в архив и оставляйте рядом комментарий с результатом: тогда в следующий раз не придётся вспоминать, какой заголовок сработал лучше.</p>
+<p>Перед запуском откройте макет на телефоне: если заголовок не читается с одного взгляда, увеличьте шрифт. Что считать результатом, поможет разобрать статья <a href="/ru/blog/chto-takoe-lid/">что такое лид и цена лида</a>. Если хотите, чтобы мы вместе посмотрели ваши рекламные материалы, <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>.</p>
+<h2 id="сетка-шрифты-и-настройки-макета">Сетка, шрифты и настройки макета</h2>
+<p><strong>Как включить сетку.</strong> Старое название «layout grid» заменили на <strong>Layout guide</strong>. Выделите фрейм и нажмите <strong>+</strong> в разделе Layout guide справа: сначала появится равномерная сетка, в настройках можно выбрать колонки или строки (<a href="https://help.figma.com/hc/en-us/articles/360040450513" target="_blank" rel="noopener">инструкция</a>). Для поста хватает 4 колонок и поля 64 px.</p>
+<p><strong>Как добавить шрифт.</strong> Шрифты Google и Apple уже доступны. Свой TTF или OTF установите в систему. Для браузера нужен ещё Figma font installer, в десктоп-приложении он встроен (<a href="https://help.figma.com/hc/en-us/articles/360039956894" target="_blank" rel="noopener">про шрифты</a>). Проверьте, чтобы узбекские буквы o‘ и g‘ и кириллица отображались правильно. Если у коллеги такого шрифта нет, появится ошибка отсутствующего шрифта.</p>
+<h2 id="как-сохранить-картинку-и-экспортировать">Как сохранить картинку и экспортировать</h2>
+<ol><li>Выделите фрейм.</li><li>В разделе <strong>Export</strong> внизу правой панели нажмите <strong>+</strong>.</li><li>Выберите формат и масштаб, нажмите <strong>Export</strong>. В браузере файл попадёт в загрузки (<a href="https://help.figma.com/hc/en-us/articles/360040028114" target="_blank" rel="noopener">экспорт</a>).</li></ol>
+<div class="table"><table><thead><tr><th>Формат</th><th>Когда брать</th><th>Особенность</th></tr></thead><tbody><tr><td>PNG</td><td>логотип, графика с текстом</td><td>сохраняет прозрачность, файл тяжелее</td></tr><tr><td>JPG</td><td>фото, лёгкий пост</td><td>без прозрачности, текст может чуть смазаться</td></tr><tr><td>SVG</td><td>логотип и иконки</td><td>масштабируется без потерь</td></tr><tr><td>PDF</td><td>печать и презентации</td><td>текст превращается в кривые</td></tr></tbody></table></div>
+<p>В поле масштаба можно ввести 2x, а также точную ширину <code>1080w</code> или высоту <code>1350h</code> (<a href="https://help.figma.com/hc/en-us/articles/13402894554519" target="_blank" rel="noopener">форматы и настройки</a>). Копия всего файла: <strong>Main menu → File → Save local copy</strong> — скачается .fig без комментариев и истории версий.</p>
+<h2 id="доступ-комментарии-история-и-прототип">Доступ, комментарии, история и прототип</h2>
+<ul><li><strong>Поделиться.</strong> Кнопка <strong>Share</strong>, скопируйте ссылку и выберите уровень: <strong>view</strong> (смотреть) или <strong>edit</strong> (редактировать). Клиенту обычно хватает просмотра (<a href="https://help.figma.com/hc/en-us/articles/360040531773" target="_blank" rel="noopener">общий доступ</a>). На тарифе Starter файл из Drafts по ссылке «Anyone» открывается только на просмотр.</li><li><strong>Прототип.</strong> Вкладка <strong>Prototype</strong> справа: потяните значок <strong>+</strong> от кнопки к нужному экрану, и по клику будет переход (<a href="https://help.figma.com/hc/en-us/articles/360040315773" target="_blank" rel="noopener">как соединить</a>).</li><li><strong>История изменений.</strong> Меню у названия файла, пункт <strong>Show Version History</strong>. На Starter и в Drafts видны последние 30 дней (<a href="https://help.figma.com/hc/en-us/articles/360038006754" target="_blank" rel="noopener">история</a>). Перед крупной правкой сохраните именованную версию (<strong>Ctrl + Alt + S</strong>).</li></ul>
+<h2 id="частые-ошибки-и-ограничения">Частые ошибки и ограничения</h2>
+<div class="table"><table><thead><tr><th>Ошибка</th><th>Что выйдет</th><th>Как исправить</th></tr></thead><tbody><tr><td>Текст лежит вне фрейма</td><td>при экспорте обрежется или исчезнет</td><td>перетащите слой внутрь фрейма в Layers</td></tr><tr><td>Каждый пост с нуля</td><td>разный стиль</td><td>шаблон и компоненты</td></tr><tr><td>Мелкий шрифт</td><td>не читается на телефоне</td><td>проверьте экспорт с телефона</td></tr><tr><td>Всё только в JPG</td><td>белый фон у логотипа</td><td>PNG или SVG</td></tr><tr><td>Ссылка «все могут редактировать»</td><td>макет случайно сломают</td><td>доступ на просмотр</td></tr></tbody></table></div>
+<p>Есть и ограничения: мобильное приложение годится для просмотра и комментариев, макет в нём не редактируют. Без интернета работают только уже открытые страницы. Лимиты бесплатного тарифа разобраны в статье <a href="/ru/blog/figma-besplatno/">Фигма бесплатно</a>, платные цены — в <a href="/ru/blog/figma-skolko-stoit/">Figma сколько стоит</a>, ИИ-инструменты — в <a href="/ru/blog/figma-ai-dlya-biznesa/">Figma AI</a>. Если сервис не открывается, смотрите <a href="/ru/blog/figma-ne-rabotaet/">Figma не работает</a>.</p>
+<h3 id="как-отменить-подписку">Как отменить подписку</h3>
+<p>Администратор Professional-команды в списке файлов открывает <strong>Admin → Settings</strong> и выбирает отмену тарифа. Переход на Starter произойдёт в конце оплаченного периода, до этого всё остаётся доступным (<a href="https://help.figma.com/hc/en-us/articles/360046216313" target="_blank" rel="noopener">официальный порядок</a>). Перед отменой проверьте, уложатся ли ваши файлы в лимиты Starter.</p>
+<h2 id="план-освоения-на-неделю">План освоения на неделю</h2>
+<div class="table"><table><thead><tr><th>День</th><th>Задание</th></tr></thead><tbody><tr><td>1</td><td>фрейм, текст, фигуры; простой пост</td></tr><tr><td>2</td><td>фото и цвета</td></tr><tr><td>3</td><td>кнопка и ценник на Auto layout</td></tr><tr><td>4</td><td>компонент и три варианта</td></tr><tr><td>5</td><td>сетка, шрифт, экспорт</td></tr><tr><td>6–7</td><td>шаблон под свой бренд и ссылка клиенту на просмотр</td></tr></tbody></table></div>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="где-новичку-учиться-работать-в-figma">Где новичку учиться работать в Figma?</h3>
+<p>В справке Figma есть курс «Figma Design for beginners» на английском. Быстрее всего — повторить пример поста из этой статьи своими руками.</p>
+<h3 id="можно-ли-пользоваться-figma-на-телефоне">Можно ли пользоваться Figma на телефоне?</h3>
+<p>Для просмотра и комментариев — да. Делать макет удобно только на компьютере.</p>
+<h3 id="как-сохранить-картинку-из-figma">Как сохранить картинку из Figma?</h3>
+<p>Выделите фрейм, справа <strong>Export → + → PNG или JPG</strong> и нажмите <strong>Export</strong>.</p>
+<h3 id="как-вернуть-старую-версию-макета">Как вернуть старую версию макета?</h3>
+<p>Откройте <strong>Show Version History</strong>, выберите нужную дату и восстановите её или сделайте копию. В бесплатном тарифе видно 30 дней.</p>
+<h2 id="что-дальше">Что дальше</h2>
+<p>Для старта достаточно четырёх вещей: фрейм, текст, Auto layout и экспорт. Потом соберите шаблон из компонентов и в каждой акции меняйте только текст и фото. Если рекламные креативы не приносят заявок, <a href="/ru/zayavka/">запросите бесплатный аудит</a>.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/figma-besplatno/">Фигма бесплатно: лимиты Starter, учёба и телефон</a></li><li><a href="/ru/blog/figma-skolko-stoit/">Figma сколько стоит в 2026: тарифы, места и расчёт в сумах</a></li><li><a href="/ru/blog/figma-ai-dlya-biznesa/">Figma AI что это: Figma Make, кредиты и прототип лендинга</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/threads-besplatno/">
+  <span class="thumb"><img src="/covers/ru-threads-besplatno.svg" alt="Threads бесплатно: что даром и за что просят деньги" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Threads бесплатно: что даром и за что просят деньги</h3>
+  <p>Threads бесплатно: приложение, посты и ответы без оплаты. Что дают Meta Verified и Meta One, лимиты API, просмотр без аккаунта и ловушки накрутки.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/playground-ai-besplatno/">
+  <span class="thumb"><img src="/covers/ru-playground-ai-besplatno.svg" alt="Playground AI бесплатно: лимиты тарифа Free и вход" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Playground AI бесплатно: лимиты тарифа Free и вход</h3>
+  <p>Playground AI бесплатно: 5 картинок каждые 3 часа, 6 кредитов в месяц и 2 скачивания в день. Как начать, что есть только в Pro и как не попасть на подделку.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/photoshop-skolko-stoit/">
+  <span class="thumb"><img src="/covers/ru-photoshop-skolko-stoit.svg" alt="Photoshop сколько стоит в 2026: месяц, год, лицензия и сумы" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Photoshop сколько стоит в 2026: месяц, год, лицензия и сумы</h3>
+  <p>Photoshop сколько стоит: на сайте Adobe от 22,99 $ в месяц. Тарифы за год, для студентов и команд, есть ли «навсегда», пересчёт в сумы и правила отмены подписки.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

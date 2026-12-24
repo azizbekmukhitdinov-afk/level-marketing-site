@@ -2,6 +2,7 @@
 title: Fiverr explained: fees, real cost of a gig, choosing a seller
 description: What Fiverr is, what a 100 USD gig really costs after fees, whether it works from Uzbekistan, a seller-selection table and a copyable brief template.
 date: 2026-12-12
+updated: 2026-12-24
 slug: fiverr-for-business
 type: article
 tags: Fiverr, freelance, voice-over, video editing, outsourcing
@@ -19,7 +20,7 @@ For complex, long projects (building a website, monthly social media management)
 
 ## How much does Fiverr cost: fees and the full price of a 100 USD gig
 
-There is no single answer to "how much does Fiverr cost": the seller sets the gig price and the platform adds a service fee on top. According to Fiverr's help centre page on paying for orders, the standard buyer service fee is 5.5% of the purchase amount, and small orders carry an additional flat fee (3.50 USD for orders under 200 USD is what the page states). From the seller, the platform usually keeps 20%. These numbers change, so read the final amount on the checkout page and compare it with the [Fiverr help centre](https://help.fiverr.com/hc/en-us/articles/360050216133-Paying-for-orders-extras-or-custom-offers) (as of December 2026).
+There is no single answer to "how much does Fiverr cost": the seller sets the gig price and the platform adds a service fee on top. According to Fiverr's help centre page on paying for orders, the standard buyer service fee is 5.5% of the purchase amount, and small orders carry an additional flat fee (3.50 USD for orders under 200 USD is what the page states; [another help page](https://help.fiverr.com/hc/en-us/articles/360010558038-How-Fiverr-works-for-clients) says 3 USD under 100 USD). From the seller, the platform usually keeps 20%. These numbers change, so read the final amount on the checkout page and compare it with the [Fiverr help centre](https://help.fiverr.com/hc/en-us/articles/360050216133-Paying-for-orders-extras-or-custom-offers) (as of December 2026).
 
 An illustrative example for a 100 USD gig:
 

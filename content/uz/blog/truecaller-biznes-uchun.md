@@ -2,6 +2,7 @@
 title: Truecaller nima: sotuv raqamingiz “spam” bo‘lsa nima qilish
 description: Truecaller nima, kompaniya raqami nega “spam” deb ko‘rinadi, uni rasmiy yo‘l bilan qanday tuzatish mumkin. 6 ta qo‘ng‘iroq qoidasi va so‘mdagi hisob-kitob.
 date: 2026-12-13
+updated: 2026-12-24
 slug: truecaller-biznes-uchun
 type: article
 tags: truecaller, spam qo‘ng‘iroq, caller ID, sotuv qo‘ng‘iroqlari, biznes raqam
@@ -21,7 +22,7 @@ Ilova interfeysida o‘zbek tili bormi — buni o‘z telefoningiz sozlamalarida
 
 ## Raqam Truecaller bazasiga qanday tushadi
 
-Truecaller jamoa ma’lumotlariga tayanadi. Uning o‘z maxfiylik hujjatlariga ko‘ra baza ilovaga kontaktlarni o‘qishga ruxsat bergan foydalanuvchilar telefon daftarlaridan va “spam” deb belgilash orqali to‘planadi. Shu sababli hech qayerda ro‘yxatdan o‘tkazmagan raqamingiz ham nom yoki belgiga ega bo‘lishi mumkin.
+Truecaller jamoa ma’lumotlariga tayanadi. Ism va belgilar foydalanuvchilarning xabarlari, jumladan “spam” deb belgilashlari asosida shakllanadi. Kontaktlar masalasida manbalar bir xil emas: ilovaning [Google Play sahifasi](https://play.google.com/store/apps/details?id=com.truecaller) telefon daftari yuklanmasligini yozadi, eski matbuot tahlillari esa kontaktlar bazaga tushganini aytgan. Amaldagi tartibni o‘rnatadigan versiyangizning maxfiylik siyosatidan tekshiring. Shu sababli hech qayerda ro‘yxatdan o‘tkazmagan raqamingiz ham nom yoki belgiga ega bo‘lishi mumkin.
 
 Kompaniya uchun bundan uch xulosa kelib chiqadi:
 

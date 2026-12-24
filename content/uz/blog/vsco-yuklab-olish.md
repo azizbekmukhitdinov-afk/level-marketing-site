@@ -53,7 +53,7 @@ Retsept bir vaqtning o‘zida faqat bitta rasmga qo‘llanadi, shuning uchun kat
 
 ## Bepulmi
 
-VSCO’ning [tariflar sahifasi](https://www.vsco.co/subscribe/plans)da 2026-yil dekabr holatiga: bepul Starter, Pro yiliga 59,99 dollar yoki oyiga 12,99 dollar (7 kunlik sinov bilan) va VSCO One. Do‘konlarda Plus kabi boshqa variantlar ham ko‘rinadi, narx mamlakatga qarab farq qiladi: to‘lashdan oldin o‘z do‘koningizdagi summani qarang. Bepul tarifda tayyor presetlar soni rasmiy sahifalarda turlicha (10 dan 16 gacha) ko‘rsatilgan.
+VSCO’ning [tariflar sahifasi](https://www.vsco.co/subscribe/plans)da 2026-yil dekabr holatiga: bepul Starter, Pro yiliga 59,99 dollar yoki oyiga 12,99 dollar (7 kunlik sinov bilan) va VSCO One. Do‘konlarda Plus kabi boshqa variantlar ham ko‘rinadi, narx mamlakatga qarab farq qiladi: to‘lashdan oldin o‘z do‘koningizdagi summani qarang. Bepul Starter’da 15 ta tayyor preset bor.
 
 Sinov muddatidan keyin obuna o‘zi yangilanadi. Kerak bo‘lmasa, davr tugashidan kamida 24 soat oldin telefon obunalar bo‘limidan bekor qiling; ilovani o‘chirish to‘lovni to‘xtatmaydi.
 

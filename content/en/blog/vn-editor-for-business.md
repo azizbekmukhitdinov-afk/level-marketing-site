@@ -2,12 +2,12 @@
 title: VN Video Editor explained: free editing, captions and Reels
 description: What VN editor is, how to download it for PC, whether a Pro plan exists and which export settings to use. A 10-step plan for talking-head Reels and a comparison with CapCut.
 date: 2026-12-11
+updated: 2026-12-24
 slug: vn-editor-for-business
 type: article
 tags: vn editor, video editing, reels, captions, phone editing
 key: vn-editor-biznes-uchun
 rubric: video
-updated: 2026-12-24
 ---
 
 VN Video Editor (VN) is a free video editor for phone and computer with a multi-track timeline, keyframes, ready-made templates and auto captions. Its official site says it works with no watermark. For a small business in Uzbekistan it is a way to assemble Reels, Stories and Shorts without paying for a separate editing program.
@@ -31,7 +31,7 @@ This is the official page's description as of December 2026. The app updates oft
 
 The official site describes the app as free and watermark-free. App-store reviews now and then complain that a watermark appeared mid-project. We could not verify that, so the practical rule is: **export your first real video all the way through and look at the result** before building a routine on it.
 
-The official site says nothing about Pro, but the [App Store listing](https://apps.apple.com/uz/app/id1343581380) shows VN Pro purchases at 2.79 and 23.49 USD (December 2026, period not stated). Check the subscription section inside the app and the App Store or Google Play listing: prices depend on the country. Being able to pay from Uzbekistan is not guaranteed, so first make sure the free features are enough for you.
+The [official help page](https://vlognow.me/help/others/vn-pro-benefits/) lists what VN Pro includes, and the [App Store listing](https://apps.apple.com/uz/app/id1343581380) shows VN Pro purchases at 2.79 and 23.49 USD (December 2026, period not stated). Check the subscription section inside the app and the App Store or Google Play listing: prices depend on the country. Being able to pay from Uzbekistan is not guaranteed, so first make sure the free features are enough for you.
 
 ## VN editor for PC: downloading it for a computer
 

@@ -2,7 +2,7 @@
 title: Le Chat Mistral: narx, maxfiylik va biznesga mosligi
 description: Le Chat Mistral (Mistral AI) 2026-yil dekabr holatiga: Free, Pro $14,99, Team $24,99 narxlari, maxfiylik sozlamasi, o‘zbek tili va jamoa uchun hisob-kitob.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: mistral-le-chat-biznes-uchun
 type: article
 tags: Le Chat, Mistral AI, AI chat, maxfiylik, biznes uchun AI
@@ -14,7 +14,7 @@ Le Chat Mistral — fransuz Mistral AI kompaniyasining sun’iy intellekt chati.
 
 ## Le Chat Mistral nima va nega nomi o‘zgargan ko‘rinadi
 
-Le Chat — Mistral AI’ning iste’molchi va jamoa uchun chat mahsuloti. Narx sahifasi hozir uni Vibe nomi bilan ko‘rsatadi (veb, mobil, CLI va IDE), “Le Chat” esa ilova do‘konlaridagi nomlarda qolgan. Sahifa ikki nom orasidagi bog‘lanishni tushuntirmaydi, shuning uchun biz uni bir mahsulot deb olamiz va ilova do‘konida “Le Chat” deb qidirishni tavsiya qilamiz.
+Le Chat — Mistral AI’ning iste’molchi va jamoa uchun chat mahsuloti. Uning hozirgi nomi — Vibe: [rasmiy sahifa](https://mistral.ai/products/vibe/) uni avvalgi Le Chat deb ataydi (veb, mobil, CLI va IDE). Ilova do‘konida nomni ham, ishlab chiqaruvchi Mistral AI ekanini ham tekshiring.
 
 Mistral AI — Yevropa kompaniyasi, ya’ni AQSh yoki Xitoy emas. Bu maxfiylik haqidagi suhbatda ko‘pincha asosiy dalil bo‘ladi, lekin faqat kompaniya joylashgan joy ma’lumotlaringiz qayerda saqlanishini bildirmaydi. Narx sahifasida iste’molchi xizmatining joylashuvi aytilmagan; bu haqda shartlar va Trust Center’ni o‘qing.
 
@@ -112,7 +112,7 @@ Ha, Free reja bor: $0, lekin xabar, qidiruv va kod seanslari cheklangan. Pro —
 
 ### Le Chat Mistral va Vibe bir narsami?
 
-Rasmiy narx sahifasi mahsulotni Vibe deb ataydi, “Le Chat” esa ilova do‘konidagi nomlarda saqlanib qolgan. Sahifa bu bog‘lanishni izohlamaydi, shuning uchun ilovani App Store yoki Google Play’da Mistral AI nomi bilan qidiring.
+Ha. Mistral [Vibe sahifasida](https://mistral.ai/products/vibe/) uni avvalgi Le Chat deb yozadi. Ilovani App Store yoki Google Play’da Mistral AI nomi bilan qidiring.
 
 ### Le Chat Mistral login qanday?
 

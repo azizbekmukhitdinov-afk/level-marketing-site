@@ -2,6 +2,7 @@
 title: Pinduoduo ro‘yxatdan o‘tish: O‘zbekistondan qadamlar
 description: Pinduoduo ro‘yxatdan o‘tish: rasmiy ilovani o‘rnatish, telefon raqami bilan kirish, +998 bo‘yicha ogohlantirish, manzil, kargo va soxta ilovalardan himoya.
 date: 2026-12-23
+updated: 2026-12-24
 slug: pinduoduo-royxatdan-otish
 type: article
 tags: Pinduoduo, ro‘yxatdan o‘tish, Xitoydan xarid, kargo, 拼多多
@@ -95,7 +96,7 @@ Rasmiy tasdiq topmadik. Uchinchi tomon qo‘llanmalari +998 ni tanlash mumkinlig
 
 ### Qozog‘iston yoki Rossiyadan ro‘yxatdan o‘tish farq qiladimi?
 
-Ilova bitta, lekin mamlakat kodi, kargo va bojxona qoidalari boshqacha. Bu qo‘llanma O‘zbekiston uchun.
+Ilova bitta, lekin mamlakat kodi, yetkazish va bojxona qoidalari boshqacha. Matbuotga ko‘ra, Qozog‘istonga ayrim tovarlar to‘g‘ridan-to‘g‘ri yetkaziladi; O‘zbekiston uchun buning rasmiy tasdig‘ini topmadik. Bu qo‘llanma O‘zbekiston uchun.
 
 ### Rasmiy sayt orqali ro‘yxatdan o‘tsa bo‘ladimi?
 

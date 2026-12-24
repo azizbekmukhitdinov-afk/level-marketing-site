@@ -2,6 +2,7 @@
 title: Photoroom for business: product photos, background removal, plans
 description: What Photoroom is, how background removal and AI backgrounds work, batch mode, Pro, Max and Ultra plans as of December 2026 and a 240-product catalogue calculation.
 date: 2026-12-10
+updated: 2026-12-24
 slug: photoroom-for-business
 type: article
 tags: Photoroom, background removal, product photos, Uzum catalogue, AI images
@@ -31,7 +32,7 @@ Important: with AI backgrounds, verify that the product itself did not change (s
 
 ## Photoroom pricing and plans as of December 2026
 
-The official pricing page (photoroom.com/pricing) currently shows three paid plans with annual billing: Pro, Max and Ultra, plus Enterprise (custom pricing). The annual toggle says "Save up to 88%". We saw no dollar prices in the open part of the page, so we do not invent a figure: check it yourself.
+The official pricing page (photoroom.com/pricing) currently shows three paid plans with annual billing: Pro, Max and Ultra, plus Enterprise (custom pricing). The annual toggle says "Save up to 88%". Billed yearly, Pro is $7.50 a month, Max $20.99 and Ultra $82.50 (24 December 2026); prices may differ by country.
 
 | Plan | AI credits / month | Exports / month | Extras |
 |---|---|---|---|
@@ -42,7 +43,7 @@ The official pricing page (photoroom.com/pricing) currently shows three paid pla
 
 Also: Pro, Max and Ultra include up to 50 seats; each saved image counts as 1 export; notifications arrive at 80% and 100% of the quota, and when it is used up exports pause until the next billing cycle. The API is sold on separate plans, and the API page mentions a sandbox of "1,000 calls a month".
 
-About a free version: the Photoroom help centre indicated that the free plan has no batch export, but a free plan was not visible in the current pricing page. Download the app and check what your account offers. Which plans include batch processing is not written in the official table either: read the help article or the in-app terms before buying.
+About a free version: it exists, but [only for personal, non-commercial use](https://help.photoroom.com/en/articles/12523455-free-accounts-and-commercial-use): a shop catalogue or ads need a paid plan. The [export limit](https://help.photoroom.com/en/articles/15284788-export-limit) is 25 a week and 100 a month. Which plans include batch processing is not written in the official table either: read the help article or the in-app terms before buying.
 
 ## Does it work from Uzbekistan and is there Uzbek
 
@@ -106,11 +107,11 @@ Comparison with a studio (illustrative): at a studio price of 15,000 soums per i
 
 ### Is Photoroom free?
 
-There may be a free option, but it was not visible on the current pricing page. Download the app and check the limits in your account. Paid plans are Pro, Max and Ultra.
+There is a free plan, but it is only for personal, non-commercial use and gives 25 exports a week. Paid plans are Pro, Max and Ultra.
 
 ### How much does Photoroom Pro cost?
 
-We saw no dollar price in the open part of the official page. Take the price from photoroom.com/pricing; we do not print approximate figures.
+On 24 December 2026, billed yearly: Pro $7.50 a month, Max $20.99, Ultra $82.50. Check the current price at photoroom.com/pricing.
 
 ### Does Photoroom have batch processing?
 

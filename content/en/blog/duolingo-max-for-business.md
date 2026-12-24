@@ -2,6 +2,7 @@
 title: Duolingo Max: price, Super vs Max and what it means for schools
 description: Duolingo Max is the AI tier with live conversation and roleplay. Price as of December 2026, why it is being retired and how a language school should position against apps.
 date: 2026-12-11
+updated: 2026-12-24
 slug: duolingo-max-for-business
 type: article
 tags: Duolingo Max, language school, AI tutor, Duolingo Super, English
@@ -127,7 +128,7 @@ Write the numbers down: they give you the argument for a parent that "the app do
 ## Limits
 
 - **Little hard data.** The details of Max's retirement come from secondary sources; check the plans page in the app.
-- **Language.** An Uzbek course and its features can differ from the English or Spanish courses.
+- **Language.** Uzbek is not in the Duolingo course list (December 2026); features of other courses can differ from English or Spanish.
 - **AI mistakes.** Lily can slip on a construction or miss your error.
 - **Privacy.** Microphone conversations go to Duolingo's servers; children need parents' consent.
 

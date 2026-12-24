@@ -2,6 +2,7 @@
 title: Opus Clip pricing and review: Reels from long videos
 description: What Opus Clip does, its December 2026 prices, free plan limits, why to distrust the virality score and a 45-minute webinar clip-selection scorecard.
 date: 2026-12-10
+updated: 2026-12-24
 slug: opus-clip-for-business
 type: article
 tags: opus clip, reels, long video, ai editing, short video
@@ -28,7 +29,7 @@ The official page (opus.pro/pricing) shows:
 | Pro | $29 / month | 100 GB storage, unlimited MP4 export, up to 4 seats, Zapier |
 | Business | custom | API, SSO, unlimited seats |
 
-The page does not list minutes or credits per plan, so we do not write numbers like "10 hours a month": check them in your account. The free plan accepts local videos up to 10 GB at up to 1080p and gives one free clip a day.
+The page now lists credits too: 60 a month on the free plan, 150 on Starter, and 3,600 over 12 months on annual Pro. The free plan adds a watermark, has no editing, and clips cannot be exported after 3 days. The free plan accepts local videos up to 10 GB at up to 1080p and gives one free clip a day.
 
 ## Opus Clip free: what the free plan covers
 
@@ -121,7 +122,7 @@ There is a free plan, but with a watermark and no virality score. Watermark-free
 
 ### How much does Opus Clip cost?
 
-As of December 2026: Starter $15, Pro $29 a month, Business custom. Check the credit volume in your account.
+As of December 2026: Starter $15, Pro $29 a month, Business custom. Starter includes 150 credits a month.
 
 ### Does Opus Clip understand Uzbek?
 

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как пользоваться GitHub: от репозитория до pull request — Level Marketing</title>
+<meta name="description" content="Как пользоваться GitHub новичку: создать репозиторий, загрузить файл и папку, commit, ветка и pull request, публичный или приватный, удаление. Шаблон README.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-polzovatsya-github/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/github-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-github/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/github-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как пользоваться GitHub: от репозитория до pull request — Level Marketing">
+<meta property="og:description" content="Как пользоваться GitHub новичку: создать репозиторий, загрузить файл и папку, commit, ветка и pull request, публичный или приватный, удаление. Шаблон README.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-polzovatsya-github/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться GitHub: от репозитория до pull request", "description": "Как пользоваться GitHub новичку: создать репозиторий, загрузить файл и папку, commit, ветка и pull request, публичный или приватный, удаление. Шаблон README.", "image": "https://levelm.uz/covers/ru-kak-polzovatsya-github.svg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-polzovatsya-github/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/github-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-polzovatsya-github/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как пользоваться GitHub: от репозитория до pull request</h1>
+  <p class="meta">24 декабря 2026 · 8 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-polzovatsya-github.svg" alt="Как пользоваться GitHub: от репозитория до pull request" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#что-такое-github-и-кому-он-нужен">Что такое GitHub и кому он нужен</a></li><li><a href="#как-начать-работать-в-github">Как начать работать в GitHub</a></li><li><a href="#ветка-и-pull-request-как-не-сломать-рабочий-сайт">Ветка и pull request: как не сломать рабочий сайт</a></li><li><a href="#работа-на-компьютере-основные-команды-git">Работа на компьютере: основные команды Git</a></li><li><a href="#как-скачать-файл-с-github">Как скачать файл с GitHub</a></li><li><a href="#как-сделать-репозиторий-публичным-или-приватным">Как сделать репозиторий публичным или приватным</a></li><li><a href="#как-удалить-репозиторий">Как удалить репозиторий</a></li><li><a href="#как-добавить-соавтора">Как добавить соавтора</a></li><li><a href="#готовый-шаблон-readme">Готовый шаблон README</a></li><li><a href="#опыт-level-marketing-что-фиксировать-при-передаче-кода">Опыт Level Marketing: что фиксировать при передаче кода</a></li><li><a href="#какой-способ-работы-выбрать">Какой способ работы выбрать</a></li><li><a href="#расчёт-в-сумах-когда-команда-платит">Расчёт в сумах: когда команда платит</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#план-на-первую-неделю">План на первую неделю</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Пользоваться GitHub — это пять действий: зарегистрировать аккаунт, создать репозиторий (папку проекта), загрузить файлы, сохранять каждое изменение коммитом и в команде принимать правки через pull request. Программировать, открывать командную строку и ставить Git для начала не нужно: всё делается в браузере на <a href="https://github.com/" target="_blank" rel="noopener">github.com</a>.</p>
+<p>Это независимое руководство, а не страница GitHub. Названия кнопок даны по-английски, как на сайте; у вас экран может немного отличаться.</p>
+<h2 id="что-такое-github-и-кому-он-нужен">Что такое GitHub и кому он нужен</h2>
+<p>GitHub — онлайн-сервис, который хранит файлы вместе с историей каждого изменения. Он построен на системе контроля версий Git: видно, кто, когда и что поменял, и можно вернуться к любому прошлому состоянию. Разработчику это ежедневный инструмент, а владельцу бизнеса в Узбекистане — способ понимать, где лежит код его сайта или бота.</p>
+<div class="table"><table><thead><tr><th>Термин</th><th>Простыми словами</th><th>Когда встретится</th></tr></thead><tbody><tr><td>Repository (репозиторий)</td><td>папка проекта с историей</td><td>с первого шага</td></tr><tr><td>Commit</td><td>точка сохранения с комментарием</td><td>при каждой правке</td></tr><tr><td>Branch (ветка)</td><td>отдельная копия, не трогающая основную</td><td>когда пробуете новое</td></tr><tr><td>Pull request</td><td>просьба проверить и принять изменения</td><td>в команде</td></tr><tr><td>Merge</td><td>слияние ветки с основной</td><td>после одобрения</td></tr><tr><td>Fork</td><td>ваша копия чужого проекта</td><td>в открытых проектах</td></tr><tr><td>Clone</td><td>полная копия репозитория на компьютер</td><td>при локальной работе</td></tr></tbody></table></div>
+<h2 id="как-начать-работать-в-github">Как начать работать в GitHub</h2>
+<p>Сначала нужен аккаунт: шаги описаны в статье <a href="/ru/blog/github-registratsiya/">GitHub регистрация: как создать аккаунт по шагам</a>, а если не получается войти, смотрите <a href="/ru/blog/github-vhod/">GitHub вход в аккаунт: пароль, passkey, 2FA</a>. Включите двухфакторную защиту и выполните упражнение ниже минут за 15. Оно повторяет <a href="https://docs.github.com/en/get-started/start-your-journey/hello-world" target="_blank" rel="noopener">официальный Hello World</a>.</p>
+<h3 id="как-создать-репозиторий">Как создать репозиторий</h3>
+<ol><li>Нажмите <strong>+</strong> справа вверху и выберите <strong>New repository</strong>.</li><li>В <strong>Repository name</strong> впишите название латиницей, например <code>sayt-magazina</code>.</li><li>В <strong>Description</strong> добавьте одну строку о проекте.</li><li>Выберите <strong>Public</strong> или <strong>Private</strong> (разница ниже).</li><li>Отметьте <strong>Add a README file</strong>.</li><li>Нажмите <strong>Create repository</strong>.</li></ol>
+<h3 id="как-загрузить-файл-и-создать-папку">Как загрузить файл и создать папку</h3>
+<p>Чтобы добавить готовые файлы, откройте репозиторий, нажмите <strong>Add file</strong> → <strong>Upload files</strong>, перетащите файлы, напишите короткий комментарий и сохраните. Через браузер один файл — до 25 МиБ, за раз — до 100 файлов (<a href="https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository" target="_blank" rel="noopener">официальная страница</a>).</p>
+<p>Пустую папку создать нельзя: она появляется вместе с файлом. Выберите <strong>Add file</strong> → <strong>Create new file</strong> и в поле имени напишите, например, <code>images/banner.txt</code>. Косая черта <code>/</code> создаёт папку (<a href="https://docs.github.com/en/repositories/working-with-files/managing-files/creating-new-files" target="_blank" rel="noopener">документация</a>).</p>
+<h3 id="правка-и-commit">Правка и commit</h3>
+<p>Откройте файл, нажмите значок карандаша, измените текст и кнопку <strong>Commit changes</strong>. Комментарий отвечает на вопрос «что и зачем»: «Обновил цену доставки», а не «fix».</p>
+<h2 id="ветка-и-pull-request-как-не-сломать-рабочий-сайт">Ветка и pull request: как не сломать рабочий сайт</h2>
+<p>Если сайт уже работает, не экспериментируйте прямо в основной ветке <code>main</code>.</p>
+<ol><li>Нажмите кнопку <strong>main</strong> над списком файлов, впишите имя ветки (<code>novye-ceny</code>) и выберите <strong>Create branch</strong>.</li><li>Измените файл в этой ветке и сделайте commit.</li><li>Откройте <strong>Pull requests</strong> → <strong>New pull request</strong> и сравните новую ветку с <code>main</code>.</li><li>Прочитайте красные (удалено) и зелёные (добавлено) строки.</li><li>Нажмите <strong>Create pull request</strong> и опишите изменения.</li><li>После проверки — <strong>Merge pull request</strong> → <strong>Confirm merge</strong>, затем <strong>Delete branch</strong>.</li></ol>
+<p>Когда изменения смотрит не тот, кто их писал, ошибки находятся заметно раньше.</p>
+<h2 id="работа-на-компьютере-основные-команды-git">Работа на компьютере: основные команды Git</h2>
+<p>Если файлов много, удобнее официальный GitHub Desktop или Git. Установка описана в статье <a href="/ru/blog/github-skachat/">GitHub скачать: Desktop, приложение на телефон и ZIP</a>.</p>
+<div class="table"><table><thead><tr><th>Команда</th><th>Что делает</th></tr></thead><tbody><tr><td><code>git clone &lt;адрес&gt;</code></td><td>копирует репозиторий на компьютер</td></tr><tr><td><code>git pull</code></td><td>забирает новые изменения с сервера</td></tr><tr><td><code>git add .</code></td><td>отмечает изменённые файлы</td></tr><tr><td><code>git commit -m "комментарий"</code></td><td>создаёт точку сохранения</td></tr><tr><td><code>git push</code></td><td>отправляет коммиты на GitHub</td></tr></tbody></table></div>
+<p>Порядок для новичка: в начале работы <code>pull</code>, в конце <code>add</code>, <code>commit</code>, <code>push</code>. Если <code>push</code> не проходит, причины разобраны в статье <a href="/ru/blog/github-ne-rabotaet/">GitHub не работает</a>.</p>
+<h2 id="как-скачать-файл-с-github">Как скачать файл с GitHub</h2>
+<p>Нужен весь проект — на странице репозитория <strong>Code</strong> → <strong>Download ZIP</strong>. Один файл — откройте его и нажмите значок <strong>Download raw file</strong>. Готовые программы обычно лежат в разделе <strong>Releases</strong>, в блоке <strong>Assets</strong> (<a href="https://docs.github.com/en/get-started/start-your-journey/downloading-files-from-github" target="_blank" rel="noopener">руководство GitHub</a>). Прежде чем запускать чужую программу, проверьте автора и отзывы в обсуждениях.</p>
+<h2 id="как-сделать-репозиторий-публичным-или-приватным">Как сделать репозиторий публичным или приватным</h2>
+<ol><li>Откройте в репозитории <strong>Settings</strong> (если вкладки не видно, ищите в меню <strong>…</strong>).</li><li>Спуститесь в блок <strong>Danger Zone</strong>.</li><li>Возле <strong>Change repository visibility</strong> нажмите <strong>Change visibility</strong>.</li><li>Выберите режим и подтвердите предупреждения.</li></ol>
+<p>Публичный репозиторий видит и может форкнуть любой. Приватный открыт только приглашённым. При переводе в приватный пропадают звёзды, уже сделанные публичные форки остаются открытыми, а в тарифе Free автоматически снимается с публикации сайт Pages (<a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility" target="_blank" rel="noopener">документация</a>).</p>
+<p>Пароль или ключ, однажды попавший в открытый доступ, «спрятать обратно» нельзя. Отзовите его и выпустите новый.</p>
+<h2 id="как-удалить-репозиторий">Как удалить репозиторий</h2>
+<p><strong>Settings</strong> → <strong>Danger Zone</strong> → <strong>Delete this repository</strong> → <strong>I want to delete this repository</strong> → прочитайте предупреждение, введите имя репозитория и подтвердите. Некоторые удалённые репозитории восстанавливаются в течение 90 дней, но права команды не возвращаются, а при удалении приватного стираются и его форки (<a href="https://docs.github.com/en/repositories/creating-and-managing-repositories/deleting-a-repository" target="_blank" rel="noopener">официальная страница</a>). Сначала сохраните ZIP-копию.</p>
+<h2 id="как-добавить-соавтора">Как добавить соавтора</h2>
+<p><strong>Settings</strong> → в боковом меню раздел <strong>Access</strong>, пункт <strong>Collaborators</strong> → <strong>Add people</strong>. Приглашение отправляется по имени пользователя или email, доступ откроется после принятия (<a href="https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-access-to-your-personal-repositories/inviting-collaborators-to-a-personal-repository" target="_blank" rel="noopener">инструкция</a>). У каждого человека должен быть свой аккаунт: пароли не передаются.</p>
+<h2 id="готовый-шаблон-readme">Готовый шаблон README</h2>
+<p>README — первая страница репозитория. Скопируйте и заполните:</p>
+<p>``<code> # Название проекта Что делает: (одно предложение) Адрес сайта: https://... Владелец: (компания) | Разработчик: (имя, контакт) Запуск: (3–5 шагов) Пароли и ключи: в репозитории НЕТ, хранятся: (менеджер паролей) Домен и хостинг: (где, кто платит, до какой даты) Последнее обновление: (дата) </code>``</p>
+<p>Не добавляйте в репозиторий пароли, токены и файлы <code>.env</code>. Перечислите их в файле <code>.gitignore</code>, и Git не будет их коммитить (<a href="https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files" target="_blank" rel="noopener">документация</a>).</p>
+<h2 id="опыт-level-marketing-что-фиксировать-при-передаче-кода">Опыт Level Marketing: что фиксировать при передаче кода</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте: работаем 3 года, в команде 25+ специалистов, нам доверяют 30+ брендов, сделано больше 50 проектов. Даже хорошая реклама не спасает, если страница с заявкой не работает: бюджет уходит впустую. Поэтому предпринимателю, который заказывает сайт или бота, мы советуем держать код не «у программиста», а там, где его контролирует бизнес.</p>
+<p>До подписания договора запишите ответы на четыре вопроса:</p>
+<div class="table"><table><thead><tr><th>Вопрос</th><th>Хороший ответ</th></tr></thead><tbody><tr><td>На кого оформлен репозиторий?</td><td>на организацию компании</td></tr><tr><td>Кто администратор?</td><td>владелец и второй доверенный человек</td></tr><tr><td>Где ключи?</td><td>в менеджере паролей, не в коде</td></tr><tr><td>Что, если разработчик уйдёт?</td><td>его удаляют из участников, код остаётся</td></tr></tbody></table></div>
+<p>В нашем 6-шаговом процессе (точка А, стратегия, контент, запуск, оптимизация, отчёт) проверку работы сайта стоит поставить перед запуском. Если вы хотите отвечать на заявку в течение 30 минут, убедитесь тестовой заявкой, что форма вообще доходит.</p>
+<p>Вместе с кодом у бизнеса должны остаться ещё три вещи: кабинет домена, аккаунт хостинга и бот или CRM, куда падают заявки. Если они висят на личной почте разработчика, репозиторий ваш, а обновить сайт вы всё равно не сможете. Раз в месяц делайте простую проверку: когда был последний коммит, не остался ли среди администраторов уволившийся человек, не подходит ли срок оплаты какого-то сервиса. Это 10 минут.</p>
+<p>Перед запуском рекламы порядок такой: сначала страницу, форму и уведомление проверяют с телефона, и только потом включают бюджет. У нас в CRM AI-помощник напоминает о лидах без звонка, но если заявка вообще не дошла, никакое напоминание не поможет. Разберём вашу рекламу и путь заявки вместе: <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>.</p>
+<h2 id="какой-способ-работы-выбрать">Какой способ работы выбрать</h2>
+<div class="table"><table><thead><tr><th>Ситуация</th><th>Способ</th><th>Почему</th></tr></thead><tbody><tr><td>Пара правок в тексте</td><td>редактор в браузере</td><td>ничего не устанавливать</td></tr><tr><td>Много файлов каждый день</td><td>GitHub Desktop</td><td>кнопки и наглядная история</td></tr><tr><td>Разработчик и сервер</td><td>команды Git</td><td>можно автоматизировать</td></tr><tr><td>Предложить правку чужому проекту</td><td>fork и pull request</td><td>оригинал не трогается</td></tr><tr><td>Только посмотреть код</td><td>ZIP</td><td>история не нужна</td></tr></tbody></table></div>
+<h2 id="расчёт-в-сумах-когда-команда-платит">Расчёт в сумах: когда команда платит</h2>
+<p>В тарифе Free у личного аккаунта число публичных и приватных репозиториев не ограничено (<a href="https://github.com/pricing" target="_blank" rel="noopener">цены</a>). Если нужны командные правила, тариф Team стоит $4 за пользователя в месяц. Пример: разработчик, дизайнер и владелец проекта, всего 3 человека.</p>
+<ul><li>В месяц: 3 × $4 = $12, по курсу ЦБ на 24.12.2026 (12 064,88 сума) около 145 000 сумов.</li><li>В год: $144, по тому же курсу около 1,74 млн сумов (без налогов и комиссии банка).</li></ul>
+<p>Одному разработчику с одним сайтом часто хватает Free. Что в него входит, разобрано в статье <a href="/ru/blog/github-besplatno/">GitHub бесплатно: что входит в Free и где лимиты</a>.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<div class="table"><table><thead><tr><th>Ошибка</th><th>Чем грозит</th><th>Как правильно</th></tr></thead><tbody><tr><td>Залить <code>.env</code> или пароль</td><td>ключ могут украсть</td><td><code>.gitignore</code>, ключ сразу заменить</td></tr><tr><td>Файл больше 100 МиБ</td><td>push отклоняется</td><td>Git LFS или файловое хранилище</td></tr><tr><td>Тестировать прямо в <code>main</code></td><td>ломается рабочий сайт</td><td>ветка и pull request</td></tr><tr><td>Комментарии «fix», «update»</td><td>история ничего не объясняет</td><td>писать, что и зачем изменили</td></tr><tr><td>Код в личном аккаунте сотрудника</td><td>уволился — доступ пропал</td><td>организация и два админа</td></tr><tr><td>Не делать <code>git pull</code> перед работой</td><td>конфликты</td><td>начинать день с <code>pull</code></td></tr></tbody></table></div>
+<p>Ограничения: через браузер до 25 МиБ на файл, через командную строку до 100 МиБ, дальше нужен Git LFS. GitHub Pages годится для статичного сайта, но не задуман как бесплатный хостинг интернет-магазина.</p>
+<h2 id="план-на-первую-неделю">План на первую неделю</h2>
+<ol><li>День 1: аккаунт, двухфакторная защита, первый репозиторий.</li><li>День 2: загрузка файлов, папка, три осмысленных коммита.</li><li>День 3: тренировка ветки и pull request.</li><li>День 4: README и <code>.gitignore</code>.</li><li>День 5: приглашаете коллегу и проверяете его pull request.</li></ol>
+<p>Хватит 20–30 минут в день.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="как-скачать-файл-с-github">Как скачать файл с GitHub?</h3>
+<p>Один файл — откройте его и нажмите <strong>Download raw file</strong>; весь проект — <strong>Code</strong> → <strong>Download ZIP</strong>.</p>
+<h3 id="как-сделать-репозиторий-публичным">Как сделать репозиторий публичным?</h3>
+<p><strong>Settings</strong> → <strong>Danger Zone</strong> → <strong>Change visibility</strong> → <strong>Public</strong>. Перед этим убедитесь, что в коде нет паролей.</p>
+<h3 id="как-удалить-репозиторий-в-github">Как удалить репозиторий в GitHub?</h3>
+<p><strong>Settings</strong> → <strong>Danger Zone</strong> → <strong>Delete this repository</strong>, затем подтвердите именем. Сначала сделайте копию.</p>
+<h3 id="можно-ли-пользоваться-github-без-программирования">Можно ли пользоваться GitHub без программирования?</h3>
+<p>Да. Создавать репозиторий, загружать файлы и править текст можно прямо в браузере.</p>
+<h2 id="итог">Итог</h2>
+<p>В GitHub важнее всего четыре привычки: понятный комментарий к каждому изменению, правки рабочего сайта через ветку, ключи вне репозитория и проект на имя бизнеса. Если вокруг сайта или бота вы планируете рекламу, воспользуйтесь бесплатным аудитом Level Marketing.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/github-registratsiya/">GitHub регистрация: как создать аккаунт по шагам</a></li><li><a href="/ru/blog/github-besplatno/">GitHub бесплатно: что входит в Free и где лимиты</a></li><li><a href="/ru/blog/github-skachat/">GitHub скачать: Desktop, приложение на телефон и ZIP</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/github-skachat/">
+  <span class="thumb"><img src="/covers/ru-github-skachat.svg" alt="GitHub скачать: Desktop, приложение на телефон и ZIP" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 23 декабря 2026 · 4 мин чтения</span>
+  <h3>GitHub скачать: Desktop, приложение на телефон и ZIP</h3>
+  <p>Где скачать GitHub официально: GitHub Desktop для Windows и Mac, приложение для iPhone и Android, архив ZIP из репозитория и файлы из Releases.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/gitlab-dlya-biznesa/">
+  <span class="thumb"><img src="/covers/ru-gitlab-dlya-biznesa.svg" alt="GitLab что это: цена, Duo AI и чек-лист передачи проекта" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 13 декабря 2026 · 7 мин чтения</span>
+  <h3>GitLab что это: цена, Duo AI и чек-лист передачи проекта</h3>
+  <p>GitLab — хранилище кода, CI/CD и задачи в одном месте. Тарифы, отличие от GitHub и чек-лист из 10 пунктов, что требовать от разработчика при сдаче сайта или бота.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/zoom-skolko-stoit/">
+  <span class="thumb"><img src="/covers/ru-zoom-skolko-stoit.svg" alt="Zoom сколько стоит: тарифы Pro и Business, расчёт в сумах" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Zoom сколько стоит: тарифы Pro и Business, расчёт в сумах</h3>
+  <p>Сколько стоит Zoom: бесплатный Basic, Pro $16,99 в месяц или $169,92 в год, Business, расчёт в сумах, оплата, отмена подписки и скрытые расходы.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

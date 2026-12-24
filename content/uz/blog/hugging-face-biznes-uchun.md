@@ -2,6 +2,7 @@
 title: Hugging Face nima: biznes uchun modellar, Spaces va narx
 description: Hugging Face — AI modellar va demo ilovalar platformasi. Egasi nimani bilishi kerak: Spaces bilan bepul sinov, o‘zbekcha modelni qidirish, PRO narxi va litsenziya xavflari.
 date: 2026-12-11
+updated: 2026-12-24
 slug: hugging-face-biznes-uchun
 type: article
 tags: Hugging Face, AI modellar, Spaces, ochiq model, litsenziya
@@ -27,7 +28,7 @@ Platforma siz uchun foydali bo‘lgan holatlar:
 
 Spaces — modelni ochiq sahifada sinab ko‘rish usuli. Siz matn kiritasiz yoki audio yuklaysiz, natijani darhol ko‘rasiz. Hech narsa o‘rnatmaysiz va ro‘yxatdan o‘tmasdan ham ko‘p Space’lar ochiladi.
 
-Narx sahifasiga ko‘ra (2026-yil dekabr holatiga) Spaces’ning CPU Basic va ZeroGPU variantlari bepul, CPU Upgrade soatiga $0,03 (oyiga ~$22), NVIDIA T4 small soatiga $0,40 ([Hugging Face narxlari](https://huggingface.co/pricing)). Boshqacha aytganda, o‘z demo-sahifangizni bepul yoki oyiga bir necha dollarga joylashtirish mumkin.
+Narx sahifasiga ko‘ra (2026-yil dekabr holatiga) Spaces’ning CPU Basic va ZeroGPU variantlari bepul, CPU Upgrade soatiga $0,03 (oyiga ~$22), NVIDIA T4 small soatiga $0,40 ([Hugging Face narxlari](https://huggingface.co/pricing)). Lekin o‘z Space’ingizni ochish sharti boshqa: [hujjatga](https://huggingface.co/docs/hub/spaces-overview) ko‘ra statik sahifa hammaga bepul, Gradio va Docker Space uchun PRO yoki jamoa tarifi kerak; bepul shaxsiy akkaunt ZeroGPU’da 2 tagacha Gradio Space ocha oladi.
 
 Muhim ogohlantirish: ommaviy Space’ga yuklagan faylingiz boshqalarga ko‘rinishi yoki Space egasi tomonidan ishlatilishi mumkin. Boshqalar yaratgan Space’ga mijoz shartnomasi, passport yoki ichki hisobotni yuklamang. Faqat ochiq, shartli yoki o‘zingiz tayyorlagan namuna ma’lumot bilan sinang.
 
@@ -49,7 +50,7 @@ Hugging Face’ning narx sahifasi (2026-yil dekabr holatiga):
 
 | Reja | Narx | Nima beradi |
 |---|---|---|
-| Bepul hisob | $0 | modellar va ommaviy Space’larni ishlatish, CPU Basic Space |
+| Bepul hisob | $0 | modellar va ommaviy Space’larni ishlatish, statik Space, ZeroGPU’da 2 tagacha Gradio Space |
 | PRO | oyiga $9 | ko‘proq xotira, oyiga $2 inference krediti, kengaytirilgan ZeroGPU kvotasi |
 | Team | foydalanuvchiga oyiga $20 | SSO, audit jurnali, kirish nazorati |
 | Space uchun CPU Upgrade | soatiga $0,03 | kuchliroq CPU |

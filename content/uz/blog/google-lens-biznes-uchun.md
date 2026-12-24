@@ -2,6 +2,7 @@
 title: Google Lens nima: rasm bo‘yicha qidirish va tarjima, 3 ta ish
 description: Google Lens nima, rasm bo‘yicha tovar va yetkazib beruvchini qanday topish, yozuvni tarjima qilish, o‘z rasmlaringiz o‘g‘irlanganini tekshirish va do‘kon foto qoidalari.
 date: 2026-12-13
+updated: 2026-12-24
 slug: google-lens-biznes-uchun
 type: article
 tags: Google Lens, rasm bo‘yicha qidirish, tarjima, mahsulot fotosi, yetkazib beruvchi
@@ -103,7 +104,7 @@ Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklam
 | Elektronika va asbob do‘konlari | $0,39 |
 | B2B va ishlab chiqarish | $1,89 (Toshkentda $2,18, viloyatlarda $1,33) |
 
-Amaliy xulosa uchta. Birinchi: tovar rasmi toza va etiketka o‘qiladigan bo‘lsa, mijoz rasmni Lens’ga tashlaganda sizning kartochkangizni topadi, shuning uchun fon oddiy va yozuv ko‘rinadigan bo‘lsin. Ikkinchi: B2B va ulgurji savdoda kanal ko‘pincha qo‘ng‘iroq bo‘ladi, shuning uchun saytda va reklamada telefon tugmasini yashirmang. Uchinchi: so‘rov kelganda 30 daqiqa ichida javob bering; biz mijozlarimizga ham shuni talab qilamiz. Ulgurji tovar savdosini onlayn yo‘lga qo‘yish tajribasi uchun [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) ni o‘qing.
+Amaliy xulosa uchta. Birinchi: tovar rasmi toza va etiketka o‘qiladigan bo‘lsa, mijoz rasmni Lens’ga tashlaganda sizning kartochkangizni topadi, shuning uchun fon oddiy va yozuv ko‘rinadigan bo‘lsin. Ikkinchi: B2B va ulgurji savdoda kanal ko‘pincha qo‘ng‘iroq bo‘ladi, shuning uchun saytda va reklamada telefon tugmasini yashirmang. Uchinchi: so‘rov kelganda 30 daqiqa ichida javob bering: biz o‘zimiz ham lidga shu muddatda javob beramiz. Ulgurji tovar savdosini onlayn yo‘lga qo‘yish tajribasi uchun [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) ni o‘qing.
 
 Bizda hamkorlik tartibi 6 bosqichli: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Reklama yoki mahsulot kartochkalaringizni ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

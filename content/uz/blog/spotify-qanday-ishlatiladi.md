@@ -18,7 +18,7 @@ Bu Level Marketing agentligining mustaqil qo‘llanmasi, Spotify’ning o‘z sa
 
 Spotify’da uchta turdagi kontent bor: musiqa, podkastlar va audiokitoblar. Akkaunt bitta, lekin telefonda, kompyuterda, brauzerda va televizorda ochiladi, saqlangan pleylistlar hamma joyda ko‘rinadi.
 
-Tariflar ikki guruhga bo‘linadi: reklamali bepul tarif va pullik Premium. Bepul tarifda reklama chiqadi va imkoniyatlar cheklangan; Spotify’ning [akkauntni yopish haqidagi sahifasida](https://support.spotify.com/us/article/how-can-i-close-my-spotify-account/) bepul rejimda musiqani aralash tartibda va reklama bilan tinglash mumkinligi aytilgan. Cheklovlar qurilmaga qarab farq qilishi mumkin.
+Tariflar ikki guruhga bo‘linadi: reklamali bepul tarif va pullik Premium. Bepul tarifda reklama chiqadi va imkoniyatlar cheklangan; Spotify’ning [akkauntni yopish haqidagi sahifasida](https://support.spotify.com/us/article/how-can-i-close-my-spotify-account/) bepul rejimda musiqani aralash tartibda va reklama bilan tinglash mumkinligi aytilgan, lekin 2025-yil sentabrdan [bepul foydalanuvchi ham istalgan qo‘shiqni tanlab qo‘ya oladi](https://newsroom.spotify.com/2025-09-15/free-experience-updates-features-tips/). Cheklovlar qurilmaga qarab farq qilishi mumkin.
 
 ## Birinchi 10 daqiqa: ishlatishni boshlash
 

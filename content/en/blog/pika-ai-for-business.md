@@ -2,6 +2,7 @@
 title: Pika AI for business: image-to-video, plans, credits, licence
 description: What Pika AI is, how to make short video from photos, Pikaffects and Pikaframes, plans as of December 2026, credit maths, commercial licence, the app and a ready prompt.
 date: 2026-12-10
+updated: 2026-12-24
 slug: pika-ai-for-business
 type: article
 tags: Pika AI, AI video, image to video, Reels, credits
@@ -64,7 +65,7 @@ Rules: one movement, “no text” (add lettering in editing), do not change the
 
 ## Pika AI app: how to download it
 
-The official site lists the “Pika - AI Video” app for iPhone (Mellis, Inc.). The page says nothing about an Android app, so on Android use the browser. Do not download APK files from unknown “free download” sites; get the app only from the official store.
+The official site lists the “Pika - AI Video” app for iPhone (Mellis, Inc.). The Android app is offered only at [pika.art/download](https://pika.art/download): Pika says it does not publish on Google Play, so a Pika app there is not theirs. Do not download APK files from unknown “free download” sites; if in doubt, use the browser.
 
 ## Pika AI from Uzbekistan and in other languages
 
@@ -118,7 +119,7 @@ For editing, subtitles and effects an editor like CapCut is enough. Pika creates
 
 ### How do I download Pika AI?
 
-There is an official iPhone app. An Android app is not listed on the page, so use the browser. Avoid unofficial download sites.
+There is an official iPhone app. The Android app is at pika.art/download, not on Google Play; the browser works too. Avoid unofficial download sites.
 
 ### Can I advertise on the free plan?
 
@@ -126,7 +127,7 @@ A commercial licence is not listed for Free, so we do not advise it. Starter or 
 
 ## Conclusion
 
-Pika AI is a fast, relatively cheap way to get short b-roll and a moving shot from a photo, but “$10 a month” does not mean a whole video: count credits and attempts. For commercial work take a paid plan, use the browser on Android, and add text and logos in editing. For help with your video and ads, ask Level Marketing for the free audit.
+Pika AI is a fast, relatively cheap way to get short b-roll and a moving shot from a photo, but “$10 a month” does not mean a whole video: count credits and attempts. For commercial work take a paid plan, take the Android app only from pika.art, and add text and logos in editing. For help with your video and ads, ask Level Marketing for the free audit.
 
 ## More on this topic
 

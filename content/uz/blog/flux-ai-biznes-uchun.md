@@ -2,6 +2,7 @@
 title: Flux AI nima: biznes uchun rasm modeli, narx va ishlatish
 description: Flux AI nima, qayerda ishlatiladi, API narxi 2026-yil dekabr holatiga, mahsulot fotosi uchun tayyor prompt va 600 ta rasm xarajati hisobi so‘mda.
 date: 2026-12-10
+updated: 2026-12-24
 slug: flux-ai-biznes-uchun
 type: article
 tags: Flux AI, rasm generatsiyasi, mahsulot fotosi, AI narxi
@@ -21,7 +22,7 @@ Flux’ni uch yo‘l bilan uchratasiz:
 
 - Black Forest Labs’ning o‘z platformasi (FLUX Studio va API);
 - uchinchi tomon ilovalari: ko‘plab rasm xizmatlari Flux’ni ichiga qo‘yib, o‘z obunasi bilan sotadi;
-- ochiq vaznlar (open weights): o‘z serveringizda ishlatish uchun, lekin bu uchun alohida litsenziya kerak.
+- ochiq vaznlar (open weights): o‘z serveringizda ishlatish uchun, lekin litsenziya modelga bog‘liq: [FLUX.2 klein 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) Apache 2.0 ostida, undan tijoratda ham bepul foydalansa bo‘ladi, qolganlariga alohida litsenziya kerak bo‘lishi mumkin.
 
 ## Flux AI image generator narxi: 2026-yil dekabr holatiga
 
@@ -29,8 +30,8 @@ Flux AI image generator narxi API’da rasm o‘lchamiga qarab hisoblanadi, obun
 
 | Model | 1K rasm (≈1 MP) | Izoh |
 |---|---|---|
-| FLUX 3.1 Image Fast | $0,015 | 17-dekabrgacha aksiya: 50 % arzon |
-| FLUX 3.1 Image Quality | $0,03 | 4K uchun $0,28 |
+| FLUX 3.1 Image Fast | $0,015 | to‘liq narx; 31-dekabrgacha 25 % chegirma |
+| FLUX 3.1 Image Quality | $0,03 | 4K uchun $0,28; 31-dekabrgacha 25 % chegirma |
 | FLUX 3 Image Klein | $0,009 | eng arzon, qoralama uchun |
 | FLUX.2 [pro] | $0,03 | birinchi megapiksel, keyingisi $0,015 |
 | FLUX.2 [max] | $0,07 | birinchi megapiksel |
@@ -143,7 +144,7 @@ Bunday umumiy javob yo‘q: ikkalasini o‘z mahsulotingizning 5 ta rasmida sina
 
 ### Flux’ni o‘z serverimda ishlatsam bo‘ladimi?
 
-Ochiq vaznlarni ishlatish mumkin, lekin tijorat uchun Black Forest Labs bilan litsenziya olish kerak. Shartlarni rasmiy saytda o‘qing.
+Ochiq vaznlarni ishlatish mumkin, lekin shart modelga bog‘liq: FLUX.2 klein 4B Apache 2.0 bilan tijoratga ham ochiq, boshqa modellar uchun Black Forest Labs litsenziyasi kerak bo‘lishi mumkin. Shartlarni rasmiy saytda o‘qing.
 
 ## Xulosa
 

@@ -2,12 +2,12 @@
 title: Dreamina Seedance: free credits, limits and video for business
 description: Dreamina Seedance 2.0 as of December 2026: free daily credits, what to verify before paying, a product-photo video prompt and a cost example in soums.
 date: 2026-12-10
+updated: 2026-12-24
 slug: dreamina-seedance-for-business
 type: article
 tags: Dreamina, Seedance, AI video, photo to video, video ads
 key: dreamina-seedance-biznes-uchun
 rubric: video
-updated: 2026-12-24
 ---
 
 Dreamina is an AI platform from the CapCut team: it makes images and video from text, photos, video and audio. Seedance is the video model inside it. As of December 2026 the official page calls Seedance 2.0 "live globally" and promises free daily credits, but it does not publish the credit amount or plan prices openly.
@@ -32,7 +32,7 @@ Besides video, the Dreamina page lists partial image editing, upscaling up to 8K
 
 Partly free: the official page mentions free daily credits but gives no number. Third-party reviews quote 120 credits a day for US accounts and say other regions differ; we could not confirm that. You will see your own daily amount in the account after signing up from Uzbekistan.
 
-Free mode usually brings two limits: a watermark on downloads and a slower queue. For exact terms (watermark, commercial use) read the service's terms: we found no separate commercial-use clause on the page.
+Free mode usually brings two limits: a watermark on downloads and a slower queue. For exact terms (watermark, commercial use) read the service's terms: the [terms](https://dreamina.capcut.com/clause/dreamina-terms-of-service) say the service is generally provided for private, non-commercial use.
 
 A practical rule: spend free credits on **testing**, to see how the prompt behaves and whether the product shape stays intact. Do not publish a watermarked clip as a finished ad.
 
@@ -125,7 +125,7 @@ The official page says Seedance 2.0 is "live globally" and lists no restrictions
 
 ### Can I use a Dreamina clip in ads?
 
-We found no clear commercial-use clause on the page. Read the terms and the rights of your plan, and never publish a watermarked clip.
+The [Dreamina terms](https://dreamina.capcut.com/clause/dreamina-terms-of-service) say the service is generally for private, non-commercial use, and extra terms may apply to commercial use. Before running ads, read the terms and the rights of your plan, and never publish a watermarked clip.
 
 ## Conclusion
 

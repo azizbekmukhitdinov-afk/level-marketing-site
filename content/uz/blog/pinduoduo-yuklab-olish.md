@@ -2,6 +2,7 @@
 title: Pinduoduo yuklab olish: iPhone va Android (rasmiy)
 description: Pinduoduo yuklab olish: App Store’dagi rasmiy ilova, Android’da Google Play’da nega yo‘qligi, rasmiy do‘konlar, ruscha interfeys va soxta APK’dan himoya.
 date: 2026-12-24
+updated: 2026-12-24
 slug: pinduoduo-yuklab-olish
 type: article
 tags: Pinduoduo yuklab olish, 拼多多, Xitoydan xarid, Android ilova, App Store
@@ -37,7 +38,7 @@ pinduoduo.com sayti bizning tekshiruvimizda ochilmadi, shuning uchun u yerdagi y
 
 ## Til: ruscha va o‘zbekcha bo‘ladimi
 
-App Store’da interfeys tillari ingliz va xitoy tili. O‘zbekcha yoki ruscha interfeys rasman ko‘rsatilmagan, ekranlarning ko‘pi xitoycha bo‘lishiga tayyor turing. Do‘kon sahifasidagi tavsifning tili ilova interfeysi haqida gapirmaydi. «Pinduoduo ruscha APK» deb tarqatilayotgan fayllar rasmiy emas. Xitoycha matn uchun telefoningizning ekran tarjimasi yoki [Google Lens](/blog/google-lens-biznes-uchun/) yordam beradi.
+App Store’da interfeys tillari ingliz va xitoy tili. O‘zbekcha yoki ruscha interfeys rasman ko‘rsatilmagan. 2026-yil noyabrda [Digital Business](https://digitalbusiness.kz/2026-11-25/pinduoduo-testiruet-dolgozhdannuyu-optsiyu-posle-plotnoy-integratsii-v-kazahstane/) ayrim foydalanuvchilarda rus tili sinov tariqasida paydo bo‘lganini yozdi; uni qayerdan tekshirish [Pinduoduo’dan foydalanish qo‘llanmasida](/blog/pinduoduo-qanday-ishlatiladi/). Ekranlarning ko‘pi xitoycha bo‘lishiga tayyor turing. Do‘kon sahifasidagi tavsifning tili ilova interfeysi haqida gapirmaydi. «Pinduoduo ruscha APK» deb tarqatilayotgan fayllar rasmiy emas. Xitoycha matn uchun telefoningizning ekran tarjimasi yoki [Google Lens](/blog/google-lens-biznes-uchun/) yordam beradi.
 
 ## O‘rnatgandan keyin
 
@@ -102,7 +103,7 @@ Telefoningizning rasmiy ilova do‘konidan yoki Tencent’ning MyApp sahifasidan
 Ilovani yuklash bepul. Pul so‘ragan APK sahifasidan chiqing.
 
 ### Ruscha versiyasi bormi?
-Rasmiy ruscha interfeys ko‘rsatilmagan. Ekran tarjimasidan foydalaning.
+App Store’da rus tili ko‘rsatilmagan, lekin matbuotga ko‘ra ayrim foydalanuvchilarda sinov varianti bor. Sizda chiqmasa, ekran tarjimasidan foydalaning.
 
 ### Kompyuterga o‘rnatsa bo‘ladimi?
 Rasmiy kompyuter dasturini tasdiqlay olmadik. Xaridni telefonda qiling.
