@@ -7,6 +7,7 @@ type: article
 tags: Netlify, hosting, landing, domen, sayt
 key: netlify-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Netlify — bu tayyor sayt fayllarini (HTML, CSS, JavaScript) internetga chiqarib beradigan hosting platformasi. Papkani brauzerga tashlaysiz va bir necha soniyada sayt havola bilan ochiladi. U PHP yoki WordPress uchun emas: statik landing, vizitka va AI yasagan sahifalar uchun mos.
@@ -25,7 +26,7 @@ Netlify’ning o‘zida ham hozir AI vositalari bor: rasmiy sahifada AI Gateway,
 
 ## Netlify Drop nima va qanday ishlaydi
 
-Netlify Drop — papka, fayl yoki .zip arxivni brauzer oynasiga tashlab saytni chiqarish usuli. Rasmiy hujjatda «Drag and drop» deb ataladi va kod yozish ham, Git ham talab qilinmaydi.
+Netlify Drop — papka, fayl yoki .zip arxivni brauzer oynasiga tashlab saytni chiqarish usuli. Rasmiy hujjatda «Drag and drop» deb ataladi va kod yozish ham, Git ham talab qilinmaydi. Hisobga kirmasdan tashlangan sayt uni hisobingizga biriktirmaguningizcha vaqtinchalik parol bilan yopiq turadi ([yo‘riqnoma](https://docs.netlify.com/start/quickstarts/netlify-drop-quickstart/)).
 
 Eslab qoling: tashlanadigan papkada `index.html` fayli to‘g‘ridan-to‘g‘ri ichida bo‘lishi kerak. Agar papka ichida yana bitta papka bo‘lsa, sayt bo‘sh chiqadi — bu eng ko‘p uchraydigan xato.
 

@@ -7,6 +7,7 @@ type: article
 tags: upwork, freelance, hiring a freelancer, brief, global marketplace
 key: upwork-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Upwork is an international freelance marketplace: a client posts a job, specialists send proposals, and payment goes through the platform. It helps both sides: an owner finds a person for a project, and a specialist sells services to foreign clients. Whether Upwork is available from Uzbekistan and how to withdraw money must be checked separately before you plan anything.
@@ -24,7 +25,7 @@ Unlike Fiverr, work here usually starts from the client's job post: you describe
 
 ## Upwork fees: what the client and the freelancer pay
 
-Both sides pay. Upwork's help centre says the Freelancer Service Fee can differ between contracts and is locked when a proposal is sent; the client pays a Client Marketplace Fee, which can reach 7.99% on the Basic plan. Numbers change, so check the exact percentages on the [Upwork pricing page](https://www.upwork.com/pricing) and in the [fees help article](https://support.upwork.com/hc/en-us/articles/211062538) (as of December 2026).
+Both sides pay. Upwork's help centre says the Freelancer Service Fee can differ between contracts and is locked when a proposal is sent; the client pays a Client Marketplace Fee, which is usually 5% on the Basic plan and 7.99% in some locations; from 14 January 2027 a 7% rate is announced for new contracts paid by card ([help article](https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee)). Numbers change, so check the exact percentages on the [Upwork pricing page](https://www.upwork.com/pricing) and in the [fees help article](https://support.upwork.com/hc/en-us/articles/211062538) (as of December 2026).
 
 A simple rule: as a client add the marketplace fee to the budget; as a freelancer subtract the service fee from the price. Both calculations are in the example below.
 
@@ -127,7 +128,7 @@ If you are comparing an agency with a freelancer: [Agency, freelancer or in-hous
 
 Illustrative example (percentages are sample values within the official range; check exact ones on the pages above).
 
-**As a client.** Landing-page design, fixed 300 USD. If the client marketplace fee is 7.99%, add 23.97 USD: total 323.97 USD.
+**As a client.** Landing-page design, fixed 300 USD. At the usual 5% client marketplace fee, add 15 USD: total 315 USD; at 7.99%, add 23.97 USD: total 323.97 USD.
 
 **As a freelancer.** If the freelancer fee is 10% of the same 300 USD, you receive 270 USD. Bank conversion and withdrawal fees are separate.
 

@@ -7,6 +7,7 @@ type: article
 tags: Grammarly, English writing, AI tools, export, business email
 key: grammarly-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Grammarly is an AI assistant that checks English text for spelling, grammar, style and tone, and rewrites sentences on request. As of December 2026 it does not check Uzbek or Russian. That makes it useful for a sales manager, an exporter or a founder who writes English emails and LinkedIn posts, and not useful for Uzbek or Russian ad copy.
@@ -27,7 +28,7 @@ The official [Grammarly plans page](https://www.grammarly.com/plans) now shows t
 | Pro | $12 a month (check the billing period before you buy) | sentence rewrites, tone control, AI-text and plagiarism check, 2,000 AI prompts a month, team style guide |
 | Enterprise | via sales | unlimited prompts, SSO, audit logs, special security controls |
 
-The page lists a 14-day Pro trial. Payment is by Visa, Mastercard, American Express or PayPal. Whether a card from an Uzbek bank works, and whether the service is open to you, must be checked on the official page: we do not promise it.
+Grammarly [offers Pro trials from time to time](https://support.grammarly.com/hc/en-us/articles/360033548272-Does-Grammarly-offer-a-trial); the plans page does not state the length, so check it in the payment window. Payment is by Visa, Mastercard, American Express or PayPal. Whether a card from an Uzbek bank works, and whether the service is open to you, must be checked on the official page: we do not promise it.
 
 Illustrative example: Pro for 3 managers at $12 a month costs 3 × $12 × 12 = $432 a year. If each writes 20 English emails a week and saves 5 minutes on each, that is about 1.7 hours a week per person. If the billing period differs, recalculate with the amount on the checkout page.
 

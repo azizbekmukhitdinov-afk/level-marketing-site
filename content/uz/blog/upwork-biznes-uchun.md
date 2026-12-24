@@ -7,6 +7,7 @@ type: article
 tags: upwork, frilans, frilanser yollash, brif, xalqaro bozor
 key: upwork-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Upwork — bu buyurtmachilar va frilanserlar uchrashadigan xalqaro platforma: ish e’lon qilinadi, mutaxassislar taklif yuboradi, to‘lov Upwork orqali o‘tadi. Ikki tomon uchun foydali: ega ishchini loyiha bo‘yicha topadi, mutaxassis xorijiy mijozga xizmat sotadi. O‘zbekistondan foydalanish imkoni va to‘lovni yechishni esa o‘zingiz alohida tekshirishingiz kerak.
@@ -24,7 +25,7 @@ Platformada Fiverr’dan farqli ravishda ish odatda buyurtmachi e’lonidan bosh
 
 ## Upwork komissiyasi qancha
 
-Komissiyani ikki tomon ham to‘laydi. Upwork yordam markazida yozilishicha, frilanserdan olinadigan xizmat haqi (Freelancer Service Fee) har bir shartnomada o‘zgarishi mumkin va taklif yuborilganda qotiriladi; mijoz esa Client Marketplace Fee to‘laydi, Basic tarifda u 7,99% gacha bo‘lishi mumkin. Joriy raqamlar o‘zgarib turadi, shuning uchun aniq foizlarni [Upwork narxlari](https://www.upwork.com/pricing) va [to‘lovlar haqidagi yordam sahifasi](https://support.upwork.com/hc/en-us/articles/211062538) bo‘yicha tekshiring (2026-yil dekabr holatiga).
+Komissiyani ikki tomon ham to‘laydi. Upwork yordam markazida yozilishicha, frilanserdan olinadigan xizmat haqi (Freelancer Service Fee) har bir shartnomada o‘zgarishi mumkin va taklif yuborilganda qotiriladi; mijoz esa Client Marketplace Fee to‘laydi, Basic tarifda u odatda 5%, ayrim joylarda 7,99%; 2027-yil 14-yanvardan yangi shartnomalarda karta bilan to‘lovga 7% e’lon qilingan ([yordam sahifasi](https://support.upwork.com/hc/en-us/articles/4660220468499-What-is-the-Client-Marketplace-Fee)). Joriy raqamlar o‘zgarib turadi, shuning uchun aniq foizlarni [Upwork narxlari](https://www.upwork.com/pricing) va [to‘lovlar haqidagi yordam sahifasi](https://support.upwork.com/hc/en-us/articles/211062538) bo‘yicha tekshiring (2026-yil dekabr holatiga).
 
 Oddiy qoida: byudjetni hisoblashda mijoz sifatida narxga marketplace fee’ni qo‘shing, frilanser sifatida narxdan xizmat haqini ayiring. Quyida ikkala hisob misolda.
 
@@ -135,7 +136,7 @@ Agentlikni frilanser bilan solishtirsangiz: [Agentlik, frilanser yoki shtatdagi 
 
 Shartli misol (foizlar rasmiy oraliqdan olingan taxminiy qiymatlar, aniqini yuqoridagi sahifalardan tekshiring).
 
-**Ega sifatida.** Landing sahifa dizayni, qat’iy narx 300 USD. Mijoz marketplace fee 7,99% desak, qo‘shimcha 23,97 USD: jami 323,97 USD.
+**Ega sifatida.** Landing sahifa dizayni, qat’iy narx 300 USD. Mijoz marketplace fee odatdagi 5% bo‘lsa, qo‘shimcha 15 USD: jami 315 USD; 7,99% bo‘lsa, 23,97 USD: jami 323,97 USD.
 
 **Frilanser sifatida.** O‘sha 300 USD dan xizmat haqi 10% deb faraz qilsak, qo‘lga 270 USD tushadi. Bankdagi konvertatsiya va yechish komissiyasi alohida.
 

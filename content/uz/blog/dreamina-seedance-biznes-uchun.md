@@ -7,6 +7,7 @@ type: article
 tags: Dreamina, Seedance, AI video, rasmdan video, reklama videosi
 key: dreamina-seedance-biznes-uchun
 rubric: video
+updated: 2026-12-24
 ---
 
 Dreamina — CapCut jamoasining sun’iy intellekt platformasi: matn, rasm, video va audiodan rasm hamda video yasaydi. Seedance — shu platformadagi video modeli. 2026-yil dekabr holatiga rasmiy sahifa Seedance 2.0 ni «butun dunyoda ishlaydi» deb ko‘rsatadi va bepul kunlik kreditlarni va’da qiladi, lekin kredit miqdori va tarif narxlarini sahifa ochiq yozmaydi.
@@ -17,7 +18,7 @@ Dreamina Seedance 2.0 — ko‘p turdagi kirishlardan video yasaydigan model. Ra
 
 Biznes uchun asosiy qulaylik — mahsulot surati birinchi kadr bo‘lib xizmat qiladi: AI faqat harakat, yorug‘lik va kamerani qo‘shadi. Bu usulning umumiy qoidalari — [fotodan video: neyroset bilan mahsulot suratini jonlantirish](/blog/fotodan-video-neyroset/) maqolasida.
 
-Sahifada Seedance 2.5 ham tilga olingan, lekin holati ziddiyatli: bir joyda «tez orada», boshqa joyda mavjud deb ko‘rsatiladi. Hisobingizda qaysi model ochiq ekanini ilovaning o‘zida ko‘ring, boshqa saytlardagi «2.5 bor» degan gaplarga tayanmang.
+2026-yil dekabr oxirida Dreamina sayti [Seedance 2.5](https://dreamina.capcut.com/seedance/seedance-2-5) va yangiroq 2.6 ni ham ko‘rsatmoqda. Hisobingizda qaysi model ochiq ekanini ilovaning o‘zida ko‘ring.
 
 ## Dreamina AI, Dreamina CapCut va Seedance: farqi nimada
 
@@ -116,7 +117,7 @@ Qisman. Rasmiy sahifa bepul kunlik kreditlarni tilga oladi, lekin miqdorini yozm
 
 ### Dreamina Seedance 2.0 va 2.5 farqi nima?
 
-Sahifada 2.0 mavjud, 2.5 esa bir joyda «tez orada», boshqa joyda mavjud deb ko‘rsatilgan. Hisobingizda qaysi biri ochiqligini ilovada ko‘ring.
+2.5 — keyingi versiya, dekabr oxirida saytda 2.6 ham bor. Kredit sarfi modelga qarab farq qiladi. Hisobingizda qaysi biri ochiqligini ilovada ko‘ring.
 
 ### Dreamina O‘zbekistondan ishlaydimi?
 

@@ -7,6 +7,7 @@ type: article
 tags: Dreamina, Seedance, AI video, photo to video, video ads
 key: dreamina-seedance-biznes-uchun
 rubric: video
+updated: 2026-12-24
 ---
 
 Dreamina is an AI platform from the CapCut team: it makes images and video from text, photos, video and audio. Seedance is the video model inside it. As of December 2026 the official page calls Seedance 2.0 "live globally" and promises free daily credits, but it does not publish the credit amount or plan prices openly.
@@ -17,7 +18,7 @@ Dreamina Seedance 2.0 builds video from several kinds of input. According to the
 
 For a business the useful part is that your product photo becomes the first frame: the AI adds only motion, light and camera. The general method is covered in [Photo-to-video AI: bringing product photos to life](/en/blog/photo-to-video-ai/).
 
-Seedance 2.5 is also mentioned on the page, but its status is contradictory: "coming soon" in one place, shown as available in another. Check which model is open in your own account rather than trusting third-party reviews.
+In late December 2026 the Dreamina site also lists [Seedance 2.5](https://dreamina.capcut.com/seedance/seedance-2-5) and the newer 2.6. Check which model is open in your own account rather than trusting third-party reviews.
 
 ## Dreamina AI, Dreamina CapCut and Seedance: what is the difference
 
@@ -116,7 +117,7 @@ Partly. The official page mentions free daily credits without giving the number;
 
 ### What is the difference between Seedance 2.0 and 2.5?
 
-2.0 is available on the page, while 2.5 is marked "coming soon" in one place and shown as available in another. Check which one is open in your app.
+2.5 is the next version, and in late December the site lists 2.6 too. Credit use depends on the model. Check which one is open in your app.
 
 ### Does Dreamina work from Uzbekistan?
 

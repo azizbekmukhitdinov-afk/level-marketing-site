@@ -8,6 +8,7 @@ tags: Discord narxi, Discord Nitro, Nitro Basic, Server Boost, obuna
 key: discord-narxi
 rubric: biznes
 cohort: reach
+updated: 2026-12-24
 ---
 
 Discord’ning o‘zi bepul. Pullik obunalar: Nitro Basic oyiga $2,99 (≈36 000 so‘m) va Nitro oyiga $9,99 (≈120 500 so‘m). Rasmiy sahifa — [discord.com/nitro](https://discord.com/nitro). O‘z hisobingizdagi aniq narxni ilovada «User Settings → Nitro» bo‘limida ko‘rasiz.
@@ -98,7 +99,7 @@ Bekor qilish: kompyuterda «User Settings → Subscriptions». Imkoniyatlar to�
 
 ## «Bepul Nitro» tuzog‘i
 
-Discord’ning o‘zi aytadi: Nitro’ni bepul olishning yagona rasmiy yo‘li — chatda yuborilgan sovg‘a yoki kod. «Bepul Nitro» havolasi, bot, «generator» va arzon sotuvchi akkauntingizni o‘g‘irlashi mumkin. Parolni faqat discord.com va rasmiy ilovada kiriting. Kirish tartibi [Discord kirish](/blog/discord-kirish/) maqolasida.
+Nitro’ni bepul olishning rasmiy yo‘llari Discord’ning o‘zida: chatdagi sovg‘a yoki kod, hamkorlar aksiyasi, Orbs va ayrim akkauntlarga ko‘rinadigan sinov taklifi. Batafsil: [Discord bepul](/blog/discord-bepul/). «Bepul Nitro» havolasi, bot, «generator» va arzon sotuvchi akkauntingizni o‘g‘irlashi mumkin. Parolni faqat discord.com va rasmiy ilovada kiriting. Kirish tartibi [Discord kirish](/blog/discord-kirish/) maqolasida.
 
 ## Savol-javob
 

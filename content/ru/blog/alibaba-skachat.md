@@ -8,6 +8,7 @@ tags: Alibaba, скачать, приложение, опт, AliExpress
 key: alibaba-yuklab-olish
 rubric: biznes
 cohort: reach
+updated: 2026-12-24
 ---
 
 Официальное приложение для покупателей называется «Alibaba.com»: установите его бесплатно со страницы [app.alibaba.com](https://app.alibaba.com/), из [Google Play](https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon) или [App Store](https://apps.apple.com/uz/app/alibaba-com-b2b-trade-app/id503451073). Оно для оптовых закупок; AliExpress — отдельная программа для розницы.
@@ -30,7 +31,7 @@ cohort: reach
 3. Проверьте продавца: **ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.**
 4. Нажмите **Загрузить** и подтвердите Apple ID.
 
-Для версии от 23 декабря 2026 года нужны iOS 15.0 или новее и около 190 МБ свободного места. Возрастная отметка в App Store 17+, в Google Play 12+. Среди языков приложения есть русский и английский, узбекского в списке App Store нет.
+Для версии от 23 декабря 2026 года нужны iOS 15.0 или новее и около 190 МБ свободного места. Возрастная отметка в App Store 18+, в Google Play 12+. Среди языков приложения есть русский и английский, узбекского в списке App Store нет.
 
 ## Alibaba на ПК: нужна ли программа
 

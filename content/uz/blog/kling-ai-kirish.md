@@ -8,6 +8,7 @@ cohort: reach
 tags: Kling AI, kirish, akkaunt, AI video
 key: kling-ai-kirish
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Kling AI’ga rasmiy kirish manzili — [kling.ai/app/login](https://kling.ai/app/login) (eski klingai.com ham kling.ai’ga yo‘naltiriladi). Kirish sahifasida Google, Apple yoki elektron pochta orqali davom etish taklif qilinadi. Telefonda rasmiy «Kling AI» ilovasida ham xuddi shu akkaunt bilan kirasiz. Xizmatdan 13 yoshdan kattalar foydalanishi mumkin.
@@ -65,7 +66,7 @@ Eng ko‘p uchraydigan holat — «kreditlarim yo‘qoldi». Odatda ular yo‘qo
 3. Google va Apple bilan navbatma-navbat kirib, profil pochtasini solishtiring. Apple «pochtamni yashir» bandi tanlangan bo‘lsa, manzil notanish ko‘rinishi mumkin.
 4. To‘lov qilgan bo‘lsangiz, chekdagi pochtani tekshiring va shu ma’lumot bilan support@kling.ai’ga yozing.
 
-
+## Soxta sahifani qanday ajratish
 
 - Manzil **kling.ai** bo‘lsin. «kling-ai-free», «klingpro» kabi nomlar rasmiy emas.
 - Sahifa parol bilan birga bank kartasi yoki SMS-kod so‘rasa, to‘xtang.

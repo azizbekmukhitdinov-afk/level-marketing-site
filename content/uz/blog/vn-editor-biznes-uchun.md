@@ -7,6 +7,7 @@ type: article
 tags: vn editor, video montaj, reels, subtitr, telefonda montaj
 key: vn-editor-biznes-uchun
 rubric: video
+updated: 2026-12-24
 ---
 
 VN editor (VN Video Editor) — telefon va kompyuter uchun bepul video montaj dasturi: ko‘p qatlamli taymlayn, keyframe, tayyor shablonlar va avtomatik subtitr bilan. Rasmiy saytida u suv belgisiz (watermark’siz) ishlashi aytilgan. Kichik biznes uchun bu — qo‘shimcha to‘lovsiz Reels, Stories va YouTube Shorts yig‘ishning real yo‘li.
@@ -30,7 +31,7 @@ Bu ro‘yxat rasmiy sahifadagi tavsif, 2026-yil dekabr holatiga. Ilova tez yangi
 
 Rasmiy sayt dasturni «bepul, suv belgisiz» deb tasvirlaydi. Ilova do‘konlaridagi sharhlarda esa ba’zan loyiha o‘rtasida suv belgisi chiqqani haqida shikoyatlar uchraydi. Biz bunday holatni tekshira olmadik, shuning uchun amaliy qoida: **birinchi real videongizni oxirigacha eksport qiling va natijani ko‘ring**, keyin ishga ko‘chiring.
 
-Pullik tarif (Pro) bormi, nimalar kiradi va narxi qancha — rasmiy sahifada bu haqida ma’lumot topilmadi. Narxni o‘zingiz ilova ichidagi «obuna» bo‘limida va App Store / Google Play kartochkasida ko‘ring: narx mamlakatga qarab o‘zgaradi. Uzbekistondan to‘lov qilish mumkinligi ham kafolatlanmaydi — avval bepul imkoniyatlar sizga yetishini tekshiring.
+Rasmiy saytda Pro haqida ma’lumot yo‘q, lekin [App Store kartochkasida](https://apps.apple.com/uz/app/id1343581380) VN Pro xaridlari bor: 2,79 va 23,49 USD (2026-yil dekabr, davri yozilmagan). Narxni o‘zingiz ilova ichidagi «obuna» bo‘limida va App Store / Google Play kartochkasida ko‘ring: narx mamlakatga qarab o‘zgaradi. Uzbekistondan to‘lov qilish mumkinligi ham kafolatlanmaydi — avval bepul imkoniyatlar sizga yetishini tekshiring.
 
 ## VN editor for PC: kompyuterga yuklab olish
 
@@ -116,7 +117,7 @@ Agar bitta soat ish haqi 30 000 so‘m deb olsak, haftasiga taxminan 120 000 so�
 ## Savol-javob
 
 ### VN editor nima ishlaydi va bepulmi?
-VN — telefon va kompyuter uchun video muharrir. Rasmiy saytda «bepul, suv belgisiz» deb yozilgan; Pro tarif haqida sahifada ma’lumot yo‘q, shuning uchun ilova ichidagi obuna bo‘limini tekshiring.
+VN — telefon va kompyuter uchun video muharrir. Rasmiy saytda «bepul, suv belgisiz» deb yozilgan; Pro xaridi esa App Store kartochkasida ko‘rsatilgan, shuning uchun ilova ichidagi obuna bo‘limini tekshiring.
 
 ### VN editor’ni kompyuterga qanday yuklab olaman?
 Windows uchun rasmiy sayt vlognow.me’dan, Mac uchun Mac App Store’dan. Uchinchi tomon saytlari va APK’lardan qoching.

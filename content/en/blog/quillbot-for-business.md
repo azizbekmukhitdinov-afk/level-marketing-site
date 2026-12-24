@@ -7,6 +7,7 @@ type: article
 tags: QuillBot, paraphraser, AI tools, English writing, business email
 key: quillbot-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 QuillBot is an AI tool that rewrites text in other words (a paraphraser), checks grammar and shortens long texts. As of December 2026 it is most reliable in English. For a business it suits supplier emails, commercial offers and short summaries. It does not suit passing someone else's text off as your own.
@@ -21,11 +22,11 @@ One key difference: QuillBot rewrites, it does not write from scratch like ChatG
 
 ## QuillBot free vs Premium
 
-According to the [QuillBot help centre](https://help.quillbot.com/hc/en-us/articles/35855733045143-What-is-the-difference-between-free-and-Premium-in-the-QuillBot-Paraphraser), the free paraphraser takes up to 125 words at a time and only two modes (Standard and Fluency). Premium removes the word limit and opens nine modes. The summariser's free limit is 1,200 words, Premium 6,000.
+According to the [QuillBot help centre](https://help.quillbot.com/hc/en-us/articles/35855733045143-What-is-the-difference-between-free-and-Premium-in-the-QuillBot-Paraphraser), the free paraphraser takes up to 100 words at a time (another help article says 125) and only two modes (Standard and Fluency). Premium removes the word limit and opens nine modes. The summariser's free limit is 1,200 words, Premium 6,000.
 
 | | Free | Premium |
 |---|---|---|
-| Paraphraser size | up to 125 words | no cap |
+| Paraphraser size | up to 100–125 words | no cap |
 | Modes | 2 (Standard, Fluency) | 9 |
 | Summariser | up to 1,200 words | up to 6,000 words |
 | Price | $0 | the [Premium page](https://quillbot.com/premium) shows $8.33 a month billed annually |
@@ -120,7 +121,7 @@ QuillBot is a cloud service: your text is sent to its servers. Do not paste cont
 
 ### Is QuillBot free?
 
-Partly. On the free plan the paraphraser is limited to 125 words and two modes. For long texts and all modes you need Premium. Check the price on the official page.
+Partly. On the free plan the paraphraser is limited to 100–125 words and two modes. For long texts and all modes you need Premium. Check the price on the official page.
 
 ### Can QuillBot rewrite Uzbek text?
 

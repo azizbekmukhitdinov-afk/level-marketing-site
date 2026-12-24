@@ -7,6 +7,7 @@ type: article
 tags: QuillBot, paraphraser, AI vositalari, ingliz tili, biznes yozishmasi
 key: quillbot-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 QuillBot — matnni boshqa so‘zlar bilan qayta yozadigan (paraphraser), grammatikani tekshiradigan va uzun matnni qisqartiradigan AI vosita. 2026-yil dekabr holatiga u asosan ingliz tilida ishonchli. Biznesga u ingliz xatlari, taklif va qisqa xulosa uchun yaraydi; birovning matnini “original” qilib berish uchun emas.
@@ -21,11 +22,11 @@ Muhim farq: QuillBot — qayta yozuvchi, ChatGPT kabi “noldan yozuvchi” emas
 
 ## QuillBot bepul va Premium: farq nimada
 
-Rasmiy [QuillBot yordam markazi](https://help.quillbot.com/hc/en-us/articles/35855733045143-What-is-the-difference-between-free-and-Premium-in-the-QuillBot-Paraphraser) bo‘yicha bepul rejada paraphraser bir martada 125 so‘zgacha matn oladi va faqat ikki rejim (Standard va Fluency) ochiq. Premium’da so‘z chegarasi olib tashlanadi va to‘qqiz rejim ochiladi. Summarizer’da bepul chegara 1 200 so‘z, Premium’da 6 000 so‘z, deb yoziladi.
+Rasmiy [QuillBot yordam markazi](https://help.quillbot.com/hc/en-us/articles/35855733045143-What-is-the-difference-between-free-and-Premium-in-the-QuillBot-Paraphraser) bo‘yicha bepul rejada paraphraser bir martada 100 so‘zgacha matn oladi (yordam markazining boshqa sahifasida 125) va faqat ikki rejim (Standard va Fluency) ochiq. Premium’da so‘z chegarasi olib tashlanadi va to‘qqiz rejim ochiladi. Summarizer’da bepul chegara 1 200 so‘z, Premium’da 6 000 so‘z, deb yoziladi.
 
 | | Bepul | Premium |
 |---|---|---|
-| Paraphraser hajmi | 125 so‘zgacha | cheklovsiz |
+| Paraphraser hajmi | 100–125 so‘zgacha | cheklovsiz |
 | Rejimlar | 2 (Standard, Fluency) | 9 |
 | Summarizer | 1 200 so‘zgacha | 6 000 so‘zgacha |
 | Narx | $0 | [premium sahifasida](https://quillbot.com/premium) yillik to‘lovda oyiga $8,33 ko‘rsatilgan |
@@ -122,7 +123,7 @@ QuillBot — bulutli xizmat: matn ularning serverlariga yuboriladi. Shartnoma na
 
 ### QuillBot bepulmi?
 
-Qisman. Bepul rejada paraphraser 125 so‘zgacha va ikki rejim bilan cheklangan. Uzun matn va barcha rejimlar uchun Premium kerak. Narxni rasmiy sahifada tekshiring.
+Qisman. Bepul rejada paraphraser 100–125 so‘zgacha va ikki rejim bilan cheklangan. Uzun matn va barcha rejimlar uchun Premium kerak. Narxni rasmiy sahifada tekshiring.
 
 ### QuillBot o‘zbekcha matnni qayta yoza oladimi?
 

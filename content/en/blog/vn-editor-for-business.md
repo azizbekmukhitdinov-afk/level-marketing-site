@@ -7,6 +7,7 @@ type: article
 tags: vn editor, video editing, reels, captions, phone editing
 key: vn-editor-biznes-uchun
 rubric: video
+updated: 2026-12-24
 ---
 
 VN Video Editor (VN) is a free video editor for phone and computer with a multi-track timeline, keyframes, ready-made templates and auto captions. Its official site says it works with no watermark. For a small business in Uzbekistan it is a way to assemble Reels, Stories and Shorts without paying for a separate editing program.
@@ -30,7 +31,7 @@ This is the official page's description as of December 2026. The app updates oft
 
 The official site describes the app as free and watermark-free. App-store reviews now and then complain that a watermark appeared mid-project. We could not verify that, so the practical rule is: **export your first real video all the way through and look at the result** before building a routine on it.
 
-Whether a paid plan (Pro) exists, what it includes and what it costs is not stated on the official page. Check the subscription section inside the app and the App Store or Google Play listing: prices depend on the country. Being able to pay from Uzbekistan is not guaranteed, so first make sure the free features are enough for you.
+The official site says nothing about Pro, but the [App Store listing](https://apps.apple.com/uz/app/id1343581380) shows VN Pro purchases at 2.79 and 23.49 USD (December 2026, period not stated). Check the subscription section inside the app and the App Store or Google Play listing: prices depend on the country. Being able to pay from Uzbekistan is not guaranteed, so first make sure the free features are enough for you.
 
 ## VN editor for PC: downloading it for a computer
 
@@ -116,7 +117,7 @@ If an hour of work is worth 30,000 soums, that is about 120,000 soums a week and
 ## Questions and answers
 
 ### What is VN editor and is it free?
-VN is a video editor for phone and computer. The official site says "free, no watermark"; the page has no information about a Pro plan, so check the subscription section inside the app.
+VN is a video editor for phone and computer. The official site says "free, no watermark"; a Pro purchase is listed in the App Store, so check the subscription section inside the app.
 
 ### How do I download VN editor on PC?
 For Windows use the official site vlognow.me, for Mac the Mac App Store. Avoid third-party sites and APKs.

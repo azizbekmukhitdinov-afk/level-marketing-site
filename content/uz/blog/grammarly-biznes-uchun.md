@@ -7,6 +7,7 @@ type: article
 tags: Grammarly, ingliz tili, AI vositalari, eksport, biznes yozishmasi
 key: grammarly-biznes-uchun
 rubric: biznes
+updated: 2026-12-24
 ---
 
 Grammarly — ingliz tilidagi matnni imlo, grammatika, uslub va ohang bo‘yicha tekshiradigan, jumlani qayta yozib beradigan AI yordamchi. 2026-yil dekabr holatiga u o‘zbek va rus tilidagi matnni tekshirmaydi. Shuning uchun u ingliz tilida yozadigan sotuv menejeri, eksportchi va LinkedIn yuritadigan rahbar uchun foydali, o‘zbekcha reklama matni uchun esa emas.
@@ -27,7 +28,7 @@ Rasmiy [Grammarly narx sahifasi](https://www.grammarly.com/plans) hozir uch reja
 | Pro | $12 / oy (to‘lov davrini to‘lovdan oldin tekshiring) | jumlani qayta yozish, ohangni sozlash, AI matn va plagiat tekshiruvi, oyiga 2 000 ta AI so‘rov, jamoa uslub qo‘llanmasi |
 | Enterprise | sotuv bo‘limi bilan kelishiladi | cheksiz so‘rov, SSO, auditlar, maxsus xavfsizlik sozlamalari |
 
-Sahifada Pro uchun 14 kunlik bepul sinov ko‘rsatilgan. To‘lov Visa, Mastercard, American Express va PayPal orqali. O‘zbekistondagi kartadan to‘lash va xizmat mavjudligini rasmiy sahifada o‘zingiz tekshiring: biz bunga kafolat bermaymiz.
+Pro uchun bepul sinov [vaqti-vaqti bilan taklif qilinadi](https://support.grammarly.com/hc/en-us/articles/360033548272-Does-Grammarly-offer-a-trial); muddati tariflar sahifasida yozilmagan, to‘lov oynasida tekshiring. To‘lov Visa, Mastercard, American Express va PayPal orqali. O‘zbekistondagi kartadan to‘lash va xizmat mavjudligini rasmiy sahifada o‘zingiz tekshiring: biz bunga kafolat bermaymiz.
 
 Shartli misol: 3 ta menejerga Pro olsangiz va narx oyiga $12 bo‘lib qolsa, yillik xarajat 3 × $12 × 12 = $432. Agar har bir menejer haftada 20 ta ingliz xatini yozib, har xatda 5 daqiqa tejasa, bu odam boshiga haftasiga taxminan 1,7 soat. Oylik to‘lovda narx boshqacha bo‘lishi mumkin, hisobni checkout sahifasidagi summa bilan qayta qiling.
 

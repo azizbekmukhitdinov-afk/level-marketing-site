@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как пользоваться Qwen: режимы, промпт и API-ключ — Level Marketing</title>
+<meta name="description" content="Как пользоваться Qwen в Узбекистане: первый запрос, режимы, файлы и веб-поиск, шаблон промпта с примером, расчёт экономии в сумах и получение API-ключа.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-polzovatsya-qwen/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/qwen-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-qwen/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/qwen-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как пользоваться Qwen: режимы, промпт и API-ключ — Level Marketing">
+<meta property="og:description" content="Как пользоваться Qwen в Узбекистане: первый запрос, режимы, файлы и веб-поиск, шаблон промпта с примером, расчёт экономии в сумах и получение API-ключа.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-polzovatsya-qwen/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться Qwen: режимы, промпт и API-ключ", "description": "Как пользоваться Qwen в Узбекистане: первый запрос, режимы, файлы и веб-поиск, шаблон промпта с примером, расчёт экономии в сумах и получение API-ключа.", "image": "https://levelm.uz/covers/ru-kak-polzovatsya-qwen.svg", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-polzovatsya-qwen/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/qwen-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-polzovatsya-qwen/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как пользоваться Qwen: режимы, промпт и API-ключ</h1>
+  <p class="meta">24 декабря 2026 · 8 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-polzovatsya-qwen.svg" alt="Как пользоваться Qwen: режимы, промпт и API-ключ" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#перед-началом-вход-и-приложение">Перед началом: вход и приложение</a></li><li><a href="#первый-диалог-по-шагам">Первый диалог по шагам</a></li><li><a href="#какой-режим-для-какой-задачи">Какой режим для какой задачи</a></li><li><a href="#шаблон-запроса-из-пяти-частей">Шаблон запроса из пяти частей</a></li><li><a href="#заполненный-пример-мебельный-магазин-условный">Заполненный пример: мебельный магазин (условный)</a></li><li><a href="#ещё-три-готовых-запроса">Ещё три готовых запроса</a></li><li><a href="#если-работаете-с-телефона">Если работаете с телефона</a></li><li><a href="#документы-и-изображения">Документы и изображения</a></li><li><a href="#веб-поиск-и-глубокое-исследование">Веб-поиск и глубокое исследование</a></li><li><a href="#опыт-level-marketing-как-превратить-ответ-ии-в-результат">Опыт Level Marketing: как превратить ответ ИИ в результат</a></li><li><a href="#расчёт-окупится-ли-подписка">Расчёт: окупится ли подписка</a></li><li><a href="#как-получить-api-ключ-qwen">Как получить API-ключ Qwen</a></li><li><a href="#ограничения-фильтры-и-как-убрать-цензуру">Ограничения, фильтры и «как убрать цензуру»</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Пользоваться Qwen просто: зайдите на <a href="https://chat.qwen.ai/" target="_blank" rel="noopener">chat.qwen.ai</a> или в официальное приложение, выберите режим и напишите задачу: для кого, с какими данными и в каком виде нужен результат. Проверьте ответ и уточните следующим сообщением. Для сложного включайте углублённое рассуждение, для свежих фактов — веб-поиск.</p>
+<p>Ниже — первые десять минут, выбор режима, шаблон запроса с заполненным примером, расчёт экономии в сумах и порядок получения API-ключа. Это независимое руководство, а не страница Qwen или Alibaba: пароль и платёжные данные мы не спрашиваем.</p>
+<h2 id="перед-началом-вход-и-приложение">Перед началом: вход и приложение</h2>
+<p>Способы входа (почта, Google, GitHub, Apple) описаны в статье <a href="/ru/blog/qwen-vhod/">Qwen вход и регистрация</a>, установка на телефон и компьютер — в материале <a href="/ru/blog/qwen-skachat/">Qwen скачать</a>. Можно ничего не устанавливать и работать в браузере. По <a href="https://qwen.ai/termsservice" target="_blank" rel="noopener">условиям сервиса</a> есть возрастное ограничение, прочитайте условия при регистрации.</p>
+<p>Начать можно бесплатно; тарифы Lite, Plus и Pro повышают лимиты: цифры в статьях <a href="/ru/blog/qwen-skolko-stoit/">Qwen сколько стоит</a> и <a href="/ru/blog/qwen-besplatno/">Qwen бесплатно</a>.</p>
+<h2 id="первый-диалог-по-шагам">Первый диалог по шагам</h2>
+<ol><li>Откройте новый чат.</li><li>Найдите выбор модели и режима. В <a href="https://qwen.ai/blog?id=qwen3.5" target="_blank" rel="noopener">анонсе Qwen</a> названы три режима: <strong>Auto</strong> (сам решает, сколько думать), <strong>Thinking</strong> (долго разбирает трудную задачу) и <strong>Fast</strong> (быстрый ответ). Названия на вашем экране могут отличаться.</li><li>Напишите задачу целиком и отправьте.</li><li>Прочитайте и уточните: «короче», «сделай таблицей», «раскрой первый пункт на примере».</li><li>Меняете тему — начинайте новый чат, чтобы старые указания не мешали.</li></ol>
+<p><a href="https://apps.apple.com/uz/app/id6757738627" target="_blank" rel="noopener">Официальное описание приложения</a> перечисляет, помимо текста и перевода, создание и редактирование изображений, распознавание текста на фото, видео, веб-поиск, углублённое рассуждение, презентации и код. Не все кнопки есть в каждой версии, часть зависит от тарифа.</p>
+<h2 id="какой-режим-для-какой-задачи">Какой режим для какой задачи</h2>
+<div class="table"><table><thead><tr><th>Задача</th><th>Что выбрать</th><th>Что указать</th></tr></thead><tbody><tr><td>Короткий пост, заголовок, перевод</td><td>Fast или Auto</td><td>тон и длину</td></tr><tr><td>Смета, таблица, логический расчёт</td><td>Thinking</td><td>все цифры и формулу</td></tr><tr><td>Вопрос о рынке или свежей цене</td><td>веб-поиск</td><td>«дай ссылки на источники»</td></tr><tr><td>Выжимка из длинного документа</td><td>загрузку файла</td><td>на какой вопрос нужен ответ</td></tr><tr><td>Идея визуала для рекламы</td><td>генерацию картинки</td><td>формат, цвета, с текстом или без</td></tr><tr><td>Черновик лендинга</td><td>создание веб-страницы</td><td>цель, блоки, надпись кнопки</td></tr></tbody></table></div>
+<p>Правило простое: тяжёлый режим на мелочи тратит время, быстрый на расчётах повышает риск ошибки.</p>
+<h2 id="шаблон-запроса-из-пяти-частей">Шаблон запроса из пяти частей</h2>
+<p>Qwen не знает ваш бизнес по одному вопросу. Скопируйте и заполните:</p>
+<p>``<code> Задача: [что нужно, одним предложением]. Для кого: [кто покупатель, где живёт]. Данные: [товар, цена, срок, условия]. Формат: [сколько вариантов, строк, на каком языке]. Ограничения: [не добавляй фактов и обещаний; если данных мало — задай вопрос]. </code>``</p>
+<h2 id="заполненный-пример-мебельный-магазин-условный">Заполненный пример: мебельный магазин (условный)</h2>
+<p>``<code> Задача: напиши объявление в Telegram о кухнях на заказ. Для кого: семьи в Ташкенте, переезжающие в новую квартиру. Данные: фасады МДФ, по размерам, срок 20 дней, цена от 1 800 000 сумов за метр, замер бесплатный. Формат: 2 варианта по 5 строк, на русском. Ограничения: без слов «самый дешёвый» и «гарантируем», не добавляй ничего, чего нет в данных. </code>``</p>
+<p>Проверьте ответ в трёх местах: не изменились ли цена и срок, не появились ли свойства, которых у вас нет («импортная фурнитура»), звучит ли текст по-человечески. Затем одним сообщением исправьте: «Оставь второй вариант, начни с боли клиента, на кнопке напиши “Записаться на замер”».</p>
+<h2 id="ещё-три-готовых-запроса">Ещё три готовых запроса</h2>
+<p><strong>Ответ на возражение:</strong></p>
+<p>``<code> Клиент сказал «дорого». Товар: [название, цена, чем отличается]. Напиши 2 ответа: один из двух предложений, другой с примером. Не обещай скидок и гарантий. </code>``</p>
+<p><strong>Перевод:</strong></p>
+<p>``<code> Переведи это письмо на узбекский (латиница). Тон вежливый и простой. Не меняй цифры, имена и даты. Неясные места отметь отдельно. </code>``</p>
+<p><strong>Контент-план:</strong></p>
+<p>``<code> Составь план на 2 недели для [тип бизнеса] в Ташкенте. Таблица: день, тема, формат, первая строка. Покупатель: [кто]. Не придумывай акций и фактов, которых у нас нет. </code>``</p>
+<p>Каждый результат отредактируйте. Удачный запрос сохраните в общий документ, чтобы следующий сотрудник не начинал с нуля.</p>
+<h2 id="если-работаете-с-телефона">Если работаете с телефона</h2>
+<p>В приложении всё устроено так же: новый чат, режим, задача. Удобно сфотографировать прайс или накладную и попросить переписать данные в таблицу, а потом сверить цифры с бумагой. Голосовой ввод, если он есть в вашей версии, ускоряет черновик, но имена и суммы проверяйте глазами. Микрофон и камеру разрешайте только тогда, когда они действительно нужны для задачи.</p>
+<h2 id="документы-и-изображения">Документы и изображения</h2>
+<p>Загрузив файл, спросите конкретно: «Выпиши из договора срок оплаты, штрафы и порядок расторжения таблицей, у каждого пункта укажи номер страницы». С номерами вы быстро сверите ответ. С фото то же: «Прочитай сумму на чеке, если цифра неразборчива — скажи».</p>
+<p>Данные клиентов, паспорта, банковские реквизиты и внутренние цены не загружайте. Подробнее — <a href="/ru/blog/ai-i-konfidencialnye-dannye/">ИИ и конфиденциальные данные</a>.</p>
+<h2 id="веб-поиск-и-глубокое-исследование">Веб-поиск и глубокое исследование</h2>
+<p>Для курса, закона или цен конкурентов включайте поиск. Попросите ссылки и откройте их для каждой цифры: модель может неверно прочитать страницу или взять устаревшую. По налогам и праву окончательным источником считайте только официальный сайт.</p>
+<h2 id="опыт-level-marketing-как-превратить-ответ-ии-в-результат">Опыт Level Marketing: как превратить ответ ИИ в результат</h2>
+<p>Level Marketing — маркетинговое агентство из Ташкента, работаем 3 года, в команде более 25 специалистов, реализовано свыше 50 проектов. С любым ИИ, включая Qwen, наш совет один: заранее решите, кто проверяет результат.</p>
+<p>Наша работа идёт в 6 шагов: бриф и точка А, стратегия, контент, запуск, оптимизация, отчёт и точка Б. Эту логику удобно применить и к Qwen. Сначала запишите точку А: сколько минут сейчас уходит на объявление или ответ клиенту и сколько ошибок бывает. Затем подключите нейросеть только к одному этапу, например к черновику контента. Через две недели измерьте время и ошибки снова.</p>
+<p>Креатив не стоит оценивать по впечатлению. Мы расшифровали около 3 000 своих рекламных видео и сравнили hook rate, hold rate и цену заявки. Заведите такую же простую таблицу: вариант текста, потраченные деньги, пришедшие заявки. Средняя цена заявки из лид-форм Meta по нашим кабинетам сильно различается по нишам: образование около $1,59, мебель и интерьер $4,39, B2B $1,89. Поэтому вывод «ИИ пишет отлично» без цифр вашей ниши ничего не значит.</p>
+<p>Что из этого вытекает на практике: в одной таблице держите и время на текст, и расходы на рекламу, и заявки. Раз в неделю смотрите на них вместе. Если тексты стали писаться быстрее, а заявки не подешевели, значит, узкое место не в тексте: проверьте предложение, аудиторию и скорость ответа. ИИ ускоряет черновик, но не решает за вас, что продавать и кому.</p>
+<p>Когда приходит заявка, не тяните: черновик готовит ИИ, а человек отвечает клиенту в пределах 30 минут. Разобрать рекламу и обработку заявок вместе можно на <a href="/ru/zayavka/">бесплатном аудите</a>.</p>
+<h2 id="расчёт-окупится-ли-подписка">Расчёт: окупится ли подписка</h2>
+<p>Условный пример. Магазин делает 40 карточек товаров в месяц. Вручную одна занимает 15 минут, с черновиком Qwen и проверкой — 5.</p>
+<div class="table"><table><thead><tr><th>Показатель</th><th>Вручную</th><th>С Qwen</th></tr></thead><tbody><tr><td>40 карточек</td><td>10 часов</td><td>3 часа 20 минут</td></tr><tr><td>Час сотрудника (условно)</td><td>40 000 сумов</td><td>40 000 сумов</td></tr><tr><td>Стоимость труда</td><td>400 000 сумов</td><td>133 333 сума</td></tr></tbody></table></div>
+<p>Экономия около 266 700 сумов. По курсу на 24 декабря 2026 ($1 = 12 064,88 сума, <a href="https://cbu.uz/uz/arkhiv-kursov-valyut/" target="_blank" rel="noopener">cbu.uz</a>) тариф Lite за $4 — около 48 300 сумов. Если бесплатного лимита не хватает, платный окупается. Но если проверка одной карточки растянется до 10 минут, экономия упадёт до 133 000 сумов, поэтому измеряйте своё время.</p>
+<h2 id="как-получить-api-ключ-qwen">Как получить API-ключ Qwen</h2>
+<p>Для бота или сайта нужна не подписка на чат, а API-ключ. По <a href="https://www.alibabacloud.com/help/en/model-studio/get-api-key" target="_blank" rel="noopener">официальной инструкции</a>:</p>
+<ol><li>Войдите в консоль Model Studio под аккаунтом Alibaba Cloud.</li><li>На странице API Key выберите регион справа вверху (для международных пользователей обычно Сингапур). У каждого региона свои ключи и адреса.</li><li>Нажмите <strong>Create API Key</strong>, укажите workspace и права.</li><li>Сохраните ключ сразу: полностью он показывается только при создании.</li><li>Держите его в переменной окружения, не в коде, и никому не пересылайте.</li></ol>
+<p>Обычный ключ с оплатой по факту начинается с <code>sk-</code>, ключи Token Plan и Coding Plan — с <code>sk-sp-</code>; каждый работает только со своим Base URL, иначе будет ошибка 401 или 403. Цены — в <a href="https://www.alibabacloud.com/help/en/model-studio/model-pricing" target="_blank" rel="noopener">официальной таблице</a>: например, qwen3.8-flash стоит $0,15 за миллион входных и $0,47 за миллион выходных токенов. Бесплатную квоту и защиту от счетов разбирает статья <a href="/ru/blog/qwen-besplatno/">Qwen бесплатно</a>.</p>
+<h2 id="ограничения-фильтры-и-как-убрать-цензуру">Ограничения, фильтры и «как убрать цензуру»</h2>
+<p>Как и другие чаты, Qwen может отказаться отвечать или показать предупреждение о безопасности. Способы обойти фильтры мы не советуем: это может нарушать <a href="https://qwen.ai/termsservice" target="_blank" rel="noopener">условия</a> и стоить аккаунта. Если рабочий запрос заблокирован по ошибке, опишите цель и аудиторию яснее. Технические сообщения разобраны в статье <a href="/ru/blog/qwen-ne-rabotaet/">Qwen не работает</a>.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<ul><li><strong>Запрос в одну строку.</strong> «Напиши рекламу» даёт общий ответ. Берите шаблон.</li><li><strong>Нет проверки.</strong> Цены, даты и имена сверяйте всегда.</li><li><strong>Один чат на всё.</strong> Старые указания влияют на новые задачи.</li><li><strong>Загрузка секретных данных.</strong> Сомневаетесь — не отправляйте.</li><li><strong>Слепое доверие узбекскому тексту.</strong> Пусть прочитает носитель языка.</li><li><strong>Ключ в чате или на GitHub.</strong> Если засветился — удалите и создайте новый.</li></ul>
+<p>Качество меняется от версии к версии. Про открытые модели и пригодность для бизнеса — <a href="/ru/blog/qwen-dlya-biznesa/">Qwen AI</a>, сравнение инструментов — <a href="/ru/blog/sravnenie-ai-instrumentov/">сравнение ИИ-инструментов</a>.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="как-пользоваться-qwen">Как пользоваться Qwen?</h3>
+<p>Войдите на сайте или в приложении, выберите режим и опишите задачу с данными, форматом и ограничениями. Проверьте и уточните ответ.</p>
+<h3 id="нужно-ли-устанавливать-qwen">Нужно ли устанавливать Qwen?</h3>
+<p>Нет, работает в браузере. Приложения и локальная установка описаны отдельно.</p>
+<h3 id="где-взять-api-ключ-qwen">Где взять API-ключ Qwen?</h3>
+<p>В Alibaba Cloud Model Studio на странице API Key. Это не то же самое, что подписка на чат.</p>
+<h3 id="как-убрать-цензуру-в-qwen">Как убрать цензуру в Qwen?</h3>
+<p>Такие способы мы не советуем. Уточните цель и контекст запроса.</p>
+<h2 id="итог">Итог</h2>
+<p>Возьмите одну настоящую задачу, заполните шаблон из пяти частей и проверьте ответ в трёх местах. Две недели записывайте время и ошибки, и вы поймёте в цифрах, нужен ли вам Qwen. Настроить связку ИИ и рекламы поможет <a href="/ru/zayavka/">бесплатный аудит</a>.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/qwen-dlya-biznesa/">Qwen AI: бесплатный чат и открытые модели для бизнеса</a></li><li><a href="/ru/blog/qwen-skolko-stoit/">Qwen сколько стоит: подписки Lite, Plus, Pro и цены API</a></li><li><a href="/ru/blog/qwen-ne-rabotaet/">Qwen не работает: что значат ошибки и что делать</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/shedevrum-vhod/">
+  <span class="thumb"><img src="/covers/ru-shedevrum-vhod.svg" alt="Шедеврум вход: через Яндекс ID в приложении и на сайте" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Шедеврум вход: через Яндекс ID в приложении и на сайте</h3>
+  <p>Шедеврум вход через Яндекс ID: шаги на телефоне и компьютере, что доступно без входа, ограничение по возрасту, детский режим и таблица проблем с решениями.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/leonardo-ai-skachat/">
+  <span class="thumb"><img src="/covers/ru-leonardo-ai-skachat.svg" alt="Leonardo AI скачать: Android, iPhone и компьютер" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Leonardo AI скачать: Android, iPhone и компьютер</h3>
+  <p>Leonardo AI скачать: официальное приложение и разработчик, шаги для Android и iPhone, браузерная версия на ПК, языки, ошибки и поддельные приложения.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/krea-ai-skachat/">
+  <span class="thumb"><img src="/covers/ru-krea-ai-skachat.svg" alt="Krea AI скачать: приложение для iPhone и версия в браузере" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Krea AI скачать: приложение для iPhone и версия в браузере</h3>
+  <p>Krea AI скачать: официальное приложение в App Store для iPhone и iPad, на ПК и Android — браузер. Требования, шаги, что бесплатно и как отличить фейковый APK.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

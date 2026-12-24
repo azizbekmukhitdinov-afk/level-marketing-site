@@ -8,6 +8,7 @@ tags: Alibaba, yuklab olish, ilova, ulgurji xarid, AliExpress
 key: alibaba-yuklab-olish
 rubric: biznes
 cohort: reach
+updated: 2026-12-24
 ---
 
 Alibaba’ning xaridorlar uchun rasmiy ilovasi «Alibaba.com» deb nomlanadi: uni [app.alibaba.com](https://app.alibaba.com/) sahifasidan yoki to‘g‘ridan to‘g‘ri [Google Play](https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon) va [App Store](https://apps.apple.com/uz/app/alibaba-com-b2b-trade-app/id503451073) do‘konlaridan bepul o‘rnatasiz. Bu ulgurji xarid ilovasi, AliExpress boshqa dastur.
@@ -30,7 +31,7 @@ Google Play’da ilovaning 500 milliondan ortiq yuklab olinishi ko‘rsatilgan. 
 3. Sotuvchi nomi **ALIBABA.COM GLOBAL SUPPLIER SERVICES PTE. LTD.** ekanini tekshiring.
 4. **Get** tugmasini bosib, Apple ID bilan tasdiqlang.
 
-2026-yil 23-dekabrdagi versiya uchun iOS 15.0 yoki yangirog‘i va taxminan 190 MB bo‘sh joy kerak. App Store’da yosh reytingi 17+, Google Play’da 12+. Ilova tillari orasida rus va ingliz bor, App Store ro‘yxatida o‘zbek tili ko‘rsatilmagan.
+2026-yil 23-dekabrdagi versiya uchun iOS 15.0 yoki yangirog‘i va taxminan 190 MB bo‘sh joy kerak. App Store’da yosh reytingi 18+, Google Play’da 12+. Ilova tillari orasida rus va ingliz bor, App Store ro‘yxatida o‘zbek tili ko‘rsatilmagan.
 
 ## Kompyuterda Alibaba
 
