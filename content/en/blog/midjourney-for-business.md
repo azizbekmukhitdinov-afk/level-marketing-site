@@ -2,6 +2,7 @@
 title: Midjourney for business: plans, 3 uses and limits
 description: Midjourney for business as of December 2026: plan prices, copy-ready prompts for ad visuals and brand moodboards, limits, privacy and use from Uzbekistan.
 date: 2026-12-10
+updated: 2026-12-24
 slug: midjourney-for-business
 type: article
 tags: midjourney, ai images, ad visuals, brand, ai for business
@@ -17,7 +18,7 @@ You write something like "a ceramic cup among coffee beans, morning light" and t
 
 Its strength is aesthetics: composition, light, mood. Its weakness is accuracy: the real shape of your product, logos, exact text and hands often come out wrong. So it is a tool for ideas and atmosphere, not for an exact product card.
 
-You work in the web app at midjourney.com or in Discord. The web app is easier for newcomers. Version numbers (v6 and later) change fast, so check the current version in the documentation, not in articles.
+You work in the web app at midjourney.com or in Discord. The web app is easier for newcomers. Version numbers change fast (V9 has been the default since 9 December 2026), so check the current version in the documentation, not in articles.
 
 ## Midjourney pricing: plans as of December 2026
 
@@ -128,7 +129,7 @@ Midjourney is stronger for ideas and aesthetics; Canva is better for templates, 
 
 ### Does Midjourney v6 still work?
 
-Versions update fast; older versions may be selectable with a parameter. See the official documentation for the current list.
+V9 has been the default since 9 December 2026. Versions update fast; older versions may be selectable with a parameter. See the official documentation for the current list.
 
 ## Conclusion
 

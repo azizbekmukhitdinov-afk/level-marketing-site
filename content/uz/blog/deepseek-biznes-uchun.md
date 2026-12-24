@@ -2,6 +2,7 @@
 title: DeepSeek biznes uchun: narx, xavfsizlik va 3 ish
 description: DeepSeek biznes uchun: 2026-yil dekabr holatida API narxi, veb-chat, ma’lumot xavfsizligi qoidalari va sharhlarni tahlil qilish uchun tayyor prompt hamda hisob-kitob.
 date: 2026-12-10
+updated: 2026-12-24
 slug: deepseek-biznes-uchun
 type: article
 tags: deepseek, ai chat, deepseek api, maxfiylik, sun’iy intellekt
@@ -101,7 +102,7 @@ Shartli misol (illustrative): Toshkentdagi klinika yoki do‘kon haftasiga ~200 
 4. **Ommaviy yurgizish.** Qolganini band bo‘lmagan vaqtda API orqali yuboring (dasturchi bilan).
 5. **Xulosa.** Eng ko‘p salbiy mavzuni toping va bitta aniq o‘zgarish rejalashtiring (masalan, yetkazib berish vaqti).
 
-200 ta sharh haftasiga taxminan 0,03 $ ga tushadi (shartli hisob: 0,2 × 0,30 + 0,01 × 1,20 ≈ 0,07 $ band vaqtda), ya’ni xarajat deyarli ahamiyatsiz; asosiy qiymat — qaror qabul qilish vaqtini tejash.
+200 ta sharh haftasiga band vaqtda taxminan 0,07 $ ga tushadi (shartli hisob: 0,2 × 0,30 + 0,01 × 1,20 ≈ 0,07 $), boshqa vaqtda ikki barobar kam, ya’ni xarajat deyarli ahamiyatsiz; asosiy qiymat — qaror qabul qilish vaqtini tejash.
 
 ## DeepSeek bilan tez-tez uchraydigan xatolar
 

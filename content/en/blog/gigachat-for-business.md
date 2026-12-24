@@ -2,6 +2,7 @@
 title: GigaChat for business: Sber's AI, plans and access
 description: What GigaChat is, how Sber's API plans changed in December 2026, and whether it is reachable from Uzbekistan. Russian-language prompts and a token cost example.
 date: 2026-12-10
+updated: 2026-12-24
 slug: gigachat-for-business
 type: article
 tags: gigachat, sber, ai tools, russian language, business
@@ -9,7 +10,7 @@ key: gigachat-biznes-uchun
 rubric: biznes
 ---
 
-GigaChat is a Russian-language AI made by the bank Sber: a web chat, Telegram and VK bots, and an API for developers. For a business it helps with Russian text, document analysis and scripts. But as of December 2026 the API rules have changed sharply, and access from Uzbekistan is not officially confirmed, so check first and plan after.
+GigaChat is a Russian-language AI made by the bank Sber: a web chat, Telegram and VK bots, and an API for developers. For a business it helps with Russian text, document analysis and scripts. But as of December 2026 the API rules have changed sharply, and outside Russia sign-in requires a Russian IP address and a Sber ID.
 
 ## What GigaChat is and who makes it
 
@@ -40,7 +41,7 @@ Under Sber's own rates (current corporate clients only), 1,000 tokens including 
 
 ## Does GigaChat work from Uzbekistan
 
-We could not confirm it. Sber's official help asks you to make sure a VPN is off and to sign in with Sber ID; secondary reviews say access from abroad is restricted. Sber ID is tied to a phone number, and no official source says whether +998 numbers are accepted. Uzbek language support is not announced either.
+Do not count on it with an ordinary connection: the [official FAQ](https://giga.chat/help/articles/faq) says a Russian IP address and a Sber ID are required outside Russia. Sber ID is tied to a phone number, and no official source says whether +998 numbers are accepted. Uzbek language support is not announced either.
 
 The rule: do not assume it "works". Open the web chat, register with your own number and send one prompt. If it fails, leave the tool out of your plan. Building a process on a VPN login is risky: one day it will close.
 

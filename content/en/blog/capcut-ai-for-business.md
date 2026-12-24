@@ -2,6 +2,7 @@
 title: CapCut AI: captions and AI video for business, Dec 2026
 description: What CapCut AI does, its December 2026 prices, auto captions and an AI video credit calculation, plus Uzbek-language limits and a ready Reels workflow.
 date: 2026-12-10
+updated: 2026-12-24
 slug: capcut-ai-for-business
 type: article
 tags: capcut, ai video, captions, reels, editing
@@ -28,7 +29,7 @@ The page states that displayed prices are for reference and the final price show
 | Ultra | $79 | $900 | 8,645 |
 | Team (2 seats) | $6 per seat | $34.95 per seat | 1,200 per seat |
 
-New users are offered a 7-day Pro trial, but availability depends on region, device and offer. We cannot promise that the trial or payment works in Uzbekistan: check in the App Store or Google Play and with your own card.
+The App Store page for Uzbekistan shows a different price: $9.99 a month for Pro on 23 December. New users are offered a 7-day Pro trial, but availability depends on region, device and offer. We cannot promise that the trial or payment works in Uzbekistan: check in the App Store or Google Play and with your own card.
 
 ## CapCut AI video generator: how the per-second price works
 

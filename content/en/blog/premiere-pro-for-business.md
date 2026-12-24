@@ -2,6 +2,7 @@
 title: Premiere Pro explained: price, AI features and a Reels workflow
 description: What Adobe Premiere Pro is, its price as of December 2026, AI features (Generative Extend, text-based editing), when CapCut or DaVinci is enough, and a 12-month cost example.
 date: 2026-12-12
+updated: 2026-12-24
 slug: premiere-pro-for-business
 type: article
 tags: Premiere Pro, video editing, Adobe, Reels, captions
@@ -119,7 +120,7 @@ These habits do not depend on the software, so they work in CapCut or DaVinci to
 
 ## Premiere Pro system requirements
 
-The requirements table (RAM, video memory, OS version) is in Adobe's help pages; we could not read it, so we give no figures. Before installing, check the Premiere Pro system requirements page on helpx.adobe.com. General rule: 4K footage slows a weak laptop, so first test the 7-day trial on your own computer.
+According to [Adobe's requirements](https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html), Windows needs at least Windows 11 (24H2), 8 GB of RAM and 4 GB of video memory; 16 GB is recommended for HD and 32 GB or more for 4K. General rule: 4K footage slows a weak laptop, so first test the 7-day trial on your own computer.
 
 ## Questions and answers
 

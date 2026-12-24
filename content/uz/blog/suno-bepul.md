@@ -2,6 +2,7 @@
 title: Suno bepulmi: kuniga 50 kredit, yuklash va huquq chegarasi
 description: Suno bepul tarifida nima bor: kuniga 50 kredit, umrbod 7 tagacha sinov yuklashi, tijoriy huquq yo‘qligi. Kreditni tejash va qachon pul to‘lash kerakligi.
 date: 2026-12-23
+updated: 2026-12-24
 slug: suno-bepul
 type: article
 tags: Suno bepul, AI musiqa, Suno kredit, reklama musiqasi, qo‘shiq yaratish
@@ -43,6 +44,8 @@ Shuning uchun yuklashni “qiziq tuyuldi” degan har bir variantga sarflamang. 
 ## Huquq: bepul qo‘shiqni qayerga qo‘yish mumkin
 
 [Yordam sahifasida](https://help.suno.com/en/articles/2746945) yozilishicha, bepul tarifda yaratilgan qo‘shiqning egasi Suno, siz esa undan notijoriy maqsadda foydalanasiz.
+
+Muhim shart: [Suno shartlariga](https://suno.com/terms) ko‘ra, trekni reklamada ishlatish uchun uni pullik tarifingizdagi yuklab olish limiti doirasida yuklab olgan bo‘lishingiz kerak. Yuklab olinmagan trekdan tijoratda foydalanib bo‘lmaydi.
 
 | Qayerda | Bepul qo‘shiq |
 |---|---|

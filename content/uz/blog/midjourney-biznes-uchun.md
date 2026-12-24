@@ -2,6 +2,7 @@
 title: Midjourney biznes uchun: tariflar, 3 ish va chegaralar
 description: Midjourney biznes uchun: 2026-yil dekabr holatidagi tariflar, reklama vizuali uchun tayyor prompt namunalari, cheklovlar va O‘zbekistondan foydalanish haqida.
 date: 2026-12-10
+updated: 2026-12-24
 slug: midjourney-biznes-uchun
 type: article
 tags: midjourney, ai rasm, reklama vizuali, brend, sun’iy intellekt
@@ -17,7 +18,7 @@ Midjourney matn bo‘yicha tasvir chizadi: siz «qahva donalari orasida turgan k
 
 Eng kuchli tomoni — estetika: kompozitsiya, yorug‘lik, kayfiyat. Eng zaif tomoni — aniqlik: mahsulotingizning haqiqiy shakli, logotip, aniq matn va qo‘llar ko‘pincha xato chiqadi. Shuning uchun Midjourney «g‘oya va muhit» uchun, «aniq mahsulot kartochkasi» uchun emas.
 
-Ishlash joyi: xizmatning o‘z veb-ilovasi (midjourney.com) va Discord. Yangi foydalanuvchilar uchun veb-ilova qulayroq; Discord eski, lekin hamon ishlaydigan usul. Versiyalar (masalan, v6 va undan keyingilar) tez almashadi, shuning uchun joriy versiya nomini hujjatlardan tekshiring, maqolalarga tayanmang.
+Ishlash joyi: xizmatning o‘z veb-ilovasi (midjourney.com) va Discord. Yangi foydalanuvchilar uchun veb-ilova qulayroq; Discord eski, lekin hamon ishlaydigan usul. Versiyalar tez almashadi (2026-yil 9-dekabrdan standart versiya V9), shuning uchun joriy versiya nomini hujjatlardan tekshiring, maqolalarga tayanmang.
 
 ## Midjourney narxi: tariflar 2026-yil dekabr holatiga
 
@@ -128,7 +129,7 @@ Midjourney g‘oya va estetika uchun kuchli, Canva esa tayyor shablon, matn va m
 
 ### Midjourney v6 hozir ham ishlaydimi?
 
-Versiyalar tez yangilanadi; eski versiyalarni tanlash imkoni parametr orqali bo‘lishi mumkin. Joriy versiya va parametrlar ro‘yxatini rasmiy hujjatlardan ko‘ring.
+2026-yil 9-dekabrdan standart versiya — V9. Versiyalar tez yangilanadi; eski versiyalarni tanlash imkoni parametr orqali bo‘lishi mumkin. Joriy versiya va parametrlar ro‘yxatini rasmiy hujjatlardan ko‘ring.
 
 ## Xulosa
 

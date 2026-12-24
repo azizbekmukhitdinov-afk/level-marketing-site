@@ -2,6 +2,7 @@
 title: Premiere Pro что это: цена, ИИ-функции и монтаж Reels для бизнеса
 description: Adobe Premiere Pro что это, цены на декабрь 2026, ИИ-функции (Generative Extend, монтаж по тексту), когда хватит CapCut или DaVinci и расчёт расходов на 12 месяцев.
 date: 2026-12-12
+updated: 2026-12-24
 slug: premiere-pro-dlya-biznesa
 type: article
 tags: Premiere Pro, монтаж видео, Adobe, Reels, субтитры
@@ -119,7 +120,7 @@ Auto Reframe переводит горизонтальное видео в ве�
 
 ## Системные требования Premiere Pro
 
-Таблица требований (ОЗУ, видеопамять, версия системы) лежит в справке Adobe; прочитать её мы не смогли, поэтому цифр не называем. Перед установкой проверьте страницу Premiere Pro system requirements на helpx.adobe.com. Общее правило: 4K-материал тормозит слабый ноутбук, поэтому сначала проверьте на 7-дневной пробной версии на своём компьютере.
+По [требованиям Adobe](https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html), на Windows нужны как минимум Windows 11 (24H2), 8 ГБ оперативной памяти и 4 ГБ видеопамяти; рекомендуют 16 ГБ для HD и от 32 ГБ для 4K. Подробнее: [Premiere Pro скачать](/ru/blog/premiere-pro-skachat/). Общее правило: 4K-материал тормозит слабый ноутбук, поэтому сначала проверьте на 7-дневной пробной версии на своём компьютере.
 
 ## Вопросы и ответы
 

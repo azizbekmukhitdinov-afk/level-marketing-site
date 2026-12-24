@@ -1,7 +1,9 @@
 ---
-title: Domen nima, hosting nima: farqi, narxi va chek-list
-description: Domen nima va hosting nima: oddiy misol, sayt qanday ochiladi, .uz domenini olish qoidalari, bir yillik xarajat hisobi va pudratchiga yuboriladigan tayyor xabar.
+title: Domen nima, hosting nima: farqi, .uz olish va yillik xarajat
+description: Domen — sayt manzili, hosting — sayt turadigan server. .uz olish qoidalari, egasini tekshirish, yillik xarajat so‘mda va pudratchiga tayyor xabar.
 date: 2026-12-06
+updated: 2026-12-24
+cohort: quality
 slug: domen-va-hosting-nima
 type: article
 tags: domen, hosting, sayt, uz domeni, biznes uchun sayt
@@ -71,10 +73,41 @@ Har bir bosqichning o‘z xatosi bor. Quyidagi jadval bilan aybdorni dasturchisi
 - **Nomda nima bo‘ladi.** Lotin harflari, raqamlar va defis, kamida ikki belgi. Nom defis bilan boshlanmaydi va tugamaydi.
 - **Muddat.** Kamida bir yil; [cctld.uz savol-javoblariga](https://new.cctld.uz/faq) ko‘ra, 10 yilgacha olish mumkin.
 - **Ogohlantirish.** Registrator muddat tugashidan ikki oy oldin arizadagi kontaktlarga xabar yuborishga majbur. Demak, arizada eski xodimning pochtasi tursa, xabar sizga yetib kelmaydi.
-- **Muddat o‘tsa.** Domen o‘chiriladi va yana yetti kun sizga tegishli bo‘lib turadi. Keyin bo‘shaydi.
+- **Muddat o‘tsa.** Domen o‘chiriladi va yana yetti kun sizga tegishli bo‘lib turadi. Keyingi bosqichlar quyidagi jadvalda.
 - **Egasini almashtirish.** Faqat ro‘yxatdan o‘tganidan olti oy o‘tgach va muddat tugashiga kamida 30 kun qolganda. Sud nizosi davomida mumkin emas.
 
 Oxirgi band ko‘pchilikka noma’lum. Biznesni sotayotgan yoki domenni sobiq pudratchidan qaytarayotgan bo‘lsangiz, oxirgi oyga qoldirmang: avval uzaytirasiz, keyin qayta rasmiylashtirasiz.
+
+## Muddati o‘tgan domen bilan nima bo‘ladi
+
+[cctld.uz statuslar sahifasi](https://cctld.uz/info/statusd/?lang=ru) bo‘yicha jarayon shunday ko‘rinadi:
+
+| Status | Qachon | Siz nima qila olasiz |
+|---|---|---|
+| Faol | To‘lov muddati ichida | Uzaytiring, hammasi ishlaydi |
+| Uzaytirishni kutish | Muddat tugagach, bo‘shatishga 7 ish kuni qolganda; NS o‘chiq | Sayt ochilmaydi, darhol to‘lang |
+| Redemption period | 7 ish kunidan keyin, 30 kalendar kun | Domen ma’muriyatga o‘tadi, sobiq egasi qaytarib olishi mumkin |
+| Bo‘sh | Bundan keyin | Istalgan odam ro‘yxatdan o‘tkaza oladi |
+
+Qaytarib olish narxini registratordan so‘rang. Uchinchi bosqichga yetib borish reklama, vizitka va pochtaning uzoq vaqt ishlamasligi demak.
+
+## Domen egasini qanday tekshirish mumkin
+
+[whois.cctld.uz](https://whois.cctld.uz/) sahifasiga domen nomini yozing va natijada to‘rt narsaga qarang: **administrator** (kimning nomida), **registrator** (kimga to‘lanadi), **tugash sanasi** va **DNS serverlar**. Administrator sifatida dasturchi, sobiq xodim yoki agentlik yozilgan bo‘lsa, pastdagi xabarni yuboring va qayta rasmiylashtirishni boshlang. Tekshiruv bir daqiqa oladi va bepul.
+
+## Level Marketing tajribasi: sayt kutilayotganda ham ariza yig‘iladi
+
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Domen va hosting haqida gap ketganda bitta savol chiqadi: sayt tayyor bo‘lmaguncha reklamani to‘xtatib turish kerakmi? Bizning raqamlar lid-forma reklamasidan, unga sayt umuman kerak emas. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi (bu reklama raqami, savdo emas):
+
+| Nisha | Lid narxi | Amaliy izoh |
+|---|---|---|
+| Ta’lim | $1,59 | Toshkentda $1,27, viloyatlarda $2,13 |
+| Ishlab chiqarish va B2B | $1,89 | ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshi ishlaydi |
+| Ko‘chmas mulk | $2,02 | butun mamlakat bo‘yicha $1,29 |
+
+Bundan qoida chiqadi: sayt qurilishi reklamani kechiktirishga sabab bo‘lmasin. Lid-forma bilan ikki-uch hafta talabni sinang, qaysi taklif ariza keltirayotganini bilib oling, keyin sayt tuzilmasini shu taklif atrofida qiling. Ariza kelgach, ko‘p narsa tezlikka bog‘liq: biz 30 daqiqa ichida javob beramiz, CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Ariza forma yoki sayt orqali kelsa ham, uni ko‘radigan bitta mas’ul bo‘lishi kerak. Ikkinchi amaliy xulosa — sayt ochilgandan keyin ham o‘lchang. Ariza formasidan tushgan har bir murojaat qaysi reklamadan kelgani yozilsin, aks holda sayt xarajati o‘zini oqlayaptimi, bilib bo‘lmaydi. Jarayonimizda har bir loyiha boshlang‘ich nuqtadan strategiya, kontent, ishga tushirish, optimallashtirish va hisobot bosqichlaridan o‘tadi; sayt ham shu zanjirning bir bo‘g‘ini, alohida maqsad emas. Domen va hosting to‘lovlarini ham hisobot kalendariga qo‘shib qo‘ying.
+
+Reklama, sayt va arizalar yo‘lini birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 
 ## Domen va hosting narxi: bir yillik hisob
 
@@ -95,6 +128,29 @@ Narxni har bir registrator va hosting o‘zi belgilaydi. Quyida xarajat tuzilmas
 Domenning o‘zi bu summaning 2 foizidan kam, lekin eng katta zarar aynan undan keladi. Shartli hisob: kuniga 300 000 so‘mlik reklama ishlayapti, domen to‘lanmagani uchun sayt uch kun ochilmadi. Yo‘qotish 900 000 so‘m, ya’ni yillik domen narxidan 7,5 barobar ko‘p. Bunga kelmagan [lidlar](/blog/lid-nima/) hali qo‘shilmagan.
 
 Saytni ishlab chiqish bu hisobga kirmaydi, u alohida: [sayt narxi](/blog/sayt-narxi/).
+
+## Uch yillik hisob: xarajat bir martalik emas
+
+Yuqoridagi shartli raqamlar bilan uch yilni sanasak, texnik yordamsiz 8 160 000 so‘m, yordam bilan 18 960 000 so‘m chiqadi. Shu tafovut — 10 800 000 so‘m — «arzon sayt» taklifida ko‘rinmaydigan qism. Pudratchidan taklif olayotganda domen, hosting, pochta va yordamni alohida qatorlarda so‘rang: birinchi yil chegirma bo‘lsa, ikkinchi yil narxini ham yozib bersin.
+
+## Sizga qaysi yo‘l mos: tanlov jadvali
+
+| Ehtiyoj | Nima olasiz | Nimadan voz kechasiz |
+|---|---|---|
+| Faqat bog‘lanish havolasi kerak | Taplink kabi sahifa yoki Instagram | O‘z nomingiz va to‘liq nazorat |
+| Bitta aksiya sahifasi | Konstruktor va o‘z domeningiz | Murakkab funksiyalar |
+| Kompaniya sayti, katalog | .uz domen va umumiy xosting | Ortiqcha server xarajati |
+| Onlayn savdo, to‘lov | .uz domen va VPS | Arzon boshlash |
+
+Tanlashda bitta savol bering: bir yildan keyin saytni boshqa pudratchiga bera olasizmi? Domen sizda, hosting va admin kirishi kompaniyada bo‘lsa, javob «ha».
+
+## Ko‘p uchraydigan xatolar
+
+- Domenni dasturchi nomiga olib, keyin u bilan aloqani yo‘qotish.
+- Arizaga ishdan ketadigan xodimning shaxsiy pochtasini yozish.
+- Domen va hosting to‘lov sanasini bitta odamning xotirasiga qoldirish.
+- Saytni ko‘chirishda pochta (MX) yozuvlarini unutish.
+- «Xosting bepul» degan taklifda zaxira nusxa va SSL bor-yo‘qligini so‘ramaslik.
 
 ## Domen kimning nomida bo‘lishi kerak
 

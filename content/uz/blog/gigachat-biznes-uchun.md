@@ -2,6 +2,7 @@
 title: GigaChat biznes uchun: Sber AI, tariflar va kirish imkoni
 description: GigaChat nima, Sber API tarifi 2026-yil dekabrda qanday o‘zgardi va O‘zbekistondan ishlatish mumkinmi. Rus tilidagi matn uchun promptlar va token hisobi.
 date: 2026-12-10
+updated: 2026-12-24
 slug: gigachat-biznes-uchun
 type: article
 tags: gigachat, sber, sun’iy intellekt, rus tili, ai vositalari
@@ -9,7 +10,7 @@ key: gigachat-biznes-uchun
 rubric: biznes
 ---
 
-GigaChat — Rossiya banki Sber yaratgan rus tilidagi sun’iy intellekt: veb-chat, Telegram va VK botlari hamda dasturchilar uchun API sifatida ishlaydi. Biznes uchun u rus tilidagi matn, tahlil va skriptlarda foydali. Lekin 2026-yil dekabr holatiga API qoidalari keskin o‘zgargan, O‘zbekistondan kirish esa rasman tasdiqlanmagan — oldin tekshiring, keyin reja tuzing.
+GigaChat — Rossiya banki Sber yaratgan rus tilidagi sun’iy intellekt: veb-chat, Telegram va VK botlari hamda dasturchilar uchun API sifatida ishlaydi. Biznes uchun u rus tilidagi matn, tahlil va skriptlarda foydali. Lekin 2026-yil dekabr holatiga API qoidalari keskin o‘zgargan, Rossiyadan tashqarida kirish uchun esa Rossiya IP-manzili va Sber ID talab qilinadi.
 
 ## GigaChat nima va kim yaratgan
 
@@ -40,7 +41,7 @@ Sberning o‘z tarifi bo‘yicha (faqat joriy yuridik mijozlar uchun), 1000 toke
 
 ## O‘zbekistondan GigaChat’ga kirish mumkinmi
 
-Tasdiqlay olmadik. Rasmiy yordam sahifasi kirishdan oldin VPN o‘chiq ekanini tekshirishni va Sber ID orqali kirishni aytadi; ikkilamchi sharhlar chet eldan kirish cheklangan deb yozadi. Sber ID telefon raqamiga bog‘langan, +998 raqami qabul qilinishi haqida rasmiy ma’lumot topmadik. O‘zbek tili qo‘llab-quvvatlanishi ham e’lon qilinmagan.
+Oddiy ulanish bilan bunga ishonib bo‘lmaydi: [rasmiy savol-javob sahifasi](https://giga.chat/help/articles/faq) Rossiyadan tashqarida Rossiya IP-manzili va Sber ID kerakligini aytadi. Sber ID telefon raqamiga bog‘langan, +998 raqami qabul qilinishi haqida rasmiy ma’lumot topmadik. O‘zbek tili qo‘llab-quvvatlanishi ham e’lon qilinmagan.
 
 Qoida: «ishlaydi» deb o‘ylamang. Veb-chatni o‘zingiz ochib ko‘ring, raqamingiz bilan ro‘yxatdan o‘ting va bitta prompt yuboring. Bajarilmasa, vositani reja ichiga kiritmang. VPN orqali kirishga tayanib biznes jarayoni qurish ham xavfli: bir kun yopilib qolishi mumkin.
 

@@ -2,6 +2,7 @@
 title: Premiere Pro nima: narxi, AI imkoniyatlari va Reels jarayoni
 description: Adobe Premiere Pro nima, 2026-yil dekabr holatiga narxi, AI vositalari (Generative Extend, matn bo‘yicha montaj), qachon CapCut yoki DaVinci yetarli va 12 oylik hisob.
 date: 2026-12-12
+updated: 2026-12-24
 slug: premiere-pro-biznes-uchun
 type: article
 tags: Premiere Pro, video montaj, Adobe, Reels, subtitr
@@ -119,7 +120,7 @@ Bu odatlar dasturga bog‘liq emas, shuning uchun CapCut yoki DaVinci’da ham i
 
 ## Premiere Pro tizim talablari
 
-Rasmiy talablar jadvali (RAM, video xotira, tizim versiyasi) Adobe yordam sahifasida joylashgan; biz uni o‘qiy olmadik, shuning uchun raqam aytmaymiz. Yuklashdan oldin helpx.adobe.com’dagi Premiere Pro system requirements sahifasini tekshiring. Umumiy qoida: 4K material zaif noutbukni sekinlashtiradi, avval 7 kunlik sinovda o‘z kompyuteringizda tekshirib ko‘ring.
+[Adobe talablariga](https://helpx.adobe.com/premiere/desktop/get-started/technical-requirements/adobe-premiere-pro-technical-requirements.html) ko‘ra, Windows’da kamida Windows 11 (24H2), 8 GB operativ xotira va 4 GB videoxotira kerak; tavsiya etiladigani HD uchun 16 GB, 4K uchun 32 GB va undan ko‘p. Batafsil: [Premiere Pro yuklab olish](/blog/premiere-pro-yuklab-olish/). Umumiy qoida: 4K material zaif noutbukni sekinlashtiradi, avval 7 kunlik sinovda o‘z kompyuteringizda tekshirib ko‘ring.
 
 ## Savol-javob
 

@@ -2,7 +2,7 @@
 title: Suno AI for business: ad music, licence by plan and risks
 description: What Suno AI is, its plans as of December 2026, free vs paid commercial licence, a copyable jingle prompt, copyright risks and a checklist before you use a track in ads.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: suno-ai-for-business
 type: article
 tags: suno ai, ai music, advertising, jingle, licence
@@ -29,11 +29,13 @@ Plans from the official page ([suno.com/pricing](https://suno.com/pricing)):
 | Premier | $24/mo (billed $288 a year; $30 monthly) | 10,000 | yes | v6, v6-wild |
 | Platinum | $100/mo (billed $1,200 a year; $120 monthly) | 15,000 | yes | v6, v6-wild |
 
-Paid plans can buy extra credits, the free plan cannot. Prices change, so recheck the page before paying.
+Downloads are limited too: 20 tracks a month on Pro and 60 on Premier. Paid plans can buy extra credits, the free plan cannot. Prices change, so recheck the page before paying.
 
 ## Is Suno AI free: how the licence differs
 
 You can use Suno AI for free, but the free plan is for trying and personal use only. Suno's help centre says that on Free, Suno owns the songs and you may use them only non-commercially; on Pro or Premier you own the songs ([Suno Help: commercial use](https://help.suno.com/en/articles/2746945)). The help page does not say what happens to a song made on Free after you upgrade, so generate your ad track again while a paid plan is active.
+
+One more condition: under [Suno's terms](https://suno.com/terms), you may use a track commercially only if you downloaded it within your paid plan's download allowance. A track you have not downloaded cannot be used commercially.
 
 Work with this table:
 

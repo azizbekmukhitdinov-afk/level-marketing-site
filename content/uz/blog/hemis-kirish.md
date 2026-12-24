@@ -2,6 +2,7 @@
 title: HEMIS kirish: talaba va o‘qituvchi uchun login yo‘li
 description: HEMIS kirish: universitetingiz manzilini topish, Talaba ID va parol yoki OneID bilan kirish, parolni tiklash, mobil ilova va muammolar jadvali. Mustaqil qo‘llanma.
 date: 2026-12-23
+updated: 2026-12-24
 slug: hemis-kirish
 type: article
 tags: HEMIS, talaba kabineti, OneID, universitet, kirish
@@ -69,7 +70,7 @@ Namunaviy kirish sahifasida **Shartnomani olish** va **Diplomni tekshirish** hav
 
 ## Mobil ilova
 
-App Store’da [Hemis](https://apps.apple.com/uz/app/hemis/id1626119615) ilovasi bor, OneID orqali kirish imkoniyati e’lon qilingan; iOS 17 yoki yangisi kerak (2026-yil dekabr). Android uchun rasmiy ilova havolasini ishonchli tasdiqlay olmadik: universitetingiz bergan havoladan o‘rnating va notanish APK yuklamang.
+App Store’da [Hemis](https://apps.apple.com/uz/app/hemis/id1626119615) ilovasi bor, OneID orqali kirish imkoniyati e’lon qilingan; iOS 17 yoki yangisi kerak (2026-yil dekabr). Android uchun [Google Play’dagi HEMIS](https://play.google.com/store/apps/details?id=com.tmetjem.hemis) havolasi [my.gov.uz mobil ilovalar sahifasida](https://my.gov.uz/uz/page/mobile-apps) berilgan; notanish APK yuklamang.
 
 Talaba ilovasida davomatni QR kod bilan belgilash bor, ta’lim yangiliklari sayti [2026-yil noyabrda](https://talimxabarlari.uz/83220/) grantga onlayn ariza va fan bo‘yicha apellyatsiya kabi imkoniyatlar qo‘shilganini yozgan. Qaysi funksiya sizda ishlashi universitetga bog‘liq.
 

@@ -2,7 +2,7 @@
 title: Suno AI biznes uchun: reklama musiqasi, litsenziya va xavflar
 description: Suno AI nima, 2026-yil dekabr tariflari, bepul va pullik litsenziya farqi, jingl va fon musiqasi uchun tayyor so‘rov, mualliflik huquqi xavflari va tekshiruv ro‘yxati.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-24
 slug: suno-ai-biznes-uchun
 type: article
 tags: suno ai, ai musiqa, reklama, jingl, litsenziya
@@ -29,11 +29,13 @@ Rasmiy sahifadagi tariflar ([suno.com/pricing](https://suno.com/pricing)):
 | Premier | $24/oy (yillik $288; oylik $30) | 10 000 | bor | v6, v6-wild |
 | Platinum | $100/oy (yillik $1 200; oylik $120) | 15 000 | bor | v6, v6-wild |
 
-Pullik tariflarda qo‘shimcha kredit sotib olish mumkin, bepul tarifda yo‘q. Narxlar o‘zgaradi — to‘lashdan oldin sahifani qayta tekshiring.
+Yuklab olish ham cheklangan: Pro’da oyiga 20 ta, Premier’da 60 ta trek. Pullik tariflarda qo‘shimcha kredit sotib olish mumkin, bepul tarifda yo‘q. Narxlar o‘zgaradi — to‘lashdan oldin sahifani qayta tekshiring.
 
 ## Suno AI bepulmi: litsenziya farqi
 
 Suno AI bepul ishlatiladi, lekin bepul tarif faqat sinov va shaxsiy foydalanish uchun. Suno yordam markazi shunday yozadi: Free tarifda qo‘shiqlarga Suno egalik qiladi va ularni faqat notijoriy maqsadda ishlatish mumkin; Pro yoki Premier tarifda qo‘shiqlarga siz egalik qilasiz ([Suno Help: tijoriy foydalanish](https://help.suno.com/en/articles/2746945)). Bepul tarifda yaratilgan qo‘shiq keyin Pro’ga o‘tganda tijoriy bo‘lib qoladimi — yordam sahifasi bunga javob bermaydi, shuning uchun reklama qo‘shig‘ini Pro faol bo‘lgan paytda qaytadan yarating.
+
+Muhim shart: [Suno shartlariga](https://suno.com/terms) ko‘ra, trekni reklamada ishlatish uchun uni pullik tarifingizdagi yuklab olish limiti doirasida yuklab olgan bo‘lishingiz kerak. Yuklab olinmagan trekdan tijoratda foydalanib bo‘lmaydi.
 
 Quyidagi qoida jadvali bilan ishlang:
 

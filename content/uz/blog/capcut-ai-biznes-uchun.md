@@ -2,6 +2,7 @@
 title: CapCut AI nima: biznes uchun subtitr va video imkoniyatlari
 description: CapCut AI nima, 2026-yil dekabr narxlari, avto-subtitr va AI video kreditlari hisobi, o‘zbek tilida cheklovlar va Reels uchun tayyor ish tartibi.
 date: 2026-12-10
+updated: 2026-12-24
 slug: capcut-ai-biznes-uchun
 type: article
 tags: capcut, ai video, subtitr, reels, montaj
@@ -28,7 +29,7 @@ Rasmiy sahifada “narxlar faqat ma’lumot uchun” deb yozilgan, yakuniy narx 
 | Ultra | $79 | $900 | 8 645 |
 | Team (2 o‘rin) | $6 / o‘rin | $34,95 / o‘rin | 1 200 / o‘rin |
 
-Yangi foydalanuvchilarga Pro uchun 7 kunlik sinov taklif qilinadi, lekin u mintaqa, qurilma va aksiyaga qarab o‘zgaradi. O‘zbekistonda sinov va to‘lov ishlashini oldindan va’da qila olmaymiz: App Store/Google Play va to‘lov kartangiz bilan tekshiring.
+App Store’ning O‘zbekiston sahifasida narx boshqa: 23-dekabrda Pro oyiga $9,99 edi, batafsil [CapCut narxi](/blog/capcut-narxi/) maqolasida. Yangi foydalanuvchilarga Pro uchun 7 kunlik sinov taklif qilinadi, lekin u mintaqa, qurilma va aksiyaga qarab o‘zgaradi. O‘zbekistonda sinov va to‘lov ishlashini oldindan va’da qila olmaymiz: App Store/Google Play va to‘lov kartangiz bilan tekshiring.
 
 ## CapCut AI video generator: soniya narxi qanday hisoblanadi
 
