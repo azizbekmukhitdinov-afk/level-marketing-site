@@ -2,6 +2,7 @@
 title: Udio AI nima: reklama musiqasi, yuklab olish taqiqi va litsenziya
 description: Udio AI music generator nima, UMG kelishuvidan keyin nima o‘zgardi, yuklab olish nega o‘chirilgan, reklama uchun xavfsizmi va musiqa tanlash jadvali.
 date: 2026-12-10
+updated: 2026-12-24
 slug: udio-ai-biznes-uchun
 type: article
 tags: udio, ai musiqa, reklama musiqasi, litsenziya, jingl
@@ -38,10 +39,10 @@ Dollardagi oylik narxni rasmiy yordam sahifasidan tasdiqlay olmadik, shuning uch
 
 ## Udio’da yaratilgan musiqani reklamada ishlatsa bo‘ladimi
 
-Qisqa javob: hozir ehtiyot bo‘ling. Sabablari:
+Qisqa javob: yo‘q, shartlar buni taqiqlaydi. Sabablari:
 
 1. Yuklab olish o‘chirilgan, ya’ni reklama videosiga trekning fayli kirmaydi. Ekran yozuvi bilan aylanib o‘tish litsenziya masalasini hal qilmaydi va sifatni buzadi.
-2. Rasmiy maqolada tijorat huquqi haqida gap yo‘q. Manbalar bu masalada ziddiyatli: ba’zilari eski shartlarda tijorat huquqi bo‘lgan deydi, ba’zilari yangi o‘tish davri shartlari bilan almashtirilgan deydi. Shuning uchun “mumkin” deb yozmaymiz.
+2. [Udio foydalanish shartlari](https://www.udio.com/terms-of-service) yaratilgan musiqadan faqat shaxsiy va notijorat maqsadda foydalanishga ruxsat beradi, tijorat maqsadidagi har qanday foydalanishni va faylni yuklab olishni taqiqlaydi.
 3. Platforma o‘zgarish jarayonida: shartlar, filtrlar va huquqlar yangilanishi mumkin.
 
 Biznes uchun amaliy qoida: reklamada ishlatiladigan musiqaning litsenziya hujjati bo‘lishi kerak. Hujjat yo‘q bo‘lsa, trek reklamaga ketmaydi. Batafsil: [AI musiqa reklamada: litsenziya, huquq va xavfsiz tanlov](/blog/ai-musiqa-reklamada/) va [AI va qonun](/blog/ai-va-qonun/).
@@ -133,7 +134,7 @@ Boshqa AI musiqa vositasi bilan taqqoslash: [Suno AI biznes uchun: reklama musiq
 
 ### Udio AI bepulmi?
 
-Free tarifda kuniga 10 kredit bor, undan keyin oyiga 100 kredit. Free hisobda kuniga ko‘pi bilan uchta 130 soniyalik qo‘shiq yaratiladi. Tijorat foydalanish huquqi rasmiy yordam sahifasida tasdiqlanmagan.
+Free tarifda kuniga 10 kredit bor, undan keyin oyiga 100 kredit. Free hisobda kuniga ko‘pi bilan uchta 130 soniyalik qo‘shiq yaratiladi. Tijorat maqsadida foydalanish shartlarda taqiqlangan.
 
 ### Udio’dan trekni yuklab olsa bo‘ladimi?
 
@@ -149,7 +150,7 @@ Litsenziyasi aniq manba: litsenziyali kutubxona yoki kompozitor bilan shartnoma.
 
 ## Xulosa
 
-Udio g‘oya va kayfiyat sinash uchun qiziq vosita, lekin yuklab olish o‘chirilgani va tijorat shartlari noaniqligi sababli reklama jingli uchun mos emas. Reklamangizdagi musiqa, hook va taklif to‘g‘ri qurilganini tekshirtirmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga murojaat qiling.
+Udio g‘oya va kayfiyat sinash uchun qiziq vosita, lekin yuklab olish o‘chirilgani va tijorat foydalanish taqiqlangani sababli reklama jingli uchun mos emas. Reklamangizdagi musiqa, hook va taklif to‘g‘ri qurilganini tekshirtirmoqchi bo‘lsangiz, Level Marketing’ning bepul auditiga murojaat qiling.
 
 Manbalar: [Udio Help Center: UMG hamkorligi](https://help.udio.com/en/articles/12683565-changes-associated-with-the-universal-music-group-umg-partnership), [kredit va limitlar](https://help.udio.com/en/articles/10739134-credits-and-credit-limits).
 

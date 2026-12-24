@@ -2,6 +2,7 @@
 title: Performance marketing agency: how it differs, how to measure it
 description: A performance marketing agency differs from "we run ads" by point A, a plan and sales tracking. The 5 numbers it should know offhand and where performance ends.
 date: 2026-12-20
+updated: 2026-12-24
 slug: performance-agency
 type: article
 tags: performance marketing agency, performance marketing, paid social
@@ -42,12 +43,12 @@ Ask these questions at a meeting with your current contractor, or when talking t
 
 The last number is the most important and the most awkward: an agency cannot know it without you. That is why a good team asks for access to sales records itself, or at least for a weekly "lead → purchase" spreadsheet.
 
-Why cost per lead says nothing without a conversion rate is easy to see from simple arithmetic. Cost per sale = cost per lead ÷ conversion rate to a sale. Take furniture and interiors, where the average cost per lead is about $5.26.
+Why cost per lead says nothing without a conversion rate is easy to see from simple arithmetic. Cost per sale = cost per lead ÷ conversion rate to a sale. Take furniture and interiors, where the average cost per lead is about $4.39.
 
 | Lead-to-sale conversion rate | Cost of one sale |
 |---|---|
-| 2% | $263 |
-| 10% | $52.6 |
+| 2% | $219.5 |
+| 10% | $43.9 |
 
 The same ads produce a sale that is five times more or less expensive, depending on how your sales team handles the lead. The practical conclusion: before asking an agency to cut the cost per lead, look at what happens to a lead after it arrives. How quickly it was answered, what was offered, whether anyone called back. Sometimes raising conversion is cheaper and faster than lowering the cost per lead.
 

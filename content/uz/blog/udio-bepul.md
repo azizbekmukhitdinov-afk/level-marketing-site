@@ -2,6 +2,7 @@
 title: Udio bepulmi: kunlik kredit, yuklab olish yo‘qligi va sinov
 description: Udio bepul rejasi: kuniga 10 va oyiga 100 qo‘shimcha kredit, yuklab olish o‘chirilgan, 7 kunlik sinovdagi tuzoq va reklama uchun nima ishlatish (2026).
 date: 2026-12-23
+updated: 2026-12-24
 slug: udio-bepul
 type: article
 tags: Udio, AI musiqa, bepul reja, kredit, reklama musiqasi
@@ -90,7 +91,7 @@ Android uchun rasmiy Udio ilovasi yo‘q: [kompaniyaning o‘zi](https://help.ud
 Bepul akkaunt bor, obuna va alohida kredit paketlari pullik.
 
 ### Udio’dan bepul yuklab olish mumkinmi?
-Yo‘q, hozir hech qaysi tarifda audio va video yuklab olib bo‘lmaydi.
+Yo‘q, hozir hech qaysi tarifda audio va video yuklab olib bo‘lmaydi. [Udio shartlari](https://www.udio.com/terms-of-service) tijorat maqsadida foydalanishni ham taqiqlaydi.
 
 ### Bepul kreditlar yig‘ilib boradimi?
 Yo‘q, kunlik va oylik limitlar yangilanadi, qoldiq o‘tmaydi.

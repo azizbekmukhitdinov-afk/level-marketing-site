@@ -2,6 +2,7 @@
 title: Marketing agency for a driving school: full groups every month
 description: A marketing agency for a driving school: what sells the school, which videos to film with graduates, what the team does and what stays with the school.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketing-agency-for-a-driving-school
 type: article
 tags: driving school, marketing agency, Reels, student recruitment
@@ -83,7 +84,7 @@ For a sense of scale: in the [Express School case study](/en/blog/case-express-s
 
 ## How to estimate advertising for group enrolment
 
-Start not with the budget but with the enrolment plan. According to our clients' ad accounts (Meta lead forms, roughly three years up to November 2026), the average cost per lead in education is about $1.90, and for courses with a free first step it is $0.4–1.0. There is no separate line for driving schools in this data. And this is the cost of advertising, not of students: the agency's work and filming are not included.
+Start not with the budget but with the enrolment plan. According to our clients' ad accounts (Meta lead forms, roughly three years up to November 2026), the average cost per lead in education is about $1.59, and for courses with a free first step it is $0.4–1.0. There is no separate line for driving schools in this data. And this is the cost of advertising, not of students: the agency's work and filming are not included.
 
 Illustrative example (the figures are invented to show the calculation):
 | Indicator | Value |

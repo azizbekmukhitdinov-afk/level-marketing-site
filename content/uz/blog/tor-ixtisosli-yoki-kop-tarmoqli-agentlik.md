@@ -2,6 +2,7 @@
 title: Tor ixtisosli yoki ko‘p tarmoqli agentlik: biznesga qaysi yaxshi
 description: Tor ixtisosli yoki ko‘p tarmoqli agentlik? Sohadagi tajriba nima beradi, boshqa sohalardan qarash nima beradi va tajribani keys bilan qanday tekshirish.
 date: 2026-12-20
+updated: 2026-12-24
 slug: tor-ixtisosli-yoki-kop-tarmoqli-agentlik
 type: article
 tags: agentlik tanlash, marketing agentligi, keyslar
@@ -26,11 +27,11 @@ To‘rtinchisi ham bor, unchalik ko‘zga tashlanmaydigan: soha iqtisodini tushu
 | Soha | O‘rtacha ariza narxi | Oraliq |
 |---|---|---|
 | Elektronika va asboblar do‘konlari | taxminan $0,39 | muddatli to‘lov bilan $0,16–0,47 |
-| Klinikalar va tibbiyot | taxminan $0,48 | xizmatga qarab $0,15–3,0 |
+| Klinikalar va tibbiyot | taxminan $0,49 | xizmatga qarab $0,15–3,0 |
 | B2B va ishlab chiqarish | taxminan $1,89 | $1,05–4,5 |
-| Ta’lim | taxminan $1,90 | til maktablari $3,4–3,8; birinchi qadami bepul kurslar $0,4–1,0 |
+| Ta’lim | taxminan $1,59 | til maktablari $3,4–3,8; birinchi qadami bepul kurslar $0,4–1,0 |
 | Ko‘chmas mulk | taxminan $2,02 | butun mamlakat bo‘yicha $1,29 |
-| Mebel va interyer | taxminan $5,26 | interyer dizayni taxminan $7,2; tayyor mebel $1–3 |
+| Mebel va interyer | taxminan $4,39 | interyer dizayni taxminan $7,2; tayyor mebel $1–3 |
 
 Sohangizda tajribasi yo‘q jamoa siz uchun normal ariza narxini muvaffaqiyatsizlik deb o‘ylashi yoki, aksincha, soha uchun yuqori raqamdan quvonishi mumkin. Bunday raqamlarni qanday o‘qish haqida batafsil — [sohalar bo‘yicha lid narxi jadvalimizda](/blog/lid-narxi-sohalar-boyicha/).
 

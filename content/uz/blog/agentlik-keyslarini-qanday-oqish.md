@@ -2,6 +2,7 @@
 title: Agentlik keyslarini qanday o‘qish: raqamlarga 8 ta savol
 description: Marketing agentligi keyslarini qanday o‘qish: muddat, byudjet, A nuqta, ariza va sotuvlarga 8 ta savol. O‘z keyslarimiz tahlili va uchrashuv uchun eslatma.
 date: 2026-12-14
+updated: 2026-12-24
 slug: agentlik-keyslarini-qanday-oqish
 type: article
 tags: keyslar, agentlik tanlash, hisobot, target reklama
@@ -109,7 +110,7 @@ Kontent keyslarida jadvalda ko‘pincha sotuvlar bo‘lmaydi. Ularga o‘ziga xo
 
 Sharoitlar mos kelmasa, raqamni ko‘chirib bo‘lmaydi. To‘rttasini solishtiring.
 
-- **Soha.** TEH’dagi bitta murojaat uchun $0,51 — elektronika va asbob-uskuna do‘konlari bo‘yicha o‘rtachaga yaqin: kabinetlarimiz bo‘yicha taxminan $0,39. Mebel va interyerda o‘rtacha taxminan $5,26, u yerda $0,51 kutish ma’nosiz. [Sohalar bo‘yicha lid narxi jadvaliga](/blog/lid-narxi-sohalar-boyicha/) qarab solishtiring.
+- **Soha.** TEH’dagi bitta murojaat uchun $0,51 — elektronika va asbob-uskuna do‘konlari bo‘yicha o‘rtachaga yaqin: kabinetlarimiz bo‘yicha taxminan $0,39. Mebel va interyerda o‘rtacha taxminan $4,39, u yerda $0,51 kutish ma’nosiz. [Sohalar bo‘yicha lid narxi jadvaliga](/blog/lid-narxi-sohalar-boyicha/) qarab solishtiring.
 - **Taklif.** Bir nechta keysimizda markazda muddatli to‘lov turgan. Agar uni bera olmasangiz, bu raqamlar siz uchun mo‘ljal emas.
 - **Arizalarni qayta ishlash.** O‘sha arizalar sekin javobda boshqa natija beradi — [arizaga javob berish tezligini](/blog/arizaga-javob-tezligi/) tekshiring.
 - **A nuqta.** Noldan o‘sish va yuzta sotuvdan o‘sish — turli vazifalar: ikkinchi holatda biznesda, odatda, talab, sotuvchilar va sharhlar allaqachon bor.

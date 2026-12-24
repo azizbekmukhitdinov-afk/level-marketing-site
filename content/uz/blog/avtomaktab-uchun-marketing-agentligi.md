@@ -2,6 +2,7 @@
 title: Avtomaktab uchun marketing agentligi: har oy guruh yig‘ish
 description: Avtomaktab uchun marketing agentligi: maktabni nima sotadi, bitiruvchilar bilan qanday roliklar olinadi, jamoa nima qiladi, maktabda nima qoladi. Raqamli keys.
 date: 2026-12-20
+updated: 2026-12-24
 slug: avtomaktab-uchun-marketing-agentligi
 type: article
 tags: avtomaktab, marketing agentligi, Reels, o‘quvchi yig‘ish
@@ -83,7 +84,7 @@ Ko‘lamni tushunish uchun: [Express School keysida](/blog/keys-express-school-a
 
 ## Guruhlar qabuli uchun reklamani qanday chamalash mumkin
 
-Byudjetdan emas, qabul rejasidan boshlash kerak. Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra (Meta lid-formalari, taxminan uch yil davomida, 2026-yil noyabrigacha) ta’lim nishasida o‘rtacha ariza narxi taxminan $1,90, birinchi qadami bepul bo‘lgan kurslarda esa $0,4–1,0. Bu ma’lumotlarda avtomaktablar uchun alohida qator yo‘q. Bu o‘quvchilar emas, reklama narxi: agentlik ishi va suratga olish bunga kirmaydi.
+Byudjetdan emas, qabul rejasidan boshlash kerak. Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra (Meta lid-formalari, taxminan uch yil davomida, 2026-yil noyabrigacha) ta’lim nishasida o‘rtacha ariza narxi taxminan $1,59, birinchi qadami bepul bo‘lgan kurslarda esa $0,4–1,0. Bu ma’lumotlarda avtomaktablar uchun alohida qator yo‘q. Bu o‘quvchilar emas, reklama narxi: agentlik ishi va suratga olish bunga kirmaydi.
 
 Shartli misol (raqamlar hisob-kitobni ko‘rsatish uchun o‘ylab topilgan):
 | Ko‘rsatkich | Qiymat |

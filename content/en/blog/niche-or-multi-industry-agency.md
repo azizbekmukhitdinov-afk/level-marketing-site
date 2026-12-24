@@ -2,6 +2,7 @@
 title: Niche or generalist marketing agency: which suits your business
 description: Niche or generalist marketing agency? What industry experience gives, what a view from other sectors gives, and how to check experience by case, not by words.
 date: 2026-12-20
+updated: 2026-12-24
 slug: niche-or-multi-industry-agency
 type: article
 tags: choosing an agency, marketing agency, case studies
@@ -26,11 +27,11 @@ There is a fourth, less obvious one: understanding the economics of the niche. C
 | Niche | Average cost per lead | Range |
 |---|---|---|
 | Electronics and tools shops | about $0.39 | with instalments $0.16-0.47 |
-| Clinics and medicine | about $0.48 | $0.15-3.0 depending on the service |
+| Clinics and medicine | about $0.49 | $0.15-3.0 depending on the service |
 | B2B and manufacturing | about $1.89 | $1.05-4.5 |
-| Education | about $1.90 | language schools $3.4-3.8; courses with a free first step $0.4-1.0 |
+| Education | about $1.59 | language schools $3.4-3.8; courses with a free first step $0.4-1.0 |
 | Real estate | about $2.02 | nationwide $1.29 |
-| Furniture and interiors | about $5.26 | interior design about $7.2; ready-made furniture $1-3 |
+| Furniture and interiors | about $4.39 | interior design about $7.2; ready-made furniture $1-3 |
 
 A team without experience in your niche may mistake a cost per lead that is normal for you for a failure or, the other way round, celebrate a figure that is high for the niche. More on how to read figures like these is in our [table of cost per lead by industry](/en/blog/cost-per-lead-by-industry-uzbekistan/).
 

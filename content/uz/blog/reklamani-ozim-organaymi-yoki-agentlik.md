@@ -2,6 +2,7 @@
 title: Reklamani o‘zim o‘rganaymi yoki agentlik yollaymi
 description: Reklamani o‘zim o‘rganaymi yoki agentlik yollaymi? Soatingiz va xatolar narxini hisoblaymiz, 6 belgi bo‘yicha solishtiramiz va 30 kunlik reja beramiz.
 date: 2026-12-20
+updated: 2026-12-24
 slug: reklamani-ozim-organaymi-yoki-agentlik
 type: article
 tags: target reklama, Instagram reklama, marketing agentligi
@@ -94,7 +95,7 @@ Reklamani agentlik yuritsa ham, bu raqamlar faqat pudratchida emas, sizda ham bo
 4. **Sotuvga konversiya** — arizalarning qancha qismi xaridga aylangani.
 5. **Sotuv narxi** — bitta xaridorga qancha reklama ketgani.
 
-Oxirgi raqam shunday hisoblanadi: sotuv narxi = ariza narxi ÷ sotuvga konversiya. Masalan, bizning ma’lumotlarimizga ko‘ra mebel va interyer sohasida o‘rtacha ariza narxi taxminan $5,26. Konversiya 2 % bo‘lsa, bitta sotuv $263 reklamaga tushadi, 10 % bo‘lsa — $52,6. Bu prognoz emas, arifmetika, lekin u sotuvchilar javobini yaxshilash ba’zan arizani arzonlashtirishdan foydaliroq ekanini darhol ko‘rsatadi.
+Oxirgi raqam shunday hisoblanadi: sotuv narxi = ariza narxi ÷ sotuvga konversiya. Masalan, bizning ma’lumotlarimizga ko‘ra mebel va interyer sohasida o‘rtacha ariza narxi taxminan $4,39. Konversiya 2 % bo‘lsa, bitta sotuv $219,5 reklamaga tushadi, 10 % bo‘lsa — $43,9. Bu prognoz emas, arifmetika, lekin u sotuvchilar javobini yaxshilash ba’zan arizani arzonlashtirishdan foydaliroq ekanini darhol ko‘rsatadi.
 
 **Kirish huquqlari.** Reklama kabineti, biznes-menejer, Instagram sahifasi va saytdagi piksel sizning nomingizda bo‘lishi kerak. Pudratchiga siz qaytarib olishingiz mumkin bo‘lgan kirish huquqlari beriladi. Bu qoida frilanser uchun ham, agentlik uchun ham, xodim uchun ham ishlaydi.
 

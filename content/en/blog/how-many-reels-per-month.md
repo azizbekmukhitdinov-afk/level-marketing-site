@@ -2,6 +2,7 @@
 title: How many Reels per month a business needs: start from the goal
 description: How many Reels per month a business needs: three calculations, from ad budget, reach and launch. A table by industry, our case figures and a capacity check.
 date: 2026-12-14
+updated: 2026-12-24
 slug: how-many-reels-per-month
 type: article
 tags: Reels, content plan, video production, ad creatives
@@ -36,17 +37,17 @@ We take the cost per lead from the [cost per lead by industry table](/en/blog/co
 | Industry | Average cost per lead | Testing one video | Videos on $300 a month |
 |---|---|---|---|
 | Electronics and tools shops | ~$0.39 | about $8 | up to 38 |
-| Clinics and medicine | ~$0.48 | about $10 | up to 31 |
+| Clinics and medicine | ~$0.49 | about $10 | up to 30 |
 | B2B and manufacturing | ~$1.89 | about $38 | 7 |
-| Education | ~$1.90 | $38 | 7 |
+| Education | ~$1.59 | $32 | 9 |
 | Real estate | ~$2.02 | about $40 | 7 |
-| Furniture and interior | ~$5.26 | about $105 | 2 |
+| Furniture and interior | ~$4.39 | about $88 | 3 |
 
 These are averages: the spread within an industry can be wider than between industries. After your first test, put in your own cost per lead.
 
 Two conclusions from the table:
 
-- **In expensive niches, the budget limits the number of videos.** A furniture showroom with $300 has no reason to film ten ad videos: it can test two. Here it matters more that the videos differ in idea, not in the colour of the captions; we explain why in the article on [Meta Andromeda](/en/blog/meta-andromeda-creative-diversity/).
+- **In expensive niches, the budget limits the number of videos.** A furniture showroom with $300 has no reason to film ten ad videos: it can test three. Here it matters more that the videos differ in idea, not in the colour of the captions; we explain why in the article on [Meta Andromeda](/en/blog/meta-andromeda-creative-diversity/).
 - **In cheap niches, filming sets the limit.** The money is enough to test dozens of videos; the question is how many you can manage to film.
 
 A benchmark for most small businesses is 3–6 new ad creatives a month: old ones burn out. It is worth starting with 3–5 different approaches at once. And a creative is not only video: at TEH, product cards and videos gave a similar cost per enquiry, $0.43 and $0.36, and the cards brought almost half of the result. How to compare variants is covered in the article on [A/B testing ad creatives](/en/blog/ab-testing-ad-creatives/).
@@ -141,7 +142,7 @@ No, they are counted separately: Stories every day, and 8 carousels a month in a
 
 ## Conclusion
 
-The number of Reels per month is calculated from the goal. For ads, it is the test budget divided by the cost of testing one video: in an expensive niche that is two to seven videos, in a cheap one filming sets the limit. For organic reach, it is about 12 a month; for a launch, a stock of about 20 before the start. Then check the number against filming and editing hours and choose a pace you can sustain. If you need help with the calculation and production, [request a free audit](/en/request/).
+The number of Reels per month is calculated from the goal. For ads, it is the test budget divided by the cost of testing one video: in an expensive niche that is three to nine videos, in a cheap one filming sets the limit. For organic reach, it is about 12 a month; for a launch, a stock of about 20 before the start. Then check the number against filming and editing hours and choose a pace you can sustain. If you need help with the calculation and production, [request a free audit](/en/request/).
 
 ## More on this topic
 

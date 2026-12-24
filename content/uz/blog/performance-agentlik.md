@@ -2,6 +2,7 @@
 title: Performance agentlik: farqi nimada va natijani qanday hisoblash
 description: Performance agentlik «reklama yuritamiz»dan A nuqta, reja va sotuv hisobi bilan farq qiladi. U darhol aytadigan 5 raqam va performance qayerda tugashi.
 date: 2026-12-20
+updated: 2026-12-24
 slug: performance-agentlik
 type: article
 tags: performance agentlik, performance-marketing, target reklama
@@ -42,12 +43,12 @@ Bu savollarni amaldagi pudratchi bilan uchrashuvda yoki nomzod bilan uning joriy
 
 Oxirgi raqam — eng muhimi va eng noqulayi: agentlik uni sizsiz bila olmaydi. Agentlik kabinetda faqat arizani ko‘radi, xaridni esa sizning menejeringiz ko‘radi. Shuning uchun yaxshi jamoa sotuv hisobiga kirishni yoki hech bo‘lmaganda «ariza → xarid» haftalik jadvalini o‘zi so‘raydi.
 
-Konversiyasiz ariza narxi nega hech narsa demasligini oddiy arifmetikada yaxshi ko‘rish mumkin. Sotuv narxi = ariza narxi ÷ sotuvga konversiya. Mebel va interyerni olaylik: u yerda o‘rtacha ariza narxi taxminan $5,26.
+Konversiyasiz ariza narxi nega hech narsa demasligini oddiy arifmetikada yaxshi ko‘rish mumkin. Sotuv narxi = ariza narxi ÷ sotuvga konversiya. Mebel va interyerni olaylik: u yerda o‘rtacha ariza narxi taxminan $4,39.
 
 | Arizaning sotuvga konversiyasi | Bitta sotuv narxi |
 |---|---|
-| 2 % | $263 |
-| 10 % | $52,6 |
+| 2 % | $219,5 |
+| 10 % | $43,9 |
 
 Bir xil reklama sotuv bo‘limingiz ariza bilan qanday ishlashiga qarab sotuvni besh baravar qimmat yoki arzon beradi. Bundan amaliy xulosa: agentlikdan ariza narxini tushirishni talab qilishdan oldin, ariza kelgandan keyin u bilan nima bo‘layotganiga qarang. Unga qancha tez javob berishdi, nima taklif qilishdi, qayta qo‘ng‘iroq qilishdimi. Ba’zan konversiyani oshirish ariza narxini tushirishdan arzonroq va tezroq bo‘ladi.
 

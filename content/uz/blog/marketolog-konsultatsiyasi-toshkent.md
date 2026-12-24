@@ -2,6 +2,7 @@
 title: Marketolog maslahati Toshkentda: bir soatda nima olasiz
 description: Marketolog maslahati Toshkentda: qachon bir soat yetadi, bu vaqtda nima tahlil qilinadi, 8 band bo‘yicha qanday tayyorlanish va qaysi savollarni berish kerak.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketolog-konsultatsiyasi-toshkent
 type: article
 tags: marketolog maslahati, Toshkent, marketing auditi
@@ -65,15 +66,15 @@ Birinchi suhbatimiz formati — bepul audit, bu yangi mijozlar uchun asosiy takl
 
 Suhbat aniq bo‘lishi uchun biz taassurotga emas, o‘z ma’lumotlarimizga tayanamiz. Birinchisi — nishalar bo‘yicha ariza narxi. Mijozlarimizning reklama kabinetlaridan taxminan uch yillik o‘rtacha qiymatlarni yig‘ganmiz (Meta lid-formalari, bu sotuv emas, reklama narxi):
 
-- klinikalar va tibbiyot — taxminan $0,48;
+- klinikalar va tibbiyot — taxminan $0,49;
 - B2B va ishlab chiqarish — taxminan $1,89;
-- ta’lim — taxminan $1,90;
+- ta’lim — taxminan $1,59;
 - ko‘chmas mulk — taxminan $2,02;
-- mebel va interyer — taxminan $5,26.
+- mebel va interyer — taxminan $4,39.
 
 Ariza narxingiz nisha uchun mo‘ljaldan ancha yuqori bo‘lsa, sababni odatda kreativ va taklifdan izlaymiz. Yaqin bo‘lsa-yu, sotuv kam bo‘lsa — voronkadan.
 
-Ikkinchisi — oddiy arifmetika: sotuv narxi ariza narxining sotuvga konversiyaga bo‘linganiga teng. Mebel uchun ariza $5,26 va konversiya 2 % bo‘lsa, bitta sotuv $263 ga tushadi, 10 % bo‘lsa — $52,6 ga. Auditda bu hisobni sizning raqamlaringizda ko‘rsatamiz va ko‘pincha ariza narxini tushirishdan ko‘ra konversiyani oshirish arzonroq ekani ma’lum bo‘ladi.
+Ikkinchisi — oddiy arifmetika: sotuv narxi ariza narxining sotuvga konversiyaga bo‘linganiga teng. Mebel uchun ariza $4,39 va konversiya 2 % bo‘lsa, bitta sotuv $219,5 ga tushadi, 10 % bo‘lsa — $43,9 ga. Auditda bu hisobni sizning raqamlaringizda ko‘rsatamiz va ko‘pincha ariza narxini tushirishdan ko‘ra konversiyani oshirish arzonroq ekani ma’lum bo‘ladi.
 
 Uchinchisi — roliklar. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalardagi ushlab qolish, oxirigacha ko‘rish va ariza narxini solishtirganmiz. Reels’laringizni tahlil qiladigan birinchi gaplar va rolik uzunligi qoidalarimiz shu yerdan.
 

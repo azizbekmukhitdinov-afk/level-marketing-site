@@ -2,6 +2,7 @@
 title: Marketing agency for a clinic: what to hand over, what to keep
 description: A marketing agency for a clinic: what to hand to the team, what to keep in-house, who approves content, what a lead costs and which questions to ask an agency.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketing-agency-for-a-clinic
 type: article
 tags: clinic, medical marketing, doctor personal brand, marketing agency
@@ -34,7 +35,7 @@ We do not retell the rules on advertising medical services in this article. They
 
 ## Why the cost of a lead is not yet the cost of a patient
 
-According to our clients' ad accounts, the average cost per lead for clinics and medicine is about $0.48. The spread is wide: from $0.15 to $3.0 depending on the service. These are Meta lead forms, and the figure is the cost of advertising, not the cost of the agency's work or filming.
+According to our clients' ad accounts, the average cost per lead for clinics and medicine is about $0.49. The spread is wide: from $0.15 to $3.0 depending on the service. These are Meta lead forms, and the figure is the cost of advertising, not the cost of the agency's work or filming.
 
 It is important to understand what this number is. A lead is a person who left a phone number in a form. It is not yet a booking, let alone a visit. Between a lead and a patient in the chair there are three more steps:
 
@@ -42,7 +43,7 @@ It is important to understand what this number is. A lead is a person who left a
 2. **The booking.** The person agrees to a specific day and doctor.
 3. **The visit.** The person turns up.
 
-An illustrative example: if 3 out of every 10 leads book and 2 turn up, then at $0.48 per lead each patient who arrives costs about $2.4 in advertising. If the receptionist calls back the next day and only 1 person in 10 turns up, it becomes $4.8. The ads are the same, but the cost per patient has doubled because of one step on the clinic's side. In other words, before you raise the budget, it pays to check how quickly calls are returned.
+An illustrative example: if 3 out of every 10 leads book and 2 turn up, then at $0.49 per lead each patient who arrives costs about $2.45 in advertising. If the receptionist calls back the next day and only 1 person in 10 turns up, it becomes $4.9. The ads are the same, but the cost per patient has doubled because of one step on the clinic's side. In other words, before you raise the budget, it pays to check how quickly calls are returned.
 
 That is why a good agency asks about your receptionist at the first meeting. How to run the conversation from lead to booking is covered in our article with a [call script for clinic receptionists](/en/blog/clinic-call-script/).
 
@@ -127,7 +128,7 @@ Instagram suits videos with doctors and advertising better, while Telegram suits
 
 ## Conclusion
 
-Hand an agency the content with doctors, the ads by specialty and the analytics, and keep medical claims, bookings and calls in-house. The cost per lead, about $0.48 on average in our data, is only the start of a patient's journey, and much of the outcome depends on your receptionist. If you want to start with your doctors, look at our [doctor personal brand service in Tashkent](/en/services/personal-brand/) and [request a free audit](/en/request/): we reply within 30 minutes.
+Hand an agency the content with doctors, the ads by specialty and the analytics, and keep medical claims, bookings and calls in-house. The cost per lead, about $0.49 on average in our data, is only the start of a patient's journey, and much of the outcome depends on your receptionist. If you want to start with your doctors, look at our [doctor personal brand service in Tashkent](/en/services/personal-brand/) and [request a free audit](/en/request/): we reply within 30 minutes.
 
 ## More on this topic
 

@@ -2,6 +2,7 @@
 title: Klinika uchun agentlik: nimani berish, nimani o‘zda qoldirish
 description: Klinika uchun marketing agentligi: jamoaga nima berish, nimani o‘zingizda qoldirish, kontentni kim tasdiqlashi, ariza narxi va agentlikka beriladigan savollar.
 date: 2026-12-20
+updated: 2026-12-24
 slug: klinika-uchun-marketing-agentligi
 type: article
 tags: klinika, tibbiy marketing, shifokor shaxsiy brendi, marketing agentligi
@@ -34,7 +35,7 @@ Tibbiy xizmatlar reklamasi qoidalarini bu maqolada qayta hikoya qilmaymiz — ul
 
 ## Nega ariza narxi hali bemor narxi emas
 
-Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, klinikalar va tibbiyotda o‘rtacha ariza narxi taxminan $0,48. Farq katta: xizmatga qarab $0,15 dan $3,0 gacha. Gap Meta lid-formalari haqida: bu agentlik ishi va suratga olish narxi emas, reklama narxi.
+Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, klinikalar va tibbiyotda o‘rtacha ariza narxi taxminan $0,49. Farq katta: xizmatga qarab $0,15 dan $3,0 gacha. Gap Meta lid-formalari haqida: bu agentlik ishi va suratga olish narxi emas, reklama narxi.
 
 Bu raqam nima ekanini tushunish muhim. Ariza — bu formada telefon raqamini qoldirgan odam. Bu hali yozilish emas, tashrif esa undan ham uzoqda. Ariza va kresloda o‘tirgan bemor o‘rtasida yana uchta qadam turadi:
 
@@ -42,7 +43,7 @@ Bu raqam nima ekanini tushunish muhim. Ariza — bu formada telefon raqamini qol
 2. **Yozilish.** Odam aniq kun va shifokorga rozi bo‘ladi.
 3. **Tashrif.** Odam keladi.
 
-Shartli misol: agar har 10 ta arizadan 3 tasi yozilsa-yu, 2 tasi kelsa, ariza narxi $0,48 bo‘lganda kelgan bitta bemor taxminan $2,4 reklamaga tushadi. Agar administrator ertasi kuni qo‘ng‘iroq qilsa va 10 tadan faqat 1 kishi kelsa — endi $4,8. Reklama o‘sha-o‘sha, bemor narxi esa klinika tomonidagi bitta qadam tufayli ikki baravar oshdi. Ya’ni reklama byudjetini oshirishdan oldin qo‘ng‘iroq tezligini tekshirgan foydaliroq.
+Shartli misol: agar har 10 ta arizadan 3 tasi yozilsa-yu, 2 tasi kelsa, ariza narxi $0,49 bo‘lganda kelgan bitta bemor taxminan $2,45 reklamaga tushadi. Agar administrator ertasi kuni qo‘ng‘iroq qilsa va 10 tadan faqat 1 kishi kelsa — endi $4,9. Reklama o‘sha-o‘sha, bemor narxi esa klinika tomonidagi bitta qadam tufayli ikki baravar oshdi. Ya’ni reklama byudjetini oshirishdan oldin qo‘ng‘iroq tezligini tekshirgan foydaliroq.
 
 Shuning uchun yaxshi agentlik birinchi uchrashuvdayoq administrator haqida so‘raydi. Arizadan yozilishgacha suhbatni qanday qurish [klinika administratori uchun qo‘ng‘iroq skripti](/blog/klinika-qongiroq-skripti/) haqidagi maqolada tahlil qilingan.
 
@@ -127,7 +128,7 @@ Instagram shifokorlar bilan videolar va reklama uchun qulayroq, Telegram — foy
 
 ## Xulosa
 
-Klinika uchun agentlikka shifokorlar bilan kontent, yo‘nalishlar bo‘yicha reklama va analitikani berish kerak, tibbiy da’volar, yozilish va qo‘ng‘iroqlarni esa o‘zingizda qoldirish kerak. Ariza narxi — bizning ma’lumotlarimizga ko‘ra o‘rtacha taxminan $0,48 — bemor yo‘lining faqat boshlanishi, natijani esa ko‘p jihatdan administratoringiz hal qiladi. Shifokorlardan boshlamoqchi bo‘lsangiz, [Toshkentda shifokorning shaxsiy brendi](/xizmatlar/shaxsiy-brend/) xizmatini ko‘ring va [bepul auditga ariza qoldiring](/ariza/): 30 daqiqa ichida javob beramiz.
+Klinika uchun agentlikka shifokorlar bilan kontent, yo‘nalishlar bo‘yicha reklama va analitikani berish kerak, tibbiy da’volar, yozilish va qo‘ng‘iroqlarni esa o‘zingizda qoldirish kerak. Ariza narxi — bizning ma’lumotlarimizga ko‘ra o‘rtacha taxminan $0,49 — bemor yo‘lining faqat boshlanishi, natijani esa ko‘p jihatdan administratoringiz hal qiladi. Shifokorlardan boshlamoqchi bo‘lsangiz, [Toshkentda shifokorning shaxsiy brendi](/xizmatlar/shaxsiy-brend/) xizmatini ko‘ring va [bepul auditga ariza qoldiring](/ariza/): 30 daqiqa ichida javob beramiz.
 
 ## Shu mavzuda yana
 

@@ -2,6 +2,7 @@
 title: Learning centre case: 17,000 leads at a dollar each — the price in the first phrase
 description: Advertising for a learning centre: about $17,500 in ad spend and 17,000 leads in 15 months. The price is stated in the first phrase of the video, the promotion has simple arithmetic, and every ad goes to a lead form.
 date: 2026-12-24
+updated: 2026-12-24
 slug: case-learning-centre
 type: case
 tags: case, paid ads, education
@@ -41,7 +42,7 @@ weight: 11
 | Ad impressions | 11.8 million |
 | Ad creatives | 794 |
 
-For comparison: across our ad accounts, a lead in education costs about $1.90 on average.
+For comparison: across our ad accounts, a lead in education costs about $1.59 on average.
 
 ## Key points
 

@@ -2,6 +2,7 @@
 title: O‘quv markazi uchun marketing agentligi: startlarga qarab qabul
 description: O‘quv markazi uchun marketing agentligi: guruh startlariga reklama kalendari, ota-ona va o‘quvchi uchun kontent, ta’limda ariza narxi va to‘lovgacha hisob.
 date: 2026-12-20
+updated: 2026-12-24
 slug: oquv-markazi-uchun-marketing-agentligi
 type: article
 tags: o‘quv markazi, marketing agentligi, target reklama, Toshkent
@@ -60,7 +61,7 @@ Alohida masala — tillar va kanallar. Toshkentda bitta kursni ham o‘zbekcha, 
 
 ## Level Marketing tajribasi: ta’lim bo‘yicha raqamlar va qo‘shni loyihalardagi usullar
 
-Nishadagi raqamlarimizdan boshlaymiz. Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, taxminan uch yil davomida, 2026-yil noyabrigacha ta’limda o‘rtacha ariza narxi — taxminan $1,90. Farq katta: til maktablarida $3,4–3,8, birinchi qadami bepul kurslarda $0,4–1,0. Bu sotuv emas, reklama narxi; agentlik ishi va suratga olish unga kirmaydi. Markaz egasi uchun bundan oddiy xulosa chiqadi: bepul birinchi qadam, masalan sinov darsi, arizani arzonlashtiradi, lekin uni hali to‘lovgacha yetkazish kerak.
+Nishadagi raqamlarimizdan boshlaymiz. Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, taxminan uch yil davomida, 2026-yil noyabrigacha ta’limda o‘rtacha ariza narxi — taxminan $1,59. Farq katta: til maktablarida $3,4–3,8, birinchi qadami bepul kurslarda $0,4–1,0. Bu sotuv emas, reklama narxi; agentlik ishi va suratga olish unga kirmaydi. Markaz egasi uchun bundan oddiy xulosa chiqadi: bepul birinchi qadam, masalan sinov darsi, arizani arzonlashtiradi, lekin uni hali to‘lovgacha yetkazish kerak.
 
 Avtomaktab ham o‘quvchi qabul qiladigan ta’lim, va Toshkentdagi Express School loyihasi o‘quv markaziga o‘tkazsa bo‘ladigan ikki usulni ko‘rsatadi. Birinchisi — natijasini qo‘lida ushlab turgan haqiqiy bitiruvchilar bilan Reels, avtomaktab holatida bu guvohnoma. Ikkinchisi — yozilishdan oldingi asosiy savollarga video-javoblar: guvohnomani necha kunda olish mumkin va u qancha turadi. Bu roliklarni target orqali auditoriyaga yetkazdik, qamrov 5 mln dan oshdi.
 
@@ -74,13 +75,13 @@ Bularning qaysi biri markazingizga mosligini tushunish uchun [bepul auditga ariz
 
 Ariza narxi — qulay raqam, lekin o‘quv markazi arizalar bilan emas, to‘lovlar bilan yashaydi. Formula oddiy: bitta to‘lov narxi ariza narxini to‘lovgacha yetgan arizalar ulushiga bo‘lganiga teng.
 
-Shartli misol: markaz $1,90 dan 100 ta ariza oldi, ya’ni reklamaga $190 sarfladi.
+Shartli misol: markaz $1,59 dan 100 ta ariza oldi, ya’ni reklamaga $159 sarfladi.
 
 | Voronka qadami (shartli misol) | Necha kishi | Qadam qanchaga tushdi |
 |---|---|---|
-| Arizalar | 100 | $1,90 |
-| Sinov darsiga keldi | 40 | $4,75 |
-| Kurs uchun to‘ladi | 15 | $12,67 |
+| Arizalar | 100 | $1,59 |
+| Sinov darsiga keldi | 40 | $3,98 |
+| Kurs uchun to‘ladi | 15 | $10,6 |
 
 Agar markaz arizalarga ertasi kuni javob bersa, sinov darsiga kamroq odam yetib keladi va o‘sha reklama qimmatroq to‘lov beradi. Shuning uchun agentlik hisobotida faqat arizalar emas, sinov darslari va to‘lovlar ham bo‘lishi kerak — ular siz bilan birga hisoblanadi. Taqqoslash uchun avtomaktab keysida o‘sish arizalarda emas, o‘quvchilarda qanday ifodalanganini ko‘ring: [oyiga 40 tadan 300+ tagacha o‘quvchi](/blog/keys-express-school-avtomaktab/).
 
@@ -128,7 +129,7 @@ Uch narsani tekshiring: qanchalik tez javob beryapsiz, reklama nimani va’da qi
 
 ## Xulosa
 
-O‘quv markaziga reklamani guruh startlari atrofida quradigan, ota-ona bilan ham, o‘quvchi bilan ham gaplashadigan, o‘qituvchini markazning yuziga aylantiradigan va natijani to‘lovgacha hisoblaydigan agentlik kerak. Bizning ma’lumotlarimizga ko‘ra ta’limda o‘rtacha ariza narxi taxminan $1,90, lekin hal qiluvchi narsa u emas, sinov darsi va to‘lovgacha yetgan arizalar ulushi. Bizda [Toshkentda target reklama](/xizmatlar/target-reklama/) qanday tashkil etilganini ko‘ring va bepul auditga keling: [ariza qoldiring](/ariza/), 30 daqiqa ichida javob beramiz.
+O‘quv markaziga reklamani guruh startlari atrofida quradigan, ota-ona bilan ham, o‘quvchi bilan ham gaplashadigan, o‘qituvchini markazning yuziga aylantiradigan va natijani to‘lovgacha hisoblaydigan agentlik kerak. Bizning ma’lumotlarimizga ko‘ra ta’limda o‘rtacha ariza narxi taxminan $1,59, lekin hal qiluvchi narsa u emas, sinov darsi va to‘lovgacha yetgan arizalar ulushi. Bizda [Toshkentda target reklama](/xizmatlar/target-reklama/) qanday tashkil etilganini ko‘ring va bepul auditga keling: [ariza qoldiring](/ariza/), 30 daqiqa ichida javob beramiz.
 
 ## Shu mavzuda yana
 

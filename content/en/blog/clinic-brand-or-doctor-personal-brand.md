@@ -2,6 +2,7 @@
 title: Clinic brand or doctor's personal brand: what to build first
 description: Clinic brand or doctor's personal brand: where should an owner invest? What each gives, how to cut the risk of a doctor leaving, and which mix fits your clinic.
 date: 2026-12-20
+updated: 2026-12-24
 slug: clinic-brand-or-doctor-personal-brand
 type: article
 tags: doctor personal brand, clinic marketing, healthcare, Tashkent
@@ -74,7 +75,7 @@ This is how it works:
 - **Advertising once the content is ready.** If needed, we add paid social ads, but not before the page is able to persuade.
 - **Languages.** We film in Uzbek and Russian, and in English where needed, so that all of the doctor's patients understand them, not just half.
 
-For clinics we also have an advertising benchmark. According to our clients' ad accounts (Meta lead forms, roughly three years up to November 2026), the average cost per lead in the "clinics and medicine" niche is about $0.48. The range runs from $0.15 to $3.0 depending on the service. This is the cost of advertising, not of a sale: agency work and filming are not included.
+For clinics we also have an advertising benchmark. According to our clients' ad accounts (Meta lead forms, roughly three years up to November 2026), the average cost per lead in the "clinics and medicine" niche is about $0.49. The range runs from $0.15 to $3.0 depending on the service. This is the cost of advertising, not of a sale: agency work and filming are not included.
 
 Want to work out whose face your clinic should rely on? [Request a free audit](/en/request/): a marketer will get back to you within 30 minutes, look at your ads, Instagram and sales funnel, and suggest a plan for the month. No obligation.
 

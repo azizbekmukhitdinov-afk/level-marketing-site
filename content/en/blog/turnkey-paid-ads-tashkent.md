@@ -2,6 +2,7 @@
 title: Turnkey paid ads in Tashkent: scope, timeline and sign-off
 description: Turnkey paid ads in Tashkent: what is included, what is paid separately, a week-by-week timeline and a 12-point sign-off checklist an owner can use alone.
 date: 2026-12-14
+updated: 2026-12-24
 slug: turnkey-paid-ads-tashkent
 type: article
 tags: paid ads, turnkey paid ads, Tashkent, signing off work
@@ -112,7 +113,7 @@ So that these points don't depend on goodwill, put them in writing: a [contract 
 
 - **Showing ads only in Tashkent usually costs more than showing them country-wide.** In the capital the audience is smaller and competition for impressions is higher. In our ad accounts a lead for courses cost $1.58 when shown in Tashkent against $0.55 country-wide; in real estate the average is about $2.02, and $1.29 when shown country-wide. If you deliver or serve customers across Uzbekistan, test both geographies.
 - **A provider in the same city can work in person.** The filming day takes place at your premises: you need time, a place and the product. The report can be gone through at one table — we present it at the client's office.
-- **There are cost-per-lead benchmarks by industry.** Check the provider's plan against the [table of cost per lead in Uzbekistan](/en/blog/cost-per-lead-by-industry-uzbekistan/): from $0.39 in electronics shops to $5.26 in furniture and interior.
+- **There are cost-per-lead benchmarks by industry.** Check the provider's plan against the [table of cost per lead in Uzbekistan](/en/blog/cost-per-lead-by-industry-uzbekistan/): from $0.39 in electronics shops to $4.39 in furniture and interior.
 
 ## Questions and answers
 

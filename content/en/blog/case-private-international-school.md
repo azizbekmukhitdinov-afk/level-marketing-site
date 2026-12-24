@@ -2,6 +2,7 @@
 title: Private international school case: 13,000 enquiries from parents at $2 each
 description: Advertising for a private international school: about $27,000 in ad spend and 13,000 enquiries from parents in seven months. A news-report style video brought enquiries at 46 cents; a banner cost six times more.
 date: 2026-12-24
+updated: 2026-12-24
 slug: case-private-international-school
 type: case
 tags: case, paid ads, education
@@ -71,7 +72,7 @@ They are, but with a specific offer. In this project a teaser banner without one
 
 ### What does an enquiry cost in education?
 
-Across our ad accounts, about $1.90 on average. For a private school a $2 enquiry is a normal price: the decision is expensive and slow.
+Across our ad accounts, about $1.59 on average. For a private school a $2 enquiry is a normal price: the decision is expensive and slow.
 
 ## Takeaway
 

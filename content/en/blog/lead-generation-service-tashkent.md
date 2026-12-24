@@ -2,6 +2,7 @@
 title: Lead generation service in Tashkent: what it includes
 description: A lead generation service in Tashkent: six parts of the work, average cost per lead in six niches, what stays with you, and how to spot empty numbers.
 date: 2026-12-20
+updated: 2026-12-24
 slug: lead-generation-service-tashkent
 type: article
 tags: lead generation, paid social ads, Tashkent
@@ -39,15 +40,15 @@ Below is the average cost per lead from our clients' ad accounts over roughly th
 | Niche | Average cost per lead | Range |
 |---|---|---|
 | Electronics and tool shops | about $0.39 | with instalment plans $0.16–0.47 |
-| Clinics and healthcare | about $0.48 | $0.15–3.0 depending on the service |
+| Clinics and healthcare | about $0.49 | $0.15–3.0 depending on the service |
 | B2B and manufacturing | about $1.89 | $1.05–4.5 |
-| Education | about $1.90 | language schools $3.4–3.8; courses with a free first step $0.4–1.0 |
+| Education | about $1.59 | language schools $3.4–3.8; courses with a free first step $0.4–1.0 |
 | Real estate | about $2.02 | nationwide $1.29 |
-| Furniture and interiors | about $5.26 | interior design about $7.2; ready-made furniture $1–3 |
+| Furniture and interiors | about $4.39 | interior design about $7.2; ready-made furniture $1–3 |
 
 How to read the table:
 
-1. **Compare the cost per sale, not per lead.** Cost per sale = cost per lead ÷ conversion to sale. For furniture, with a cost per lead of $5.26 and a 2% conversion rate, one sale costs $263; at 10% it costs $52.6. That fivefold difference has nothing to do with the ads and everything to do with how you handle the enquiry.
+1. **Compare the cost per sale, not per lead.** Cost per sale = cost per lead ÷ conversion to sale. For furniture, with a cost per lead of $4.39 and a 2% conversion rate, one sale costs $219.5; at 10% it costs $43.9. That fivefold difference has nothing to do with the ads and everything to do with how you handle the enquiry.
 2. **The range matters more than the average.** Within one niche, the conditions noticeably change the cost: instalments in electronics, a free first step in education.
 3. **A cheap lead is not always a good one.** If the average in your niche is about $2 and someone promises you a tenth of that, ask how.
 4. **Check it against your own economics.** Take your average order value and the share of it you can afford to spend on winning one customer. If, at your conversion rate, the cost per sale from the table exceeds that, change the offer or the way leads are handled before you switch on the flow.

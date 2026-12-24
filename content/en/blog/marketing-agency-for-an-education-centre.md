@@ -2,6 +2,7 @@
 title: Marketing agency for an education centre: enrol by start date
 description: Marketing agency for an education centre: an ad calendar for group starts, content for parents and students, education lead costs and counting to payment.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketing-agency-for-an-education-centre
 type: article
 tags: education centre, marketing agency, paid social ads, Tashkent
@@ -60,7 +61,7 @@ Languages and channels are a separate question. In Tashkent the same course is s
 
 ## From Level Marketing's experience: education figures and lessons from neighbouring projects
 
-Let us start with the figures we have for this niche. According to our clients' ad account data for roughly three years up to November 2026, the average cost per lead in education is about $1.90. The range is wide: $3.4–3.8 for language schools and $0.4–1.0 for courses with a free first step. This is the cost of advertising, not of sales; agency work and filming are not included. For a centre owner the conclusion is simple: a free first step, such as a trial lesson, makes the lead cheaper, but it still has to be taken all the way to payment.
+Let us start with the figures we have for this niche. According to our clients' ad account data for roughly three years up to November 2026, the average cost per lead in education is about $1.59. The range is wide: $3.4–3.8 for language schools and $0.4–1.0 for courses with a free first step. This is the cost of advertising, not of sales; agency work and filming are not included. For a centre owner the conclusion is simple: a free first step, such as a trial lesson, makes the lead cheaper, but it still has to be taken all the way to payment.
 
 A driving school is also education with student enrolment, and the Express School project in Tashkent shows two techniques that carry over to an education centre. The first is Reels with real graduates holding their result in their hands — for a driving school, the licence. The second is video answers to the main questions people ask before signing up: how many days it takes to get a licence and how much it costs. We pushed these videos to the audience with paid ads, and reach exceeded 5 million.
 
@@ -74,13 +75,13 @@ To find out which of these fits your centre, [request a free audit](/en/request/
 
 Cost per lead is a handy figure, but an education centre lives on payments, not leads. The formula is simple: the cost of one payment equals the cost per lead divided by the share of leads that reach payment.
 
-An illustrative example: a centre received 100 leads at $1.90 each, so it spent $190 on advertising.
+An illustrative example: a centre received 100 leads at $1.59 each, so it spent $159 on advertising.
 
 | Funnel step (illustrative example) | Number of people | Cost per step |
 |---|---|---|
-| Leads | 100 | $1.90 |
-| Came to a trial lesson | 40 | $4.75 |
-| Paid for the course | 15 | $12.67 |
+| Leads | 100 | $1.59 |
+| Came to a trial lesson | 40 | $3.98 |
+| Paid for the course | 15 | $10.6 |
 
 If the centre replies the next day, fewer people reach a trial lesson and the same ads produce a pricier payment. That is why an agency's report should include not only leads but also trial lessons and payments, counted together with you. For comparison, look at how growth in the driving school case was expressed not in leads but in students: [from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/).
 
@@ -128,7 +129,7 @@ Check three things: how quickly you reply, what the ad promises, and whether the
 
 ## Conclusion
 
-An education centre needs an agency that builds advertising around group start dates, speaks to both the parent and the student, makes the teacher the face of the centre and measures results up to payment. In our data the average cost per lead in education is about $1.90, but what decides the outcome is the share of leads that reach a trial lesson and payment. See how our [paid social ads in Tashkent](/en/services/paid-social-ads/) work, and come for a free audit: [leave a request](/en/request/) and we will reply within 30 minutes.
+An education centre needs an agency that builds advertising around group start dates, speaks to both the parent and the student, makes the teacher the face of the centre and measures results up to payment. In our data the average cost per lead in education is about $1.59, but what decides the outcome is the share of leads that reach a trial lesson and payment. See how our [paid social ads in Tashkent](/en/services/paid-social-ads/) work, and come for a free audit: [leave a request](/en/request/) and we will reply within 30 minutes.
 
 ## More on this topic
 

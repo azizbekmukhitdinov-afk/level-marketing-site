@@ -2,6 +2,7 @@
 title: eMaktab kirish: o‘qituvchi, ota-ona va o‘quvchi uchun
 description: eMaktab kirish: login.emaktab.uz manzili, har bir rol nimani ko‘radi, ikkinchi farzandni bog‘lash, ilovalar, obuna narxi va rol bo‘yicha tez-tez xatolar.
 date: 2026-12-23
+updated: 2026-12-24
 slug: emaktab-kirish
 type: article
 tags: eMaktab kirish, o‘qituvchilar uchun, ota-onalar uchun, o‘quvchi, elektron jurnal
@@ -55,14 +56,14 @@ Har bir bola uchun yangi ota-ona profili ochish shart emas. [Qarindoshlikni bog�
 
 ## Ilova va obuna narxi
 
-Elektron kundalikdan ota-ona va o‘quvchi obuna bilan foydalanadi. [Rasmiy tushuntirishda](https://help.emaktab.uz/hc/uz/articles/360013977579) 2026-yil dekabr holatiga ikki tarif ko‘rsatilgan:
+Elektron kundalikdan ota-ona va o‘quvchi obuna bilan foydalanadi. [Rasmiy tushuntirishda](https://help.emaktab.uz/hc/uz/articles/360016177380) 2026-yil dekabr holatiga ikki tarif ko‘rsatilgan:
 
 | Obuna | Nima kiradi | Yillik narx |
 |---|---|---|
-| eMaktab PRO | sayt va eMaktab.Oila PRO imkoniyatlari, geojoylashuv, reyting; oilaviy | 60 000 so‘m |
+| eMaktab PRO | sayt va eMaktab.Oila PRO imkoniyatlari, geojoylashuv, reyting; oilaviy | 80 000 so‘m |
 | eMaktab WEB | faqat sayt, telefon brauzerida ham; har bir o‘quvchiga alohida | 5 000 so‘m |
 
-Misol: ikki farzandli oilaga WEB yiliga 10 000 so‘m, PRO esa 60 000 so‘m turadi. PRO’ga ortiqcha 50 000 so‘m faqat ilova, joylashuv va reyting kerak bo‘lsa mantiqli. Bepul sinov muddati berilishi mumkin, sharti faollashtirishdan oldin ko‘rsatiladi.
+Misol: ikki farzandli oilaga WEB yiliga 10 000 so‘m, PRO esa 80 000 so‘m turadi. PRO’ga ortiqcha 70 000 so‘m faqat ilova, joylashuv va reyting kerak bo‘lsa mantiqli. Bepul sinov muddati berilishi mumkin, sharti faollashtirishdan oldin ko‘rsatiladi.
 
 ## Level Marketing tajribasi: maktab uchun bir sahifalik yo‘riqnoma
 

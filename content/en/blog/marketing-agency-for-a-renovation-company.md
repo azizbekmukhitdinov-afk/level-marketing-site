@@ -2,6 +2,7 @@
 title: Marketing agency for a renovation company: before and after
 description: Marketing agency for a renovation company: before-and-after content, a series from one site, estimates in posts, ads for site visits, leads counted to contract.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketing-agency-for-a-renovation-company
 type: article
 tags: renovation company, marketing agency, SMM, Tashkent
@@ -62,7 +63,7 @@ If you want to see how such a matrix would fit your sites, [request a free audit
 
 Content builds trust, and advertising brings people who are ready to invite you to their property. So the goal of the ads is neither "follows" nor "a consultation" but a booked site visit. How to set up such campaigns in Tashkent and work out the budget is covered in our article on [targeted ads for flat renovation](/en/blog/renovation-company-targeted-ads/).
 
-Renovation is not in our niche statistics. The nearest niche is furniture and interiors: the average cost per lead there is about $5.26, and about $7.2 for interior design. That is the cost of advertising, not of a sale. Simple arithmetic shows why it matters to count beyond the lead: the cost of a sale equals the cost per lead divided by the conversion rate to a sale. At $5.26 per lead and a 2% conversion rate, one sale costs $263; at 10%, it costs $52.6.
+Renovation is not in our niche statistics. The nearest niche is furniture and interiors: the average cost per lead there is about $4.39, and about $7.2 for interior design. That is the cost of advertising, not of a sale. Simple arithmetic shows why it matters to count beyond the lead: the cost of a sale equals the cost per lead divided by the conversion rate to a sale. At $4.39 per lead and a 2% conversion rate, one sale costs $219.5; at 10%, it costs $43.9.
 
 A renovation company has a longer funnel: lead, site visit, estimate, contract. An illustrative example of how to count each step:
 

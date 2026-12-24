@@ -2,6 +2,7 @@
 title: Run ads yourself or hire an agency: how to decide
 description: Run ads yourself or hire an agency? We work out the cost of your hour and of mistakes, compare on 6 signs and give a 30-day plan for starting on your own.
 date: 2026-12-20
+updated: 2026-12-24
 slug: learn-ads-yourself-or-hire-an-agency
 type: article
 tags: paid social ads, Instagram ads, marketing agency
@@ -94,7 +95,7 @@ Even if an agency runs your ads, you should hold these numbers too:
 4. **Conversion to sale**: what share of leads became a purchase.
 5. **Cost per sale**: how much advertising was spent per buyer.
 
-The last number is worked out like this: cost per sale = cost per lead ÷ conversion to sale. For example, by our data the average cost per lead in the furniture and interiors niche is about $5.26. At a 2% conversion one sale costs $263 of advertising; at 10% it costs $52.6. This is arithmetic, not a forecast, but it immediately shows that improving how salespeople respond is sometimes more profitable than making leads cheaper.
+The last number is worked out like this: cost per sale = cost per lead ÷ conversion to sale. For example, by our data the average cost per lead in the furniture and interiors niche is about $4.39. At a 2% conversion one sale costs $219.5 of advertising; at 10% it costs $43.9. This is arithmetic, not a forecast, but it immediately shows that improving how salespeople respond is sometimes more profitable than making leads cheaper.
 
 **Account access.** The ad account, the business manager, the Instagram page and the pixel on your website should be registered to you. The contractor is given access rights, which you can withdraw. This applies to freelancers, agencies and employees alike.
 

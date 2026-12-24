@@ -2,6 +2,7 @@
 title: Toshkentda «kalit topshirish» target reklama: tarkib va qabul
 description: Toshkentda «kalit topshirish» target reklama: nimalar kiradi, nima alohida to‘lanadi, haftalar bo‘yicha muddatlar va 12 banddan iborat qabul chek-listi.
 date: 2026-12-14
+updated: 2026-12-24
 slug: target-reklama-kalit-topshirish-toshkent
 type: article
 tags: target reklama, kalit topshirish, Toshkent, ishni qabul qilish
@@ -112,7 +113,7 @@ Bu bandlar yaxshi niyatga bog‘liq bo‘lib qolmasligi uchun ularni yozma musta
 
 - **Faqat Toshkentga ko‘rsatish odatda butun mamlakatga ko‘rsatishdan qimmatroq.** Poytaxtda auditoriya kichikroq, ko‘rsatish uchun raqobat esa yuqoriroq. Bizning kabinetlarimizda kurslarga ariza Toshkentga ko‘rsatilganda $1,58, butun mamlakatga ko‘rsatilganda $0,55 turgan; ko‘chmas mulkda o‘rtacha narx taxminan $2,02, butun mamlakatga ko‘rsatilganda esa $1,29. Agar butun O‘zbekiston bo‘ylab yetkazib bersangiz yoki xizmat ko‘rsatsangiz, ikkala geografiyani ham tekshiring.
 - **Shu shahardagi ijrochi yuzma-yuz ishlay oladi.** Suratga olish kuni sizda o‘tadi: vaqt, joy va mahsulot kerak. Hisobotni bitta stol atrofida ko‘rib chiqish mumkin — biz uni mijozning ofisida ko‘rsatamiz.
-- **Ariza narxi bo‘yicha sohalar kesimida mo‘ljallar bor.** Ijrochining rejasini [O‘zbekistonda sohalar bo‘yicha lid narxi jadvali](/blog/lid-narxi-sohalar-boyicha/) bilan solishtiring: elektronika do‘konlarida $0,39 dan mebel va interyerda $5,26 gacha.
+- **Ariza narxi bo‘yicha sohalar kesimida mo‘ljallar bor.** Ijrochining rejasini [O‘zbekistonda sohalar bo‘yicha lid narxi jadvali](/blog/lid-narxi-sohalar-boyicha/) bilan solishtiring: elektronika do‘konlarida $0,39 dan mebel va interyerda $4,39 gacha.
 
 ## Savol-javob
 

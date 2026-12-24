@@ -2,6 +2,7 @@
 title: How to read agency case studies: 8 questions about the numbers
 description: How to read a marketing agency's case studies: 8 questions on timeframe, budget, point A, leads and sales, worked through our own cases, plus a cheat sheet.
 date: 2026-12-14
+updated: 2026-12-24
 slug: how-to-read-agency-case-studies
 type: article
 tags: case studies, choosing an agency, reporting, paid ads
@@ -109,7 +110,7 @@ Content cases often have no sales in the table. They need three questions of the
 
 A number can't be transferred if the conditions don't match. Check four.
 
-- **Industry.** TEH's $0.51 per enquiry sits close to the average for electronics and tools shops, about $0.39 across our ad accounts. In furniture and interior the average is about $5.26, and expecting $0.51 there makes no sense. Check against the [cost per lead by industry table](/en/blog/cost-per-lead-by-industry-uzbekistan/).
+- **Industry.** TEH's $0.51 per enquiry sits close to the average for electronics and tools shops, about $0.39 across our ad accounts. In furniture and interior the average is about $4.39, and expecting $0.51 there makes no sense. Check against the [cost per lead by industry table](/en/blog/cost-per-lead-by-industry-uzbekistan/).
 - **Offer.** In several of our cases, instalments were at the centre. If you can't offer them, those numbers aren't your benchmark.
 - **Lead handling.** The same leads give a different outcome when replies are slow, so check your [lead response time](/en/blog/lead-response-time/).
 - **Point A.** Growing from zero and growing from a hundred sales are different tasks: in the second case the business, as a rule, already has demand, salespeople and reviews.

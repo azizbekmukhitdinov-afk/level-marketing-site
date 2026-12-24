@@ -2,6 +2,7 @@
 title: Toshkentda digital agentlik: farqi nimada va qachon kerak
 description: Toshkentda digital agentlik: u reklama va marketing agentligidan nimasi bilan farq qiladi, sotuvgacha nimani o‘lchash mumkin va raqamni tekshiradigan 6 savol.
 date: 2026-12-20
+updated: 2026-12-24
 slug: digital-agentlik-toshkent
 type: article
 tags: digital agentlik, Toshkent, raqamli marketing
@@ -57,7 +58,7 @@ Biz Meta (Instagram, Facebook), Google Ads, TikTok Ads, Telegram va YouTube bila
 Ishda bu qanday ko‘rinadi:
 
 - **Ariza narxini har kuni ko‘ramiz**, oyda bir marta emas. Kreativ qimmatlashsa, A/B testlar natijasiga ko‘ra byudjetni yaxshiroq ishlayotgan joyga ko‘chiramiz.
-- **Nisha bilan solishtiramiz.** Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, taxminan uch yil davomida o‘rtacha ariza narxi klinikalarda — taxminan $0,48, B2B va ishlab chiqarishda — taxminan $1,89, mebel va interyerda — taxminan $5,26. Bu sotuv emas, reklama narxi, lekin sizning raqamingiz normalmi yoki yo‘qligini tushunishga yordam beradi.
+- **Nisha bilan solishtiramiz.** Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, taxminan uch yil davomida o‘rtacha ariza narxi klinikalarda — taxminan $0,49, B2B va ishlab chiqarishda — taxminan $1,89, mebel va interyerda — taxminan $4,39. Bu sotuv emas, reklama narxi, lekin sizning raqamingiz normalmi yoki yo‘qligini tushunishga yordam beradi.
 - **Har oy hisobotni shaxsan ko‘rsatamiz**: qamrov, arizalar, ariza narxi va sotuv. Mutaxassis mijozning oldiga boradi va raqamlarni fayl yuborib emas, yuzma-yuz tahlil qiladi. Raqamlarni boshida kelishilgan oylik reja bilan solishtiramiz: reja va fakt yonma-yon, shunchaki «qancha chiqdi» emas.
 
 Raqamlar o‘rnini bosa olmaydigan narsalar ham bor. iComfort texnika do‘koni bilan ishda sahifa ishonch uyg‘otmasligidan boshladik. Instagram’ni qayta yig‘dik — ekspert videolar, obzorlar, narxlar va muddatli to‘lov haqida tushunarli kontent — va shundan keyingina Reels va target orqali qamrovni oshirdik: oyiga $3 000 marketing byudjeti bilan oyiga 2 mln+ gacha. U yerdan chiqargan xulosamiz: reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. Shuning uchun biz faqat reklama raqamlariga emas, profil odamni qanchalik ishontirishiga ham qaraymiz.

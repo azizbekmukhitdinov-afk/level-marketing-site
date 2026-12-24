@@ -2,6 +2,7 @@
 title: Marketing keyslari: 10 ta loyihada o‘sishni nima berdi
 description: 10 ta marketing keysimiz tahlili: muddatli to‘lov, isbot, kontent, oldindan yig‘ilgan auditoriya va sotuv hisobi. Richaglar jadvali va o‘zingizni tekshirish.
 date: 2026-12-14
+updated: 2026-12-24
 slug: marketing-keyslari-osish-richaglari
 type: article
 tags: keys, marketing strategiyasi, taklif, target reklama
@@ -119,7 +120,7 @@ Farmatsevtikada ham shu tamoyil, faqat auditoriya ikkita. Xaridor shifokor yoki 
 
 $0,51 ga tushgan murojaat zo‘r ko‘rinadi, lekin byudjet boshqa raqamga qarab boshqariladi. TEH loyihasida 2025-yil fevralda 1 063 ta arizadan 97 tasi xaridga aylandi — taxminan 9%. O‘rtacha chek 1 mln so‘m atrofida edi, ya’ni bir oyda reklamadan taxminan 97 mln so‘mlik sotuv. Shu oyda reklama o‘zini 10 barobar oqladi.
 
-Sotuv bo‘yicha hisob reklama kabineti ko‘rmaydigan savolga javob beradi: bu odamlar sotib olyaptimi? Lid qimmat sohada bu yanada yaqqol ko‘rinadi. Jadvalimizga ko‘ra mebel va interyerda o‘rtacha lid narxi — $5,26 atrofida. Ariza qoldirganlarning 2 foizi sotib olsa, bitta mijoz $263 ga tushadi, 10 foizi sotib olsa — $52,6 ga. Lid narxi bir xil. Besh barobar farqni taklif, javob tezligi va sotuv bo‘limining ishi beradi.
+Sotuv bo‘yicha hisob reklama kabineti ko‘rmaydigan savolga javob beradi: bu odamlar sotib olyaptimi? Lid qimmat sohada bu yanada yaqqol ko‘rinadi. Jadvalimizga ko‘ra mebel va interyerda o‘rtacha lid narxi — $4,39 atrofida. Ariza qoldirganlarning 2 foizi sotib olsa, bitta mijoz $219,5 ga tushadi, 10 foizi sotib olsa — $43,9 ga. Lid narxi bir xil. Besh barobar farqni taklif, javob tezligi va sotuv bo‘limining ishi beradi.
 
 **Shu hafta nima qilish kerak:** oyda bir marta uchta raqamni bitta jadvalga yozing — arizalar, sotuvlar va ulardan kelgan tushum. Formulalar — [ROMI: marketing foyda keltiryaptimi](/blog/romi-hisoblash/) maqolasida, eng arzon ariza ortidan quvish haqida esa — [Arzon lid tuzog‘i](/blog/arzon-lid-tuzogi/) maqolasida.
 

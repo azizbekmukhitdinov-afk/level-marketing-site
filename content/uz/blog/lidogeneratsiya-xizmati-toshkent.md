@@ -2,6 +2,7 @@
 title: Toshkentda lidogeneratsiya xizmati: nima kiradi, nimani kutish
 description: Toshkentda lidogeneratsiya xizmati: olti qismi, oltita nishada o‘rtacha ariza narxi, sizda nima qoladi va jonli arizani bo‘sh raqamdan qanday ajratish.
 date: 2026-12-20
+updated: 2026-12-24
 slug: lidogeneratsiya-xizmati-toshkent
 type: article
 tags: lidogeneratsiya, target reklama, Toshkent
@@ -39,15 +40,15 @@ Quyida — mijozlarimiz reklama kabinetlaridan taxminan uch yillik, 2026-yil noy
 | Nisha | O‘rtacha ariza narxi | Oraliq |
 |---|---|---|
 | Elektronika va asboblar do‘konlari | taxminan $0,39 | muddatli to‘lov bilan $0,16–0,47 |
-| Klinikalar va tibbiyot | taxminan $0,48 | xizmatga qarab $0,15–3,0 |
+| Klinikalar va tibbiyot | taxminan $0,49 | xizmatga qarab $0,15–3,0 |
 | B2B va ishlab chiqarish | taxminan $1,89 | $1,05–4,5 |
-| Ta’lim | taxminan $1,90 | til maktablari $3,4–3,8; birinchi qadami bepul kurslar $0,4–1,0 |
+| Ta’lim | taxminan $1,59 | til maktablari $3,4–3,8; birinchi qadami bepul kurslar $0,4–1,0 |
 | Ko‘chmas mulk | taxminan $2,02 | butun mamlakat bo‘yicha $1,29 |
-| Mebel va interyer | taxminan $5,26 | interyer dizayni taxminan $7,2; tayyor mebel $1–3 |
+| Mebel va interyer | taxminan $4,39 | interyer dizayni taxminan $7,2; tayyor mebel $1–3 |
 
 Jadvalni qanday o‘qish kerak:
 
-1. **Ariza emas, sotuv narxini solishtiring.** Sotuv narxi = ariza narxi ÷ sotuvga konversiya. Mebel uchun ariza narxi $5,26 va konversiya 2 % bo‘lsa, bitta sotuv $263 ga tushadi, 10 % bo‘lsa — $52,6 ga. Besh barobar farq reklamaga emas, murojaat bilan qanday ishlashingizga bog‘liq.
+1. **Ariza emas, sotuv narxini solishtiring.** Sotuv narxi = ariza narxi ÷ sotuvga konversiya. Mebel uchun ariza narxi $4,39 va konversiya 2 % bo‘lsa, bitta sotuv $219,5 ga tushadi, 10 % bo‘lsa — $43,9 ga. Besh barobar farq reklamaga emas, murojaat bilan qanday ishlashingizga bog‘liq.
 2. **Oraliq o‘rtachadan muhimroq.** Bitta nisha ichida shartlar narxni sezilarli o‘zgartiradi: elektronikada muddatli to‘lov, ta’limda bepul birinchi qadam.
 3. **Arzon ariza har doim ham yaxshi emas.** Nishada o‘rtacha narx taxminan $2 bo‘lsa-yu, sizga o‘n barobar arzonini va’da qilishsa, buni nima hisobiga qilishlarini so‘rang.
 4. **O‘z iqtisodiyotingiz bilan solishtiring.** O‘rtacha chekni va bitta mijozni jalb qilishga bera oladigan ulushni oling. Agar sizning konversiyangizda jadvaldagi sotuv narxi undan oshsa, oqimni ishga tushirishdan oldin taklifni yoki arizalar bilan ishlashni o‘zgartiring.

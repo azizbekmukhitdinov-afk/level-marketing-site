@@ -2,6 +2,7 @@
 title: Biznesga oyiga nechta Reels kerak: maqsadga qarab hisob
 description: Biznesga oyiga nechta Reels kerak: uch hisob — reklama byudjeti, qamrov va ishga tushirish bo‘yicha. Sohalar jadvali, keyslarimiz raqamlari va kuch tekshiruvi.
 date: 2026-12-14
+updated: 2026-12-24
 slug: oyiga-nechta-reels-kerak
 type: article
 tags: Reels, kontent-reja, video ishlab chiqarish, reklama kreativlari
@@ -36,17 +37,17 @@ Ariza narxini [sohalar bo‘yicha lid narxi jadvalidan](/blog/lid-narxi-sohalar-
 | Soha | O‘rtacha ariza narxi | Bitta videoni tekshirish | Oyiga $300 ga nechta video |
 |---|---|---|---|
 | Elektronika va asbob-uskuna do‘konlari | ~$0,39 | taxminan $8 | 38 tagacha |
-| Klinikalar va tibbiyot | ~$0,48 | taxminan $10 | 31 tagacha |
+| Klinikalar va tibbiyot | ~$0,49 | taxminan $10 | 30 tagacha |
 | B2B va ishlab chiqarish | ~$1,89 | taxminan $38 | 7 |
-| Ta’lim | ~$1,90 | $38 | 7 |
+| Ta’lim | ~$1,59 | $32 | 9 |
 | Ko‘chmas mulk | ~$2,02 | taxminan $40 | 7 |
-| Mebel va interyer | ~$5,26 | taxminan $105 | 2 |
+| Mebel va interyer | ~$4,39 | taxminan $88 | 3 |
 
 Bular o‘rtacha raqamlar: soha ichidagi farq sohalar orasidagi farqdan katta bo‘lishi mumkin. Birinchi testdan keyin o‘z ariza narxingizni qo‘ying.
 
 Jadvaldan ikki xulosa:
 
-- **Qimmat sohalarda videolar sonini byudjet cheklaydi.** $300 byudjetli mebel saloniga o‘nta reklama videosi suratga olishning ma’nosi yo‘q: ikkitasini tekshirish mumkin, xolos. Bu yerda videolar titr rangi bilan emas, g‘oya bilan farq qilishi muhimroq — sababini [Meta Andromeda](/blog/meta-andromeda/) haqidagi maqolada tushuntiramiz.
+- **Qimmat sohalarda videolar sonini byudjet cheklaydi.** $300 byudjetli mebel saloniga o‘nta reklama videosi suratga olishning ma’nosi yo‘q: uchtasini tekshirish mumkin, xolos. Bu yerda videolar titr rangi bilan emas, g‘oya bilan farq qilishi muhimroq — sababini [Meta Andromeda](/blog/meta-andromeda/) haqidagi maqolada tushuntiramiz.
 - **Arzon sohalarda chegarani suratga olish belgilaydi.** Pul o‘nlab videoni tekshirishga yetadi; savol — qanchasini suratga olishga ulgurasiz.
 
 Ko‘pchilik kichik bizneslar uchun mo‘ljal — oyiga 3–6 ta yangi reklama kreativi: eskilari charchaydi. Bir vaqtning o‘zida 3–5 xil yondashuvdan boshlagan ma’qul. Kreativ — faqat video emas: TEH’da mahsulot kartochkalari va videolar yaqin murojaat narxini bergan, $0,43 va $0,36, bunda kartochkalar natijaning deyarli yarmini keltirgan. Variantlarni qanday solishtirish — [kreativlar A/B-testi](/blog/kreativlar-ab-test/) haqidagi maqolada.
@@ -141,7 +142,7 @@ Yo‘q, ularning hisobi alohida: Stories — har kuni, karusellar esa odatiy pak
 
 ## Xulosa
 
-Oyiga Reels soni maqsaddan kelib chiqib hisoblanadi. Reklama uchun — test byudjeti bitta videoni tekshirish narxiga bo‘linadi: qimmat sohada bu ikkitadan yettitagacha video, arzon sohada chegarani suratga olish belgilaydi. Organika uchun — oyiga taxminan 12 ta, ishga tushirish uchun — startgacha taxminan 20 ta zaxira. Keyin bu sonni suratga olish va montaj soatlari bilan tekshiring va bardosh bera oladigan sur’atni tanlang. Hisob va ishlab chiqarishda yordam kerak bo‘lsa — [bepul auditga ariza qoldiring](/ariza/).
+Oyiga Reels soni maqsaddan kelib chiqib hisoblanadi. Reklama uchun — test byudjeti bitta videoni tekshirish narxiga bo‘linadi: qimmat sohada bu uchtadan to‘qqiztagacha video, arzon sohada chegarani suratga olish belgilaydi. Organika uchun — oyiga taxminan 12 ta, ishga tushirish uchun — startgacha taxminan 20 ta zaxira. Keyin bu sonni suratga olish va montaj soatlari bilan tekshiring va bardosh bera oladigan sur’atni tanlang. Hisob va ishlab chiqarishda yordam kerak bo‘lsa — [bepul auditga ariza qoldiring](/ariza/).
 
 ## Shu mavzuda yana
 

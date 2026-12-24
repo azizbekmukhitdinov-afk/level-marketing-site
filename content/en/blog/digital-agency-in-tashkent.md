@@ -2,6 +2,7 @@
 title: Digital agency in Tashkent: how it differs and when you need one
 description: A digital agency in Tashkent: how it differs from advertising and marketing agencies, what can be measured before a sale and 6 questions that test the numbers.
 date: 2026-12-20
+updated: 2026-12-24
 slug: digital-agency-in-tashkent
 type: article
 tags: digital agency, Tashkent, digital marketing
@@ -57,7 +58,7 @@ We work with Meta (Instagram, Facebook), Google Ads, TikTok Ads, Telegram and Yo
 What this looks like in practice:
 
 - **We check the cost per lead every day**, not once a month. If a creative gets more expensive, we move the budget, based on A/B test results, to where it performs better.
-- **We compare against the niche.** According to our clients' ad account data over roughly three years, the average cost per lead is about $0.48 in clinics, about $1.89 in B2B and manufacturing, and about $5.26 in furniture and interiors. That is the cost of advertising, not of sales, but it helps you tell whether your own figure is normal.
+- **We compare against the niche.** According to our clients' ad account data over roughly three years, the average cost per lead is about $0.49 in clinics, about $1.89 in B2B and manufacturing, and about $4.39 in furniture and interiors. That is the cost of advertising, not of sales, but it helps you tell whether your own figure is normal.
 - **Every month we present the report in person**: reach, leads, cost per lead and sales. A specialist visits the client and goes through the numbers face to face instead of sending a file. We compare the figures with the monthly plan agreed at the start: plan and actual side by side, not just "this is what we got".
 
 Some things numbers cannot replace. With the electronics store iComfort, our starting point was a page that did not inspire trust. We rebuilt the Instagram profile, with expert videos, reviews and clear content about prices and instalment plans, and only then grew reach through Reels and paid social: up to 2 million+ a month on a marketing budget of $3,000 a month. The lesson we took from it: ads bring a person to the profile, and the decision is made there.

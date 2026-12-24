@@ -2,6 +2,7 @@
 title: Marketing case studies in Uzbekistan: what drove growth
 description: We reviewed 10 of our own marketing case studies: instalments, proof, content, a pre-built audience and counting sales. A table of levers and a self-check.
 date: 2026-12-14
+updated: 2026-12-24
 slug: marketing-case-studies-growth-levers
 type: article
 tags: case studies, marketing strategy, offer, paid ads
@@ -119,7 +120,7 @@ The same principle applies in pharma, only there are two audiences. The buyer re
 
 An enquiry at $0.51 looks great, but the budget is managed by a different number. At TEH in February 2025, 97 of 1,063 leads became purchases — about 9%. The average order was about 1 million soums, so roughly 97 million soums of sales from ads in a month. That month the ads paid back tenfold.
 
-Counting sales answers the question an ad account cannot see: do these people buy? In a niche with an expensive lead this is even clearer. In our table the average cost per lead in furniture and interior is about $5.26. If 2% of those who leave a request buy, one customer costs $263; if 10% buy, $52.6. The cost per lead is the same. The fivefold difference comes from the offer, the speed of reply and the work of the sales team.
+Counting sales answers the question an ad account cannot see: do these people buy? In a niche with an expensive lead this is even clearer. In our table the average cost per lead in furniture and interior is about $4.39. If 2% of those who leave a request buy, one customer costs $219.5; if 10% buy, $43.9. The cost per lead is the same. The fivefold difference comes from the offer, the speed of reply and the work of the sales team.
 
 **What to do this week:** once a month, put three numbers into one table — leads, sales and the revenue from them. The formulas are in [ROMI: is your marketing paying off](/en/blog/how-to-calculate-romi/), and chasing the cheapest lead is covered in [The cheap leads trap](/en/blog/cheap-leads-trap/).
 

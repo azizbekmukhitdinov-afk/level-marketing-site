@@ -2,6 +2,7 @@
 title: Marketing agency for a furniture company: leads and measuring
 description: A marketing agency for a furniture company: why furniture leads cost more, how to take them to a measurement and a contract, and what a sale costs.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketing-agency-for-a-furniture-company
 type: article
 tags: furniture, paid social ads, marketing agency, measurement
@@ -46,7 +47,7 @@ Another question worth discussing early is seasonality and workshop capacity. If
 
 ## From Level Marketing's experience: figures for furniture and costly purchases
 
-According to our clients' ad accounts over roughly the last three years, the average cost per lead in furniture and interiors is about $5.26. The spread within the niche is wide: about $7.2 in interior design and $1-3 in ready-made furniture. These are Meta lead forms and the cost of advertising, excluding the agency's work and filming. For comparison, the average cost per lead for clinics is about $0.48, and for B2B and manufacturing about $1.89: furniture is the most expensive in this group.
+According to our clients' ad accounts over roughly the last three years, the average cost per lead in furniture and interiors is about $4.39. The spread within the niche is wide: about $7.2 in interior design and $1-3 in ready-made furniture. These are Meta lead forms and the cost of advertising, excluding the agency's work and filming. For comparison, the average cost per lead for clinics is about $0.49, and for B2B and manufacturing about $1.89: furniture is the most expensive in this group.
 
 That is why the offer matters more than usual in furniture. An example from our work with another costly purchase is the jewellery shop Chorsu Gold Center. There we created the brand identity, worked with the client to formulate a unique offer of "an interest-free instalment plan over 5 years", and produced all the creatives in the brand's style; the campaign ran for 3 months.
 
@@ -58,14 +59,14 @@ Want to work out what a sale could cost you? [Request a free audit](/en/request/
 
 ## What a sale costs: working from the conversion rate
 
-The cost per lead on its own tells you little. The cost per sale matters more, and it is simple to calculate: divide the cost per lead by the conversion rate to a sale. Let us take the average cost per lead in furniture from our data, $5.26:
+The cost per lead on its own tells you little. The cost per sale matters more, and it is simple to calculate: divide the cost per lead by the conversion rate to a sale. Let us take the average cost per lead in furniture from our data, $4.39:
 
 | Lead-to-sale conversion | Cost of one sale in advertising |
 |---|---|
-| 2% | $263 |
-| 10% | $52.6 |
+| 2% | $219.5 |
+| 10% | $43.9 |
 
-This is arithmetic, not statistics: the same advertising produces a sale for $263 or for $52.6, depending on how the sales team takes a lead through to a contract. The fivefold difference lies with the company, not with the ads.
+This is arithmetic, not statistics: the same advertising produces a sale for $219.5 or for $43.9, depending on how the sales team takes a lead through to a contract. The fivefold difference lies with the company, not with the ads.
 
 What follows from this:
 
@@ -112,7 +113,7 @@ Not every one, but regularly. It is better to film several projects at different
 
 ## Conclusion
 
-In furniture a lead costs more than in most niches, about $5.26 on average in our data, and there is a measurement visit and a design project between the lead and the sale. So an agency for a furniture company works on the offer, videos of finished projects, filtered ads and tracking up to the contract, while you calculate the cost per sale from your own conversion rate. If this is the kind of work you need, look at our [paid social ads in Tashkent](/en/services/paid-social-ads/) and [request a free audit](/en/request/): we reply within 30 minutes.
+In furniture a lead costs more than in most niches, about $4.39 on average in our data, and there is a measurement visit and a design project between the lead and the sale. So an agency for a furniture company works on the offer, videos of finished projects, filtered ads and tracking up to the contract, while you calculate the cost per sale from your own conversion rate. If this is the kind of work you need, look at our [paid social ads in Tashkent](/en/services/paid-social-ads/) and [request a free audit](/en/request/): we reply within 30 minutes.
 
 ## More on this topic
 

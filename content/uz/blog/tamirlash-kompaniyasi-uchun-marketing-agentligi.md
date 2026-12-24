@@ -2,6 +2,7 @@
 title: Ta’mirlash kompaniyasi uchun marketing agentligi: oldin va keyin
 description: Ta’mirlash kompaniyasi uchun marketing agentligi: «oldin va keyin» kontenti, obyektdan seriya, postlarda smeta va muddat, o‘lchovga reklama va arizalar hisobi.
 date: 2026-12-20
+updated: 2026-12-24
 slug: tamirlash-kompaniyasi-uchun-marketing-agentligi
 type: article
 tags: ta’mirlash kompaniyasi, marketing agentligi, SMM, Toshkent
@@ -62,7 +63,7 @@ Bunday matritsa obyektlaringizga qanday tushishini bilmoqchi bo‘lsangiz, [bepu
 
 Kontent ishonch quradi, reklama esa sizni obyektga chaqirishga tayyor odamlarni olib keladi. Shuning uchun reklamaning maqsadi «obuna» ham, «konsultatsiya» ham emas, o‘lchovga yozilish. Toshkentda bunday kampaniyalarni qanday sozlash va byudjetni qanday hisoblash [kvartira ta’miri reklamasi](/blog/tamirlash-kompaniyasi-target-reklama/) haqidagi maqolada tahlil qilingan.
 
-Nishalar bo‘yicha statistikamizda ta’mir yo‘q. Eng yaqin nisha — mebel va interyer: u yerda o‘rtacha ariza narxi taxminan $5,26, interyer dizaynida — taxminan $7,2. Bu sotuv emas, reklama narxi. Oddiy arifmetika arizadan keyin ham hisoblash nega muhimligini ko‘rsatadi: sotuv narxi ariza narxini sotuvga konversiyaga bo‘lganiga teng. Ariza $5,26 va konversiya 2 % bo‘lsa, bitta sotuv $263 turadi, 10 % bo‘lsa — $52,6.
+Nishalar bo‘yicha statistikamizda ta’mir yo‘q. Eng yaqin nisha — mebel va interyer: u yerda o‘rtacha ariza narxi taxminan $4,39, interyer dizaynida — taxminan $7,2. Bu sotuv emas, reklama narxi. Oddiy arifmetika arizadan keyin ham hisoblash nega muhimligini ko‘rsatadi: sotuv narxi ariza narxini sotuvga konversiyaga bo‘lganiga teng. Ariza $4,39 va konversiya 2 % bo‘lsa, bitta sotuv $219,5 turadi, 10 % bo‘lsa — $43,9.
 
 Ta’mirlash kompaniyasida voronka uzunroq: ariza, o‘lchov, smeta, shartnoma. Har bir qadamni qanday hisoblashning shartli misoli:
 

@@ -2,6 +2,7 @@
 title: Marketing consultation in Tashkent: what you get in one hour
 description: A marketing consultation in Tashkent: when one hour is enough, what gets reviewed in that time, how to prepare in 8 points, and which questions to ask.
 date: 2026-12-20
+updated: 2026-12-24
 slug: marketing-consultation-tashkent
 type: article
 tags: marketing consultation, Tashkent, marketing audit
@@ -65,15 +66,15 @@ Our format for a first conversation is a free audit, and it is our main offer to
 
 To keep the conversation concrete, we rely on our own data rather than impressions. The first set is cost per lead by niche. We collected averages from our clients' ad accounts over roughly three years (Meta lead forms; this is the cost of advertising, not of sales):
 
-- clinics and healthcare: about $0.48;
+- clinics and healthcare: about $0.49;
 - B2B and manufacturing: about $1.89;
-- education: about $1.90;
+- education: about $1.59;
 - real estate: about $2.02;
-- furniture and interiors: about $5.26.
+- furniture and interiors: about $4.39.
 
 If your cost per lead is far above the benchmark for your niche, we usually look for the cause in the creatives and the offer. If it is close but sales are low, we look at the funnel.
 
-The second is simple arithmetic: the cost of a sale equals the cost per lead divided by the conversion rate to a sale. For furniture at $5.26 per lead, a 2% conversion rate means a sale costs $263; at 10% it costs $52.6. In the audit we show this calculation on your own figures, and it often turns out that raising conversion is cheaper than cutting the cost per lead.
+The second is simple arithmetic: the cost of a sale equals the cost per lead divided by the conversion rate to a sale. For furniture at $4.39 per lead, a 2% conversion rate means a sale costs $219.5; at 10% it costs $43.9. In the audit we show this calculation on your own figures, and it often turns out that raising conversion is cheaper than cutting the cost per lead.
 
 The third is video. We transcribed about 3,000 of our own ad videos and compared retention in the first seconds, completion rates and cost per lead. That is where our rules for opening lines and video length come from, and we use them to review your Reels.
 
