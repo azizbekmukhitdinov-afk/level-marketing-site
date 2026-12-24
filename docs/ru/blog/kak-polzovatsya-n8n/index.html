@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как пользоваться n8n: первый workflow пошагово — Level Marketing</title>
+<meta name="description" content="Как пользоваться n8n: сборка первого процесса «форма заявки → Telegram» с готовыми выражениями, поиск ошибок и расчёт стоимости в сумах. Пример для Узбекистана.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-polzovatsya-n8n/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/n8n-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-n8n/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/n8n-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как пользоваться n8n: первый workflow пошагово — Level Marketing">
+<meta property="og:description" content="Как пользоваться n8n: сборка первого процесса «форма заявки → Telegram» с готовыми выражениями, поиск ошибок и расчёт стоимости в сумах. Пример для Узбекистана.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-polzovatsya-n8n/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться n8n: первый workflow пошагово", "description": "Как пользоваться n8n: сборка первого процесса «форма заявки → Telegram» с готовыми выражениями, поиск ошибок и расчёт стоимости в сумах. Пример для Узбекистана.", "image": "https://levelm.uz/covers/ru-kak-polzovatsya-n8n.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-polzovatsya-n8n/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/n8n-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-polzovatsya-n8n/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как пользоваться n8n: первый workflow пошагово</h1>
+  <p class="meta">25 декабря 2026 · 9 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-polzovatsya-n8n.svg" alt="Как пользоваться n8n: первый workflow пошагово" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#что-нужно-до-старта">Что нужно до старта</a></li><li><a href="#шесть-понятий-n8n">Шесть понятий n8n</a></li><li><a href="#первый-workflow-от-формы-до-telegram">Первый workflow: от формы до Telegram</a></li><li><a href="#опыт-level-marketing-где-автоматизация-бережёт-деньги">Опыт Level Marketing: где автоматизация бережёт деньги</a></li><li><a href="#выражения-шаблоны-которые-можно-копировать">Выражения: шаблоны, которые можно копировать</a></li><li><a href="#какой-триггер-когда">Какой триггер когда</a></li><li><a href="#поиск-ошибок-и-предупреждения">Поиск ошибок и предупреждения</a></li><li><a href="#сколько-стоит-и-сколько-экономит">Сколько стоит и сколько экономит</a></li><li><a href="#путь-короче-n8n-assistant">Путь короче: n8n Assistant</a></li><li><a href="#проверка-перед-запуском">Проверка перед запуском</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#заключение">Заключение</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>В n8n всё устроено так: вы ставите на полотно триггер, который ждёт событие, подключаете к нему блоки-действия (node), проверяете на тестовых данных и нажимаете <strong>Publish</strong>. Ниже соберём первый процесс с нуля: заявка из формы приходит менеджеру в Telegram, с готовыми выражениями и списком проверки.</p>
+<p>Это независимая инструкция, не сайт компании n8n. Названия кнопок взяты из <a href="https://docs.n8n.io/build/understand-workflows/create-and-run-workflows" target="_blank" rel="noopener">официальной документации</a> на английском; расположение в вашей версии может отличаться.</p>
+<h2 id="что-нужно-до-старта">Что нужно до старта</h2>
+<p>Нужно место, где открывается n8n: <a href="https://n8n.io/pricing/" target="_blank" rel="noopener">n8n Cloud</a> (пробный период в браузере) или свой сервер. Установку здесь не повторяем, она описана в статье <a href="/ru/blog/n8n-skachat/">n8n скачать</a>, а цены облака и бесплатные варианты в <a href="/ru/blog/n8n-besplatno/">n8n бесплатно или платно</a>. Для учёбы удобнее облачный пробный период: не тратите время на сервер.</p>
+<p>Ещё понадобятся аккаунт Telegram и маленькая тестовая группа (вы и менеджер). Настоящие данные клиентов на тестах не используйте, придуманных имени и номера достаточно.</p>
+<h2 id="шесть-понятий-n8n">Шесть понятий n8n</h2>
+<div class="table"><table><thead><tr><th>Термин</th><th>Что это</th><th>Пример</th></tr></thead><tbody><tr><td>Workflow</td><td>вся схема процесса</td><td>«Заявка → Telegram»</td></tr><tr><td>Node</td><td>один шаг</td><td>Form, If, Telegram</td></tr><tr><td>Trigger</td><td>первый node, который запускает процесс</td><td>отправлена форма</td></tr><tr><td>Execution</td><td>один запуск процесса</td><td>одна заявка</td></tr><tr><td>Credential</td><td>ключ доступа к сервису</td><td>токен бота</td></tr><tr><td>Expression</td><td>запись, берущая данные из прошлого node</td><td><code>{{ $json.ism }}</code></td></tr></tbody></table></div>
+<p>Главное, что путают: сколько бы node ни было, одна заявка это один execution. Именно по запускам считают тариф.</p>
+<h2 id="первый-workflow-от-формы-до-telegram">Первый workflow: от формы до Telegram</h2>
+<h3 id="1-новый-workflow-и-форма">1. Новый workflow и форма</h3>
+<ol><li>Через кнопку создания в левом меню выберите <strong>Workflow</strong> (если есть проекты, личное пространство).</li><li>Нажмите <strong>Add first step</strong> и выберите node <strong>n8n Form Trigger</strong> (в списке «n8n Form»).</li><li>Задайте заголовок формы, например «Оставить заявку».</li><li>Кнопкой <strong>Add Form Element</strong> добавьте три поля: имя (Text), телефон (Text), услуга (Dropdown). В каждом впишите <strong>Field Name</strong> латиницей без пробелов: <code>ism</code>, <code>telefon</code>, <code>xizmat</code>. Дальше данные берутся именно по этим именам.</li><li>Включите <strong>Required Field</strong> во всех трёх.</li></ol>
+<p>Вверху node есть <strong>Test URL</strong> и <strong>Production URL</strong>. Пока нужен тестовый: нажмите <strong>Execute step</strong>, откроется форма, отправьте выдуманные данные. В результате node появятся три поля.</p>
+<h3 id="2-закрепите-тестовые-данные">2. «Закрепите» тестовые данные</h3>
+<p>В панели результата нажмите значок <strong>Pin data</strong>. Теперь не придётся заполнять форму при каждой проверке: n8n берёт сохранённый результат. Это только для разработки, в опубликованном процессе закреплённые данные не учитываются.</p>
+<h3 id="3-приведите-телефон-к-одному-виду">3. Приведите телефон к одному виду</h3>
+<p>Подключите node <strong>Edit Fields (Set)</strong> и создайте три поля:</p>
+<ul><li><code>ism</code> → <code>{{ $json.ism.trim() }}</code></li><li><code>xizmat</code> → <code>{{ $json.xizmat }}</code></li><li><code>telefon</code> → <code>{{ '+998' + $json.telefon.replace(/\D/g, '').slice(-9) }}</code></li></ul>
+<p>Третье выражение убирает пробелы, скобки и дефисы и добавляет +998 к последним девяти цифрам. «90 123 45 67» и «+998 (90) 123-45-67» станут одинаковыми. Если у вас есть клиенты с иностранными номерами, это правило не применяйте.</p>
+<h3 id="4-условие-номер-правильный">4. Условие: номер правильный?</h3>
+<p>Подключите node <strong>If</strong>: слева <code>{{ $json.telefon }}</code>, тип <strong>String</strong>, операция <strong>matches regex</strong>, значение <code>^\+998\d{9}$</code>. Ветка <strong>true</strong> идёт в Telegram, ветка <strong>false</strong> отправляет отдельное сообщение «нужно проверить». Не выбрасывайте такие заявки: клиент мог ошибиться на одну цифру.</p>
+<h3 id="5-telegram-бот-и-chat-id">5. Telegram-бот и Chat ID</h3>
+<ol><li>В BotFather командой <code>/newbot</code> создайте бота (ход действий описан в <a href="https://docs.n8n.io/integrations/builtin/credentials/telegram" target="_blank" rel="noopener">документации по ключу</a>, подробнее: <a href="/ru/blog/kak-sozdat-telegram-bota/">как создать Telegram-бота</a>).</li><li>Подключите node <strong>Telegram</strong> к ветке <strong>true</strong>, в <strong>Credential to connect with</strong> создайте ключ и вставьте токен только в это поле.</li><li>Добавьте бота в тестовую группу.</li><li>Узнайте Chat ID группы. По <a href="https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.telegram/common-issues" target="_blank" rel="noopener">официальной инструкции</a> удобно поймать сообщение из группы отдельным workflow с <strong>Telegram Trigger</strong> (напишите в группе <code>/start@ваш_бот</code>). ID группы обычно начинается с минуса.</li></ol>
+<p>В node: <strong>Resource</strong> — Message, <strong>Operation</strong> — Send Message, <strong>Chat ID</strong> — номер группы. Готовый текст сообщения:</p>
+<blockquote><p>Новая заявка Имя: {{ $json.ism }} Телефон: {{ $json.telefon }} Услуга: {{ $json.xizmat }} Время: {{ $now.setZone('Asia/Tashkent').toFormat('dd.LL HH:mm') }} Позвоните в течение 30 минут</p></blockquote>
+<p>Если в <strong>Additional Fields</strong> не выключить <strong>Append n8n Attribution</strong>, в конец сообщения добавится ссылка на n8n.</p>
+<h3 id="6-сохраните-заявку-в-таблицу">6. Сохраните заявку в таблицу</h3>
+<p>В разделе проекта <strong>Data tables</strong> создайте таблицу <code>arizalar</code> (колонки ism, telefon, xizmat). Затем node <strong>Data Table</strong>, операция <strong>Row → Insert</strong>, свяжите колонки с полями. Таблицы <a href="https://docs.n8n.io/build/work-with-data/data-tables" target="_blank" rel="noopener">рассчитаны на небольшие объёмы</a>: по умолчанию все таблицы вместе не больше 200 MiB. Для клиентской базы нужна CRM, схема описана в статье <a href="/ru/blog/podklyuchit-lid-formu-k-crm/">как подключить лид-форму к CRM</a>.</p>
+<p><strong>Важный порядок:</strong> node Telegram выдаёт свой результат, поэтому таблицу подключайте не после него, а параллельно от выхода true у <strong>If</strong>. Иначе в колонки попадёт ответ Telegram вместо имени.</p>
+<h3 id="7-publish">7. Publish</h3>
+<ol><li>С закреплёнными данными нажмите <strong>Execute workflow</strong> и проверьте три места: сообщение, таблицу, ветку false.</li><li>Нажмите <strong>Publish</strong> наверху.</li><li>Теперь возьмите <strong>Production URL</strong> и только его ставьте в рекламу или профиль. Тестовый адрес клиентам не дают.</li></ol>
+<p>Черновик n8n сохраняет сам, но <a href="https://docs.n8n.io/build/understand-workflows/save-and-publish-workflows" target="_blank" rel="noopener">работающая версия обновляется только после Publish</a>. Поправили node и ушли, а крутится старый вариант.</p>
+<h2 id="опыт-level-marketing-где-автоматизация-бережёт-деньги">Опыт Level Marketing: где автоматизация бережёт деньги</h2>
+<p>Level Marketing это маркетинговое агентство в Ташкенте: 3 года, 25+ специалистов, более 50 проектов и свыше $600 000 рекламных бюджетов в кабинетах Meta. Отвечать на заявку за 30 минут для нас правило, а AI-помощник в нашей CRM проверяет качество звонков и напоминает о лидах без звонка. Отсюда вывод: главная польза процесса выше не красивая схема, а то, что менеджер видит заявку сразу.</p>
+<p>Чем дороже лид, тем дороже потерянная заявка. Средняя цена лида из форм по нашим рекламным кабинетам (до ноября 2026 года):</p>
+<div class="table"><table><thead><tr><th>Ниша</th><th>Средняя цена лида</th><th>На что смотреть в процессе</th></tr></thead><tbody><tr><td>Мебель и интерьер</td><td>$4,39</td><td>каждая заявка должна остаться в таблице</td></tr><tr><td>Недвижимость и стройка</td><td>$2,02</td><td>в сообщении нужен объект, о котором спросили</td></tr><tr><td>B2B и производство</td><td>$1,89</td><td>часто кнопка звонка работает лучше формы</td></tr><tr><td>Клиники и медицина</td><td>$0,49</td><td>заявок много: сообщения не должны тонуть</td></tr></tbody></table></div>
+<p>Это рекламные цифры, не продажи. Наш совет: после запуска первую неделю ежедневно сверяйте число строк в таблице с числом лидов в рекламном кабинете. Расхождение означает, что дело в автоматизации, а не в менеджере. Второй совет: назначьте одного ответственного, кто заметит остановку и починит. Третий: меняйте по одной вещи за раз, как на этапе оптимизации в нашем процессе из шести шагов: сначала текст сообщения, потом условие. Так вы сразу поймёте, что сломалось. Цифры по нишам сравнивайте со своими, но не считайте обещанием: цену меняют оффер, регион и вопросы в форме.</p>
+<p>Если хотите вместе найти, где теряются заявки, <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>.</p>
+<h2 id="выражения-шаблоны-которые-можно-копировать">Выражения: шаблоны, которые можно копировать</h2>
+<p>Выражения пишутся в <code>{{ }}</code>, а к результату прошлого node обращаются через <code>$json</code>. Вместо ручного набора поле можно перетащить из панели <strong>INPUT</strong> слева.</p>
+<div class="table"><table><thead><tr><th>Задача</th><th>Выражение</th></tr></thead><tbody><tr><td>Убрать лишние пробелы</td><td><code>{{ $json.ism.trim() }}</code></td></tr><tr><td>Запасной текст для пустого поля</td><td><code>{{ $json.xizmat ? $json.xizmat : 'не указано' }}</code></td></tr><tr><td>Время Ташкента</td><td><code>{{ $now.setZone('Asia/Tashkent').toFormat('dd.LL.yyyy HH:mm') }}</code></td></tr><tr><td>Завтрашняя дата</td><td><code>{{ $now.plus({days: 1}).toFormat('dd.LL') }}</code></td></tr><tr><td>Только цифры</td><td><code>{{ $json.telefon.replace(/\D/g, '') }}</code></td></tr><tr><td>Склеить два поля</td><td><code>{{ $json.ism + ', ' + $json.xizmat }}</code></td></tr></tbody></table></div>
+<p>Если выражение красное, сначала проверьте, выполнялся ли предыдущий node: без результата <code>$json</code> пуст.</p>
+<h2 id="какой-триггер-когда">Какой триггер когда</h2>
+<div class="table"><table><thead><tr><th>Триггер</th><th>Когда нужен</th><th>Осторожно</th></tr></thead><tbody><tr><td>Form</td><td>у вас своя форма</td><td>ссылка открытая, подумайте о спаме</td></tr><tr><td><a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook" target="_blank" rel="noopener">Webhook</a></td><td>данные присылает сайт или сервис</td><td>тестовый и рабочий адрес разные</td></tr><tr><td><a href="https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger" target="_blank" rel="noopener">Schedule</a></td><td>отчёт каждый день в 9:00</td><td>часовой пояс: Asia/Tashkent</td></tr><tr><td>Триггер сервиса (например Telegram)</td><td>событие в приложении</td><td>нужен ключ этого сервиса</td></tr></tbody></table></div>
+<p>С расписанием есть ловушка: на своём сервере пояс по умолчанию America/New_York. Поставьте Asia/Tashkent в настройках workflow, иначе «утренний» отчёт придёт в другое время. Расписание тоже работает только после Publish.</p>
+<h2 id="поиск-ошибок-и-предупреждения">Поиск ошибок и предупреждения</h2>
+<p>В разделе <strong>Executions</strong> виден каждый запуск. Откройте красный, посмотрите, какой node остановился и какие данные он получил. Данные прошлого запуска можно вернуть в редактор и чинить на том же примере.</p>
+<p>Чтобы процесс не падал молча, сделайте <a href="https://docs.n8n.io/build/flow-logic/handle-errors-gracefully" target="_blank" rel="noopener">error workflow</a>: первый node <strong>Error Trigger</strong>, второй сообщение в Telegram. Затем выберите его в настройках основного workflow в поле <strong>Error workflow</strong>. Раз в месяц устраивайте тестовую ошибку и проверяйте, что сообщение пришло.</p>
+<div class="table"><table><thead><tr><th>Признак</th><th>Вероятная причина</th><th>Что сделать</th></tr></thead><tbody><tr><td>Форму отправили, ничего не произошло</td><td>не нажат Publish или дали тестовую ссылку</td><td>опубликуйте, поставьте Production URL</td></tr><tr><td>Telegram пишет «chat not found»</td><td>неверный Chat ID или бота нет в группе</td><td>возьмите ID заново, добавьте бота</td></tr><tr><td>В сообщении пустые места</td><td>не совпадает имя поля</td><td>сверьте Field Name и выражение</td></tr><tr><td>Время не то</td><td>часовой пояс</td><td>поставьте Asia/Tashkent</td></tr><tr><td>Заявка дважды</td><td>форму отправили два раза</td><td>проверяйте по телефону, см. <a href="/ru/blog/dubli-v-crm/">дубли в CRM</a></td></tr></tbody></table></div>
+<h2 id="сколько-стоит-и-сколько-экономит">Сколько стоит и сколько экономит</h2>
+<p>На декабрь 2026 года в облаке Starter при годовой оплате €20 в месяц (2 500 запусков), Pro €50 (10 000) (<a href="https://n8n.io/pricing/" target="_blank" rel="noopener">официальные цены</a>). По <a href="https://cbu.uz/uz/arkhiv-kursov-valyut/" target="_blank" rel="noopener">курсу ЦБ</a> на 24.12.2026 это примерно 258 000 и 644 000 сумов.</p>
+<p>Условный пример: 300 заявок в месяц. Менеджеру на перенос каждой в таблицу и сообщение руководителю нужно 3 минуты, всего 15 часов. При 30 000 сумов за час это 450 000 сумов. Процесс сделает 300 запусков, намного меньше лимита Starter. На таком объёме подписка окупается даже одним временем; если заявок 40, не спешите, хватит таблицы и напоминания.</p>
+<p>Официального подтверждения по оплате и доступу из Узбекистана мы не нашли, проверьте на пробном периоде.</p>
+<h2 id="путь-короче-n8n-assistant">Путь короче: n8n Assistant</h2>
+<p>Первый урок в документации начинается с <a href="https://docs.n8n.io/build-your-first-workflow" target="_blank" rel="noopener">n8n Assistant</a>: в левом меню открываете <strong>New chat</strong>, пишете задачу словами, он собирает node и просит подтверждения. Пример запроса:</p>
+<blockquote><p>Create a workflow: n8n form with fields name, phone, service. Normalize the phone to +998 format. Send the data to my Telegram group and save it to a data table.</p></blockquote>
+<p>Не публикуйте собранное вслепую: проверьте Chat ID, выражения и ключи в каждом node. Если дальше хотите шаги с ИИ, начните со статьи <a href="/ru/blog/kak-sozdat-ii-agenta/">как создать ИИ-агента</a>.</p>
+<h2 id="проверка-перед-запуском">Проверка перед запуском</h2>
+<ul><li>[ ] Тестовая заявка прошла по тестовой и рабочей ссылке.</li><li>[ ] Включён error workflow.</li><li>[ ] Ключи только в credential, не в тексте.</li><li>[ ] Часовой пояс Asia/Tashkent.</li><li>[ ] Понятное имя: «Форма → Telegram + таблица, v1».</li><li>[ ] Есть ответственный и копия (<strong>Export JSON</strong>).</li></ul>
+<p>Ограничения: лицензия для внутренних задач <a href="https://docs.n8n.io/n8n-community-license/community-license" target="_blank" rel="noopener">fair-code</a>, это не открытый код; в облаке лимит запусков, на своём сервере обновления и защита на вас.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="как-начать-пользоваться-n8n">Как начать пользоваться n8n?</h3>
+<p>С пробного облака и одной цепочки: триггер и одно сообщение. Схема «форма → Telegram» выше подходит как первый шаг.</p>
+<h3 id="как-пользоваться-n8n-бесплатно">Как пользоваться n8n бесплатно?</h3>
+<p>Community-версия на своём сервере бесплатна, пробный период облака 14 дней. Подробности в статье <a href="/ru/blog/n8n-besplatno/">n8n бесплатно или платно</a>.</p>
+<h3 id="как-пользоваться-n8n-в-россии">Как пользоваться n8n в России?</h3>
+<p>Официального подтверждения о доступе и оплате из России мы не нашли. Способы обхода ограничений не советуем, проверяйте условия сервиса.</p>
+<h3 id="нужно-ли-уметь-программировать">Нужно ли уметь программировать?</h3>
+<p>Для формы, условия и сообщения нет. В выражениях встречаются короткие строки JavaScript, их можно копировать из шаблонов.</p>
+<h2 id="заключение">Заключение</h2>
+<p>Первый workflow делайте маленьким: форма, очистка номера, Telegram, таблица. После Publish неделю проверяйте ежедневно, потом добавляйте напоминание или CRM. Если хотите посмотреть на рекламу и путь заявки со стороны, запросите у Level Marketing бесплатный аудит.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/n8n-dlya-biznesa/">n8n что это: автоматизация для бизнеса, цена и лид → CRM</a></li><li><a href="/ru/blog/n8n-skachat/">n8n скачать: локально на Windows и Mac, Docker, телефон</a></li><li><a href="/ru/blog/podklyuchit-lid-formu-k-crm/">Как подключить лид-форму Meta к CRM: 4 способа и проверка</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/n8n-vhod/">
+  <span class="thumb"><img src="/covers/ru-n8n-vhod.svg" alt="n8n вход: как войти в облако и на свой сервер" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 4 мин чтения</span>
+  <h3>n8n вход: как войти в облако и на свой сервер</h3>
+  <p>n8n вход по официальным адресам: app.n8n.cloud для облака, свой адрес для self-hosted. Ссылка на почту, сброс пароля, 2FA, таблица проблем и поддельные сайты.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/zapier-besplatno/">
+  <span class="thumb"><img src="/covers/ru-zapier-besplatno.svg" alt="Zapier бесплатно: лимиты Free и пробный период" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>Zapier бесплатно: лимиты Free и пробный период</h3>
+  <p>Zapier бесплатно: 100 задач в месяц, двухшаговые zap, проверка раз в 15 минут. Регистрация, пробный период, ограничение для лидов из Facebook и замены.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/n8n-skachat/">
+  <span class="thumb"><img src="/covers/ru-n8n-skachat.svg" alt="n8n скачать: локально на Windows и Mac, Docker, телефон" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 24 декабря 2026 · 4 мин чтения</span>
+  <h3>n8n скачать: локально на Windows и Mac, Docker, телефон</h3>
+  <p>n8n скачать в декабре 2026: desktop-приложения нет, с версии 3.0 ставят через Docker. Команды, npm для 2.x, облако, шаблоны, телефон и проверка подделок.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как пользоваться Hugging Face: от поиска модели до запуска — Level Marketing</title>
+<meta name="description" content="Как пользоваться Hugging Face: выбрать модель, прочитать карточку, проверить в Space и запустить кодом. Готовые примеры для отзывов и узбекской речи, расчёт в сумах.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-polzovatsya-huggingface/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/huggingface-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-huggingface/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/huggingface-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как пользоваться Hugging Face: от поиска модели до запуска — Level Marketing">
+<meta property="og:description" content="Как пользоваться Hugging Face: выбрать модель, прочитать карточку, проверить в Space и запустить кодом. Готовые примеры для отзывов и узбекской речи, расчёт в сумах.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-polzovatsya-huggingface/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как пользоваться Hugging Face: от поиска модели до запуска", "description": "Как пользоваться Hugging Face: выбрать модель, прочитать карточку, проверить в Space и запустить кодом. Готовые примеры для отзывов и узбекской речи, расчёт в сумах.", "image": "https://levelm.uz/covers/ru-kak-polzovatsya-huggingface.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-polzovatsya-huggingface/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/huggingface-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-polzovatsya-huggingface/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как пользоваться Hugging Face: от поиска модели до запуска</h1>
+  <p class="meta">25 декабря 2026 · 8 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-polzovatsya-huggingface.svg" alt="Как пользоваться Hugging Face: от поиска модели до запуска" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#как-начать-пользоваться-сайтом-hugging-face">Как начать пользоваться сайтом Hugging Face</a></li><li><a href="#как-найти-модель-по-задаче">Как найти модель по задаче</a></li><li><a href="#что-проверить-в-карточке-модели">Что проверить в карточке модели</a></li><li><a href="#как-попробовать-без-кода">Как попробовать без кода</a></li><li><a href="#как-пользоваться-моделями-с-hugging-face-на-своём-компьютере">Как пользоваться моделями с Hugging Face на своём компьютере</a></li><li><a href="#пример-1-разложить-отзывы-и-заявки-по-темам">Пример 1: разложить отзывы и заявки по темам</a></li><li><a href="#пример-2-расшифровать-узбекское-аудио">Пример 2: расшифровать узбекское аудио</a></li><li><a href="#опыт-level-marketing-сначала-вопрос-потом-модель">Опыт Level Marketing: сначала вопрос, потом модель</a></li><li><a href="#как-обращаться-к-модели-по-api">Как обращаться к модели по API</a></li><li><a href="#что-выбрать-браузер-свой-компьютер-или-api">Что выбрать: браузер, свой компьютер или API</a></li><li><a href="#сколько-это-стоит-в-сумах-пример-расчёта">Сколько это стоит в сумах: пример расчёта</a></li><li><a href="#шаблон-проверки-на-20-примерах">Шаблон проверки на 20 примерах</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Чтобы пользоваться Hugging Face, зайдите на <a href="https://huggingface.co" target="_blank" rel="noopener">huggingface.co</a>, найдите модель по задаче и языку, прочитайте её карточку и проверьте на своих примерах: прямо в браузере (виджет или Space) либо тремя строками на Python. Регистрация для просмотра не нужна, для токена и своих проектов понадобится аккаунт.</p>
+<p>Это независимая инструкция, не сайт Hugging Face. Что это за платформа, объяснено в статье <a href="/ru/blog/hugging-face-dlya-biznesa/">Hugging Face что это</a>. Здесь только практика: куда нажать, что написать и как понять, подходит ли модель.</p>
+<h2 id="как-начать-пользоваться-сайтом-hugging-face">Как начать пользоваться сайтом Hugging Face</h2>
+<p>Главное меню сайта ведёт в три раздела:</p>
+<div class="table"><table><thead><tr><th>Раздел</th><th>Что там лежит</th><th>Когда открывать</th></tr></thead><tbody><tr><td>Models</td><td>готовые модели</td><td>нужно распознать речь, разобрать тексты, перевести</td></tr><tr><td>Datasets</td><td>наборы данных</td><td>хотите обучить модель или проверить её</td></tr><tr><td>Spaces</td><td>готовые мини-приложения</td><td>нужно попробовать без кода</td></tr></tbody></table></div>
+<p>Порядок первого захода:</p>
+<ol><li>Зарегистрируйтесь на <a href="https://huggingface.co/join" target="_blank" rel="noopener">huggingface.co/join</a> и подтвердите почту.</li><li>Сформулируйте задачу одним предложением: «разложить отзывы на русском по темам», а не «внедрить ИИ».</li><li>Откройте <strong>Models</strong> и выберите тип задачи и язык.</li><li>Отберите 2–3 модели и прочитайте их карточки.</li><li>Проверьте каждую на одних и тех же 20 своих примерах.</li></ol>
+<p>Последний шаг пропускают чаще всего. Красивый пример в карточке подобрал автор модели, а ваши клиенты пишут с ошибками, смешивают языки и сокращают слова.</p>
+<h2 id="как-найти-модель-по-задаче">Как найти модель по задаче</h2>
+<p>В фильтрах названия задач написаны по-английски. Вот перевод самых полезных для бизнеса:</p>
+<div class="table"><table><thead><tr><th>Ваша задача</th><th>Как называется на сайте</th></tr></thead><tbody><tr><td>Расшифровать голосовое или звонок</td><td>Automatic Speech Recognition</td></tr><tr><td>Разложить сообщения по своим темам</td><td>Zero-Shot Classification</td></tr><tr><td>Отличить довольный отзыв от недовольного</td><td>Text Classification</td></tr><tr><td>Перевести текст</td><td>Translation</td></tr><tr><td>Найти похожие вопросы</td><td>Sentence Similarity</td></tr><tr><td>Сделать картинку по описанию</td><td>Text-to-Image</td></tr></tbody></table></div>
+<p>Затем включите фильтр языка. Пример готовой выборки: <a href="https://huggingface.co/models?pipeline_tag=automatic-speech-recognition&amp;language=uz" target="_blank" rel="noopener">модели распознавания речи для узбекского</a>. Метку языка ставит автор, поэтому она говорит «заявлено», а не «работает хорошо».</p>
+<p>Сортировка по загрузкам помогает отсеять заброшенные эксперименты, но популярная модель может быть сильной в английском и слабой в узбекском. Решают ваши примеры.</p>
+<h2 id="что-проверить-в-карточке-модели">Что проверить в карточке модели</h2>
+<p>Карточка (Model card) это описание на странице модели. Перед запуском ответьте на пять вопросов:</p>
+<ol><li><strong>Языки.</strong> Есть ли ваш язык в списке и на каких данных учили.</li><li><strong>Лицензия.</strong> Apache 2.0 и MIT обычно разрешают коммерческое использование. Метка с буквами «nc» (non-commercial) запрещает: так лицензирована, например, переводческая <a href="https://huggingface.co/facebook/nllb-200-distilled-600M" target="_blank" rel="noopener">nllb-200-distilled-600M</a>.</li><li><strong>Размер файлов.</strong> Вкладка <strong>Files and versions</strong> показывает, сколько придётся скачать.</li><li><strong>Качество.</strong> Какие метрики указаны и на чём их измеряли. Цифры автора это не проверка на ваших данных.</li><li><strong>Доступ.</strong> Часть моделей «закрытые»: сначала нужно принять условия и получить разрешение.</li></ol>
+<p>Как устроены карточки, описано в <a href="https://huggingface.co/docs/hub/model-cards" target="_blank" rel="noopener">документации Hugging Face</a>.</p>
+<h2 id="как-попробовать-без-кода">Как попробовать без кода</h2>
+<p><strong>Виджет на странице модели.</strong> Если модель обслуживает хотя бы один провайдер Inference Providers, справа на её странице есть окно: вставляете текст или загружаете аудио и получаете ответ. Нет окна, значит модель никто не держит на сервере (<a href="https://huggingface.co/docs/hub/models-widgets" target="_blank" rel="noopener">как работают виджеты</a>).</p>
+<p><strong>Spaces.</strong> Это маленькие приложения от разных авторов. Введите в поиске Spaces название модели или задачу. Приложения на ZeroGPU расходуют дневную квоту: гостю дают 2 минуты GPU в день, бесплатному аккаунту 5, подписчику PRO 40 (<a href="https://huggingface.co/docs/hub/spaces-zerogpu" target="_blank" rel="noopener">правила ZeroGPU</a>, декабрь 2026). Подробнее о бесплатных границах в статье <a href="/ru/blog/huggingface-besplatno/">Hugging Face бесплатно</a>.</p>
+<p>Важно: Space написал посторонний человек. Не загружайте туда базу клиентов, записи звонков и документы. Для проверки хватит выдуманных фраз.</p>
+<h2 id="как-пользоваться-моделями-с-hugging-face-на-своём-компьютере">Как пользоваться моделями с Hugging Face на своём компьютере</h2>
+<p>Нужны Python и библиотека Transformers. По <a href="https://huggingface.co/docs/transformers/installation" target="_blank" rel="noopener">официальной инструкции</a> она проверена на Python 3.11+ и PyTorch 2.6+. Установка одной командой:</p>
+<p>``<code> pip install "transformers[torch]" </code>``</p>
+<p>Самый простой способ запуска называется <a href="https://huggingface.co/docs/transformers/pipeline_tutorial" target="_blank" rel="noopener">pipeline</a>: вы указываете задачу и имя модели, остальное библиотека делает сама. При первом запуске файлы скачиваются, потом берутся из кэша.</p>
+<h2 id="пример-1-разложить-отзывы-и-заявки-по-темам">Пример 1: разложить отзывы и заявки по темам</h2>
+<p>Модель <a href="https://huggingface.co/MoritzLaurer/mDeBERTa-v3-base-mnli-xnli" target="_blank" rel="noopener">mDeBERTa-v3-base-mnli-xnli</a> умеет относить текст к темам, которые вы придумали сами, без обучения. В карточке есть русский, лицензия MIT, основной файл около 558 МБ. Узбекского среди перечисленных языков нет: на узбекских текстах проверяйте особенно строго.</p>
+<p>``` from transformers import pipeline</p>
+<p>clf = pipeline("zero-shot-classification", model="MoritzLaurer/mDeBERTa-v3-base-mnli-xnli")</p>
+<p>temy = ["цена", "доставка", "качество товара", "работа менеджера", "хочет купить"]</p>
+<p>tekst = "Заказала в понедельник, до сих пор не привезли" otvet = clf(tekst, temy, multi_label=True) print(otvet["labels"][:2], otvet["scores"][:2]) ```</p>
+<p><code>multi_label=True</code> разрешает несколько тем сразу: жалоба может быть и про доставку, и про менеджера. В ответе темы отсортированы по оценке от 0 до 1.</p>
+<p>Как настроить под себя:</p>
+<ul><li>называйте темы обычными словами, а не кодами вроде <code>T1</code>;</li><li>держите 4–8 тем, близкие по смыслу объедините;</li><li>задайте порог: ниже него сообщение уходит человеку на ручной разбор;</li><li>отдельно проверьте иронию и смешанный русско-узбекский текст.</li></ul>
+<p>Если нужна только тональность и категории придумывать не надо, есть готовые модели класса Text Classification. Как превращать результаты в выводы, описано в статье <a href="/ru/blog/analiz-otzyvov-ii/">анализ отзывов клиентов с ИИ</a>.</p>
+<h2 id="пример-2-расшифровать-узбекское-аудио">Пример 2: расшифровать узбекское аудио</h2>
+<p>Для узбекской речи на Hub есть, например, <a href="https://huggingface.co/Kotib/uzbek_stt_v1" target="_blank" rel="noopener">Kotib/uzbek_stt_v1</a>: это дообученный Whisper Medium, лицензия Apache 2.0, файл модели около 3,1 ГБ. Авторы сообщают об ошибке в словах (WER) 16,7% на своих тестах, то есть примерно каждое шестое слово может требовать правки. Для поиска по звонкам это годится, для дословной цитаты нет.</p>
+<p>``` from transformers import pipeline</p>
+<p>asr = pipeline("automatic-speech-recognition", model="Kotib/uzbek_stt_v1", chunk_length_s=30)</p>
+<p>print(asr("zapis.wav")["text"]) ```</p>
+<p>Для чтения аудиофайлов библиотеке нужна программа ffmpeg. Параметр <code>chunk_length_s=30</code> режет длинную запись на куски по 30 секунд. На ноутбуке без видеокарты обработка идёт заметно медленнее, поэтому сначала возьмите минутный фрагмент и замерьте время.</p>
+<p>Записи разговоров содержат персональные данные. Предупреждайте клиента о записи и храните файлы там, куда нет доступа у посторонних. Про саму технологию есть отдельный разбор: <a href="/ru/blog/whisper-ai-dlya-biznesa/">Whisper AI для бизнеса</a>.</p>
+<h2 id="опыт-level-marketing-сначала-вопрос-потом-модель">Опыт Level Marketing: сначала вопрос, потом модель</h2>
+<p>Level Marketing это маркетинговое агентство в Ташкенте: нам 3 года, в команде больше 25 специалистов, за плечами более 50 проектов. Расшифровка речи и разбор текстов нам знакомы по делу: мы изучили около 3 000 собственных рекламных роликов, перевели их в текст и сравнили удержание внимания и цену заявки. В нашей CRM AI-помощник проверяет качество звонков продавцов и напоминает о заявках без звонка.</p>
+<p>Из такой работы мы советуем простое. Не начинайте с выбора модели. Сначала напишите, какое решение вы примете по результату: «если жалоб на доставку больше 15 из 100, меняем службу». Если решения нет, разбор отзывов останется красивой таблицей.</p>
+<p>Второе: считайте, сколько стоит потерянная заявка. По нашим рекламным кабинетам средняя цена лида из лид-формы в образовании около $1,59, в медицине $0,49, в мебели и интерьере $4,39. Это цена обращения, не продажи. Когда за каждое заплачено, сообщение, которое модель по ошибке записала в «прочее», уже имеет цену. Поэтому всё сомнительное должно попадать к человеку, а не в архив.</p>
+<p>Третий совет: заранее назначьте, кто читает результат. Если раз в неделю руководитель продаж видит три самые частые темы и несколько настоящих сообщений по каждой, таблица превращается в решения.</p>
+<p>Если пока неясно, где у вас теряются заявки, <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>: разберём путь от объявления до ответа менеджера, в том числе там, где никакая модель не нужна.</p>
+<h2 id="как-обращаться-к-модели-по-api">Как обращаться к модели по API</h2>
+<p>Когда своего мощного компьютера нет, запрос можно отправлять на серверы провайдеров.</p>
+<ol><li>Откройте <a href="https://huggingface.co/settings/tokens" target="_blank" rel="noopener">настройки токенов</a> и нажмите <strong>New token</strong>.</li><li>Выберите тип fine-grained и разрешение на вызовы Inference Providers.</li><li>Сохраните токен в переменной окружения <code>HF_TOKEN</code>, не вставляйте его в код и чаты.</li><li>Установите библиотеку: <code>pip install huggingface_hub</code>.</li></ol>
+<p>``` from huggingface_hub import InferenceClient</p>
+<p>client = InferenceClient() result = client.automatic_speech_recognition( "zapis.wav", model="openai/whisper-large-v3-turbo") print(result.text) ```</p>
+<p>По <a href="https://huggingface.co/docs/inference-providers/pricing" target="_blank" rel="noopener">документации о ценах</a> бесплатному аккаунту кредит на эти запросы не начисляется: его нужно купить. Подписка PRO включает $2 вычислительных кредитов в месяц. Не каждая модель доступна через API, это видно на её странице.</p>
+<h2 id="что-выбрать-браузер-свой-компьютер-или-api">Что выбрать: браузер, свой компьютер или API</h2>
+<div class="table"><table><thead><tr><th>Ситуация</th><th>Подходит</th><th>Почему</th></tr></thead><tbody><tr><td>Просто посмотреть, что умеет</td><td>виджет или Space</td><td>ничего не надо ставить</td></tr><tr><td>Данные клиентов нельзя передавать</td><td>свой компьютер</td><td>тексты не уходят на чужой сервер</td></tr><tr><td>Разовая задача, мало файлов</td><td>API</td><td>не нужно скачивать гигабайты</td></tr><tr><td>Постоянный поток заявок</td><td>свой сервер или платный API</td><td>нужна стабильность и ответственный человек</td></tr><tr><td>Нет никого, кто запустит код</td><td>готовый сервис</td><td>модель без поддержки быстро забросят</td></tr></tbody></table></div>
+<h2 id="сколько-это-стоит-в-сумах-пример-расчёта">Сколько это стоит в сумах: пример расчёта</h2>
+<p>Условный пример: 500 отзывов в месяц, на ручную сортировку одного уходит 30 секунд, это чуть больше 4 часов. Пусть час сотрудника стоит 23 000 сумов, тогда ручная работа около 95 000 сумов.</p>
+<p>С моделью на своём компьютере плата за программу равна нулю, но человек всё равно проверяет выборку: 50 отзывов это 25 минут, около 10 000 сумов. Добавьте разовую настройку: 6 часов по 23 000 это 138 000 сумов. Настройка окупается примерно за два месяца.</p>
+<p>Подписка PRO за $9 по <a href="https://cbu.uz/uz/arkhiv-kursov-valyut/" target="_blank" rel="noopener">курсу ЦБ</a> на 25.12.2026 (12 106,23) это около 109 000 сумов в месяц, больше всей ручной работы в примере. Для 500 отзывов она не нужна. При 5 000 отзывов картина меняется, пересчитайте на своих числах.</p>
+<h2 id="шаблон-проверки-на-20-примерах">Шаблон проверки на 20 примерах</h2>
+<p>Скопируйте столбцы в таблицу и заполните по каждой модели:</p>
+<div class="table"><table><thead><tr><th>Пример</th><th>Правильный ответ (человек)</th><th>Ответ модели</th><th>Оценка модели</th><th>Совпало</th></tr></thead><tbody><tr><td>«Привезли не тот цвет»</td><td>качество товара</td><td></td><td></td><td></td></tr><tr><td>«Қанча туради?» или «qancha turadi»</td><td>цена</td><td></td><td></td><td></td></tr><tr><td>«Ну спасибо, ждала три дня»</td><td>доставка</td><td></td><td></td><td></td></tr></tbody></table></div>
+<p>Условное правило: если совпало меньше 16 из 20, меняйте названия тем или модель. Отдельно посчитайте, сколько пропущено сообщений «хочет купить»: эта ошибка дороже остальных.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<ul><li><strong>Скачали самую большую модель.</strong> Она не запустилась на ноутбуке. Начинайте с маленькой.</li><li><strong>Не посмотрели лицензию.</strong> Модель «nc» попала в платную услугу.</li><li><strong>Вставили токен в код и выложили в Space.</strong> Удалите такой токен и создайте новый.</li><li><strong>Проверили на английском.</strong> Результат на узбекском оказался другим.</li><li><strong>Нет ручной проверки.</strong> Ошибки копятся, и никто их не видит.</li></ul>
+<p>Как скачивать файлы, датасеты и пользоваться командой <code>hf</code>, описано в статье <a href="/ru/blog/huggingface-skachat/">Hugging Face скачать</a>.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="как-пользоваться-hugging-face-без-программирования">Как пользоваться Hugging Face без программирования?</h3>
+<p>Через виджет на странице модели и приложения в Spaces. Для регулярной работы с тысячами записей понадобится код или готовый сервис.</p>
+<h3 id="как-пользоваться-huggingfaceco-на-телефоне">Как пользоваться huggingface.co на телефоне?</h3>
+<p>Сайт открывается в мобильном браузере: можно читать карточки и пробовать Spaces. Запускать модели кодом удобнее на компьютере.</p>
+<h3 id="понимают-ли-модели-узбекский">Понимают ли модели узбекский?</h3>
+<p>Не все. Отфильтруйте по языку, прочитайте карточку и проверьте на своих фразах, включая латиницу, кириллицу и смесь с русским.</p>
+<h3 id="нужна-ли-видеокарта">Нужна ли видеокарта?</h3>
+<p>Не обязательно. Небольшие модели классификации работают на обычном процессоре, крупные модели речи и картинок без видеокарты идут медленно.</p>
+<h2 id="вывод">Вывод</h2>
+<p>Порядок такой: задача, язык, лицензия, 20 своих примеров и только потом установка. Если модель не проходит проверку, это тоже полезный результат, полученный бесплатно. А если нужно понять, какие задачи в маркетинге и продажах стоит автоматизировать первыми, <a href="/ru/zayavka/">приходите на бесплатный аудит</a>.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/hugging-face-dlya-biznesa/">Hugging Face что это: модели ИИ, Spaces и цены для бизнеса</a></li><li><a href="/ru/blog/huggingface-besplatno/">Hugging Face бесплатно: модели, Spaces и лимиты API</a></li><li><a href="/ru/blog/huggingface-skachat/">Hugging Face скачать: модель, датасет и команда hf</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/wildberries-kak-pomenyat-yazyk/">
+  <span class="thumb"><img src="/covers/ru-wildberries-kak-pomenyat-yazyk.svg" alt="Wildberries как поменять язык: русский, узбекский, английский" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 4 мин чтения</span>
+  <h3>Wildberries как поменять язык: русский, узбекский, английский</h3>
+  <p>Как поменять язык в Wildberries: есть ли узбекский в приложении, настройки на Android и iPhone, сайт, кабинет продавца, язык карточек и поддельные APK.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/telegram-web-na-uzbekskom/">
+  <span class="thumb"><img src="/covers/ru-telegram-web-na-uzbekskom.svg" alt="Telegram Web на узбекском: как включить язык в браузере" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 4 мин чтения</span>
+  <h3>Telegram Web на узбекском: как включить язык в браузере</h3>
+  <p>Telegram Web на узбекском или русском: настройка языка на web.telegram.org, ссылка t.me/setlanguage/uz-beta, отличия Web A и K, частые проблемы и поддельные сайты.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/olx-kak-pomenyat-yazyk/">
+  <span class="thumb"><img src="/covers/ru-olx-kak-pomenyat-yazyk.svg" alt="OLX как поменять язык: русский и узбекский, сайт и приложение" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 4 мин чтения</span>
+  <h3>OLX как поменять язык: русский и узбекский, сайт и приложение</h3>
+  <p>OLX как поменять язык: кнопки O‘Z и Рус на olx.uz, смена языка приложения на iPhone и Android, есть ли английский и что делать, если язык не меняется.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (phone.value.replace(/\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var d = new URLSearchParams(new FormData(f));
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

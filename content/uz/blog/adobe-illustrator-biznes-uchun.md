@@ -2,6 +2,7 @@
 title: Adobe Illustrator nima: narxi, bepul variant va logotip fayllari
 description: Adobe Illustrator nima, qancha turadi, bepulmi va logotip uchun nega vektor kerak: 2026-yil dekabr holati, dizayner topshirishi shart fayllar jadvali va alternativlar.
 date: 2026-12-12
+updated: 2026-12-25
 slug: adobe-illustrator-biznes-uchun
 type: article
 tags: Adobe Illustrator, vektor grafika, logotip, brend, bosma
@@ -9,7 +10,7 @@ key: adobe-illustrator-biznes-uchun
 rubric: brend
 ---
 
-Adobe Illustrator — bu vektor grafika muharriri: logotip, ikonka, qadoq va banner maketini chizish uchun Adobe dasturi. Vektor rasm piksellardan emas, formulalar bilan chizilgan chiziqlardan iborat, shuning uchun uni vizitkadan billboardgacha sifatini yo‘qotmay kattalashtirish mumkin. Bepul versiyasi yo‘q, faqat sinov muddati bor; narx 2026-yil dekabr holatiga Adobe sahifasida ko‘rsatilgan.
+Adobe Illustrator — bu vektor grafika muharriri: logotip, ikonka, qadoq va banner maketini chizish uchun Adobe dasturi. Vektor rasm piksellardan emas, formulalar bilan chizilgan chiziqlardan iborat, shuning uchun uni vizitkadan billboardgacha sifatini yo‘qotmay kattalashtirish mumkin. Bepul versiyasi yo‘q, faqat sinov muddati bor; quyidagi narxni Adobe sahifa O‘zbekistondan ochilganda ko‘rsatadi (2026-yil dekabr).
 
 ## Adobe Illustrator nima va vektor bilan raster farqi nimada
 
@@ -21,14 +22,14 @@ Shuning uchun dizayner bergan ishning asosiy mezoni: logotip vektor formatda (AI
 
 ## Adobe Illustrator narxi (2026-yil dekabr holatiga)
 
-Narxni Adobe’ning [Illustrator sahifasi](https://www.adobe.com/products/illustrator.html) bo‘yicha tekshirdik. Muhim: narx mamlakat, soliq va aksiyaga qarab o‘zgaradi, sahifada “Special pricing on select plans” (tanlangan rejalarda maxsus narx) belgisi bor. Quyidagi raqamlar bizga ochilgan sahifadagi qiymatlar, ular sizniki bilan farq qilishi mumkin.
+Sahifa O‘zbekistondan ochilganda (2026-yil dekabr) [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) quyidagi narxlarni ko‘rsatadi: oyiga AQSh dollarida, QQS bilan, yillik majburiyat va oyma-oy to‘lov bilan. AQSh sahifasida qimmatroq (bitta dastur 22,99 dollar), shuning uchun boshqa saytlarda boshqa summalarni uchratasiz.
 
-| Reja | Sahifadagi narx (oyiga, QQS bilan, yillik reja, oyma-oy to‘lov) | Nimalar kiradi |
+| Reja | O‘zbekistondan narx (oyiga, QQS bilan, yillik reja, oyma-oy to‘lov) | Nimalar kiradi |
 |---|---|---|
 | Illustrator (bitta dastur) | 10,29 AQSH dollari | Illustrator, Adobe Express Premium, 100 GB bulut, oyiga 25 generativ kredit |
 | Creative Cloud Pro | 38,07 AQSH dollari | 20+ dastur, standart AI funksiyalar cheklovsiz, oyiga 4 000 generativ kredit, Firefly Boards |
 
-Adobe’da O‘zbekiston uchun alohida sahifa yo‘q (adobe.com/uz manzili 12-dekabrda 404 xato berdi). O‘zbekistondan to‘lov va akkaunt ochish imkoniyatini tasdiqlay olmadik, shuning uchun hech narsa va’da qilmaymiz: avval sinov muddatidan foydalaning va to‘lov kartangiz o‘tishini tekshiring.
+O‘zbek kartasi bilan to‘lovni sinab ko‘rmadik, majburiyatsiz narxni esa Adobe sahifasida yoki to‘lov oynasida ko‘rasiz: avval sinov muddatidan foydalaning va kartangiz qabul qilinishini tekshiring.
 
 ### Adobe Illustrator bepulmi va uni qayerdan yuklab olinadi
 
@@ -129,7 +130,7 @@ Yo‘q. Sahifada faqat sinov muddati bor. “Bepul yuklab olish” va APK taklif
 
 ### Adobe Illustrator qancha turadi?
 
-2026-yil dekabrda Adobe sahifasida bitta dastur oyiga 10,29 dollar (yillik reja, oyma-oy to‘lov, QQS bilan, maxsus narx belgisi bilan) ko‘rsatilgan. Mamlakatingizdagi narxni sahifada o‘zingiz tekshiring.
+O‘zbekistondan ochilganda (2026-yil dekabr) Adobe bitta dasturni oyiga 10,29 dollar (taxminan 124 600 so‘m) deb ko‘rsatadi: QQS bilan, yillik reja, oyma-oy to‘lov.
 
 ### Adobe Illustrator Mac’da ishlaydimi?
 

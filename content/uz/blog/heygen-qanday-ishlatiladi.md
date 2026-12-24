@@ -1,7 +1,8 @@
 ---
 title: HeyGen qanday ishlatiladi: avatar, video va tarjima qadamlari
 description: HeyGen qanday ishlatiladi: akkaunt, birinchi avatar video, o‘z avataringiz, ruschaga dublyaj, suv belgisi, to‘lov va obunani bekor qilish. Tayyor ssenariy bilan.
-date: 2026-12-24
+date: 2026-12-25
+updated: 2026-12-25
 slug: heygen-qanday-ishlatiladi
 type: article
 tags: HeyGen qanday ishlatiladi, ИИ-avatar, video yaratish, dublyaj, HeyGen
@@ -55,7 +56,7 @@ Xodim bilan yozma kelishuv ham qiling: [Suratga olishga rozilik: xodim va mijoz 
 
 ## Videoni ruschaga yoki o‘zbekchaga qanday o‘girish
 
-HeyGen interfeysini ruschaga o‘tkazish haqida rasmiy ko‘rsatma topmadik; odatda qidirayotgan narsa — videoni tarjima qilish. U «Video Translation» bo‘limida:
+Interfeysni ruschaga Settings → Preferences → Language bo‘limida o‘tkazasiz, o‘zbekcha interfeys hozircha yo‘q: [HeyGen tilini o‘zgartirish](/blog/heygen-tilini-ozgartirish/). Videoning o‘zini tarjima qilish esa «Video Translation» bo‘limida:
 
 1. Faylni yuklang (MP4, MOV yoki WEBM, 5 GB gacha), loyihani tanlang yoki YouTube / Google Drive havolasini qo‘ying.
 2. «Source Language» — asl til (yoki «Auto Detect»). Video bitta tilda bo‘lsin, aralash nutq xatoga olib keladi.

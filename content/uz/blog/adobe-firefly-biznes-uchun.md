@@ -2,6 +2,7 @@
 title: Adobe Firefly nima: biznes uchun narx, litsenziya, promptlar
 description: Adobe Firefly nima, bepulmi, kreditlar qancha va reklama uchun xavfsizmi: 2026-yil dekabr narxlari, 3 ta amaliy prompt va kreditlarni hisoblash misoli.
 date: 2026-12-10
+updated: 2026-12-25
 slug: adobe-firefly-biznes-uchun
 type: article
 tags: Adobe Firefly, neyroset, AI rasm, Photoshop, brend
@@ -9,7 +10,7 @@ key: adobe-firefly-biznes-uchun
 rubric: brend
 ---
 
-Adobe Firefly — bu Adobe kompaniyasining sun’iy intellekt vositasi: matndan rasm va qisqa video yaratadi, Photoshop’da Generative Fill orqali fotoni tahrirlaydi. Adobe o‘z sahifasida Firefly modellari natijalarini tijorat uchun xavfsiz deb ataydi. Bepul rejada kunlik cheklangan generatsiya bor, pullisi 2026-yil dekabr holatiga oyiga 9,99 dollardan boshlanadi.
+Adobe Firefly — bu Adobe kompaniyasining sun’iy intellekt vositasi: matndan rasm va qisqa video yaratadi, Photoshop’da Generative Fill orqali fotoni tahrirlaydi. Adobe o‘z sahifasida Firefly modellari natijalarini tijorat uchun xavfsiz deb ataydi. Bepul rejada kunlik cheklangan generatsiya bor, pullisi 2026-yil dekabr holatiga oyiga 11,19 dollardan boshlanadi (O‘zbekistondan ochilgan sahifada).
 
 ## Adobe Firefly nima va kimga kerak
 
@@ -25,21 +26,21 @@ Muhim ogohlantirish: O‘zbekistondan ishlashi haqida men Adobe’ning rasmiy ro
 
 ## Adobe Firefly narxi va kreditlar (2026-yil dekabr holatiga)
 
-Narxlar [Adobe rasmiy sahifasi](https://www.adobe.com/products/firefly/plans.html) bo‘yicha, oyiga, dollarda:
+Narxlar O‘zbekistondan ochilgan [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) bo‘yicha, oyiga, dollarda (2026-yil dekabr; QQS kiritilgan, yillik majburiyat, oyma-oy to‘lov). Kreditlar [Firefly tariflari sahifasidan](https://www.adobe.com/products/firefly/plans.html); AQSH versiyasida narxlar pastroq ko‘rsatilgan (Standard 9,99).
 
 | Reja | Narx | Oylik kredit | Taxminan rasm / 5 soniyali video | Bir vaqtdagi so‘rov |
 |---|---|---|---|---|
 | Free | 0 | kunlik limit | cheklangan | 1 |
-| Standard | 9,99 | 2 000 | 400 / 20 | 2 |
-| Pro | 19,99 | 4 000 | 800 / 40 | 4 |
-| Pro Plus | 49,99 | 10 000 | 2 000 / 100 | 6 |
-| Premium (jamoa) | 199,99 | 50 000 | 10 000 / 500 | 8 |
+| Standard | 11,19 | 2 000 | 400 / 20 | 2 |
+| Pro | 22,39 | 4 000 | 800 / 40 | 4 |
+| Pro Plus | 55,99 | 10 000 | 2 000 / 100 | 6 |
+| Premium | 223,99 | 50 000 | 10 000 / 500 | 8 |
 
-Kredit nima? Bu generatsiya uchun sarflanadigan “pul”. Video, audio va hamkor modellar kredit sarflaydi. Qo‘shimcha: Adobe ba’zi rejalarda tanlangan modellarda birinchi yil “cheksiz” generatsiya beradi — shartlarini sahifada o‘qing, chunki ular o‘zgarib turadi.
+Kredit nima? Bu generatsiya uchun sarflanadigan “pul”. Video, audio va hamkor modellar kredit sarflaydi. Oddiy rasm va vektorlar esa, o‘sha sahifadagi savol-javobga ko‘ra, pullik rejalarda cheklovsiz kiradi. Rejalar jadvalida tanlangan modellardagi “cheksiz” birinchi yil bilan belgilangan, shuning uchun to‘lashdan oldin o‘z rejangiz shartini o‘qing.
 
 ### Kreditlarni hisoblash (Adobe raqamlari bo‘yicha)
 
-Standard rejada 2 000 kredit = 400 rasm yoki 20 ta 5 soniyali video. Demak, taxminan 5 kredit — bitta rasm, 100 kredit — bitta qisqa video. Shartli misol: kurs markazi bir oyda 40 ta banner varianti (har biriga 3 urinish) va 6 ta qisqa video xohlaydi. Rasmlar: 40 × 3 × 5 = 600 kredit. Videolar: 6 × 100 = 600 kredit, urinishlar bilan ikki baravar — 1 200. Jami 1 800 kredit: Standard rejaga zo‘rg‘a sig‘adi. Hamkor modellar qimmatroq bo‘lishi mumkin, shuning uchun birinchi oyda sarfni kuzating.
+Standard rejada 2 000 kredit = 400 rasm yoki 20 ta 5 soniyali video. Demak, taxminan 5 kredit — bitta rasm, 100 kredit — bitta qisqa video. Shartli misol: kurs markazi bir oyda 40 ta banner varianti (har biriga 3 urinish) va 6 ta qisqa video xohlaydi. Rasmlar: 40 × 3 × 5 = 600 kredit. Videolar: 6 × 100 = 600 kredit, urinishlar bilan ikki baravar — 1 200. Hammasi kreditda hisoblansa, 1 800: Standard rejaga zo‘rg‘a sig‘adi. Rasmlar Firefly’ning standart modelida qilinib, kredit yechilmasa, faqat videoga 1 200 kredit ketadi. Hamkor modellar qimmatroq bo‘lishi mumkin, shuning uchun birinchi oyda sarfni kuzating.
 
 ## Adobe Firefly Generative Fill: Photoshop’da nima qiladi
 
@@ -100,7 +101,7 @@ Qoida oddiy: birinchi oyda faqat bepul rejada 10 ta real vazifani sinang, kredit
 ## Savol-javob
 
 ### Adobe Firefly bepulmi?
-Cheklangan bepul reja bor: kunlik generatsiya limiti bilan. Haqiqiy ish uchun pullik reja kerak bo‘ladi, 2026-yil dekabr holatiga Standard — oyiga 9,99 dollar.
+Cheklangan bepul reja bor: kunlik generatsiya limiti bilan. Haqiqiy ish uchun pullik reja kerak bo‘ladi, 2026-yil dekabr holatiga Standard — oyiga 11,19 dollar (O‘zbekistondan ochilgan sahifada, yillik majburiyat bilan).
 
 ### Firefly rasmlarini reklamada ishlatsa bo‘ladimi?
 Adobe o‘z modellari natijalarini tijorat uchun xavfsiz deb ataydi. Hamkor modellar uchun qaror sizniki, shuning uchun shartlarni o‘qing. Katta kampaniya oldidan yurist bilan maslahatlashing.

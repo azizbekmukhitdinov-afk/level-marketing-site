@@ -2,6 +2,7 @@
 title: Affinity nima: Canva dasturi, bepulmi va logotip, qadoq, katalog
 description: Affinity nima, kim ishlab chiqaradi, yakka foydalanuvchi uchun bepulmi, Canva AI qayerda pulli. Logotip, qadoq va katalog uchun 3 vazifa hamda Photoshop bilan jadval.
 date: 2026-12-13
+updated: 2026-12-25
 slug: affinity-biznes-uchun
 type: article
 tags: Affinity, Canva, dizayn dasturi, vektor, maket
@@ -55,10 +56,10 @@ Mahsulot rasmini tuzating (fonni tozalash, rang), keyin o‘sha faylda katalog b
 |---|---|---|---|---|---|
 | Asosiy vazifa | vektor, rasm, maket | rasm tahriri | vektor | vektor, maket | ko‘p betli maket |
 | Bir ilovada | ha (rasmiy sayt) | yo‘q | yo‘q | qisman | yo‘q |
-| Narx (dekabr 2026) | yakka uchun bepul (rasmiy sayt) | pullik, rasmiy sahifa | pullik, rasmiy sahifa | rasmiy sahifada tekshiring | pullik: 22,99 $/oy |
+| Narx (dekabr 2026) | yakka uchun bepul (rasmiy sayt) | 10,29 $/oy | 10,29 $/oy | rasmiy sahifada tekshiring | 10,29 $/oy |
 | PSD/AI ochish | ha | PSD | AI | ha (aniqlang) | IDML |
 
-Boshqa vositalar haqida: [Photoshop](/blog/adobe-photoshop-biznes-uchun/), [Illustrator](/blog/adobe-illustrator-biznes-uchun/), [CorelDRAW](/blog/coreldraw-biznes-uchun/). Jadvaldagi “narx” ustuni faqat Affinity va InDesign uchun rasmiy sahifadan olingan; qolganlarini ularning o‘z sahifalarida tekshiring.
+Boshqa vositalar haqida: [Photoshop](/blog/adobe-photoshop-biznes-uchun/), [Illustrator](/blog/adobe-illustrator-biznes-uchun/), [CorelDRAW](/blog/coreldraw-biznes-uchun/). Adobe narxlari O‘zbekistondan ochilgan sahifada shunday ko‘rsatiladi (2026-yil dekabr, QQS bilan, yillik majburiyat, oyma-oy to‘lov); CorelDRAW narxini o‘z saytida tekshiring.
 
 ## Affinity’da birinchi kun: 6 qadam
 

@@ -2,7 +2,7 @@
 title: After Effects nima: narxi, Premiere farqi va animatsiya brifi
 description: After Effects nima, qancha turadi va Reels montaji uchun kerakmi: 2026-yil dekabr narxi, Premiere va CapCut bilan farqi, o‘zingiz o‘rganish yoki buyurtma hisobi.
 date: 2026-12-12
-updated: 2026-12-24
+updated: 2026-12-25
 slug: after-effects-biznes-uchun
 type: article
 tags: After Effects, motion grafika, animatsiya, video, Reels
@@ -20,9 +20,9 @@ Adobe sahifasida dastur uchun quyidagilar sanalgan: matn va grafikani harakatga 
 
 ## After Effects narxi (2026-yil dekabr holatiga)
 
-Narxni [Adobe After Effects sahifasi](https://www.adobe.com/products/aftereffects.html) bo‘yicha tekshirdik. Narx mamlakat, soliq va aksiyaga bog‘liq, sahifada “Special pricing on select plans” belgisi bor. Bizga ochilgan sahifada After Effects yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 AQSH dollari ko‘rsatilgan. Sizniki boshqacha bo‘lishi mumkin: checkout’da aniq summani ko‘ring. AQSH [tariflar sahifasida](https://www.adobe.com/products/aftereffects/plans.html) esa oyiga 22,99 dollar yozilgan, shuning uchun hisob-kitobni o‘z ekraningizdagi summa bilan qiling. Batafsil: [After Effects narxi](/blog/after-effects-narxi/).
+Sahifa O‘zbekistondan ochilganda (2026-yil dekabr) [Adobe After Effects uchun](https://www.adobe.com/creativecloud/plans.html) oyiga 10,29 AQSH dollari (taxminan 124 600 so‘m) ko‘rsatadi: QQS bilan, yillik majburiyat, oyma-oy to‘lov. AQSH sahifasida narx yuqoriroq, 22,99 dollar, shuning uchun boshqa saytlarda boshqa summalarni uchratasiz. Batafsil: [After Effects narxi](/blog/after-effects-narxi/).
 
-Adobe’ning O‘zbekiston uchun alohida sahifasi yo‘q (adobe.com/uz 12-dekabrda 404 berdi). O‘zbekistondan to‘lov o‘tishini tasdiqlay olmadik, shuning uchun hech narsa va’da qilmaymiz. Avval sinov (“Free trial”) bilan boshlang.
+O‘zbekistonda chiqarilgan karta bilan to‘lovni sinab ko‘rmadik. Yil uchun bir yo‘la to‘lash va majburiyatsiz narxni Adobe sahifasida yoki to‘lov oynasida ko‘rasiz. Avval sinov (“Free trial”) bilan boshlang.
 
 Tizim talablari (protsessor, video karta, operativ xotira) versiyaga qarab o‘zgaradi, ularni Adobe yordam sahifasida o‘qing: past kompyuterda animatsiya qotib qoladi.
 
@@ -86,14 +86,14 @@ Adobe sahifasida After Effects’da Premiere uchun Motion Graphics shablonlari (
 
 ## After Effects: o‘zingiz o‘rganasizmi yoki buyurtma berasizmi (hisob)
 
-Shartli misol (hamma raqam taxminiy): bir yilda 12 ta animatsion kartochka kerak. Faraz: buyurtma — bittasi 500 000 so‘m; sizning soatingiz 30 000 so‘m; dollar kursi 13 000 so‘m; o‘rganishga 60 soat ketadi; bitta kartochka 3 soat.
+Shartli misol (hamma raqam taxminiy): bir yilda 12 ta animatsion kartochka kerak. Faraz: buyurtma — bittasi 500 000 so‘m; sizning soatingiz 30 000 so‘m; dollar kursi 12 106 so‘m (Markaziy bank, 25.12.2026); o‘rganishga 60 soat ketadi; bitta kartochka 3 soat.
 
 | Variant | Hisob | Birinchi yil |
 |---|---|---|
 | Buyurtma | 12 × 500 000 | 6 000 000 so‘m |
-| O‘zingiz | obuna 12 × 10,29 $ × 13 000 ≈ 1 600 000; o‘rganish 60 × 30 000 = 1 800 000; ishlab chiqarish 12 × 3 × 30 000 = 1 080 000 | ≈ 4 500 000 so‘m |
+| O‘zingiz | obuna 12 × 10,29 $ × 12 106 ≈ 1 500 000; o‘rganish 60 × 30 000 = 1 800 000; ishlab chiqarish 12 × 3 × 30 000 = 1 080 000 | ≈ 4 400 000 so‘m |
 
-O‘zingiz qilish ikkinchi yildan arzonlashadi (≈ 2 700 000 so‘m), lekin muvozanat nuqtasi taxminan yiliga 8 ta animatsiya. Undan kam kerak bo‘lsa, buyurtma arzonroq. O‘z raqamlaringizni qo‘ying: soat narxi va kartochka soni natijani o‘zgartiradi.
+O‘zingiz qilish ikkinchi yildan arzonlashadi (≈ 2 600 000 so‘m), lekin muvozanat nuqtasi taxminan yiliga 8 ta animatsiya. Undan kam kerak bo‘lsa, buyurtma arzonroq. O‘z raqamlaringizni qo‘ying: soat narxi va kartochka soni natijani o‘zgartiradi.
 
 ## Motion dizaynerga qanday brif berish kerak
 
@@ -118,7 +118,7 @@ Yo‘q, pullik obuna; faqat sinov muddati bor. Rasmiy bo‘lmagan “free downlo
 
 ### After Effects qancha turadi?
 
-2026-yil dekabrda Adobe sahifasida yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 dollar ko‘rsatilgan (maxsus narx belgisi bilan). Mamlakatingiz narxini sahifada tekshiring.
+Sahifa O‘zbekistondan ochilganda (2026-yil dekabr) Adobe oyiga 10,29 dollar (taxminan 124 600 so‘m) ko‘rsatadi: QQS bilan, yillik reja, oyma-oy to‘lov.
 
 ### Reels’ni After Effects’da montaj qilsa bo‘ladimi?
 

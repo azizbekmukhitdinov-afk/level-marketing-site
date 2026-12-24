@@ -2,6 +2,7 @@
 title: Murf AI review: voice-overs, languages and ElevenLabs
 description: What Murf AI is, whether it supports Russian and Uzbek, what the free trial gives, licence for commercial use and a voice-over calculation for a 75-word ad.
 date: 2026-12-10
+updated: 2026-12-25
 slug: murf-ai-for-business
 type: article
 tags: murf ai, voice-over, text to speech, video ads, dubbing
@@ -33,7 +34,7 @@ If you need an Uzbek voice, check another service: [ElevenLabs for business: voi
 
 According to the help-centre page, the trial gives 10 minutes of voice generation and transcription time. There is no end date: when the 10 minutes are used up, the trial ends. The page says nothing about commercial-use rights, so do not put trial audio into a client's video; use it only for testing.
 
-The Murf pricing page shows four plan names: Free, Creator, Business and Enterprise. We could not confirm dollar prices and hour limits from the official page (it loads dynamically, and third-party sites disagree), so we print no numbers: see murf.ai/pricing. The help centre says the Business plan gives a licence designed for commercial use.
+Murf has four plans: Free, Creator, Business and Enterprise. In December 2026 the [pricing page](https://murf.ai/pricing) lists Creator at $19 a month ($228 a year, 24 hours of voice a year) and Business at $66 a month ($792 a year, 96 hours); both are prices with yearly billing, and Enterprise is on request. The help centre says the Business plan gives a licence designed for commercial use.
 
 ## Murf AI text to speech: a voice-over calculation for 75 words
 

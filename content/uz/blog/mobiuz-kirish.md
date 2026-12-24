@@ -2,6 +2,7 @@
 title: Mobiuz kirish: ilova, *111# va taqiq xizmatlari
 description: Mobiuz kirish: rasmiy mobi.uz sayti va Mobiuz ilovasi orqali shaxsiy kabinet, *111# menyusi, 0890 operator va qo‘ng‘iroq hamda kontent taqiqlari.
 date: 2026-12-24
+updated: 2026-12-25
 slug: mobiuz-kirish
 type: article
 tags: Mobiuz, shaxsiy kabinet, mobil aloqa, USSD
@@ -65,7 +66,7 @@ Qoida: e’londagi raqam kompaniya nomiga rasmiylashtirilsin, ilovaga bitta mas�
 
 **Chaqiriqni boshqa raqamga yo‘llashni taqiqlash.** [Rasmiy kodlar](https://mobi.uz/uz/uslugi/other/manzilga-yuborish-taqiqlash/): yoqish *111*004*1#, tekshirish *111*004#, o‘chirish *111*004*0#. Narxi oyiga 1000 so‘m.
 
-**Kiruvchi qo‘ng‘iroqlarni to‘liq taqiqlash.** Bunga oid Mobiuz’ning rasmiy kodini biz topa olmadik. Internetdagi boshqa operator kodlarini sinab ko‘rmang: 0890 ga qo‘ng‘iroq qilib so‘rang yoki telefon sozlamalaridagi «Qo‘ng‘iroqlarni taqiqlash» bandini tekshiring (bandning nomi telefonga qarab farq qiladi).
+**Kiruvchi qo‘ng‘iroqlarni to‘liq taqiqlash.** [Mobiuz’ning rasmiy kodlar ro‘yxatida](https://mobi.uz/uz/support/ussd/foydali-buyruqlarning-qisqa-qollanmasi/) yoqish uchun `*35*0000#`, o‘chirish uchun `#35*0000#` ko‘rsatilgan. Yoqilgan paytda sizga hech kim qo‘ng‘iroq qila olmaydi, shuning uchun reklamadagi raqamda ishlatmang. Kod ishlamasa, 0890 ga qo‘ng‘iroq qiling.
 
 ## Muammo, sabab va yechim
 

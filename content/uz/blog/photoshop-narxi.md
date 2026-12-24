@@ -1,7 +1,8 @@
 ---
 title: Photoshop narxi 2026: oylik, yillik, talaba va so‘mda hisob
-description: Photoshop narxi: Adobe sahifasida oyiga 22,99 AQSH dollaridan. Yillik va talaba tariflari, umrbod litsenziya bormi, so‘mdagi hisob va bekor qilish qoidasi.
+description: Photoshop narxi: Toshkentdan ochilgan Adobe sahifasida oyiga 10,29 dollar. Talaba va jamoa tariflari, umrbod litsenziya, so‘mdagi hisob va bekor qilish.
 date: 2026-12-24
+updated: 2026-12-25
 slug: photoshop-narxi
 type: article
 tags: Photoshop, narx, Adobe, obuna, dizayn
@@ -10,35 +11,36 @@ rubric: biznes
 cohort: reach
 ---
 
-Photoshop narxi Adobe’ning rasmiy [tariflar sahifasida](https://www.adobe.com/products/photoshop/plans.html) 2026-yil dekabrida yakka foydalanuvchi uchun oyiga 22,99 AQSH dollari (yillik shartnoma, oyma-oy to‘lov) yoki yiliga oldindan 263,88 dollar. Umrbod bir marta to‘lanadigan Photoshop sotilmaydi: dastur obuna bilan ishlaydi, 7 kunlik sinov bor.
+Photoshop narxi Adobe’ning rasmiy [tariflar sahifasida](https://www.adobe.com/creativecloud/plans.html) O‘zbekistondan ochganda oyiga 10,29 AQSH dollari, taxminan 124 600 so‘m (2026-yil dekabr; QQS kiritilgan, yillik majburiyat, oyma-oy to‘lov). Umrbod bir marta to‘lanadigan Photoshop sotilmaydi: dastur obuna bilan ishlaydi, 7 kunlik sinov bor.
 
-Bu mustaqil qo‘llanma, Adobe sahifasi emas. Biz login, karta yoki kod so‘ramaymiz. Sahifa siz turgan mamlakatga qarab boshqa raqam ko‘rsatishi mumkin: dekabr oyining boshida ochgan ko‘rinishimizda [10,29 $](/blog/adobe-photoshop-biznes-uchun/) edi. Shuning uchun to‘lovdan oldin o‘z ekraningizdagi summaga qarang.
+Bu mustaqil qo‘llanma, Adobe sahifasi emas. Biz login, karta yoki kod so‘ramaymiz. Adobe narxni mamlakatga qarab ko‘rsatadi: AQSH versiyasida yakka dastur 22,99 dollar, shuning uchun boshqa saytlarda boshqa summalarni uchratasiz. To‘lovdan oldin o‘z ekraningizdagi summaga qarang.
 
 ## Tariflar va so‘mdagi taxmin
 
-Kurs: 1 $ = 12 064,88 so‘m ([Markaziy bank](https://cbu.uz/uz/arkhiv-kursov-valyut/), 2026-yil 24-dekabr). Narxlar AQSH sahifasidagi dollarda, soliq va bank komissiyasisiz.
+Kurs: 1 $ = 12 106,23 so‘m ([Markaziy bank](https://cbu.uz/uz/arkhiv-kursov-valyut/), 2026-yil 25-dekabr). Narxlar O‘zbekistondan ochilgan Adobe sahifasidagi dollarda, bank komissiyasisiz. Yakka tariflarda QQS kiritilgan, jamoa tarifida kiritilmagan.
 
 | Tarif | Narx | So‘mda taxminan |
 |---|---|---|
-| Photoshop, oylik to‘lov (yillik shartnoma) | 22,99 $ / oy | 277 400 / oy |
-| Photoshop, yil uchun oldindan | 263,88 $ / yil | 3 183 700 / yil |
-| Photography (Photoshop va Lightroom, 1 TB) | 19,99 $ / oy | 241 200 / oy |
-| Firefly Pro (Photoshop faqat veb va mobil) | 19,99 $ / oy | 241 200 / oy |
-| Jamoa uchun Photoshop, bir litsenziya | 37,99 $ / oy | 458 300 / oy |
+| Photoshop, oyma-oy (yillik majburiyat) | 10,29 $ / oy | 124 600 / oy |
+| Photoshop, shunday 12 oylik to‘lov jami | 123,48 $ / yil | 1 494 900 / yil |
+| Photography (Photoshop va Lightroom, 1 TB) | 13,43 $ / oy | 162 600 / oy |
+| Firefly Pro (Photoshop faqat veb va mobil) | 22,39 $ / oy | 271 100 / oy |
+| Creative Cloud Pro | 38,07 $ / oy | 460 900 / oy |
+| Jamoa uchun bitta dastur, bir litsenziya (QQSsiz) | 35,99 $ dan / oy | 435 700 dan / oy |
 
-Talaba va o‘qituvchilarga Photoshop alohida emas, Creative Cloud Pro paketi birinchi yil 19,99 $ dan taklif qilinadi, keyin 39,99 $ ([Adobe](https://www.adobe.com/creativecloud/plans.html)). Tasdiqlash talab qilinadi.
+Talaba va o‘qituvchilarga Photoshop alohida emas, Creative Cloud Pro paketi 38,07 dollar o‘rniga oyiga 8,95 dollarga (taxminan 108 400 so‘m) taklif qilinadi ([Adobe](https://www.adobe.com/creativecloud/plans.html)). Maqom tasdiqlanadi. Keyinroq bu narx qancha bo‘lishini sahifada tekshiring.
 
-Oylik to‘lovli tarif bir yilda 22,99 × 12 = 275,88 $, ya’ni oldindan to‘lashdan 12 $ qimmat.
+Yil uchun birdaniga oldindan to‘lash va majburiyatsiz bir oylik tarifning O‘zbekistondagi narxini bilmaymiz: ularni Adobe sahifasida yoki to‘lov oynasida ko‘rasiz.
 
 ## Umrbod (bir martalik) Photoshop bormi
 
-Yo‘q, to‘liq Photoshop uchun yo‘q. Bir marta to‘lanadigan yagona yaqin variant — [Photoshop Elements 2027](https://www.adobe.com/products/photoshop-elements.html): soddalashtirilgan boshqa dastur, 2027-yil 4-yanvargacha chegirmada 69,99 $ (odatda 99,99 $). Litsenziya ham umrbod emas: 3 yil amal qiladi. 69,99 $ so‘mda taxminan 844 400, yiliga 281 500.
+Yo‘q, to‘liq Photoshop uchun yo‘q. Bir marta to‘lanadigan yagona yaqin variant — [Photoshop Elements 2027](https://www.adobe.com/products/photoshop-elements.html): soddalashtirilgan boshqa dastur, AQSH sahifasida 2027-yil 4-yanvargacha chegirmada 69,99 $ (odatda 99,99 $). Litsenziya ham umrbod emas: 3 yil amal qiladi. 69,99 $ so‘mda taxminan 847 300, yiliga 282 400; O‘zbekiston uchun narxni to‘lov oynasida tekshiring.
 
 Telefondagi Photoshop ilovasi bepul yuklanadi, ayrim imkoniyatlar ilova ichida pullik. Umrbod «aktivatsiya» sotadigan e’lonlar rasmiy emas.
 
 ## Qanday sotib olish: qadamlar
 
-1. [Tariflar sahifasini](https://www.adobe.com/products/photoshop/plans.html) oching.
+1. [Tariflar sahifasini](https://www.adobe.com/creativecloud/plans.html) oching.
 2. Yakka, talaba yoki biznes bo‘limini tanlang.
 3. To‘lov davrini tekshiring: **oylik** yoki **yillik oldindan**.
 4. Avval **Free trial** bilan 7 kun sinab ko‘ring; muddat tugagach obuna o‘zi pullik bo‘ladi.
@@ -50,7 +52,7 @@ O‘rnatish tartibi alohida: [Photoshop yuklab olish](/blog/photoshop-yuklab-oli
 
 Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyiha. Obunani tanlashdan oldin bitta savol bering: oyiga nechta banner kerak?
 
-Shartli hisob: oyiga 3 ta banner chiqaradigan do‘kon uchun 277 400 so‘mlik obuna har bannerga 92 500 so‘m qo‘shadi, 20 ta bannerga esa 13 900 so‘m. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi elektronika do‘konlarida $0,39, ta’limda $1,59: banner sifatidan ko‘ra taklifni sinash ko‘proq ta’sir qiladi. Bu reklama raqamlari, sotuv emas.
+Shartli hisob: oyiga 3 ta banner chiqaradigan do‘kon uchun 124 600 so‘mlik obuna har bannerga 41 500 so‘m qo‘shadi, 20 ta bannerda esa 6 200 so‘m. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi elektronika do‘konlarida $0,39, ta’limda $1,59: banner sifatidan ko‘ra taklifni sinash ko‘proq ta’sir qiladi. Bu reklama raqamlari, sotuv emas.
 
 Ikkinchi xarajatni ham sanang: dasturni o‘rganadigan odamning vaqti ham pul, birinchi maketlar uzoq chiqadi.
 
@@ -58,9 +60,9 @@ Shuning uchun amaliy qoida: kam banner bo‘lsa, shablon yoki dizaynerga topshir
 
 ## Obunani bekor qilishda nimaga e’tibor berish
 
-Yillik shartnoma oylik to‘lovda bo‘lsa, «oylik» degan so‘z aldamasin: majburiyat 12 oy. Adobe [shartlariga](https://helpx.adobe.com/account/individual/terms-policies-and-regulations/adobe-subscription-terms.html) ko‘ra, 14 kundan keyin bekor qilinsa, qolgan summaning 50 foizi undirilishi mumkin; 14 kun ichida pul qaytariladi. Mamlakatga qarab shartlar farq qilishi mumkin.
+Yillik shartnoma oylik to‘lovda bo‘lsa, «oylik» degan so‘z aldamasin: majburiyat 12 oy. Adobe [shartlariga](https://helpx.adobe.com/account/individual/terms-policies-and-regulations/adobe-subscription-terms.html) (AQSH bo‘limi) ko‘ra, 14 kundan keyin bekor qilinsa, qolgan summaning 50 foizi undirilishi mumkin; 14 kun ichida pul qaytariladi. Mamlakatga qarab shartlar farq qilishi mumkin.
 
-Shartli misol: 9-oyda bekor qilsangiz, qolgan 3 oy 68,97 $, yarmi 34,49 $ (taxminan 416 100 so‘m).
+Shartli misol: 9-oyda bekor qilsangiz, qolgan 3 oy 30,87 $, yarmi taxminan 15,44 $ (186 900 so‘mcha).
 
 ## Muammo va yechim
 
@@ -85,13 +87,13 @@ PSD ochib narxni almashtirish yetarli bo‘lsa, brauzerdagi [Photopea](/blog/pho
 
 ## Kompaniya uchun hisoblash
 
-Ikki dizaynerli jamoa uchun shartli misol: 2 × 37,99 $ = 75,98 $ oyiga, ya’ni taxminan 916 700 so‘m, yilda 11,0 million so‘m atrofida. Bunga kompyuter narxi, shriftlar va fotolar litsenziyasi kirmaydi. To‘lovdan oldin uch narsani aniqlang: nechta odam haqiqatan PSD tahrirlaydi, qolganlarga ko‘rish yetadimi, va obuna kompaniya pochtasiga ochilganmi. Xodim ketganda litsenziya boshqasiga biriktiriladi, shaxsiy akkauntda bo‘lsa esa fayllar bilan birga ketadi.
+Ikki dizaynerli jamoa uchun shartli misol: 2 × 35,99 $ = 71,98 $ oyiga (QQSsiz), ya’ni taxminan 871 400 so‘m, yilda 10,5 million so‘m atrofida. Bunga kompyuter narxi, shriftlar va fotolar litsenziyasi kirmaydi. To‘lovdan oldin uch narsani aniqlang: nechta odam haqiqatan PSD tahrirlaydi, qolganlarga ko‘rish yetadimi, va obuna kompaniya pochtasiga ochilganmi. Xodim ketganda litsenziya boshqasiga biriktiriladi, shaxsiy akkauntda bo‘lsa esa fayllar bilan birga ketadi.
 
 ## Savol-javob
 
 ### Fotoshop bir oyga qancha turadi?
 
-Yillik shartnomada oyiga 22,99 $ (AQSH sahifasi, dekabr 2026). Bitta oylik, majburiyatsiz tarif narxini sahifada ko‘rmadik.
+Yillik majburiyat bilan oyiga 10,29 $, ya’ni 124 600 so‘mcha (O‘zbekistondan ochilgan sahifa, dekabr 2026, QQS bilan). Majburiyatsiz bir oylik tarif narxini bilmaymiz.
 
 ### Photoshop Mac uchun alohida narxdami?
 

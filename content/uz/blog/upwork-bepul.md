@@ -1,7 +1,8 @@
 ---
 title: Upwork bepulmi: Connects, komissiya va tekin imkoniyatlar
 description: Upwork bepul ro‘yxatdan o‘tish va e’lon joylashga ruxsat beradi, lekin Connects va komissiya pullik. Bepul Connects, narx jadvali va promo kod firibi.
-date: 2026-12-24
+date: 2026-12-25
+updated: 2026-12-25
 slug: upwork-bepul
 type: article
 tags: Upwork, upwork bepul, Connects, frilans, komissiya
@@ -33,7 +34,7 @@ Connects — taklif yuborishdagi ichki birlik. Upwork’ning [bepul Connects haq
 - Qo‘shimchasi taxminan $0,15 dan, kamida 10 tadan sotiladi.
 - Freelancer Plus oyiga $19,99, unga 100 ta Connects kiradi.
 
-Hisobingizga aynan qancha berilganini Connects tarixidan tekshiring: rasmiy sahifalar «mumkin» deb yozadi, kafolat yo‘q.
+Hisobingizga aynan qancha berilganini Connects tarixidan tekshiring: rasmiy sahifalar «mumkin» deb yozadi, kafolat yo‘q. Muhim istisno: [Upwork yordam sahifasiga](https://support.upwork.com/hc/en-us/articles/211062898) ko‘ra, ayrim yangi frilanserlar birinchi taklifdan oldin Connects sotib olishi yoki Freelancer Plus’ga ulanishi shart, hatto taklifnomaga javob berishda ham. Sizda shunday talab bo‘lsa, bepul boshlab bo‘lmaydi.
 
 ## Oyiga 10 ta Connects bilan nima qilish mumkin
 

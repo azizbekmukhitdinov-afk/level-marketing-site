@@ -2,6 +2,7 @@
 title: Adobe Firefly: price, licence and prompts for business
 description: What Adobe Firefly is, whether it is free, what credits cost in December 2026 and if it is safe for ads. Three copyable prompts and a credit calculation.
 date: 2026-12-10
+updated: 2026-12-25
 slug: adobe-firefly-for-business
 type: article
 tags: Adobe Firefly, AI images, Photoshop, generative fill, brand
@@ -9,7 +10,7 @@ key: adobe-firefly-biznes-uchun
 rubric: brend
 ---
 
-Adobe Firefly is Adobe's generative AI tool: it creates images and short videos from text, and inside Photoshop it edits photos with Generative Fill. Adobe describes the output of its own models as safe for commercial use. There is a limited free plan with daily generations, and paid plans start at $9.99 a month as of December 2026.
+Adobe Firefly is Adobe's generative AI tool: it creates images and short videos from text, and inside Photoshop it edits photos with Generative Fill. Adobe describes the output of its own models as safe for commercial use. There is a limited free plan with daily generations, and paid plans start at $11.19 a month when viewed from Uzbekistan (December 2026).
 
 ## What Adobe Firefly is and who needs it
 
@@ -25,21 +26,21 @@ Important caveat for Uzbekistan: I did not find an official list of supported co
 
 ## Adobe Firefly pricing and credits (December 2026)
 
-From [Adobe's official page](https://www.adobe.com/products/firefly/plans.html), per month, in US dollars:
+From the Adobe [plans page](https://www.adobe.com/creativecloud/plans.html) opened from Uzbekistan, per month, in US dollars (December 2026, VAT included, annual commitment billed monthly). Credits are from the [Firefly plans page](https://www.adobe.com/products/firefly/plans.html); the US version shows other prices (Standard is 9.99).
 
 | Plan | Price | Credits a month | Approx. images / 5-second videos | Concurrent requests |
 |---|---|---|---|---|
 | Free | 0 | daily limit | limited | 1 |
-| Standard | 9.99 | 2,000 | 400 / 20 | 2 |
-| Pro | 19.99 | 4,000 | 800 / 40 | 4 |
-| Pro Plus | 49.99 | 10,000 | 2,000 / 100 | 6 |
-| Premium (team) | 199.99 | 50,000 | 10,000 / 500 | 8 |
+| Standard | 11.19 | 2,000 | 400 / 20 | 2 |
+| Pro | 22.39 | 4,000 | 800 / 40 | 4 |
+| Pro Plus | 55.99 | 10,000 | 2,000 / 100 | 6 |
+| Premium | 223.99 | 50,000 | 10,000 / 500 | 8 |
 
-Credits are the internal currency of generations. Video, audio and partner models spend them. On some plans Adobe offers "unlimited" generations on selected models for the first year; the terms change, so read the page.
+Credits are the internal currency of generations. Video, audio and partner models spend them. Standard images and vectors are unlimited on paid plans, according to the FAQ on the same page. The plan table marks "unlimited" on selected models as a first-year offer, so read the terms of your plan before paying.
 
 ### Counting credits with Adobe's numbers
 
-On Standard, 2,000 credits = 400 images or 20 five-second videos. So roughly 5 credits per image and 100 per short clip. Illustrative example: an education centre wants 40 banner variants (3 attempts each) and 6 short videos. Images: 40 × 3 × 5 = 600 credits. Videos: 6 × 100 = 600, or 1,200 with two attempts. Total 1,800 credits, close to the Standard limit. Partner models may cost more, so watch usage in the first month.
+On Standard, 2,000 credits = 400 images or 20 five-second videos. So roughly 5 credits per image and 100 per short clip. Illustrative example: an education centre wants 40 banner variants (3 attempts each) and 6 short videos. Images: 40 × 3 × 5 = 600 credits. Videos: 6 × 100 = 600, or 1,200 with two attempts. Counted fully in credits that is 1,800, close to the Standard limit; if the images are made with the standard Firefly model and use no credits, only the 1,200 for video remain. Partner models may cost more, so watch usage in the first month.
 
 ## Adobe Firefly generative fill: what it does in Photoshop
 
@@ -89,7 +90,7 @@ For which tool fits which task, see the [AI tools comparison](/en/blog/ai-tools-
 ## Questions and answers
 
 ### Is Adobe Firefly free?
-There is a limited free plan with a daily limit. Real work needs a paid plan: as of December 2026 Standard costs $9.99 a month.
+There is a limited free plan with a daily limit. Real work needs a paid plan: as of December 2026 Standard costs $11.19 a month (Uzbekistan price, annual commitment).
 
 ### Can I use Firefly images in ads?
 Adobe calls the output of its own models safe for commercial use. For partner models the decision is yours, so read their terms. Consult a lawyer before a large campaign.

@@ -2,7 +2,7 @@
 title: After Effects explained: price, vs Premiere, and a motion brief
 description: What Adobe After Effects is, what it costs in December 2026, how it differs from Premiere Pro and CapCut, a learn-or-outsource calculation and a motion designer brief.
 date: 2026-12-12
-updated: 2026-12-24
+updated: 2026-12-25
 slug: after-effects-for-business
 type: article
 tags: After Effects, motion graphics, animation, video, Reels
@@ -20,9 +20,9 @@ Adobe's page lists for it: moving text and graphics, a 3D workspace, object trac
 
 ## After Effects price (December 2026)
 
-We checked the price on Adobe's [After Effects page](https://www.adobe.com/products/aftereffects.html). It depends on country, tax and promotions, and the page carries a "Special pricing on select plans" banner. On the page we saw, the annual plan billed monthly was US$10.29 a month including VAT. Yours may differ: look at the exact amount at checkout. The US [plans page](https://www.adobe.com/products/aftereffects/plans.html) lists $22.99 a month, so calculate with the amount on your own screen.
+Opened from Uzbekistan in December 2026, [Adobe’s plans page](https://www.adobe.com/creativecloud/plans.html) shows After Effects at US$10.29 a month (about 124,600 soums): VAT included, annual commitment billed monthly. The US page shows a higher price, US$22.99, which is why other sites quote different sums.
 
-Adobe has no separate page for Uzbekistan (adobe.com/uz returned a 404 on 12 December). We could not confirm that payment works from Uzbekistan and promise nothing. Start with the free trial.
+We have not tested paying with an Uzbek card. The yearly prepaid price and the price without a commitment are shown on Adobe’s page or at checkout. Start with the free trial.
 
 System requirements (processor, graphics card, memory) depend on the version; read them in Adobe's help centre, because on a weak computer animation will lag.
 
@@ -86,14 +86,14 @@ Adobe's page says After Effects can create Motion Graphics templates for Premier
 
 ## After Effects: learn it or outsource it (calculation)
 
-Illustrative example (all numbers approximate): you need 12 animated cards a year. Assumptions: an order costs 500,000 soums each; your hour is worth 30,000 soums; the dollar rate is 13,000 soums; learning takes 60 hours; one card takes 3 hours.
+Illustrative example (all numbers approximate): you need 12 animated cards a year. Assumptions: an order costs 500,000 soums each; your hour is worth 30,000 soums; the dollar rate is 12,106 soums (Central Bank, 25 December 2026); learning takes 60 hours; one card takes 3 hours.
 
 | Option | Calculation | First year |
 |---|---|---|
 | Outsource | 12 × 500,000 | 6,000,000 soums |
-| Do it yourself | subscription 12 × $10.29 × 13,000 ≈ 1,600,000; learning 60 × 30,000 = 1,800,000; production 12 × 3 × 30,000 = 1,080,000 | ≈ 4,500,000 soums |
+| Do it yourself | subscription 12 × $10.29 × 12,106 ≈ 1,500,000; learning 60 × 30,000 = 1,800,000; production 12 × 3 × 30,000 = 1,080,000 | ≈ 4,400,000 soums |
 
-Doing it yourself gets cheaper from the second year (≈ 2,700,000 soums), but the break-even point is about 8 animations a year. If you need fewer, outsourcing is cheaper. Put in your own numbers: the value of your hour and the number of cards change the result.
+Doing it yourself gets cheaper from the second year (≈ 2,600,000 soums), but the break-even point is about 8 animations a year. If you need fewer, outsourcing is cheaper. Put in your own numbers: the value of your hour and the number of cards change the result.
 
 ## What brief to give a motion designer
 
@@ -118,7 +118,7 @@ No, it is a paid subscription; there is only a trial period. Unofficial "free do
 
 ### How much does After Effects cost?
 
-In December 2026 Adobe's page showed the annual plan billed monthly at US$10.29 a month including VAT (under a special-pricing banner). Check the price for your country on the page.
+Opened from Uzbekistan in December 2026, Adobe shows US$10.29 a month (about 124,600 soums), VAT included, annual commitment billed monthly.
 
 ### Can I edit Reels in After Effects?
 

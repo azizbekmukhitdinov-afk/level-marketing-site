@@ -2,6 +2,7 @@
 title: Coursera вход: как зайти в аккаунт на сайте и в приложении
 description: Coursera вход на coursera.org и в приложении: Google или Apple, вход через организацию, восстановление пароля и что делать с двумя аккаунтами.
 date: 2026-12-24
+updated: 2026-12-25
 slug: coursera-vhod
 type: article
 tags: Coursera, Coursera вход, онлайн-курсы, восстановление пароля, SSO
@@ -25,7 +26,7 @@ Coursera вход открывается на официальном сайте 
 
 ## Вход в приложении на телефоне
 
-По [странице о мобильном приложении](https://www.coursera.support/s/article/learner-000001541) оно работает на iOS 16 и новее и на Android 8 и новее.
+По [странице о мобильном приложении](https://www.coursera.support/s/article/learner-000001541) оно работает на iOS 16 и новее и на Android 8 и новее. При этом [страница App Store](https://apps.apple.com/uz/app/id736535961) в декабре 2026 требует iOS 26, поэтому на старом iPhone входите через браузер.
 
 1. Установите приложение из App Store или Google Play и проверьте, что разработчик — Coursera.
 2. Откройте его и войдите тем же способом, что и на компьютере.

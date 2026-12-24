@@ -1,7 +1,8 @@
 ---
 title: After Effects narxi: obuna oyiga va yiliga so‘mda
-description: After Effects narxi 2026-yil dekabrda: AQSH sahifasida oyiga 22,99 dollar, yillik summa so‘mda, erta bekor qilish to‘lovi, jamoa va talaba tariflari.
+description: After Effects narxi O‘zbekistonda, 2026-yil dekabr: oyiga 10,29 dollar QQS bilan, yillik summa so‘mda, erta bekor qilish, jamoa va talaba tariflari.
 date: 2026-12-24
+updated: 2026-12-25
 slug: after-effects-narxi
 type: article
 tags: After Effects, narx, Adobe obunasi, tarif, motion dizayn
@@ -10,34 +11,35 @@ rubric: biznes
 cohort: reach
 ---
 
-After Effects narxi [Adobe’ning rasmiy sahifasida](https://www.adobe.com/products/aftereffects/features.html) shaxsiy foydalanuvchiga oyiga 22,99 AQSH dollari (yillik majburiyat, oyma-oy to‘lov; 2026-yil dekabr). 24-dekabrdagi Markaziy bank kursi bo‘yicha bu taxminan 277 000 so‘m. Narx mamlakat va soliqqa qarab boshqacha chiqadi, aniq summani to‘lov oynasida ko‘rasiz.
+After Effects narxi shaxsiy foydalanuvchiga oyiga 10,29 AQSH dollari, ya’ni taxminan 124 600 so‘m. Sahifa O‘zbekistondan ochilganda [Adobe shu narxni ko‘rsatadi](https://www.adobe.com/creativecloud/plans.html) (2026-yil dekabr): QQS bilan, yillik majburiyat, oyma-oy to‘lov. AQSH sahifasida narx yuqoriroq, 22,99 dollar, shuning uchun boshqa saytlarda boshqa summalarni uchratasiz.
 
 Bu mustaqil qo‘llanma, Adobe sahifasi emas. Karta ma’lumotini faqat adobe.com domenida kiriting.
 
 ## Tariflar jadvali
 
-Quyidagi summalar AQSH dollaridagi sahifadan; hammasi yillik reja, oyma-oy to‘lov.
+Summalar AQSH dollarida, Adobe ularni O‘zbekiston uchun shunday ko‘rsatadi.
 
 | Tarif | Oyiga | Nima kiradi |
 |---|---|---|
-| After Effects (shaxsiy) | $22,99 | bitta dastur, 100 GB xotira |
-| Creative Cloud Pro (shaxsiy) | $69,99; yangi obunachiga dastlabki 3 oy $34,99 | 20 dan ortiq dastur |
-| Creative Cloud Pro (talaba, o‘qituvchi) | birinchi yil $19,99, keyin $39,99 | 20 dan ortiq dastur, maqom tekshiriladi |
-| After Effects for teams | $37,99 har bir litsenziya | biznes boshqaruvi |
+| After Effects (shaxsiy) | $10,29 | bitta dastur, 100 GB xotira |
+| Creative Cloud Standard (shaxsiy) | $29,92 | Adobe dasturlari to‘plami |
+| Creative Cloud Pro (shaxsiy) | $38,07 | 20 dan ortiq dastur |
+| Creative Cloud Pro (talaba, o‘qituvchi) | $38,07 o‘rniga $8,95 | 20 dan ortiq dastur, maqom tekshiriladi |
+| Jamoa uchun bitta dastur | har bir litsenziya $35,99 dan, QQSsiz | biznes boshqaruvi |
 
-Aksiyalar o‘zgarib turadi. O‘zbekistondan chiqarilgan karta bilan to‘lov o‘tishini tasdiqlay olmadik.
+Shaxsiy tariflar QQS bilan, yillik majburiyat va oyma-oy to‘lov sharti bilan berilgan. Talaba narxi keyinchalik qancha bo‘lishini bilmaymiz. Narx va aksiyalar o‘zgaradi, O‘zbekistonda chiqarilgan karta bilan to‘lovni esa sinab ko‘rmadik.
 
 ## Yiliga qancha bo‘ladi: so‘mda hisob
 
-Kurs: 1 dollar = 12 064,88 so‘m ([Markaziy bank](https://cbu.uz/uz/arkhiv-kursov-valyut/json/USD/), 24.12.2026). Bank konvertatsiyasi va soliq qo‘shilishi mumkin.
+Kurs: 1 dollar = 12 106,23 so‘m ([Markaziy bank](https://cbu.uz/uz/arkhiv-kursov-valyut/json/USD/), 25.12.2026). Bank konvertatsiyasi qo‘shilishi mumkin.
 
 | Variant | Yiliga, dollar | Yiliga, so‘m (taxminan) |
 |---|---|---|
-| Bitta After Effects | 275,88 | 3 328 000 |
-| Creative Cloud Pro, birinchi yil aksiya bilan | 734,88 | 8 866 000 |
-| Jamoa uchun bitta litsenziya | 455,88 | 5 500 000 |
+| Bitta After Effects | 123,48 | 1 494 900 |
+| Creative Cloud Pro | 456,84 | 5 530 600 |
+| Jamoa uchun bitta litsenziya, QQSsiz | 431,88 dan | 5 228 400 dan |
 
-Creative Cloud Pro hisobi: 3 × 34,99 + 9 × 69,99. Ikkinchi yildan aksiya yo‘q.
+Bular 12 ta oylik to‘lov: 12 × 10,29, 12 × 38,07 va 12 × 35,99. Yil uchun bir yo‘la to‘lash va majburiyatsiz oylik narxni Adobe sahifasida yoki to‘lov oynasida ko‘rasiz.
 
 ## Sotib olish va narxni tekshirish: qadamlar
 
@@ -53,13 +55,13 @@ Avval 7 kunlik sinovni olsangiz bo‘ladi: [After Effects bepulmi](/blog/after-e
 
 [Adobe obuna shartlariga](https://www.adobe.com/legal/subscription-terms.html) ko‘ra, birinchi 14 kunda bekor qilsangiz, pul to‘liq qaytadi. Keyin yillik rejaning oylik to‘lovida qolgan majburiyatning 50 foizi bir yo‘la olinadi.
 
-Shartli misol: 3 oy to‘lab, bekor qildingiz. Qoldi 9 oy × 22,99 = 206,91 dollar; yarmi 103,46 dollar, ya’ni taxminan 1 248 000 so‘m. Shuning uchun «bir oy ishlatib ko‘raman» deb yillik rejani tanlamang.
+Bu shartlarning AQSH tahriridagi qoida; o‘zingizniki bilan rasmiylashtirishda tanishing. Shartli misol: 3 oy to‘lab, bekor qildingiz. Qoldi 9 oy × 10,29 = 92,61 dollar; yarmi 46,31 dollar, ya’ni taxminan 560 600 so‘m. Shuning uchun «bir oy ishlatib ko‘raman» deb yillik rejani tanlamang.
 
 ## Level Marketing tajribasi: obuna o‘zini oqlaydimi
 
 Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va Reels’ni 48 soatda tayyorlaymiz. After Effects obunasini hisoblaganda dastur narxini emas, bitta tayyor videoga tushadigan ulushni ko‘ring.
 
-Shartli hisob: oyiga 277 000 so‘mlik obuna bilan 2 ta animatsion lavha chiqarsangiz, har biriga 138 500 so‘m; 10 ta chiqarsangiz, 27 700 so‘m. Bunga odam vaqti kirmaydi, u odatda obunadan qimmatroq.
+Shartli hisob: oyiga 124 600 so‘mlik obuna bilan 2 ta animatsion lavha chiqarsangiz, har biriga 62 300 so‘m; 10 ta chiqarsangiz, 12 460 so‘m. Bunga odam vaqti kirmaydi, u odatda obunadan qimmatroq.
 
 O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘tkazib, hook, ushlab turish va lid narxini solishtirganmiz; hook va uzunlik qoidalarimiz shundan chiqqan. Maslahatimiz: animatsiyaga pul tikishdan oldin oddiy video bilan taklifning o‘zini sinang. Kreativlaringizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 
@@ -83,7 +85,7 @@ Obunasiz bitta video kerak bo‘lsa, dizaynerga buyurtma bering. Dastur nima qil
 | Ehtiyoj | Tanlov |
 |---|---|
 | Faqat animatsiya | bitta dastur |
-| After Effects, Premiere va Photoshop birga | Creative Cloud Pro |
+| After Effects, Premiere va Photoshop birga | uchta alohida dastur $30,87, Creative Cloud Standard to‘plami $29,92; to‘lovdan oldin to‘plam tarkibini Adobe sahifasida solishtiring |
 | Talaba | ta’lim tarifi |
 | Kompaniyada bir necha xodim | teams |
 | Yiliga bir marta intro | sinov yoki buyurtma |
@@ -110,7 +112,7 @@ Javoblarni yozib qo‘ying. Ikkinchi savolga «hozircha hech kim» desangiz, avv
 
 ### After Effects narxi oyiga qancha?
 
-AQSH sahifasida bitta dastur uchun yillik rejada 22,99 dollar. Mintaqaga qarab farq qiladi.
+O‘zbekistondan ochilganda Adobe oyiga 10,29 dollar (taxminan 124 600 so‘m) ko‘rsatadi: QQS bilan, yillik reja, oyma-oy to‘lov. AQSH sahifasida 22,99 dollar.
 
 ### Yillik obunani oyma-oy to‘lasa, xohlagan payt to‘xtatsa bo‘ladimi?
 

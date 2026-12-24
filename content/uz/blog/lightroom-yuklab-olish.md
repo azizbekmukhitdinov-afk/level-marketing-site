@@ -2,6 +2,7 @@
 title: Lightroom yuklab olish: telefon va kompyuterga rasmiy yo‘l
 description: Lightroom yuklab olish: Android va iPhone uchun rasmiy do‘kon havolalari, kompyuterga Creative Cloud orqali o‘rnatish, talablar, narx va soxta fayllar.
 date: 2026-12-24
+updated: 2026-12-25
 slug: lightroom-yuklab-olish
 type: article
 tags: Lightroom, yuklab olish, foto muharrir, Adobe, telefon
@@ -44,7 +45,7 @@ Nomlarni adashtirmang: **Lightroom** — bulutda saqlaydigan versiya, **Lightroo
 
 ## Narxi: nima bepul, nima pullik
 
-Ilova do‘konlarida u «bepul, ichki xaridlar bilan» ko‘rinadi: asosiy tuzatishlar telefonda ishlaydi, ba’zi funksiyalar premium. Kompyuter versiyasi uchun [tariflar sahifasida](https://www.adobe.com/products/photoshop-lightroom/plans.html) Lightroom rejasi oyiga 11,99 dollar (yillik shartnoma, oylik to‘lov), 7 kunlik sinov bilan. To‘lovni O‘zbekiston kartasidan o‘tkazish mumkinligi rasmiy tasdiqlanmagan — avval sinovni rasmiy shartlari bilan ko‘ring va bekor qilish sanasini yozib qo‘ying.
+Ilova do‘konlarida u «bepul, ichki xaridlar bilan» ko‘rinadi: asosiy tuzatishlar telefonda ishlaydi, ba’zi funksiyalar premium. Kompyuter versiyasi uchun [tariflar sahifasida](https://www.adobe.com/products/photoshop-lightroom/plans.html) O‘zbekistondan ochilganda (2026-yil dekabr) Lightroom rejasi oyiga 6,71 dollar (QQS bilan, yillik majburiyat, oylik to‘lov), 7 kunlik sinov bilan. To‘lovni O‘zbekiston kartasidan o‘tkazish mumkinligi rasmiy tasdiqlanmagan — avval sinovni rasmiy shartlari bilan ko‘ring va bekor qilish sanasini yozib qo‘ying.
 
 AI funksiyalari (shovqinni kamaytirish, ortiqcha buyumni olib tashlash) haqida: [Lightroom AI nima](/blog/lightroom-ai-biznes-uchun/).
 

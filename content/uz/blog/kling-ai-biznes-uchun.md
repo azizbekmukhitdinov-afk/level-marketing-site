@@ -1,8 +1,8 @@
 ---
 title: Kling AI: narxlar, kreditlar va biznes uchun video
-description: Kling AI 2026-yil dekabr holatiga: Standard, Pro, Premier va Ultra+ narxi, kreditlar, tijorat huquqi, mahsulot rasmidan video uchun prompt va so‘mdagi hisob-kitob.
+description: Kling AI 2026-yil dekabr holatiga: Standard, Pro, Premier va Ultra narxi, kreditlar, tijorat huquqi, mahsulot rasmidan video uchun prompt va so‘mdagi hisob-kitob.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-25
 slug: kling-ai-biznes-uchun
 type: article
 tags: Kling AI, AI video, rasmdan video, reklama videosi, sun’iy intellekt
@@ -10,7 +10,7 @@ key: kling-ai-biznes-uchun
 rubric: video
 ---
 
-Kling AI — matn yoki rasmdan qisqa video yasaydigan sun’iy intellekt xizmati. 2026-yil dekabr holatiga u bepul Basic rejani va to‘rtta pullik tarifni taklif qiladi: Standard ($10), Pro ($37) hamda yuqori Premier va Ultra (ularning narxi Kling’ning turli sahifalarida har xil ko‘rsatilgan). Tijorat maqsadida foydalanish va suv belgisini olib tashlash faqat pullik tariflarda berilgan. Quyida narx, kredit hisobi va tayyor prompt.
+Kling AI — matn yoki rasmdan qisqa video yasaydigan sun’iy intellekt xizmati. 2026-yil dekabr holatiga u bepul Basic rejani va to‘rtta pullik tarifni taklif qiladi: Standard ($10), Pro ($37), Premier ($92) va Ultra ($180). Tijorat maqsadida foydalanish va suv belgisini olib tashlash faqat pullik tariflarda berilgan. Quyida narx, kredit hisobi va tayyor prompt.
 
 ## Kling AI nima qiladi: rasmdan va matndan video
 
@@ -22,17 +22,17 @@ Rasmiy saytda ko‘rsatilgan so‘nggi modellar: Kling 4.0 (dinamik harakat, Omn
 
 Kling AI qancha turadi? Narx oyiga dollarda, kreditlar bilan beriladi. Quyidagi jadval rasmiy sahifadan 2026-yil dekabr holatiga olingan; birinchi oy uchun 30% chegirma bor, keyingi oylarda narx boshqacha.
 
-| Tarif | Ro‘yxat narxi (oyiga) | Birinchi oydan keyin | Kredit / oy | 100 kredit narxi |
+| Tarif | Ro‘yxat narxi (oyiga) | Birinchi oydan keyin | Kredit / oy | 100 kredit narxi (birinchi oydan keyin) |
 |---|---|---|---|---|
 | Basic | bepul | — | obuna kreditlari yo‘q | — |
-| Standard | $10 | $8,8 | 660 | $1,06 |
-| Pro | $37 | $32,56 | 3 000 | $0,87 |
-| Premier | $207 | $181,99 | 18 000 (8K–38K tanlanadi) | $0,81 |
-| Ultra+ | $619 | $544,99 | 57 000 | $0,76 |
+| Standard | $10 | $8,8 | 660 | $1,33 |
+| Pro | $37 | $32,56 | 3 000 | $1,09 |
+| Premier | $92 | $80,96 | 8 000 | $1,01 |
+| Ultra | $180 | $159,99 | 26 000 | $0,62 |
 
-Yuqori tariflar haqida: [Kling’ning 2026-yil iyuldagi maqolasida](https://kling.ai/blog/kling-video-3-0-credit-cost-guide) Premier asosiy narxi $92 va 8 000 kredit, Ultra esa $180 va 26 000 kredit deb ko‘rsatilgan, bu yuqoridagi Premier va Ultra+ qatorlaridan farq qiladi. Sotib olishdan oldin o‘z hisobingizdagi obuna sahifasida narx va kreditni tekshiring.
+Obuna sahifasida Premier va Ultra’ning kreditlari boshqacha variantlari ham uchraydi, shuning uchun sotib olishdan oldin narx va kreditni o‘z hisobingizda solishtiring.
 
-Manba: [kling.ai/app/membership](https://kling.ai/app/membership/membership-plan). Narxlar aksiyalar bilan o‘zgaradi, to‘lashdan oldin sahifani qayta tekshiring.
+Manba: [Kling’ning rasmiy tariflar fayli](https://kling.ai/llms.txt), xarid esa [obuna sahifasida](https://kling.ai/app/membership/membership-plan). Obunaning oylik krediti keyingi oyga o‘tmaydi. Narxlar aksiyalar bilan o‘zgaradi, to‘lashdan oldin sahifani qayta tekshiring.
 
 Jadvaldan ikki xulosa. Birinchisi: kredit qancha ko‘p bo‘lsa, 100 kredit shuncha arzon, ammo Standard’dan Pro’ga o‘tganda narx 3,7 baravar oshadi, kredit esa 4,5 baravar. Ikkinchisi: Standard’dagi 660 kredit kichik sinov uchun yetadi, haqiqiy mahsulot katalogi uchun emas (hisob pastda).
 
@@ -52,11 +52,11 @@ Shartli misol (raqamlar rasmiy emas, o‘zingiz tekshiring): internet-do‘konda
 
 - Kerakli urinishlar: 10 × 3 × 3 = 90.
 - Kreditlar: 90 × 60 = 5 400.
-- Standard narxi bilan (100 kredit = $1,06): 5 400 ÷ 100 × 1,06 = **$57,2**.
-- Pro narxi bilan ($0,87): **$47,0**, taxminan 587 500 so‘m (1 dollar = 12 500 so‘m deb shartli olindi).
-- Ultra+ narxi bilan ($0,76): $41,0.
+- Standard narxi bilan (100 kredit = $1,33): 5 400 ÷ 100 × 1,33 ≈ **$72**.
+- Pro narxi bilan ($1,09): **$58,9**, taxminan 736 000 so‘m (1 dollar = 12 500 so‘m deb shartli olindi).
+- Ultra narxi bilan ($0,62): $33,5.
 
-Muhim narsa — oylik limit. Standard’dagi 660 kredit = 11 urinish: bu bitta mahsulotga zo‘rg‘a yetadi. Pro’dagi 3 000 kredit = 50 urinish: ikki oyga yoki ikki akkauntga cho‘ziladi. Demak, Pro eng kichik haqiqiy ishchi tarif; Standard faqat sinov.
+Muhim narsa — oylik limit. Klip 60 kredit bo‘lsa, Standard’dagi 660 kredit = 11 urinish (Kling’ning o‘zi oddiy 720p videoni 20 kreditdan hisoblaydi, unda taxminan 33 ta chiqadi): bu bitta mahsulotga zo‘rg‘a yetadi. Pro’dagi 3 000 kredit = 50 urinish: ikki oyga cho‘ziladi. Demak, Pro eng kichik haqiqiy ishchi tarif; Standard faqat sinov.
 
 ## Level Marketing tajribasi: AI video va reklama natijasi
 

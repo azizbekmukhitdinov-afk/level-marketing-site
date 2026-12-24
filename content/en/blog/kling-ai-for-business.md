@@ -2,7 +2,7 @@
 title: Kling AI: prices, credits and video for business
 description: Kling AI as of December 2026: Standard, Pro, Premier and Ultra+ prices, credits, commercial use, an image-to-video prompt for products and a worked cost example.
 date: 2026-12-10
-updated: 2026-12-23
+updated: 2026-12-25
 slug: kling-ai-for-business
 type: article
 tags: Kling AI, AI video, image to video, video ads, artificial intelligence
@@ -10,7 +10,7 @@ key: kling-ai-biznes-uchun
 rubric: video
 ---
 
-Kling AI is a service that turns text or a photo into a short video. As of December 2026 it has a free Basic plan and four paid ones: Standard ($10), Pro ($37), higher Premier and Ultra tiers, whose prices differ between Kling's own pages. Commercial use and watermark removal are listed only for the paid plans. Below: prices, credit maths and a ready prompt.
+Kling AI is a service that turns text or a photo into a short video. As of December 2026 it has a free Basic plan and four paid ones: Standard ($10), Pro ($37), Premier ($92) and Ultra ($180). Commercial use and watermark removal are listed only for the paid plans. Below: prices, credit maths and a ready prompt.
 
 ## What Kling AI does: video from a photo or text
 
@@ -22,17 +22,17 @@ The official site lists the latest models: Kling 4.0 (dynamic motion, Omni Refer
 
 How much does Kling AI cost? Prices are in dollars per month, with credits inside each plan. The table is taken from the official page as of December 2026; the first month has a 30% discount, later months cost more.
 
-| Plan | List price / month | After the first month | Credits / month | 100 credits |
+| Plan | List price / month | After the first month | Credits / month | 100 credits (after the first month) |
 |---|---|---|---|---|
 | Basic | free | — | no subscription credits | — |
-| Standard | $10 | $8.8 | 660 | $1.06 |
-| Pro | $37 | $32.56 | 3,000 | $0.87 |
-| Premier | $207 | $181.99 | 18,000 (8K–38K selectable) | $0.81 |
-| Ultra+ | $619 | $544.99 | 57,000 | $0.76 |
+| Standard | $10 | $8.8 | 660 | $1.33 |
+| Pro | $37 | $32.56 | 3,000 | $1.09 |
+| Premier | $92 | $80.96 | 8,000 | $1.01 |
+| Ultra | $180 | $159.99 | 26,000 | $0.62 |
 
-Note on the higher tiers: Kling's own [July 2026 article](https://kling.ai/blog/kling-video-3-0-credit-cost-guide) shows Premier at a $92 list price for 8,000 credits and Ultra at $180 for 26,000, unlike the Premier and Ultra+ rows above. Check the price and credits on the membership page in your account before buying.
+The membership page also shows Premier and Ultra variants with other credit amounts, so compare the price and credits in your own account before buying.
 
-Source: [kling.ai/app/membership](https://kling.ai/app/membership/membership-plan). Prices move with promotions, so reopen the page before you pay.
+Source: [Kling's official pricing file](https://kling.ai/llms.txt); you buy on the [membership page](https://kling.ai/app/membership/membership-plan). Unused monthly subscription credits do not roll over. Prices move with promotions, so reopen the page before you pay.
 
 Two takeaways. First, more credits mean cheaper credits, but going from Standard to Pro multiplies the price by 3.7 and the credits by 4.5. Second, Standard's 660 credits cover a small test, not a product catalogue (maths below).
 
@@ -52,11 +52,11 @@ Illustrative example (numbers are not official, verify them): an online shop has
 
 - Attempts needed: 10 × 3 × 3 = 90.
 - Credits: 90 × 60 = 5,400.
-- At Standard's rate (100 credits = $1.06): 5,400 ÷ 100 × 1.06 = **$57.2**.
-- At Pro's rate ($0.87): **$47.0**, roughly 587,500 soums (assuming 12,500 soums per dollar for illustration).
-- At Ultra+'s rate ($0.76): $41.0.
+- At Standard's rate (100 credits = $1.33): 5,400 ÷ 100 × 1.33 ≈ **$72**.
+- At Pro's rate ($1.09): **$58.9**, roughly 736,000 soums (assuming 12,500 soums per dollar for illustration).
+- At Ultra's rate ($0.62): $33.5.
 
-The real constraint is the monthly cap. Standard's 660 credits = 11 attempts, barely one product. Pro's 3,000 credits = 50 attempts, spread across two months. So Pro is the smallest plan for real work; Standard is a trial.
+The real constraint is the monthly cap. At 60 credits a clip, Standard's 660 credits = 11 attempts (Kling itself counts 20 credits for a basic 720p video, which gives about 33), barely one product. Pro's 3,000 credits = 50 attempts, spread across two months. So Pro is the smallest plan for real work; Standard is a trial.
 
 ## From Level Marketing's experience: AI video and ad results
 

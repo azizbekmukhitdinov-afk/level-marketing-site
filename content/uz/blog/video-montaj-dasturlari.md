@@ -2,7 +2,7 @@
 title: Video montaj uchun dasturlar: telefon va kompyuter uchun 2026
 description: Video montaj uchun dasturlar: CapCut, VN, Edits, Premiere, DaVinci taqqoslovi, so‘mdagi narx hisobi va montajchiga nusxa olinadigan topshiriq shabloni.
 date: 2026-10-22
-updated: 2026-12-23
+updated: 2026-12-25
 slug: video-montaj-dasturlari
 type: article
 tags: reels, video, montaj dasturlari
@@ -27,7 +27,7 @@ Video montaj uchun dasturlar ichida Reels va reklama roliklariga telefonda CapCu
 | [Microsoft Clipchamp](https://www.microsoft.com/en-us/microsoft-365/clipchamp) | Windows, brauzer | Bepul, 1080p gacha; 4K pullik | Kompyuterda oddiy rolik |
 | [Premiere (telefon)](https://www.adobe.com/products/premiere/app.html) | iPhone, Android | Bepul, generativ AI pullik | Telefonda aniqroq montaj |
 | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Windows, Mac, Linux | Bepul; Studio $295 bir marta | Rang, ovoz, murakkab montaj |
-| [Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | Windows, Mac | AQSH sahifasida oyiga $22,99 (yillik majburiyat) | Professional jamoalar |
+| [Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | Windows, Mac | O‘zbekistondan oyiga $10,29, QQS bilan (yillik majburiyat) | Professional jamoalar |
 | Final Cut Pro | Mac, iPad | Mac’da $299,99 bir marta yoki Apple Creator Studio obunasi | Mac’dagi professional montaj |
 
 Narx va shartlar mamlakat va do‘konga qarab farq qiladi, shuning uchun to‘lashdan oldin o‘z ilovangizdagi yakuniy summani ko‘ring. CapCut’ning O‘zbekiston App Store’idagi narxlari alohida yig‘ilgan: [CapCut narxi](/blog/capcut-narxi/).
@@ -52,7 +52,7 @@ Markaziy bankning 2026-yil 23-dekabrdagi kursi: 1 dollar = 12 058 so‘m ([cbu.u
 |---|---|---|
 | VN, Edits, iMovie, DaVinci bepul versiyasi | 0 | 0 |
 | CapCut Pro, oylik (O‘zbekiston App Store: $9,99) | 9,99 × 12 | 1 445 500 so‘m yiliga |
-| Premiere Pro, yillik majburiyat | 22,99 × 12 | 3 326 600 so‘m yiliga |
+| Premiere Pro, yillik majburiyat | 10,29 × 12 | 1 488 900 so‘m yiliga |
 | DaVinci Resolve Studio | 295 bir marta | 3 557 100 so‘m |
 | Final Cut Pro (Mac) | 299,99 bir marta | 3 617 300 so‘m |
 

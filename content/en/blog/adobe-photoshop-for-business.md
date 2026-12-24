@@ -2,12 +2,12 @@
 title: Adobe Photoshop explained: price, free options and PSD checklist
 description: What Adobe Photoshop is, its December 2026 price, online and free options, a Photoshop vs Canva vs Photopea vs Lightroom table, Meta banner size and PSD hand-over checklist.
 date: 2026-12-12
+updated: 2026-12-25
 slug: adobe-photoshop-for-business
 type: article
 tags: Adobe Photoshop, retouching, banner, PSD, Canva
 key: adobe-photoshop-biznes-uchun
 rubric: brend
-updated: 2026-12-24
 ---
 
 Adobe Photoshop is an editor for raster images, meaning photographs and pixel graphics: retouching, background replacement, building banners and layouts. It works in layers, so each element is edited separately. There is no free version, only a trial period; the price below comes from Adobe's page as of December 2026.
@@ -22,13 +22,14 @@ We already have a separate article about Generative Fill alone: [Photoshop AI: G
 
 ## Photoshop price (December 2026)
 
-We checked the price on Adobe's [Photoshop page](https://www.adobe.com/products/photoshop.html). It depends on country, tax and promotions, and the page carries a "Special pricing on select plans" banner. On the page we saw, Photoshop on the annual plan billed monthly was US$10.29 a month including VAT. The US [plans page](https://www.adobe.com/products/photoshop/plans.html) shows US$22.99, so go by the amount on your own screen.
+The Adobe [plans page](https://www.adobe.com/creativecloud/plans.html), opened from Uzbekistan, shows Photoshop at US$10.29 a month (about 124,600 soums): December 2026, VAT included, annual commitment billed monthly. The US version of the page shows US$22.99, which is why other sites quote a different sum.
 
 | Plan | What is included | Price |
 |---|---|---|
-| Photoshop (single app) | Photoshop on desktop, web and mobile, Firefly, generative credits, 100 GB cloud storage | $10.29 a month (as shown) |
-| Photography plan | According to Adobe, Lightroom and Photoshop together | see the price on Adobe's page |
-| Student and team plans | Separate terms | on Adobe's page |
+| Photoshop (single app) | Photoshop on desktop, web and mobile, Firefly, generative credits, 100 GB cloud storage | $10.29 a month |
+| Photography plan | Lightroom and Photoshop together, 1 TB | $13.43 a month |
+| Students and teachers: Creative Cloud Pro | instead of $38.07, status is verified | $8.95 a month |
+| Single app for a team | one licence, VAT not included | from $35.99 a month |
 
 Adobe has no separate page for Uzbekistan (adobe.com/uz returned a 404 on 12 December). We could not confirm that registration and payment work from Uzbekistan, so we promise nothing. Start with the "Free trial" and check that your card is accepted.
 
@@ -135,7 +136,7 @@ No, the AI features are tied to generative credits and come with a subscription.
 
 ### How much does Photoshop cost?
 
-In December 2026 Adobe's page showed the single app at US$10.29 a month (annual plan billed monthly, incl. VAT, under a special-pricing banner). Check the price for your country on the page.
+On the Adobe page opened from Uzbekistan it is US$10.29 a month, about 124,600 soums (December 2026; annual commitment billed monthly, VAT included). Check the amount on your own screen before paying.
 
 ## Conclusion
 

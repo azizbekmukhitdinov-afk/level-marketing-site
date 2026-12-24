@@ -2,6 +2,7 @@
 title: Adobe InDesign explained: price, free options and print PDFs
 description: What Adobe InDesign is, what it costs, whether a free online version exists and which PDF to send to a print shop. Steps for a 12-page catalogue and a comparison table.
 date: 2026-12-13
+updated: 2026-12-25
 slug: adobe-indesign-for-business
 type: article
 tags: Adobe InDesign, page layout, catalogue, print, design
@@ -19,15 +20,15 @@ When a document has many pages and changes often (prices updated, a product adde
 
 ## Adobe InDesign price in 2026: what the official page says
 
-As of December 2026 Adobe's official page lists the individual InDesign plan at US$22.99 per month (annual contract, billed monthly). Creative Cloud Pro (InDesign plus 20+ other apps) is normally US$69.99 per month, and US$34.99 per month for the first 3 months for new subscribers. InDesign for teams is US$37.99 per month per licence.
+Opened from Uzbekistan in December 2026, [Adobe’s plans page](https://www.adobe.com/creativecloud/plans.html) shows the individual InDesign plan at US$10.29 a month (about 124,600 soums): VAT included, annual commitment billed monthly. Creative Cloud Pro (InDesign plus 20+ other apps) is US$38.07 a month. For teams, a single app starts at US$35.99 per licence a month, VAT not included.
 
-These are figures from the US page. Ordering from Uzbekistan, payment methods and the price for your region can differ, and the official page does not guarantee that payment from Uzbekistan will work. Before subscribing, check the price and payment options for your own region on adobe.com.
+The US page is more expensive (InDesign US$22.99), which is why other sites show other sums. We have not tested paying with an Uzbek card; the price without a commitment is shown on Adobe’s page or at checkout.
 
 | Plan (official page, December 2026) | Price | Who it suits |
 |---|---|---|
-| InDesign, individual | $22.99/month | layout artist, small-business owner |
-| Creative Cloud Pro, individual | $69.99/month ($34.99 for the first 3 months) | a designer who also needs Photoshop and Illustrator |
-| InDesign for teams | $37.99/licence | 2+ staff, shared admin |
+| InDesign, individual | $10.29/month | layout artist, small-business owner |
+| Creative Cloud Pro, individual | $38.07/month | a designer who needs four or more Adobe apps |
+| Single app for teams | from $35.99/licence, VAT not included | 2+ staff, shared admin |
 
 ## Is Adobe InDesign free or online?
 
@@ -106,7 +107,7 @@ Phrase corrections as problems, not "I don't like it": "the price is hard to rea
 
 ## Does the subscription pay off: a simple calculation
 
-At $22.99 per month InDesign costs $275.88 a year (22.99 × 12). At 12,500 soums per dollar (illustrative rate), that is about 3,450,000 soums. The real question is how many layouts you need per year.
+At $10.29 a month InDesign costs $123.48 over 12 monthly payments (10.29 × 12). At the Central Bank rate of 25 December 2026 (12,106.23 soums per dollar), that is about 1,494,900 soums. The real question is how many layouts you need per year.
 
 - 1–2 catalogues a year: a one-off order to a designer is usually cheaper and faster than learning the program yourself.
 - A menu, price list or brochure updated every month: a subscription or an in-house employee pays off.

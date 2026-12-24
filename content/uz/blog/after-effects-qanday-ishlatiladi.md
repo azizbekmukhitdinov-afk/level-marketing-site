@@ -2,6 +2,7 @@
 title: After Effects qanday ishlatiladi: birinchi animatsiya
 description: After Effects qanday ishlatiladi: interfeys, 9:16 narx kartochkasi animatsiyasi (vaqt jadvali bilan), Roto Brush, kamera, Twixtor, eksport va so‘mda hisob.
 date: 2026-12-24
+updated: 2026-12-25
 slug: after-effects-qanday-ishlatiladi
 type: article
 tags: After Effects, motion dizayn, animatsiya, video montaj, Reels
@@ -145,9 +146,9 @@ Manba: [Render Queue’dan H.264](https://helpx.adobe.com/after-effects/desktop/
 
 Shartli misol, bozor narxi emas. Oyiga 8 ta narx kartochkasi kerak, buyurtmada bittasi 150 000 so‘m: jami 1 200 000 so‘m.
 
-O‘zingiz qilsangiz: After Effects yillik tarif, oyma-oy to‘lovda AQSH narxi bo‘yicha $22,99, 24.12.2026 [Markaziy bank kursida](https://cbu.uz/uz/arkhiv-kursov-valyut/) taxminan 277 000 so‘m. Tayyor shablonda har biriga 1,5 soat, soatingizni 50 000 so‘m desak, 8 × 75 000 = 600 000 so‘m. Jami 877 000 so‘m.
+O‘zingiz qilsangiz: After Effects yillik tarifi, oyma-oy to‘lovda — $10,29, QQS bilan (Adobe narxni O‘zbekistondan shunday ko‘rsatadi, 2026-yil dekabr), 25.12.2026 [Markaziy bank kursida](https://cbu.uz/uz/arkhiv-kursov-valyut/) taxminan 124 600 so‘m. Tayyor shablonda har biriga 1,5 soat, soatingizni 50 000 so‘m desak, 8 × 75 000 = 600 000 so‘m. Jami taxminan 725 000 so‘m.
 
-Lekin o‘rganishga shartli 30 soat ketadi: 1 500 000 so‘m. Oylik tejash 323 000 so‘m, ya’ni o‘rganish xarajati taxminan 5 oyda qoplanadi. Oyiga 3–4 ta rolik kerak bo‘lsa, buyurtma berish foydaliroq. Narxni to‘lov oynasida o‘z mamlakatingiz bo‘yicha tekshiring.
+Lekin o‘rganishga shartli 30 soat ketadi: 1 500 000 so‘m. Oylik tejash taxminan 475 000 so‘m, ya’ni o‘rganish xarajati 3–4 oyda qoplanadi. Oyiga 3–4 ta rolik kerak bo‘lsa, u 8–15 oyda qoplanadi va buyurtma berish foydaliroq. Narxni to‘lov oynasida tekshiring.
 
 ## Boshlovchilarning odatiy xatolari
 

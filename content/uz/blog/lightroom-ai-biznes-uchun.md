@@ -2,6 +2,7 @@
 title: Lightroom AI nima: Denoise, Generative Remove va narxlar
 description: Lightroom AI nima, 2026-yil dekabr narxlari, Denoise, Generative Remove, Lens Blur va maskalar; telefonda mahsulot fotosi uchun 6 qadam va grid uchun preset qiymatlari.
 date: 2026-12-12
+updated: 2026-12-25
 slug: lightroom-ai-biznes-uchun
 type: article
 tags: lightroom ai, foto tahrir, mahsulot fotosi, preset, adobe
@@ -26,20 +27,20 @@ Bizda tasdiqlanmagan narsalar: Lightroom interfeysi o‘zbek tilida bormi, Adobe
 
 ## Lightroom AI narxi: 2026-yil dekabr holatiga
 
-Narxlar adobe.com/products/photoshop-lightroom/plans.html sahifasidan olingan. Hamma tarif “yillik, oylik to‘lov” shaklida; Lightroom, Photography va Creative Cloud Pro uchun 7 kunlik bepul sinov bor. Narxlar o‘zgaradi, to‘lashdan oldin sahifani qayta ko‘ring.
+Bular O‘zbekistondan ochilgan [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) ko‘rsatadigan narxlar (2026-yil dekabr; QQS kiritilgan, yillik majburiyat, oyma-oy to‘lov; jamoa tarifi QQSsiz). Xotira va kredit miqdori Adobe’ning Lightroom tariflari sahifasidan olingan. Lightroom, Photography va Creative Cloud Pro uchun 7 kunlik bepul sinov bor. AQSH versiyasida narx boshqa (masalan, Lightroom 11,99 dollar).
 
 | Tarif | Narx (oyiga) | Bulut xotira | Generative kredit (oyiga) |
 |---|---|---|---|
-| Lightroom | $11,99 | 1 TB | 250 |
-| Photography | $19,99 | 1 TB | 1 000 |
-| Creative Cloud Pro | odatda $69,99 (dastlabki 3 oy $34,99) | 100 GB | 4 000 |
-| Lightroom jamoa uchun | $37,99 (har litsenziya) | 1 TB | 250 |
+| Lightroom | $6,71 | 1 TB | 250 |
+| Photography | $13,43 | 1 TB | 1 000 |
+| Creative Cloud Pro | $38,07 | 100 GB | 4 000 |
+| Lightroom jamoa uchun | $35,99 (har litsenziya, QQSsiz) | 1 TB | 250 |
 
 Mobil ilova haqida sahifada: Lightroom for mobile iOS va Android uchun bepul, premium funksiyalar esa pullik yangilanish orqali ochiladi. Aynan qaysi AI funksiya bepul, qaysi biri premium ekanini sahifa aytmaydi, shuning uchun uni ilovaning o‘zida sinab ko‘ring.
 
 Generative kredit — Firefly asosidagi funksiyalar sarflaydigan oylik limit. Adobe yordam markazida Generative Remove kredit yechmasligi yozilgani haqida ma’lumot bor, lekin bu qoida o‘zgargan bo‘lishi mumkin; hisobingizdagi kredit sonini sinab ko‘rib tekshiring.
 
-Shartli misol: kichik onlayn do‘kon Lightroom tarifini olsa, yiliga $11,99 × 12 = $143,88, ya’ni oyiga taxminan 150 000 so‘m (kursni o‘zingiz tekshiring). Tashqi fotograf yoki retushchi bilan solishtirish uchun [mahsulot fotosurati narxi](/blog/mahsulot-fotosurati-narxi/) maqolasiga qarang.
+Shartli misol: kichik onlayn do‘kon Lightroom tarifini olsa, yiliga $6,71 × 12 = $80,52, ya’ni taxminan 974 800 so‘m, oyiga 81 200 so‘mcha (1 dollar = 12 106,23 so‘m, Markaziy bank, 25.12.2026). Tashqi fotograf yoki retushchi bilan solishtirish uchun [mahsulot fotosurati narxi](/blog/mahsulot-fotosurati-narxi/) maqolasiga qarang.
 
 ## Lightroom AI denoise: qorong‘i kadrlarni qachon qutqaradi
 
@@ -130,7 +131,7 @@ Bepul boshlash uchun avval Snapseed yoki Lightroom mobilning bepul qismini sinan
 
 ### Lightroom AI bepulmi?
 
-Mobil ilova bepul, premium funksiyalar yangilanishda ochiladi. Desktop versiya uchun eng arzon tarif 2026-yil dekabr holatida oyiga $11,99. Bepul qismda qaysi AI funksiya borligini ilovada tekshiring.
+Mobil ilova bepul, premium funksiyalar yangilanishda ochiladi. Desktop versiya uchun eng arzon tarif 2026-yil dekabr holatida oyiga $6,71 (O‘zbekistondan ochilgan sahifada, yillik majburiyat bilan). Bepul qismda qaysi AI funksiya borligini ilovada tekshiring.
 
 ### Lightroom AI update required xatosi nima?
 

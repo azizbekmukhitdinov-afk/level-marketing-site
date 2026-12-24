@@ -2,6 +2,7 @@
 title: Adobe Express: price, Firefly and how it differs from Canva
 description: What Adobe Express is, background remover, Premium price as of December 2026, Firefly licence and a Canva comparison, with a worked SMM cost example in soums.
 date: 2026-12-11
+updated: 2026-12-25
 slug: adobe-express-for-business
 type: article
 tags: Adobe Express, design, Firefly, social media, brand
@@ -21,13 +22,13 @@ One caveat: availability of Adobe products from Uzbekistan, and the payment meth
 
 ## Adobe Express price: free plan and Premium
 
-Adobe Express has a permanent free plan and a paid Premium. At US prices Premium is about $9.99 a month; other countries see different prices and taxes. See the exact price for your country on [Adobe's pricing page](https://www.adobe.com/express/pricing).
+Adobe Express has a permanent free plan and a paid Premium. The Adobe [plans page](https://www.adobe.com/creativecloud/plans.html) opened from Uzbekistan shows Premium at $11.19 a month (December 2026, VAT included, annual commitment billed monthly). The US version shows about $9.99. Check the amount on your own screen before paying.
 
-| Plan | Price (US, December 2026) | What a business gets |
+| Plan | Price (Uzbekistan, December 2026) | What a business gets |
 |---|---|---|
 | Free | 0 | templates, basic editor, limited daily AI generations |
-| Premium | ≈ $9.99/month | brand kit, more AI credits (reviews say 250 a month), video background removal, one-click resize |
-| Firefly Pro | ≈ $19.99/month | Express Premium + more AI credits + Photoshop on the web |
+| Premium | $11.19/month | brand kit, more AI credits (reviews say 250 a month), video background removal, one-click resize |
+| Firefly Pro | $22.39/month | Express Premium + more AI credits + Photoshop on the web |
 
 On the free plan the number of AI generations is daily and can change: Adobe's [generative credits FAQ](https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html) gives no exact count and says limits may change. Do not trust old figures such as "25 credits a month" from older reviews.
 
@@ -49,7 +50,7 @@ Where it slips: hair, transparent containers, glass, thin chains. For a catalogu
 
 **3. A content calendar.** Twelve posts a month on one template. Order: in the first week prepare all backgrounds and photos, then add the text.
 
-**Calculation (illustrative example).** A shop publishes 12 posts and 12 Stories a month. If resizing and cleaning the background by hand takes 20 minutes per item, that is 24 × 20 = 480 minutes, or 8 hours. With a template and resize at 8 minutes each: 24 × 8 = 192 minutes, or 3 hours 12 minutes. The difference is about 4.8 hours. Premium costs $9.99 a month (at 12 500 soums per dollar, ≈ 125 000 soums). If a content manager's hour costs 25 000 soums, the saving is about 120 000 soums, so the subscription nearly pays for itself. The numbers are illustrative: measure your own time.
+**Calculation (illustrative example).** A shop publishes 12 posts and 12 Stories a month. If resizing and cleaning the background by hand takes 20 minutes per item, that is 24 × 20 = 480 minutes, or 8 hours. With a template and resize at 8 minutes each: 24 × 8 = 192 minutes, or 3 hours 12 minutes. The difference is about 4.8 hours. Premium costs $11.19 a month (at 12,106.23 soums per dollar on 25.12.2026, ≈ 135,500 soums). If a content manager's hour costs 25 000 soums, the saving is about 120 000 soums, so the subscription nearly pays for itself. The numbers are illustrative: measure your own time.
 
 ## From Level Marketing's experience: content comes from a system, not an editor
 
@@ -126,7 +127,7 @@ Test the interface language and AI prompts yourself. It is safer to write the pr
 
 ### Is Premium too expensive?
 
-If you publish more than 20 items a month and need brand rules, the subscription can pay for itself, as in the calculation above. With few posts the free plan is enough.
+If you publish more than 30 items a month and need brand rules, the subscription can pay for itself, as in the calculation above. With few posts the free plan is enough.
 
 ## Conclusion
 

@@ -2,6 +2,7 @@
 title: Affinity explained: is it free, plus logo, packaging, catalogue
 description: What Affinity is, who makes it, whether it is free for individuals and where a paid Canva plan is needed. Logo, packaging and catalogue uses, plus a table vs Photoshop.
 date: 2026-12-13
+updated: 2026-12-25
 slug: affinity-for-business
 type: article
 tags: Affinity, Canva, design software, vector, layout
@@ -81,10 +82,10 @@ Which vector formats the program can export, check inside the app: the list depe
 |---|---|---|---|---|---|
 | Main job | vector, photo, layout | photo editing | vector | vector, layout | multi-page layout |
 | All in one app | yes (official site) | no | no | partly | no |
-| Price (December 2026) | free for individuals (official site) | paid, see the official page | paid, see the official page | see the official page | paid: $22.99/month |
+| Price (December 2026) | free for individuals (official site) | $10.29/month | $10.29/month | see the official page | $10.29/month |
 | Opens PSD/AI | yes | PSD | AI | yes (confirm) | IDML |
 
-More on the other programs: [Photoshop](/en/blog/adobe-photoshop-for-business/), [Illustrator](/en/blog/adobe-illustrator-for-business/), [CorelDRAW](/en/blog/coreldraw-for-business/). The price row is taken from official pages only for Affinity and InDesign; check the others on their own sites.
+More on the other programs: [Photoshop](/en/blog/adobe-photoshop-for-business/), [Illustrator](/en/blog/adobe-illustrator-for-business/), [CorelDRAW](/en/blog/coreldraw-for-business/). The Adobe prices are what Adobe shows from Uzbekistan (December 2026, VAT included, annual commitment billed monthly); check CorelDRAW on its own site.
 
 ## AI in Affinity: what is confirmed, and a sample prompt
 

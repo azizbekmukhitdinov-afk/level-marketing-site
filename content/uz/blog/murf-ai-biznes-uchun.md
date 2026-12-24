@@ -2,6 +2,7 @@
 title: Murf AI nima: ovoz berish, tillar va ElevenLabs bilan farq
 description: Murf AI nima, rasmiy til ro‘yxatida rus tili bor-u o‘zbek tili yo‘qligi, bepul sinov, tijoriy litsenziya va reklama roligi uchun 75 so‘zlik ssenariy hisobi.
 date: 2026-12-10
+updated: 2026-12-25
 slug: murf-ai-biznes-uchun
 type: article
 tags: murf ai, ovoz berish, text to speech, reklama roligi, dublyaj
@@ -33,7 +34,7 @@ O‘zbekcha ovoz kerak bo‘lsa, boshqa vositani tekshiring: [ElevenLabs biznes 
 
 Yordam markazidagi sahifaga ko‘ra, bepul sinov 10 daqiqalik ovoz yaratish va transkripsiya vaqtini beradi. Muddat yo‘q: 10 daqiqa tugagach sinov tugaydi. Tijorat huquqi haqida bu sahifada gap yo‘q, shuning uchun bepul sinovdagi audioni mijoz roligiga qo‘ymang, faqat sinov uchun foydalaning.
 
-Murf narx sahifasida to‘rt tarif nomi ko‘rinadi: Free, Creator, Business va Enterprise. Dollardagi narx va soat limitlarini rasmiy sahifadan tasdiqlay olmadik (sahifa brauzerda dinamik yuklanadi, uchinchi saytlarda raqamlar bir-biriga zid), shuning uchun raqam yozmaymiz: murf.ai/pricing’da o‘zingiz ko‘ring. Yordam markazida Business tarifi tijoriy foydalanish uchun mo‘ljallangan litsenziya berishi aytilgan.
+Murf’da to‘rtta tarif bor: Free, Creator, Business va Enterprise. [Narxlar sahifasida](https://murf.ai/pricing) 2026-yil dekabrda: Creator oyiga $19 (yiliga $228, yilda 24 soat ovoz), Business oyiga $66 (yiliga $792, 96 soat); bu yillik to‘lovdagi narx, Enterprise so‘rov bo‘yicha. Yordam markazida Business tarifi tijoriy foydalanish uchun mo‘ljallangan litsenziya berishi aytilgan.
 
 ## Murf AI text to speech: reklama roligi uchun 75 so‘zlik hisob
 

@@ -2,6 +2,7 @@
 title: What is Adobe Acrobat: Reader, Pro and online tools compared
 description: Is Adobe Acrobat Reader free, how Standard, Pro and Studio differ (December 2026), how to password-protect a PDF, an order form and e-signature rules.
 date: 2026-12-13
+updated: 2026-12-25
 slug: adobe-acrobat-for-business
 type: article
 tags: Adobe Acrobat, PDF, Acrobat Reader, e-signature, documents
@@ -20,7 +21,7 @@ Adobe Acrobat (adobe.com/acrobat) is the PDF product of Adobe. It comes in sever
 - **Acrobat Studio** is Pro plus AI features and PDF Spaces;
 - **online tools** are PDF functions in the browser; check the official site for which are free.
 
-On price, payment and availability in Uzbekistan: the prices on the official page are given for one specific country (Spain, EUR, with VAT) and, as the page says, may differ in other regions. The page has no information on buying or paying from Uzbekistan, so a working payment cannot be promised. Downloading Reader needs no payment.
+On price: opened from Uzbekistan (December 2026), [Adobe’s plans page](https://www.adobe.com/creativecloud/plans.html) shows Acrobat Standard at US$16.79, Pro at US$22.39 and Studio at US$27.99 a month (VAT included, annual commitment billed monthly). We have not tested paying with an Uzbek card. Downloading Reader needs no payment.
 
 ## Is Adobe Acrobat Reader free and what does it do
 
@@ -45,7 +46,13 @@ The list below follows the official page ([adobe.com/acrobat/pricing](https://ww
 | Acrobat Pro | Standard plus version comparison, redaction, web forms, scan-to-editable conversion, 70+ PDF tools |
 | Acrobat Studio | Pro plus AI Assistant, PDF Spaces, Adobe Express, Stock and Fonts |
 
-About price: the page shows euro prices for Spain; that is only an example of the structure, not an Uzbekistan price. For instance, Pro there is about 36 euro on monthly billing and about 289 euro on an annual prepaid plan (with VAT, for individuals); teams have separate per-licence prices (up to 10 licences). Open adobe.com yourself for your region's price. If you cancel a monthly plan with an annual commitment after 14 days, half of the remaining commitment is charged, and an annual prepaid plan is not refundable after 14 days: read the terms before choosing.
+| Plan | Price from Uzbekistan per month | In soums, about |
+|---|---|---|
+| Acrobat Standard | $16.79 | 203,300 |
+| Acrobat Pro | $22.39 | 271,100 |
+| Acrobat Studio | $27.99 | 338,900 |
+
+These are individual prices with VAT, on an annual commitment billed monthly; the soum sums use the Central Bank rate of 25 December 2026 (1 dollar = 12,106.23 soums). Acrobat Pro for teams is US$23.99 per licence a month, VAT not included. The yearly prepaid price and the price without a commitment are shown on Adobe’s page or at checkout. Under the US terms, if you cancel an annual plan billed monthly after 14 days, half of the remaining commitment is charged (illustrative example: Pro cancelled after 3 months, 9 × 22.39 ÷ 2 ≈ US$100.76): read your own terms before choosing.
 
 Note: on the official pages password protection appears both among Standard's capabilities and as a Pro function; the lists differ. For a firm answer about your plan, check the trial version or the help centre.
 
@@ -144,7 +151,7 @@ Only from the official site, adobe.com. Other sites that come up for "adobe acro
 
 ### How much does Adobe Acrobat Pro cost?
 
-The price depends on the country. Look up your region's price at adobe.com/acrobat/pricing and read the annual-commitment terms.
+Opened from Uzbekistan in December 2026, Adobe shows Acrobat Pro at US$22.39 a month (about 271,100 soums): VAT included, annual commitment billed monthly. For teams it is US$23.99 per licence without VAT.
 
 ### What is Adobe Acrobat online?
 

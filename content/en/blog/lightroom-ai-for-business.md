@@ -2,6 +2,7 @@
 title: Lightroom AI explained: Denoise, Generative Remove, price
 description: Lightroom AI explained: December 2026 prices, Denoise, Generative Remove, Lens Blur and masks, 6 steps for phone product photos and a preset for a consistent grid.
 date: 2026-12-12
+updated: 2026-12-25
 slug: lightroom-ai-for-business
 type: article
 tags: lightroom ai, photo editing, product photos, preset, adobe
@@ -26,20 +27,20 @@ What we could not confirm: whether the app interface is available in Uzbek or Ru
 
 ## Lightroom AI price: December 2026
 
-Prices come from adobe.com/products/photoshop-lightroom/plans.html. Every plan is listed as annual, billed monthly; Lightroom, Photography and Creative Cloud Pro have a 7-day free trial. Prices change, so check the page before you pay.
+These are the prices the [Adobe plans page](https://www.adobe.com/creativecloud/plans.html) shows when opened from Uzbekistan (December 2026, VAT included, annual commitment billed monthly; the team plan excludes VAT). Storage and credit figures come from the Lightroom plans page. Lightroom, Photography and Creative Cloud Pro have a 7-day free trial. The US version shows other prices (Lightroom is $11.99 there).
 
 | Plan | Price per month | Cloud storage | Generative credits per month |
 |---|---|---|---|
-| Lightroom | $11.99 | 1 TB | 250 |
-| Photography | $19.99 | 1 TB | 1,000 |
-| Creative Cloud Pro | usually $69.99 ($34.99 for the first 3 months) | 100 GB | 4,000 |
-| Lightroom for teams | $37.99 per licence | 1 TB | 250 |
+| Lightroom | $6.71 | 1 TB | 250 |
+| Photography | $13.43 | 1 TB | 1,000 |
+| Creative Cloud Pro | $38.07 | 100 GB | 4,000 |
+| Lightroom for teams | $35.99 per licence, excl. VAT | 1 TB | 250 |
 
 On mobile, the page says Lightroom for mobile is a free app for iOS and Android, with premium features available as an upgrade. It does not say exactly which AI features are free, so test them in the app itself.
 
 Generative credits are a monthly allowance used by Firefly-based features. Adobe's help pages say Generative Remove does not deduct credits, but rules can change, so check your credit balance on a test photo.
 
-Illustrative example: a small online shop takes the Lightroom plan, which is $11.99 × 12 = $143.88 a year, roughly 150,000 soums a month (check the exchange rate yourself). To compare with an outside photographer or retoucher, see [product photography cost](/en/blog/product-photography-cost/).
+Illustrative example: a small online shop takes the Lightroom plan, which is $6.71 × 12 = $80.52 a year, about 974,800 soums, or roughly 81,200 soums a month (1 dollar = 12,106.23 soums, Central Bank, 25.12.2026). To compare with an outside photographer or retoucher, see [product photography cost](/en/blog/product-photography-cost/).
 
 ## Lightroom AI Denoise: when it rescues dark shots
 
@@ -130,7 +131,7 @@ Start free with Snapseed or the free part of Lightroom mobile; a paid plan makes
 
 ### Is Lightroom AI free?
 
-The mobile app is free and premium features open with an upgrade. For desktop, the cheapest plan in December 2026 is $11.99 a month. Check in the app which AI features sit in the free part.
+The mobile app is free and premium features open with an upgrade. For desktop, the cheapest plan in December 2026 is $6.71 a month (on the page opened from Uzbekistan, with an annual commitment). Check in the app which AI features sit in the free part.
 
 ### What does the Lightroom AI "update required" error mean?
 

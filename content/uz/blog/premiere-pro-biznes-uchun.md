@@ -2,7 +2,7 @@
 title: Premiere Pro nima: narxi, AI imkoniyatlari va Reels jarayoni
 description: Adobe Premiere Pro nima, 2026-yil dekabr holatiga narxi, AI vositalari (Generative Extend, matn bo‘yicha montaj), qachon CapCut yoki DaVinci yetarli va 12 oylik hisob.
 date: 2026-12-12
-updated: 2026-12-24
+updated: 2026-12-25
 slug: premiere-pro-biznes-uchun
 type: article
 tags: Premiere Pro, video montaj, Adobe, Reels, subtitr
@@ -10,7 +10,7 @@ key: premiere-pro-biznes-uchun
 rubric: video
 ---
 
-Adobe Premiere Pro — professional video montaj dasturi: kompyuterda klip yig‘iladi, ovoz va subtitr qo‘yiladi, Reels, reklama va intervyu tayyorlanadi. Adobe sahifasida yakka foydalanuvchi uchun Premiere oyiga $22.99 (yillik reja, oylik to‘lov, AQSh narxi, 2026-yil dekabr holatiga). U professional, lekin har biznesga kerak emas: haftasiga 3–5 video chiqarsangiz CapCut yetadi.
+Adobe Premiere Pro — professional video montaj dasturi: kompyuterda klip yig‘iladi, ovoz va subtitr qo‘yiladi, Reels, reklama va intervyu tayyorlanadi. O‘zbekistondan ochilganda (2026-yil dekabr) Adobe yakka foydalanuvchiga Premiere narxini oyiga $10.29 deb ko‘rsatadi (QQS bilan, yillik majburiyat, oylik to‘lov). U professional, lekin har biznesga kerak emas: haftasiga 3–5 video chiqarsangiz CapCut yetadi.
 
 ## Premiere Pro nima va kimga mo‘ljallangan
 
@@ -20,16 +20,16 @@ Kimga mos: video bo‘limi bor kompaniya, haftasiga ko‘p video chiqaradigan ag
 
 ## Premiere Pro narxi: 2026-yil dekabr
 
-Adobe’ning rasmiy rejalar sahifasida (AQSh narxlari, yillik reja, oylik to‘lov) quyidagilar ko‘rsatilgan ([adobe.com/products/premiere/plans](https://www.adobe.com/products/premiere/plans.html)):
+O‘zbekistondan ochilgan Adobe rejalar sahifasi AQSh dollarida quyidagi narxlarni ko‘rsatadi ([adobe.com/creativecloud/plans](https://www.adobe.com/creativecloud/plans.html)):
 
 | Reja | Narx (oyiga) | Sinov |
 |---|---|---|
-| Premiere (yakka foydalanuvchi) | $22.99 | 7 kun |
-| Creative Cloud Pro (yakka) | $34.99 | — |
-| Premiere (jamoa, litsenziya uchun) | $37.99 | 14 kun (biznes rejalari) |
-| Creative Cloud Pro (jamoa, litsenziya uchun) | $99.99 | 14 kun (biznes rejalari) |
+| Premiere (yakka foydalanuvchi) | $10.29 | 7 kun |
+| Creative Cloud Pro (yakka) | $38.07 | — |
+| Bitta dastur (jamoa, litsenziya uchun) | $35.99 dan, QQSsiz | 14 kun (biznes rejalari) |
+| Creative Cloud Pro (jamoa, litsenziya uchun) | $99.99, QQSsiz | 14 kun (biznes rejalari) |
 
-Talabalar va o‘qituvchilar uchun alohida Creative Cloud rejasi bor. O‘zbekistondan to‘lov usullari va mintaqaviy narxlar sahifada ko‘rsatilmagan: to‘lov qilishdan oldin Adobe’da o‘z mamlakatingiz uchun narxni va karta qabul qilinishini tekshiring, hech narsa va‘da qilmaymiz.
+Yakka narxlar QQS bilan, yillik majburiyat va oylik to‘lov sharti bilan. Talaba va o‘qituvchilarga Creative Cloud Pro $38.07 o‘rniga $8.95 ko‘rsatiladi. AQSh sahifasida qimmatroq (Premiere $22.99). O‘zbek kartasi bilan to‘lovni sinab ko‘rmadik; majburiyatsiz narxni to‘lov oynasida ko‘rasiz.
 
 ## Premiere Pro AI: nima bor va nima tasdiqlanmagan
 
@@ -65,11 +65,11 @@ Shartli misol (soatlik narx taxminiy). 2 muharrir, oyiga 24 ta Reels:
 
 | Band | Hisob | Summa |
 |---|---|---|
-| Premiere, 2 litsenziya | 2 × $22.99 × 12 | $551.76 |
+| Premiere, 2 ta yakka obuna | 2 × $10.29 × 12 | $246.96 |
 | Shablon bilan tejalgan vaqt | 24 Reels × 20 daqiqa = 8 soat/oy | |
 | Shu vaqt narxi | 8 soat × $4 × 12 oy | $384 |
 
-Bu misolda tejalgan vaqt qiymati ($384) obuna narxining ($551.76) taxminan 70 foizini qoplaydi, qolganini sifat va jamoaviy ishlash oqlaydi. Agar sizda bitta odam va oyiga 6 Reels bo‘lsa, hisob teskari: tejalgan vaqt 2 soat, obuna esa $276 bo‘ladi. Shuning uchun avval o‘z hajmingizni sanang.
+Bu misolda tejalgan vaqt qiymati ($384) obuna narxidan ($246.96) $137.04 ga ko‘p. Agar sizda bitta odam va oyiga 6 Reels bo‘lsa, hisob teskari: oyiga 2 soat tejash shu stavkada yiliga $96, obuna esa $123.48. Shuning uchun avval o‘z hajmingizni sanang.
 
 ## Level Marketing tajribasi: video hajmi va hook qoidasi
 

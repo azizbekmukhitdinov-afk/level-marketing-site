@@ -2,6 +2,7 @@
 title: After Effects yuklab olish: rasmiy sinov versiyasi va talablar
 description: After Effects yuklab olish Adobe’ning rasmiy sahifasidan: 7 kunlik sinov, o‘rnatish qadamlari, Windows va Mac talablari, telefon versiyasi va krak xavfi.
 date: 2026-12-23
+updated: 2026-12-25
 slug: after-effects-yuklab-olish
 type: article
 tags: After Effects, Adobe, After Effects yuklab olish, video montaj
@@ -21,7 +22,7 @@ Bu mustaqil qo‘llanma, Adobe sahifasi emas. Karta ma’lumotini faqat adobe.co
 | Muddati | 7 kun |
 | Nima kerak | Adobe ID, internet |
 | Keyin nima bo‘ladi | bekor qilmasangiz, pullik obunaga o‘tadi |
-| Narx | AQSH sahifasida yillik tarif oyma-oy to‘lovda 22,99 $; mamlakatga qarab farq qiladi |
+| Narx | O‘zbekistondan ochilganda Adobe oyiga 10,29 $ ko‘rsatadi: QQS bilan, yillik majburiyat, oyma-oy to‘lov (2026-yil dekabr); AQSH sahifasida 22,99 $ |
 | Qurilma | Windows va macOS kompyuteri |
 
 Narxni to‘lov oynasida o‘zingizning mamlakatingiz bo‘yicha tekshiring. To‘lov O‘zbekistonda chiqarilgan kartadan o‘tishini rasmiy manbadan tasdiqlay olmadik.

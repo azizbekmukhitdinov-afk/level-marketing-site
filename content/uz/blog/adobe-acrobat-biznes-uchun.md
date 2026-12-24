@@ -2,6 +2,7 @@
 title: Adobe Acrobat nima: Reader, Pro va onlayn vositalar farqi
 description: Adobe Acrobat Reader bepulmi, Standard, Pro va Studio nimasi bilan farq qiladi (2026-yil dekabr holatiga), PDF’ga parol qo‘yish, to‘ldiriladigan buyurtma shakli va imzo.
 date: 2026-12-13
+updated: 2026-12-25
 slug: adobe-acrobat-biznes-uchun
 type: article
 tags: Adobe Acrobat, PDF, Acrobat Reader, elektron imzo, hujjatlar
@@ -20,7 +21,7 @@ Adobe Acrobat (adobe.com/acrobat) — Adobe kompaniyasining PDF mahsuloti. U bir
 - **Acrobat Studio** — Pro’ga qo‘shimcha ravishda AI funksiyalari va PDF Spaces;
 - **onlayn vositalar** — brauzerda ishlaydigan PDF funksiyalari; qaysilari bepul ekanini rasmiy saytdan tekshiring.
 
-Narx, to‘lov va O‘zbekistonda mavjudlik masalasi: rasmiy narx sahifasidagi narxlar aniq bir mamlakat uchun berilgan (Ispaniya, EUR, QQS bilan) va sahifada boshqa hududlarda farq qilishi mumkinligi yozilgan. O‘zbekistonda xarid yoki to‘lov imkoniyati haqida sahifada ma’lumot yo‘q; to‘lov o‘tishini va’da qilib bo‘lmaydi. Reader’ni yuklab olish esa to‘lovsiz.
+Narx haqida: sahifa O‘zbekistondan ochilganda (2026-yil dekabr) [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) Acrobat Standard’ni oyiga 16,79, Pro’ni 22,39, Studio’ni 27,99 dollar deb ko‘rsatadi (QQS bilan, yillik majburiyat, oyma-oy to‘lov). O‘zbek kartasi bilan to‘lovni sinab ko‘rmadik. Reader’ni yuklab olish uchun to‘lov kerak emas.
 
 ## Adobe Acrobat Reader bepulmi va nimalar qiladi
 
@@ -45,7 +46,13 @@ Rasmiy sahifa ([adobe.com/acrobat/pricing](https://www.adobe.com/acrobat/pricing
 | Acrobat Pro | Standard + versiyalarni solishtirish, yashirish (redaction), veb-shakllar, skanerni tahrirlanadigan matnga aylantirish, 70+ PDF vosita |
 | Acrobat Studio | Pro + AI Assistant, PDF Spaces, Adobe Express, Stock va Fonts |
 
-Narx haqida: sahifada Ispaniya uchun EUR narxlari ko‘rsatilgan, bu faqat tuzilishni tushunish uchun misol, O‘zbekiston narxi emas. Masalan, o‘sha sahifada Pro oylik to‘lovda taxminan 36 evro, yillik oldindan to‘lovda taxminan 289 evro (QQS bilan, jismoniy shaxslar uchun); jamoalar uchun litsenziya bo‘yicha alohida narxlar bor (10 litsenziyagacha). Hududingiz narxini adobe.com’da o‘zingiz oching. Yillik majburiyatli oylik to‘lovni 14 kundan keyin bekor qilsangiz, qolgan majburiyatning yarmi to‘lanadi, yillik oldindan to‘lov esa 14 kundan keyin qaytarilmaydi: shartlarni tanlashdan oldin o‘qing.
+| Tarif | O‘zbekistondan oyiga | So‘mda, taxminan |
+|---|---|---|
+| Acrobat Standard | 16,79 $ | 203 300 |
+| Acrobat Pro | 22,39 $ | 271 100 |
+| Acrobat Studio | 27,99 $ | 338 900 |
+
+Bular jismoniy shaxslar uchun QQS bilan, yillik majburiyat va oyma-oy to‘lov sharti bilan berilgan narxlar; so‘mdagi summalar Markaziy bankning 2026-yil 25-dekabr kursida (1 dollar = 12 106,23 so‘m) hisoblangan. Jamoalar uchun Acrobat Pro har bir litsenziyaga oyiga 23,99 dollar, QQSsiz. Yil uchun oldindan to‘lov va majburiyatsiz narxni Adobe sahifasida yoki to‘lov oynasida ko‘rasiz. AQSh shartlariga ko‘ra, yillik rejaning oylik to‘lovini 14 kundan keyin bekor qilsangiz, qoldiqning yarmi olinadi (shartli misol: Pro 3 oydan keyin bekor qilinsa, 9 × 22,39 ÷ 2 ≈ 100,76 dollar): o‘z shartlaringizni tanlashdan oldin o‘qing.
 
 Eslatma: rasmiy sahifalarda parol bilan himoya Standard’da ham, Pro funksiyasi sifatida ham tilga olinadi; ro‘yxatlar farq qiladi. Aniq reja uchun xarid oldidan sinov versiyasi yoki yordam markazini tekshiring.
 
@@ -144,7 +151,7 @@ Faqat adobe.com rasmiy saytidan. Qidiruv natijalarida «adobe acrobat yuklab oli
 
 ### Adobe Acrobat Pro narxi qancha?
 
-Narx mamlakatga qarab farqlanadi. O‘z hududingiz narxini adobe.com/acrobat/pricing sahifasida ko‘ring va yillik majburiyat shartlarini o‘qing.
+O‘zbekistondan ochilganda (2026-yil dekabr) Adobe Acrobat Pro’ni oyiga 22,39 dollar (taxminan 271 100 so‘m) deb ko‘rsatadi: QQS bilan, yillik majburiyat, oyma-oy to‘lov. Jamoalar uchun har bir litsenziya 23,99 dollar, QQSsiz.
 
 ### Adobe Acrobat online nima?
 

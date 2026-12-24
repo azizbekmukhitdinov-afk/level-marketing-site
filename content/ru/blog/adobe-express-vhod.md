@@ -2,6 +2,7 @@
 title: Adobe Express вход: аккаунт, регистрация и Premium
 description: Adobe Express вход: официальный сайт и приложение, регистрация по email, через Google, Apple или Facebook, решения при ошибке входа и что входит в Premium.
 date: 2026-12-24
+updated: 2026-12-25
 slug: adobe-express-vhod
 type: article
 tags: adobe express вход, adobe express, аккаунт adobe, регистрация, premium
@@ -36,7 +37,7 @@ cohort: reach
 
 По [странице цен](https://www.adobe.com/express/pricing), декабрь 2026:
 
-| Пункт | Free | Premium ($9,99 в месяц) |
+| Пункт | Free | Premium ($11,19 в месяц) |
 |---|---|---|
 | Генеративные кредиты | ограничены | 250 в месяц |
 | Шаблоны | базовый набор | все премиум-шаблоны |

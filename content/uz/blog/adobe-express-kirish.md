@@ -2,6 +2,7 @@
 title: Adobe Express kirish: akkaunt, ro‘yxat va Premium
 description: Adobe Express kirish: rasmiy sayt va ilova, email, Google, Apple yoki Facebook bilan ro‘yxatdan o‘tish, kirolmaslik yechimlari va Premium’ga nima kirishi.
 date: 2026-12-24
+updated: 2026-12-25
 slug: adobe-express-kirish
 type: article
 tags: adobe express kirish, adobe express, adobe akkaunt, registration, premium
@@ -36,7 +37,7 @@ Birinchi marta Google yoki boshqa ijtimoiy akkaunt bilan kirsangiz, Adobe akkaun
 
 [Narx sahifasi](https://www.adobe.com/express/pricing) bo‘yicha, 2026-yil dekabr:
 
-| Band | Free | Premium (oyiga $9,99) |
+| Band | Free | Premium (oyiga $11,19) |
 |---|---|---|
 | Generativ kredit | cheklangan | oyiga 250 |
 | Shablonlar | asosiy to‘plam | barcha premium shablonlar |

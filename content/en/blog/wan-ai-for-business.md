@@ -2,6 +2,7 @@
 title: Wan AI explained: Alibaba video model, price, 3 business uses
 description: What Wan AI is, wan.video versus the API, per-second price, open-weights licence, how it compares with Kling and Veo, plus 3 ad prompts and a clip budget formula.
 date: 2026-12-11
+updated: 2026-12-25
 slug: wan-ai-for-business
 type: article
 tags: wan ai, ai video, alibaba, video generator, video ads
@@ -13,7 +14,7 @@ Wan AI is a family of video-generation models from Alibaba: give it text or an i
 
 ## What Wan AI video is and who makes it
 
-Wan is Alibaba's video model, with the official site wan.video. The family has several versions: 2.1 and 2.2 were released with open weights, while newer ones (2.5, 2.6, 2.7), as far as we could confirm, are offered as a service, meaning through the website and an API.
+Wan is Alibaba's video model, with the official site wan.video. The family has several versions: 2.1 and 2.2 were released with open weights, while newer ones (2.5, 2.6, 2.7, 3.0), as far as we could confirm, are offered as a service, meaning through the website and an API. The latest is [Wan3.0](https://www.alibabacloud.com/blog/alibaba-unveils-wan3-0-with-twice-as-long-video-outputs-from-a-richer-variety-of-inputs_603439), released in August 2026: clips of up to 30 seconds, and besides text, images, audio and video it accepts PDFs, presentations and web pages as input.
 
 One warning: search for "wan ai video generator" and the results are full of third-party sites. Many of them resell Wan with their own credits and prices. That can be legitimate, but it is not the official service. Check whose domain it is before you enter card details.
 
@@ -42,7 +43,7 @@ In order:
 
 ## Wan AI pricing: API and credits
 
-Alibaba Cloud Model Studio charges per second of output video. Public tables list the international rate for Wan 2.6 at roughly $0.10 per second at 720p and $0.15 at 1080p, with Wan 2.7 in the same range. These figures come from secondary sources and rates change, so check the [Alibaba Cloud Model Studio help pages](https://www.alibabacloud.com/help/en/model-studio/) before paying. Resellers price differently: credit packs, sometimes cheaper, sometimes dearer.
+Alibaba Cloud Model Studio charges per second of video. The [official price page](https://www.alibabacloud.com/help/en/model-studio/model-pricing) lists the international rate for wan3.0-video (Singapore) at $0.05 per second in 480p, $0.10 in 720p and $0.20 in 1080p; a dearer wan3.0-video-prime also exists. With Wan3.0 the seconds of any video you upload as input are billed too. A free quota of 30 seconds is listed for the Singapore region. Rates change, so open the page again before paying. Resellers price differently: credit packs, sometimes cheaper, sometimes dearer.
 
 ### How to budget clips (illustrative example)
 
@@ -141,7 +142,7 @@ More detail: [Kling AI prices and credits](/en/blog/kling-ai-for-business/), [Ve
 
 ## Limits and privacy
 
-- **Short clips.** Usually 5–10 seconds; a longer story is assembled from several clips in editing.
+- **Short clips.** Usually 5–10 seconds, up to 30 with Wan3.0; a longer story is assembled from several clips in editing.
 - **Stability.** Faces, hands and lettering can drift: check every frame.
 - **Image rights.** Get permission before uploading a person's face or a client's product. See [permission for UGC](/en/blog/ugc-permission-instagram/).
 - **Privacy.** Do not upload reports, contracts, customer lists or price lists to free Spaces or reseller sites. Upload only what the public will see in the ad anyway.

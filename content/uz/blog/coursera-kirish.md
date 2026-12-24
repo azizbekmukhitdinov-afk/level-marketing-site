@@ -2,6 +2,7 @@
 title: Coursera kirish: coursera.org hisobiga qanday kiriladi
 description: Coursera kirish: coursera.org va ilovada hisobga kirish, Google yoki Apple orqali, korxona SSO, parolni tiklash va ikkinchi akkaunt muammosini hal qilish.
 date: 2026-12-24
+updated: 2026-12-25
 slug: coursera-kirish
 type: article
 tags: Coursera, Coursera kirish, onlayn kurs, parolni tiklash, SSO
@@ -25,7 +26,7 @@ Coursera yordam sahifasiga ko‘ra, brauzerda birinchi marta yoki uzoq tanaffusd
 
 ## Telefonda Coursera ilovasi orqali
 
-Rasmiy [mobil ilova sahifasiga](https://www.coursera.support/s/article/learner-000001541) ko‘ra, ilova iOS 16 va undan yangi hamda Android 8 va undan yangi qurilmalarda ishlaydi.
+Rasmiy [mobil ilova sahifasiga](https://www.coursera.support/s/article/learner-000001541) ko‘ra, ilova iOS 16 va undan yangi hamda Android 8 va undan yangi qurilmalarda ishlaydi. [App Store sahifasida](https://apps.apple.com/uz/app/id736535961) esa 2026-yil dekabrda iOS 26 talab qilingan, shuning uchun eski iPhone’da brauzerdan kiring.
 
 1. Ilovani App Store yoki Google Play’dan o‘rnating; ishlab chiqaruvchi Coursera ekanini tekshiring.
 2. Ilovani ochib, kompyuterdagi bilan bir xil usulda kiring.

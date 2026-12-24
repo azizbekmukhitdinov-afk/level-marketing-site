@@ -2,6 +2,7 @@
 title: Adobe Express nima: narx, Firefly va Canva bilan farqi
 description: Adobe Express online nima, fonni olib tashlash, Premium narxi (2026-yil dekabr), Firefly litsenziyasi va Canva bilan farqi. Ichida SMM uchun hisob-kitob namunasi.
 date: 2026-12-11
+updated: 2026-12-25
 slug: adobe-express-biznes-uchun
 type: article
 tags: Adobe Express, dizayn, Firefly, SMM, brend
@@ -21,13 +22,13 @@ Muhim ogohlantirish: Adobe mahsulotlarining O‘zbekistondan ishlashi va to‘lo
 
 ## Adobe Express narxi: bepul va Premium
 
-Adobe Express ikki yo‘l beradi: doimiy bepul tarif va pullik Premium. AQSh narxlari bo‘yicha Premium oyiga taxminan 9,99 dollar; boshqa mamlakatlarda narx va soliq boshqacha bo‘lishi mumkin. Aniq narxni [Adobe narxlar sahifasida](https://www.adobe.com/express/pricing) o‘z mamlakatingiz uchun ko‘ring.
+Adobe Express ikki yo‘l beradi: doimiy bepul tarif va pullik Premium. O‘zbekistondan ochilgan [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) Premium uchun oyiga 11,19 dollar ko‘rsatadi (2026-yil dekabr; QQS kiritilgan, yillik majburiyat, oyma-oy to‘lov). AQSH versiyasida taxminan 9,99 dollar. To‘lovdan oldin o‘z ekraningizdagi summani tekshiring.
 
-| Reja | Narx (AQSh, 2026-yil dekabr) | Biznes uchun nimasi bor |
+| Reja | Narx (O‘zbekiston, 2026-yil dekabr) | Biznes uchun nimasi bor |
 |---|---|---|
 | Bepul | 0 | shablonlar, asosiy muharrir, kunlik cheklangan AI generatsiya |
-| Premium | ≈ $9,99/oy | brend kit, ko‘proq AI kreditlari (manbalarda oyiga 250 deb yoziladi), video fonni olib tashlash, bir tugma bilan o‘lcham o‘zgartirish |
-| Firefly Pro | ≈ $19,99/oy | Express Premium + ko‘proq AI kredit + Photoshop veb |
+| Premium | $11,19/oy | brend kit, ko‘proq AI kreditlari (manbalarda oyiga 250 deb yoziladi), video fonni olib tashlash, bir tugma bilan o‘lcham o‘zgartirish |
+| Firefly Pro | $22,39/oy | Express Premium + ko‘proq AI kredit + Photoshop veb |
 
 Bepul tarifda AI generatsiya soni kunlik va kamaytirilishi mumkin: [Adobe kreditlar FAQ’sida](https://helpx.adobe.com/creative-cloud/apps/generative-ai/generative-credits-faq.html) aniq son ko‘rsatilmagan va limitlar o‘zgarishi mumkinligi yozilgan. Eski maqolalardagi «oyiga 25 kredit» raqamiga tayanmang.
 
@@ -49,7 +50,7 @@ Qayerda xato qiladi: soch qirralari, shaffof idish, shisha va mayda zanjirlar. K
 
 **3. Kontent kalendari.** Bir shablon asosida oyiga 12 ta post. Tartib: oyning birinchi haftasida barcha postlarning fonini va rasmini tayyorlab, keyin matnni qo‘yasiz.
 
-**Hisob-kitob (shartli misol).** Do‘kon oyiga 12 post va 12 Stories chiqaradi. Qo‘lda har birining o‘lchamini o‘zgartirish va fonni tozalash o‘rtacha 20 daqiqa desak, bu 24 × 20 = 480 daqiqa, ya’ni 8 soat. Shablon va resize bilan har biriga 8 daqiqa ketsa: 24 × 8 = 192 daqiqa, ya’ni 3 soat 12 daqiqa. Farq taxminan 4,8 soat. Premium oyiga $9,99 (kurs 12 500 so‘m deb olsak, ≈ 125 000 so‘m). Agar kontent menejeri soati 25 000 so‘m tursa, tejash 120 000 so‘m atrofida, ya’ni obuna deyarli o‘zini qoplaydi. Bu raqamlar shartli: o‘zingizning vaqtingizni o‘lchang.
+**Hisob-kitob (shartli misol).** Do‘kon oyiga 12 post va 12 Stories chiqaradi. Qo‘lda har birining o‘lchamini o‘zgartirish va fonni tozalash o‘rtacha 20 daqiqa desak, bu 24 × 20 = 480 daqiqa, ya’ni 8 soat. Shablon va resize bilan har biriga 8 daqiqa ketsa: 24 × 8 = 192 daqiqa, ya’ni 3 soat 12 daqiqa. Farq taxminan 4,8 soat. Premium oyiga $11,19 (kurs 12 106,23 so‘m, 25.12.2026: ≈ 135 500 so‘m). Agar kontent menejeri soati 25 000 so‘m tursa, tejash 120 000 so‘m atrofida, ya’ni obuna deyarli o‘zini qoplaydi. Bu raqamlar shartli: o‘zingizning vaqtingizni o‘lchang.
 
 ## Level Marketing tajribasi: dizayn vositasi emas, tizim kontent beradi
 
@@ -126,7 +127,7 @@ Interfeys va AI promptlari tilini o‘zingiz sinab ko‘ring. Eng ishonchli yo�
 
 ### Adobe Express Premium qimmat emasmi?
 
-Agar siz oyiga 20 dan ortiq post chiqarsangiz va brend qoidasi kerak bo‘lsa, yuqoridagi hisob-kitobdagi kabi obuna o‘zini qoplashi mumkin. Kam post chiqarsangiz, bepul tarif yetadi.
+Agar siz oyiga 30 dan ortiq post chiqarsangiz va brend qoidasi kerak bo‘lsa, yuqoridagi hisob-kitobdagi kabi obuna o‘zini qoplashi mumkin. Kam post chiqarsangiz, bepul tarif yetadi.
 
 ## Xulosa
 

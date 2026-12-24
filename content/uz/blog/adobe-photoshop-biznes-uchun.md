@@ -2,12 +2,12 @@
 title: Photoshop nima: narxi, bepul variantlar va dizayner topshirig‘i
 description: Adobe Photoshop nima, 2026-yil dekabr narxi, onlayn va bepul variantlar, Canva, Photopea va Lightroom bilan jadval, Meta banner o‘lchami va PSD talablari.
 date: 2026-12-12
+updated: 2026-12-25
 slug: adobe-photoshop-biznes-uchun
 type: article
 tags: Adobe Photoshop, retush, banner, PSD, Canva
 key: adobe-photoshop-biznes-uchun
 rubric: brend
-updated: 2026-12-24
 ---
 
 Adobe Photoshop — bu rastr tasvirlar, ya’ni fotosuratlar va piksel grafikasi muharriri: retush, fonni almashtirish, banner va maket yig‘ish uchun. U qatlamlar bilan ishlaydi, shuning uchun har bir element alohida tahrirlanadi. Bepul versiyasi yo‘q, faqat sinov muddati bor; narx 2026-yil dekabr holatiga Adobe sahifasidan olingan.
@@ -22,15 +22,16 @@ Faqat Generative Fill haqida alohida maqolamiz bor: [Photoshop AI: Generative Fi
 
 ## Photoshop narxi (2026-yil dekabr holatiga)
 
-Narxni Adobe’ning [Photoshop sahifasi](https://www.adobe.com/products/photoshop.html) bo‘yicha tekshirdik. Narx mamlakat, soliq va aksiyaga bog‘liq; sahifada “Special pricing on select plans” belgisi bor. Bizga ochilgan sahifada Photoshop yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 AQSH dollari edi. AQSH [tariflar sahifasida](https://www.adobe.com/products/photoshop/plans.html) esa 22,99 dollar, shuning uchun o‘z ekraningizdagi summaga qarang.
+O‘zbekistondan ochilgan [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) Photoshop uchun oyiga 10,29 AQSH dollari (taxminan 124 600 so‘m) ko‘rsatadi: 2026-yil dekabr, QQS kiritilgan, yillik majburiyat, oyma-oy to‘lov. AQSH versiyasida narx 22,99 dollar, shuning uchun boshqa saytlarda boshqa summani ko‘rasiz.
 
 | Reja | Nimalar kiradi | Narx |
 |---|---|---|
-| Photoshop (bitta dastur) | Photoshop kompyuterda, veb va mobilda, Firefly, generativ kreditlar, 100 GB bulut | oyiga 10,29 $ (sahifada) |
-| Photography plan | Adobe sahifasiga ko‘ra Lightroom va Photoshop birga | narxni Adobe sahifasida o‘zingiz ko‘ring |
-| Talabalar va jamoalar rejalari | Alohida shartlar | Adobe sahifasida |
+| Photoshop (bitta dastur) | Photoshop kompyuterda, veb va mobilda, Firefly, generativ kreditlar, 100 GB bulut | oyiga 10,29 $ |
+| Photography plan | Lightroom va Photoshop birga, 1 TB | oyiga 13,43 $ |
+| Talaba va o‘qituvchi: Creative Cloud Pro | 38,07 $ o‘rniga, maqom tekshiriladi | oyiga 8,95 $ |
+| Jamoa uchun bitta dastur | bir litsenziya, QQSsiz | oyiga 35,99 $ dan |
 
-Adobe’ning O‘zbekiston uchun alohida sahifasi yo‘q (adobe.com/uz 12-dekabrda 404 xato berdi). O‘zbekistondan to‘lov va akkaunt ochishni tasdiqlay olmadik, shuning uchun hech narsa va’da qilmaymiz. Avval “Free trial” bilan sinab, kartangiz o‘tishini tekshiring.
+Adobe’ning O‘zbekiston uchun alohida sahifasi yo‘q (adobe.com/uz 12-dekabrda 404 xato berdi). O‘zbekiston kartasi bilan to‘lovni biz sinab ko‘rmadik, shuning uchun hech narsa va’da qilmaymiz. Avval “Free trial” bilan sinab, kartangiz o‘tishini tekshiring.
 
 ### Photoshop online, bepul va yuklab olish
 
@@ -135,7 +136,7 @@ Yo‘q, AI funksiyalar generativ kreditlarga bog‘liq va obuna bilan keladi. Qa
 
 ### Photoshop qancha turadi?
 
-Dekabr 2026’da Adobe sahifasida bitta dastur oyiga 10,29 dollar edi (yillik reja, oyma-oy to‘lov, QQS bilan, maxsus narx belgisi bilan). O‘z mamlakatingiz narxini sahifada ko‘ring.
+O‘zbekistondan ochilgan Adobe sahifasida oyiga 10,29 dollar, taxminan 124 600 so‘m (2026-yil dekabr; yillik majburiyat, oyma-oy to‘lov, QQS bilan). To‘lovdan oldin o‘z ekraningizdagi summani tekshiring.
 
 ## Xulosa
 

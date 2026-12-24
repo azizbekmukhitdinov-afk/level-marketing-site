@@ -2,6 +2,7 @@
 title: Adobe Illustrator explained: price, free options, logo files
 description: What Adobe Illustrator is, what it costs in December 2026, whether there is a free version and why a logo must be vector. Includes a table of files to demand from a designer.
 date: 2026-12-12
+updated: 2026-12-25
 slug: adobe-illustrator-for-business
 type: article
 tags: Adobe Illustrator, vector graphics, logo, brand, print
@@ -9,7 +10,7 @@ key: adobe-illustrator-biznes-uchun
 rubric: brend
 ---
 
-Adobe Illustrator is Adobe's vector graphics editor, used to draw logos, icons, packaging and banner layouts. A vector image is built from lines described by formulas, not from pixels, so it scales from a business card to a billboard without losing sharpness. There is no free version, only a trial period; the price below is from Adobe's own page as of December 2026.
+Adobe Illustrator is Adobe's vector graphics editor, used to draw logos, icons, packaging and banner layouts. A vector image is built from lines described by formulas, not from pixels, so it scales from a business card to a billboard without losing sharpness. There is no free version, only a trial period; the price below is what Adobe shows when the page is opened from Uzbekistan (December 2026).
 
 ## What Adobe Illustrator is and how vector differs from raster
 
@@ -21,14 +22,14 @@ So the first acceptance test for a designer's work is a logo in vector format (A
 
 ## Adobe Illustrator cost (December 2026)
 
-We checked the price on Adobe's [Illustrator page](https://www.adobe.com/products/illustrator.html). Note that prices depend on country, tax and promotions, and the page shows a "Special pricing on select plans" banner. The figures below are what the page showed us; yours may differ.
+Opened from Uzbekistan in December 2026, [Adobe’s plans page](https://www.adobe.com/creativecloud/plans.html) shows the prices below: US dollars per month, VAT included, annual commitment billed monthly. The US page is more expensive (single app US$22.99), which is why other sites show other sums.
 
-| Plan | Price shown (per month, incl. VAT, annual plan billed monthly) | What is included |
+| Plan | Price from Uzbekistan (per month, incl. VAT, annual plan billed monthly) | What is included |
 |---|---|---|
 | Illustrator (single app) | US$10.29 | Illustrator, Adobe Express Premium, 100 GB cloud storage, 25 generative credits a month |
 | Creative Cloud Pro | US$38.07 | 20+ apps, unlimited standard AI image and vector features, 4,000 generative credits a month, Firefly Boards |
 
-Adobe has no separate page for Uzbekistan (adobe.com/uz returned a 404 on 12 December). We could not confirm that you can open an account and pay from Uzbekistan, so we promise nothing: start with the free trial and check that your card is accepted before committing.
+We have not tested paying with an Uzbek card, and the price without a commitment is shown on Adobe’s page or at checkout: start with the free trial and check that your card is accepted before committing.
 
 ### Is Adobe Illustrator free, and where to download it
 
@@ -129,7 +130,7 @@ No. The page offers only a trial. "Free download" and APK offers are unofficial 
 
 ### How much does Adobe Illustrator cost?
 
-In December 2026 Adobe's page showed the single app at US$10.29 a month (annual plan billed monthly, incl. VAT, under a special-pricing banner). Check the price for your country on the page.
+Opened from Uzbekistan in December 2026, Adobe shows the single app at US$10.29 a month (about 124,600 soums), VAT included, annual commitment billed monthly.
 
 ### Does Adobe Illustrator work on Mac?
 

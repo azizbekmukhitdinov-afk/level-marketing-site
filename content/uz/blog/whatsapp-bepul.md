@@ -2,6 +2,7 @@
 title: WhatsApp bepul: nima tekin va qayerda pul so‘raladi
 description: WhatsApp bepul: xabar va qo‘ng‘iroq tekinmi, internet xarajati, WhatsApp Plus, reklama, biznes platformasi narxi va rasmiy bepul yuklab olish havolalari.
 date: 2026-12-24
+updated: 2026-12-25
 slug: whatsapp-bepul
 type: article
 tags: WhatsApp, bepul, yuklab olish, WhatsApp Business
@@ -72,7 +73,7 @@ Tekin qo‘ng‘iroqning yagona narxi trafik, shuning uchun tarifingiz kichik bo
 
 Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. WhatsApp’ning o‘zi tekin, lekin reklama orqali kelgan odamga javob beradigan xodimning vaqti tekin emas. Shuning uchun maslahatimiz: kuniga nechta suhbat ochilishini va nechtasi javobsiz qolishini bir hafta yozib boring, keyin Business Platform kerakmi, hal qiling.
 
-Business Platform’ga ulangan kompaniyaga mijoz reklama tugmasidan yozsa, 72 soat davomida sizning xabarlaringiz bepul bo‘ladi ([Business Platform narxlari](https://whatsappbusiness.com/products/platform-pricing/)). Bizda arizaga 30 daqiqada javob berish mezon: aks holda bepul oyna ham isrof bo‘ladi. Kampaniya sozlamalari [WhatsApp’ga reklama](/blog/whatsapp-ga-reklama/) maqolasida. Yozishmalarda yo‘qotayotgan joylaringizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
+Business Platform’ga ulangan kompaniyaga mijoz reklama tugmasidan yozsa, siz javob bergach ma’lum muddat xabarlaringiz bepul bo‘ladi: [dasturchilar hujjatida](https://developers.facebook.com/docs/whatsapp/pricing) 7 kungacha, [narxlar sahifasida](https://whatsappbusiness.com/products/platform-pricing/) 72 soat deyilgan. Boshqa hollarda 2026-yil 1-oktabrdan har bir raqamga oyiga 1 000 ta javob xabari bepul, keyingilari pullik: [WhatsApp narxi](/blog/whatsapp-narxi/). Bizda arizaga 30 daqiqada javob berish mezon: aks holda bepul oyna ham isrof bo‘ladi. Kampaniya sozlamalari [WhatsApp’ga reklama](/blog/whatsapp-ga-reklama/) maqolasida. Yozishmalarda yo‘qotayotgan joylaringizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Muammo, sabab va yechim
 

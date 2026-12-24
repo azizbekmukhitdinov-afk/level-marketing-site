@@ -2,6 +2,7 @@
 title: Adobe InDesign nima: narxi, bepul variant va bosmaxona fayli
 description: Adobe InDesign nima, qancha turadi, bepul onlayn variant bormi va bosmaxonaga qanday PDF berish kerak. 12 betlik katalog uchun qadamlar va solishtirish jadvali.
 date: 2026-12-13
+updated: 2026-12-25
 slug: adobe-indesign-biznes-uchun
 type: article
 tags: Adobe InDesign, maket, katalog, bosma, dizayn
@@ -19,15 +20,15 @@ Dasturni Adobe ishlab chiqaradi. Sahifalar soni ko‘p bo‘lsa va hujjat takror
 
 ## Adobe InDesign narxi 2026: rasmiy sahifa nima deydi
 
-Adobe rasmiy sahifasida 2026-yil dekabr holatiga yakka foydalanuvchi uchun InDesign rejasi oyiga 22,99 AQSh dollari (yillik shartnoma, oylik to‘lov) deb ko‘rsatilgan. Creative Cloud Pro rejasi (InDesign va 20 dan ortiq ilova) odatda oyiga 69,99 dollar, yangi obunachilarga dastlabki 3 oy uchun 34,99 dollar. Jamoa uchun InDesign rejasi bir litsenziyaga oyiga 37,99 dollar.
+O‘zbekistondan ochilganda (2026-yil dekabr) [Adobe tariflar sahifasi](https://www.adobe.com/creativecloud/plans.html) yakka foydalanuvchi uchun InDesign narxini oyiga 10,29 AQSh dollari (taxminan 124 600 so‘m) deb ko‘rsatadi: QQS bilan, yillik majburiyat, oylik to‘lov. Creative Cloud Pro (InDesign va 20 dan ortiq ilova) oyiga 38,07 dollar. Jamoalar uchun bitta dastur har bir litsenziyaga oyiga 35,99 dollardan, QQSsiz.
 
-Bu AQSh sahifasidagi raqamlar. O‘zbekistondan buyurtma berish, to‘lov usuli va narx mintaqaga qarab farq qilishi mumkin; Adobe sahifasi O‘zbekistondan to‘lov ishlashini kafolatlamaydi. Obuna olishdan oldin adobe.com’da o‘z mintaqangiz uchun narx va to‘lov usulini tekshiring.
+AQSh sahifasida narx yuqoriroq (InDesign 22,99 dollar), shuning uchun boshqa saytlarda boshqa summalarni uchratasiz. O‘zbek kartasi bilan to‘lovni sinab ko‘rmadik; majburiyatsiz narxni Adobe sahifasida yoki to‘lov oynasida ko‘rasiz.
 
 | Reja (rasmiy sahifa, dekabr 2026) | Narx | Kimga |
 |---|---|---|
-| InDesign, yakka | 22,99 $/oy | maketchi, kichik biznes egasi |
-| Creative Cloud Pro, yakka | 69,99 $/oy (dastlab 34,99 $) | dizayner: Photoshop, Illustrator ham kerak |
-| InDesign, jamoa | 37,99 $/litsenziya | 2+ xodim, umumiy boshqaruv |
+| InDesign, yakka | 10,29 $/oy | maketchi, kichik biznes egasi |
+| Creative Cloud Pro, yakka | 38,07 $/oy | to‘rt va undan ko‘p Adobe dasturi kerak bo‘lgan dizayner |
+| Jamoa uchun bitta dastur | 35,99 $/litsenziyadan, QQSsiz | 2+ xodim, umumiy boshqaruv |
 
 ## Adobe InDesign bepulmi va onlayn ishlaydimi
 
@@ -119,7 +120,7 @@ Tuzatishlarni “menga yoqmadi” emas, muammo sifatida yozing: “narx matni yo
 
 ## Obuna to‘g‘ri keladimi: oddiy hisob
 
-InDesign rejasi oyiga 22,99 dollar bo‘lsa, yilga 275,88 dollar (22,99 × 12). Kurs 12 500 so‘m deb olinsa (shartli misol), bu taxminan 3 450 000 so‘m. Endi savol: yiliga nechta maket kerak?
+InDesign rejasi oyiga 10,29 dollar bo‘lsa, 12 ta oylik to‘lov 123,48 dollar (10,29 × 12) bo‘ladi. Markaziy bankning 2026-yil 25-dekabr kursida (1 dollar = 12 106,23 so‘m) bu taxminan 1 494 900 so‘m. Endi savol: yiliga nechta maket kerak?
 
 - Yiliga 1–2 katalog: tayyor dizaynerga bir martalik buyurtma odatda arzonroq va tezroq; dasturni o‘zingiz o‘rganishga vaqt ketmaydi.
 - Har oy yangilanadigan menyu, narxnoma yoki broshyura: obuna yoki xodim dasturi o‘zini oqlaydi.

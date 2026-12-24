@@ -2,7 +2,7 @@
 title: Программы для монтажа видео: телефон и компьютер 2026
 description: Программы для монтажа видео в Узбекистане: CapCut, VN, Edits, Premiere, DaVinci — сравнение, расчёт цены в сумах и шаблон задания монтажёру.
 date: 2026-10-22
-updated: 2026-12-23
+updated: 2026-12-25
 slug: programmy-dlya-montazha-video
 type: article
 tags: reels, видео, программы для монтажа
@@ -27,7 +27,7 @@ cohort: quality
 | [Microsoft Clipchamp](https://www.microsoft.com/en-us/microsoft-365/clipchamp) | Windows, браузер | Бесплатно до 1080p; 4K платно | Простой ролик на компьютере |
 | [Premiere (мобильный)](https://www.adobe.com/products/premiere/app.html) | iPhone, Android | Бесплатно, генеративный ИИ платный | Более точный монтаж на телефоне |
 | [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Windows, Mac, Linux | Бесплатно; Studio $295 разово | Цвет, звук, сложный монтаж |
-| [Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | Windows, Mac | На странице для США $22,99 в месяц (годовое обязательство) | Профессиональные команды |
+| [Premiere Pro](https://www.adobe.com/products/premiere/plans.html) | Windows, Mac | Из Узбекистана $10,29 в месяц с НДС (годовое обязательство) | Профессиональные команды |
 | Final Cut Pro | Mac, iPad | На Mac $299,99 разово или подписка Apple Creator Studio | Профессиональный монтаж на Mac |
 
 Цены и условия зависят от страны и магазина, поэтому перед оплатой смотрите итоговую сумму в своём приложении. Цены CapCut из узбекистанского App Store собраны отдельно: [сколько стоит CapCut](/ru/blog/capcut-skolko-stoit/).
@@ -52,7 +52,7 @@ cohort: quality
 |---|---|---|
 | VN, Edits, iMovie, бесплатный DaVinci | 0 | 0 |
 | CapCut Pro помесячно (App Store Узбекистана: $9,99) | 9,99 × 12 | 1 445 500 сумов в год |
-| Premiere Pro с годовым обязательством | 22,99 × 12 | 3 326 600 сумов в год |
+| Premiere Pro с годовым обязательством | 10,29 × 12 | 1 488 900 сумов в год |
 | DaVinci Resolve Studio | 295 разово | 3 557 100 сумов |
 | Final Cut Pro (Mac) | 299,99 разово | 3 617 300 сумов |
 

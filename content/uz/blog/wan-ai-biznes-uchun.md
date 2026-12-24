@@ -2,6 +2,7 @@
 title: Wan AI nima: Alibaba video modeli, narx va 3 ta biznes ish
 description: Wan AI nima, wan.video va API narxi, ochiq vaznlar litsenziyasi, Kling va Veo bilan farqi hamda reklama uchun 3 ta tayyor prompt va klip byudjeti hisobi.
 date: 2026-12-11
+updated: 2026-12-25
 slug: wan-ai-biznes-uchun
 type: article
 tags: wan ai, ai video, alibaba, video generator, reklama videosi
@@ -13,7 +14,7 @@ Wan AI — bu Alibaba kompaniyasi yaratgan video generatsiya modellari oilasi: m
 
 ## Wan AI video nima va kim yaratgan
 
-Wan — Alibaba’ning video modeli. Ismi «Wan» (Tongyi Wanxiang) nomidan olingan, rasmiy sayti wan.video. Model oilasi bir nechta versiyadan iborat: 2.1 va 2.2 versiyalari ochiq vaznlar bilan chiqqan, keyingi versiyalar (2.5, 2.6, 2.7) haqida bizga ishonchli ma’lumot shuni ko‘rsatadiki, ular asosan xizmat sifatida, ya’ni sayt va API orqali beriladi.
+Wan — Alibaba’ning video modeli. Ismi «Wan» (Tongyi Wanxiang) nomidan olingan, rasmiy sayti wan.video. Model oilasi bir nechta versiyadan iborat: 2.1 va 2.2 versiyalari ochiq vaznlar bilan chiqqan, keyingi versiyalar (2.5, 2.6, 2.7, 3.0) haqida bizga ishonchli ma’lumot shuni ko‘rsatadiki, ular asosan xizmat sifatida, ya’ni sayt va API orqali beriladi. Eng yangisi — [Wan3.0](https://www.alibabacloud.com/blog/alibaba-unveils-wan3-0-with-twice-as-long-video-outputs-from-a-richer-variety-of-inputs_603439), 2026-yil avgustda chiqdi: bitta klip 30 soniyagacha, kirishga matn, rasm, audio va videodan tashqari PDF, taqdimot va veb-sahifa ham beriladi.
 
 Muhim nuqta: «Wan AI video generator» deb qidirsangiz, ko‘plab uchinchi tomon saytlari chiqadi. Ularning ko‘pi Wan’ni qayta sotadi, o‘z kreditlari va o‘z narxi bilan. Bu qonuniy bo‘lishi mumkin, lekin rasmiy xizmat emas. To‘lov kartangizni kiritishdan oldin domen kimniki ekanini tekshiring.
 
@@ -42,7 +43,7 @@ Qaysi yo‘l bo‘lmasin, «bepul» degani vaqtingiz bepul degani emas: bitta ya
 
 ## Wan AI narxi: API va kreditlar
 
-Alibaba Cloud Model Studio video uchun har bir chiqish soniyasi bo‘yicha haq oladi. Ochiq jadvallarda xalqaro tarif Wan 2.6 uchun taxminan 720p da soniyasiga $0,10, 1080p da $0,15 deb ko‘rsatiladi, Wan 2.7 uchun ham shu atrofda. Bu raqamlar ikkinchi darajali manbalardan va tarif tez o‘zgaradi, shuning uchun to‘lashdan oldin [Alibaba Cloud Model Studio narxlar sahifasini](https://www.alibabacloud.com/help/en/model-studio/) o‘zingiz tekshiring. Qayta sotuvchilarda narx boshqa: kreditlar paketi bilan, ba’zan arzonroq, ba’zan qimmatroq.
+Alibaba Cloud Model Studio video uchun soniya bo‘yicha haq oladi. [Rasmiy narxlar sahifasida](https://www.alibabacloud.com/help/en/model-studio/model-pricing) wan3.0-video xalqaro tarifi (Singapur): 480p da soniyasiga $0,05, 720p da $0,10, 1080p da $0,20; qimmatroq wan3.0-video-prime varianti ham bor. Wan3.0 da siz yuklagan video soniyalari ham hisobga qo‘shiladi. Yangi foydalanuvchiga Singapur hududida 30 soniyalik bepul kvota ko‘rsatilgan. Tarif tez o‘zgaradi, to‘lashdan oldin sahifani qayta oching. Qayta sotuvchilarda narx boshqa: kreditlar paketi bilan, ba’zan arzonroq, ba’zan qimmatroq.
 
 ### Klip byudjetini qanday hisoblash kerak (shartli misol)
 
@@ -141,7 +142,7 @@ Batafsil: [Kling AI narxlari va kreditlari](/blog/kling-ai-biznes-uchun/), [Veo 
 
 ## Cheklovlar va maxfiylik
 
-- **Qisqa klip.** Odatda 5–10 soniya; uzun hikoya uchun bir nechta klip va montaj kerak.
+- **Qisqa klip.** Odatda 5–10 soniya, Wan3.0 da 30 soniyagacha; uzun hikoya uchun bir nechta klip va montaj kerak.
 - **Barqarorlik.** Odamning yuzi, qo‘llari va yozuvlar buzilishi mumkin; har bir kadrni ko‘zdan kechiring.
 - **Rasm huquqi.** Odamning yuzi yoki mijoz mahsulotini yuklashdan oldin ruxsat oling. Bu haqida [UGC ruxsati](/blog/instagram-ugc-ruxsat/) maqolasida yozilgan.
 - **Maxfiylik.** Hisobot, shartnoma, mijozlar bazasi va narx ro‘yxatini hech qaysi bepul Spaces yoki qayta sotuvchi saytga yuklamang. Faqat reklamada ko‘rinadigan materialni yuklang.

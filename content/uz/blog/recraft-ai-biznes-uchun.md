@@ -2,6 +2,7 @@
 title: Recraft AI nima: vektor logotip, ikonka va brend uslubi
 description: Recraft AI nima, vektor (SVG) logotip va ikonkalarni qanday yaratadi, 2026-yil dekabr holatiga tariflar, kredit hisobi, litsenziya va tayyor promptlar.
 date: 2026-12-10
+updated: 2026-12-25
 slug: recraft-ai-biznes-uchun
 type: article
 tags: Recraft AI, vektor, logotip, ikonka, brend
@@ -60,7 +61,7 @@ Natijani albatta tekshiring: murakkab soyali rasmda vektor ko‘p mayda bo‘lak
 
 ## Recraft AI Uzbekistonda ishlaydimi va o‘zbek tilida yozsa bo‘ladimi
 
-Rasmiy sahifalarda O‘zbekistondan foydalanish cheklovi yoki, aksincha, kafolati haqida ma’lumot topmadik; prompt tillari ro‘yxati ham ko‘rsatilmagan. Shuning uchun «ishlaydi» deb va’da bermaymiz: ro‘yxatdan o‘tib, bepul rejada sinab ko‘ring. Amaliy qoida — promptni ingliz tilida yozish, bu barcha generatorlarda eng barqaror natija beradi. O‘zbekcha so‘zni rasm ichiga yozdirish (masalan, «Chegirma 20%») ko‘pincha xato harf beradi — matnni keyin Figma yoki Canva’da qo‘shing.
+Rasmiy sahifalarda O‘zbekistondan foydalanish cheklovi yoki, aksincha, kafolati haqida ma’lumot topmadik; prompt tillari ro‘yxati ham ko‘rsatilmagan. [Interfeys tillari ro‘yxatida](https://www.recraft.ai/docs/recraft-studio/interface-language) rus tili bor, o‘zbek tili yo‘q. Shuning uchun «ishlaydi» deb va’da bermaymiz: ro‘yxatdan o‘tib, bepul rejada sinab ko‘ring. Amaliy qoida — promptni ingliz tilida yozish, bu barcha generatorlarda eng barqaror natija beradi. O‘zbekcha so‘zni rasm ichiga yozdirish (masalan, «Chegirma 20%») ko‘pincha xato harf beradi — matnni keyin Figma yoki Canva’da qo‘shing.
 
 ## Recraft AI logotip: tayyor prompt va ish tartibi
 
