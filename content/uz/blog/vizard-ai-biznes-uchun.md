@@ -42,11 +42,11 @@ Sahifaning matnida Creator va Business narxi aniq ko‘rinmadi (kredit paketiga 
 
 ## Vizard AI o‘zbek va rus tilida ishlaydimi
 
-Rasmiy yordam markazida o‘zbek tili ro‘yxati topilmadi. Vizard’ning o‘z sahifalarida subtitr «50 dan ortiq til»da, tarjima «180 dan ortiq til»da deyiladi, lekin aniq ro‘yxatni biz tasdiqlay olmadik va sahifalar orasida raqamlar farq qiladi. Shuning uchun o‘zbek tilini va‘da qilmaymiz.
+Vizard’ning [rasmiy tillar ro‘yxatida](https://help.vizard.ai/en/articles/8767561-what-languages-are-supported) nutqni matnga aylantirish uchun rus tili bor, o‘zbek tili yo‘q. O‘zbek tili faqat subtitr tarjimasi ro‘yxatida turibdi. Demak, ruscha videoga o‘zbekcha tarjima subtitr qo‘yish mumkin, o‘zbekcha gapirilgan videoni to‘g‘ri yozib berishini esa Vizard va’da qilmaydi.
 
 Sinov tartibi 10 daqiqa oladi:
 
-1. O‘zbekcha gapirilgan 3 daqiqalik parcha yuklang (ikki kishi, shovqinsiz).
+1. O‘zingiz ishlatadigan tilda 3 daqiqalik parcha yuklang (ikki kishi, shovqinsiz).
 2. Subtitrda o‘zgargan so‘zlarni sanang: ism, narx, manzil, raqam.
 3. Har 100 so‘zda 5 tadan ko‘p xato bo‘lsa — subtitrni boshqa vosita bilan qiling yoki qo‘lda tuzating ([Captions AI](/blog/captions-ai-biznes-uchun/) sinov tartibi shunga o‘xshash).
 
@@ -139,7 +139,7 @@ Rasmiy saytda Creator yoki Business tarifini tanlaysiz. O‘zbekistondagi kartal
 
 ### Vizard AI’da o‘zbekcha subtitr to‘g‘rimi?
 
-Biz o‘zbekcha qo‘llab-quvvatlashni tasdiqlay olmadik. 3 daqiqalik sinov qiling va xatolar sonini sanang.
+O‘zbekcha nutqni tanish rasmiy ro‘yxatda yo‘q, o‘zbek tiliga subtitr tarjimasi bor. Tarjimani e’lon qilishdan oldin o‘zbek tilini yaxshi biladigan odam o‘qib chiqsin.
 
 ## Xulosa
 

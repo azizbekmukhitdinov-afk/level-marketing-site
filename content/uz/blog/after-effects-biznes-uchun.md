@@ -2,6 +2,7 @@
 title: After Effects nima: narxi, Premiere farqi va animatsiya brifi
 description: After Effects nima, qancha turadi va Reels montaji uchun kerakmi: 2026-yil dekabr narxi, Premiere va CapCut bilan farqi, o‘zingiz o‘rganish yoki buyurtma hisobi.
 date: 2026-12-12
+updated: 2026-12-24
 slug: after-effects-biznes-uchun
 type: article
 tags: After Effects, motion grafika, animatsiya, video, Reels
@@ -19,7 +20,7 @@ Adobe sahifasida dastur uchun quyidagilar sanalgan: matn va grafikani harakatga 
 
 ## After Effects narxi (2026-yil dekabr holatiga)
 
-Narxni [Adobe After Effects sahifasi](https://www.adobe.com/products/aftereffects.html) bo‘yicha tekshirdik. Narx mamlakat, soliq va aksiyaga bog‘liq, sahifada “Special pricing on select plans” belgisi bor. Bizga ochilgan sahifada After Effects yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 AQSH dollari ko‘rsatilgan. Sizniki boshqacha bo‘lishi mumkin: checkout’da aniq summani ko‘ring.
+Narxni [Adobe After Effects sahifasi](https://www.adobe.com/products/aftereffects.html) bo‘yicha tekshirdik. Narx mamlakat, soliq va aksiyaga bog‘liq, sahifada “Special pricing on select plans” belgisi bor. Bizga ochilgan sahifada After Effects yillik reja, oyma-oy to‘lov bilan, QQS bilan oyiga 10,29 AQSH dollari ko‘rsatilgan. Sizniki boshqacha bo‘lishi mumkin: checkout’da aniq summani ko‘ring. AQSH [tariflar sahifasida](https://www.adobe.com/products/aftereffects/plans.html) esa oyiga 22,99 dollar yozilgan, shuning uchun hisob-kitobni o‘z ekraningizdagi summa bilan qiling. Batafsil: [After Effects narxi](/blog/after-effects-narxi/).
 
 Adobe’ning O‘zbekiston uchun alohida sahifasi yo‘q (adobe.com/uz 12-dekabrda 404 berdi). O‘zbekistondan to‘lov o‘tishini tasdiqlay olmadik, shuning uchun hech narsa va’da qilmaymiz. Avval sinov (“Free trial”) bilan boshlang.
 

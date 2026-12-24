@@ -2,6 +2,7 @@
 title: Vizard yuklab olish: iPhone, Android va brauzer
 description: Vizard yuklab olish: App Store va Google Play’dagi rasmiy ilova, brauzerda o‘rnatmasdan ishlash, bepul 60 kredit, APK xavfi va boshqa «Wizard» dasturlari.
 date: 2026-12-24
+updated: 2026-12-24
 slug: vizard-yuklab-olish
 type: article
 tags: Vizard AI, yuklab olish, video kesish, Shorts, Reels
@@ -51,7 +52,7 @@ Rasmiy sayt yozishicha, «Vizard Clipping» ro‘yxatdan o‘tmasdan ham havola 
 
 Suv belgisi bo‘yicha aniqlik: narx sahifasida Clipping uchun «No watermark» yozilgan, «Agent» bo‘limidagi videolarda esa suv belgisi bor. Yordam markazidagi eskiroq maqola boshqacha aytadi, shuning uchun bitta sinov klipini eksport qilib o‘zingiz tekshiring.
 
-Shartli misol: 45 daqiqalik bitta vebinar 45 kredit sarflaydi, ya’ni bepul oyda ikkinchi shunday vebinar sig‘maydi.
+Shartli misol: 45 daqiqalik vebinar V1 modelida 45 kredit sarflaydi. V3 modelida [har bir klip uchun yana 10 kredit](https://help.vizard.ai/en/articles/19072776-how-credits-work-in-vizard) qo‘shiladi: 5 ta klip bilan 45 + 50 = 95 kredit. Yuborishdan oldin ekrandagi hisobni tekshiring.
 
 ## Ilovami yoki brauzermi
 

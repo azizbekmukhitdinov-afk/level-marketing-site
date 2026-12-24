@@ -2,6 +2,7 @@
 title: After Effects explained: price, vs Premiere, and a motion brief
 description: What Adobe After Effects is, what it costs in December 2026, how it differs from Premiere Pro and CapCut, a learn-or-outsource calculation and a motion designer brief.
 date: 2026-12-12
+updated: 2026-12-24
 slug: after-effects-for-business
 type: article
 tags: After Effects, motion graphics, animation, video, Reels
@@ -19,7 +20,7 @@ Adobe's page lists for it: moving text and graphics, a 3D workspace, object trac
 
 ## After Effects price (December 2026)
 
-We checked the price on Adobe's [After Effects page](https://www.adobe.com/products/aftereffects.html). It depends on country, tax and promotions, and the page carries a "Special pricing on select plans" banner. On the page we saw, the annual plan billed monthly was US$10.29 a month including VAT. Yours may differ: look at the exact amount at checkout.
+We checked the price on Adobe's [After Effects page](https://www.adobe.com/products/aftereffects.html). It depends on country, tax and promotions, and the page carries a "Special pricing on select plans" banner. On the page we saw, the annual plan billed monthly was US$10.29 a month including VAT. Yours may differ: look at the exact amount at checkout. The US [plans page](https://www.adobe.com/products/aftereffects/plans.html) lists $22.99 a month, so calculate with the amount on your own screen.
 
 Adobe has no separate page for Uzbekistan (adobe.com/uz returned a 404 on 12 December). We could not confirm that payment works from Uzbekistan and promise nothing. Start with the free trial.
 

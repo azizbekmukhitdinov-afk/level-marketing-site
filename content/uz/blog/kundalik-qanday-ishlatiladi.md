@@ -2,6 +2,7 @@
 title: Kundalik qanday ishlatiladi: baho, uy vazifasi va to‘lov
 description: Kundalik qanday ishlatiladi: eMaktabga kirishdan keyin baho, davomat va uy vazifasini tekshirish, obuna va maktab to‘lovi, ota-ona uchun haftalik nazorat jadvali.
 date: 2026-12-24
+updated: 2026-12-24
 slug: kundalik-qanday-ishlatiladi
 type: article
 tags: kundalik qanday ishlatiladi, emaktab, elektron kundalik, ota-onalar, maktab
@@ -109,12 +110,12 @@ Kundalik uchrashuvni almashtirmaydi. O‘rtacha ball ikki marta ketma-ket tushsa
 
 ## Kundalik com ga qanday to‘lov qilinadi: obuna
 
-Elektron kundalik uchun obuna ixtiyoriy. Kompaniya [2022-yilgi javobida](https://emaktab.uz/news/386) ikki paketni tushuntirgan: oddiy (har bir bola uchun alohida) va PRO (oila a’zolari uchun bitta, ilovaning kengaytirilgan funksiyalari bilan). Narxlar o‘shandan beri o‘zgargan, shuning uchun summani faqat ilovada yoki saytdagi to‘lov sahifasida ko‘ring.
+Elektron kundalik uchun obuna ixtiyoriy. Kompaniya [2022-yilgi javobida](https://emaktab.uz/news/386) ikki paketni tushuntirgan: oddiy (har bir bola uchun alohida) va PRO (oila a’zolari uchun bitta, ilovaning kengaytirilgan funksiyalari bilan). 2026-yil dekabrida [rasmiy yordam sahifasida](https://help.emaktab.uz/hc/uz/articles/12569556529308) WEB obunasi har bir o‘quvchi uchun yiliga 5 000 so‘m, oilaviy PRO yiliga 80 000 so‘m deb yozilgan. To‘lashdan oldin summani to‘lov sahifasida tekshiring.
 
 To‘lov yo‘llari (rasmiy yangiliklarda aytilganlar):
 
 1. **emaktab.uz** yoki kundalik saytidagi to‘lov bo‘limi orqali Click, Payme va boshqa to‘lov tizimlari.
-2. Click yoki Payme mobil ilovasida kundalik bilan bog‘liq xizmatni topib, **Kundalik ID**ni kiritish.
+2. Click yoki Payme mobil ilovasida eMaktab xizmatini topib, o‘quvchi profilining **eMaktab logini**ni kiritish. [Rasmiy yordam sahifasi](https://help.emaktab.uz/hc/uz/articles/360016215779) ogohlantiradi: telefon raqami yoki F.I.Sh. loginning o‘rnini bosmaydi.
 3. Ilova ichida Google Play yoki App Store orqali: karta valyutada bo‘lishi mumkin, summa so‘mga aylantirilganda biroz farq qiladi.
 
 Obuna olishdan oldin ikkita narsani tekshiring: to‘lov qaysi farzandga (har bir bola uchun alohidami yoki oilaviymi) va muddat qancha. Obuna bo‘lmasa, baholarni maktabdan so‘rash mumkinligi ham kompaniya javobida aytilgan.

@@ -44,7 +44,7 @@ We cannot confirm in advance that an Uzbek bank card will pass at checkout: test
 
 ## Does Vizard AI work in Russian and Uzbek
 
-We found no language list with Uzbek in the help centre. Vizard's own pages talk about captions in "50+ languages" and translation into "180+", but we could not confirm the exact list and the numbers differ between pages. So we do not promise Uzbek.
+Vizard's [official language list](https://help.vizard.ai/en/articles/8767561-what-languages-are-supported) has Russian but not Uzbek for speech transcription. Uzbek appears only among the languages for translated captions. So you can add translated Uzbek captions to a Russian video, but Vizard does not promise an accurate transcript of Uzbek speech.
 
 A 10-minute test:
 
@@ -125,7 +125,7 @@ Choose Creator or Business on the official site. We cannot confirm in advance th
 
 ### Are Vizard's Uzbek captions correct?
 
-We have not confirmed Uzbek support. Run the 3-minute test and count errors.
+Transcription of Uzbek speech is not on the official list; translating captions into Uzbek is. Have someone fluent in Uzbek read the translation before you publish.
 
 ## Conclusion
 
