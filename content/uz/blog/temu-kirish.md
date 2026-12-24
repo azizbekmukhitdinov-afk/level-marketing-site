@@ -57,7 +57,7 @@ Parol yozishdan oldin manzil qatoriga qarang: to‘g‘ri domen — ortiqcha har
 
 Blokdan oldin bergan buyurtmangiz bo‘yicha savol bo‘lsa, Temu akkauntidagi buyurtma tarixidan va pochtangizdagi xabarlardan foydalaning. Pul yechilgan, tovar kelmagan bo‘lsa, bankka yozma ariza bering va yechim sanasi, summa, buyurtma raqamini saqlang. Bank qaytarishni kafolatlamaydi: shartlar kartaga bog‘liq.
 
-Kun.uz’ga [2026-yil martida berilgan ma’lumot](https://kun.uz/en/news/2026/03/19/chinese-marketplace-temu-faces-uzs-46-billion-tax-bill-to-resume-operations-in-uzbekistan)ga ko‘ra, blok sababi soliq qarzi bo‘lib, u taxminan 46 mlrd so‘m deb aytilgan.
+[Kun.uz 2026-yil martida yozishicha](https://kun.uz/en/news/2026/03/19/chinese-marketplace-temu-faces-uzs-46-billion-tax-bill-to-resume-operations-in-uzbekistan), blok sababi soliq qarzi bo‘lib, u taxminan 46 mlrd so‘m deb aytilgan.
 
 ## Akkauntingizni tozalash
 

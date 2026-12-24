@@ -336,6 +336,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-narxi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/yandex-skolko-stoit/"/>
 </url>
+<url><loc>https://levelm.uz/blog/yandex-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/yandex-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/yandex-bepul/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-bepul/"/>
@@ -351,6 +356,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-alisa-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/yandex-alisa-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/blog/wildberries-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/wildberries-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/wildberries-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/veo-3-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-3-yuklab-olish/"/>
@@ -361,25 +371,75 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-3-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/veo-3-vhod/"/>
 </url>
+<url><loc>https://levelm.uz/blog/uzum-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-uzum/"/>
+</url>
+<url><loc>https://levelm.uz/blog/uzum-nasiya-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-nasiya-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-nasiya-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/blog/uzum-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/ucell-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ucell-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ucell-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ucell-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ucell-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ucell-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/tilda-royxatdan-otish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tilda-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tilda-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/blog/tilda-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tilda-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tilda-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/tiktok-royxatdan-otish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tiktok-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tiktok-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/blog/threads-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/threads-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/threads-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/temu-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/temu-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/temu-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/telegram-web-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-web-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/telegram-web-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/telegram-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-telegram/"/>
+</url>
 <url><loc>https://levelm.uz/blog/telegram-premium-kirish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-premium-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/telegram-premium-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/blog/telegram-premium-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-premium-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/telegram-premium-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/suno-qanday-ishlatiladi/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -395,6 +455,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/stable-diffusion-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/stable-diffusion-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/spotify-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/spotify-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/spotify-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/sora-qanday-ishlatiladi/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -426,20 +491,45 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/remini-ishlamayapti/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/remini-ne-rabotaet/"/>
 </url>
+<url><loc>https://levelm.uz/blog/quizlet-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/quizlet-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/quizlet-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/blog/premiere-pro-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/premiere-pro-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/premiere-pro-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/powerpoint-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/powerpoint-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/powerpoint-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/play-market-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/play-market-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/play-market-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/pinterest-royxatdan-otish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/pinterest-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pinterest-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/blog/pinterest-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/pinterest-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pinterest-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/pinduoduo-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/pinduoduo-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pinduoduo-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/photoshop-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/photoshop-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/photoshop-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/photomath-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -456,10 +546,25 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/paypal-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/paypal-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/paypal-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/paypal-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/paypal-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/payme-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/payme-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/payme-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/ozon-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ozon-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ozon-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/olx-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/olx-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/olx-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/notion-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -476,6 +581,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/notebooklm-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-notebooklm/"/>
 </url>
+<url><loc>https://levelm.uz/blog/nano-banana-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nano-banana-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-nano-banana/"/>
+</url>
 <url><loc>https://levelm.uz/blog/nano-banana-narxi/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nano-banana-narxi/"/>
@@ -491,6 +601,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/my-edu-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/my-edu-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/blog/my-edu-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/my-edu-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/my-edu-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/moodle-royxatdan-otish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/moodle-royxatdan-otish/"/>
@@ -500,6 +615,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mobiuz-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mobiuz-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/blog/miro-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/miro-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/miro-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/minimax-kirish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -526,6 +646,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/linkedin-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/linkedin-vhod/"/>
 </url>
+<url><loc>https://levelm.uz/blog/linkedin-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/linkedin-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/linkedin-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/lightroom-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/lightroom-yuklab-olish/"/>
@@ -535,6 +660,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/leonardo-ai-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/leonardo-ai-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/kundalik-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kundalik-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-kundalik/"/>
 </url>
 <url><loc>https://levelm.uz/blog/krea-ai-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -551,10 +681,20 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kimi-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kimi-vhod/"/>
 </url>
+<url><loc>https://levelm.uz/blog/khan-academy-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/khan-academy-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/khan-academy-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/blog/kandinsky-ishlamayapti/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kandinsky-ishlamayapti/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kandinsky-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/instagram-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/instagram-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-instagram/"/>
 </url>
 <url><loc>https://levelm.uz/blog/instagram-bepul/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -570,6 +710,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ielts-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ielts-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/icloud-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/icloud-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/icloud-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/higgsfield-ishlamayapti/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -611,10 +756,20 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-lens-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-lens-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/google-forms-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-forms-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-forms-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/blog/google-drive-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-drive-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-drive-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/google-drive-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-drive-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-drive-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/google-docs-kirish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -631,10 +786,20 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gmail-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/gmail-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/gmail-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gmail-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-gmail/"/>
+</url>
 <url><loc>https://levelm.uz/blog/github-royxatdan-otish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/github-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/github-registratsiya/"/>
+</url>
+<url><loc>https://levelm.uz/blog/github-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/github-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/github-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/blog/github-copilot-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -651,6 +816,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gigachat-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/gigachat-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/getcontact-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/getcontact-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/getcontact-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/gemini-tilini-ozgartirish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gemini-tilini-ozgartirish/"/>
@@ -661,20 +831,45 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/freepik-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/freepik-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/figma-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/figma-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/figma-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/blog/excel-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/excel-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/elevenlabs-kirish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/elevenlabs-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/elevenlabs-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/blog/e-imzo-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/e-imzo-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-e-imzo/"/>
 </url>
 <url><loc>https://levelm.uz/blog/duolingo-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/duolingo-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/duolingo-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/duolingo-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/duolingo-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/duolingo-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/dola-ai-bepul/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dola-ai-bepul/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/dola-ai-besplatno/"/>
+</url>
+<url><loc>https://levelm.uz/blog/discord-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/discord-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/discord-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/blog/deepseek-tilini-ozgartirish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -686,10 +881,30 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deepseek-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-deepseek/"/>
 </url>
+<url><loc>https://levelm.uz/blog/deepl-yuklab-olish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deepl-yuklab-olish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/deepl-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/davinci-resolve-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/davinci-resolve-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/davinci-resolve-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/blog/cursor-tilini-ozgartirish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/cursor-tilini-ozgartirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/cursor-kak-pomenyat-yazyk/"/>
+</url>
+<url><loc>https://levelm.uz/blog/cursor-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/cursor-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-cursor/"/>
+</url>
+<url><loc>https://levelm.uz/blog/coursera-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/coursera-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/coursera-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/blog/copilot-narxi/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -701,15 +916,30 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/codex-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/codex-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/blog/codex-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/codex-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-codex/"/>
+</url>
 <url><loc>https://levelm.uz/blog/codex-bepul/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/codex-bepul/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/codex-besplatno/"/>
 </url>
+<url><loc>https://levelm.uz/blog/click-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/click-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/click-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/claude-tilini-ozgartirish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/claude-tilini-ozgartirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/claude-kak-pomenyat-yazyk/"/>
+</url>
+<url><loc>https://levelm.uz/blog/claude-code-qanday-ishlatiladi/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/claude-code-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-claude-code/"/>
 </url>
 <url><loc>https://levelm.uz/blog/chatgpt-tilini-ozgartirish/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -726,6 +956,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/canva-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-canva/"/>
 </url>
+<url><loc>https://levelm.uz/blog/billz-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/billz-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/billz-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/blog/beeline-uz-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/beeline-uz-yuklab-olish/"/>
@@ -741,15 +976,30 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alibaba-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alibaba-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/alibaba-ishlamayapti/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alibaba-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alibaba-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/blog/ads-manager-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ads-manager-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ads-manager-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/blog/ads-manager-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ads-manager-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ads-manager-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/blog/adobe-express-yuklab-olish/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/adobe-express-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/adobe-express-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/blog/1688-kirish/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/1688-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/1688-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/blog/zoom-yuklab-olish/</loc>
 <lastmod>2026-12-23</lastmod>
@@ -892,17 +1142,17 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-registratsiya/"/>
 </url>
 <url><loc>https://levelm.uz/blog/uzum-market-yuklab-olish/</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-market-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-market-skachat/"/>
 </url>
 <url><loc>https://levelm.uz/blog/uzum-market-kirish/</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-market-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-market-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/blog/uzum-kirish/</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-vhod/"/>
 </url>
@@ -17127,6 +17377,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-narxi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/yandex-skolko-stoit/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/yandex-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/yandex-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/yandex-besplatno/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-bepul/"/>
@@ -17142,6 +17397,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/yandex-alisa-tilini-ozgartirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/yandex-alisa-kak-pomenyat-yazyk/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/wildberries-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/wildberries-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/wildberries-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/veo-3-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-3-kirish/"/>
@@ -17152,25 +17412,65 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/veo-3-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/veo-3-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/uzum-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/uzum-nasiya-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-nasiya-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-nasiya-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/ucell-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ucell-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ucell-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/ucell-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ucell-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ucell-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/tilda-registratsiya/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tilda-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tilda-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/tilda-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tilda-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tilda-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/tiktok-registratsiya/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tiktok-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tiktok-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/threads-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/threads-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/threads-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/temu-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/temu-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/temu-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/telegram-web-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-web-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/telegram-web-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/telegram-premium-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-premium-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/telegram-premium-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/telegram-premium-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-premium-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/telegram-premium-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/suno-skolko-stoit/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17181,6 +17481,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/stable-diffusion-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/stable-diffusion-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/spotify-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/spotify-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/spotify-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/shedevrum-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17202,20 +17507,45 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/remini-ishlamayapti/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/remini-ne-rabotaet/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/quizlet-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/quizlet-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/quizlet-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/premiere-pro-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/premiere-pro-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/premiere-pro-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/powerpoint-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/powerpoint-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/powerpoint-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/play-market-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/play-market-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/play-market-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/pinterest-registratsiya/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/pinterest-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pinterest-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/pinterest-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/pinterest-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pinterest-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/pinduoduo-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/pinduoduo-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pinduoduo-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/photoshop-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/photoshop-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/photoshop-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/photomath-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17232,10 +17562,25 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/paypal-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/paypal-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/paypal-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/paypal-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/paypal-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/payme-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/payme-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/payme-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/ozon-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ozon-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ozon-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/olx-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/olx-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/olx-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/notion-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17262,6 +17607,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/my-edu-royxatdan-otish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/my-edu-registratsiya/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/my-edu-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/my-edu-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/my-edu-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/moodle-registratsiya/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/moodle-royxatdan-otish/"/>
@@ -17271,6 +17621,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mobiuz-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/mobiuz-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/miro-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/miro-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/miro-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/minimax-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17291,6 +17646,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/linkedin-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/linkedin-vhod/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/linkedin-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/linkedin-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/linkedin-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/lightroom-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17317,10 +17677,25 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kimi-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kimi-vhod/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/khan-academy-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/khan-academy-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/khan-academy-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/kandinsky-ne-rabotaet/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kandinsky-ishlamayapti/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kandinsky-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-uzum/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-uzum/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-telegram/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/telegram-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-telegram/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-suno/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17342,20 +17717,60 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/notebooklm-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-notebooklm/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-nano-banana/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/nano-banana-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-nano-banana/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-midjourney/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/midjourney-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-midjourney/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-kundalik/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/kundalik-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-kundalik/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-instagram/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/instagram-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-instagram/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-grok/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/grok-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-grok/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-gmail/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gmail-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-gmail/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-e-imzo/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/e-imzo-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-e-imzo/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-deepseek/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deepseek-qanday-ishlatiladi/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-deepseek/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-cursor/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/cursor-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-cursor/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-codex/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/codex-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-codex/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-claude-code/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/claude-code-qanday-ishlatiladi/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-polzovatsya-claude-code/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/kak-polzovatsya-capcut/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17381,6 +17796,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ielts-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ielts-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/icloud-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/icloud-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/icloud-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/higgsfield-ne-rabotaet/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17417,10 +17837,20 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-lens-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-lens-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/google-forms-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-forms-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-forms-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/google-drive-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-drive-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-drive-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/google-drive-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/google-drive-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/google-drive-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/google-docs-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17436,6 +17866,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gmail-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/gmail-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/github-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/github-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/github-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/github-registratsiya/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17457,6 +17892,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gigachat-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/gigachat-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/getcontact-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/getcontact-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/getcontact-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/gemini-kak-pomenyat-yazyk/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gemini-tilini-ozgartirish/"/>
@@ -17466,6 +17906,16 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/freepik-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/freepik-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/figma-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/figma-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/figma-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/excel-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/excel-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/elevenlabs-vhod/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17477,20 +17927,45 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/duolingo-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/duolingo-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/duolingo-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/duolingo-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/duolingo-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/dola-ai-besplatno/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dola-ai-bepul/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/dola-ai-besplatno/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/discord-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/discord-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/discord-ne-rabotaet/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/deepseek-kak-pomenyat-yazyk/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deepseek-tilini-ozgartirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/deepseek-kak-pomenyat-yazyk/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/deepl-skachat/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deepl-yuklab-olish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/deepl-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/davinci-resolve-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/davinci-resolve-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/davinci-resolve-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/cursor-kak-pomenyat-yazyk/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/cursor-tilini-ozgartirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/cursor-kak-pomenyat-yazyk/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/coursera-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/coursera-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/coursera-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/copilot-skolko-stoit/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17507,6 +17982,11 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/codex-bepul/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/codex-besplatno/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/click-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/click-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/click-ne-rabotaet/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/claude-kak-pomenyat-yazyk/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/claude-tilini-ozgartirish/"/>
@@ -17516,6 +17996,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/chatgpt-tilini-ozgartirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chatgpt-kak-pomenyat-yazyk/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/billz-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/billz-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/billz-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/beeline-uz-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
@@ -17532,6 +18017,16 @@
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alibaba-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alibaba-skachat/"/>
 </url>
+<url><loc>https://levelm.uz/ru/blog/alibaba-ne-rabotaet/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/alibaba-ishlamayapti/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/alibaba-ne-rabotaet/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/ads-manager-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ads-manager-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/ads-manager-vhod/"/>
+</url>
 <url><loc>https://levelm.uz/ru/blog/ads-manager-skachat/</loc>
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ads-manager-yuklab-olish/"/>
@@ -17541,6 +18036,11 @@
 <lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/adobe-express-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/adobe-express-skachat/"/>
+</url>
+<url><loc>https://levelm.uz/ru/blog/1688-vhod/</loc>
+<lastmod>2026-12-24</lastmod>
+<xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/1688-kirish/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/1688-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/zoom-vhod/</loc>
 <lastmod>2026-12-23</lastmod>
@@ -17673,7 +18173,7 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/veo-3-besplatno/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/uzum-vhod/</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-vhod/"/>
 </url>
@@ -17688,12 +18188,12 @@
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-registratsiya/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/uzum-market-vhod/</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-market-kirish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-market-vhod/"/>
 </url>
 <url><loc>https://levelm.uz/ru/blog/uzum-market-skachat/</loc>
-<lastmod>2026-12-23</lastmod>
+<lastmod>2026-12-24</lastmod>
 <xhtml:link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/uzum-market-yuklab-olish/"/>
 <xhtml:link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/uzum-market-skachat/"/>
 </url>

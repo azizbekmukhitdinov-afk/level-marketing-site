@@ -2,6 +2,7 @@
 title: Uzum kirish: Market, Seller, Nasiya va ishga kirish
 description: Uzum kirish: uzum.uz’da telefon va 4 xonali kod, sotuvchi kabineti, Uzum Nasiya va vakansiyalar uchun rasmiy manzillar, muammolar jadvali va firibgarlik belgilari.
 date: 2026-12-23
+updated: 2026-12-24
 slug: uzum-kirish
 type: article
 tags: Uzum, Uzum kirish, Uzum Seller, Uzum Nasiya, vakansiya
@@ -65,7 +66,7 @@ Telefonni sotish yoki boshqaga berishdan oldin ham shuni qiling va ilovani o‘c
 | Eski buyurtmalar ko‘rinmaydi | Boshqa raqam bilan kirilgan | Avval ishlatgan raqam bilan kiring |
 | Sotuvchi kabineti ochilmaydi | Xaridor sahifasidan kirilgan | seller.uzum.uz’dan kiring |
 | Raqam o‘zgargan | Akkaunt eski raqamda | Yordam xizmatiga yozing |
-| Savol qolgan | — | Telegram @Uzum_Support_Bot (8:00–02:00) |
+| Savol qolgan | — | Telegram @Uzum_Support_Bot (8:00–01:00) |
 
 ## Level Marketing tajribasi: sotuvchi akkaunti kimniki bo‘lishi kerak
 

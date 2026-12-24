@@ -2,6 +2,7 @@
 title: Uzum Market kirish: buyurtmalar, qaytarish va sotuvchi
 description: Uzum Market kirish: ilova yoki uzum.uz’da xaridor akkaunti, buyurtma holatlari, punktdan olish, 10 kunlik qaytarish va sotuvchi kabinetiga parol ochish.
 date: 2026-12-23
+updated: 2026-12-24
 slug: uzum-market-kirish
 type: article
 tags: Uzum Market, Uzum Market kirish, buyurtma, qaytarish, sotuvchi kabineti
@@ -70,7 +71,7 @@ Uzum sotuvchi kabinetida buning uchun tayyor vosita bor. **Xodimlar** bo‘limid
 | Sotuvchi sahifasi parolni qabul qilmaydi | Xaridorda parol o‘rnatilmagan | «Parolni unutdingizmi?» orqali yarating |
 | Sayt ham, ilova ham ochilmaydi | Xizmatda nosozlik bo‘lishi mumkin | Rasmiy xabarlarni tekshiring, keyinroq urinib ko‘ring |
 | Punktdasiz, internet yo‘q | Ilova yuklanmaydi | SMS’dagi kod va buyurtma raqamini ayting |
-| Savol hal bo‘lmadi | — | @Uzum_Support_Bot (8:00–02:00) yoki support@uzum.com |
+| Savol hal bo‘lmadi | — | @Uzum_Support_Bot (8:00–01:00) yoki support@uzum.com |
 
 Nosozlik ham bo‘lib turadi: 2026-yil oktabrida sayt va ilova bir kundan ortiq ishlamagan, keyin tiklangan ([Gazeta.uz](https://www.gazeta.uz/ru/2026/10/10/uzum-market/)). Bunday paytda yangi akkaunt ochishga shoshilmang.
 

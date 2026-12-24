@@ -2,6 +2,7 @@
 title: Uzum Market yuklab olish: telefon va kompyuter uchun
 description: Uzum Market yuklab olish: Google Play va App Store’dagi rasmiy ilova, kompyuterda uzum.uz, ro‘yxatdan o‘tish, to‘lov va soxta APK’dan himoyalanish.
 date: 2026-12-23
+updated: 2026-12-24
 slug: uzum-market-yuklab-olish
 type: article
 tags: uzum market, ilova, yuklab olish, onlayn xarid, marketpleys
@@ -83,7 +84,7 @@ Sotishni boshlash qadamlari [Uzum Market sotuvchi](/blog/uzum-market-sotuvchi/) 
 | Ilova o‘rnatilmayapti | Joy kam yoki eski tizim | Xotirani bo‘shating, telefonni yangilang |
 | SMS kod kelmayapti | Raqam xato yoki aloqa sust | Raqamni tekshiring, qayta so‘rang |
 | Buyurtma bekor bo‘ldi | 30 daqiqada to‘lanmagan | Qayta rasmiylashtiring |
-| Qo‘llab-quvvatlash kerak | Buyurtma yoki yetkazish savoli | @Uzum_Support_Bot (08:00–02:00) yoki support@uzum.com |
+| Qo‘llab-quvvatlash kerak | Buyurtma yoki yetkazish savoli | @Uzum_Support_Bot (08:00–01:00) yoki support@uzum.com |
 
 ## Soxta ilova, sayt va xabarlarni ajrating
 
