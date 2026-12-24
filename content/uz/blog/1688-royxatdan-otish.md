@@ -2,6 +2,7 @@
 title: 1688 ro‘yxatdan o‘tish: telefon, ilova va cheklovlar
 description: 1688 ro‘yxatdan o‘tish: rasmiy 1688 ilovasi, telefon raqami bilan qadamlar, +998 bo‘yicha nimani tekshirish, muammolar jadvali va soxta sotuvchilardan himoya.
 date: 2026-12-23
+updated: 2026-12-24
 slug: 1688-royxatdan-otish
 type: article
 tags: 1688, ro‘yxatdan o‘tish, Xitoydan tovar, ulgurji xarid
@@ -13,6 +14,8 @@ cohort: reach
 1688’da ro‘yxatdan o‘tish uchun rasmiy **1688** ilovasini o‘rnating ([App Store](https://apps.apple.com/uz/app/id507097717) yoki [Google Play](https://play.google.com/store/apps/details?id=com.alibaba.wireless)) yoki saytni [1688.com](https://www.1688.com/) manzilida oching. So‘ng telefon raqami va tasdiqlash kodi bilan akkaunt yaratasiz. Ekran ko‘rinishi qurilma va versiyaga qarab farq qilishi mumkin.
 
 Bu mustaqil qo‘llanma, 1688 yoki Alibaba’ning sahifasi emas. Login, kod va karta ma’lumotlarini faqat rasmiy ilova yoki saytga kiriting.
+
+O‘zbekistonda sayt yoki ilova ochilmasa, sabab cheklov ham bo‘lishi mumkin: 2025-yil mayda NAPP vakili bu haqda gapirgan. Tafsilot va tekshirish tartibi: [1688 ishlamayapti](/blog/1688-ishlamayapti/).
 
 ## Boshlashdan oldin nimalarni tayyorlash kerak
 

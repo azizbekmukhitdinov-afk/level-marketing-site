@@ -2,6 +2,7 @@
 title: Uzum Nasiya yuklab olish: rasmiy ilova, telefon raqami
 description: Uzum Nasiya yuklab olish: Android va iPhone uchun rasmiy havolalar, ro‘yxatdan o‘tish qadamlari, aloqa markazi raqami va soxta APKdan saqlanish.
 date: 2026-12-24
+updated: 2026-12-24
 slug: uzum-nasiya-yuklab-olish
 type: article
 tags: Uzum Nasiya, muddatli to‘lov, ilova yuklab olish, Uzum
@@ -45,6 +46,8 @@ Saytdagi tartib bo‘yicha (2026-yil dekabr holatiga):
 4. Kattaroq limit uchun oylik karta va ishonchli shaxslar qo‘shiladi.
 
 Sayt ikki tarifni ko‘rsatadi: **Limit Start** — 3 oyga, 1 300 000 so‘mgacha; **Limit Max** — 12 oyga, 35 000 000 so‘mgacha. Sizga qancha limit berilishi skoringga bog‘liq, ustama va muddat shartnomada yoziladi: imzolashdan oldin umumiy summani o‘qing.
+
+Eslatma: 2026-yil 1-apreldagi [ommaviy ofertada](https://uzumnasiya.uz/legal) boshqa chegaralar yozilgan: Start uchun 5 000 000 so‘mgacha, Max uchun 25 000 000 so‘mgacha. O‘z limitingizni kabinetda ko‘ring.
 
 ## To‘lov qayerdan qilinadi
 

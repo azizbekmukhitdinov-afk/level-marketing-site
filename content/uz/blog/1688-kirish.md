@@ -2,6 +2,7 @@
 title: 1688 kirish: ilova va saytdan akkauntga kirish yo‘li
 description: 1688 kirish: rasmiy 1688 ilovasi va 1688.com orqali telefon, parol yoki QR kod bilan kirish, xitoycha tugmalar lug‘ati, muammolar jadvali va soxta saytlar.
 date: 2026-12-24
+updated: 2026-12-24
 slug: 1688-kirish
 type: article
 tags: 1688, 1688 kirish, Xitoydan tovar, QR kod, xavfsizlik
@@ -13,6 +14,8 @@ cohort: reach
 1688 akkauntiga kirishning ikki rasmiy yo‘li bor: telefonda **1688** ilovasi ([App Store](https://apps.apple.com/uz/app/id507097717), [Google Play](https://play.google.com/store/apps/details?id=com.alibaba.wireless)) yoki kompyuterda [1688.com](https://www.1688.com/). Ro‘yxatdan o‘tgan telefon raqamingiz yoki akkauntingiz bilan kiring va ekrandagi tasdiqlashni bajaring.
 
 Bu mustaqil qo‘llanma, 1688 yoki Alibaba’ning sahifasi emas. Raqam, parol va kodni faqat rasmiy ilova yoki saytga kiriting. Kirish oynasini o‘zimiz tekshira olmadik, shuning uchun tugmalar va usullar sizda boshqacha ko‘rinishi mumkin.
+
+O‘zbekistonda sayt yoki ilova ochilmasa, sabab cheklov ham bo‘lishi mumkin: 2025-yil mayda NAPP vakili bu haqda gapirgan. Tafsilot va tekshirish tartibi: [1688 ishlamayapti](/blog/1688-ishlamayapti/).
 
 ## Telefondan kirish
 

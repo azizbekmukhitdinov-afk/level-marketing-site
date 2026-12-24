@@ -38,7 +38,7 @@ Amaliy qoida: bepul kreditni **sinash** uchun ishlating — prompt qanday ishlas
 
 ## Dreamina narxi: nimani o‘zingiz tekshirasiz
 
-Dreamina tarif narxlarini bu maqolada yozmaymiz. Rasmiy bosh sahifa va Seedance sahifasida tarif jadvali ochiq yuklanmadi, internetdagi sharhlar esa bir-biriga zid (oyiga 15 dollardan 70 dollargacha). Sahifada faqat aksiya ko‘rsatilgan: tanlangan oylik tarifning birinchi oyiga 98% gacha chegirma. Chegirma birinchi oy uchun ekanini, keyingi oyda narx to‘liq bo‘lishini unutmang.
+Ilovadagi tarif narxlari alohida maqolada: [Seedance narxi](/blog/seedance-narxi/). Rasmiy bosh sahifa va Seedance sahifasida tarif jadvali ochiq yuklanmadi, internetdagi sharhlar esa bir-biriga zid (oyiga 15 dollardan 70 dollargacha). Sahifada faqat aksiya ko‘rsatilgan: tanlangan oylik tarifning birinchi oyiga 98% gacha chegirma. Chegirma birinchi oy uchun ekanini, keyingi oyda narx to‘liq bo‘lishini unutmang.
 
 Shuning uchun to‘lashdan oldin quyidagi jadvalni o‘zingiz to‘ldiring:
 

@@ -2,6 +2,7 @@
 title: Uzum Nasiya kirish: ilova, sayt va biznes kabineti
 description: Uzum Nasiya kirish: uzumnasiya.uz yoki ilovada telefon raqami bilan, ro‘yxatdan o‘tish talablari, limit, shartnomalar, hamkor biznes uchun yo‘l va firibgarlar.
 date: 2026-12-24
+updated: 2026-12-24
 slug: uzum-nasiya-kirish
 type: article
 tags: Uzum Nasiya, muddatli to‘lov, kirish, ro‘yxatdan o‘tish, Uzum
@@ -44,6 +45,8 @@ Tartib: raqam, keyin hujjat seriyasi va tug‘ilgan sana, keyin MyID orqali yuzn
 |---|---|---|---|
 | Limit Start | 3 oy | 1 300 000 so‘mgacha | tezkor ro‘yxat, hamkor nuqtalarda ustamasiz |
 | Limit Max | 6 va 12 oy | 35 000 000 so‘mgacha | to‘liq ro‘yxat, karta va ishonchli shaxslar |
+
+Eslatma: 2026-yil 1-apreldagi [ommaviy ofertada](https://uzumnasiya.uz/legal) boshqa chegaralar yozilgan: Start uchun 5 000 000 so‘mgacha, Max uchun 25 000 000 so‘mgacha. O‘z limitingizni kabinetda ko‘ring.
 
 Limitni tizim avtomatik belgilaydi, shuning uchun maksimal summa hammaga berilmaydi.
 

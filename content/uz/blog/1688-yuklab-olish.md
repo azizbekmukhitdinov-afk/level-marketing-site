@@ -2,6 +2,7 @@
 title: 1688 yuklab olish: Android, iPhone, kompyuter va rus tili
 description: 1688 yuklab olish: Google Play va App Store’dagi rasmiy ilova, kompyuterda 1688.com, rus tili masalasi, soxta APK belgilari va o‘rnatgach nima qilish kerak.
 date: 2026-12-24
+updated: 2026-12-24
 slug: 1688-yuklab-olish
 type: article
 tags: 1688, 1688 yuklab olish, Xitoydan tovar, ulgurji xarid, ilova
@@ -13,6 +14,8 @@ cohort: reach
 1688 yuklab olish uchun Android’da [Google Play’dagi 1688](https://play.google.com/store/apps/details?id=com.alibaba.wireless) ilovasini, iPhone’da [App Store’dagi 1688](https://apps.apple.com/uz/app/id507097717) ilovasini o‘rnating. Kompyuterda alohida dastur shart emas: [1688.com](https://www.1688.com/) brauzerda ochiladi. APK faylini boshqa saytdan yuklamang.
 
 Bu mustaqil qo‘llanma, 1688 yoki Alibaba sahifasi emas. Login, kod yoki karta ma’lumotini so‘ramaymiz. 2026-yil 24-dekabr holatiga.
+
+O‘zbekistonda sayt yoki ilova ochilmasa, sabab cheklov ham bo‘lishi mumkin: 2025-yil mayda NAPP vakili bu haqda gapirgan. Tafsilot va tekshirish tartibi: [1688 ishlamayapti](/blog/1688-ishlamayapti/).
 
 ## Ilovani qanday tanish: rasmiy ma’lumot
 

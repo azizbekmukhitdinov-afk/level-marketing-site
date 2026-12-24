@@ -2,7 +2,7 @@
 title: Character AI kirish: rasmiy sayt, ilova va yosh cheklovi
 description: Character AI kirish: rasmiy character.ai manzili va ilova, telefon hamda kompyuterda qadamlar, kirmaslik sabablari, 18 yosh cheklovi va soxta saytni tanish.
 date: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 slug: character-ai-kirish
 type: article
 tags: Character AI, AI chatbot, kirish, xavfsizlik
@@ -23,7 +23,7 @@ Bu Level Marketing agentligining mustaqil yo‘riqnomasi, Character AI sahifasi 
 4. Elektron pochta so‘ralsa, xat kelishini kuting va Spam papkasini ham tekshiring.
 5. Kirgach, o‘ngdagi yoki chapdagi profilda o‘z nomingiz turganini ko‘ring.
 
-Xizmatning yordam markazi bizga tekshirish uchun ochilmadi, shuning uchun tugma nomlari va kirish usullari sizda boshqacha bo‘lishi mumkin. Eng muhim qoida: hisobni Google orqali ochgan bo‘lsangiz, yana Google orqali kiring. Boshqa usul tanlansa, bo‘sh yangi hisob ochilib qolishi mumkin.
+[Rasmiy yordam markaziga](https://support.character.ai/hc/en-us/articles/55045127259931-Does-Character-AI-use-passwords) ko‘ra, parol yo‘q: Google, Apple yoki pochtaga keladigan havola orqali kiriladi. Discord, Facebook va eski «pochta + parol» usuli 2024-yil 30-iyuldan ishlamaydi. Eng muhim qoida: hisobni Google orqali ochgan bo‘lsangiz, yana Google orqali kiring. Boshqa usul tanlansa, bo‘sh yangi hisob ochilib qolishi mumkin.
 
 ## Telefonda kirish
 

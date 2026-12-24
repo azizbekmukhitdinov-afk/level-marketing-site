@@ -2,6 +2,7 @@
 title: InVideo AI for business: pricing, credits and an Uzbek test
 description: InVideo AI for business as of December 2026: plans and credits per clip, what changed, three copyable prompts and a test for Uzbek voice-over and subtitles.
 date: 2026-12-10
+updated: 2026-12-24
 slug: invideo-ai-for-business
 type: article
 tags: InVideo AI, AI video, YouTube Shorts, video generation, business
@@ -31,7 +32,7 @@ InVideo AI pricing is built on credits per seat. The table is from the [official
 
 Unused credits do not roll over. The page also shows approximate prices for a 5-second clip from one video model: about 24.5 credits for a draft, about 56 for 720p and about 96 for 1080p.
 
-"invideo ai free": the pages I opened list no free plan and no free trial, only a sign-up discount. Older reviews mention a free tier with a watermark and 10 minutes per week, and plan names such as Plus, Max and Generative. Treat those as out of date and look at what the sign-up screen offers you today. Commercial-use terms are not stated on the pricing page, so read the terms of service before you put a clip into a paid ad.
+"invideo ai free": there is a Free plan with a weekly limit ([limits page](https://invideo.io/help/billing/plan-limits/)), but the exact number is not published. Older reviews mention a free tier with a watermark and 10 minutes per week, and plan names such as Plus, Max and Generative. Treat those as out of date and look at what the sign-up screen offers you today. Commercial-use terms are not stated on the pricing page, so read the terms of service before you put a clip into a paid ad.
 
 ## How much video do 190 credits buy? A worked example
 
@@ -112,7 +113,7 @@ Do not upload videos with clients' faces, ID documents, contracts or internal pr
 
 ### Is InVideo AI free?
 
-The pricing and homepage pages I read in December 2026 list no free plan. Older reviews describe a limited free tier with a watermark, so check the sign-up screen for the current offer.
+Yes, there is a Free plan: generation is capped by a weekly limit ([limits page](https://invideo.io/help/billing/plan-limits/), December 2026). The exact number is not published, so check it in your account.
 
 ### Does InVideo AI support Uzbek?
 

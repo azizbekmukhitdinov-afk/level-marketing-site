@@ -2,6 +2,7 @@
 title: InVideo AI nima: narx, kreditlar va o‘zbekcha sinov tartibi
 description: InVideo AI biznes uchun 2026-yil dekabr holatiga: tariflar va bir klip necha kredit turishi, uchta tayyor prompt hamda o‘zbekcha ovoz va subtitrni sinash tartibi.
 date: 2026-12-10
+updated: 2026-12-24
 slug: invideo-ai-biznes-uchun
 type: article
 tags: InVideo AI, AI video, YouTube Shorts, video yaratish, biznes
@@ -31,7 +32,7 @@ InVideo AI narxi har bir o‘rin (seat) uchun kreditlarga qurilgan. Jadval [rasm
 
 Ishlatilmagan kreditlar keyingi oyga o‘tmaydi. Sahifada bitta video modeli uchun 5 soniyalik klip taxminiy narxi ham bor: qoralama (draft) taxminan 24,5 kredit, 720p taxminan 56, 1080p taxminan 96 kredit.
 
-"invideo ai free": men ochgan sahifalarda bepul tarif ham, bepul sinov ham ko‘rsatilmagan, faqat ro‘yxatdan o‘tishga chegirma bor. Eski sharhlarda suv belgisi (watermark) bor va haftasiga 10 daqiqali bepul daraja, shuningdek Plus, Max, Generative nomli tariflar tilga olinadi. Ularni eskirgan deb hisoblang va ro‘yxatdan o‘tish oynasida bugun nima taklif qilinayotganini ko‘ring. Tijorat maqsadida foydalanish shartlari narxlar sahifasida yozilmagan, shuning uchun klipni pullik reklamaga qo‘yishdan oldin foydalanish shartlarini o‘qing.
+"invideo ai free": Free reja bor va u haftalik limit bilan ishlaydi ([limitlar sahifasi](https://invideo.io/help/billing/plan-limits/)), lekin aniq raqam e’lon qilinmagan. Batafsil: [InVideo bepul](/blog/invideo-bepul/). Eski sharhlarda suv belgisi (watermark) bor va haftasiga 10 daqiqali bepul daraja, shuningdek Plus, Max, Generative nomli tariflar tilga olinadi. Ularni eskirgan deb hisoblang va ro‘yxatdan o‘tish oynasida bugun nima taklif qilinayotganini ko‘ring. Tijorat maqsadida foydalanish shartlari narxlar sahifasida yozilmagan, shuning uchun klipni pullik reklamaga qo‘yishdan oldin foydalanish shartlarini o‘qing.
 
 ## 190 kredit qancha video beradi? Hisob-kitob misoli
 
@@ -112,7 +113,7 @@ Mijozlar yuzi, hujjatlar, shartnomalar yoki ichki narxlar bor videolarni, tarif 
 
 ### InVideo AI bepulmi?
 
-2026-yil dekabrda men o‘qigan narxlar va bosh sahifada bepul tarif ko‘rsatilmagan. Eski sharhlarda belgisi bor cheklangan bepul daraja tilga olinadi, shuning uchun hozirgi taklifni ro‘yxatdan o‘tish oynasida ko‘ring.
+Ha, Free reja bor: generatsiya haftalik limit bilan cheklangan ([limitlar sahifasi](https://invideo.io/help/billing/plan-limits/), 2026-yil dekabr holati). Aniq raqam e’lon qilinmagan, uni akkauntingizda ko‘ring.
 
 ### InVideo AI o‘zbek tilini qo‘llaydimi?
 
