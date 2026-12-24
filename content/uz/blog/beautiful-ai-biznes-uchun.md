@@ -2,6 +2,7 @@
 title: Beautiful AI nima: narx, Gamma bilan farqi va shriftlar
 description: Beautiful.ai nima, 2026-yil dekabr narxlari, Gamma bilan farqi, o‘zbek belgilarini shrift sinovi, PowerPoint eksport cheklovlari va savdo taqdimoti uchun tayyor so‘rov.
 date: 2026-12-10
+updated: 2026-12-24
 slug: beautiful-ai-biznes-uchun
 type: article
 tags: beautiful ai, ai taqdimot, smart slide, taqdimot narxi, savdo taqdimoti
@@ -9,7 +10,7 @@ key: beautiful-ai-biznes-uchun
 rubric: biznes
 ---
 
-Beautiful.ai — slaydlarni «aqlli andozalar» (Smart Slides) yordamida avtomatik tekislaydigan va AI bilan matn hamda dizayn taklif qiladigan taqdimot xizmati. Pro tarif yillik to‘lovda oyiga $14,50, bepul tarif o‘rniga 14 kunlik sinov bor (2026-yil dekabr holatiga). O‘zbek harflari va shriftlarni sotib olishdan oldin sinab ko‘rish kerak.
+Beautiful.ai — slaydlarni «aqlli andozalar» (Smart Slides) yordamida avtomatik tekislaydigan va AI bilan matn hamda dizayn taklif qiladigan taqdimot xizmati. Pro tarif yillik to‘lovda oyiga $14,50, 14 kunlik sinov ham bor (2026-yil dekabr holatiga). O‘zbek harflari va shriftlarni sotib olishdan oldin sinab ko‘rish kerak.
 
 ## Beautiful.ai nima va nimasi bilan ajralib turadi
 
@@ -114,7 +115,7 @@ Eng ko‘p uchraydigan xato: AI yozgan umumiy iboralarni («sifatli xizmat», «
 
 ### Beautiful.ai bepulmi?
 
-Rasmiy narx sahifasida bepul tarif ko‘rsatilmagan; Pro va Team uchun 14 kunlik sinov bor, karta talab qilinadi.
+Qisman: [narx sahifasiga](https://www.beautiful.ai/pricing) ko‘ra, ChatGPT yoki Claude orqali 50 ta slaydni kartasiz, bepul sinash mumkin. To‘liq Pro va Team uchun 14 kunlik sinov bor, unda karta so‘raladi.
 
 ### Beautiful.ai PowerPoint’ga eksport qila oladimi?
 

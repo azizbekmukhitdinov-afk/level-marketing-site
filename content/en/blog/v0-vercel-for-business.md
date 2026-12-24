@@ -2,6 +2,7 @@
 title: v0 by Vercel for business: landing pages, credits, limits
 description: What v0 by Vercel is, prices and credits as of December 2026, how to build a landing page and interface by chat, how your data is used and when you still need a designer.
 date: 2026-12-10
+updated: 2026-12-24
 slug: v0-vercel-for-business
 type: article
 tags: v0, vercel, ai interface, landing page, design
@@ -15,6 +16,8 @@ v0 is an AI tool from Vercel: you describe a page or an app interface in words, 
 According to the official documentation, v0 is an AI agent that writes real code, full apps and agents: you describe an idea, turn a sketch or mockup into a high-fidelity interface, connect a back end and publish. The code is written with modern tools such as Next.js, Tailwind and shadcn/ui ([v0 docs](https://v0.app/docs)). So the output is ordinary code that a developer can continue.
 
 Publishing: one click to Vercel infrastructure, or first through a pull request for review. If you connect GitHub, v0 creates a separate working branch, saves every change and never writes directly to the main branch ([FAQ](https://v0.app/docs/faqs)). For a business this matters: before publication a developer, or you, can review the changes.
+
+An important limit: under the [Vercel terms](https://vercel.com/legal/terms) the free Hobby plan is only for personal or non-commercial use. For a business landing page, especially one that receives ad traffic, use a paid Vercel plan or another host.
 
 ## v0 prices and credits as of December 2026
 

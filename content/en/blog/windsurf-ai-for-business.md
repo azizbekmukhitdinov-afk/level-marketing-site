@@ -2,6 +2,7 @@
 title: Windsurf AI: what it is, Devin Desktop, pricing and risks
 description: Windsurf AI explained: what it is, what it is called now, who owns it, is it free, price as of December 2026 and what a non-programmer owner can build: 3 tasks and risks.
 date: 2026-12-11
+updated: 2026-12-24
 slug: windsurf-ai-for-business
 type: article
 tags: windsurf ai, devin desktop, ai code editor, cognition, website without a developer
@@ -36,7 +37,7 @@ Note: many older articles say "Pro is $15" and "credits". The official page now 
 
 ## Windsurf AI download and install
 
-It is a desktop program (not a browser version). The official page we read showed a download button for macOS; it said nothing about Windows. If you search "Windsurf AI download for Windows", check the current list at devin.ai/download and download only from the official site: "Windsurf" copies from unknown sites may be malicious.
+It is a desktop program (not a browser version). The [official download page](https://devin.ai/download) lists versions for macOS, Windows (10 or later, 64-bit) and Linux. Download only from the official site: "Windsurf" copies from unknown sites may be malicious.
 
 We found nothing on whether sign-up and payment work from Uzbekistan; open a free account and check the payment method before buying.
 
@@ -127,7 +128,7 @@ Cognition, the company that created Devin. This follows from links on the offici
 
 ### Can I download Windsurf AI for Windows?
 
-The page we read had only a macOS button. Check Windows at devin.ai/download and download only from the official site.
+Yes. [devin.ai/download](https://devin.ai/download) offers x64 and arm64 versions for Windows; you need Windows 10 (64-bit) or later.
 
 ## Conclusion
 

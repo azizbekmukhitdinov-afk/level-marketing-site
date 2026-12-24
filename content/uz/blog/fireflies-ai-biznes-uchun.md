@@ -2,6 +2,7 @@
 title: Fireflies AI nima: uchrashuv qaydlari, narx va rozilik
 description: Fireflies AI nima, 2026-yil dekabr tariflari, o‘zbek va rus tilidagi yozuv, savdo qo‘ng‘irog‘i uchun tayyor so‘rov, yozishga rozilik tartibi va maxfiylik chegaralari.
 date: 2026-12-10
+updated: 2026-12-24
 slug: fireflies-ai-biznes-uchun
 type: article
 tags: fireflies ai, uchrashuv qaydlari, ai notetaker, zoom, sotuv qo‘ng‘irog‘i
@@ -30,7 +31,7 @@ Fireflies AI bepul tarifga ega, pullik tariflar esa «o‘rindiq» (foydalanuvch
 | Business | $29 | $19 |
 | Enterprise | — | $39 (faqat yillik) |
 
-Bepul tarifning aniq cheklovlari (xotira, AI-kreditlar) rasmiy narx sahifasida raqam bilan ko‘rsatilmagan, shuning uchun biz ularni keltirmaymiz: ro‘yxatdan o‘tganda o‘z hisobingizda ko‘ring. Narx doim o‘zgaradi; to‘lashdan oldin sahifani qayta tekshiring.
+[Rasmiy narx sahifasida](https://fireflies.ai/pricing) bepul tarif uchun jamoaga 400 daqiqa xotira va 20 ta AI-kredit yozilgan (2026-yil 24-dekabr holati). Narx va limitlar o‘zgarib turadi; to‘lashdan oldin sahifani qayta tekshiring.
 
 Shartli misol (kurs: 1 dollar = 12 000 so‘m deb olindi, bu faqat hisob uchun): 4 menejerli sotuv bo‘limiga Pro yillik to‘lovda 4 × $10 = $40 oyiga, ya’ni taxminan 480 000 so‘m. Agar har menejer haftasiga 5 ta uchrashuv o‘tkazib, har biri uchun 10 daqiqa qayd yozsa, bu haftasiga 4 × 5 × 10 = 200 daqiqa (3 soat 20 daqiqa). Bot xulosasini tekshirishga ham 2–3 daqiqa ketadi, shuning uchun sof tejam 40–60 % atrofida bo‘ladi.
 

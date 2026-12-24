@@ -2,6 +2,7 @@
 title: Windsurf AI nima: Devin Desktop, narxi va xavflari (2026)
 description: Windsurf AI nima, endi nima deb ataladi, kimniki, bepulmi, narxi 2026-yil dekabr holatiga va dasturchisiz tadbirkor u bilan nima qura oladi: 3 ta vazifa va xavflar.
 date: 2026-12-11
+updated: 2026-12-24
 slug: windsurf-ai-biznes-uchun
 type: article
 tags: windsurf ai, devin desktop, ai kod muharriri, cognition, dasturchisiz sayt
@@ -36,7 +37,7 @@ Eslatma: ko‘plab eski maqolalarda Pro — $15 va «kreditlar» yozilgan. Rasmi
 
 ## Windsurf AI’ni yuklab olish va o‘rnatish
 
-Dastur kompyuterga o‘rnatiladi (brauzer versiyasi emas). Biz o‘qigan rasmiy sahifada macOS uchun yuklash tugmasi ko‘rsatilgan; Windows versiyasi haqida u sahifada gap yo‘q. «Windsurf AI Windows yuklab olish» deb qidirsangiz, devin.ai/download sahifasida joriy ro‘yxatni o‘zingiz tekshiring va faqat rasmiy saytdan yuklang: noma’lum saytdagi «Windsurf» nusxalari zararli bo‘lishi mumkin.
+Dastur kompyuterga o‘rnatiladi (brauzer versiyasi emas). [Rasmiy yuklash sahifasida](https://devin.ai/download) macOS, Windows (10 va undan yangi, 64-bit) va Linux uchun versiyalar bor. Faqat rasmiy saytdan yuklang: noma’lum saytdagi «Windsurf» nusxalari zararli bo‘lishi mumkin.
 
 O‘zbekistondan ro‘yxatdan o‘tish va to‘lov ishlashi haqida ma’lumot topmadik; sinab ko‘rishdan oldin bepul akkaunt oching va to‘lov usulini tekshiring.
 
@@ -127,7 +128,7 @@ Cognition (Devin’ni yaratgan kompaniya). Bu rasmiy sahifa havolalaridan va uch
 
 ### Windsurf AI’ni Windows’ga yuklab olsa bo‘ladimi?
 
-Biz o‘qigan sahifada faqat macOS tugmasi bor edi. Windows haqida devin.ai/download sahifasida o‘zingiz tekshiring va faqat rasmiy saytdan yuklang.
+Ha. [devin.ai/download](https://devin.ai/download) sahifasida Windows uchun x64 va arm64 versiyalari bor, kamida Windows 10 (64-bit) kerak.
 
 ## Xulosa
 

@@ -96,7 +96,7 @@ Bizda jarayon 6 qadamdan iborat: brif va A nuqtasi, strategiya, kontent, ishga t
 
 ## Netlify Forms: ariza formasi
 
-Netlify’da forma yig‘ish xizmati bor: HTML formaga atribut qo‘shilsa, yuborilgan arizalar panelda to‘planadi va bildirishnoma sozlanadi. Rasmiy hujjatda «automatic form detection» yoqilishi kerakligi yozilgan. Bepul tarifda forma yuborishlar ham umumiy kredit hisobiga kiradi (narx sahifasida «form submissions» kreditlar ro‘yxatida ko‘rsatilgan), aniq narxini sahifadan tekshiring.
+Netlify’da forma yig‘ish xizmati bor: HTML formaga atribut qo‘shilsa, yuborilgan arizalar panelda to‘planadi va bildirishnoma sozlanadi. Rasmiy hujjatda «automatic form detection» yoqilishi kerakligi yozilgan. [Hujjatlarga](https://docs.netlify.com/manage/forms/usage-and-billing/) ko‘ra, kreditli tariflarda formalar bepul va cheklanmagan.
 
 Biznes uchun amaliy tavsiya: forma arizasini faqat Netlify panelida qoldirmang. Telegram’ga yoki CRM’ga avtomatik uzating ([Lid formani CRM’ga ulash](/blog/lid-formani-crmga-ulash/)), chunki panelga hech kim har kuni kirmaydi. Telefon raqamini aniq so‘rang va forma ostida maxfiylik izohini qo‘ying.
 

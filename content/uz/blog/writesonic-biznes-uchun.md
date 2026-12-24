@@ -2,6 +2,7 @@
 title: Writesonic nima: narxi, GEO vositalari va o‘zbekcha matn sifati
 description: Writesonic nima, 2026-yil dekabr holatiga narxi va yangi yo‘nalishi (AI qidiruv ko‘rinishi), o‘zbekcha matn sifati, 3 ta tayyor prompt va Google’ning AI-kontentga qarashi.
 date: 2026-12-11
+updated: 2026-12-24
 slug: writesonic-biznes-uchun
 type: article
 tags: Writesonic, AI yozuvchi, GEO, SEO maqola, kontent
@@ -23,16 +24,16 @@ Xulosa: agar siz Writesonic’ni “arzon AI-copywriter” deb qidirsangiz, bugu
 
 ## Writesonic narxi: 2026-yil dekabr holatiga
 
-[Rasmiy narxlar sahifasi](https://writesonic.com/pricing)dagi rejalar (yillik to‘lov bilan ko‘rsatilgan, oylik tarif sahifada alohida yozilmagan; to‘lashdan oldin qayta tekshiring):
+[Rasmiy narxlar sahifasi](https://writesonic.com/pricing)dagi rejalar (2026-yil 24-dekabr holati, yillik to‘lov bilan; to‘lashdan oldin qayta tekshiring):
 
-| Reja | Narx | Kuzatiladigan AI platformalar | Maqola / oy | Foydalanuvchi |
+| Reja | Narx | Kuzatuv | Loyiha va davlat | Tavsiyalar |
 |---|---|---|---|---|
-| Starter | $79 / oy | ChatGPT, Gemini, Google AI Overviews | 15 | 1 |
-| Basic | $199 / oy | shular | 25 | 2 |
-| Growth | $399 / oy | shular | 50 | 3 |
-| Enterprise | kelishuv bo‘yicha | 10 ta platforma, maxsus tillar va mintaqalar | kelishuv | — |
+| Essentials | $79 / oy | 3 ta AI platforma, oyiga 50 ta so‘rov | 1 loyiha, 1 davlat | eng muhim 10 ta, 2 haftada bir |
+| Pro | $199 / oy | 3 ta AI platforma, 150 ta so‘rov | 2 loyiha, 3 davlat | 25 ta, har hafta |
+| Scale | $399 / oy | 3 ta AI platforma, 350 ta so‘rov | 5 loyiha, davlatlar cheklanmagan | 50 ta, har hafta |
+| Enterprise | kelishuv bo‘yicha | 13 ta AI platforma | maxsus | hammasi |
 
-Eslatma: sahifa metama’lumotida “oyiga $99 dan” deyilgan, sahifaning o‘zida esa eng arzon reja $79. Raqamlar manbalar orasida farq qilishi mumkin. Narxlar qimmat: kichik bizneslar uchun yillik hisobda Starter ham ancha katta xarajat.
+Eslatma: yillik to‘lov 20% arzon, sinov 7 kun bepul. Narxlar qimmat: kichik biznes uchun Essentials ham yiliga $948 bo‘ladi.
 
 ## Writesonic AI vs ChatGPT, Jasper va Copy.ai
 
@@ -139,7 +140,7 @@ SEO tomoni haqida yana [Surfer SEO nima](/blog/surfer-seo-biznes-uchun/) va [SEO
 
 ### Writesonic bepulmi?
 
-Rasmiy narxlar sahifasida bepul reja ko‘rsatilmagan: eng arzon reja Starter $79/oy (yillik to‘lov bilan). Sinov imkoniyati bor-yo‘qligini ro‘yxatdan o‘tishda tekshiring.
+Doimiy bepul reja ko‘rsatilmagan, lekin [narxlar sahifasida](https://writesonic.com/pricing) 7 kunlik bepul sinov bor. Eng arzon reja Essentials $79/oy (yillik to‘lov bilan). Batafsil: [Writesonic bepul](/blog/writesonic-bepul/).
 
 ### Writesonic o‘zbek tilida yozadimi?
 

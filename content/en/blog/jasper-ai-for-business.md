@@ -2,6 +2,7 @@
 title: Jasper AI for business: price, brand voice, ChatGPT instead
 description: Jasper AI for business as of December 2026: Pro $69 per seat, brand voice, campaigns, a break-even formula and when ChatGPT or Claude is enough in Uzbekistan.
 date: 2026-12-10
+updated: 2026-12-24
 slug: jasper-ai-for-business
 type: article
 tags: Jasper AI, marketing copy, brand voice, AI copywriting, SMM
@@ -32,7 +33,7 @@ Jasper AI pricing is per seat. From the [official pricing page](https://www.jasp
 | Languages | 30+ | 30+ |
 | Extras | | style guide, API, SSO, admin controls, custom agent builder |
 
-"jasper ai free": the pages I read list no free plan. The only no-cost option is the 7-day trial of Pro, and the page does not say whether a payment card is required to start, so check on the sign-up screen. Nonprofits can get a 20% discount after starting a trial and contacting Jasper.
+"jasper ai free": the pages I read list no free plan. The only no-cost option is the 7-day trial of Pro, and it needs a credit card to start; when it ends, you are charged for the plan you chose ([help article](https://help.jasper.ai/hc/en-us/articles/18618674196891)). Cancel within the 7 days if it does not suit you. Nonprofits can get a 20% discount after starting a trial and contacting Jasper.
 
 ## Jasper AI in Uzbekistan and in Russian or Uzbek
 

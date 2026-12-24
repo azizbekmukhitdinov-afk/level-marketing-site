@@ -2,6 +2,7 @@
 title: Kahoot biznes uchun: viktorina, narx va o‘quv markazi
 description: Kahoot nima, bepul va pullik rejalar (2026-yil dekabr), PIN bilan kirish, AI generator, o‘quv markazida sinov darsi viktorinasi va xodimlar testi.
 date: 2026-12-12
+updated: 2026-12-24
 slug: kahoot-biznes-uchun
 type: article
 tags: Kahoot, viktorina, o‘quv markazi, xodimlar o‘qitish, interaktiv
@@ -32,6 +33,8 @@ Rasmiy biznes tarif sahifasiga ko‘ra ([kahoot360.com/pricing](https://kahoot36
 Biznes rejalari faqat yillik to‘lov bilan. Narx va aksiyalar tez o‘zgaradi, shuning uchun to‘lashdan oldin sahifani qayta tekshiring. Maktab va o‘qituvchilar uchun alohida tariflar bor; ularni ham rasmiy saytdan ko‘ring.
 
 Amaliy xulosa: 15 kishilik bepul reja kichik guruh sinovi uchun yetadi, lekin 30–50 kishilik master-klass uchun pullik reja kerak bo‘ladi.
+
+Litsenziya cheklovi: [rasmiy sahifaga](https://kahoot360.com/pricing/) ko‘ra, Kahoot’dan marketing, savdo va reklama maqsadida foydalanishga alohida ruxsat kerak. Mijozlar uchun tadbir, reklama viktorinasi yoki ochiq master-klassdan oldin tarifingizda shu huquq borligini tekshiring: tashqi tadbirlar huquqi Pro Ultra tavsifida yozilgan.
 
 ## Kahoot’da AI generator: savollarni avtomatik yaratish
 

@@ -2,6 +2,7 @@
 title: v0 by Vercel nima: AI bilan landing va interfeys, kreditlar
 description: v0 by Vercel nima, narxi va kreditlari (2026-yil dekabr holatiga), landing va interfeysni suhbat bilan yasash, ma’lumotlar o‘qitishga ishlatilishi va dizayner qachon kerak.
 date: 2026-12-10
+updated: 2026-12-24
 slug: v0-vercel-biznes-uchun
 type: article
 tags: v0, vercel, ai interfeys, landing sahifa, dizayn
@@ -15,6 +16,8 @@ v0 — Vercel kompaniyasining AI vositasi: siz sahifa yoki ilova interfeysini so
 Rasmiy hujjatga ko‘ra v0 — haqiqiy kod, to‘liq ilovalar va agentlar yaratadigan AI agent: g‘oyani tasvirlaysiz, eskiz yoki maketni yuqori sifatli interfeysga aylantirasiz, orqa qismni ulaysiz va nashr qilasiz. Kod Next.js, Tailwind va shadcn/ui kabi zamonaviy vositalarda yoziladi ([v0 hujjati](https://v0.app/docs)). Ya’ni natija — dasturchi qo‘shimcha ishlay oladigan oddiy kod.
 
 Nashr: bitta tugma bilan Vercel infratuzilmasiga yoki avval “pull request” orqali tekshiruvga. GitHub bilan bog‘lasangiz, v0 alohida ishchi tarmoq (branch) ochadi, har o‘zgarishni saqlaydi va hech qachon to‘g‘ridan-to‘g‘ri asosiy (main) tarmoqqa yozmaydi ([FAQ](https://v0.app/docs/faqs)). Bu biznes uchun muhim: nashrdan oldin dasturchi yoki siz o‘zgarishlarni ko‘ra olasiz.
+
+Muhim cheklov: [Vercel shartlariga](https://vercel.com/legal/terms) ko‘ra, bepul Hobby tarifi faqat shaxsiy yoki notijorat foydalanish uchun. Biznes landingi, ayniqsa reklama uchun, Vercel’ning pullik tarifini yoki boshqa hostingni tanlang. Batafsil: [Vercel bepul](/blog/vercel-bepul/).
 
 ## v0 narxi va kreditlari 2026-yil dekabr holatiga
 

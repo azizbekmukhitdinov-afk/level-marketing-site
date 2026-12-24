@@ -2,6 +2,7 @@
 title: Writesonic explained: price, GEO tools and Uzbek text quality
 description: What Writesonic is, its pricing as of December 2026 and its new focus on AI search visibility, Uzbek text quality, 3 copyable prompts and Google's view of AI content.
 date: 2026-12-11
+updated: 2026-12-24
 slug: writesonic-for-business
 type: article
 tags: Writesonic, AI writer, GEO, SEO articles, content
@@ -23,16 +24,16 @@ Bottom line: if you are looking for a "cheap AI copywriter", the product has mov
 
 ## Writesonic pricing as of December 2026
 
-Plans on the [official pricing page](https://writesonic.com/pricing) (shown with annual billing; the page does not show a separate monthly rate; re-check before paying):
+Plans on the [official pricing page](https://writesonic.com/pricing) (as of 24 December 2026, billed annually; re-check before paying):
 
-| Plan | Price | AI platforms tracked | Articles per month | Users |
+| Plan | Price | Tracking | Projects and countries | Recommendations |
 |---|---|---|---|---|
-| Starter | $79 / month | ChatGPT, Gemini, Google AI Overviews | 15 | 1 |
-| Basic | $199 / month | same | 25 | 2 |
-| Growth | $399 / month | same | 50 | 3 |
-| Enterprise | custom | 10 platforms, custom languages and regions | custom | n/a |
+| Essentials | $79 / month | 3 AI platforms, 50 prompts a month | 1 project, 1 country | top 10, every 2 weeks |
+| Pro | $199 / month | 3 AI platforms, 150 prompts | 2 projects, 3 countries | top 25, weekly |
+| Scale | $399 / month | 3 AI platforms, 350 prompts | 5 projects, unlimited countries | top 50, weekly |
+| Enterprise | custom | 13 AI platforms | custom | all |
 
-Note: the page metadata says "from $99 a month" while the page itself shows $79 for the cheapest plan. Figures may differ between sources. Prices are high: for a small business even Starter on an annual invoice is a noticeable expense.
+Note: annual billing is 20% cheaper and there is a free 7-day trial. Prices are high: for a small business even Essentials comes to $948 a year.
 
 ## Writesonic vs ChatGPT, Jasper and Copy.ai
 
@@ -140,7 +141,7 @@ For the SEO side, see also [Surfer SEO: content score, price and cheaper alterna
 
 ### Is Writesonic free?
 
-The official pricing page shows no free plan: the cheapest plan, Starter, costs $79 a month (billed annually). Check for a trial when you register.
+There is no permanent free plan, but the [pricing page](https://writesonic.com/pricing) offers a free 7-day trial. The cheapest plan, Essentials, costs $79 a month (billed annually).
 
 ### Does Writesonic write in Uzbek?
 

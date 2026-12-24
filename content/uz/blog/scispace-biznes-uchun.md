@@ -2,6 +2,7 @@
 title: SciSpace nima: ilmiy maqolalarni o‘qish uchun AI (biznes uchun)
 description: SciSpace (avval Typeset) nima, funksiyalari, tariflarni qayerdan tekshirish, «tadqiqot shunday deydi» da’vosini reklamadan oldin tekshirish tartibi va Consensus bilan taqqos.
 date: 2026-12-12
+updated: 2026-12-24
 slug: scispace-biznes-uchun
 type: article
 tags: SciSpace, ilmiy maqola, AI tadqiqot, PDF bilan suhbat, faktni tekshirish
@@ -26,7 +27,7 @@ SciSpace ning asosiy auditoriyasi talaba va tadqiqotchi. Biznesga u bilvosita ke
 
 ## SciSpace narxi va tariflari: 2026-yil dekabr holatiga
 
-Rasmiy sahifa scispace.com/pricing bu tekshiruvda avtomatik so‘rovlarga yopiq bo‘lib chiqdi, shuning uchun aniq narxni sizga bu yerdan bera olmaymiz. Uchinchi tomon sahifalarida bepul Basic tarif, pullik Premium, Advanced va Max tariflari tilga olinadi, lekin summalar bir-biriga mos kelmaydi. Ularga tayanmang.
+[Rasmiy qo‘llanmada](https://scispace.com/guides/credits-pricing-guide) (2026-yil 12-mart) tariflar shunday: Basic — $0 va oyiga 100 kredit; Premium — yillik to‘lovda oyiga $12, oylik to‘lovda $20; Advanced — $70 yoki $90; Max — $160 yoki $200. Kreditlar SciSpace Agent vazifalariga sarflanadi. To‘lashdan oldin narxni saytda qayta tekshiring. Bepul tarif haqida batafsil: [SciSpace bepul](/blog/scispace-bepul/).
 
 Qaror qilishdan oldin rasmiy sahifada shularni tekshiring:
 
@@ -134,7 +135,7 @@ Hali nashr etilmagan ichki hisobot, bemor ma’lumotlari yoki mijoz shartnomasin
 Ilmiy maqolalarni topish, o‘qish va ular bilan suhbatlashish uchun AI platforma; avval Typeset nomi bilan tanilgan.
 
 ### SciSpace bepulmi?
-Uchinchi tomon sahifalarida bepul Basic tarif tilga olinadi, lekin shartlar tez o‘zgaradi. Rasmiy narx sahifasini tekshiring.
+Ha, Basic tarifi $0 turadi va oyiga 100 kredit beradi ([rasmiy qo‘llanma](https://scispace.com/guides/credits-pricing-guide)).
 
 ### SciSpace AI detektori ishonchlimi?
 Yo‘q, AI detektorlar umuman ishonchsiz. Natijani yagona dalil sifatida ishlatmang.

@@ -2,6 +2,7 @@
 title: Beautiful.ai for business: price, vs Gamma and fonts
 description: What Beautiful.ai is, prices as of December 2026, how it differs from Gamma, a font test for Uzbek and Cyrillic characters, PowerPoint export limits and a sales-deck prompt.
 date: 2026-12-10
+updated: 2026-12-24
 slug: beautiful-ai-for-business
 type: article
 tags: beautiful ai, ai presentation, smart slides, pricing, sales deck
@@ -9,7 +10,7 @@ key: beautiful-ai-biznes-uchun
 rubric: biznes
 ---
 
-Beautiful.ai is a presentation tool where "smart slides" align the layout automatically and AI suggests text and design. The Pro plan costs $14.50 a month billed annually; the pricing page lists no free plan, only a 14-day trial (as of December 2026). Uzbek characters and Cyrillic support must be tested before you pay.
+Beautiful.ai is a presentation tool where "smart slides" align the layout automatically and AI suggests text and design. The Pro plan costs $14.50 a month billed annually; there is also a 14-day trial (as of December 2026). Uzbek characters and Cyrillic support must be tested before you pay.
 
 ## What Beautiful.ai is and how it differs
 
@@ -114,7 +115,7 @@ Our specialists' bonus depends on the client renewing, so a report must be under
 
 ### Is Beautiful.ai free?
 
-The official pricing page shows no free plan; Pro and Team have a 14-day trial and need a card.
+Partly: according to the [pricing page](https://www.beautiful.ai/pricing), you can try 50 slides free and without a card through ChatGPT or Claude. The full Pro and Team plans have a 14-day trial that needs a card.
 
 ### Can Beautiful.ai export to PowerPoint?
 

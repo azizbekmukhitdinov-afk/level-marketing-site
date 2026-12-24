@@ -2,6 +2,7 @@
 title: IELTS yuklab olish: ilova, material va natija (e-TRF)
 description: IELTS yuklab olish bo‘yicha rasmiy yo‘llar: IDP ilovasi, bepul namuna testlar, e-TRF natija hujjatini saqlash va pirat kitoblar hamda soxta sertifikatlar xavfi.
 date: 2026-12-24
+updated: 2026-12-24
 slug: ielts-yuklab-olish
 type: article
 tags: IELTS, IELTS ilova, e-TRF, IELTS material, sertifikat
@@ -49,7 +50,7 @@ Ko‘p fayl yig‘ish ball bermaydi. Bitta namunani to‘rt bosqichda ishlang:
 | Writing | ikkala vazifani yozib, o‘qituvchiga bering | takrorlanadigan xatolar |
 | Speaking | savollarga ovozingizni yozib javob bering | to‘xtab qolgan mavzular |
 
-Namunalar Academic va General Training uchun alohida: avval qaysi turi kerakligini aniqlang, aks holda boshqa formatga tayyorlanib qolasiz. Qog‘oz varaqqa yoki kompyuterda yozishni ham imtihon ko‘rinishiga moslang.
+Namunalar Academic va General Training uchun alohida: avval qaysi turi kerakligini aniqlang, aks holda boshqa formatga tayyorlanib qolasiz. Kompyuterda mashq qiling: 2026-yil o‘rtasidan IELTS qog‘oz testni bosqichma-bosqich [to‘xtatmoqda](https://ielts.org/news-and-insights/updates-to-ielts-test-delivery), ayrim bozorlarda faqat Writing qo‘lda yoziladi.
 
 ## Natija va e-TRF’ni yuklab olish
 

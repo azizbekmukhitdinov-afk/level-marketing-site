@@ -96,7 +96,7 @@ Our process has 6 steps: brief and point A, strategy, content, launch, optimisat
 
 ## Netlify Forms: the request form
 
-Netlify has built-in form collection: add an attribute to an HTML form and submissions gather in the panel with notifications. The documentation says "automatic form detection" has to be enabled. On the free plan form submissions also count in the shared credit pool (the pricing page lists "form submissions" among the credit uses), so check the exact cost there.
+Netlify has built-in form collection: add an attribute to an HTML form and submissions gather in the panel with notifications. The documentation says "automatic form detection" has to be enabled. According to the [docs](https://docs.netlify.com/manage/forms/usage-and-billing/), forms are free and unlimited on credit-based plans.
 
 A practical tip: do not leave requests only in the Netlify panel. Pass them automatically to Telegram or a CRM ([Connect a Meta lead form to your CRM: 4 ways and a checklist](/en/blog/connect-meta-lead-form-to-crm/)), because nobody opens the panel every day. Ask for the phone number in a clear format and put a privacy note under the form.
 

@@ -2,6 +2,7 @@
 title: Kahoot for business: quizzes, pricing and learning centres
 description: What Kahoot is, free and paid plans (December 2026), joining by PIN, the AI question generator, a trial-lesson quiz and a staff product test, with a checklist.
 date: 2026-12-12
+updated: 2026-12-24
 slug: kahoot-for-business
 type: article
 tags: Kahoot, quiz, learning centre, staff training, interactive
@@ -32,6 +33,8 @@ According to the official business pricing page ([kahoot360.com/pricing](https:/
 Business plans are billed yearly only. Prices and promotions change fast, so open the page again before paying. Schools and teachers have separate plans; see the official site.
 
 Practical conclusion: 15 free seats are enough to test with a small group, but a master class for 30–50 people needs a paid plan.
+
+A licence limit: according to the [official page](https://kahoot360.com/pricing/), using Kahoot for marketing, sales or advertising is not allowed without explicit authorisation. Before a customer event, a promotional quiz or an open master class, check that your plan includes this right: external events are listed in the Pro Ultra description.
 
 ## The AI question generator in Kahoot
 

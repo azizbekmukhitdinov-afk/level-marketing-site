@@ -2,6 +2,7 @@
 title: Jasper AI nima: narx, brend ovozi va ChatGPT muqobili
 description: Jasper AI biznes uchun 2026-yil dekabr holatiga: Pro — $69, brend ovozi, kampaniyalar, o‘zini oqlash formulasi va O‘zbekistonda ChatGPT yoki Claude qachon yetarli.
 date: 2026-12-10
+updated: 2026-12-24
 slug: jasper-ai-biznes-uchun
 type: article
 tags: Jasper AI, marketing matni, brend ovozi, AI kopirayting, SMM
@@ -32,7 +33,7 @@ Jasper AI narxi har bir o‘rin uchun. [Rasmiy narxlar sahifasi](https://www.jas
 | Tillar | 30+ | 30+ |
 | Qo‘shimcha | | uslub qo‘llanmasi, API, SSO, admin boshqaruvi, o‘z agentini yaratish |
 
-"jasper ai free": men o‘qigan sahifalarda bepul tarif yo‘q. Yagona bepul variant — Pro’ning 7 kunlik sinovi, sahifada esa boshlash uchun bank kartasi kerak yoki kerak emasligi yozilmagan, shuning uchun ro‘yxatdan o‘tish oynasida tekshiring. Notijorat tashkilotlar sinovni boshlab, Jasper bilan bog‘langandan keyin 20% chegirma olishi mumkin.
+"jasper ai free": men o‘qigan sahifalarda bepul tarif yo‘q. Yagona bepul variant — Pro’ning 7 kunlik sinovi, uni boshlash uchun bank kartasi so‘raladi va sinov tugagach tanlangan tarif puli yechiladi ([yordam sahifasi](https://help.jasper.ai/hc/en-us/articles/18618674196891)). Kerak bo‘lmasa, 7 kun tugashidan oldin bekor qiling. Notijorat tashkilotlar sinovni boshlab, Jasper bilan bog‘langandan keyin 20% chegirma olishi mumkin.
 
 ## O‘zbekistonda va rus yoki o‘zbek tilida ishlaydimi
 

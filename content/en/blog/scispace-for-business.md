@@ -2,6 +2,7 @@
 title: SciSpace: AI for reading research papers and checking claims
 description: What SciSpace (formerly Typeset) is, its features, where to check plans, how to verify a "studies show" claim before an ad goes out, and a table vs Consensus and ChatPDF.
 date: 2026-12-12
+updated: 2026-12-24
 slug: scispace-for-business
 type: article
 tags: SciSpace, research papers, AI research, chat with PDF, fact checking
@@ -26,7 +27,7 @@ SciSpace's main audience is students and researchers. A business needs it indire
 
 ## SciSpace pricing and plans as of December 2026
 
-The official page scispace.com/pricing blocked automated requests when we checked, so we cannot give an exact price here. Third-party sites mention a free Basic plan and paid Premium, Advanced and Max plans, but their amounts disagree. Do not rely on them.
+The [official guide](https://scispace.com/guides/credits-pricing-guide) (12 March 2026) lists these plans: Basic at $0 with 100 credits a month; Premium at $12 a month billed annually or $20 billed monthly; Advanced at $70 or $90; Max at $160 or $200. Credits are spent on SciSpace Agent tasks. Check the price on the site again before you pay.
 
 Check these on the official page before deciding:
 
@@ -134,7 +135,7 @@ Do not upload unpublished internal reports, patient data or client contracts to 
 An AI platform for finding, reading and chatting with research papers; formerly called Typeset.
 
 ### Is SciSpace free?
-Third-party sites mention a free Basic plan, but terms change fast. Check the official pricing page.
+Yes, the Basic plan costs $0 and gives 100 credits a month ([official guide](https://scispace.com/guides/credits-pricing-guide)).
 
 ### Is the SciSpace AI detector reliable?
 No, AI detectors are unreliable in general. Do not use the result as the only evidence.
