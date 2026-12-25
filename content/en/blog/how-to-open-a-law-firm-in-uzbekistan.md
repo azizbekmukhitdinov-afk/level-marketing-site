@@ -99,19 +99,19 @@ Before choosing a specialisation, talk to ten companies or individuals: which le
 
 ## Questions and answers
 
-### Do legal consultations need a licence
+### Do legal consultations need a licence?
 
 A commercial company offering legal consultations works under the notification procedure. Advocacy requires a licence.
 
-### Can one lawyer start alone
+### Can one lawyer start alone?
 
 Yes, but decide in advance who handles matters during holidays or illness.
 
-### Should the first client get a discount
+### Should the first client get a discount?
 
 A short free introductory conversation with clear limits is usually safer than a discount.
 
-### How many people are needed
+### How many people are needed?
 
 It depends on workload. Start with one lawyer and an assistant, and grow when hours consistently exceed capacity.
 

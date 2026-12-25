@@ -108,15 +108,15 @@ Ochishdan oldin beshta yuridik firma, o‘quv yoki viza agentligi va eksportchi 
 
 ## Savol-javob
 
-### Til bilmaydigan odam byuro ocha oladimi
+### Til bilmaydigan odam byuro ocha oladimi?
 
 Ha, boshqaruv va savdo bilan shug‘ullanib, sifatni tajribali muharrirga topshirsa. Lekin tekshiruv tizimi bo‘lmasa, xavf katta.
 
-### Ofis shartmi
+### Ofis shartmi?
 
 Hujjat topshiruvchi jismoniy mijozlar uchun qulay joy foydali, korporativ tarjima esa masofadan ham boradi.
 
-### Muddatni qanday va’da qilish kerak
+### Muddatni qanday va’da qilish kerak?
 
 Hajm, til juftligi va tarjimonning haqiqiy sur’atidan hisoblang, shoshilinch uchun alohida tarif qo‘ying.
 

@@ -62,8 +62,6 @@ Biz ishda tutadigan ikki odat shu biznesga mos. Arizaga 30 daqiqa ichida javob b
 
 Amaliy maslahat: har bir arizada obyekt turi, maydoni va kerakli sanani so‘rang. Shunda qaysi xizmat ko‘proq foyda berishini raqamda ko‘rasiz va reklamani shunga qaratasiz.
 
-Har bir sinovdan keyin natijani yozib, keyingi qadamni shu raqamga qarab tanlang.
-
 ## Mijozlarni qanday topish mumkin
 
 Ofislar, klinikalar, o‘quv markazlari va quruvchilarga taklif yuboring. Kvartira egalari uchun Telegram, Instagram va xarita profili ishlaydi. Har bir obyektdan keyin sharh so‘rang. Korxonalar bilan ishlash uchun [B2B mijoz qidirish](/blog/b2b-mijoz-qidirish/) usullaridan foydalaning, tozalash yo‘nalishidagi yaqin misol sifatida [kimyoviy tozalash marketingi](/blog/kimyoviy-tozalash-marketing/) ham foydali.
@@ -111,15 +109,15 @@ Jihoz sotib olishdan oldin o‘nta ofis menejeriga savol bering: hozir kim tozal
 
 ## Savol-javob
 
-### Klining uchun litsenziya kerakmi
+### Klining uchun litsenziya kerakmi?
 
 Oddiy tozalash faoliyati litsenziyalar ro‘yxatida ko‘rsatilmagan, ammo maxsus ishlar bo‘yicha talablar farq qilishi mumkin: ro‘yxatni tekshiring.
 
-### Qancha xodim bilan boshlash kerak
+### Qancha xodim bilan boshlash kerak?
 
 Ikki-uch kishilik bitta brigada yetarli: buyurtma barqaror bo‘lgach, ikkinchisini qo‘shing.
 
-### Oylik shartnoma qanday tuziladi
+### Oylik shartnoma qanday tuziladi?
 
 Maydon, chastota, ishlar ro‘yxati, vositalar kimdan va to‘lov sanasi yozilsin.
 

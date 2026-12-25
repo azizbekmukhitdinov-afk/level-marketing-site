@@ -10,7 +10,7 @@ rubric: biznes
 cohort: biz
 ---
 
-Suv yetkazib berish biznesi — bu qadoqlangan ichimlik suvini uy va ofislarga muntazam olib borish. Uni ochishning ikki yo‘li bor: tayyor ishlab chiqaruvchining suvini sotib yetkazish yoki o‘z suvingizni qadoqlash. Ikkinchisi ancha murakkab: sertifikat, muvofiqlik belgisi, raqamli markirovka va suv manbasiga oid ruxsatlar kerak bo‘ladi.
+Suv yetkazib berish biznesi — bu qadoqlangan ichimlik suvini uy va ofislarga muntazam olib borish. Uni ochishning ikki yo‘li bor: tayyor ishlab chiqaruvchining suvini sotib yetkazish yoki o‘z suvingizni qadoqlash. Ikkinchisi ancha murakkab: muvofiqlikni tasdiqlovchi hujjat, raqamli markirovka va suv manbasiga oid ruxsatlar kerak bo‘ladi.
 
 ## Ikki model: diler va ishlab chiqaruvchi
 
@@ -19,13 +19,13 @@ Boshlovchi uchun dilerlik ancha yengil.
 | Mezon | Diler | Ishlab chiqaruvchi |
 |---|---|---|
 | Boshlang‘ich sarmoya | kichik | katta |
-| Hujjatlar | savdo va transport | sifat, sertifikat, markirovka |
+| Hujjatlar | savdo va transport | sifat, muvofiqlik, markirovka |
 | Foyda | marjaga bog‘liq | hajmga bog‘liq |
 | Xavf | ta’minotchi | ishlab chiqarish |
 
 ## Qadoqlangan suvga talablar
 
-Idishdagi ichimlik suvi uchun [Umumiy texnik reglament](https://lex.uz/ru/docs/4547842) (Vazirlar Mahkamasi qarori, 861-son) ichki bozorga muomalaga chiqarishda muvofiqlik sertifikati, milliy muvofiqlik belgisi va raqamli identifikatsiya belgisini talab qiladi (2026-yil dekabr holatiga). Suv va salqin ichimliklar uchun majburiy [raqamli markirovka](https://lex.uz/ru/docs/6269894) ham joriy etilgan; aniq muddat va tartibni soliq organidan tekshiring. O‘z quduqingizdan foydalansangiz, [suvdan maxsus foydalanish ruxsatnomasi](https://lex.uz/docs/-5511879) talab qilinishi mumkin.
+Idishdagi ichimlik suvi bo‘yicha avvalgi umumiy texnik reglament (Vazirlar Mahkamasining 861-son qarori) [2025-yil 2-sentabrdan kuchini yo‘qotgan](https://lex.uz/uz/docs/4547842), shuning uchun eski talablarga tayanmang. Amaldagi sanitariya normalari va muvofiqlikni tasdiqlash tartibini (sertifikat yoki deklaratsiya) sanitariya-epidemiologiya va texnik jihatdan tartibga solish idoralaridan aniqlang (2026-yil dekabr holatiga). Suv va salqin ichimliklar uchun majburiy [raqamli markirovka](https://lex.uz/ru/docs/6269894) ham joriy etilgan; aniq muddat va tartibni soliq organidan tekshiring. O‘z quduqingizdan foydalansangiz, [suvdan maxsus foydalanish ruxsatnomasi](https://lex.uz/docs/-5511879) talab qilinishi mumkin.
 
 ## Ochish qadamlari
 
@@ -62,8 +62,6 @@ Suv biznesida asosiy foyda qayta buyurtmada. Shu sababli reklama arizasiga 30 da
 
 Amaliy maslahat: har bir arizada manzil, kuniga kerakli idish soni va qulay vaqtni yozib oling. Bir haftada qaysi mahallalarda buyurtma zich ekanini ko‘rib, marshrutni shunga moslaysiz.
 
-Har bir sinovdan keyin natijani yozib, keyingi qadamni shu raqamga qarab tanlang.
-
 ## Mijozlarni jalb qilish
 
 Ofislar, o‘quv markazlari, klinikalar va ko‘p qavatli uylar birinchi nishon. Birinchi buyurtmaga chegirma o‘rniga kulerni sinov muddatiga berish mumkin, ammo shartini yozib qo‘ying. Obuna, qayta buyurtma boti va eslatmalar haqida [suv yetkazib berish marketingi](/blog/suv-yetkazib-berish-marketing/) maqolasida batafsil yozilgan. Sanitariya va sifat belgilari bo‘yicha savolga aniq javob tayyorlab qo‘ying.
@@ -72,7 +70,7 @@ Ofislar, o‘quv markazlari, klinikalar va ko‘p qavatli uylar birinchi nishon.
 
 Dilerlikda obro‘ingiz ta’minotchining sifatiga bog‘liq. Shartnomadan oldin quyidagilarni so‘rang:
 
-- muvofiqlik sertifikati nusxasi va amal qilish muddati;
+- muvofiqlik sertifikati yoki deklaratsiyasi nusxasi va amal qilish muddati;
 - mahsulot markirovkasi va partiya raqami;
 - qaytarilgan idishlarni yuvish tartibi;
 - ta’minot grafigi va tanqislik holatida majburiyat;
@@ -104,7 +102,7 @@ Hududdagi o‘nta ofis va uyga savol bering: hozir suvni qayerdan oladi, qanchag
 
 ## Ishga tushirishdan oldingi nazorat ro‘yxati
 
-- ta’minotchi sertifikati va markirovkasi ko‘rilgan;
+- ta’minotchining muvofiqlik hujjati va markirovkasi ko‘rilgan;
 - idishlar soni va garov sharti belgilangan;
 - yetkazish zonasi hamda minimal buyurtma yozilgan;
 - buyurtma kanali va eslatma sozlangan;
@@ -114,15 +112,15 @@ Hududdagi o‘nta ofis va uyga savol bering: hozir suvni qayerdan oladi, qanchag
 
 ## Savol-javob
 
-### Diler uchun ham sertifikat kerakmi
+### Diler uchun ham sertifikat kerakmi?
 
-Sertifikat va markirovka ishlab chiqaruvchidan keladi: ta’minotchidan nusxasini so‘rang va tovar belgilanganini tekshiring.
+Muvofiqlik hujjati va markirovka ishlab chiqaruvchidan keladi: ta’minotchidan nusxasini so‘rang va tovar belgilanganini tekshiring.
 
-### Krandan suv quyib sotish mumkinmi
+### Krandan suv quyib sotish mumkinmi?
 
-Yo‘q, qadoqlangan ichimlik suvi texnik reglament talablariga javob berishi kerak.
+Yo‘q, qadoqlangan ichimlik suvi amaldagi sifat, sanitariya va markirovka talablariga javob berishi kerak.
 
-### Nechta idish bilan boshlash kerak
+### Nechta idish bilan boshlash kerak?
 
 Aylanish kunlarini hisoblab, obunachiga kamida ikki-uch idish zaxirasini rejalashtiring.
 

@@ -18,7 +18,7 @@ Under [Cabinet resolution No. 622](https://lex.uz/uz/docs/-6676633) (as of Decem
 
 ## Entering the registry
 
-1. Prepare the house against the list of mandatory conditions in the first annex.
+1. Prepare the house against the list of mandatory conditions in annex 1 to the regulation approved by the resolution.
 2. Apply at a public services centre or through the Single Portal.
 3. The regional tourism unit reviews documents within three working days.
 4. Fix any remarks and resubmit.

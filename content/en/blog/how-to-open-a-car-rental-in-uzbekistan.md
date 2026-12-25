@@ -50,7 +50,7 @@ A loan or lease payment changes the picture sharply, so learn [how leasing works
 
 We are a marketing agency in Tashkent, three years old, founded by a marketer with six years in the field, and we have managed more than 600,000 dollars of ad budgets. We do not have enough data to publish an average lead cost for car rental.
 
-From a neighbouring field: our [AutoRobot case](/en/blog/case-autorobot/) shows organic content work for a car goods shop, where a motoring audience followed useful, specific videos without paid targeting. For a rental, we advise filming each car separately, showing the cabin and boot and stating the daily rate and deposit plainly. Add dates, duration and licence status to the lead form so your manager does not spend time on unsuitable requests. Do not delay the reply: we work to a 30-minute target, and someone writing from the airport expects even less.
+From a neighbouring field: our [AutoRobot case](/en/blog/case-autorobot/) shows organic content work for a car detailing business, where a motoring audience followed useful, specific videos without paid targeting. For a rental, we advise filming each car separately, showing the cabin and boot and stating the daily rate and deposit plainly. Add dates, duration and licence status to the lead form so your manager does not spend time on unsuitable requests. Do not delay the reply: we work to a 30-minute target, and someone writing from the airport expects even less.
 
 To check your ads and enquiry flow, [ask for a free audit](/en/request/).
 

@@ -112,15 +112,15 @@ Mashina olishdan oldin yuk egalari bilan suhbatlashing: qaysi yo‘nalishga, nec
 
 ## Savol-javob
 
-### Ichki yuk tashish uchun litsenziya kerakmi
+### Ichki yuk tashish uchun litsenziya kerakmi?
 
 Qonundagi ro‘yxatda avtotransportda xalqaro yuk tashish ko‘rsatilgan. Ichki tashishda ham texnik va haydovchilik talablari amal qiladi, maxsus yuklar uchun alohida ruxsat bo‘lishi mumkin.
 
-### O‘z mashinasi bo‘lmasa boshlasa bo‘ladimi
+### O‘z mashinasi bo‘lmasa boshlasa bo‘ladimi?
 
 Vositachi sifatida haydovchilar bilan ishlash mumkin, ammo javobgarlik shartnomada aniq bo‘lishi kerak.
 
-### Oldindan to‘lov so‘rash kerakmi
+### Oldindan to‘lov so‘rash kerakmi?
 
 Uzoq reysda qisman oldindan to‘lov xavfni kamaytiradi.
 

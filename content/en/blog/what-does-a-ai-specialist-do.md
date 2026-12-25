@@ -1,5 +1,5 @@
 ---
-title: What does a AI specialist do? Tasks, types and skills
+title: What does an AI specialist do? Tasks, types and skills
 description: An AI specialist applies models and automation to real business tasks. Role types, a working day, a job description, a test task and a 90-day start plan.
 date: 2026-12-25
 slug: what-does-a-ai-specialist-do

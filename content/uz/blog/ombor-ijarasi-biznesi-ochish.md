@@ -52,7 +52,7 @@ Jadvaldan ko‘rinadiki, bu misolda zararsizlik taxminan 375 m², ya’ni 63% ba
 
 Level Marketing — Toshkentdagi agentlik; 30 dan ortiq brend bizga ishonadi, portfelda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor. Meta reklama kabinetlarimizda shu nisha bo‘yicha lid formasidan bitta ariza o‘rtacha 1,89 dollar chiqqan: hududlarda 1,33, Toshkentda 2,18 dollar. Bu reklama ko‘rsatkichi, sotuv emas, va ombor ijarasining o‘ziniki ham emas — faqat B2B bo‘yicha umumiy o‘rtacha.
 
-Undan amaliy qoida: B2B da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, chunki tadbirkor maydon, narx va kirish yo‘lini darhol so‘ramoqchi. E’londa kvadrat metr, ship balandligi, darvoza, manzil va narxni yozing; videoda yuk mashinasi qanday kirishini ko‘rsating. Ulgurji savdo auditoriyasi bilan ishlash qanday ko‘rinishini [TEH elektr asboblar keysida](/blog/keys-teh-elektr-asboblar/) ko‘rishingiz mumkin.
+Undan amaliy qoida: B2B da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, chunki tadbirkor maydon, narx va kirish yo‘lini darhol so‘ramoqchi. E’londa kvadrat metr, ship balandligi, darvoza, manzil va narxni yozing; videoda yuk mashinasi qanday kirishini ko‘rsating. Ulgurji sotuvchi onlaynga qanday chiqqanini [TEH elektr asboblar keysida](/blog/keys-teh-elektr-asboblar/) ko‘rishingiz mumkin.
 
 Qaysi kanalda ijarachi qidirishni [bepul auditda](/ariza/) birga aniqlaymiz.
 

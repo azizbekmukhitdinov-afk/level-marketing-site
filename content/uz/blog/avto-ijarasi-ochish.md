@@ -50,7 +50,7 @@ Kredit yoki lizing to‘lovi bo‘lsa, uni ayirgandan keyin natija butunlay bosh
 
 Biz Toshkentdagi marketing agentligimiz, 6 yillik marketing tajribasiga ega asoschimiz bilan 3 yildan beri ishlaymiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Avtoprokat bo‘yicha alohida o‘rtacha lid narxini e’lon qiladigan darajada ma’lumotimiz yo‘q.
 
-Yaqin sohadan misol: avtotovarlar do‘koni uchun organik kontent ishini [AutoRobot keysida](/blog/keys-autorobot/) ko‘rsatganmiz — avto auditoriyasi foydali va aniq videoni targetsiz ham kuzatishi mumkin. Prokat uchun maslahatimiz: har bir mashinani alohida videoda ko‘rsating, ichki holati, yuk xonasi, kunlik tarif va depozitni ochiq ayting. Reklama arizasi formasiga sana, muddat va haydovchilik guvohnomasi borligi haqida savol qo‘shing, shunda menejer vaqtini yaroqsiz so‘rovga sarflamaydi. Javobni kechiktirmang: biz mijozlar bilan 30 daqiqalik me’yorga tayanamiz, aeroportdan yozgan odam undan ham tez javob kutadi.
+Yaqin sohadan misol: avtodeteyling xizmati uchun organik kontent ishini [AutoRobot keysida](/blog/keys-autorobot/) ko‘rsatganmiz — avto auditoriyasi foydali va aniq videoni targetsiz ham kuzatishi mumkin. Prokat uchun maslahatimiz: har bir mashinani alohida videoda ko‘rsating, ichki holati, yuk xonasi, kunlik tarif va depozitni ochiq ayting. Reklama arizasi formasiga sana, muddat va haydovchilik guvohnomasi borligi haqida savol qo‘shing, shunda menejer vaqtini yaroqsiz so‘rovga sarflamaydi. Javobni kechiktirmang: biz mijozlar bilan 30 daqiqalik me’yorga tayanamiz, aeroportdan yozgan odam undan ham tez javob kutadi.
 
 Reklama va ariza oqimini tekshirish uchun [bepul audit so‘rang](/ariza/).
 

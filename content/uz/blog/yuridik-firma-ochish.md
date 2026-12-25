@@ -107,15 +107,15 @@ Ixtisoslikni tanlashdan oldin o‘nta korxona yoki fuqaro bilan gaplashing: qays
 
 ## Savol-javob
 
-### Yuridik maslahat berish uchun litsenziya kerakmi
+### Yuridik maslahat berish uchun litsenziya kerakmi?
 
 Tijorat tashkiloti sifatida yuridik maslahat xizmatini boshlaganda xabarnoma tartibi qo‘llanadi. Advokatlik uchun esa litsenziya talab qilinadi.
 
-### Bir yurist yolg‘iz boshlay oladimi
+### Bir yurist yolg‘iz boshlay oladimi?
 
 Ha, ammo ta’til va kasallik paytida ishlarni kim olib borishini oldindan hal qiling.
 
-### Birinchi mijoz uchun chegirma berish kerakmi
+### Birinchi mijoz uchun chegirma berish kerakmi?
 
 Chegirma o‘rniga qisqa va aniq belgilangan bepul birlamchi suhbat taklif qilish xavfsizroq.
 

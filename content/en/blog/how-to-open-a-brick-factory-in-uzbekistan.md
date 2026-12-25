@@ -61,8 +61,6 @@ Bricks are heavy and costly to move, so show ads only where you can deliver. A c
 
 A practical tip: ask every enquirer for volume, delivery address and date, and show transport costs in the price when the distance is large.
 
-After each test, write the result down and choose the next step from the figures.
-
 ## Where to find clients
 
 Main targets are construction crews, contractors, building-material shops and private builders. Show them a sample, test results, price and delivery terms. See [marketing a building materials store](/en/blog/marketing-a-building-materials-store/) and [B2B marketing](/en/blog/b2b-marketing-uzbekistan/).
@@ -107,15 +105,15 @@ Collect your findings on market, raw material, cost and permits into one busines
 
 ## Questions and answers
 
-### How much space does a small works need
+### How much space does a small works need?
 
 It depends on capacity and drying method; the drying yard often takes more room than the kiln, so calculate from a project.
 
-### How do I prove quality
+### How do I prove quality?
 
 Test bricks in an accredited laboratory and show clients the result.
 
-### Can I buy used equipment
+### Can I buy used equipment?
 
 Yes, but check its condition and spare parts with a specialist.
 

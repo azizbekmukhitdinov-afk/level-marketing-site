@@ -107,15 +107,15 @@ Before buying equipment, ask ten office managers who cleans now, what bothers th
 
 ## Questions and answers
 
-### Is a licence needed for cleaning
+### Is a licence needed for cleaning?
 
 Ordinary cleaning is not named in the licence list, but special work may differ, so check the list.
 
-### How many staff to start with
+### How many staff to start with?
 
 One team of two or three is enough; add a second when orders are steady.
 
-### What goes into a monthly contract
+### What goes into a monthly contract?
 
 Area, frequency, list of tasks, who supplies consumables and payment date.
 

@@ -58,8 +58,6 @@ Bu raqamlar kuryerlik uchun aniq prognoz emas, lekin yo‘l ko‘rsatadi: korxon
 
 Amaliy maslahat: har bir korxona arizasida kunlik jo‘natma soni va hududini so‘rang. Kichik hajmli mijozlar ko‘p bo‘lsa, ularni bitta marshrutga birlashtirish foydani belgilaydi.
 
-Har bir sinovdan keyin natijani yozib, keyingi qadamni shu raqamga qarab tanlang.
-
 ## Muddat kafolati (SLA) namunasi
 
 Korxona mijoz va’dani yozma ko‘rmoqchi. Shablon:
@@ -110,15 +108,15 @@ Xizmatni ochishdan oldin yigirmata onlayn sotuvchidan so‘rang: kuniga nechta j
 
 ## Savol-javob
 
-### Avtomobil bo‘lmasa boshlash mumkinmi
+### Avtomobil bo‘lmasa boshlash mumkinmi?
 
 Ha, shahar markazida velosiped, skuter yoki piyoda kuryerlar bilan boshlash mumkin, masofa uzaysa, transport kerak bo‘ladi.
 
-### Naqd pulni qanday nazorat qilish kerak
+### Naqd pulni qanday nazorat qilish kerak?
 
 Har bir buyurtma uchun summa va topshirish vaqti qayd etilsin, kassa har kuni solishtirilsin.
 
-### Kuryerga qanday haq to‘lash kerak
+### Kuryerga qanday haq to‘lash kerak?
 
 Stavka, bonus yoki aralash tizim bo‘lishi mumkin: sifat va tezlikni birga o‘lchaydiganini tanlang.
 

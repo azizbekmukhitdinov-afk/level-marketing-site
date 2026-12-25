@@ -18,7 +18,7 @@ Turini mahalla va mehmon tanlaydi.
 
 | Tur | Mehmon | Asosiy taom | O‘ziga xosligi |
 |---|---|---|---|
-| Mahalla choyxonasi | qo‘shnilar, nafaqadagilar | choy, somsa, shurva | arzon, doimiy mijoz |
+| Mahalla choyxonasi | qo‘shnilar, nafaqadagilar | choy, somsa, sho‘rva | arzon, doimiy mijoz |
 | Yo‘l bo‘yi choyxona | haydovchi va yo‘lovchi | sho‘rva, shashlik | tez xizmat, parking |
 | Oilaviy zonali | oilalar | osh, kabob, salat | alohida kabinalar |
 | Turistik uslubdagi | mehmonlar | milliy menyu | interyer va xizmat muhim |
@@ -35,7 +35,7 @@ Mahalla choyxonasi uchun uydan piyoda 10 daqiqalik masofa, yo‘l bo‘yi uchun 
 
 ## Jihoz va jamoa
 
-Qozon va o‘choq, samovar yoki suv qaynatgich, mangal, muzlatgich, ishchi stollar, idish-tovoq, ko‘rpacha yoki stollar. Jamoa: oshpaz (palov va shurva uchun alohida tajriba qimmatli), yordamchi, ofitsiant, idish yuvuvchi. Maosh tajriba va ish hajmiga bog‘liq; amaldagi vakansiyalarni ko‘rib taklif qiling. Har bir taom uchun gramm ko‘rsatilgan karta tuzing.
+Qozon va o‘choq, samovar yoki suv qaynatgich, mangal, muzlatgich, ishchi stollar, idish-tovoq, ko‘rpacha yoki stollar. Jamoa: oshpaz (palov va sho‘rva uchun alohida tajriba qimmatli), yordamchi, ofitsiant, idish yuvuvchi. Maosh tajriba va ish hajmiga bog‘liq; amaldagi vakansiyalarni ko‘rib taklif qiling. Har bir taom uchun gramm ko‘rsatilgan karta tuzing.
 
 ## Mahsulot xaridi va oshxona tartibi
 

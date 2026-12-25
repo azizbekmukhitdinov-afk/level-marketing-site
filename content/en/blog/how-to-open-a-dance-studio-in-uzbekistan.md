@@ -28,7 +28,7 @@ The audience changes your timetable, price and ad copy, so start with one or two
 
 If your classes are organised as additional education, a notification procedure applies. Under [Law ZRU-1091 of 23 October 2025](https://lex.uz/ru/docs/7793268), children's programmes are notified to the Ministry of Preschool and School Education and adult ones to the Ministry of Higher Education, Science and Innovation (as of December 2026). Confirm that your format belongs here before you register.
 
-Video surveillance is another point: according to [UzDaily](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), private schools, kindergartens and learning centres have had to install cameras with audio recording since 1 July 2026. Ask the ministry whether this covers your studio. Other permits are discussed in [Licences and permits in Uzbekistan: what your business needs](/en/blog/licenses-permits-uzbekistan/).
+Video surveillance is another point: under the notification rules for additional education ([Resolution No. 176](https://lex.uz/docs/8143204), from 1 July 2026), audio and video recordings of lessons are kept for at least 1 month. There are also requirements for room size and teachers’ education. Other permits are discussed in [Licences and permits in Uzbekistan: what your business needs](/en/blog/licenses-permits-uzbekistan/).
 
 ## Hall requirements
 

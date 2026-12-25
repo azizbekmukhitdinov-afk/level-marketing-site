@@ -58,19 +58,19 @@ Our process has six steps: starting point, plan-versus-actual strategy, content,
 
 ## Profit and break-even
 
-Illustrative example: 200 guests at 150,000 soum gives 30,000,000 in revenue. Food, cooks and waiters cost 21,000,000 and 1% tax is 300,000. Each event leaves 8,700,000 soum.
+Illustrative example: 200 guests at 150,000 soum gives 30,000,000 in revenue. Food, cooks and waiters cost 21,000,000. Tax is taken at the 4% basic turnover tax rate for an LLC, 1,200,000 (the 1% rate is only for sole proprietors and the self-employed, [Tax Committee](https://gov.uz/ru/soliq/news/view/248290)). Each event leaves 7,800,000 soum.
 
 Monthly fixed costs: rent or loan 40,000,000, permanent staff 25,000,000, utilities 10,000,000, advertising 5,000,000, for 80,000,000 in total.
 
-80,000,000 ÷ 8,700,000 ≈ 9.2, so at least 10 events a month.
+80,000,000 ÷ 7,800,000 ≈ 10.3, so at least 11 events a month.
 
 | Events per month | Monthly result, soum |
 |---|---|
-| 6 | −27,800,000 |
-| 10 | 7,000,000 |
-| 18 | 76,600,000 |
+| 6 | −33,200,000 |
+| 11 | 5,800,000 |
+| 18 | 60,400,000 |
 
-Demand is seasonal, so average it over a year and keep a reserve for quiet months. The tax rate depends on the legal form; confirm it with an accountant.
+Demand is seasonal, so average it over a year and keep a reserve for quiet months. At this turnover the tax regime (turnover tax, or VAT and profit tax) depends on the legal form and annual revenue; confirm it with an accountant.
 
 ## Registration and team
 
@@ -101,7 +101,7 @@ A morning plov and an evening wedding can be separate events. Allow for cleaning
 
 ## Conclusion
 
-Test demand and the ten-event break-even first, then start construction. Have a compliant contract and a calendar of open dates from day one.
+Test demand and the eleven-event break-even first, then start construction. Have a compliant contract and a calendar of open dates from day one.
 
 ## More on this topic
 - [Marketing a wedding venue: booking season and family trust](/en/blog/marketing-a-wedding-venue/)

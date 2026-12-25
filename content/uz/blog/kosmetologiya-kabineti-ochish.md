@@ -30,7 +30,7 @@ Chegaradagi xizmatni prays-listga yozishdan oldin Sog‘liqni saqlash vazirligin
 Tartib sodda: xizmat ro‘yxati, ro‘yxatdan o‘tish, joy, ruxsatlar, jihoz, reklama. Bosqichlarni almashtirsangiz, ijaraga pul to‘lab, ruxsat kutib o‘tirishingiz mumkin.
 
 1. Xizmatlar va narxlar ro‘yxatini tuzing, raqobatchilarga emas, o‘z mahallangizdagi talabga qarang.
-2. YaTT yoki MChJ tanlang. Tibbiy litsenziya odatda yuridik talablarga bog‘liq, shuning uchun shaklni ruxsat shartlarini o‘qib tanlang: [YaTT faoliyat turlari 2026: ro‘yxat, taqiqlar va soliq](/blog/yatt-faoliyat-turlari/) va [MChJ ochish: qachon YaTT’dan foydali va qanday ochiladi](/blog/mchj-ochish/).
+2. YaTT yoki MChJ tanlang. Tibbiy litsenziya uchun shakl muhim bo‘lishi mumkin, shuning uchun avval shartlarni o‘qing: [YaTT faoliyat turlari 2026: ro‘yxat, taqiqlar va soliq](/blog/yatt-faoliyat-turlari/) va [MChJ ochish: qachon YaTT’dan foydali va qanday ochiladi](/blog/mchj-ochish/).
 3. Joy toping: suv, kanalizatsiya, ventilyatsiya va alohida kirish imkoniyatini tekshiring. [Tijorat binosi ijarasi shartnomasi: ro‘yxat, narx, viveska](/blog/ijara-shartnomasi/) band qilishdan oldin yordam beradi.
 4. Soliq rejimini va kassa masalasini hal qiling: [Soliq rejimini tanlash: aylanma solig‘i yoki QQS va foyda solig‘i](/blog/soliq-rejimini-tanlash/), [Onlayn kassa talablari: kim chek beradi va qanday xatolar bor](/blog/onlayn-kassa-talablari/).
 5. Jihoz va materiallarni rasmiy yetkazib beruvchidan, hujjati bilan oling.
@@ -56,7 +56,7 @@ Hisobda bandlik realligini ham tekshiring: bitta mutaxassis kuniga nechta muolaj
 
 ## Level Marketing tajribasi: klinika va kosmetologiya reklamasida nimani ko‘ramiz
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz bilan 50 dan ortiq loyihada ishlaganmiz, jamoada 25 dan ortiq mutaxassis bor. Reklama kabinetlarimiz bo‘yicha klinika va tibbiyot yo‘nalishida lid-forma orqali bitta ariza o‘rtacha $0,49 ga tushgan, xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Bu yo‘nalishda Toshkent va viloyat narxi deyarli farq qilmaydi.
+Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Reklama kabinetlarimiz bo‘yicha klinika va tibbiyot yo‘nalishida lid-forma orqali bitta ariza o‘rtacha $0,49 ga tushgan, xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Bu yo‘nalishda Toshkent va viloyat narxi deyarli farq qilmaydi.
 
 Kosmetologga amaliy xulosa: bitta umumiy «hamma xizmat» reklamasi o‘rniga har bir xizmatga alohida e’lon qiling, chunki narx xizmatdan xizmatga ko‘p farq qiladi. Ikkinchidan, arizaga 30 daqiqa ichida javob bering, o‘zimiz shu qoidani ushlaymiz. Uchinchidan, ochilishdan oldin faqat obunachi emas, yozilish so‘rovini yig‘ing. Shifokor va ekspertlarning shaxsiy brendiga oid [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasi ham foydali. Kabinetingiz uchun reklama rejasi kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

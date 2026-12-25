@@ -10,7 +10,7 @@ rubric: biznes
 cohort: biz
 ---
 
-A water delivery business regularly supplies packaged drinking water to homes and offices. There are two routes: sell and deliver another producer’s water, or bottle your own. The second is far harder, because it needs a certificate, a conformity mark, digital marking and permissions linked to the water source.
+A water delivery business regularly supplies packaged drinking water to homes and offices. There are two routes: sell and deliver another producer’s water, or bottle your own. The second is far harder, because it needs proof of conformity, digital marking and permissions linked to the water source.
 
 ## Two models: dealer and producer
 
@@ -19,13 +19,13 @@ A beginner finds dealership much easier.
 | Criterion | Dealer | Producer |
 |---|---|---|
 | Start-up investment | small | large |
-| Documents | trade and transport | quality, certificate, marking |
+| Documents | trade and transport | quality, conformity, marking |
 | Profit | depends on margin | depends on volume |
 | Risk | supplier | production |
 
 ## Rules for packaged water
 
-For drinking water in containers, the [General Technical Regulation](https://lex.uz/ru/docs/4547842) (Cabinet resolution No. 861) requires a certificate of conformity, the national conformity mark and digital identification marking when it is put on the domestic market (as of December 2026). Mandatory [digital marking of water and soft drinks](https://lex.uz/ru/docs/6269894) also applies; confirm exact dates and procedure with the tax authority. If you take water from your own well, a [special water use permit](https://lex.uz/docs/-5511879) may be required.
+The former general technical regulation for packaged drinking water (Cabinet resolution No. 861) [lost force on 2 September 2025](https://lex.uz/ru/docs/4547842), so do not rely on the old rules. Confirm the current sanitary standards and how conformity is proven (certificate or declaration) with the sanitary and technical regulation authorities (as of December 2026). Mandatory [digital marking of water and soft drinks](https://lex.uz/ru/docs/6269894) also applies; confirm exact dates and procedure with the tax authority. If you take water from your own well, a [special water use permit](https://lex.uz/docs/-5511879) may be required.
 
 ## Steps to open
 
@@ -70,7 +70,7 @@ First targets are offices, learning centres, clinics and apartment blocks. Inste
 
 As a dealer your reputation depends on your supplier’s quality. Before signing, ask for:
 
-- a copy of the conformity certificate and its validity;
+- a copy of the conformity certificate or declaration and its validity;
 - product marking and batch number;
 - how returned containers are washed;
 - delivery schedule and obligations in a shortage;
@@ -98,7 +98,7 @@ Ask ten offices and households in your area where they get water, at what price 
 
 ## Pre-launch checklist
 
-- the supplier’s certificate and marking are checked;
+- the supplier’s conformity document and marking are checked;
 - bottle numbers and deposit terms are set;
 - delivery zone and minimum order are written;
 - the order channel and reminders work;
@@ -108,15 +108,15 @@ Ask ten offices and households in your area where they get water, at what price 
 
 ## Questions and answers
 
-### Does a dealer need a certificate
+### Does a dealer need a certificate?
 
-The certificate and marking come from the producer: ask your supplier for copies and check that the goods are marked.
+The conformity document and marking come from the producer: ask your supplier for copies and check that the goods are marked.
 
-### Can I bottle tap water
+### Can I bottle tap water?
 
-No, packaged drinking water must meet the technical regulation.
+No, packaged drinking water must meet the current quality, sanitary and marking requirements.
 
-### How many bottles do I need at the start
+### How many bottles do I need at the start?
 
 Count turnover days and plan at least two or three bottles per subscriber.
 

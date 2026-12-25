@@ -106,15 +106,15 @@ Before launch, call five law firms, study or visa agencies and exporters. Ask wh
 
 ## Questions and answers
 
-### Can I open an agency without knowing languages
+### Can I open an agency without knowing languages?
 
 Yes, if you handle management and sales and leave quality to an experienced editor. Without a checking system the risk is high.
 
-### Is an office necessary
+### Is an office necessary?
 
 Private clients with paper documents like a drop-off point, while corporate work can run remotely.
 
-### How should I promise deadlines
+### How should I promise deadlines?
 
 Calculate from volume, language pair and the translator’s real speed, and keep a separate rush rate.
 

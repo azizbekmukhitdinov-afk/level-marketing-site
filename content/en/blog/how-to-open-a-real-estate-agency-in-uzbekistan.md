@@ -16,11 +16,13 @@ A real estate agency is a realtor company that supports property deals on a clie
 
 The main source is the [Law on Realtor Activity No. ZRU-1163](https://lex.uz/docs/-8383786) of 7 August 2026 (in force as of December 2026). For a realtor company, Article 19 requires:
 
-- a commercial organisation that belongs to a professional association;
+- an organisation in any legal form provided by law;
 - a head with a qualification certificate for whom this is the main job;
 - at least two certified employees;
 - a civil liability insurance policy;
 - an entry in the Unified Register.
+
+In addition, under Article 22 the company must belong to a professional association and have its realtors upgrade their qualification every three years.
 
 For those working alone there is a “real estate agent” status: a sole proprietor or self-employed person with a register entry and insurance. The authorised body is the State Assets Management Agency.
 
@@ -94,15 +96,15 @@ Watch listings in your chosen district for a few weeks: which flats sell fast, w
 
 ## Questions and answers
 
-### Can I work without a certificate
+### Can I work without a certificate?
 
-Under the new rules realtor services are provided by registered companies and agents, and working without a certificate is unlawful.
+Under the new rules realtor services are provided by registered companies and agents, and they cannot be provided without a register entry. A company also needs a certified head and certified staff.
 
-### Can the agency also do construction
+### Can the agency also do construction?
 
 No, a realtor company may not carry on other activities.
 
-### What commission should I charge
+### What commission should I charge?
 
 Agree it in the client contract and check the current rules for your type of service.
 

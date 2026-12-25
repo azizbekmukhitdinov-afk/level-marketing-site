@@ -53,7 +53,7 @@ Sotuv narxi 100 000 so‘m bo‘lsa, futbolkadan 46 500 so‘m qoladi. Oylik doi
 
 Level Marketing — 3 yoshli Toshkent marketing agentligi, $600 000 dan ortiq reklama byudjetini boshqarganmiz. Kiyim, bolalar buyumlari va taqinchoq yo‘nalishida 5 dan ortiq loyihamiz bor. Bu sohada ishonchli o‘rtacha lid narxini e’lon qilmaymiz, shuning uchun uni o‘zingizning kichik sinovingizda o‘lchang. Korporativ buyurtma esa B2B ga yaqin: Meta kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida lid-formadan bitta lid o‘rtacha $1,89.
 
-Amaliy maslahat: chakana va korporativ mijozga alohida reklama qiling. Birinchisiga tayyor futbolkani odam ustida, harakatda ko‘rsating, ikkinchisiga «jamoa uchun 30 dona, muddat va narx» ko‘rinishidagi taklif bering. Biz o‘z reklama videolarimizning 3 000 ga yaqinini tahlil qilganmiz va birinchi soniyadagi kadr lid narxiga sezilarli ta’sir qilishini ko‘ramiz: press ostidan chiqayotgan bosma shunday kadr bo‘la oladi. Sahifangizni bizga [bepul auditga yuboring](/ariza/).
+Amaliy maslahat: chakana va korporativ mijozga alohida reklama qiling. Birinchisiga tayyor futbolkani odam ustida, harakatda ko‘rsating, ikkinchisiga «jamoa uchun 30 dona, muddat va narx» ko‘rinishidagi taklif bering. Biz o‘z reklama videolarimizning 3 000 ga yaqinini ilgak, tomosha davomiyligi va lid narxi bo‘yicha solishtirganmiz, shundan kelib chiqib videoni kuchli birinchi kadrdan boshlashni maslahat beramiz: press ostidan chiqayotgan bosma shunday kadr bo‘la oladi. Sahifangizni bizga [bepul auditga yuboring](/ariza/).
 
 ## Mijozni qayerdan topish
 

@@ -26,7 +26,7 @@ Hammasini birdan ochmang. Bir-ikki yo‘nalishda natija ko‘rsatish osonroq.
 
 ## Xabarnoma va boshqa masalalar
 
-Qo‘shimcha ta’lim xabarnoma tartibida yo‘lga qo‘yiladi: [O‘RQ-1091-son qonunga](https://lex.uz/ru/docs/7793268) ko‘ra bolalar uchun Maktabgacha va maktab ta’limi vazirligi, kattalar uchun Oliy ta’lim, fan va innovatsiyalar vazirligiga xabar beriladi (2026-yil dekabr holatiga). Kasbiy ta’lim sifatida tashkil qilsangiz, litsenziya talab qilinadi ([403-son qaror](https://lex.uz/uz/docs/-7609624)). Kameralar haqida [UzDaily xabarini](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/) o‘qing: 2026-yil 1-iyuldan nodavlat o‘quv markazlarida ovoz yozuvli kameralar majburiy.
+Qo‘shimcha ta’lim xabarnoma tartibida yo‘lga qo‘yiladi: [O‘RQ-1091-son qonunga](https://lex.uz/ru/docs/7793268) ko‘ra bolalar uchun Maktabgacha va maktab ta’limi vazirligi, kattalar uchun Oliy ta’lim, fan va innovatsiyalar vazirligiga xabar beriladi (2026-yil dekabr holatiga). Kasbiy ta’lim sifatida tashkil qilsangiz, litsenziya talab qilinadi ([403-son qaror](https://lex.uz/uz/docs/-7609624)). Qo‘shimcha ta’lim xabarnomasi talablariga ko‘ra ([176-son qaror](https://lex.uz/docs/8143204), 2026-yil 1-iyuldan) mashg‘ulotlarning audio va video yozuvi kamida 1 oy saqlanadi; faqat onlayn o‘qitishda ayrim talablar boshqacha.
 
 IT Park rezidentligi o‘quv faoliyatiga tegishli bo‘lish-bo‘lmasligini o‘z shartlaringiz bilan solishtiring: [IT Park rezidentligi: kimga mos, imtiyozlar va majburiyatlar](/blog/it-park-rezidentligi/).
 

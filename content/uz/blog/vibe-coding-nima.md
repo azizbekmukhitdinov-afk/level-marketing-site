@@ -20,7 +20,7 @@ Keyin atama kengaydi: hozir ko‘pchilik AI yordamida yozilgan har qanday dastur
 
 ## Oddiy dasturlash, no-code va vibe coding farqi
 
-Farq kim qarorni qanday qabul qilishida.
+Farq siz o‘z qo‘lingiz bilan nima yaratishingiz va nimani nazorat qilishingizda.
 
 | Belgi | Oddiy dasturlash | No-code | Vibe coding |
 |---|---|---|---|

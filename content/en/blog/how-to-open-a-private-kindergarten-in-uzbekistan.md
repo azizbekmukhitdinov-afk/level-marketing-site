@@ -47,10 +47,14 @@ The annex to Resolution No. 403 gives concrete figures (as of December 2026, che
 | Short-stay group | up to 30 children |
 | Play and activity room | 3.3 m² per child |
 | Bedroom | 3.3 m² per child |
-| Ground floor of an apartment block in a city | up to 75 children |
-| Separate individual building | up to 150 children |
+| Total indoor area | 3.3 m² per child (2.8 m² on the ground floor of an apartment block) |
+| Separate building | up to 385 children |
+| Ground floor of an apartment block (city / village) | up to 75 / 60 children |
+| Individual house building | up to 150 children |
 
-You need a fenced territory with its own entrance, plus dining, medical, methodologist and director rooms. According to [UzDaily](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), video surveillance with audio has been compulsory in kindergartens since 1 July 2026. Compare a building with this list before leasing it: [Commercial lease in Uzbekistan: registration, rent and signage](/en/blog/commercial-lease-tips/).
+Licence terms also require at least 10% of children to come from families in need of social protection and to attend free, so build this into your numbers.
+
+You need a fenced territory with its own entrance, plus dining, medical, methodologist and director rooms. Under [Cabinet Resolution No. 271 of 21 May 2026](https://lex.uz/uz/docs/-8218769), licensed non-state and family kindergartens need indoor and outdoor cameras with audio, online viewing for parents and recordings kept for at least 6 months. Compare a building with this list before leasing it: [Commercial lease in Uzbekistan: registration, rent and signage](/en/blog/commercial-lease-tips/).
 
 ## From Level Marketing's experience: advertising trust to parents
 
@@ -62,18 +66,18 @@ To discuss how to fill your groups, [request a free audit](/en/request/).
 
 ## Break-even example
 
-Illustrative: two groups, 40 children, a fee of 2,000,000 soum a month.
+Illustrative: two groups, 45 children in total, 5 of them free (at least 10%) and 40 paying 2,000,000 soum a month.
 
 | Item | Per month, soum |
 |---|---|
 | Revenue (40 × 2,000,000) | 80,000,000 |
 | Staff | 32,000,000 |
-| Food (400,000 per child) | 16,000,000 |
+| Food (45 children × 400,000) | 18,000,000 |
 | Rent and utilities | 18,000,000 |
 | Other and ads | 6,000,000 |
-| Left before tax | 8,000,000 |
+| Left before tax | 6,000,000 |
 
-With only 30 children, revenue falls to 60,000,000 while costs, including less food, fall to 68,000,000, and you make a loss. In a 40-place kindergarten, anything below 34 to 35 children is already risky. Treat repairs and licensing as separate start-up investment.
+With 40 children (4 free, 36 paying), revenue and costs are both 72,000,000 soum, so profit is zero. Below that you make a loss: with 33 children (29 paying) revenue is 58,000,000 and costs 69,200,000 soum. Treat repairs and licensing as separate start-up investment.
 
 ## Staff and daily routine
 

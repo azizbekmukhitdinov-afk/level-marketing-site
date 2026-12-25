@@ -14,7 +14,7 @@ To open a printing house, register a business, notify the authority that you are
 
 ## The notification requirement
 
-The [licensing and notification law](https://lex.uz/uz/docs/-5511879) puts setting up and closing printing enterprises under the notification route, with the Agency of Information and Mass Communications under the Presidential Administration as the authority. The list covers offset, flexo, screen, plateless and braille printing, printing on goods and binding (as of December 2026). A legal entity working without notification faces a fine of 50 base units, or 22 million so‘m at [440,000 so‘m per unit](https://lex.uz/uz/docs/-8283656). Check filing rules and attachments in the current [resolution No. 401](https://lex.uz/uz/docs/-4866253).
+The [licensing and notification law](https://lex.uz/uz/docs/-5511879) puts setting up and closing printing enterprises under the notification route, with the Agency of Information and Mass Communications under the Presidential Administration as the authority. The list covers plate-making, offset, flexo, screen, plateless and braille printing, printing on goods and binding (as of December 2026). A legal entity working without notification faces a fine of 50 base units, or 22 million so‘m at [440,000 so‘m per unit](https://lex.uz/uz/docs/-8283656). Before filing, check the current procedure and attachments in the electronic notification system or on the public services portal.
 
 ## Types of printing business
 

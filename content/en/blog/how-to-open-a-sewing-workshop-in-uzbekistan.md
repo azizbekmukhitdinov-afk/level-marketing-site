@@ -115,15 +115,15 @@ Before buying equipment, sew a few samples buyers asked for on a rented machine.
 
 ## Questions and answers
 
-### Can I start at home
+### Can I start at home?
 
 For a small trial volume, yes, but check electricity, fire safety and tax requirements.
 
-### How many machines do I need
+### How many machines do I need?
 
 It depends on the first order; many start with a few lockstitch machines and one overlock.
 
-### Who buys the fabric
+### Who buys the fabric?
 
 Both options work; write responsibility into the contract.
 

@@ -1,6 +1,6 @@
 ---
 title: Sushi-bar ochish: format, hujjatlar va roll tannarxi
-description: Sushi-bar ochish bo‘yicha qo‘llanma: format tanlash, sanitariya va hujjatlar, jihozlar, rolling so‘mdagi shartli tannarxi hamda ochilishdan oldin talabni tekshirish.
+description: Sushi-bar ochish bo‘yicha qo‘llanma: format tanlash, sanitariya va hujjatlar, jihozlar, rollning so‘mdagi shartli tannarxi hamda ochilishdan oldin talabni tekshirish.
 date: 2026-12-25
 slug: sushi-bar-ochish
 type: article

@@ -34,7 +34,7 @@ Ask the ministry in writing which row your programme falls in. See also [Licence
 5. Tax and payments: [Choosing a tax regime in Uzbekistan: turnover tax or VAT](/en/blog/choosing-tax-regime-uzbekistan/), [Online cash register rules in Uzbekistan: who issues receipts](/en/blog/online-cash-register-requirements/).
 6. Teachers, curriculum and a trial lesson.
 
-Remember cameras: according to [UzDaily](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), private learning centres have needed video surveillance with audio since 1 July 2026.
+Remember cameras: under the notification rules for additional education ([Resolution No. 176](https://lex.uz/docs/8143204), in force since 1 July 2026) lessons are recorded on audio and video and kept for at least 1 month. A company or a sole trader may file, the fee is 50% of the base calculation unit, and fire safety and sanitary conclusions are also needed.
 
 ## Classroom and equipment
 

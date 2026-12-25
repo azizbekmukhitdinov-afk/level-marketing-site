@@ -52,7 +52,7 @@ Here break-even is about 375 m², or 63% occupancy. Try to collect preliminary c
 
 Level Marketing is a Tashkent agency trusted by more than 30 brands, with over ten B2B and production projects in the portfolio. Across our Meta ad accounts, the average lead-form lead in that niche cost 1.89 dollars: 1.33 in the regions and 2.18 in Tashkent. This is an advertising figure, not sales, and it is a general B2B average rather than warehouse data.
 
-The practical lesson is that a call button often works better than a form for B2B, because a business owner wants the area, price and access details at once. Put the square metres, ceiling height, gate, address and rate in the advert, and show a truck entering in the video. Our [TEH power tools case](/en/blog/case-teh-power-tools/) shows what work with a wholesale audience can look like.
+The practical lesson is that a call button often works better than a form for B2B, because a business owner wants the area, price and access details at once. Put the square metres, ceiling height, gate, address and rate in the advert, and show a truck entering in the video. Our [TEH power tools case](/en/blog/case-teh-power-tools/) shows how a wholesaler moved online.
 
 We can work out which channel suits your space in a [free audit](/en/request/).
 

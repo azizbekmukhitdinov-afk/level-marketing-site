@@ -27,7 +27,7 @@ Turagentlik ochish uchun biznesni ro‘yxatdan o‘tkazasiz va turagentlik faoli
 
 ## Ochish bosqichlari
 
-1. Yo‘nalish tanlang: ichki sayohat, umra bo‘lmagan xorij turlari, korporativ sayohat yoki faqat chipta va mehmonxona.
+1. Yo‘nalish tanlang: ichki sayohat, xorij turlari, korporativ sayohat yoki faqat chipta va mehmonxona.
 2. [MChJ yoki yakka tartibdagi shakl](/blog/yatt-yoki-mchj/) orqali ro‘yxatdan o‘ting.
 3. Litsenziyali operatorlar bilan agentlik shartnomasi tuzing, komissiya va qaytarish tartibini yozing.
 4. Ofis yoki onlayn ish joyi, telefon, hisob jadvali va to‘lov usulini tayyorlang.

@@ -10,11 +10,11 @@ rubric: biznes
 cohort: biz
 ---
 
-An accounting firm is a commercial company that keeps other businesses’ books under a contract. To open one in Uzbekistan you register as a sole proprietor or an LLC, bring in an experienced accountant, define services and monthly fees, and win your first five to ten clients. The main asset is not equipment but skill, tidy processes and trust.
+An accounting firm is a commercial company that keeps other businesses’ books under a contract. To open one in Uzbekistan you usually register an LLC whose charter provides for bookkeeping services, bring in an experienced accountant, define services and monthly fees, and win your first five to ten clients. The main asset is not equipment but skill, tidy processes and trust.
 
 ## What services an accounting firm provides
 
-The core service is keeping a client’s books, fully or partly. The Law on Accounting allows a company head to hand bookkeeping to a specialised accounting firm by contract ([lex.uz](https://lex.uz/uz/docs/-90762), as of December 2026). A typical package includes:
+The core service is keeping a client’s books, fully or partly. The Law on Accounting allows a company head to hand bookkeeping by contract to a specialised organisation, such as one whose charter provides for bookkeeping services, ([lex.uz](https://lex.uz/uz/docs/-2931253), as of December 2026). A typical package includes:
 
 - primary documents and electronic invoices;
 - preparing and filing tax reports;
@@ -29,7 +29,7 @@ Audit is regulated separately, so do not mix it with bookkeeping in your service
 Choose whom you will serve first, and spend money only after that.
 
 1. Pick a narrow segment: shops, construction contractors, cafés or IT companies.
-2. Decide between a [sole proprietorship and an LLC](/en/blog/sole-proprietor-or-llc-uzbekistan/). If you plan a team, an LLC is usually more convenient.
+2. Decide between a [sole proprietorship and an LLC](/en/blog/sole-proprietor-or-llc-uzbekistan/). A firm needs an LLC with bookkeeping in its charter, while a solo specialist can work as a contracted accountant.
 3. [Choose a tax regime](/en/blog/choosing-tax-regime-uzbekistan/) and open a bank account.
 4. Set up accounting software, secure document storage and electronic signatures.
 5. Write a contract with clear limits of responsibility.
@@ -112,15 +112,15 @@ Before registering, talk to ten business owners: who keeps their books now, what
 
 ## Questions and answers
 
-### Can I open a firm without an accounting degree
+### Can I open a firm without an accounting degree?
 
 Owning the firm and keeping the books are different roles. A qualified specialist should do the accounting, so hire an experienced chief accountant and check the current legal requirements.
 
-### Can the business be run from home
+### Can the business be run from home?
 
 Remote work is possible at the start, but a legal address, document storage and data protection must be arranged from day one.
 
-### How many clients per accountant
+### How many clients per accountant?
 
 No more than one person can serve without rushing. Measure real hours in the first month and plan from them.
 

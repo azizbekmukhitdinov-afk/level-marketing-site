@@ -60,8 +60,6 @@ Bu raqam faqat tikuvga tegishli emas, shuning uchun uni prognoz deb qabul qilman
 
 Amaliy maslahat: har bir arizada mahsulot turi, partiya soni va muddatni so‘rang. Bir oyda qaysi buyurtmachi toifasi ko‘proq kelishini ko‘rib, katalog va reklamani shunga moslang.
 
-Har bir sinovdan keyin natijani yozib, keyingi qadamni shu raqamga qarab tanlang.
-
 ## Buyurtmachi bilan kelishuv
 
 Namuna, o‘lcham jadvali, mato kodi, brak chegarasi, muddat va oldindan to‘lov foizini yozing. Namunani imzolatmasdan katta partiyani boshlamang. Mijozning matosi bilan ishlasangiz, qabul dalolatnomasi tuzing.
@@ -117,15 +115,15 @@ Uskuna olishdan oldin mijozlar ko‘rsatgan namunalardan bir nechtasini ijaraga 
 
 ## Savol-javob
 
-### Uyda boshlasa bo‘ladimi
+### Uyda boshlasa bo‘ladimi?
 
 Kichik hajmda sinov uchun mumkin, ammo elektr, yong‘in xavfsizligi va soliq talablarini tekshiring.
 
-### Nechta mashina kerak
+### Nechta mashina kerak?
 
 Birinchi buyurtma turiga qarab: ko‘pincha bir nechta to‘g‘ri chok va bitta overlok bilan boshlanadi.
 
-### Matoni kim olishi kerak
+### Matoni kim olishi kerak?
 
 Ikkala variant ham mumkin, shartnomada javobgarlikni aniq yozing.
 

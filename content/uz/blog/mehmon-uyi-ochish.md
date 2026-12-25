@@ -18,7 +18,7 @@ Mehmon uyi ochish uchun yaroqli uy-joyingiz bo‘lishi, yakka tartibdagi tadbirk
 
 ## Reestrga kiritish tartibi
 
-1. Uyni majburiy sharoitlar ro‘yxati bo‘yicha tayyorlang (qarorning birinchi ilovasi).
+1. Uyni majburiy sharoitlar ro‘yxati bo‘yicha tayyorlang (qaror bilan tasdiqlangan nizomga 1-ilova).
 2. Arizani davlat xizmatlari markazi yoki Yagona portal orqali bering.
 3. Turizm qo‘mitasining hududiy bo‘linmasi hujjatlarni uch ish kuni ichida ko‘rib chiqadi.
 4. Kamchilik aniqlansa, bartaraf etib qayta murojaat qiling.

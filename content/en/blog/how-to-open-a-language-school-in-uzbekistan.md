@@ -26,7 +26,7 @@ The learner's goal shapes the programme, so sell a clear outcome rather than "En
 
 ## Procedure and permits
 
-Teaching foreign languages is additional education. Under [Law ZRU-1091](https://lex.uz/ru/docs/7793268), children's programmes are notified to the Ministry of Preschool and School Education and adult ones to the Ministry of Higher Education, Science and Innovation (as of December 2026). Old service pages may still describe courses as licensed, so check the current rule. According to [UzDaily](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), private learning centres have needed cameras with audio since 1 July 2026.
+Teaching foreign languages is additional education. Under [Law ZRU-1091](https://lex.uz/ru/docs/7793268), children's programmes are notified to the Ministry of Preschool and School Education and adult ones to the Ministry of Higher Education, Science and Innovation (as of December 2026). Old service pages may still describe courses as licensed, so check the current rule. Under [Resolution No. 176](https://lex.uz/docs/8143204) (from 1 July 2026), audio and video recordings of lessons are kept for at least 1 month, language teachers need a certificate at B2 or higher and they upgrade their qualification every 3 years.
 
 For the legal form see [Sole proprietor activities in Uzbekistan: the 2026 list](/en/blog/sole-proprietor-activities-uzbekistan/) and for tax [Choosing a tax regime in Uzbekistan: turnover tax or VAT](/en/blog/choosing-tax-regime-uzbekistan/).
 

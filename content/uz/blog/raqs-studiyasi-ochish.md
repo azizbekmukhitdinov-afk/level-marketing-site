@@ -28,7 +28,7 @@ Auditoriya jadval, narx va reklama matnini o‘zgartiradi, shuning uchun hamma u
 
 Raqs mashg‘ulotlari qo‘shimcha ta’lim sifatida tashkil etilsa, xabarnoma tartibi qo‘llanadi. 2025-yil 23-oktabrdagi [O‘RQ-1091-son qonun](https://lex.uz/ru/docs/7793268) bo‘yicha bolalar qo‘shimcha ta’limi uchun Maktabgacha va maktab ta’limi vazirligiga, kattalar uchun esa Oliy ta’lim, fan va innovatsiyalar vazirligiga xabarnoma beriladi (2026-yil dekabr holatiga). Sizning formatingiz shu toifaga kirishini ro‘yxatdan oldin aniqlang.
 
-Videokuzatuv talabi ham bor: [UzDaily xabariga ko‘ra](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), 2026-yil 1-iyuldan nodavlat maktab, bog‘cha va o‘quv markazlarida ovoz yozuvi bilan kameralar o‘rnatilishi shart. Studiyangizga tatbiq etilishini vazirlikdan so‘rang. Boshqa ruxsatlar uchun [Litsenziya va ruxsatnomalar: faoliyatingizga nima kerak](/blog/litsenziya-va-ruxsatnomalar/) sahifasi foydali.
+Videokuzatuv talabi ham bor: qo‘shimcha ta’lim xabarnomasi talablariga ko‘ra ([176-son qaror](https://lex.uz/docs/8143204), 2026-yil 1-iyuldan) mashg‘ulotlarning audio va video yozuvi kamida 1 oy saqlanadi. Xonalar maydoni va o‘qituvchi ma’lumotiga ham talablar bor. Boshqa ruxsatlar uchun [Litsenziya va ruxsatnomalar: faoliyatingizga nima kerak](/blog/litsenziya-va-ruxsatnomalar/) sahifasi foydali.
 
 ## Zal tanlash talablari
 

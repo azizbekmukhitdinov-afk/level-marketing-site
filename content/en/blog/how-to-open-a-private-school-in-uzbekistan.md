@@ -27,7 +27,7 @@ A newcomer can start with grades 1–4 and add a grade each year.
 
 ## Licence procedure
 
-General secondary education is licensed ([Resolution No. 403](https://lex.uz/uz/docs/-7609624)), and the applicant is a legal entity. An application is reviewed in 15 working days, with a fee of 2 base calculation units and a state duty of 10. The text was amended in 2026, including by [Resolution No. 176 of 16 April](https://lex.uz/docs/8143204), so read the current version. An [official clarification of 4 November 2026](https://gov.uz/en/edu/news/view/242680) confirms licensing has not been cancelled.
+General secondary education is licensed ([Resolution No. 403](https://lex.uz/uz/docs/-7609624)), and the applicant is a legal entity. An application is reviewed in 15 working days, with a fee of 2 base calculation units and a state duty of 10. Licensing rules changed in 2026, for example through [Resolution No. 271 of 21 May](https://lex.uz/uz/docs/-8218769), so read the current version. An [official clarification of 4 November 2026](https://gov.uz/en/edu/news/view/242680) confirms licensing has not been cancelled.
 
 Prepare building rights, fire and sanitary conclusions, a barrier-free access conclusion and curricula. Education must be secular, and signs and notices must be in the state language.
 
@@ -44,11 +44,11 @@ Figures from the annex to Resolution No. 403 (as of December 2026, check the cur
 | One position, grades 5–9 | per 12 pupils |
 | Electronic library | at least 30 computers |
 
-Teacher category shares and language levels are also set: for English, C1 or for example IELTS 6. The grounds must be fenced, planted and lit at night. According to [UzDaily](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), private schools have needed cameras with audio since 1 July 2026.
+Teacher category shares and language levels are also set: for English, C1 or for example IELTS 6. The grounds must be fenced, planted and lit at night. Resolution No. 271 requires indoor and outdoor cameras with audio, online viewing for parents and recordings kept for at least 6 months. Another condition: at least 10% of pupils must be gifted children from families in need of social protection, admitted free through a competition.
 
 ## Break-even example
 
-Illustrative: grades 1–4, four classes of 18, 72 pupils, a monthly fee of 2,500,000 soum.
+Illustrative: grades 1–4, four classes of 20, 80 pupils: 8 study free (10%) and 72 pay 2,500,000 soum a month.
 
 | Item | Per month, soum |
 |---|---|
@@ -59,7 +59,7 @@ Illustrative: grades 1–4, four classes of 18, 72 pupils, a monthly fee of 2,50
 | Other and ads | 12,000,000 |
 | Left before tax | 18,000,000 |
 
-With 55 pupils instead of 72, revenue would be 137,500,000 soum, and unless costs fall the school loses money. Write into the contract how fees work during summer holidays.
+With 55 paying pupils instead of 72, revenue would be 137,500,000 soum, and unless costs fall the school loses money. Write into the contract how fees work during summer holidays.
 
 ## From Level Marketing's experience: the admissions campaign
 

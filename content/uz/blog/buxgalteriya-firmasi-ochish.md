@@ -10,11 +10,11 @@ rubric: biznes
 cohort: biz
 ---
 
-Buxgalteriya firmasi — bu boshqa korxonalarning hisobini shartnoma asosida yurituvchi tijorat tashkiloti. Uni ochish uchun YaTT yoki MChJ ro‘yxatdan o‘tkaziladi, tajribali buxgalter jalb qilinadi, xizmatlar va obuna narxlari belgilanadi, so‘ng birinchi 5–10 mijoz topiladi. Eng muhim sarmoya uskuna emas, balki malaka va ishonch.
+Buxgalteriya firmasi — bu boshqa korxonalarning hisobini shartnoma asosida yurituvchi tijorat tashkiloti. Uni ochish uchun odatda ustavida buxgalteriya xizmati ko‘zda tutilgan MChJ ro‘yxatdan o‘tkaziladi, tajribali buxgalter jalb qilinadi, xizmatlar va obuna narxlari belgilanadi, so‘ng birinchi 5–10 mijoz topiladi. Eng muhim sarmoya uskuna emas, balki malaka va ishonch.
 
 ## Buxgalteriya firmasi qanday xizmatlar ko‘rsatadi
 
-Asosiy xizmat — mijoz korxonasining hisobini to‘liq yoki qisman yuritish. “Buxgalteriya hisobi to‘g‘risida”gi qonun korxona rahbariga hisobni shartnoma asosida ixtisoslashtirilgan buxgalteriya firmasiga topshirishga ruxsat beradi ([lex.uz](https://lex.uz/uz/docs/-90762), 2026-yil dekabr holatiga). Odatda to‘plam shunday bo‘ladi:
+Asosiy xizmat — mijoz korxonasining hisobini to‘liq yoki qisman yuritish. “Buxgalteriya hisobi to‘g‘risida”gi qonun korxona rahbariga hisobni shartnoma asosida ixtisoslashtirilgan tashkilotga (masalan, ustavida buxgalteriya xizmati ko‘rsatilgan tashkilotga) topshirishga ruxsat beradi ([lex.uz](https://lex.uz/uz/docs/-2931253), 2026-yil dekabr holatiga). Odatda to‘plam shunday bo‘ladi:
 
 - birlamchi hujjatlar va elektron hisob-fakturalar;
 - soliq hisobotlarini tayyorlash va topshirish;
@@ -29,7 +29,7 @@ Auditorlik tekshiruvi alohida tartibga solinadigan faoliyat, uni buxgalteriya xi
 Avval shakl tanlang, keyin mijoz toifasini aniqlang va shundan so‘ng xarajat qiling. Tartib quyidagicha:
 
 1. Tor segment tanlang: savdo do‘konlari, qurilish pudratchilari, umumiy ovqatlanish yoki IT kompaniyalari.
-2. [YaTT yoki MChJ](/blog/yatt-yoki-mchj/) masalasini hal qiling. Jamoa yig‘moqchi bo‘lsangiz, odatda MChJ qulayroq.
+2. Shaklni tanlang: [YaTT yoki MChJ](/blog/yatt-yoki-mchj/). Firma uchun ustavida buxgalteriya xizmati yozilgan MChJ kerak; yolg‘iz mutaxassis esa shartnoma asosida jalb qilingan buxgalter sifatida ishlashi mumkin.
 3. [Soliq rejimini tanlang](/blog/soliq-rejimini-tanlash/) va bank hisobi oching.
 4. Hisob dasturi, himoyalangan bulutli papka va elektron imzolarni tartibga soling.
 5. Shartnoma va javobgarlik chegarasini yozing.
@@ -114,15 +114,15 @@ Ro‘yxatdan o‘tishdan oldin o‘n nafar tadbirkor bilan suhbatlashing: hisobn
 
 ## Savol-javob
 
-### Buxgalter diplomi bo‘lmagan tadbirkor firma ocha oladimi
+### Buxgalter diplomi bo‘lmagan tadbirkor firma ocha oladimi?
 
 Firma ta’sischisi bo‘lish bilan hisobni yuritish boshqa narsa. Hisobni malakali mutaxassis yuritishi kerak, shuning uchun tajribali bosh buxgalterni jamoaga oling va talablarni amaldagi qonundan tekshiring.
 
-### Uydan ishlasa bo‘ladimi
+### Uydan ishlasa bo‘ladimi?
 
 Boshlanishida masofadan ishlash mumkin, lekin yuridik manzil, hujjat saqlash va ma’lumot himoyasini tartibga solish shart.
 
-### Qancha mijoz bilan boshlash kerak
+### Qancha mijoz bilan boshlash kerak?
 
 Bitta buxgalter sifatli xizmat qila oladigan sondan oshmang: avval bir oylik real soatlarni o‘lchang.
 

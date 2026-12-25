@@ -108,15 +108,15 @@ Before launching, ask twenty online sellers how many parcels they send a day, ho
 
 ## Questions and answers
 
-### Can I start without a car
+### Can I start without a car?
 
 Yes, in a city centre you can use bicycles, scooters or walking couriers; longer distances require vehicles.
 
-### How do I control cash
+### How do I control cash?
 
 Record the amount and hand-over time for every order and reconcile daily.
 
-### How should couriers be paid
+### How should couriers be paid?
 
 A rate, a bonus or a mix: choose one that measures both speed and quality.
 

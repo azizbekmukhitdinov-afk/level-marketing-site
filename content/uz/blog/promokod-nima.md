@@ -53,7 +53,7 @@ Gul do‘koni: o‘rtacha chek 300 000, tannarx 180 000 so‘m.
 | Tannarx | 18 000 000 | 23 400 000 |
 | Yalpi foyda | 12 000 000 | 11 700 000 |
 
-Buyurtma 30% oshsa ham, foyda biroz kamaydi: kod 134 tadan ortiq buyurtma keltirsa (134 × 90 000 = 12 060 000) foydaliroq bo‘ladi. Kodni e’lon qilishdan oldin shu hisobni bajaring.
+Buyurtma 30% oshsa ham, foyda biroz kamaydi: kod kamida 134 ta buyurtma keltirsagina (134 × 90 000 = 12 060 000) foydaliroq bo‘ladi. Kodni e’lon qilishdan oldin shu hisobni bajaring.
 
 ## Level Marketing tajribasi: kod va manbani o‘lchash
 

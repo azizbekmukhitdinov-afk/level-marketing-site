@@ -63,8 +63,6 @@ G‘isht og‘ir va tashish qimmat, shuning uchun reklamani yetkazib bera oladig
 
 Amaliy maslahat: har bir arizada kerakli hajm, yetkazish manzili va sanani so‘rang. Masofa katta bo‘lsa, transport xarajatini narxda darhol ko‘rsating.
 
-Har bir sinovdan keyin natijani yozib, keyingi qadamni shu raqamga qarab tanlang.
-
 ## Mijozlarni qanday topish
 
 Quruvchi brigadalar, pudratchilar, qurilish mollari do‘konlari va yakka uy quruvchilar asosiy nishon. Ularga namuna, sinov natijasi, narx va yetkazish shartini ko‘rsating. Kanallar: [qurilish mollari do‘koni marketingi](/blog/qurilish-mollari-dokoni-marketing/) va [B2B marketing](/blog/b2b-marketing/).
@@ -109,15 +107,15 @@ Bozor, xom ashyo, tannarx va ruxsatlar bo‘yicha topganlaringizni bitta biznes 
 
 ## Savol-javob
 
-### Kichik sex uchun qancha joy kerak
+### Kichik sex uchun qancha joy kerak?
 
 Quvvat va quritish usuliga bog‘liq: quritish maydoni ko‘pincha pechdan katta joy egallaydi, loyiha bilan hisoblang.
 
-### Sifatni qanday isbotlash kerak
+### Sifatni qanday isbotlash kerak?
 
 Akkreditatsiyalangan laboratoriyada sinov o‘tkazib, natijani mijozga ko‘rsating.
 
-### Uskunani ikkinchi qo‘ldan olsa bo‘ladimi
+### Uskunani ikkinchi qo‘ldan olsa bo‘ladimi?
 
 Mumkin, lekin texnik holat va ehtiyot qism mavjudligini mutaxassis bilan tekshiring.
 

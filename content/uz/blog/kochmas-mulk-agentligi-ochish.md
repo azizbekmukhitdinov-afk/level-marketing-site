@@ -16,11 +16,13 @@ Ko‘chmas mulk agentligi — bu mijoz topshirig‘i bilan uy-joy va boshqa obye
 
 Asosiy manba — [“Rieltorlik faoliyati to‘g‘risida”gi O‘RQ-1163-son qonun](https://lex.uz/docs/-8383786) (2026-yil 7-avgust, 2026-yil dekabr holatiga amalda). Rieltorlik tashkiloti uchun 19-moddadagi shartlar:
 
-- tashkilot tijorat tashkiloti bo‘lib, professional jamoat birlashmalaridan biriga a’zo;
+- tashkilot qonunchilikdagi istalgan tashkiliy-huquqiy shaklda tuzilishi mumkin;
 - rahbarda rieltorning malaka sertifikati bor va bu uning asosiy ish joyi;
 - shtatda kamida ikki sertifikatli xodim;
 - fuqarolik javobgarligi sug‘urta polisi;
 - yagona reyestrga kiritilgan.
+
+Bundan tashqari, 22-moddaga ko‘ra tashkilot professional jamoat birlashmalaridan biriga a’zo bo‘lishi va rieltorlar uch yilda bir marta malaka oshirishi shart.
 
 Yakka tartibda ishlash istagi bo‘lsa, qonunda “ko‘chmas mulk bo‘yicha agent” maqomi ham bor: YaTT yoki o‘zini o‘zi band qilgan shaxs, reyestrga kirish va sug‘urta shart. Vakolatli organ — Davlat aktivlarini boshqarish agentligi.
 
@@ -52,7 +54,7 @@ Bitimlar notekis keladi, shuning uchun kamida 4–6 oylik xarajat zaxirasini rej
 
 ## Level Marketing tajribasi: ko‘chmas mulkda lid narxi
 
-Biz Toshkentdagi 3 yillik agentligimiz va 25 dan ortiq mutaxassisimiz bilan ishlaymiz. Reklama kabinetlarimizda ko‘chmas mulk va qurilish sohasida 10 dan ortiq loyiha bo‘lgan, lid-forma reklamasiga taxminan 9 000 dollar sarflanib, 4 600 ga yaqin ariza kelgan. O‘rtacha lid narxi 2,02 dollar, butun mamlakat bo‘yicha auditoriyada 1,29 dollar, viloyatlarda 2,75 dollar chiqqan.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. Reklama kabinetlarimizda ko‘chmas mulk va qurilish sohasida 10 dan ortiq loyiha bo‘lgan, lid-forma reklamasiga taxminan 9 000 dollar sarflanib, 4 600 ga yaqin ariza kelgan. O‘rtacha lid narxi 2,02 dollar, butun mamlakat bo‘yicha auditoriyada 1,29 dollar, viloyatlarda 2,75 dollar chiqqan.
 
 Bundan xulosa: auditoriyani faqat shahar bilan cheklash har doim ham arzon emas, shuning uchun ikkala variantni sinang va arizalar sifatini solishtiring. Katta loyiha misolini [Global Avenue keysi](/blog/keys-global-avenue/)da ko‘rishingiz mumkin. Byudjet va kanalni [bepul auditda](/ariza/) hisoblab beramiz.
 
@@ -96,17 +98,17 @@ Tanlagan tumanda e’lonlarni bir necha hafta kuzating: qaysi uylar tez sotiladi
 
 ## Savol-javob
 
-### Sertifikatsiz ishlasa bo‘ladimi
+### Sertifikatsiz ishlasa bo‘ladimi?
 
-Yangi tartibda rieltorlik xizmati reyestrdagi tashkilot yoki agent orqali ko‘rsatiladi, sertifikatsiz xizmat ko‘rsatish qonunga zid.
+Yangi tartibda rieltorlik xizmati reyestrdagi tashkilot yoki agent orqali ko‘rsatiladi, reyestrga kiritilmasdan bunday xizmat ko‘rsatib bo‘lmaydi. Tashkilot uchun sertifikatli rahbar va xodimlar ham majburiy.
 
-### Yangi agentlik bir vaqtda qurilish qila oladimi
+### Yangi agentlik bir vaqtda qurilish qila oladimi?
 
 Yo‘q, rieltorlik tashkiloti boshqa faoliyat turlarini amalga oshirishga haqli emas.
 
-### Komissiya qancha bo‘lishi kerak
+### Komissiya qancha bo‘lishi kerak?
 
-Qonun aniq foizni bu yerda belgilab bermaydi deb hisoblamang: summani shartnomada kelishing va amaldagi normani tekshiring.
+Summani mijoz bilan shartnomada kelishing va xizmat turingiz bo‘yicha amaldagi normalarni tekshiring.
 
 ## Xulosa
 

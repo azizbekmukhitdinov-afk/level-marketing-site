@@ -26,7 +26,7 @@ Auditoriya maqsadi dars rejasini belgilaydi, shuning uchun «hamma uchun ingliz 
 
 ## Tartib va ruxsat
 
-Chet tilini o‘rgatish qo‘shimcha ta’limga kiradi. [O‘RQ-1091-son qonun](https://lex.uz/ru/docs/7793268) bo‘yicha bolalar uchun Maktabgacha va maktab ta’limi vazirligiga, kattalar uchun Oliy ta’lim, fan va innovatsiyalar vazirligiga xabarnoma yuboriladi (2026-yil dekabr holatiga). Ba’zi eski xizmat sahifalarida til kurslari uchun «litsenziya» deb yozilgan bo‘lishi mumkin, shu sabab amaldagi tartibni aniqlang. Nodavlat o‘quv markazlarida 2026-yil 1-iyuldan ovoz yozuvli kameralar talab qilinishi haqida [UzDaily xabar bergan](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/).
+Chet tilini o‘rgatish qo‘shimcha ta’limga kiradi. [O‘RQ-1091-son qonun](https://lex.uz/ru/docs/7793268) bo‘yicha bolalar uchun Maktabgacha va maktab ta’limi vazirligiga, kattalar uchun Oliy ta’lim, fan va innovatsiyalar vazirligiga xabarnoma yuboriladi (2026-yil dekabr holatiga). Ba’zi eski xizmat sahifalarida til kurslari uchun «litsenziya» deb yozilgan bo‘lishi mumkin, shu sabab amaldagi tartibni aniqlang. [176-son qarorga](https://lex.uz/docs/8143204) ko‘ra (2026-yil 1-iyuldan) mashg‘ulotlarning audio va video yozuvi kamida 1 oy saqlanadi, chet tili o‘qituvchisida B2 yoki undan yuqori sertifikat bo‘lishi va u har 3 yilda malaka oshirishi kerak.
 
 Ro‘yxatdan o‘tish shakli uchun [YaTT faoliyat turlari 2026: ro‘yxat, taqiqlar va soliq](/blog/yatt-faoliyat-turlari/), soliq uchun [Soliq rejimini tanlash: aylanma solig‘i yoki QQS va foyda solig‘i](/blog/soliq-rejimini-tanlash/) sahifasiga qarang.
 

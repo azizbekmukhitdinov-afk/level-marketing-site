@@ -14,7 +14,7 @@ Bosmaxona ochish uchun biznesni ro‘yxatdan o‘tkazib, matbaa korxonasi tashki
 
 ## Xabarnoma talabi
 
-[Litsenziyalash va xabardor qilish to‘g‘risidagi qonunda](https://lex.uz/uz/docs/-5511879) matbaa korxonalarini tashkil etish yoki tugatish xabarnoma tartibiga kiritilgan. Vakolatli organ sifatida Prezident Administratsiyasi huzuridagi Axborot va ommaviy kommunikatsiyalar agentligi ko‘rsatilgan. Ro‘yxatda ofset, flekso, trafaret, brayl usulida chop etish, tayyor mahsulotga bosish va muqovalash kiradi (2026-yil dekabr holatiga). Xabarnomasiz faoliyat uchun yuridik shaxsga 50 bazaviy hisoblash miqdori, ya’ni [440 000 so‘mlik BHM](https://lex.uz/uz/docs/-8283656) bilan 22 million so‘m jarima. Xabarnoma yuborish tartibi va ilova hujjatlari bo‘yicha [401-son qarorning](https://lex.uz/uz/docs/-4866253) joriy tahririni ham o‘qing.
+[Litsenziyalash va xabardor qilish to‘g‘risidagi qonunda](https://lex.uz/uz/docs/-5511879) matbaa korxonalarini tashkil etish yoki tugatish xabarnoma tartibiga kiritilgan. Vakolatli organ sifatida Prezident Administratsiyasi huzuridagi Axborot va ommaviy kommunikatsiyalar agentligi ko‘rsatilgan. Ro‘yxatda qolip tayyorlash, ofset, flekso, qoliplarsiz, trafaret, brayl usulida chop etish, tayyor mahsulotga bosish va muqovalash kiradi (2026-yil dekabr holatiga). Xabarnomasiz faoliyat uchun yuridik shaxsga 50 bazaviy hisoblash miqdori, ya’ni [440 000 so‘mlik BHM](https://lex.uz/uz/docs/-8283656) bilan 22 million so‘m jarima. Xabarnoma yuborishning amaldagi tartibi va kerakli hujjatlarni xabardor qilish elektron tizimi yoki davlat xizmatlari portalida oldindan tekshiring.
 
 ## Bosmaxona turlari
 

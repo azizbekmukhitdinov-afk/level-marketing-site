@@ -26,7 +26,7 @@ Do not launch everything at once; results are easier to show in one or two track
 
 ## Notification and other matters
 
-Additional education is launched by notification: under [Law ZRU-1091](https://lex.uz/ru/docs/7793268), children's programmes go to the Ministry of Preschool and School Education and adult ones to the Ministry of Higher Education, Science and Innovation (as of December 2026). Vocational education requires a licence ([Resolution No. 403](https://lex.uz/uz/docs/-7609624)). According to [UzDaily](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), private learning centres have needed cameras with audio since 1 July 2026.
+Additional education is launched by notification: under [Law ZRU-1091](https://lex.uz/ru/docs/7793268), children's programmes go to the Ministry of Preschool and School Education and adult ones to the Ministry of Higher Education, Science and Innovation (as of December 2026). Vocational education requires a licence ([Resolution No. 403](https://lex.uz/uz/docs/-7609624)). Under the notification rules ([Resolution No. 176](https://lex.uz/docs/8143204), from 1 July 2026), audio and video recordings of lessons are kept for at least 1 month; some requirements differ for online-only teaching.
 
 Check whether IT Park residency fits a teaching business: [IT Park residency in Uzbekistan: who qualifies, benefits, duties](/en/blog/it-park-residency/).
 

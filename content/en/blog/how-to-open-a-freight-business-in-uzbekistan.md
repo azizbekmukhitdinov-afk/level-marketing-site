@@ -110,15 +110,15 @@ Before buying a truck, talk to shippers about where, how often and at what price
 
 ## Questions and answers
 
-### Is a licence needed for domestic haulage
+### Is a licence needed for domestic haulage?
 
 The list names international road freight. Domestic work still follows technical and driver requirements, and special cargo may need separate permits.
 
-### Can I start without my own truck
+### Can I start without my own truck?
 
 You can act as an intermediary with drivers, but liability must be written into the contract.
 
-### Should I take a deposit
+### Should I take a deposit?
 
 On long trips a partial advance payment lowers risk.
 

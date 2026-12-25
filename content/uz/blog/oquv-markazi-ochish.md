@@ -34,7 +34,7 @@ O‘z dasturingiz qaysi qatorga tushishini ro‘yxatdan oldin vazirlikdan yozma 
 5. Soliq va to‘lov tartibi: [Soliq rejimini tanlash: aylanma solig‘i yoki QQS va foyda solig‘i](/blog/soliq-rejimini-tanlash/), [Onlayn kassa talablari: kim chek beradi va qanday xatolar bor](/blog/onlayn-kassa-talablari/).
 6. O‘qituvchi, dastur va sinov darsi.
 
-Kameralar masalasini unutmang: [UzDaily xabariga ko‘ra](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), 2026-yil 1-iyuldan nodavlat o‘quv markazlarida ovoz yozuvi bilan videokuzatuv talab qilinadi.
+Kameralar masalasini unutmang: qo‘shimcha ta’lim xabarnomasi talablariga ko‘ra ([176-son qaror](https://lex.uz/docs/8143204), 2026-yil 1-iyuldan) mashg‘ulotlarning audio va video yozuvi olinib, kamida 1 oy saqlanadi. Xabarnomani yuridik shaxs yoki YaTT beradi, yig‘im BHMning 50 foizi; yong‘in xavfsizligi va sanitariya xulosalari ham kerak.
 
 ## Sinf xonasi va jihoz
 

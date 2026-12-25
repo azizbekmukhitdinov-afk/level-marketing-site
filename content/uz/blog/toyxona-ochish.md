@@ -58,19 +58,19 @@ Jarayonimiz olti qadam: boshlang‘ich nuqta, reja va fakt strategiyasi, kontent
 
 ## Foyda va zararsizlik hisobi
 
-Shartli misol: 200 mehmon, har biriga 150 000 so‘m — tadbirdan 30 000 000 so‘m tushum. Mahsulot, oshpaz va ofitsiantlar 21 000 000, soliq 1% — 300 000 so‘m. Bitta tadbirdan 8 700 000 so‘m qoladi.
+Shartli misol: 200 mehmon, har biriga 150 000 so‘m — tadbirdan 30 000 000 so‘m tushum. Mahsulot, oshpaz va ofitsiantlar 21 000 000 so‘m. Soliq MChJ uchun aylanma solig‘ining asosiy stavkasi 4% bo‘yicha olindi — 1 200 000 so‘m (1% stavka faqat YaTT va o‘zini o‘zi band qilganlar uchun, [Soliq qo‘mitasi](https://gov.uz/ru/soliq/news/view/248290)). Bitta tadbirdan 7 800 000 so‘m qoladi.
 
 Oylik doimiy xarajat: ijara yoki kredit 40 000 000, doimiy xodimlar 25 000 000, kommunal 10 000 000, reklama 5 000 000 — jami 80 000 000 so‘m.
 
-80 000 000 ÷ 8 700 000 ≈ 9,2, ya’ni oyiga kamida 10 ta tadbir.
+80 000 000 ÷ 7 800 000 ≈ 10,3, ya’ni oyiga kamida 11 ta tadbir.
 
 | Oyiga tadbir | Oylik natija, so‘m |
 |---|---|
-| 6 | −27 800 000 |
-| 10 | 7 000 000 |
-| 18 | 76 600 000 |
+| 6 | −33 200 000 |
+| 11 | 5 800 000 |
+| 18 | 60 400 000 |
 
-Talab mavsumiy, shuning uchun yillik o‘rtachani hisoblang va sust oylar uchun zaxira saqlang. Soliq stavkasi huquqiy shaklga bog‘liq, buxgalterdan aniqlang.
+Talab mavsumiy, shuning uchun yillik o‘rtachani hisoblang va sust oylar uchun zaxira saqlang. Bunday aylanmada soliq rejimi (aylanma solig‘i yoki QQS va foyda solig‘i) huquqiy shakl va yillik tushumga bog‘liq, buxgalterdan aniqlang.
 
 ## Rasmiylashtirish va jamoa
 
@@ -105,7 +105,7 @@ Ertalabki osh va kechki to‘y alohida tadbirlar bo‘lishi mumkin. Tozalash vaq
 
 ## Xulosa
 
-Avval talab va 10 ta tadbirlik zararsizlikni tekshiring, keyin qurilishga kiring. Qoidalarga mos shartnoma va bo‘sh sanalar taqvimi boshidan bo‘lsin.
+Avval talab va 11 ta tadbirlik zararsizlikni tekshiring, keyin qurilishga kiring. Qoidalarga mos shartnoma va bo‘sh sanalar taqvimi boshidan bo‘lsin.
 
 ## Shu mavzuda yana
 - [To‘yxona marketingi: band qilish mavsumi va oila ishonchi](/blog/toyxona-marketing/)

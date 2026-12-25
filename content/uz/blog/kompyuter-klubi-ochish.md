@@ -38,7 +38,7 @@ Uy uchun sotib olingan o‘yin yoki akkaunt tijorat klubida ishlatishga ruxsat b
 
 Level Marketing — Toshkent agentligi, 3 yildan beri ishlaymiz, asoschimiz marketingda 6 yil. Kompyuter klubi bo‘yicha o‘rtacha raqam e’lon qilmaymiz, lekin umumiy kuzatuvimiz foydali: ko‘p yo‘nalishlarda faqat Toshkentga qaratilgan reklama butun mamlakatga qaratilganidan qimmatroq. Klubga esa aksincha tor hudud kerak, chunki mehmon yaqin atrofdan keladi — auditoriyani klub atrofidagi radius bilan cheklang va natijani tashriflar soni bilan o‘lchang.
 
-Kontentda uchta narsa ishlaydi deb maslahat beramiz: bo‘sh vaqtlar uchun tun emas, kunduzgi aksiya (o‘quv qoidalarini hisobga olib), kichik turnir va zal ko‘rinishi. Biz Reels tayyorlashni 48 soatda bajaramiz — turnir natijasi eskirmasin. Murojaatga 30 daqiqada javob bering, ayniqsa jamoa bron qilsa. Klubingiz uchun reklama rejasini tekshirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
+Kontentda uchta narsa ishlaydi deb maslahat beramiz: bo‘sh soatlar uchun tungi emas, kunduzgi aksiya (o‘qish vaqti bo‘yicha qoidalarni hisobga olib), kichik turnir va zal ko‘rinishi. Biz Reels tayyorlashni 48 soatda bajaramiz — turnir natijasi eskirmasin. Murojaatga 30 daqiqada javob bering, ayniqsa jamoa bron qilsa. Klubingiz uchun reklama rejasini tekshirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 
 ## Bandlik bo‘yicha foyda hisobi
 

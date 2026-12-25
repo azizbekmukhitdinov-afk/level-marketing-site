@@ -47,10 +47,14 @@ Asosiy hujjat va shartlar:
 | Qisqa muddatli guruh | ko‘pi bilan 30 bola |
 | Mashg‘ulot va o‘yin xonasi | har bolaga 3,3 m² |
 | Yotoqxona | har bolaga 3,3 m² |
-| Ko‘p qavatli uyning 1-qavati (shahar) | 75 bolagacha |
-| Alohida individual bino | 150 bolagacha |
+| Bino ichida jami maydon | har bolaga 3,3 m² (ko‘p qavatli uyning 1-qavatida 2,8 m²) |
+| Alohida bino | 385 bolagacha |
+| Ko‘p qavatli uyning 1-qavati (shahar / qishloq) | 75 / 60 bolagacha |
+| Individual bino | 150 bolagacha |
 
-Hudud devor yoki panjara bilan o‘ralgan va alohida kirish-chiqishga ega bo‘lishi kerak. Ovqatlanish, tibbiyot, metodist va rahbar xonalari ham talab qilinadi. Kameralar bo‘yicha [UzDaily xabariga ko‘ra](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/), 2026-yil 1-iyuldan bog‘chalarda ovoz yozuvli videokuzatuv majburiy. Ijara imzolashdan oldin binoni shu ro‘yxatga solishtiring: [Tijorat binosi ijarasi shartnomasi: ro‘yxat, narx, viveska](/blog/ijara-shartnomasi/).
+Litsenziya shartlariga ko‘ra tarbiyalanuvchilarning kamida 10 foizi ijtimoiy himoyaga muhtoj oilalardan bo‘lib, bepul qabul qilinadi — buni hisobga albatta kiriting.
+
+Hudud devor yoki panjara bilan o‘ralgan va alohida kirish-chiqishga ega bo‘lishi kerak. Ovqatlanish, tibbiyot, metodist va rahbar xonalari ham talab qilinadi. Vazirlar Mahkamasining 2026-yil 21-maydagi [271-son qaroriga](https://lex.uz/uz/docs/-8218769) ko‘ra litsenziyali nodavlat bog‘cha va oilaviy bog‘chada ovoz yozuvli ichki va tashqi kameralar bo‘lishi, ota-onalar onlayn kuzata olishi va yozuvlar kamida 6 oy saqlanishi kerak. Ijara imzolashdan oldin binoni shu ro‘yxatga solishtiring: [Tijorat binosi ijarasi shartnomasi: ro‘yxat, narx, viveska](/blog/ijara-shartnomasi/).
 
 ## Level Marketing tajribasi: ota-onaning ishonchini reklama qilish
 
@@ -62,18 +66,18 @@ Guruh to‘ldirish rejangizni muhokama qilish uchun [bepul audit uchun ariza qol
 
 ## Qoplanish hisobi
 
-Shartli misol. Ikki guruh, jami 40 bola, oylik to‘lov 2 000 000 so‘m.
+Shartli misol. Ikki guruh, jami 45 bola, shundan 5 nafari bepul (kamida 10 foiz), 40 nafari oyiga 2 000 000 so‘m to‘laydi.
 
 | Modda | Oyiga, so‘m |
 |---|---|
 | Tushum (40 × 2 000 000) | 80 000 000 |
 | Xodimlar | 32 000 000 |
-| Ovqat (har bolaga 400 000) | 16 000 000 |
+| Ovqat (45 bola × 400 000) | 18 000 000 |
 | Ijara va kommunal | 18 000 000 |
 | Boshqa va reklama | 6 000 000 |
-| Soliqdan oldin qoladi | 8 000 000 |
+| Soliqdan oldin qoladi | 6 000 000 |
 
-Bandlik 30 bolaga tushsa, tushum 60 000 000 so‘mga, xarajat esa ovqat hisobiga 68 000 000 so‘mga tushadi va zarar chiqadi. Shuning uchun 40 o‘rinli bog‘chada 34–35 dan kam bolani xavf deb biling. Ta’mir va litsenziya xarajatini alohida boshlang‘ich sarmoyaga yozing.
+Bandlik 40 bolaga tushsa (4 nafari bepul, 36 nafari to‘laydi), tushum ham, xarajat ham 72 000 000 so‘m bo‘ladi, ya’ni foyda nolga teng. Undan kam bo‘lsa zarar chiqadi: 33 bolada (29 nafari to‘laydi) tushum 58 000 000, xarajat 69 200 000 so‘m. Ta’mir va litsenziya xarajatini alohida boshlang‘ich sarmoyaga yozing.
 
 ## Xodimlar va kun tartibi
 

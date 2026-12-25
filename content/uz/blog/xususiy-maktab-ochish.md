@@ -27,7 +27,7 @@ Boshlovchi uchun 1–4-sinf bilan boshlab, har yili bitta sinf qo‘shish xavfni
 
 ## Litsenziya olish tartibi
 
-Umumiy o‘rta ta’lim xizmati litsenziyalanadi ([403-son qaror](https://lex.uz/uz/docs/-7609624)); arizachi yuridik shaxs bo‘ladi. Qarorga ko‘ra ariza 15 ish kunida ko‘riladi, yig‘im BHMning 2 baravari, davlat boji 10 baravari. 2026-yilda hujjatga o‘zgartirishlar kiritilgan, shu jumladan [16-apreldagi 176-son qaror](https://lex.uz/docs/8143204), shuning uchun amaldagi tahrirni oching. [2026-yil 4-noyabrdagi rasmiy tushuntirishga ko‘ra](https://gov.uz/en/edu/news/view/242680) litsenziyalash bekor qilinmagan.
+Umumiy o‘rta ta’lim xizmati litsenziyalanadi ([403-son qaror](https://lex.uz/uz/docs/-7609624)); arizachi yuridik shaxs bo‘ladi. Qarorga ko‘ra ariza 15 ish kunida ko‘riladi, yig‘im BHMning 2 baravari, davlat boji 10 baravari. 2026-yilda litsenziya talablariga o‘zgartirishlar kiritilgan, masalan [21-maydagi 271-son qaror](https://lex.uz/uz/docs/-8218769) bilan, shuning uchun amaldagi tahrirni oching. [2026-yil 4-noyabrdagi rasmiy tushuntirishga ko‘ra](https://gov.uz/en/edu/news/view/242680) litsenziyalash bekor qilinmagan.
 
 Ariza bilan birga bino huquqi, yong‘in va sanitariya xulosalari, to‘siqsiz muhit xulosasi va o‘quv dasturlari tayyorlanadi. Umumiy shartlarga ko‘ra ta’lim dunyoviy bo‘lishi, e’lon va lavhalar davlat tilida bo‘lishi kerak.
 
@@ -44,11 +44,11 @@ Ariza bilan birga bino huquqi, yong‘in va sanitariya xulosalari, to‘siqsiz m
 | Bir stavka, 5–9-sinf | 12 o‘quvchiga |
 | Elektron kutubxona | kamida 30 kompyuter |
 
-O‘qituvchilar toifasi va chet tili o‘qituvchilarining til darajasi ham belgilangan: masalan, ingliz tili uchun C1 yoki IELTS 6 va shunga teng sertifikat. Hudud o‘ralgan, ko‘kalamzorlashtirilgan va tungi yoritgichli bo‘lishi talab qilinadi. Kameralar haqida [UzDaily xabari](https://www.uzdaily.uz/ru/chastnye-shkoly-i-detsady-uzbekistana-obiazali-ustanovit-kamery-s-zapisiu-zvuka/): 2026-yil 1-iyuldan nodavlat maktablarda ovoz yozuvli videokuzatuv majburiy.
+O‘qituvchilar toifasi va chet tili o‘qituvchilarining til darajasi ham belgilangan: masalan, ingliz tili uchun C1 yoki IELTS 6 va shunga teng sertifikat. Hudud o‘ralgan, ko‘kalamzorlashtirilgan va tungi yoritgichli bo‘lishi talab qilinadi. 271-son qarorga ko‘ra ovoz yozuvli ichki va tashqi kameralar, ota-onalar uchun onlayn kuzatuv va yozuvlarni kamida 6 oy saqlash talab qilinadi. Yana bir shart: o‘quvchilarning kamida 10 foizi ijtimoiy himoyaga muhtoj oilalarning iqtidorli farzandlari bo‘lib, tanlov asosida bepul o‘qiydi.
 
 ## Qoplanish hisobi
 
-Shartli misol: 1–4-sinflar, 4 sinf, har birida 18 o‘quvchi, jami 72 o‘quvchi, oylik to‘lov 2 500 000 so‘m.
+Shartli misol: 1–4-sinflar, 4 sinf, har birida 20 o‘quvchi, jami 80 o‘quvchi: 8 nafari bepul (10 foiz), 72 nafari oyiga 2 500 000 so‘m to‘laydi.
 
 | Modda | Oyiga, so‘m |
 |---|---|
@@ -59,7 +59,7 @@ Shartli misol: 1–4-sinflar, 4 sinf, har birida 18 o‘quvchi, jami 72 o‘quvc
 | Boshqa va reklama | 12 000 000 |
 | Soliqdan oldin | 18 000 000 |
 
-Agar 72 emas, 55 o‘quvchi yig‘ilsa, tushum 137 500 000 so‘m bo‘ladi va xarajat kamaymasa, maktab zarar ko‘radi. Shuning uchun yozgi ta’tilda ham to‘lov qanday olinishini shartnomada yozing.
+Agar to‘laydiganlar 72 emas, 55 o‘quvchi yig‘ilsa, tushum 137 500 000 so‘m bo‘ladi va xarajat kamaymasa, maktab zarar ko‘radi. Shuning uchun yozgi ta’tilda ham to‘lov qanday olinishini shartnomada yozing.
 
 ## Level Marketing tajribasi: qabul kampaniyasi
 
