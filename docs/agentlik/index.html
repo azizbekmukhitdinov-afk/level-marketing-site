@@ -187,10 +187,12 @@ section{padding:26px 0}
   f.phone.addEventListener('input', function () { f.phone.setCustomValidity(''); });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    var n = f.phone.value.replace(/\D/g, '');
-    while (n.length > 12 && n.indexOf('998') === 0) n = n.slice(3); // prefix typed or pasted twice
-    if (n.length === 9 && f.phone.value.trim()[0] !== '+') n = '998' + n;
-    if (n.length < 10 || (n.indexOf('998') === 0 && n.length !== 12)) {
+    // Same phone check as LEAD_JS in build.py, explained there: change both together.
+    var raw = f.phone.value.replace(/[^\d+]/g, ''), n;
+    while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(raw)) raw = raw.replace(/^\+?998/, '');
+    n = raw.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+    if (n.length === 9 && raw[0] !== '+') n = '998' + n;
+    if (n.length < (raw[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
       f.phone.setCustomValidity('Telefon raqamini to‘liq kiriting'); f.phone.reportValidity(); return;
     }
     // Same fields as /ariza/: Make puts niche, utm_term, utm_campaign and page into the lead's notes in Level CRM,

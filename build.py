@@ -495,6 +495,10 @@ def privacy_alts():
     return {l: PREFIX[l] + PRIVACY[l]["path"] for l in LANGS}
 
 
+# Phone check in LEAD_JS; static/agentlik/index.html has the same one. The field is prefilled with "+998 ", so a second code
+# or a foreign number often lands after it. The prefilled code is dropped only when a new number clearly starts there: "+", "00",
+# 998 again, or a Russian/Kazakh mobile (7 9xx, 7 7xx, 8 9xx, 8 7xx). Anything else after 998 must be exactly nine digits.
+# A leading 0, or ten digits without "+", means there is no country code: an error too. The webhook gets "+" and digits.
 LEAD_JS = """<script>
 (function () {
   var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
@@ -513,8 +517,15 @@ LEAD_JS = """<script>
     phone.addEventListener('input', function () { phone.setCustomValidity(''); });
     f.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (phone.value.replace(/\\D/g, '').length < 9) { phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return; }
+      var v = phone.value.replace(/[^\\d+]/g, ''), n;
+      while (/^\\+?998(\\+\\d{11}|00\\d{10}|998\\d{8}|[78][79]\\d{9}$)/.test(v)) v = v.replace(/^\\+?998/, '');
+      n = v.replace(/\\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
       var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
       var need = f.querySelector('[name=need]:checked');
       if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
       d.delete('need');
