@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical specification template with a filled example — Level Marketing</title>
+<meta name="description" content="A technical specification template: 9 sections, a filled example for a landing page, how to write testable requirements and acceptance criteria.">
+<link rel="canonical" href="https://levelm.uz/en/blog/technical-specification-template/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/texnik-topshiriq-namuna/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/tehnicheskoe-zadanie-obrazec/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/technical-specification-template/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/texnik-topshiriq-namuna/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Technical specification template with a filled example — Level Marketing">
+<meta property="og:description" content="A technical specification template: 9 sections, a filled example for a landing page, how to write testable requirements and acceptance criteria.">
+<meta property="og:url" content="https://levelm.uz/en/blog/technical-specification-template/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Technical specification template with a filled example", "description": "A technical specification template: 9 sections, a filled example for a landing page, how to write testable requirements and acceptance criteria.", "image": "https://levelm.uz/covers/en-technical-specification-template.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/technical-specification-template/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/texnik-topshiriq-namuna/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/tehnicheskoe-zadanie-obrazec/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/technical-specification-template/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>Technical specification template with a filled example</h1>
+  <p class="meta">December 25, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-technical-specification-template.svg" alt="Technical specification template with a filled example" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#technical-specification-structure-9-sections">Technical specification structure: 9 sections</a></li><li><a href="#writing-requirements-weak-and-testable">Writing requirements: weak and testable</a></li><li><a href="#filled-example-a-landing-page">Filled example: a landing page</a></li><li><a href="#from-level-marketings-experience-put-the-lead-route-in-the-s">From Level Marketing&#x27;s experience: put the lead route in the specification</a></li><li><a href="#clauses-that-prevent-disputes">Clauses that prevent disputes</a></li><li><a href="#linking-stages-to-payment">Linking stages to payment</a></li><li><a href="#acceptance-checklist">Acceptance checklist</a></li><li><a href="#check-the-specification-before-sending">Check the specification before sending</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>A technical specification template is a ready structure for stating what a contractor must deliver, to what requirements, by when and how the client will accept the work. A typical specification covers the goal, scope, functional requirements, limits, stages and acceptance criteria. Below are the structure and a filled example for ordering a landing page.</p>
+<h2 id="technical-specification-structure-9-sections">Technical specification structure: 9 sections</h2>
+<p>The structure suits a website, an app, a fit-out project or printed goods.</p>
+<div class="table"><table><thead><tr><th>Section</th><th>Contents</th></tr></thead><tbody><tr><td>1. Goal</td><td>What the result does for the business</td></tr><tr><td>2. Terms</td><td>Words that could be read in two ways</td></tr><tr><td>3. Scope</td><td>What is included and what is not</td></tr><tr><td>4. Functional requirements</td><td>What the product must do</td></tr><tr><td>5. Quality requirements</td><td>Speed, sizes, languages, security</td></tr><tr><td>6. Inputs</td><td>Texts, photos, access rights</td></tr><tr><td>7. Stages and dates</td><td>Output and deadline of each stage</td></tr><tr><td>8. Acceptance</td><td>Who checks, how, time for comments</td></tr><tr><td>9. Handover and rights</td><td>Source files, passwords, instructions</td></tr></tbody></table></div>
+<h2 id="writing-requirements-weak-and-testable">Writing requirements: weak and testable</h2>
+<p>A requirement works only when it can be checked. "Modern" or "fast" alone is not a requirement.</p>
+<div class="table"><table><thead><tr><th>Vague</th><th>Testable</th></tr></thead><tbody><tr><td>The site is fast</td><td>The home page opens on mobile data within 3 seconds</td></tr><tr><td>A convenient form</td><td>Two fields: name and phone</td></tr><tr><td>Leads arrive</td><td>A lead reaches the Telegram group and CRM within 1 minute</td></tr><tr><td>All languages</td><td>Uzbek (Latin script) and Russian</td></tr></tbody></table></div>
+<h2 id="filled-example-a-landing-page">Filled example: a landing page</h2>
+<p>The example is illustrative: a learning centre orders a page for one course.</p>
+<ul><li>Goal: collect requests for a trial lesson.</li><li>Scope: one page in two languages. Online payment is not included.</li><li>Blocks: offer, programme, teacher, price, questions, form.</li><li>Functions: the form validates the phone number and sends the lead to Telegram and CRM.</li><li>Quality: the layout holds at 360 px width.</li><li>Inputs: the client provides texts and photos within 3 days.</li><li>Stages: design 4 days, build 5 days, fixes 2 days.</li><li>Acceptance: 10 test leads arrive complete and all comments are closed.</li><li>Handover: domain and hosting are registered to the client and access is passed securely.</li></ul>
+<h2 id="from-level-marketings-experience-put-the-lead-route-in-the-s">From Level Marketing's experience: put the lead route in the specification</h2>
+<p>Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. When ads go live, one weak point keeps appearing: the page is ready, yet nobody has written down who handles a lead and when, so money can be wasted. In our own routine a lead is answered within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.</p>
+<p>So we advise adding three lines to any marketing-related specification: where the lead lands, who replies and within how many minutes. B2B has one more nuance: in our ad accounts a call button has often worked better than a form in that niche, so it is worth planning both and comparing them. If you would like your site and lead route checked, <a href="/en/request/">ask for a free audit</a>.</p>
+<h2 id="clauses-that-prevent-disputes">Clauses that prevent disputes</h2>
+<p>Describe how changes are made: a new requirement alters price and dates only after written agreement. Set a time limit for comments, such as 3 working days.</p>
+<p>Attach the specification to the contract. Under the Civil Code of Uzbekistan, a works contract states the start and end dates of the work (<a href="https://lex.uz/docs/-180552" target="_blank" rel="noopener">lex.uz</a>, Article 635, as of December 2026). For a large deal, consult a lawyer. See the <a href="/en/blog/contractor-agreement-template/">contractor agreement template</a> and the <a href="/en/blog/service-agreement-template/">service agreement template</a>.</p>
+<p>If you want AI to help with a first draft, there is a guide to <a href="/en/blog/ai-technical-brief-writer/">AI for technical briefs</a>.</p>
+<h2 id="linking-stages-to-payment">Linking stages to payment</h2>
+<p>When each stage has a visible output, payment can be tied to it. Illustrative example:</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>Output</th><th>Share of payment</th></tr></thead><tbody><tr><td>1. Structure and copy</td><td>Approved document</td><td>30%</td></tr><tr><td>2. Layout</td><td>Design file</td><td>30%</td></tr><tr><td>3. Launch</td><td>Live page and test leads</td><td>40%</td></tr></tbody></table></div>
+<p>You and the contractor decide the shares; what matters is that each payment rests on a clear result.</p>
+<h2 id="acceptance-checklist">Acceptance checklist</h2>
+<p>On delivery day tick the items one by one: all blocks are present; links and buttons work; the form is tested; the text has no errors; the page is checked on phone and computer; access and files are handed over; the comment list is closed with dates. With this list inside the specification, acceptance is a talk about facts rather than taste.</p>
+<p>Also state for how long the contractor fixes small defects free of charge after delivery, for instance 30 days as an illustration. New features are a separate order. Add a line on late inputs from the client: deadlines move by the same number of days, and that is not a breach by the contractor.</p>
+<h2 id="check-the-specification-before-sending">Check the specification before sending</h2>
+<p>Next to each requirement ask: "How will I check this?" If there is no answer, rewrite it in measurable form, then let a colleague outside the project read the document.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="who-writes-the-specification">Who writes the specification?</h3>
+<p>The client sets the goal and scope; the contractor may refine technical details. Both sides approve the final text.</p>
+<h3 id="how-long-should-it-be">How long should it be?</h3>
+<p>It depends on complexity: two or three pages suit a simple landing page, while a system needs considerably more.</p>
+<h3 id="how-should-changes-be-recorded">How should changes be recorded?</h3>
+<p>In writing, with the date, the change and its effect on price and deadline. Spoken agreements are hard to prove later.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>In a good specification, every requirement can be marked done or not done. Copy the template, keep the "not included" list and describe acceptance before work starts.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-technical-brief-writer/">AI for a technical brief (TZ): interview prompts and example</a></li><li><a href="/en/blog/advertising-brief-template/">Advertising brief template with a filled-in example</a></li><li><a href="/en/blog/contractor-agreement-template/">Contractor agreement template: clauses and sample text</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-a-claim-letter/">
+  <span class="thumb"><img src="/covers/en-what-is-a-claim-letter.svg" alt="What is a claim letter: contract claim template and deadline" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is a claim letter: contract claim template and deadline</h3>
+  <p>What a contract claim letter is in Uzbekistan, the details it must include, the 15-day reply period, a late penalty calculation and a template to copy.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-a-business-process/">
+  <span class="thumb"><img src="/covers/en-what-is-a-business-process.svg" alt="What is a business process? Types, example and template" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is a business process? Types, example and template</h3>
+  <p>What a business process is, its main types and how to document one, with a filled lead-to-payment example, a loss calculation in soum and a copyable template.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/weekly-report-template/">
+  <span class="thumb"><img src="/covers/en-weekly-report-template.svg" alt="Weekly report template: one page that gets read" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 4 min read</span>
+  <h3>Weekly report template: one page that gets read</h3>
+  <p>Weekly report template for staff and managers: a one-page layout, a filled marketing example, metrics by role and a Friday submission routine.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

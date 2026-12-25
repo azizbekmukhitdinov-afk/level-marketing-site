@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is OCR: reading text from photos and scans — Level Marketing</title>
+<meta name="description" content="What OCR is, how text is pulled from photos and scans, what lowers accuracy, a business example, a testing table and rules for handling personal data.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-ocr/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ocr-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-ocr/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-ocr/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ocr-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is OCR: reading text from photos and scans — Level Marketing">
+<meta property="og:description" content="What OCR is, how text is pulled from photos and scans, what lowers accuracy, a business example, a testing table and rules for handling personal data.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-ocr/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is OCR: reading text from photos and scans", "description": "What OCR is, how text is pulled from photos and scans, what lowers accuracy, a business example, a testing table and rules for handling personal data.", "image": "https://levelm.uz/covers/en-what-is-ocr.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-ocr/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ocr-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-ocr/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-ocr/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>What is OCR: reading text from photos and scans</h1>
+  <p class="meta">December 25, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-what-is-ocr.svg" alt="What is OCR: reading text from photos and scans" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#how-ocr-works">How OCR works</a></li><li><a href="#types-of-recognition">Types of recognition</a></li><li><a href="#business-uses">Business uses</a></li><li><a href="#when-you-do-not-need-ocr">When you do not need OCR</a></li><li><a href="#from-level-marketings-experience-from-paper-to-crm">From Level Marketing&#x27;s experience: from paper to CRM</a></li><li><a href="#what-lowers-accuracy">What lowers accuracy</a></li><li><a href="#how-to-test-a-service">How to test a service</a></li><li><a href="#personal-data-and-security">Personal data and security</a></li><li><a href="#rollout-order">Rollout order</a></li><li><a href="#estimating-the-cost">Estimating the cost</a></li><li><a href="#a-first-experiment-in-one-evening">A first experiment in one evening</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>OCR (Optical Character Recognition) is technology that turns letters and numbers in an image, scan or photo into editable and searchable text. It reduces manual retyping from paper documents, receipts and copies.</p>
+<h2 id="how-ocr-works">How OCR works</h2>
+<p>The system first cleans the image: straightens it, boosts contrast and removes noise. It then finds text areas, splits them into lines and characters and recognises each one. Finally it corrects errors using language rules and dictionaries.</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>What happens</th></tr></thead><tbody><tr><td>Preparation</td><td>Crop, deskew, lighting</td></tr><tr><td>Layout</td><td>Headings, tables, text blocks</td></tr><tr><td>Recognition</td><td>Identifying letters and digits</td></tr><tr><td>Checking</td><td>Dictionary and format control</td></tr></tbody></table></div>
+<p>Modern systems can sort data into fields, so the amount, date and supplier name from an invoice land in separate columns.</p>
+<h2 id="types-of-recognition">Types of recognition</h2>
+<p>Ordinary OCR reads printed text. ICR targets handwriting and is noticeably less accurate. Document understanding (document AI) identifies not just letters but the meaning of a field: which number is the total and which is the tax ID.</p>
+<div class="table"><table><thead><tr><th>Type</th><th>When it fits</th></tr></thead><tbody><tr><td>Printed-text OCR</td><td>Contracts, books, notices</td></tr><tr><td>Handwriting (ICR)</td><td>Forms and notes, always checked</td></tr><tr><td>Document AI</td><td>Invoices, receipts, structured forms</td></tr></tbody></table></div>
+<h2 id="business-uses">Business uses</h2>
+<p>Typical jobs are entering invoices in accounting, reading labels in a warehouse, registration forms at a learning centre and moving an old shop price list into a spreadsheet. Phone apps such as <a href="/en/blog/camscanner-for-business/">CamScanner</a> scan quickly, and if a document needs translating, <a href="/en/blog/deepl-for-business/">DeepL</a> can follow.</p>
+<p>Illustrative example: a clerk keys 60 receipts a day at 2 minutes each, which is 120 minutes. If only a 20-second check remains with OCR, it becomes 20 minutes. Measure it in your own process.</p>
+<h2 id="when-you-do-not-need-ocr">When you do not need OCR</h2>
+<p>Not everything should be automated. With ten documents a month, typing them is cheaper, since setup, checking and fees also take time. OCR pays off when many similar papers repeat. First record for a week how many documents are entered and how many minutes each takes, then decide. Often it is better to digitise the source, for example with an online form instead of a paper one.</p>
+<h2 id="from-level-marketings-experience-from-paper-to-crm">From Level Marketing's experience: from paper to CRM</h2>
+<p>We are a marketing agency in Tashkent with more than 25 specialists and over 30 brands behind us. Leads from paper forms are often typed in late or lost altogether. Our rule is to answer a lead within 30 minutes, so scanning forms into text helps, but a phone number should never enter the system unchecked.</p>
+<p>Our advice: replace paper with a digital form where you can, since a lead form in an ad delivers clean data with fewer errors. In education our ad accounts show an average lead cost of 1.59 dollars, and losing one to a mistyped number is waste. We can review your process in a <a href="/en/request/">free audit</a>.</p>
+<p>Before an ad campaign, count where your company retypes data by hand; that is often where the biggest delay sits.</p>
+<h2 id="what-lowers-accuracy">What lowers accuracy</h2>
+<p>Image quality matters most. Shadows, a curved page, small print, a stamp over text and mixed languages increase errors. In Uzbek Latin script check o‘ and g‘ separately, and in Cyrillic documents check abbreviations.</p>
+<div class="table"><table><thead><tr><th>Problem</th><th>Remedy</th></tr></thead><tbody><tr><td>Shadow and tilt</td><td>Flat surface, light from two sides</td></tr><tr><td>Small print</td><td>Shoot closer and sharper</td></tr><tr><td>Mixed languages</td><td>Select both in the service</td></tr><tr><td>Digit errors</td><td>Confirm amounts and dates by hand</td></tr></tbody></table></div>
+<h2 id="how-to-test-a-service">How to test a service</h2>
+<p>Ignore advertising promises and feed it 20 of your own documents. Compare the output with the originals and count errors per field rather than per letter: one wrong total costs more than ten typos. Then multiply the price by your page count and see how the result reaches your CRM or spreadsheet.</p>
+<h2 id="personal-data-and-security">Personal data and security</h2>
+<p>Do not upload passports, medical or financial documents to untested free websites. Read in the terms where files are stored and for how long. Give staff a short written rule on which documents may go into which tool.</p>
+<h2 id="rollout-order">Rollout order</h2>
+<ol><li>Pick the single most frequent document type.</li><li>Test 20 samples and log errors by field.</li><li>Decide which fields a person always checks.</li><li>Set how results reach your spreadsheet or CRM.</li><li>Check by hand for a month and count the error rate.</li><li>If satisfied, add the next type.</li></ol>
+<p>This way the source of a problem is easy to find and staff gradually trust the system.</p>
+<h2 id="estimating-the-cost">Estimating the cost</h2>
+<p>Services usually charge per page or request, and some have a free monthly allowance; check the official page for terms. Take your monthly document count and add staff time for checking. Illustrative: 1 200 pages a month with 30 seconds of checking each is 10 hours. Comparing that with manual typing shows the real saving. Leaving out checking is the commonest mistake, since automation shortens human control rather than removing it.</p>
+<h2 id="a-first-experiment-in-one-evening">A first experiment in one evening</h2>
+<p>Photograph ten receipts or forms, run them through a free tool and compare with the originals. Note whether errors are in numbers, names or titles.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-is-ocr-different-from-a-scanner">How is OCR different from a scanner?</h3>
+<p>A scanner makes a picture, while OCR extracts the text from it.</p>
+<h3 id="can-i-use-a-phone">Can I use a phone?</h3>
+<p>Yes, many apps work through the camera; good light and a flat frame matter.</p>
+<h3 id="does-it-read-handwriting">Does it read handwriting?</h3>
+<p>Partly; results depend on the writing, so always check them.</p>
+<h3 id="is-ocr-ever-error-free">Is OCR ever error-free?</h3>
+<p>No. A person should confirm money, dates and numbers.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>OCR cuts manual entry without removing oversight. Test it on 20 of your own documents and set a routine for checking the important fields.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/camscanner-for-business/">What is CamScanner: a phone scanner, Premium and privacy</a></li><li><a href="/en/blog/deepl-for-business/">DeepL for business: Uzbek support, pricing and file translation</a></li><li><a href="/en/blog/ai-audio-transcription/">AI audio transcription: voice to text, prompts and consent</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-digital-transformation/">
+  <span class="thumb"><img src="/covers/en-what-is-digital-transformation.svg" alt="What is digital transformation: stages and an example" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is digital transformation: stages and an example</h3>
+  <p>What digital transformation means, how it differs from automation, which areas it covers and how a small business in Uzbekistan can plan it over 90 days.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-bpmn/">
+  <span class="thumb"><img src="/covers/en-what-is-bpmn.svg" alt="What is BPMN? Symbols, an example and how to draw one" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is BPMN? Symbols, an example and how to draw one</h3>
+  <p>What BPMN is, what the core symbols mean and how to draw a diagram, with an online order example, a symbol table and a short checking routine for businesses.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-a-webhook/">
+  <span class="thumb"><img src="/covers/en-what-is-a-webhook.svg" alt="What is a webhook: plain explanation, example and setup" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 4 min read</span>
+  <h3>What is a webhook: plain explanation, example and setup</h3>
+  <p>What a webhook is, how it differs from an API request, and how to set up instant delivery of leads to your CRM and Telegram, with an example and common mistakes.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
