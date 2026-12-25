@@ -87,7 +87,7 @@ Har bir kasb alohida: [targetolog kim](/blog/targetolog-kim/), [kopirayter kim](
 
 ## Level Marketing tajribasi: marketolog byudjetni nimadan boshlaydi
 
-Biz Toshkentdagi marketing agentligimiz: jamoada 25 dan ortiq mutaxassis bor, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Har bir loyihada ishni bir xil olti bosqichda olib boramiz: brif va boshlang‘ich nuqta, reja va fakt ko‘rinishidagi strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Marketolog ham shu tartibni o‘ziga odat qilib olsa, “nima qildik” degan suhbat “raqam qanday o‘zgardi” degan suhbatga aylanadi.
+Biz Toshkentdagi marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis bor, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Har bir loyihada ishni bir xil olti bosqichda olib boramiz: brif va boshlang‘ich nuqta, reja va fakt ko‘rinishidagi strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Marketolog ham shu tartibni o‘ziga odat qilib olsa, “nima qildik” degan suhbat “raqam qanday o‘zgardi” degan suhbatga aylanadi.
 
 Byudjet rejalashda mijoz boshidan bilishi foydali bo‘lgan narsa: ariza narxi sohaga qarab bir necha barobar farq qiladi. Meta reklama kabinetlarimizdagi forma arizalari bo‘yicha o‘rtacha ko‘rsatkichlar (2026-yil noyabrigacha, bu sotuv emas, ariza narxi):
 

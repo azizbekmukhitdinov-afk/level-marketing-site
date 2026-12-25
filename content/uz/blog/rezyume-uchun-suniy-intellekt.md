@@ -86,7 +86,7 @@ Raqamlar sizniki bo‘lishi shart. Agar aniq raqamni eslamasangiz, taxminiy yozi
 
 ## Level Marketing tajribasi: raqam so‘zdan kuchli
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha bajarilgan. Rezyume mavzusi bizga yaqin, chunki marketingda ham «yaxshi ishladik» degan gap hech narsa isbotlamaydi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha bajarilgan. Rezyume mavzusi bizga yaqin, chunki marketingda ham «yaxshi ishladik» degan gap hech narsa isbotlamaydi.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini yonma-yon solishtirgan edik. Xulosa oddiy: sifat sifatdosh bilan emas, raqam bilan o‘lchanadi. Rezyume ham xuddi shunday: «faol», «mas’uliyatli» degan so‘zlar hech narsani o‘lchamaydi, «oyiga 40 ta uchrashuv» esa o‘lchaydi.
 

@@ -77,7 +77,7 @@ Jami taxminan 1,5–2 soat o‘z vaqtingiz. Shartli taqqoslash uchun: ish dizayn
 
 ## Level Marketing tajribasi: pattern reklamada nima uchun xizmat qiladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilamiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reklama hisobotlari bilan ishlash tajribasidan bitta xulosa: pattern ko‘pincha fon bo‘lib keladi, fonning vazifasi esa taklifni ko‘rsatish. Shundan kelib chiqadigan qoidalar:
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilamiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reklama hisobotlari bilan ishlash tajribasidan bitta xulosa: pattern ko‘pincha fon bo‘lib keladi, fonning vazifasi esa taklifni ko‘rsatish. Shundan kelib chiqadigan qoidalar:
 
 Birinchi qoida: pattern matnni bosmasligi kerak. Reklama kreativida muhim narsa taklif va tugma, naqsh esa ularning orqasida past kontrast bilan turadi. Ikkinchi qoida: bitta brend uchun 1–2 ta pattern yetadi; har hafta yangi naqsh brendni tanib bo‘lmaydigan qiladi (uslub izchilligi haqida: [Aktual Stories dizayni: muqovalar, tartib va ichidagi kontent](/blog/aktual-stories-dizayni/)).
 

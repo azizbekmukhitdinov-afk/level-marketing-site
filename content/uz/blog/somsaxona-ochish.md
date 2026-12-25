@@ -40,7 +40,7 @@ Biznes YaTT yoki MChJ sifatida ro‘yxatdan o‘tkaziladi, tartibi [YaTT ochish]
 
 ## Level Marketing tajribasi: issiq mahsulotni qanday ko‘rsatish
 
-Biz Toshkentdagi marketing agentligimiz; restoran, ovqatlanish va mehmonxona sohasida 10 dan ziyod biznes bilan ishlaganmiz. Bu yo‘nalishda lid narxi bo‘yicha ishonchli o‘rtacha yo‘qligi uchun aniq raqam aytmaymiz.
+Biz Toshkentdagi marketing agentlikmiz; restoran, ovqatlanish va mehmonxona sohasida 10 dan ziyod biznes bilan ishlaganmiz. Bu yo‘nalishda lid narxi bo‘yicha ishonchli o‘rtacha yo‘qligi uchun aniq raqam aytmaymiz.
 
 Umumiy tajribamizdan bitta narsa somsaxonaga mos keladi: biz 3 000 ga yaqin o‘z reklama videolarimizni matnga aylantirib, dastlabki soniyada to‘xtatish darajasi, ko‘rishni davom ettirish va lid narxini solishtirganmiz. Video qoidalari shu ishdan kelib chiqqan. Somsaxona uchun maslahatimiz: videoni logotipdan emas, tandirdan somsa uzilayotgan lahzadan boshlang, narx va manzilni oxirida emas, erta ko‘rsating. Qaysi variant yaxshiroq ishlashini ikki xil boshlanish bilan sinab ko‘ring.
 

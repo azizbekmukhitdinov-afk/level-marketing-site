@@ -85,7 +85,7 @@ Xulosa: tarif siz to‘laydigan trafikka nisbatan kichik xarajat, shuning uchun 
 
 ## Level Marketing tajribasi: forma — sotuvning bir qismi
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz: 3 yillik ish, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq boshqarilgan byudjet. Formalaringiz uchun amaliy qoidalar.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz: 3 yillik ish, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq boshqarilgan byudjet. Formalaringiz uchun amaliy qoidalar.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma lidining o‘rtacha narxi klinikalar va tibbiyotda $0,49, ta’limda $1,59, B2B va ishlab chiqarishda $1,89 (reklama raqamlari, sotuv emas). Taqqoslash uchun, mebel va interyerda $4,39. Qonuniyat: lid qanchalik qimmat bo‘lsa, har bir yuborilish odam javobiga shunchalik arziydi, demak forma odamga tez yetkazsin. Bundan qoidalar:
 

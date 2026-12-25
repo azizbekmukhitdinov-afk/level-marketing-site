@@ -66,7 +66,7 @@ Ilovani o‘chirish pullik obunani bekor qilmaydi: uni obuna qilgan joyingizda (
 
 ## Level Marketing tajribasi: ilovani o‘rnatgach nima qilish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz: birinchi gap natijaga katta ta’sir qiladi. Shuning uchun ilovani o‘rnatgach, sinovni eng arzon joydan boshlang: bitta reklama uchun 5 xil birinchi gap so‘rang, ikkitasini o‘zingiz tanlab, test qiling.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz: birinchi gap natijaga katta ta’sir qiladi. Shuning uchun ilovani o‘rnatgach, sinovni eng arzon joydan boshlang: bitta reklama uchun 5 xil birinchi gap so‘rang, ikkitasini o‘zingiz tanlab, test qiling.
 
 AI yozgan matnni darhol katta byudjetga qo‘ymang: avval kichik sinov qiling, qaysi gap ko‘proq ariza keltirganini ko‘ring. Ikkinchi qoida: mijoz raqami va shartnomani shaxsiy telefondagi chatga qo‘ymang. Ish uchun kim qaysi hisobdan foydalanishini oldindan kelishing. Reklama matnlaringizni ko‘rib berishimiz uchun [bepul audit arizasini qoldiring](/ariza/).
 

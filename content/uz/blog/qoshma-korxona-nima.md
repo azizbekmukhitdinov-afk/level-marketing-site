@@ -38,7 +38,7 @@ Shartli vaziyat: Toshkentdagi mebel ustaxonasining binosi va jamoasi bor, lekin 
 
 ## Level Marketing tajribasi: sherik tanlashdan oldin talabni tekshiring
 
-Biz Toshkentda 3 yildan beri ishlaydigan agentligimiz, asoschimiz marketingda 6 yil. Reklama kabinetlarimizda Meta lid-formalari bo‘yicha katta hajmdagi raqamlar bor: masalan, ishlab chiqarish va B2B yo‘nalishida o‘rtacha ariza $1,89 atrofida, hududlarda $1,33. Ko‘chmas mulk va qurilishda $2,02, butun mamlakat bo‘yicha $1,29. Bular faqat reklama arizalarining narxi.
+Biz Toshkentda 3 yildan beri ishlaydigan agentlikmiz, asoschimiz marketingda 6 yil. Reklama kabinetlarimizda Meta lid-formalari bo‘yicha katta hajmdagi raqamlar bor: masalan, ishlab chiqarish va B2B yo‘nalishida o‘rtacha ariza $1,89 atrofida, hududlarda $1,33. Ko‘chmas mulk va qurilishda $2,02, butun mamlakat bo‘yicha $1,29. Bular faqat reklama arizalarining narxi.
 
 Qo‘shma loyiha uchun maslahatimiz: mahsulotni ishlab chiqarishdan yoki katta mablag‘ tikishdan oldin ikki hafta davomida sinov reklamasi bilan talabni o‘lchang va natijani sherikka raqamda ko‘rsating. Kim reklama byudjetini to‘laydi, arizalarni kim qabul qiladi, mijoz bazasi kimniki bo‘ladi — bularni shartnomada yozing. Ulgurji savdoda [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) misol bo‘la oladi. Yo‘nalishni baholash uchun [bepul auditga ariza qoldiring](/ariza/).
 

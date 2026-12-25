@@ -33,7 +33,7 @@ Odatda hujumchi oddiy savoldan boshlaydi va botning chegarasini sinaydi: avval k
 
 ## Level Marketing tajribasi: botga huquqni cheklash
 
-Biz Toshkentda 25 dan ortiq mutaxassisli marketing agentligimiz. O‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan va qo‘ng‘iroqsiz lidlarni eslatadigan AI yordamchi ishlaydi. Undan kelib chiqqan umumiy maslahat: AI’ni birinchi bosqichda yordamchi qilib qo‘ying, hal qiluvchi qarorni esa odam tasdiqlasin.
+Biz Toshkentda 25 dan ortiq mutaxassisli marketing agentlikmiz. O‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan va qo‘ng‘iroqsiz lidlarni eslatadigan AI yordamchi ishlaydi. Undan kelib chiqqan umumiy maslahat: AI’ni birinchi bosqichda yordamchi qilib qo‘ying, hal qiluvchi qarorni esa odam tasdiqlasin.
 
 Lid ma’lumoti — pul turadigan aktiv. Reklama kabinetlarimizda ko‘chmas mulk va qurilish bo‘yicha lid formasi o‘rtacha 2,02 dollar; bunday bazaning tashqariga chiqishi reklama xarajatidan ham qimmatroq tushishi mumkin. Shuning uchun botga kerakli maydonlardan boshqasini bermang. Jarayonlaringizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

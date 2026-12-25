@@ -54,7 +54,7 @@ Hisobni har bir model uchun alohida yuriting: murakkab chok, ko‘p furnitura va
 
 ## Level Marketing tajribasi: buyurtmani korxonalardan olish
 
-Biz Toshkentdagi 3 yillik agentligimiz, 25 dan ortiq mutaxassis bilan ishlaymiz. Portfelimizda kiyim, bolalar buyumlari va zargarlik sohasida 5 dan ortiq loyiha bor, B2B va ishlab chiqarishda esa 10 dan ortiq. B2B loyihalarda lid-forma reklamasining o‘rtacha lid narxi 1,89 dollar, Toshkentda 2,18, viloyatlarda 1,33 dollar chiqqan.
+Biz Toshkentdagi 3 yillik agentlikmiz, 25 dan ortiq mutaxassis bilan ishlaymiz. Portfelimizda kiyim, bolalar buyumlari va zargarlik sohasida 5 dan ortiq loyiha bor, B2B va ishlab chiqarishda esa 10 dan ortiq. B2B loyihalarda lid-forma reklamasining o‘rtacha lid narxi 1,89 dollar, Toshkentda 2,18, viloyatlarda 1,33 dollar chiqqan.
 
 Bu raqam faqat tikuvga tegishli emas, shuning uchun uni prognoz deb qabul qilmang. Ammo korxona buyurtmachisiga chiqishda viloyat auditoriyasini sinash va qo‘ng‘iroq tugmasini solishtirish foydali. Jamoamiz Reels’ni 48 soatda tayyorlaydi: sex ishi va sifat nazorati videoda ishonch beradi. Kanalni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

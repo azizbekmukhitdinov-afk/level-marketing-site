@@ -44,7 +44,7 @@ Faqat narxga qaramang. Mijozlaringiz joylashgan hududga yaqin nuqta bormi, bepul
 
 ## Level Marketing tajribasi: sekin sahifa reklama pulini yeydi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor, reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Ko‘chmas mulk va qurilish nishasida o‘rtacha lid narximiz 2,02 dollar, butun mamlakat bo‘yicha 1,29, hududlarda 2,75. Ya’ni auditoriya keng bo‘lsa, sahifa uzoq hududdagi telefonda ham tez ochilishi kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis bor, reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Ko‘chmas mulk va qurilish nishasida o‘rtacha lid narximiz 2,02 dollar, butun mamlakat bo‘yicha 1,29, hududlarda 2,75. Ya’ni auditoriya keng bo‘lsa, sahifa uzoq hududdagi telefonda ham tez ochilishi kerak.
 
 Maslahatimiz: reklama ishga tushishidan oldin sahifani mobil internetda sinang, rasmlarni siqing va shundan keyin CDN’ni ko‘rib chiqing. Arizaga 30 daqiqa ichida javob berish tartibini ham qo‘ying. Landing va reklama yo‘lini [bepul auditda](/ariza/) birga tekshiramiz.
 

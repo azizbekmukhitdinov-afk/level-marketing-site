@@ -139,7 +139,7 @@ Mijoz e’tirozlarini ochiq gapirishni [e’tirozlar bilan ishlash](/blog/etiroz
 
 ## Level Marketing tajribasi: matn va video birgalikda ishlaydi
 
-Biz Level Marketing, Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyiha bilan ishlaganmiz. Kelinlik salonlari uchun lid narxi bo‘yicha ishonchli raqamimiz yo‘q, shuning uchun qo‘shni nishadagi raqamni keltirmaymiz.
+Biz Level Marketing, Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyiha bilan ishlaganmiz. Kelinlik salonlari uchun lid narxi bo‘yicha ishonchli raqamimiz yo‘q, shuning uchun qo‘shni nishadagi raqamni keltirmaymiz.
 
 Reklama matni haqidagi qoidalarimiz shu tajribadan chiqadi:
 

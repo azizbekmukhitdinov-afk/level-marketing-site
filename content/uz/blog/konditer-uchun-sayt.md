@@ -85,7 +85,7 @@ Yetkazish uchun xarita bilan zona jadvali yetarli: «Chilonzor, Yunusobod — 30
 
 ## Level Marketing tajribasi: konditer saytiga buyurtmani keltiradigan narsa
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz va tort-shirinlik kabi buyurtmaga ishlaydigan biznes uchun sayt haqida amaliy maslahat bera olamiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz va tort-shirinlik kabi buyurtmaga ishlaydigan biznes uchun sayt haqida amaliy maslahat bera olamiz.
 
 Konditer saytiga uchta qoida. Birinchi: sayt trafikni o‘zi keltirmaydi, shuning uchun uni profil havolasi, Telegram va xarita kartochkasi bilan birga ishga tushiring. Ikkinchi: formadan so‘ng mijozga 30 daqiqa ichida javob bering; biz ham o‘z lidlarimizga shu muddatda javob beramiz. Uchinchi: reklama bilan sayt yaxshi ishlaydi, lekin undan oldin forma va narx blokini tekshiring.
 

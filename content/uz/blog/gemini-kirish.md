@@ -60,7 +60,7 @@ O‘zbekiston Gemini veb-ilovasi va mobil ilovasi mavjud bo‘lgan [mamlakatlar 
 
 ## Level Marketing tajribasi: AI’ga kirishdan keyin nima qilish kerak
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. AI bo‘yicha ichki tajribamiz shu: o‘z CRM’imizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadigan AI yordamchi bor.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. AI bo‘yicha ichki tajribamiz shu: o‘z CRM’imizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadigan AI yordamchi bor.
 
 Shundan kelib chiqqan amaliy qoida: AI’ga «biznesimga yordam ber» deb emas, bitta aniq nazorat vazifasini bering. Gemini’ga birinchi kirganingizda shunday sinab ko‘ring:
 

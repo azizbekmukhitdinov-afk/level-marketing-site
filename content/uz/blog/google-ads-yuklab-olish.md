@@ -56,7 +56,7 @@ Qidiruvda «Google Ads Manager» ko‘pincha **menejer akkaunt** (MCC) ma’nosi
 
 ## Level Marketing tajribasi: ilovani kuzatish uchun, tahrirlashni kompyuterda
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. Reklama bilan ishlaydigan egaga maslahatimiz: telefondagi ilovani signal uchun ishlating, katta o‘zgarishni kompyuterda qiling. Kichik ekranda byudjetdagi bitta ortiqcha nol sezilmay qolishi mumkin.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Reklama bilan ishlaydigan egaga maslahatimiz: telefondagi ilovani signal uchun ishlating, katta o‘zgarishni kompyuterda qiling. Kichik ekranda byudjetdagi bitta ortiqcha nol sezilmay qolishi mumkin.
 
 Ikkinchi qoida: reklama akkaunti biznesning o‘z pochtasida ochilsin, mutaxassisga esa alohida kirish huquqi bering. Aks holda hamkorlik tugaganda tarix va sozlamalar ham ketadi.
 

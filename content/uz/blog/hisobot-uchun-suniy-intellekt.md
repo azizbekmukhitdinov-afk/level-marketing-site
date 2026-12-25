@@ -94,7 +94,7 @@ Reklama raqamlari uchun alohida: [AI bilan reklama hisoboti tahlili: anomaliyala
 
 ## Level Marketing tajribasi: hisobot — taqdimot, hujjat emas
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Hisobot yozish bizning kundalik ishimiz, shuning uchun bir narsani aniq bilamiz: hisobot jo‘natilganida emas, o‘qilib, qaror qabul qilinganida ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Hisobot yozish bizning kundalik ishimiz, shuning uchun bir narsani aniq bilamiz: hisobot jo‘natilganida emas, o‘qilib, qaror qabul qilinganida ishlaydi.
 
 Shu sababli oylik hisobotni mijozning ofisida yuzma-yuz taqdim etamiz. Jarayonimizda oltita qadam bor: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Hisobot oxirgi qadam, lekin u birinchi qadamdagi raqamga qaytadi: A nuqtasi yozilmagan bo‘lsa, B nuqtasiga qanchalik yaqinlashganingizni hisoblab bo‘lmaydi. Hisobotga AI qo‘shayotgan bo‘lsangiz ham, bu qoida o‘zgarmaydi: avval boshlang‘ich raqamni belgilang.
 

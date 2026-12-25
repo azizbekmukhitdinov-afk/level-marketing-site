@@ -55,7 +55,7 @@ Telefon sozlamalarida WhatsApp uchun bildirishnoma va fonda ishlashga ruxsat ber
 
 ## Level Marketing tajribasi: bitta raqamga tayanmang
 
-Biz Toshkentdagi marketing agentligimiz. Reklama orqali kelgan arizalar ko‘p bizneslarda messenjerga tushadi, shuning uchun messenjer ishlamasa sotuv ham to‘xtaydi.
+Biz Toshkentdagi marketing agentlikmiz. Reklama orqali kelgan arizalar ko‘p bizneslarda messenjerga tushadi, shuning uchun messenjer ishlamasa sotuv ham to‘xtaydi.
 
 Amaliy maslahat: mijozga ikkinchi aloqa yo‘lini oldindan bering — telefon raqami yoki Telegram. Muhim arizalarni faqat chatda emas, CRM yoki jadvalda saqlang: ilova vaqtincha ochilmasa ham kim bilan bog‘lanish kerakligi ko‘rinadi. Nosozlik kunida reklamani o‘chirishga shoshilmang, avval mijoz qayerga yozayotganini tekshiring. Lidga 30 daqiqa ichida javob berish rejasi messenjersiz ham ishlashi kerak. Meta lid-forma reklamalarimizda o‘rtacha so‘rov narxi ta’limda $1,59, klinika va tibbiyotda $0,49 atrofida: javobsiz qolgan ariza shu pulni yo‘qotadi. Ariza oqimini tekshirib berishimiz uchun [bepul auditga yoziling](/ariza/).
 

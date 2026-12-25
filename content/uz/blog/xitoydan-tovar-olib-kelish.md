@@ -71,7 +71,7 @@ Har birida sotuvchi reytingidan tashqari takroriy xaridlar va suratli sharhlarga
 
 ## Level Marketing tajribasi: tovar yo‘ldaligida sotuvni tayyorlash
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, Meta reklama kabinetlarimiz orqali 600 ming dollardan ortiq byudjet o‘tgan. Ulgurji va ishlab chiqarish loyihalarida ko‘radigan raqamlar Xitoydan tovar olib keladigan tadbirkorga ham foydali: ular partiyani buyurtma qilishdan oldin reklama xarajatini chamalashga yordam beradi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, Meta reklama kabinetlarimiz orqali 600 ming dollardan ortiq byudjet o‘tgan. Ulgurji va ishlab chiqarish loyihalarida ko‘radigan raqamlar Xitoydan tovar olib keladigan tadbirkorga ham foydali: ular partiyani buyurtma qilishdan oldin reklama xarajatini chamalashga yordam beradi.
 
 | Yo‘nalish (lid-forma) | O‘rtacha lid narxi |
 |---|---|

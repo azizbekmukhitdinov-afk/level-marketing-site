@@ -69,7 +69,7 @@ Oyda bir marta, 3 ta blok: oy yangiligi, bitta foydali raqam, bitta taklif. Ko�
 
 ## Level Marketing tajribasi: lid bazasi bilan ishlash qoidasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bu maqola uchun eng muhimi — lid bazasi qanday paydo bo‘lishi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bu maqola uchun eng muhimi — lid bazasi qanday paydo bo‘lishi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari; bu reklama raqamlari, savdo emas) B2B va ishlab chiqarish nishasida bitta lid $1,89 turgan; viloyatlarda $1,33, Toshkentda $2,18. Demak 500 kontaktli baza reklama orqali yig‘ilsa, taxminan $900–1 000 sarflangan degani. Shuning uchun amaliy qoida: bunday bazani hech qachon «bir martalik rassilka» uchun ishlatmang, uni xat-zanjir bilan 3–6 oy davomida isitib boring.
 

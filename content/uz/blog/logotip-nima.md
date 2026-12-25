@@ -52,7 +52,7 @@ Turni tanlashda nomning o‘zi ham hisobga olinadi. Ikki-uch so‘zli uzun nom p
 
 ## Level Marketing tajribasi: logotip reklamada qanday ishlaydi
 
-Biz Toshkentdagi agentligimiz, jamoamizda video, SMM va target bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, birinchi soniyalarda e’tiborni ushlash va ariza narxini solishtirganmiz.
+Biz Toshkentdagi agentlikmiz, jamoamizda video, SMM va target bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, birinchi soniyalarda e’tiborni ushlash va ariza narxini solishtirganmiz.
 
 Shu sababli maslahatimiz: video boshida katta logotip bilan vaqt o‘tkazmang, avval mijozning muammosi yoki natija ko‘rinsin, belgi esa burchakda yoki oxirida chiqsin. Reels ishlab chiqarish muddati bizda 48 soat, shuning uchun logotipning tayyor shaffof va oq variantlari oldindan bo‘lsa, montaj ancha silliq ketadi. Dizaynerdan shu fayllarni talab qiling. Bundan tashqari, bir xil belgi har rolikda bir joyda tursa, tomoshabin brendni tezroq eslab qoladi, deb hisoblaymiz. Shuning uchun joylashuv, o‘lcham va rang qoidasini oldindan yozib, montajchiga bering va har safar qaytadan tanlamang.
 

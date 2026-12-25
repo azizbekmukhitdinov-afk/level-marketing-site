@@ -77,7 +77,7 @@ Agar siz matn, tarjima yoki hisob-kitob uchun AI izlayotgan bo‘lsangiz, ZCode 
 
 ## Level Marketing tajribasi: yangi AI ilovani ishga olishdan oldin
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Jamoaga yangi vosita qo‘shishdan oldin bitta savolga javob berish kerak: unga qaysi ma’lumot kiritiladi?
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Jamoaga yangi vosita qo‘shishdan oldin bitta savolga javob berish kerak: unga qaysi ma’lumot kiritiladi?
 
 Maslahatimiz: mijoz telefonlari, shartnomalar va reklama kabineti raqamlarini tekshirilmagan chatga yubormang. Sinov uchun uydirma ism va raqamlardan foydalaning, parollarni esa umuman yozmang. Ilova do‘kondan olinsa, ishlab chiqaruvchi nomi rasmiy sayt bilan mos kelishini tekshiring. AI yozgan reklama matnini nashrdan oldin odam o‘qib chiqsin: narx, muddat va va’dalar haqiqatga to‘g‘ri kelishi shart. Arizalar ko‘payishi kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

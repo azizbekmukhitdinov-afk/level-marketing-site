@@ -73,7 +73,7 @@ Kecha kelgan mijoz 3 haftadan keyin qaytishi kerak bo‘lsa, buni jadvalda yozib
 
 ## Level Marketing tajribasi: tibbiyot nishasida AI va reklama raqamlari
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta reklama kabinetlari bo‘yicha $600 000 dan ortiq byudjetni boshqarganmiz. Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyiha bilan ishlaganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta reklama kabinetlari bo‘yicha $600 000 dan ortiq byudjetni boshqarganmiz. Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 

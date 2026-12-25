@@ -52,7 +52,7 @@ Agar kuniga atigi 17 ta yetkazma bo‘lsa, tushum 340 000 so‘mga tushadi va xa
 
 ## Level Marketing tajribasi: biznes mijozini jalb qilish
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz. Reklama kabinetlarimizda B2B va ishlab chiqarish loyihalari 10 dan ortiq bo‘lgan: lid-forma reklamasiga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin ariza kelgan. O‘rtacha lid 1,89 dollar, Toshkentda 2,18, viloyatlarda 1,33 dollar. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshi ishlaydi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz. Reklama kabinetlarimizda B2B va ishlab chiqarish loyihalari 10 dan ortiq bo‘lgan: lid-forma reklamasiga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin ariza kelgan. O‘rtacha lid 1,89 dollar, Toshkentda 2,18, viloyatlarda 1,33 dollar. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshi ishlaydi.
 
 Bu raqamlar kuryerlik uchun aniq prognoz emas, lekin yo‘l ko‘rsatadi: korxona mijozini qidirsangiz, viloyatlarni ham sinang va qo‘ng‘iroq variantini solishtiring. Arizaga 30 daqiqa ichida javob berish qoidasi ham foydali. Reklama rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

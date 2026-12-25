@@ -86,7 +86,7 @@ Agentga «O‘zbekistondagi [mahsulot] bozori: 10 ta manba, narxlar jadvali, har
 
 ## Level Marketing tajribasi: qaysi AI vositani qaysi vazifaga berish kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yilda 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Jamoamizda 25 dan ortiq mutaxassis — targetologlar, SMM, video va analitiklar — shuning uchun vositalarni tanlashda amaliy savol bizga tanish: bitta narsa hammaga kerakmi yoki har bir rolga o‘z vositasi?
+Biz Toshkentdagi marketing agentlikmiz: 3 yilda 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Jamoamizda 25 dan ortiq mutaxassis — targetologlar, SMM, video va analitiklar — shuning uchun vositalarni tanlashda amaliy savol bizga tanish: bitta narsa hammaga kerakmi yoki har bir rolga o‘z vositasi?
 
 Tajribamizdan qoidalar:
 

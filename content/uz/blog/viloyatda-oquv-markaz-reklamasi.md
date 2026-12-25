@@ -79,7 +79,7 @@ Reklamada faqat birinchi qadamni soting. «Kursga yoziling» o‘rniga «Shanba 
 
 ## Level Marketing tajribasi: ta’lim reklamasi va viloyat arizasi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yoshda. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor: maktab, o‘quv markaz, kurs va trenerlar. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida taxminan $146 000 sarflangan va ≈ 92 000 ariza olingan, o‘rtacha ariza narxi $1,59. Bu raqamlar reklama natijasi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yoshda. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor: maktab, o‘quv markaz, kurs va trenerlar. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida taxminan $146 000 sarflangan va ≈ 92 000 ariza olingan, o‘rtacha ariza narxi $1,59. Bu raqamlar reklama natijasi, sotuv emas.
 
 | Ko‘rsatkich (ta’lim) | O‘rtacha ariza narxi |
 |---|---|

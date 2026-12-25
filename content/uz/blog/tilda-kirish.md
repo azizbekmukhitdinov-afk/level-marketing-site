@@ -48,7 +48,7 @@ Parol esdan chiqsa, kirish sahifasidagi “Forgot password” (parolni unutdim) 
 
 ## Level Marketing tajribasi: sayt kimning nomida
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Reklama sayt yoki formaga mijoz olib kelganda, kirish huquqi oddiy texnik mayda ish emas: parolni bitta odam bilsa, u ketgan kuni narx yangilanmaydi va ariza qayerga tushayotganini hech kim ko‘rmaydi.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Reklama sayt yoki formaga mijoz olib kelganda, kirish huquqi oddiy texnik mayda ish emas: parolni bitta odam bilsa, u ketgan kuni narx yangilanmaydi va ariza qayerga tushayotganini hech kim ko‘rmaydi.
 
 Shu sabab biznes egalariga maslahatimiz: Tilda akkaunti va domen kompaniya pochtasida bo‘lsin; pudratchiga o‘z parolingizni emas, “Sotrudniki” (Collaborators) orqali alohida ruxsat bering; 2FA zaxira kodini rahbarda saqlang; oyiga bir marta formani o‘zingiz to‘ldirib, ariza CRM yoki Telegram’ga yetib kelganini tekshiring. Javobsiz qolgan ariza reklama puli behuda ketganini bildiradi. Sayt tuzilmasi bo‘yicha misol [turagentlik uchun sayt](/blog/turagentlik-uchun-sayt/) maqolasida bor.
 

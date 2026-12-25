@@ -60,7 +60,7 @@ To‘rt raqamni yozing: oylik so‘rov soni, hozirgi bir so‘rov narxi, bir mar
 
 ## Level Marketing tajribasi: avval xarajatni o‘lchang
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada har so‘mni hisoblash odatimiz bor va AI xarajatiga ham shunday qarashni maslahat beramiz: avval bir oylik so‘rovlar soni, har biri qiymati va natijasini yozing.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada har so‘mni hisoblash odatimiz bor va AI xarajatiga ham shunday qarashni maslahat beramiz: avval bir oylik so‘rovlar soni, har biri qiymati va natijasini yozing.
 
 Ko‘p kichik biznesda so‘rov hajmi kichik bo‘lgani uchun distillyatsiya emas, oddiy prompt va hujjat bazasi yetadi. Masalan, ko‘p savol-javob uchun [Dify AI](/blog/dify-ai-biznes-uchun/) kabi vositalar kod yozmasdan boshlash imkonini beradi. Marketingingizdagi takroriy ishlarni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

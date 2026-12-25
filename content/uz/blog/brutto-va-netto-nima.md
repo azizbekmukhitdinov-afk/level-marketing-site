@@ -50,7 +50,7 @@ Moliyada bu juftlik «yalpi» va «sof» deb ham ataladi. Yalpi foyda tushumdan 
 
 ## Level Marketing tajribasi: hisobotda qaysi raqamga qarash
 
-Biz Toshkentdagi 3 yillik agentligimiz, reklama byudjetlari bo‘yicha 600 000 dollardan ortiq pul boshqarilgan. Reklamada ham «brutto» va «netto» ma’nosi bor: kelgan arizalar soni bir narsa, ishga yaroqli arizalar boshqa narsa. Shu sabab arzon lid o‘z-o‘zidan yaxshi lid degani emas.
+Biz Toshkentdagi 3 yillik agentlikmiz, reklama byudjetlari bo‘yicha 600 000 dollardan ortiq pul boshqarilgan. Reklamada ham «brutto» va «netto» ma’nosi bor: kelgan arizalar soni bir narsa, ishga yaroqli arizalar boshqa narsa. Shu sabab arzon lid o‘z-o‘zidan yaxshi lid degani emas.
 
 Ishlab chiqarish va B2B nishasida kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89; viloyatlarda $1,33, Toshkentda $2,18. Bunday mijozlar uchun formadan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bular reklama ko‘rsatkichlari, sotuv natijasi emas. Maslahatimiz: hisobotga har lid bo‘yicha «mos» yoki «mos emas» belgisini qo‘shing va reklama xarajatini yaroqli arizalarga bo‘lib ham ko‘ring. Shunda qaysi reklama haqiqatan ish berayotganini ko‘rasiz.
 

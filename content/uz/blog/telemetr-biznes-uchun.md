@@ -75,7 +75,7 @@ Belgi Telemetr jamoasi tekshiruvi natijasi. [Yo‘riqnomaga ko‘ra](https://hel
 
 ## Level Marketing tajribasi: kanal raqamini lid narxiga aylantirish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ichida 50 dan ortiq loyiha qildik, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqardik. Telegram reklamasini baholashda ham shu kabinetlardan kelgan odatga tayanamiz: joylashuvni ko‘rish soni emas, bitta so‘rovning narxi bilan solishtiramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 50 dan ortiq loyiha qildik, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqardik. Telegram reklamasini baholashda ham shu kabinetlardan kelgan odatga tayanamiz: joylashuvni ko‘rish soni emas, bitta so‘rovning narxi bilan solishtiramiz.
 
 Solishtirish uchun tayanch nuqta kerak. Meta lid-forma reklamalarimizda (2026-yil noyabrgacha) o‘rtacha lid narxi quyidagicha:
 

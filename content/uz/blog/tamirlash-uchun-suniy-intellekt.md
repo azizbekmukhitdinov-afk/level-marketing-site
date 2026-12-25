@@ -79,7 +79,7 @@ Qurilish va pudrat kompaniyalari uchun batafsil: [Qurilishda sun’iy intellekt:
 
 ## Level Marketing tajribasi: ta’mirlash va qurilishdagi lid narxi
 
-Biz Toshkentdagi marketing agentligimiz: uch yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan. Ta’mirlash kompaniyasi yoki interyer studiyasi uchun AI xarajatni kamaytiradi, ammo ariza oqimini o‘zi yaratmaydi.
+Biz Toshkentdagi marketing agentlikmiz: uch yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan. Ta’mirlash kompaniyasi yoki interyer studiyasi uchun AI xarajatni kamaytiradi, ammo ariza oqimini o‘zi yaratmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxlari (Meta lid-forma reklamalari, bu reklama ko‘rsatkichi, savdo emas):
 

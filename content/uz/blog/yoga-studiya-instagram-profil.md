@@ -82,7 +82,7 @@ Dizayn va muqovalar — [Aktual Stories dizayni: muqovalar, tartib va ichidagi k
 
 ## Level Marketing tajribasi: profil reklamadan oldin
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Yoga uchun lid narxi bo‘yicha alohida raqam keltirmaymiz, chunki bu soha uchun ishonchli ma’lumotimiz yo‘q.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Yoga uchun lid narxi bo‘yicha alohida raqam keltirmaymiz, chunki bu soha uchun ishonchli ma’lumotimiz yo‘q.
 
 Profil bo‘yicha amaliy kuzatuvlarimiz umumiy:
 

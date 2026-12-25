@@ -103,7 +103,7 @@ Agar ekspert bo‘lsangiz, kursni Udemy’da sotish mumkin. Daromad ulushi sotuv
 
 ## Level Marketing tajribasi: o‘quv mahsulotini sotishda nima ishlaydi
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. O‘quv markazlari, kurslar va trenerlar bilan 25 dan ortiq loyihada ishlaganmiz, shuning uchun Udemy’ning o‘qituvchi tomoniga amaliy nuqtai nazardan qaraymiz.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. O‘quv markazlari, kurslar va trenerlar bilan 25 dan ortiq loyihada ishlaganmiz, shuning uchun Udemy’ning o‘qituvchi tomoniga amaliy nuqtai nazardan qaraymiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: ta’lim yo‘nalishida lead-forma orqali bitta ariza narxi taxminan $1,59. Toshkent bo‘yicha $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4. Eng muhim qoida: birinchi qadam bepul bo‘lsa (sinov darsi, master-klass), ariza bir necha baravar arzonlashadi.
 

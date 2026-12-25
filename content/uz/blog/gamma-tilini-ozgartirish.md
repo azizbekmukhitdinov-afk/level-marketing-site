@@ -75,7 +75,7 @@ Avval bitta matni zich slaydda sinang. Natija ma’qul bo‘lsa, qolganiga o‘t
 
 ## Level Marketing tajribasi: tarjimadan keyin kim o‘qiydi
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis ishlaydi va mijozlarga har oy hisobotni ofisiga borib taqdim qilamiz. Jonli uchrashuvda bitta noto‘g‘ri so‘z butun slayddan savol tug‘diradi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis ishlaydi va mijozlarga har oy hisobotni ofisiga borib taqdim qilamiz. Jonli uchrashuvda bitta noto‘g‘ri so‘z butun slayddan savol tug‘diradi.
 
 Shuning uchun ikki tilli taklif tayyorlayotganlarga maslahatimiz: avval asosiy tildagi nusxada raqam va tuzilmani tasdiqlang, keyin tarjima qiling. Tarjimadan so‘ng uch narsani qo‘lda solishtiring: narxlar, muddatlar va kompaniya nomi. Matnni shu tilda erkin gapiradigan odam bir marta ovoz chiqarib o‘qisin.
 

@@ -67,7 +67,7 @@ Amalda yaroqsiz chiqqan variantlar ham pul turadi: har uchtadan bittasi qabul qi
 
 ## Level Marketing tajribasi: rasm narxini lid narxi bilan solishtiring
 
-Biz Toshkentdagi marketing agentligimiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama hisobida bitta AI rasm odatda eng kichik xarajat. Lead-forma reklamalarimizda bitta ariza mebel va interyerda o‘rtacha $4,39, parda va uy tekstilida $1,17 turgan (2026-yil noyabrgacha; bu sotuv emas).
+Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama hisobida bitta AI rasm odatda eng kichik xarajat. Lead-forma reklamalarimizda bitta ariza mebel va interyerda o‘rtacha $4,39, parda va uy tekstilida $1,17 turgan (2026-yil noyabrgacha; bu sotuv emas).
 
 Shundan maslahat: rasm modelida tiyin tejashdan ko‘ra, variantlarni reklamada sinab, qaysi biri arzonroq ariza berishini o‘lchang. Mahsulot shakli va narx yozuvi o‘zgarmaganini odam tekshirsin. Har bir variantni alohida nom bilan saqlab, ariza soni va narxini bitta jadvalga yozib boring: ikki haftadan keyin qaysi fon ishlagani ko‘rinadi. Kreativlaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

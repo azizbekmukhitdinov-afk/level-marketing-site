@@ -44,7 +44,7 @@ Avval eng yaqin hududga kichik byudjet bering, lid narxi va kelish ulushini o‘
 
 ## Level Marketing tajribasi: hudud narxni o‘zgartiradi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz. Meta reklama kabinetlarimiz bo‘yicha ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqqan: asbob-uskuna do‘konida 0,68 dollar va 0,45 dollar, kurslarda 1,58 va 0,55, mebelda taxminan 2 dollar va viloyatlarda 0,4. Tibbiyot esa istisno: Toshkent va viloyat farqi deyarli yo‘q. Bu reklama raqamlari, sotuv emas.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz. Meta reklama kabinetlarimiz bo‘yicha ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqqan: asbob-uskuna do‘konida 0,68 dollar va 0,45 dollar, kurslarda 1,58 va 0,55, mebelda taxminan 2 dollar va viloyatlarda 0,4. Tibbiyot esa istisno: Toshkent va viloyat farqi deyarli yo‘q. Bu reklama raqamlari, sotuv emas.
 
 Maslahatimiz: faqat arzon lidga qarab geografiyani kengaytirmang, qaysi hududdan kelgan odam haqiqatan sotib olishini CRM’da belgilang. Biz o‘z mijozlarimizda lidga 30 daqiqada javob berishga harakat qilamiz, chunki uzoqdagi mijoz kutishni yoqtirmaydi. Hududingizni [bepul auditda](/ariza/) birga tekshiramiz. Hudud bo‘yicha xulosani kamida ikki-uch haftalik ma’lumot yig‘ilgach chiqarishni, kam lidli tumanni esa darrov o‘chirmaslikni maslahat beramiz; nishangizga mos taqsimot mijozlaringiz manzilidan boshlanadi.
 

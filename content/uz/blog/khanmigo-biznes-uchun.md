@@ -91,7 +91,7 @@ Agar o‘qituvchining soatlik qiymati 40 000 so‘m bo‘lsa, oyiga taxminan 800
 
 ## Level Marketing tajribasi: o‘quv markazi talabasi arizadan dars boshigacha
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshdamiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Ta’lim sohasida 25 dan ortiq loyiha bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshdamiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Ta’lim sohasida 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha): ta’lim sohasida taxminan $146 000 sarflanib, taxminan 92 000 ta ariza olingan, o‘rtacha bitta ariza narxi $1,59.
 

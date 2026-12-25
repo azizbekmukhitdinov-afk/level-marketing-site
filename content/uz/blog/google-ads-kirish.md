@@ -71,7 +71,7 @@ Akkaunt egasi ishdan ketgan bo‘lsa va faol administrator qolmasa, rasmiy sahif
 
 ## Level Marketing tajribasi: login egasi biznes bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyiha qilganmiz. Reklama akkauntida eng ko‘p og‘riq beradigan narsa texnik xato emas, egalik: kabinet kimning pochtasida ochilgan. Maslahatimiz: akkauntni biznesning o‘z pochtasida oching, agentlik yoki mutaxassisga faqat kirish bering, parolni chatda tarqatmang.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyiha qilganmiz. Reklama akkauntida eng ko‘p og‘riq beradigan narsa texnik xato emas, egalik: kabinet kimning pochtasida ochilgan. Maslahatimiz: akkauntni biznesning o‘z pochtasida oching, agentlik yoki mutaxassisga faqat kirish bering, parolni chatda tarqatmang.
 
 Har oy kimda qanday huquq borligini tekshiring va ketgan odamni o‘chiring. Ikkinchi qoida: kirganingizdan keyin faqat xarajatga emas, arizalarga qarang, lidga 30 daqiqa ichida javob beriladimi. Kabinet va ariza yo‘lini birga ko‘rib chiqamiz: [bepul auditga ariza](/ariza/).
 

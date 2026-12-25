@@ -59,7 +59,7 @@ Haqorat qilmang, yolg‘on yozmang va sabab bo‘lgan kontentni tan olsangiz, un
 
 ## Level Marketing tajribasi: akkauntga bog‘liqlik xavfi
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Ko‘p biznes uchun Instagram — yagona vitrina, va u yopilsa, murojaatlar birdan to‘xtaydi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Ko‘p biznes uchun Instagram — yagona vitrina, va u yopilsa, murojaatlar birdan to‘xtaydi.
 
 Maslahatimiz: mijoz bazasini faqat Direct’da saqlamang. Har buyurtmachining telefonini jadval yoki CRM’ga yozing, Telegram kanal va Google Business profilini ham yuriting. Kontentning asl fayllarini telefondan tashqarida saqlang. Sahifaga kirish huquqini kompaniya pochtasi va raqamiga bog‘lang. Zaxira kanallarni rejalashtirishda yordam kerak bo‘lsa, [bepul auditga ariza](/ariza/) qoldiring.
 

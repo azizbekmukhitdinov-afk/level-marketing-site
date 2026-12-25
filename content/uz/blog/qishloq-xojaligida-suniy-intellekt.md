@@ -60,7 +60,7 @@ Prompt: «Jadvalda mavsum xarajatlari. Dala va xarajat turi bo‘yicha jamlab, h
 
 ## Level Marketing tajribasi: mahsulotni sotish va xaridor oqimi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yillik tajriba, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Qishloq xo‘jaligi alohida soha sifatida portfelimizda yo‘q, shuning uchun bu sohada raqam keltirmaymiz. Ammo ishlab chiqaruvchi va B2B mijozlar bilan 10 dan ortiq loyiha qilganmiz va bundan ikki xulosa qo‘llanadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Qishloq xo‘jaligi alohida soha sifatida portfelimizda yo‘q, shuning uchun bu sohada raqam keltirmaymiz. Ammo ishlab chiqaruvchi va B2B mijozlar bilan 10 dan ortiq loyiha qilganmiz va bundan ikki xulosa qo‘llanadi.
 
 Birinchisi: reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid narxi viloyatlarda ($1,33) Toshkentga ($2,18) qaraganda past chiqqan; bu lid-forma reklamasidagi o‘rtacha son, sotuv emas. Fermer uchun ma’no shu: xaridor yoki hamkorni qidirish uchun faqat poytaxtga qarab qolmaslik kerak, viloyatlar arzonroq bo‘lishi mumkin. Ikkinchisi: B2B mijozga forma o‘rniga ko‘pincha «qo‘ng‘iroq qilish» tugmasi yaxshi ishlaydi: xaridor narx va hajmni darrov so‘raydi.
 

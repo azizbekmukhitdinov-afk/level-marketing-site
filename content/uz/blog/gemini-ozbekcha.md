@@ -51,7 +51,7 @@ Matn g‘alati chiqsa, namuna bering: «Mana bizning uslub» deb 2–3 ta o‘z 
 
 ## Level Marketing tajribasi: o‘zbekcha matnni tekshirish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada SMM va video mutaxassislari bor. AI yozgan o‘zbekcha reklama matnini tekshirishda uchta savol bilan boshlashni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada SMM va video mutaxassislari bor. AI yozgan o‘zbekcha reklama matnini tekshirishda uchta savol bilan boshlashni maslahat beramiz.
 
 Birinchi: buni mijoz o‘zi shunday aytadimi yoki tarjimaga o‘xshaydimi? Ikkinchi: narx, muddat va manzil to‘g‘rimi? Uchinchi: «sizlab» bir xilda ishlatilganmi? Matnni ovoz chiqarib o‘qing: tiliga o‘tirmagan gapni mijoz ham tushunmaydi. Muhim e’lonni o‘zbek tilini yaxshi biladigan xodim ko‘rsin. Reklamangiz tilini va natijasini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

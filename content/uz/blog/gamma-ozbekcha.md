@@ -80,7 +80,7 @@ Faylni saqlash va yuklab olish alohida: [Gamma yuklab olish](/blog/gamma-yuklab-
 
 ## Level Marketing tajribasi: o‘zbekcha matnni kim tekshiradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Mijozga har oy natijani ofisiga borib tushuntiramiz, shu sababli taqdimotdagi noaniq so‘z qancha savol tug‘dirishini bilamiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis. Mijozga har oy natijani ofisiga borib tushuntiramiz, shu sababli taqdimotdagi noaniq so‘z qancha savol tug‘dirishini bilamiz.
 
 Maslahatimiz: AI chiqargan o‘zbekcha matnni mijozga yuborishdan oldin ona tilida gapiradigan bitta odam ovoz chiqarib o‘qisin. Kitobiy iboralarni jonli gapga almashtiring, raqamlarni manbadan solishtiring. Amaliy tartib: bitta kishi matnni, ikkinchisi raqamlarni tekshiradi, shunda hech biri e’tibordan chetda qolmaydi. Lid-forma narxlari sohaga qarab farq qiladi, masalan ta’limda reklama kabinetlarimiz bo‘yicha o‘rtacha $1,59, shuning uchun taqdimotdagi har qanday narxga manba yozing. Arizalar kam bo‘lsa, muammo slayd tilida emasligi mumkin: [bepul auditga yoziling](/ariza/).
 

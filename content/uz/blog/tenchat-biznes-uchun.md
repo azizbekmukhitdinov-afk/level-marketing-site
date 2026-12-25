@@ -82,7 +82,7 @@ LinkedIn haqida: [LinkedIn biznes uchun](/blog/linkedin-biznes-uchun/). Telegram
 
 ## Level Marketing tajribasi: B2B va shaxsiy brend
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va 30+ brend. Mijozga hisobotni ofisda shaxsan taqdim etamiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va 30+ brend. Mijozga hisobotni ofisda shaxsan taqdim etamiz.
 
 B2B va ishlab chiqarish bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi $1,89: viloyatlarda $1,33, Toshkentda $2,18. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Demak, B2B’da kanalni tanlashdan oldin so‘rovning qaysi shakli (forma, qo‘ng‘iroq, xabar) sizning xaridoringizga qulayligini aniqlang.
 

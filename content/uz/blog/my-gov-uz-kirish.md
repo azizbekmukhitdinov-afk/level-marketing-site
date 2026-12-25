@@ -43,7 +43,7 @@ Ayrim xizmatlar uchun akkauntni elektron raqamli imzo (ERI) bilan tasdiqlash ker
 
 ## Level Marketing tajribasi: davlat kabinetini biznes tartibiga qo‘shing
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘quvchilarimiz tadbirkor bo‘lgani uchun amaliy maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘quvchilarimiz tadbirkor bo‘lgani uchun amaliy maslahat beramiz.
 
 Portalga bog‘langan telefon raqami kimniki ekanini hujjatlashtirib qo‘ying. Parol tiklash faqat o‘z nomingizdagi raqam orqali ishlaydi, shuning uchun raqamni buxgalter yoki sobiq xodimga bog‘lab qoldirmang. Yana bir odat: oyda bir marta «Arizalar» va faol qurilmalarni ko‘rib chiqing.
 

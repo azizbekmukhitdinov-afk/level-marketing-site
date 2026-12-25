@@ -87,7 +87,7 @@ Vosita hamma xatoni topishiga kafolat yo‘q: taklif chiqmagan joyni ham o‘qin
 
 ## Level Marketing tajribasi: avval javob tezligi, keyin silliq gap
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada qatnashganmiz. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz.
 
 Ingliz tilidagi yozishma ko‘proq ta’minotchi va ulgurji xaridor bilan bog‘liq, shuning uchun B2B raqamlarini ko‘ramiz. Kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasi, 2026-yil noyabrgacha:
 

@@ -99,7 +99,7 @@ Auditoriya: Meta reklamasida til va mamlakat bo‘yicha chet elliklarni (masalan
 
 ## Level Marketing tajribasi: mehmonxonada reklama qayerda yo‘qoladi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona kabi 10 dan ortiq biznes bilan ishlaganmiz. Bu sohalar uchun ishonchli o‘rtacha lid narxini keltirmaymiz: mehmonxona bronining qiymati, mavsum va xona narxi juda farq qiladi, shuning uchun boshqa sohalarning raqamlarini bu yerga ko‘chirmaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona kabi 10 dan ortiq biznes bilan ishlaganmiz. Bu sohalar uchun ishonchli o‘rtacha lid narxini keltirmaymiz: mehmonxona bronining qiymati, mavsum va xona narxi juda farq qiladi, shuning uchun boshqa sohalarning raqamlarini bu yerga ko‘chirmaymiz.
 
 Ishimizdan olingan amaliy qoidalar:
 

@@ -29,7 +29,7 @@ Kross-platforma vositalariga Flutter va React Native misol bo‘ladi. Kichik loy
 
 ## Ilova va sayt farqi
 
-Sayt havola orqali hamma ochadi, qidiruv tizimlarida topiladi va o‘rnatishni talab qilmaydi. Ilova esa o‘rnatiladi, bildirishnoma yuboradi va tez-tez qaytadigan mijozga qulay. Yangi mijoz odatda saytdan yoki ijtimoiy tarmoqdan keladi, sodiq mijoz ilovani yuklaydi. Sayt asoslari haqida [HTML va CSS](/blog/html-va-css-nima/) maqolasini o‘qing.
+Saytni istalgan odam havola orqali ochadi, u qidiruv tizimlarida topiladi va o‘rnatishni talab qilmaydi. Ilova esa o‘rnatiladi, bildirishnoma yuboradi va tez-tez qaytadigan mijozga qulay. Yangi mijoz odatda saytdan yoki ijtimoiy tarmoqdan keladi, sodiq mijoz ilovani yuklaydi. Sayt asoslari haqida [HTML va CSS](/blog/html-va-css-nima/) maqolasini o‘qing.
 
 ## Qayerda kerak, qayerda shart emas
 
@@ -41,7 +41,7 @@ Uchta ekran yetarli bo‘lishi mumkin: menyu, buyurtma va bonus kartasi. Mijoz i
 
 ## Level Marketing tajribasi: avval talabni tekshiring
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor. O‘quv markazlari bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi 1,59 dollar (Toshkentda 1,27, hududlarda 2,13), bepul sinov darsi taklifi esa lidni bir necha baravar arzonlashtiradi. Ilova buyurtma qilishdan avval shu darajadagi talabni oddiy lid-forma bilan o‘lchash mumkin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor. O‘quv markazlari bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi 1,59 dollar (Toshkentda 1,27, hududlarda 2,13), bepul sinov darsi taklifi esa lidni bir necha baravar arzonlashtiradi. Ilova buyurtma qilishdan avval shu darajadagi talabni oddiy lid-forma bilan o‘lchash mumkin.
 
 Maslahatimiz: avval mijoz sizning yechimingizga ariza qoldirishini tekshiring, keyin ilovaga sarmoya kiriting. Shuningdek, yuklangan ilovani ochib turadigan sabab — eslatma, bonus, qulay takror buyurtma — oldindan o‘ylansin. Reklama va landing bo‘yicha [bepul auditga ariza qoldiring](/ariza/).
 

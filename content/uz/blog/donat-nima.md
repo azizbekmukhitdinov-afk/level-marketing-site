@@ -43,7 +43,7 @@ Hisobdan ko‘rinadiki, kichik auditoriyada donat yagona daromad bo‘la olmaydi
 
 ## Level Marketing tajribasi: auditoriyadan daromadga
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Jamoamiz o‘zimizning 3 000 ga yaqin reklama videosini matnga tushirib, birinchi soniyalarda ushlab qolish, oxirigacha tomosha va ariza narxini solishtirgan. Shu ish bizga bir narsani eslatib turadi: odam pul yoki vaqt berishidan oldin videoni ko‘rishda davom etishi kerak.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Jamoamiz o‘zimizning 3 000 ga yaqin reklama videosini matnga tushirib, birinchi soniyalarda ushlab qolish, oxirigacha tomosha va ariza narxini solishtirgan. Shu ish bizga bir narsani eslatib turadi: odam pul yoki vaqt berishidan oldin videoni ko‘rishda davom etishi kerak.
 
 Donat bilan yashamoqchi bo‘lgan muallifga maslahatimiz — avval efirning birinchi daqiqasida nima bo‘lishini aniq ayting, donat so‘rovini esa foydali qism ketidan qo‘ying. Biznes egasi bo‘lsangiz, strimerga donat o‘rniga aniq shartli integratsiya taklif qilish ma’qul: natijani o‘lchash mumkin bo‘ladi. O‘z shaxsiy brendingizni qurayotgan bo‘lsangiz, [shaxsiy brend keyslarimizni](/blog/keys-shaxsiy-brend/) ko‘ring yoki [bepul auditga yoziling](/ariza/).
 

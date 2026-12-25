@@ -86,7 +86,7 @@ Joylar soni haqiqiy bo‘lsin: sun’iy “oxirgi 2 joy” bir marta ishlaydi, i
 
 ## Level Marketing tajribasi: ishonch va jadval ustida
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Avtomaktab bilan ham ishlaganmiz va natijasi ochiq: [Express School avtomaktabi keysi: oyiga 40 tadan 300+ o‘quvchiga](/blog/keys-express-school-avtomaktab/).
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Avtomaktab bilan ham ishlaganmiz va natijasi ochiq: [Express School avtomaktabi keysi: oyiga 40 tadan 300+ o‘quvchiga](/blog/keys-express-school-avtomaktab/).
 
 Ta’lim yo‘nalishi bo‘yicha reklama kabinetlarimizdagi umumiy raqamlar (bular avtomaktabning o‘z raqami emas, ta’lim sohasining o‘rtachasi; savdo emas, reklama raqamlari):
 

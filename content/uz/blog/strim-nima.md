@@ -38,7 +38,7 @@ Kompyuterdan strim qilish uchun ko‘pincha [OBS Studio](/blog/obs-studio-biznes
 
 ## Level Marketing tajribasi: efirdan keyingi 30 daqiqa
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Efirga keladigan savollar va so‘rovlarni yo‘qotmaslik uchun bizdagi qoida oddiy: lidga 30 daqiqa ichida javob beriladi. Strimdan oldin kim chatni kuzatishi va kim qo‘ng‘iroq qilishini kelishib qo‘yishni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Efirga keladigan savollar va so‘rovlarni yo‘qotmaslik uchun bizdagi qoida oddiy: lidga 30 daqiqa ichida javob beriladi. Strimdan oldin kim chatni kuzatishi va kim qo‘ng‘iroq qilishini kelishib qo‘yishni maslahat beramiz.
 
 Ta’lim loyihalarida bepul birinchi qadam, masalan sinov darsi yoki master-klass, lidni bir necha barobar arzonlashtiradi: kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi $1.59. Ochiq efir ham shunday bepul qadam bo‘la oladi. Kurslar uchun auditoriya yig‘ish misoli: [Onlayn kurslar keysi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Efiringiz rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

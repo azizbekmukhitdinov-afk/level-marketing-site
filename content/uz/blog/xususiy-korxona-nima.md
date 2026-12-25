@@ -45,7 +45,7 @@ Asosiy farq: xususiy korxona yuridik shaxs va egasi bitta, YaTT — yuridik shax
 
 ## Level Marketing tajribasi: yakka egalik qilinadigan biznesda ariza yo‘qolmasin
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi. Bitta egasi bor korxonada asosiy xavf — hamma ish bir odamda to‘planishi: u ishlab chiqarish bilan band bo‘lsa, reklamadan kelgan mijoz javobsiz qoladi. Ichki standartimiz lidga 30 daqiqa ichida javob berishdir va shu muddatni mayda biznes egalariga ham tavsiya qilamiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi. Bitta egasi bor korxonada asosiy xavf — hamma ish bir odamda to‘planishi: u ishlab chiqarish bilan band bo‘lsa, reklamadan kelgan mijoz javobsiz qoladi. Ichki standartimiz lidga 30 daqiqa ichida javob berishdir va shu muddatni mayda biznes egalariga ham tavsiya qilamiz.
 
 Jarayonimiz oltita bosqichdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Kichik korxona ham shu ketma-ketlikni soddalashtirib qo‘llashi mumkin: avval hozirgi savdo raqamini yozib oling, keyin oylik maqsad qo‘ying. O‘z CRM tizimimizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni eslatadi; sizga oddiy jadval va eslatma ham yetarli boshlanish bo‘ladi. Reklama va arizalaringizni tekshirib olishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

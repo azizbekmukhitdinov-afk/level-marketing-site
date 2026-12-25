@@ -69,7 +69,7 @@ Real: yangi lidga 1 daqiqada birinchi javob, 3–4 ta saralovchi savol, ish vaqt
 
 ## Level Marketing tajribasi: sotuv bo‘limiga lid qanday yetib boradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Reklama bilan lid olamiz, lekin sotuv bo‘limi shu lidni nima qilishi natijani hal qiladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Reklama bilan lid olamiz, lekin sotuv bo‘limi shu lidni nima qilishi natijani hal qiladi.
 
 Shuning uchun o‘z ichki qoidamiz: lidga 30 daqiqa ichida javob. O‘z CRM’imizda ham AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bundan tashqari, o‘zimizning taxminan 3 000 ta reklama videomizni yozib chiqib, hook rate, hold rate va lid narxini solishtirganmiz; shunday tahlil bo‘lim ishida ham ishlaydi: avval hamma narsani yozib oling, keyin solishtiring.
 

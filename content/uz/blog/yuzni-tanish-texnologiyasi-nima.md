@@ -38,7 +38,7 @@ Kameralar arzonlashdi, telefonlarda yuz bilan ochish odatiy holga aylandi, onlay
 
 ## Level Marketing tajribasi: texnologiyadan oldin ishonch
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bilan ishonchli hamkorlik qilamiz. Mijoz ma’lumotini kim va nima uchun olayotganini aniq yozing, shunda odam formani tinchroq to‘ldirishi mumkin. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, asosiy qismi lid-formali reklama — ya’ni odamdan ism va telefon so‘raydigan reklama.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bilan ishonchli hamkorlik qilamiz. Mijoz ma’lumotini kim va nima uchun olayotganini aniq yozing, shunda odam formani tinchroq to‘ldirishi mumkin. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, asosiy qismi lid-formali reklama — ya’ni odamdan ism va telefon so‘raydigan reklama.
 
 Maslahatimiz: yuz yoki boshqa sezgir ma’lumot so‘rasangiz, shaklning o‘zida maqsad, saqlash muddati va rad etish yo‘lini yozing hamda yuzsiz muqobil taklif qiling. Ariza qabul qilish tartibingizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

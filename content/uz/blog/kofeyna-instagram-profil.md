@@ -77,7 +77,7 @@ Mavsumiy highlights’ni mavsum tugagach arxivga o‘tkazing. Qish menyusi yozda
 
 ## Level Marketing tajribasi: kofeyna profili xaritadagi nuqtaga olib keladi
 
-Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz, shuning uchun kofeynaning kundalik ritmi bizga tanish. Umuman olganda biz Toshkentdagi marketing agentligimiz: uch yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet.
+Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz, shuning uchun kofeynaning kundalik ritmi bizga tanish. Umuman olganda biz Toshkentdagi marketing agentlikmiz: uch yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet.
 
 Kofeyna kabi joyda profilning vazifasi bitta: odamni telefondan chiqarib, xaritadagi nuqtaga olib kelish. Bundan uchta amaliy qoida kelib chiqadi.
 

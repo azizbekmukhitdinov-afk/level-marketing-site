@@ -54,7 +54,7 @@ Guruh va kanal izohlarida avtomatik spam akkauntlar ko‘p. Yangi a’zoga chekl
 
 ## Level Marketing tajribasi: mijozga hurmat
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 25 dan ortiq mutaxassis ishlaydi va 30 dan ortiq brend bizga ishonadi. Biz uchun aloqa mijoz so‘raganida yordam berishdan boshlanadi: reklama orqali qiziqish bildirgan odam lid bo‘ladi va unga 30 daqiqa ichida javob berishga harakat qilamiz. So‘ramagan odamga ommaviy xabar yuborish bizning tavsiyamizga kirmaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 25 dan ortiq mutaxassis ishlaydi va 30 dan ortiq brend bizga ishonadi. Biz uchun aloqa mijoz so‘raganida yordam berishdan boshlanadi: reklama orqali qiziqish bildirgan odam lid bo‘ladi va unga 30 daqiqa ichida javob berishga harakat qilamiz. So‘ramagan odamga ommaviy xabar yuborish bizning tavsiyamizga kirmaydi.
 
 Maslahatimiz: bazani “kim rozi bo‘lgan” ustuni bilan yuriting va sotuvchiga oddiy qoida bering — rad javobi kelsa, bir xil odamni qayta bezovta qilmang. Bu shikoyatlarni kamaytiradi va raqamingizning obro‘sini saqlaydi. Reklama rejangizda ruxsatga asoslangan kanallarni [bepul auditda](/ariza/) ko‘rib chiqamiz. Tashqi audit paytida biz avvalo ariza qayerdan kelayotgani va unga kim javob berayotganini ko‘rishni foydali deb bilamiz. Bu kichik tartib keyingi reklama natijasini ham aniqroq o‘qishga yordam beradi.
 

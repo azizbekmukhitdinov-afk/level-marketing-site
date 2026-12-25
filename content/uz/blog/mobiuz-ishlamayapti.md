@@ -60,7 +60,7 @@ Parolni o‘zgartirgan bo‘lsangiz, o‘z parolingizni yozing. Telefondagi «Be
 
 ## Level Marketing tajribasi: bitta aloqaga bog‘lanib qolmang
 
-Biz Toshkentdagi Level Marketing agentligimiz, reklama kabinetlarimizda 600 000 dollardan ortiq budjet boshqarganmiz. Lid-forma reklamalarimizda bitta ariza o‘rtacha ta’limda $1,59, klinikalarda $0,49 turadi. Bu ariza narxi, sotuv emas: ariza qoldirgan odamga ulana olmasangiz, shu pul zoye ketadi.
+Biz Toshkentdagi Level Marketing agentlikmiz, reklama kabinetlarimizda 600 000 dollardan ortiq budjet boshqarganmiz. Lid-forma reklamalarimizda bitta ariza o‘rtacha ta’limda $1,59, klinikalarda $0,49 turadi. Bu ariza narxi, sotuv emas: ariza qoldirgan odamga ulana olmasangiz, shu pul zoye ketadi.
 
 Reklama ishga tushgan kunlarda e’londagi raqamga boshqa operatordan sinov qo‘ng‘irog‘i qilish ham foydali: nosozlikni mijozdan oldin bilasiz.
 

@@ -83,7 +83,7 @@ Sayt-vizitka tuzilmasi: sarlavha (kim va kimga), 3 ta xizmat, 3 ta ish namunasi 
 
 ## Level Marketing tajribasi: vizitka va shaxsiy brend
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 30+ brend va 25+ mutaxassis (target, SMM, video, analitika) bilan. Eksperti va shaxsiy brendli mijozlar bilan ham 5 tadan ortiq loyihada ishlaganmiz. Quyida vizitkaga ham mos keladigan maslahatlar.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 30+ brend va 25+ mutaxassis (target, SMM, video, analitika) bilan. Eksperti va shaxsiy brendli mijozlar bilan ham 5 tadan ortiq loyihada ishlaganmiz. Quyida vizitkaga ham mos keladigan maslahatlar.
 
 Birinchi qoida: vizitka — tanishuvning oxiri emas, davomining boshi. Vizitkada QR yoki Telegram bo‘lmasa, odamga keyingi qadamni qilish qiyin bo‘ladi va vizitka yo‘qoladi. Shuning uchun biz har bir bosma materialda bitta aniq harakatni qoldirishni tavsiya qilamiz: ariza formasi, Telegram yoki qo‘ng‘iroq.
 

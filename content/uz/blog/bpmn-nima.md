@@ -57,7 +57,7 @@ Har qanday ishni chizish shart emas. Haftada ko‘p takrorlanadigan, ikki va und
 
 ## Level Marketing tajribasi: sxema qaysi joyda pul tejaydi
 
-Biz Level Marketing — 3 yillik Toshkent agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Marketingda eng ko‘p chizishga arziydigan jarayon — reklamadan kelgan arizaning yo‘li. Unda odatda ikki tomon bor: reklamani yurituvchi jamoa va arizani qabul qiluvchi sotuv bo‘limi. BPMN tilida bu ikki yo‘lak, orasidagi topshirish esa eng nozik nuqta.
+Biz Level Marketing — 3 yillik Toshkent agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Marketingda eng ko‘p chizishga arziydigan jarayon — reklamadan kelgan arizaning yo‘li. Unda odatda ikki tomon bor: reklamani yurituvchi jamoa va arizani qabul qiluvchi sotuv bo‘limi. BPMN tilida bu ikki yo‘lak, orasidagi topshirish esa eng nozik nuqta.
 
 Ariza narxi soha bo‘yicha keskin farq qiladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi ta’limda $1,59, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Bu reklama ko‘rsatkichlari, sotuv emas. Har bir javobsiz ariza — shu pulning bekorga ketishi, shuning uchun sxemaga «30 daqiqada javob bo‘lmasa» degan taymer hodisasini qo‘yishni maslahat beramiz.
 

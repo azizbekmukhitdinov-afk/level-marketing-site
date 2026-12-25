@@ -74,7 +74,7 @@ Formula: chegara soati = auditoriya soati × 0,25. 60 soatda bu 15 soat. Chegara
 
 ## Level Marketing tajribasi: kabinetni haftada bir marta ko‘ring
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. HEMIS’ni yaratmaymiz va unga xizmat ko‘rsatmaymiz. Ammo ta’lim bozorini reklama tomondan yaxshi bilamiz: portfelimizda maktab, o‘quv markazi, kurs va murabbiylardan iborat 25 dan ortiq loyiha bor, reklama kabinetlarimizda ta’limga qariyb $146 000 sarflanib, taxminan 92 000 lid olingan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. HEMIS’ni yaratmaymiz va unga xizmat ko‘rsatmaymiz. Ammo ta’lim bozorini reklama tomondan yaxshi bilamiz: portfelimizda maktab, o‘quv markazi, kurs va murabbiylardan iborat 25 dan ortiq loyiha bor, reklama kabinetlarimizda ta’limga qariyb $146 000 sarflanib, taxminan 92 000 lid olingan.
 
 Shu ishdan bitta qoida chiqqan: raqam faqat muntazam ko‘rilsa foyda beradi. Mijozlarga hisobotni oyda bir marta ofisida shaxsan ko‘rsatamiz, rejani fakt bilan yonma-yon qo‘yamiz. Talaba ham shunday qilsa bo‘ladi: har juma kuni uch ustunli qayd yuriting — fan, sababsiz soat, chegaragacha qolgan soat. Besh daqiqa ketadi, sessiya oldidan kutilmagan yangilik bo‘lmaydi.
 

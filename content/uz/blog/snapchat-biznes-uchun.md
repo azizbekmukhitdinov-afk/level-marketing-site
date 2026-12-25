@@ -60,7 +60,7 @@ TikTok bo‘yicha batafsil: [TikTok ochish 2026: akkaunt ochish va O‘zbekiston
 
 ## Level Marketing tajribasi: kanal tanlash va yosh auditoriya
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz va o‘z reklama videolarimizning taxminan 3 000 tasini ko‘rib chiqib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Kanal tanlash bo‘yicha maslahat: avval savdo allaqachon bo‘layotgan kanalni tartibga keltiring, keyin yangisini qo‘shing.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz va o‘z reklama videolarimizning taxminan 3 000 tasini ko‘rib chiqib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Kanal tanlash bo‘yicha maslahat: avval savdo allaqachon bo‘layotgan kanalni tartibga keltiring, keyin yangisini qo‘shing.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi: ta’limda $1,59, klinikalarda $0,49, elektronika do‘konlarida $0,39. Bu Meta’dagi lid formali reklamaning raqamlari, sotuv emas. Ulardan amaliy xulosa: agar Instagram va Facebook’da hali lid qabul qilish tizimingiz tayyor bo‘lmasa (30 daqiqa ichida javob, CRM, qo‘ng‘iroq), yangi kanal faqat tartibsizlikni ko‘paytiradi. Biz lidga 30 daqiqa ichida javob berishni qoida deb hisoblaymiz.
 

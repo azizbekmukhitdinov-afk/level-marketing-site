@@ -37,7 +37,7 @@ Zarar qaror avtomatik bo‘lganda katta. Lidlarga ball qo‘yadigan tizim ayrim 
 
 ## Level Marketing tajribasi: hududlar bo‘yicha raqamlarni ajratish
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor. Reklama kabinetlarimizdagi ma’lumot «o‘rtacha» bilan cheklanmasligini ko‘rsatadi: mebel bo‘yicha viloyatlarda lid narxi taxminan 0,4, Toshkentda 2 dollar atrofida, ko‘chmas mulkda esa aksincha, butun mamlakat 1,29, viloyatlar 2,75 dollar.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. Reklama kabinetlarimizdagi ma’lumot «o‘rtacha» bilan cheklanmasligini ko‘rsatadi: mebel bo‘yicha viloyatlarda lid narxi taxminan 0,4, Toshkentda 2 dollar atrofida, ko‘chmas mulkda esa aksincha, butun mamlakat 1,29, viloyatlar 2,75 dollar.
 
 Agar AI butun ma’lumotni bitta o‘rtacha deb baholasa, qaysidir hududni «qimmat» yoki «yaroqsiz» deb noto‘g‘ri chiqarib tashlashi mumkin. Maslahatimiz: AI xulosasini hudud, til va mahsulot bo‘yicha ajratib solishtiring va bitta segment bo‘yicha qaror qilishdan oldin odam tekshirsin. [Bepul auditga yoziling](/ariza/) — ma’lumotlaringizni birga ko‘ramiz.
 

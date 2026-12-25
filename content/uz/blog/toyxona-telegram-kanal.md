@@ -94,7 +94,7 @@ Qo‘shimcha namuna: [Telegram kanal uchun kontent-reja](/blog/telegram-kontent-
 
 ## Level Marketing tajribasi: kanal sotuv qadami sifatida
 
-Biz — Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz va to‘yxona shu tajribaga yaqin: mijoz oldindan band qiladi, qaror ko‘p kishida va xizmatni mehmon baholaydi.
+Biz — Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz va to‘yxona shu tajribaga yaqin: mijoz oldindan band qiladi, qaror ko‘p kishida va xizmatni mehmon baholaydi.
 
 To‘yxona uchun aniq lid narxi keltirmaymiz: bu yo‘nalishda ishonchli o‘rtacha raqamimiz yo‘q, shuning uchun o‘ylab topilgan son yozmaymiz. Amaliyotdan chiqqan qoidalarni aytamiz.
 

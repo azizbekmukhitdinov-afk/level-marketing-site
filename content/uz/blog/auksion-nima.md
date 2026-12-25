@@ -54,7 +54,7 @@ Keyin muddatlarni taqvimga qo‘ying: ariza qabuli tugashi, savdo vaqti, to‘lo
 
 ## Level Marketing tajribasi: lot sotishda e’lon ham ishlaydi
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta’da $600 000 dan ortiq reklama byudjetini boshqarganmiz. Auksionda g‘olib bo‘lgan uskuna yoki mulk bilan biznes boshlagan tadbirkor keyin mijoz topishi kerak bo‘ladi, va shu yerda reklama hisobi boshlanadi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta’da $600 000 dan ortiq reklama byudjetini boshqarganmiz. Auksionda g‘olib bo‘lgan uskuna yoki mulk bilan biznes boshlagan tadbirkor keyin mijoz topishi kerak bo‘ladi, va shu yerda reklama hisobi boshlanadi.
 
 Reklama kabinetlarimizda ko‘chmas mulk va qurilish bo‘yicha lid-forma arizasining o‘rtacha narxi $2,02, butun mamlakat bo‘ylab $1,29, viloyatlarda $2,75. Elektronika va asbob do‘konlarida esa $0,39. Bu farqdan qoida chiqadi: byudjetni nishaga qarab rejalashtiring, o‘rtacha «bozor narxi»ga tayanmang. Arizaga 30 daqiqa ichida javob berishni standart qilib qo‘yishni maslahat beramiz, chunki sovigan mijozni qaytarish qiyin.
 

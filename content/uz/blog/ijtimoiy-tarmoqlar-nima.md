@@ -41,7 +41,7 @@ Yana bir muhim narsa — javob tartibi. Kim, qaysi soatlarda direkt va izohlarni
 
 ## Level Marketing tajribasi: platforma emas, auditoriya narxni belgilaydi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Meta (Instagram va Facebook) reklama kabinetlarimizdagi lead-forma ma’lumotlari bo‘yicha lid narxi nishaga qarab keskin farq qiladi:
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Meta (Instagram va Facebook) reklama kabinetlarimizdagi lead-forma ma’lumotlari bo‘yicha lid narxi nishaga qarab keskin farq qiladi:
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

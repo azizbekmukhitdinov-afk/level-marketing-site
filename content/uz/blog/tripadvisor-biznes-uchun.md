@@ -59,7 +59,7 @@ Quyidagi raqamlar **shartli misol**. Oyiga 300 mehmon keladi deylik, ularning 3 
 
 ## Level Marketing tajribasi: reytingni mehmon so‘rovi bilan bog‘lash
 
-Biz Level Marketing agentligimiz, Toshkentda 3 yildan beri ishlaymiz: bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend ishonadi. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz, turizm bo‘yicha esa 5 ta loyiha bor.
+Biz Level Marketing agentlikmiz, Toshkentda 3 yildan beri ishlaymiz: bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend ishonadi. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz, turizm bo‘yicha esa 5 ta loyiha bor.
 
 Mehmon biznesida reyting va reklama bir-biriga bog‘liq: reklama yangi mehmonni olib keladi, lekin u ishonchni sharhlardan oladi. Shuning uchun reklama va sharhlarni bitta reja ichida yuritgan ma’qul.
 

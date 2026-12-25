@@ -119,7 +119,7 @@ Oxirgi ikki savol matndan muhimroq: reklamada va peshtaxtada turlicha shart isho
 
 ## Level Marketing tajribasi: elektronika do‘konlari reklamasi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis bor, 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis bor, 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz.
 
 Elektronika va asbob-uskunalar do‘konlari bilan 5 dan ortiq loyiha qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-formali reklamaning bu sohadagi lid narxi taxminan $0,39 (≈ $12 000 sarf, ≈ 30 000 lid), nasiya taklif qilinganda $0,16–0,47 oralig‘ida bo‘ldi.
 

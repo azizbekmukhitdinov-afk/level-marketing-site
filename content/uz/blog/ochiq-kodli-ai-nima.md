@@ -54,7 +54,7 @@ Solishtirish formulasi: oylik o‘z server xarajati = (uskuna narxi ÷ 36 oy) + 
 
 ## Level Marketing tajribasi: avval vazifa, keyin model
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis bor. AI bizda kundalik ishning bir qismi: CRM’dagi yordamchi qo‘ng‘iroqlar sifatini tekshiradi, qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor. AI bizda kundalik ishning bir qismi: CRM’dagi yordamchi qo‘ng‘iroqlar sifatini tekshiradi, qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Bizning maslahat: modelni «ochiqmi yoki yo‘q» savolidan emas, qaysi ishni qanchalik yaxshi bajarishidan boshlab tanlang. O‘zbekcha matn sifati modeldan modelga farq qiladi, shuning uchun o‘z mahsulotingiz bo‘yicha 20 ta haqiqiy savol tuzib, ikki-uch modelga bering va javoblarni sotuvchingiz baholasin.
 

@@ -65,7 +65,7 @@ O‘zbekistonlik sotuvchi kabineti [seller.ozon.uz](https://seller.ozon.uz) manz
 
 ## Level Marketing tajribasi: do‘kon egasi kirishni o‘z qo‘lida saqlasin
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 30 dan ortiq brend bizga ishonadi. Reklama ishlaydigan kunda kabinetga kirolmay qolish qimmat tushadi: e’lon pul sarflaydi, savollarga esa javob beradigan odam yo‘q. Biz o‘z jarayonimizda arizaga 30 daqiqada javob beramiz, marketpleysda ham shunga yaqin muddat qo‘yishni maslahat beramiz.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz va 30 dan ortiq brend bizga ishonadi. Reklama ishlaydigan kunda kabinetga kirolmay qolish qimmat tushadi: e’lon pul sarflaydi, savollarga esa javob beradigan odam yo‘q. Biz o‘z jarayonimizda arizaga 30 daqiqada javob beramiz, marketpleysda ham shunga yaqin muddat qo‘yishni maslahat beramiz.
 
 Amaliy tekshiruv, chorakda bir marta: akkauntga bog‘langan raqam kimniki, pochta tasdiqlanganmi, qurilmalar ro‘yxatida ketgan xodimning telefoni qolmaganmi. Raqam kompaniya nomidagi SIM bo‘lsa, yo‘qotish xavfi kamayadi. Ozon reklamasi va tashqi trafikni birga rejalashtirish kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

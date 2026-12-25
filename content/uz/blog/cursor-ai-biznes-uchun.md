@@ -101,7 +101,7 @@ Qiyoslash uchun: [AI xarajatlari](/blog/ai-xarajatlari/) maqolasida boshqa AI ob
 
 ## Level Marketing tajribasi: AI vositalarini ishga qo‘yishda nimani o‘rgandik
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
 
 AI bilan ishlashdan quyidagi xulosalarni beramiz:
 

@@ -76,7 +76,7 @@ Nusxa ko‘chirish mumkin bo‘lgan tugma matnlari: “Sinov darsga yozilish”,
 
 ## Level Marketing tajribasi: kurs saytiga reklama olib kelganda nima ko‘rinadi
 
-Biz Toshkentda ishlaydigan marketing agentligimiz: jamoamizda 25 dan ortiq mutaxassis bor. Ta’lim yo‘nalishida 25 dan ortiq loyiha tajribasini to‘plaganmiz va u bilan saytga oid xulosalarni bo‘lishamiz.
+Biz Toshkentda ishlaydigan marketing agentlikmiz: jamoamizda 25 dan ortiq mutaxassis bor. Ta’lim yo‘nalishida 25 dan ortiq loyiha tajribasini to‘plaganmiz va u bilan saytga oid xulosalarni bo‘lishamiz.
 
 Quyida shu yo‘nalishdagi o‘rtacha raqamlar keltirilgan; ular Meta lid-forma reklamalaridan olingan, reklama kabinetlarimiz bo‘yicha, 2026-yil noyabrgacha:
 

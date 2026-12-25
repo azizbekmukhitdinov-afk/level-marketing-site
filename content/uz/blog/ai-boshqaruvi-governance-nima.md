@@ -43,7 +43,7 @@ Xavfi yuqori qatorlarda AI hech qachon yakka o‘zi qaror qilmaydi.
 
 ## Level Marketing tajribasi: AI yordamchi, lekin javobgarlik odamda
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis bor. O‘z CRM tizimimizda AI yordamchi ishlaydi: sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bundan chiqadigan amaliy maslahatimiz: AI’ga “nazoratchi yordamchi” rolini bering, hukm chiqaruvchi rolini emas. Uning eslatmasi ish boshlash uchun signal, xodimga baho esa suhbatni eshitib beriladi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor. O‘z CRM tizimimizda AI yordamchi ishlaydi: sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bundan chiqadigan amaliy maslahatimiz: AI’ga “nazoratchi yordamchi” rolini bering, hukm chiqaruvchi rolini emas. Uning eslatmasi ish boshlash uchun signal, xodimga baho esa suhbatni eshitib beriladi.
 
 Ikkinchi maslahat: har bir AI vazifasi uchun bitta egasi bo‘lsin. Reklama kabinetlarida biz 600 000 dollardan ortiq byudjetni boshqarganmiz va oylik hisobotni mijoz ofisida shaxsan topshiramiz — raqam ortida aniq odam turganda savolga javob topiladi. AI bilan ham xuddi shunday tartib qulay. Mijoz oqimini tartibga solmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

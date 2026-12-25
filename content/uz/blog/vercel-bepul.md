@@ -67,7 +67,7 @@ Xizmat shartlariga ko‘ra, Hobby va sinov Pro’da Vercel kontentingizni AI mod
 
 ## Level Marketing tajribasi: hosting tejami reklama byudjetidan kichik
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarimizda 600 000 dollardan ortiq byudjet. Reklama yuritadigan biznes uchun maslahatimiz aniq: tijorat sahifasini bepul rejada ushlab turmang.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarimizda 600 000 dollardan ortiq byudjet. Reklama yuritadigan biznes uchun maslahatimiz aniq: tijorat sahifasini bepul rejada ushlab turmang.
 
 Sabab oddiy hisobda: ta’limda kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,59 (Meta lid-forma, 2026-yil noyabrgacha). Kampaniya kunlari sayt to‘xtab qolsa, $20 tejash uchun o‘nlab arizani yo‘qotasiz. Yana bir qoida: ariza forma ishlayotganini har kampaniya oldidan telefondan sinang va kelgan lidga 30 daqiqada javob bering. Sahifa va reklamani birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

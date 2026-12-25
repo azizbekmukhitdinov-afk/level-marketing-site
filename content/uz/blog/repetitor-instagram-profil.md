@@ -84,7 +84,7 @@ Mini-darslar ekspert ishonchini yaratadi; ularni Reels sifatida ham qo‘ying. R
 
 ## Level Marketing tajribasi: ta’lim sohasi profili va birinchi qadam
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz (maktab, o‘quv markaz, kurs, trener). Bu raqamlar o‘quv markazlari bo‘yicha, yakka repetitor bo‘yicha emas, shuning uchun ularni faqat yo‘nalish sifatida o‘qing:
 

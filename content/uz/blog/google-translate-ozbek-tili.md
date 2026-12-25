@@ -58,7 +58,7 @@ Xitoy, turk yoki Yevropa ta’minotchisi bilan yozishda o‘zbekchadan to‘g‘
 
 ## Level Marketing tajribasi: o‘zbek va rus tilidagi reklama
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50+ loyiha, Meta kabinetlarida 600 000 dollardan ortiq byudjet, 25+ mutaxassis (target, SMM, video, analitika).
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50+ loyiha, Meta kabinetlarida 600 000 dollardan ortiq byudjet, 25+ mutaxassis (target, SMM, video, analitika).
 
 Tarjima ta’limda ko‘p kerak bo‘ladi: til markazi, kurs, maktab har ikki tilda reklama beradi. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, 2026-yil noyabrgacha; bu reklama raqami, sotuv emas):
 

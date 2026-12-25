@@ -82,7 +82,7 @@ Profil va aktual bo‘limi: [To‘yxona Instagram profil](/blog/toyxona-instagra
 
 ## Level Marketing tajribasi: reja zalning band sanasiga qanday bog‘lanadi
 
-Biz — Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet tajribasi. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz, to‘yxona esa shu tajribaga yaqin: band qilish oldindan bo‘ladi, qarorni bir necha kishi qiladi.
+Biz — Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet tajribasi. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz, to‘yxona esa shu tajribaga yaqin: band qilish oldindan bo‘ladi, qarorni bir necha kishi qiladi.
 
 Bu yo‘nalishda ishonchli o‘rtacha lid narxi raqamimiz yo‘q, shuning uchun to‘yxona uchun son keltirmaymiz. Tajribamizdan chiqqan qoidalar quyidagicha.
 

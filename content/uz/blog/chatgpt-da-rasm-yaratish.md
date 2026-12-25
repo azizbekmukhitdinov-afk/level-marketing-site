@@ -98,7 +98,7 @@ Kvadrat qavsdagi joylarni o‘zingizniki bilan almashtiring. Umumiy qoidalar: [P
 
 ## Level Marketing tajribasi: rasm kreativi nega ishlamaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Chiroyli rasm sotuvni o‘zi hal qilmaydi: birinchi soniya va aniq taklif muhim.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Chiroyli rasm sotuvni o‘zi hal qilmaydi: birinchi soniya va aniq taklif muhim.
 
 Faktlarga qaraymiz. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bundan amaliy qoida: ko‘rinadigan birinchi kadr va birinchi so‘zlar tomoshabinni ushlab turishi kerak. AI bilan yaratilgan fon yoki rasm ham shu sinovdan o‘tishi kerak: u e’tiborni tortadimi va taklifni tushuntiradimi?
 

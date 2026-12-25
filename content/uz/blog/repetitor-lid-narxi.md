@@ -63,7 +63,7 @@ Reklama tilini tanlash haqida [Repetitor target reklamasi: sozlash, byudjet va 5
 
 ## Level Marketing tajribasi: ta’lim sohasida lid narxi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama kabinetlarida $600 000 dan ortiq byudjet bilan. Jamoamizda 25+ mutaxassis (target, SMM, video, analitika) ishlaydi. Quyidagi raqamlar Meta lid-forma reklamalarining reklama kabinetlarimiz bo‘yicha o‘rtachasi (bu sotuv emas, reklama raqamlari). Ta’lim yo‘nalishida 25+ loyihamiz bor, bunga maktab, o‘quv markazi, kurs va trenerlar kiradi:
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama kabinetlarida $600 000 dan ortiq byudjet bilan. Jamoamizda 25+ mutaxassis (target, SMM, video, analitika) ishlaydi. Quyidagi raqamlar Meta lid-forma reklamalarining reklama kabinetlarimiz bo‘yicha o‘rtachasi (bu sotuv emas, reklama raqamlari). Ta’lim yo‘nalishida 25+ loyihamiz bor, bunga maktab, o‘quv markazi, kurs va trenerlar kiradi:
 
 | Ta’lim, o‘rtacha | Qiymat |
 |---|---|

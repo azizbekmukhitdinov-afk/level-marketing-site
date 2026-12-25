@@ -62,7 +62,7 @@ O‘zbek tilida AI ko‘pincha so‘zma-so‘z tarjima qiladi: gap tuzilishi rus
 
 ## Level Marketing tajribasi: matn video va reklamada qanday sinaladi
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz. 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), Meta reklama kabinetlarida $600 000 dan ko‘p byudjet.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz. 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), Meta reklama kabinetlarida $600 000 dan ko‘p byudjet.
 
 Matnning sifati bizda taxmin emas, raqam bilan o‘lchanadi. O‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqdik: matnini transkripsiyaga aylantirdik va hook rate, hold rate hamda lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz aynan shu ishdan chiqqan. Bundan kopirayter uchun xulosa shu: birinchi gap va ritm “yozuvchi didi”dan emas, ko‘rilish va lid ma’lumotidan tekshiriladi.
 

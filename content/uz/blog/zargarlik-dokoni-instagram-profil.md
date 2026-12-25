@@ -81,7 +81,7 @@ Profilga eng yaxshi uchta postni biriktiring: 1) «Tillani qanday tekshirish ker
 
 ## Level Marketing tajribasi: ishonch kerak bo‘lgan nishalarda profil
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Zargarlik, kiyim va bolalar mahsulotlari kabi nishalarda 5 dan ortiq loyiha bilan ishlaganmiz. Zargarlik bo‘yicha o‘rtacha lid narxini keltirmaymiz — bu nishada ishonchli raqamimiz yo‘q, bizda faqat tajriba va jarayon.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Zargarlik, kiyim va bolalar mahsulotlari kabi nishalarda 5 dan ortiq loyiha bilan ishlaganmiz. Zargarlik bo‘yicha o‘rtacha lid narxini keltirmaymiz — bu nishada ishonchli raqamimiz yo‘q, bizda faqat tajriba va jarayon.
 
 Tajribadan chiqadigan qoida: qimmat va kam xarid qilinadigan mahsulotda profil — savdoning birinchi ekrani. Odam reklamani ko‘rib profilga kiradi, shuning uchun reklamadan oldin profilni tartibga soling: ism, bio, aktual va 9 post. Ish jarayonimiz olti bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Reels’ni 48 soat ichida tayyorlaymiz, lidga 30 daqiqada javob beramiz.
 

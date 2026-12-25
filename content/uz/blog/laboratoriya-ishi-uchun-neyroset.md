@@ -84,7 +84,7 @@ Mahsulot nomlari, tarif narxlari va bepul limitlar tez o‘zgaradi, shuning uchu
 
 ## Level Marketing tajribasi: o‘quv markazlari reklamasidan olingan raqamlar
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan ishlaymiz. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lead-forma reklamalari, 2026-yil noyabrgacha), bu sotuv emas, reklama raqamlari:
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan ishlaymiz. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lead-forma reklamalari, 2026-yil noyabrgacha), bu sotuv emas, reklama raqamlari:
 
 | Ko‘rsatkich | Ta’lim sohasi |
 |---|---|

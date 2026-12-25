@@ -86,7 +86,7 @@ To‘ldirilgan misol: «Maqsad: qo‘ng‘iroq qilinmagan arizalar ro‘yxati. K
 
 ## Level Marketing tajribasi: katta ma’lumotni agentga ishonib topshirishdan oldin
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
 
 Antigravity’ning ma’lumotlar skripti kabi ishi bizga tanish: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Bunday hajmni qo‘lda ko‘rib bo‘lmaydi. Bundan olingan dars sizga ham foydali: avval qaysi ko‘rsatkich bo‘yicha qaror qilishingizni yozib qo‘ying, keyin agentdan hisob-kitob so‘rang. Savol aniq bo‘lmasa, chiroyli jadval ma’nosiz bo‘lib chiqadi.
 

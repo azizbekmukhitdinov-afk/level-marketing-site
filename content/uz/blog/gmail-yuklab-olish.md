@@ -53,7 +53,7 @@ Kompyuterda Gmail’ni oflayn ishlatish mumkin, lekin faqat Chrome’ning oddiy 
 
 ## Level Marketing tajribasi: ilovani kimning telefoniga o‘rnatish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Biznesda ariza, reklama hisobi xabarlari va domen eslatmalari ko‘pincha pochtaga keladi, shuning uchun bu yerda savol «qanday o‘rnatish» emas, «kim ko‘radi».
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Biznesda ariza, reklama hisobi xabarlari va domen eslatmalari ko‘pincha pochtaga keladi, shuning uchun bu yerda savol «qanday o‘rnatish» emas, «kim ko‘radi».
 
 Maslahatimiz: ish pochtasini kompaniya nomida oching, uni mas’ul xodimning telefoniga qo‘shing va bildirishnomani faqat muhim xatlar uchun yoqing. Telefonga ekran qulfi qo‘ying, xodim ketganda parolni almashtiring. O‘zimizda lidga 30 daqiqa ichida javob berish me’yor qilingan: xat bitta odamning jim turgan telefonida qolsa, bu me’yor bajarilmaydi. Arizalar qayerda yo‘qolayotganini birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

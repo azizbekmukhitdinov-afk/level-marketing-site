@@ -97,7 +97,7 @@ Hisob: postlarda (90 − 40) × 12 = 600 daqiqa, varaqalarda (120 − 50) × 2 =
 
 ## Level Marketing tajribasi: ekspert sahifasi bilan ishlash
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bilan. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bilan. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Ekspertlar, ya’ni shifokor, yurist va psixologlar bilan ishlash tajribamiz alohida yo‘nalish: 5 dan ortiq shaxsiy brend loyihamiz bor. Bizning tavsiyamiz: mijoz kameradagi odamga ishonadi, shablonga emas. Shuning uchun AI ni ssenariy yozishda emas, g‘oya tartibga solishda ishlating, hook esa haqiqiy mijoz savolidan kelsin. Hook va video uzunligi bo‘yicha qoidalarimiz esa o‘z reklamamizning taxminan 3 000 ta videosini matnga aylantirib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirgan tahlildan chiqqan.
 

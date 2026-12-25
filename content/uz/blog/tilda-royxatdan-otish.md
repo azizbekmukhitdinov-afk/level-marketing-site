@@ -51,7 +51,7 @@ Shuning uchun .uz manzilni mahalliy ro‘yxatdan o‘tkazuvchidan oling va keyin
 
 ## Level Marketing tajribasi: saytdan oldin savol bitta
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama saytga odam olib kelgach, natija dizayndan ko‘ra bitta savolga bog‘liq bo‘ladi: ariza kimga va qancha vaqtda yetib boradi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Reklama saytga odam olib kelgach, natija dizayndan ko‘ra bitta savolga bog‘liq bo‘ladi: ariza kimga va qancha vaqtda yetib boradi.
 
 Tilda’da ro‘yxatdan o‘tgan kuni quyidagini qiling. Bitta sahifa, bitta taklif, ikki maydonli forma: ism va telefon. Formani o‘zingiz to‘ldirib, xabar kimning telefoniga tushishini tekshiring. Sotuvchi arizaga tez javob bermasa, chiroyli sahifa ham foyda bermaydi: biz o‘z ishimizda lidga 30 daqiqa ichida javob berish qoidasiga amal qilamiz. Sahifa tuzilishi uchun [ariza olib keladigan landing](/blog/landing-sahifa/) maqolasini oching. Saytingizni reklama bilan birga ko‘rib chiqishni istasangiz, [bepul audit uchun yozing](/ariza/).
 

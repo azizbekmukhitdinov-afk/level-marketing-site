@@ -85,7 +85,7 @@ ChatGPT ovozli rejimida suhbat mashqi markazga ham yordam beradi: [ChatGPT ovozl
 
 ## Level Marketing tajribasi: ilova o‘rniga arizani nima olib keladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti. Ta’lim sohasida 25 dan ortiq loyiha bor, ularning ichida til maktablari ham.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti. Ta’lim sohasida 25 dan ortiq loyiha bor, ularning ichida til maktablari ham.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha), ta’limda arizaning narxi $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4.
 

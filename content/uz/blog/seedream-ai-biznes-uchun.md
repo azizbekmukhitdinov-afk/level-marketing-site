@@ -55,7 +55,7 @@ Sayt interfeysi ingliz tilida. Promptni ingliz tilida yozish odatda barqarorroq;
 
 ## Level Marketing tajribasi: kreativ va reklama natijasi orasidagi masofa
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika) bor va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan 50+ loyiha ortida turamiz. Rasm generatori kreativni arzon qiladi, ammo lid narxini niche belgilaydi. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, bu reklama ko‘rsatkichlari, sotuv emas):
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika) bor va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan 50+ loyiha ortida turamiz. Rasm generatori kreativni arzon qiladi, ammo lid narxini niche belgilaydi. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, bu reklama ko‘rsatkichlari, sotuv emas):
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

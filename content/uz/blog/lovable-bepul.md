@@ -53,7 +53,7 @@ Har javob ostidagi menyuda («More options») o‘sha xabarga qancha kredit ketg
 
 ## Level Marketing tajribasi: bepul sahifa bilan reklama boshlash kerakmi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yil ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama boshlaganda muammo ko‘pincha sahifaning chiroyida emas, taklifning aniqligida bo‘ladi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yil ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama boshlaganda muammo ko‘pincha sahifaning chiroyida emas, taklifning aniqligida bo‘ladi.
 
 Maslahat: Free’da yasalgan sahifa g‘oyani 5–10 kishiga ko‘rsatish uchun yetadi. Reklamaga pul qo‘yishdan oldin formaga sinov arizasi yuborib, qayerga tushishini tekshiring va mas’ul odam belgilang: biz arizaga 30 daqiqada javob beramiz. Sahifada «Edit with Lovable» belgisi qolishi brendingizga zarar qiladimi, o‘zingiz hal qiling. Ilova yasash imkoni bo‘lsa ham, birinchi navbatda sahifaga kim kirishi va u nimani xohlashini yozib oling: shu bitta jumla keyingi so‘rovlarni va kredit sarfini kamaytiradi. Taklif va reklamani birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

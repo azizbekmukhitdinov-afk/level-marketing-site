@@ -58,7 +58,7 @@ Rossiya bo‘yicha xizmatning rasmiy bayonotini topmadik. Shuning uchun «blokla
 
 ## Level Marketing tajribasi: ish to‘xtamasligi uchun zaxira
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi va Reels’ni 48 soat ichida chiqaramiz. Muddat qisqa bo‘lganda bitta stok xizmatiga tayanish xavfli. Shuning uchun maslahatimiz oddiy:
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va Reels’ni 48 soat ichida chiqaramiz. Muddat qisqa bo‘lganda bitta stok xizmatiga tayanish xavfli. Shuning uchun maslahatimiz oddiy:
 
 - tez-tez ishlatiladigan fon va belgilarni litsenziyasi bilan papkada saqlang;
 - mahsulotning o‘z suratlari zaxirasi bo‘lsin, telefonda ham bo‘ladi;

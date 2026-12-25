@@ -66,7 +66,7 @@ CapCut Pro narxi mintaqa, qurilma va aksiyaga qarab o‘zgaradi: rasmiy [narx sa
 
 ## Level Marketing tajribasi: montaj dasturi emas, tezlik va hook
 
-Biz Toshkentdagi marketing agentligimiz va 3 yildan beri reklama videolari bilan ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlaymiz.
+Biz Toshkentdagi marketing agentlikmiz va 3 yildan beri reklama videolari bilan ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlaymiz.
 
 Taxminan 3 000 ta o‘z reklama videomizni yozma matnga aylantirib, birinchi soniyalarda ushlab qolish, videoni ko‘rib chiqish va ariza narxini solishtirganmiz. Amaliy xulosamiz: dastur o‘rnatish montajning eng oson qismi. Videoning natijasini ko‘proq boshlanishi va uzunligi haqidagi qarorlar belgilaydi, shuning uchun CapCut’ni ochishdan oldin birinchi jumlani yozib oling va bitta videoga bitta fikr qoldiring.
 

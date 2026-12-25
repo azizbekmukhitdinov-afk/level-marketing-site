@@ -49,7 +49,7 @@ Yaxshi xabarda bitta maqsad, bitta tugma va aniq vaqt bo‘ladi. Ismni ishlating
 
 ## Level Marketing tajribasi: baza reklamaning davomi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama odamni bir marta keltiradi, baza esa keyingi aloqa imkonini beradi. Shu bois biz mijozlarga onlayn kurslar misolidagi kabi egalik qilinadigan kanal qurishni foydali deb bilamiz — [onlayn kurslar keysi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasida Telegram auditoriyasi qanday to‘plangani ko‘rsatilgan.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama odamni bir marta keltiradi, baza esa keyingi aloqa imkonini beradi. Shu bois biz mijozlarga onlayn kurslar misolidagi kabi egalik qilinadigan kanal qurishni foydali deb bilamiz — [onlayn kurslar keysi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasida Telegram auditoriyasi qanday to‘plangani ko‘rsatilgan.
 
 Maslahatimiz: rassilkani “hammaga bir xil” qilib yubormang. Bazani kamida uchga ajrating — yangi ariza, sotib olgan, uzoq javob bermagan — va har biriga boshqa matn yozing. Yuborishdan oldin o‘zingizga sinov xabari yuboring. Reklamadan kelgan kontaktni bazaga qanday olish mumkinligini [bepul auditda](/ariza/) ko‘rsatamiz. Muhim jihat shuki, baza o‘z-o‘zidan sotmaydi: kim javob beradi va qachon, shuni oldindan hal qilish kerak.
 

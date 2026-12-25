@@ -75,7 +75,7 @@ Raqamlar shartli. O‘zingiznikini qo‘yib hisoblang: bu va’da emas, qaror us
 
 ## Level Marketing tajribasi: o‘z raqamimiz va qo‘shni sohalar
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ta’mirlash sohasi bo‘yicha alohida lid narxini e’lon qilmaymiz: ishonchli ma’lumot yetarli emas. Shuning uchun qo‘shni sohalarni keltiramiz. Bu reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha narxi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ta’mirlash sohasi bo‘yicha alohida lid narxini e’lon qilmaymiz: ishonchli ma’lumot yetarli emas. Shuning uchun qo‘shni sohalarni keltiramiz. Bu reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha narxi, sotuv emas.
 
 | Soha | Bizdagi loyihalar | O‘rtacha lid narxi |
 |---|---|---|

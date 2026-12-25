@@ -49,7 +49,7 @@ YandexGPT vs ChatGPT qiyosida yutuq vazifaga bog‘liq. Rus tilidagi do‘konlar
 
 ## Level Marketing tajribasi: AI tanlashda reklama raqamlari
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. AI vositalarini ham o‘z ishimizda sinaymiz: o‘zimizning 3000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajriba bir narsani o‘rgatdi: AI matn yozadi, lekin qaysi matn ishlashini faqat reklama testi ko‘rsatadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. AI vositalarini ham o‘z ishimizda sinaymiz: o‘zimizning 3000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajriba bir narsani o‘rgatdi: AI matn yozadi, lekin qaysi matn ishlashini faqat reklama testi ko‘rsatadi.
 
 Rus tilidagi vositani tanlashdan oldin o‘zingizdan so‘rang: mijozim qaysi tilda yozadi? Lid-forma reklamalarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (reklama kabinetlarimiz bo‘yicha, 2026-yil noyabrgacha) quyida; bular reklama raqamlari, sotuv emas.
 

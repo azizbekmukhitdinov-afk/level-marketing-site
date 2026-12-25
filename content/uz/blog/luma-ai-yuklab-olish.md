@@ -64,7 +64,7 @@ Luma uchun rasmiy telefon raqamini topmadik. App Store’dagi ishlab chiquvchi j
 
 ## Level Marketing tajribasi: yuklashdan oldin vazifa
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va ilovani emas, vazifani birinchi qo‘yishni maslahat beramiz. Telefonga o‘rnatishdan oldin bitta jumla yozing: «mahsulot suratidan 5 soniyalik fon kadri kerak». Shunda bepul urinishlar behuda ketmaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz va ilovani emas, vazifani birinchi qo‘yishni maslahat beramiz. Telefonga o‘rnatishdan oldin bitta jumla yozing: «mahsulot suratidan 5 soniyalik fon kadri kerak». Shunda bepul urinishlar behuda ketmaydi.
 
 Reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz, shuning uchun aytamiz: AI kadr haqiqiy tovar, narx va odamlarning o‘rnini bosmaydi, u faqat ssenariydagi bo‘sh joyni to‘ldiradi. Organik videoda real mahsulot bilan ishlagan misol [iTOPS keysi](/blog/keys-itops/). Qaysi kadr sizga kerakligini bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

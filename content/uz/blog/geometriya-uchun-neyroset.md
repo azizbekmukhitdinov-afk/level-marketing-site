@@ -132,7 +132,7 @@ Tejash katta emas, chunki asosiy vaqt tekshiruvga ketadi. Va shunday bo‘lishi 
 
 ## Level Marketing tajribasi: o‘quv markazi va lid narxi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Geometriya yoki matematika bo‘yicha repetitor va markazlar bilan ishlaganda ta’lim nishasining raqamlari muhim.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Geometriya yoki matematika bo‘yicha repetitor va markazlar bilan ishlaganda ta’lim nishasining raqamlari muhim.
 
 Bizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) ishlaydi va har oy hisobotni mijozning ofisida shaxsan taqdim etamiz. O‘quv markazi uchun qoida: arizalarni har bir kurs bo‘yicha alohida hisoblang. Geometriya tayyorlov kursi va, aytaylik, til kursi bir xil lid narxi bermaydi: til maktablarida lid odatda 2–4 dollar atrofida, shuning uchun bitta umumiy raqamga qarab qaror qilmang.
 

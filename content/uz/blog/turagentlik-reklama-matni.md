@@ -111,7 +111,7 @@ Narx «kishi boshiga» yoki «xona uchun» ekanini har doim yozing: noaniqlik mi
 
 ## Level Marketing tajribasi: turizmda reklama matni
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz va shu tajribadan bitta xulosani aytamiz: turizmda matn lidni emas, ishonchni sotadi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz va shu tajribadan bitta xulosani aytamiz: turizmda matn lidni emas, ishonchni sotadi.
 
 Shuning uchun bu niche uchun lid narxi raqamini keltirmaymiz: yetarli ishonchli statistika yo‘q, «lid $1 turadi» deb va’da berish esa yolg‘on bo‘lardi. Muhimi — lid-formaga so‘rov qoldirgan odamga tez javob berish. Bizning standartimiz: lidga 30 daqiqa ichida javob; turizmda bu ayniqsa muhim, chunki odam bir vaqtda 3–4 agentlikka yozadi.
 

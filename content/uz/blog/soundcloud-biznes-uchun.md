@@ -87,7 +87,7 @@ Pleyer sahifaga tashqi skript qo‘shadi, shuning uchun sahifa tezligi biroz tus
 
 ## Level Marketing tajribasi: audio va video kontent uchun yagona qoida
 
-Biz — Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor va 50 dan ortiq loyihada Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Bu raqamlar reklama byudjetiga tegishli, sotuv natijasi emas.
+Biz — Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor va 50 dan ortiq loyihada Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Bu raqamlar reklama byudjetiga tegishli, sotuv natijasi emas.
 
 Audio kontent uchun bitta amaliy qoida: ovoz rolikning yarmi. Biz 3 000 ga yaqin o‘z reklama videolarimizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz — hook, ya’ni ochilish soniyalari reklamada alohida baholanadigan ko‘rsatkich. Shuning uchun diktor namunasini tasdiqlayotganda birinchi soniyalarni alohida tinglang: eshituvchi kim va nima haqida gapirilayotganini darhol tushunyaptimi?
 

@@ -68,7 +68,7 @@ Obuna arziydi, agar har kuni ko‘p variant yasaydigan bo‘lsangiz. Reklama vid
 
 ## Level Marketing tajribasi: reklamaga musiqa tanlash
 
-Biz Toshkentdagi marketing agentligimiz: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqani oxirida emas, ssenariy bilan birga tanlashni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqani oxirida emas, ssenariy bilan birga tanlashni maslahat beramiz.
 
 Udio’dan «qanday kayfiyat kerak» degan namunani ko‘rsatish uchun foydalansa bo‘ladi, reklamaga ketadigan fayl esa litsenziyali manbadan bo‘lsin. Brief tuzayotganda to‘rt narsani yozing: video necha soniya, kayfiyat qanday, vokal kerakmi va musiqa diktor ovozi ostida qoladimi. Diktorli videoda sokin, vokalsiz variant so‘rang. Mijozga ikki xil namuna ko‘rsating, shunda «menga yoqmadi» degan gap aniq tanlovga aylanadi. Tanlangan trekning litsenziyasi va sotib olingan sanasini loyiha papkasida saqlang.
 

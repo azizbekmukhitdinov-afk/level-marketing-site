@@ -47,7 +47,7 @@ Agar reklama qimmatlashsa, taktikani almashtirasiz: matn, video, auditoriya. Str
 
 ## Level Marketing tajribasi: rejani taktikaga aylantirish
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha bilan shug‘ullanganmiz. Ishimiz olti bosqichli tartibda boradi: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va yangi nuqta. Bunda strategiya alohida bosqich, reklama ishga tushishi esa keyingi qadam.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyiha bilan shug‘ullanganmiz. Ishimiz olti bosqichli tartibda boradi: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va yangi nuqta. Bunda strategiya alohida bosqich, reklama ishga tushishi esa keyingi qadam.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar taktika strategiyaga bog‘liqligini ko‘rsatadi. Ta’lim yo‘nalishida ariza narxi Toshkentda taxminan $1.27, viloyatlarda $2.13; bepul birinchi qadam (sinov darsi, master-klass) arizani bir necha baravar arzonlashtiradi. Bundan amaliy maslahat: avval kimga va qayerda sotishni hal qiling, keyin taklif va reklama sozlamasini tanlang. Bu raqamlar reklama arizalari narxi, sotuv emas. Rejangizni tekshirib chiqishimiz uchun [bepul auditga yoziling](/ariza/).
 

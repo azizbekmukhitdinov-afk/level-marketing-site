@@ -29,7 +29,7 @@ API — eng toza yo‘l: ma’lumot egasi o‘zi ruxsat bergan formatda beradi. 
 
 ## Misol: narx monitoringi (shartli)
 
-Toshkentdagi asbob-uskuna do‘koni 200 ta tovarni kuzatmoqchi, deylik. Dastur haftada bir marta ochiq sahifadan narxni yozib, jadvalga sana bilan qo‘shadi. Menejer 5 foizdan katta o‘zgarishlarni ko‘radi va narxni o‘zi qaror qiladi. Qo‘lda bir tovarga 1 daqiqa ketsa, 200 ta tovar haftasiga 3 soatdan ortiq; yiliga 160 soatga yaqin vaqt tejaladi. Bu shartli hisob.
+Toshkentdagi asbob-uskuna do‘koni 200 ta tovarni kuzatmoqchi, deylik. Dastur haftada bir marta ochiq sahifadan narxni yozib, jadvalga sana bilan qo‘shadi. Menejer 5 foizdan katta o‘zgarishlarni ko‘radi va narxni o‘zi qaror qiladi. Qo‘lda bir tovarga 1 daqiqa ketsa, 200 ta tovar haftasiga 3 soatdan ortiq; yiliga taxminan 170 soat vaqt tejaladi. Bu shartli hisob.
 
 ## Qonuniy va axloqiy chegaralar
 
@@ -41,7 +41,7 @@ Yig‘ilgan jadval darrov ishlatishga tayyor bo‘lmaydi. Bir xil mahsulot turli
 
 ## Level Marketing tajribasi: ma’lumot qarorga aylanishi kerak
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. O‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, boshlanishi ushlab turishi va lid narxini solishtirganmiz — qoidalarimiz shu tahlildan chiqqan. Saboq: ma’lumot yig‘ishning o‘zi yetarli emas, avval qaysi qaror uchun kerakligini yozish kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor. O‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, boshlanishi ushlab turishi va lid narxini solishtirganmiz — qoidalarimiz shu tahlildan chiqqan. Saboq: ma’lumot yig‘ishning o‘zi yetarli emas, avval qaysi qaror uchun kerakligini yozish kerak.
 
 Maslahat: parsing boshlashdan oldin “bu jadvalni kim, qachon ko‘radi va nimani o‘zgartiradi?” degan savolga javob bering. Javob bo‘lmasa, avtomatlashtirish keraksiz fayllar yig‘adi. Reklama ma’lumotlaringizni tahlil qilishni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

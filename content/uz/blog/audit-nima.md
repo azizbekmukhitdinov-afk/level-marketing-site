@@ -79,7 +79,7 @@ Kichik biznesda ichki audit bo‘limi kerak emas. Uning vazifasini egasi oyda ik
 
 ## Level Marketing tajribasi: marketing auditi qanday tekshiriladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ichida 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Moliyaviy audit bizning ish emas, lekin marketing auditida mantiq bir xil: «reklama ishlayapti» degan gap dalil bilan tekshiriladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Moliyaviy audit bizning ish emas, lekin marketing auditida mantiq bir xil: «reklama ishlayapti» degan gap dalil bilan tekshiriladi.
 
 Ishimiz olti bosqichda boradi va birinchisi brif hamda «A nuqta»: hozir qancha ariza keladi, qanchaga tushadi va ulardan nechtasi bilan gaplashilgan. Shu uch raqamsiz keyingi hisobotni hech narsaga solishtirib bo‘lmaydi.
 

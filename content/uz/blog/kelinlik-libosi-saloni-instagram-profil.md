@@ -118,7 +118,7 @@ Kelin salonga borishni rejalashtiradi, shuning uchun profilda quyidagilar bo‘l
 
 ## Level Marketing tajribasi: profil reklamadan oldin tayyor bo‘lsin
 
-Biz Level Marketing, Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyihamiz bor. Kelinlik salonlari uchun lid narxi raqamini keltirmaymiz: ishonchli ma’lumot yo‘q.
+Biz Level Marketing, Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyihamiz bor. Kelinlik salonlari uchun lid narxi raqamini keltirmaymiz: ishonchli ma’lumot yo‘q.
 
 Profil bo‘yicha qoidalarimiz:
 

@@ -74,7 +74,7 @@ Qaror shu: server sozlay oladigan odam, bir nechta manba va sayt trafigi bo‘ls
 
 ## Level Marketing tajribasi: lid narxi trekerdan oldin qayerdan keladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Amaliyotda trekerdan oldin to‘g‘ri savol boshqa: lid qancha turadi va u sotuvga aylandimi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Amaliyotda trekerdan oldin to‘g‘ri savol boshqa: lid qancha turadi va u sotuvga aylandimi.
 
 O‘z reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha) lid narxi nishaga qarab keskin farq qiladi. Bu reklama raqamlari, sotuv emas:
 

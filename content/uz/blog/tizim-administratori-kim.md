@@ -57,7 +57,7 @@ Har bir qism uchun model, sotib olingan sana va kafolat muddati yozilgan ro‘yx
 
 ## Level Marketing tajribasi: hisoblar kimda ekanini bilish
 
-Biz Toshkentdagi 3 yillik Level Marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishongan. Marketing ishida ko‘pincha domen, sayt, reklama kabineti, sahifa va CRM kirishlari bir necha odamda bo‘ladi. Shuning uchun har kompaniyaga kirish huquqlari ro‘yxatini yuritishni maslahat beramiz: tizim, egasi, kimda qanday huquq bor va ketgan xodim uchun yopilgan sana.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishongan. Marketing ishida ko‘pincha domen, sayt, reklama kabineti, sahifa va CRM kirishlari bir necha odamda bo‘ladi. Shuning uchun har kompaniyaga kirish huquqlari ro‘yxatini yuritishni maslahat beramiz: tizim, egasi, kimda qanday huquq bor va ketgan xodim uchun yopilgan sana.
 
 Muhim aktivlarni xodimning shaxsiy pochtasiga emas, kompaniya manziliga ochish kerak. Administrator bo‘lsa, ro‘yxatni u yuritadi; bo‘lmasa, egasi yoki menejer. Reklama kabinetlari va ariza yo‘lingiz tartibini [bepul auditda ko‘rib chiqamiz](/ariza/). Bu ro‘yxatni har chorakda bir marta ko‘rib chiqish yetarli bo‘ladi va xodim almashganda katta asqotadi. Yangi xodim kelganda yoki ketganda ro‘yxat shu kuniyoq yangilansin.
 

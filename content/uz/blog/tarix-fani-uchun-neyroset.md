@@ -101,7 +101,7 @@ Natija: 5 ta da’vodan 4 tasi tasdiqlandi, bittasi (iqtibos) olib tashlandi. Va
 
 ## Level Marketing tajribasi: ta’lim va sayohat sohasida kontent
 
-Ta’lim raqamlaridan boshlaymiz. Biz Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihamiz bo‘lgan.
+Ta’lim raqamlaridan boshlaymiz. Biz Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihamiz bo‘lgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrigacha):
 

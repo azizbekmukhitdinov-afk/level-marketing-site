@@ -102,7 +102,7 @@ Natijani telefon ekranida, ovozi yoqilgan va o‘chirilgan holda ko‘ring: ko�
 
 ## Level Marketing tajribasi: Reels va montaj tartibi
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, asoschi 6 yildan beri marketingda. Reels’ni 48 soat ichida tayyorlaymiz.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, asoschi 6 yildan beri marketingda. Reels’ni 48 soat ichida tayyorlaymiz.
 
 Ikki fakt montaj qarorlariga ta’sir qiladi. Birinchisi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video uzunligi qoidalarimiz shu tahlildan chiqqan. Ikkinchisi: ish 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shuning uchun montajni strategiyadan keyin boshlang.
 

@@ -87,7 +87,7 @@ Xulosa: o‘rtacha (7,85) mediana (6) dan katta, chunki 18 va 25 kunlik ikki vaz
 
 ## Level Marketing tajribasi: doska tezlikni ko‘rsatadi, tezlikni yaratmaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) va 50 dan ortiq loyiha. Kontent jarayoni bo‘yicha amaliy qoida: doskaga ustun qo‘shishdan oldin har ustunga muddat belgilang.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) va 50 dan ortiq loyiha. Kontent jarayoni bo‘yicha amaliy qoida: doskaga ustun qo‘shishdan oldin har ustunga muddat belgilang.
 
 Bizda Reels 48 soat ichida tayyorlanadi. Bunday muddat doskada “Montaj” va “Tasdiq” ustunlariga ham alohida soat sifatida yoziladi: agar kartochka “Tasdiq”da 24 soatdan ortiq tursa, aybdor ustun darrov ko‘rinadi. Mijoz tasdig‘i ko‘pincha eng uzun kutish bo‘ladi, shuning uchun uni alohida ustun qiling.
 

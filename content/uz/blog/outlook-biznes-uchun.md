@@ -74,7 +74,7 @@ Namuna sozlama (shartli):
 
 ## Level Marketing tajribasi: pochta va tezkor javob bir-biriga bog‘liq
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarganmiz. Shu tajribadan bitta aniq xulosa: reklama lidni olib keladi, lekin lid birinchi javobga qarab «issiq» yoki «sovuq» bo‘ladi. Shuning uchun lid xabari tushadigan manzil va uni kuzatuvchi odam reklamaning o‘zi kabi muhim.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarganmiz. Shu tajribadan bitta aniq xulosa: reklama lidni olib keladi, lekin lid birinchi javobga qarab «issiq» yoki «sovuq» bo‘ladi. Shuning uchun lid xabari tushadigan manzil va uni kuzatuvchi odam reklamaning o‘zi kabi muhim.
 
 Bizning ichki qoidamiz — lidga 30 daqiqa ichida javob berish. Pochta bu qoidaga qanday bog‘lanadi: forma xabari ulashilgan umumiy qutiga tushsa va telefonda bildirishnoma yoqilgan bo‘lsa, javob muddati qisqaradi; xabar bitta xodimning shaxsiy Gmail’ida qolib ketsa, u ta’tilga chiqqanda lid yo‘qoladi.
 

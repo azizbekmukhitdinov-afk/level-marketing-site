@@ -42,7 +42,7 @@ Shartli misol: kichik mebel ustaxonasida buyurtmalar Telegram’da adashib ketad
 
 ## Level Marketing tajribasi: vosita emas, muddat intizomi
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz, 25 dan ortiq mutaxassis bilan 30 dan ortiq brendga ishlaymiz. Reels’larni 48 soatda tayyorlash va lidga 30 daqiqa ichida javob berish — bizning qoidalarimiz. Ishimiz olti bosqichda ketadi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 30 dan ortiq brendga ishlaymiz. Reels’larni 48 soatda tayyorlash va lidga 30 daqiqa ichida javob berish — bizning qoidalarimiz. Ishimiz olti bosqichda ketadi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Shu tajribadan maslahat: qaysi vositani olsangiz ham, har bir ishda bitta mas’ul va bitta sana bo‘lsin. Jamoada bir nechta odam mas’ul bo‘lgan kartochka odatda hech kimniki emas. Avval qog‘ozda bosqichlaringizni yozing, keyin ularni ustunlarga aylantiring. Jarayoningizni ko‘rib chiqish va reklamangizni tekshirtirish uchun [bepul audit arizasi](/ariza/) qoldiring.
 

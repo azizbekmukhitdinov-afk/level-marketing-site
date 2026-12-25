@@ -59,7 +59,7 @@ Agar o‘zingiz mijozlaringizning sharhlarini suratga olmoqchi bo‘lsangiz, o�
 
 ## Level Marketing tajribasi: yulduzchalar o‘rniga nimani tekshirishni taklif qilamiz
 
-Biz Toshkentdagi marketing agentligimiz, uch yildan beri ishlaymiz, jamoada 25+ mutaxassis bor, bizga 30+ brend ishonadi. Bizdan sharhlar haqida so‘rashganda, soxtalashtirish qiyin bo‘lgan uchta narsaga qarashni taklif qilamiz.
+Biz Toshkentdagi marketing agentlikmiz, uch yildan beri ishlaymiz, jamoada 25+ mutaxassis bor, bizga 30+ brend ishonadi. Bizdan sharhlar haqida so‘rashganda, soxtalashtirish qiyin bo‘lgan uchta narsaga qarashni taklif qilamiz.
 
 **Biz bilan qancha ishlashadi.** Mutaxassislarimiz bonusi mijoz hamkorlikni uzaytirish-uzaytirmasligiga bog‘liq. Shuning uchun biz uchun asosiy sharh — yulduzcha yoki chiroyli so‘z emas, balki mijozning shartnomani uzaytirishi. E’lon qilingan keyslardan muddatlar misoli: elektr asboblar do‘koni TEH bilan 15 oy, 2024-yil avgustidan 2025-yil oktabrigacha ishladik; AutoRobot deteyling markazi bilan — 8 oy; psixologiya kursi eksperti bilan — 6 oydan ortiq.
 

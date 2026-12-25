@@ -54,7 +54,7 @@ Telefonda avval Safari yoki Chrome’da midjourney.com’ni oching. Do‘konlard
 
 ## Level Marketing tajribasi: mijoz ishi bitta xizmatga bog‘lanmasin
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz; jamoada 25+ mutaxassis, Reels roliklarini 48 soatda tayyorlaymiz. Shunday qisqa muddatda bitta vositaning to‘xtab qolishi butun ish jadvalini suradi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz; jamoada 25+ mutaxassis, Reels roliklarini 48 soatda tayyorlaymiz. Shunday qisqa muddatda bitta vositaning to‘xtab qolishi butun ish jadvalini suradi.
 
 Amaliy maslahat: reklama uchun kerakli rasmlarni topshirish kunida emas, kamida bir kun oldin yarating; tanlangan variantni darrov o‘z diskingizga yuklab, so‘rov matnini yoniga yozib qo‘ying. Zaxira reja ham bo‘lsin: tovarning oddiy fotosi va matnli maketi AI’siz ham e’longa yaraydi. Reklamada eng muhimi taklif va haqiqiy mahsulot ko‘rinishi. Obuna uchun kim javobgar va to‘lov xatlari qaysi pochtaga kelishini oldindan belgilang: rad etilgan to‘lov haqidagi xabar begona pochtada qolib ketishi oson. E’lonlaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

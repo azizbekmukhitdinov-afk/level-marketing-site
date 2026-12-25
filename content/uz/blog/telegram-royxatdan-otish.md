@@ -57,7 +57,7 @@ Kod uchun yordam kerak bo‘lsa, [Telegram FAQ](https://telegram.org/faq)’dagi
 
 ## Level Marketing tajribasi: biznes uchun qaysi raqam
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ichida 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Ro‘yxatdan o‘tishda bir qaror keyin qimmatga tushadi — akkaunt kimning raqamida ochiladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Ro‘yxatdan o‘tishda bir qaror keyin qimmatga tushadi — akkaunt kimning raqamida ochiladi.
 
 Maslahatimiz: mijozlar uchun akkauntni kompaniya raqamida oching, sim-karta egasini rahbar qiling va ikki bosqichli parolni darhol qo‘ying. Reklamadan kelgan ariza xodimning shaxsiy Telegramiga tushsa, u ketganda suhbatlar ham ketadi. Arizaga javobni bizda 30 daqiqa ichida berish odat, buning uchun akkauntga kim qarashi oldindan kelishilgan bo‘lishi kerak.
 

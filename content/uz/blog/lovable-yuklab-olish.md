@@ -66,7 +66,7 @@ Bepul tarifda kod faqat o‘qiladi, tahrirlash va butun `.zip` pullikda. Ish to�
 
 ## Level Marketing tajribasi: ilova o‘rnatishdan oldin nimani hal qilish kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Oldini olish kerak bo‘lgan xato: kod va akkaunt bitta odamning shaxsiy pochtasida qolib ketishi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Oldini olish kerak bo‘lgan xato: kod va akkaunt bitta odamning shaxsiy pochtasida qolib ketishi.
 
 Shu sabab maslahatimiz:
 

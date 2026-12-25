@@ -67,7 +67,7 @@ Obunani bir oy sinab, necha marta Pro elementga tayanganingizni sanang. Ko‘p b
 
 ## Level Marketing tajribasi: bepul shablon reklamaga ruxsat emas
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, Reels’ni 48 soatda tayyorlaymiz va 3 000 ga yaqin o‘z reklama videomizni tahlil qilganmiz. Biznes uchun eng katta tuzoq suv belgisi emas, huquq.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, Reels’ni 48 soatda tayyorlaymiz va 3 000 ga yaqin o‘z reklama videomizni tahlil qilganmiz. Biznes uchun eng katta tuzoq suv belgisi emas, huquq.
 
 CapCut’ning [material litsenziyasiga](https://www.capcut.com/clause/material-license-agreement) ko‘ra reklamada faqat tijorat foydalanishiga ruxsat etilgan deb belgilangan materiallarni ishlatsa bo‘ladi. Aralashtirilsa, tayyor video faqat shaxsiy foydalanish uchun hisoblanadi. Oddiy “Sounds” musiqasi brendni reklama qilishga yaramaydi (“Commercial Sounds” esa faqat CapCut va TikTok doirasida), tibbiyot va farmatsevtika reklamasiga esa bu materiallar umuman yaramaydi.
 

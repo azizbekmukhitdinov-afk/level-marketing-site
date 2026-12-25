@@ -64,7 +64,7 @@ Ekrandagi xabarni aniq yozib oling yoki suratga oling: yordam markaziga murojaat
 
 ## Level Marketing tajribasi: cheklov biznesingiz uchun nimani anglatadi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘zbekistondagi mijoz uchun biz e’tiborni asosan Meta reklamasiga qaratamiz: kabinetlarimizda $600 000 dan ortiq byudjet o‘tgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘zbekistondagi mijoz uchun biz e’tiborni asosan Meta reklamasiga qaratamiz: kabinetlarimizda $600 000 dan ortiq byudjet o‘tgan.
 
 Nega bu muhim: bitta platforma yopilsa, unga qurilgan auditoriya bir kechada yo‘qoladi. Shuning uchun mijoz telefonini yoki arizasini o‘zingizda saqlang, faqat obunachi soniga tayanmang. Kreativlarni Meta reklamasida sinab ko‘rishdan oldin birinchi soniya, taklif va chaqiruvni aniq qiling: o‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilib shunga kelganmiz. Video qayerga joylanmasin, ariza kelgach javob tez bo‘lishi kerak.
 

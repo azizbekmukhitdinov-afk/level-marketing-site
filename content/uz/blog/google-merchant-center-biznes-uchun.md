@@ -88,7 +88,7 @@ Shartli misol. Do‘konda 120 ta tovar bor, feed ilk yuklanganda 18 tasi rad eti
 
 ## Level Marketing tajribasi: katalog tartibi reklama narxini tushiradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

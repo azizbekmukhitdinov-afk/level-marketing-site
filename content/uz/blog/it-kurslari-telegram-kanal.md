@@ -99,7 +99,7 @@ Tugmali post sozlamasi — [kanaldagi tugmali post](/blog/kanalda-tugmali-post/)
 
 ## Level Marketing tajribasi: kursdan kanalga, kanaldan arizaga
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 50 dan ortiq loyihada Meta reklamasida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 50 dan ortiq loyihada Meta reklamasida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma arizasi narxi, sotuv emas):
 

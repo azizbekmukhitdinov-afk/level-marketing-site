@@ -69,7 +69,7 @@ Keep every number, date, model name and unit unchanged.
 
 ## Level Marketing tajribasi: matn tezlik bilan birga ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Jamoamizda targetolog, SMM, video va analitik bo‘yicha 25 dan ortiq mutaxassis bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Jamoamizda targetolog, SMM, video va analitik bo‘yicha 25 dan ortiq mutaxassis bor.
 
 Ingliz tilidagi xatlar ko‘pincha B2B va ishlab chiqarishda kerak bo‘ladi (yetkazib beruvchilar, hamkorlar); bu sohada bizda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha; bu reklama raqami, sotuv emas):
 

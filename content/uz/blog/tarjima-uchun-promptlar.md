@@ -88,7 +88,7 @@ Jami 15–20 daqiqa. Bunda xatoning narxi ham hisobga olinadi: noto‘g‘ri yoz
 
 ## Level Marketing tajribasi: tarjima — bu mijozga javob tezligi va ishonch
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 30+ brend ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Reklama videolarini ham ommaviy tahlil qilganmiz: 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 30+ brend ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Reklama videolarini ham ommaviy tahlil qilganmiz: 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik.
 
 Tarjimaga bundan ikki qoida kelib chiqadi:
 

@@ -46,7 +46,7 @@ Oila ichida ham kelishuv yozma bo‘lsin. Shartnomani tuzishdan oldin quyidagila
 
 ## Level Marketing tajribasi: oilaviy do‘kon reklamasi qayerdan boshlanadi
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz. Uy-ro‘zg‘or va interyer yo‘nalishida portfelimizda 20 dan ortiq loyiha bor, ko‘plab oilaviy biznes aynan shu sohada. Meta lid-formalarida mebel va interyer bo‘yicha o‘rtacha ariza narxi $4,39 atrofida bo‘lgan, tayyor mebel va matraslarda esa $0,2–3; Direct’ga yozishma taxminan $1,2 turgan. Parda va uy tekstilida ariza $1,17, Toshkentda $0,81. Bu reklama narxlari, sotuv emas va sizda boshqacha chiqishi mumkin.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz. Uy-ro‘zg‘or va interyer yo‘nalishida portfelimizda 20 dan ortiq loyiha bor, ko‘plab oilaviy biznes aynan shu sohada. Meta lid-formalarida mebel va interyer bo‘yicha o‘rtacha ariza narxi $4,39 atrofida bo‘lgan, tayyor mebel va matraslarda esa $0,2–3; Direct’ga yozishma taxminan $1,2 turgan. Parda va uy tekstilida ariza $1,17, Toshkentda $0,81. Bu reklama narxlari, sotuv emas va sizda boshqacha chiqishi mumkin.
 
 Shuning uchun maslahatimiz: avval bitta mahsulot va bitta hududni tanlab, kichik byudjet bilan sinang. Oilada javob berish navbatini kelishib oling: kim qaysi soatda Direct va qo‘ng‘iroqlarga javob beradi. Kelgan har bir arizani daftarga emas, jadvalga yozing. Boshlang‘ich holatni ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

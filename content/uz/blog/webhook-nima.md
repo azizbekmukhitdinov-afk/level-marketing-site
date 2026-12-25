@@ -48,7 +48,7 @@ Kod yozmasdan ulash uchun konnektor xizmatlardan foydalanish mumkin, masalan [Al
 
 ## Level Marketing tajribasi: arizaga javob tezligi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Meta lid formalari bilan ishlaganda bir qoidaga amal qilamiz: lidga 30 daqiqa ichida javob berilishi kerak. Ariza CRM’ga qo‘lda ko‘chirilsa, bu muddat tez buziladi — shuning uchun avtomatik uzatish marketingning o‘zi kabi muhim.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Meta lid formalari bilan ishlaganda bir qoidaga amal qilamiz: lidga 30 daqiqa ichida javob berilishi kerak. Ariza CRM’ga qo‘lda ko‘chirilsa, bu muddat tez buziladi — shuning uchun avtomatik uzatish marketingning o‘zi kabi muhim.
 
 O‘quv markazlari bo‘yicha reklama kabinetlarimizda lid narxi o‘rtacha 1,59 dollar, ya’ni javobsiz qolgan har bir ariza uchun pul allaqachon sarflangan. CRM’imizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatib turadi. Maslahatimiz: webhook’ni ulagandan keyin har hafta bitta sinov arizasi yuboring va u qancha vaqtda menejer qo‘liga yetganini yozib boring. Reklama va arizalar yo‘lini birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

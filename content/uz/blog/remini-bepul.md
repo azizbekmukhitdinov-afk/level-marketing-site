@@ -63,7 +63,7 @@ Veb-versiyaning obunasi mobil ilovadan alohida; u suv belgisisiz yuklab olishni 
 
 ## Level Marketing tajribasi: bepul natijani mijozga ko‘rsatishdan oldin
 
-Biz Toshkentdagi marketing agentligimiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz, shuning uchun vizualga «chiroyli» emas, «ishlaydi» degan savol bilan qaraymiz. Maslahatimiz: bepul urinishni eng muhim uch rasmga sarflang, keyin asl va ishlangan nusxani yonma-yon qo‘yib, mijoz sizni «aldagan» demasligiga ishonch hosil qiling.
+Biz Toshkentdagi marketing agentlikmiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz, shuning uchun vizualga «chiroyli» emas, «ishlaydi» degan savol bilan qaraymiz. Maslahatimiz: bepul urinishni eng muhim uch rasmga sarflang, keyin asl va ishlangan nusxani yonma-yon qo‘yib, mijoz sizni «aldagan» demasligiga ishonch hosil qiling.
 
 Klinika, kosmetologiya va sartaroshlikda «keyin» rasmini AI bilan ravshanlashtirmang: bu xizmat natijasi emas, modelning taxmini. Mijozning yuzi bo‘lsa, roziligini oling.
 

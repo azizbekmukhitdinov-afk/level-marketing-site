@@ -59,7 +59,7 @@ Bir martalik nozik savol uchun vaqtinchalik suhbat (temporary chat) bor: u model
 
 ## Level Marketing tajribasi: akkaunt ochgandan keyingi birinchi ish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Bizning 6 bosqichli jarayonimiz brifdan, ya’ni «hozir qayerdamiz» savolidan boshlanadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Bizning 6 bosqichli jarayonimiz brifdan, ya’ni «hozir qayerdamiz» savolidan boshlanadi.
 
 AI’ga ham shu qoidani qo‘llang: ro‘yxatdan o‘tgach, birinchi so‘rovga biznesingiz haqida 5 qator yozing — nima sotasiz, kimga, qaysi shaharda, o‘rtacha chek qancha, mijoz nimadan shikoyat qiladi. Shundan keyingi javoblar umumiy gap bo‘lmaydi. Javobdagi narx, sana va qonun haqidagi gaplarni esa o‘zingiz tekshiring. Mijozlarning ismi va telefonini esa kiritmang: suhbatni keyin boshqalar ham ko‘rishi mumkin deb yozing. Yaxshi chiqqan so‘rovni saqlab, jamoaga bering. Reklamangiz qayerda pul yo‘qotayotganini bilmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

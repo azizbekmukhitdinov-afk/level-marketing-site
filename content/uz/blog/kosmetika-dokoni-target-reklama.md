@@ -49,7 +49,7 @@ Reklamada “teri muammosi bor sizga” kabi shaxsiy xususiyatga ishora qilmang 
 
 ## Level Marketing tajribasi: kosmetika kabi arzon chekli savdo uchun reklama
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Kosmetika uchun alohida lid narxi raqamini keltirmaymiz: bu soha bo‘yicha yetarli ishonchli statistika yo‘q va qo‘shni sohaning raqamini bu yerga ko‘chirish noto‘g‘ri bo‘lardi. Lekin umumiy tajribamizdan uch qoida bor.
 

@@ -82,7 +82,7 @@ Docs va Sheets fayllarida tarix boshqacha yuritiladi, shuning uchun muhim shartn
 
 ## Level Marketing tajribasi: fayllar tartibi reklamani tezlashtiradi
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Bunday jamoada tartibsiz fayl sekin, lekin qimmat yo‘qotish: Reels’ni 48 soatda tayyorlash va’dasi kerakli materialni tez topishga bog‘liq.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Bunday jamoada tartibsiz fayl sekin, lekin qimmat yo‘qotish: Reels’ni 48 soatda tayyorlash va’dasi kerakli materialni tez topishga bog‘liq.
 
 Uchta maslahatimiz bor. Birinchisi: xom material va tayyor kreativni ajrating, aks holda reklama kabinetiga eski versiya chiqib ketadi. Ikkinchisi: har faylning nomiga sana, kampaniya va g‘oyani yozing. Biz taxminan 3 000 ta o‘z reklama videomizni transkript qilib, hook rate, hold rate va lid narxi bilan taqqosladik. Bunday tahlil faqat nomlari tartibli arxiv bilan mumkin. Uchinchisi: ulashishda boshlang‘ich huquq «Viewer» bo‘lsin.
 

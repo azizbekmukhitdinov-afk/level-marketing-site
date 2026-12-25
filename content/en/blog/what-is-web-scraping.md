@@ -29,7 +29,7 @@ An API is the cleanest route because the data owner offers it in a permitted for
 
 ## Example: price monitoring (illustrative)
 
-Suppose a tool shop in Tashkent wants to follow 200 products. Once a week a program records prices from public pages and adds them to a table with the date. A manager sees changes above 5 percent and decides about the price. If each item takes a minute by hand, 200 items are over 3 hours a week, about 160 hours a year. The figures are illustrative.
+Suppose a tool shop in Tashkent wants to follow 200 products. Once a week a program records prices from public pages and adds them to a table with the date. A manager sees changes above 5 percent and decides about the price. If each item takes a minute by hand, 200 items are over 3 hours a week, about 170 hours a year. The figures are illustrative.
 
 ## Legal and ethical limits
 

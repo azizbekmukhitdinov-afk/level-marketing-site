@@ -71,7 +71,7 @@ Creator tarifida vebinar, landing va xat zanjiri bitta joyda: ro‘yxatdan o‘t
 
 ## Level Marketing tajribasi: xat — arizadan keyingi uchinchi qatlam
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Bu raqamlardan bitta xulosa: reklama arizani keltiradi, lekin sotuv ariza *keyin* nima bo‘lishiga bog‘liq.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Bu raqamlardan bitta xulosa: reklama arizani keltiradi, lekin sotuv ariza *keyin* nima bo‘lishiga bog‘liq.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma, 2026-yil noyabrgacha): ta’lim — $1,59, klinikalar — $0,49, B2B va ishlab chiqarish — $1,89, mebel va interyer — $4,39. Bular reklama raqamlari, sotuv emas.
 

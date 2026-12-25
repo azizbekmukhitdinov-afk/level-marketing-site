@@ -88,7 +88,7 @@ Ariza yig‘ish uchun: bot telefonni olgach, ma’lumot jadval yoki CRM’ga tus
 
 ## Level Marketing tajribasi: do‘kon savollari va arizaga qiziqish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz, Meta reklama byudjetlaridan $600 000 dan ortiq boshqarganmiz. Quyidagilar sotuv emas, reklama raqamlari: reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz, Meta reklama byudjetlaridan $600 000 dan ortiq boshqarganmiz. Quyidagilar sotuv emas, reklama raqamlari: reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari.
 
 Elektronika va asbob-uskuna do‘konlarida bitta ariza o‘rtacha $0,39 turadi, muddatli to‘lov yoqilganda $0,16–0,47 gacha tushadi. Mebel va interyerda esa o‘rtacha $4,39, interyer dizayni eng qimmat yo‘nalish. Bu bot uchun nimani anglatadi? Arizaning narxi niyaga qarab 10 baravar farq qiladi, shuning uchun bot to‘lovining oqlanishini ham «o‘z arizangiz narxi» bilan solishtirish kerak. Arzon arizada (elektronika) har bir mijozga bot sarflaydigan $0,075 sezilarli, qimmat arizada (mebel) esa ahamiyatsiz.
 

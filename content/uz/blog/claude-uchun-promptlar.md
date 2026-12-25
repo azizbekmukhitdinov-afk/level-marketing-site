@@ -116,7 +116,7 @@ Claude Code haqida batafsil: [Claude Code nima: dasturchisiz tadbirkor nima qura
 
 ## Level Marketing tajribasi: prompt — bu brif
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 50 dan ortiq loyiha va 30 dan ortiq brend. Ishimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Bu tartib promptga ham o‘tadi: prompt — bu brif. Brifda A nuqtasi (vaziyat va hujjat), maqsad (B nuqtasi) va o‘lchov bo‘lmasa, na odam, na model aniq ish qila olmaydi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 50 dan ortiq loyiha va 30 dan ortiq brend. Ishimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Bu tartib promptga ham o‘tadi: prompt — bu brif. Brifda A nuqtasi (vaziyat va hujjat), maqsad (B nuqtasi) va o‘lchov bo‘lmasa, na odam, na model aniq ish qila olmaydi.
 
 Uzun hujjatlar bilan ishlaydigan B2B va ishlab chiqarish bizning portfelimizda 10 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha lid narxi o‘rtacha ≈ 1,89 dollar (Toshkentda ≈ 2,18, viloyatlarda ≈ 1,33). B2B uchun ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Bu reklama raqamlari, sotuv emas.
 

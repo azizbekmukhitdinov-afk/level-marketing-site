@@ -94,7 +94,7 @@ Shartli misol: guruhda 20 o‘rin, 14 ta shartnoma allaqachon bor. Qolgan 6 o‘
 
 ## Level Marketing tajribasi: avtomaktab uchun kontent qanday ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markazi, kurslar, trener) 25 dan ortiq loyiha bilan ishlaganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markazi, kurslar, trener) 25 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda taxminan $1,59 (Toshkentda $1,27, viloyatlarda $2,13). Bu reklama raqami, sotuv emas. Undan kontent uchun uchta xulosa chiqadi:
 

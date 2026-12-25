@@ -74,7 +74,7 @@ Qo‘shimcha: “Toshkent” so‘zini ham qo‘shing — “Toshkentdan 30 daqi
 
 ## Level Marketing tajribasi: yaqin shaharda reklama narxi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Quyidagi raqamlar Chirchiq, Olmaliq yoki Angrenga emas — ular Toshkent va “viloyatlar” umuman uchun reklama kabinetlarimiz bo‘yicha ariza formasi o‘rtachalari. Bu reklama raqami, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Quyidagi raqamlar Chirchiq, Olmaliq yoki Angrenga emas — ular Toshkent va “viloyatlar” umuman uchun reklama kabinetlarimiz bo‘yicha ariza formasi o‘rtachalari. Bu reklama raqami, sotuv emas.
 
 | Soha | Toshkent | Viloyatlar | Butun mamlakat |
 |---|---|---|---|

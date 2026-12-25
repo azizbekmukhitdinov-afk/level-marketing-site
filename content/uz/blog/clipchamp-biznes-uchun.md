@@ -79,7 +79,7 @@ Qoida: ofisda Windows kompyuter bo‘lsa va tez, oddiy Reels kerak bo‘lsa Clip
 
 ## Level Marketing tajribasi: kichik biznes uchun video montaj
 
-Biz Level Marketing, Toshkentdagi marketing agentligimiz. Uch yil ichida 30 dan ortiq brend bizga ishondi, jamoada 25+ mutaxassis bor: target, SMM, video va analitika. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz (bu reklama raqami, sotuv emas).
+Biz Level Marketing, Toshkentdagi marketing agentlikmiz. Uch yil ichida 30 dan ortiq brend bizga ishondi, jamoada 25+ mutaxassis bor: target, SMM, video va analitika. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz (bu reklama raqami, sotuv emas).
 
 O‘zimizning taxminan 3 000 reklama videomizni matnga o‘girib, hook ko‘rilishi, ushlab turish va lid narxini solishtirdik. Shundan bitta amaliy xulosa: montaj dasturi emas, birinchi soniyalar va aniq taklif natijani hal qiladi. Shu sababli Clipchamp kabi bepul vosita bilan ham yaxshi video chiqadi, agar ssenariy to‘g‘ri bo‘lsa.
 

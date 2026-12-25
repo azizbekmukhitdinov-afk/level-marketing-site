@@ -50,7 +50,7 @@ Studiya ballar (credit) bilan ishlaydi: generatsiya narxi model va murakkablikka
 
 ## Level Marketing tajribasi: bepul rasm reklamaga kirishi uchun nima tekshiriladi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri 50 dan ortiq loyiha qilganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz. Shundan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri 50 dan ortiq loyiha qilganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz. Shundan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan.
 
 Maslahat: neyroset tanlashdan oldin uch savolga yozma javob oling. Bu xizmatdan O‘zbekistonda foydalanish shartnomada ko‘zda tutilganmi? Natijani reklamada ishlatsa bo‘ladimi? Fayl saqlanadimi va kim ko‘radi? Uchtasiga ham aniq javob bo‘lmasa, asbobni faqat g‘oya eskizi uchun ishlating, reklamada esa haqiqiy tovar fotosidan foydalaning. Sinov uchun yaratilgan rasmni mijozga yoki e’longa yuborishdan oldin papkada alohida «qoralama» deb belgilang, shunda u tasodifan reklamaga chiqib ketmaydi. Reklama ijodingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

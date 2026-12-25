@@ -63,7 +63,7 @@ Bir nechta videoni birdan olish mumkin: ro‘yxatda belgilab, tanlanganlarini MP
 
 ## Level Marketing tajribasi: fayl emas, tayyor jarayon
 
-Biz Toshkentdagi marketing agentligimiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz. Mijozlar uchun Reels’ni 48 soat ichida tayyorlash tartibimiz bor, shuning uchun vosita tanlashda birinchi savolimiz: tayyor faylni qachon va qayerda ishlatasiz?
+Biz Toshkentdagi marketing agentlikmiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz. Mijozlar uchun Reels’ni 48 soat ichida tayyorlash tartibimiz bor, shuning uchun vosita tanlashda birinchi savolimiz: tayyor faylni qachon va qayerda ishlatasiz?
 
 Amaliy maslahat: avatar xizmatini sinashdan oldin natija kerak bo‘ladigan joyni yozing. Ichki darslik bo‘lsa, havola yetishi mumkin; reklama yoki Telegram kanali uchun MP4 kerak, demak pullik tarifni hisobga oling. O‘zbekcha talaffuzni qisqa matnda eshiting, brend nomi va narxni alohida tekshiring. Videolaringiz sotuvga xizmat qilayotganini ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

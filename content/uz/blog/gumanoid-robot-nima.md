@@ -42,7 +42,7 @@ Asosiy farq — universallik va shakl. Zavoddagi manipulyator bitta ishni juda t
 
 ## Level Marketing tajribasi: avval jarayonni, keyin texnikani avtomatlashtiring
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. Robot ishlab chiqarmaymiz, lekin avtomatlashtirishda foyda qayerdan boshlanishini ko‘rib turibmiz: o‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va e’tibordan chetda qolgan lidlarni eslatadi. Bu tana va motorsiz, ammo kunlik ishga bevosita tegadi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Robot ishlab chiqarmaymiz, lekin avtomatlashtirishda foyda qayerdan boshlanishini ko‘rib turibmiz: o‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va e’tibordan chetda qolgan lidlarni eslatadi. Bu tana va motorsiz, ammo kunlik ishga bevosita tegadi.
 
 Amaliy maslahat: qimmat qurilma olishdan oldin qaysi takroriy ish sizdan vaqt va mijoz olayotganini yozing. Ishlab chiqarish va B2B sohasida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar (hududlarda 1,33, Toshkentda 2,18) — arzon lid kelib, javob kechiksa, robot ham yordam bermaydi. Sotuv jarayonini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

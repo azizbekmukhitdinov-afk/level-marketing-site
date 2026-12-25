@@ -47,7 +47,7 @@ Bir soatlik daromad taxminan 39 700 so‘m chiqadi. Uni oshirish uchun 4 kishili
 
 ## Level Marketing tajribasi: video va kontent xizmati qayerdan boshlanadi
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz; jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, boshlanishining ushlab qolishi, tomosha davomiyligi va lid narxini solishtirganmiz. Videoning dastlabki soniyalari va uzunligi haqidagi qoidalarimiz shundan kelib chiqqan.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz; jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, boshlanishining ushlab qolishi, tomosha davomiyligi va lid narxini solishtirganmiz. Videoning dastlabki soniyalari va uzunligi haqidagi qoidalarimiz shundan kelib chiqqan.
 
 Montaj yoki SMM bilan pul topmoqchi talabaga maslahatimiz: «chiroyli video» sotmang, o‘lchanadigan ishni soting — nechta odam 3 soniyadan keyin qoldi, nechta yozdi. Portfolio uchun bitta mahalliy biznesga bir xil mahsulotning uch xil boshlanishli videosini yasab, natijani jadvalga yozing. Natijani mijozga tushunarli tilda, bir sahifada topshirsangiz, keyingi buyurtma olish osonlashadi. Reklamaga chiqadigan mijozingiz bo‘lsa, unga [bepul audit](/ariza/) mavjudligini aytishingiz mumkin. Organik video natijasiga misol sifatida [iTOPS keysini](/blog/keys-itops/) ko‘ring.
 

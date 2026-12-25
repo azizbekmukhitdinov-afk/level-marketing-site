@@ -74,7 +74,7 @@ Vazifa oyiga bir marta bo‘lsa va 10 daqiqa olsa, sozlashga ketgan vaqt qoplanm
 
 ## Level Marketing tajribasi: avval qo‘lda, keyin agent
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor va 600 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Maslahatimiz: pul va e’lon bilan bog‘liq tugmani odam bossin. Byudjet, narx yoki reklama matnini o‘zgartirish kabi qadamni agentga erkin qoldirmaslikni maslahat beramiz, chunki bitta noto‘g‘ri bosish xarajat keltiradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis bor va 600 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Maslahatimiz: pul va e’lon bilan bog‘liq tugmani odam bossin. Byudjet, narx yoki reklama matnini o‘zgartirish kabi qadamni agentga erkin qoldirmaslikni maslahat beramiz, chunki bitta noto‘g‘ri bosish xarajat keltiradi.
 
 Ish jarayonimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Agentni sinab ko‘rish uchun eng xavfsiz joy — ma’lumot yig‘ish va tekshirish bosqichlari. Avval vazifani qo‘lda ikki marta bajaring, qadamlarni yozing, so‘ng shu yozuvni agentga topshiriq qilib bering. Natijani o‘z qo‘lingiz bilan tekshirib chiqing. Arizalar qanday yo‘qolayotganini birga ko‘rish uchun [bepul auditga](/ariza/) yoziling.
 

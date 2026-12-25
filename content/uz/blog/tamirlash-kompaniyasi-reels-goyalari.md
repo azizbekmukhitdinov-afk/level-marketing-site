@@ -93,7 +93,7 @@ Ssenariy strukturasi uchun umumiy [Reels ssenariy shablonlari](/blog/reels-ssena
 
 ## Level Marketing tajribasi: ko‘chmas mulk va interyer raqamlari
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ta’mirlash kompaniyasi uchun alohida raqamimiz yo‘q; qo‘shni nishalar bo‘yicha ma’lumotimiz bor, ularni ta’mirning o‘zi deb o‘qimang.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ta’mirlash kompaniyasi uchun alohida raqamimiz yo‘q; qo‘shni nishalar bo‘yicha ma’lumotimiz bor, ularni ta’mirning o‘zi deb o‘qimang.
 
 Ko‘chmas mulk va qurilish (10 dan ortiq loyiha): reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi narxi $2,02; butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Mebel va interyer (20 dan ortiq loyiha): o‘rtacha $4,39, interyer dizayni eng qimmat lid. Bundan ikki xulosa: katta chekli xizmatda ariza narxi kichik tovarnikidan yuqori bo‘ladi va video orqali oldindan ishonch qurish ariza sifatini oshiradi.
 

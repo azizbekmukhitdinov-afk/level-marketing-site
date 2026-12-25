@@ -69,7 +69,7 @@ HTTP 200 javobi ulanish borligini bildiradi. Ikkinchi manzil Copilot Chat uchun.
 
 ## Level Marketing tajribasi: ishni bitta vositaga bog‘lamang
 
-Biz Toshkentdagi marketing agentligimiz, 3 yilda 50 dan ortiq loyiha qildik. Sayt va bot buyurtma qilayotgan tadbirkorga shuni maslahat beramiz: Copilot bir soat ishlamay qolsa, ish to‘xtab qolmasin. Muddatli vazifada zaxira yo‘l (oddiy tahrirlovchi, hujjatlar, ikkinchi ko‘rik) oldindan kelishilsin, kod va kirishlar kompaniya tashkilotida saqlansin, dasturchi shaxsiy akkauntida emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yilda 50 dan ortiq loyiha qildik. Sayt va bot buyurtma qilayotgan tadbirkorga shuni maslahat beramiz: Copilot bir soat ishlamay qolsa, ish to‘xtab qolmasin. Muddatli vazifada zaxira yo‘l (oddiy tahrirlovchi, hujjatlar, ikkinchi ko‘rik) oldindan kelishilsin, kod va kirishlar kompaniya tashkilotida saqlansin, dasturchi shaxsiy akkauntida emas.
 
 Kichik kelishuvni yozib qo‘ying: kim holat sahifasini kuzatadi, mijozga kechikish haqida kim xabar beradi va qaysi ishlar Copilotsiz ham bajariladi. Shunda nosozlik kuni vaqt bahsga emas, ishga ketadi. Mijozga tegadigan qismni alohida tekshiring: ariza formasi. Biz lidga 30 daqiqada javob beramiz, shuning uchun formaning har yangilanishdan keyin ishlashini bir sinov arizasi bilan ko‘rib qo‘yishni maslahat beramiz. Saytingiz ariza keltirayotganini tekshirish uchun [bepul auditga yozing](/ariza/).
 

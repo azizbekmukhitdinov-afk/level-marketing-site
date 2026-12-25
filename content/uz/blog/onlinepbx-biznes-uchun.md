@@ -76,7 +76,7 @@ Formula: yo‘qotish = o‘tkazib yuborilgan soni × lid narxi, qaytarilgan foyd
 
 ## Level Marketing tajribasi: telefon — reklama natijasining yarmi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Quyidagi raqamlar lid-forma reklamalari bo‘yicha reklama kabinetlarimizdan o‘rtacha qiymatlar; bu reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Quyidagi raqamlar lid-forma reklamalari bo‘yicha reklama kabinetlarimizdan o‘rtacha qiymatlar; bu reklama ko‘rsatkichlari, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

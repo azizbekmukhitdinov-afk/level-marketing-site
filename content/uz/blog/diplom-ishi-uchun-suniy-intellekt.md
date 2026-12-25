@@ -61,7 +61,7 @@ Qoida: ro‘yxatdagi har bir manbani kamida bir marta o‘zingiz ochgan bo‘lis
 
 ## Level Marketing tajribasi: nega talabaga qimmat, biznesga esa arzon
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim sohasi biz uchun katta yo‘nalish: portfelimizda 25 dan ortiq maktab, o‘quv markaz va kurs bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim sohasi biz uchun katta yo‘nalish: portfelimizda 25 dan ortiq maktab, o‘quv markaz va kurs bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’limdagi lid-forma reklamasida bitta lid ≈ 1,59 dollar (Toshkentda 1,27, viloyatlarda 2,13). Bu reklama raqami, sotuv emas. Bundan kelib chiqadigan qoida o‘quv markazlar uchun: ommaviy “diplom yozib beramiz” taklifi bilan emas, bepul birinchi qadam bilan kiring — sinov darsi yoki mini-master-klass; bunday taklif lidni bir necha baravar arzonlashtiradi. “Diplom bo‘yicha mentor” formati ham halol: talaba tadqiqotni o‘zi qiladi, markaz esa reja, uslub va himoyaga tayyorlov beradi.
 

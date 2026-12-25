@@ -98,7 +98,7 @@ Ikkinchi haftadagi o‘qish eng muhim: aynan shu yerda mavzuni «tushunasiz». U
 
 ## Level Marketing tajribasi: AI’ni tekshiruv uchun ishlatish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri bozorda. Jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Shu vaqt ichida 50 dan ortiq loyiha bajarganmiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri bozorda. Jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Shu vaqt ichida 50 dan ortiq loyiha bajarganmiz.
 
 Kurs ishi ma’lumotga tayanadi, ma’lumot bo‘yicha esa bizda ikkita fakt bor. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va ariza narxini solishtirdik; hook va video uzunligi haqidagi qoidalarimiz taxmindan emas, shu ma’lumotdan chiqdi. CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Talabaga maslahat: raqamni o‘ylab topmang, uni o‘z so‘rovnomangiz yoki manbadan oling; AI’ga tekshirish va solishtirishni topshiring, xulosani esa o‘zingiz chiqaring.
 

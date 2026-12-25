@@ -76,7 +76,7 @@ Reklama videosi 15–30 soniya, birinchi 3 soniyada deraza ko‘rinsin. Videonin
 
 ## Level Marketing tajribasi: uy tekstili va mebel bo‘yicha raqamlar
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Parda va uy tekstili bo‘yicha ma’lumotimiz kam: reklama kabinetlarimiz bo‘yicha taxminan 500 ta lid-forma arizasi, o‘rtacha narxi $1,17, Toshkentda esa $0,81. Bu kichik tanlama, shuning uchun uni «bozor narxi» deb olmang — o‘z tajribangizdan boshlanadigan yo‘nalish sifatida ishlating.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Parda va uy tekstili bo‘yicha ma’lumotimiz kam: reklama kabinetlarimiz bo‘yicha taxminan 500 ta lid-forma arizasi, o‘rtacha narxi $1,17, Toshkentda esa $0,81. Bu kichik tanlama, shuning uchun uni «bozor narxi» deb olmang — o‘z tajribangizdan boshlanadigan yo‘nalish sifatida ishlating.
 
 Qo‘shni nisha — mebel va interyer (20 dan ortiq loyiha). U yerda Direct’ga kelgan xabarning narxi taxminan $1,2 bo‘ldi, interyer dizayni esa eng qimmat lidlardan biri. Bundan xulosa: uy bilan bog‘liq reklamada «ariza» arzon bo‘lishi mumkin, lekin real baho — o‘lchovga borgan va buyurtma bergan odam narxi. Shuning uchun lid narxiga emas, arizadan o‘lchovgacha va buyurtmagacha bo‘lgan yo‘lga qarang.
 

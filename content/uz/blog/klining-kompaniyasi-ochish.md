@@ -56,7 +56,7 @@ Bu bir kvadrat metrga 7 200 so‘m demakdir. Iflosligi yuqori obyektga koeffitsi
 
 ## Level Marketing tajribasi: xizmat biznesida arizani yo‘qotmaslik
 
-Biz Toshkentdagi marketing agentligimiz, 3 yil davomida 50 dan ortiq loyiha qilganmiz, jamoada 25 dan ortiq mutaxassis bor. Klining bo‘yicha e’lon qila oladigan o‘rtacha lid narximiz yo‘q, shuning uchun raqam o‘ylab topmaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yil davomida 50 dan ortiq loyiha qilganmiz, jamoada 25 dan ortiq mutaxassis bor. Klining bo‘yicha e’lon qila oladigan o‘rtacha lid narximiz yo‘q, shuning uchun raqam o‘ylab topmaymiz.
 
 Biz ishda tutadigan ikki odat shu biznesga mos. Arizaga 30 daqiqa ichida javob beramiz: tozalash kerak bo‘lgan odam bir nechta kompaniyaga yozadi va birinchi aniq javob berganini tanlashga moyil. Olti bosqichli jarayonimizda (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot) “oldin va keyin” suratlari kontentning tabiiy asosi bo‘ladi, ammo mijoz uyini ruxsatsiz ko‘rsatmang. Kichik byudjetli sinovni [bepul auditdan](/ariza/) boshlashni maslahat beramiz.
 

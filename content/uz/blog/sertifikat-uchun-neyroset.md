@@ -83,7 +83,7 @@ Jami 60 daqiqa. Taqqoslash uchun: har bir sertifikatni qo‘lda tahrirlash, ayta
 
 ## Level Marketing tajribasi: kurs tugashi — navbatdagi sotuv nuqtasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichi, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

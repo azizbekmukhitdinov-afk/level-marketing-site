@@ -70,7 +70,7 @@ Bu faqat tuzilma namunasi; aniq ketma-ketlik va tinish belgilari sizning univers
 
 ## Level Marketing tajribasi: o‘quv markazlar va material mualliflari uchun xulosa
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yillik tajriba, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor. Quyida faqat Meta lid-forma reklamasi bo‘yicha reklama kabinetlarimizdan o‘rtacha ma’lumotlar (lid narxi, savdo emas).
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yillik tajriba, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor. Quyida faqat Meta lid-forma reklamasi bo‘yicha reklama kabinetlarimizdan o‘rtacha ma’lumotlar (lid narxi, savdo emas).
 
 | Ta’lim yo‘nalishi | O‘rtacha lid narxi |
 |---|---|

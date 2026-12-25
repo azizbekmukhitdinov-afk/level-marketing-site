@@ -102,7 +102,7 @@ Hozirgi narx va chegaralar tez o‘zgaradi, shu sababli har bir xizmatning rasmi
 
 ## Level Marketing tajribasi: ovoz videoning yarmi
 
-Biz — Toshkentdagi Level Marketing agentligimiz: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 30 dan ortiq brendga xizmat qilganmiz, loyihalar soni 50 dan oshgan. Video bilan ishlashda ovoz alohida e’tibor talab qiladi.
+Biz — Toshkentdagi Level Marketing agentlikmiz: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 30 dan ortiq brendga xizmat qilganmiz, loyihalar soni 50 dan oshgan. Video bilan ishlashda ovoz alohida e’tibor talab qiladi.
 
 Reklama kabinetlarimizdagi o‘z videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi qoidalarimiz shu tahlildan chiqqan. Amaliy xulosa Audacity’ga ham taalluqli: birinchi 3 soniyadagi shovqin yoki jim bo‘shliq tomoshabinni yo‘qotadi, shuning uchun tozalashni ovozning boshidan boshlang.
 

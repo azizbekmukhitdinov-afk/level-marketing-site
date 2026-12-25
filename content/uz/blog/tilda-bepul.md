@@ -59,7 +59,7 @@ Pullik tarifni to‘lamay qo‘ysangiz, [5 kundan keyin sayt domeningizdan uzila
 
 ## Level Marketing tajribasi: bepul sahifa qachon yetadi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Saytni avval bitta savol bo‘yicha baholang: ariza kimga va qancha tez yetib boradi. Free sahifa g‘oyani, narxni va matnni sinash uchun yaxshi. Reklama pulini unga yo‘naltirishdan oldin esa arizalar o‘zi xabar berishini ta’minlang, aks holda lid ichki bo‘limda kutib qoladi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Saytni avval bitta savol bo‘yicha baholang: ariza kimga va qancha tez yetib boradi. Free sahifa g‘oyani, narxni va matnni sinash uchun yaxshi. Reklama pulini unga yo‘naltirishdan oldin esa arizalar o‘zi xabar berishini ta’minlang, aks holda lid ichki bo‘limda kutib qoladi.
 
 Biz o‘z arizalarimizga 30 daqiqa ichida javob beramiz. Shu me’yor sizga ham foydali: javob kechiksa, reklama puli behuda ketadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, sotuv emas) interyer va mebel yo‘nalishida ariza $4,39, qimmat arizani yo‘qotish esa ko‘proq achinarli. Sahifa va reklamani birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

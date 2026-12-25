@@ -61,7 +61,7 @@ Proformada amal qilish muddatini albatta yozing: xomashyo narxi yoki kurs o‘zg
 
 ## Level Marketing tajribasi: hisob yuborgach, sukunat bo‘lmasin
 
-Biz Toshkentda 3 yildan beri faoliyat yuritayotgan marketing agentligimiz va 6 bosqichli ish tartibimiz bor: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Mijoz bilan aloqada ham shunday ketma-ketlikni maslahat beramiz: proforma yuborilgan kun va keyingi aloqa sanasi CRM’da yozib qo‘yilsin.
+Biz Toshkentda 3 yildan beri faoliyat yuritayotgan marketing agentlikmiz va 6 bosqichli ish tartibimiz bor: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Mijoz bilan aloqada ham shunday ketma-ketlikni maslahat beramiz: proforma yuborilgan kun va keyingi aloqa sanasi CRM’da yozib qo‘yilsin.
 
 Kompaniyalar ko‘pincha arizani tez oladi, lekin proformadan keyin qaytib yozmaydi. Arizaga 30 daqiqa ichida javob berishni o‘zimizga standart qilganmiz, hisobdan keyingi savolga ham shunday munosabat tavsiya qilamiz. O‘z CRM’imizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan AI yordamchi bor.
 

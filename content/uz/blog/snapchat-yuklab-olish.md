@@ -44,7 +44,7 @@ Google xizmatlari bo‘lmagan telefonlar (masalan, ayrim Huawei modellari) uchun
 
 ## Level Marketing tajribasi: ilovani ish telefoniga qo‘yishdan oldin
 
-Biz Toshkentdagi marketing agentligimiz: 3 yillik tajriba, 25 dan ortiq mutaxassis. Yangi ilovani biznes telefoniga qo‘yishdan oldin uchta savol berishni maslahat beramiz: akkaunt kimning raqami va pochtasiga ochiladi, parol qayerda saqlanadi, va bu kanaldan kelgan arizaga kim javob beradi. O‘zimizda lidga 30 daqiqa ichida javob berish mezon: javob beradigan odam bo‘lmasa, yangi ilova faqat e’tiborni bo‘ladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 25 dan ortiq mutaxassis. Yangi ilovani biznes telefoniga qo‘yishdan oldin uchta savol berishni maslahat beramiz: akkaunt kimning raqami va pochtasiga ochiladi, parol qayerda saqlanadi, va bu kanaldan kelgan arizaga kim javob beradi. O‘zimizda lidga 30 daqiqa ichida javob berish mezon: javob beradigan odam bo‘lmasa, yangi ilova faqat e’tiborni bo‘ladi.
 
 Shuning uchun mahalliy biznesga avval allaqachon ishlayotgan kanalni tartibga keltirishni tavsiya qilamiz. Snapchat’ni eksport yoki chet el auditoriyasi uchun sinab ko‘rish mumkin, tafsilotlar [Snapchat biznes uchun](/blog/snapchat-biznes-uchun/) maqolasida. Kanal tanlashda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

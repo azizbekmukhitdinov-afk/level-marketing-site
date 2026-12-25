@@ -70,7 +70,7 @@ Do‘kon uchun tayyor g‘oyalar: [kiyim do‘koni uchun kontent-reja](/blog/kiy
 
 ## Level Marketing tajribasi: kiyim, uslub va shaxsiy brend reklamasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yillik tajriba, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq loyiha, ekspertlar va shaxsiy brendlar bilan ham 5 dan ortiq loyiha qilganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq loyiha, ekspertlar va shaxsiy brendlar bilan ham 5 dan ortiq loyiha qilganmiz.
 
 Bu tajribadan stilist uchun uchta qoida chiqadi:
 

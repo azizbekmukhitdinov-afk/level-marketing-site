@@ -108,7 +108,7 @@ Farq — 160 daqiqa, ya’ni taxminan 2 soat 40 daqiqa. Oyiga to‘rt hafta bo�
 
 ## Level Marketing tajribasi: ota-onalar ishonchi va ariza narxi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ta’lim yo‘nalishida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor, shuning uchun ota-onalar bilan muloqotning bog‘chaga ham tegishli qismini yaxshi bilamiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ta’lim yo‘nalishida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor, shuning uchun ota-onalar bilan muloqotning bog‘chaga ham tegishli qismini yaxshi bilamiz.
 
 Meta reklama kabinetlarimiz bo‘yicha o‘rtacha (ariza formasi reklamalari, 2026-yil noyabrgacha):
 

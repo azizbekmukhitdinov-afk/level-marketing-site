@@ -67,7 +67,7 @@ Aks holda filial yoki oddiy yangi savdo nuqtasi arzonroq. Shakl tanlashda [MChJ 
 
 ## Level Marketing tajribasi: yangi yo‘nalishning marketingi alohida o‘lchanadi
 
-Biz Level Marketing — Toshkentdagi 3 yoshli marketing agentligimiz; 50 dan ortiq loyihada ishlaganmiz. Sho‘ba kompaniya ochilganda ko‘p uchraydigan savol — reklama byudjeti qaysi biznesga yozilishi. Bizning maslahatimiz: yangi yuridik shaxs uchun alohida reklama kabineti, alohida lid manbasi va alohida hisobot oching, aks holda qaysi yo‘nalish pul keltirayotgani ko‘rinmaydi.
+Biz Level Marketing — Toshkentdagi 3 yoshli marketing agentlikmiz; 50 dan ortiq loyihada ishlaganmiz. Sho‘ba kompaniya ochilganda ko‘p uchraydigan savol — reklama byudjeti qaysi biznesga yozilishi. Bizning maslahatimiz: yangi yuridik shaxs uchun alohida reklama kabineti, alohida lid manbasi va alohida hisobot oching, aks holda qaysi yo‘nalish pul keltirayotgani ko‘rinmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nisha bo‘yicha keskin farq qiladi: B2B va ishlab chiqarishda taxminan $1.89, mebel va interyerda $4.39. Bu lid-formalar bo‘yicha reklama raqamlari, sotuv emas. Demak, mebel chakana savdosi va yog‘och materiallari ulgurji savdosiga bitta lid narxi me’yorini qo‘yib bo‘lmaydi. Shuning uchun har bir yo‘nalishga o‘z maqsadini belgilang. B2B yo‘nalishida shakl o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bepul audit olish uchun [ariza qoldiring](/ariza/).
 

@@ -53,7 +53,7 @@ Masalan, 3 litrlik quti: 5 250 + 2 × 250 = 5 750 so‘m. Bunga komissiya, tanna
 
 ## Level Marketing tajribasi: narx va muddatli to‘lov reklamada
 
-Biz Toshkentdagi marketing agentligimiz, elektronika va asbob do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Meta’dagi lid-forma reklamasi kabinetlarimiz bo‘yicha bu yo‘nalishda lid o‘rtacha $0,39 turadi, muddatli to‘lov taklifi bo‘lganda esa $0,16–0,47 oralig‘igacha tushadi. Bu reklama raqami, sotuv emas: nechta odam sotib olishi narx, mavjudlik va javob tezligiga bog‘liq.
+Biz Toshkentdagi marketing agentlikmiz, elektronika va asbob do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Meta’dagi lid-forma reklamasi kabinetlarimiz bo‘yicha bu yo‘nalishda lid o‘rtacha $0,39 turadi, muddatli to‘lov taklifi bo‘lganda esa $0,16–0,47 oralig‘igacha tushadi. Bu reklama raqami, sotuv emas: nechta odam sotib olishi narx, mavjudlik va javob tezligiga bog‘liq.
 
 Amaliy qoida: reklamada oylik to‘lovni ko‘rsatsangiz, yonida umumiy summani ham aniq ayting. Aks holda ariza ko‘payadi-yu, menejer narxni eshitgan odam bilan vaqt yo‘qotadi. Shunga o‘xshash yo‘nalishdagi [elektronika do‘koni keysi](/blog/keys-icomfort/)ni ko‘rishingiz mumkin. Reklama chiqishidan oldin e’londagi narx, kartochkadagi narx va menejer aytadigan narx bir xil ekanini tekshiring. O‘z do‘koningiz reklamasini tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -50,7 +50,7 @@ Bu yerda bir soat taxminan 200 000–250 000 so‘mga chiqadi. O‘zingizda ish 
 
 ## Level Marketing tajribasi: yurist uchun ishonch kontenti
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishongan. Huquq va biznes xizmatlari yo‘nalishida 5 dan ortiq loyihada qatnashganmiz. Bu soha uchun lid narxi bo‘yicha ishonchli o‘rtacha ko‘rsatkichimiz yo‘q, shuning uchun raqam bermaymiz.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishongan. Huquq va biznes xizmatlari yo‘nalishida 5 dan ortiq loyihada qatnashganmiz. Bu soha uchun lid narxi bo‘yicha ishonchli o‘rtacha ko‘rsatkichimiz yo‘q, shuning uchun raqam bermaymiz.
 
 Yuristlar uchun eng tabiiy yo‘l — mutaxassisning o‘zi ko‘rinadigan kontent. Shunday ishlar bo‘yicha [shaxsiy brend keyslarimiz](/blog/keys-shaxsiy-brend/) bor. Jamoamiz Reels’larni 48 soat ichida tayyorlaydi, biroq yuridik mavzuda tezlikdan avval aniqlik turadi: har bir videodagi normani yurist o‘zi tekshirsin, mijozning ishini esa roziligisiz aytmang. Kanal tanlashni [bepul audit](/ariza/) orqali boshlash mumkin.
 

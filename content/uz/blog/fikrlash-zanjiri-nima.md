@@ -38,7 +38,7 @@ Oxirgi gap muhim: model taxminlarini ko‘rsatadi va siz ularni haqiqiy ma’lum
 
 ## Level Marketing tajribasi: bosqichlarga bo‘lib hisoblash
 
-Biz Toshkentdagi marketing agentligimiz, Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Byudjetni «taxminan» emas, zanjir bo‘yicha hisoblashni maslahat beramiz: lid narxi, keyin sinovga kelish, keyin sotuv. Har halqada o‘z raqami bo‘ladi.
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Byudjetni «taxminan» emas, zanjir bo‘yicha hisoblashni maslahat beramiz: lid narxi, keyin sinovga kelish, keyin sotuv. Har halqada o‘z raqami bo‘ladi.
 
 Masalan, kabinetlarimizda ta’lim yo‘nalishida lid narxi o‘rtacha 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar; bepul sinov darsi lidni bir necha barobar arzonlashtiradi. Bu raqamlar reklama ko‘rsatkichi, sotuv emas — shuning uchun sinovdan sotuvga o‘tishni o‘zingiz o‘lchang. Hisobni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

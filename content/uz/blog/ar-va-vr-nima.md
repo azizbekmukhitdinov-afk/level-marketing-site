@@ -34,7 +34,7 @@ AR kamera orqali sirt va yuzni aniqlab, ustiga obyekt joylaydi. VR shlem boshing
 - Ko‘chmas mulk: qurilayotgan uyning virtual turi.
 - Ta’lim va xavfsizlik mashqlari: xavfli vaziyatni xavfsiz o‘rganish.
 - Muzey va turizm: tarixiy joyni jonlantirish.
-- Reklama: Instagram filtri va interaktiv o‘yin.
+- Reklama: interaktiv o‘yin va brauzerda ochiladigan virtual sinab ko‘rish.
 
 ## Qaysi birini tanlash: qaror jadvali
 
@@ -48,9 +48,9 @@ AR kamera orqali sirt va yuzni aniqlab, ustiga obyekt joylaydi. VR shlem boshing
 
 Jadval yo‘nalish beradi, xolos. Yakuniy qarorni mijozlaringiz qaysi qurilmadan foydalanishi va byudjet belgilaydi.
 
-## AR filtri uchun qisqa texnik topshiriq
+## Veb-AR uchun qisqa texnik topshiriq
 
-Ijrochiga quyidagini ko‘chirib yuboring: «Maqsad: mijoz mahsulotni o‘z xonasida ko‘rsin. Mahsulotlar: 5 ta, o‘lchamlari ilova qilinadi. Ishlash joyi: Instagram yoki sayt. Til: o‘zbek va rus. Tugma: narx so‘rash. Hisobot: ko‘rishlar va bosilgan tugmalar soni». O‘lchamlar aniq bo‘lmasa, model xonada noto‘g‘ri ko‘rinadi va mijoz aldanganday his qiladi.
+Ijrochiga quyidagini ko‘chirib yuboring: «Maqsad: mijoz mahsulotni o‘z xonasida ko‘rsin. Mahsulotlar: 5 ta, o‘lchamlari ilova qilinadi. Ishlash joyi: sayt (telefon brauzeri). Til: o‘zbek va rus. Tugma: narx so‘rash. Hisobot: ko‘rishlar va bosilgan tugmalar soni». O‘lchamlar aniq bo‘lmasa, model xonada noto‘g‘ri ko‘rinadi va mijoz aldanganday his qiladi.
 
 ## Level Marketing tajribasi: yangilik emas, muammo
 
@@ -63,14 +63,14 @@ Video va interaktiv formatni solishtirganda bir xil auditoriya va bir xil taklif
 ## Boshlash tartibi
 
 1. Bitta aniq savol tanlang: mijoz nimani ko‘ra olmay ikkilanadi?
-2. Oddiy variantdan boshlang: AR filtr yoki 3D model.
+2. Oddiy variantdan boshlang: veb-AR yoki 3D model.
 3. Bir nechta mijozda sinab ko‘ring.
 4. Ko‘rsatkich belgilang: ariza soni, qaytarish, uchrashuvga kelish.
 5. Natija yaxshi bo‘lsa, kengaytiring.
 
 ## Xarajat hisobi
 
-Shartli misol: 10 ta mahsulotning 3D modeli har biri 500 000 so‘mdan, sayt yoki filtrga joylash 3 000 000 so‘m bo‘lsa, jami 8 000 000 so‘m. Buni kutilayotgan qo‘shimcha sotuv foydasi bilan solishtiring. Agar oyiga atigi bir-ikki sotuv qo‘shsa ham chek katta bo‘lsa, o‘zini oqlashi mumkin. Narxlar ijrochiga bog‘liq, bir nechta taklif oling.
+Shartli misol: 10 ta mahsulotning 3D modeli har biri 500 000 so‘mdan, saytga joylash 3 000 000 so‘m bo‘lsa, jami 8 000 000 so‘m. Buni kutilayotgan qo‘shimcha sotuv foydasi bilan solishtiring. Agar oyiga atigi bir-ikki sotuv qo‘shsa ham chek katta bo‘lsa, o‘zini oqlashi mumkin. Narxlar ijrochiga bog‘liq, bir nechta taklif oling.
 
 ## Cheklovlar
 
@@ -106,7 +106,7 @@ Ba’zilarda bosh aylanishi bo‘ladi, tanaffus va qisqa sessiya yordam beradi.
 
 ### Instagram filtri AR’mi?
 
-Ha, yuz yoki fon ustiga obyekt qo‘yiladi.
+Ha, yuz yoki fon ustiga obyekt qo‘yiladi. Ammo Meta 2025-yil 14-yanvarda Meta Spark platformasini yopgan: brendlar va mustaqil mualliflar Instagram uchun yangi filtr yarata olmaydi.
 
 ### Kichik biznesga kerakmi?
 

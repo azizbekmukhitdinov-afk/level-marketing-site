@@ -47,7 +47,7 @@ Imtihon alohida xizmat. Rasmiy DET blogida (2026-yil oktyabrda yangilangan) narx
 
 ## Level Marketing tajribasi: til markazi uchun narxni qanday ko‘rsatish
 
-Biz Toshkentdagi marketing agentligimiz, ta’lim sohasida 25 dan ortiq loyiha bor. Meta kabinetlarimiz bo‘yicha ta’limda lid-forma arizasining o‘rtacha narxi $1,59, til maktablarida odatda $2–4. Bu reklama raqami, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, ta’lim sohasida 25 dan ortiq loyiha bor. Meta kabinetlarimiz bo‘yicha ta’limda lid-forma arizasining o‘rtacha narxi $1,59, til maktablarida odatda $2–4. Bu reklama raqami, sotuv emas.
 
 Duolingo’dagi bepul birinchi qadam bilan markaz ham raqobatlashishi mumkin: bepul sinov darsi yoki daraja testi arizani bir necha baravar arzonlashtirgan. Reklamada «oyiga falon so‘m» emas, birinchi qadamni ko‘rsating, narxni esa suhbatda tushuntiring. Kelgan arizaga tez javob bering: bizning o‘lchovimiz 30 daqiqa. Ariza kimga tushishini oldindan belgilab qo‘ying. Markazingiz uchun hisobni [bepul auditda](/ariza/) ko‘ramiz.
 

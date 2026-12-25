@@ -62,7 +62,7 @@ Yulduzcha (*) bilan belgilangan shartlarni faqat siz haqiqatan bersangiz yozing 
 
 ## Level Marketing tajribasi: mebelda profil «ko‘rgazma zali» sifatida
 
-Mebel — uzoq va qimmat xarid, shuning uchun profil unda boshqa sohalardagidan ko‘proq ahamiyatga ega. Biz Toshkentdagi 3 yoshli marketing agentligimiz: 50 dan ortiq loyiha, 30+ brend va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Mebel va uy buyumlari bo‘yicha portfelimizda 20 dan ortiq loyiha bor; lid-forma reklamasiga ularda taxminan $20 000 sarflangan, 4 600 ga yaqin lid olingan, reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $4,39.
+Mebel — uzoq va qimmat xarid, shuning uchun profil unda boshqa sohalardagidan ko‘proq ahamiyatga ega. Biz Toshkentdagi 3 yoshli marketing agentlikmiz: 50 dan ortiq loyiha, 30+ brend va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Mebel va uy buyumlari bo‘yicha portfelimizda 20 dan ortiq loyiha bor; lid-forma reklamasiga ularda taxminan $20 000 sarflangan, 4 600 ga yaqin lid olingan, reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $4,39.
 
 | Yo‘nalish | Lid narxi (taxminan) |
 |---|---|

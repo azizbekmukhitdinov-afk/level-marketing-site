@@ -111,7 +111,7 @@ Umumiy tekshiruv tartibi: [brend nomini tekshirish: ishga tushirishdan oldin 10 
 
 ## Level Marketing tajribasi: nom reklamada va profilda qanday ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: bozorda 3 yildan beri, 50 dan ortiq loyiha bilan ishlaganmiz. Asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz: bozorda 3 yildan beri, 50 dan ortiq loyiha bilan ishlaganmiz. Asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi.
 
 Pardalar va uy tekstili bo‘yicha reklama kabinetlarimizdagi lid-forma reklamasi taxminan 600 dollar sarf bilan taxminan 500 ta ariza keltirgan; bitta arizaning o‘rtacha narxi 1,17 dollar, Toshkentda 0,81 dollar. Ma’lumot kam, shuning uchun uni yo‘nalish deb oling, va’da deb emas. Bundan nom uchun xulosa: reklama lentada bir necha soniya ko‘rinadi, shu vaqtda nom aniq o‘qilmasa, lid-forma narxi ham, ariza ham yo‘qoladi. Brend nomini reklama kreativi va profil bilan birga sinab ko‘ring: nomni alohida emas, odam ko‘radigan to‘liq ketma-ketlikda baholash kerak. Reklama joylashuvida salon nomi ham, nima sotilishi ham ko‘rinsin, shunda mijoz «bu kim va nima sotadi?» deb o‘ylab o‘tirmaydi.
 

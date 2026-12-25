@@ -59,7 +59,7 @@ Rasmiy sahifa 10 kunlik bepul sinovni ko‘rsatadi; undan quyidagicha foydalanin
 
 ## Level Marketing tajribasi: hosting tanlash reklama natijasiga qanday tegadi
 
-Reklamadan kelgan odam sahifa ochilishini uzoq kutmaydi: sahifa ochilmasa, reklama puli behuda. Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet.
+Reklamadan kelgan odam sahifa ochilishini uzoq kutmaydi: sahifa ochilmasa, reklama puli behuda. Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi: ko‘chmas mulk va qurilishda $2,02 (butun O‘zbekiston bo‘yicha $1,29, viloyatlarda $2,75); ta’limda $1,59; elektronika va asbob do‘konlarida $0,39. Bu reklama narxi, sotuv emas. Demak, hostingda tejalgan summa, sekin sahifa tufayli reklamada yo‘qolgan lidlar yonida juda kichik bo‘lib qoladi.
 

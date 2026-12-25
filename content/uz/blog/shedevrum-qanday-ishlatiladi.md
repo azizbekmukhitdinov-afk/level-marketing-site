@@ -104,7 +104,7 @@ Haqiqiy ichimlik surati bo‘lsa, asosiy kadr o‘sha bo‘lsin, AI rasm esa fon
 
 ## Level Marketing tajribasi: rasm qoralama, hikoya esa haqiqiy
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis. Uch yil ichida 50 dan ortiq loyihani yurgizdik va Meta kabinetlarida $600 000 dan ko‘p reklama byudjetini boshqardik. O‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; video uzunligi va birinchi soniyalar haqidagi qoidalarimiz shundan chiqqan.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis. Uch yil ichida 50 dan ortiq loyihani yurgizdik va Meta kabinetlarida $600 000 dan ko‘p reklama byudjetini boshqardik. O‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; video uzunligi va birinchi soniyalar haqidagi qoidalarimiz shundan chiqqan.
 
 Reels’ni 48 soatda tayyorlaymiz va oylik hisobotni mijoz ofisida shaxsan ko‘rsatamiz. Kichik biznes uchun bu shuni anglatadi: g‘oyani tez va arzon tekshirish kerak, neyroset bu yerda yordam beradi.
 

@@ -45,7 +45,7 @@ Uzilish haqidagi xabarlar uchinchi tomon kuzatuv saytlarida chiqadi, ular bir-bi
 
 ## Level Marketing tajribasi: bitta AI xizmatga bog‘lanib qolmang
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor va AI’ni ishda aniq vazifa uchun ishlatamiz: masalan, o‘z CRM’imizdagi AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor va AI’ni ishda aniq vazifa uchun ishlatamiz: masalan, o‘z CRM’imizdagi AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi.
 
 Character AI misolida ko‘rinadigan xavf har qanday bulut xizmatiga tegishli: uzilish, egasining o‘zgarishi yoki qoidalarning almashishi sizdan so‘ramaydi. Maslahatimiz: mijozlarga javob beradigan jarayonni bitta chatbotga bog‘lamang. Operator raqami, tayyor javoblar matni va arizalar ro‘yxati sizning o‘zingizda tursin. Bot to‘xtasa, odam 30 daqiqa ichida javob bera oladigan bo‘lsin: bu bizning mijoz arizasiga javob berish qoidamiz.
 

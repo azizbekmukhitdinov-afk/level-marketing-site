@@ -48,7 +48,7 @@ Demak, ish 18-fevralda boshlanishi kerak. Agar aksiya byudjeti, shartli ravishda
 
 ## Level Marketing tajribasi: reklamada muddat qanday ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassisdan iborat jamoa bilan ishlaymiz. Kontent va reklamada muddat mavhum bo‘lsa, butun zanjir to‘xtaydi: montaj kechiksa, kreativ yo‘q, kreativ bo‘lmasa, kampaniya ham yo‘q. Shu sababli bizda Reels 48 soat ichida tayyorlanadi, arizaga javob esa 30 daqiqa ichida beriladi. Bu ikki raqam har xil ishga tegishli, lekin ikkalasi ham aniq o‘lchanadi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisdan iborat jamoa bilan ishlaymiz. Kontent va reklamada muddat mavhum bo‘lsa, butun zanjir to‘xtaydi: montaj kechiksa, kreativ yo‘q, kreativ bo‘lmasa, kampaniya ham yo‘q. Shu sababli bizda Reels 48 soat ichida tayyorlanadi, arizaga javob esa 30 daqiqa ichida beriladi. Bu ikki raqam har xil ishga tegishli, lekin ikkalasi ham aniq o‘lchanadi.
 
 Jarayonimiz 6 bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, bu takrorlanuvchi dedlayn vazifasini bajaradi. CRM’imizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi.
 

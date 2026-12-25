@@ -56,7 +56,7 @@ Masofaviy ishning asosiy xavfi — «umumiy» kontent. Buning oldini olish uchun
 
 ## Level Marketing tajribasi: kichik shaharga masofadan xizmat
 
-Biz — Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Qarshida ofisimiz ham, mijozimiz ham yo‘q; quyidagi tajriba umuman viloyatlar bo‘yicha.
+Biz — Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Qarshida ofisimiz ham, mijozimiz ham yo‘q; quyidagi tajriba umuman viloyatlar bo‘yicha.
 
 Reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar (lead-forma reklamasi) shuni ko‘rsatadi:
 

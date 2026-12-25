@@ -67,7 +67,7 @@ Avval bepul yo‘lni sinang: agentlik saytida [test namunalari](https://uzbmb.uz
 
 ## Level Marketing tajribasi: kurs narxini qanday ko‘rsatish
 
-Biz Toshkentdagi marketing agentligimiz, ta’lim yo‘nalishida 25 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarimiz bo‘yicha ta’limda lead-forma arizasi Toshkentda o‘rtacha $1,27, viloyatlarda $2,13 turadi. Bu ariza narxi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, ta’lim yo‘nalishida 25 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarimiz bo‘yicha ta’limda lead-forma arizasi Toshkentda o‘rtacha $1,27, viloyatlarda $2,13 turadi. Bu ariza narxi, sotuv emas.
 
 Markaz egasiga maslahatimiz: e’londa davlat imtihoni to‘lovi (594 000 so‘m) bilan kurs narxini alohida yozing, aks holda ota-ona umumiy summani noto‘g‘ri tushunadi va birinchi qo‘ng‘iroq bahsga aylanadi. Birinchi qadam sifatida bepul sinov mock taklif qiling: ta’limda bepul birinchi qadam arizani sezilarli arzonlashtiradi. Qabul reklamangizni ko‘rib chiqishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

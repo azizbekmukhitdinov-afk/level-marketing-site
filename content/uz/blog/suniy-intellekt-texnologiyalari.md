@@ -93,7 +93,7 @@ Shartli misol (haqiqiy mijoz emas): oyiga 300 ta mijoz xabari keladigan do‘kon
 
 ## Level Marketing tajribasi: qaysi texnologiya real foyda beradi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha hamda Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha hamda Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor.
 
 Sun’iy intellektga oid ikki aniq faktimiz bor, ular nazariyadan emas, ish jarayonidan. Birinchisi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook ko‘rsatkichi, ushlab turish darajasi va lid narxini solishtirdik. Bu nutqni tanish texnologiyasi marketingda qanday foyda berishini ko‘rsatadi: video matnini yozib olgach, qaysi birinchi jumlalar odamni ushlab turishini son bilan ko‘rish mumkin. Ikkinchisi: o‘zimizning CRM tizimimizda AI yordamchi bor — u savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi.
 

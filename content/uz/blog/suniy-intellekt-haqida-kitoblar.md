@@ -82,7 +82,7 @@ Shu tarzda kitob «o‘qildi» emas, «ishlatildi» degan holga keladi. Bu — k
 
 ## Level Marketing tajribasi: AI haqidagi g‘oyani o‘z raqamingiz bilan tekshirish
 
-Kitoblarda AI haqida katta da’volar ko‘p, amalda esa hamma narsani raqam hal qiladi. Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet bilan ishlaymiz. Shu tajribadan ikkita qoida kelib chiqadi.
+Kitoblarda AI haqida katta da’volar ko‘p, amalda esa hamma narsani raqam hal qiladi. Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet bilan ishlaymiz. Shu tajribadan ikkita qoida kelib chiqadi.
 
 Birinchisi: umumiy g‘oyani o‘z ma’lumotingizda sinab ko‘ring. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazdik va ularning birinchi soniyalardagi ushlab turish ko‘rsatkichi, oxirigacha ko‘rilishi va lead narxini solishtirdik. Hook va video uzunligi qoidalarimiz aynan shu tahlildan chiqqan, biror kitobdagi umumiy fikrdan emas. Siz ham shunday qilishingiz mumkin: kitobdagi g‘oyani bitta kampaniya yoki bitta mijozlar guruhida sinab, natijani jadvalga yozing.
 

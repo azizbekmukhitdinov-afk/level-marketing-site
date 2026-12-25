@@ -64,7 +64,7 @@ Operatordan yangi olgan raqamingiz avval boshqa odamda bo‘lgan bo‘lsa, «bu 
 
 ## Level Marketing tajribasi: akkaunt kimning raqamiga ochilsin
 
-Biz Toshkentdagi marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis. Biznes uchun yangi akkaunt ochayotganda eng arzon xato — xodimning shaxsiy raqami bilan ro‘yxatdan o‘tish. Xodim ketsa, raqam ham, parolni tiklash imkoni ham u bilan ketadi.
+Biz Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis. Biznes uchun yangi akkaunt ochayotganda eng arzon xato — xodimning shaxsiy raqami bilan ro‘yxatdan o‘tish. Xodim ketsa, raqam ham, parolni tiklash imkoni ham u bilan ketadi.
 
 Maslahatimiz: kompaniya SIM kartasi va umumiy pochta, parol menejerda, tiklash kodi alohida saqlangan joyda. Yana bitta savolni oldindan hal qiling: kim javob beradi va qancha vaqtda. Bizda lidga 30 daqiqa ichida javob berish mezon; javob beradigan odam bo‘lmasa, yangi kanal ochishni kechiktiring. Snapchat biznesingizga mosmi, [Snapchat nima](/blog/snapchat-biznes-uchun/) maqolasida ko‘ring. Kanal tanlashda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

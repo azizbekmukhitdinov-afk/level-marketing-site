@@ -71,7 +71,7 @@ Do‘kondagi obunalar ro‘yxatini tekshirmaguncha obunani ikkinchi marta rasmiy
 
 ## Level Marketing tajribasi: ilovadan ham odat muhimroq
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, ta’lim sohasida esa portfelimizda 25 dan ko‘p loyiha bor. Reklama kabinetlarimiz bo‘yicha til maktablarida lid odatda 2–4 dollarga tushadi, bepul birinchi qadam, sinov darsi yoki master-klass esa lidlarni bir necha barobar arzonlashtiradi.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, ta’lim sohasida esa portfelimizda 25 dan ko‘p loyiha bor. Reklama kabinetlarimiz bo‘yicha til maktablarida lid odatda 2–4 dollarga tushadi, bepul birinchi qadam, sinov darsi yoki master-klass esa lidlarni bir necha barobar arzonlashtiradi.
 
 O‘quv markazi uchun xulosa: uy vazifasini bitta ilovaga bog‘lamang. Uzilish kuni uchun zaxira topshiriq bering: o‘qituvchidan audio, kartochkalar, qisqa dialog. O‘quvchi qidirayotgan bo‘lsangiz, bepul sinov darsidan boshlang. Voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

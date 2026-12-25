@@ -81,7 +81,7 @@ Ikkinchi manba — o‘z xatolaringiz va ishdagi voqealar. AI ularni bilmaydi, s
 
 ## Level Marketing tajribasi: hook va ushlab turish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish (hook rate), oxirigacha ko‘rish (hold rate) va lid narxini solishtirganmiz. Bu reklama roliklari, uzun YouTube videosi emas, shuning uchun natijalarni ko‘chirib qo‘ymaymiz. Lekin amaliy maslahatimiz shunday: ochilishning kamida bir nechta variantini yozing va ma’lumot bilan tanlang.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish (hook rate), oxirigacha ko‘rish (hold rate) va lid narxini solishtirganmiz. Bu reklama roliklari, uzun YouTube videosi emas, shuning uchun natijalarni ko‘chirib qo‘ymaymiz. Lekin amaliy maslahatimiz shunday: ochilishning kamida bir nechta variantini yozing va ma’lumot bilan tanlang.
 
 YouTube’da buni auditoriyani ushlab turish grafigidan ko‘rasiz: keskin tushish joyini toping va keyingi ssenariyda o‘sha turdagi jumlani olib tashlang. Kontent ishi bizda 6 bosqichning bir qismi: avval maqsad va strategiya, keyin kontent, ishga tushirish va hisobot. Ssenariy ham maqsaddan boshlansin: video nima uchun kerakligini yozmasdan AI’ga topshirmang. Kanalingiz uchun rejani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

@@ -44,7 +44,7 @@ So‘ng yozasiz: «Endi shu jadval kabi quyidagi xabarni toifalang: …». Misol
 
 ## Level Marketing tajribasi: reklama matnini namuna bilan so‘rash
 
-Biz Toshkentda ishlaydigan marketing agentligimiz; jamoamizda 25 dan ortiq mutaxassis bor. Reklama videolari bo‘yicha o‘zimizning taxminan 3 000 ta rolikni matnga ko‘chirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan kelib chiqqan qoidalar matn ishlaganda ham foydali: model yaxshi natija berishi uchun unga «yaxshi» qanday ko‘rinishini ko‘rsatish kerak.
+Biz Toshkentda ishlaydigan marketing agentlikmiz; jamoamizda 25 dan ortiq mutaxassis bor. Reklama videolari bo‘yicha o‘zimizning taxminan 3 000 ta rolikni matnga ko‘chirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan kelib chiqqan qoidalar matn ishlaganda ham foydali: model yaxshi natija berishi uchun unga «yaxshi» qanday ko‘rinishini ko‘rsatish kerak.
 
 Maslahatimiz: brendingizning eng ma’qul 3 ta post matnini yig‘ing va few-shot namunasi sifatida bering. Namunalarda ism, telefon va boshqa shaxsiy ma’lumot qoldirmang. Mijoz xabarlarini saralash uchun bo‘lsa, har toifadan kamida bitta misol qo‘ying va natijani bir hafta qo‘lda tekshiring. Marketingingizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

@@ -47,7 +47,7 @@ Nik (username) — havoladagi manzil, ism (name) — profilda qalin yozuv bilan 
 
 ## Level Marketing tajribasi: nik reklamadagi mijozga ham ko‘rinadi
 
-Biz 3 yillik Toshkent agentligimiz, 30 dan ortiq brend bizga ishonadi. Mijoz reklamani ko‘rib darhol yozmasligi mumkin: u keyinroq nomni eslab qidirishi mumkin. Nik murakkab bo‘lsa, bu odam boshqa sahifaga tushib qoladi.
+Biz 3 yillik Toshkent agentlikmiz, 30 dan ortiq brend bizga ishonadi. Mijoz reklamani ko‘rib darhol yozmasligi mumkin: u keyinroq nomni eslab qidirishi mumkin. Nik murakkab bo‘lsa, bu odam boshqa sahifaga tushib qoladi.
 
 Maslahatimiz: nikni tanlagach, uni uch kishiga og‘zaki ayting va yozib ko‘rishlarini so‘rang. Uch kishidan biri adashsa, variantni o‘zgartiring. Shu nikni Telegram kanaliga ham oling va qadoq, vizitka, video oxirida bir xil yozing. Lidga esa 30 daqiqa ichida javob berishni odat qiling — chiroyli nik bunisiz foyda bermaydi. Profilingizni birga ko‘rib chiqamiz: [bepul auditga ariza](/ariza/).
 

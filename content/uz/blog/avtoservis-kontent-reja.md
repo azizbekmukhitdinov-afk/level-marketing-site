@@ -78,7 +78,7 @@ Har uchinchi postda yozilish yo‘li bo‘lsin: Instagram bio’dagi havola, Tel
 
 ## Level Marketing tajribasi: avtoservis kontentida nima ishlaydi
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti. Avtoservis mijozi bilan ishlashda bir qoidaga keldik: kontent «chiroyli» emas, tekshirib bo‘ladigan bo‘lishi kerak.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti. Avtoservis mijozi bilan ishlashda bir qoidaga keldik: kontent «chiroyli» emas, tekshirib bo‘ladigan bo‘lishi kerak.
 
 Shuning uchun reja ichida keys, usta tushuntirishi va narx tarkibi hamma vaqt birinchi o‘rinda turadi. Biz o‘z 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini solishtirganmiz: kadrdagi odam birinchi soniyada nima haqida gapirayotganini aytsa, video oxirigacha ko‘proq ko‘riladi. Ustaxona videosida bu «Mana bu tormoz nega ovoz chiqaradi» degan birinchi jumla.
 

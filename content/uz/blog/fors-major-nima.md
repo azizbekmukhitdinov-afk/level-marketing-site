@@ -47,7 +47,7 @@ Bu nizom mahalliy shartnomalar uchun; tashqi savdo shartnomalarining tartibi bos
 
 ## Level Marketing tajribasi: tashqi xavfga reja B
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz va 50 dan ortiq loyihada qatnashganmiz. Fors-major sertifikati bilan shug‘ullanmaymiz, lekin marketingda tashqi holatlar rejani o‘zgartirishi mumkinligini hisobga olishni tavsiya qilamiz.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz va 50 dan ortiq loyihada qatnashganmiz. Fors-major sertifikati bilan shug‘ullanmaymiz, lekin marketingda tashqi holatlar rejani o‘zgartirishi mumkinligini hisobga olishni tavsiya qilamiz.
 
 Maslahatimiz: reklama rejasida to‘xtatib turish, byudjetni qayta taqsimlash va mijozga xabar berish tartibini oldindan yozing. Yagona kanalga tayanmang — ariza boshqa yo‘l bilan ham kelsin. Bizning 6 bosqichli jarayonimizda «optimallashtirish» bosqichi shunday o‘zgarishlarga javob berish uchun xizmat qiladi.
 

@@ -124,7 +124,7 @@ Hujjat bandlari uchun: [agentlik bilan shartnoma](/blog/agentlik-bilan-shartnoma
 
 ## Marketing agentligi Toshkentda: Level Marketing qanday ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, boshqarilgan reklama byudjeti 600 ming dollardan oshgan. Yuqoridagi savollarga o‘zimiz shunday javob beramiz:
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, boshqarilgan reklama byudjeti 600 ming dollardan oshgan. Yuqoridagi savollarga o‘zimiz shunday javob beramiz:
 
 - **Jarayon olti bosqich:** brif va A nuqta → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va B nuqta.
 - **Hisobot sizning ofisingizda**, har oy, uchrashuv shaklida.

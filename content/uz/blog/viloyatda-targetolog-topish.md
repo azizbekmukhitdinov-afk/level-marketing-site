@@ -87,7 +87,7 @@ Joyi boshqa shahar bo‘lsa, ishonchni hujjat bilan almashtiring. Besh qadam:
 
 ## Level Marketing tajribasi: viloyat bizneslari bilan masofadan ishlash
 
-Biz Toshkentdagi marketing agentligimiz. Agentlik uch yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti bor. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz. Agentlik uch yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti bor. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas.
 
 Bizning amaliy xulosamiz: viloyatni «Toshkentning kichik nusxasi» deb hisoblash xato. O‘quv markazlarida ariza narxi Toshkentda o‘rtacha $1,27, viloyatlar umumiy hisobda $2,13; B2B va ishlab chiqarishda esa aksincha: Toshkentda $2,18, viloyatlarda $1,33. Bu «viloyatlar» deb nomlangan umumiy guruh uchun o‘rtacha, aniq bir shahar uchun va’da emas. Demak, targetolog «viloyat arzon» yoki «viloyat qimmat» degan umumiy fikrdan emas, sizning nisha va mahallangiz sinovidan boshlashi kerak.
 

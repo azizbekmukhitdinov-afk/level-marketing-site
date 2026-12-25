@@ -65,7 +65,7 @@ Xizmatning o‘zida nosozlik borligini [@SpotifyStatus](https://support.spotify.
 
 ## Level Marketing tajribasi: do‘konda musiqa to‘xtab qolsa
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, restoran va do‘konlar bilan ham ishlaymiz. Shaxsiy Spotify hisobida do‘kon zalida musiqa qo‘yish mumkin emas: [rasmiy sahifa](https://support.spotify.com/us/article/spotify-public-commercial-use/) ommaviy ijroni taqiqlaydi. Demak, nosozlik tufayli jimlik tushsa, yechim shaxsiy hisobdan izlanmasin.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, restoran va do‘konlar bilan ham ishlaymiz. Shaxsiy Spotify hisobida do‘kon zalida musiqa qo‘yish mumkin emas: [rasmiy sahifa](https://support.spotify.com/us/article/spotify-public-commercial-use/) ommaviy ijroni taqiqlaydi. Demak, nosozlik tufayli jimlik tushsa, yechim shaxsiy hisobdan izlanmasin.
 
 Maslahatimiz: tijorat uchun ruxsatli manbani tanlang va xodimga zaxira reja yozib bering: kim javobgar, qaysi qurilmadan qo‘yiladi, to‘xtab qolsa nima qilinadi. Parolni bitta odamda qoldirmang, obuna kimning nomida ekanini ham yozib qo‘ying. Mijozlar uchun muhim narsa esa boshqa: bizda reklamadan kelgan arizaga 30 daqiqa ichida javob berish odati bor. Do‘koningizdagi kutish va javob tezligini tekshirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

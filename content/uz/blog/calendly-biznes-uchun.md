@@ -58,7 +58,7 @@ Eslatma uchrashuvdan 24 soat va 1 soat oldin boradi. Eng yaxshi natija beradigan
 
 ## Level Marketing tajribasi: uchrashuvga yozilish havolasi lidni qachon yo‘qotadi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari). Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari). Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

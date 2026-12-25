@@ -55,7 +55,7 @@ Qoplanish nuqtasi: doimiy xarajat ÷ bir qabuldan qoladigan marja. Oylik xarajat
 
 ## Level Marketing tajribasi: tibbiyotda lid narxi
 
-Biz Level Marketing agentligimiz, 25 dan ortiq mutaxassis bilan ishlaymiz. Reklama kabinetlarimizda tibbiyot yo‘nalishida 15 dan ortiq loyiha bo‘lgan: taxminan 65 000 dollar sarf va 132 000 ga yaqin lid, o‘rtacha 0,49 dollar. Xizmat turiga qarab narx 0,15 dan 3 dollargacha o‘zgaradi. Toshkent va viloyat o‘rtasida esa deyarli farq ko‘rmadik.
+Biz Level Marketing agentlikmiz, 25 dan ortiq mutaxassis bilan ishlaymiz. Reklama kabinetlarimizda tibbiyot yo‘nalishida 15 dan ortiq loyiha bo‘lgan: taxminan 65 000 dollar sarf va 132 000 ga yaqin lid, o‘rtacha 0,49 dollar. Xizmat turiga qarab narx 0,15 dan 3 dollargacha o‘zgaradi. Toshkent va viloyat o‘rtasida esa deyarli farq ko‘rmadik.
 
 Bundan amaliy xulosa: yangi klinika uchun “umumiy klinika” reklamasidan ko‘ra har bir xizmatga alohida e’lon qilish va qaysi yo‘nalish qancha ariza hamda qabul berayotganini hisoblash foydaliroq. Arzon xizmatning arizasi ko‘p bo‘lishi mumkin, lekin kabinet band bo‘lishi uchun qabulga kelganlar soni muhim. Shu hisobni birga ko‘rib chiqish uchun [bepul auditga](/ariza/) yozilishingiz mumkin.
 

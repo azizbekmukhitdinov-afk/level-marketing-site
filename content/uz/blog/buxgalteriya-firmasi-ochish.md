@@ -55,7 +55,7 @@ Shartnomaga hujjat soni chegarasini yozing: chegaradan oshsa, narx qayta ko‘ri
 
 ## Level Marketing tajribasi: xizmatni ishonch bilan sotish
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. Portfelimizda huquq, buxgalteriya va biznes xizmatlari sohasidan 5 dan ortiq loyiha bo‘lgan. Bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam aytmaymiz: o‘z kabinetingizda kichik byudjet bilan sinab ko‘rishni maslahat beramiz.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Portfelimizda huquq, buxgalteriya va biznes xizmatlari sohasidan 5 dan ortiq loyiha bo‘lgan. Bu sohada ishonchli o‘rtacha lid narximiz yo‘q, shuning uchun raqam aytmaymiz: o‘z kabinetingizda kichik byudjet bilan sinab ko‘rishni maslahat beramiz.
 
 Jarayonimiz olti bosqichli: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Buxgalteriya firmasi uchun brifdan boshlang: qaysi korxonaga yordam berasiz, u nimadan qo‘rqadi, qanday savol beradi. Arizaga 30 daqiqa ichida javob berish qoidasi ham shu sohada foydali: hisoboti kechikayotgan rahbar ertaga qadar kutmaydi. Reklama sarfidan oldin [bepul audit](/ariza/) olib, kanal va taklifingizni tekshirishingiz mumkin.
 

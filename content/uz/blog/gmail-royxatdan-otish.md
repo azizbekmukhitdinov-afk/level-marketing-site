@@ -41,7 +41,7 @@ Google hujjatlarida raqam ixtiyoriy, lekin tavsiya etiladigan qadam. Shu bilan b
 
 ## Level Marketing tajribasi: ish pochtasi kimning nomida
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Biznes uchun maslahatimiz shunday: reklama kabineti, sayt va analitikaga ulanadigan pochtani xodimning shaxsiy manziliga emas, kompaniyaniki deb ochilgan manzilga bog‘lang. Tiklash raqami va zaxira email ham kompaniyaniki bo‘lsin.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Biznes uchun maslahatimiz shunday: reklama kabineti, sayt va analitikaga ulanadigan pochtani xodimning shaxsiy manziliga emas, kompaniyaniki deb ochilgan manzilga bog‘lang. Tiklash raqami va zaxira email ham kompaniyaniki bo‘lsin.
 
 Parol kimda saqlanishi va sozlamani kim o‘zgartira olishini ham yozib qo‘ying: xodim ketganda shu qutqaradi. O‘z domeningizda, masalan info@firma.uz ko‘rinishidagi pochta kerak bo‘lsa, bu boshqa yo‘l: [Gmail biznes uchun](/blog/gmail-biznes-uchun/). Arizaga tez javob berish ham muhim: o‘zimizda lidga 30 daqiqa ichida javob berish mezon. Reklamadan kelayotgan arizalar qayerda yo‘qolayotganini birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

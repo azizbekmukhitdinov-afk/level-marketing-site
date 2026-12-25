@@ -55,7 +55,7 @@ Bu misolda tovar va transport birga 5 700 dollar bo‘ladi. Bojxona qiymati va t
 
 ## Level Marketing tajribasi: hujjatdan oldin talabni tekshiring
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Import deklaratsiyasi bizning xizmatimiz emas, lekin import qiluvchi mijozning keyingi savoli har doim bir: bu tovarni kimga va qancha narxga sotamiz.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Import deklaratsiyasi bizning xizmatimiz emas, lekin import qiluvchi mijozning keyingi savoli har doim bir: bu tovarni kimga va qancha narxga sotamiz.
 
 Reklama kabinetlarimizdagi lid-forma ma’lumotlariga ko‘ra, ishlab chiqarish va B2B yo‘nalishida o‘rtacha lid narxi 1,89 dollar (hududlarda 1,33, Toshkentda 2,18), elektronika va asbob-uskuna do‘konlarida esa 0,39 dollar. Bular reklama raqamlari, sotuv emas. Amaliy maslahatimiz: konteynerga buyurtma berishdan oldin kichik sinov e’loni bilan qiziqishni o‘lchang va natijani tannarxga qo‘shib solishtiring. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 

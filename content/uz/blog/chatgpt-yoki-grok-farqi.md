@@ -31,7 +31,7 @@ Shartli hisob: 1 dollar = 12 058 so‘m kursi bilan ([cbu.uz](https://cbu.uz/), 
 
 ## Level Marketing tajribasi: chatbot tanlashdan oldin vazifani yozing
 
-Biz Toshkentdagi marketing agentligimiz, 3 yoshdamiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Reklama videolarimizning 3 000 ga yaqinini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bizning amaliy maslahatimiz: matnni kim yozgani emas, u auditoriyada qanday ishlagani muhim.
+Biz Toshkentdagi marketing agentlikmiz, 3 yoshdamiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Reklama videolarimizning 3 000 ga yaqinini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bizning amaliy maslahatimiz: matnni kim yozgani emas, u auditoriyada qanday ishlagani muhim.
 
 Maslahatimiz: ikkala chatbotga bir xil topshiriq bering — masalan, bitta mahsulot uchun 5 ta reklama boshlanmasi. Keyin ularni jamoada o‘qib chiqing va eng yaxshi ikkitasini reklamada sinang. Chatbot bahosiga emas, arizalar soni va sifatiga qarang. Lid narxi nishaga kuchli bog‘liq: reklama kabinetlarimiz bo‘yicha o‘rtacha ta’limda taxminan $1,59, klinikalarda $0,49. Reklamangiz bo‘yicha tashqi nigoh kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

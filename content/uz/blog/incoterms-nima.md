@@ -52,7 +52,7 @@ FCA amaliyotda qulay oraliq variant: sotuvchi eksport rasmiylashtiruvini bajarad
 
 ## Level Marketing tajribasi: narx shartini mijozga tushuntirish
 
-Biz Toshkentda joylashgan, 30 dan ortiq brend ishonadigan marketing agentligimiz. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bilan ishlaganmiz, reklama kabinetlarimizda shu nishada lid-forma arizasi o‘rtacha $1,89, sarf esa qariyb $37 000 bo‘lgan.
+Biz Toshkentda joylashgan, 30 dan ortiq brend ishonadigan marketing agentlikmiz. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyiha bilan ishlaganmiz, reklama kabinetlarimizda shu nishada lid-forma arizasi o‘rtacha $1,89, sarf esa qariyb $37 000 bo‘lgan.
 
 Importyor va eksportyor uchun bundan amaliy xulosa bor: xorijiy xaridor yoki ulgurji mijoz «narxi qancha?» deb so‘raganda, javobda shartni ham yozing. «1 dona 12 dollar» emas, «FCA Toshkent, Incoterms 2020, 12 dollar, 500 donadan». Shunda ariza sifati oshadi va sotuvchi ortiqcha yozishmaga vaqt sarflamaydi. Reklama matnida ham minimal hajm va yetkazish sharti ko‘rinib turishini maslahat beramiz.
 

@@ -52,7 +52,7 @@ Speechify Studio alohida mahsulot. [Studio narxlari](https://speechify.com/prici
 
 ## Level Marketing tajribasi: eshitish oson, mijozga chiqarish qiyin
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 50 dan ortiq loyihada qatnashganmiz va o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib tahlil qilganmiz. Speechify bilan ikki ishni ajrating. Hisobot yoki taklifni yo‘lda eshitish uchun bepul tarif yetishi mumkin. Mijoz eshitadigan reklama ovozi esa boshqa talab: huquq, talaffuz va narx-raqamlarning to‘g‘ri aytilishi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyihada qatnashganmiz va o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib tahlil qilganmiz. Speechify bilan ikki ishni ajrating. Hisobot yoki taklifni yo‘lda eshitish uchun bepul tarif yetishi mumkin. Mijoz eshitadigan reklama ovozi esa boshqa talab: huquq, talaffuz va narx-raqamlarning to‘g‘ri aytilishi.
 
 Amaliy qoida: ovozni chiqarishdan oldin telefonning dinamigida, shovqinli joyda eshitib ko‘ring. Narx, manzil va brend nomi tushunarli chiqmasa, jonli diktor yaxshiroq. Ovoz sun’iy bo‘lsa, uni jonli mijoz fikri sifatida ko‘rsatmang. Rolik va reklama birga ishlashini tekshirmoqchi bo‘lsangiz, [bepul audit uchun yozing](/ariza/).
 

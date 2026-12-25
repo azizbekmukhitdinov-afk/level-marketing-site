@@ -52,7 +52,7 @@ Sahifada ko‘rsatilgan asosiy shartlar (2026-yil dekabr holatiga): yosh 21 dan 
 
 ## Level Marketing tajribasi: yetkazish ham sotuvning bir qismi
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan mijoz uchun yetkazib berish sharti taklifning bir qismi: narx aytilib, yetkazish haqi oxirida chiqsa, odam fikridan qaytishi mumkin.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Reklamadan kelgan mijoz uchun yetkazib berish sharti taklifning bir qismi: narx aytilib, yetkazish haqi oxirida chiqsa, odam fikridan qaytishi mumkin.
 
 Kuryer chaqirib sotadigan do‘kon va oshxonalarga maslahatimiz: yetkazish narxi va muddatini reklama matnida yoki birinchi javobdayoq ayting; arizaga 30 daqiqa ichida javob bering, o‘zimiz ham lidlarga shu muddatda javob berish qoidasi bilan ishlaymiz; buyurtma telefoni bitta xodimning shaxsiy raqami bo‘lmasin, aks holda kirish kodlari ham, mijozlar ham o‘sha odamda qoladi. Yetkazish xarajatini unit-ekonomikaga qo‘shib hisoblash misoli [Yandex Go biznes uchun](/blog/yandex-go-biznes-uchun/) maqolasida bor.
 

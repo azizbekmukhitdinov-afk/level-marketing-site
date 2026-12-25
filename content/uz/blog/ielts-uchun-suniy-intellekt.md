@@ -71,7 +71,7 @@ Hisob: haftasiga 2 ta insho × 40 daqiqa yozish + 15 daqiqa AI bilan tahlil — 
 
 ## Level Marketing tajribasi: o‘quv markazi uchun raqamlar
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ziyod reklama byudjetini boshqarganmiz. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor, shuning uchun IELTS markazlariga talabani jalb qilish haqida raqam bilan gapira olamiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ziyod reklama byudjetini boshqarganmiz. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor, shuning uchun IELTS markazlariga talabani jalb qilish haqida raqam bilan gapira olamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ta’lim yo‘nalishidagi lid-forma reklamasida bitta lid narxi 1,59 dollar. Toshkentda bu 1,27 dollar, viloyatlarda 2,13 dollar. Til maktablarida odatda 2–4 dollar atrofida bo‘ladi. Bu reklama raqami, sotuv emas: lid hali o‘quvchi degani emas.
 

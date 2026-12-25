@@ -87,7 +87,7 @@ Ko‘zoynak narxini bu vaqt bilan solishtiring: agar sizning soatingiz narxi yuq
 
 ## Level Marketing tajribasi: video va Reels haqida
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. 25 dan ortiq mutaxassis orasida video bilan ishlaydigan jamoa ham bor, Reels’ni 48 soat ichida tayyorlaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. 25 dan ortiq mutaxassis orasida video bilan ishlaydigan jamoa ham bor, Reels’ni 48 soat ichida tayyorlaymiz.
 
 Videoga qarash usulimizni bitta tadqiqot shakllantirgan: o‘zimizning 3 000 ga yaqin reklama videomizni yozib olib, ularning hook ko‘rsatkichi, ushlab turish darajasi va lid narxini solishtirganmiz. Hook va davomiylik qoidalarimiz shundan chiqqan. Bundan sizga amaliy xulosa: asbob (ko‘zoynak yoki telefon) ikkinchi darajali, birinchi soniyalar va taklif esa asosiy. Yaxshi POV ham zaif ochilish bilan ko‘rilmaydi.
 

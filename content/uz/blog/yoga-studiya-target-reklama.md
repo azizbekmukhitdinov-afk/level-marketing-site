@@ -66,7 +66,7 @@ Ustozning yuzi — eng kuchli element: odam studiyaga emas, odamga keladi. Kamer
 
 ## Level Marketing tajribasi: sinov darsga tayyor reklama tuzilishi
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Yoga uchun alohida o‘rtacha lid narxini keltirmaymiz: bu soha bo‘yicha ishonchli raqamimiz yo‘q, boshqa soha raqamini «yoga raqami» qilib ko‘rsatish esa noto‘g‘ri.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Yoga uchun alohida o‘rtacha lid narxini keltirmaymiz: bu soha bo‘yicha ishonchli raqamimiz yo‘q, boshqa soha raqamini «yoga raqami» qilib ko‘rsatish esa noto‘g‘ri.
 
 Bizda ishlaydigan umumiy qoidalar:
 

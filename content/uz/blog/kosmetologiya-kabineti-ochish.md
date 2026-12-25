@@ -56,7 +56,7 @@ Hisobda bandlik realligini ham tekshiring: bitta mutaxassis kuniga nechta muolaj
 
 ## Level Marketing tajribasi: klinika va kosmetologiya reklamasida nimani ko‘ramiz
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Reklama kabinetlarimiz bo‘yicha klinika va tibbiyot yo‘nalishida lid-forma orqali bitta ariza o‘rtacha $0,49 ga tushgan, xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Bu yo‘nalishda Toshkent va viloyat narxi deyarli farq qilmaydi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Reklama kabinetlarimiz bo‘yicha klinika va tibbiyot yo‘nalishida lid-forma orqali bitta ariza o‘rtacha $0,49 ga tushgan, xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Bu yo‘nalishda Toshkent va viloyat narxi deyarli farq qilmaydi.
 
 Kosmetologga amaliy xulosa: bitta umumiy «hamma xizmat» reklamasi o‘rniga har bir xizmatga alohida e’lon qiling, chunki narx xizmatdan xizmatga ko‘p farq qiladi. Ikkinchidan, arizaga 30 daqiqa ichida javob bering, o‘zimiz shu qoidani ushlaymiz. Uchinchidan, ochilishdan oldin faqat obunachi emas, yozilish so‘rovini yig‘ing. Shifokor va ekspertlarning shaxsiy brendiga oid [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasi ham foydali. Kabinetingiz uchun reklama rejasi kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

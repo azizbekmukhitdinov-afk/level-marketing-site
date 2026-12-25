@@ -79,7 +79,7 @@ Ikkalasi bir Google hisobi bilan ishlaydi, shuning uchun birini tanlab, ikkinchi
 
 ## Level Marketing tajribasi: ilova o‘rnatishdan oldin bitta qoida
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. AI vositalarida natija ko‘proq yuklangan manbaga bog‘liq, ilova qayerdan ochilganiga emas. Shuning uchun maslahat: telefonga o‘rnatishdan oldin jamoa uchun 3 ta toza hujjat tayyorlang: narxlar, tez-tez so‘raladigan savollar va ish tartibi. Eskirgan narxlar yuklansa, javob ham eski bo‘ladi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor. AI vositalarida natija ko‘proq yuklangan manbaga bog‘liq, ilova qayerdan ochilganiga emas. Shuning uchun maslahat: telefonga o‘rnatishdan oldin jamoa uchun 3 ta toza hujjat tayyorlang: narxlar, tez-tez so‘raladigan savollar va ish tartibi. Eskirgan narxlar yuklansa, javob ham eski bo‘ladi.
 
 Telefonda ishlatadigan xodimlarga ogohlantirish bering: mijoz pasporti, to‘lov ma’lumoti va parollarni yuklamasin. Daftarni kim yangilashini oldindan belgilang. Xodimlarni o‘qitish uchun [NotebookLM bilan o‘qitish](/blog/notebooklm-xodimlarni-oqitish/) maqolasida tayyor reja bor. Arizalarga javob jarayonini yaxshilashni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

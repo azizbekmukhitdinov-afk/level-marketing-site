@@ -82,7 +82,7 @@ Xulosa: faqat vaqt tejash hisobida Lyro tarifi oqlanmaydi: $63 evaziga taxminan 
 
 ## Level Marketing tajribasi: chatdagi mijoz va arizaga javob
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama byudjetlarida $600 000 dan ortiq mablag‘ni boshqarganmiz. Raqamlar sotuv emas, reklama ko‘rsatkichlari: reklama kabinetlarimiz bo‘yicha o‘rtacha.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama byudjetlarida $600 000 dan ortiq mablag‘ni boshqarganmiz. Raqamlar sotuv emas, reklama ko‘rsatkichlari: reklama kabinetlarimiz bo‘yicha o‘rtacha.
 
 Mebel va uy jihozlarida lid-forma arizasi o‘rtacha $4,39 turadi, Direct’ga tushgan xabar esa taxminan $1,2. Elektronika va asbob do‘konlarida ariza $0,39, muddatli to‘lovda $0,16–0,47 gacha. Bu farqdan chat uchun xulosa: har bir yozishma sizga reklamada pul turgan odam. Mebel mijozining chatiga javobsiz qolish — $1–4 yo‘qotish, shuning uchun uni tez javob kutishi muhim. Arzon arizali toifada esa har bir suhbatga $0,63 to‘lash kamroq mantiqli bo‘lishi mumkin.
 

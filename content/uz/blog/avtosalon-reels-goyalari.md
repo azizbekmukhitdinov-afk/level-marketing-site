@@ -85,7 +85,7 @@ Ssenariy tuzilishi bo‘yicha [Reels uchun ssenariy: 5 ta tayyor shablon](/blog/
 
 ## Level Marketing tajribasi: katta chekli xarid uchun video va ishonch
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
 
 Avtomobil sohasi bo‘yicha lid narxi raqamini keltirmaymiz: bizda bu sohaning ishonchli statistikasi yo‘q. Lekin video bo‘yicha raqamli tajribamiz bor: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook, ushlab turish va lid narxini solishtirdik. Shundan chiqqan qoida avtosalon uchun ham mos: hook birinchi soniyalarda bo‘lsin va aniq narsani aytsin. “Kredit hisobi”, “eski mashina narxi” kabi aniq savol hook bo‘lsin, mashina nomi emas.
 

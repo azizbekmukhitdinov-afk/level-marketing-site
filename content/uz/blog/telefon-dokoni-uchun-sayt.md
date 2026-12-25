@@ -77,7 +77,7 @@ Ariza ikki joyga tushsin: CRM yoki Google Sheets va menejerning Telegram’iga. 
 
 ## Level Marketing tajribasi: elektronika do‘konlari va nasiya
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti.
 
 Elektronika va uskunalar do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasidan ariza narxi o‘rtacha 0,39 dollar, nasiya taklifi bilan esa 0,16–0,47 dollar atrofida bo‘lgan. Bu reklama raqamlari, sotuv emas: ariza va sotuv orasida sotuvchi ishi turadi.
 

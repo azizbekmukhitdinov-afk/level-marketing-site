@@ -52,7 +52,7 @@ Pinni saqlash sizga muallif huquqini bermaydi. Reklama, mahsulot kartochkasi yok
 
 ## Level Marketing tajribasi: g‘oya tekin, natija o‘z suratingizdan
 
-Biz Toshkentda joylashgan marketing agentligimiz, o‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilganmiz. Vizual uchun boshlang‘ich bosqichda Pinterest yaxshi manba: kompozitsiya, rang va rakursni ko‘rsatadi.
+Biz Toshkentda joylashgan marketing agentlikmiz, o‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilganmiz. Vizual uchun boshlang‘ich bosqichda Pinterest yaxshi manba: kompozitsiya, rang va rakursni ko‘rsatadi.
 
 Maslahatimiz: 10 ta namuna yig‘ing, ularda nima takrorlanayotganini yozing va o‘z mahsulotingizni shunday suratga oling. Mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi 4,39 dollar turadi, shuning uchun har bir kadr ishlashi muhim. Bunday yo‘nalishga misol: [Interyer dizayni studiyasi keysi: uch yilda $4 dan deyarli 11 000 ta murojaat](/blog/keys-interyer-dizayn-studiyasi/). Kontentingizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

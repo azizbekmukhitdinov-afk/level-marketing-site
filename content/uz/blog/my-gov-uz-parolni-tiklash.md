@@ -74,7 +74,7 @@ OneID boshqa davlat xizmatlariga kirishda ham ishlatiladi, shuning uchun yangi p
 
 ## Level Marketing tajribasi: kompaniya kabineti kimning raqamida
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq odamlik jamoa bilan ishlaymiz va biznes egalariga xizmat ko‘rsatamiz. Raqamli hisoblarda eng og‘riqli joy parol emas, hisobga bog‘langan raqam va pochta: ular ketgan xodimda qolsa, tiklash yo‘li ham u bilan ketadi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq odamlik jamoa bilan ishlaymiz va biznes egalariga xizmat ko‘rsatamiz. Raqamli hisoblarda eng og‘riqli joy parol emas, hisobga bog‘langan raqam va pochta: ular ketgan xodimda qolsa, tiklash yo‘li ham u bilan ketadi.
 
 Maslahatimiz oddiy. Davlat portali, reklama kabineti va ijtimoiy tarmoqlar uchun bitta jadval tuzing: hisob nomi, qaysi raqamga bog‘langan, kim javobgar, oxirgi tekshiruv sanasi. Parolning o‘zini jadvalga yozmang, parol menejeriga qo‘ying. Xodim ketganda shu ro‘yxat bo‘yicha yuring.
 

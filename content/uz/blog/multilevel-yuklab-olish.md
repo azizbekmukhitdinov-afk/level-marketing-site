@@ -61,7 +61,7 @@ Qabul joyiga skrinshot emas, portaldan yuklangan asl faylni bering.
 
 ## Level Marketing tajribasi: o‘quv markazi materialni qanday tarqatadi
 
-Biz Toshkentdagi marketing agentligimiz, ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha ta’limda lid o‘rtacha $1,59, til maktablarida odatda $2–4. Bu lid-forma reklamasining raqami, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha ta’limda lid o‘rtacha $1,59, til maktablarida odatda $2–4. Bu lid-forma reklamasining raqami, sotuv emas.
 
 Markaz uchun amaliy g‘oya: rasmiy namuna asosida o‘zingiz tayyorlagan qisqa diagnostik test yoki bepul sinov darsi taklif qiling. Bepul birinchi qadam lidni bir necha barobar arzonlashtirishini kuzatganmiz. Begona kitobni PDF qilib tarqatish esa obro‘ga zarar. Yana bir qoida: material so‘rab yozgan odamga faqat fayl yubormang — darajasini so‘rang va keyingi qadamni, masalan sinov darsi vaqtini taklif qiling. Reklama va qabul jarayonini [bepul auditda](/ariza/) tekshirib beramiz.
 

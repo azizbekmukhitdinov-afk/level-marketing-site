@@ -71,7 +71,7 @@ Eng muhim qatordagi tekshiruv — ekspertning o‘zi da’volarni tasdiqlashi: m
 
 ## Level Marketing tajribasi: intervyu va video matn bilan ishlash
 
-Biz Level Marketing agentligimiz: Toshkentda 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha amalga oshirilgan.
+Biz Level Marketing agentlikmiz: Toshkentda 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha amalga oshirilgan.
 
 Kontent ishida matnning o‘rni katta: bizda Reels 48 soat ichida tayyor bo‘ladi, bunday tezlikda ssenariy va subtitr uchun matn kerak. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, ularning hook rate, hold rate va lid narxini solishtirganmiz; shundan keyin qaysi birinchi jumlalar ishlashi haqida taxmin emas, tajriba bilan gapiramiz.
 

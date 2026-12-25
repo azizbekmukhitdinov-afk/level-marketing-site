@@ -74,7 +74,7 @@ Maqsad javobi administratorga qo‘ng‘iroqda yordam beradi: «Siz yengillashis
 
 ## Level Marketing tajribasi: video, tezlik va hisob
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Fitnes klub reklamasini qanday hisoblash kerakligi quyida formula bilan berilgan, bu yerda esa amaliyotda ko‘p narsani hal qiladigan uchta narsa.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Fitnes klub reklamasini qanday hisoblash kerakligi quyida formula bilan berilgan, bu yerda esa amaliyotda ko‘p narsani hal qiladigan uchta narsa.
 
 Birinchisi — videoning boshlanishi. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, ushlab turish (hold rate) va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan kelib chiqqan. Fitnes uchun amaliy xulosa: zal reklamasining birinchi soniyasida mashg‘ulot yoki trener ko‘rinsin, umumiy kadr va logotip bilan boshlamang.
 

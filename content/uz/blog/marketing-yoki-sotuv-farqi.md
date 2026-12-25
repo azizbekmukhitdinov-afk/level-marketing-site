@@ -38,7 +38,7 @@ Shartli misol: oshxona mebeli ustasi dushanba kuni yangi ish rasmlarini va narx 
 
 ## Level Marketing tajribasi: zanjir bitta
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Amaliy qoidamiz: lidga 30 daqiqa ichida javob berish. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid ta’limda $1,59, B2B va ishlab chiqarishda $1,89 (bu reklama raqami, sotuv emas). B2B uchun ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi — ya’ni marketing sotuvning qulayligiga qarab quriladi. Ikkala qism orasidagi uzilishni topishga [bepul audit](/ariza/) yordam beradi.
 

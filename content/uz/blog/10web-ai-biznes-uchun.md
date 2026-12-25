@@ -95,7 +95,7 @@ Ko‘p tilli sayt kerak bo‘lsa, [ko‘p tilli sayt va hreflang](/blog/kop-till
 
 ## Level Marketing tajribasi: sayt reklama arizasini ushlab qolishi kerak
 
-Biz Toshkentdagi marketing agentligimiz: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Lidga 30 daqiqa ichida javob beramiz, bu ham sayt formasidan keladigan ariza uchun amal qiladi.
+Biz Toshkentdagi marketing agentlikmiz: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Lidga 30 daqiqa ichida javob beramiz, bu ham sayt formasidan keladigan ariza uchun amal qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxlari (Meta lid-forma reklamalari; bular reklama ko‘rsatkichi, savdo emas):
 

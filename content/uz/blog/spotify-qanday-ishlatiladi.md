@@ -92,7 +92,7 @@ To‘lov usullari mamlakatga bog‘liq. Qaysi karta qabul qilinishini tarifni ta
 
 ## Level Marketing tajribasi: musiqa bor, huquq alohida
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik va restoran hamda oziq-ovqat sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqa tanlash bizda amaliy savol.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik va restoran hamda oziq-ovqat sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqa tanlash bizda amaliy savol.
 
 Spotify’dan foydalanadigan tadbirkorga uchta qoida:
 

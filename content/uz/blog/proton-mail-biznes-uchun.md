@@ -88,7 +88,7 @@ Foydalanuvchilar «proton mail uk» deb qidirganda ko‘pincha o‘z mamlakati s
 
 ## Level Marketing tajribasi: shifrlangan pochta o‘rniga avval tartib
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti. Huquq, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq mijoz bilan ishlaganmiz va shaxsiy brend yuritayotgan advokat, shifokor, ekspertlar bilan ham; ularning tajribasi [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida. Klinika va tibbiyot sohasida 15 dan ortiq loyihamiz bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti. Huquq, buxgalteriya va biznes xizmatlari sohasidagi 5 dan ortiq mijoz bilan ishlaganmiz va shaxsiy brend yuritayotgan advokat, shifokor, ekspertlar bilan ham; ularning tajribasi [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida. Klinika va tibbiyot sohasida 15 dan ortiq loyihamiz bor.
 
 Bu sohalarning umumiy xususiyati — mijoz ma’lumoti reklamadan keyin xat va chatda aylanadi. Reklama kabinetlarimiz bo‘yicha tibbiyotda o‘rtacha lid narxi $0.49, ta’limda $1.59: demak, bir lid arzon, lekin har bir lidning shaxsiy ma’lumoti (ism, telefon, ba’zan tashxis) sizning tizimingizga tushadi. Amaliy qoida: shifrlangan pochtadan oldin ma’lumot qayerga tushishini hal qiling — lid formasi, CRM, Telegram guruhi, pochta. Eng zaif joy ko‘pincha pochta emas, umumiy parol yoki barcha xodim ko‘ra oladigan Telegram guruhi bo‘ladi.
 

@@ -47,7 +47,7 @@ Bandlik 30% bo‘lsa tushum 9 million so‘mga tushadi. Mehmonlar ko‘p keladig
 
 ## Level Marketing tajribasi: kichik joylashtirish biznesi uchun reklama
 
-Biz Toshkentdagi Level Marketing agentligimiz, 6 yillik marketing tajribasiga ega asoschimiz Aziz Muxitdinov boshqaruvida. Portfelimizda restoran va mehmonxona sohasidan 10 dan ortiq, turizmdan 5 ta loyiha bo‘lgan. Bu yo‘nalishda ishonchli lid narxi yo‘qligi uchun raqam aytmaymiz.
+Biz Toshkentdagi Level Marketing agentlikmiz, 6 yillik marketing tajribasiga ega asoschimiz Aziz Muxitdinov boshqaruvida. Portfelimizda restoran va mehmonxona sohasidan 10 dan ortiq, turizmdan 5 ta loyiha bo‘lgan. Bu yo‘nalishda ishonchli lid narxi yo‘qligi uchun raqam aytmaymiz.
 
 Maslahatimiz: avval xaritadagi kartochka va yaxshi suratlarni tayyorlang, keyin kichik byudjetli reklamani sinang. Reklama matnida hovli, nonushta va eng yaqin diqqatga sazovor joyni aniq aytib, ortiqcha va’da bermang. Har bir so‘rov qaysi kanaldan kelganini yozib borsangiz, bir mavsumdayoq qayerga pul sarflash kerakligini bilib olasiz. Lidga 30 daqiqada javob berish o‘z jarayonimizdagi maqsad. Rejani [bepul auditda](/ariza/) ko‘rib chiqishimiz mumkin.
 

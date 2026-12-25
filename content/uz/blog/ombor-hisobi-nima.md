@@ -60,7 +60,7 @@ Farq 80 000 so‘m: u foydangizga ta’sir qiladi, shuning uchun usulni o‘rtad
 
 ## Level Marketing tajribasi: reklama va ombor bir-birini ko‘rsin
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Savdoda reklama va ombor alohida yashasa, pul isrof bo‘ladi: ariza keladi, mahsulot esa tugagan. Ulgurji asboblar sotuvchisi bo‘yicha e’lon qilingan [TEH keysi](/blog/keys-teh-elektr-asboblar/) onlayn murojaatlar oqimi qanday qurilishini ko‘rsatadi — bunday oqimga zaxira tayyor turishi shart.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Savdoda reklama va ombor alohida yashasa, pul isrof bo‘ladi: ariza keladi, mahsulot esa tugagan. Ulgurji asboblar sotuvchisi bo‘yicha e’lon qilingan [TEH keysi](/blog/keys-teh-elektr-asboblar/) onlayn murojaatlar oqimi qanday qurilishini ko‘rsatadi — bunday oqimga zaxira tayyor turishi shart.
 
 Jamoamizdagi qoida: arizaga 30 daqiqa ichida javob berish. Buni bajarish uchun sotuvchida qoldiq ro‘yxati qo‘l ostida bo‘lishi kerak. Maslahatimiz: haftalik reklama rejasini tuzishdan oldin ombor mas’ulidan «yetarli», «kam» va «tugagan» ro‘yxatini oling. Reklamaga faqat «yetarli» tovarlarni qo‘ying.
 

@@ -48,7 +48,7 @@ Shartli misol: menejer “sotildi”, “Sotildi” va “sotdik” deb yozsa, C
 
 ## Level Marketing tajribasi: jadval javobsiz lidni ko‘rsatsin
 
-Biz Toshkentdagi 3 yoshli agentligimiz, asoschimiz Aziz Muxitdinov 6 yillik marketing tajribasiga ega. 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bizning tajribamiz asosi.
+Biz Toshkentdagi 3 yoshli agentlikmiz, asoschimiz Aziz Muxitdinov 6 yillik marketing tajribasiga ega. 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bizning tajribamiz asosi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi ta’limda taxminan $1,59, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas. Shu sababli jadvalda lidning o‘zi emas, javob vaqti ham turishi kerak: biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. “Keyingi qadam” bo‘sh qatorlarni har kuni filtrlab ko‘ring. Jadval va reklama hisobingizni tekshirishimiz uchun [bepul audit so‘rang](/ariza/).
 

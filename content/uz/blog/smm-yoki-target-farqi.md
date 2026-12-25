@@ -42,7 +42,7 @@ Shartli misol: Chilonzordagi stomatologiya reklamada bepul ko‘rikni taklif qil
 
 ## Level Marketing tajribasi: nisha raqamlari
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi o‘rtachalar o‘z kabinetlarimizdan, lid-forma reklamasi bo‘yicha; bular sotuv emas.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi o‘rtachalar o‘z kabinetlarimizdan, lid-forma reklamasi bo‘yicha; bular sotuv emas.
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

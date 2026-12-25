@@ -80,7 +80,7 @@ O‘zgarmaganlar: modellar hali ham fakt to‘qishi mumkin ([AI gallyutsinatsiya
 
 ## Level Marketing tajribasi: har to‘lqinda qoida o‘zgarmaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, asoschimiz Aziz Muxitdinov marketingda 6 yil ishlagan. Bu vaqt ichida AI vositalari bir necha marta o‘zgargan, lekin reklamaning asosiy iqtisodiyoti o‘zgarmagan. Biz 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, asoschimiz Aziz Muxitdinov marketingda 6 yil ishlagan. Bu vaqt ichida AI vositalari bir necha marta o‘zgargan, lekin reklamaning asosiy iqtisodiyoti o‘zgarmagan. Biz 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Tarixdan biznes uchun bitta qoida chiqadi: yangi texnologiyaga emas, o‘z raqamingizga tayaning. Masalan, reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrigacha) ta’lim sohasida lid narxi taxminan $1,59, mebel va interer sohasida $4,39, klinikalarda $0,49. Bu reklama raqamlari, sotuv emas, lekin ular sohalar orasidagi farq har qanday yangi vositadan kattaligini ko‘rsatadi. Ta’limda esa bepul birinchi qadam (sinov darsi, master-klass) lidlarni bir necha barobar arzonlashtirishini ko‘rganmiz; bu qoida AI paydo bo‘lishidan oldin ham, keyin ham ishlaydi.
 

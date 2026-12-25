@@ -88,7 +88,7 @@ Ko‘p vazifalar “bajarilmadi” bo‘lib qolishining sababi — ijrochi nima 
 
 ## Level Marketing tajribasi: vazifa tizimi va reklama natijasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
 
 Agentlik tajribasidan uchta qoida chiqadi. Birinchisi: vazifa tizimida har bir bosqich nomi jarayoningizning ketma-ketligiga mos bo‘lsin. Bizda bu 6 qadam: brif / A nuqta → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot / B nuqta. Sizniki ham xuddi shunday 5–6 bosqich bo‘lsin, ko‘proq emas.
 

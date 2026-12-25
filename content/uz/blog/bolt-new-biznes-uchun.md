@@ -76,7 +76,7 @@ Shu tartibda boring: prototip bir kunda tayyor bo‘ladi, lekin “ishonchli” 
 
 ## Level Marketing tajribasi: panel emas, javob tezligi daromad beradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Mini-CRM yoki kalkulyator yasash — qulay, lekin biz doim bitta narsani kuzatamiz: ariza tushgandan keyin nima bo‘ladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Mini-CRM yoki kalkulyator yasash — qulay, lekin biz doim bitta narsani kuzatamiz: ariza tushgandan keyin nima bo‘ladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha): B2B va ishlab chiqarishda lid narxi taxminan $1,89, viloyatlarda $1,33, Toshkentda $2,18. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, shuning uchun kalkulyatoringizga “qo‘ng‘iroq qiling” tugmasini ham qo‘ying va ikkalasini taqqoslang. Bular reklama raqamlari, sotuv emas.
 

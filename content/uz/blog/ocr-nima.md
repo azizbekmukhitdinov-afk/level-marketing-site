@@ -47,7 +47,7 @@ Hamma qog‘ozni avtomatlashtirish shart emas. Oyiga o‘ntacha hujjat bo‘lsa,
 
 ## Level Marketing tajribasi: qog‘ozdan CRM’ga yo‘l
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bilan ishlaganmiz va 25 dan ortiq mutaxassisimiz bor. Marketingda qog‘oz anketadan kelgan lid ko‘pincha kechikib kiritiladi yoki umuman yo‘qoladi. Bizning qoidamiz: lidga 30 daqiqa ichida javob. Shuning uchun anketani skaner qilib matnga aylantirish foydali, lekin telefon raqamini tekshirmasdan tizimga kiritmaslik kerak.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bilan ishlaganmiz va 25 dan ortiq mutaxassisimiz bor. Marketingda qog‘oz anketadan kelgan lid ko‘pincha kechikib kiritiladi yoki umuman yo‘qoladi. Bizning qoidamiz: lidga 30 daqiqa ichida javob. Shuning uchun anketani skaner qilib matnga aylantirish foydali, lekin telefon raqamini tekshirmasdan tizimga kiritmaslik kerak.
 
 Maslahatimiz: imkon bo‘lsa qog‘oz o‘rniga raqamli formadan foydalaning — reklamadagi lid formasi ma’lumotni tayyor holda beradi va xato kamayadi. Ta’limda kabinetlarimiz bo‘yicha lid o‘rtacha 1,59 dollar turadi, uni raqam xatosi tufayli yo‘qotish isrof. Jarayonni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

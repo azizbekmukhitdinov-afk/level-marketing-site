@@ -62,7 +62,7 @@ Sinovdan oldin kurs sahifasidagi taxminiy soatni o‘qing. Masalan, 20 soatlik k
 
 ## Level Marketing tajribasi: bepul modul bilan kurs tanlash
 
-Biz Toshkentdagi marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis: target, SMM, video va tahlil. O‘qish bo‘yicha bizning oddiy maslahatimiz: pul to‘lashdan oldin birinchi modulni ko‘rib, shu haftadagi bitta real vazifaga qo‘llab ko‘ring. Qo‘llay olmasangiz, muammo kursda yoki tanlovda.
+Biz Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis: target, SMM, video va tahlil. O‘qish bo‘yicha bizning oddiy maslahatimiz: pul to‘lashdan oldin birinchi modulni ko‘rib, shu haftadagi bitta real vazifaga qo‘llab ko‘ring. Qo‘llay olmasangiz, muammo kursda yoki tanlovda.
 
 Marketing o‘rganayotgan tadbirkor uchun nazariyadan ko‘ra o‘z raqami muhimroq: lid narxi, javob tezligi, sotuvga aylanish. Biz lidga 30 daqiqada javob berishni maqsad qilamiz; kurs tugagach, o‘zingizda ham shu ko‘rsatkichni o‘lchab ko‘ring. Reklamangiz raqamlarini tushunishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

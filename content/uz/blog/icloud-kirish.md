@@ -12,7 +12,7 @@ cohort: reach
 
 iCloud kirish manzili — [icloud.com](https://www.icloud.com). Brauzerda shu saytni oching, Apple Account’ingizning elektron pochtasi yoki telefon raqamini va parolini yozing. Apple tasdiqlash so‘rasa, ishonchli qurilma yoki raqamga kelgan kodni kiriting. iPhone’da esa alohida kirish shart emas: hisob «Sozlamalar»da ulanadi.
 
-Biz Level Marketing agentligimiz, Apple’ning sahifasi emas. Parol va tasdiqlash kodingizni hech kimga, jumladan bizga ham yubormang. Eslatma: «Apple ID» endi **Apple Account** deb ataladi, kirish ma’lumotlari o‘zgarmagan.
+Biz Level Marketing agentlikmiz, Apple’ning sahifasi emas. Parol va tasdiqlash kodingizni hech kimga, jumladan bizga ham yubormang. Eslatma: «Apple ID» endi **Apple Account** deb ataladi, kirish ma’lumotlari o‘zgarmagan.
 
 ## iPhone va iPad’da iCloud’ga kirish
 

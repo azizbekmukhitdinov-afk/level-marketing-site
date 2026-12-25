@@ -116,7 +116,7 @@ Rasm formulasi va yana ko‘p shablonlar: [Rasm uchun promptlar: ChatGPT va Gemi
 
 ## Level Marketing tajribasi: promptni raqam bilan sinash
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri bozordamiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Prompt mavzusiga tegishli ikki aniq fakt bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri bozordamiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlaganmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Prompt mavzusiga tegishli ikki aniq fakt bor.
 
 Birinchisi: o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Sizga undan kelib chiqadigan qoida: matnning «chiroyli» ko‘rinishi o‘lchov emas, o‘lchov raqam. Shu sabab 6–10-promptlar bergan variantlarni «chiroyli» deb emas, test bilan tanlang: bir xil auditoriya, bir xil byudjet, o‘zgaruvchi bittagina.
 

@@ -45,7 +45,7 @@ Agar ko‘pchiligi 40 daqiqadan qisqa bo‘lsa, bepul tariflar yetadi. Uzun dars
 
 ## Level Marketing tajribasi: uchrashuv qaror bilan tugasin
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz. Har oyning hisobotini mijoz ofisida shaxsan taqdim etamiz, mutaxassislarimiz bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz. Har oyning hisobotini mijoz ofisida shaxsan taqdim etamiz, mutaxassislarimiz bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq.
 
 Onlayn uchrashuv shaxsiy uchrashuvning o‘rnini bosmaydi, lekin oraliq nazorat uchun qulay. Maslahatimiz: 20 daqiqalik qo‘ng‘iroqda arizalar soni, ularning sifati va javob tezligini ko‘rib chiqing hamda bitta qaror yozib qo‘ying. Lidga 30 daqiqa ichida javob berish bizning ichki qoidamiz. Reklama natijalarini birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

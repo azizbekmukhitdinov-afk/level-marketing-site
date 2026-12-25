@@ -63,7 +63,7 @@ Import qiluvchi uchun imkoniyat shu: Felo xitoy, yapon va koreys tillarini qo‘
 
 ## Level Marketing tajribasi: B2B xaridor va yetkazib beruvchi qidiruvi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, shuning uchun har bir raqamni manba bilan tasdiqlashga o‘rganganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, shuning uchun har bir raqamni manba bilan tasdiqlashga o‘rganganmiz.
 
 B2B va ishlab chiqarish sohasida bizda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha; bular reklama ko‘rsatkichlari, sotuv emas) bu sohada lid narxi $1,89; viloyatlarda $1,33, Toshkentda $2,18. B2B da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 

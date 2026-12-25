@@ -77,7 +77,7 @@ Shartnomalar, hisob-fakturalar, texnik kartalar: “X yetkazib beruvchining kech
 
 ## Level Marketing tajribasi: bilimlar bazasi qachon ishlaydi
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Shu tajribadan hujjatlar boti haqida amaliy xulosalar.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Shu tajribadan hujjatlar boti haqida amaliy xulosalar.
 
 Birinchisi: bot sotuv jarayonini tuzatmaydi, faqat tezlashtiradi. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, chunki lid sovib ketadi. Agar menejer javobni skriptdan 10 daqiqada qidirsa, bu 30 daqiqaning uchdan biri. Hujjatlar bazasi aynan shu vaqtni qisqartiradi. Lekin skript eskirgan yoki ziddiyatli bo‘lsa, bot eskirgan javobni tez beradi, xolos.
 

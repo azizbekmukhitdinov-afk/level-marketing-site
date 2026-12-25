@@ -78,7 +78,7 @@ Shartli misol: oyiga 100 ta lid, ikki menejer. Sxemasiz 20 ta lid ikkinchi urini
 
 ## Level Marketing tajribasi: bitta doskaga sig‘adigan lid sxemasi
 
-Biz Toshkentdagi uch yoshli marketing agentligimiz: 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti boshqarilgan. Whimsical’da chizgan sxemangiz ichidagi qoidalar qanchalik yaxshi bo‘lsa, shunchalik yaxshi bo‘ladi, shuning uchun o‘lchanadigan qoidalarni oling.
+Biz Toshkentdagi uch yoshli marketing agentlikmiz: 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti boshqarilgan. Whimsical’da chizgan sxemangiz ichidagi qoidalar qanchalik yaxshi bo‘lsa, shunchalik yaxshi bo‘ladi, shuning uchun o‘lchanadigan qoidalarni oling.
 
 Javob vaqtini sxemaning o‘ziga yozing. Biz lidga 30 daqiqa ichida javob beramiz, "lid keldi" va "birinchi aloqa" orasidagi strelkani raqam bilan belgilash kerak: jamoa uni har kuni ko‘rsin. B2B yoki ishlab chiqarish biznesi uchun ikkinchi tarmoq qo‘shing: Meta reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid o‘rtacha taxminan $1,89 turadi (Toshkent $2,18, viloyatlar $1,33), va bunda forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bu reklama raqamlari, sotuv emas. Shuning uchun sxemada ikki kirish chizing, forma va qo‘ng‘iroq, va har biriga alohida mas’ul belgilang.
 

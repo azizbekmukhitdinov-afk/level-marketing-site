@@ -123,7 +123,7 @@ Kanal o‘stirish bo‘yicha amaliy misol: [Psixolog kanaliga 15 kunda 30 000 ob
 
 ## Level Marketing tajribasi: ishonch va birinchi qadam
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Psixologlar uchun alohida lid narxi jadvalimiz yo‘q, shuning uchun bu yerda raqam keltirmaymiz.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Psixologlar uchun alohida lid narxi jadvalimiz yo‘q, shuning uchun bu yerda raqam keltirmaymiz.
 
 Matn yozishda quyidagi qoidalarga tayanamiz:
 

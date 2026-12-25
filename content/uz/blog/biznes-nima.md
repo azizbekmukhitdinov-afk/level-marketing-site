@@ -106,7 +106,7 @@ Qonunning o‘zi aytadi: bu toifalar davlat yordami va statistika uchun. Soliq r
 
 ## Level Marketing tajribasi: g‘oya bilan birga mijoz narxini ham tekshiring
 
-Biz Toshkentdagi marketing agentligimiz: 3 yilda 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet. Biznes turini tanlashda eng ko‘p unutiladigan qator — bitta ariza qancha turishi. Bizning reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi sohaga qarab bir necha baravar farq qiladi:
+Biz Toshkentdagi marketing agentlikmiz: 3 yilda 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet. Biznes turini tanlashda eng ko‘p unutiladigan qator — bitta ariza qancha turishi. Bizning reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi sohaga qarab bir necha baravar farq qiladi:
 
 | Soha | Bitta arizaning o‘rtacha narxi |
 |---|---|

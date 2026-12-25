@@ -49,7 +49,7 @@ Bandlik 45% ga tushsa, tushum 24,3 million so‘m bo‘lib, foyda deyarli yo‘q
 
 ## Level Marketing tajribasi: xostelga mehmon qayerdan keladi
 
-Biz Level Marketing agentligimiz. Portfelimizda restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bo‘lgan, turizm bo‘yicha esa 5 ta. Bu sohalar bo‘yicha ishonchli lid narxi ma’lumotimiz yo‘q, shuning uchun raqam bilan va’da bermaymiz.
+Biz Level Marketing agentlikmiz. Portfelimizda restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bo‘lgan, turizm bo‘yicha esa 5 ta. Bu sohalar bo‘yicha ishonchli lid narxi ma’lumotimiz yo‘q, shuning uchun raqam bilan va’da bermaymiz.
 
 Amaliy maslahat: bron platformalariga qo‘shimcha o‘z kanalingizni ham yarating. Xaritadagi kartochka, to‘g‘ri fotosuratlar va Telegram orqali tez javob mehmon uchun qulay. Har bronni qayerdan kelgani bilan yozib boring, shunda qaysi kanal haqiqiy kechalar berayotganini ko‘rasiz. Biz o‘z jarayonimizda lidga 30 daqiqada javob berishni maqsad qilamiz, xostelda bu yanada muhim: mehmon bir vaqtda bir nechta joyga yozadi. Reklama rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

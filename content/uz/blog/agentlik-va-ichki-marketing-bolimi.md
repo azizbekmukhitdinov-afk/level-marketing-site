@@ -57,7 +57,7 @@ Agar agentlik marketologni chetlab to‘g‘ridan-to‘g‘ri egasiga borsa, mar
 
 ## Level Marketing tajribasi: ichki jamoa bilan yonma-yon qanday ishlaymiz
 
-Biz Toshkentdagi marketing agentligimiz: performance-marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Strategiya va prodakshndan tortib analitika va CRM’gacha bo‘lgan olti yo‘nalish bizda bitta jamoada jamlangan va ichki marketolog ularning istalganiga tayanishi mumkin.
+Biz Toshkentdagi marketing agentlikmiz: performance-marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Strategiya va prodakshndan tortib analitika va CRM’gacha bo‘lgan olti yo‘nalish bizda bitta jamoada jamlangan va ichki marketolog ularning istalganiga tayanishi mumkin.
 
 Gibrid hamkorlikda shtatda ushlab turish qimmat bo‘lgan ishni agentlikka berish mantiqan to‘g‘ri:
 

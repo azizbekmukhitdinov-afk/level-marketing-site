@@ -53,7 +53,7 @@ Ishtirokchi do‘konlar ro‘yxati rasmiy sahifada. Promokod muddati haqida sahi
 
 ## Level Marketing tajribasi: narxni reklamaga chiqarishdan oldin
 
-Biz Toshkentdagi marketing agentligimiz, elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Meta lid-forma reklamasida bu toifada lid o‘rtacha $0,39, mebel va interyerda esa $4,39 (kabinetlarimiz bo‘yicha, reklama raqami, sotuv emas).
+Biz Toshkentdagi marketing agentlikmiz, elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Meta lid-forma reklamasida bu toifada lid o‘rtacha $0,39, mebel va interyerda esa $4,39 (kabinetlarimiz bo‘yicha, reklama raqami, sotuv emas).
 
 Xaridor uchun xulosa: reklamada ko‘rgan «arzon» narxni Uzum yoki boshqa do‘kon narxi bilan solishtiring. Sotuvchi uchun esa: e’londagi narx kartochkadagi narxdan farq qilsa, ariza ko‘payadi, lekin ishonch kamayadi. Qimmat tovarda oylik to‘lov yonida jami summani ham yozing. Organik video bilan ham e’tibor yig‘ish mumkin, misol: [iTOPS keysi](/blog/keys-itops/). Do‘kon reklamasini birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

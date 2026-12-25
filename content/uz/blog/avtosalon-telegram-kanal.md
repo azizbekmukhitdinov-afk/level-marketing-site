@@ -102,7 +102,7 @@ Bugun [ism] yangi [model] kalitini oldi. Rasm — mijozning roziligi bilan. Sizn
 
 ## Level Marketing tajribasi: katta xaridda kuzatish zanjiri
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Avtosalon uchun alohida lid narxi raqamini keltirmaymiz — bu nisha bo‘yicha ishonchli ma’lumotimiz yo‘q va boshqa nishaning raqamini uning o‘rniga qo‘ymaymiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Avtosalon uchun alohida lid narxi raqamini keltirmaymiz — bu nisha bo‘yicha ishonchli ma’lumotimiz yo‘q va boshqa nishaning raqamini uning o‘rniga qo‘ymaymiz.
 
 Katta xaridda biz uch qoidaga tayanamiz:
 

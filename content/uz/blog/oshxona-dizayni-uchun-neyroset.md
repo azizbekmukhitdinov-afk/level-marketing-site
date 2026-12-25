@@ -82,7 +82,7 @@ Neyroset bilan: mijoz uyda 40 daqiqa vaqt sarflab, o‘z xonasining 6 ta variant
 
 ## Level Marketing tajribasi: mebel va interyer reklamasida konsept rasm
 
-Biz Toshkentdagi Level Marketing agentligimiz; 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bu yerda mebel va interyer sohasi bo‘yicha faqat reklama kabinetlarimizdagi ma’lumotlarni keltiramiz (Meta lid-forma reklamasi, lead narxi, savdo emas).
+Biz Toshkentdagi Level Marketing agentlikmiz; 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bu yerda mebel va interyer sohasi bo‘yicha faqat reklama kabinetlarimizdagi ma’lumotlarni keltiramiz (Meta lid-forma reklamasi, lead narxi, savdo emas).
 
 | Yo‘nalish | O‘rtacha lid narxi (reklama kabinetlarimiz bo‘yicha) |
 |---|---|

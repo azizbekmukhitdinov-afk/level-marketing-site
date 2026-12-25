@@ -59,7 +59,7 @@ Eng qimmat xato — AI ni “hammasini hal qiladi” deb o‘ylash. Quyidagilarn
 
 ## Level Marketing tajribasi: sayt reklama bilan birga ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Sayt biz uchun doim reklama yo‘lining oxirgi qadami: forma yoki qo‘ng‘iroq tugmasi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Sayt biz uchun doim reklama yo‘lining oxirgi qadami: forma yoki qo‘ng‘iroq tugmasi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi sohaga qarab ancha farq qiladi, shuning uchun sayt va taklif sohaga moslanishi kerak:
 

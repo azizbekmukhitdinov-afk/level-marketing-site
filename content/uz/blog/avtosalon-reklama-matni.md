@@ -111,7 +111,7 @@ OLX va Telegram’da raqamlar ko‘p bo‘lishi mumkin; Instagram reklamasida es
 
 ## Level Marketing tajribasi: katta chekli mahsulot uchun matn va video
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihani yuritganmiz va Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Avtosalon uchun alohida lid narxi raqamini keltirmaymiz: ishonchli o‘rtacha yo‘q. Yaqin sohadan esa ochiq keysimiz bor: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) avto-tovarlar bo‘yicha organik video natijasi (avtosalon emas, qo‘shni soha).
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihani yuritganmiz va Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Avtosalon uchun alohida lid narxi raqamini keltirmaymiz: ishonchli o‘rtacha yo‘q. Yaqin sohadan esa ochiq keysimiz bor: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) avto-tovarlar bo‘yicha organik video natijasi (avtosalon emas, qo‘shni soha).
 
 Matnlarga tegishli xulosalarimiz:
 

@@ -92,7 +92,7 @@ SEO asoslari: [SEO nima](/blog/seo-nima/).
 
 ## Level Marketing tajribasi: sayt nega reklama natijasiga ta’sir qiladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti bilan ishlaganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti bilan ishlaganmiz.
 
 Bizning raqamlarimiz asosan lid-forma reklamasidan, ya’ni saytsiz, to‘g‘ridan-to‘g‘ri Meta ichidagi forma orqali kelgan arizalardan. Shu sababli sayt kerakmi, degan savolga biz oddiy qoida bilan javob beramiz: sayt lid narxini kamaytirish uchun emas, ishonch va tushuntirish kerak bo‘lgan joyda kerak. Quyida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (bu reklama raqami, sotuv emas):
 

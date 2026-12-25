@@ -57,7 +57,7 @@ Emailga ham, telefonga ham kirish bo‘lmasa, [xaridorlar yordam markazi](https:
 
 ## Level Marketing tajribasi: xarid akkaunti biznesniki bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz, ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyiha bor. Maslahatimiz: Alibaba akkauntini xodimning shaxsiy pochtasiga emas, kompaniyaning o‘zi boshqaradigan manzilga bog‘lang va parolni menejerda saqlang. Xaridchi ishdan ketsa, yozishmalar, narx takliflari va buyurtma tarixi kompaniyada qoladi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz, ishlab chiqarish va B2B bo‘yicha 10 dan ortiq loyiha bor. Maslahatimiz: Alibaba akkauntini xodimning shaxsiy pochtasiga emas, kompaniyaning o‘zi boshqaradigan manzilga bog‘lang va parolni menejerda saqlang. Xaridchi ishdan ketsa, yozishmalar, narx takliflari va buyurtma tarixi kompaniyada qoladi.
 
 Tovarni olib kelishdan oldin uni kim va qancha sotib olishini ham sinang. Ulgurji savdoda reklama qanday ishlaganini [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi](/blog/keys-teh-elektr-asboblar/) sahifasida ko‘rishingiz mumkin. Sotuv rejasini tekshirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

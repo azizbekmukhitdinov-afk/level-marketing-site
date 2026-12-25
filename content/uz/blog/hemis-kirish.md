@@ -48,7 +48,7 @@ Talaba kirish oynasida **Parolni bekor qilish** havolasi bor. Namunaviy [tiklash
 
 ## Level Marketing tajribasi: bir martalik kirishni tartibga solish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis. HEMIS bo‘yicha xizmat ko‘rsatmaymiz, lekin o‘quv markazlari va ta’lim loyihalari bilan reklama sohasida ko‘p ishlaganmiz: portfelimizda 25 dan ortiq ta’lim loyihasi bor. Shu tajribadan bir qoida HEMIS’ga ham mos: parolni kimdir sizga «eslatib turadi» degan ishonchda qoldirmang.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis. HEMIS bo‘yicha xizmat ko‘rsatmaymiz, lekin o‘quv markazlari va ta’lim loyihalari bilan reklama sohasida ko‘p ishlaganmiz: portfelimizda 25 dan ortiq ta’lim loyihasi bor. Shu tajribadan bir qoida HEMIS’ga ham mos: parolni kimdir sizga «eslatib turadi» degan ishonchda qoldirmang.
 
 Talaba uchun: ID va manzilni bir joyga yozing, parolni alohida saqlang, sessiya davridan oldin kirib tekshirib qo‘ying. Imtihon kuni parol tiklash bilan vaqt yo‘qotish yomon.
 

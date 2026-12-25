@@ -52,7 +52,7 @@ Diqqat: chiziqcha bilan yoziladigan oson-ish.uz 2026-yil 23-dekabrda boshqa, xus
 
 ## Level Marketing tajribasi: rezyumedan suhbatgacha
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika. Ish qidirayotgan bo‘lsangiz, bitta saytda ro‘yxatdan o‘tib kutish kam: rezyumening birinchi qatorida lavozim va o‘lchanadigan ish bo‘lsin, portfolio havolasi ochilsin.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika. Ish qidirayotgan bo‘lsangiz, bitta saytda ro‘yxatdan o‘tib kutish kam: rezyumening birinchi qatorida lavozim va o‘lchanadigan ish bo‘lsin, portfolio havolasi ochilsin.
 
 Ish beruvchiga maslahat: e’londa maosh oralig‘i, ish vaqti va birinchi oy vazifasini yozing, javob muddatini ham belgilang. Reklama arizalarida biz 30 daqiqalik javobni mo‘ljal qilamiz; nomzodga ham tez javob berilmasa, u boshqa taklifni tanlashi mumkin. E’lonlaringiz va arizalar yo‘lini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

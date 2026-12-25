@@ -116,7 +116,7 @@ Matnni alohida qo‘shish uchun [Canva](/blog/canva-biznes-uchun/) qulay.
 
 ## Level Marketing tajribasi: rasm chiroyli emas, o‘lchanadigan bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti. O‘zimizning 3 000 ga yaqin reklama videomizni yozib olib, ilk soniyada ushlab qolish va lid narxini solishtirganmiz. Shu odat rasmga ham to‘g‘ri keladi: qaysi variant yaxshi ekanini did emas, raqam hal qiladi.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti. O‘zimizning 3 000 ga yaqin reklama videomizni yozib olib, ilk soniyada ushlab qolish va lid narxini solishtirganmiz. Shu odat rasmga ham to‘g‘ri keladi: qaysi variant yaxshi ekanini did emas, raqam hal qiladi.
 
 Reklama kabinetlarimizdagi lead-forma reklamalarida o‘rtacha lid narxi (2026-yil noyabrgacha, bu sotuv emas):
 

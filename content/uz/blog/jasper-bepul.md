@@ -56,7 +56,7 @@ Sinovni faqat vaqtingiz bor haftada boshlang. O‘zbek tili sifati rasmiy sahifa
 
 ## Level Marketing tajribasi: sinovdan oldin metrikani yozing
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Har qanday yangi matn vositasini sinashda bizning maslahatimiz bitta: natijani his bilan emas, raqam bilan baholang.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Har qanday yangi matn vositasini sinashda bizning maslahatimiz bitta: natijani his bilan emas, raqam bilan baholang.
 
 Sinovdan oldin yozing: hozir bitta reklama matni necha daqiqada tayyor bo‘ladi va lid narxingiz qancha. Masalan, ta’lim nishasida kabinetlarimiz bo‘yicha o‘rtacha lid $1,59, mebelda $4,39; bu sotuv emas, reklama ko‘rsatkichi. 7 kunda bunchalik o‘zgarishni aniq o‘lchab bo‘lmaydi, shuning uchun vaqt tejamini hisoblang. Reklama matnlaringizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

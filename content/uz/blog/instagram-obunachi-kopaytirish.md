@@ -140,7 +140,7 @@ Obunachi bo‘lmaganlar sizni asosan tavsiyalardan topadi: Reels, «Qiziqarli» 
 
 ## Level Marketing tajribasi: obunachini sotuvdan ajratib o‘lchaymiz
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. O‘zimizning taxminan 3 000 ta reklama videomizni o‘rganganmiz: ularni matnga o‘girib, hook rate (birinchi soniyalarda to‘xtaganlar), hold rate (oxirigacha qolganlar) va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu yerdan chiqqan.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. O‘zimizning taxminan 3 000 ta reklama videomizni o‘rganganmiz: ularni matnga o‘girib, hook rate (birinchi soniyalarda to‘xtaganlar), hold rate (oxirigacha qolganlar) va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu yerdan chiqqan.
 
 Bu reklama videolari bo‘yicha kuzatuv, lekin organik sahifa uchun ham foydali tartib beradi: videoni «yoqdi» deb emas, raqam bilan baholang. Boshida ketib qolishsa, birinchi kadrni almashtiring. O‘rtasida ketishsa, qisqartiring. Ko‘rishadi-yu profilga o‘tishmasa, videoda kimligingiz va nima sotayotganingiz ko‘rinmayapti.
 

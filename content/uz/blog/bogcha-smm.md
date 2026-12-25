@@ -97,7 +97,7 @@ Javob namunasi: “Rahmat, bu haqda aytganingiz muhim. Bugun tarbiyachi bilan ga
 
 ## Level Marketing tajribasi: ota-ona qarori va kuzatuv
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor; 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bog‘cha ta’lim yo‘nalishiga kiradi, shuning uchun mana ta’limning umumiy raqamlari (reklama kabinetlarimiz bo‘yicha o‘rtacha, savdo emas, reklama raqamlari):
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor; 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bog‘cha ta’lim yo‘nalishiga kiradi, shuning uchun mana ta’limning umumiy raqamlari (reklama kabinetlarimiz bo‘yicha o‘rtacha, savdo emas, reklama raqamlari):
 
 | Ko‘rsatkich | Ta’lim, o‘rtacha |
 |---|---|

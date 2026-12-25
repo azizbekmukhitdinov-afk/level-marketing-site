@@ -45,7 +45,7 @@ Kompyuterdagi Harness dasturida [rasmiy hujjatga ko‘ra](https://github.com/dee
 
 ## Level Marketing tajribasi: tilni mijozga qarab tanlang
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Matn AI bilan yozilsa, biz uchun muhimi menyu tili emas, mijoz o‘qiydigan til. Amaliy qoida: so‘rovda auditoriya, til va ohangni birga bering, tayyor matnni esa shu tilda so‘zlashadigan odam o‘qib chiqsin. Matnni mijozning jonli gapiga yaqin qilishni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Matn AI bilan yozilsa, biz uchun muhimi menyu tili emas, mijoz o‘qiydigan til. Amaliy qoida: so‘rovda auditoriya, til va ohangni birga bering, tayyor matnni esa shu tilda so‘zlashadigan odam o‘qib chiqsin. Matnni mijozning jonli gapiga yaqin qilishni maslahat beramiz.
 
 Bitta shartli misol: do‘kon egasi e’lon matnini avval o‘zbekcha so‘raydi, keyin xuddi shu taklifni ruschada qayta yozdiradi. Ikkalasini so‘zma-so‘z tarjima qildirmang: narx, manzil va chaqiriq bir xil bo‘lsin, jumlalar esa har bir tilda tabiiy yangrasin.
 

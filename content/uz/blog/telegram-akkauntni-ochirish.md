@@ -96,7 +96,7 @@ Ko‘pincha maqsad hisobni yo‘q qilish emas, bezovtalikni to‘xtatish bo‘la
 
 ## Level Marketing tajribasi: biznesda akkaunt o‘chirishdan oldin
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz va 25 dan ortiq mutaxassisimiz bor. Ko‘p biznesda mijoz yozishmalari bitta xodimning shaxsiy akkauntida qoladi, xodim ketsa yoki hisob o‘chsa, tarix yo‘qoladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz va 25 dan ortiq mutaxassisimiz bor. Ko‘p biznesda mijoz yozishmalari bitta xodimning shaxsiy akkauntida qoladi, xodim ketsa yoki hisob o‘chsa, tarix yo‘qoladi.
 
 Maslahatimiz: mijoz arizalari bitta umumiy joyda (CRM yoki jadval) yozilib borsin, kanal va botlarga ikkinchi egani oldindan tayinlang va paroldan kimda foydalanish huquqi borligini yozib qo‘ying. O‘zimizning CRM’da AI yordamchi qo‘ng‘iroq qilinmagan lidlarni eslatib turadi, lekin asosiy qoida oddiy: lidga 30 daqiqa ichida javob berish. Arizalar yo‘qolmasligi uchun jarayonni birga ko‘rib chiqaylik: [bepul auditga ariza qoldiring](/ariza/).
 

@@ -57,7 +57,7 @@ Rasmiy qo‘llanmada rasmdagi matn uchun alohida kafolat berilmagan; faqat murak
 
 ## Level Marketing tajribasi: rasm generatori reklama natijasini qachon o‘zgartiradi
 
-Biz — Toshkentdagi Level Marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kreativlari bilan har kuni ishlaymiz va shuning uchun generator haqida gapirganda raqamlarga tayanamiz.
+Biz — Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kreativlari bilan har kuni ishlaymiz va shuning uchun generator haqida gapirganda raqamlarga tayanamiz.
 
 Kreativni baholash qoidamiz: avval taklif, keyin rasm. O‘z reklama videolarimizdan taxminan 3 000 tasini tahlil qilib shunday xulosaga keldik: foydalanuvchini to‘xtatadigan va ushlab turadigan — birinchi soniyalardagi gap, rasm silliqligi emas. Statik rasmda ham xuddi shunday: sifatli kadr chiroyli, lekin mijozga «nima olaman va nima uchun hozir» degan javob kerak.
 

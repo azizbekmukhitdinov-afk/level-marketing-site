@@ -49,7 +49,7 @@ Tiklash sahifasining birinchi qadamida foydalanuvchi ID kodi yoki logini va rasm
 
 ## Level Marketing tajribasi: ro‘yxatdan o‘tish qanchalik oson bo‘lishi kerak
 
-Biz Toshkentdagi marketing agentligimiz, portfelimizda 25 dan ortiq ta’lim loyihasi bor: maktablar, o‘quv markazlari, kurslar. HEMIS bo‘yicha xizmat ko‘rsatmaymiz, ammo abituriyent va talabani ariza bosqichida qanday yo‘qotish mumkinligini reklama tomonidan ko‘ramiz.
+Biz Toshkentdagi marketing agentlikmiz, portfelimizda 25 dan ortiq ta’lim loyihasi bor: maktablar, o‘quv markazlari, kurslar. HEMIS bo‘yicha xizmat ko‘rsatmaymiz, ammo abituriyent va talabani ariza bosqichida qanday yo‘qotish mumkinligini reklama tomonidan ko‘ramiz.
 
 Meta reklama kabinetlarimizda ta’lim nishasida lid-forma arizasi o‘rtacha $1,59 turadi (Toshkentda $1,27, viloyatlarda $2,13). Bu reklama ko‘rsatkichi, o‘qishga yozilgan talaba narxi emas. O‘quv markaz uchun amaliy xulosa: odam ariza qoldirgach, unga «keyin nima bo‘ladi»ni darhol yozing — kim qo‘ng‘iroq qiladi, login qachon beriladi, savol bo‘lsa kimga yozadi. Biz arizaga 30 daqiqa ichida javob berishni qoida qilganmiz.
 

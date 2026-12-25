@@ -113,7 +113,7 @@ Shu usul bilan hisoblab, 80% kelish ulushini 90% ga chiqarish qo‘shimcha rekla
 
 ## Level Marketing tajribasi: reklama KPIsini qanday o‘qiymiz
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. KPI bizda ham kundalik ish qismi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. KPI bizda ham kundalik ish qismi.
 
 Birinchi misol o‘zimizdan: mutaxassislarimiz bonusi mijoz shartnomani uzaytirishiga bog‘langan. Ya’ni xodim «post chiqdi» yoki «reklama yoqildi» bilan emas, mijoz qolishga arziydigan natija olishiga qiziqadi. Hisobotni oyda bir marta mijoz ofisida shaxsan taqdim etamiz.
 

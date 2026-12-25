@@ -95,7 +95,7 @@ Shu 5 savolga “ha” desangiz, sahifani 5–10 kishiga ko‘rsatib, nima tushu
 
 ## Level Marketing tajribasi: chiroyli ekran emas, sinov va raqam
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend ishonadi. Interfeysni v0 yasaydimi, dizayner yasaydimi — bizga muhimi, u natija berayaptimi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend ishonadi. Interfeysni v0 yasaydimi, dizayner yasaydimi — bizga muhimi, u natija berayaptimi.
 
 Biz o‘zimizning 3000 ga yaqin reklama videomizni matnga o‘girib, hook rate, ushlab turish va lid narxini solishtirganmiz. Bundan chiqargan xulosa: birinchi soniyalar hal qiladi, shuning uchun landing ham birinchi ekranda taklifni yashirmasligi kerak. Maxsus xulosalarni bu yerda keltirmaymiz, lekin shu yondashuvni sahifaga ham qo‘llaymiz: bir nechta bosh ekranni yasab, raqam bilan tanlaymiz.
 

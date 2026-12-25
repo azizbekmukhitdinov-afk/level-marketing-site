@@ -60,7 +60,7 @@ Har kuni bir xil yuradigan jarayon (lid formadan CRM’ga tushishi) uchun oddiy 
 
 ## Level Marketing tajribasi: protokoldan oldin jarayon
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha bajarganmiz. AI vositalarini o‘z ishimizda ham qo‘llaymiz: CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha bajarganmiz. AI vositalarini o‘z ishimizda ham qo‘llaymiz: CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Shundan kelib chiqib maslahatimiz: ulagichni tanlashdan oldin AI’dan qaysi savolga javob olmoqchi ekaningizni yozib qo‘ying. Bizda lidga javob berish muddati 30 daqiqa ichida — bunday aniq qoida bo‘lsa, AI’ga «muddatdan o‘tgan lidlarni ko‘rsat» deb so‘rash mumkin. Qoida yo‘q bo‘lsa, protokol ham yordam bermaydi: tekshiradigan mezonning o‘zi yo‘q.
 

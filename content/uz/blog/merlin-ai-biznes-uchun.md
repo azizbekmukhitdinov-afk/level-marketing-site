@@ -64,7 +64,7 @@ Bu faqat tekshiruvni qoldirmasangiz to‘g‘ri: xulosadagi xato narx yoki mudda
 
 ## Level Marketing tajribasi: brauzer kengaytmasini qayerda o‘chirish kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Jamoada 25 dan ortiq mutaxassis bor (target, SMM, video, analitika). Reklama kabineti, CRM va hisobotlar brauzerda ochiladigan har qanday jamoa uchun kengaytmalar haqidagi maslahatimiz oddiy.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Jamoada 25 dan ortiq mutaxassis bor (target, SMM, video, analitika). Reklama kabineti, CRM va hisobotlar brauzerda ochiladigan har qanday jamoa uchun kengaytmalar haqidagi maslahatimiz oddiy.
 
 Amaliy qoidalar:
 

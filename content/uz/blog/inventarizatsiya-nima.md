@@ -67,7 +67,7 @@ Bu misolda sof farq −720 000 so‘m, ammo ortiqcha choynakni mikser o‘rniga 
 
 ## Level Marketing tajribasi: reja va haqiqatni solishtirish odati
 
-Biz 3 yillik Toshkent marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Inventarizatsiyaning mantig‘i marketingda ham ishlaydi: hisobdagi raqam bilan haqiqiy holatni muntazam solishtirmasangiz, farq to‘planadi. Bizning 6 bosqichli ishimizda strategiya «reja va fakt» ko‘rinishida yuritiladi, oxirida mijozga hisobot beriladi; oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Biz 3 yillik Toshkent marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Inventarizatsiyaning mantig‘i marketingda ham ishlaydi: hisobdagi raqam bilan haqiqiy holatni muntazam solishtirmasangiz, farq to‘planadi. Bizning 6 bosqichli ishimizda strategiya «reja va fakt» ko‘rinishida yuritiladi, oxirida mijozga hisobot beriladi; oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Do‘kon egasiga amaliy maslahat: sanoqni reklama kampaniyasidan oldin o‘tkazing. Javonda bor deb o‘ylagan, lekin yo‘q tovarni e’lon qilish pul va ishonchni yo‘qotadi. Keyin sanoq natijasini [ombor hisobi](/blog/ombor-hisobi-nima/) jadvaliga tuzatib kiriting, shunda keyingi hafta raqamlari toza bo‘ladi.
 

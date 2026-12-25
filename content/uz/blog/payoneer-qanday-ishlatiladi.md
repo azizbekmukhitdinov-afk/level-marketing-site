@@ -79,7 +79,7 @@ Rasmiy yo‘riqnomada yechish bank hisobiga qilinadi. O‘zbekistondagi kartanin
 
 ## Level Marketing tajribasi: to‘lovdan oldin so‘rov tayyor bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyihada qatnashganmiz. Payoneer’ni sozlash bir kechalik ish, chet ellik mijoz topish esa oylik. Shu tartib ko‘pincha teskari qo‘yiladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyihada qatnashganmiz. Payoneer’ni sozlash bir kechalik ish, chet ellik mijoz topish esa oylik. Shu tartib ko‘pincha teskari qo‘yiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, sotuv emas) B2B va ishlab chiqarishda bitta ariza $1,89 turadi: Toshkentda $2,18, viloyatlarda $1,33. Bu raqamlar O‘zbekiston ichidagi reklamaga tegishli, chet el bozoriga ko‘chirmang. Lekin mantiq bir xil: har bir so‘rov pulga tushadi, shuning uchun unga javob va to‘lov yo‘li oldindan tayyor bo‘lishi kerak.
 

@@ -75,7 +75,7 @@ Marketpleys ichidagi reklama yoki tashqi trafik hisoboti eksportini AI’ga beri
 
 ## Level Marketing tajribasi: raqamlarga ishonish va javob tezligi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Marketpleys ichidagi reklama kabinetlari bo‘yicha o‘rtacha lid narxi raqamlarimiz yo‘q, shuning uchun uni o‘zimizdan to‘qimaymiz; bizda bor narsa — onlayn savdo va elektronika do‘konlari bilan tajriba.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Marketpleys ichidagi reklama kabinetlari bo‘yicha o‘rtacha lid narxi raqamlarimiz yo‘q, shuning uchun uni o‘zimizdan to‘qimaymiz; bizda bor narsa — onlayn savdo va elektronika do‘konlari bilan tajriba.
 
 Elektronika va asboblar do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,39 (≈ $12 000 sarf, ≈ 30 000 lid, Meta lid-forma reklamasi, 2026-yil noyabrgacha); bo‘lib to‘lash taklifi bilan u $0,16–0,47 gacha tushadi. Bu reklama raqamlari, sotuv emas. Sotuvchi uchun xulosa: tovar narxi va to‘lov sharti (bo‘lib to‘lash) kartochka matniga yozilsa, bu raqam ham o‘zgaradi.
 

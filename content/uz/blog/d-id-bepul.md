@@ -60,7 +60,7 @@ Tekshiradigan savollar: o‘zbekcha talaffuz tushunarlimi, raqamlar to‘g‘ri 
 
 ## Level Marketing tajribasi: avval suv belgili sinov, keyin qaror
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Avatar vositasini sinashda bitta amaliy qoidani maslahat beramiz: bepul muddatda reklama yasamang, faqat gipotezani tekshiring. Bitta savolga javob videosi yasab, uni o‘zingiz va ikki xodimga ko‘rsating. Ular ovoz va yuzni sun’iy desa, mijoz ham shunday deydi.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Avatar vositasini sinashda bitta amaliy qoidani maslahat beramiz: bepul muddatda reklama yasamang, faqat gipotezani tekshiring. Bitta savolga javob videosi yasab, uni o‘zingiz va ikki xodimga ko‘rsating. Ular ovoz va yuzni sun’iy desa, mijoz ham shunday deydi.
 
 O‘zimizning taxminan 3 000 reklama videomizni matnga o‘girib, hook va lid narxini solishtirganmiz. Shundan kelib chiqib aytamiz: videoda birinchi soniyalar va taklif matni yuzdan ko‘ra ko‘proq narsani hal qiladi. Matnni avval telefonda o‘zingiz o‘qib ko‘ring. Videoda avatar kerakmi, bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

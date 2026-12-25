@@ -63,7 +63,7 @@ Rasmiy sahifadagi nomlar: Sidekick (AI ish yordamchisi), uchrashuvga tayyorlovch
 
 ## Level Marketing tajribasi: CRM’ga lid tushganidan keyin nima bo‘ladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama lidni olib keladi, lekin pul CRM’da yo‘qoladi: qo‘ng‘iroq qilinmagan, javob kechikkan, eslatma unutilgan lid.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama lidni olib keladi, lekin pul CRM’da yo‘qoladi: qo‘ng‘iroq qilinmagan, javob kechikkan, eslatma unutilgan lid.
 
 Shuning uchun CRM tanlashda birinchi savol «qaysi tizim chiroyli», emas, balki «lid kelgandan keyin 30 daqiqa ichida kim javob beradi». Bizda shunday qoida: mijozga 30 daqiqada javob. Boshqa fakt: o‘z CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Xulosa: har qanday CRM’da (monday ham) «qo‘ng‘iroqsiz lid» ro‘yxati va javob muddati ustuni bo‘lsin.
 

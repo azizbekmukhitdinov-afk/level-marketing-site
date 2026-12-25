@@ -62,7 +62,7 @@ Brend shriftini tanlashda litsenziya va ikki alifboni hisobga oling: [brend shri
 
 ## Level Marketing tajribasi: o‘qilmaydigan yozuv reklamani buzadi
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 50 dan ortiq loyiha qilganmiz va taxminan 3 000 ta o‘z reklama videomizni o‘rganganmiz: matnini yozib olib, ushlab qolish va lid narxini solishtirdik. Video qoidalarimiz shu kuzatuvlardan chiqqan.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 50 dan ortiq loyiha qilganmiz va taxminan 3 000 ta o‘z reklama videomizni o‘rganganmiz: matnini yozib olib, ushlab qolish va lid narxini solishtirdik. Video qoidalarimiz shu kuzatuvlardan chiqqan.
 
 Maslahatimiz: reklama yozuvini kompyuterda emas, telefonda, quyosh ostida ham tekshiring. Uch soniyada o‘qib bo‘lmasa, matnni qisqartiring — shriftni kichraytirmang. Narxni so‘mda va yirik yozing. Bezakli harflarni reklama matnida ishlatmaslikni tavsiya qilamiz. Profil va kreativlaringizni ko‘rib chiqishimiz uchun [bepul auditga ariza](/ariza/) qoldiring.
 

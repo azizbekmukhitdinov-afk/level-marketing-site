@@ -64,7 +64,7 @@ Kompaniya miqyosidagi tartib [chegirma siyosati](/blog/chegirma-siyosati/) maqol
 
 ## Level Marketing tajribasi: chegirma va reklama
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha mebel va uy-joy jihozlari yo‘nalishida lid formasidagi ariza o‘rtacha 4,39 dollar, parda va uy tekstilida 1,17 dollar bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha mebel va uy-joy jihozlari yo‘nalishida lid formasidagi ariza o‘rtacha 4,39 dollar, parda va uy tekstilida 1,17 dollar bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Ariza narxi chegirmaga chidamlilikni ko‘rsatmaydi. Shu sabab reklama byudjetini va chegirmani bir jadvalda hisoblashni maslahat beramiz: sotuv boshiga reklama puli ham foydadan ayriladi. Savdo bo‘limi 30 daqiqa ichida javob bersa, chegirmaga muhtojlik ko‘pincha kamayadi. Narx va taklifni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

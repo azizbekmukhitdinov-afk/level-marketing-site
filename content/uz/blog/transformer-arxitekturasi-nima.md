@@ -48,7 +48,7 @@ Tadbirkorga arxitekturaning matematikasi emas, undan kelib chiqadigan xususiyatl
 
 ## Level Marketing tajribasi: texnologiyadan foydalanish tartibi
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz va 50 dan ortiq loyihada qatnashganmiz. Model ichida nima borligini bilish foydali, lekin natijani vazifa to‘g‘ri qo‘yilishi belgilaydi. Biz o‘zimizning 3 000 ga yaqin reklama rolikimizni matnga ko‘chirib, hook rate, hold rate va lid narxini solishtirganmiz — AI yordamida bunday matnlarni tartiblash ancha osonlashadi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz va 50 dan ortiq loyihada qatnashganmiz. Model ichida nima borligini bilish foydali, lekin natijani vazifa to‘g‘ri qo‘yilishi belgilaydi. Biz o‘zimizning 3 000 ga yaqin reklama rolikimizni matnga ko‘chirib, hook rate, hold rate va lid narxini solishtirganmiz — AI yordamida bunday matnlarni tartiblash ancha osonlashadi.
 
 Maslahatimiz: modelga bitta aniq savol, kerakli ma’lumot va javob shaklini bering. Keyin natijani o‘z raqamlaringiz bilan tekshiring. Marketingingizdagi takrorlanadigan ishlarni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

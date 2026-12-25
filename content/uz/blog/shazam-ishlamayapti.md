@@ -48,7 +48,7 @@ Videoda gap musiqani bosib ketsa yoki trek tezlashtirilgan bo‘lsa, natija chiq
 
 ## Level Marketing tajribasi: reklamada ovoz alohida tekshiriladi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 3 000 ga yaqin o‘z reklama videolarimizni transkriptga aylantirib solishtirganmiz. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqani montaj oxiriga qoldirmaslikni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 3 000 ga yaqin o‘z reklama videolarimizni transkriptga aylantirib solishtirganmiz. Reels’ni 48 soatda tayyorlaymiz, shuning uchun musiqani montaj oxiriga qoldirmaslikni maslahat beramiz.
 
 Shazam qo‘shiq topmagani trek erkin degani emas, topgani esa ishlatishga ruxsat bermaydi. Biznes video uchun musiqani platformaning tijorat uchun mo‘ljallangan kutubxonasidan oling va trek nomi, manbasi hamda ruxsatini bitta jadvalga yozing. Mijozdan kelgan rolikda notanish musiqa bo‘lsa, manbasini so‘rang va javobni yozib qo‘ying: reklama to‘xtab qolgandan keyin qayta montaj qilish ancha ko‘p vaqt oladi. Do‘kon yoki kafeda fon musiqasi masalasini ham alohida aniqlang. Videongiz va reklamangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

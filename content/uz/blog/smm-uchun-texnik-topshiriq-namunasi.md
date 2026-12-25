@@ -81,7 +81,7 @@ Hujjatni yuborishdan oldin uni biznesingizni bilmaydigan odamga o‘qitib ko‘r
 - Mijoz javobi kechiksa, muddatlar qanday suriladi?
 - Hamkorlik tugasa, sahifa, fayllar va reklama kabineti kimda qoladi?
 
-Rag‘batlantirish uchun birinchi oyni sinov davri deb belgilash mumkin: kichikroq hajm, oy oxirida topshiriqni qayta ko‘rish va davom ettirish yoki to‘xtatish qarori. Bunda ikkala tomon ham real ish tezligini ko‘radi.
+Xavfni kamaytirish uchun birinchi oyni sinov davri deb belgilash mumkin: kichikroq hajm, oy oxirida topshiriqni qayta ko‘rish va davom ettirish yoki to‘xtatish qarori. Bunda ikkala tomon ham real ish tezligini ko‘radi.
 
 Takliflarni solishtirganda faqat narxga qaramang. Bir xil hajm, suratga olish kunlari soni, tuzatishlar soni va reklama byudjeti kiritilgan-kiritilmaganini yonma-yon yozib chiqing: arzon taklifda ko‘pincha aynan shulardan biri tushib qolgan bo‘ladi.
 

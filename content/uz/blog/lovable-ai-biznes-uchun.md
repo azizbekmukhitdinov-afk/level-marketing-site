@@ -90,7 +90,7 @@ Reklamaga pul sarflashdan oldin o‘lchov kerak: nechta tashrifchi nechta ariza 
 
 ## Level Marketing tajribasi: sahifa tayyor bo‘lgach nima hal qiladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Landing yasash vositasi Lovable bo‘ladimi, dasturchimi — reklamadan keyin sahifaning natijasini baribir raqam hal qiladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Landing yasash vositasi Lovable bo‘ladimi, dasturchimi — reklamadan keyin sahifaning natijasini baribir raqam hal qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha): ta’lim sohasida lid narxi taxminan $1,59, Toshkentda $1,27, viloyatlarda $2,13; tilni o‘rgatish maktablarida odatda $2–4. Bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtiradi. B2B’da esa forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bular reklama raqamlari, sotuv emas.
 

@@ -44,7 +44,7 @@ Tasodifiy g‘olib aniqlanadigan o‘yinlarning qonuniy talablari alohida: [give
 
 ## Level Marketing tajribasi: ishtirok va birinchi soniyalar
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, 3 yillik ish davomida 30 dan ortiq brend bizga ishongan. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid formasidagi bitta ariza o‘rtacha 1,59 dollarga tushgan, sinov darsi yoki master-klass kabi bepul birinchi qadam esa ariza narxini bir necha barobar arzonlashtiradi. Bu reklama ko‘rsatkichi, sotuv emas.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, 3 yillik ish davomida 30 dan ortiq brend bizga ishongan. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid formasidagi bitta ariza o‘rtacha 1,59 dollarga tushgan, sinov darsi yoki master-klass kabi bepul birinchi qadam esa ariza narxini bir necha barobar arzonlashtiradi. Bu reklama ko‘rsatkichi, sotuv emas.
 
 Chellenj ham shunday bepul birinchi qadam bo‘lishi mumkin, lekin uni oxirgi maqsad deb qabul qilmang: qatnashgan odamni keyingi bosqichga taklif qiling. Namuna videoni esa birinchi soniyada topshiriq tushunarli bo‘ladigan qilib suratga oling. Biz Reels’ni 48 soatda tayyorlaymiz, shu sabab g‘oyani tezda sinab ko‘rish mumkin. Chellenj sizning biznesingizga mos keladimi, [bepul auditda ko‘rib chiqamiz](/ariza/).
 

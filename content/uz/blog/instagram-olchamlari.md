@@ -36,7 +36,7 @@ Profil to‘ri endi vertikal ko‘rinadi, shuning uchun muhim yozuvni rasm cheti
 
 ## Level Marketing tajribasi: o‘lcham reklamada qanday ta’sir qiladi
 
-Biz Toshkentdagi marketing agentligimiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Video qoidalarimiz taxminan 3 000 ta o‘z reklama videomizni o‘rganishdan chiqqan: matnini yozib oldik, birinchi soniyalardagi ushlab qolish va lid narxini solishtirdik.
+Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Video qoidalarimiz taxminan 3 000 ta o‘z reklama videomizni o‘rganishdan chiqqan: matnini yozib oldik, birinchi soniyalardagi ushlab qolish va lid narxini solishtirdik.
 
 Maslahatimiz: bitta g‘oyani darhol ikki o‘lchamda tayyorlang — tasma uchun 4:5 va Stories/Reels uchun 9:16. Aks holda Stories’da rasm atrofida bo‘sh chiziqlar qoladi, narx yoki telefon tugma ostiga tushadi. Suratga olayotganda obyekt atrofida joy qoldiring, shunda bir kadrdan ikkala variant chiqadi. Ko‘rib chiqmoqchi bo‘lsangiz, [bepul auditga yozilishingiz](/ariza/) mumkin.
 

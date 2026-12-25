@@ -75,7 +75,7 @@ Natijani joylashdan oldin odam ko‘radi. Bu ish rasmiy mahsulot qo‘llab-quvva
 
 ## Level Marketing tajribasi: ulagichlar va jarayon haqida
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. 25 dan ortiq mutaxassis (target, SMM, video, analitika) har kuni lid va hisobot bilan ishlaydi, shuning uchun MCP’ga biz «texnologiya» sifatida emas, **jarayonni qisqartirish** sifatida qaraymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. 25 dan ortiq mutaxassis (target, SMM, video, analitika) har kuni lid va hisobot bilan ishlaydi, shuning uchun MCP’ga biz «texnologiya» sifatida emas, **jarayonni qisqartirish** sifatida qaraymiz.
 
 Bizda amaliy qoida bor: ulagichdan oldin jarayon tartibga solinsin. Bizning 6 bosqichli ishimiz — brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Agar sizda lid qayerga tushishi, kim qo‘ng‘iroq qilishi, qachon hisobot chiqishi aniq bo‘lmasa, AI bu tartibsizlikni tezlashtiradi, tuzatmaydi.
 

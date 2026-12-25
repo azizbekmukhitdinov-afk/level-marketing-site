@@ -58,7 +58,7 @@ Nusxa olib to‘ldiriladigan tuzilma:
 
 ## Level Marketing tajribasi: o‘lchanadigan shartlar
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Marketing xizmati «yaxshi natija» degan so‘z bilan tushuntirib bo‘lmaydigan soha, shuning uchun amaliy tajribadan bir qoidani tavsiya qilamiz: shartnomadagi har bir va’da sana yoki son bilan yozilsin.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Marketing xizmati «yaxshi natija» degan so‘z bilan tushuntirib bo‘lmaydigan soha, shuning uchun amaliy tajribadan bir qoidani tavsiya qilamiz: shartnomadagi har bir va’da sana yoki son bilan yozilsin.
 
 Ishimizda shunday mezonlar bor: arizaga javob 30 daqiqa ichida beriladi, Reels 48 soatda tayyorlanadi, oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Bu misollar qaysi turdagi band «o‘lchanadigan» bo‘lishini ko‘rsatadi: vaqt, miqdor, hisobot shakli.
 

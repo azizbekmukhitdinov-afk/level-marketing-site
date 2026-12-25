@@ -120,7 +120,7 @@ Keyin tarjimani teskari tilga qaytarib tekshiring: inglizcha natijani nusxalab, 
 
 ## Level Marketing tajribasi: tarjimonni reklama ishiga qanday qo‘shamiz
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarimiz orqali 600 ming dollardan ko‘p byudjet boshqarilgan. Ikki tilli reklamada tarjimon qoralama uchun foydali, lekin yakuniy matnni odam o‘qiydi: bu bizning maslahatimiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarimiz orqali 600 ming dollardan ko‘p byudjet boshqarilgan. Ikki tilli reklamada tarjimon qoralama uchun foydali, lekin yakuniy matnni odam o‘qiydi: bu bizning maslahatimiz.
 
 Raqamlardan ko‘rinadigan sabab bor. Reklama kabinetlarimizda lid-forma arizasining o‘rtacha narxi B2B va ishlab chiqarishda $1,89, mintaqalarda $1,33, Toshkentda $2,18. Mebel va interyerda esa $4,39. Ariza shuncha turadigan bo‘lsa, noto‘g‘ri tarjima qilingan narx yoki shart tufayli chalg‘igan odam ham pulga keladi. Bu reklama ko‘rsatkichi, sotuv emas.
 

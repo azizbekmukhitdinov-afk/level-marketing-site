@@ -98,7 +98,7 @@ Namuna prompt: «Quyida mening haftalik xatim qoralamasi. Uni 600 so‘zga qisqa
 
 ## Level Marketing tajribasi: xat ro‘yxati va uni mijozga aylantirish
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. 30 dan ortiq brend bizga ishonadi.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. 30 dan ortiq brend bizga ishonadi.
 
 Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Amaliy qoida: obunachi soni emas, uning keyingi qadami muhim. Xat yoki kanalda o‘quvchiga bitta aniq qadam bering — ariza formasi. Shuning uchun xat oxirida «izohga yozing» emas, forma havolasi turishi kerak: so‘rovni sanash va unga tez javob berish oson bo‘ladi.
 

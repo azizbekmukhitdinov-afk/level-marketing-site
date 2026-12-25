@@ -79,7 +79,7 @@ Xulosa: 1 200 ko‘rishdan 1 ta xodim chiqdi. Agar javoblar 60 emas 10 bo‘lsa,
 
 ## Level Marketing tajribasi: kim kerak va uni qanday tekshirish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 30 dan ortiq brend va 50 dan ortiq loyihaga xizmat qilganmiz. Shu rollarni ish beruvchi sifatida tushunish uchun bir qoida: lavozim nomi emas, natija o‘lchovi yozilsin.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 30 dan ortiq brend va 50 dan ortiq loyihaga xizmat qilganmiz. Shu rollarni ish beruvchi sifatida tushunish uchun bir qoida: lavozim nomi emas, natija o‘lchovi yozilsin.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab farq qiladi: ta’limda $1,59, B2B va ishlab chiqarishda $1,89, mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas, ammo ular sotuv menejeri uchun muhim xulosa beradi: lid qimmat sohada (mebel, interyer) bitta o‘tkazib yuborilgan qo‘ng‘iroq qimmatga tushadi. Shuning uchun biz arizaga 30 daqiqa ichida javob berishni standart deb hisoblaymiz va sotuv menejeri vakansiyasiga bu talabni vazifa sifatida yozishni maslahat beramiz.
 

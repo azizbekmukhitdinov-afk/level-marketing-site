@@ -90,7 +90,7 @@ Oyiga bitta xat: yangi narxlar, ombor qoldig‘i, buyurtma muddati. Bunda qiymat
 
 ## Level Marketing tajribasi: email baza lid oqimidan keyin boshlanadi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Email-xizmat o‘z-o‘zidan mijoz keltirmaydi: u reklama yoki sayt olib kelgan lidni ushlab turadi va ularga qaytadan murojaat qiladi. Shu sabab avval lid yig‘ish tizimi bo‘lishi kerak.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Email-xizmat o‘z-o‘zidan mijoz keltirmaydi: u reklama yoki sayt olib kelgan lidni ushlab turadi va ularga qaytadan murojaat qiladi. Shu sabab avval lid yig‘ish tizimi bo‘lishi kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamasi, 2026-yil noyabrgacha):
 

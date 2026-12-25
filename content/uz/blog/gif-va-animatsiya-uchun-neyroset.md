@@ -84,7 +84,7 @@ Halqani tekshirishning oddiy usuli: videoni 5 marta ketma-ket aylantirib ko‘ri
 
 ## Level Marketing tajribasi: animatsiya mahsulotni ko‘rsatsin, hook vaqtini yemasin
 
-Biz Toshkent marketing agentligimiz: 3 yil, 30 dan ortiq brend ishonadi, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkent marketing agentlikmiz: 3 yil, 30 dan ortiq brend ishonadi, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

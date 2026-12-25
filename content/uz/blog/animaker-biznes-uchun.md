@@ -105,7 +105,7 @@ Canva haqida batafsil: [Canva biznes uchun](/blog/canva-biznes-uchun/). Powtoon 
 
 ## Level Marketing tajribasi: animatsion video va reklama
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis bor (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bilan ishlaganmiz. Reels’ni 48 soat ichida tayyorlaymiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis bor (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bilan ishlaganmiz. Reels’ni 48 soat ichida tayyorlaymiz.
 
 Video bo‘yicha asosiy saboq: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate (birinchi soniyalarda to‘xtab qolish), hold rate (oxirigacha ko‘rish) va lid narxini solishtirdik. Shundan amaliy qoida: videoni animatsiya yoki jonli kadr qilishdan oldin birinchi 3 soniyadagi gapni yozing. Uni yaxshi o‘ylamasangiz, eng chiroyli personaj ham ko‘rishni ushlab turmaydi.
 

@@ -51,7 +51,7 @@ Topilsa, uni kiriting. Topilmasa, tiklash havolasi eng tez yo‘l. «Parolingizn
 
 ## Level Marketing tajribasi: biznes sahifasining paroli kimda turadi
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Lidga 30 daqiqa ichida javob berish qoidamiz bor. Shu sabab biznes sahifasida parolni tiklash texnik mayda ish emas: kirib bo‘lmagan soatlarda Direct’dagi mijoz javobsiz qoladi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Lidga 30 daqiqa ichida javob berish qoidamiz bor. Shu sabab biznes sahifasida parolni tiklash texnik mayda ish emas: kirib bo‘lmagan soatlarda Direct’dagi mijoz javobsiz qoladi.
 
 Maslahatimiz oddiy. Akkauntga ulangan pochta va raqam kompaniya egasida bo‘lsin, chunki tiklash havolasi aynan o‘sha yerga boradi. SMM mutaxassisi ishdan ketsa, o‘sha kuni parolni almashtiring va ulangan qurilmalarni ko‘ring. Chorakda bir marta tiklash havolasi qaysi manzilga borishini tekshiring. Sahifa va reklama ishlaringizni ko‘rib chiqishimizni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

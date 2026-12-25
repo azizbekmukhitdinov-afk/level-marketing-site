@@ -60,7 +60,7 @@ Tez-tez kerak bo‘ladigan tarjimani yulduzcha bilan saqlab qo‘yish mumkin, sh
 
 ## Level Marketing tajribasi: tarjimadan tayyor javobgacha
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Ikki tilda reklama beradigan biznesga shundan kelib chiqib maslahatimiz: mijoz savollarini har safar tarjimonga solmang.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Ikki tilda reklama beradigan biznesga shundan kelib chiqib maslahatimiz: mijoz savollarini har safar tarjimonga solmang.
 
 - eng ko‘p keladigan 10 ta savolni yozib chiqing;
 - har biriga o‘zbekcha va ruscha javob tayyorlang, ikkala tilni biladigan xodim o‘qisin;

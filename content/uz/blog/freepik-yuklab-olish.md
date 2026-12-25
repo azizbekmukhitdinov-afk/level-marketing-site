@@ -68,7 +68,7 @@ JPG va PNG telefonda ham ochiladi. ZIP arxiv kelsa, avval uni oching. Vektor (EP
 
 ## Level Marketing tajribasi: fayl emas, natija muhim
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Stok rasm fon va g‘oya uchun qulay, lekin mijoz sotib oladigan narsa sizning mahsulotingiz. Reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz va kreativni chiroyiga emas, hook va lid narxiga qarab baholaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Stok rasm fon va g‘oya uchun qulay, lekin mijoz sotib oladigan narsa sizning mahsulotingiz. Reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz va kreativni chiroyiga emas, hook va lid narxiga qarab baholaymiz.
 
 Qoida: reklamaning asosiy kadrida haqiqiy tovar va narx tursin. Har bir stok fayl uchun manba, sana va litsenziyani jadvalga yozib boring, keyin savol chiqsa javob tayyor bo‘ladi. Jamoada bir nechta odam ishlasa, kim qaysi faylni olganini umumiy papkada belgilang va bitta hisob parolini chatda tarqatmang: xodim ketganda kirish huquqi ham yopilishi kerak. Kreativlaringizni ko‘rib chiqishimizni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

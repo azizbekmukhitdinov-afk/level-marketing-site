@@ -54,7 +54,7 @@ Har kuni shunday uzun matnlar bilan ishlasangiz, bo‘lishga ketgan vaqt obuna n
 
 ## Level Marketing tajribasi: bepul vosita va mas’uliyat
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil bozordamiz, 30 dan ortiq brend bizga ishongan. Ingliz tilidagi qoralamani bepul vosita silliqlashi mumkin, lekin matnda yozilgan va’da uchun baribir kompaniya javob beradi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil bozordamiz, 30 dan ortiq brend bizga ishongan. Ingliz tilidagi qoralamani bepul vosita silliqlashi mumkin, lekin matnda yozilgan va’da uchun baribir kompaniya javob beradi.
 
 Amaliy maslahatimiz: mijozga ketadigan matnni AI’dan keyin bir kishi o‘qisin. Reklama matnida esa o‘z raqamingiz va aniq taklifingiz bo‘lsin: qayta yozilgan umumiy gap e’tiborni tortmaydi. Taxminan 3 000 ta o‘z video reklamamizni transkripsiya qilib, boshlanish qismi va lid narxini solishtirganmiz, shuning uchun birinchi jumlaga alohida vaqt ajratishni tavsiya qilamiz. Reklama matnlaringizni ko‘rib chiqishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

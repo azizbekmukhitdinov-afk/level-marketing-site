@@ -61,7 +61,7 @@ Oyiga 100–150 so‘z yig‘iladi, lekin eslab qolish takrorga bog‘liq. Mashq
 
 ## Level Marketing tajribasi: inglizcha so‘z kerakmi
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Reklamada inglizcha so‘z ishlatmoqchi bo‘lgan tadbirkorga maslahatimiz: avval mijozingiz qaysi tilda o‘qishini aniqlang. Ko‘p auditoriya o‘zbek yoki rus tilida o‘qiydi, shuning uchun inglizcha so‘z faqat brend nomi yoki chet ellik xaridor uchun o‘rinli.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Reklamada inglizcha so‘z ishlatmoqchi bo‘lgan tadbirkorga maslahatimiz: avval mijozingiz qaysi tilda o‘qishini aniqlang. Ko‘p auditoriya o‘zbek yoki rus tilida o‘qiydi, shuning uchun inglizcha so‘z faqat brend nomi yoki chet ellik xaridor uchun o‘rinli.
 
 Masalan, o‘quv markazi e’lonida «intensive» so‘zi kuchli dastur degan ma’noni beradi, lekin ota-ona uni «og‘ir» deb tushunishi mumkin. Shunday so‘zlarni bitta-ikkita tanish odamdan so‘rab ko‘ring.
 

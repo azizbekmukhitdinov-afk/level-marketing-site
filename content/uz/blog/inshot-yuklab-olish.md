@@ -62,7 +62,7 @@ App Store’da 16 ta til sanalgan, o‘zbek tili ular orasida ko‘rinmadi.
 
 ## Level Marketing tajribasi: ilovadan oldin videoning birinchi soniyasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis. O‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis. O‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz.
 
 Shundan chiqadigan sodda maslahat: InShot’ni o‘rnatgach, shablon va effekt qidirishga shoshilmang. Avval birinchi kadrda nima deyilishini yozing va shunga mos klipni tanlang. Ko‘rinish chiroyli bo‘lsa-yu, taklif noaniq bo‘lsa, ariza kelmaydi.
 

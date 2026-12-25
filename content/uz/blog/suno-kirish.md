@@ -67,7 +67,7 @@ Kirish bir daqiqa, lekin bo‘sh maydon oldida o‘tirib qolish oson. Oldindan t
 
 ## Level Marketing tajribasi: kirgandan keyin birinchi qoida
 
-Biz Toshkentdagi marketing agentligimiz: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlaymiz. Video ishida musiqa kech eslanadigan, lekin reklamani to‘xtatib qo‘yishi mumkin bo‘lgan detal.
+Biz Toshkentdagi marketing agentlikmiz: jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlaymiz. Video ishida musiqa kech eslanadigan, lekin reklamani to‘xtatib qo‘yishi mumkin bo‘lgan detal.
 
 Shu sababli kirishdan oldin ikki narsani hal qiling. Birinchisi: hisob kimniki. Kompaniya uchun ish pochtasidan kiring, aks holda xodim ketganda qo‘shiqlar u bilan ketadi. Ikkinchisi: huquq. Suno qoidasiga ko‘ra bepul tarifdagi qo‘shiq tijorat uchun emas, batafsil: [Suno AI biznes uchun](/blog/suno-ai-biznes-uchun/). O‘z videolarimizdan 3 000 ga yaqinini o‘rganganimizda qoidalarimiz asosan birinchi gap haqida chiqdi, shuning uchun musiqadan oldin ssenariyni tuzating. Videolaringizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -68,7 +68,7 @@ Birinchi multfilmda vaqt ko‘p ketadi, chunki personaj varaqasini sozlash vaqt 
 
 ## Level Marketing tajribasi: multfilm reklamada nimani o‘lchash kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz bor, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Reklama videolarini ham ko‘p tahlil qilganmiz: 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz bor, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Reklama videolarini ham ko‘p tahlil qilganmiz: 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik.
 
 Bundan multfilm yasovchiga ikki qoida kelib chiqadi:
 

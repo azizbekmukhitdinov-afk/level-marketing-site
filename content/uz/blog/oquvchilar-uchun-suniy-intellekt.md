@@ -70,7 +70,7 @@ Eng arzon test: “Menga shuni o‘zing tushuntirib ber”. Bola 2 daqiqa o‘z 
 
 ## Level Marketing tajribasi: ota-ona ishonchi nimadan boshlanadi
 
-Maktablar, o‘quv markazlari, kurslar va murabbiylar — Level Marketing portfelidagi eng katta yo‘nalishlardan biri: bunday loyihalarimiz 25 tadan ortiq. Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bor.
+Maktablar, o‘quv markazlari, kurslar va murabbiylar — Level Marketing portfelidagi eng katta yo‘nalishlardan biri: bunday loyihalarimiz 25 tadan ortiq. Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bor.
 
 Reklama kabinetlarimiz bo‘yicha ta’limda lid formadan kelgan bitta ariza o‘rtacha 1,59 dollar turadi. Lekin o‘rtacha raqam ichida uch xil holat yashiringan:
 

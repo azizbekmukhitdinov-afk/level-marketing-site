@@ -63,7 +63,7 @@ Test va topshiriqlar uchun AI savollar va javob kalitini tez chiqaradi. Har bir 
 
 ## Level Marketing tajribasi: kurs sotish raqamlari
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ziyod reklama byudjetini boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor, shuning uchun kurs yaratgandan keyin uni qancha turishini raqam bilan aytamiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ziyod reklama byudjetini boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyihamiz bor, shuning uchun kurs yaratgandan keyin uni qancha turishini raqam bilan aytamiz.
 
 Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid-forma reklamasidagi o‘rtacha lid narxi 1,59 dollar: Toshkentda 1,27, viloyatlarda 2,13 dollar. Kurslarda Toshkent bo‘yicha lid ≈ 1,58 dollar, butun mamlakat bo‘yicha esa ≈ 0,55 dollar. Bu reklama raqamlari, sotuv emas: lidning hammasi ham xaridorga aylanmaydi.
 

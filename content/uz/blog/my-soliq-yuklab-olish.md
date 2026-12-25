@@ -65,7 +65,7 @@ Keshbek uchun chek skanerlanishi kerak. Ro‘yxat ilova yangilanishi bilan o‘z
 
 ## Level Marketing tajribasi: soliq xabari tadbirkor kunini band qilmasin
 
-Biz Level Marketing agentligimiz: 3 yildan beri Toshkentda ishlaymiz, hamkor brendlar soni 30 dan oshgan. Buxgalteriya xizmati ko‘rsatmaymiz, shuning uchun soliq hisobini buxgalterga qoldiring. Biznes egasiga esa bir amaliy maslahat: Soliq ilovasini o‘rnatishdan keyin kim nimani kuzatishini yozib qo‘ying.
+Biz Level Marketing agentlikmiz: 3 yildan beri Toshkentda ishlaymiz, hamkor brendlar soni 30 dan oshgan. Buxgalteriya xizmati ko‘rsatmaymiz, shuning uchun soliq hisobini buxgalterga qoldiring. Biznes egasiga esa bir amaliy maslahat: Soliq ilovasini o‘rnatishdan keyin kim nimani kuzatishini yozib qo‘ying.
 
 | Ish | Kim | Qachon |
 |---|---|---|

@@ -42,7 +42,7 @@ Ssenariy — aqlli uyning foydasi ko‘rinadigan joy. Bir necha namuna:
 
 ## Level Marketing tajribasi: aqlli uy sotadigan biznesga maslahat
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada qatnashganmiz. Aqlli uy qurilmalari sotuvchisi uchun yaqin nishalar bo‘yicha raqamlarimiz foydali: elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov qo‘shilganda 0,16–0,47. Qurilish va ko‘chmas mulkda esa o‘rtacha 2,02 dollar.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada qatnashganmiz. Aqlli uy qurilmalari sotuvchisi uchun yaqin nishalar bo‘yicha raqamlarimiz foydali: elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov qo‘shilganda 0,16–0,47. Qurilish va ko‘chmas mulkda esa o‘rtacha 2,02 dollar.
 
 Bundan maslahat: oddiy qurilmani mahsulot sifatida, to‘liq o‘rnatishni esa konsultatsiya xizmati sifatida alohida reklama qiling — xaridor va qaror muddati boshqacha. Videoda abstrakt “kelajak uyi”ni emas, bitta aniq ssenariyni, masalan suv sizishini ko‘rsating. Lidga 30 daqiqa ichida javob berish tartibini qo‘ying. [Bepul auditga yoziling](/ariza/), reklama va ariza qabulini birga ko‘ramiz.
 

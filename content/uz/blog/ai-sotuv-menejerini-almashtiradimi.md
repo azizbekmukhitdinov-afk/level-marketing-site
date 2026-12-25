@@ -62,7 +62,7 @@ Qoida: AI mijozga “men botman” deyishi va istalgan payt odamga yo‘l ochish
 
 ## Level Marketing tajribasi: tezkorlik va nazorat AI’dan oldin
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet bilan ishlaganmiz. Sotuv bo‘limi bilan ishlaganda bir narsani qayta-qayta ko‘ramiz: reklama lid keltiradi, lekin natijani menejerning birinchi javobi hal qiladi.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet bilan ishlaganmiz. Sotuv bo‘limi bilan ishlaganda bir narsani qayta-qayta ko‘ramiz: reklama lid keltiradi, lekin natijani menejerning birinchi javobi hal qiladi.
 
 Shuning uchun o‘z jarayonimizda lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Bu qoida AI’siz ham ishlaydi, AI esa uni kechasi va bayram kunlari ham ushlab turishga yordam beradi.
 

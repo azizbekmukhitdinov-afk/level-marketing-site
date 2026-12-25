@@ -70,7 +70,7 @@ Shartnoma summalari, pasport va karta ma’lumotlarini tashqi AI’ga yubormang.
 
 ## Level Marketing tajribasi: pochta va mijoz so‘rovi tezligi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Pochta dasturi bizning reklama ishimizda bevosita ko‘rinmaydi, lekin u so‘rov tezligiga ta’sir qiladi: reklamadan kelgan mijoz kutishni yoqtirmaydi. Shu sababli bizda qoida: lidga 30 daqiqa ichida javob.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Pochta dasturi bizning reklama ishimizda bevosita ko‘rinmaydi, lekin u so‘rov tezligiga ta’sir qiladi: reklamadan kelgan mijoz kutishni yoqtirmaydi. Shu sababli bizda qoida: lidga 30 daqiqa ichida javob.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab farq qiladi:
 

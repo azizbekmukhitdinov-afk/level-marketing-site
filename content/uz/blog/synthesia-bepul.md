@@ -65,7 +65,7 @@ Sinov, ichki muhokama va bitta darsning prototipi uchun. Xodimlarga tarqatish yo
 
 ## Level Marketing tajribasi: avatar tajriba uchun
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz, shu sababli videoning birinchi soniyasiga alohida qaraymiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz, shu sababli videoning birinchi soniyasiga alohida qaraymiz.
 
 Bepul tarifdan shunday foydalanishni tavsiya qilamiz: bitta skriptning ikkita ochilishini yozing, avatar bilan ko‘ring, jamoadan qaysi biri aniqroq ekanini so‘rang, keyin jonli odam bilan suratga oling. Ichki o‘qitishda esa har darsga bitta fikr va oxirida bitta savol qo‘ying: xodim tushunganini shunda bilasiz. Videoni kim tekshirishi va qaysi sanada yangilanishini ham yozib qo‘ying, aks holda narx yoki tartib o‘zgarganda eski dars yuraveradi. Reklamada haqiqiy mahsulot va odam odatda ko‘proq ishonch beradi. Videolaringizni [bepul auditda baholaymiz](/ariza/).
 

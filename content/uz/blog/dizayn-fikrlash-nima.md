@@ -60,7 +60,7 @@ Bosqichlar orasida natijani yozib boring, aks holda jamoa yana eski taxminiga qa
 
 ## Level Marketing tajribasi: taklif sinovi raqamda ko‘rinadi
 
-Biz Level Marketing — Toshkent agentligimiz, asoschimiz Aziz Muxitdinov marketingda 6 yil ishlagan. Ish jarayonimizda dizayn-fikrlashga yaqin tartib bor: avval A nuqta aniqlanadi, keyin strategiya, ishga tushirish va optimizatsiya, ya’ni sinab, tuzatib borish.
+Biz Level Marketing — Toshkent agentlikmiz, asoschimiz Aziz Muxitdinov marketingda 6 yil ishlagan. Ish jarayonimizda dizayn-fikrlashga yaqin tartib bor: avval A nuqta aniqlanadi, keyin strategiya, ishga tushirish va optimizatsiya, ya’ni sinab, tuzatib borish.
 
 Ta’lim bo‘yicha reklama kabinetlarimizda 25 dan ortiq loyiha tajribasi bor. O‘rtacha lid-forma arizasi $1,59, Toshkentda $1,27, viloyatlarda $2,13; til maktablarida odatda $2–4. Bu reklama ko‘rsatkichlari, sotuv natijasi emas. Sinov darsi yoki master-klass kabi bepul birinchi qadam arizani bir necha barobar arzonlashtiradi. Shuning uchun prototipni butun kurs emas, aynan shu birinchi qadamdan boshlashni maslahat beramiz. Bu sinov hisobotda ko‘rinadigan raqam bilan yakunlansin: nechta ariza keldi, nechtasi darsga yetib bordi va bitta ariza qanchaga tushdi.
 

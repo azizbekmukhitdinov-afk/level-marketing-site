@@ -90,7 +90,7 @@ Tavsifga havola, chegirma va narx aksiyalarini yozmang: Google ularni tavsifda t
 
 ## Level Marketing tajribasi: xaritadagi qo‘ng‘iroq ham lid
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Xarita kartochkasi reklamani almashtirmaydi, lekin ikkalasi bir telefonga qo‘ng‘iroq qildiradi, shuning uchun ularni birga rejalashtirish kerak.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Xarita kartochkasi reklamani almashtirmaydi, lekin ikkalasi bir telefonga qo‘ng‘iroq qildiradi, shuning uchun ularni birga rejalashtirish kerak.
 
 Nishaga qarab lid narxi juda farq qiladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, sotuv emas): klinikalar va tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39, ko‘chmas mulkda $2,02. Bundan qoida: sizning nishangizda reklama lidi qancha qimmat bo‘lsa, xaritadan kelgan bepul qo‘ng‘iroqni yo‘qotish shuncha qimmatga tushadi.
 

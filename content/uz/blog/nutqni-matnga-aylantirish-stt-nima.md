@@ -44,7 +44,7 @@ Sotuv bo‘limi rahbari qo‘ng‘iroqlarni tez ko‘rib chiqadi, marketolog mij
 
 ## Level Marketing tajribasi: qo‘ng‘iroq sifatini tekshirish
 
-Biz Toshkentda ishlaydigan marketing agentligimiz; o‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz lidlarni eslatadigan AI yordamchi bor. Bizning reklama roliklarimizni ham matnga ko‘chirib tahlil qilganmiz: 3 000 atrofida rolik.
+Biz Toshkentda ishlaydigan marketing agentlikmiz; o‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz lidlarni eslatadigan AI yordamchi bor. Bizning reklama roliklarimizni ham matnga ko‘chirib tahlil qilganmiz: 3 000 atrofida rolik.
 
 Shundan amaliy maslahat: avval 10 ta haqiqiy yozuvni bir nechta xizmatga bering va natijani qo‘lda solishtiring. Matn xatosiz bo‘lishi shart emas — muhim so‘zlar va raqamlar to‘g‘ri chiqishi kerak. Qo‘ng‘iroq yozishdan oldin suhbatdoshni ogohlantiring. Sotuv jarayonini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

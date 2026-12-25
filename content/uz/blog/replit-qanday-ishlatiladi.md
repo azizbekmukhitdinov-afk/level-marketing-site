@@ -92,7 +92,7 @@ Ilova ochilmasa, Console’dagi xato matnini nusxalab Agent’ga bering va «sab
 
 ## Level Marketing tajribasi: ilovadan oldin ariza yo‘lini chizing
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Ta’lim sohasidagi reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13). Bu reklama raqami, sotuv emas, lekin ichki ilovaning nima uchun kerakligini ko‘rsatadi: har bir arizaga pul to‘langan, yo‘qolgan yozuv esa shunchaki chiqim.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Ta’lim sohasidagi reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13). Bu reklama raqami, sotuv emas, lekin ichki ilovaning nima uchun kerakligini ko‘rsatadi: har bir arizaga pul to‘langan, yo‘qolgan yozuv esa shunchaki chiqim.
 
 Shuning uchun Replit’da jadval yasashdan oldin maslahatimiz: ariza yo‘lini qog‘ozda chizing.
 

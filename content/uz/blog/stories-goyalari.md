@@ -72,7 +72,7 @@ Stikerlar ishlatilishi [Stories stikerlari](/blog/stories-stikerlari/) maqolasid
 
 ## Level Marketing tajribasi: Stories’dan kelgan savolga kim javob beradi
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. O‘z ish qoidamiz — lidga 30 daqiqa ichida javob berish. Stories’da bu ayniqsa muhim: lavha bir sutkada yo‘qoladi, qiziqish esa undan ham tez so‘nadi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. O‘z ish qoidamiz — lidga 30 daqiqa ichida javob berish. Stories’da bu ayniqsa muhim: lavha bir sutkada yo‘qoladi, qiziqish esa undan ham tez so‘nadi.
 
 Maslahatimiz: so‘rov yoki savol stikerini qo‘yishdan oldin javoblarni kim va qachon o‘qishini belgilang. So‘rovda «ha» bosgan odamga shu kuni qisqa, savol bilan tugaydigan xabar yozing: «Qaysi o‘lcham kerak?» Narxni yashirmang — aks holda suhbat boshlanmay qoladi. Stories va reklama birga ishlayaptimi, buni [bepul auditda](/ariza/) ko‘rib chiqamiz: kontent, maqsadli reklama va javob berish tartibini bitta zanjir sifatida tekshiramiz.
 

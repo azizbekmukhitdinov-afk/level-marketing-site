@@ -68,7 +68,7 @@ Xulosa oddiy: Google «AI yozdimi» deb emas, «foydalimi, to‘g‘rimi, origin
 
 ## Level Marketing tajribasi: matnni «insoniy» qiladigan narsa
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika.
 
 Amaliyotdan bitta qoida: o‘quvchi matnni «AI» yoki «inson» deb emas, «menga aloqasi bormi» deb baholaydi. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirdik. Shu ish ko‘rsatdiki, umumiy gap emas, aniq vaziyat va aniq raqam e’tiborni ushlaydi. Matnga ham xuddi shu qoida mos: humanizer jumlani aralashtiradi, lekin aniq vaziyat qo‘sha olmaydi.
 

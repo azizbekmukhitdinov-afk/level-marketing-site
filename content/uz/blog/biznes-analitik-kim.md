@@ -48,7 +48,7 @@ Ma’lumot analitigi raqamlardan xulosa chiqaradi, biznes-analitik jarayon va ta
 
 ## Level Marketing tajribasi: raqam bo‘yicha qaror
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yillik ish, 30 dan ortiq brend ishonchi va Meta kabinetlarida 600 000 dollardan ortiq boshqarilgan byudjet. O‘zimizning 3 000 ga yaqin reklama videolarimizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz — video uzunligi va birinchi jumla haqidagi qoidalarimiz shu tahlildan chiqqan.
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yillik ish, 30 dan ortiq brend ishonchi va Meta kabinetlarida 600 000 dollardan ortiq boshqarilgan byudjet. O‘zimizning 3 000 ga yaqin reklama videolarimizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz — video uzunligi va birinchi jumla haqidagi qoidalarimiz shu tahlildan chiqqan.
 
 Analitikka ham maslahat shu: fikr emas, o‘lchov bilan bahslashing. Lid narxi nishaga qarab keskin farq qiladi (bizda o‘rtacha B2B va ishlab chiqarishda 1,89 dollar, klinikalarda 0,49 dollar), shuning uchun “lid qimmat” degan xulosani o‘z sohangizdagi ko‘rsatkich bilan solishtirmasdan chiqarmang. Arizadan sotuvgacha bo‘lgan bosqichlarni ham sanang, chunki arzon lid har doim arzon mijoz degani emas. Hisobotingizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

@@ -79,7 +79,7 @@ Nomzod bilan suhbatda qayd yuritish o‘rniga yozuvga tayanasiz. Lekin nomzod ro
 
 ## Level Marketing tajribasi: qo‘ng‘iroq yozuvi sotuvni qachon yaxshilaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama lid keltiradi, lekin sotuv qo‘ng‘iroqda hal bo‘ladi — shuning uchun qo‘ng‘iroq sifatiga alohida e’tibor beramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama lid keltiradi, lekin sotuv qo‘ng‘iroqda hal bo‘ladi — shuning uchun qo‘ng‘iroq sifatiga alohida e’tibor beramiz.
 
 Tajribamizdan amaliy qoidalar:
 

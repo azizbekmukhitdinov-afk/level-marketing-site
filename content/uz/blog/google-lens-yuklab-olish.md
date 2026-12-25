@@ -70,7 +70,7 @@ Kuniga bir-ikki marta narsa nomini bilmoqchi bo‘lsangiz, Google ilovasidagi be
 
 ## Level Marketing tajribasi: rasm — mijozning birinchi savoli
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis. Reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz, videoning birinchi soniyalari haqidagi qoidalarimiz shundan chiqqan. Tovar rasmi uchun ham maslahatimiz o‘xshash: mahsulot aniq, fon oddiy, yorliq o‘qiladigan bo‘lsin. Shunda mijoz ko‘chada ko‘rgan narsasini Lens orqali qidirganda sizning rasmingizga o‘xshashini topish osonroq.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis. Reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz, videoning birinchi soniyalari haqidagi qoidalarimiz shundan chiqqan. Tovar rasmi uchun ham maslahatimiz o‘xshash: mahsulot aniq, fon oddiy, yorliq o‘qiladigan bo‘lsin. Shunda mijoz ko‘chada ko‘rgan narsasini Lens orqali qidirganda sizning rasmingizga o‘xshashini topish osonroq.
 
 Maslahat: oyiga bir marta 5 ta eng ko‘p sotiladigan tovar rasmini Lens’ga yuklab ko‘ring. Natijada kim xuddi shu rasmni ishlatayotgani va mijoz nimani ko‘rishi bilinadi. Rasm va reklamani birga ko‘rib chiqishni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

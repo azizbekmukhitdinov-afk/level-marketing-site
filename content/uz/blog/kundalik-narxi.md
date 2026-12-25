@@ -54,7 +54,7 @@ To‘lovdan keyin chekni saqlang va «Obunalar» bo‘limida muddatni tekshiring
 
 ## Level Marketing tajribasi: ota-onalarga narxni oldindan tushuntiring
 
-Biz Level Marketing, uch yoshli Toshkent agentligimiz; portfelimizda maktab, o‘quv markazi va kurslar bo‘yicha 25 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, Toshkentda $1,27. Bu reklama raqami, maktab daromadi emas.
+Biz Level Marketing, uch yoshli Toshkent agentlikmiz; portfelimizda maktab, o‘quv markazi va kurslar bo‘yicha 25 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, Toshkentda $1,27. Bu reklama raqami, maktab daromadi emas.
 
 Xususiy maktab yoki o‘quv markazi egasiga maslahat: qabul vaqtida ota-onaga o‘qish to‘lovi bilan birga qo‘shimcha xarajatlarni ham bir ro‘yxatda ko‘rsating.
 

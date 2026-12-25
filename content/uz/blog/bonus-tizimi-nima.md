@@ -58,7 +58,7 @@ Xodim bonusini mehnat shartnomasi va ichki hujjatlarda qanday rasmiylashtirishni
 
 ## Level Marketing tajribasi: bonusni uzoq natijaga bog‘lash
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. Agentligimizda mutaxassisning bonusi mijoz hamkorlikni uzaytirishiga bog‘langan. Shu qoida bir martalik chiroyli raqamdan ko‘ra mijozga keyingi oy ham foydali bo‘lishni rag‘batlantiradi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Agentligimizda mutaxassisning bonusi mijoz hamkorlikni uzaytirishiga bog‘langan. Shu qoida bir martalik chiroyli raqamdan ko‘ra mijozga keyingi oy ham foydali bo‘lishni rag‘batlantiradi.
 
 Har bir oylik hisobot mijozning ofisida shaxsan taqdim etiladi, arizaga esa 30 daqiqa ichida javob berishga intilamiz. O‘z bonus tizimingizni tuzayotganda shunga o‘xshash savol bering: xodim mukofotni olish uchun qaysi ishni qilishi kerak va u mijozga zarar keltirmaydimi? Masalan, savdo bo‘limida faqat shartnoma soni emas, to‘lov tushgani va qaytish darajasi ham hisobga olinsa, shoshma-shosharlik kamayadi. Bu bizning maslahatimiz, har bir biznesda nisbatlar boshqacha bo‘ladi.
 

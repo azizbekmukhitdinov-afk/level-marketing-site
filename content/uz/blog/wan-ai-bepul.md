@@ -44,7 +44,7 @@ Shartli misol: 5 soniyalik 720p klip $0,50 turadi, demak kvota 6 ta shunday urin
 
 ## Level Marketing tajribasi: bepul urinishni savolga bog‘lang
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz; 3 000 ga yaqin o‘z reklama videolarimizni transkriptga aylantirib, ko‘rsatkichlarini solishtirganmiz. AI klipga shundan kelib chiqib yondashamiz: chiroyli kadr hali reklama emas, birinchi soniyalardagi gap va taklifni odam o‘ylashi kerak.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; 3 000 ga yaqin o‘z reklama videolarimizni transkriptga aylantirib, ko‘rsatkichlarini solishtirganmiz. AI klipga shundan kelib chiqib yondashamiz: chiroyli kadr hali reklama emas, birinchi soniyalardagi gap va taklifni odam o‘ylashi kerak.
 
 Bepul kredit kam, shuning uchun har urinishdan oldin bitta savol yozing: «mahsulot shakli saqlanadimi?» yoki «kamera harakati tabiiymi?». Javob «ha» bo‘lgandan keyingina pullik sifatga o‘ting. Natijani faylga yozib boring: so‘rov, sozlama va nima chiqqani. Shunda muvaffaqiyatli variantni takrorlash uchun yana kredit sarflamaysiz. Haftada bir marta shu faylni ko‘rib, ishlamagan yo‘nalishlarni o‘chirib tashlang. Reklama rejangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

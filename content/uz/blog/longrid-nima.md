@@ -53,7 +53,7 @@ Shartli misol: ingliz tili kursi «Noldan IELTSga qancha vaqt kerak» mavzusida 
 
 ## Level Marketing tajribasi: uzun matn B2B’da qo‘ng‘iroqni tayyorlaydi
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. B2B va ishlab chiqarish nishasida Meta kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1.89, viloyatlarda $1.33, Toshkentda $2.18; bu nishada ko‘pincha qo‘ng‘iroq tugmasi formadan yaxshiroq ishlaydi. Bu yerda bizning maslahatimiz: xaridor qo‘ng‘iroqdan oldin so‘raydigan savollar (minimal buyurtma, yetkazish, to‘lov) longridda javob topsin, sotuvchi esa suhbatni shu sahifadan boshlasin.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. B2B va ishlab chiqarish nishasida Meta kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1.89, viloyatlarda $1.33, Toshkentda $2.18; bu nishada ko‘pincha qo‘ng‘iroq tugmasi formadan yaxshiroq ishlaydi. Bu yerda bizning maslahatimiz: xaridor qo‘ng‘iroqdan oldin so‘raydigan savollar (minimal buyurtma, yetkazish, to‘lov) longridda javob topsin, sotuvchi esa suhbatni shu sahifadan boshlasin.
 
 Ulgurji savdo misoli sifatida [TEH keysini](/blog/keys-teh-elektr-asboblar/) ko‘ring. Saytingizda qaysi mavzudan boshlashni [bepul auditda](/ariza/) birga aniqlaymiz.
 

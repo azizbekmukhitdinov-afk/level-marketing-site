@@ -50,7 +50,7 @@ Ko‘rsatma: “Faqat jadvaldan javob ber. Javobda narx sanasini ko‘rsat. Jadv
 
 ## Level Marketing tajribasi: manba yangi bo‘lmasa, javob ham eskiradi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 25 dan ortiq mutaxassis bilan ishlaymiz. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi: u o‘z xotirasidan emas, jamoaning haqiqiy yozuvlari ustida ishlaydi. Reklama bo‘yicha esa har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, ya’ni har bir raqamning manbasini ko‘rsata olish kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz 25 dan ortiq mutaxassis bilan ishlaymiz. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi: u o‘z xotirasidan emas, jamoaning haqiqiy yozuvlari ustida ishlaydi. Reklama bo‘yicha esa har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, ya’ni har bir raqamning manbasini ko‘rsata olish kerak.
 
 Maslahatimiz: botni ulashdan oldin bitta egani tayinlang. U narx va aksiyani o‘zgartirgan kuni bazani ham yangilasin. Manbasi yo‘q raqamni mijozga yubormang. Sotuv jarayonida ma’lumot qayerda eskirib qolishini birga ko‘rish uchun [bepul auditga](/ariza/) yoziling.
 

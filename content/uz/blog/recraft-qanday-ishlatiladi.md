@@ -98,7 +98,7 @@ Namunaga faqat o‘zingizga tegishli yoki ishlatishga ruxsat bor rasmlarni oling
 
 ## Level Marketing tajribasi: rasm yaratishdan oldin vazifani yozing
 
-Biz Toshkentdagi marketing agentligimiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Jarayonimiz brifdan boshlanadi va shundan keyin strategiya, kontent, ishga tushirish, optimallashtirish va hisobot keladi. Recraft kabi vosita uchinchi qadamda turadi: u vazifani o‘rniga o‘ylab bermaydi.
+Biz Toshkentdagi marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Jarayonimiz brifdan boshlanadi va shundan keyin strategiya, kontent, ishga tushirish, optimallashtirish va hisobot keladi. Recraft kabi vosita uchinchi qadamda turadi: u vazifani o‘rniga o‘ylab bermaydi.
 
 Shu sababli maslahatimiz: birinchi kreditdan oldin to‘rt qator yozing. Rasm kimga ko‘rinadi, qayerda turadi (lenta, stories, menyu, qadoq), bitta asosiy fikr nima, qaysi ranglar brendniki. Prompt shu qatorlardan yig‘iladi.
 

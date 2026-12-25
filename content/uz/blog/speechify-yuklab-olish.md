@@ -52,7 +52,7 @@ Ilova bepul o‘rnatiladi va Free tarif bilan ishlaydi. [Narxlar sahifasiga](htt
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin vazifani bitta jumlada yozing
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. Ovoz bilan ishlaydigan vositani xodimga bermoqchi bo‘lsangiz, avval uni nima uchun olayotganingizni yozing: hisobot eshitishmi, rolik matnini tinglab tekshirishmi yoki o‘quv materialmi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Ovoz bilan ishlaydigan vositani xodimga bermoqchi bo‘lsangiz, avval uni nima uchun olayotganingizni yozing: hisobot eshitishmi, rolik matnini tinglab tekshirishmi yoki o‘quv materialmi.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib tahlil qilganmiz, shuning uchun matnni ko‘z bilan o‘qish va quloqqa eshitish bir xil emasligini bilamiz. Ssenariyni ovoz bilan eshitsangiz, uzun va tili aylanmaydigan jumlalar darrov sezilishi mumkin. O‘zbekcha matnda esa avval qisqa sinov qiling.
 

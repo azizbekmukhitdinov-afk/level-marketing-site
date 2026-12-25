@@ -56,7 +56,7 @@ Menejerlar kesimida katta farq chiqsa, [menejerlar konversiyasini solishtirish](
 
 ## Level Marketing tajribasi: pasayishni arizadan boshlab tekshiramiz
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, 50 dan ortiq loyiha bilan ishlaganmiz. Ish tartibimiz «A nuqta»dan boshlanadi: hozirgi holatni yozib olamiz, keyin strategiyada reja va haqiqiy natijani solishtiramiz. Savdo tushgan biznesga ham shu tartibni maslahat beramiz: oldin boshlang‘ich raqam, keyin yechim.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, 50 dan ortiq loyiha bilan ishlaganmiz. Ish tartibimiz «A nuqta»dan boshlanadi: hozirgi holatni yozib olamiz, keyin strategiyada reja va haqiqiy natijani solishtiramiz. Savdo tushgan biznesga ham shu tartibni maslahat beramiz: oldin boshlang‘ich raqam, keyin yechim.
 
 Ikkinchi qoida — ariza javobsiz qolmasin. Biz arizaga 30 daqiqa ichida javob berishni standart deb bilamiz. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni jamoaga eslatadi. Sizda bunday tizim bo‘lmasa, har kuni kechqurun «bugun kimga javob bermadik» ro‘yxatini tekshirishning o‘zi ham foydali.
 

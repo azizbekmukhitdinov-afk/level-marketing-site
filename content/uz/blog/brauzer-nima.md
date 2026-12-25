@@ -44,7 +44,7 @@ Yangi xodim kompyuter olganda: korporativ profil yarating, keraksiz kengaytmalar
 
 ## Level Marketing tajribasi: saytingiz har xil brauzerda ochilishi kerak
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamadan kelgan odam havolani ko‘pincha telefondagi ijtimoiy tarmoq ichki brauzerida ochadi, shuning uchun faqat ofis kompyuterida tekshirilgan sahifa yetarli emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis bor, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamadan kelgan odam havolani ko‘pincha telefondagi ijtimoiy tarmoq ichki brauzerida ochadi, shuning uchun faqat ofis kompyuterida tekshirilgan sahifa yetarli emas.
 
 Maslahat: landing sahifani kamida Android’dagi Chrome, iPhone’dagi Safari va Instagram ichidan ochib, formani to‘ldirib ko‘ring. Ariza yetib kelganini CRM’da tekshiring va 30 daqiqa ichida javob bering. Reklama havolasi va formani [bepul auditda](/ariza/) birga sinab ko‘ramiz. Sahifa sekin bo‘lsa, mijoz ketadi: [sayt tezligi](/blog/sayt-tezligi/) haqidagi maqolada tekshiruv usullari bor.
 

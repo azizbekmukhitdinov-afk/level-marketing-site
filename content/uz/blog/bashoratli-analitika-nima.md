@@ -49,7 +49,7 @@ Model ma’lumotdan yaxshiroq bo‘la olmaydi. CRM’da bosqichlar to‘ldirilma
 
 ## Level Marketing tajribasi: raqam bilan reja tuzish
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz va 50 dan ortiq loyihada qatnashganmiz. 6 bosqichli jarayonimizda strategiya «reja va haqiqat» ko‘rinishida tuziladi: avval taxmin yoziladi, keyin natija bilan solishtiriladi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz va 50 dan ortiq loyihada qatnashganmiz. 6 bosqichli jarayonimizda strategiya «reja va haqiqat» ko‘rinishida tuziladi: avval taxmin yoziladi, keyin natija bilan solishtiriladi.
 
 Reklama kabinetlarimizda B2B va ishlab chiqarishda lid narxi o‘rtacha 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18. Bunday raqamlar byudjet bashorati uchun boshlang‘ich nuqta bo‘lishi mumkin, lekin kafolat emas: sizning mahsulot, narx va sotuv bo‘limingiz natijani o‘zgartiradi. Maslahatimiz: birinchi oyni kichik sinov deb qabul qiling va keyin prognozni yangilang. [Bepul auditga yoziling](/ariza/).
 

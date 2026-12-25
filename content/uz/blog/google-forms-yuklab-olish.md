@@ -58,7 +58,7 @@ Ilovaga o‘xshagan belgini o‘chirish forma va javoblarga tegmaydi, ular Googl
 
 ## Level Marketing tajribasi: forma va lid
 
-Biz Toshkentdagi marketing agentligimiz va 50 dan ortiq loyihada ishlaganmiz. So‘rovnoma va ariza formasining farqi muhim: mijoz formani to‘ldirdi, degani hali sotuv degani emas. Meta lid-forma reklamasida ham ariza tushgan zahoti kimdir qo‘ng‘iroq qilishi kerak; biz lidga 30 daqiqada javob berishni maqsad qilamiz.
+Biz Toshkentdagi marketing agentlikmiz va 50 dan ortiq loyihada ishlaganmiz. So‘rovnoma va ariza formasining farqi muhim: mijoz formani to‘ldirdi, degani hali sotuv degani emas. Meta lid-forma reklamasida ham ariza tushgan zahoti kimdir qo‘ng‘iroq qilishi kerak; biz lidga 30 daqiqada javob berishni maqsad qilamiz.
 
 Google Forms bilan ariza yig‘ayotgan bo‘lsangiz, ikki oddiy qoida: javob tushganda xabar oladigan sozlamani yoqing va har kuni kim qo‘ng‘iroq qilishini belgilang. Savol qancha kam bo‘lsa, to‘ldirish shuncha oson. Havolani tarqatishdan oldin formani telefondan o‘zingiz to‘ldirib ko‘ring: uzun savol, majburiy keraksiz maydon yoki kirishni talab qiladigan sozlama shu yerda bilinadi. Arizalaringiz qayerda yo‘qolayotganini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

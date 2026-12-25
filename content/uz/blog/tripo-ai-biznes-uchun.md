@@ -42,7 +42,7 @@ O‘zbekistondan ishlashi va karta o‘tishi haqida rasmiy ro‘yxat topa olmadi
 
 ## Level Marketing tajribasi: 3D vizual mebel va interyerda lid narxiga qanday ta’sir qiladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis ishlaydi, 50+ loyiha va Meta kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, bu reklama ko‘rsatkichi, sotuv emas), mebel va interyer lidi eng qimmatlardan: o‘rtacha $4,39. Interyer dizayni xizmati eng qimmati, tayyor mebel va matras $0,2–3 oralig‘ida, Direct’ga xabar esa taxminan $1,2 turadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis ishlaydi, 50+ loyiha va Meta kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, bu reklama ko‘rsatkichi, sotuv emas), mebel va interyer lidi eng qimmatlardan: o‘rtacha $4,39. Interyer dizayni xizmati eng qimmati, tayyor mebel va matras $0,2–3 oralig‘ida, Direct’ga xabar esa taxminan $1,2 turadi.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

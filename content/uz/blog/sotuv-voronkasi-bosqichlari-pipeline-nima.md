@@ -59,7 +59,7 @@ Tezlik = bitimlar soni × o‘rtacha summa × yutish ulushi ÷ sotuv muddati (ku
 
 ## Level Marketing tajribasi: arizadan bitimgacha
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis bilan ishlaymiz va 3 yil ichida 30 dan ortiq brend ishonchini qozonganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi. Pipeline’ning eng zaif joyi aynan shu: ariza tushdi, lekin hech kim bog‘lanmadi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis bilan ishlaymiz va 3 yil ichida 30 dan ortiq brend ishonchini qozonganmiz. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi. Pipeline’ning eng zaif joyi aynan shu: ariza tushdi, lekin hech kim bog‘lanmadi.
 
 Maslahatimiz: har bitimda keyingi qadam sanasi bo‘lsin, sanasi yo‘q bitim ro‘yxatdan alohida chiqsin. Arizaga 30 daqiqa ichida javob berishni mo‘ljal qiling. Reklama arzon ariza keltirsa ham, pipeline tartibsiz bo‘lsa, pul bekor ketadi. Sotuv va reklama orasidagi bo‘shliqni topish uchun [bepul auditga ariza qoldiring](/ariza/).
 

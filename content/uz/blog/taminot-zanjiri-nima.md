@@ -47,7 +47,7 @@ Do‘kon kuniga 8 dona sotsa, 36 kun ichida 288 dona kerak bo‘ladi. 10 kunlik 
 
 ## Level Marketing tajribasi: reklama va ombor bir rejada
 
-Biz 3 yillik Toshkent agentligimiz va 50 dan ortiq loyihada ishlaganmiz. Ta’minot zanjiri bilan reklama bir-biriga bog‘liq: reklama talabni tezlashtiradi, ombor esa bunga tayyor bo‘lmasligi mumkin.
+Biz 3 yillik Toshkent agentlikmiz va 50 dan ortiq loyihada ishlaganmiz. Ta’minot zanjiri bilan reklama bir-biriga bog‘liq: reklama talabni tezlashtiradi, ombor esa bunga tayyor bo‘lmasligi mumkin.
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha 0,39 dollar, ishlab chiqarish va B2B yo‘nalishida 1,89 dollar turadi. Arzon lid tez ko‘payadi, shuning uchun kampaniyadan oldin qoldiq va navbatdagi yuk sanasini bilib olishni maslahat beramiz.
 

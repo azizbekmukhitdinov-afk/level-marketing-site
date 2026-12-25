@@ -68,7 +68,7 @@ Qisqa bio’da emoji kerakmi? Bittasi-ikkitasi yetadi: ular qatorlarni ajratadi,
 
 ## Level Marketing tajribasi: profil mehmon qaror qiladigan joy
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz: 50 dan ortiq loyiha, 30+ brend va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Ularning orasida 10 dan ortiq restoran, oziq-ovqat va mehmonxona biznesi bor, shuning uchun restoran Instagram profilida bir narsani ko‘p ko‘ramiz: reklama yoki Reels odamni olib keladi, ammo qarorni profil qiladi.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz: 50 dan ortiq loyiha, 30+ brend va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Ularning orasida 10 dan ortiq restoran, oziq-ovqat va mehmonxona biznesi bor, shuning uchun restoran Instagram profilida bir narsani ko‘p ko‘ramiz: reklama yoki Reels odamni olib keladi, ammo qarorni profil qiladi.
 
 Amaliyotdan uchta qoida:
 

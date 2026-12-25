@@ -56,7 +56,7 @@ Eng muhimi: sinovda ko‘p qadamli yoki premium ilovali zap yig‘sangiz, Free�
 
 ## Level Marketing tajribasi: 100 task nimaga yetadi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma, sotuv emas) elektronika va asbob do‘konlarida $0,39, ya’ni lidlar tez ko‘payadi. Shartli hisob: har liddan bitta amal bo‘lsa, 100 task oyiga 100 lid, kuniga 3 ta atrofida. Bundan ko‘p oqimda Free birinchi haftadayoq tugaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma, sotuv emas) elektronika va asbob do‘konlarida $0,39, ya’ni lidlar tez ko‘payadi. Shartli hisob: har liddan bitta amal bo‘lsa, 100 task oyiga 100 lid, kuniga 3 ta atrofida. Bundan ko‘p oqimda Free birinchi haftadayoq tugaydi.
 
 Qoida: avval javobni kim berishini belgilang, keyin avtomatlashtiring. Biz o‘z arizalarimizga 30 daqiqa ichida javob beramiz; 15 daqiqalik tekshiruv shu muddatning yarmini yeydi. Bizning CRM’imizdagi AI yordamchi ham qo‘ng‘iroqsiz lidlarni eslatadi. Lid yo‘lingizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

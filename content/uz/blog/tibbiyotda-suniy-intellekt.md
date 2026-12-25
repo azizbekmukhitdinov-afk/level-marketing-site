@@ -44,7 +44,7 @@ Bemorga matn yozishda AI murakkab tilni sodda qiladi: «MRT’ga tayyorgarlik» 
 
 ## Level Marketing tajribasi: klinika bilan ishlaganda nimani ko‘ryapmiz
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Klinikalar va tibbiyot bilan 15 dan ortiq loyihada ishlaganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Klinikalar va tibbiyot bilan 15 dan ortiq loyihada ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, bu savdo emas, reklama raqami): tibbiyotda taxminan $65 000 sarflangan, taxminan 132 000 ta lid olingan, o‘rtacha lid narxi $0,49. Stomatologiyada ma’lumot kamroq, o‘rtacha $1,71.
 

@@ -72,7 +72,7 @@ Real mijoz videolari haqida: [UGC kontent: mijozlar videosi reklamadan yaxshiroq
 
 ## Level Marketing tajribasi: video reklamada hookni qanday sinash kerak
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz.
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz.
 
 O‘zimizning 3 000 ga yaqin reklama videomizni yozib chiqib, hook rate (birinchi soniyalarda to‘xtatish), hold rate (ko‘rishni ushlab turish) va lid narxini solishtirganmiz. Shundan amaliy qoida: kreativni baholaganda faqat “chiroyli chiqdimi” emas, shu uch raqamni yonma-yon qarang. AI aktyor shu yerda foydali: u “haqiqiy suratga olish” o‘rnini bosmaydi, “nima deyish kerak” savoliga tez javob beradi. 10 ta hook yozing, har birini qisqa AI video bilan sinang, ko‘proq ushlab turganini tanlab, shuni haqiqiy odam bilan suratga oling.
 

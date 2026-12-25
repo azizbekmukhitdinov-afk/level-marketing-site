@@ -76,7 +76,7 @@ GTmetrix’da 33 joyda 126 test serveri bor, ammo ro‘yxatda Markaziy Osiyo sha
 
 ## Level Marketing tajribasi: reklamadan keyin sahifa kutib oladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
 
 Reklamada har bir lid pul turadi: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi) ta’limda $1,59, elektronika va asbob-uskuna do‘konlarida $0,39, biznes va ishlab chiqarishda (B2B) $1,89. Agar reklama saytga olib borsa, sekin sahifa shu pulni to‘g‘ridan-to‘g‘ri yo‘qotadi: foydalanuvchi bosgan, to‘lov ketgan, lekin forma ochilmagan.
 

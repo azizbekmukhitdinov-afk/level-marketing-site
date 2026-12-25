@@ -55,7 +55,7 @@ Dastur o‘rnatish haqida: [Meta AI yuklab olish](/blog/meta-ai-yuklab-olish/).
 
 ## Level Marketing tajribasi: bitta vositaga bog‘lanib qolmang
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan ishlaganmiz. O‘zimizning CRM’da sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi, lekin javob berish me’yori (lidga 30 daqiqa ichida) odamlarda.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan ishlaganmiz. O‘zimizning CRM’da sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi, lekin javob berish me’yori (lidga 30 daqiqa ichida) odamlarda.
 
 Amaliy maslahat: mijozga javob beradigan jarayonni Meta AI paydo bo‘lishiga bog‘lamang. 10 ta tayyor javob shabloni, mas’ul xodim va eslatma — AI ochilmagan hududda ham ishlaydi. Funksiya paydo bo‘lsa, shu shablonlarni unga bering, keyin natijani o‘lchang. Jarayoningizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

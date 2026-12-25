@@ -57,7 +57,7 @@ Farqning sababi xarajatda emas, tushumda: 40 o‘rniga 36 o‘quvchi keldi. Dema
 
 ## Level Marketing tajribasi: reklama budjetini lid narxidan hisoblash
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyiha qildik va Meta’da $600 000 dan ortiq reklama budjetini boshqardik. Reklama moddasini «qolganidan» emas, kerakli murojaat sonidan hisoblashni maslahat beramiz. Kabinetlarimizdagi lid shakli bo‘yicha o‘rtacha narxlar:
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyiha qildik va Meta’da $600 000 dan ortiq reklama budjetini boshqardik. Reklama moddasini «qolganidan» emas, kerakli murojaat sonidan hisoblashni maslahat beramiz. Kabinetlarimizdagi lid shakli bo‘yicha o‘rtacha narxlar:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

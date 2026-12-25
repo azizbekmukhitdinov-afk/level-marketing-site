@@ -67,7 +67,7 @@ Hisob: 20 nashr, limit 30 — Starter yetadi. Narx: $18,75 × 12 = $225 yiliga. 
 
 ## Level Marketing tajribasi: reja ritmi va javob tezligi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz. Quyida kontent-reja ritmi bo‘yicha amaliy maslahatlar keltiramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz. Quyida kontent-reja ritmi bo‘yicha amaliy maslahatlar keltiramiz.
 
 Kalendar vositasi sizni nashr vaqtini qo‘lda kuzatishdan xalos qiladi, sotuvni esa nashrdan keyingi soatlar hal qiladi. Amaliyotda qoida shunday: lidga 30 daqiqa ichida javob berish kerak, shuning uchun nashr vaqtini javob beradigan odamning ish soatiga moslang. Kechqurun 21:00 da chiqqan post tong otguncha javobsiz qolsa, bu vosita xatosi emas, reja xatosi.
 

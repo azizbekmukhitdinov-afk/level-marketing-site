@@ -73,7 +73,7 @@ Narx taklifi, shartnoma yoki xarajat bo‘yicha tasdiq: vazifada tasdiqlovchi be
 
 ## Level Marketing tajribasi: avval jarayon, keyin dastur
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Planfix kabi tizimlar bo‘yicha asosiy qoida: dastur jarayonni yaratmaydi, jarayon bo‘lsa, dastur uni tartibda ushlaydi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Planfix kabi tizimlar bo‘yicha asosiy qoida: dastur jarayonni yaratmaydi, jarayon bo‘lsa, dastur uni tartibda ushlaydi.
 
 Mijoz bilan ishimiz 6 bosqichdan iborat. Har bosqich bitta natija va bitta mas’ulga ega bo‘lishi kerak, aks holda tizimga o‘tkazganda ham tartibsizlik ko‘chib o‘tadi:
 

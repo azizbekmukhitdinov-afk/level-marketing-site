@@ -57,7 +57,7 @@ Tasdiqlangan email yoki raqamga kira olmasangiz, parolni tiklab bo‘lmaydi ([ti
 
 ## Level Marketing tajribasi: ish akkaunti kimniki bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz, jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis ishlaydi. Ijtimoiy tarmoq akkauntlari bo‘yicha maslahatimiz: biznes sahifasini kompaniya raqami va pochtasiga oching, xodimning shaxsiy telefoniga emas. Parolni menejerda saqlang, tasdiqlash kodini hech kimga chatda yubormang.
+Biz Toshkentdagi marketing agentlikmiz, jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis ishlaydi. Ijtimoiy tarmoq akkauntlari bo‘yicha maslahatimiz: biznes sahifasini kompaniya raqami va pochtasiga oching, xodimning shaxsiy telefoniga emas. Parolni menejerda saqlang, tasdiqlash kodini hech kimga chatda yubormang.
 
 Yana bir savolni oldindan hal qiling: xabarlarga kim javob beradi. Akkauntni ochgan xodim ishdan ketganda nima bo‘lishini ham yozib qo‘ying: raqam va pochta kompaniyada qolishi kerak. O‘zimizda lidga 30 daqiqa ichida javob berish mezon. Kanal ochiq, lekin javobsiz qolsa, mijoz raqobatchiga o‘tadi. Snapchat biznesingizga kerakligini [Snapchat biznes uchun](/blog/snapchat-biznes-uchun/) maqolasida ko‘ring, kanallarni tanlashda qiynalsangiz, [bepul auditga yoziling](/ariza/).
 

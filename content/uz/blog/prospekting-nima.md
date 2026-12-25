@@ -50,7 +50,7 @@ Qat’iy nisbat yo‘q. Ko‘pincha byudjetning katta qismi prospektingga berila
 
 ## Level Marketing tajribasi: yangi odam arzon kirishni yaxshi ko‘radi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Kuzatuvimizdan: bepul birinchi qadam yangi odam uchun to‘siqni pasaytiradi — ta’limda sinov darsi yoki master-klass lidlarni bir necha barobar arzonlashtirgan. Shu nishada o‘rtacha lid narxi 1,59 dollar.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Kuzatuvimizdan: bepul birinchi qadam yangi odam uchun to‘siqni pasaytiradi — ta’limda sinov darsi yoki master-klass lidlarni bir necha barobar arzonlashtirgan. Shu nishada o‘rtacha lid narxi 1,59 dollar.
 
 Maslahatimiz: prospektingni faqat arizasi soniga qarab to‘xtatmang, sifatli arizaga aylanishini ham o‘lchang. Yangi odam sizga ishonmaydi, shuning uchun tez javob muhim; biz 30 daqiqada javob berishga harakat qilamiz. Auditoriya va taklifni [bepul auditda](/ariza/) birga ko‘rib chiqamiz. Auditoriyani kengaytirishdan oldin arizalarni qabul qilish jarayoni tayyor ekanini tekshirishni maslahat beramiz, aks holda yangi odamlar javobsiz qoladi. Bu eng arzon sug‘urta. Sinovdan boshlang. Sabr ham kerak.
 

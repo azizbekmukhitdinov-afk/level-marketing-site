@@ -61,7 +61,7 @@ Bekor qilish havolasi muhim: odam bekor qilsa, bo‘shagan vaqtni boshqasi egall
 
 ## Level Marketing tajribasi: reklamadan keyingi birinchi 30 daqiqa
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Yozilish sahifasi kerakli joyda: klinika va xizmat sohasida lid arizasi — ish boshlanishi, uchrashuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Yozilish sahifasi kerakli joyda: klinika va xizmat sohasida lid arizasi — ish boshlanishi, uchrashuv emas.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, tibbiyot yo‘nalishida lid formasidan bitta ariza taxminan $0,49 turadi (taxminan 132 000 ta lid bo‘yicha), ta’lim yo‘nalishida $1,59. Bu reklama raqamlari, sotuv emas. Shundan amaliy xulosa: lid arzon bo‘lsa-yu, unga 30 daqiqada javob berilmasa, pul yo‘qoladi. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz, kalendar havolasi esa shu javobning bir qismi bo‘lishi mumkin: «Quyidagi havoladan o‘zingizga qulay vaqtni tanlang».
 

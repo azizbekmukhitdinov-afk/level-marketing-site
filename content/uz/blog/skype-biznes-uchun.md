@@ -54,7 +54,7 @@ Skype yopilishi haqidagi e’lon AI haqida emas, Skype’ning o‘zida rasmiy sa
 
 ## Level Marketing tajribasi: lid qo‘ng‘iroqda yutiladi
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz; 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Eng arzon lid ham undan keyingi suhbat yaxshi o‘tmasa behuda ketadi, shuning uchun qoidamiz — yangi lidga 30 daqiqa ichida javob berish. Video qo‘ng‘iroq ko‘pincha ikkinchi qadam bo‘ladi va «menda Skype ishlamayapti» deb boshlangan qo‘ng‘iroq birinchi daqiqadayoq ishonchga zarar qiladi.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz; 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Eng arzon lid ham undan keyingi suhbat yaxshi o‘tmasa behuda ketadi, shuning uchun qoidamiz — yangi lidga 30 daqiqa ichida javob berish. Video qo‘ng‘iroq ko‘pincha ikkinchi qadam bo‘ladi va «menda Skype ishlamayapti» deb boshlangan qo‘ng‘iroq birinchi daqiqadayoq ishonchga zarar qiladi.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma lidi o‘rtacha ta’limda taxminan $1,59, tibbiyotda $0,49, B2B va ishlab chiqarishda $1,89, ko‘chmas mulk va qurilishda $2,02 turadi. Bular reklama raqamlari, sotuv emas, lekin yo‘qolgan suhbat narxini ko‘rsatadi: B2B’da taxminan $1,89 lid arzon, pul esa undan keyingi uchrashuvda ishlanadi. B2B va uzoq sotuvlarda qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi.
 

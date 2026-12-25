@@ -58,7 +58,7 @@ Har haftada bitta post to‘g‘ridan-to‘g‘ri arizaga chaqiradi, qolgani qiy
 
 ## Level Marketing tajribasi: qurilish va interer yo‘nalishida arizalar narxi
 
-Biz Toshkentdagi marketing agentligimiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Ko‘chmas mulk va qurilish yo‘nalishida 10 dan ortiq loyiha bilan ishlaganmiz. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha narxi; bu sotuv emas, reklama ko‘rsatkichi va ular **yaqin sohalarga** tegishli, faqat ta’mirlashga emas.
+Biz Toshkentdagi marketing agentlikmiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Ko‘chmas mulk va qurilish yo‘nalishida 10 dan ortiq loyiha bilan ishlaganmiz. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha narxi; bu sotuv emas, reklama ko‘rsatkichi va ular **yaqin sohalarga** tegishli, faqat ta’mirlashga emas.
 
 | Yo‘nalish | O‘rtacha lid narxi |
 |---|---|

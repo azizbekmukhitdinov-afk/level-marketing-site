@@ -99,7 +99,7 @@ Zararsizlik hisobi reklama byudjetiga ham o‘tadi. Shartli misol: bir donadan m
 
 ## Level Marketing tajribasi: avval hisob, keyin reklama
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti. Ish jarayonimiz oltita qadam: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshda, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti. Ish jarayonimiz oltita qadam: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
 
 «Strategiya» bosqichida reja va haqiqiy natijani solishtiramiz, shuning uchun reklamadan oldin hisob tayyor bo‘lishi kerak: bitta arizaning ruxsat etilgan narxi qancha. Sababi oddiy: kabinetlarimiz bo‘yicha o‘rtacha ariza narxi sohaga qarab o‘n baravardan ko‘p farq qiladi.
 

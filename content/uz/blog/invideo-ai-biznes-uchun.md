@@ -81,7 +81,7 @@ Hook uchun [Reels uchun 10 ta hook: birinchi 3 soniyada e'tiborni ushlash](/blog
 
 ## Level Marketing tajribasi: vosita qanday bo‘lmasin, qisqa video nima bilan ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshdamiz, ichida target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyihani bajarganmiz. Mijozlar uchun video qilganimizda qoidamiz shu: muharrirdan ko‘ra birinchi soniyalar va tuzilma muhimroq.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshdamiz, ichida target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyihani bajarganmiz. Mijozlar uchun video qilganimizda qoidamiz shu: muharrirdan ko‘ra birinchi soniyalar va tuzilma muhimroq.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook ko‘rsatkichi, ushlab turish ko‘rsatkichi va lid narxini solishtirganmiz. Hook va video uzunligi haqidagi qoidalarimiz shu ishdan chiqqan. Klipni tez yig‘adigan vosita hook o‘rnini bosmaydi, faqat ko‘proq variant sinashga imkon beradi. Shuning uchun generatsiya qilingan videoga "qoralama zavodi" deb qarashni tavsiya qilamiz: uchta hook yarating, nashr qiling, e’tiborni ushlab turganini qoldiring.
 

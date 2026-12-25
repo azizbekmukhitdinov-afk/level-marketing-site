@@ -77,7 +77,7 @@ Vazifa: mijoz uchun taklifning birinchi variantini yozish. Siz o‘zingizning na
 
 ## Level Marketing tajribasi: AI agent natijasini reklama raqamlari bilan solishtirish
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan bitta qoida chiqadi: raqam faqat manbasi ko‘rinib tursagina ishlaydi.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan bitta qoida chiqadi: raqam faqat manbasi ko‘rinib tursagina ishlaydi.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Xulosa oddiy: his-tuyg‘u emas, o‘lchangan raqam qaror qiladi. AI agent tayyorlagan bozor sharhi ham shunday: yoqimli ko‘rinadigan slayd isbot emas.
 

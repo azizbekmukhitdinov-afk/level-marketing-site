@@ -47,7 +47,7 @@ Ko‘p kichik biznesga kompyuter dasturi shart emas. Telefonda suratga olib, Can
 
 ## Level Marketing tajribasi: banner sifati va arizalar
 
-Biz 3 yillik Toshkent agentligimiz, 6 yillik marketing tajribasiga ega asoschimiz Aziz Muxitdinov boshchiligida 50 dan ortiq loyihada ishlaganmiz. Target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor.
+Biz 3 yillik Toshkent agentlikmiz, 6 yillik marketing tajribasiga ega asoschimiz Aziz Muxitdinov boshchiligida 50 dan ortiq loyihada ishlaganmiz. Target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi elektronika va asbob-uskuna do‘konlarida $0,39 atrofida, ta’limda $1,59. Arzon nishada ham, qimmat nishada ham dizayn dasturini almashtirishdan oldin taklifni sinash foydaliroq: narxni, chegirma shartini yoki asosiy rasmni o‘zgartirib, qaysi biri arizaga aylanayotganini ko‘ring. Maslahatimiz: bir xil mahsulot uchun Canva shabloni bilan va oddiy telefon fotosi bilan ikkita banner qiling, natijani solishtiring. Hozirgi reklamangizni tekshirtirish uchun [bepul audit so‘rang](/ariza/).
 

@@ -72,7 +72,7 @@ Bu uchinchi band hozir ham foydali: har bir agent uchun bir sahifali qoidalar fa
 
 ## Level Marketing tajribasi: xato arizani qanday «yeydi» va kim javob beradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
 
 Agent tuzatadigan xatolar orasida eng qimmat — ariza formasidagi xato. Reklama pul sarflayveradi, ariza esa yo‘qoladi. Sizga raqamli misol (shartli misol): kuniga 10 ta lid, lid narxi $1,5 bo‘lsa, reklama sarfi kuniga $15 ni tashkil qiladi. Forma 3 kun buzuq tursa, taxminan 30 lid kelmaydi, ya’ni $45 reklama puli behuda ketadi, boshqa yo‘qotilgan sotuvni hisobga olmagan holda. Reklamachi buni birinchi bo‘lib sezadi: lidlar soni keskin tushadi.
 

@@ -82,7 +82,7 @@ Zoho Zia’ning qo‘ng‘iroqni matnga o‘girish va xulosa funksiyasi rasmiy s
 
 ## Level Marketing tajribasi: bepul CRM bilan boshlash va qachon almashtirish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri bozordamiz; 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. O‘zimizning CRM’imizda AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri bozordamiz; 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. O‘zimizning CRM’imizda AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid forma, sotuv emas):
 

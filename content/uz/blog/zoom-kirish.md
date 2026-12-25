@@ -60,7 +60,7 @@ Muhim suhbatdan oldin [zoom.us/test](https://zoom.us/test) sahifasida sinov uchr
 
 ## Level Marketing tajribasi: mijoz kira olmasa, uchrashuv yo‘qoladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yilda 50 dan ortiq loyiha. Sotuv uchrashuviga chaqirilgan odam texnikada qiynalsa, ko‘pincha qaytib urinib o‘tirmaydi, shuning uchun taklifni eng sodda qilib yuborgan ma’qul.
+Biz Toshkentdagi marketing agentlikmiz: 3 yilda 50 dan ortiq loyiha. Sotuv uchrashuviga chaqirilgan odam texnikada qiynalsa, ko‘pincha qaytib urinib o‘tirmaydi, shuning uchun taklifni eng sodda qilib yuborgan ma’qul.
 
 CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi; uchrashuvda ham shunday: kim qo‘shilmagan bo‘lsa, o‘sha kuni unga qo‘ng‘iroq qilinadigan bo‘lsin.
 

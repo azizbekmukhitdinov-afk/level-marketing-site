@@ -106,7 +106,7 @@ Joylashuv bo‘yicha mahalliy qidiruv uchun [Instagram’da joylashuv va xarita]
 
 ## Level Marketing tajribasi: shirinlik reklamasida nimani yo‘qotamiz
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona kabi 10 dan ortiq biznes bilan ishlaganmiz. Konditer va oziq-ovqat uchun ishonchli o‘rtacha lid narxini keltirmaymiz: tort narxi, mavsum va hudud juda farq qiladi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona kabi 10 dan ortiq biznes bilan ishlaganmiz. Konditer va oziq-ovqat uchun ishonchli o‘rtacha lid narxini keltirmaymiz: tort narxi, mavsum va hudud juda farq qiladi.
 
 Amaliyotimizdan chiqqan qoidalar:
 

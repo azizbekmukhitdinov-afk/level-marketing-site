@@ -62,7 +62,7 @@ Ikki vaqt taklif qilish «qachon qulay?» deb so‘rashdan yaxshiroq: odamga tan
 
 ## Level Marketing tajribasi: avtoservis SMM’da qayerda yo‘qotiladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan. Mijoz va reklama o‘rtasidagi eng zaif joy — ariza kelganidan keyingi birinchi javob: bu avtoservisga ham to‘liq tegishli.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan. Mijoz va reklama o‘rtasidagi eng zaif joy — ariza kelganidan keyingi birinchi javob: bu avtoservisga ham to‘liq tegishli.
 
 Shu sababli biz lidga 30 daqiqa ichida javob berishni standart qilganmiz, o‘z CRM’imizdagi AI-yordamchi esa qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Ustaxona uchun ma’no oddiy: Direct’ga yozgan odamni «navbat» deb emas, issiq lid deb ko‘ring va javobni administratorga vazifa sifatida bering.
 

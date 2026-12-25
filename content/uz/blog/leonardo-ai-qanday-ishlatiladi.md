@@ -90,7 +90,7 @@ Boshqa odamning surati yoki begona brend materialini ruxsatsiz yuklamang. Yuklan
 
 ## Level Marketing tajribasi: rasmni emas, taklifni sinang
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajriba asosida AI rasm ishlatayotgan tadbirkorga maslahatimiz bitta: ichki yoqtirishga emas, raqamga qarang.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajriba asosida AI rasm ishlatayotgan tadbirkorga maslahatimiz bitta: ichki yoqtirishga emas, raqamga qarang.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi nishaga qarab keskin farq qiladi:
 

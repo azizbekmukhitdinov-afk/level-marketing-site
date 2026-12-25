@@ -45,7 +45,7 @@ Ertalab mutaxassis tunda kelgan ogohlantirishlarni ko‘radi: bir xodim hisobiga
 
 ## Level Marketing tajribasi: reklama hisobi va lidlar ham himoyalanadi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shu hajmdagi ishda xavfsizlik mavhum mavzu emas: reklama kabineti, sahifa va lid ma’lumotlari biznesning pul oqimiga to‘g‘ridan-to‘g‘ri bog‘liq.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shu hajmdagi ishda xavfsizlik mavhum mavzu emas: reklama kabineti, sahifa va lid ma’lumotlari biznesning pul oqimiga to‘g‘ridan-to‘g‘ri bog‘liq.
 
 Maslahatimiz amaliy. Kabinetga kirish huquqini umumiy parol bilan emas, har bir xodimga alohida bering va ishdan ketgan kuni olib tashlang. Ikki bosqichli tasdiqni yoqing. Lid formalaridan kelgan telefon raqamlari shaxsiy telefonlardagi jadvallarda tarqalib yotmasin, bitta CRM tizimida tursin. Bizning CRMimizda AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi — bunday tizimda ham kimga nima ko‘rinishini belgilash muhim. Reklama va lidlaringiz tartibini ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rashingiz mumkin.
 

@@ -54,7 +54,7 @@ Xatolar ko‘pincha og‘zaki kelishuvdan chiqadi, shuning uchun har bir buyurtm
 
 ## Level Marketing tajribasi: shirinlikni ko‘rsatish qanday ishlaydi
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. Restoran va oziq-ovqat sohasida 10 dan ziyod biznes bilan ishlaganmiz, biroq ishonchli o‘rtacha lid narxini ayta olmaymiz.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. Restoran va oziq-ovqat sohasida 10 dan ziyod biznes bilan ishlaganmiz, biroq ishonchli o‘rtacha lid narxini ayta olmaymiz.
 
 Qandolatchiga maslahatimiz: eng kuchli material — kesilgan tort ichi, qatlamlar va bezash jarayoni; tayyor rasm esa ishonch uchun portfel. Buyurtmachi asosan sana bo‘yicha qidiradi, shuning uchun har bir postda necha kun oldin buyurtma berish kerakligini yozing. Biz Reelsni 48 soatda tayyorlash tartibida ishlaymiz; siz uchun xulosa sodda: bayram oldidan suratni kechiktirmang, bir haftada uchta qisqa video ham sinov uchun yetadi.
 

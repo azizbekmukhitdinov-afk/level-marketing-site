@@ -71,7 +71,7 @@ Tekshiruvning oddiy usuli: tayyor fayldan 20 soniyalik bo‘lakni tanlab, uni uc
 
 ## Level Marketing tajribasi: ovoz — video ushlab turishining yarmi
 
-Biz Toshkent marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirdik va hook rate, hold rate va lid narxini solishtirdik; hook va video davomiyligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Reklama videosida tomoshabin birinchi soniyalarda qaror qiladi, shuning uchun ovozni ko‘rinishdan alohida tekshirish kerak.
+Biz Toshkent marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. O‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirdik va hook rate, hold rate va lid narxini solishtirdik; hook va video davomiyligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Reklama videosida tomoshabin birinchi soniyalarda qaror qiladi, shuning uchun ovozni ko‘rinishdan alohida tekshirish kerak.
 
 Bundan sizga amaliy qoidalar:
 

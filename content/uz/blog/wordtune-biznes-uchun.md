@@ -73,7 +73,7 @@ Ingliz tilidagi texnik maqolani Read funksiyasida qisqartirib, mijozga yuborilad
 
 ## Level Marketing tajribasi: ingliz tilidagi xat o‘rniga qanday natija
 
-Matn silliqligi sotuvni hal qilmaydi: xaridor xatga javob beradimi, bu xat nimani taklif qilishiga bog‘liq. Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Shuningdek, o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirib chiqqanmiz: yozma matn ham, video ham o‘lchovga tayanadi, silliqlikka emas.
+Matn silliqligi sotuvni hal qilmaydi: xaridor xatga javob beradimi, bu xat nimani taklif qilishiga bog‘liq. Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Shuningdek, o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirib chiqqanmiz: yozma matn ham, video ham o‘lchovga tayanadi, silliqlikka emas.
 
 B2B uchun kabinetlarimizdagi o‘rtacha lid narxi (lid-forma reklamasi, bu reklama ko‘rsatkichi, sotuv emas):
 

@@ -53,7 +53,7 @@ $100 qatori — rejalashtirish uchun taxminiy byudjet, aniq xizmat narxi emas: h
 
 ## Level Marketing tajribasi: kichik biznesga qaysi raqamlar muhim
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Kichik biznesning ko‘pchiligi aynan reklamadan keladigan lidni qanday qayta ishlashga duch keladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Kichik biznesning ko‘pchiligi aynan reklamadan keladigan lidni qanday qayta ishlashga duch keladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari; bu reklama raqami, sotuv emas):
 

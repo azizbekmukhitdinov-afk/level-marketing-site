@@ -54,7 +54,7 @@ Sinov muddatini tanlasangiz, u tugagach obuna avtomatik yangilanadi. Bekor qilis
 
 ## Level Marketing tajribasi: o‘quv markazi uchun dalil
 
-Biz Toshkentdagi marketing agentligimiz, ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, sotuv emas) ta’limda ariza $1,59 turadi. Ariza arzon bo‘lsa ham, ota-onaning savoli qimmat: «bola o‘zi yechyaptimi?»
+Biz Toshkentdagi marketing agentlikmiz, ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, sotuv emas) ta’limda ariza $1,59 turadi. Ariza arzon bo‘lsa ham, ota-onaning savoli qimmat: «bola o‘zi yechyaptimi?»
 
 O‘quv markaziga amaliy tavsiya: Gauth’ni taqiqlash o‘rniga sinov darsida o‘quvchidan bitta masalani ovoz chiqarib tushuntirishni so‘rang. Ota-ona farqni shu yerning o‘zida ko‘radi. Sinov dars kabi bepul birinchi qadam arizani arzonlashtiradi. Markazingiz reklamasini tekshirish uchun [bepul audit uchun yozing](/ariza/). Nusxa ko‘chirish alomatlari [Photomath va Gauth AI qo‘llanmasida](/blog/photomath-va-gauth-ai/).
 

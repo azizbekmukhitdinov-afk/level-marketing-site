@@ -56,7 +56,7 @@ Misol: «Yangi ariza sahifasi va 6 ta banner ishga tayyor bo‘lsin; belgi — t
 
 ## Level Marketing tajribasi: qisqa muddat intizomi
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, jamoamizda 25 dan ortiq targetolog, SMM, video va analitika mutaxassisi bor; 30 dan ortiq brend bizga ishonadi. Scrum’ni to‘liq qo‘llaymiz deb da’vo qilmaymiz, lekin qisqa va aniq muddat qiymatini yaxshi bilamiz: Reels’ni 48 soatda tayyorlash va arizaga 30 daqiqada javob berish — ishimizdagi me’yorlar. Loyiha esa brifdan hisobotgacha olti bosqichdan o‘tadi, oylik hisobot mijozning ofisida shaxsan topshiriladi.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, jamoamizda 25 dan ortiq targetolog, SMM, video va analitika mutaxassisi bor; 30 dan ortiq brend bizga ishonadi. Scrum’ni to‘liq qo‘llaymiz deb da’vo qilmaymiz, lekin qisqa va aniq muddat qiymatini yaxshi bilamiz: Reels’ni 48 soatda tayyorlash va arizaga 30 daqiqada javob berish — ishimizdagi me’yorlar. Loyiha esa brifdan hisobotgacha olti bosqichdan o‘tadi, oylik hisobot mijozning ofisida shaxsan topshiriladi.
 
 Shundan amaliy maslahat: marketing sprintini «8 ta post chiqarish» bilan emas, tekshiriladigan natija bilan yakunlang — masalan, ikki xil reklama g‘oyasini sinab, qaysi biri arzonroq ariza berganini yozib qo‘ying. Kontent hajmini esa sig‘imga qarab cheklang.
 

@@ -83,7 +83,7 @@ Shartli misol: 32 ta g‘oya, 11 tasi qoladi, mas’ullari bilan 11 ta vazifa. N
 
 ## Level Marketing tajribasi: jarayonni xaritaga qo‘ying
 
-Biz Toshkentdagi uch yoshli marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend ishonadi. Mind map uning birinchi shoxlari noldan o‘ylab topilmaganda eng foydali bo‘ladi.
+Biz Toshkentdagi uch yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend ishonadi. Mind map uning birinchi shoxlari noldan o‘ylab topilmaganda eng foydali bo‘ladi.
 
 Xaritangizning asosiy shoxlari uchun olti qadamli skeletdan foydalaning: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Loyihalarni shu tartibda olib boramiz, bo‘sh xaritada ham ishlaydi, chunki har bir shox boshqa savol beradi: hozir qayerdamiz, nima rejalashtiramiz, nima yasaymiz, nimani ishga tushiramiz, nimani o‘zgartiramiz, nimani ko‘rsatamiz.
 

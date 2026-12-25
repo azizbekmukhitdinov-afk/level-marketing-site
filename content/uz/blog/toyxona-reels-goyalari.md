@@ -88,7 +88,7 @@ Ssenariy tuzishni batafsil [Reels uchun ssenariy: 5 ta tayyor shablon](/blog/ree
 
 ## Level Marketing tajribasi: xizmat va tadbir biznesi uchun video
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq bizneslar bilan ishlaganmiz, shuning uchun to‘yxona kabi band qilinadigan joylarning mantig‘ini bilamiz. Bu soha uchun ishonchli o‘rtacha lid narxi keltirmaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq bizneslar bilan ishlaganmiz, shuning uchun to‘yxona kabi band qilinadigan joylarning mantig‘ini bilamiz. Bu soha uchun ishonchli o‘rtacha lid narxi keltirmaymiz.
 
 Amaliy xulosalarimiz: birinchidan, 3 000 ga yaqin o‘z reklama videolarimizni transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz, shuning uchun birinchi 3 soniyaga alohida e’tibor beramiz: to‘yxonada u «zal, sana yoki narx haqidagi savol» bo‘lishi kerak, umumiy tanishtiruv emas. Ikkinchidan, jarayonimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta; to‘yxona uchun brif bosqichida band sanalarni, mavsumni va zal sig‘imini aniqlaymiz.
 

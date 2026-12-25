@@ -69,7 +69,7 @@ Umumiy yondashuv: [AI bilan tarjima](/blog/ai-bilan-tarjima/).
 
 ## Level Marketing tajribasi: AI qoralama beradi, javobni odam beradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50+ loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Jamoada 25 dan ortiq mutaxassis: target, SMM, video, analitika.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50+ loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Jamoada 25 dan ortiq mutaxassis: target, SMM, video, analitika.
 
 AI bilan ishlashda bizning tajribamiz amaliy. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz: hook va video uzunligi qoidalarimiz shu tahlildan chiqqan. Mashina matnni tez beradi, lekin xulosani odam chiqaradi. Bu tarjimaga ham tegishli: DeepL tezkor qoralama, ammo reklama yoki shartnomaga ketadigan matnni ona tilida so‘zlashuvchi o‘qimaguncha chiqarmang.
 

@@ -78,7 +78,7 @@ Shartli misol: 10 kompyuterli ofisda bitta shifrlovchi (ransomware) buxgalter ko
 
 ## Level Marketing tajribasi: akkaunt himoyasi antivirusdan oldin
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada Meta reklama kabinetlari orqali $600 000 dan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada Meta reklama kabinetlari orqali $600 000 dan ortiq byudjetni boshqarganmiz.
 
 Shu tajribaning bitta xulosasi: reklama byudjeti turgan akkaunt buzilsa, zarar kompyuter ichidagi fayldan tezroq kelishi mumkin. Antivirus kompyuterni himoya qiladi, ammo Instagram yoki reklama kabinetiga kirish parol, ikki bosqichli kod va xodimning o‘z odatiga bog‘liq. Shuning uchun tartib ikki qatlamda bo‘lishi kerak: qurilma himoyasi va akkaunt himoyasi.
 

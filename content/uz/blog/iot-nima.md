@@ -53,7 +53,7 @@ Tanlashdan oldin qurilma turadigan joyda signalni amalda tekshiring. Metall ombo
 
 ## Level Marketing tajribasi: ma’lumot qarorga aylanmasa
 
-Biz Toshkentdagi Level Marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz va 3 000 ga yaqin reklama videomizni o‘rganganmiz. Bu IoT emas, ammo saboq bir xil: ma’lumot yig‘ilgani bilan foyda kelmaydi, unga qarab nima o‘zgarishini oldindan bilish kerak. Biz videolarda ushlab qolish va lid narxini solishtirib, ichki qoidalar chiqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 50 dan ortiq loyihada ishlaganmiz va 3 000 ga yaqin reklama videomizni o‘rganganmiz. Bu IoT emas, ammo saboq bir xil: ma’lumot yig‘ilgani bilan foyda kelmaydi, unga qarab nima o‘zgarishini oldindan bilish kerak. Biz videolarda ushlab qolish va lid narxini solishtirib, ichki qoidalar chiqarganmiz.
 
 Maslahatimiz: datchik o‘rnatishdan oldin «qaysi raqam chiqsa, kim nima qiladi» degan qoidani yozing. Kim ogohlantirish oladi va necha daqiqada javob beradi. Biznesingizdagi qaysi ma’lumot sotuvga yordam berishini [bepul auditda ko‘rib chiqamiz](/ariza/).
 

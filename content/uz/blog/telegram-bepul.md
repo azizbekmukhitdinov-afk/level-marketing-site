@@ -88,7 +88,7 @@ Bot yaratish uchun Telegram’ning Bot API’si ham bepul, lekin server, dasturc
 
 ## Level Marketing tajribasi: biznesga bepul qism yetadimi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ichida 50 dan ortiq loyiha. Kichik biznes uchun maslahatimiz: bepul imkoniyatlardan boshlang. Kanal, guruh, bot va oddiy javob shablonlari bilan savdo boshlash mumkin. Premium’ni haqiqiy ehtiyoj paydo bo‘lganda oling, masalan [Telegram Business](/blog/telegram-business/) funksiyalari kerak bo‘lsa.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 50 dan ortiq loyiha. Kichik biznes uchun maslahatimiz: bepul imkoniyatlardan boshlang. Kanal, guruh, bot va oddiy javob shablonlari bilan savdo boshlash mumkin. Premium’ni haqiqiy ehtiyoj paydo bo‘lganda oling, masalan [Telegram Business](/blog/telegram-business/) funksiyalari kerak bo‘lsa.
 
 Pul sarflashdan muhimrog‘i javob tezligi: arizaga 30 daqiqa ichida javob bering. B2B sohasida reklama kabinetlarimiz kuzatuvida formadan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshi ishlaydi, shuning uchun telefon raqamini ham ko‘rsating.
 

@@ -64,7 +64,7 @@ Raqamingizsiz yoki qurilmangizsiz birovning akkauntiga kirish yo‘li yo‘q. Sh
 
 ## Level Marketing tajribasi: ish akkauntiga kirish kimda
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ichida 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Savdo uchun Telegram akkaunti xodimning shaxsiy raqamida bo‘lsa, u ketganda mijozlar bilan yozishma ham ketadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ichida 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Savdo uchun Telegram akkaunti xodimning shaxsiy raqamida bo‘lsa, u ketganda mijozlar bilan yozishma ham ketadi.
 
 Bizning ichki qoidamiz: arizaga 30 daqiqa ichida javob. Shuning uchun akkauntni kompaniya raqamiga oching, ikki bosqichli parol va tiklash emailini rahbarda saqlang, menejerlar QR orqali ulansin, ketganda seansi yopilsin. Reklama kabinetlarimiz tajribasida B2B uchun ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, demak chat bilan birga telefonni ham ko‘rsating. Arizalar yo‘lini birga tekshirishni istasangiz, [bepul auditga yoziling](/ariza/).
 

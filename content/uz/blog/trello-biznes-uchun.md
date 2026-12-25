@@ -74,7 +74,7 @@ Bitta tuzoq: nomzodlarning shaxsiy ma’lumotlari (pasport, telefon) bor doskaga
 
 ## Level Marketing tajribasi: vazifa doskasi va reklama o‘rtasidagi bog‘liqlik
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama hisoblarida $600 000 dan ortiq byudjet boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama hisoblarida $600 000 dan ortiq byudjet boshqarganmiz.
 
 Shu tajribadan amaliy xulosa: kichik biznesda vazifa doskasi o‘zi-o‘zidan foyda keltirmaydi, uni mijoz so‘rovlari bilan bog‘lash kerak. Bizning qoidamiz: reklamadan kelgan so‘rovga 30 daqiqa ichida javob beriladi. Agar doskangizda “Yangi so‘rov” ustuni bo‘lsa va unda kartochka 30 daqiqadan ko‘p turib qolsa, reklama byudjeti behuda ketayapti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi niyaga qarab farq qiladi, masalan, mebel va interyerda taxminan $4,39, B2B va ishlab chiqarishda $1,89 atrofida. Qimmat lidni sekin javob bilan yo‘qotish eng qimmat xato.
 

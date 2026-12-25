@@ -48,7 +48,7 @@ Qoida: ustun to‘lgan bo‘lsa, yangi kartochka kiritilmaydi — avval oldindag
 
 ## Level Marketing tajribasi: navbat ko‘rinmasa, lid yo‘qoladi
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Loyihada ishimiz olti bosqichdan o‘tadi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Bu kanban emas, lekin g‘oyasi yaqin: har kim ish hozir qaysi bosqichda ekanini ko‘rishi kerak.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Loyihada ishimiz olti bosqichdan o‘tadi: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Bu kanban emas, lekin g‘oyasi yaqin: har kim ish hozir qaysi bosqichda ekanini ko‘rishi kerak.
 
 Sotuvda bu ayniqsa muhim. Arizaga 30 daqiqa ichida javob berish — o‘zimiz ushlab turadigan me’yor, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Shuning uchun maslahatimiz: sotuv uchun ham doska tuzing va «Yangi ariza» ustuniga qat’iy limit emas, qat’iy muddat qo‘ying — kartochka u yerda yarim soatdan ortiq turmasin. Bosqichlarni tanlashda [bitimlar voronkasi dizayni](/blog/bitimlar-voronkasi-dizayni/) yordam beradi.
 

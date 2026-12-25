@@ -48,7 +48,7 @@ Formaga faqat kerakli maydonni qo‘ying. Ko‘p hollarda ism va telefon yetadi;
 
 ## Level Marketing tajribasi: formadan keyin nima bo‘ladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 50 dan ortiq loyihada ishlaganmiz. Bu savolda bitta narsani yodda tuting: arzon kontaktning qiymati keyingi qadamga bog‘liq. Biz lidga 30 daqiqa ichida javob berishga harakat qilamiz, CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz arizalarni eslatadi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz va 50 dan ortiq loyihada ishlaganmiz. Bu savolda bitta narsani yodda tuting: arzon kontaktning qiymati keyingi qadamga bog‘liq. Biz lidga 30 daqiqa ichida javob berishga harakat qilamiz, CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz arizalarni eslatadi.
 
 Maslahatimiz: pop-up qo‘yishdan oldin yig‘ilgan kontakt qayerga tushishini hal qiling — Telegram bot, CRM yoki jadval — va kim, qancha vaqtda bog‘lanishini yozing. Aks holda oyna faqat ro‘yxatni to‘ldiradi. Ishga tushirishdan oldin o‘zingiz bitta sinov arizasi qoldirib, uning qayerga yetib borganini tekshiring. Yana bir narsa: saytdagi oyna va reklama taklifi bir xil bo‘lsin, odam reklamadan bir narsani ko‘rib, saytda boshqasini o‘qisa, ishonmaydi. Sayt va reklamani birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

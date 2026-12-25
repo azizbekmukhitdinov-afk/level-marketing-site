@@ -67,7 +67,7 @@ Muammo aynan kirishda bo‘lsa, tartib [Threads kirish](/blog/threads-kirish/) m
 
 ## Level Marketing tajribasi: sotuvni bitta tarmoqqa bog‘lamang
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Har qanday ijtimoiy tarmoq eng noqulay kunda ochilmay qolishi mumkin, biznes uchun esa o‘sha paytda mijozni yo‘qotmaslik muhim.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis va 50 dan ko‘p loyiha. Har qanday ijtimoiy tarmoq eng noqulay kunda ochilmay qolishi mumkin, biznes uchun esa o‘sha paytda mijozni yo‘qotmaslik muhim.
 
 Bizda arizaga javob me’yori 30 daqiqa. Bunga rioya qilish uchun arizalar faqat bitta tarmoqning shaxsiy xabarlarida turmasligi kerak. Maslahatimiz:
 

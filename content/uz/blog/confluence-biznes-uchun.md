@@ -106,7 +106,7 @@ Ustozning soati shartli 60 000 so‘m bo‘lsa, yiliga taxminan 1 440 000 so‘m
 
 ## Level Marketing tajribasi: bilim tartibi agentlikda qanday ishlaydi
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Tajribamizdan bitta qoida: jarayon yozilgan bo‘lsa, uni takrorlash va tekshirish mumkin. Biz ishni 6 qadamga bo‘lamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yillik tajriba, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Tajribamizdan bitta qoida: jarayon yozilgan bo‘lsa, uni takrorlash va tekshirish mumkin. Biz ishni 6 qadamga bo‘lamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
 
 Bu bosqichlar sizning wiki daraxtingizga ham mos tushadi: har bosqich uchun alohida sahifa va javobgar. Bundan uchta amaliy xulosa chiqadi:
 

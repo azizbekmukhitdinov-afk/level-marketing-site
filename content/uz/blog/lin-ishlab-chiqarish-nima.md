@@ -50,7 +50,7 @@ Zaxira ham pul. Bir vaqtda 15 ta tugallanmagan buyurtma va har birida 4 000 000 
 
 ## Level Marketing tajribasi: ishlab chiqaruvchi uchun ariza oqimi
 
-Biz Toshkentdagi marketing agentligimiz; B2B va ishlab chiqarish sohasida portfelimizda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu sohada lid-forma reklamasida o‘rtacha ariza narxi taxminan 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18. Bu — reklama raqami, sotuv emas. Undan amaliy xulosa: byudjetni bir hudud bo‘yicha emas, Toshkent va viloyatlarni alohida hisoblab rejalashtirgan ma’qul, natijani esa har hafta solishtirib boring.
+Biz Toshkentdagi marketing agentlikmiz; B2B va ishlab chiqarish sohasida portfelimizda 10 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu sohada lid-forma reklamasida o‘rtacha ariza narxi taxminan 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18. Bu — reklama raqami, sotuv emas. Undan amaliy xulosa: byudjetni bir hudud bo‘yicha emas, Toshkent va viloyatlarni alohida hisoblab rejalashtirgan ma’qul, natijani esa har hafta solishtirib boring.
 
 Lin nuqtai nazaridan javobsiz ariza ham yo‘qotish: unga pul sarflangan, qiymat esa olinmagan. Shuning uchun B2B’da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, arizaga esa 30 daqiqa ichida javob berish kerak. Ulgurji asbob-uskuna bo‘yicha ochiq [TEH elektr asboblar keysi](/blog/keys-teh-elektr-asboblar/) bilan tanishing.
 

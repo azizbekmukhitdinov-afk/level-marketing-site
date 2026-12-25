@@ -47,7 +47,7 @@ Reklamadan daromad olish uchun [rasmiy talablar](https://support.google.com/yout
 
 ## Level Marketing tajribasi: ko‘rish emas, ariza sanang
 
-Biz Toshkentda ishlaydigan marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, taxminan 3 000 ta o‘z reklama videomizni tahlil qilganmiz. Video bo‘yicha qoidalarimiz hook rate, ushlab qolish va lid narxini solishtirishdan kelgan.
+Biz Toshkentda ishlaydigan marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, taxminan 3 000 ta o‘z reklama videomizni tahlil qilganmiz. Video bo‘yicha qoidalarimiz hook rate, ushlab qolish va lid narxini solishtirishdan kelgan.
 
 Amaliy maslahat: biznes kanali uchun reklama daromadidan ko‘ra videodan kelgan mijozni hisoblang. Masalan, 20 000 ko‘rishli videodan 8 ta savol kelib, 2 tasi 1 500 000 so‘mlik xizmat olsa (shartli misol), bu 3 000 000 so‘m — reklama ulushidan ancha ko‘p bo‘lishi mumkin. Boshlash uchun [kanal ochish](/blog/youtube-kanal-ochish/) va [sarlavhalar](/blog/youtube-sarlavhalari/) bo‘yicha maqolalarimizga qarang. Videolaringiz arizaga aylanmayotgan bo‘lsa, [bepul auditga yoziling](/ariza/).
 

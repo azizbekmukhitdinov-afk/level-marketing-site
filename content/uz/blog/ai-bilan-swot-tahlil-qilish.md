@@ -50,7 +50,7 @@ Shu jadvaldan uchta qadam chiqadi: arizaga javob vaqtini 30 daqiqaga tushirish, 
 
 ## Level Marketing tajribasi: SWOT da reklama raqamlari
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. SWOT ga «reklama qimmat» yoki «bozor to‘yingan» degan his-tuyg‘u bilan yozilgan bandlarni raqam bilan almashtirishni maslahat beramiz. Meta reklama kabinetlarimiz bo‘yicha lid shakli orqali kelgan bitta arizaning o‘rtacha narxi ta’limda 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar; klinikalarda 0,49 dollar. Bu savdo emas, reklama raqamlari, lekin solishtirish uchun tayanch bo‘ladi: sizning narxingiz ancha yuqori bo‘lsa, bu «W» katagiga, past bo‘lsa «S» katagiga yoziladi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qilganmiz. SWOT ga «reklama qimmat» yoki «bozor to‘yingan» degan his-tuyg‘u bilan yozilgan bandlarni raqam bilan almashtirishni maslahat beramiz. Meta reklama kabinetlarimiz bo‘yicha lid shakli orqali kelgan bitta arizaning o‘rtacha narxi ta’limda 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar; klinikalarda 0,49 dollar. Bu savdo emas, reklama raqamlari, lekin solishtirish uchun tayanch bo‘ladi: sizning narxingiz ancha yuqori bo‘lsa, bu «W» katagiga, past bo‘lsa «S» katagiga yoziladi.
 
 Ta’limda yana bir kuzatuvimiz bor: bepul birinchi qadam (sinov darsi, master-klass) arizani bir necha barobar arzonlashtiradi. SWOT da bu «imkoniyat» bandi bo‘lib, bir haftada sinab ko‘riladi. O‘z raqamlaringizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

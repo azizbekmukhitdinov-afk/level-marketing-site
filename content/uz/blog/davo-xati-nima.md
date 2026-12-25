@@ -42,7 +42,7 @@ Da’vo to‘liq yoki qisman tan olinsa, tan olingan summa o‘tkaziladi. Transp
 
 ## Level Marketing tajribasi: kelishuvlarni yozib borish
 
-Biz Toshkentda 3 yil ishlayotgan marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Nizolar haqida maslahatchi emasmiz va yuridik xizmat ko‘rsatmaymiz, lekin ish jarayonidan bir foydali odatni tavsiya qilamiz: har bir va’da va uning bajarilishi yozma izga ega bo‘lsin.
+Biz Toshkentda 3 yil ishlayotgan marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Nizolar haqida maslahatchi emasmiz va yuridik xizmat ko‘rsatmaymiz, lekin ish jarayonidan bir foydali odatni tavsiya qilamiz: har bir va’da va uning bajarilishi yozma izga ega bo‘lsin.
 
 Ishimizda loyiha brif va «A nuqta»dan boshlanadi, keyin strategiyada reja va fakt taqqoslanadi, oyiga bir marta hisobot mijoz ofisida shaxsan taqdim etiladi. Bunday tartib kelishmovchilik bo‘lganda «nima va’da qilingan edi» degan savolga hujjat bilan javob beradi.
 

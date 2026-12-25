@@ -96,7 +96,7 @@ Agar sizda hali vazifa ta’rifi yo‘q bo‘lsa, ishni boshlashdan oldin “nim
 
 ## Level Marketing tajribasi: dasturchi doskasi va reklama pulining aloqasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz.
 
 Dasturchi bilan ishlayotgan tadbirkor uchun marketing nuqtai nazaridan amaliy xulosa shunday. Reklama trafigi tushadigan sahifa (forma, bot, sayt) har kuni pul olib keladi yoki yo‘qotadi, shuning uchun bu sahifaga tegishli xatolarni doskada birinchi o‘ringa qo‘ying. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab $0,39 dan $4,39 gacha, B2B va ishlab chiqarishda taxminan $1,89. Aytaylik, kuniga 20 ta lid kelsa va forma kun davomida buzuq bo‘lsa, siz o‘sha so‘rovlarning hammasini yo‘qotasiz va reklama narxini ham to‘laysiz.
 

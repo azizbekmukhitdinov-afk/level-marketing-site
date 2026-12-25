@@ -90,7 +90,7 @@ Rasm prompti uchun formula: ob’ekt + harakat + kamera + yorug‘lik + stil. Ma
 
 ## Level Marketing tajribasi: menyu mehmonni qanday sotuvga olib boradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 30+ brend bilan, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika). Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Quyida muassasa egasi uchun uchta qoida; menyuni bosmaga berishdan oldin uni shu qoidalar bo‘yicha tekshirib chiqing.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 30+ brend bilan, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika). Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Quyida muassasa egasi uchun uchta qoida; menyuni bosmaga berishdan oldin uni shu qoidalar bo‘yicha tekshirib chiqing.
 
 Birinchi qoida: menyu — bu reklamaning davomi. Reklama yoki Reels mehmonni olib keladi, lekin zalda qaror menyuda qabul qilinadi. Agar reklamada ko‘rsatilgan taom menyuda topilmasa yoki boshqacha ko‘rinsa, ishonch pasayadi. Shuning uchun biz kontentda ko‘rsatilgan taomlarni menyuda ham ko‘zga tashlanadigan joyga qo‘yishni maslahat beramiz.
 

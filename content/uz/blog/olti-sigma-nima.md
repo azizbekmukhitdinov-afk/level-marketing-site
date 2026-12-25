@@ -51,7 +51,7 @@ Kichik biznesga 6σ ni quvish shart emas. Avval 3σ dan 4σ ga o‘tish ham mijo
 
 ## Level Marketing tajribasi: arizadagi xatolar ham nuqson
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor va 600 000 dollardan ko‘p Meta reklama byudjetini boshqarganmiz. Olti sigma sertifikati yoki loyihalari bor deb da’vo qilmaymiz. Ammo mantig‘i marketingga juda mos: avval xatoni sanang, keyin sababini qidiring.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va 600 000 dollardan ko‘p Meta reklama byudjetini boshqarganmiz. Olti sigma sertifikati yoki loyihalari bor deb da’vo qilmaymiz. Ammo mantig‘i marketingga juda mos: avval xatoni sanang, keyin sababini qidiring.
 
 Ariza yo‘lida «nuqson» nima: noto‘g‘ri telefon raqami, javobsiz qolgan murojaat, 30 daqiqadan kech javob, CRM’ga tushmagan ariza. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi. Maslahatimiz: bir hafta davomida shu to‘rt xatoni qo‘lda sanang — ko‘pincha reklama byudjetini oshirishdan avval shu yerda zaxira topiladi. Sifatsiz arizalarni ajratishda [sifatli lid mezonlari](/blog/sifatli-lid/) yordam beradi.
 

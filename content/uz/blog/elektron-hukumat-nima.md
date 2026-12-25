@@ -39,7 +39,7 @@ Davlat uchun elektron tartib hujjat aylanishini tezlashtiradi, idoralar o‘rtas
 
 ## Level Marketing tajribasi: ariza jarayoni marketingning bir qismi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bilan ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Davlat portallari yaxshi namuna beradi: ariza raqami, holat va javob muddati ko‘rinsa, odam kutishga tayyor. Xususiy biznesda ham xuddi shunday: bizning tartibimiz lidga 30 daqiqa ichida javob berish.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bilan ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Davlat portallari yaxshi namuna beradi: ariza raqami, holat va javob muddati ko‘rinsa, odam kutishga tayyor. Xususiy biznesda ham xuddi shunday: bizning tartibimiz lidga 30 daqiqa ichida javob berish.
 
 Amaliy maslahat: mijozga “arizangiz qabul qilindi, falon vaqtgacha bog‘lanamiz” degan tasdiq yuboring va va’dani bajaring. Huquq, buxgalteriya va biznes xizmatlari nishasida tajribamiz bor — bu yerda mijoz aniqlikni qadrlaydi. Ariza qabulini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

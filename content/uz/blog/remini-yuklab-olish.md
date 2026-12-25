@@ -64,7 +64,7 @@ Veb-versiyada yana bir cheklov bor: rasm eng ko‘pi 2048×2048 piksel qilib ish
 
 ## Level Marketing tajribasi: rasm sifati va halollik
 
-Biz Toshkentdagi marketing agentligimiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz: xulosalarni taxmindan emas, o‘lchovdan chiqarishga harakat qilamiz. Rasm bilan ham shunday: chiroyliroq ko‘rinishi arizani ko‘paytiradi degani emas.
+Biz Toshkentdagi marketing agentlikmiz va o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilganmiz: xulosalarni taxmindan emas, o‘lchovdan chiqarishga harakat qilamiz. Rasm bilan ham shunday: chiroyliroq ko‘rinishi arizani ko‘paytiradi degani emas.
 
 Reklamaga qo‘yishdan oldin maslahatimiz: aslini saqlab qo‘ying; yaxshilangan nusxada mahsulot rangi, yozuvi va shakli o‘zgarmaganini solishtiring; klinika va kosmetologiyada xizmat natijasini “tuzatilgan” rasm bilan ko‘rsatmang; ikki variantni bir xil byudjetda sinab, ariza narxini solishtiring. Remini yuz va fon tafsilotlarini model yordamida qayta chizadi, shuning uchun har bir natijani kattalashtirib ko‘rish kerak. Batafsil: [Remini biznes uchun](/blog/remini-biznes-uchun/).
 

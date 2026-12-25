@@ -91,7 +91,7 @@ Bir kunda 8–10 ta Reels olish mumkin. Qanday olishni [telefonda Reels suratga 
 
 ## Level Marketing tajribasi: elektronika do‘konlari uchun video va reklama
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Elektronika va asboblar do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha lid-forma reklamalarida bu nishada o‘rtacha lid narxi taxminan 0,39 dollar bo‘ldi; nasiya taklifi bilan u 0,16–0,47 dollar oralig‘ida. Bu reklama raqamlari, sotuv emas.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Elektronika va asboblar do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha lid-forma reklamalarida bu nishada o‘rtacha lid narxi taxminan 0,39 dollar bo‘ldi; nasiya taklifi bilan u 0,16–0,47 dollar oralig‘ida. Bu reklama raqamlari, sotuv emas.
 
 | Ko‘rsatkich (lid-forma, Meta, bizning kabinetlar) | Qiymat |
 |---|---|

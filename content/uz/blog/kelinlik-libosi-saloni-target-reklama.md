@@ -108,7 +108,7 @@ Reklamaning 3,6 mln so‘mi 28,5 mln so‘mlik aylanmani berdi (marja va xarajat
 
 ## Level Marketing tajribasi: kiyim va to‘y nishasida reklama
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyihamiz bor. Bu nisha uchun ishonchli lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas, qo‘shni nishaning raqamini ko‘chirish esa noto‘g‘ri bo‘ladi.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik nishasida 5 dan ortiq loyihamiz bor. Bu nisha uchun ishonchli lid narxi raqamini keltirmaymiz: ma’lumot yetarli emas, qo‘shni nishaning raqamini ko‘chirish esa noto‘g‘ri bo‘ladi.
 
 Nimani aniq aytamiz:
 

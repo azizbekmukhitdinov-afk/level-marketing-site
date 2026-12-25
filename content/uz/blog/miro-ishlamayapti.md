@@ -62,7 +62,7 @@ Rasmiy ilovani olish va kirish [Miro kirish](/blog/miro-kirish/) maqolasida.
 
 ## Level Marketing tajribasi: sxema bitta xizmatda qolib ketmasin
 
-Biz Toshkentdagi marketing agentligimiz, 3 yilda 50 dan ko‘p loyiha qildik. Har qanday onlayn vosita bir kuni ochilmay qolishi mumkin: uzilish, tarif yoki kompaniya qarori sabab.
+Biz Toshkentdagi marketing agentlikmiz, 3 yilda 50 dan ko‘p loyiha qildik. Har qanday onlayn vosita bir kuni ochilmay qolishi mumkin: uzilish, tarif yoki kompaniya qarori sabab.
 
 Doskalar bilan ishlashga maslahatimiz: muhim uchrashuvdan keyin natijani alohida saqlang, PDF yoki rasm qilib eksport qiling, vazifalarni esa jamoa yuritadigan joyga ko‘chiring. Loyihamizning brifdan hisobotgacha olti bosqichi bor, har birini doskadagi strelkalardan tashqari qisqa matnda ham yozib qo‘yish kerak: kim, nima va qaysi sanagacha. Voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

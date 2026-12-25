@@ -65,7 +65,7 @@ Pul muomalasi katta bo‘lsa, huquqshunos va buxgalterga ko‘rsating.
 
 ## Level Marketing tajribasi: hamkorlik natijasini o‘lchash
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor, 30 dan ortiq brend bizga ishonadi. Ishimizda har oy reja bilan fakt solishtiriladi va hisobot mijoz ofisida shaxsan beriladi. Hamkorlikda ham shu tartibni maslahat beramiz: boshlashdan oldin ikki tomon kutilayotgan sonlarni yozib qo‘ysin.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor, 30 dan ortiq brend bizga ishonadi. Ishimizda har oy reja bilan fakt solishtiriladi va hisobot mijoz ofisida shaxsan beriladi. Hamkorlikda ham shu tartibni maslahat beramiz: boshlashdan oldin ikki tomon kutilayotgan sonlarni yozib qo‘ysin.
 
 Har bir sherik uchun alohida promokod yoki havola oching, shunda kim qancha ariza keltirgani ko‘rinadi. Shaxsiy brend asosidagi hamkorliklar ekspertlar uchun ayniqsa mos — misollar [shaxsiy brend keyslarimizda](/blog/keys-shaxsiy-brend/). Hamkor tanlash va kampaniya rejasida yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

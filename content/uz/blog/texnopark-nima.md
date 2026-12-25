@@ -42,7 +42,7 @@ Texnopark — texnologiya va infratuzilma. Inkubator — endi boshlayotgan loyih
 
 ## Level Marketing tajribasi: texnoparkdan chiqqan mahsulot bozorga qanday chiqadi
 
-Biz Level Marketing — Toshkentdagi 3 yoshli marketing agentligimiz, asoschimiz Aziz Muxitdinov marketingda 6 yil. Texnologik jamoalarga maslahatimiz bitta: laboratoriyadagi yutuqni reklama matniga aylantirishdan oldin xaridor kimligini aniqlang. Ko‘pincha bu yakuniy iste’molchi emas, korxona. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid narxi taxminan $1.89, ta’limda $1.59, elektronika va asbob do‘konlarida $0.39. Bu lid-formalar reklamasi ko‘rsatkichlari, sotuv raqami emas va yangi mahsulotga kafolat bermaydi.
+Biz Level Marketing — Toshkentdagi 3 yoshli marketing agentlikmiz, asoschimiz Aziz Muxitdinov marketingda 6 yil. Texnologik jamoalarga maslahatimiz bitta: laboratoriyadagi yutuqni reklama matniga aylantirishdan oldin xaridor kimligini aniqlang. Ko‘pincha bu yakuniy iste’molchi emas, korxona. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid narxi taxminan $1.89, ta’limda $1.59, elektronika va asbob do‘konlarida $0.39. Bu lid-formalar reklamasi ko‘rsatkichlari, sotuv raqami emas va yangi mahsulotga kafolat bermaydi.
 
 Amaliy yo‘l: kichik byudjet bilan 2–3 xil taklifni sinang, so‘rovlar sifatini o‘lchang, keyin kattalashtiring. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Har bir so‘rov bilan suhbatlashib, qaysi muammo eng og‘riqli ekanini yozib boring. Ishga tushirishdan oldin [bepul audit uchun ariza](/ariza/) qoldirishingiz mumkin.
 

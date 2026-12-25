@@ -44,7 +44,7 @@ Aniq javob yo‘q: buni har bir toifada talab, raqobat va narx hal qiladi. Ikkal
 
 ## Level Marketing tajribasi: kartochka va reklama raqami
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. 3 000 ga yaqin reklama videosini transkripsiya qilib, tomosha ushlash va lid narxini solishtirganmiz.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. 3 000 ga yaqin reklama videosini transkripsiya qilib, tomosha ushlash va lid narxini solishtirganmiz.
 
 Marketpleys sotuvchisiga asosiy amaliy maslahat: tashqi reklamaga pul sarflashdan oldin kartochka narxi, rasmlari va sharhlarga javobni tartibga soling. Elektronika va asbob do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid $0,39, bo‘lib to‘lash bilan $0,16–0,47. Bu reklama arizalari, marketpleys sotuvi emas, lekin bo‘lib to‘lash imkoniyati xaridorga qanchalik muhimligini ko‘rsatadi. Reklamangizni ko‘rib berish uchun [bepul audit so‘rang](/ariza/).
 

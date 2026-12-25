@@ -60,7 +60,7 @@ Shartli misol: 1 000 ta ko‘rsatish narxi 30 000 so‘m bo‘lsa, 3 000 000 so�
 
 ## Level Marketing tajribasi: video boshlanishi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 30 dan ortiq brend bilan ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate va ushlab qolishni solishtirganmiz; boshlanish va davomiylik qoidalarimiz shundan. Reels’ni 48 soatda tayyorlaymiz.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz va 30 dan ortiq brend bilan ishlaganmiz. O‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate va ushlab qolishni solishtirganmiz; boshlanish va davomiylik qoidalarimiz shundan. Reels’ni 48 soatda tayyorlaymiz.
 
 CTV uchun maslahat: telefon rolikini shunchaki cho‘zmang. Birinchi soniyada muammo yoki foydani ko‘rsating, brend nomini eshittiring va ovozsiz ham tushunarli yozuv qoldiring. Katta ekranda ham, telefonda ham ishlaydigan syomka rejasini bir kunda olish mumkin, buni suratga olishdan oldin kelishib qo‘ying. Byudjetni qaysi ekranga qancha berishni [bepul auditda](/ariza/) muhokama qilamiz. Katta ekran uchun rolik tayyor bo‘lsa ham, natijani telefon reklamasi bilan bir xil davrda solishtirishni va sinovni kichik byudjetdan boshlashni maslahat beramiz. Qisqa sinov xulosa beradi.
 

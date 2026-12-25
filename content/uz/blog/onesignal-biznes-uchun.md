@@ -92,7 +92,7 @@ Raqamlar real emas, formulani ko‘rsatish uchun. O‘z do‘koningizda ruxsat d
 
 ## Level Marketing tajribasi: push va reklama bitta voronkada
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri bozorda; asoschi 6 yildan beri marketingda. 25+ mutaxassis, 30+ brend va 50+ loyiha. Eng muhim tajriba bu: kanal qancha ko‘p bo‘lsa, manba hisobi shuncha muhim. Har bir kanalga alohida UTM belgisi bering va buyurtmani o‘sha belgi bilan bog‘lang: [UTM-belgilar: har bir mijoz qayerdan kelganini qanday bilish](/blog/utm-belgilar/).
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri bozorda; asoschi 6 yildan beri marketingda. 25+ mutaxassis, 30+ brend va 50+ loyiha. Eng muhim tajriba bu: kanal qancha ko‘p bo‘lsa, manba hisobi shuncha muhim. Har bir kanalga alohida UTM belgisi bering va buyurtmani o‘sha belgi bilan bog‘lang: [UTM-belgilar: har bir mijoz qayerdan kelganini qanday bilish](/blog/utm-belgilar/).
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lid narxi taxminan 0,39 dollar, muddatli to‘lov taklif etilsa 0,16–0,47 dollargacha; mebelda esa Direct’ga yozish narxi taxminan 1,2 dollar. Toshkent bo‘yicha auditoriya butun mamlakatdan ko‘pincha qimmatroq (asboblar do‘konida 0,68 va 0,45 dollar). Bundan push uchun xulosa: obunachilarni ham shahar bo‘yicha ajrating va Toshkentga yetkazib berish haqidagi xabarni viloyatga yubormang.
 

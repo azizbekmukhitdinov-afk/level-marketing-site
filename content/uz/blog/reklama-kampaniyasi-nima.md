@@ -55,7 +55,7 @@ Hisob: 6 000 000 ÷ 100 = 60 000 so‘m bir arizaga. Agar 100 arizadan 18 tasi o
 
 ## Level Marketing tajribasi: reja va haqiqat
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 6 bosqichli jarayon bilan ishlaymiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy nuqta. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz va mutaxassislar mukofoti mijoz hamkorlikni uzaytirishiga bog‘liq.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz va 6 bosqichli jarayon bilan ishlaymiz: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy nuqta. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz va mutaxassislar mukofoti mijoz hamkorlikni uzaytirishiga bog‘liq.
 
 Maslahatimiz: kampaniya boshlanishidan oldin reja va faktni yonma-yon yozadigan bitta jadval tayyorlang; busiz oy oxirida faqat taassurot qoladi. Bitta kampaniyada maqsad bitta bo‘lsin va javob bermaydigan liddan qochish uchun javob muddati kelishilsin. Kampaniya rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz. Reklama kabinetlarimiz bo‘yicha raqamlar nishaga qarab keskin farq qiladi: masalan, ta’limda o‘rtacha lid narxi 1,59 dollar, mebelda 4,39 dollar, shuning uchun byudjetni boshqa sohaning raqamiga qarab tuzmang.
 

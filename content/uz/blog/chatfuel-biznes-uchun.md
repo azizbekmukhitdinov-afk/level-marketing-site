@@ -77,7 +77,7 @@ Saralash mezoni: to‘rttala javob bor va 7 kun ichida olmoqchi — «tayyor lid
 
 ## Level Marketing tajribasi: Direct’dagi mijozni qanday yo‘qotmaslik kerak
 
-Biz — Toshkentdagi Level Marketing agentligimiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama lid olib keladi, ammo Direct’ga yozgan mijoz kutishni yoqtirmaydi. Shuning uchun bizda qoida: mijozga 30 daqiqa ichida javob.
+Biz — Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama lid olib keladi, ammo Direct’ga yozgan mijoz kutishni yoqtirmaydi. Shuning uchun bizda qoida: mijozga 30 daqiqa ichida javob.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (Meta reklamasi, bu reklama ko‘rsatkichi, sotuv emas): mebel va interyerda Direct’ga xabar kelishining narxi taxminan $1,2; lid shakli orqali interyer dizayni eng qimmat yo‘nalish, tayyor mebel va matras esa $0,2–3. Ta’limda lid o‘rtacha $1,59, klinikalarda $0,49, ammo xizmatga qarab $0,15 dan $3 gacha. Bu qoida: xabar narxi qancha bo‘lmasin, birinchi javob tezligi uni to‘lov qiladi yoki yo‘qotadi.
 

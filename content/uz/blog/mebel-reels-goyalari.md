@@ -80,7 +80,7 @@ Mijoz uyini va yuzini faqat uning roziligi bilan suratga oling, yozma yoki xabar
 
 ## Level Marketing tajribasi: mebel videosi lidga nimaga aylanadi
 
-Biz Level Marketing — Toshkentdagi 3 yillik marketing agentligimiz, 25+ mutaxassis bilan 30+ brend uchun ishlaymiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Mebel va interer yo‘nalishida 20 dan ortiq loyihamiz bor, shu sababli raqamlarni aniq ayta olamiz.
+Biz Level Marketing — Toshkentdagi 3 yillik marketing agentlikmiz, 25+ mutaxassis bilan 30+ brend uchun ishlaymiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Mebel va interer yo‘nalishida 20 dan ortiq loyihamiz bor, shu sababli raqamlarni aniq ayta olamiz.
 
 | Ko‘rsatkich (lid-forma reklamasi, kabinetlarimiz bo‘yicha o‘rtacha) | Qiymat |
 |---|---|

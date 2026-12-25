@@ -64,7 +64,7 @@ Sahifani mutaxassisga topshirsangiz, narx platformaniki emas, xizmatniki bo‘la
 
 ## Level Marketing tajribasi: obuna emas, ariza narxini hisoblang
 
-Biz Toshkentdagi marketing agentligimiz, Meta kabinetlarimizdan $600 000 dan ortiq reklama byudjeti o‘tgan. Kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi sohaga qarab keskin farq qiladi:
+Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarimizdan $600 000 dan ortiq reklama byudjeti o‘tgan. Kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi sohaga qarab keskin farq qiladi:
 
 | Soha | O‘rtacha ariza narxi |
 |---|---|

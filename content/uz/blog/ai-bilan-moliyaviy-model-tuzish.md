@@ -52,7 +52,7 @@ Doimiy xarajat: ijara 15 mln, ish haqi 20 mln, kommunal va boshqa 5 mln, marketi
 
 ## Level Marketing tajribasi: marketing qatorini qanday to‘ldirish
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Moliyaviy modelda marketing ko‘pincha «oyiga 3 million» degan bitta yumaloq raqam bo‘lib qoladi. Maslahatimiz: uni zanjirga ajrating — arizalar soni, bitta ariza narxi, arizadan xaridga o‘tish foizi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Moliyaviy modelda marketing ko‘pincha «oyiga 3 million» degan bitta yumaloq raqam bo‘lib qoladi. Maslahatimiz: uni zanjirga ajrating — arizalar soni, bitta ariza narxi, arizadan xaridga o‘tish foizi.
 
 Ariza narxi bo‘yicha tayanch sifatida o‘z kabinetlarimizdagi lid shakli o‘rtachalarini aytishimiz mumkin: ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar. Restoran va kafelar bilan ishlaganmiz, lekin ular bo‘yicha ishonchli o‘rtacha raqamimiz yo‘q, shuning uchun bunday biznesda avval kichik test byudjeti bilan o‘z narxingizni o‘lchang va modelga shuni yozing. Raqamlaringizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

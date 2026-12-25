@@ -66,7 +66,7 @@ Boshqa odamning telefoniga yoki ish kompyuteriga kirgan bo‘lsangiz, chiqishni 
 
 ## Level Marketing tajribasi: kirishdan oldin savdo hisobi
 
-Biz Toshkentdagi marketing agentligimiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Xitoydan tovar olib sotmoqchi bo‘lgan tadbirkorga maslahatimiz: akkauntni jamoadagi bir kishiga emas, kompaniya raqamiga bog‘lang va kirish ma’lumotini kamroq odam bilsin.
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Xitoydan tovar olib sotmoqchi bo‘lgan tadbirkorga maslahatimiz: akkauntni jamoadagi bir kishiga emas, kompaniya raqamiga bog‘lang va kirish ma’lumotini kamroq odam bilsin.
 
 Keyin hisob qiling. Reklama kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida lid o‘rtacha $1,89, elektronika va asbob do‘konlarida $0,39 (lid-forma reklamasi, sotuv emas). Demak, tovar tannarxiga kargo, bojxona va reklamani ham qo‘shing; aks holda ilovadagi arzon narx aldaydi. Avval bitta namuna buyurtma qiling. Talabni sinash rejasini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

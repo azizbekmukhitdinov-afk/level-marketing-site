@@ -71,7 +71,7 @@ Punkt yopiq bo‘lsa, ish vaqtini ilovada va eshikdagi yozuvda ko‘ring, raqam 
 
 ## Level Marketing tajribasi: sotuvchiga mijozga yetadigan zaxira yo‘l
 
-Biz Toshkentdagi marketing agentligimiz, bozorda 3 yildamiz, 30 dan ortiq brend bizga ishonadi. Marketpleysda sotsangiz, xaridorda yuz bergan texnik uzilish sizning amalga oshmagan sotuvingiz, unga esa ta’sir qila olmaysiz.
+Biz Toshkentdagi marketing agentlikmiz, bozorda 3 yildamiz, 30 dan ortiq brend bizga ishonadi. Marketpleysda sotsangiz, xaridorda yuz bergan texnik uzilish sizning amalga oshmagan sotuvingiz, unga esa ta’sir qila olmaysiz.
 
 Amaliy xulosa: o‘z mijoz manbangiz bo‘lsin. 30 daqiqa ichida javob beriladigan ijtimoiy tarmoq (bu bizning me’yorimiz), ariza formasi va oddiy xaridorlar bazasi begona ilovaga bog‘liq emas. Uzilish aniq kunlarda kartochkaga reklamani to‘xtatib turing: hech qayerga olib bormaydigan bosishlarga pul to‘lamaysiz. Bir buyurtmadan reklamaga pul qoladimi, [unit-ekonomika hisobi](/blog/marketpleys-unit-ekonomikasi/) ko‘rsatadi. O‘z holatingizni [bepul auditda](/ariza/) muhokama qilamiz.
 

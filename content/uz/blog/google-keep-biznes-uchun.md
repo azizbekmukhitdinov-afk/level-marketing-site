@@ -81,7 +81,7 @@ Pin faqat 3 tadan ko‘p bo‘lmasin: bu hafta uchun eng muhim ishlar. Ko‘rik:
 
 ## Level Marketing tajribasi: eslatmadan natijagacha
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) jamoasi bor va 30 dan ortiq brend bizga ishonadi. Ishimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Qaydlar ilovasi shu zanjirning birinchi qadamiga o‘xshaydi: fikrni yo‘qotmaslik.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) jamoasi bor va 30 dan ortiq brend bizga ishonadi. Ishimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Qaydlar ilovasi shu zanjirning birinchi qadamiga o‘xshaydi: fikrni yo‘qotmaslik.
 
 Amaliy maslahat tadbirkor uchun. Reklama ishlagach, eng ko‘p yo‘qotish ariza tushgan paytda bo‘ladi: telefon qo‘ng‘iroq qilmaydi, mijoz sovub qoladi. Biz arizaga 30 daqiqa ichida javob berishni qoida qilganmiz va Reels’ni 48 soatda tayyorlaymiz. Qaydlar tizimida ham shu qoida ishlaydi: "bugun javob berish" yorlig‘i bilan bitta ro‘yxat qiling va kun oxirida bo‘sh qolishini tekshiring. Ro‘yxat bo‘sh bo‘lmasa, ertaga birinchi ish — o‘sha.
 

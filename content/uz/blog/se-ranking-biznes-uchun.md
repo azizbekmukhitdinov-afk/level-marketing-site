@@ -71,7 +71,7 @@ Shartli misol: to‘rt haftadan keyin 50 ta so‘rovdan 6 tasi top-3’da, 14 ta
 
 ## Level Marketing tajribasi: SEO’ni lid narxi bilan solishtiring
 
-Biz Toshkentdagi uch yoshli marketing agentligimiz: 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti boshqarilgan. SEO vositalari pozitsiyani ko‘rsatadi, biznesga esa lid kerak, shuning uchun pozitsiyani pulga aylantiring.
+Biz Toshkentdagi uch yoshli marketing agentlikmiz: 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti boshqarilgan. SEO vositalari pozitsiyani ko‘rsatadi, biznesga esa lid kerak, shuning uchun pozitsiyani pulga aylantiring.
 
 Vosita va kontentning oylik narxini oling, qidiruvdan kelgan lidlar soniga bo‘ling va nishangizdagi pullik reklama lidi bilan solishtiring. Meta reklama kabinetlarimiz bo‘yicha (lid-forma reklamalari, 2026-yil noyabrigacha barcha davrlar) o‘rtacha lid narxi:
 

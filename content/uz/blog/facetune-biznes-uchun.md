@@ -71,7 +71,7 @@ Vositani vazifaga qarab tanlang, mashhurligiga qarab emas. Vazifa “rasmni yorq
 
 ## Level Marketing tajribasi: ishonch beruvchi rasm va tez video
 
-Biz Toshkentdagi marketing agentligimiz, bozorda 3 yildan beri, targetolog, SMM, video va analitika bo‘yicha 25+ mutaxassis va 50 dan ortiq loyiha bilan. Ekspertlar va shaxsiy brendlar — biz yaxshi biladigan yo‘nalishlardan biri: bunday 5+ loyiha bilan ishlaganmiz, ochiq keysni mana bu yerda o‘qish mumkin: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
+Biz Toshkentdagi marketing agentlikmiz, bozorda 3 yildan beri, targetolog, SMM, video va analitika bo‘yicha 25+ mutaxassis va 50 dan ortiq loyiha bilan. Ekspertlar va shaxsiy brendlar — biz yaxshi biladigan yo‘nalishlardan biri: bunday 5+ loyiha bilan ishlaganmiz, ochiq keysni mana bu yerda o‘qish mumkin: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 
 Kameradagi yuz haqida amaliy xulosalar:
 

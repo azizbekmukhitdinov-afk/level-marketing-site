@@ -57,7 +57,7 @@ Sahifa telefon, planshet va kompyuterda o‘qishli bo‘lishi kerak. Buning uchu
 
 ## Level Marketing tajribasi: sahifa tartibi arizaga ta’sir qiladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor. B2B va ishlab chiqarish sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar va bu nishada qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi. Shu sababli sahifada telefon tugmasi katta va bosishga qulay bo‘lishi CSS vazifasi bo‘lsa ham, natijaga bevosita ta’sir qiladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor. B2B va ishlab chiqarish sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar va bu nishada qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi. Shu sababli sahifada telefon tugmasi katta va bosishga qulay bo‘lishi CSS vazifasi bo‘lsa ham, natijaga bevosita ta’sir qiladi.
 
 Maslahatimiz: avval oddiy va tez sahifa qiling, bezakni keyin qo‘shing. Sarlavha, taklif, dalil va bitta tugma yetarli boshlanish. Telefonda sinab ko‘ring va forma maydonlarini kam qoldiring. Landing va reklama mosligini [bepul auditda](/ariza/) tekshiramiz.
 

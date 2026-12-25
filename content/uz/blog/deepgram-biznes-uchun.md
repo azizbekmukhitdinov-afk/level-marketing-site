@@ -82,7 +82,7 @@ Eslatma: matn ustida AI tahlili (ChatGPT yoki Claude API) alohida to‘lanadi. U
 
 ## Level Marketing tajribasi: matnga o‘girilgan nutq nimaga yaraydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini yuritganmiz. Nutqni matnga o‘girishning foydasini o‘z tajribamizda ko‘rganmiz: o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxi bilan solishtirdik. Video uzunligi va hook bo‘yicha qoidalarimiz aynan shu tahlildan chiqqan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini yuritganmiz. Nutqni matnga o‘girishning foydasini o‘z tajribamizda ko‘rganmiz: o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxi bilan solishtirdik. Video uzunligi va hook bo‘yicha qoidalarimiz aynan shu tahlildan chiqqan.
 
 Bundan sotuv bo‘limi uchun xulosa: matn bo‘lsa, taxmin o‘rniga taqqoslash mumkin. Matnni jadvalga qo‘yib, qaysi ibora mijozni ushlab qolganini sanash mumkin.
 

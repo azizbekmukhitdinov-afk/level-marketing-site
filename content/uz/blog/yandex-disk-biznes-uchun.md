@@ -58,7 +58,7 @@ Amaliy tartib: syomka tugagach, o‘sha kunning o‘zida xom materialni «sana_m
 
 ## Level Marketing tajribasi: video uzatish va 6 qadamli jarayon
 
-Biz Toshkentdagi marketing agentligimiz: 30 dan ortiq brend ishonadi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi. Video bilan ishlaganda eng ko‘p vaqt montajning o‘zida emas, materialni kerakli odamga yetkazishda ketadi.
+Biz Toshkentdagi marketing agentlikmiz: 30 dan ortiq brend ishonadi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi. Video bilan ishlaganda eng ko‘p vaqt montajning o‘zida emas, materialni kerakli odamga yetkazishda ketadi.
 
 Bizning ish jarayonimiz 6 qadamdan iborat: brif (A nuqta), strategiya, kontent, ishga tushirish, optimallashtirish, hisobot (B nuqta). Kontent bosqichida fayllar mijoz va jamoa o‘rtasida ko‘p marta yuradi. Mijoz egasiga amaliy maslahat: har uzatishda bitta havola, bitta papka, bitta nomlash qoidasi bo‘lsin. «Video_final_yangi_2» emas, balki sana, mavzu va versiya raqami.
 

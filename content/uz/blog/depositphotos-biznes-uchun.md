@@ -73,7 +73,7 @@ Bundan chiqadigan qoida: Unlimited obuna oyiga taxminan 3 dan ortiq rasm yuklayd
 
 ## Level Marketing tajribasi: rasm brendni emas, izchillik brendni yaratadi
 
-Biz — Toshkentdagi Level Marketing agentligimiz: 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 30 dan ortiq brend bilan ishlaydi, 50 dan ortiq loyiha ortda, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Biz — Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri bozordamiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 30 dan ortiq brend bilan ishlaydi, 50 dan ortiq loyiha ortda, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
 
 Brend uchun foto tanlashda amaliy qoida: stock-rasm brendga mos bo‘lishi, ya’ni ranglar, kayfiyat va odamlar tasviri bir xil bo‘lishi kerak. Bir xil kayfiyatdagi 12 ta rasm — brend; har xil uslubdagi 12 ta rasm — tasodifiy lenta. Biz ishimizni 6 bosqichga bo‘lamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Stock-rasmlar kontent bosqichiga to‘g‘ri keladi: strategiya tayyor bo‘lgandan keyingina rasm izlang, aks holda tasodifiy chiroyli rasmlar fikrni bo‘ladi.
 

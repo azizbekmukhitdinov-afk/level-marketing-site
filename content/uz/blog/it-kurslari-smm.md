@@ -78,7 +78,7 @@ Tanlash qoidasi: o‘quvchilar soni 30 dan kam bo‘lsa — egasi va frilanser; 
 
 ## Level Marketing tajribasi: ta’limda raqamlar va bepul birinchi qadam
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihamiz bor. Quyidagi raqamlar bizning lid-forma reklamalarimiz bo‘yicha o‘rtacha ko‘rsatkichlar, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bilan ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihamiz bor. Quyidagi raqamlar bizning lid-forma reklamalarimiz bo‘yicha o‘rtacha ko‘rsatkichlar, sotuv emas.
 
 | Ko‘rsatkich | Natija |
 |---|---|

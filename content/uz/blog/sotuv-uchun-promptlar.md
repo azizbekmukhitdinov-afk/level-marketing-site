@@ -135,7 +135,7 @@ Prompt tuzilmasi haqida: [Prompt yozish qoidalari: rol, kontekst, vazifa va form
 
 ## Level Marketing tajribasi: sotuvning 30 daqiqasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti. Reklama lid olib keladi, lekin sotuvni menejer qiladi, shuning uchun promptlarni o‘z sinovlarimizdan kelgan qoidalarga bog‘laymiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti. Reklama lid olib keladi, lekin sotuvni menejer qiladi, shuning uchun promptlarni o‘z sinovlarimizdan kelgan qoidalarga bog‘laymiz.
 
 Birinchi qoida — tezlik. Biz lidga 30 daqiqa ichida javob beramiz. Promptlar 6 va 9 aynan shu uchun: javob matni tayyor bo‘lsa, menejer kechikmaydi. Qancha tez javob berish natijaga ta’sir qilishi haqida: [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/).
 

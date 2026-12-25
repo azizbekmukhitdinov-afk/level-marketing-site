@@ -93,7 +93,7 @@ Xulosa: birinchi yil paket va sozlash bilan taxminan 36 000 ₽ chiqadi; ikkinch
 
 ## Level Marketing tajribasi: B2B’da lid narxi hududga bog‘liq
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 50 dan ortiq loyiha, $600 000 dan ortiq reklama byudjeti. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor. CRM tanlayotgan B2B kompaniya uchun raqamlar:
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 50 dan ortiq loyiha, $600 000 dan ortiq reklama byudjeti. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor. CRM tanlayotgan B2B kompaniya uchun raqamlar:
 
 | Ko‘rsatkich (reklama kabinetlarimiz bo‘yicha o‘rtacha, Meta lid-forma) | Qiymat |
 |---|---|

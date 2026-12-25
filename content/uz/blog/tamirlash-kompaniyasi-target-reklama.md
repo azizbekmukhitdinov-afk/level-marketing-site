@@ -67,7 +67,7 @@ Matnda «arzon», «eng yaxshi» kabi isbotsiz so‘zlar yo‘q; va’da faqat t
 
 ## Level Marketing tajribasi: qimmat va uzoq qarorli xizmat uchun reklama
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis bor, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Aniq ta’mir kompaniyalari uchun alohida o‘rtacha raqamimiz yo‘q, shuning uchun yaqin sohalarni keltiramiz va ularni ta’mirning o‘z ko‘rsatkichi deb o‘ylamang.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis bor, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Aniq ta’mir kompaniyalari uchun alohida o‘rtacha raqamimiz yo‘q, shuning uchun yaqin sohalarni keltiramiz va ularni ta’mirning o‘z ko‘rsatkichi deb o‘ylamang.
 
 | Soha (yaqin) | Loyihalar | Lid-forma lidining o‘rtacha narxi |
 |---|---|---|

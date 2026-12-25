@@ -65,7 +65,7 @@ Sinov kunlari tugagach pul yechilmasligi uchun sanani kalendarga yozing. Batafsi
 
 ## Level Marketing tajribasi: bepul rasm qoralama bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor. Do‘kon egasiga maslahatimiz: bepul rejimdagi rasmni reklama fayli deb emas, qoralama deb qarang. Unda kompozitsiya va rang tanlang, keyin mahsulotni o‘zingiz suratga oling.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. Do‘kon egasiga maslahatimiz: bepul rejimdagi rasmni reklama fayli deb emas, qoralama deb qarang. Unda kompozitsiya va rang tanlang, keyin mahsulotni o‘zingiz suratga oling.
 
 Sababi ikkita. Birinchisi huquq: bepul foydalanish notijorat uchun. Ikkinchisi ishonch: rasmdagi taom yoki mebel haqiqiyidan farq qilsa, mijoz shikoyat qiladi. O‘z tajribamizdan bir narsa: taxminan 3 000 ta reklama videomizni tahlil qilib, hook va uzunlik bo‘yicha qoidalarimizni chiqarganmiz; rasmda ham birinchi qarashda nima ko‘rinishi hal qiluvchi.
 

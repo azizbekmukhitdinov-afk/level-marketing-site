@@ -42,7 +42,7 @@ Har bir suhbat aniq natija bilan tugashi kerak: yozildi, qayta qo‘ng‘iroq sa
 
 ## Level Marketing tajribasi: reklamadan keyingi qo‘ng‘iroq
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bilan ishlaymiz. Mijozlarimiz reklamasidan keladigan arizalar bo‘yicha bir qoidaga tayanamiz: lidga 30 daqiqa ichida javob berish. Telemarketing shu yerdan boshlanadi, chunki forma to‘ldirgan odam hali sizni eslab turadi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bilan ishlaymiz. Mijozlarimiz reklamasidan keladigan arizalar bo‘yicha bir qoidaga tayanamiz: lidga 30 daqiqa ichida javob berish. Telemarketing shu yerdan boshlanadi, chunki forma to‘ldirgan odam hali sizni eslab turadi.
 
 Narxni ham hisobga oling. Meta lid-formalaridagi reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, klinikalarda $0,49, mebel va interyerda $4,39. Har bir javobsiz qolgan ariza — to‘langan pulning yo‘qolishi. B2B va ishlab chiqarishda esa forma o‘rniga «qo‘ng‘iroq qilish» tugmasi ko‘pincha yaxshiroq ishlaydi, shuning uchun kiruvchi qo‘ng‘iroqni kim ko‘tarishini oldindan belgilang.
 

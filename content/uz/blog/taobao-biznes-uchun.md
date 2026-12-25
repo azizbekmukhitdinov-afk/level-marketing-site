@@ -75,7 +75,7 @@ Tannarxdan keyin sotuv narxini aniqlang: tannarx 100 600 so‘m bo‘lsa va sizg
 
 ## Level Marketing tajribasi: Xitoydan olingan tovarni sotish
 
-Biz Toshkentdagi marketing agentligimiz — 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 $ dan ortiq byudjet. Tovar savdosi bilan ishlaganimiz uchun bir narsani aniq aytamiz: Taobao’dagi arzon narx o‘zi hech narsa hal qilmaydi, tovar sotilgandagina foyda bo‘ladi.
+Biz Toshkentdagi marketing agentlikmiz — 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 $ dan ortiq byudjet. Tovar savdosi bilan ishlaganimiz uchun bir narsani aniq aytamiz: Taobao’dagi arzon narx o‘zi hech narsa hal qilmaydi, tovar sotilgandagina foyda bo‘ladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (bu reklama raqamlari, sotuv emas):
 

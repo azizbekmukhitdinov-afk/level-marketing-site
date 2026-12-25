@@ -109,7 +109,7 @@ Birinchi jumla ko‘rinadigan qismda (taxminan 125 belgigacha) bo‘lsin, shunin
 
 ## Level Marketing tajribasi: video tahlilimiz reklama matniga nimani anglatadi
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va boshqargan reklama byudjetlari $600 000 dan oshgan. Kosmetika kabi tor soha bo‘yicha alohida lid narxi raqamini keltirmaymiz: ishonchli o‘rtacha ma’lumot yo‘q. Shuning uchun faqat qoidalar haqida yozamiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va boshqargan reklama byudjetlari $600 000 dan oshgan. Kosmetika kabi tor soha bo‘yicha alohida lid narxi raqamini keltirmaymiz: ishonchli o‘rtacha ma’lumot yo‘q. Shuning uchun faqat qoidalar haqida yozamiz.
 
 Reklama matnini yozishda biz o‘zimiz ishlatgan 3000 ga yaqin reklama videosini transkripsiya qilib, hook, ushlab turish va lid narxini solishtirganmiz. Bundan matn uchun asosiy qoida chiqdi: eng muhim narsa birinchi soniyalarda va birinchi jumlada aytilsin, aniq narsa bilan, umumiy maqtovsiz.
 

@@ -65,7 +65,7 @@ Tejalgan 7 soat — ma’mur kuniga bir soatdan kam vaqt. Bitta qo‘shimcha o�
 
 ## Level Marketing tajribasi: ta’lim va xususiy maktablar bilan ishlash
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Ta’lim yo‘nalishida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihada ishlaganmiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari); bu sotuv emas, reklama ko‘rsatkichi.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Ta’lim yo‘nalishida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihada ishlaganmiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari); bu sotuv emas, reklama ko‘rsatkichi.
 
 | Yo‘nalish | Lid-forma xarajati | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

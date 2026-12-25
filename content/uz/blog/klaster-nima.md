@@ -51,7 +51,7 @@ Har bir savolga «ha» javobi uchun 1 ball qo‘ying:
 
 ## Level Marketing tajribasi: klaster ishtirokchisi B2B mijozni qanday topadi
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis bilan ishlaymiz. Klaster ichidagi korxona ko‘pincha yakuniy xaridorga emas, boshqa korxonaga sotadi: ip yigiruvchi mato to‘quvchiga, qadoq sexi sharbat zavodiga. Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid narxi taxminan $1.89; hududlarda $1.33, Toshkentda $2.18. Bu lid-formalar reklamasi raqamlari, sotuv emas.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis bilan ishlaymiz. Klaster ichidagi korxona ko‘pincha yakuniy xaridorga emas, boshqa korxonaga sotadi: ip yigiruvchi mato to‘quvchiga, qadoq sexi sharbat zavodiga. Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid narxi taxminan $1.89; hududlarda $1.33, Toshkentda $2.18. Bu lid-formalar reklamasi raqamlari, sotuv emas.
 
 Amaliy xulosa: agar mijozlaringiz viloyatda bo‘lsa, auditoriyani faqat poytaxt bilan cheklamang. B2B uchun shaklga qaraganda qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Ulgurji elektr asboblar bo‘yicha [ochiq keysimiz](/blog/keys-teh-elektr-asboblar/) B2B yondashuvini ko‘rsatadi.
 

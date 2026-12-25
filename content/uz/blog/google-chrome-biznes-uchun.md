@@ -87,7 +87,7 @@ AI yordamchi kengaytmalari (masalan, [Merlin AI](/blog/merlin-ai-biznes-uchun/))
 
 ## Level Marketing tajribasi: kabinet bilan ishlovchining brauzeri
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Bunday byudjetlarda kabinetga kirish — pulga kirish demak, brauzerdagi tartibsizlik (bitta oynada o‘nlab kabinet, yarim unutilgan kengaytmalar) esa bartaraf etilishi kerak bo‘lgan xavf.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Bunday byudjetlarda kabinetga kirish — pulga kirish demak, brauzerdagi tartibsizlik (bitta oynada o‘nlab kabinet, yarim unutilgan kengaytmalar) esa bartaraf etilishi kerak bo‘lgan xavf.
 
 Amaliy qoidalar, reklama bilan ishlaydigan har bir kishi uchun:
 

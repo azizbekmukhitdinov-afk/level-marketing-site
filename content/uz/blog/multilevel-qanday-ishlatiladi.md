@@ -88,7 +88,7 @@ Topshiriq xatida odatda bajarilishi kerak bo‘lgan 3 ta band bo‘ladi. Uchalas
 
 ## Level Marketing tajribasi: o‘quv markazi Multilevel guruhini qanday to‘ldiradi
 
-Biz Level Marketing, Toshkentdagi marketing agentligimiz; ta’lim yo‘nalishida 25 dan ortiq maktab, markaz va trener bilan ishlaganmiz. Multilevel kursi sotayotgan markazga bizning reklama kabinetlarimizdagi raqamlar foydali: ta’limda lid-forma arizasi o‘rtacha $1,59, til maktablarida esa odatda $2–4. Toshkentda o‘rtacha $1,27, hududlarda $2,13. Bu reklama xarajati, o‘quvchi soni emas.
+Biz Level Marketing, Toshkentdagi marketing agentlikmiz; ta’lim yo‘nalishida 25 dan ortiq maktab, markaz va trener bilan ishlaganmiz. Multilevel kursi sotayotgan markazga bizning reklama kabinetlarimizdagi raqamlar foydali: ta’limda lid-forma arizasi o‘rtacha $1,59, til maktablarida esa odatda $2–4. Toshkentda o‘rtacha $1,27, hududlarda $2,13. Bu reklama xarajati, o‘quvchi soni emas.
 
 | Qadam | Nima beriladi | Nima o‘lchanadi |
 |---|---|---|

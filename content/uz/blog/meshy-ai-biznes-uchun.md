@@ -63,7 +63,7 @@ O‘zbekistondan ishlashi va to‘lov kartasi o‘tishi bo‘yicha rasmiy ro‘y
 
 ## Level Marketing tajribasi: ishlab chiqarish va qurilish sohasida vizual nimaga yaxshi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika) va 50+ loyiha, Meta kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, bu reklama ko‘rsatkichlari, sotuv emas):
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika) va 50+ loyiha, Meta kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, bu reklama ko‘rsatkichlari, sotuv emas):
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

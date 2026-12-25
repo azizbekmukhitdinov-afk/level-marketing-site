@@ -55,7 +55,7 @@ Amaliy yo‘l: AI’dan matnsiz fon oling, o‘zbekcha yozuvni Canva yoki Photos
 
 ## Level Marketing tajribasi: kreativ va reklama natijasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz; 25 dan ortiq mutaxassis va 30 dan ortiq brend bizga ishonadi. Kreativ masalasida bizda aniq tajriba bor: 3000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan bilamiz: kreativni chiroyli qilgan narsa emas, birinchi soniyada to‘xtatgan narsa ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz; 25 dan ortiq mutaxassis va 30 dan ortiq brend bizga ishonadi. Kreativ masalasida bizda aniq tajriba bor: 3000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan bilamiz: kreativni chiroyli qilgan narsa emas, birinchi soniyada to‘xtatgan narsa ishlaydi.
 
 Shuning uchun Ideogram’ni biz «dizayner o‘rnini bosuvchi» emas, tez variant yaratuvchi deb bilamiz: bir g‘oyani 10 xil kompozitsiyada ko‘rish va eng yaxshisini testga qo‘yish. Qaysi variant ishlashini rasm emas, reklama testi aytadi. Lid-forma reklamalarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (kabinetlarimiz bo‘yicha, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 

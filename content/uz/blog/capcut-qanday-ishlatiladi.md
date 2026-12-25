@@ -83,7 +83,7 @@ Tugmalar CapCut’ning kompyuter versiyasi bo‘yicha rasmiy qo‘llanmasidan ol
 
 ## Level Marketing tajribasi: montaj birinchi jumladan boshlanadi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlaymiz. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va ariza narxini solishtirganmiz. Video uzunligi va boshlanishi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlaymiz. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va ariza narxini solishtirganmiz. Video uzunligi va boshlanishi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
 
 Shundan kelib chiqib, CapCut’da ishlashni quyidagi tartibda tashkil qilishni maslahat beramiz:
 

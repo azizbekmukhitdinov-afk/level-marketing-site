@@ -46,7 +46,7 @@ Jurnalist, marketolog va kompaniya uchun vaziyatlar turlicha. Raqobatchi nomidan
 
 ## Level Marketing tajribasi: shaffoflik va ishonch
 
-Biz Toshkentda ishlaydigan marketing agentligimiz; 3 yildan beri reklama va kontent ishlari bilan shug‘ullanamiz va o‘zimizning 3 000 ga yaqin reklama rolikimizni tahlil qilganmiz. AI bilan yaratilgan material tobora ko‘paymoqda, shuning uchun maslahatimiz oddiy: AI ishtirok etgan rolikda buni yashirmang, ayniqsa odamning yuzi yoki ovozi taqlid qilingan bo‘lsa.
+Biz Toshkentda ishlaydigan marketing agentlikmiz; 3 yildan beri reklama va kontent ishlari bilan shug‘ullanamiz va o‘zimizning 3 000 ga yaqin reklama rolikimizni tahlil qilganmiz. AI bilan yaratilgan material tobora ko‘paymoqda, shuning uchun maslahatimiz oddiy: AI ishtirok etgan rolikda buni yashirmang, ayniqsa odamning yuzi yoki ovozi taqlid qilingan bo‘lsa.
 
 Mijozning ishonchi reklama narxidan qimmatroq. Kontent rejasiga «AI bormi, kimning roziligi bor, manba qayerda» degan uch savolli tekshiruv qo‘shing. Jarayonni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

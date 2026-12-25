@@ -101,7 +101,7 @@ Qoida sifatida kod nomlari, o‘zgaruvchilar va buyruqlarni inglizcha qoldiring,
 
 ## Level Marketing tajribasi: inglizcha menyu va biznes egasi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. GitHub’da sayt yoki bot kodi turadigan biznes egasiga maslahatimiz: interfeysni tarjima qilishga emas, egalikka e’tibor bering. Akkaunt yoki tashkilot kompaniya pochtasiga ochilganini, ikki bosqichli himoya yoqilganini va tiklash kodlari sizda ekanini tekshiring.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. GitHub’da sayt yoki bot kodi turadigan biznes egasiga maslahatimiz: interfeysni tarjima qilishga emas, egalikka e’tibor bering. Akkaunt yoki tashkilot kompaniya pochtasiga ochilganini, ikki bosqichli himoya yoqilganini va tiklash kodlari sizda ekanini tekshiring.
 
 Dasturchi bilan ishni ham aniq kelishing: har bir o‘zgarish Issue yoki qisqa izoh bilan yozilsin, izoh siz tushunadigan tilda bo‘lsin. Shunda menyuni tarjima qilmasdan ham nima qilingani va qachon qilinganini ko‘rasiz, boshqa mutaxassisga o‘tganda esa hammasi qayta so‘ralmaydi.
 

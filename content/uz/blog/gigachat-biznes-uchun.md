@@ -47,7 +47,7 @@ Qoida: «ishlaydi» deb o‘ylamang. Veb-chatni o‘zingiz ochib ko‘ring, raqa
 
 ## Level Marketing tajribasi: AI’ni reklama bilan bog‘lash
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. 25 dan ortiq mutaxassis — targetolog, SMM, video va analitika — jamoamizda. AI’ni ham amalda ishlatamiz: 3000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shundan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. 25 dan ortiq mutaxassis — targetolog, SMM, video va analitika — jamoamizda. AI’ni ham amalda ishlatamiz: 3000 ga yaqin o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shundan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan.
 
 Shuningdek, o‘z CRM’imizda AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Bu bizga AI vositasini tanlashning asosiy qoidasini berdi: avval jarayondagi aniq nosozlikni nomlang, keyin vosita izlang.
 

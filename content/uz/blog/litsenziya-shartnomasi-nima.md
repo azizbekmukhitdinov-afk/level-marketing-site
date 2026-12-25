@@ -59,7 +59,7 @@ Kichik qadoqlovchi mashhur mahalliy belgidan foydalanmoqchi. Shartli shartlar: k
 
 ## Level Marketing tajribasi: litsenziya shartnomasi va reklama kontenti
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz; jamoada 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Reklama ishida litsenziya masalasi eng ko‘p uch joyda chiqadi: videodagi musiqa, saytdagi fotosurat va hamkor brendning logotipi. Ularning har biri boshqa birovning mulki bo‘lishi mumkin.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz; jamoada 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Reklama ishida litsenziya masalasi eng ko‘p uch joyda chiqadi: videodagi musiqa, saytdagi fotosurat va hamkor brendning logotipi. Ularning har biri boshqa birovning mulki bo‘lishi mumkin.
 
 Reels ishlab chiqarish muddatimiz 48 soat, shuning uchun huquq savoli syomkadan oldin hal bo‘lishi kerak, montajdan keyin emas. Maslahatimiz amaliy: har bir rolik uchun kichik jadval yuriting — musiqa manbasi, rasm manbasi, kimning logotipi, ruxsat qayerda saqlanadi. Dileringiz yoki franchayzingiz brendingiz bilan reklama qilsa, qaysi materialni ishlatishi mumkinligini shartnoma ilovasiga yozing. Aks holda eski logotip yoki noto‘g‘ri narx sizning nomingizdan tarqaladi.
 

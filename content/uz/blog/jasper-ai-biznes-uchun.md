@@ -88,7 +88,7 @@ Reklama tomonida hook va variantlarni sinash uchun [AI bilan reklama matni: vari
 
 ## Level Marketing tajribasi: matn kamdan-kam hollarda tor joy bo‘ladi
 
-Biz Toshkentdagi marketing agentligimiz: bozorda 3 yildan beri, target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarimizda boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Matnni ichkaridan ko‘ramiz: reklama matnini chiroyli eshitilishi bilan emas, lid narxi bilan baholaymiz.
+Biz Toshkentdagi marketing agentlikmiz: bozorda 3 yildan beri, target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarimizda boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Matnni ichkaridan ko‘ramiz: reklama matnini chiroyli eshitilishi bilan emas, lid narxi bilan baholaymiz.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma lidining o‘rtacha narxi bitta iboradan ko‘ra ko‘proq soha bilan belgilanadi:
 

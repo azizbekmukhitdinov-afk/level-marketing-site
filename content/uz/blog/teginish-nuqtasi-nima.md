@@ -44,7 +44,7 @@ Bu jadvalda pul talab qiladigan band deyarli yo‘q, lekin har bir bo‘sh katak
 
 ## Level Marketing tajribasi: reklamadan keyingi birinchi nuqta
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Bizning kuzatuvimizdan kelib chiqqan qoida oddiy: reklama faqat birinchi eshikni ochadi, keyingi nuqta esa arizaga javob. Shu sababli ishimizda lidga 30 daqiqa ichida javob berishni me’yor deb olganmiz, o‘z CRM tizimimizda esa AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyihada qatnashganmiz. Bizning kuzatuvimizdan kelib chiqqan qoida oddiy: reklama faqat birinchi eshikni ochadi, keyingi nuqta esa arizaga javob. Shu sababli ishimizda lidga 30 daqiqa ichida javob berishni me’yor deb olganmiz, o‘z CRM tizimimizda esa AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi.
 
 Sizga maslahat: nuqtalar xaritasini tuzishni reklama kreativlaridan emas, ariza tushganidan keyingi 24 soatdan boshlang. Kim qo‘ng‘iroq qiladi, javob bo‘lmasa nima yuboriladi, ikkinchi urinish qachon — bularning har biri alohida nuqta. Ko‘p hollarda reklama byudjetini oshirishdan oldin shu joyni tuzatish arzonroq tushadi. O‘z voronkangizdagi zaif nuqtani tashqi ko‘z bilan ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/) — reklamadan sotuvgacha bo‘lgan yo‘lni birga ko‘rib chiqamiz.
 

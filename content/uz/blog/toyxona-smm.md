@@ -89,7 +89,7 @@ Qaror qoidasi: Direct’ga kim javob berishini oldindan belgilang. Kontentni age
 
 ## Level Marketing tajribasi: zal uchun SMM qanday yig‘iladi
 
-Biz — Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika) 50 dan ortiq loyihada ishlagan, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz; to‘yxona ham shu qatorga yaqin: bu yerda ham band qilish oldindan bo‘ladi va xizmat sifati mehmon nazarida hal qiladi.
+Biz — Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika) 50 dan ortiq loyihada ishlagan, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz; to‘yxona ham shu qatorga yaqin: bu yerda ham band qilish oldindan bo‘ladi va xizmat sifati mehmon nazarida hal qiladi.
 
 Bu tajribadan uchta qoida chiqadi. Birinchisi: ishni oltita qadamda yuritamiz — brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. To‘yxonada A nuqta odatda «oyiga nechta bo‘sh sana va nechta zalni ko‘rish» bo‘ladi, B nuqta esa band qilingan sanalar.
 

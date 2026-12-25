@@ -63,7 +63,7 @@ Yaxshi sharh ham, past baho ham o‘ylangan javob talab qiladi. Tartib [sharhlar
 
 ## Level Marketing tajribasi: usta uchun reklama va tezkor javob
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz.
 
 Bu tajribadan usta uchun uchta qoida chiqadi:
 

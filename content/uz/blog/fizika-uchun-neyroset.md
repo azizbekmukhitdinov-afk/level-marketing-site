@@ -79,7 +79,7 @@ Agar model birlikni o‘tkazmasdan 72² / 10 deb yozsa, 518 m chiqadi — haqiqa
 
 ## Level Marketing tajribasi: reklamada ham hisob birliklardan boshlanadi
 
-Fizikadagi qoida — natijani avval birlik va tartib bo‘yicha tekshirish — reklama hisobiga ham mos keladi. Biz Level Marketing — Toshkent marketing agentligimiz, o‘quv markazlari bilan ishlagan tajribamiz katta: 25 dan ortiq ta’lim loyihasi, jami 50+ loyiha va 25+ mutaxassis.
+Fizikadagi qoida — natijani avval birlik va tartib bo‘yicha tekshirish — reklama hisobiga ham mos keladi. Biz Level Marketing — Toshkent marketing agentlikmiz, o‘quv markazlari bilan ishlagan tajribamiz katta: 25 dan ortiq ta’lim loyihasi, jami 50+ loyiha va 25+ mutaxassis.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari; bu reklama ko‘rsatkichi, sotuv emas): ta’limda bitta lid taxminan $1,59 turadi. Kurslarda manzara geografiyaga bog‘liq: faqat Toshkent auditoriyasi uchun taxminan $1,58, butun mamlakat bo‘yicha esa taxminan $0,55. Bu shuni bildiradiki, repetitor yoki markaz o‘z shahri ichida cheklansa, har bir ariza qimmatlashadi, onlayn formatda esa auditoriya kengayadi.
 

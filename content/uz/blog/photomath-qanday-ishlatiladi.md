@@ -92,7 +92,7 @@ Imtihon oldidan foydali odat: xato qilgan misollaringizni belgilab qo‘ying va 
 
 ## Level Marketing tajribasi: o‘quv markazi Photomath’ni darsga qanday kiritsin
 
-Biz Toshkentdagi marketing agentligimiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor. O‘quv markazi uchun yechuvchi ilovalar aniq savol tug‘diradi: bolalar telefondan ko‘chirsa, ota-onaga nima deyiladi?
+Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor. O‘quv markazi uchun yechuvchi ilovalar aniq savol tug‘diradi: bolalar telefondan ko‘chirsa, ota-onaga nima deyiladi?
 
 Bizning maslahatimiz: taqiq o‘rniga ilovani darsning bir qismi qiling va ota-onaga natijani ko‘rsating. Buni reklamada ham aytish mumkin, chunki va’da «bolangiz tushuntira oladi» degan narsaga aylanadi.
 

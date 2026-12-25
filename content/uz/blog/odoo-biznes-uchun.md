@@ -85,7 +85,7 @@ Bu raqam faqat tartib uchun: haqiqiy hisob — hamkor taklifi va tanlangan ilova
 
 ## Level Marketing tajribasi: ERP reklamaga nima beradi
 
-Biz Toshkent marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bu reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkent marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bu reklama ko‘rsatkichlari, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

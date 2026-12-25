@@ -98,7 +98,7 @@ Bu yerda muhimi: 60 tadan faqat 8 tasi o‘xshash chiqdi, ya’ni taxminan 13 %.
 
 ## Level Marketing tajribasi: yuz va ishonch
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjetlari. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz; ularning ochiq natijalari: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjetlari. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz; ularning ochiq natijalari: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 
 Shaxsiy brend uchun portret haqida amaliyotchi qoidalari:
 

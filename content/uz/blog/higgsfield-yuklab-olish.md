@@ -48,7 +48,7 @@ Bepul tarifda natijada ko‘rinadigan Higgsfield suv belgisi bo‘lishi mumkin. 
 
 ## Level Marketing tajribasi: reklama uchun videoni saqlash tartibi
 
-Biz Toshkentdagi marketing agentligimiz: jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor. AI bilan tayyorlangan klip uchun maslahatimiz oddiy: faylni darhol «sana_mahsulot_taklif» nomi bilan saqlang, bitta umumiy papkaga qo‘ying va qaysi prompt bilan yaratilganini yoniga yozing. Ikki haftadan keyin yaxshi ishlagan variantni topish shunday osonlashadi.
+Biz Toshkentdagi marketing agentlikmiz: jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor. AI bilan tayyorlangan klip uchun maslahatimiz oddiy: faylni darhol «sana_mahsulot_taklif» nomi bilan saqlang, bitta umumiy papkaga qo‘ying va qaysi prompt bilan yaratilganini yoniga yozing. Ikki haftadan keyin yaxshi ishlagan variantni topish shunday osonlashadi.
 
 O‘z reklama videolarimizning taxminan 3 000 tasini ko‘rib chiqib, birinchi soniyalar va videoni ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Shundan kelib chiqqan amaliy qoida: kredit sarflashdan oldin ilgakni yozib chiqing va bitta g‘oyaning 2–3 variantini sinang. Yana bir tartib: akkauntni xodimning emas, kompaniyaning pochtasiga oching, shunda tayyor videolar xodim bilan ketib qolmaydi. Reklamalaringiz nega ariza bermayotganini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

@@ -52,7 +52,7 @@ Yuklab olishda xato chiqsa, ko‘p sahifali faylni ikkiga bo‘lib yuklang: 1–
 
 ## Level Marketing tajribasi: dizayn kechikmasin
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlash muddati bilan ishlaymiz. Shunday muddatda bitta vosita ishlamay qolishi butun rejani surib yuborishi mumkin, shuning uchun har qanday biznesga bir nechta oddiy tartibni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, Reels’ni 48 soatda tayyorlash muddati bilan ishlaymiz. Shunday muddatda bitta vosita ishlamay qolishi butun rejani surib yuborishi mumkin, shuning uchun har qanday biznesga bir nechta oddiy tartibni maslahat beramiz.
 
 Birinchisi: tasdiqlangan banner va narx kartochkalarining tayyor PNG yoki PDF nusxasini kompaniya diskida saqlang. Canva ochilmasa ham reklama va post chiqaveradi. Ikkinchisi: logotip, rang kodlari va shriftlar ro‘yxati dizayn hisobidan tashqarida ham tursin. Uchinchisi: aksiya boshlanadigan kuni ertalab emas, bir kun oldin yuklab oling. To‘rtinchisi: hisob xodimning shaxsiy pochtasida emas, kompaniya pochtasida ochilsin.
 

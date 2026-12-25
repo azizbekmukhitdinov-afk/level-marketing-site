@@ -85,7 +85,7 @@ Yozishdan oldin subtitr matnini tayyorlash uchun AI ssenariy vositasiga yoki ist
 
 ## Level Marketing tajribasi: subtitr, tezlik va birinchi soniyalar
 
-Biz Toshkentdagi marketing agentligimiz: target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarimizda boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Reels’ni brifdan keyin 48 soat ichida tayyorlaymiz.
+Biz Toshkentdagi marketing agentlikmiz: target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarimizda boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Reels’ni brifdan keyin 48 soat ichida tayyorlaymiz.
 
 Video ishidan olgan ikkita xulosamiz subtitr vositasiga bevosita tegishli. Birinchisi: o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook ko‘rsatkichi, ushlab turish ko‘rsatkichi va lid narxini solishtirganmiz. Shuning uchun videoning birinchi so‘zlarini suratga olishdan oldin matn sifatida yozishni va subtitrni hech qachon "keyin qilaman" demaslikni tavsiya qilamiz: u ovozsiz ko‘radiganlar uchun hook’ni takrorlaydi. Ikkinchisi: subtitrni ikki daqiqada yaratadigan vosita uni hech kim o‘qimasa, hech narsa tejamaydi, shuning uchun birinchi qatorni noutbukda emas, telefon ekranida tekshiring.
 

@@ -55,7 +55,7 @@ unchanged. Do not add promises I did not write.
 
 ## Level Marketing tajribasi: B2B matn va birinchi taassurot
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitik.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitik.
 
 Ingliz tilidagi yozishma ko‘pincha B2B va ishlab chiqarishga tegishli, shuning uchun shu soha raqamlarini keltiramiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha; bu reklama raqami, sotuv emas):
 

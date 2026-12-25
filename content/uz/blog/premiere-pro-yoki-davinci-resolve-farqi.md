@@ -37,7 +37,7 @@ Qaror qilishda ikki narsani yozing: kompyuteringiz quvvati va jamoaning tajribas
 
 ## Level Marketing tajribasi: qaysi kompyuterda, qancha tez
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz, videolarni 48 soatda tayyorlash tartibiga amal qilamiz. Reklama videolarimizning 3 000 ga yaqinini hook rate va lid narxi bo‘yicha solishtirganmiz. Maslahatimiz: dastur nomiga emas, qisqa va aniq montajga e’tibor bering.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz, videolarni 48 soatda tayyorlash tartibiga amal qilamiz. Reklama videolarimizning 3 000 ga yaqinini hook rate va lid narxi bo‘yicha solishtirganmiz. Maslahatimiz: dastur nomiga emas, qisqa va aniq montajga e’tibor bering.
 
 Shuning uchun maslahatimiz: jamoa biladigan dasturni tanlang. Montajchi Premiere’da tez ishlasa, uni Resolve’ga o‘tkazishdan oldin bir haftalik sinov qiling va bitta videoga ketgan soatni yozib boring. Qurilish va ko‘chmas mulk kabi sohalarda ham (reklama kabinetlarimiz bo‘yicha o‘rtacha lid $2,02) natija ko‘proq taklif va birinchi kadrga bog‘liq. Video strategiyangizni tekshirish uchun [bepul audit arizasi](/ariza/) qoldiring.
 

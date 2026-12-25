@@ -65,7 +65,7 @@ Menyu ruscha yoki inglizcha bo‘lsa ham, izoh, bio va postni o‘zbekcha yozave
 
 ## Level Marketing tajribasi: biznes sahifasi qaysi tilda bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor va Reels’ni 48 soatda tayyorlaymiz. Xaridorning ilovasi qaysi tilda ekani sizga bog‘liq emas, postingiz tili esa sizniki.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va Reels’ni 48 soatda tayyorlaymiz. Xaridorning ilovasi qaysi tilda ekani sizga bog‘liq emas, postingiz tili esa sizniki.
 
 Maslahatimiz: avval so‘nggi 20 ta yozishma va qo‘ng‘iroqni ko‘rib, mijozlar qaysi tilda savol berishini sanang. Ko‘pchilik o‘zbekcha yozsa, asosiy matn va videoni o‘zbekcha qiling. Ikki tilni bitta slaydga tiqmang: alohida post yoki matnning ostida qisqa ruscha blok yozing. Reklamada tilni ikkita alohida variant bilan sinang, batafsil yo‘l [reklama tili](/blog/reklama-tili-ozbek-yoki-rus/) maqolasida. Sahifangizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

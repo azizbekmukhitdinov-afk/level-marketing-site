@@ -102,7 +102,7 @@ iCloud’da umumiy albomlar va umumiy papkalar bor. Faqat kerakli odamni qo‘sh
 
 ## Level Marketing tajribasi: reklama materiali qayerda turadi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Ishimizning katta qismi video: o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook va ushlab qolish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Shundan chiqqan xulosa oddiy: eski roliklar kerak bo‘ladi, chunki yaxshi ishlagan kirish gapni keyingi reklamada qayta ishlatish mumkin.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Ishimizning katta qismi video: o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook va ushlab qolish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Shundan chiqqan xulosa oddiy: eski roliklar kerak bo‘ladi, chunki yaxshi ishlagan kirish gapni keyingi reklamada qayta ishlatish mumkin.
 
 Reels’ni 48 soatda tayyorlaydigan jarayonda xom fayl bir telefondan boshqasiga o‘tadi. Shuning uchun biznes egasiga tavsiyamiz:
 

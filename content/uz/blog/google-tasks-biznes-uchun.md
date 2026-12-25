@@ -61,7 +61,7 @@ Google Tasks API haqida: Google dasturchilar hujjatlarida (developers.google.com
 
 ## Level Marketing tajribasi: vazifa muddati bo‘lmasa, lid yo‘qoladi
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bu tajribadan bitta xulosa: reklama lid keltiradi, lekin lid kutib turgan har bir xat yoki so‘rov vazifaga aylanmasa, pul behuda ketadi.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bu tajribadan bitta xulosa: reklama lid keltiradi, lekin lid kutib turgan har bir xat yoki so‘rov vazifaga aylanmasa, pul behuda ketadi.
 
 Bizda qoida oddiy: lidga 30 daqiqa ichida javob beriladi. Siz ham shu tezlikni o‘zingizga qo‘yishingiz mumkin: Google Tasks’da «Yangi so‘rovga javob» degan takroriy emas, har xat uchun alohida vazifa va muddat «bugun + 30 daqiqa» bo‘lsin. Muddatsiz vazifa — ro‘yxatdagi bezak.
 

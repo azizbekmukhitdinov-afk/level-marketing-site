@@ -66,7 +66,7 @@ DeepSeek Harness esa kompyuterda ishlaydigan agent dastur, hozircha sinov bosqic
 
 ## Level Marketing tajribasi: akkaunt ochganda ish qoidasi
 
-Biz Toshkentda 30 dan ortiq brend ishongan marketing agentligimiz. Har oy mijozga hisobotni ofisida shaxsan topshiramiz, va bu ish bizga ma’lumot kimning qo‘lida turishiga e’tibor berishni o‘rgatgan.
+Biz Toshkentda 30 dan ortiq brend ishongan marketing agentlikmiz. Har oy mijozga hisobotni ofisida shaxsan topshiramiz, va bu ish bizga ma’lumot kimning qo‘lida turishiga e’tibor berishni o‘rgatgan.
 
 DeepSeek bilan bitta rasmiy fakt muhim: [maxfiylik siyosatiga](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html) ko‘ra yig‘ilgan shaxsiy ma’lumotlar Xitoyda qayta ishlanadi va saqlanadi. Shuning uchun jamoaga shunday maslahat beramiz:
 

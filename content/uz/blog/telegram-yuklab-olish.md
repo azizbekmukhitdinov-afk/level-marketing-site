@@ -61,7 +61,7 @@ Portable versiya o‘rnatishsiz, papkadan ishga tushadi. Begona yoki umumiy komp
 
 ## Level Marketing tajribasi: o‘rnatish emas, javob tartibi muhim
 
-Biz Toshkentdagi marketing agentligimiz: 3 yilda 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Biznes uchun Telegram’ni yuklab olish besh daqiqalik ish, natija esa undan keyin boshlanadi: kim yozgan odamga javob beradi va qancha vaqtda.
+Biz Toshkentdagi marketing agentlikmiz: 3 yilda 50 dan ortiq loyiha, jamoada 25 dan ortiq mutaxassis. Biznes uchun Telegram’ni yuklab olish besh daqiqalik ish, natija esa undan keyin boshlanadi: kim yozgan odamga javob beradi va qancha vaqtda.
 
 Bizda ichki mo‘ljal aniq: arizaga 30 daqiqa ichida javob. Shunga erishish uchun amaliy maslahatimiz: ish raqamiga alohida akkaunt oching, menejer telefoniga va kompyuteriga rasmiy ilovani o‘rnating, ikki bosqichli parolni rahbar saqlasin. Reklamadan kelgan yozishmalar shaxsiy chatlar orasida yo‘qolmasin. Arizalar yo‘lini birga ko‘rib chiqmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

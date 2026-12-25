@@ -56,7 +56,7 @@ O‘zbekistondagi narx va to‘lov imkoniyati boshqacha bo‘lishi mumkin. Kompa
 
 ## Level Marketing tajribasi: ilova o‘rnatishdan oldin bitta savol
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyiha qilganmiz. Jamoada vosita tanlashni vazifadan boshlaymiz: qaysi ishni tezlashtiradi va natijani kim tekshiradi? Masalan, o‘z CRM’imizdagi AI yordamchining vazifasi aniq: savdo qo‘ng‘iroqlari sifatini tekshirish.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyiha qilganmiz. Jamoada vosita tanlashni vazifadan boshlaymiz: qaysi ishni tezlashtiradi va natijani kim tekshiradi? Masalan, o‘z CRM’imizdagi AI yordamchining vazifasi aniq: savdo qo‘ng‘iroqlari sifatini tekshirish.
 
 Character AI esa o‘yin va suhbat ilovasi. Ish telefoniga o‘rnatishdan oldin uch qoidani qo‘llang: mijoz bazasi bor qurilmaga do‘kondan tashqari fayl o‘rnatmang; ish pochtasini ko‘ngilochar xizmatlarga ulamang; ilovaga mijoz ma’lumotini yozmang. Xodim telefoniga qaysi ilovalar ruxsat etilishini bir sahifalik ro‘yxat qilib qo‘ying. Arizalar bilan ishlashni tartibga solmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

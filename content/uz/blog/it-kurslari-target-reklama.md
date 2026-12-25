@@ -76,7 +76,7 @@ Ko‘proq hook namunalari uchun [Reels uchun hooklar](/blog/reels-uchun-hooklar/
 
 ## Level Marketing tajribasi: ta’limda lid narxi va bepul birinchi qadam
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika) 50 dan ortiq loyiha bilan ishlagan, boshqargan reklama byudjetlari $600 000 dan oshgan. Ta’lim sohasida, ya’ni maktab, o‘quv markaz, kurs va trenerlarda, portfelimizda 25 dan ortiq loyiha bor.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika) 50 dan ortiq loyiha bilan ishlagan, boshqargan reklama byudjetlari $600 000 dan oshgan. Ta’lim sohasida, ya’ni maktab, o‘quv markaz, kurs va trenerlarda, portfelimizda 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, 2026-yil noyabrgacha bo‘lgan davr) ta’lim sohasida bitta lid taxminan $1,59 turgan. Bu reklama raqami, sotuv emas. Amaliyotdan uch xulosa:
 

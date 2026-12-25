@@ -80,7 +80,7 @@ Kichik shaharda auditoriya hajmi reklama kabinetida bir necha o‘n ming odam ch
 
 ## Level Marketing tajribasi: viloyat markazlarida reklama narxi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Quyidagi raqamlar — Gulistonga emas, umuman “viloyatlar” va Toshkentga oid, reklama kabinetlarimiz bo‘yicha ariza formasi (lead form) o‘rtachalari. Bu sotuv emas, reklama raqami.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Quyidagi raqamlar — Gulistonga emas, umuman “viloyatlar” va Toshkentga oid, reklama kabinetlarimiz bo‘yicha ariza formasi (lead form) o‘rtachalari. Bu sotuv emas, reklama raqami.
 
 | Yo‘nalish | Toshkent | Viloyatlar |
 |---|---|---|

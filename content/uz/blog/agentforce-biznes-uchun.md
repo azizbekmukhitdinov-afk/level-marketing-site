@@ -85,7 +85,7 @@ Xodim savollari: ta’til qoidasi, narxlar ro‘yxati, skript. Narx modeli bu ye
 
 ## Level Marketing tajribasi: agent emas, javob tezligi birinchi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar — lid-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha ko‘rsatkich, ya’ni reklama natijasi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar — lid-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha ko‘rsatkich, ya’ni reklama natijasi, sotuv emas.
 
 | Soha | O‘rtacha bir lid narxi |
 |---|---|

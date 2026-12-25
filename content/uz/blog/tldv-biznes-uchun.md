@@ -84,7 +84,7 @@ Natijani CRM kartasiga qo‘lda yoki integratsiya orqali ko‘chiring. Qo‘ng�
 
 ## Level Marketing tajribasi: B2B savdoda qo‘ng‘iroq va forma
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor.
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: B2B va ishlab chiqarishda lid-forma narxi $1,89; Toshkentda $2,18, viloyatlarda $1,33. Kuzatuvimiz: B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, chunki xaridor narx va ombordagi qoldiqni darrov so‘raydi. Demak, B2B’da mijoz bilan suhbat — sotuvning asosiy qismi, uni yozib borish va tahlil qilish ham shu yerdan boshlanadi.
 

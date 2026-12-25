@@ -63,7 +63,7 @@ QR kodli hujjatni chop etib yuritish har doim ham shart emas, lekin qabul qiluvc
 
 ## Level Marketing tajribasi: hujjatni telefonda yo‘qotmaslik
 
-Biz Toshkentdagi marketing agentligimiz, 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Davlat hujjatlari bo‘yicha xizmat ko‘rsatmaymiz, lekin tadbirkorlarga amaliy maslahatimiz bor.
+Biz Toshkentdagi marketing agentlikmiz, 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Davlat hujjatlari bo‘yicha xizmat ko‘rsatmaymiz, lekin tadbirkorlarga amaliy maslahatimiz bor.
 
 Reklamaga kerak bo‘ladigan ruxsatnoma yoki ma’lumotnomani bitta odamning telefonida qoldirmang. Yuklab olgach, faylni kompaniyaning umumiy papkasiga «xizmat nomi, sana» tartibida saqlang va kim olishi mumkinligini cheklang. Ish kalendariga amal muddati tugashidan bir oy oldin eslatma qo‘ying. Shunda reklama yoqilgan kuni hujjat qidirib yurmaysiz.
 

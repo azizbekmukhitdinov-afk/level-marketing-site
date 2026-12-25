@@ -104,7 +104,7 @@ Ko‘rinib turibdiki, bepul reja prototip va kichik ilova uchun yetadi, lekin re
 
 ## Level Marketing tajribasi: reklama raqamlarini ilova hodisalari bilan bog‘lash
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bor, Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Firebase biznes uchun foydali bo‘lishi uchun u reklama raqamlari bilan yonma-yon ko‘rilishi kerak.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bor, Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Firebase biznes uchun foydali bo‘lishi uchun u reklama raqamlari bilan yonma-yon ko‘rilishi kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi): elektronika va asboblar do‘konlarida $0,39, ta’limda $1,59, mebel va interyerda $4,39. Bular reklama raqamlari, sotuv emas. Lid narxi va ilovadagi `purchase` hodisasi birgalikda ko‘rilganda aniq bo‘ladi: reklama arzon lid olib keldi, lekin ilovada buyurtma bermadi, demak muammo ilovada yoki sotuv bosqichida.
 

@@ -77,7 +77,7 @@ Farq — kuniga 75 daqiqa, ish kunlari bo‘yicha oyiga taxminan 25 soat. Bu tej
 
 ## Level Marketing tajribasi: eslatma va nazorat tizimi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan. Shuning uchun «kotib» vazifasi biz uchun nazariy emas: jamoa katta, arizalar ko‘p, hech narsa esdan chiqmasligi kerak.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan. Shuning uchun «kotib» vazifasi biz uchun nazariy emas: jamoa katta, arizalar ko‘p, hech narsa esdan chiqmasligi kerak.
 
 Ikki tajribamiz shu mavzuga to‘g‘ri keladi. Birinchisi: o‘zimizning CRM’imizda AI-yordamchi bor, u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Ya’ni «kotib»ning eng foydali ishi — yangi narsa o‘ylab topish emas, **esdan chiqayotgan narsani eslatish**. Ikkinchisi: arizaga 30 daqiqa ichida javob berish qoidasi bizda doimiy amal qiladi, chunki kechikkan javob arizani yo‘qotadi. Shu sababli eslatma tizimini birinchi navbatda lid va to‘lovlar uchun quring, so‘ng pochta uchun.
 

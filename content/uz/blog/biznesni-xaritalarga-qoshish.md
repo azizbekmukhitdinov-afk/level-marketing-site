@@ -87,7 +87,7 @@ Google uchun nom qoidalari qattiq: nomga shior, telefon, URL yoki xizmatlar ro�
 
 ## Level Marketing tajribasi: xaritadagi lidni reklama lidi bilan solishtiring
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Xarita kartochkasi haqida ko‘rsatma berishdan oldin reklama kabinetlarimizdan bir nechta o‘rtacha raqamni keltiramiz. Bular Meta lead-form reklamasi, sotuv emas, xarita ham emas.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Xarita kartochkasi haqida ko‘rsatma berishdan oldin reklama kabinetlarimizdan bir nechta o‘rtacha raqamni keltiramiz. Bular Meta lead-form reklamasi, sotuv emas, xarita ham emas.
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

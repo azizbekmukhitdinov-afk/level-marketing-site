@@ -67,7 +67,7 @@ Omborda ortib qolgan ekspozitsiya yoki so‘nggi partiya Telegram uchun juda yax
 
 ## Level Marketing tajribasi: mebel lidlari qancha turadi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida boshqargan byudjetimiz $600 000 dan oshgan. Shundan mebel hamda interyerga yaqin 20 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha, bu reklama raqamlari, sotuv emas):
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida boshqargan byudjetimiz $600 000 dan oshgan. Shundan mebel hamda interyerga yaqin 20 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid-forma reklamalari, 2026-yil noyabrgacha, bu reklama raqamlari, sotuv emas):
 
 | Ko‘rsatkich | Mebel va interyer |
 |---|---|

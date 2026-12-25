@@ -54,7 +54,7 @@ Bunday ro‘yxatni har yangilanishdan oldin qayta o‘tish mumkin.
 
 ## Level Marketing tajribasi: reklama arizasi yo‘lini sinash
 
-Biz Toshkentdagi 3 yillik Level Marketing agentligimiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamadan kelgan ariza yo‘lidagi bitta nosozlik sarflangan pulni bekorga ketkazadi, shuning uchun kampaniyani yoqishdan oldin yo‘lni testirovshik kabi o‘tishni maslahat beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamadan kelgan ariza yo‘lidagi bitta nosozlik sarflangan pulni bekorga ketkazadi, shuning uchun kampaniyani yoqishdan oldin yo‘lni testirovshik kabi o‘tishni maslahat beramiz.
 
 Amaliy ro‘yxat: reklamani telefonda ochish, formani to‘ldirish, ariza CRM yoki jadvalga tushganini va mas’ul xabar olganini tekshirish. Bizda lidga 30 daqiqada javob berish qoidasi bor, shu sababli bildirishnoma kechiksa, buni ham xato deb hisoblash kerak. CRM tizimimizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi, ammo u to‘g‘ri sozlangan yo‘lni almashtirmaydi.
 

@@ -59,7 +59,7 @@ Odamning surati bilan ishlashdan oldin uning roziligini oling. Mijoz yoki xodim 
 
 ## Level Marketing tajribasi: rasm kreativi reklamada qanday ishlaydi
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Mahsulot rasmi reklamada kreativning asosi, shuning uchun AI rasmiga munosabatimiz sodda: u haqiqiy mahsulotni ko‘rsatishi shart.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Mahsulot rasmi reklamada kreativning asosi, shuning uchun AI rasmiga munosabatimiz sodda: u haqiqiy mahsulotni ko‘rsatishi shart.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma, 2026-yil noyabrgacha) elektronika va asboblar do‘konlarida lid narxi $0,39, mebel va interyerda $4,39. Farq katta, shuning uchun mahsulotning o‘zi o‘zgarmagan rasm kerak: arzon lid bilan kelgan odam do‘konda boshqa mahsulotni ko‘rsa, qaytib ketadi. Bu — reklama raqamlari, sotuv emas.
 

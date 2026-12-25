@@ -94,7 +94,7 @@ Kurs narxi, aytaylik, $150 bo‘lsa, 4–5 sotuv ≈ $600–750 tushum; byudjet 
 
 ## Level Marketing tajribasi: bepul birinchi qadam lidni arzonlashtiradi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri, 50 dan ortiq loyiha, Meta reklama byudjetlarida $600 000 dan ortiq. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida o‘rtacha lid narxi $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri, 50 dan ortiq loyiha, Meta reklama byudjetlarida $600 000 dan ortiq. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida o‘rtacha lid narxi $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4.
 
 Eng muhim kuzatuv shu: bepul birinchi qadam (sinov darsi, master-klass, vebinar) lidni bir necha baravar arzonlashtiradi. Demak vebinar voronkasi reklamadagi “narx so‘rang” formasiga qaraganda arzon kontakt beradi, lekin bu kontakt sovuqroq: odam darsni ko‘rishni xohladi, hali sotib olishni emas. Shu sababli uni sotuvga aylantirish ishi sizda: eslatma, taklif, qo‘ng‘iroq.
 

@@ -48,7 +48,7 @@ Suppose 200 000 requests a month, at 100 soum each on a large model and 20 on a 
 | Small model | 200 000 × 20 | 4 000 000 soum |
 | Difference | | 16 000 000 soum |
 
-Subtract preparation and upkeep: a one-off 40 000 000 soum is repaid in about 2.5 months. With few requests distillation is not worth it. Take real prices from official pages; we explain [AI through an API](/en/blog/ai-api-for-business/) separately.
+Subtract preparation and upkeep: a one-off 40 000 000 soum is repaid in about 2.5 months. If upkeep also costs 4 000 000 soum a month, the net saving is 12 000 000 and payback takes about 3.3 months. With few requests distillation is not worth it. Take real prices from official pages; we explain [AI through an API](/en/blog/ai-api-for-business/) separately.
 
 ## Licences and rules
 

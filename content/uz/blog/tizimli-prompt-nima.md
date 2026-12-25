@@ -44,7 +44,7 @@ Parol, API kalit va mijozlar ro‘yxatini yozmang: tizimli prompt maxfiy saqlanm
 
 ## Level Marketing tajribasi: javob tezligi va sifati
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 30 dan ortiq brend bilan ishlaganmiz. O‘z qoidamiz: lidga 30 daqiqa ichida javob. Chatbot shu yerda yordam beradi, ammo faqat ko‘rsatmasi aniq bo‘lsa.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 30 dan ortiq brend bilan ishlaganmiz. O‘z qoidamiz: lidga 30 daqiqa ichida javob. Chatbot shu yerda yordam beradi, ammo faqat ko‘rsatmasi aniq bo‘lsa.
 
 Reklama kabinetlarimizda klinika va tibbiyot bo‘yicha lid formasi narxi o‘rtacha 0,49 dollar, mebel va interyerda esa 4,39 dollar. Ya’ni bot bitta mijozni noto‘g‘ri javob bilan yo‘qotsa, narxi sohaga qarab har xil bo‘ladi, ammo pul baribir ketgan. Maslahat: tizimli promptni real 20 ta savol bilan sinab ko‘ring va xato javoblarni shablonga qoida sifatida qo‘shing. [Bepul auditga yoziling](/ariza/) — arizalar yo‘lini birga ko‘ramiz.
 

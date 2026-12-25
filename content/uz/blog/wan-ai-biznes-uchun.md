@@ -79,7 +79,7 @@ Prompt tili: Wan asosan ingliz va xitoy tilidagi tavsiflar bilan yaxshi ishlaydi
 
 ## Level Marketing tajribasi: AI klip va reklama natijasi
 
-Biz Toshkentdagi marketing agentligimiz: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz.
+Biz Toshkentdagi marketing agentlikmiz: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz.
 
 O‘z reklama videolarimizning taxminan 3 000 tasini transkripsiyaga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Bundan AI klipga nisbatan bitta amaliy qoida chiqadi: videoning dastlabki soniyalari ushlab turadimi, shuni tekshiring; klip chiroyli ko‘rinishi hech narsani isbotlamaydi. Shuning uchun biz AI klipni asosan b-roll sifatida, ya’ni gapiruvchi odam yoki real mahsulot kadrlari orasidagi qo‘shimcha lavha sifatida ishlatishni tavsiya qilamiz. Real bino, real mahsulot va real odam o‘rnini bosuvchi AI klip ishonchni pasaytirishi mumkin. Bu mavzuni [B-roll nima](/blog/b-roll-nima/) maqolasida batafsil yozganmiz.
 

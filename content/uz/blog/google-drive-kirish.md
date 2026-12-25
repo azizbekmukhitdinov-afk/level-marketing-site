@@ -56,7 +56,7 @@ Har bir akkauntga 15 GB gacha bepul joy beriladi va u Gmail hamda Google Photos 
 
 ## Level Marketing tajribasi: diskka kim kirishini oldindan belgilang
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Reels’ni 48 soatda tayyorlashni maqsad qilganimizda ko‘p narsa fayl tez topilishiga bog‘liq ekanini yaxshi bilamiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Reels’ni 48 soatda tayyorlashni maqsad qilganimizda ko‘p narsa fayl tez topilishiga bog‘liq ekanini yaxshi bilamiz.
 
 Maslahatimiz: kompaniya materiallari xodimning shaxsiy Gmail’ida emas, biznesga tegishli akkauntda tursin. Papkaga kirishni havola «hammaga» qilib emas, aniq pochtaga bering. Xodim ketganda ikki narsani tekshiring: papkadagi ruxsati va parol. Telefoningizga faqat «ko‘rish» huquqi bilan kirsangiz ham, faylni tashqi odamga yubormasdan oldin kim ko‘rayotganini tekshiring. Papka tuzilmasi haqida: [Google Drive nima: biznes uchun papkalar tuzilmasi va ruxsatlar](/blog/google-drive-biznes-uchun/). Reklama materiallaringizni tartibga solish kerakmi? [Bepul auditga yoziling](/ariza/).
 

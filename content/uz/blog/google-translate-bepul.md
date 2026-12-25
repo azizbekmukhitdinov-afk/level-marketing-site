@@ -66,7 +66,7 @@ Shartli misol: bot oyiga 1 200 000 belgi tarjima qiladi. 500 000 belgi tekin, 70
 
 ## Level Marketing tajribasi: tekin tarjima, qimmat xato
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ikki tilda reklama beradigan biznesga bir odatni tavsiya qilamiz: mashina tarjimasi qoralama, e’lon matnini esa o‘sha tilda gapiradigan odam o‘qiydi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Ikki tilda reklama beradigan biznesga bir odatni tavsiya qilamiz: mashina tarjimasi qoralama, e’lon matnini esa o‘sha tilda gapiradigan odam o‘qiydi.
 
 Sabab: tarjimon narxni o‘zi bepul qiladi, lekin reklamada bitta noto‘g‘ri sana yoki «chegirma» so‘zi byudjetni behuda sarflaydi. Lidga 30 daqiqa ichida javob beriladigan bizda javob shablonlari oldindan ikki tilda tayyor bo‘lishi qulay. Katalog yoki narxlar ro‘yxatini tarjima qilsangiz, bitta kishi tasodifiy 10 ta qatorni asl nusxa bilan solishtirsin; xato chiqsa, hammasini tekshiring. Reklama matnlaringizni [bepul auditda ko‘rib chiqamiz](/ariza/).
 

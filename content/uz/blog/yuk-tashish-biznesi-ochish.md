@@ -58,7 +58,7 @@ Har bir yo‘nalish uchun shu hisobni alohida tuzing.
 
 ## Level Marketing tajribasi: B2B yuk egalarini topish
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz. Reklama kabinetlarimizda B2B va ishlab chiqarish loyihalari 10 dan ortiq: lid-forma reklamasiga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin ariza olingan, o‘rtacha lid 1,89 dollar, Toshkentda 2,18, viloyatlarda 1,33 dollar. Bu sohada qo‘ng‘iroq tugmasi forma o‘rniga yaxshi ishlashi mumkin.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz. Reklama kabinetlarimizda B2B va ishlab chiqarish loyihalari 10 dan ortiq: lid-forma reklamasiga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin ariza olingan, o‘rtacha lid 1,89 dollar, Toshkentda 2,18, viloyatlarda 1,33 dollar. Bu sohada qo‘ng‘iroq tugmasi forma o‘rniga yaxshi ishlashi mumkin.
 
 Yuk tashishda bu degani: viloyatlarni ham sinang va qo‘ng‘iroqlarni yozib, sifatini solishtiring. Raqamlar tashish uchun prognoz emas, faqat yo‘nalish. Shunga o‘xshash B2B misoli sifatida [TEH keysi](/blog/keys-teh-elektr-asboblar/)ni ko‘ring. Byudjetni [bepul auditda](/ariza/) hisoblaymiz va arizaga 30 daqiqa ichida javob qaytarish tartibini tavsiya qilamiz.
 

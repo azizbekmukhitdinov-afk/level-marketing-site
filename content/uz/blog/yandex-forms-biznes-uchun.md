@@ -104,7 +104,7 @@ Natijani o‘zingiz tekshiring va forma ichiga qo‘lda kiriting; shaxsiy nomzod
 
 ## Level Marketing tajribasi: forma lidni yo‘qotmasligi kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Reklamadan keyin forma — lid bilan birinchi uchrashuv: u qanchalik qisqa bo‘lsa, shuncha ko‘p odam to‘ldiradi. Lid-formada savollar sonini minimal saqlang: ism, telefon va bitta saralovchi savol yetarli.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Reklamadan keyin forma — lid bilan birinchi uchrashuv: u qanchalik qisqa bo‘lsa, shuncha ko‘p odam to‘ldiradi. Lid-formada savollar sonini minimal saqlang: ism, telefon va bitta saralovchi savol yetarli.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamasi, 2026-yil noyabrgacha):
 

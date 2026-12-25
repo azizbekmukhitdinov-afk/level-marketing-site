@@ -67,7 +67,7 @@ Shartli misol: kichik kompaniyada 8 ta xodim, 3 ta umumiy akkaunt. Rahbar umumiy
 
 ## Level Marketing tajribasi: maxfiy muloqot va mijoz bilan ishlash qanday ajratiladi
 
-Biz — Toshkentdagi Level Marketing agentligimiz, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bizga ishonadi. Maxfiy muloqot kanali tanlashda marketing nuqtayi nazaridan quyidagi tajribaga tayanamiz.
+Biz — Toshkentdagi Level Marketing agentlikmiz, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bizga ishonadi. Maxfiy muloqot kanali tanlashda marketing nuqtayi nazaridan quyidagi tajribaga tayanamiz.
 
 Mijoz bilan aloqa — bu tezlik. Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, chunki so‘rov yuborgan odam birinchi javob bergan kompaniyani eslab qoladi. Shu sabab mijoz yozishmasi uchun odamlar allaqachon foydalanadigan joy kerak: ko‘pchilik uchun bu Telegram va WhatsApp. Signal ularga kirmaydi va uni mijoz chatiga aylantirish javob tezligini pasaytiradi.
 

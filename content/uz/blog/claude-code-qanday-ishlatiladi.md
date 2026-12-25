@@ -105,7 +105,7 @@ Matndagi taqiq iltimos, qulf emas. Hech qachon bo‘lmasligi kerak bo‘lgan ama
 
 ## Level Marketing tajribasi: avval o‘lchanadigan qoida, keyin agent
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 600 000 dollardan ortiq boshqarilgan reklama byudjeti. Ishni olti bosqichda olib boramiz: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Shu tartibni AI agentga beriladigan har qanday vazifaga ham ko‘chirish qulay: A nuqtani bilmasangiz, yaxshilanish bo‘lganini ayta olmaysiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 600 000 dollardan ortiq boshqarilgan reklama byudjeti. Ishni olti bosqichda olib boramiz: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Shu tartibni AI agentga beriladigan har qanday vazifaga ham ko‘chirish qulay: A nuqtani bilmasangiz, yaxshilanish bo‘lganini ayta olmaysiz.
 
 CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI yordamchi ishlaydi. Undan chiqadigan sodda xulosa: aniq tekshirib bo‘ladigan narsani avtomatlashtirish mumkin. «O‘z vaqtida qo‘ng‘iroq qilish» tekshiriladi, «mijozga yaxshiroq xizmat ko‘rsatish» esa yo‘q. Bizda arizaga javob me’yori 30 daqiqa, va aynan shunday sonni vazifaga yozish mumkin: «kelganidan birinchi qo‘ng‘iroqqacha 30 daqiqadan ko‘p vaqt o‘tgan arizalarni ko‘rsat».
 

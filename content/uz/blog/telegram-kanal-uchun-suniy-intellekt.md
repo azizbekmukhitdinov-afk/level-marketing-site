@@ -67,7 +67,7 @@ Muhim: 20 ta post — kichik tanlama. AI «shu rubrika ishlaydi» desa, buni gip
 
 ## Level Marketing tajribasi: Telegram’da auditoriya va AI bilan kontent
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Telegram’da auditoriya qurish bo‘yicha ochiq keysimiz bor: [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/).
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Telegram’da auditoriya qurish bo‘yicha ochiq keysimiz bor: [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/).
 
 AI bo‘yicha o‘z tajribamizdan uchta qoida. Birinchi: reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz; shundan kelib chiqib, Telegram postida ham birinchi qatorni alohida ishlaymiz va 2–3 variantda sinaymiz. Ikkinchi: o‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va javobsiz qolgan lidlarni eslatadigan AI-yordamchi bor — shu sababli botning vazifasini «eslatish va tayyorlash» deb ko‘ramiz, mijoz bilan muzokara odam ishi bo‘lib qoladi. Uchinchi: arizaga 30 daqiqa ichida javob berishni qoida qilganmiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz — kanalda ham ariza kelganda tezlik hal qiladi.
 

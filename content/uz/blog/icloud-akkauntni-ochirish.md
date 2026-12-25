@@ -59,7 +59,7 @@ Zaxira: **Settings → ismingiz → iCloud → Storage → Backups**, qurilma �
 
 ## Level Marketing tajribasi: kompaniya telefonidagi iCloud
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor. Xodimning telefoni yoki kompaniya qurilmasi qaytarilganda bizning maslahatimiz: avval ma’lumotni kim olishi kerakligini yozing, keyin chiqing, oxirida qurilmani tozalang. Video va fotolar faqat bitta xodimning shaxsiy iCloud’ida turmasin: kontent arxivi kompaniyaning umumiy omborida bo‘lsin. Aks holda xodim ketganda ish materiali ham ketadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor. Xodimning telefoni yoki kompaniya qurilmasi qaytarilganda bizning maslahatimiz: avval ma’lumotni kim olishi kerakligini yozing, keyin chiqing, oxirida qurilmani tozalang. Video va fotolar faqat bitta xodimning shaxsiy iCloud’ida turmasin: kontent arxivi kompaniyaning umumiy omborida bo‘lsin. Aks holda xodim ketganda ish materiali ham ketadi.
 
 Amalda uch qatorlik qayd yetadi: qaysi qurilma, kimning Apple Account’i, zaxira qayerda. Uni ishga qabul qilish kunida to‘ldiring va ketish kunida shu ro‘yxat bo‘yicha tekshiring. Yana bir qoida: Reels’ni 48 soatda tayyorlaydigan jamoada manba fayllar yo‘qolishi muddatni buzadi, shuning uchun telefondan chiqishdan oldin fayllar boshqa joyda nusxalanganini tekshiring. Reklama va kontent ishingizni tekshirmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

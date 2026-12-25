@@ -50,7 +50,7 @@ Shartli hisob: guruhda 12 bola, oylik to‘lov 700 000 so‘m bo‘lsa, tushum 8
 
 ## Level Marketing tajribasi: yangi taklifni reklamada sinash
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizning qo‘limizdan o‘tgan. Moviy okean g‘oyasi qog‘ozda chiroyli ko‘rinadi, ammo talab bor-yo‘qligini reklama ko‘rsatadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizning qo‘limizdan o‘tgan. Moviy okean g‘oyasi qog‘ozda chiroyli ko‘rinadi, ammo talab bor-yo‘qligini reklama ko‘rsatadi.
 
 Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid narxi o‘rtacha 1,59 dollar, bepul birinchi qadam (sinov darsi, mahorat darsi) taklif qilinganda esa lidlar bir necha barobar arzonlashadi. Shuning uchun yangi formatni to‘liq ishga tushirmasdan, bepul sinov darsiga yozilishni kichik byudjetda sinashni maslahat beramiz.
 

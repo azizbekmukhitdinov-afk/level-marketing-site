@@ -86,7 +86,7 @@ Faylni qanday tuzish — [brendning ovoz ohangi](/blog/brend-ovoz-ohangi/) maqol
 
 ## Level Marketing tajribasi: matn qanday sinab ko‘riladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Reklama matnlari bilan ishlaganimiz uchun bitta narsani yaxshi bilamiz: matn «chiroyli» bo‘lishi bilan emas, odamni to‘xtatishi bilan baholanadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Reklama matnlari bilan ishlaganimiz uchun bitta narsani yaxshi bilamiz: matn «chiroyli» bo‘lishi bilan emas, odamni to‘xtatishi bilan baholanadi.
 
 Shu sababli o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik. Bu ishdan kopirayterga amaliy xulosa: AI’dan 10 ta hook so‘rash arzon, lekin qaysi biri ishlashini faqat sinov hal qiladi. Hook va video uzunligi bo‘yicha qoidalarimiz o‘sha tahlildan chiqqan; ular [Reels uchun hooklar](/blog/reels-uchun-hooklar/) maqolasida yozilgan.
 

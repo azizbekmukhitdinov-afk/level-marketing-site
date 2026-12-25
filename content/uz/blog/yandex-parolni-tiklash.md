@@ -59,7 +59,7 @@ Manzilda `@` dan keyin kompaniya nomi tursa, akkaunt [Yandex 360 biznes](/blog/y
 
 ## Level Marketing tajribasi: parol yo‘qolsa nima to‘xtaydi
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyiha qilganmiz. Yandex akkauntida xaritadagi kartochka, reklama kabineti va sayt statistikasi turishi mumkin. Bitta unutilgan parol shularning hammasiga eshikni yopadi.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyiha qilganmiz. Yandex akkauntida xaritadagi kartochka, reklama kabineti va sayt statistikasi turishi mumkin. Bitta unutilgan parol shularning hammasiga eshikni yopadi.
 
 Kompaniyada quyidagini joriy qiling: tiklash raqami rahbarning korporativ SIM-kartasi bo‘lsin, zaxira pochta firma domenida tursin, har chorakda bu ikkisi ishlashini tekshiring. Ishdan ketayotgan xodimdan parolni “aytib ketishini” so‘ramang, ruxsatini o‘chiring va o‘zingiznikini yangilang. Xaritalardagi kartochkani qanday yuritish haqida [Yandex Xaritalarda ko‘tarilish](/blog/yandex-xaritalarda-kotarilish/) maqolasi bor. Reklama kabinetingizni ko‘zdan kechirishimizni istasangiz, [bepul auditga yoziling](/ariza/).
 

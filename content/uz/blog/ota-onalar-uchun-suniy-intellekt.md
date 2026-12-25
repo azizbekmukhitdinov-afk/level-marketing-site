@@ -62,7 +62,7 @@ Sog‘liq, dori va ovqat allergiyasi bo‘yicha AI’ga tayanmang: bu masalalard
 
 ## Level Marketing tajribasi: o‘quv markazi va bolalar brendi ota-ona uchun
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihamiz bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) 25 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamasi, 2026-yil noyabrgacha):
 

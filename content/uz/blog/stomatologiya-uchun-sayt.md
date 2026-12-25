@@ -89,7 +89,7 @@ Sayt matni ham reklama hisoblanadi, shuning uchun tibbiy xizmat reklamasi qoidal
 
 ## Level Marketing tajribasi: stomatologiya va klinika raqamlari
 
-Biz 3 yillik Toshkent agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Tibbiyot va klinikalar bo‘yicha portfelimizda 15 dan ortiq loyiha bor.
+Biz 3 yillik Toshkent agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Tibbiyot va klinikalar bo‘yicha portfelimizda 15 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, 2026-yil noyabrgacha): klinikalar va tibbiyotda taxminan 65 000 dollar sarflangan va taxminan 132 000 lid olingan, o‘rtacha lid narxi 0,49 dollar; xizmatga qarab 0,15 dan 3 dollargacha, Toshkent va viloyat o‘rtasida deyarli farq yo‘q. Stomatologiya bo‘yicha namuna kichikroq: taxminan 2 200 dollar va 1 300 lid, o‘rtacha 1,71 dollar; amaliy qoida sifatida Toshkentda taxminan 2 dollar, mamlakat bo‘ylab 0,5–1 dollar kutiladi. Bu reklama raqamlari, sotuv emas.
 

@@ -59,7 +59,7 @@ Qidiruv so‘rovlari esa do‘kon ichidagi qidiruv oynasiga yozilgan so‘zlar r
 
 ## Level Marketing tajribasi: internet do‘kon uchun nimalar ishlaydi
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Internet do‘konlar bilan ishlaganda AI qayerda foyda berishini ham, qayerda xavf tug‘dirishini ham ko‘rdik.
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Internet do‘konlar bilan ishlaganda AI qayerda foyda berishini ham, qayerda xavf tug‘dirishini ham ko‘rdik.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asboblar do‘konlari uchun lid narxi taxminan 0,39 dollar; muddatli to‘lov ulanganda u 0,16–0,47 dollargacha tushadi. Bu — reklama raqamlari, sotuv emas. Xulosa shunday: arzon lid olsangiz, asosiy yo‘qotish javobda bo‘ladi. Shuning uchun bizda lidga 30 daqiqa ichida javob berish qoidasi bor va AI-javobchini aynan shu birinchi javob uchun tavsiya qilamiz.
 

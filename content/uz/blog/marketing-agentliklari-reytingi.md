@@ -58,7 +58,7 @@ Birinchi ikki mezon bejiz eng og‘ir emas. A nuqtasi yo‘q keysni tekshirib bo
 
 ## Level Marketing tajribasi: bizni shunday jadval bo‘yicha tekshirishganda nimani ko‘rsatamiz
 
-Biz Toshkentdagi marketing agentligimiz, uch yildan beri ishlaymiz: performance-marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Bizni o‘z mezonlari bo‘yicha boshqa jamoalar bilan solishtirayotgan buyurtmachiga mana nimalarni ko‘rsatamiz.
+Biz Toshkentdagi marketing agentlikmiz, uch yildan beri ishlaymiz: performance-marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Bizni o‘z mezonlari bo‘yicha boshqa jamoalar bilan solishtirayotgan buyurtmachiga mana nimalarni ko‘rsatamiz.
 
 - **Boshlanishi aniq keyslar.** Keyslarni faqat mijozning roziligi bilan e’lon qilamiz va ularda nimadan boshlangani yozilgan. Elektr asboblar do‘koni TEH bizgacha faqat ulgurji sotgan, onlayn sotuv bo‘lmagan. Chorsu Gold Center zargarlik do‘koniga biz aydentika qildik va mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifini shakllantirdik; kampaniya 3 oy davom etdi.
 - **Sotuvlar ko‘rsatilgan hisobot.** Har oy — qamrov, arizalar, ariza narxi va sotuvlar. Mutaxassis mijozning oldiga borib hisobotni shaxsan ko‘rsatadi, keyingi oy rejasi bilan birga. Sotuvlarni mijoz bilan birga hisoblaymiz.

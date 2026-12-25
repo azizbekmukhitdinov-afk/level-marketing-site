@@ -57,7 +57,7 @@ Chet tilidagi saytni o‘qish uchun matnni ko‘chirish shart emas. Chrome’da 
 
 ## Level Marketing tajribasi: reklama matnini tarjimondan keyin o‘qing
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis va 30 dan ortiq brend bizga ishonadi. Ikki tilda reklama qiladigan biznesga maslahatimiz: tarjimonni qoralama uchun ishlating, e’lonni esa ona tilida gapiradigan odam o‘qisin.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis va 30 dan ortiq brend bizga ishonadi. Ikki tilda reklama qiladigan biznesga maslahatimiz: tarjimonni qoralama uchun ishlating, e’lonni esa ona tilida gapiradigan odam o‘qisin.
 
 Sababi oddiy: reklamaning birinchi gapi odamni to‘xtatadi. Biz taxminan 3 000 ta o‘z reklama videomizni tahlil qilib, hook uchun qoidalar chiqarganmiz. So‘zma-so‘z tarjima qilingan hook sun’iy eshitiladi. Shuning uchun o‘zbekcha va ruscha variantni alohida yozing, keyin ikkalasini sinab, ariza narxini solishtiring. Narx, muddat va manzilni tarjimadan keyin qo‘lda tekshiring.
 

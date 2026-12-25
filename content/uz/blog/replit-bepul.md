@@ -70,7 +70,7 @@ Hujjatlarda referal va promo kreditlar tilga olingan, ularning amal qilish mudda
 
 ## Level Marketing tajribasi: bepul sinov bilan nimani tekshirish kerak
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis. Biznes egasiga maslahatimiz: ichki vositani «yasay oladimi» deb emas, «ishlata olamizmi» deb tekshiring. Kim arizani kiritadi, kim har kuni ko‘radi, mijozga kim va qachon qo‘ng‘iroq qiladi?
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis. Biznes egasiga maslahatimiz: ichki vositani «yasay oladimi» deb emas, «ishlata olamizmi» deb tekshiring. Kim arizani kiritadi, kim har kuni ko‘radi, mijozga kim va qachon qo‘ng‘iroq qiladi?
 
 Arizaga 30 daqiqa ichida javob berish bizning o‘lchovimiz. Jadval shu tezlikni bermasa, chiroyli ko‘rinishi foyda qilmaydi. O‘zimizning CRM’da AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi: avtomatlashtirishdan eng ko‘p foyda aynan shunday takrorlanadigan ishda.
 

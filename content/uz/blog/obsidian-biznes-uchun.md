@@ -94,7 +94,7 @@ Litsenziyasiz faqat Sync bilan $144 ≈ 1 800 000 so‘m. Sync’siz, fayllarni 
 
 ## Level Marketing tajribasi: bilimni jamoa bilan ishlaydigan qoidaga aylantirish
 
-Qaydlar ilovasi o‘zi samara bermaydi: foyda uni to‘ldirish va ishlatish odatidan keladi. Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan. Shu tajribadan marketing bilimlari bazasi uchun 3 ta qoida aytamiz.
+Qaydlar ilovasi o‘zi samara bermaydi: foyda uni to‘ldirish va ishlatish odatidan keladi. Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan. Shu tajribadan marketing bilimlari bazasi uchun 3 ta qoida aytamiz.
 
 Birinchisi: qoidani raqam bilan yozing. Biz o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Natijada video uzunligi va hook bo‘yicha qoidalar paydo bo‘ldi. Siz ham qaydga “fikr” emas, “kuzatuv + raqam” yozing: nima sinaldi, natija nima bo‘ldi.
 

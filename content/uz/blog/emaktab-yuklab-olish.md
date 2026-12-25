@@ -66,7 +66,7 @@ PRO yil bo‘yi kerak bo‘lsa, yillik tarif oylikdan arzon: 12 oy × 20 000 = 2
 
 ## Level Marketing tajribasi: maktab ota-onalarga qanday yordam beradi
 
-Biz Toshkentdagi marketing agentligimiz, ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, bepul sinov darsi taklifi arizani bir necha barobar arzonlashtiradi.
+Biz Toshkentdagi marketing agentlikmiz, ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, bepul sinov darsi taklifi arizani bir necha barobar arzonlashtiradi.
 
 Xususiy maktab yoki to‘garakka amaliy maslahat: ota-onalar guruhiga bitta qisqa xabar yuboring — qaysi ilova, rasmiy do‘kon havolasi, login kimdan olinadi. Havolani fayl sifatida tashlamang, faqat do‘kon manzilini bering. Shunda «qaysi APK?» degan savollar kamayadi va administrator vaqti yangi arizalarga qoladi. Javob tezligi ham muhim: qabul haqida so‘ragan ota-onaga 30 daqiqada javob bering. Qabul reklamangizni tekshirib berishimiz uchun [bepul auditga ariza qoldiring](/ariza/).
 

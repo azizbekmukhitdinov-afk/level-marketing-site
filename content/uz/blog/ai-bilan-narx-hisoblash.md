@@ -50,7 +50,7 @@ Hisobni kalkulyatorda bir marta qayta tekshiring va raqobatchi narxlarini AI dan
 
 ## Level Marketing tajribasi: narxga reklama xarajatini qo‘shish
 
-Biz Toshkentdagi 25 dan ortiq mutaxassisdan iborat marketing agentligimiz va 30 dan ortiq brend bilan ishlaymiz. Narx hisobida ko‘pincha mijoz topish xarajati tushib qoladi. Uni alohida qator qiling: reklama arizasi narxi ÷ arizadan xaridga o‘tish ulushi.
+Biz Toshkentdagi 25 dan ortiq mutaxassisdan iborat marketing agentlikmiz va 30 dan ortiq brend bilan ishlaymiz. Narx hisobida ko‘pincha mijoz topish xarajati tushib qoladi. Uni alohida qator qiling: reklama arizasi narxi ÷ arizadan xaridga o‘tish ulushi.
 
 Meta reklama kabinetlarimizda lid shakli arizasining o‘rtacha narxi mebel va interyerda 4,39 dollar, lekin farq katta: tayyor mebel va matraslarda 0,2–3 dollar, interyer dizaynida eng qimmat. Shartli hisob: ariza 3 dollar bo‘lib, har 10 arizadan bittasi xarid qilsa, bitta mijoz 30 dollarlik reklamaga tushadi. Arzon mahsulotda bu marjani butunlay yeb qo‘yishi mumkin, shuning uchun o‘rtacha chek va takror xaridni ham hisoblang. O‘z raqamlaringizni ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

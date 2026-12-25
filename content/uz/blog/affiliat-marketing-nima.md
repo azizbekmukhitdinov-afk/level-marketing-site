@@ -45,7 +45,7 @@ O‘quv markazida sobiq o‘quvchi o‘z promokodi orqali tanishini yozdirsa, ke
 
 ## Level Marketing tajribasi: komissiyani belgilashdan oldin
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 50 dan ortiq loyiha yuritganmiz. Hamkorga qancha to‘lashni hal qilishdan oldin o‘z kanalingizdagi lid narxini bilib olishni maslahat beramiz — bu solishtirish o‘lchovi bo‘ladi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 50 dan ortiq loyiha yuritganmiz. Hamkorga qancha to‘lashni hal qilishdan oldin o‘z kanalingizdagi lid narxini bilib olishni maslahat beramiz — bu solishtirish o‘lchovi bo‘ladi.
 
 Meta lid-formalaridagi reklama kabinetlarimiz bo‘yicha o‘rtacha qiymatlar:
 

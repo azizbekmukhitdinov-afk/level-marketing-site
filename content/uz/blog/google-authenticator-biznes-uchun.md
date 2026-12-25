@@ -112,7 +112,7 @@ Aniq xulosa: yakka foydalanuvchiga ilova yetarli; ko‘p kishi kirishi kerak bo�
 
 ## Level Marketing tajribasi: reklama kabinetining kaliti kimda bo‘lishi kerak
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Shu hajmda bitta oddiy narsa aniq: kirish masalasi reklama natijasiga to‘g‘ridan-to‘g‘ri ta’sir qiladi.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Shu hajmda bitta oddiy narsa aniq: kirish masalasi reklama natijasiga to‘g‘ridan-to‘g‘ri ta’sir qiladi.
 
 Kabinetga kira olmay qolgan kunda reklama ham, lidlar ham to‘xtaydi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi): ta’limda $1,59, klinika va tibbiyotda $0,49, B2B va ishlab chiqarishda $1,89. Bu reklama raqamlari, sotuv emas. Shartli hisob: kuniga $30 byudjet bilan bir kunlik to‘xtash taxminan shuncha lidni yo‘qotish degani.
 

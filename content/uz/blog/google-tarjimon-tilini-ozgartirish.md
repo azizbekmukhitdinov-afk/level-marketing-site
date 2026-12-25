@@ -78,7 +78,7 @@ Jonli tarjimaning (Live translate) **Conversation** rejimida suhbatdoshlar navba
 
 ## Level Marketing tajribasi: tayyor javoblar tarjimondan yaxshi
 
-Biz Toshkentdagi marketing agentligimiz va 30 dan ortiq brend bizga ishonadi. Arizaga 30 daqiqa ichida javob berishni amaliyot qilganmiz. Shu tezlik uchun sotuvchi har xabarda tilni almashtirib o‘tirmasligi kerak.
+Biz Toshkentdagi marketing agentlikmiz va 30 dan ortiq brend bizga ishonadi. Arizaga 30 daqiqa ichida javob berishni amaliyot qilganmiz. Shu tezlik uchun sotuvchi har xabarda tilni almashtirib o‘tirmasligi kerak.
 
 Maslahatimiz: eng ko‘p so‘raladigan savollarga o‘zbekcha va ruscha javoblarni oldindan yozib, shu tilni yaxshi biladigan xodimga tekshirtiring. Tarjimonni kutilmagan xabarni tushunishga qoldiring. Mijozga yuborishdan oldin narx, sana va manzilni asl matn bilan solishtiring.
 

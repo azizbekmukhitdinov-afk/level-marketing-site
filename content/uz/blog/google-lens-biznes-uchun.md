@@ -95,7 +95,7 @@ Shartli misol: do‘konda 30 ta tovar rasmi bor. Har birini rasm bo‘yicha qidi
 
 ## Level Marketing tajribasi: foto va javob tezligi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, ushlab turish va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shundan kelib chiqqan. Tovar sotuvchiga maslahat oddiy: tovarni birinchi kadrdan aniq ko‘rsating. Toza, o‘qiladigan surat reklamaga ham, Lens orqali qidiruvga ham yordam beradi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, ushlab turish va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shundan kelib chiqqan. Tovar sotuvchiga maslahat oddiy: tovarni birinchi kadrdan aniq ko‘rsating. Toza, o‘qiladigan surat reklamaga ham, Lens orqali qidiruvga ham yordam beradi.
 
 Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
 

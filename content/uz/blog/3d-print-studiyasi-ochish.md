@@ -57,7 +57,7 @@ Detal 60 000 so‘mga sotilsa, har biridan 31 600 so‘m qoladi. Narxni faqat gr
 
 ## Level Marketing tajribasi: kichik ishlab chiqarish mijozni qayerdan oladi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. 3D print studiyasiga eng yaqin tajribamiz B2B va ishlab chiqarish yo‘nalishida: unda 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu yo‘nalishda lid-formadan kelgan bitta lid o‘rtacha $1,89, hududlarda $1,33, Toshkentda $2,18. Bu reklama raqami, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. 3D print studiyasiga eng yaqin tajribamiz B2B va ishlab chiqarish yo‘nalishida: unda 10 dan ortiq loyiha bor. Meta reklama kabinetlarimiz bo‘yicha bu yo‘nalishda lid-formadan kelgan bitta lid o‘rtacha $1,89, hududlarda $1,33, Toshkentda $2,18. Bu reklama raqami, sotuv emas.
 
 Bundan studiya uchun ikki xulosa. Birinchisi, B2B mijoz uchun shakl to‘ldirishdan ko‘ra qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi: ustaxona egasi detal rasmini darrov tushuntirmoqchi bo‘ladi. Ikkinchisi, reklamada printerning o‘zini emas, «singan detal — tayyor nusxa» ko‘rinishidagi oldin va keyin kadrlarini ko‘rsating. Murojaatga 30 daqiqa ichida javob berishni qoida qiling, chunki detal sinib qolgan odam bir vaqtda bir nechta joyga yozadi. Reklama byudjeti va auditoriyani tekshirishni xohlasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

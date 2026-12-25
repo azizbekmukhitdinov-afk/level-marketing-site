@@ -95,7 +95,7 @@ Yana qo‘shimcha: ariza formasiga «Bizni qayerdan topdingiz?» savolini qo‘s
 
 ## Level Marketing tajribasi: Telegram auditoriya va viloyat arizasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Telegram biz uchun alohida yo‘nalish: [onlayn kurslar keysimizda](/blog/keys-onlayn-kurs-telegram-auditoriya/) reklama orqali Telegram’da noldan 35 000 va 25 000 obunachilik auditoriyalar yig‘ilgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Telegram biz uchun alohida yo‘nalish: [onlayn kurslar keysimizda](/blog/keys-onlayn-kurs-telegram-auditoriya/) reklama orqali Telegram’da noldan 35 000 va 25 000 obunachilik auditoriyalar yig‘ilgan.
 
 Telegram kanallaridan sotuvga olib kelish haqida shaxsiy qoidalarimiz:
 

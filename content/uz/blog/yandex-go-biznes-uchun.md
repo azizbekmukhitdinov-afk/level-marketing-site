@@ -79,7 +79,7 @@ Rad etish (10%) yetkazish va reklama xarajatini bekorga sarflatadi: har 10 buyur
 
 ## Level Marketing tajribasi: yetkazish narxi va lid narxi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Onlayn va oflayn do‘konlar bilan ishlaganimizda bir maslahat: lid narxi bilan yonma-yon yetkazish va rad etishni ham hisoblang.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Onlayn va oflayn do‘konlar bilan ishlaganimizda bir maslahat: lid narxi bilan yonma-yon yetkazish va rad etishni ham hisoblang.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi) elektronika va asbob-uskuna do‘konlarida $0,39, mebel va interyerda $4,39 — o‘n barobar farq. Qoida shunday: lid arzon bo‘lgan sohada (elektronika) asosiy yo‘qotish reklamada emas, rad etilgan va yetkazilgan buyurtmada; lid qimmat sohada (mebel) yetkazish narxi tovar narxiga nisbatan kichik, asosiy xarajat — lidning o‘zi.
 

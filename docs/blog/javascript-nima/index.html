@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript nima: qayerda ishlatiladi va qanday o‘rganiladi — Level Marketing</title>
+<meta name="description" content="JavaScript nima: veb-sahifani jonlantiradigan dasturlash tili. HTML va CSS’dan farqi, misol kod, qayerda ishlatilishi va noldan o‘rganish rejasi.">
+<link rel="canonical" href="https://levelm.uz/blog/javascript-nima/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/javascript-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-javascript/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-javascript/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/javascript-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="JavaScript nima: qayerda ishlatiladi va qanday o‘rganiladi — Level Marketing">
+<meta property="og:description" content="JavaScript nima: veb-sahifani jonlantiradigan dasturlash tili. HTML va CSS’dan farqi, misol kod, qayerda ishlatilishi va noldan o‘rganish rejasi.">
+<meta property="og:url" content="https://levelm.uz/blog/javascript-nima/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "JavaScript nima: qayerda ishlatiladi va qanday o‘rganiladi", "description": "JavaScript nima: veb-sahifani jonlantiradigan dasturlash tili. HTML va CSS’dan farqi, misol kod, qayerda ishlatilishi va noldan o‘rganish rejasi.", "image": "https://levelm.uz/covers/uz-javascript-nima.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/javascript-nima/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/javascript-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-javascript/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-javascript/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>JavaScript nima: qayerda ishlatiladi va qanday o‘rganiladi</h1>
+  <p class="meta">25 dekabr 2026 · 4 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-javascript-nima.svg" alt="JavaScript nima: qayerda ishlatiladi va qanday o‘rganiladi" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#html-va-cssdan-farqi">HTML va CSS’dan farqi</a></li><li><a href="#qayerda-ishlatiladi">Qayerda ishlatiladi</a></li><li><a href="#misol-kod-narx-kalkulyatori">Misol kod: narx kalkulyatori</a></li><li><a href="#kop-uchraydigan-boshlangich-xatolar">Ko‘p uchraydigan boshlang‘ich xatolar</a></li><li><a href="#level-marketing-tajribasi-saytdagi-kichik-skript-va-lid">Level Marketing tajribasi: saytdagi kichik skript va lid</a></li><li><a href="#noldan-qanday-organiladi">Noldan qanday o‘rganiladi</a></li><li><a href="#biznes-egasi-uchun-buyurtma-qanday-beriladi">Biznes egasi uchun: buyurtma qanday beriladi</a></li><li><a href="#kuchli-va-zaif-tomonlari">Kuchli va zaif tomonlari</a></li><li><a href="#misol-sahifadagi-matnni-ozgartirish">Misol: sahifadagi matnni o‘zgartirish</a></li><li><a href="#frontend-backend-va-freymvorklar">Frontend, backend va freymvorklar</a></li><li><a href="#sayt-tezligi-va-xavfsizlik">Sayt tezligi va xavfsizlik</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>JavaScript — bu veb-sahifani interaktiv qiladigan dasturlash tili. Tugma bosilganda oyna ochiladi, formadagi xato darhol ko‘rsatiladi, narx hisoblanadi — bularning hammasi odatda JavaScript bilan yoziladi. U barcha zamonaviy brauzerlarda o‘rnatishsiz ishlaydi, serverda esa Node.js kabi muhitlar orqali qo‘llanadi.</p>
+<h2 id="html-va-cssdan-farqi">HTML va CSS’dan farqi</h2>
+<p>Uch texnologiya bir-birini to‘ldiradi. HTML sahifaning tuzilmasini, CSS ko‘rinishini, JavaScript esa xatti-harakatini belgilaydi.</p>
+<div class="table"><table><thead><tr><th>Texnologiya</th><th>Nima qiladi</th><th>Misol</th></tr></thead><tbody><tr><td>HTML</td><td>tuzilma</td><td>sarlavha, forma, tugma</td></tr><tr><td>CSS</td><td>ko‘rinish</td><td>rang, o‘lcham, joylashuv</td></tr><tr><td>JavaScript</td><td>harakat</td><td>bosilganda hisoblash, tekshirish</td></tr></tbody></table></div>
+<p>Java bilan adashtirmang: nomlari o‘xshash bo‘lsa ham, bular alohida tillar. Tilning standarti ECMAScript deb ataladi, amaliy ma’lumotnoma sifatida <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">MDN hujjatlari</a> qulay.</p>
+<h2 id="qayerda-ishlatiladi">Qayerda ishlatiladi</h2>
+<ul><li>Saytdagi forma, menyu, galereya va kalkulyator.</li><li>Veb-ilovalar: kabinet, onlayn-do‘kon savati, chat.</li><li>Server qismi va API (Node.js).</li><li>Telegram Mini App kabi messenjer ichidagi ilovalar.</li><li>Analitika: sahifadagi voqealarni o‘lchash kodi.</li></ul>
+<h2 id="misol-kod-narx-kalkulyatori">Misol kod: narx kalkulyatori</h2>
+<p>Shartli misol: do‘kon yetkazib berish narxini hisoblaydi. Xarid 500 000 so‘mdan oshsa, yetkazish bepul, aks holda 30 000 so‘m.</p>
+<p>``<code> function total(sum) { const delivery = sum &gt;= 500000 ? 0 : 30000; return sum + delivery; } console.log(total(420000)); // 450000 console.log(total(650000)); // 650000 </code>``</p>
+<p>Brauzerda dasturchi konsolini ochib, shu kodni sinab ko‘rish mumkin. Shart, funksiya va natijani chiqarish — boshlang‘ich uch tushuncha shu yerda.</p>
+<h2 id="kop-uchraydigan-boshlangich-xatolar">Ko‘p uchraydigan boshlang‘ich xatolar</h2>
+<p>Yangi boshlovchilar ko‘pincha matn va sonni qo‘shib yuboradi: formadan kelgan qiymat matn bo‘lgani uchun 2 va 3 qo‘shilganda 23 chiqishi mumkin. Qiymatni avval songa aylantiring. Ikkinchi xato — xatolik xabarini o‘qimaslik: brauzer konsoli qaysi qatorda muammo borligini ko‘rsatadi. Uchinchisi — tayyor kodni tushunmasdan ko‘chirish.</p>
+<h2 id="level-marketing-tajribasi-saytdagi-kichik-skript-va-lid">Level Marketing tajribasi: saytdagi kichik skript va lid</h2>
+<p>Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor: target, SMM, video va analitika. Reklama kabinetlarimiz bo‘yicha lid narxi nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida o‘rtacha 0,39 dollar, ko‘chmas mulk va qurilishda 2,02 dollar. Bu lid-forma reklamasi raqamlari, sotuv emas.</p>
+<p>Amaliy xulosa: lid qimmat bo‘lgan joyda saytdagi har bir yo‘qotish ham qimmatga tushadi. Shuning uchun maslahatimiz — formadagi skriptni telefonda o‘zingiz sinab ko‘ring: raqam noto‘g‘ri kiritilsa tushunarli xabar chiqadimi, yuborilgandan keyin tasdiq ko‘rinadimi, ariza menejerga yetib boradimi. Biz o‘z ishimizda lidga 30 daqiqa ichida javob berishni maqsad qilamiz, lekin ariza yo‘lda yo‘qolsa, tez javob ham yordam bermaydi. Sayt va reklama zanjirini <a href="/ariza/">bepul auditda</a> birga ko‘rib chiqamiz.</p>
+<h2 id="noldan-qanday-organiladi">Noldan qanday o‘rganiladi</h2>
+<ol><li>HTML va CSS asoslarini tushuning.</li><li>O‘zgaruvchi, shart, sikl, funksiya va massivni mashq qiling.</li><li>Sahifadagi elementlarni o‘zgartirishni (DOM) o‘rganing.</li><li>Uch kichik loyiha qiling: hisoblagich, vazifalar ro‘yxati, forma tekshiruvi.</li><li>Serverdan ma’lumot olish (fetch) va Git bilan tanishing.</li><li>Shundan keyingina React kabi kutubxonaga o‘ting.</li></ol>
+<p>Har kuni yarim soat kod yozish dam olish kunidagi uzun darsdan foydaliroq. Boshqa tillar bilan taqqoslash uchun <a href="/blog/dasturlash-tillari-nima/">dasturlash tillari haqidagi maqola</a> va <a href="/blog/python-nima/">Python</a> sahifasiga qarang.</p>
+<h2 id="biznes-egasi-uchun-buyurtma-qanday-beriladi">Biznes egasi uchun: buyurtma qanday beriladi</h2>
+<p>Dasturchiga “saytga JavaScript qo‘shing” demang, vazifani yozing. Namuna topshiriq:</p>
+<div class="table"><table><thead><tr><th>Band</th><th>Shartli misol</th></tr></thead><tbody><tr><td>Vazifa</td><td>ta’mirlash narxini taxminiy hisoblagich</td></tr><tr><td>Kiritiladi</td><td>xona maydoni, ish turi</td></tr><tr><td>Natija</td><td>narx oralig‘i va ariza tugmasi</td></tr><tr><td>Tekshiruv</td><td>telefonda 3 xil ekran, noto‘g‘ri qiymat</td></tr><tr><td>Egalik</td><td>kod va domen kompaniyada</td></tr></tbody></table></div>
+<p>Sayt yo‘q bo‘lsa, avval <a href="/blog/sayt-yasash/">konstruktor yoki dasturchi tanlovini</a> o‘ylab oling: oddiy vizitkaga alohida kod shart emas.</p>
+<h2 id="kuchli-va-zaif-tomonlari">Kuchli va zaif tomonlari</h2>
+<p>Kuchli tomoni: hamma brauzerda ishlaydi, jamiyati katta, bitta til bilan sahifa ham, server ham yoziladi. Zaif tomoni: tur xatolari kech bilinadi, shuning uchun yirik loyihalarda TypeScript qo‘llanadi; ortiqcha skriptlar sahifani sekinlashtiradi, ayniqsa mobil internetda.</p>
+<h2 id="misol-sahifadagi-matnni-ozgartirish">Misol: sahifadagi matnni o‘zgartirish</h2>
+<p>JavaScript sahifadagi elementni topib, uning mazmunini almashtira oladi. Shartli misol: foydalanuvchi maydonga xona maydonini yozadi, tugmani bosadi va taxminiy narxni ko‘radi. Buning uchun uch ish bajariladi: maydondagi qiymatni o‘qish, uni narxga ko‘paytirish va natijani ekranga yozish.</p>
+<p>``<code> const area = 40; const pricePerMeter = 250000; const total = area * pricePerMeter; console.log(total); // 10000000 </code>``</p>
+<p>Bu yerda 40 kvadrat metr va metriga 250 000 so‘m (shartli) 10 000 000 so‘mni beradi. Haqiqiy saytda hisob taxminiy ekanini yozib qo‘ying, aks holda mijoz uni yakuniy narx deb o‘ylaydi.</p>
+<h2 id="frontend-backend-va-freymvorklar">Frontend, backend va freymvorklar</h2>
+<div class="table"><table><thead><tr><th>Yo‘nalish</th><th>Nima qiladi</th><th>Tanilgan vositalar</th></tr></thead><tbody><tr><td>Frontend</td><td>foydalanuvchi ko‘radigan qism</td><td>React, Vue</td></tr><tr><td>Backend</td><td>server, ma’lumotlar, API</td><td>Node.js</td></tr><tr><td>Mobil</td><td>ilova</td><td>React Native</td></tr></tbody></table></div>
+<p>Freymvork — tayyor tuzilma va qoidalar to‘plami. U katta loyihada vaqt tejaydi, ammo asoslarni bilmasdan boshlansa, xatoni topish qiyin bo‘ladi. Avval oddiy JavaScript bilan bir-ikki kichik loyiha qiling.</p>
+<h2 id="sayt-tezligi-va-xavfsizlik">Sayt tezligi va xavfsizlik</h2>
+<p>Har qo‘shilgan skript sahifani og‘irlashtiradi. Keraksiz kengaytma va hisoblagichlarni olib tashlang, sahifani mobil internetda sinang. Foydalanuvchi kiritgan ma’lumotni faqat brauzerda tekshirish yetarli emas: server ham qayta tekshirishi kerak. Maxfiy kalitlarni sahifa kodiga yozmang, chunki uni har kim ko‘ra oladi. Tashqi kutubxonani faqat rasmiy manbadan ulang.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="javascript-bepulmi">JavaScript bepulmi?</h3>
+<p>Ha. Til ochiq standartga asoslangan, brauzer va matn muharriri yetarli.</p>
+<h3 id="javascript-va-java-bir-xilmi">JavaScript va Java bir xilmi?</h3>
+<p>Yo‘q. Ular sintaksisi, qo‘llanishi va ishga tushishi bilan farqlanadi.</p>
+<h3 id="organish-uchun-kuchli-matematika-kerakmi">O‘rganish uchun kuchli matematika kerakmi?</h3>
+<p>Veb-ishlar uchun maktab darajasi va mantiqiy fikrlash odatda yetadi.</p>
+<h3 id="saytda-javascript-ochirilsa-nima-boladi">Saytda JavaScript o‘chirilsa nima bo‘ladi?</h3>
+<p>Matn ko‘rinishi mumkin, lekin kalkulyator, savat va ayrim formalar ishlamaydi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>JavaScript — vebning harakat tili. Kichik kalkulyator yoki forma tekshiruvidan boshlang. Saytingizdan ariza kam kelayotgan bo‘lsa, bepul auditga yoziling.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/dasturlash-tillari-nima/">Dasturlash tillari nima: turlari va qaysi birini tanlash</a></li><li><a href="/blog/python-nima/">Python nima: nima uchun ishlatiladi va qanday o‘rganiladi</a></li><li><a href="/blog/sayt-yasash/">Biznes uchun sayt yasash: konstruktor, AI yoki dasturchi</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/vibe-coding-nima/">
+  <span class="thumb"><img src="/covers/uz-vibe-coding-nima.svg" alt="Vibe coding nima: ma’nosi, vositalari va misol" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 25 dekabr 2026 · 5 daqiqa o‘qish</span>
+  <h3>Vibe coding nima: ma’nosi, vositalari va misol</h3>
+  <p>Vibe coding nima: atama qayerdan chiqqan, oddiy dasturlashdan farqi, qanday vositalar bor, tayyor topshiriq namunasi va natijani tekshirish ro‘yxati.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/python-nima/">
+  <span class="thumb"><img src="/covers/uz-python-nima.svg" alt="Python nima: nima uchun ishlatiladi va qanday o‘rganiladi" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 25 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Python nima: nima uchun ishlatiladi va qanday o‘rganiladi</h3>
+  <p>Python nima: o‘qilishi oson, umumiy maqsadli dasturlash tili. Qayerda ishlatiladi, misol kod, o‘rganish rejasi va biznesda avtomatlashtirish imkoniyati.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/frontend-va-backend-nima/">
+  <span class="thumb"><img src="/covers/uz-frontend-va-backend-nima.svg" alt="Frontend va backend nima: farqi, texnologiyalar va narx" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 25 dekabr 2026 · 5 daqiqa o‘qish</span>
+  <h3>Frontend va backend nima: farqi, texnologiyalar va narx</h3>
+  <p>Frontend va backend nima: saytning ko‘rinadigan va ko‘rinmas qismi. Texnologiyalari, farqi jadvalda, full stack va buyurtma berishda savollar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

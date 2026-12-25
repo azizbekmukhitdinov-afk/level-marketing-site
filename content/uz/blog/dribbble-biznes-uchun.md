@@ -66,7 +66,7 @@ Shot — begona ish va huquqlar dizaynerga tegishli. Uni logotip yoki saytingizg
 
 ## Level Marketing tajribasi: dizayn briftan boshlanadi
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz: 50 dan ortiq loyiha va 30+ brend. Jarayonimiz olti qadamdan iborat va birinchisi — brif va mijozning A nuqtasi: biznes hozir qayerda va qayerga kelishi kerak. Qolgan hamma narsa (strategiya, kontent, ishga tushirish, optimallashtirish, hisobot) shu javobga quriladi, shuning uchun dizaynerga yozilgan brif ham shu mantiq bilan bo‘lsa, hammaning vaqtini tejaydi.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha va 30+ brend. Jarayonimiz olti qadamdan iborat va birinchisi — brif va mijozning A nuqtasi: biznes hozir qayerda va qayerga kelishi kerak. Qolgan hamma narsa (strategiya, kontent, ishga tushirish, optimallashtirish, hisobot) shu javobga quriladi, shuning uchun dizaynerga yozilgan brif ham shu mantiq bilan bo‘lsa, hammaning vaqtini tejaydi.
 
 Referens yig‘ish uchun bu nimani anglatadi. Referenslar «qanday ko‘rinishi kerak» savoliga javob beradi, brif esa «kim uchun» va «nimaga erishish kerak»ga ham javob berishi shart. Dizayn maqsadini raqam yoki harakat bilan yozing: haftasiga qo‘ng‘iroqlar, forma arizalari, tanilgan qadoqdagi mahsulot javonda. Meta reklama kabinetlarimiz bo‘yicha lid-forma lidi o‘rtacha ta’limda taxminan $1,59, tibbiyotda $0,49, mebel va interyerda $4,39, ko‘chmas mulk va qurilishda $2,02 turadi. Bular reklama raqamlari, sotuv emas, lekin reklama lendingi dizayni va shourum dizayni nega turli byudjetli turli vazifalar ekanini tushuntiradi.
 

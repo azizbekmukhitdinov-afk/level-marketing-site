@@ -54,7 +54,7 @@ Formula: **lid narxi = reklama xarajati ÷ kvizni oxirigacha to‘ldirib kontakt
 
 ## Level Marketing tajribasi: savol sifati va tez javob
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, Meta lid-forma reklamalarida katta tajribaga egamiz: 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. Kabinetlarimiz bo‘yicha mebel va interyerda o‘rtacha lid narxi 4,39 dollar, interyer dizayn esa eng qimmati. Qimmat nishalarda qiziquvchini oldindan saralash, ya’ni yaxshi savollar, sotuvchi vaqtini tejaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, Meta lid-forma reklamalarida katta tajribaga egamiz: 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. Kabinetlarimiz bo‘yicha mebel va interyerda o‘rtacha lid narxi 4,39 dollar, interyer dizayn esa eng qimmati. Qimmat nishalarda qiziquvchini oldindan saralash, ya’ni yaxshi savollar, sotuvchi vaqtini tejaydi.
 
 Maslahatimiz: kvizni ishga tushirishdan oldin javoblar qayerga tushishini va kim, qancha vaqtda qo‘ng‘iroq qilishini yozing; biz lidga 30 daqiqada javob berishga harakat qilamiz. Qo‘ng‘iroqda savollarni qayta so‘ramang — odam allaqachon javob bergan. Sizga mos kviz savollarini [bepul auditda](/ariza/) birga tuzamiz. Sinovni kichik byudjet bilan boshlab, ariza sifatini haftada bir ko‘rib boring va savollarni shunga qarab o‘zgartiring.
 

@@ -48,7 +48,7 @@ Shartli misol: telefon raqami “+998” siz kelsa, ssenariy uni to‘g‘rilash
 
 ## Level Marketing tajribasi: avtomatika javobni almashtirmaydi
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni eslatadi va qo‘ng‘iroqlar sifatini tekshiradi.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni eslatadi va qo‘ng‘iroqlar sifatini tekshiradi.
 
 Tajribamizdan qoida: ariza jadvalga tushib qolmasin, darhol odamga yetsin. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid ta’limda $1,59, klinikalarda $0,49, mebel va interyerda $4,39. Lid qimmat bo‘lgan sari yo‘qotish ham qimmat. Avtomatlashtirish kechikishni ko‘rsatadi, javob berish esa menejer ishi — biz 30 daqiqalik me’yorni ushlaymiz. Lidlar yo‘lini tekshirtirish uchun [bepul audit arizasi](/ariza/) yuboring.
 

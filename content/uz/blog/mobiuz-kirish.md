@@ -54,7 +54,7 @@ Balans tugab qolsa-yu gaplashish kerak bo‘lsa, «Menga qo‘ng‘iroq qil» xi
 
 ## Level Marketing tajribasi: sotuv raqami nazorat ostida
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyiha bajarganmiz. Reklama yaxshi ishlasa ham, raqam bloklansa, balans tugasa yoki kiruvchi qo‘ng‘iroqlar yo‘naltirilgan bo‘lsa, lid yo‘qoladi. Reklamadan kelgan murojaatga biz 30 daqiqa ichida javob beramiz, bizning CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyiha bajarganmiz. Reklama yaxshi ishlasa ham, raqam bloklansa, balans tugasa yoki kiruvchi qo‘ng‘iroqlar yo‘naltirilgan bo‘lsa, lid yo‘qoladi. Reklamadan kelgan murojaatga biz 30 daqiqa ichida javob beramiz, bizning CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Qoida: e’londagi raqam kompaniya nomiga rasmiylashtirilsin, ilovaga bitta mas’ul kirsin, haftada bir marta balans, paket va yoqilgan xizmatlar tekshirilsin, *151# bilan begona raqamlar yo‘qligi ko‘rilsin. E’londagi messenjerlar shu raqamda ishlayotganini va yo‘naltirish ishdan ketgan xodimga bormayotganini ham tekshiring. Haftada bir marta boshqa telefondan o‘z raqamingizga sinov qo‘ng‘irog‘i qiling: muammoni mijozdan oldin topasiz. Reklama va javob tartibini birga tekshirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

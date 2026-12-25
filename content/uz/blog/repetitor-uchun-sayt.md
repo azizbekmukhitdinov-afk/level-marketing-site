@@ -82,7 +82,7 @@ Til: sahifaning o‘zbekcha va ruscha versiyasini qiling. Toshkentda ota-onalarn
 
 ## Level Marketing tajribasi: ta’lim sohasida sayt va ariza
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha hamda reklama kabinetlarida $600 000 dan ortiq byudjet bilan ish tutganmiz. Ta’lim yo‘nalishida 25+ loyihamiz bor. Meta lid-forma reklamalari bo‘yicha reklama kabinetlarimizdan olingan o‘rtacha ko‘rsatkichlar (bu sotuv emas, reklama raqamlari):
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha hamda reklama kabinetlarida $600 000 dan ortiq byudjet bilan ish tutganmiz. Ta’lim yo‘nalishida 25+ loyihamiz bor. Meta lid-forma reklamalari bo‘yicha reklama kabinetlarimizdan olingan o‘rtacha ko‘rsatkichlar (bu sotuv emas, reklama raqamlari):
 
 | Ko‘rsatkich | Ta’lim, o‘rtacha |
 |---|---|

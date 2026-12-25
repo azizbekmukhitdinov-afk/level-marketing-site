@@ -61,7 +61,7 @@ Meta AI sizga nima uchun kerak? Agar maqsad post g‘oyasi yoki rasm bo‘yicha 
 
 ## Level Marketing tajribasi: biznes uchun eng muhim akkaunt
 
-Biz Toshkentdagi marketing agentligimiz. Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz, portfelimizda 50 dan ortiq loyiha bor. Meta AI’ga kirish Facebook yoki Instagram akkauntingiz bilan bog‘lanadi, reklama ham o‘sha akkauntlarga bog‘liq. Demak, “Meta AI” nomli shubhali APK’ga parol berish faqat chatni emas, sahifa va reklama kabinetini ham xavfga qo‘yadi.
+Biz Toshkentdagi marketing agentlikmiz. Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz, portfelimizda 50 dan ortiq loyiha bor. Meta AI’ga kirish Facebook yoki Instagram akkauntingiz bilan bog‘lanadi, reklama ham o‘sha akkauntlarga bog‘liq. Demak, “Meta AI” nomli shubhali APK’ga parol berish faqat chatni emas, sahifa va reklama kabinetini ham xavfga qo‘yadi.
 
 Amaliy tartib: faqat rasmiy do‘kondan o‘rnating, ikki bosqichli himoyani yoqing, sinovni shaxsiy emas, mas’ul xodim aniq bo‘lgan akkauntda qiling. Ta’lim nishasida kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan 1,59 dollar; akkaunt bloklansa, shu lidlar oqimi to‘xtaydi. Reklama tizimingizni tekshirish uchun [bepul auditga yoziling](/ariza/).
 

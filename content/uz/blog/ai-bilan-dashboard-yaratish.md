@@ -63,7 +63,7 @@ Bu yerda zaif joy — arizalarning 60% sifatsizligi. Qaror: shaklga byudjet yoki
 
 ## Level Marketing tajribasi: panelda nimaga qaraymiz
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz. Ish jarayonimiz olti bosqichdan iborat: brif, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot; oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Shundan kelib chiqqan maslahatimiz: dashboardda har ko‘rsatkich yonida reja ustuni bo‘lsin. Faktning o‘zi yaxshi yoki yomonligini aytmaydi.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz. Ish jarayonimiz olti bosqichdan iborat: brif, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot; oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Shundan kelib chiqqan maslahatimiz: dashboardda har ko‘rsatkich yonida reja ustuni bo‘lsin. Faktning o‘zi yaxshi yoki yomonligini aytmaydi.
 
 Ikkinchi maslahat — javobsiz qolgan arizalarni alohida katakda qizil bilan ko‘rsating. O‘z CRM tizimimizda AI yordamchi qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi, o‘zimiz esa arizaga 30 daqiqa ichida javob berishga intilamiz. Kichik jadvalda ham buni oddiy filtr bilan qilish mumkin. Ko‘rsatkichlaringizni birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/). Uchinchi maslahat: panelni haftada bir marta sotuv bo‘limi bilan birga ko‘ring. Reklama va sotuv bitta raqamlarga qarasa, «lidlar sifatsiz» bahsi aniq qatorlar bo‘yicha hal bo‘ladi.
 

@@ -63,7 +63,7 @@ Tanlash qoidalari uchun [CRM nima va qaysi biri mos](/blog/crm-tanlash/) hamda a
 
 ## Level Marketing tajribasi: B2B’da CRM’gacha bo‘lgan yo‘l
 
-Biz Toshkentdagi marketing agentligimiz, 3 yil ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari). O‘zimizning CRM’imizda AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yil ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz (Meta reklama kabinetlari). O‘zimizning CRM’imizda AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid forma bilan reklama, sotuv emas):
 

@@ -77,7 +77,7 @@ Hisob bepul, ayrim kurs materiallarini ham tekin ko‘rish mumkin, sertifikat yo
 
 ## Level Marketing tajribasi: o‘qishdan oldin maqsad
 
-Biz Toshkentdagi marketing agentligimiz, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Xodimiga kurs ochib bermoqchi rahbarga aytadiganimiz: avval hisob emas, natijani belgilang.
+Biz Toshkentdagi marketing agentlikmiz, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Xodimiga kurs ochib bermoqchi rahbarga aytadiganimiz: avval hisob emas, natijani belgilang.
 
 Shartli reja: bir xodim, bitta kurs, 6 hafta, oxirida ishda qo‘llangan bitta natija, masalan yangi reklama hisoboti jadvali. Bizda har bir loyiha nuqta A’ni aniqlashdan boshlanadi va hisobot bilan tugaydi, o‘qishda ham shu mantiq foyda beradi: boshlang‘ich daraja yozilmasa, o‘sishni o‘lchab bo‘lmaydi. Qaysi ko‘nikma sizga eng ko‘p sotuv keltirishini aniqlashda yordam kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

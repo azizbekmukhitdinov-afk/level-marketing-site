@@ -63,7 +63,7 @@ Post-editing qoidasi: tahrirlovchi manba matnni ham o‘qishi shart. Faqat tarji
 
 ## Level Marketing tajribasi: mashina qoralama beradi, javobgarlik odamda
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Tarjima bizning asosiy xizmatimiz emas, lekin AI bilan kundalik ishlaymiz. Eng yaxshi misol — o‘z reklama videolarimizni o‘rganishimiz: taxminan 3 000 ta videoni matnga aylantirib, hook rate, hold rate va lid narxi bilan solishtirdik. Bu ishning ko‘p qismi mashina matn berishi, tahlil va xulosa esa odamda ekanini ko‘rsatdi. Tarjimaga ham shu qoida mos: mashina qoralama beradi, qaror va javobgarlik odamda.
 

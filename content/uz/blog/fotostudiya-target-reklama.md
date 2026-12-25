@@ -76,7 +76,7 @@ Hook qoidalari va davomiylik — [Reels uchun hooklar](/blog/reels-uchun-hooklar
 
 ## Level Marketing tajribasi: bo‘sh soatni reklamaga aylantirish
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz, 50 dan ortiq loyihamiz bor va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Fotostudiya nishasi bo‘yicha alohida lid narxi raqamini keltirmaymiz — bunday raqam bizda yo‘q, boshqa nishaning raqamini bu yerga ko‘chirish esa halollik emas.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz, 50 dan ortiq loyihamiz bor va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Fotostudiya nishasi bo‘yicha alohida lid narxi raqamini keltirmaymiz — bunday raqam bizda yo‘q, boshqa nishaning raqamini bu yerga ko‘chirish esa halollik emas.
 
 Nimani aniq aytamiz: lid-forma orqali ishlaydigan har qanday xizmat biznesida natijani lid narxi emas, so‘rovga javob tezligi hal qiladi. Biz lidga 30 daqiqa ichida javob berishni standart qilganmiz. Studiyada bu qoida o‘ta muhim: «bo‘sh soat bor-yo‘qligi» savoliga 2 soatdan keyin javob olgan fotograf boshqa studiyani band qilib bo‘lgan bo‘ladi.
 

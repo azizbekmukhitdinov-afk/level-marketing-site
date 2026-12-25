@@ -78,7 +78,7 @@ Qaysi vositani tanlash haqida [ChatGPT’dan foydalanish](/blog/chatgpt-dan-foyd
 
 ## Level Marketing tajribasi: raqamlarni qaror qilish uchun o‘qish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti bor. Shu yillarda rahbarlar bilan bir xil savolni ko‘p eshitdik: «Raqam ko‘p, qaror qayerda?»
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti bor. Shu yillarda rahbarlar bilan bir xil savolni ko‘p eshitdik: «Raqam ko‘p, qaror qayerda?»
 
 Bizda bu savolga javob oddiy tartib: har oy hisobotni mijozning ofisida shaxsan taqdim etamiz, reja va fakt yonma-yon turadi. Shu tartib AI dayjestga ham mos: AI rejaning o‘zini emas, **farqni** ko‘rsatishi kerak. Prompt ichida har doim «reja / fakt / farq» ustunlarini bering.
 

@@ -52,7 +52,7 @@ Har bir post oldingisiga bir bo‘lak qo‘shsin, aks holda odam zerikadi. Teleg
 
 ## Level Marketing tajribasi: tizerda hook hal qiladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 50 dan ortiq loyihada ishlaganmiz. 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate va ushlab qolishni solishtirganmiz — boshlang‘ich soniyalar va uzunlik bo‘yicha qoidalarimiz shu ma’lumotdan. Reels’ni 48 soatda tayyorlaymiz, shu bois bir haftalik tizer seriyasini shoshmasdan suratga olish mumkin.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz va 50 dan ortiq loyihada ishlaganmiz. 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate va ushlab qolishni solishtirganmiz — boshlang‘ich soniyalar va uzunlik bo‘yicha qoidalarimiz shu ma’lumotdan. Reels’ni 48 soatda tayyorlaymiz, shu bois bir haftalik tizer seriyasini shoshmasdan suratga olish mumkin.
 
 Tizer uchun maslahat: sirni videoning birinchi soniyasida bering, izohni oxirida emas, o‘rtasida boshlang. “Nima ekan?” degan savol hosil bo‘lsa-yu, hech narsa ko‘rinmasa, odam o‘tkazib yuboradi. Har bir rolik o‘z-o‘zicha ham tushunarli bo‘lsin, chunki hamma butun seriyani ko‘rmaydi. Ochilish yoki yangi mahsulot rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz. Har bir rolikdan keyin izohlarni o‘qib chiqing: odamlar nimani taxmin qilsa, e’londa aynan shunga javob bering.
 

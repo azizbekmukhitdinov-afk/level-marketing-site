@@ -47,7 +47,7 @@ Rasmiy e’lonlarni faqat tashkilotning o‘z sayti yoki rasmiy kanalidan tekshi
 
 ## Level Marketing tajribasi: maqsad va hisobot
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz; jamoamizda 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyihada qatnashganmiz. Grant bermaymiz va grant arizasi yozish xizmatini taklif qilmaymiz, ammo ishimizdagi bir mantiq grant loyihasiga juda o‘xshaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz; jamoamizda 25 dan ortiq mutaxassis ishlaydi va 50 dan ortiq loyihada qatnashganmiz. Grant bermaymiz va grant arizasi yozish xizmatini taklif qilmaymiz, ammo ishimizdagi bir mantiq grant loyihasiga juda o‘xshaydi.
 
 Har bir loyihamiz olti bosqichdan o‘tadi: brif va «A nuqta», reja bilan strategiya, kontent, ishga tushirish, optimallashtirish va hisobot bilan «B nuqta». Grant arizasida ham xuddi shu savollar beriladi: hozir qayerdasiz, qayerga bormoqchisiz, qaysi ko‘rsatkich bilan isbotlaysiz.
 

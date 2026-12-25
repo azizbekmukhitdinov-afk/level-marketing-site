@@ -66,7 +66,7 @@ Birinchi yarim yilda arzonroq chiqadi, lekin bitta shart bor: kimdir ilovani qo�
 
 ## Level Marketing tajribasi: ichki vosita yasashdan oldin nimani hal qilish kerak
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Ichki vosita yasashni o‘ylayotgan egaga o‘z amaliyotimizdan uchta xulosa:
 

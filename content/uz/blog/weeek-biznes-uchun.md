@@ -82,7 +82,7 @@ Plus va Profi orasidagi farq 19 200 ₽: bu maxfiy loyihalar va cheksiz voronkal
 
 ## Level Marketing tajribasi: kichik jamoada yo‘qotiladigan narsa vazifa emas, lid
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 30 dan ortiq brend ishonadi, $600 000 dan ortiq reklama byudjetini boshqarganmiz. WEEEK kabi tizimni tanlashdan oldin kichik jamoa uchun bitta muhim narsani yodda tuting: tizim xodimni o‘zgartirmaydi, qoidasiz doska faqat chiroyli ro‘yxat bo‘lib qoladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 30 dan ortiq brend ishonadi, $600 000 dan ortiq reklama byudjetini boshqarganmiz. WEEEK kabi tizimni tanlashdan oldin kichik jamoa uchun bitta muhim narsani yodda tuting: tizim xodimni o‘zgartirmaydi, qoidasiz doska faqat chiroyli ro‘yxat bo‘lib qoladi.
 
 Lidlar bo‘yicha amaliy qoida: reklamadan kelgan so‘rovga 30 daqiqa ichida javob bering. Voronkada “Yangi” bosqichi uchun muddat belgilang va har ertalab 30 daqiqadan eski kartochkalarni ko‘ring. Reklama pulini lid uchun to‘laysiz, javob kechiksa shu pul yo‘qoladi.
 

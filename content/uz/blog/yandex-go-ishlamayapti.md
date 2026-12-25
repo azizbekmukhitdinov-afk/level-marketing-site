@@ -73,7 +73,7 @@ Umumiy uzilish haqida Yandex Go uchun alohida rasmiy holat sahifasi topmadik. Te
 
 ## Level Marketing tajribasi: yetkazib berishda zaxira yo‘l
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. Kuryer orqali buyurtma yuboradigan do‘kon yoki oshxonaga maslahatimiz: bitta ilovaga bog‘lanmang. Yandex Go ochilmasa, kim va qanday yo‘l bilan yetkazib berishini oldindan yozing, mijozga kechikishni darhol ayting.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik. Kuryer orqali buyurtma yuboradigan do‘kon yoki oshxonaga maslahatimiz: bitta ilovaga bog‘lanmang. Yandex Go ochilmasa, kim va qanday yo‘l bilan yetkazib berishini oldindan yozing, mijozga kechikishni darhol ayting.
 
 Amalda quyidagicha qiling: har buyurtma uchun mijozning telefoni va manzilini o‘zingizning jadvalingizda saqlang, ilova tarixiga tayanmang. Operator almashsa yoki telefon ishlamay qolsa, buyurtma yo‘qolmaydi. Xodimga ham qisqa ko‘rsatma bering: ilova ochilmasa, kimga xabar beradi, mijozga nima deydi va buyurtmani qaysi yo‘l bilan jo‘natadi. Bir sahifalik qog‘oz shoshilinch paytda uzoq tushuntirishdan foydaliroq. Reklamadan kelgan odam uchun yetkazib berish muddati taklifning bir qismi. Biz lidga 30 daqiqada javob berishni o‘zimizga qoida qilganmiz, shuning uchun kuryer muammosida ham mijozni javobsiz qoldirmaslikni maslahat beramiz. Buyurtma va yetkazish jarayoningizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

@@ -52,7 +52,7 @@ Yakuniy summani arizada ko‘ring. Misol: ikki farzandi imtihonga tayyorlanayotg
 
 ## Level Marketing tajribasi: o‘quv markazi uchun sessiya kalendari
 
-Biz Toshkentdagi marketing agentligimiz, ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, til maktablarida esa odatda $2–4. Bu lid-forma reklamasining raqami, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, ta’lim yo‘nalishida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha ta’limda lid narxi o‘rtacha $1,59, til maktablarida esa odatda $2–4. Bu lid-forma reklamasining raqami, sotuv emas.
 
 Multilevel kurslari uchun amaliy maslahat: reklamani sessiya kalendariga bog‘lang. Ro‘yxat ochilgan kuni «yozildingizmi?» degan eslatma, imtihondan bir oy oldin esa mock test taklifi chiqsin. Bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi. Arizaga 30 daqiqada javob bering: ro‘yxat yopilishi yaqin odam kutmaydi. Qabul reklamangizni tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

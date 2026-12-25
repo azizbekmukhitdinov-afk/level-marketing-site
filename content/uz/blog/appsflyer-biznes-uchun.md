@@ -55,7 +55,7 @@ Narx sahifasida Enterprise uchun «AI insights», Deep Linking Suite ichida «AI
 
 ## Level Marketing tajribasi: reklamadan oldin B nuqtani yozing
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz; asoschi marketingda 6 yildan beri. 25+ mutaxassis, 50+ loyiha va 600 000 dollardan ortiq reklama byudjeti — hammasi Meta reklama kabinetlarida. Ish tartibimiz olti qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shu tartibdan ilova egasi uchun to‘g‘ridan-to‘g‘ri maslahat chiqadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; asoschi marketingda 6 yildan beri. 25+ mutaxassis, 50+ loyiha va 600 000 dollardan ortiq reklama byudjeti — hammasi Meta reklama kabinetlarida. Ish tartibimiz olti qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Shu tartibdan ilova egasi uchun to‘g‘ridan-to‘g‘ri maslahat chiqadi.
 
 Birinchi: reklamani yoqishdan oldin B nuqtani bitta hodisa bilan yozing — «birinchi to‘lov» yoki «birinchi buyurtma». Hodisa aniq bo‘lmasa, attribution xizmati ham, hisobot ham faqat o‘rnatish sonini ko‘rsatadi, bu esa biznes uchun kerakli raqam emas. Dasturchi hodisani qo‘shmaguncha katta byudjet bilan boshlamang, avval kichik sinov o‘tkazing.
 

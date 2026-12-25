@@ -113,7 +113,7 @@ Natijani “konversiya” bilan emas, bosqichma-bosqich o‘lchang: avval javob 
 
 ## Level Marketing tajribasi: lid pul turadi, javobsiz lid esa yo‘qotish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 30+ brend ishonadi va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Arizaga 30 daqiqa ichida javob berishni standart qilganmiz. Bizning CRM’imizdagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 30+ brend ishonadi va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Arizaga 30 daqiqa ichida javob berishni standart qilganmiz. Bizning CRM’imizdagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatadi.
 
 Bundan kelib chiqadigan qoida: **AI birinchi javobni tezlashtiradi, qo‘ng‘iroqni esa baribir odam qiladi, eslatma esa ikkalasini bog‘laydi.**
 

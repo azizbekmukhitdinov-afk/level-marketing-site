@@ -61,7 +61,7 @@ Har kuni kirsangiz, yo‘lni qisqartiring. Android’da Chrome’da sahifani och
 
 ## Level Marketing tajribasi: tarjima tarixi ham mijoz ma’lumoti
 
-Biz Toshkentdagi marketing agentligimiz va 30 dan ortiq brend bizga ishonadi. Matnlar bilan bir necha kishi ishlaydigan har qanday jamoaga maslahat: ish kompyuterida tarjimonga kirsangiz, tarixda nima qolayotganini biling.
+Biz Toshkentdagi marketing agentlikmiz va 30 dan ortiq brend bizga ishonadi. Matnlar bilan bir necha kishi ishlaydigan har qanday jamoaga maslahat: ish kompyuterida tarjimonga kirsangiz, tarixda nima qolayotganini biling.
 
 Mijoz ismi, telefon raqami yoki shartnoma bandini tarjima qilish kerak bo‘lsa, shaxsiy qismini olib tashlab qo‘ying. Umumiy kompyuterda akkauntdan chiqing. Xodim shaxsiy akkaunti bilan ishlasa, kompaniyaning tayyor iboralari u bilan birga ketadi: ko‘p ishlatiladigan javoblarni umumiy jadvalda saqlang.
 

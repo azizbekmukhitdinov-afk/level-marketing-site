@@ -50,7 +50,7 @@ Oylik doimiy xarajat 25 million so‘m va bir qabuldan o‘rtacha 70 000 so‘m 
 
 ## Level Marketing tajribasi: yangi xizmatni tanitish
 
-Biz Toshkentdagi marketing agentligimiz: 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Veterinariya bo‘yicha ishonchli lid narxi ma’lumotimiz yo‘q, shuning uchun raqam aytmaymiz. O‘zimiz ishlatadigan tartib esa bor: kampaniyani 6 bosqichda quramiz — boshlang‘ich holat, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot.
+Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Veterinariya bo‘yicha ishonchli lid narxi ma’lumotimiz yo‘q, shuning uchun raqam aytmaymiz. O‘zimiz ishlatadigan tartib esa bor: kampaniyani 6 bosqichda quramiz — boshlang‘ich holat, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot.
 
 Klinika uchun maslahat: kichik byudjet bilan bitta xizmat (masalan, emlash) va yaqin atrof auditoriyasidan boshlang, arizalar va kelganlarni alohida sanang. Video-rolikda shifokor va toza qabul xonasini ko‘rsatish ishonch beradi. Biz o‘z loyihalarimizda Reelsni 48 soatda tayyorlash va lidga 30 daqiqada javob berishni maqsad qilamiz. Rejani [bepul audit](/ariza/) orqali muhokama qilish mumkin.
 

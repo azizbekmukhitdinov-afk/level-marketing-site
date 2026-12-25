@@ -101,7 +101,7 @@ Hech narsani va’da qilib bo‘lmaydi. Soliq va to‘lov bo‘yicha qaror qabul
 
 ## Level Marketing tajribasi: onlayn savdo va CPA hisobi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz.
 
 Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi $0,39; muddatli to‘lov (bo‘lib to‘lash) bilan u $0,16–0,47 gacha tushadi. Bundan amaliy xulosa: CPA dasturidagi komissiya sizning o‘z reklamangizdagi buyurtma narxidan qimmat bo‘lmasligi kerak, aks holda hamkor kanali o‘zingiz yurgizadigan targetdan qimmatroq bo‘ladi. Shuning uchun avval o‘z narxingizni biling, so‘ng komissiya foizini belgilang.
 

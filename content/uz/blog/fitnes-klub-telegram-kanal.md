@@ -57,7 +57,7 @@ Har postda bitta harakat bo‘lsin: «Yozilish», «Jadvalni ko‘rish», «Savo
 
 ## Level Marketing tajribasi: kanal — yangi a’zo emas, qaytish uchun
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihani yuritganmiz va reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Shu tajribadan fitnes klublar uchun uch xulosa chiqaramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihani yuritganmiz va reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Shu tajribadan fitnes klublar uchun uch xulosa chiqaramiz.
 
 **Birinchi: javob tezligi sotuvni hal qiladi.** Bizda qoida bor: lidga 30 daqiqa ichida javob beriladi. Sinov mashg‘ulotga yozilgan odam bir soatdan keyin boshqa klubga yozishi mumkin. Shuning uchun kanaldagi «Sinov mashg‘uloti» tugmasi ortida kimdir telefonni kuzatib o‘tirishi shart.
 

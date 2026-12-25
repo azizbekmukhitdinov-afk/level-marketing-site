@@ -94,7 +94,7 @@ Haftasiga 4,5 soat — bitta kishining yarim ish kuni. Shuni florist bilan bo‘
 
 ## Level Marketing tajribasi: reja to‘g‘ri bo‘lsa, kontent o‘zi ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Gul savdosi bo‘yicha alohida raqamlarimiz yo‘q, shuning uchun gul do‘konlarining reklama narxini yozmaymiz. Lekin kontent-reja bo‘yicha o‘z tajribamizdan nimani aytishimiz mumkin.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Gul savdosi bo‘yicha alohida raqamlarimiz yo‘q, shuning uchun gul do‘konlarining reklama narxini yozmaymiz. Lekin kontent-reja bo‘yicha o‘z tajribamizdan nimani aytishimiz mumkin.
 
 Birinchisi, video uzunligi va ilk so‘zlar. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, ushlab turish va lid narxini taqqosladik. Shundan chiqqan qoida: videoning boshidagi 3 soniyada natija ko‘rinishi kerak. Gul uchun bu — tayyor buketning yaqin plani va narx, “salom, biz…” bilan boshlangan kirish emas.
 

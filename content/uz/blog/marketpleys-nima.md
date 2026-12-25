@@ -107,7 +107,7 @@ Usulning kengaytirilgan ko‘rinishi [marketpleys unit-ekonomikasi](/blog/market
 
 ## Level Marketing tajribasi: trafik qayerdan olinadi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Bu raqamlar marketpleys ichidagi reklama haqida emas, lekin o‘z kanallaringizni rejalashtirishda foydali.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Bu raqamlar marketpleys ichidagi reklama haqida emas, lekin o‘z kanallaringizni rejalashtirishda foydali.
 
 Reklama kabinetlarimiz bo‘yicha lid forma reklamasida o‘rtacha lid narxi nishaga qarab keskin farq qiladi:
 

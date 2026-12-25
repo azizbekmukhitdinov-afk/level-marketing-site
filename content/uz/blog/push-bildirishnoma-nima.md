@@ -44,7 +44,7 @@ Qisqa yozing: telefon ekrani matnni kesib tashlaydi. Sarlavhaga eng muhim so‘z
 
 ## Level Marketing tajribasi: xabar javobsiz qolmasin
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Mijoz bilan aloqada bizning muhim qoidamiz — tez javob: lidga 30 daqiqa ichida javob berishga harakat qilamiz, o‘z CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan arizalar haqida jamoaga eslatadi. Ya’ni bildirishnomani biz avvalo ichki ish vositasi sifatida qadrlaymiz.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Mijoz bilan aloqada bizning muhim qoidamiz — tez javob: lidga 30 daqiqa ichida javob berishga harakat qilamiz, o‘z CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan arizalar haqida jamoaga eslatadi. Ya’ni bildirishnomani biz avvalo ichki ish vositasi sifatida qadrlaymiz.
 
 Sizga maslahat: push’ni reklama kanali sifatida ishga tushirishdan oldin undan xizmat uchun foydalaning — buyurtma, yozuv va to‘lov holati. Odam bu xabarlarni foydali deb bilsa, keyingi taklifni ham o‘chirib yubormaydi. Reklamadan kelgan arizani kim va qachon qabul qilishi ham shu rejaga kiradi. Bu yo‘lni [bepul auditda](/ariza/) birga ko‘rib chiqamiz. Har bir xabar uchun mas’ul odam va javob muddatini yozib qo‘ysangiz, reklamaga ketgan pul bekorga yo‘qolmaydi.
 

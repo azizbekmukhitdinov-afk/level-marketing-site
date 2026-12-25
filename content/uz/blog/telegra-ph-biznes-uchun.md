@@ -72,7 +72,7 @@ Telegraph sahifasi ochiq: havolani olgan har kim o‘qiy oladi, havolani bilmayd
 
 ## Level Marketing tajribasi: uzun matnni lidga aylantirish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan Telegraph kabi vositalarga amaliy qoida chiqadi: sahifa qanchalik chiroyli bo‘lmasin, uning vazifasi — odamni arizaga olib borish.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan Telegraph kabi vositalarga amaliy qoida chiqadi: sahifa qanchalik chiroyli bo‘lmasin, uning vazifasi — odamni arizaga olib borish.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari) sohaga qarab keskin farq qiladi:
 

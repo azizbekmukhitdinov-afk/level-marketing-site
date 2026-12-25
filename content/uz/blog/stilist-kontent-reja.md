@@ -84,7 +84,7 @@ Davomiylik haqida: [Reels davomiyligi](/blog/reels-davomiyligi/); telefon bilan 
 
 ## Level Marketing tajribasi: stilist kontenti nimaga asoslanishi kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Ekspertlar va shaxsiy brendlar uchun ham ishlaganmiz — [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida bu ish ochiq yozilgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Ekspertlar va shaxsiy brendlar uchun ham ishlaganmiz — [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida bu ish ochiq yozilgan.
 
 Xizmat ko‘rsatuvchi mutaxassisning odatiy muammosi: u o‘zini ko‘rsatadi, lekin xizmat nima ekanini va qancha turishini aytmaydi. Stilist kontent rejasida buni ikki yo‘l bilan tuzating: har haftada bitta post xizmat tarkibi va narxi haqida bo‘lsin, bitta post esa konsultatsiya qanday o‘tishini ko‘rsatsin.
 

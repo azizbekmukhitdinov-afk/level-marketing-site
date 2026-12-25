@@ -55,7 +55,7 @@ Asosiy farq — MChJda ulush, AJda aksiya bor, AJning boshqaruvi va hisoboti esa
 
 ## Level Marketing tajribasi: ishlab chiqaruvchi jamiyatga mijoz qayerdan keladi
 
-Biz — Toshkentdagi 3 yillik marketing agentligimiz, 50 dan ortiq loyiha bilan ishlaganmiz. Aksiyadorlik jamiyatlari ko‘pincha ishlab chiqarish va B2B sohasida faoliyat yuritadi, shuning uchun reklama kabinetlarimizdagi shu yo‘nalish raqamlari foydali: ishlab chiqarish va B2B bo‘yicha Meta lid-formalarida o‘rtacha ariza narxi $1,89 atrofida. Hududlarda u $1,33, Toshkentda $2,18 bo‘lgan. Bu sotuv emas, faqat reklama arizasining narxi.
+Biz — Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyiha bilan ishlaganmiz. Aksiyadorlik jamiyatlari ko‘pincha ishlab chiqarish va B2B sohasida faoliyat yuritadi, shuning uchun reklama kabinetlarimizdagi shu yo‘nalish raqamlari foydali: ishlab chiqarish va B2B bo‘yicha Meta lid-formalarida o‘rtacha ariza narxi $1,89 atrofida. Hududlarda u $1,33, Toshkentda $2,18 bo‘lgan. Bu sotuv emas, faqat reklama arizasining narxi.
 
 Bundan maslahatimiz: ulgurji mahsulot sotsangiz, auditoriyani faqat poytaxt bilan cheklamang, viloyatlarni alohida guruh qilib sinang va natijani solishtiring. B2B mijoz shakl to‘ldirishdan ko‘ra qo‘ng‘iroq qilishni afzal ko‘rishi mumkin, shu sababli qo‘ng‘iroq tugmali variantni ham sinab ko‘ring. Ulgurji savdoga misol sifatida [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) bor. Kanallaringizni tekshirib olishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

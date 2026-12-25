@@ -107,7 +107,7 @@ Eng qisqa yo‘l: taxminan 3 hafta + Google tekshiruvi. Xarajat: akkaunt $25 ≈
 
 ## Level Marketing tajribasi: ilovadan oldin tester va lidni qayerdan olasiz
 
-Biz — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ilova bo‘yicha qaror biznes uchun marketing savoli: yuklab oluvchilarni qayerdan olasiz.
+Biz — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ilova bo‘yicha qaror biznes uchun marketing savoli: yuklab oluvchilarni qayerdan olasiz.
 
 Elektronika va asboblar do‘konlari bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi (lid-forma reklamasi) $0,39, bo‘lib to‘lash taklif qilinsa, $0,16–0,47. Bu reklama raqami, sotuv emas. Shartli hisob: ilova testiga 30 kishini yozdirish uchun, har biri bir lid deb, taxminan $12 reklama xarajati bo‘ladi. Ya’ni 12 testerni yig‘ish tashkiliy ish, katta byudjet emas.
 

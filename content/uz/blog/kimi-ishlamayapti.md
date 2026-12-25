@@ -69,7 +69,7 @@ Status sahifasi toza bo‘lsa, muammo qayerdaligini uch qadamda ajrating. Avval 
 
 ## Level Marketing tajribasi: bitta vositaga bog‘lanib qolmaslik
 
-Biz Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reels’ni 48 soatda topshiramiz, shuning uchun muddatli ishda har qanday AI xizmatining to‘xtashi mumkinligini hisobga olish kerak, deb o‘ylaymiz.
+Biz Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reels’ni 48 soatda topshiramiz, shuning uchun muddatli ishda har qanday AI xizmatining to‘xtashi mumkinligini hisobga olish kerak, deb o‘ylaymiz.
 
 Amaliy tartib: promptlar va manba fayllarni Kimi ichida emas, jamoa papkasida saqlang; muhim vazifa uchun zaxira vosita belgilang; yakuniy matnni odam tekshirsin. Mijozlarning shaxsiy ma’lumotini zaxira xizmatga ham yuklamang. Zaxira vositani muammo chiqqan kuni emas, oldindan sinang: bitta haqiqiy vazifani ikkala xizmatga bering va natijani solishtiring. Shunda uzilish paytida xodim nimani ochishini va qaysi promptni ishlatishini biladi. Marketing jarayoningizni ko‘rib chiqishimizni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

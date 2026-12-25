@@ -40,7 +40,7 @@ Saytdan olgan bo‘lsangiz: profil rasmi → **Plans and Billing** → tarif →
 
 ## Level Marketing tajribasi: litsenziyani lid bilan solishtiring
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida o‘rtacha lid narxi $1,59 (lid shakli reklamasi, sotuv emas). Demak, yillik to‘lovda Pro’ning bir oyi ($14,16) taxminan 9 ta lid narxiga teng.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida o‘rtacha lid narxi $1,59 (lid shakli reklamasi, sotuv emas). Demak, yillik to‘lovda Pro’ning bir oyi ($14,16) taxminan 9 ta lid narxiga teng.
 
 Amaliy qoida: avval bitta odam uchun litsenziya oling va bir oyda nechta uchrashuv 40 daqiqadan oshganini yozing. Bir-ikki marta bo‘lsa, Basic yetadi; har hafta uzilsa, Pro o‘zini oqlaydi. Yana bir narsani eslang: lidga 30 daqiqa ichida javob berish me’yorimiz bor. Uchrashuv vositasi qimmat yoki arzon bo‘lishidan qat’i nazar, mijoz havolani tez olsa, natija yaxshilanadi. Shuning uchun pulni avval tez javobga, keyin qo‘shimcha funksiyalarga sarflang. Jarayoningizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -75,7 +75,7 @@ Har bir xatoning davosi oddiy: shaxsiy kirish huquqi, ro‘yxat va choraklik tek
 
 ## Level Marketing tajribasi: kabinetda hamma uchun himoya
 
-Biz Toshkentdagi Level Marketing agentligimiz, 30 dan ortiq brend bilan ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetiga bir necha odam kiradi: egasi, targetolog, ba’zan pudratchi. Zanjir eng zaif akkaunt qadar kuchli, shuning uchun himoyani faqat egasida emas, hammada yoqishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 30 dan ortiq brend bilan ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetiga bir necha odam kiradi: egasi, targetolog, ba’zan pudratchi. Zanjir eng zaif akkaunt qadar kuchli, shuning uchun himoyani faqat egasida emas, hammada yoqishni maslahat beramiz.
 
 Yana tavsiya: ikkinchi administratorni belgilang va zaxira kodlarni kompaniya saqlasin. Xodim telefonini yo‘qotsa, ish to‘xtamaydi. Kirish huquqlari tartibini [bepul auditda ko‘rib chiqamiz](/ariza/).
 

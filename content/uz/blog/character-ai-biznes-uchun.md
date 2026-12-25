@@ -86,7 +86,7 @@ Shartli misol (haqiqiy mijoz emas): klinikaga kuniga 200 ta xabar keladi. Ularni
 
 ## Level Marketing tajribasi: personaj emas, javob tezligi
 
-Biz — Toshkentdagi Level Marketing agentligimiz, bozorda 3 yildan beri ishlaymiz. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida esa 600 000 $ dan ortiq byudjetni boshqarganmiz. Quyida keltiriladigan raqamlar reklamaga tegishli, sotuvga emas.
+Biz — Toshkentdagi Level Marketing agentlikmiz, bozorda 3 yildan beri ishlaymiz. Jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida esa 600 000 $ dan ortiq byudjetni boshqarganmiz. Quyida keltiriladigan raqamlar reklamaga tegishli, sotuvga emas.
 
 Brend ovozi haqidagi savolga biz reklamadan javob beramiz. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate va hold rate’ni solishtirganmiz: odamlar “qiziqarli personaj”ga emas, birinchi soniyalarda o‘z muammosiga javob topilgan joyda to‘xtaydi. Shuning uchun personaj ishlatsangiz ham, uning vazifasi bitta bo‘lsin: mijoz savoliga aniq javob.
 

@@ -55,7 +55,7 @@ Talabalar uchun [GitHub Student Developer Pack](https://education.github.com/pac
 
 ## Level Marketing tajribasi: bepul degani mas’uliyatsiz degani emas
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Bitta maslahatimiz bor: sayt yoki bot arzon bo‘lsa ham, uni kim tuzatishi oldindan ma’lum bo‘lishi kerak.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Bitta maslahatimiz bor: sayt yoki bot arzon bo‘lsa ham, uni kim tuzatishi oldindan ma’lum bo‘lishi kerak.
 
 Kod bepul akkauntda tursa, uch savolga javob yozib qo‘ying: akkaunt qaysi pochtaga ochilgan, tiklash kodlari kimda, dasturchi ketsa kim kiradi. Reklama yoqilgan paytda forma ishlamay qolsa, har bir soat yo‘qotilgan murojaat demak. Arizaga 30 daqiqada javob berishni maqsad qilgan bo‘lsangiz, avval ariza yetib kelayotganini har kuni bir sinov bilan tekshiring. Saytingizdagi ariza yo‘lini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

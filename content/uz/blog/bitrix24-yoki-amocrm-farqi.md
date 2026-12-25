@@ -36,7 +36,7 @@ Dastur tanlashdan avval qog‘ozda ariza yo‘lini chizing: qayerdan keladi, kim
 
 ## Level Marketing tajribasi: CRM javob tezligini ko‘rsatishi kerak
 
-Biz Toshkentdagi 3 yoshli agentligimiz, 30 dan ortiq brend bizga ishonadi. O‘z CRM’imizda sun’iy intellekt yordamchisi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Biz Toshkentdagi 3 yoshli agentlikmiz, 30 dan ortiq brend bizga ishonadi. O‘z CRM’imizda sun’iy intellekt yordamchisi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Shuning uchun tavsiyamiz: CRM tanlashda chiroyli oynadan ko‘ra, javobsiz qolgan arizani ko‘rsata olishiga qarang. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid ta’limda $1,59, B2B va ishlab chiqarishda $1,89 — har bir unutilgan ariza to‘g‘ridan-to‘g‘ri yo‘qotilgan pul. Sotuv jarayoningizni ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

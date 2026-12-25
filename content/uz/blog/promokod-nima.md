@@ -57,7 +57,7 @@ Buyurtma 30% oshsa ham, foyda biroz kamaydi: kod kamida 134 ta buyurtma keltirsa
 
 ## Level Marketing tajribasi: kod va manbani o‘lchash
 
-Biz Toshkentdagi marketing agentligimiz; loyihalarimiz soni 50 dan oshgan. Ish tartibimizda mijozga hisobot oyiga bir marta uning ofisida shaxsan taqdim etiladi, arizaga 30 daqiqa ichida javob berish qoidasi bor. O‘z CRMimizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan sun’iy intellekt yordamchisi ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz; loyihalarimiz soni 50 dan oshgan. Ish tartibimizda mijozga hisobot oyiga bir marta uning ofisida shaxsan taqdim etiladi, arizaga 30 daqiqa ichida javob berish qoidasi bor. O‘z CRMimizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni eslatadigan sun’iy intellekt yordamchisi ishlaydi.
 
 Maslahatimiz: har bir bloger, kanal va reklama guruhi uchun alohida kod bering va uni CRMdagi arizaga yozib qo‘ying. Kodni ko‘pchilik ishlatmasligi mumkin, shuning uchun [UTM-belgilar](/blog/utm-belgilar/) bilan birga o‘lchang. Kanallarni hisoblash tizimini o‘rnatishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/). Kod shartlarini savdo xodimlari ham yoddan bilsa, mijoz savoliga javob kechikmaydi. Kod kiritilmagan arizalarni ham manba maydoniga belgilab boring.
 

@@ -27,7 +27,7 @@ Zamonaviy tizimlar javobni til modeli yordamida tuzadi, shuning uchun suhbat erk
 
 ## Ovozli assistent turlari
 
-- Shaxsiy yordamchi: telefondagi Siri, Google yordamchisi, Alisa kabi xizmatlar.
+- Shaxsiy yordamchi: telefondagi Siri, Gemini (Android’da Google Assistant o‘rnini egallamoqda), Alisa kabi xizmatlar.
 - Umumiy AI suhbatdosh: masalan [ChatGPT ovozli rejimi](/blog/chatgpt-ovozli-rejim/) yoki [Gemini Live](/blog/gemini-live-biznes-uchun/).
 - Telefon operatori (ovozli bot): kompaniya raqamiga kelgan qo‘ng‘iroqqa javob beradi.
 - Qurilma ichidagi boshqaruv: mashina, televizor, aqlli uy.
@@ -63,7 +63,7 @@ Birinchi gapning o‘zida avtomat ekanini aytish halollik talabi. Yozib olinsa, 
 
 ## Level Marketing tajribasi: qo‘ng‘iroq yo‘qolmasin
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Qo‘ng‘iroq bilan ishlashda o‘z CRM tizimimizdagi AI yordamchi sotuv suhbatlarining sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni jamoaga eslatadi. Ya’ni sun’iy intellekt biz uchun avvalo nazoratchi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi. Qo‘ng‘iroq bilan ishlashda o‘z CRM tizimimizdagi AI yordamchi sotuv suhbatlarining sifatini tekshiradi va qo‘ng‘iroq qilinmagan arizalarni jamoaga eslatadi. Ya’ni sun’iy intellekt biz uchun avvalo nazoratchi.
 
 Reklama kabinetlarimizdan bir kuzatuv: B2B sohasida ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Qo‘ng‘iroq ko‘paysa, javobsiz qolganlari ham ko‘payadi. Shuning uchun ovozli bot haqida o‘ylashdan oldin oddiy hisob qiling: haftada nechta qo‘ng‘iroqqa javob berilmadi va ularning qaysi qismi soddaligicha takrorlanadi. Biz arizaga 30 daqiqada javob berishni me’yor qilganmiz va sizga ham o‘z muddatingizni yozib qo‘yishni maslahat beramiz. Reklama va sotuv zanjirini birga ko‘rib chiqish uchun [bepul auditga](/ariza/) yoziling.
 

@@ -59,7 +59,7 @@ Arizalar kamaygan bo‘lsa ham, sotuv narxi deyarli ikki baravar pasaydi. Sababi
 
 ## Level Marketing tajribasi: reklamadan oldingi qadam
 
-Biz — Toshkentdagi marketing agentligimiz, bizga 30 dan ortiq brend ishonadi va biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu sababli ishni e’londan emas, «A nuqta»dan boshlaymiz. Jarayonimiz olti bosqichli: brif, reja va fakt strategiyasi, kontent, ishga tushirish, optimallashtirish va hisobot.
+Biz — Toshkentdagi marketing agentlikmiz, bizga 30 dan ortiq brend ishonadi va biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu sababli ishni e’londan emas, «A nuqta»dan boshlaymiz. Jarayonimiz olti bosqichli: brif, reja va fakt strategiyasi, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Tadbirkorga amaliy maslahat: birinchi so‘mni reklamaga berishdan avval uchta savolga yozma javob bering — mijoz kim, nega aynan sizdan oladi, arizaga kim va qancha vaqtda javob beradi. Biz arizaga 30 daqiqa ichida javob berish qoidasiga amal qilamiz. Kabinetlarimizda mebel va interyer bo‘yicha o‘rtacha ariza narxi taxminan 4,39 dollar chiqqan; bu reklama raqami, sotuv emas, shuning uchun uni sotuvga o‘tish foizi bilan birga o‘qish kerak. Taklifingiz tayyormi, bilmasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

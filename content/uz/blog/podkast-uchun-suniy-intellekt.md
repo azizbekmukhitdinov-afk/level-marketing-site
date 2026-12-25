@@ -65,7 +65,7 @@ O‘zbekcha nutq uchun transkripsiya sifati vositaga qarab farq qiladi. Yangi vo
 
 ## Level Marketing tajribasi: klipni nima bo‘yicha tanlash kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ziyod reklama byudjetini boshqarganmiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Podkastdan klip kesish ham aslida qisqa video ishlab chiqarish.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ziyod reklama byudjetini boshqarganmiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Podkastdan klip kesish ham aslida qisqa video ishlab chiqarish.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkriptga aylantirdik va ularni hook rate, hold rate va lid narxi bo‘yicha solishtirdik. Hook va video uzunligi haqidagi qoidalarimiz aynan shu tahlildan chiqqan. Bundan o‘quvchi uchun amaliy qoida kelib chiqadi: klipni «yoqdi» deb emas, o‘lchov bo‘yicha tanlang. Bir epizoddan 6–8 klip kesib, har birining ochilishini (birinchi soniyalar) o‘lchasangiz, keyingi epizodda qaysi ochilish ishlashini ko‘rasiz.
 

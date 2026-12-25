@@ -65,7 +65,7 @@ Chiqish niyati bilan (odam sahifani yopmoqchi bo‘lganda) bitta savol bering: �
 
 ## Level Marketing tajribasi: sayt tahlilidan oldin reklama raqamlarini bilish
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Hotjar o‘xshash vositalar haqida amaliy qoida: avval lid narxini biling, keyin sahifani tahlil qiling. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamasi, 2026-yil noyabrgacha) nishaga qarab keskin farq qiladi:
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Hotjar o‘xshash vositalar haqida amaliy qoida: avval lid narxini biling, keyin sahifani tahlil qiling. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamasi, 2026-yil noyabrgacha) nishaga qarab keskin farq qiladi:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

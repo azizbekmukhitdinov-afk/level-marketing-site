@@ -62,7 +62,7 @@ Pleyerda **Sozlamalar → Tagyozuvlar** ni oching. O‘zbek tili ro‘yxatda bo�
 
 ## Level Marketing tajribasi: biznes kanali qaysi tilda bo‘lsin
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis, Reels va videolarni 48 soatda tayyorlaymiz. Tomoshabin interfeys tilini o‘zi tanlaydi, lekin videongiz tilini siz tanlaysiz.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis, Reels va videolarni 48 soatda tayyorlaymiz. Tomoshabin interfeys tilini o‘zi tanlaydi, lekin videongiz tilini siz tanlaysiz.
 
 Maslahatimiz: bitta videoda ikki tilni aralashtirib yubormang. Mijozlaringiz qaysi tilda qo‘ng‘iroq qilishini savdo bo‘limidan so‘rang, asosiy videoni shu tilda oling, ikkinchi til uchun alohida variant va o‘qib chiqilgan tagyozuv qo‘shing. Sarlavhani tomoshabin qidiradigan so‘z bilan yozing. Qaysi tildagi reklama arzonroq ariza berishi haqida [reklama tili](/blog/reklama-tili-ozbek-yoki-rus/) maqolasini o‘qing, kanalingizni birga ko‘rib chiqish uchun esa [bepul auditga yoziling](/ariza/).
 

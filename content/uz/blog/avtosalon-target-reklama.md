@@ -58,7 +58,7 @@ Ombordagi mashina va buyurtmani aralashtirmang: ombordagi mashina tez qaror olib
 
 ## Level Marketing tajribasi: katta chekli nishada reklamadan nimani o‘rgandik
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet esa 600 000 dollardan oshgan. Avtosalonlar bo‘yicha alohida o‘rtacha lid narxini keltirmaymiz — bu nisha bo‘yicha ishonchli raqamimiz yo‘q va boshqa nishaning raqamini bu yerga ko‘chirmaymiz. Lekin jarayon va qoidalarimiz hamma nishada bir xil.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet esa 600 000 dollardan oshgan. Avtosalonlar bo‘yicha alohida o‘rtacha lid narxini keltirmaymiz — bu nisha bo‘yicha ishonchli raqamimiz yo‘q va boshqa nishaning raqamini bu yerga ko‘chirmaymiz. Lekin jarayon va qoidalarimiz hamma nishada bir xil.
 
 Birinchi qoida: reklama — jarayonning yarmi. Reklama kabinetlarimizda biz arizaga 30 daqiqa ichida javob berishni talab qilamiz, chunki katta chekli xaridda odam bir vaqtning o‘zida 3–4 ta salonga yozadi va birinchi javob bergan salon suhbatni boshqaradi. Ikkinchi qoida: bizda o‘z CRM bor, uning ichidagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi; salonda ham xuddi shunday «qo‘ng‘iroqsiz lid yo‘q» tartibi kerak.
 

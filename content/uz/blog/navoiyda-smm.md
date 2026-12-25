@@ -58,7 +58,7 @@ Reels uzunligini tanlash uchun [Reels davomiyligi](/blog/reels-davomiyligi/) maq
 
 ## Level Marketing tajribasi: sanoat shahri va B2B talab
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25+ mutaxassis, 30 dan ortiq brend, 50+ loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Navoiyda ofisimiz ham, mijozimiz ham yo‘q; quyidagilar umuman viloyatlar bo‘yicha o‘rtacha.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25+ mutaxassis, 30 dan ortiq brend, 50+ loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Navoiyda ofisimiz ham, mijozimiz ham yo‘q; quyidagilar umuman viloyatlar bo‘yicha o‘rtacha.
 
 Sanoat shahrida xaridor ikki xil bo‘ladi: oila (chakana) va korxona yoki ustaxona (B2B). Ular uchun reklama raqamlari ham farq qiladi. Kabinetlarimizdagi o‘rtacha lid narxi (lead-forma reklamasi):
 

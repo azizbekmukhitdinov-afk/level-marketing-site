@@ -77,7 +77,7 @@ Jadval shartli misol — mebel sohasi uchun.
 
 ## Level Marketing tajribasi: qaysi rolik ishlaganini raqamdan bilamiz
 
-Biz Toshkentdagi marketing agentligimiz va taxminan 3 000 ta o‘z reklama videomizni o‘rganganmiz: ovozini matnga aylantirib, hook rate (birinchi soniyalarda qolgan tomoshabin ulushi), hold rate va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Reels’ni 48 soat ichida tayyorlashga intilamiz.
+Biz Toshkentdagi marketing agentlikmiz va taxminan 3 000 ta o‘z reklama videomizni o‘rganganmiz: ovozini matnga aylantirib, hook rate (birinchi soniyalarda qolgan tomoshabin ulushi), hold rate va lid narxini solishtirdik. Hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Reels’ni 48 soat ichida tayyorlashga intilamiz.
 
 Amaliy maslahat: bitta g‘oyaga uchta boshlanish yozib, qolgan qismini bir xil qoldiring. Shunda qaysi jumla ishlaganini ko‘rasiz, taxmin qilmaysiz. Faqat ko‘rishlar sonini emas, nechta savol va ariza kelganini ham yozib boring. Sizning sohangizda nimadan boshlash kerakligini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

@@ -54,7 +54,7 @@ Narx va imkoniyatlar tez o‘zgaradi: xizmatning rasmiy sahifasidan tekshiring. 
 
 ## Level Marketing tajribasi: assistent nazorat qiladi, odam hal qiladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 25 dan ortiq mutaxassis ishlaydi. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi. Ya’ni biz uni xodim o‘rniga emas, nazorat va eslatma vositasi sifatida ishlatamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, unda 25 dan ortiq mutaxassis ishlaydi. O‘z CRM tizimimizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi. Ya’ni biz uni xodim o‘rniga emas, nazorat va eslatma vositasi sifatida ishlatamiz.
 
 Maslahatimiz: assistentni eng ko‘p vaqt yeyotgan, lekin xatoni oson ko‘rsa bo‘ladigan ishdan boshlang. Kim tekshirishini va natijani qayerda saqlashni belgilang. Mijoz bilan gaplashadigan botda “odamga ulash” tugmasi bo‘lsin, biz mijoz arizasiga 30 daqiqada javob berishga harakat qilamiz. Jarayoningizga mos variantni [bepul auditda](/ariza/) muhokama qilamiz. Sinov natijasini bir oylik davr bo‘yicha yozib borsangiz, qaysi vazifada foyda borligini taxminsiz ko‘rasiz va keyingi bosqichga ishonch bilan o‘tasiz.
 

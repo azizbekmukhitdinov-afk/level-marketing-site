@@ -48,7 +48,7 @@ Ilmiy sinov emas, amaliy tekshiruv qiling. Beshta hamkasbga ikki suhbat bering: 
 
 ## Level Marketing tajribasi: mijoz odammi deb so‘raganda
 
-Biz Toshkentdagi marketing agentligimiz; 25 dan ortiq mutaxassisimiz bor va o‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi ishlaydi. Reklamaga javoban kelgan mijoz uchun eng muhimi aniq va tez javob: bizning qoidamiz 30 daqiqa ichida.
+Biz Toshkentdagi marketing agentlikmiz; 25 dan ortiq mutaxassisimiz bor va o‘z CRM’imizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi ishlaydi. Reklamaga javoban kelgan mijoz uchun eng muhimi aniq va tez javob: bizning qoidamiz 30 daqiqa ichida.
 
 Maslahatimiz: botni odam sifatida ko‘rsatmang. «Men avtomatik yordamchiman, murakkab savolda menejerga ulayman» degan gap ishonchni saqlaydi. Tyuring testi aldashga o‘rgatmasin — biznesda muhim o‘lchov mijoz muammosi hal bo‘lganidir. Arizalar yo‘lini ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

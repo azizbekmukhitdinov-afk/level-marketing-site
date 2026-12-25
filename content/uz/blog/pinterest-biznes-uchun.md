@@ -93,7 +93,7 @@ Bu ko‘p ko‘rinmaydi, ammo pinlar ishlab turadi va yangi pin qo‘shish xaraj
 
 ## Level Marketing tajribasi: mebel va interyer vizual kanallari
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Mebel va interyer — Pinterest g‘oyalari eng ko‘p mos keladigan niche, shuning uchun shu yo‘nalishdagi raqamlarimizni keltiramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Mebel va interyer — Pinterest g‘oyalari eng ko‘p mos keladigan niche, shuning uchun shu yo‘nalishdagi raqamlarimizni keltiramiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) mebel va interyer bo‘yicha taxminan 20 000 dollar sarflangan va taxminan 4 600 ta lid olingan, o‘rtacha lid narxi 4,39 dollar. Interyer dizayni eng qimmat yo‘nalish; tayyor mebel va matraslarda lid 0,2–3 dollar oralig‘ida, Direct’ga xabar esa taxminan 1,2 dollar. Bu reklama raqamlari, sotuv emas.
 

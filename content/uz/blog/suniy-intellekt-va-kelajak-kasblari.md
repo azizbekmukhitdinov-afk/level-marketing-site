@@ -56,7 +56,7 @@ Hisobotga ko‘ra ish beruvchilar ko‘nikmalar orasida AI va katta ma’lumotla
 
 ## Level Marketing tajribasi: AI bilan ishlaganda jamoa nima qiladi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yoshdamiz, jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bilan ishlaymiz. «AI kasbni oladimi» savolini biz nazariya emas, o‘z ish kunimiz orqali ko‘ramiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yoshdamiz, jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bilan ishlaymiz. «AI kasbni oladimi» savolini biz nazariya emas, o‘z ish kunimiz orqali ko‘ramiz.
 
 Birinchi misol: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Ya’ni mashina nazorat va eslatishni oldi, lekin lid bilan gaplashish va kelishuv insonda qoldi. Bu yuqoridagi uch savollik testning aynan o‘zi: takrorlanadigan, qoidasi bor, tekshiruvi arzon ish mashinaga ketdi.
 

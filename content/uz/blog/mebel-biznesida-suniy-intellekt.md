@@ -82,7 +82,7 @@ Mijoz ismi, manzili va xona fotosini ommaviy chatga kiritishdan oldin [AI va max
 
 ## Level Marketing tajribasi: mebel va interyer bilan ishlash
 
-Biz — Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Mebel va interyer yo‘nalishida 20 dan ortiq loyiha bilan ishlaganmiz. Bu raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari), sotuv natijasi emas.
+Biz — Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Mebel va interyer yo‘nalishida 20 dan ortiq loyiha bilan ishlaganmiz. Bu raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari), sotuv natijasi emas.
 
 | Yo‘nalish | Lid-forma xarajati | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

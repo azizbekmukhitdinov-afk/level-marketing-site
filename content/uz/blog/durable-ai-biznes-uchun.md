@@ -91,7 +91,7 @@ Farq 30 ta ariza: u sayt narxidan ancha ko‘p. Demak, sayt tarifini emas, forma
 
 ## Level Marketing tajribasi: sayt reklama lidini yo‘qotmasligi kerak
 
-Reklama lidini sayt saqlab qolishi yoki yo‘qotishi mumkin. Biz Toshkentdagi marketing agentligimiz: 3 yillik tajriba, 25 dan ortiq mutaxassis va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Quyida lid-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha lid narxi; bu reklama ko‘rsatkichi, sotuv emas.
+Reklama lidini sayt saqlab qolishi yoki yo‘qotishi mumkin. Biz Toshkentdagi marketing agentlikmiz: 3 yillik tajriba, 25 dan ortiq mutaxassis va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Quyida lid-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha lid narxi; bu reklama ko‘rsatkichi, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

@@ -117,7 +117,7 @@ Bitta videodan: **Reels** (asosiy), **karusel** (video kadrlari + 5 ta xulosa), 
 
 ## Level Marketing tajribasi: reja qanday ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yilda 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz, jamoada 25 dan ortiq mutaxassis bor. Avtosalon uchun lid narxi raqamini keltirmaymiz, chunki bu nishada ishonchli ma’lumot yo‘q va boshqa nisha raqamini o‘rniga qo‘yish noto‘g‘ri.
+Biz Toshkentdagi marketing agentlikmiz: 3 yilda 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz, jamoada 25 dan ortiq mutaxassis bor. Avtosalon uchun lid narxi raqamini keltirmaymiz, chunki bu nishada ishonchli ma’lumot yo‘q va boshqa nisha raqamini o‘rniga qo‘yish noto‘g‘ri.
 
 Kontent-rejada ishlayotgan uchta qoidamiz:
 

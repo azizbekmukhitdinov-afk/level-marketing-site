@@ -34,7 +34,7 @@ AR uses the camera to detect surfaces and faces and places objects on them. A VR
 - Property: a virtual tour of a building under construction.
 - Training and safety: rehearse dangerous situations safely.
 - Museums and tourism: bring historical sites to life.
-- Advertising: Instagram filters and interactive games.
+- Advertising: interactive games and virtual try-on in the browser.
 
 ## Which to choose: a decision table
 
@@ -48,9 +48,9 @@ AR uses the camera to detect surfaces and faces and places objects on them. A VR
 
 The table only gives a direction. The final choice depends on which devices your customers use and on the budget.
 
-## A short brief for an AR filter
+## A short brief for web AR
 
-Send the developer this: "Goal: the customer sees the product in their room. Products: 5, dimensions attached. Runs on: Instagram or website. Languages: Uzbek and Russian. Button: ask for a price. Report: views and button taps." If dimensions are wrong, the model looks off in the room and the customer feels misled.
+Send the developer this: "Goal: the customer sees the product in their room. Products: 5, dimensions attached. Runs on: the website (phone browser). Languages: Uzbek and Russian. Button: ask for a price. Report: views and button taps." If dimensions are wrong, the model looks off in the room and the customer feels misled.
 
 ## From Level Marketing's experience: a problem, not a novelty
 
@@ -63,14 +63,14 @@ When comparing video with an interactive format, test both on the same audience 
 ## How to start
 
 1. Pick one question: what can the customer not see, and therefore doubts?
-2. Start simple with an AR filter or a 3D model.
+2. Start simple with web AR or a 3D model.
 3. Try it with a few customers.
 4. Set a measure: enquiries, returns, meetings attended.
 5. Expand if the result is good.
 
 ## Costing it
 
-Illustrative example: 3D models of 10 products at 500,000 so‘m each plus 3,000,000 to add them to a site or filter comes to 8,000,000 so‘m. Compare that with profit from extra sales. With a large order value, even one or two extra sales a month may repay it. Prices depend on the supplier, so get several quotes.
+Illustrative example: 3D models of 10 products at 500,000 so‘m each plus 3,000,000 to add them to a site comes to 8,000,000 so‘m. Compare that with profit from extra sales. With a large order value, even one or two extra sales a month may repay it. Prices depend on the supplier, so get several quotes.
 
 ## Limits
 
@@ -104,7 +104,7 @@ Some people feel dizzy; breaks and short sessions help.
 
 ### Is an Instagram filter AR?
 
-Yes, an object is layered over a face or background.
+Yes, an object is layered over a face or background. However, Meta shut down its Meta Spark platform on 14 January 2025, so brands and third-party creators can no longer make new Instagram filters.
 
 ### Does a small business need it?
 

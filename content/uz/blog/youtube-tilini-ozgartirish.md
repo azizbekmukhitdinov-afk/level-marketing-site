@@ -79,7 +79,7 @@ Til va joylashuv bir xil emas. **Joylashuv** tavsiyalar, trend ro‘yxatlari va 
 
 ## Level Marketing tajribasi: kanal egasi nimani tekshirsin
 
-Biz Toshkentdagi marketing agentligimiz, jamoada 25 dan ortiq mutaxassis. Maslahatimiz: kanalingizni mijoz ko‘zi bilan tekshiring. Interfeys tilini ruschaga, keyin o‘zbekchaga o‘tkazib, asosiy videolaringiz sarlavhasi va tavsifi qanday ko‘rinishini va qaysi audio yangrashini ko‘ring. Avtomatik tarjima mahsulot nomi yoki narxni buzayotgan bo‘lsa, sarlavhani o‘zingiz aniq yozing.
+Biz Toshkentdagi marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis. Maslahatimiz: kanalingizni mijoz ko‘zi bilan tekshiring. Interfeys tilini ruschaga, keyin o‘zbekchaga o‘tkazib, asosiy videolaringiz sarlavhasi va tavsifi qanday ko‘rinishini va qaysi audio yangrashini ko‘ring. Avtomatik tarjima mahsulot nomi yoki narxni buzayotgan bo‘lsa, sarlavhani o‘zingiz aniq yozing.
 
 Tekshiruvni uch joyda qiling: o‘z telefoningizda, kompyuter brauzerida va boshqa akkauntdan, chunki sizdagi sozlamalar mijoznikidan farq qiladi. Ko‘rgan xatoni yozib oling va keyingi video chiqishidan oldin sarlavha, tavsif hamda tagyozuvni shu ro‘yxat bo‘yicha ko‘zdan kechiring.
 

@@ -85,7 +85,7 @@ Sohangizda lid taxminan qancha turishini bilmoqchi bo‘lsangiz, reklama kabinet
 
 ## Level Marketing tajribasi: lid narxi sohaga qarab qancha farq qiladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlari orqali boshqarilgan 600 000 dollardan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha lid-forma reklamalarining o‘rtacha narxi. Bu sotuv emas, ariza narxi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlari orqali boshqarilgan 600 000 dollardan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha lid-forma reklamalarining o‘rtacha narxi. Bu sotuv emas, ariza narxi.
 
 | Soha | O‘rtacha lid narxi | Amaliy xulosa |
 |---|---|---|

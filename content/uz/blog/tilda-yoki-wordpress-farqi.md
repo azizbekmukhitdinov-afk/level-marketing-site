@@ -36,7 +36,7 @@ Ikkalasi ham sahifa sarlavhasi, tavsifi va manzilini sozlashga imkon beradi. Goo
 
 ## Level Marketing tajribasi: sayt arizani yig‘ishi kerak
 
-Biz Toshkentdagi 3 yoshli marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ariza yig‘adigan sayt bo‘yicha asosiy qoidamiz: javob tez bo‘lsin, biz o‘zimiz lidga 30 daqiqa ichida javob berishga amal qilamiz.
+Biz Toshkentdagi 3 yoshli marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ariza yig‘adigan sayt bo‘yicha asosiy qoidamiz: javob tez bo‘lsin, biz o‘zimiz lidga 30 daqiqa ichida javob berishga amal qilamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi B2B va ishlab chiqarishda $1,89 (Toshkentda $2,18, viloyatlarda $1,33), mebel va interyerda $4,39. Bu reklama raqamlari, sotuv emas. Qimmat nishada saytning har bir kamchiligi pulga aylanadi, shuning uchun vositadan oldin taklif, narx va forma maydonlarini tekshiring. Saytingiz va reklamangizni ko‘rib berishimiz uchun [bepul auditga ariza](/ariza/) qoldiring.
 

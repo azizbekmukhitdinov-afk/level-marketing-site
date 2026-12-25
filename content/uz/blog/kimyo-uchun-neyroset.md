@@ -105,7 +105,7 @@ AI’dan faqat nazariy va hisob masalalari uchun foydalaning. Tajriba bosqichida
 
 ## Level Marketing tajribasi: reja nuqta A dan nuqta B ga
 
-Kimyoda reaksiya tenglamasi tenglashtirilmaguncha ishonchsiz bo‘ladi, reklamada esa byudjet aniq maqsadsiz «yonib ketadi». Biz Level Marketing — Toshkentdagi marketing agentligimiz: uch yil, 50 dan ortiq loyiha, 25+ mutaxassis va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet.
+Kimyoda reaksiya tenglamasi tenglashtirilmaguncha ishonchsiz bo‘ladi, reklamada esa byudjet aniq maqsadsiz «yonib ketadi». Biz Level Marketing — Toshkentdagi marketing agentlikmiz: uch yil, 50 dan ortiq loyiha, 25+ mutaxassis va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet.
 
 Ta’lim bo‘yicha reklama kabinetlarimizdan umumiy ko‘rsatkich (Meta lead-forma reklamalari; bu reklama raqamlari, sotuv emas): taxminan $146 000 sarflangan va taxminan 92 000 lid olingan. Bu har bir kimyo repetitori yoki markazi uchun emas, balki katta tanlanmaning o‘rtachasi, shuning uchun o‘zingizning kampaniyangizni alohida hisoblang.
 

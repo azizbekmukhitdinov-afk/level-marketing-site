@@ -74,7 +74,7 @@ Rasmiy savol-javobga ko‘ra, narxlar dollarda, to‘lovga asosiy debet va kredi
 
 ## Level Marketing tajribasi: ovozli video va reklama
 
-Biz Toshkentdagi marketing agentligimiz: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
+Biz Toshkentdagi marketing agentlikmiz: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz va lidga 30 daqiqa ichida javob beramiz.
 
 O‘z reklama videolarimizning taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik. Bu ishdan Fliki kabi vositalar uchun amaliy xulosa: matn tuzilishi, ya’ni birinchi gaplar va tezlik, ovoz «chiroyli»ligidan muhimroq. Fliki skriptni videoga aylantiradi, lekin zaif matnni kuchli qilmaydi. Shuning uchun biz avval skriptni yozamiz, so‘ng vositani tanlaymiz. Amalda ham shunday: mijoz bilan avval bitta maqsadni belgilaymiz (ariza, qo‘ng‘iroq yoki sinov darsiga yozilish), keyin shu maqsadga olib boradigan 30–40 soniyalik matnni yozamiz va faqat shundan keyin ovoz, kadr va montaj haqida o‘ylaymiz. Skriptda maqsad ko‘rinmasa, eng yaxshi ovoz ham natija bermaydi, reklama byudjeti esa behuda ketadi.
 

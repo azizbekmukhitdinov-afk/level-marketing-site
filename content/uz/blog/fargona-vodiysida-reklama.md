@@ -68,7 +68,7 @@ Jadvaldagi raqamlarni o‘z logistikangizga qarab to‘ldiring. Qabul qilganda t
 
 ## Level Marketing tajribasi: viloyatlar va Toshkent narxi
 
-Biz Toshkentdagi marketing agentligimiz, uch yoshdamiz, 25 dan ortiq mutaxassisimiz bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyida shahar haqida emas, «viloyatlar» bo‘yicha umumiy o‘rtachalar.
+Biz Toshkentdagi marketing agentlikmiz, uch yoshdamiz, 25 dan ortiq mutaxassisimiz bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyida shahar haqida emas, «viloyatlar» bo‘yicha umumiy o‘rtachalar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, ariza narxi, sotuv emas):
 

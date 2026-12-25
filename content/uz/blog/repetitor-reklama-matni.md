@@ -134,7 +134,7 @@ Matn har 3–4 haftada yangilanishi kerak: o‘sha auditoriya bir xil reklamani 
 
 ## Level Marketing tajribasi: ta’lim reklamasida birinchi qadam
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi narxi taxminan $1,59 bo‘ldi: Toshkentda $1,27, viloyatlarda $2,13. Bular reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi narxi taxminan $1,59 bo‘ldi: Toshkentda $1,27, viloyatlarda $2,13. Bular reklama ko‘rsatkichlari, sotuv emas.
 
 Bizning amaliy qoidamiz: bepul birinchi qadam (sinov dars, master-klass, tashxis) arizani bir necha baravar arzonlashtiradi. Shu sababli 10 ta namunaning ko‘pida taklif aynan «sinov» va «tashxis». Tillar maktablarida ariza odatda $2–4 oralig‘ida turadi, shuning uchun yakka repetitorda $3–5 kunlik byudjet bilan ham sinov o‘tkazish mumkin, faqat natijani 7–10 kun kutish kerak.
 

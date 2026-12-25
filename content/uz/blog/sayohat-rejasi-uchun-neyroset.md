@@ -101,7 +101,7 @@ Rus va ingliz tilidagi javobni til biladigan xodim bir marta o‘qib chiqsin: mu
 
 ## Level Marketing tajribasi: turizmda so‘rovdan bronga
 
-Biz Toshkentdagi Level Marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz; bu nisha uchun ishonchli o‘rtacha lid narxini keltirmaymiz.
+Biz Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Turizm yo‘nalishida 5 ta loyiha bilan ishlaganmiz; bu nisha uchun ishonchli o‘rtacha lid narxini keltirmaymiz.
 
 Amaliyotchi sifatida turagentlik va gid egasiga beradigan qoidalar:
 

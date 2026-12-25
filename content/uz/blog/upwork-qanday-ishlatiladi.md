@@ -109,7 +109,7 @@ Jadvalga sana, ball, sarflangan Connects va javobni yozing. Ikki haftadan keyin 
 
 ## Level Marketing tajribasi: javob tezligi va aniq brif
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Frilanser bilan agentlikning ishi bir joyda to‘qnashadi: mijoz bir necha ijrochiga yozadi va qaysi biri aniq gapirsa, o‘shani tanlaydi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Frilanser bilan agentlikning ishi bir joyda to‘qnashadi: mijoz bir necha ijrochiga yozadi va qaysi biri aniq gapirsa, o‘shani tanlaydi.
 
 Shuning uchun uchta odatni tavsiya qilamiz. Birinchi: javobni kechiktirmang. Bizning agentlikda arizaga 30 daqiqa ichida javob beriladi; frilanser ham mijoz savoliga shu tezlikni maqsad qilsa, boshqalardan ajraladi. Ikkinchi: ishni bosqichlarga bo‘ling. Har loyihamiz olti qadamdan o‘tadi: brif (A nuqta), strategiya, kontent, ishga tushirish, optimallashtirish, hisobot (B nuqta). Taklifda «hozir nima bor» va «oxirida nima bo‘ladi» ni bir qatordan yozsangiz, mijoz savol bermasdan tushunadi. Uchinchi: video ishida birinchi soniyalarga e’tibor bering. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini tahlil qilib, hook va uzunlik bo‘yicha qoidalar chiqarganmiz, shuning uchun portfoliodagi eng kuchli videoni birinchi qo‘ying va ochilishini tekshiring.
 

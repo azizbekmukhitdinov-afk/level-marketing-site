@@ -101,7 +101,7 @@ Obunani bekor qilish: saytda **Purchases** → **Subscriptions** → **Cancel su
 
 ## Level Marketing tajribasi: o‘qilgan darsni ishga qanday aylantirish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor. O‘qish haqida bizning maslahatimiz agentlikdagi ish mantig‘idan keladi: har bir loyiha nuqta A’ni aniqlashdan boshlanadi, keyin reja, ish, optimallashtirish va hisobot.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoada target, SMM, video va tahlil bo‘yicha 25 dan ortiq mutaxassis bor. O‘qish haqida bizning maslahatimiz agentlikdagi ish mantig‘idan keladi: har bir loyiha nuqta A’ni aniqlashdan boshlanadi, keyin reja, ish, optimallashtirish va hisobot.
 
 Kursga ham shu olti bosqichni soddalashtirib qo‘llang. Yozilishdan oldin bitta raqamni yozing: masalan, hisobotga haftasiga necha soat ketadi yoki murojaatlarning necha foizi javobsiz qoladi. Kurs tugagach, o‘sha raqamni qayta o‘lchang. O‘zgarmagan bo‘lsa, sertifikat bor, natija yo‘q.
 

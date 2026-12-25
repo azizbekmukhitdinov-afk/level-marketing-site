@@ -49,7 +49,7 @@ Uchta savol yordam beradi: men bu xabarni kutganmidim, undan nima so‘rayapti v
 
 ## Level Marketing tajribasi: kirish huquqini tartibga solish
 
-Biz Toshkentdagi Level Marketing agentligimiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlari bilan ishlaganda kim qanday huquqqa egaligini bilish juda muhim. Agentlik yoki pudratchiga parol bermasdan, Business Manager orqali ruxsat berishni maslahat beramiz: ish tugagach, ruxsatni bir bosishda yopasiz.
+Level Marketing — Toshkentdagi marketing agentligi; biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlari bilan ishlaganda kim qanday huquqqa egaligini bilish juda muhim. Agentlik yoki pudratchiga parol bermasdan, Business Manager orqali ruxsat berishni maslahat beramiz: ish tugagach, ruxsatni bir bosishda yopasiz.
 
 Yana tavsiya: kabinet va sahifalar egasi kompaniya bo‘lsin, ikkita administrator tayinlang va ikki bosqichli himoyani hammaga yoqing. «Qoidabuzarlik» haqidagi xabarni havola orqali emas, faqat rasmiy kabinet ichidan tekshiring. Aktivlaringiz tartibini [bepul auditda ko‘rib chiqamiz](/ariza/).
 
@@ -57,7 +57,7 @@ Amaliy tavsiya: bu qoidalarni og‘zaki aytib qo‘yish bilan cheklanmang. Bir s
 
 ## Havolani bosib qo‘ysangiz nima qilish
 
-1. Internetni uzmasdan, avval boshqa qurilmadan parolni almashtiring.
+1. Parolni darhol, imkon bo‘lsa boshqa qurilmadan almashtiring.
 2. Barcha seanslardan chiqib ketish tugmasini bosing.
 3. Karta kiritilgan bo‘lsa, bankka qo‘ng‘iroq qilib kartani bloklang.
 4. Noma’lum ilova o‘rnatgan bo‘lsangiz, o‘chiring va qurilmani tekshiring.

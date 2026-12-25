@@ -50,7 +50,7 @@ Rasmiy manzil faqat canva.com. Manzilda qo‘shimcha so‘z yoki tire bo‘lgan 
 
 ## Level Marketing tajribasi: dizayn hisobi kimniki
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis, bizga 30 dan ortiq brend ishonadi. Kontent bizning 6 qadamli jarayonimizning uchinchi qadami bo‘lib, undan oldin brif va strategiya turadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis, bizga 30 dan ortiq brend ishonadi. Kontent bizning 6 qadamli jarayonimizning uchinchi qadami bo‘lib, undan oldin brif va strategiya turadi.
 
 Shu tartibdan biznes egasiga oddiy qoida chiqadi: kompaniya shablonlari xodimning shaxsiy Google hisobida tursa, u ketganda brend fayllari ham ketadi. Canva hisobini kompaniya pochtasida oching, egasi siz yoki marketing rahbari bo‘lsin, dizaynerga esa parolni emas, jamoaga taklifnoma bering. Ishga tushirishdan oldin shablonlar qayerda turishini yozib qo‘ying.
 

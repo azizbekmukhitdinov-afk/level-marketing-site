@@ -39,7 +39,7 @@ Xodimlaringiz do‘konga borganda uch narsani qayd etsin: mahsulot bormi, qayerd
 
 ## Level Marketing tajribasi: B2B auditoriyaga reklama
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor. Meta lid-formalaridagi reklama kabinetlarimizda shu sohada o‘rtacha lid $1,89: viloyatlarda $1,33, Toshkentda $2,18. B2B’da forma o‘rniga «qo‘ng‘iroq qilish» tugmasi ko‘pincha yaxshiroq ishlaydi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor. Meta lid-formalaridagi reklama kabinetlarimizda shu sohada o‘rtacha lid $1,89: viloyatlarda $1,33, Toshkentda $2,18. B2B’da forma o‘rniga «qo‘ng‘iroq qilish» tugmasi ko‘pincha yaxshiroq ishlaydi.
 
 Bundan kelib chiqadigan maslahat: distribyutor va do‘kon egalarini alohida auditoriya sifatida ko‘ring, ularga oxirgi xaridorga aytiladigan gapni emas, marja, yetkazish va qaytarish shartlarini yozing. Ommaviy ochiq keysimiz: [TEH elektr asboblar ulgurjichisi onlayn savdoga chiqishi](/blog/keys-teh-elektr-asboblar/). Kanalingizni tahlil qilish uchun [bepul auditga yoziling](/ariza/).
 

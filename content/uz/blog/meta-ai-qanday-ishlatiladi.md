@@ -99,7 +99,7 @@ Javob yoqmasa, so‘rovni butunlay qayta yozmang: «qisqaroq», «rasmiyroq» yo
 
 ## Level Marketing tajribasi: AI qoralamasi va 30 daqiqalik javob
 
-Biz Toshkentdagi marketing agentligimiz: 3 yoshdamiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet o‘tgan. Shuning uchun Meta AI’ni «post yozdirgich» emas, reklama atrofidagi ishni tezlashtiruvchi vosita deb ko‘ramiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yoshdamiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet o‘tgan. Shuning uchun Meta AI’ni «post yozdirgich» emas, reklama atrofidagi ishni tezlashtiruvchi vosita deb ko‘ramiz.
 
 Maslahatimiz: avval kelgan arizaga javob tizimini tuzing, keyin AI qo‘shing. Bizda lidga 30 daqiqa ichida javob berish me’yori bor. Meta AI shu yerda foydali bo‘lishi mumkin: tez-tez so‘raladigan 10 savolga qoralama javob tayyorlatib, ularni jamoa tekshirib tasdiqlaydi. Qoralamani mijozga o‘zi yuborishiga yo‘l qo‘ymang.
 

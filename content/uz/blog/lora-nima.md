@@ -42,7 +42,7 @@ LoRA rasm generatorlarida mashhur: mahsulot, yuz yoki chizma uslubini bir nechta
 
 ## Level Marketing tajribasi: moslashdan oldin namuna yig‘ing
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. O‘zimizning taxminan 3 000 ta reklama rolikimizni matnga ko‘chirib, ularning natijasini solishtirganmiz. Shu tajribadan maslahat: modelni o‘rgatish yoki moslashdan oldin eng yaxshi ishlagan materiallarni tartibga solib, nima uchun ishlaganini yozib qo‘ying.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. O‘zimizning taxminan 3 000 ta reklama rolikimizni matnga ko‘chirib, ularning natijasini solishtirganmiz. Shu tajribadan maslahat: modelni o‘rgatish yoki moslashdan oldin eng yaxshi ishlagan materiallarni tartibga solib, nima uchun ishlaganini yozib qo‘ying.
 
 Sifatsiz yoki aralash namuna bilan o‘qitilgan adapter xatoni mustahkamlaydi. Kichik biznes uchun ko‘pincha birinchi bosqich LoRA emas, balki yaxshi prompt va hujjat bazasidir. Qaysi yo‘l mosligini aniqlash uchun [bepul auditga yoziling](/ariza/).
 

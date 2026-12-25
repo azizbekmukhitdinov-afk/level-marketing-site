@@ -48,7 +48,7 @@ Meta’ning o‘quv portali [Meta Blueprint](https://www.facebook.com/business/l
 
 ## Level Marketing tajribasi: bepul vositadan foyda olish
 
-Biz Toshkentdagi marketing agentligimiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shundan kelib chiqib maslahatimiz: Business Suite bepul bo‘lgani uchun undan har kuni foydalaning, lekin natijani «layk» bilan emas, javob tezligi bilan o‘lchang. O‘zimizda arizaga javob me’yori 30 daqiqa. Kichik do‘kon uchun oddiy tartib: ertalab yangi xabarlar, tushda kommentariylar, kechqurun javobsiz qolganlar ro‘yxati. Haftada bir marta statistikadan eng ko‘p savol keltirgan postni toping va shunga o‘xshashini rejalashtiring. Javobsiz xabarlar ko‘p bo‘lsa, avval shuni tuzating, reklamani keyin qo‘shing. Sahifa va reklama birga qanday ishlayotganini ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shundan kelib chiqib maslahatimiz: Business Suite bepul bo‘lgani uchun undan har kuni foydalaning, lekin natijani «layk» bilan emas, javob tezligi bilan o‘lchang. O‘zimizda arizaga javob me’yori 30 daqiqa. Kichik do‘kon uchun oddiy tartib: ertalab yangi xabarlar, tushda kommentariylar, kechqurun javobsiz qolganlar ro‘yxati. Haftada bir marta statistikadan eng ko‘p savol keltirgan postni toping va shunga o‘xshashini rejalashtiring. Javobsiz xabarlar ko‘p bo‘lsa, avval shuni tuzating, reklamani keyin qo‘shing. Sahifa va reklama birga qanday ishlayotganini ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 
 ## Haftalik bepul tartib
 

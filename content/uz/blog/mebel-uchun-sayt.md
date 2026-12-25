@@ -84,7 +84,7 @@ Amaliy qoidalar:
 
 ## Level Marketing tajribasi: mebel mijozi qayerda yo‘qoladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Mebel va interer bo‘yicha portfelimizda 20 dan ortiq loyiha bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Mebel va interer bo‘yicha portfelimizda 20 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha) mebel va interer yo‘nalishida taxminan 20 000 dollar sarflangan va taxminan 4 600 ta lid olingan, o‘rtacha lid narxi 4,39 dollar. Bu reklama raqamlari, sotuv emas.
 

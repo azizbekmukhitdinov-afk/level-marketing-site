@@ -90,7 +90,7 @@ Qarshi ko‘rsatmalar toplamini ko‘pchilik qo‘ymaydi, aslida u eng ishonch u
 
 ## Level Marketing tajribasi: profil mijoz birinchi ko‘radigan sahifa
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama ham, Reels ham oxir-oqibat bir joyga olib keladi: profilga. Shuning uchun profil yaxshi bo‘lmasa, qolgan sarflar kuchsizlanadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama ham, Reels ham oxir-oqibat bir joyga olib keladi: profilga. Shuning uchun profil yaxshi bo‘lmasa, qolgan sarflar kuchsizlanadi.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan chiqqan qoida: odamga birinchi soniyalardayoq «bu kimga va nima uchun» ekani aytilishi kerak. Bio’ga ham shu qoida mos: birinchi qatorda ismingiz emas, «massajist, sport massaji, Chilonzor» turishi kerak. Ikkinchi qator — ishonch (sertifikat, tajriba), uchinchi qator — yozilish.
 

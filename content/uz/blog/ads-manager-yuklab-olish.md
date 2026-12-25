@@ -66,7 +66,7 @@ Qidiruvda uchraydigan «TikTok Ads Manager» boshqa kompaniyaning mahsuloti, bu 
 
 ## Level Marketing tajribasi: telefonda nazorat, qaror jadvalda
 
-Biz Toshkentdagi marketing agentligimiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Tadbirkorga maslahatimiz: telefon ilovasini nazorat uchun ishlating, har soatda sozlama o‘zgartirish uchun emas.
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Tadbirkorga maslahatimiz: telefon ilovasini nazorat uchun ishlating, har soatda sozlama o‘zgartirish uchun emas.
 
 Kuniga bir marta uch raqamga qarang: sarf, ariza soni, bitta ariza narxi. Taqqoslash uchun: lead-forma reklamalarimizda o‘rtacha ariza narxi klinikalarda $0,49, ko‘chmas mulkda $2,02 (2026-yil noyabrgacha; bu sotuv emas). Arizalar kelgach, ularga kim va qachon qo‘ng‘iroq qilishini belgilang, o‘zimizda javob me’yori 30 daqiqa. Raqamlarni kun sayin kichik jadvalga yozib boring: bitta yomon kun bo‘yicha reklamani o‘chirmang, bir necha kunlik yo‘nalishga qarang. Telefondan shoshilib byudjet oshirish oson, shuning uchun o‘zgartirishni kim qilishi ham oldindan kelishilsin. Kabinetingizni birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

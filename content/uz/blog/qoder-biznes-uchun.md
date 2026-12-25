@@ -66,7 +66,7 @@ Prompt: “Rasmiy Bot API kutubxonasi bilan Python Telegram-bot yoz. Oqim: /star
 
 ## Level Marketing tajribasi: kodni kim yozishidan qat’i nazar, landing nima qilishi kerak
 
-Biz Toshkentdagi marketing agentligimiz, 3 yoshdamiz, targetolog, SMM, video va analitika bo‘yicha 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan. Biz AI muharriri sotmaymiz; kod yozilgandan keyin, sahifa pullik trafik bilan uchrashganda nima bo‘lishini ko‘ramiz. Amaliy tavsiyalar quyida.
+Biz Toshkentdagi marketing agentlikmiz, 3 yoshdamiz, targetolog, SMM, video va analitika bo‘yicha 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan. Biz AI muharriri sotmaymiz; kod yozilgandan keyin, sahifa pullik trafik bilan uchrashganda nima bo‘lishini ko‘ramiz. Amaliy tavsiyalar quyida.
 
 Birinchidan, lid yetkazmaydigan forma — eng qimmat xato. Kabinetlarimizda lid-forma o‘rtacha narxi B2B va ishlab chiqarishda $1,89, ko‘chmas mulk va qurilishda $2,02, elektronika do‘konlarida $0,39 (reklama kabinetlarimiz bo‘yicha o‘rtacha; bu reklama raqamlari, sotuv emas). Bunday narxlarda singan maydon yoki bitta telefon modelida ishlamaydigan forma byudjetni sezdirmay yoqadi. Reklamaga bir so‘m sarflashdan oldin formani Android va iPhone’da sinang.
 

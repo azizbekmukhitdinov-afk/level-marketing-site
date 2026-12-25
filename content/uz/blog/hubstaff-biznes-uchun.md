@@ -61,7 +61,7 @@ Agar maqsad faqat «qaysi loyihaga necha soat ketdi» ni bilish bo‘lsa, kuzatu
 
 ## Level Marketing tajribasi: natija bo‘yicha boshqaruv
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Shu tajribadan bitta qoida: xodim ishini «ekranda o‘tirgan soat» bilan emas, topshiriq natijasi bilan o‘lchash ishonchliroq. Bizda ishlar aniq muddatga bog‘langan: Reels 48 soatda tayyor bo‘ladi, mijoz so‘rovi (lid)ga 30 daqiqa ichida javob beriladi, har oy hisobot mijozning ofisida shaxsan taqdim etiladi. Mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. Bunday tuzilmada tekshiriladigan narsa sichqoncha harakati emas, natija bo‘ladi.
 

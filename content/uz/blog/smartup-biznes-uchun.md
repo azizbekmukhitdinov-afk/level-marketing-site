@@ -101,7 +101,7 @@ Samarqand 75%: 25% orqada. Agent boshiga fakt: Toshkentda 880 / 12 ≈ 73 mln, S
 
 ## Level Marketing tajribasi: ERP lidlar tartibining o‘rnini bosmaydi
 
-Biz, Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligimiz; 3 yilda 50 dan ortiq loyiha olib bordik, ulardan 10 dan ortig‘i ulgurji va ishlab chiqarish kompaniyalari.
+Biz, Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentlikmiz; 3 yilda 50 dan ortiq loyiha olib bordik, ulardan 10 dan ortig‘i ulgurji va ishlab chiqarish kompaniyalari.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida lid narxi o‘rtacha shunday:
 

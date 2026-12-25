@@ -56,7 +56,7 @@ Ha. [Yordam sahifasiga](https://help.openai.com/en/articles/11369540-using-codex
 
 ## Level Marketing tajribasi: kirishdan oldin akkaunt kimniki ekanini yozing
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Raqamli vositalarda eng ko‘p vaqt oladigan narsa texnika emas, balki «kim qaysi akkauntdan kirgan» degan savol.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Raqamli vositalarda eng ko‘p vaqt oladigan narsa texnika emas, balki «kim qaysi akkauntdan kirgan» degan savol.
 
 Shu sabab maslahatimiz: Codex’ni biznes uchun ochsangiz, avval bir qatorli yozuv qiling. Akkaunt qaysi pochtaga ochilgan, tasdiqlash raqami kimniki, to‘lov qaysi kartadan, xodim ketsa kim parolni almashtiradi. Raqam xodimning shaxsiy telefoni bo‘lsa, u ishdan ketganda muammo boshlanadi.
 

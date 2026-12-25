@@ -54,7 +54,7 @@ Mijozga tijorat taklifi yuboryapsizmi? Mockup bilan mahsulot yoki dizayn «jonli
 
 ## Level Marketing tajribasi: shablon videoda nima hal qiladi
 
-Biz — Toshkentdagi Level Marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, tahlil) va 30 dan ortiq brendimiz bor. Reklama byudjetlarida $600 000 dan ortiq mablag‘ni boshqarganmiz.
+Biz — Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, tahlil) va 30 dan ortiq brendimiz bor. Reklama byudjetlarida $600 000 dan ortiq mablag‘ni boshqarganmiz.
 
 Video bo‘yicha bizning fikrimiz o‘z reklama videolarimizni o‘rganishdan chiqqan: taxminan 3 000 ta videoni transkripsiyaga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tahlil bizning hook va video davomiyligi qoidalarimizga asos bo‘lgan. Shundan kelib chiqib maslahat: shablon xizmatida eng ko‘p vaqt shablon tanlashga ketadi, aslida esa video birinchi soniyalardagi matn va g‘oyaga bog‘liq. Avval hook yozing, keyin shablon tanlang.
 

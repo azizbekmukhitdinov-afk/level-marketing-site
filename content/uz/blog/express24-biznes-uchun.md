@@ -122,7 +122,7 @@ Natijani o‘zingiz tekshiring: tarkib va vazn haqiqatga mos bo‘lsin. Mijozlar
 
 ## Level Marketing tajribasi: aggregatordan o‘z mijoz bazasiga
 
-Aggregator yangi mehmonni olib keladi, lekin ikkinchi buyurtma qayerga tushishi egasiga bog‘liq. Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan jamoamiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz.
+Aggregator yangi mehmonni olib keladi, lekin ikkinchi buyurtma qayerga tushishi egasiga bog‘liq. Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan jamoamiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ishlaganmiz.
 
 Shu tajribadan egalarga amaliy tavsiya:
 

@@ -78,7 +78,7 @@ Hisob (shartli): dasturchi agent yordamida oyiga 4 soat tejasa va soati 50 000 s
 
 ## Level Marketing tajribasi: bepul vosita ham vazifadan boshlanadi
 
-Biz Toshkentdagi marketing agentligimiz va o‘z CRM’imizda AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi. Shundan tadbirkorga maslahat: bepul tarifda «nima qilsam ekan» deb o‘tirmang, bitta og‘riqli ishni tanlang. Masalan, sayt formasidan kelgan arizani jadvalga yozish yoki narx hisoblagich. Bir haftada Free bilan sinab, dasturchidan natijani tekshirtiring. Ishlasagina pullik tarifga o‘ting.
+Biz Toshkentdagi marketing agentlikmiz va o‘z CRM’imizda AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi. Shundan tadbirkorga maslahat: bepul tarifda «nima qilsam ekan» deb o‘tirmang, bitta og‘riqli ishni tanlang. Masalan, sayt formasidan kelgan arizani jadvalga yozish yoki narx hisoblagich. Bir haftada Free bilan sinab, dasturchidan natijani tekshirtiring. Ishlasagina pullik tarifga o‘ting.
 
 Yana bir qoida: hisob va loyiha kompaniya nomida bo‘lsin. Dasturchining shaxsiy pochtasida ochilgan bepul hisobda ishlansa, u ketganda muammo chiqishi mumkin. Kodni umumiy omborda saqlang, kirish huquqini ikki kishiga bering.
 

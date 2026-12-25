@@ -59,7 +59,7 @@ Foydasiz bo‘lishi mumkin:
 
 ## Level Marketing tajribasi: kovorking tanlashda ham, unga mijoz topishda ham hisob
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor. Kovorkingda ishlaydigan frilanser yoki kichik jamoaga amaliy maslahatimiz — ofis xarajatini tejaganingizdan qolgan pulni sinov reklamasiga ajrating va har bir so‘rovni yozib boring. Reklama kabinetlarimiz bo‘yicha lid narxi nishaga kuchli bog‘liq: ta’limda o‘rtacha $1.59, B2B va ishlab chiqarishda $1.89, mebel va interyerda $4.39. Bu lid-formalar reklamasi raqamlari, sotuv emas.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. Kovorkingda ishlaydigan frilanser yoki kichik jamoaga amaliy maslahatimiz — ofis xarajatini tejaganingizdan qolgan pulni sinov reklamasiga ajrating va har bir so‘rovni yozib boring. Reklama kabinetlarimiz bo‘yicha lid narxi nishaga kuchli bog‘liq: ta’limda o‘rtacha $1.59, B2B va ishlab chiqarishda $1.89, mebel va interyerda $4.39. Bu lid-formalar reklamasi raqamlari, sotuv emas.
 
 Shuning uchun «reklamaga qancha pul kerak» degan savolga bitta javob yo‘q. Avval kichik sinov qiling, keyin byudjetni kuchliroq ishlagan taklifga o‘tkazing. Makon egasi bo‘lsangiz, bandlikni to‘ldirish uchun [kovorking marketingi](/blog/kovorking-marketing/) maqolasini o‘qing. Bepul audit uchun [ariza qoldiring](/ariza/).
 

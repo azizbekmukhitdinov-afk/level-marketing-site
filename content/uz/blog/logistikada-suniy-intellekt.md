@@ -68,7 +68,7 @@ Hamkorlar uz, ru va en tilida yozadi. AI javobni tilga o‘giradi, lekin Incoter
 
 ## Level Marketing tajribasi: logistika va B2B mijozlarni topish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqargan $600 000 dan ortiq byudjet. Logistika alohida soha sifatida portfelimizda yo‘q, lekin B2B va ishlab chiqarish bo‘yicha 10+ loyiha bilan ishlaganmiz, shu tajriba mos tushadi.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqargan $600 000 dan ortiq byudjet. Logistika alohida soha sifatida portfelimizda yo‘q, lekin B2B va ishlab chiqarish bo‘yicha 10+ loyiha bilan ishlaganmiz, shu tajriba mos tushadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 

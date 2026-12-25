@@ -93,7 +93,7 @@ Oyiga 30–50 ta suhbatda bepul tarif yoki saytdagi oddiy Telegram tugmasi arzon
 
 ## Level Marketing tajribasi: bot javobi va ariza tezligi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar sotuv emas, reklama raqamlari: reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar sotuv emas, reklama raqamlari: reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari.
 
 Ta’lim sohasida (o‘quv markazlari, kurslar) lid-forma orqali bitta ariza o‘rtacha $1,59 turadi: Toshkentda $1,27, viloyatlarda $2,13. Til maktablari odatda $2–4. Bepul birinchi qadam (sinov darsi, master-klass) arizani bir necha baravar arzonlashtiradi. Bundan bot uchun xulosa: ariza qimmat bo‘lgani uchun uni yo‘qotish — pul yo‘qotish. Bot birinchi javobni bir zumda beradi, lekin hal qiluvchi gap baribir odamniki.
 

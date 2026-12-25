@@ -73,7 +73,7 @@ Sifatni tekshirmasdan arzon modelga o‘tmang: xato javob tejalgan pulni yo‘qq
 
 ## Level Marketing tajribasi: har bir so‘rovning narxi bor
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Reklamada har bir ariza narxini sanashga o‘rganganmiz: o‘sha odatni AI xarajatiga ham qo‘llaymiz. Masalan, bizning reklama kabinetlarimizda ta’lim sohasida ariza o‘rtacha 1,59 dollarga tushgan (lead-formali reklama, 2026-yil noyabrgacha). Shunday raqamni bilsangiz, AI javobi ariza narxining qanchalik kichik qismi ekanini ham solishtirib ko‘rasiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Reklamada har bir ariza narxini sanashga o‘rganganmiz: o‘sha odatni AI xarajatiga ham qo‘llaymiz. Masalan, bizning reklama kabinetlarimizda ta’lim sohasida ariza o‘rtacha 1,59 dollarga tushgan (lead-formali reklama, 2026-yil noyabrgacha). Shunday raqamni bilsangiz, AI javobi ariza narxining qanchalik kichik qismi ekanini ham solishtirib ko‘rasiz.
 
 Maslahatimiz: avval kuniga nechta savol kelishini va ulardan nechtasi takror ekanini sanang. Keyin yuqoridagi formulaga o‘z tarifingizni qo‘ying. Oxirida botning xatosi qancha turishini ham o‘ylang. Reklama va sotuv jarayonida qaysi bosqich pul yo‘qotayotganini birga ko‘rish uchun [bepul auditga](/ariza/) yoziling.
 

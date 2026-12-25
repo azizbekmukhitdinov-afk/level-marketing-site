@@ -82,7 +82,7 @@ Bu taxminiy hisob, hamma vaqt ham shunday chiqmaydi. Asosiy yutuq: tekshiruv vaq
 
 ## Level Marketing tajribasi: krossvord — bepul birinchi qadam
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz: uch yil ichida 50 dan ortiq loyiha, 25+ mutaxassis va Meta reklama kabinetlarida $600 000 dan oshiq reklama byudjeti. Ta’lim sohasi bilan 25 dan ortiq loyihada ishlaganmiz, shuning uchun krossvord kabi «yengil» materialga marketolog ko‘zi bilan qaraymiz.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz: uch yil ichida 50 dan ortiq loyiha, 25+ mutaxassis va Meta reklama kabinetlarida $600 000 dan oshiq reklama byudjeti. Ta’lim sohasi bilan 25 dan ortiq loyihada ishlaganmiz, shuning uchun krossvord kabi «yengil» materialga marketolog ko‘zi bilan qaraymiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, bu reklama ko‘rsatkichlari, sotuv emas): ta’limda bitta lid narxi taxminan $1,59 — Toshkentda $1,27, viloyatlarda $2,13; til maktablarida odatda $2–4. Ta’lim bo‘yicha qiziq qonuniyat: bepul birinchi qadam — sinov darsi, master-klass — lidlarni bir necha barobar arzonlashtiradi.
 

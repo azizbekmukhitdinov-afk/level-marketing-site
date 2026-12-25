@@ -47,7 +47,7 @@ Shartli jamoa: 1 dizayner (Full), 1 dasturchi (Dev), 3 menejer (Collab), Profess
 
 ## Level Marketing tajribasi: avval kimga o‘rin kerakligini sanang
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, jamoamizda 25 dan ortiq mutaxassis bor. Dizayn narxini hisoblashda oddiy qoidani maslahat beramiz: odamlar soniga emas, faylni kim o‘zgartirishiga qarab o‘rin oling. Faqat tasdiqlaydigan rahbarga Full kerak emas.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor. Dizayn narxini hisoblashda oddiy qoidani maslahat beramiz: odamlar soniga emas, faylni kim o‘zgartirishiga qarab o‘rin oling. Faqat tasdiqlaydigan rahbarga Full kerak emas.
 
 Amalda shunday yo‘l tutish mumkin: dizaynerga bitta to‘liq o‘rin, rahbar va menejerga esa faqat ko‘rish havolasi bering, izohlarni bitta faylda yig‘ing. Shunda Telegramda skrinshot yurmaydi va qaysi versiya tasdiqlangani aniq bo‘ladi. Ikkinchi maslahat: reklama kreativlari uchun maketni ochiq havola sifatida tarqatmang, faylni kompaniya pochtasidagi akkauntda saqlang. Aks holda dizayner ketganda fayllar va obuna u bilan ketib qolishi mumkin. Reklama kreativlari natija berayotganini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

@@ -78,7 +78,7 @@ Boshqa tillar (masalan, xitoy yoki fransuz) uchun avval so‘rovlaringizdagi meh
 
 ## Level Marketing tajribasi: mavsumiy turizm va reklama raqamlari
 
-Biz Toshkentdagi marketing agentligimiz, uch yoshda, 25 dan ortiq mutaxassis bilan ishlaymiz va Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Turizm bo‘yicha 5 ta, mehmonxona, restoran va oziq-ovqat bo‘yicha 10 dan ortiq loyihamiz bo‘lgan, lekin shaharlar kesimida alohida raqam ajratmaymiz — shuning uchun shahar haqida emas, tamoyil haqida yozamiz.
+Biz Toshkentdagi marketing agentlikmiz, uch yoshda, 25 dan ortiq mutaxassis bilan ishlaymiz va Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Turizm bo‘yicha 5 ta, mehmonxona, restoran va oziq-ovqat bo‘yicha 10 dan ortiq loyihamiz bo‘lgan, lekin shaharlar kesimida alohida raqam ajratmaymiz — shuning uchun shahar haqida emas, tamoyil haqida yozamiz.
 
 Bu sohalar uchun ishonchli lid narxi raqami bermaymiz: turizmda sezon, narx va xizmat shunchalik farq qiladiki, o‘rtacha son chalg‘itadi. Lekin umumiy qoida bor: reklama kabinetlarimiz bo‘yicha o‘rtacha, viloyat auditoriyasi alohida ishlanganda ko‘pgina nishalarda ariza narxi boshqacha chiqadi. Masalan, ta’limda Toshkent bo‘yicha o‘rtacha 1,27 dollar, viloyatlar bo‘yicha 2,13 dollar; B2B’da esa aksincha: Toshkent 2,18, viloyatlar 1,33. Bu «viloyatlar» ning umumiy o‘rtachasi, aniq shahar emas. Demak sizning shaharingiz uchun narxni faqat o‘z kabinetingizdagi 2–3 haftalik testdan bilasiz.
 

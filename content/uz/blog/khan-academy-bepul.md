@@ -66,7 +66,7 @@ College Board — SAT imtihonini o‘tkazuvchi tashkilot — Khan Academy’da b
 
 ## Level Marketing tajribasi: bepul resurs o‘quv markaziga qanday yordam beradi
 
-Biz — Toshkentdagi Level Marketing agentligimiz; o‘quv markazlari va kurslar bilan 25 dan ortiq loyihada ishlaganmiz. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid-forma arizasi o‘rtacha $1,59 turgan.
+Biz — Toshkentdagi Level Marketing agentlikmiz; o‘quv markazlari va kurslar bilan 25 dan ortiq loyihada ishlaganmiz. Meta reklama kabinetlarimiz bo‘yicha ta’limda lid-forma arizasi o‘rtacha $1,59 turgan.
 
 Markaz egasiga maslahat: «bizda bepul darsliklar bor» degan va’da mijozni ushlamaydi, chunki Khan Academy’ni hamma topadi. Markazning qiymati — o‘qituvchi, nazorat va tartib. Bepul platformani uy vazifasi sifatida bering va haftada bir o‘quvchining natijasini ota-onaga ko‘rsating. Bepul sinov darsini taklif qilsangiz, ariza arzonlashishi mumkin. Arizalaringiz narxini birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

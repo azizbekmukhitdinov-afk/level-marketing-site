@@ -73,7 +73,7 @@ Shu ikki analogiya bir narsani tushuntiradi: nega bir xil vosita bir kishida zo�
 
 ## Level Marketing tajribasi: AI sizning ma’lumotingiz bilan ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Modelning ishlash tamoyilidan kelib chiqadigan eng amaliy xulosa: sifat sizning ma’lumotingizga bog‘liq, vosita nomiga emas.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Modelning ishlash tamoyilidan kelib chiqadigan eng amaliy xulosa: sifat sizning ma’lumotingizga bog‘liq, vosita nomiga emas.
 
 Buni ikki faktda ko‘ramiz. Birinchisi: o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirdik va hook, ushlab turish ko‘rsatkichi hamda lid narxini solishtirdik. Video uzunligi va hook qoidalarimiz umumiy maslahatdan emas, shu o‘z ma’lumotimizdan chiqqan. Qoida: model sizning materialingizni tahlil qilsa, foyda beradi; «umuman» so‘ralsa, o‘rtacha javob qaytaradi.
 

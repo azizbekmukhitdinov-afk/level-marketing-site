@@ -89,7 +89,7 @@ Eng ko‘p vaqtni 5-prompt tejaydi: u ikkinchi o‘qish vazifasini bajaradi. Lek
 
 ## Level Marketing tajribasi: o‘zbek tilida matn va reklama
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqargan tajriba bor. Siz uchun qoida: AI matnni tezlashtiradi, lekin o‘zbek tilidagi so‘nggi o‘qish odamda qolishi kerak.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqargan tajriba bor. Siz uchun qoida: AI matnni tezlashtiradi, lekin o‘zbek tilidagi so‘nggi o‘qish odamda qolishi kerak.
 
 Birinchi ma’lumot: biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, ularning hook rate, hold rate va lid narxini solishtirganmiz. Hook haqidagi qoidalarimiz shu tahlildan chiqqan. Siz uchun bu shuni anglatadi: reklamaning birinchi so‘zlari eng katta og‘irlikka ega, shuning uchun ChatGPT yozgan sarlavha va birinchi iborani ayniqsa ehtiyotkor o‘qing.
 

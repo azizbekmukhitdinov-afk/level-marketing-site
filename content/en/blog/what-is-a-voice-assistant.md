@@ -27,7 +27,7 @@ Modern systems compose replies with a language model, so conversation feels free
 
 ## Types of voice assistants
 
-- Personal helpers on phones, such as Siri, the Google assistant or Alisa.
+- Personal helpers on phones, such as Siri, Gemini (which is replacing Google Assistant on Android) or Alisa.
 - General AI conversation modes such as [ChatGPT voice mode](/en/blog/chatgpt-voice-mode/) or [Gemini Live](/en/blog/gemini-live-for-business/).
 - Phone bots that answer a company’s incoming calls.
 - Controls built into devices: cars, televisions, smart homes.

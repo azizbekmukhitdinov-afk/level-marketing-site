@@ -56,7 +56,7 @@ Sayyoh Instagram’dan keyin xaritaga o‘tadi. Google xaritasidagi reyting, fot
 
 ## Level Marketing tajribasi: mehmonxona va xizmat sohasi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz.
 
 Shu tajribadan uchta amaliy qoida chiqardik.
 

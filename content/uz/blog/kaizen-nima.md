@@ -51,7 +51,7 @@ Raqamlar o‘zingizniki bilan almashtiriladi. Muhimi — tejalgan vaqt qayerga k
 
 ## Level Marketing tajribasi: o‘lchovsiz yaxshilanish yo‘q
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 50 dan ortiq loyihada qatnashganmiz. Kaizenni rasmiy tizim sifatida joriy qilganmiz demaymiz, lekin bitta odat bizda aniq bor: taqqoslab o‘rganish. O‘zimizning taxminan 3000 ta reklama videomizni ko‘rib chiqdik, matnga o‘girdik va boshidagi ushlab qolish, ko‘rishni davom ettirish hamda ariza narxini solishtirdik — hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, 50 dan ortiq loyihada qatnashganmiz. Kaizenni rasmiy tizim sifatida joriy qilganmiz demaymiz, lekin bitta odat bizda aniq bor: taqqoslab o‘rganish. O‘zimizning taxminan 3000 ta reklama videomizni ko‘rib chiqdik, matnga o‘girdik va boshidagi ushlab qolish, ko‘rishni davom ettirish hamda ariza narxini solishtirdik — hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
 
 Biznesingiz uchun maslahatimiz: reklamada ham bir vaqtda bitta narsani o‘zgartiring — birinchi uch soniya, matn yoki taklif — va natijani yozib boring. Aks holda nima yordam berganini bilmaysiz. Arizalar bo‘yicha o‘z me’yorimiz ham oddiy: 30 daqiqa ichida javob berish.
 

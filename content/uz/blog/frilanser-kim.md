@@ -71,7 +71,7 @@ Xalqaro birjada ro‘yxatdan o‘tishdan oldin pul yechish sozlamalarini oching:
 
 ## Level Marketing tajribasi: natijani va’da qilishdan oldin nichani so‘rang
 
-Biz Toshkentdagi marketing agentligimiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyihada 600 000 dollardan ko‘proq reklama byudjeti boshqarilgan. Reklama yoki SMM sotadigan frilanser uchun shu tajribadan eng foydali xulosa: bir xil xizmat turli sohada butunlay boshqa natija beradi. Meta’dagi lead-forma reklamalarimiz bo‘yicha kabinetlarimizdagi o‘rtacha lid narxi shunday:
+Biz Toshkentdagi marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyihada 600 000 dollardan ko‘proq reklama byudjeti boshqarilgan. Reklama yoki SMM sotadigan frilanser uchun shu tajribadan eng foydali xulosa: bir xil xizmat turli sohada butunlay boshqa natija beradi. Meta’dagi lead-forma reklamalarimiz bo‘yicha kabinetlarimizdagi o‘rtacha lid narxi shunday:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

@@ -60,7 +60,7 @@ Google orqali ulanmagan hisobga Google’ni keyin “Edit login methods” bo‘
 
 ## Level Marketing tajribasi: do‘konda musiqa uchun shaxsiy hisob yetmaydi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, restoran va do‘konlar bilan ham ishlaymiz. Shu bois biznes egalariga bitta muhim narsani eslatamiz: Spotify shaxsiy, notijorat tinglash uchun. Uning [rasmiy sahifasida](https://support.spotify.com/us/article/spotify-public-commercial-use/) do‘kon, salon, restoran va maktabda ommaviy ijro taqiqlangani yozilgan; biznes uchun hamkor xizmat Soundtrack tavsiya etiladi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, restoran va do‘konlar bilan ham ishlaymiz. Shu bois biznes egalariga bitta muhim narsani eslatamiz: Spotify shaxsiy, notijorat tinglash uchun. Uning [rasmiy sahifasida](https://support.spotify.com/us/article/spotify-public-commercial-use/) do‘kon, salon, restoran va maktabda ommaviy ijro taqiqlangani yozilgan; biznes uchun hamkor xizmat Soundtrack tavsiya etiladi.
 
 Amaliy maslahat: zalda musiqa qo‘yishdan oldin ruxsat va narxni tekshiring, shaxsiy hisob parolini sotuvchilarga bermang. Reklama videosiga ham Spotify trekini qo‘ymang: musiqa huquqi alohida. Bu haqida [reklama videosi uchun musiqa](/blog/reklama-videosi-uchun-musiqa/) maqolasida yozganmiz. Do‘koningizga mijoz keltiradigan reklamani ko‘rib chiqish kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

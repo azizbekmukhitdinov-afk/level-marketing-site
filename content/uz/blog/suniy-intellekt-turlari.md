@@ -127,7 +127,7 @@ O‘zbek tili haqida alohida eslatma: matn va nutq vositalarining o‘zbekchadag
 
 ## Level Marketing tajribasi: AI turini emas, vazifani tanlang
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan chiqadigan birinchi qoida: texnologiya turi emas, vazifadagi raqam muhim.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan chiqadigan birinchi qoida: texnologiya turi emas, vazifadagi raqam muhim.
 
 Reklama platformalaridagi «tavsiya va prognoz» turi allaqachon ichida ishlaydi — uni biz o‘chira olmaymiz ham, o‘zgartira ham olmaymiz. Lekin natijani u emas, nish va taklif belgilaydi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari, 2026-yil noyabrigacha):
 

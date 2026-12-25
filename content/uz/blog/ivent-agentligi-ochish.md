@@ -53,7 +53,7 @@ Agentlik haqidan koordinatorlar maoshi, soliq va reklama ham to‘lanadi, shunin
 
 ## Level Marketing tajribasi: ivent agentligiga mijoz qayerdan keladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz; jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Ivent agentliklari bo‘yicha alohida lid narxi statistikamiz yo‘q, shuning uchun raqam aytmaymiz. Ammo umumiy tajribadan uchta qoida shu biznesga to‘g‘ri keladi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz; jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada ishlaganmiz. Ivent agentliklari bo‘yicha alohida lid narxi statistikamiz yo‘q, shuning uchun raqam aytmaymiz. Ammo umumiy tajribadan uchta qoida shu biznesga to‘g‘ri keladi.
 
 Birinchisi: arizaga tez javob. Bizda ichki me’yor — 30 daqiqa. Tadbir sanasi qat’iy, mijoz bir vaqtda bir nechta ijrochiga yozadi va birinchi aniq javob bergan bilan gaplashishni davom ettiradi. Ikkinchisi: video tez chiqishi kerak. Reels ishlab chiqarishga biz 48 soat ajratamiz; siz ham tadbir tugagach lavhani issiqligida chiqaring. Uchinchisi: reklama auditoriyasini sinab ko‘ring. Kabinetlarimizda ko‘p nishada faqat Toshkentga sozlangan auditoriya butun mamlakatga nisbatan qimmatroq chiqadi. Lekin ivent xizmati mahalliy, shuning uchun uzoq hududdan kelgan arzon ariza foydasiz bo‘lishi mumkin: forma ichiga shahar savolini qo‘shing.
 

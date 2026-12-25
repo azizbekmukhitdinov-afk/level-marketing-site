@@ -61,7 +61,7 @@ Ariza namunasi:
 
 ## Level Marketing tajribasi: inkubatordagi loyiha talabni qanday tekshiradi
 
-Biz Level Marketing — Toshkentdagi 3 yoshli marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Boshlang‘ich loyihalarga maslahatimiz: mahsulot tayyor bo‘lishini kutmay, taklifni kichik reklama sinovi bilan tekshiring. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab o‘zgaradi: ta’limda $1.59, B2B va ishlab chiqarishda $1.89, elektronika va asbob do‘konlarida $0.39. Bular lid-formalar bo‘yicha reklama raqamlari, sotuv emas; yangi mahsulotda natija boshqacha bo‘lishi mumkin.
+Biz Level Marketing — Toshkentdagi 3 yoshli marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Boshlang‘ich loyihalarga maslahatimiz: mahsulot tayyor bo‘lishini kutmay, taklifni kichik reklama sinovi bilan tekshiring. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab o‘zgaradi: ta’limda $1.59, B2B va ishlab chiqarishda $1.89, elektronika va asbob do‘konlarida $0.39. Bular lid-formalar bo‘yicha reklama raqamlari, sotuv emas; yangi mahsulotda natija boshqacha bo‘lishi mumkin.
 
 Ta’lim sohasida bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi. Demak, inkubator loyihasi ham bepul demo yoki sinov davri bilan qiziqishni o‘lchashi mumkin. So‘rov bergan har bir odam bilan suhbatlashing va nega yozganini yozib qo‘ying. Sinov reklamasini rejalash uchun [bepul audit arizasi](/ariza/) qoldiring.
 

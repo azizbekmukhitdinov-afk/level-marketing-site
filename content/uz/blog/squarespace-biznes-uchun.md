@@ -66,7 +66,7 @@ Natijani Squarespace matn blokiga qo‘yishdan oldin raqam va va’dalarni qo‘
 
 ## Level Marketing tajribasi: chiroyli sayt ariza yig‘masa, nima qilish kerak
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Shu raqamlardan sayt tanlash uchun bitta xulosa: reklama lid olib kelganda, saytning vazifasi shu lidni yo‘qotmaslik.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Shu raqamlardan sayt tanlash uchun bitta xulosa: reklama lid olib kelganda, saytning vazifasi shu lidni yo‘qotmaslik.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lead-form reklamalari, 2026-yil noyabrgacha): ta’lim — $1,59, B2B va ishlab chiqarish — $1,89, klinikalar — $0,49. Narx nishaga qarab taxminan 3–4 baravar farq qiladi, lekin qoida hammasida bir xil: sizga lid $1–2 turadi, sayt esa sekin ochilsa yoki forma uzun bo‘lsa, shu pul yo‘qoladi.
 

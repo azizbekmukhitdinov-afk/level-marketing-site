@@ -99,7 +99,7 @@ Yana domen, Lovable yoki Bolt obunasi va dasturchi vaqti qo‘shiladi. Agar test
 
 ## Level Marketing tajribasi: lid yo‘qolsa, reklama puli yo‘qoladi
 
-Egalar ko‘pincha “ilova tayyor” deb o‘ylaydi, lekin ma’lumot bazasi sozlanmagan bo‘ladi. Bizning ishimiz boshqa joydan: reklamadan lid olib kelish. Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz va 600 000 dollardan ortiq reklama byudjeti bor.
+Egalar ko‘pincha “ilova tayyor” deb o‘ylaydi, lekin ma’lumot bazasi sozlanmagan bo‘ladi. Bizning ishimiz boshqa joydan: reklamadan lid olib kelish. Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz va 600 000 dollardan ortiq reklama byudjeti bor.
 
 Supabase kabi baza sizning landingingizda aynan lid ombori bo‘lib xizmat qiladi, shuning uchun reklama raqamlarini bilish kerak. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi): B2B va ishlab chiqarishda $1,89, ko‘chmas mulk va qurilishda $2,02, ta’limda $1,59. Bu reklama raqamlari, sotuv emas. Shartli hisob: bazaga yozilmay yo‘qolgan 50 ta lid $1,89 narxda taxminan $95 reklama puli degani.
 

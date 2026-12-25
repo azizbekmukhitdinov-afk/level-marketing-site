@@ -63,7 +63,7 @@ Narx hisobi (shartli): 3 akkaunt uchun Boshlang‘ich tarif yetadi. Yillik to‘
 
 ## Level Marketing tajribasi: rejalashtirish emas, post nimani sotishi muhim
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Jadval vositasi nima chiqishini hal qilmaydi, shu sababli amaliyotdan uch qoida:
 

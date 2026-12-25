@@ -79,7 +79,7 @@ Neyroset arifmetikada ba’zan xato qiladi, shuning uchun summani Excel yoki She
 
 ## Level Marketing tajribasi: oshxonadan mijozgacha
 
-Biz Level Marketing — Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas, shuning uchun raqam o‘ylab topmaymiz.
+Biz Level Marketing — Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas, shuning uchun raqam o‘ylab topmaymiz.
 
 Amaliyotchi sifatida kafe egasiga beradigan qoidalarimiz:
 

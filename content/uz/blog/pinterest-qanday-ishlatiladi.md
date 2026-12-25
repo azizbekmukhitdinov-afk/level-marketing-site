@@ -116,7 +116,7 @@ Pinterest’da akkaunti yo‘q mijozni majburlamang: suratlarni Telegram orqali 
 
 ## Level Marketing tajribasi: pin ilhom beradi, buyurtmani jarayon oladi
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyihada ishlaganmiz. Portfelimizda mebel, interyer va uy tovarlari bo‘yicha 20 dan ortiq loyiha bor. Quyidagi raqamlar Pinterest’niki emas, Meta’dagi lid-forma reklamasi bo‘yicha kabinetlarimiz o‘rtachasi:
+Biz Toshkentdagi marketing agentlikmiz, 50 dan ortiq loyihada ishlaganmiz. Portfelimizda mebel, interyer va uy tovarlari bo‘yicha 20 dan ortiq loyiha bor. Quyidagi raqamlar Pinterest’niki emas, Meta’dagi lid-forma reklamasi bo‘yicha kabinetlarimiz o‘rtachasi:
 
 | Yo‘nalish | Kuzatganimiz |
 |---|---|

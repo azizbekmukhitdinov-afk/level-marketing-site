@@ -134,7 +134,7 @@ Kirish (login) va ro‘yxatdan o‘tish (sign up) payoneer.com saytidagi tegishl
 
 ## Level Marketing tajribasi: xalqaro to‘lovni qabul qilishdan oldin mijoz oqimi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. To‘lov hisobi sotuvning oxirgi qadamini hal qiladi. Undan oldin mijoz oqimi turadi: chet elga sotish uchun avval so‘rovlar muntazam kelishi kerak.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. To‘lov hisobi sotuvning oxirgi qadamini hal qiladi. Undan oldin mijoz oqimi turadi: chet elga sotish uchun avval so‘rovlar muntazam kelishi kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi; bu reklama ko‘rsatkichlari, sotuv emas): B2B va ishlab chiqarishda lid narxi $1,89, Toshkentda $2,18, viloyatlarda $1,33; ta’lim sohasida $1,59. Bundan ikki amaliy qoida kelib chiqadi.
 

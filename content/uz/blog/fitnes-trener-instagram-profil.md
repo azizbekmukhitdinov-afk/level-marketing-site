@@ -68,7 +68,7 @@ Natijalar bo‘limida har bir foto uchun shogirddan yozma rozilik (Telegram’da
 
 ## Level Marketing tajribasi: profil — bu kanal emas, birinchi hook
 
-Biz Toshkentdagi marketing agentligimiz: uch yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik; hooklar va video davomiyligi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
+Biz Toshkentdagi marketing agentlikmiz: uch yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik; hooklar va video davomiyligi bo‘yicha qoidalarimiz shu tahlildan chiqqan.
 
 Bu fitnes trener profiliga nima beradi? Birinchi: odam bir-ikki soniyada «bu menga tegishlimi» degan savolga javob izlaydi. Reelsda bu birinchi 3 soniya, profilda esa avatar, ism maydoni va bio’ning birinchi qatori. Shuning uchun birinchi qatorga eng aniq narsani qo‘ying: «Shaxsiy murabbiy, Toshkent, Chilonzor». Ikkinchi: hook aniq bo‘lsin, umumiy chaqiriq emas. Xuddi shu qoida bio uchun ham amal qiladi: «Hammaga mos dastur» o‘rniga «Ayollar uchun, 8 hafta».
 

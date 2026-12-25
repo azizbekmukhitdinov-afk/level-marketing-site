@@ -72,7 +72,7 @@ Lid-magnitni kanalning yopilgan (pinned) postiga qo‘ying va [Telegram kanal na
 
 ## Level Marketing tajribasi: o‘quv markazlar uchun obunachidan arizagacha
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 50 dan ortiq loyihada Meta reklama byudjetlarida 600 000 dollardan ko‘p mablag‘ni boshqarganmiz. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bor, 50 dan ortiq loyihada Meta reklama byudjetlarida 600 000 dollardan ko‘p mablag‘ni boshqarganmiz. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: ta’lim sohasida taxminan 146 000 dollar sarflandi va taxminan 92 000 ta ariza olindi — bir ariza o‘rtacha 1,59 dollar. Bu sotuv emas, aynan lid-forma arizasining narxi.
 

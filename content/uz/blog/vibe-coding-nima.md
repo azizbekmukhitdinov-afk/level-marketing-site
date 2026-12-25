@@ -43,7 +43,7 @@ Hisobni qo‘lda tekshiring: eni 3 m, mato 1 metri 90 000 so‘m, tikuv 150 000 
 
 ## Level Marketing tajribasi: tezlik bor, javobgarlik sizda
 
-Biz Toshkentdagi marketing agentligimiz: 3 yillik faoliyat, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Sahifa yoki kalkulyator biz uchun maqsad emas, lid yo‘lidagi bir bo‘g‘in: ariza kelgach, kimdir unga javob berishi kerak. Bizdagi muddat — 30 daqiqa ichida.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik faoliyat, 30 dan ortiq brend ishonchi va 50 dan ortiq loyiha. Sahifa yoki kalkulyator biz uchun maqsad emas, lid yo‘lidagi bir bo‘g‘in: ariza kelgach, kimdir unga javob berishi kerak. Bizdagi muddat — 30 daqiqa ichida.
 
 Shu bois maslahatimiz: vibe coding bilan yasagan vositangizda ariza tugmasi qayerga olib borishini birinchi bo‘lib sinang. Test arizasi yuboring, u Telegram yoki CRM’ga yetib kelganini o‘z ko‘zingiz bilan ko‘ring.
 

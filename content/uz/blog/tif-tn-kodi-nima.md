@@ -61,7 +61,7 @@ Shuning uchun tartibni teskari qiling: avval kod va talablarni aniqlang, keyin y
 
 ## Level Marketing tajribasi: import tovarni sotishdan oldin hisob
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, 50 dan ortiq loyiha qatnashgan tajribamiz bor. Olib kiriladigan tovar kod va boj hisobidan keyin ham sotilishi kerak, reklama xarajati esa tannarxning bir qismi.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, 50 dan ortiq loyiha qatnashgan tajribamiz bor. Olib kiriladigan tovar kod va boj hisobidan keyin ham sotilishi kerak, reklama xarajati esa tannarxning bir qismi.
 
 Reklama kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid-forma arizasi o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘ida. Uy tekstili va pardalarda $1,17. Bu arizaning narxi, sotuv emas: menejer javobi va narx ham natijaga ta’sir qiladi. Import qiluvchiga maslahatimiz: tannarx jadvaliga «ariza narxi» qatorini ham qo‘shing va partiyani sinov reklamasidan keyin kattalashtiring.
 

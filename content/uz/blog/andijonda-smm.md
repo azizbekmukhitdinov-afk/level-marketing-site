@@ -53,7 +53,7 @@ Reels uchun g‘oyalarni [Instagram uchun kontent-reja](/blog/instagram-kontent-
 
 ## Level Marketing tajribasi: viloyat do‘konida «Toshkent raqamlari»ni qanday o‘qish kerak
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Shaharlar kesimida alohida raqam ajratmaymiz; quyidagi raqamlar viloyatlar bo‘yicha o‘rtacha, Andijon uchun emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Shaharlar kesimida alohida raqam ajratmaymiz; quyidagi raqamlar viloyatlar bo‘yicha o‘rtacha, Andijon uchun emas.
 
 Kabinetlarimizdagi lead-forma reklamasi bo‘yicha viloyat va Toshkent farqi sohaga qarab o‘zgaradi:
 

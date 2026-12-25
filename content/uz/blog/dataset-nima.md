@@ -69,7 +69,7 @@ Modelga yoki hisobotga berishdan oldin jadvalga qarab javob bering. Har ustun to
 
 ## Level Marketing tajribasi: reklama rolikari to‘plami
 
-Biz Toshkentda ishlaydigan marketing agentligimiz, 25 dan ortiq mutaxassisimiz bor. O‘zimizning taxminan 3 000 ta reklama rolikimizni matnga ko‘chirib, hook rate, hold rate va lid narxi bilan solishtirganmiz — bu amalda katta dataset: har bir rolik bitta qator, har ko‘rsatkich bitta ustun.
+Biz Toshkentda ishlaydigan marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. O‘zimizning taxminan 3 000 ta reklama rolikimizni matnga ko‘chirib, hook rate, hold rate va lid narxi bilan solishtirganmiz — bu amalda katta dataset: har bir rolik bitta qator, har ko‘rsatkich bitta ustun.
 
 Bundan olgan maslahatimiz: raqamli ko‘rsatkichlarni matn bilan bitta jadvalda saqlang, aks holda keyin ularni bog‘lash qiyin. Har ustun nimani anglatishini bir varaqda yozib qo‘ying. Reklama ma’lumotingizni birga tartiblash uchun [bepul auditga yoziling](/ariza/).
 

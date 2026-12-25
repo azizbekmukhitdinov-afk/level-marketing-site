@@ -127,7 +127,7 @@ Haftada 3 ta Reels yetarli; bayram oldidan 4–5 tagacha oshirish mumkin.
 
 ## Level Marketing tajribasi: zargarlik va kiyim-kechak kabi nishalarda
 
-Biz Toshkentdagi marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va boshqargan reklama byudjetlari $600 000 dan oshgan. Kiyim, bolalar mahsulotlari va zargarlik do‘konlari bilan portfelimizda 5 dan ortiq loyiha bor. Bu nisha uchun alohida lid narxi raqamini keltirmaymiz: ishonchli o‘rtacha yo‘q, shuning uchun faqat tajriba haqida.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va boshqargan reklama byudjetlari $600 000 dan oshgan. Kiyim, bolalar mahsulotlari va zargarlik do‘konlari bilan portfelimizda 5 dan ortiq loyiha bor. Bu nisha uchun alohida lid narxi raqamini keltirmaymiz: ishonchli o‘rtacha yo‘q, shuning uchun faqat tajriba haqida.
 
 Ochiq keysimiz ham mavjud: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Biz u yerdan natijalar emas, ish uslubini olamiz: kontent, reklama va javob tezligi bir butun tizim.
 

@@ -86,7 +86,7 @@ Natijada post «bitta kichik tadqiqotda ba’zi ko‘rsatkichlar yaxshilangan» 
 
 ## Level Marketing tajribasi: tibbiyot va ta’limda «isbot» bilan reklama
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika.
 
 Klinika va ta’lim sohalarida bizning loyihalarimiz ko‘p: klinika va tibbiyotda 15 dan ortiq, ta’limda 25 dan ortiq. Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha; bular reklama ko‘rsatkichlari, sotuv emas):
 

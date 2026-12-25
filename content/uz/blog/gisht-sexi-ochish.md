@@ -57,7 +57,7 @@ Jadvaldagi har bir modda o‘z hududingizda boshqacha bo‘ladi. Yoqilg‘i narx
 
 ## Level Marketing tajribasi: quruvchi mijozga chiqish
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz. Reklama kabinetlarimizda ko‘chmas mulk va qurilish sohasida 10 dan ortiq loyiha bo‘lgan: lid-forma reklamasiga taxminan 9 000 dollar sarflanib, 4 600 ga yaqin ariza kelgan, o‘rtacha 2,02 dollar. B2B va ishlab chiqarishda esa lid narxi 1,89 dollar bo‘lib, viloyatlarda (1,33) Toshkentdan (2,18) arzon.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz. Reklama kabinetlarimizda ko‘chmas mulk va qurilish sohasida 10 dan ortiq loyiha bo‘lgan: lid-forma reklamasiga taxminan 9 000 dollar sarflanib, 4 600 ga yaqin ariza kelgan, o‘rtacha 2,02 dollar. B2B va ishlab chiqarishda esa lid narxi 1,89 dollar bo‘lib, viloyatlarda (1,33) Toshkentdan (2,18) arzon.
 
 G‘isht og‘ir va tashish qimmat, shuning uchun reklamani yetkazib bera oladigan radiusga qarating. Yaqin misol sifatida ulgurji sotuvchining [TEH keysi](/blog/keys-teh-elektr-asboblar/)ni ko‘ring. Byudjet va auditoriyani [bepul auditda](/ariza/) hisoblaymiz.
 

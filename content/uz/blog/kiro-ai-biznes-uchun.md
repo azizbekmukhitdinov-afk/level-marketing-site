@@ -109,7 +109,7 @@ Bu uch ish ham Kiro’ning kuchli tomoniga mos: natijasi aniq, tekshirib bo‘la
 
 ## Level Marketing tajribasi: brif yozish ham dasturlashning yarmi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
 
 Kiro g‘oyasi — avval topshiriq, keyin ish — bizning jarayonimizning birinchi qadamiga to‘liq mos: 6 bosqichning boshida brif va «A nuqta» turadi, keyin strategiya, kontent, ishga tushirish, optimallashtirish va hisobot («B nuqta»). Strategiya bosqichida reja va fakt solishtiriladi. Bu bizda kod emas, reklama uchun: lekin mantiq bir xil. Aniq yozilmagan maqsadni hech kim, na agentlik, na AI agent, yaxshi bajara olmaydi.
 

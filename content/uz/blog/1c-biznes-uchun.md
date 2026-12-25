@@ -85,7 +85,7 @@ Shartli misol: oyda reklamaga 5 000 000 so‘m, CRMda 12 ta «yutilgan» bitim. 
 
 ## Level Marketing tajribasi: hisob tizimi reklamaning halol ko‘zgusi
 
-Biz Toshkent marketing agentligimiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkent marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari uchun; bular reklama ko‘rsatkichlari, sotuv emas.
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

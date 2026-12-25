@@ -71,7 +71,7 @@ Natijani o‘lchash uchun: shovqin bostirishni yoqing, 4 hafta davomida “takro
 
 ## Level Marketing tajribasi: lid bor, qo‘ng‘iroq sifati hal qiladi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Jamoamizda 25 dan ortiq mutaxassis bor.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Jamoamizda 25 dan ortiq mutaxassis bor.
 
 Reklama sizga lid olib keladi, keyingi qadam menejerning qo‘ng‘irog‘i. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha; bu reklama raqami, sotuv emas):
 

@@ -39,7 +39,7 @@ Eng mashhur foydalanish — RAG: chatbot avval hujjatlardan mos parchani topadi,
 
 ## Level Marketing tajribasi: hujjatni tartibga solishdan boshlang
 
-Biz Toshkentda 30 dan ortiq brend bilan ishlagan marketing agentligimiz. Mijozlarga har doim bir qadam maslahat beramiz: AI ulashdan oldin savollar va javoblar ro‘yxatini yozing. O‘quv markazlarida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,59 dollar turadi, ya’ni har bir javobsiz savol haqiqiy xarajat.
+Biz Toshkentda 30 dan ortiq brend bilan ishlagan marketing agentlikmiz. Mijozlarga har doim bir qadam maslahat beramiz: AI ulashdan oldin savollar va javoblar ro‘yxatini yozing. O‘quv markazlarida reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,59 dollar turadi, ya’ni har bir javobsiz savol haqiqiy xarajat.
 
 Hujjat eskirgan yoki bir-biriga zid bo‘lsa, hech qanday baza uni tuzatmaydi: chatbot eski narxni ishonch bilan aytadi. Oyda bir marta savol-javob ro‘yxatini yangilang va narx o‘zgarganda bazani darhol qayta yuklang. Jarayoningizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

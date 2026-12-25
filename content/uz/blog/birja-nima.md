@@ -54,7 +54,7 @@ Amaliy yo‘l — oddiy jadval yuritish: har hafta bir kunda lotning o‘rtacha 
 
 ## Level Marketing tajribasi: birjada sotadigan korxonaga ham mijoz kerak
 
-Biz Toshkentdagi marketing agentligimiz: bizga 30 dan ortiq brend ishonadi, portfelimizda esa 10 dan ortiq ishlab chiqarish hamda B2B loyiha bor. Birja hajmli standart tovar uchun qulay, lekin xizmat ko‘rsatish, kichik partiya va qo‘shimcha shartlarni sotuvchi o‘zi tushuntirishi kerak.
+Biz Toshkentdagi marketing agentlikmiz: bizga 30 dan ortiq brend ishonadi, portfelimizda esa 10 dan ortiq ishlab chiqarish hamda B2B loyiha bor. Birja hajmli standart tovar uchun qulay, lekin xizmat ko‘rsatish, kichik partiya va qo‘shimcha shartlarni sotuvchi o‘zi tushuntirishi kerak.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma arizasining o‘rtacha narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bundan amaliy qoida chiqadi: auditoriyani faqat poytaxt bilan cheklamang, viloyat xaridorini alohida e’lon bilan sinab ko‘ring. B2B’da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, chunki xaridor narx va muddatni darhol so‘ramoqchi.
 

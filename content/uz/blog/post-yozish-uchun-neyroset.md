@@ -125,7 +125,7 @@ Haftasiga 5 post uchun farq: 5 × 28 = 140 daqiqa, ya’ni taxminan 2 soat 20 da
 
 ## Level Marketing tajribasi: hook va ovoz qanday ishlaydi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan.
 
 Matn haqida bizning eng amaliy tajribamiz — o‘z reklama videolarimizni o‘rganishdan chiqqan: taxminan 3 000 ta videoni matnga o‘girib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirganmiz. Shu ishdan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan. Matnda hook — birinchi gap, shuning uchun postda uni alohida tanlaymiz: AI’ning birinchi varianti emas, 10 tadan tanlangan va qayta yozilgan variant. Aynan shu sababli yuqoridagi Prompt 3 hook uchun 10 variant so‘raydi: tanlash — odam ishi.
 

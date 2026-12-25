@@ -61,7 +61,7 @@ Har bir manbaning o‘z reklama qoidalari bor. Sinovni bitta manbadan boshlang, 
 
 ## Level Marketing tajribasi: arzon trafik yetarli emas
 
-Biz Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligimiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. O‘z mablag‘i bilan trafik sotib oladigan odam uchun eng muhim dars — ariza narxi sohaga va hududga qarab keskin o‘zgaradi.
+Biz Toshkentdagi 25 dan ortiq mutaxassisli marketing agentlikmiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. O‘z mablag‘i bilan trafik sotib oladigan odam uchun eng muhim dars — ariza narxi sohaga va hududga qarab keskin o‘zgaradi.
 
 Kabinetlarimizdagi lid-formalar o‘rtacha qiymati: asbob va elektronika do‘konlarida $0,39, ta’limda $1,59, ko‘chmas mulkda $2,02. Ko‘chmas mulkda butun mamlakat bo‘yicha o‘rtacha $1,29, viloyatlarda $2,75. Bular arizalar narxi, sotuv emas: arzon ariza tasdiqlanmasa, foyda yo‘q. O‘z biznesingiz uchun halol va shaffof reklama kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

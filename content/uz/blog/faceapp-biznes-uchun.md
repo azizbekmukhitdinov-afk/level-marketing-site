@@ -62,7 +62,7 @@ Ekspert yaxshi manba rasmdan toza avatar yasashi mumkin: tekis yorug‘lik, neyt
 
 ## Level Marketing tajribasi: rasm halolligi va nima sotadi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri bozordamiz, 25+ mutaxassis va 50 dan ortiq loyiha bilan ishlaymiz. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, shuning uchun rasmga bitta ko‘z bilan qaraymiz: u notanish odamga sizga yozishga yordam beradimi?
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri bozordamiz, 25+ mutaxassis va 50 dan ortiq loyiha bilan ishlaymiz. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, shuning uchun rasmga bitta ko‘z bilan qaraymiz: u notanish odamga sizga yozishga yordam beradimi?
 
 Kabinetlarimizdan ikki raqam tavsiyani belgilaydi. Klinika va tibbiyot — eng katta yo‘nalishlarimizdan biri: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan $0,49, xizmatga qarab $0,15 dan $3 gacha. Ta’limda o‘rtacha taxminan $1,59 (bu reklama raqamlari, sotuv emas). Ikkala sohada ham odam ishonchni bir soniyada baholaydi, “juda mukammal” yuz esa aynan bemor yoki ota-onani ikkilantiradi.
 

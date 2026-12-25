@@ -103,7 +103,7 @@ Protseduralar tibbiyot chegarasida bo‘lgani uchun sayt matni ham reklama qoida
 
 ## Level Marketing tajribasi: shifokor va mutaxassis brendi sayti
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
 
 Ekspertlar, shifokorlar va shaxsiy brend bilan ishlashda biz 5 dan ortiq loyiha qilganmiz; shu tajribadan sayt uchun amaliy qoida kelib chiqadi: mutaxassisning yuzi, ta’limi va haqiqiy rasmlari uning xizmatini sotadi. Shuning uchun saytda “Biz” emas, “Men — mutaxassis” tarzida shaxsiy hikoya, ta’lim va ishlar ko‘rinsin. [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) maqolasida shunday yondashuv ko‘rsatilgan.
 

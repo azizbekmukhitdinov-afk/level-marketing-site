@@ -55,7 +55,7 @@ Xalqaro standartlarda ham operatsion foydaga e’tibor ortgan: 2027-yil 1-yanvar
 
 ## Level Marketing tajribasi: reklama operatsion foydani qanday o‘zgartiradi
 
-Biz — Toshkentdagi 25 dan ortiq mutaxassisli Level Marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Reklama operatsion xarajat bo‘lgani uchun har bir qo‘shimcha so‘m foydaga ta’sir qiladi: arizalar ko‘payishi o‘z-o‘zidan foyda oshishi degani emas.
+Biz — Toshkentdagi 25 dan ortiq mutaxassisli Level Marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Reklama operatsion xarajat bo‘lgani uchun har bir qo‘shimcha so‘m foydaga ta’sir qiladi: arizalar ko‘payishi o‘z-o‘zidan foyda oshishi degani emas.
 
 Ta’limdan misol: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13; til maktablarida ko‘pincha 2–4 dollar. Bepul sinov darsi yoki master-klass lidni bir necha barobar arzonlashtirishi mumkin. Lekin bepul darsning o‘zi ham o‘qituvchi vaqti va xona degani, uni operatsion xarajatga qo‘shing. Tavsiyamiz: lid narxini emas, bir to‘lovchi mijozga sarflangan reklamani va uning marjasini kuzating.
 

@@ -88,7 +88,7 @@ Bola surati yoki mijoz suratini ishlatishdan oldin ota-onaning va mijozning yozm
 
 ## Level Marketing tajribasi: optikaga o‘xshash lokal biznes uchun reklama
 
-Biz Toshkentdagi Level Marketing agentligimiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama byudjeti bilan ishlash tajribasi bor. Optika nisbatan tor soha, shuning uchun bu yerda optika uchun alohida «lid narxi» raqamini keltirmaymiz — boshqa sohaning raqamini optikaga ko‘chirish noto‘g‘ri bo‘lardi.
+Biz Toshkentdagi Level Marketing agentlikmiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama byudjeti bilan ishlash tajribasi bor. Optika nisbatan tor soha, shuning uchun bu yerda optika uchun alohida «lid narxi» raqamini keltirmaymiz — boshqa sohaning raqamini optikaga ko‘chirish noto‘g‘ri bo‘lardi.
 
 Bizning tajribamizdan shu sohaga ham taalluqli qoidalar:
 

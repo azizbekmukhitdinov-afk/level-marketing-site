@@ -70,7 +70,7 @@ Agentlik vazifani birinchi o‘qishdayoq tushunishi uchun bunday hujjatni qanday
 
 ## Level Marketing tajribasi: tender uchrashuviga nima olib kelamiz
 
-Biz Toshkentdagi marketing agentligimiz: performance-marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Uch yildan beri ishlaymiz, bizga 30+ brend ishonadi. Bizni pudratchi tanlashga taklif qilishganda, buyurtmachi har bir ishtirokchidan baribir so‘rashi kerak bo‘lgan uchta narsani ko‘rsatamiz.
+Biz Toshkentdagi marketing agentlikmiz: performance-marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Uch yildan beri ishlaymiz, bizga 30+ brend ishonadi. Bizni pudratchi tanlashga taklif qilishganda, buyurtmachi har bir ishtirokchidan baribir so‘rashi kerak bo‘lgan uchta narsani ko‘rsatamiz.
 
 **Yondashuv.** Ish tartibimiz — olti qadam: brif va A nuqta, bir oylik rejali strategiya, kontent, ishga tushirish, testlar natijasi bo‘yicha optimizatsiya, hisobot va B nuqta. Brifda biznes, hozirgi sotuvlar, auditoriya va maqsadlarni tahlil qilamiz. Mos maydonchalarni — Meta, Google Ads, TikTok Ads, Telegram yoki YouTube — biznes bilan tanishishdan oldin emas, strategiya bosqichida aniqlaymiz.
 

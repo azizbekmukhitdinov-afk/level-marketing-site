@@ -65,7 +65,7 @@ Talon bir varaqda to‘rt savolga javob bersin: nima, qachon, qancha va kimga mu
 
 ## Level Marketing tajribasi: kafolat reklamada qanday ishlaydi
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentligimiz, 50 dan ortiq loyiha qildik va Meta’da $600 000 dan ortiq reklama byudjetini boshqardik. Portfelimizda 5 dan ortiq elektronika va asbob-uskuna do‘koni bor; reklama kabinetlarimiz bo‘yicha ularda lid shaklidagi bitta murojaat o‘rtacha $0.39 turadi. Ishlab chiqarish va B2B yo‘nalishida bu ko‘rsatkich $1.89, hududlarda $1.33, Toshkentda esa $2.18.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 50 dan ortiq loyiha qildik va Meta’da $600 000 dan ortiq reklama byudjetini boshqardik. Portfelimizda 5 dan ortiq elektronika va asbob-uskuna do‘koni bor; reklama kabinetlarimiz bo‘yicha ularda lid shaklidagi bitta murojaat o‘rtacha $0.39 turadi. Ishlab chiqarish va B2B yo‘nalishida bu ko‘rsatkich $1.89, hududlarda $1.33, Toshkentda esa $2.18.
 
 Bu raqamlar sotuvni emas, murojaat narxini ko‘rsatadi. Murojaatdan keyin odam, odatda, «buzilsa nima bo‘ladi?» deb so‘raydi, shuning uchun kafolat muddati va uni qanday ishlatishni menejer birinchi suhbatdayoq aniq aytishini maslahat beramiz. Ulgurji asbob-uskuna sohasidagi ommaviy keysimiz: [TEH elektr asboblari keysi](/blog/keys-teh-elektr-asboblar/). O‘z taklifingizni tekshirtirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

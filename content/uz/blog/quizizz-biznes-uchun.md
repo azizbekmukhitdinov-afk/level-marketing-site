@@ -93,7 +93,7 @@ Tartiblash va juftlash turlari ayrim rejalarda cheklangan bo‘lishi mumkin, ula
 
 ## Level Marketing tajribasi: o‘qitish va ta’lim reklamasi
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha olib borganmiz. Ta’lim sohasida 25 dan ortiq loyiha (maktab, o‘quv markaz, kurs, trener) bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumot: lead-forma reklamasida bir ariza ≈ $1,59, Toshkentda ≈ $1,27, viloyatlarda ≈ $2,13. Bu reklama raqami, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq loyiha olib borganmiz. Ta’lim sohasida 25 dan ortiq loyiha (maktab, o‘quv markaz, kurs, trener) bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumot: lead-forma reklamasida bir ariza ≈ $1,59, Toshkentda ≈ $1,27, viloyatlarda ≈ $2,13. Bu reklama raqami, sotuv emas.
 
 Bundan amaliy qoida kelib chiqadi: bepul birinchi qadam (sinov dars, master-klass) arizani bir necha baravar arzonlashtiradi. Quizizz-viktorina aynan shunday birinchi qadam bo‘lishi mumkin: ochiq darsda qisqa test, oxirida ariza formasi. Ammo arizaning o‘zi kam. Ariza tushgach, 30 daqiqa ichida javob berish kerak, biz o‘z mijozlar uchun shuni qoida qilganmiz.
 

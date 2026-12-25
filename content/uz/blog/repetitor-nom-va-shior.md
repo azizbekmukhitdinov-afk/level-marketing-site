@@ -133,7 +133,7 @@ Eslatma: «Eng yaxshi», «№1» va «100% kafolat» kabi da’volar isbot tala
 
 ## Level Marketing tajribasi: nom reklamada qanday ko‘rinadi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama kabinetlarida $600 000 dan ortiq byudjet bilan. Ta’lim sohasida 25+ loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, bu sotuv emas):
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama kabinetlarida $600 000 dan ortiq byudjet bilan. Ta’lim sohasida 25+ loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, bu sotuv emas):
 
 | Ko‘rsatkich | Ta’lim, o‘rtacha |
 |---|---|

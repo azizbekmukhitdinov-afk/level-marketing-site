@@ -116,7 +116,7 @@ Kartochkada 9 yuan, taxminan 16 200 so‘m turgan edi, dona tannarxi esa 52 900 
 
 ## Level Marketing tajribasi: kargo kelganda ish endi boshlanadi
 
-Biz — Toshkentdagi Level Marketing agentligimiz. Target, SMM, video va analitika bo‘yicha 25+ mutaxassisdan iborat jamoa 50 dan ortiq loyihada ishlagan, asoschining marketingda olti yillik tajribasi bor.
+Biz — Toshkentdagi Level Marketing agentlikmiz. Target, SMM, video va analitika bo‘yicha 25+ mutaxassisdan iborat jamoa 50 dan ortiq loyihada ishlagan, asoschining marketingda olti yillik tajribasi bor.
 
 Xitoydan import qiluvchilarda manzara takrorlanadi: tovar keldi, dona tannarxi ma’lum, savol esa partiya qanchalik tez sotilishida. Biz kiyim, bolalar tovarlari va zargarlik buyumlari bizneslari bilan (beshdan ortiq loyiha), shuningdek elektronika va asbob-uskuna do‘konlari bilan ishlaganmiz; reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha 0,39 dollar turadi, bo‘lib to‘lash bilan 0,16 dan 0,47 dollargacha. Bu reklama raqamlari, sotuv emas.
 

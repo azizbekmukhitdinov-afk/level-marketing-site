@@ -82,7 +82,7 @@ Qaysi biri arzon, sizning zapingizdagi qadamlar soniga bog‘liq: o‘z zanjirin
 
 ## Level Marketing tajribasi: avtomatlashtirishdan oldin lid tezligi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilamiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Avtomatlashtirish haqida ko‘p so‘rashadi, shuning uchun amaliy kuzatuvimizni aytamiz.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilamiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Avtomatlashtirish haqida ko‘p so‘rashadi, shuning uchun amaliy kuzatuvimizni aytamiz.
 
 Zanjir qanchalik chiroyli bo‘lmasin, lid qiymati uni kim va qachon olishiga bog‘liq. Shu sababli biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz, bizning CRM’imizdagi AI yordamchi esa qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Ya’ni avtomatlashtirish “xabar yetkazish” qismini yopadi, “javob berish” esa jamoa ishida qoladi.
 

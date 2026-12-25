@@ -42,7 +42,7 @@ Internetsiz ishlamaydi: [yordam sahifasiga](https://support.google.com/photomath
 
 ## Level Marketing tajribasi: o‘quv markazi ota-onaga nima desin
 
-Biz Toshkentdagi marketing agentligimiz: ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha Meta lid shaklida o‘rtacha lid narxi Toshkentda $1,27, viloyatlarda $2,13 atrofida; til maktablarida odatda $2–4. Bu sotuv emas, reklama ko‘rsatkichlari.
+Biz Toshkentdagi marketing agentlikmiz: ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha Meta lid shaklida o‘rtacha lid narxi Toshkentda $1,27, viloyatlarda $2,13 atrofida; til maktablarida odatda $2–4. Bu sotuv emas, reklama ko‘rsatkichlari.
 
 Amaliy qoida: bepul birinchi qadam (sinov dars yoki master-klass) lidni bir necha baravar arzonlashtiradi. Matematika markazi sinov darsida Photomath’ni taqiqlamasdan, «Ilova yechadi, o‘quvchi esa nima uchun shunday ekanini tushuntiradi» deb ko‘rsatishi mumkin. Ota-ona farqni darrov ko‘radi: bu reklama va’dasidan ko‘ra ishonarliroq. Reklamangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

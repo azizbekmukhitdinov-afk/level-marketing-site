@@ -51,7 +51,7 @@ Qoida: faqat tilni almashtiring, boshqa hamma narsa bir xil bo‘lsin. Aks holda
 
 ## Level Marketing tajribasi: viloyat reklamasi raqamlari
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Shaharlar kesimida alohida raqam ajratmaymiz — shuning uchun quyidagi raqamlar shahar bo‘yicha emas, “viloyatlar” umumiy o‘rtachasi bo‘yicha.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Shaharlar kesimida alohida raqam ajratmaymiz — shuning uchun quyidagi raqamlar shahar bo‘yicha emas, “viloyatlar” umumiy o‘rtachasi bo‘yicha.
 
 Reklama kabinetlarimiz bo‘yicha (lid-forma reklamasi, 2026-yil noyabrgacha) ta’lim sohasida o‘rtacha ariza narxi Toshkentda $1,27, viloyatlarda $2,13. Bu sotuv emas, reklama raqami. Xulosa: viloyatda ariza ko‘pincha qimmatroq, shuning uchun byudjetni kichik boshlab, birinchi navbatda taklifni sinash kerak.
 

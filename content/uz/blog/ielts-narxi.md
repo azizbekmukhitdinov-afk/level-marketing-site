@@ -54,7 +54,7 @@ British Council’da muddatlar sahifadan sahifaga farq qiladi, shuning uchun [be
 
 ## Level Marketing tajribasi: o‘quv markazi narxni qanday tushuntiradi
 
-Biz Toshkentdagi marketing agentligimiz: portfelimizda ta’lim sohasida 25 dan ortiq loyiha bor, reklama kabinetlarimizdagi lid formalardan taxminan 92 000 ariza kelgan. Til markazlarida bitta arizaning o‘rtacha narxi odatda $2–4, bepul sinov darsi arizani sezilarli arzonlashtiradi.
+Biz Toshkentdagi marketing agentlikmiz: portfelimizda ta’lim sohasida 25 dan ortiq loyiha bor, reklama kabinetlarimizdagi lid formalardan taxminan 92 000 ariza kelgan. Til markazlarida bitta arizaning o‘rtacha narxi odatda $2–4, bepul sinov darsi arizani sezilarli arzonlashtiradi.
 
 Ota-ona kurs to‘lovidan tashqari imtihon to‘lovini ham o‘ylaydi. Markazlarga maslahatimiz: kurs narxi yonida imtihon to‘lovini alohida qatorda va sanasi bilan yozing, yashirmang. Keyin so‘raladigan savollar kamayadi va ishonch oshadi. Yana bir amaliy qoida: bepul sinov darsida ota-onaga faqat kurs emas, kutilgan imtihon oyi va umumiy xarajatni ham yozib bering. Suhbat narxdan rejaga o‘tadi. Arizalar qayerda to‘xtayotganini ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

@@ -58,7 +58,7 @@ Pochta yoki raqam sizda qolmagan bo‘lsa yoki akkauntni boshqa odam egallagan b
 
 ## Level Marketing tajribasi: kirish yo‘qolsa, lidlar kutib qoladi
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Ishimizda qoidamiz bor: lidga 30 daqiqa ichida javob beriladi. Biznes sahifasiga kirish yo‘qolsa, Direct’dagi so‘rovlar javobsiz qoladi va reklamaga sarflangan pul ham bekorga ketishi mumkin.
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Ishimizda qoidamiz bor: lidga 30 daqiqa ichida javob beriladi. Biznes sahifasiga kirish yo‘qolsa, Direct’dagi so‘rovlar javobsiz qoladi va reklamaga sarflangan pul ham bekorga ketishi mumkin.
 
 Shuning uchun amaliy tartib tavsiya qilamiz:
 

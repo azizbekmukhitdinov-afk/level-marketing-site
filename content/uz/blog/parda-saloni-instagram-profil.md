@@ -129,7 +129,7 @@ Mavsumda faqat ikki narsani yangilang: bio’ning uchinchi qatori (masalan, “N
 
 ## Level Marketing tajribasi: parda saloni profili uchun
 
-Biz Level Marketing, Toshkentdagi 3 yoshli marketing agentligimiz. Jamoamizda 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilingan, Meta kabinetlarida boshqarilgan byudjet $600 000 dan oshgan. Mebel va uy buyumlari bo‘yicha 20 dan ortiq loyihamiz bor; parda va uy matolari shu yo‘nalishning kichik bo‘lagi.
+Biz Level Marketing, Toshkentdagi 3 yoshli marketing agentlikmiz. Jamoamizda 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilingan, Meta kabinetlarida boshqarilgan byudjet $600 000 dan oshgan. Mebel va uy buyumlari bo‘yicha 20 dan ortiq loyihamiz bor; parda va uy matolari shu yo‘nalishning kichik bo‘lagi.
 
 Kabinetlarimiz ma’lumotiga ko‘ra, parda va uy matolarida lid-forma orqali kelgan bitta lidning o‘rtacha narxi ≈ $1,17, Toshkentning o‘zida esa ≈ $0,81. Namuna kichik (500 ga yaqin lid), shuning uchun uni faqat yo‘nalish sifatida ko‘ring. Mebelda Direct’dagi bitta xabar ≈ $1,2 turdi.
 

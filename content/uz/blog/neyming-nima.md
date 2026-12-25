@@ -43,7 +43,7 @@ Tovar belgisi huquqi alohida: O‘zbekistonda bu sohadagi asosiy hujjat — [267
 
 ## Level Marketing tajribasi: nomni ovoz va videoda ham sinang
 
-Biz Toshkentdagi marketing agentligimiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, qanchasi e’tiborni ushlab turganini va ariza qanchaga tushganini solishtirganmiz.
+Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz va o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, qanchasi e’tiborni ushlab turganini va ariza qanchaga tushganini solishtirganmiz.
 
 Shu ishdan nom tanlash bilan bog‘liq oddiy maslahat chiqadi: nom faqat maketda chiroyli turishi yetmaydi, u videoda aytilganda ham tushunarli bo‘lishi kerak. Finalist ikki-uch nomni o‘n soniyalik rolikda ayttiring va eshitgan odamdan yozib berishini so‘rang. Kim xato yozsa, mijoz ham qidiruvda sizni topa olmaydi. Bu bizning maslahatimiz, qat’iy qoida emas, lekin pechat va peshlavhaga pul sarflashdan oldin arzon tekshiruv bo‘ladi. Sinovni ishga tushirishdan oldin o‘tkazing: besh-olti kishidan javob olishning o‘zi nomdagi noqulay tovushni ko‘rsatib beradi.
 

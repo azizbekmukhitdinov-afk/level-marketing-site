@@ -52,7 +52,7 @@ Agar o‘sha kuni odatdagidan 40 quti ko‘p sotilsa va har qutidan 15 000 so‘
 
 ## Level Marketing tajribasi: bepul birinchi qadam
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha ko‘rgan narsamiz shu g‘oyaga yaqin: bepul birinchi qadam ariza olishni keskin arzonlashtiradi. Ta’limda, masalan, sinov darsi yoki master-klass taklifi lidlarni bir necha barobar arzonlashtirgan; shu nishada o‘rtacha lid narxi 1,59 dollar bo‘lib, til maktablari odatda 2–4 dollarlik diapazonda.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha ko‘rgan narsamiz shu g‘oyaga yaqin: bepul birinchi qadam ariza olishni keskin arzonlashtiradi. Ta’limda, masalan, sinov darsi yoki master-klass taklifi lidlarni bir necha barobar arzonlashtirgan; shu nishada o‘rtacha lid narxi 1,59 dollar bo‘lib, til maktablari odatda 2–4 dollarlik diapazonda.
 
 Degustatsiya ham xuddi shunday “xavfsiz sinov”. Reklama va do‘kondagi namunani bog‘lashni maslahat beramiz: reklamada manzil va degustatsiya sanasini ko‘rsating, stendda esa QR kod orqali Telegram kanalga taklif qiling, shunda bir kunlik mehmon keyin ham aloqada qoladi. Reklama qismini va o‘lchovni birga rejalashtirish uchun [bepul auditga ariza qoldiring](/ariza/). Aloqa uzilib qolmasligi uchun stenddan yig‘ilgan kontaktlarga kim va qachon yozishini ham oldindan belgilab qo‘ying.
 

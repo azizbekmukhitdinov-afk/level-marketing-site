@@ -66,7 +66,7 @@ O‘chirish uchun akkauntga kirish kerak. Avval kirishni tiklang: [Yandex paroln
 
 ## Level Marketing tajribasi: biznesda akkauntni shoshmasdan yoping
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 50 dan ortiq loyiha qilganmiz. Biznesda reklama kabineti, xarita kartochkasi va statistika bitta akkauntga bog‘langan bo‘lishi mumkin. Shunday holatda «o‘chirish» tugmasi bilan birga reklama tarixi ham ketadi.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 50 dan ortiq loyiha qilganmiz. Biznesda reklama kabineti, xarita kartochkasi va statistika bitta akkauntga bog‘langan bo‘lishi mumkin. Shunday holatda «o‘chirish» tugmasi bilan birga reklama tarixi ham ketadi.
 
 Maslahatimiz: avval ro‘yxat tuzing — akkauntda nima bor, kimga topshiriladi, qaysi mijoz xati kerak. Kirishni egaga o‘tkazing, raqamni yangilang, keyin eskisini yoping. Reklama kanalingizni ko‘chirishdan oldin natijani saqlab qo‘ying: keyin solishtirishga raqam bo‘lsin. Xodim ketganda ham shoshilmang: ko‘p hollarda akkauntni yopish emas, undan odamni chiqarish va parol bilan raqamni yangilash kifoya. Shunda mijoz bilan yozishma va reklama natijalari kompaniyada qoladi, yangi xodim esa ishni noldan boshlamaydi. Reklamangizni tekshirishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 
