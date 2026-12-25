@@ -106,4 +106,4 @@ Yaxshi reklama g‘oyasi mijozning savolidan tug‘iladi va raqam bilan tekshiri
 
 - [Kreativ nima: reklama kreativi turlari va yaxshi kreativ belgisi](/blog/kreativ-nima/)
 - [Reklama kreativlari uchun A/B test: qanday o‘tkaziladi](/blog/kreativlar-ab-test/)
-- [TT](/blog/kreativ-reklama-misollari/)
+- [Kreativ reklama misollari: 12 ta usul va namuna ssenariylar](/blog/kreativ-reklama-misollari/)

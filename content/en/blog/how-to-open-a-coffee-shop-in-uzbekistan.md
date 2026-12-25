@@ -62,7 +62,7 @@ Level Marketing is a Tashkent agency with more than 25 specialists across target
 
 ## Paperwork and hygiene
 
-A sole proprietorship is often enough to begin. The point must meet the [catering sanitary requirements](https://lex.uz/docs/6166704): water, handwashing and food storage. The Tax Committee states that sole proprietors with turnover up to 1 billion soums pay [1% turnover tax](https://gov.uz/oz/soliq/news/view/120751) (as of December 2026). For receipts, see the [online cash register rules](/en/blog/online-cash-register-requirements/).
+A sole proprietorship is often enough to begin. The point must meet the [catering sanitary requirements](https://lex.uz/docs/6166704): water, handwashing and food storage. The Tax Committee states that sole proprietors with yearly income up to 12,000 base calculation units (now 5.28 billion soums) pay [1% turnover tax](https://gov.uz/ru/soliq/news/view/248290) (as of December 2026). For receipts, see the [online cash register rules](/en/blog/online-cash-register-requirements/).
 
 ## The two weeks before opening
 

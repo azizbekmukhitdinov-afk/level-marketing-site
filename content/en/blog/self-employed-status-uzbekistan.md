@@ -61,7 +61,7 @@ The app lets you take orders and payments, issue electronic invoices to companie
 Previously the main advantage of the status was that annual income up to 100 million soums was tax-free. That changed in 2026.
 
 - Under [Presidential Resolution PQ-247](https://lex.uz/docs/7681524), from 1 January 2026 turnover tax also applies to self-employed income up to 100 million soums ([Tax Committee announcement](https://gov.uz/oz/soliq/news/view/78155)).
-- The same resolution set a 1% turnover tax rate for sole proprietors and self-employed people with annual turnover up to 1 billion soums.
+- The same resolution set a 1% turnover tax rate for sole proprietors and self-employed people with annual turnover up to 1 billion soums. The limit for this regime is now 12,000 BCV, or 5.28 billion soums ([Tax Committee, 16 November 2026](https://gov.uz/ru/soliq/news/view/248290)).
 - The social tax is voluntary: for a year to count toward your work record you can pay at least 1 base calculation value (BCV) per year by 31 December (Tax Code Article 408, [Tax Committee explainer](https://gov.uz/oz/soliq/news/view/36075)). From 1 September 2026 the BCV is [440,000 soums](https://lex.uz/docs/-8283656).
 
 In practice, an important question is who withholds the tax when a company pays you: do you pay it yourself, or does the company act as a tax agent? Check this in the Soliq app or with an accountant and write it into your contract with the client in advance.
@@ -89,7 +89,7 @@ The status is designed for one person's own work. If one of these signals appear
 - **You need help.** You want to hire an editor or a mobile videographer. Hiring officially requires a sole proprietorship (up to five employees) or an LLC.
 - **Your work goes beyond the list.** For example, you add photo shoots or your own courses to SMM.
 - **Large clients ask for VAT paperwork.** Some companies care about working with a VAT payer, which requires the general tax regime.
-- **Turnover approaches 1 billion soums.** The 1% rate applies up to that threshold; beyond it, the rules change.
+- **Turnover approaches 12,000 BCV (now 5.28 billion soums).** The 1% rate applies up to that threshold; beyond it you move to VAT and profit tax. As of December 2026 the text of the Tax Code still says 1 billion soums, so check with the tax office as you get close to a billion.
 - **A partner appears.** Shares can only be formalised properly through an LLC.
 
 For how the move from freelancing to a team looks from the client's side, read [agency, freelancer or in-house marketer](/en/blog/agency-freelancer-or-in-house/).

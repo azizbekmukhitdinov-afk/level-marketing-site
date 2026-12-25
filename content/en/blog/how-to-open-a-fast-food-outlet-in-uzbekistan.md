@@ -57,7 +57,7 @@ Level Marketing has worked in Tashkent for 3 years, more than 30 brands trust us
 
 ## Paperwork, hygiene and opening hours
 
-The outlet must meet [SanQvaN 0027-22](https://lex.uz/docs/6166704) and the [public catering rules](https://lex.uz/uz/docs/-243235). As of December 2026, a [notification procedure](https://lex.uz/docs/-5877863) applies to working from 23:00 to 06:00. For sole proprietors with turnover up to 1 billion soums, the Tax Committee gives a [1% tax rate](https://gov.uz/oz/soliq/news/view/120751).
+The outlet must meet [SanQvaN 0027-22](https://lex.uz/docs/6166704) and the [public catering rules](https://lex.uz/uz/docs/-243235). As of December 2026, a [notification procedure](https://lex.uz/docs/-5877863) applies to working from 23:00 to 06:00. For sole proprietors with yearly income up to 12,000 base calculation units (now 5.28 billion soums), the Tax Committee gives a [1% tax rate](https://gov.uz/ru/soliq/news/view/248290).
 
 ## When delivery pays
 

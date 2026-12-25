@@ -57,7 +57,7 @@ Level Marketing Toshkentda 3 yildan beri ishlaydi; 30 dan ortiq brend bizga isho
 
 ## Hujjat, sanitariya va ish vaqti
 
-Nuqta [sanitariya talablariga (SanQvaN 0027-22)](https://lex.uz/docs/6166704) va [umumiy ovqatlanish qoidalariga](https://lex.uz/uz/docs/-243235) mos bo‘lishi kerak. 23:00 dan 06:00 gacha ishlamoqchi bo‘lsangiz, 2026-yil dekabr holatiga [xabarnoma yuborish tartibi](https://lex.uz/docs/-5877863) bor. Aylanmasi 1 mlrd so‘mgacha bo‘lgan YaTT uchun Soliq qo‘mitasi izohi bo‘yicha [1 foiz soliq](https://gov.uz/oz/soliq/news/view/120751) qo‘llanadi.
+Nuqta [sanitariya talablariga (SanQvaN 0027-22)](https://lex.uz/docs/6166704) va [umumiy ovqatlanish qoidalariga](https://lex.uz/uz/docs/-243235) mos bo‘lishi kerak. 23:00 dan 06:00 gacha ishlamoqchi bo‘lsangiz, 2026-yil dekabr holatiga [xabarnoma yuborish tartibi](https://lex.uz/docs/-5877863) bor. Yillik daromadi 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmagan YaTT uchun Soliq qo‘mitasi izohi bo‘yicha [1 foiz soliq](https://gov.uz/oz/soliq/news/view/248290) qo‘llanadi.
 
 ## Yetkazib berish qachon foydali
 

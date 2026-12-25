@@ -108,7 +108,7 @@ Importda boj, QQS, ayrim tovarlarda aksiz va rasmiylashtirish yig‘imi to‘lan
 - **Yig‘im:** qiymati 10 000 dollargacha bo‘lgan yukka 1 BHM, hozir 440 000 so‘m ([VMQ 55](https://lex.uz/uz/docs/-7357270)).
 - **Kelib chiqishi noma’lum tovar:** bojga yana 5–20% qo‘shiladi (300¹-modda, 2026-yil 28-fevraldan). Xitoy [qulay rejimdagi davlatlar ro‘yxatida](https://lex.uz/ru/docs/4911947), shuning uchun kelib chiqish sertifikatini so‘rang.
 
-Yaxshi xabar: 2026-yil 1-iyundan importchi ham daromadi 12 000 BHMgacha bo‘lsa, aylanma solig‘ida qola oladi ([Soliq qo‘mitasi](https://gov.uz/ru/soliq/news/view/196345)).
+Yaxshi xabar: 2026-yil 1-iyundan importchi ham daromadi 12 000 BHMgacha bo‘lsa, aylanma solig‘ida qola oladi ([Soliq qo‘mitasi](https://gov.uz/ru/soliq/news/view/196345)). Soliq kodeksining 461-moddasi matnida esa 2026-yil dekabr holatiga importchilar hali istisno qilingan, shuning uchun birinchi yukdan oldin tartibni soliq organidan aniqlang.
 
 ### «Asl belgisi» markirovkasi va sertifikat
 

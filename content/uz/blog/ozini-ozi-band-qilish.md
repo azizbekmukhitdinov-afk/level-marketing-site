@@ -61,7 +61,7 @@ Ilovada buyurtma va to‘lov qabul qilish, yuridik shaxslarga elektron hisob-fak
 Ilgari bu maqomning asosiy afzalligi yillik daromadning 100 mln so‘mgacha qismi soliqdan ozod bo‘lishi edi. 2026-yildan bu o‘zgardi.
 
 - Prezidentning [PQ-247 qarori](https://lex.uz/docs/7681524) bo‘yicha 2026-yil 1-yanvardan o‘zini o‘zi band qilganlarning 100 mln so‘mgacha bo‘lgan daromadiga ham aylanma solig‘i joriy qilindi ([Soliq qo‘mitasi xabari](https://gov.uz/oz/soliq/news/view/78155)).
-- O‘sha qaror bilan yillik aylanmasi 1 mlrd so‘mgacha bo‘lgan YaTT va o‘zini o‘zi band qilganlar uchun aylanma solig‘i stavkasi 1% etib belgilandi.
+- O‘sha qaror bilan yillik aylanmasi 1 mlrd so‘mgacha bo‘lgan YaTT va o‘zini o‘zi band qilganlar uchun aylanma solig‘i stavkasi 1% etib belgilandi. Hozir bu rejim chegarasi 12 000 BHM, ya’ni 5,28 mlrd so‘m ([Soliq qo‘mitasi, 2026-yil 16-noyabr](https://gov.uz/oz/soliq/news/view/248290)).
 - Ijtimoiy soliq ixtiyoriy: ish stajiga hisoblanishi uchun yiliga kamida 1 BHM ni 31-dekabrgacha to‘lash mumkin (Soliq kodeksining 408-moddasi, [Soliq qo‘mitasi ko‘rsatmasi](https://gov.uz/oz/soliq/news/view/36075)). 2026-yil 1-sentyabrdan BHM [440 000 so‘m](https://lex.uz/docs/-8283656).
 
 Kompaniya sizga to‘lov qilganda soliq kim tomonidan va qanday ushlanishi (siz o‘zingiz to‘laysizmi yoki kompaniya soliq agenti bo‘ladimi) amaliyotda muhim savol. Buni Soliq ilovasidagi ma’lumotda yoki buxgalter bilan aniqlang va mijoz bilan shartnomada oldindan yozib qo‘ying.
@@ -89,7 +89,7 @@ Maqom bir kishining shaxsiy mehnati uchun mo‘ljallangan. Quyidagi signallardan
 - **Yordamchi kerak bo‘ldi.** Montajchi yoki mobilograf yollamoqchisiz. Rasmiy xodim yollash uchun YaTT (beshtagacha xodim) yoki MChJ kerak.
 - **Faoliyat ro‘yxatdan chiqdi.** Masalan, SMM bilan birga suratga olish yoki o‘quv kurslari ochmoqchisiz.
 - **Yirik mijozlar QQS bilan hujjat so‘rayapti.** QQS to‘lovchi bilan ishlash ba’zi kompaniyalar uchun muhim, bu umumiy soliq tizimini talab qiladi.
-- **Aylanma 1 mlrd so‘mga yaqinlashdi.** 1% stavka shu chegaragacha amal qiladi, undan keyin tartib o‘zgaradi.
+- **Aylanma 12 000 BHMga (hozir 5,28 mlrd so‘m) yaqinlashdi.** 1% stavka shu chegaragacha amal qiladi, undan keyin QQS va foyda solig‘iga o‘tiladi. Soliq kodeksi matnida 2026-yil dekabrda hali 1 mlrd so‘m turibdi, shuning uchun milliardga yaqinlashganda tartibni soliq organidan aniqlang.
 - **Sherik paydo bo‘ldi.** Ulushlarni faqat MChJ orqali to‘g‘ri rasmiylashtirish mumkin.
 
 Frilanserlikdan kichik jamoaga o‘tish haqida [agentlik, frilanser yoki shtatdagi marketolog](/blog/agentlik-frilanser-yoki-shtat/) maqolasida mijoz tomondan qarashni ham o‘qishingiz mumkin.

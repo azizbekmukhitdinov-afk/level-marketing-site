@@ -77,7 +77,7 @@ Har kuni sotilgan porsiya, eng ko‘p tanlangan ta’m, havo harorati, erib yoki
 
 ## Xizmat va qo‘shimcha sotuv
 
-Porsiya o‘lchami har doim bir xil bo‘lsin: o‘lchov qoshig‘ini ishlating. Qoshimcha sifatida sous, mevali to‘ldirma, sovuq ichimlik yoki oila uchun katta idish taklif qiling. Sotuvchi iliq salomlashsa va tanlashga yordam bersa, navbatdagi mijoz uzoq kutmaydi. To‘y va bolalar bayrami uchun oldindan buyurtma qabul qilish mavsumdan tashqarida ham daromad beradi.
+Porsiya o‘lchami har doim bir xil bo‘lsin: o‘lchov qoshig‘ini ishlating. Qo‘shimcha sifatida sous, mevali to‘ldirma, sovuq ichimlik yoki oila uchun katta idish taklif qiling. Sotuvchi iliq salomlashsa va tanlashga yordam bersa, navbatdagi mijoz uzoq kutmaydi. To‘y va bolalar bayrami uchun oldindan buyurtma qabul qilish mavsumdan tashqarida ham daromad beradi.
 
 ## Savol-javob
 

@@ -57,7 +57,7 @@ Level Marketing — Toshkentdagi 3 yillik agentlik. Taom, restoran va mehmonxona
 
 ## Ruxsat va sanitariya
 
-YaTT ro‘yxatdan o‘tkazing va nuqta [umumiy ovqatlanish sanitariya talablariga](https://lex.uz/docs/6166704) mosligini tekshiring. Sotish tartibi [umumiy ovqatlanish qoidalarida](https://lex.uz/uz/docs/-243235). Kechasi 23:00–06:00 ishlash uchun 2026-yil dekabr holatiga [xabarnoma tartibi](https://lex.uz/docs/-5877863) bor. Soliq qo‘mitasiga ko‘ra, 1 mlrd so‘mgacha aylanmali YaTT [1 foiz](https://gov.uz/oz/soliq/news/view/120751) soliq to‘laydi. Ko‘chada ruxsatsiz joyda savdo qilmang: joyning maqomini tekshiring.
+YaTT ro‘yxatdan o‘tkazing va nuqta [umumiy ovqatlanish sanitariya talablariga](https://lex.uz/docs/6166704) mosligini tekshiring. Sotish tartibi [umumiy ovqatlanish qoidalarida](https://lex.uz/uz/docs/-243235). Kechasi 23:00–06:00 ishlash uchun 2026-yil dekabr holatiga [xabarnoma tartibi](https://lex.uz/docs/-5877863) bor. Soliq qo‘mitasiga ko‘ra, yillik daromadi 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmagan YaTT [1 foiz](https://gov.uz/oz/soliq/news/view/248290) soliq to‘laydi. Ko‘chada ruxsatsiz joyda savdo qilmang: joyning maqomini tekshiring.
 
 ## Sifatni ushlab turish
 

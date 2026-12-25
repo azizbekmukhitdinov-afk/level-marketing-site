@@ -62,7 +62,7 @@ Biz — Level Marketing, Toshkentdagi 25 dan ortiq mutaxassisli (target, SMM, vi
 
 ## Hujjat va sanitariya
 
-YaTT ko‘pincha boshlash uchun yetadi. Nuqta [umumiy ovqatlanish sanitariya talablariga](https://lex.uz/docs/6166704) javob berishi kerak: suv, qo‘l yuvish, mahsulot saqlash. Soliq qo‘mitasiga ko‘ra, aylanmasi 1 mlrd so‘mgacha bo‘lgan YaTT [1 foiz aylanma solig‘i](https://gov.uz/oz/soliq/news/view/120751) to‘laydi (2026-yil dekabr holatiga). Kassa cheki qoidalari [onlayn kassa talablari](/blog/onlayn-kassa-talablari/) sahifasida.
+YaTT ko‘pincha boshlash uchun yetadi. Nuqta [umumiy ovqatlanish sanitariya talablariga](https://lex.uz/docs/6166704) javob berishi kerak: suv, qo‘l yuvish, mahsulot saqlash. Soliq qo‘mitasiga ko‘ra, yillik daromadi 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmagan YaTT [1 foiz aylanma solig‘i](https://gov.uz/oz/soliq/news/view/248290) to‘laydi (2026-yil dekabr holatiga). Kassa cheki qoidalari [onlayn kassa talablari](/blog/onlayn-kassa-talablari/) sahifasida.
 
 ## Ochilishdan oldingi ikki hafta
 

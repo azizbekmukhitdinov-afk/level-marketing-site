@@ -41,7 +41,7 @@ If drinks and desserts will carry the revenue, the maths in [how to open a coffe
 
 Registration alone is not enough. The premises and kitchen must meet the [sanitary requirements for public catering (SanQvaN 0027-22)](https://lex.uz/docs/6166704), and operations follow the [public catering rules](https://lex.uz/uz/docs/-243235). As of December 2026 some activities require a [notification to the authorities](https://lex.uz/docs/-5877863): for example, working between 23:00 and 06:00, or starting to sell alcohol, which is notified separately for each outlet. Have a specialist check that the building can host catering before you sign.
 
-Plan tax early too. According to the Tax Committee, sole proprietors with turnover up to 1 billion soums pay [turnover tax at 1%](https://gov.uz/oz/soliq/news/view/120751) (as of December 2026). LLCs and larger businesses follow different rules, so ask an accountant.
+Plan tax early too. According to the Tax Committee, sole proprietors with yearly income up to 12,000 base calculation units (now 5.28 billion soums) pay [turnover tax at 1%](https://gov.uz/ru/soliq/news/view/248290) (as of December 2026). LLCs and larger businesses follow different rules, so ask an accountant.
 
 ## From Level Marketing's experience: announce the cafe before it opens
 

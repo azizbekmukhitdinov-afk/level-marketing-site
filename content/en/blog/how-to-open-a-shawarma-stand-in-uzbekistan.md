@@ -57,7 +57,7 @@ Level Marketing is a 3-year-old agency in Tashkent. We have more than 10 project
 
 ## Permits and hygiene
 
-Register as a sole proprietor and check the point against the [catering sanitary requirements](https://lex.uz/docs/6166704). Sales rules are in the [public catering rules](https://lex.uz/uz/docs/-243235). As of December 2026 there is a [notification procedure](https://lex.uz/docs/-5877863) for working from 23:00 to 06:00. The Tax Committee states that sole proprietors with turnover up to 1 billion soums pay [1%](https://gov.uz/oz/soliq/news/view/120751). Do not trade on the street without a basis: check the status of the plot.
+Register as a sole proprietor and check the point against the [catering sanitary requirements](https://lex.uz/docs/6166704). Sales rules are in the [public catering rules](https://lex.uz/uz/docs/-243235). As of December 2026 there is a [notification procedure](https://lex.uz/docs/-5877863) for working from 23:00 to 06:00. The Tax Committee states that sole proprietors with yearly income up to 12,000 base calculation units (now 5.28 billion soums) pay [1%](https://gov.uz/ru/soliq/news/view/248290). Do not trade on the street without a basis: check the status of the plot.
 
 ## Keeping quality steady
 

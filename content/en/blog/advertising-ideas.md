@@ -104,4 +104,4 @@ A strong advertising idea starts with a customer question and is confirmed by nu
 
 - [What is an ad creative: types and signs of a good creative](/en/blog/what-is-an-ad-creative/)
 - [A/B testing ad creatives: how to run it](/en/blog/ab-testing-ad-creatives/)
-- [TT](/en/blog/creative-advertising-examples/)
+- [Creative advertising examples: 12 techniques and scripts](/en/blog/creative-advertising-examples/)

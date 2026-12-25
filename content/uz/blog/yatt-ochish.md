@@ -85,7 +85,7 @@ YaTT soliq tizimi so‘nggi ikki yilda sezilarli o‘zgardi, shuning uchun eski 
 - **Qat’iy summadagi daromad solig‘i bekor qilindi.** Prezidentning [2025-yil 12-avgustdagi PQ-247 qarori](https://lex.uz/docs/7681524) bo‘yicha 2026-yil 1-yanvardan YaTT uchun qat’iy summadagi jismoniy shaxslardan olinadigan daromad solig‘i bekor qilingan ([Soliq qo‘mitasi xabari](https://gov.uz/oz/soliq/news/view/78155)).
 - **Aylanma solig‘i 1%.** YaTT va o‘zini o‘zi band qilganlar uchun aylanmadan olinadigan soliq stavkasi 1%: yillik daromad 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmaguncha ([Soliq qo‘mitasi, 2026-yil 16-noyabr](https://gov.uz/ru/soliq/news/view/248290)).
 - **Umumiy tizimga o‘tish chegarasi oshdi.** Soliq qo‘mitasi [xabariga ko‘ra](https://gov.uz/ru/soliq/news/view/196345), 2026-yil 1-iyundan umumbelgilangan soliqlarga (QQS va foyda solig‘i) majburiy o‘tish chegarasi 1 mlrd so‘mdan 12 000 BHM ga oshirildi.
-- **Ijtimoiy soliq.** [Soliq kodeksining](https://lex.uz/docs/4674893) 408-moddasi bo‘yicha YaTT oyiga kamida 1 BHM, ya’ni hozir 440 000 so‘m, har bir xodim uchun esa yiliga kamida 1 BHM to‘laydi. Muddat — keyingi oyning 15-sanasi.
+- **Ijtimoiy soliq.** [Soliq kodeksining](https://lex.uz/docs/4674893) 408-moddasi bo‘yicha YaTT oyiga kamida 1 BHM, ya’ni hozir 440 000 so‘m, har bir xodim uchun esa yiliga kamida 1 BHM to‘laydi. O‘zi uchun soliqni YaTT faoliyat yuritilgan oyning 15-sanasigacha to‘laydi, yangi YaTT esa ro‘yxatdan o‘tgandan keyingi oydan boshlaydi. Xodimlar uchun muddat — 31-dekabrgacha.
 
 ### Shartli misol: tushumga qarab yillik soliq
 

@@ -90,7 +90,7 @@ You pay duty, VAT, excise on some goods and a clearance fee ([Customs Code, arti
 - **Clearance fee:** one BHM for a shipment worth up to $10,000 ([Resolution No. 55](https://lex.uz/uz/docs/-7357270)).
 - **Origin not proven:** a further 5–20% on top of the duty (article 300¹, in force since 28 February 2026). China is on the [most-favoured-nation list](https://lex.uz/ru/docs/4911947), so ask for a certificate of origin.
 
-The good news: since 1 June 2026 an importer with income up to 12,000 BHM can also pay turnover tax ([Tax Committee](https://gov.uz/ru/soliq/news/view/196345)).
+The good news: since 1 June 2026 an importer with income up to 12,000 BHM can also pay turnover tax ([Tax Committee](https://gov.uz/ru/soliq/news/view/196345)). As of December 2026, though, the text of Article 461 of the Tax Code still excludes importers, so confirm the rule with the tax office before your first shipment.
 
 ### Asl belgisi marking and certificates
 

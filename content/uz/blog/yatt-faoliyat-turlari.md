@@ -135,10 +135,10 @@ To‘ldirilgan misol: «Men do‘konlar uchun Instagram sahifa yuritmoqchiman: p
 
 YaTTda soliq endi faoliyat turiga bog‘liq emas. Avval har bir turga alohida qat’iy summa bor edi, u 2026-yil 1-yanvardan [bekor qilingan](https://lex.uz/docs/7681524). Hozir ikkita to‘lov qoldi ([Soliq kodeksi](https://lex.uz/uz/docs/4674902), 408 va 467-moddalar):
 
-- aylanma solig‘i: yillik daromad 1 mlrd so‘mgacha bo‘lsa, tushumning 1 foizi;
-- ijtimoiy soliq: oyiga kamida 1 BHM, ya’ni [440 000 so‘m](https://lex.uz/docs/-8283656), keyingi oyning 15-sanasigacha.
+- aylanma solig‘i: tushumning 1 foizi, yillik daromad 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmaguncha ([Soliq qo‘mitasi, 2026-yil 16-noyabr](https://gov.uz/oz/soliq/news/view/248290));
+- ijtimoiy soliq: oyiga kamida 1 BHM, ya’ni [440 000 so‘m](https://lex.uz/docs/-8283656), faoliyat yuritilgan oyning 15-sanasigacha.
 
-Muhim istisno: Soliq kodeksining 461-moddasiga ko‘ra, tovar **import qiladigan** YaTTga aylanma solig‘i qo‘llanilmaydi (2026-yil 1-yanvardan). Ya’ni 5-bandni tanlasangiz, quyidagi 1 foizlik hisob sizga to‘g‘ri kelmaydi: umumiy soliqlarni, jumladan QQSni, arizadan oldin soliq organi bilan aniqlang. Daromad bir yil ichida 1 mlrd so‘mdan oshsa ham YaTT QQS va daromad solig‘iga o‘tadi. Rejimlar farqi: [soliq rejimini tanlash](/blog/soliq-rejimini-tanlash/).
+Tovar **import qiladigan** YaTT uchun alohida ehtiyot kerak: Soliq kodeksining 461-moddasi matni importchilarni aylanma solig‘idan chiqaradi, Soliq qo‘mitasi esa 2026-yil 1-iyundan daromadi 12 000 BHMdan oshmagan importchi ham bu soliqni qo‘llashi mumkinligini [aytgan](https://gov.uz/ru/soliq/news/view/196345). Shuning uchun 5-bandni tanlasangiz, 1 foizlik hisob sizga to‘g‘ri kelishini arizadan oldin soliq organi bilan aniqlang. Yillik daromad 12 000 BHMdan oshsa, YaTT QQS va foyda solig‘iga o‘tadi. Rejimlar farqi: [soliq rejimini tanlash](/blog/soliq-rejimini-tanlash/).
 
 Shartli misol. Repetitor oyiga 8 mln so‘m ishlaydi va tarjima turini qo‘shib, yana 4 mln so‘m oladi.
 

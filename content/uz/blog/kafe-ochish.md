@@ -41,7 +41,7 @@ Faqat ichimlik va shirinlikka tayanmoqchi bo‘lsangiz, [kofeyna ochish](/blog/k
 
 Ro‘yxatdan o‘tishning o‘zi yetarli emas: joy va oshxona [umumiy ovqatlanish korxonalari uchun sanitariya talablariga (SanQvaN 0027-22)](https://lex.uz/docs/6166704) mos bo‘lishi, ish esa [umumiy ovqatlanish qoidalariga](https://lex.uz/uz/docs/-243235) amal qilishi kerak. 2026-yil dekabr holatiga ayrim faoliyatlar uchun [xabarnoma yuboriladi](https://lex.uz/docs/-5877863): masalan, 23:00 dan 06:00 gacha ishlash yoki alkogol sotish alohida xabardor qilinadi, alkogol bo‘yicha har bir obyekt uchun alohida. Binoning ovqatlanish shoxobchasiga yaroqliligini ijaradan oldin mutaxassis bilan tekshiring.
 
-Soliq ham oldindan hisobga olinadi. Soliq qo‘mitasi izohiga ko‘ra, aylanmasi 1 mlrd so‘mgacha bo‘lgan YaTT uchun [aylanmadan olinadigan soliq 1 foiz](https://gov.uz/oz/soliq/news/view/120751) (2026-yil dekabr holatiga). MChJ yoki kattaroq aylanmada tartib boshqacha, buxgalter bilan aniqlang.
+Soliq ham oldindan hisobga olinadi. Soliq qo‘mitasi izohiga ko‘ra, yillik daromadi 12 000 BHM (hozir 5,28 mlrd so‘m) dan oshmagan YaTT uchun [aylanmadan olinadigan soliq 1 foiz](https://gov.uz/oz/soliq/news/view/248290) (2026-yil dekabr holatiga). MChJ yoki kattaroq aylanmada tartib boshqacha, buxgalter bilan aniqlang.
 
 ## Level Marketing tajribasi: kafeni ochilishdan oldin tanitish
 

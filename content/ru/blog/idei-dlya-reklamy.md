@@ -110,4 +110,4 @@ Level Marketing — маркетинговое агентство в Ташке�
 
 - [Что такое креатив в рекламе: виды и признаки хорошего креатива](/ru/blog/chto-takoe-kreativ-v-reklame/)
 - [A/B-тесты рекламных креативов: как проводить](/ru/blog/ab-test-kreativov/)
-- [TT](/ru/blog/primery-kreativnoy-reklamy/)
+- [Примеры креативной рекламы: 12 приёмов и сценарии](/ru/blog/primery-kreativnoy-reklamy/)
