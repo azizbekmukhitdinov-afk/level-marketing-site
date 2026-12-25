@@ -40,7 +40,7 @@ Jadvaldagi oxirgi qatorda doimiy xarajat ham sakraydi — rejada bu sakrashni ol
 
 ## Level Marketing tajribasi: lid ko‘paysa, javob tezligi muhim bo‘ladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilinganmiz. Reklama byudjetini oshirish masshtablashning eng oson ko‘rinadigan qismi, lekin so‘rovlar ko‘paygach, sotuv bo‘limi ulgurmasa, pul behuda ketadi. Shu sabab o‘z ishimizda lidga 30 daqiqa ichida javob berish qoidasiga tayanamiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatib turadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va 50 dan ortiq loyiha qilganmiz. Reklama byudjetini oshirish masshtablashning eng oson ko‘rinadigan qismi, lekin so‘rovlar ko‘paygach, sotuv bo‘limi ulgurmasa, pul behuda ketadi. Shu sabab o‘z ishimizda lidga 30 daqiqa ichida javob berish qoidasiga tayanamiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatib turadi.
 
 Maslahatimiz: byudjetni oshirishdan oldin uch narsani o‘lchang — kuniga nechta lidga sifatli javob bera olasiz, ulardan nechtasi qo‘ng‘iroqqa yetadi va bitta lid necha pulga tushyapti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab juda farq qiladi (ta’limda $1,59, mebelda $4,39), shu bois rejani o‘z raqamingizdan tuzing.
 

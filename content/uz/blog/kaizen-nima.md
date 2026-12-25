@@ -11,7 +11,7 @@ cohort: biz
 ---
 Kaizen — bu ishni katta islohot bilan emas, barcha xodimlar ishtirokidagi mayda va muntazam yaxshilanishlar bilan rivojlantirish yondashuvi. Yaponchada so‘z «yaxshi tomonga o‘zgarish» degan ma’noni beradi. Asosiy savol oddiy: bugungi ishni kechagidan bir oz osonroq, tezroq yoki xatosizroq qilish uchun nima o‘zgartiramiz?
 
-Kaizen Yaponiya sanoati va ayniqsa Toyota bilan bog‘lanadi. [Toyota ishlab chiqarish tizimi haqidagi rasmiy sahifada](https://global.toyota/en/company/vision-and-philosophy/production-system/) kundalik kaizen tizimni rivojlantiradigan asosiy mashg‘ulot sifatida tilga olinadi.
+Kaizen Yaponiya sanoati va ayniqsa Toyota bilan bog‘lanadi. [Toyota ishlab chiqarish tizimi haqidagi rasmiy sahifada](https://global.toyota/en/company/vision-and-philosophy/production-system/) kundalik kaizen tizimni rivojlantirib boradigan omillardan biri sifatida tilga olinadi.
 
 ## Kaizen turlari
 

@@ -59,7 +59,7 @@ Mebel ichida ham farq bor: interyer dizayni eng qimmat yo‘nalish, tayyor mebel
 
 Raqamlaringizni tekshirib ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 
-## Boshqaruv hisobini qanday yo‘lga qo‘yiladi
+## Boshqaruv hisobi qanday yo‘lga qo‘yiladi
 
 Avval qaroringizni yozing, keyin hisobotni unga moslang. Tartib quyidagicha:
 
@@ -103,7 +103,7 @@ Oxirgi ustun eng muhimi: unda nima qilinadi, kim qiladi va qachongacha, degan uc
 
 ## Umumiy xarajatlarni yo‘nalishlarga qanday bo‘lish kerak
 
-Ofis ijarasi, direktor maoshi kabi umumiy xarajatlarni yo‘nalishlarga majburan bo‘lmang, ularni alohida qatorda ko‘rsating. Aks holda taqsimlash kaliti o‘zgarganda zararli yo‘nalish birdan foydali bo‘lib qoladi. Bo‘lish zarur bo‘lsa, bitta tushunarli kalitni tanlang (masalan, ishlab chiqarish maydoni yoki ish soati), uni yil davomida o‘zgartirmang va hisobotda qaysi kalit ishlatilganini yozib qo‘ying.
+Ofis ijarasi, direktor maoshi kabi umumiy xarajatlarni yo‘nalishlarga majburan taqsimlamang, ularni alohida qatorda ko‘rsating. Aks holda taqsimlash kaliti o‘zgarganda zararli yo‘nalish birdan foydali bo‘lib qoladi. Bo‘lish zarur bo‘lsa, bitta tushunarli kalitni tanlang (masalan, ishlab chiqarish maydoni yoki ish soati), uni yil davomida o‘zgartirmang va hisobotda qaysi kalit ishlatilganini yozib qo‘ying.
 
 Yo‘nalishni yopish haqidagi qarorni esa marjinal foydaga qarab qabul qiling. Marjinal foydasi musbat yo‘nalish yopilsa, u qoplayotgan umumiy xarajat boshqalarning zimmasiga tushadi va jami natija yomonlashishi mumkin.
 

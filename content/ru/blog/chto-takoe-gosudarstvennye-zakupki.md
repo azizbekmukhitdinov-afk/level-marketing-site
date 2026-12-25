@@ -108,7 +108,7 @@ Level Marketing — маркетинговое агентство в Ташке�
 
 ### Где искать объявления?
 
-На специальном информационном портале [xarid.uzex.uz](https://xarid.uzex.uz). Список операторов проверьте на [странице gov.uz](https://gov.uz/ru/pages/davlat_xaridlari).
+На специальном информационном портале государственных закупок и на площадках операторов, например [xarid.uzex.uz](https://xarid.uzex.uz). Список операторов проверьте на [странице gov.uz](https://gov.uz/ru/pages/davlat_xaridlari).
 
 ## Итог
 

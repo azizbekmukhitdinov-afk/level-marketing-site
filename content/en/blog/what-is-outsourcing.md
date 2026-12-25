@@ -40,7 +40,7 @@ Add every cost on top of salary before comparing. The table is an illustrative e
 | Holiday cover | 700,000 | 0 |
 | Your management time | more | less, but not zero |
 
-Here the gap starts at 1,500,000 so‘m and grows once taxes are added. A provider who serves several clients may give you fewer hours, so fix the workload in the contract.
+Here the employee costs 8,000,000 + 1,200,000 + 700,000 = 9,900,000 so‘m and the provider 6,500,000 so‘m: a gap of 3,400,000 so‘m that grows once taxes are added. A provider who serves several clients may give you fewer hours, so fix the workload in the contract.
 
 ## Why use it and where the risks are
 

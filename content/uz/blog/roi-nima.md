@@ -10,7 +10,7 @@ rubric: biznes
 cohort: biz
 ---
 
-ROI — bu investitsiya qaytimi ko‘rsatkichi (return on investment): kiritilgan pulga nisbatan qancha sof foyda olinganini foizda ko‘rsatadi. Formulasi oddiy: ROI = (olingan foyda − kiritilgan xarajat) ÷ kiritilgan xarajat × 100%. Natija musbat bo‘lsa, loyiha sarfini qoplab, ustiga foyda bergan; manfiy bo‘lsa, pulning bir qismi qaytmagan.
+ROI — bu investitsiya qaytimi ko‘rsatkichi (return on investment): kiritilgan pulga nisbatan qancha sof foyda olinganini foizda ko‘rsatadi. Formulasi oddiy: ROI = (investitsiyadan qaytgan summa − kiritilgan xarajat) ÷ kiritilgan xarajat × 100%. Natija musbat bo‘lsa, loyiha sarfini qoplab, ustiga foyda bergan; manfiy bo‘lsa, pulning bir qismi qaytmagan.
 
 ## ROI formulasi va qanday hisoblanadi
 
@@ -42,7 +42,7 @@ ROI = (156 000 000 − 120 000 000) ÷ 120 000 000 × 100 = 30%. Bu yerda qoidan
 
 | Ko‘rsatkich | Nimani o‘lchaydi | Formula |
 |---|---|---|
-| ROI | butun investitsiya qaytimi | (foyda − xarajat) ÷ xarajat |
+| ROI | butun investitsiya qaytimi | (qaytim − xarajat) ÷ xarajat |
 | ROMI | marketing xarajati qaytimi | (marketingdan marja − marketing) ÷ marketing |
 | ROAS | reklamadan tushum | reklamadan tushum ÷ reklama sarfi |
 
@@ -73,7 +73,7 @@ ROI foizi yolg‘iz o‘zi qaror bermaydi: summa va muddatni ham ko‘rish kerak
 | Ko‘rsatkich | Loyiha A | Loyiha B |
 |---|---|---|
 | Investitsiya | 30 000 000 so‘m | 200 000 000 so‘m |
-| Sof qaytim (foyda − investitsiya) | 12 000 000 so‘m | 50 000 000 so‘m |
+| Sof qaytim (qaytim − investitsiya) | 12 000 000 so‘m | 50 000 000 so‘m |
 | ROI | 40% | 25% |
 | Muddat | 12 oy | 12 oy |
 

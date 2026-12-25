@@ -104,7 +104,7 @@ If they meet the requirements and the platform allows registration, yes. Check e
 
 ### Where can I find notices?
 
-On the special information portal [xarid.uzex.uz](https://xarid.uzex.uz). Check the list of operators on the [gov.uz page](https://gov.uz/ru/pages/davlat_xaridlari).
+On the special public procurement information portal and on operator platforms such as [xarid.uzex.uz](https://xarid.uzex.uz). Check the list of operators on the [gov.uz page](https://gov.uz/ru/pages/davlat_xaridlari).
 
 ## Conclusion
 

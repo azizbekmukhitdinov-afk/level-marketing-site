@@ -44,7 +44,7 @@ Illustrative example: a furniture shop in Tashkent wants to launch a spring offe
 | Editing and fixes | 3 days | 26 February | Editor |
 | Buffer and ad account setup | 2 days | 28 February | Ads specialist |
 
-So work has to start on 17 February. If the offer has an illustrative ad budget of 6,000,000 so‘m over 10 days, a two-day delay means 1,200,000 so‘m of delivery that is either lost or spent in a rush.
+So work has to start on 18 February. If the offer has an illustrative ad budget of 6,000,000 so‘m over 10 days, a two-day delay means 1,200,000 so‘m of delivery that is either lost or spent in a rush.
 
 ## From Level Marketing's experience: timing in advertising work
 

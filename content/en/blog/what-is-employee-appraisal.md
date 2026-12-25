@@ -59,7 +59,7 @@ Illustrative example: criteria and weights for a sales manager.
 | Product knowledge (test) | 25% | 4 | 1.0 |
 | Customer communication | 15% | 5 | 0.75 |
 
-The total is the sum of score times weight: 1.6 + 0.6 + 1.0 + 0.75 = 3.95 out of 5. Agreed bands: 4.0 and above means a talk about growth and rewards; 3.0 to 3.9 a training plan; below 3.0 a 60-day improvement plan. Adapt the thresholds to your positions and announce them beforehand.
+The total is the sum of score times weight: 1.6 + 0.6 + 1.0 + 0.75 = 3.95 out of 5. Agreed bands: 4.0 and above means a talk about growth and rewards; 3.0 up to but below 4.0 a training plan; below 3.0 a 60-day improvement plan. Adapt the thresholds to your positions and announce them beforehand.
 
 ## Common mistakes
 

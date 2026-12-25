@@ -44,7 +44,7 @@ Masalan, mebel salonida sotuvchi «muddat aniq» deb aytsa, o‘rnatuvchi kechik
 
 ## Level Marketing tajribasi: brendni kalendar va hisobot bilan yuritish
 
-Level Marketing — Toshkentdagi agentlik, ta’sischisi Aziz Mukhitdinov marketingda 6 yildan beri ishlaydi, bizga 30 dan ortiq brend ishongan. Ish jarayonimiz olti qadamdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy nuqta.
+Level Marketing — Toshkentdagi agentlik, ta’sischisi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi, bizga 30 dan ortiq brend ishongan. Ish jarayonimiz olti qadamdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va yakuniy nuqta.
 
 Brend boshqaruviga bu tartib yaxshi mos keladi, chunki avval hozirgi holat yozib olinadi, keyin har oy reja va haqiqiy natija solishtiriladi. Hisobotni mijozning ofisida shaxsan taqdim qilamiz. Maslahatimiz: hisobotda faqat ko‘rishlar emas, brendni nom bilan so‘raganlar, takroriy buyurtmalar va sotuvchilarga berilgan savollar ham bo‘lsin. Rahbar shu uch raqam bo‘yicha qaror qabul qilsa, bahslar «menga yoqadi, yoqmaydi» darajasidan chiqadi.
 

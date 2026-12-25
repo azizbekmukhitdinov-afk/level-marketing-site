@@ -104,7 +104,7 @@ Talablarga javob bersa va platforma ro‘yxatdan o‘tishga ruxsat bersa — ha.
 
 ### E’lonlarni qayerdan topaman?
 
-Davlat xaridlari maxsus axborot portalidan: [xarid.uzex.uz](https://xarid.uzex.uz). Operatorlar ro‘yxatini [gov.uz sahifasidan](https://gov.uz/ru/pages/davlat_xaridlari) tekshiring.
+Davlat xaridlari maxsus axborot portali va operator platformalaridan, masalan [xarid.uzex.uz](https://xarid.uzex.uz). Operatorlar ro‘yxatini [gov.uz sahifasidan](https://gov.uz/ru/pages/davlat_xaridlari) tekshiring.
 
 ## Xulosa
 

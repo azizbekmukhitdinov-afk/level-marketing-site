@@ -69,7 +69,7 @@ Keshbek darrov tushmaydi: chek tekshiriladi va to‘lov keyinroq amalga oshirila
 
 Ijtimoiy himoya yagona reyestriga kiritilgan shaxslar ayrim tovarlarda 1% o‘rniga to‘langan 12% QQSni qaytarib olishi mumkin ([Soliq qo‘mitasi xabari](https://gov.uz/oz/soliq/news/view/75685)).
 
-**Muhim:** 2027-yil budjet loyihasida 1-apreldan 1% keshbekni elektron lotereyaga almashtirish taklif qilingan ([Spot.uz, 4-dekabr](https://www.spot.uz/oz/2026/12/04/cashback/)). Bu taklif, qabul qilingan qaror emas. Keshbekni oylik daromad deb rejalashtirmang.
+**Muhim:** 2027-yil budjetining dastlabki loyihasida 1% keshbekni 1-apreldan elektron lotereyaga almashtirish taklif qilingan edi, ammo yangilangan Budjetnomada bunday taklif yo‘q ([Gazeta.uz, 9-dekabr](https://www.gazeta.uz/oz/2026/12/09/taxes-uzbekistan-2027/)). Qoidalar o‘zgarishi mumkin, shuning uchun keshbekni oylik daromad deb rejalashtirmang.
 
 ### Keshbek hisobi: shartli misol
 

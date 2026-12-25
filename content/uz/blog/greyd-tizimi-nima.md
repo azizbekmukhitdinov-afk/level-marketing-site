@@ -13,7 +13,7 @@ Greyd tizimi — lavozimlarni ularning murakkabligi, mas’uliyati va kompaniyag
 
 ## Greyd tizimi nima uchun kerak
 
-U maosh “kim qattiqroq so‘rasa” shu tamoyil bilan belgilanishining oldini oladi. Rahbar yangi xodimga taklif berishda va oshirish so‘ralganda bir xil qoidaga tayanadi, xodim esa keyingi darajaga chiqish uchun nima kerakligini ko‘radi. Uch-to‘rt kishilik jamoada bunga ehtiyoj kam; lavozimlar ko‘payib, maoshlar chalkashganda foyda seziladi.
+U maoshni “kim qattiqroq so‘rasa, shunga ko‘proq” tamoyili bilan belgilashning oldini oladi. Rahbar yangi xodimga taklif berishda va oshirish so‘ralganda bir xil qoidaga tayanadi, xodim esa keyingi darajaga chiqish uchun nima kerakligini ko‘radi. Uch-to‘rt kishilik jamoada bunga ehtiyoj kam; lavozimlar ko‘payib, maoshlar chalkashganda foyda seziladi.
 
 ## Baholash omillari va ballar
 

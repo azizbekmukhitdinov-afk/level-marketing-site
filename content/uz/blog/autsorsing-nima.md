@@ -40,7 +40,7 @@ Taqqoslashda oylikdan tashqari barcha xarajatlarni qo‘shing. Quyidagi jadval �
 | Ta’til va almashtirish | 700 000 | 0 |
 | Siz boshqarishga sarflaydigan vaqt | ko‘proq | kamroq, lekin nolga teng emas |
 
-Bu misolda ko‘rinib turgan farq 1 500 000 so‘mdan boshlanadi, soliqlar qo‘shilsa oshadi. Ammo ijrochi bir vaqtda bir necha mijozga xizmat qilsa, sizga tegadigan soat kamroq bo‘lishi mumkin — buni shartnomada aniqlang.
+Bu misolda shtatdagi xodim 8 000 000 + 1 200 000 + 700 000 = 9 900 000 so‘mga, tashqi ijrochi 6 500 000 so‘mga tushadi: farq 3 400 000 so‘m, soliqlar qo‘shilsa oshadi. Ammo ijrochi bir vaqtda bir necha mijozga xizmat qilsa, sizga tegadigan soat kamroq bo‘lishi mumkin — buni shartnomada aniqlang.
 
 ## Nima uchun kerak va qachon xavfli
 

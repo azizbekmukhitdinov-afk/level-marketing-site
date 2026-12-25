@@ -10,7 +10,7 @@ rubric: biznes
 cohort: biz
 ---
 
-ROI, or return on investment, shows how much profit the money you put in has earned, as a percentage. The formula is simple: ROI = (profit received − money invested) ÷ money invested × 100%. A positive result means the project paid back its cost and earned extra; a negative one means part of the money did not come back.
+ROI, or return on investment, shows how much profit the money you put in has earned, as a percentage. The formula is simple: ROI = (return received − money invested) ÷ money invested × 100%. A positive result means the project paid back its cost and earned extra; a negative one means part of the money did not come back.
 
 ## The ROI formula and how to calculate it
 
@@ -42,7 +42,7 @@ ROI = (156,000,000 − 120,000,000) ÷ 120,000,000 × 100 = 30%. Set a rule in a
 
 | Metric | What it measures | Formula |
 |---|---|---|
-| ROI | return on the whole investment | (profit − cost) ÷ cost |
+| ROI | return on the whole investment | (return − cost) ÷ cost |
 | ROMI | return on marketing spend | (margin from marketing − marketing) ÷ marketing |
 | ROAS | revenue from ads | ad revenue ÷ ad spend |
 

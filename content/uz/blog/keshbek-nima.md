@@ -44,7 +44,7 @@ Oxirgi qatorda haqiqiy foiz 2% emas, taxminan 1,1%. Shuning uchun reklamadagi fo
 
 ## Soliq keshbeki nima
 
-Bu fiskal chekni Soliq ilovasida ro‘yxatdan o‘tkazgan xaridorga davlat qaytaradigan 1% mukofot (2026-yil dekabr holatiga). 2027-yil budjet loyihasida uni 1-apreldan elektron lotereyaga almashtirish taklif qilingan, Hisob palatasi esa boshqa variantni tavsiya qilgan ([Spot.uz, 4-dekabr](https://www.spot.uz/oz/2026/12/04/cashback/)). Bular takliflar, yakuniy qaror emas. Chekni qanday skanerlash [Soliq uz qo‘llanmasida](/blog/soliq-uz-qanday-ishlatiladi/) yozilgan.
+Bu fiskal chekni Soliq ilovasida ro‘yxatdan o‘tkazgan xaridorga davlat qaytaradigan 1% mukofot (2026-yil dekabr holatiga). 2027-yil budjetining oktabrdagi dastlabki loyihasida uni 1-apreldan elektron lotereyaga almashtirish taklif qilingan edi, biroq yangilangan Budjetnomada keshbek mexanizmini o‘zgartirish bo‘yicha taklif yo‘q ([Gazeta.uz, 9-dekabr](https://www.gazeta.uz/oz/2026/12/09/taxes-uzbekistan-2027/)). Qoidalar o‘zgarishi mumkin, shuning uchun amaldagi tartibni ilovadan tekshiring. Chekni qanday skanerlash [Soliq uz qo‘llanmasida](/blog/soliq-uz-qanday-ishlatiladi/) yozilgan.
 
 ## Level Marketing tajribasi: keshbek reklamada qanday taklifga aylanadi
 

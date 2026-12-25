@@ -61,7 +61,7 @@ Sotuv narxi 55 000 so‘m bo‘lsa, donadan 17 000 so‘m qoladi (narxning taxmi
 
 Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlayapmiz, 50 dan ortiq loyiha bajarganmiz. Oq yorliqda mahsulot boshqalarnikiga o‘xshaydi, demak farqni aloqa va sotuv tezligi yaratadi. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook va lid narxini solishtirganmiz; shu tajribadan maslahatimiz: bitta tayyor rolik bilan cheklanmang, bir mahsulotni bir necha xil ochilish bilan sinang.
 
-Do‘kon va elektronika yo‘nalishida reklama kabinetlarimiz bo‘yicha lead-forma arizasi o‘rtacha $0,39 ga tushgan; bu reklama raqami, sotuv emas va sizning tovaringizda boshqacha bo‘lishi mumkin. Arizaga 30 daqiqa ichida javob bering, aks holda arzon lid ham behuda ketadi. Brendingiz uchun reklama rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
+Elektronika va asbob-uskuna do‘konlari yo‘nalishida reklama kabinetlarimiz bo‘yicha lead-forma arizasi o‘rtacha $0,39 ga tushgan; bu reklama raqami, sotuv emas va sizning tovaringizda boshqacha bo‘lishi mumkin. Arizaga 30 daqiqa ichida javob bering, aks holda arzon lid ham behuda ketadi. Brendingiz uchun reklama rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 
 Amaliy tartib: avval bitta mahsulot va bitta auditoriyani tanlang, ikki haftalik sinov byudjetini belgilang, arizalarni yozib boring va natijani donaning tannarxi bilan solishtiring. Sotuv marjadan arzonga tushmasa, partiyani kattalashtirishga shoshilmang.
 

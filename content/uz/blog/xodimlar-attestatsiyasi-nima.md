@@ -29,7 +29,7 @@ Attestatsiyani faqat aybdor izlash uchun o‘tkazsangiz, odamlar xatolarini yash
 
 ## Qonun nima deydi?
 
-2026-yil dekabr holatiga [Mehnat kodeksining](https://lex.uz/docs/-6257288) 161-moddasida xodimning malakasi yetarli bo‘lmaganligi sababli lavozimga mos emasligi shartnomani bekor qilish asoslaridan biri sifatida ko‘rsatilgan, lekin bu avtomatik emas: xodimga boshqa mos ish taklif qilish talabi (144-modda) va kamida ikki hafta oldin yozma ogohlantirish (165-modda) kabi shartlar bor. Ba’zi xodimlarni ishdan bo‘shatish alohida taqiqlangan yoki cheklangan (163-modda). Shuning uchun attestatsiya natijasi asosida kadr qarorini chiqarishdan oldin yurist bilan maslahatlashing. Biznikidagi ma’lumot huquqiy xulosa emas.
+2026-yil dekabr holatiga [Mehnat kodeksining](https://lex.uz/docs/-6257288) 161-moddasida xodimning malakasi yetarli bo‘lmaganligi sababli lavozimga mos emasligi shartnomani bekor qilish asoslaridan biri sifatida ko‘rsatilgan, lekin bu avtomatik emas: xodimga boshqa mos ish taklif qilish talabi (144-modda) va kamida ikki hafta oldin yozma ogohlantirish (165-modda) kabi shartlar bor. Ba’zi xodimlarni ishdan bo‘shatish alohida taqiqlangan yoki cheklangan (163-modda). Shuning uchun attestatsiya natijasi asosida kadr qarorini chiqarishdan oldin yurist bilan maslahatlashing. Ushbu sharh huquqiy xulosa emas.
 
 ## Attestatsiya qanday o‘tkaziladi?
 
@@ -59,7 +59,7 @@ Shartli misol: sotuv menejeri uchun mezonlar va vaznlar.
 | Mahsulot bilimi (test) | 25% | 4 | 1,0 |
 | Mijoz bilan muloqot | 15% | 5 | 0,75 |
 
-Yakuniy ball = har mezon balli × vazni yig‘indisi: 1,6 + 0,6 + 1,0 + 0,75 = 3,95 (5 dan). Kelishuv: 4,0 va yuqori — rivojlanish va rag‘bat muhokamasi; 3,0–3,9 — o‘qitish rejasi; 3,0 dan past — 60 kunlik yaxshilash rejasi. Chegaralarni o‘zingizning lavozimlaringizga moslang va oldindan e’lon qiling.
+Yakuniy ball = har mezon balli × vazni yig‘indisi: 1,6 + 0,6 + 1,0 + 0,75 = 3,95 (5 dan). Kelishuv: 4,0 va yuqori — rivojlanish va rag‘bat muhokamasi; 3,0 va undan yuqori, lekin 4,0 dan past — o‘qitish rejasi; 3,0 dan past — 60 kunlik yaxshilash rejasi. Chegaralarni o‘zingizning lavozimlaringizga moslang va oldindan e’lon qiling.
 
 ## Mezonlarni qanday tanlash kerak?
 

@@ -44,7 +44,7 @@ In the last row the real rate is about 1.1%. Read the cap before the headline pe
 
 ## Receipt cashback in Uzbekistan
 
-It is a 1% reward paid to a buyer who registers a fiscal receipt in the Soliq app (as of December 2026). The draft 2027 budget proposes replacing it with an electronic lottery from 1 April, while the Accounts Chamber recommends a different option ([Spot.uz, 4 December, in Uzbek](https://www.spot.uz/oz/2026/12/04/cashback/)). These are proposals, not a final decision, so check the current rule in the app.
+It is a 1% reward paid to a buyer who registers a fiscal receipt in the Soliq app (as of December 2026). The first, October draft of the 2027 budget proposed replacing it with an electronic lottery from 1 April, but the updated budget statement contains no proposal to change the cashback ([Gazeta.uz, 9 December, in Uzbek](https://www.gazeta.uz/oz/2026/12/09/taxes-uzbekistan-2027/)). Rules can change, so check the current one in the app.
 
 ## From Level Marketing's experience: turning cashback into an ad offer
 

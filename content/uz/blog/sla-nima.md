@@ -59,7 +59,7 @@ Quyida marketingdan sotuvga o‘tadigan arizalar uchun ichki SLA ning shartli sh
 
 ## Level Marketing tajribasi: javob vaqti bo‘yicha va’da
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor. O‘zimiz uchun aniq standartlar qo‘yganmiz: arizaga 30 daqiqa ichida javob, Reels 48 soatda tayyorlanadi, oylik hisobot esa mijoz ofisida shaxsan taqdim etiladi. Shaxsiy CRM imizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Bundan SLA uchun saboq: va’dani yozish yetmaydi, uni kimdir yoki nimadir har kuni tekshirishi kerak.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor. O‘zimiz uchun aniq standartlar qo‘yganmiz: arizaga 30 daqiqa ichida javob, Reels 48 soatda tayyorlanadi, oylik hisobot esa mijoz ofisida shaxsan taqdim etiladi. O‘z CRM tizimimizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Bundan SLA uchun saboq: va’dani yozish yetmaydi, uni kimdir yoki nimadir har kuni tekshirishi kerak.
 
 Amaliy maslahat: reklama ishga tushirishdan oldin sotuv bo‘limi bilan arizaga javob vaqtini va navbatchi menejerni kelishib oling. Kechqurun va dam olish kunlari kelgan arizalar uchun ham aniq qoida yozing, aks holda ular egasiz qoladi.
 

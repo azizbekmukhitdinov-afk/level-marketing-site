@@ -87,7 +87,7 @@ Raqam chiqqandan keyin uni ishonchli deb hisoblashdan oldin yettita narsani teks
 | Ega maoshi bormi | egasi mehnati tekinga hisoblangan |
 | Bank va to‘lov xizmati komissiyasi | mayda deb tushirib qoldirilgan |
 | Amortizatsiya | uskuna umuman hisobga olinmagan |
-| Soliq majburiyati | to‘langan sanada emas, davrida yozilmagan |
+| Soliq majburiyati | o‘z davriga emas, to‘langan sanasiga yozilgan |
 | Bir martalik daromad | asosiy natijaga qo‘shib yuborilgan |
 
 ## Rentabellikni yil davomida kuzatish

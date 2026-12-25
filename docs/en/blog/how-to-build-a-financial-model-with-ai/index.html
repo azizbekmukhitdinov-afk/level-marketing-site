@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to build a financial model with AI: formulas, example — Level Marketing</title>
+<meta name="description" content="How to build a financial model with AI: an assumptions sheet, core formulas, a coffee shop worked out in Uzbek so&#x27;m, three scenarios, prompts and checks.">
+<link rel="canonical" href="https://levelm.uz/en/blog/how-to-build-a-financial-model-with-ai/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-bilan-moliyaviy-model-tuzish/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/finansovaya-model-s-pomoschyu-ii/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-build-a-financial-model-with-ai/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ai-bilan-moliyaviy-model-tuzish/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to build a financial model with AI: formulas, example — Level Marketing">
+<meta property="og:description" content="How to build a financial model with AI: an assumptions sheet, core formulas, a coffee shop worked out in Uzbek so&#x27;m, three scenarios, prompts and checks.">
+<meta property="og:url" content="https://levelm.uz/en/blog/how-to-build-a-financial-model-with-ai/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to build a financial model with AI: formulas, example", "description": "How to build a financial model with AI: an assumptions sheet, core formulas, a coffee shop worked out in Uzbek so'm, three scenarios, prompts and checks.", "image": "https://levelm.uz/covers/en-how-to-build-a-financial-model-with-ai.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-build-a-financial-model-with-ai/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/ai-bilan-moliyaviy-model-tuzish/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/finansovaya-model-s-pomoschyu-ii/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-build-a-financial-model-with-ai/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>How to build a financial model with AI: formulas, example</h1>
+  <p class="meta">December 25, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-how-to-build-a-financial-model-with-ai.svg" alt="How to build a financial model with AI: formulas, example" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-a-financial-model-contains">What a financial model contains</a></li><li><a href="#the-formulas">The formulas</a></li><li><a href="#a-worked-example-in-som-a-small-coffee-shop">A worked example in so&#x27;m: a small coffee shop</a></li><li><a href="#from-level-marketings-experience-filling-in-the-marketing-li">From Level Marketing&#x27;s experience: filling in the marketing line</a></li><li><a href="#prompts-to-give-the-ai">Prompts to give the AI</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#updating-the-model-with-actuals">Updating the model with actuals</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#the-bottom-line">The bottom line</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>To build a financial model with AI, write down your assumptions (price, number of sales, costs), ask a chatbot for a spreadsheet structure and formulas, then enter your own market figures in Excel or Google Sheets. The sheet calculates revenue, profit and cash. The AI helps you build it, but it cannot supply trustworthy numbers for your business.</p>
+<h2 id="what-a-financial-model-contains">What a financial model contains</h2>
+<p>A small business needs four tabs:</p>
+<ul><li><strong>Assumptions</strong> — price, orders per day, share of variable cost, rent, pay;</li><li><strong>Profit and loss</strong> — monthly income and costs;</li><li><strong>Cash flow</strong> — when money comes in and goes out;</li><li><strong>Scenarios</strong> — poor, base and good.</li></ul>
+<p>The key rule is that figures are typed only on the assumptions tab and every other tab refers to it. Change the price once and the whole model recalculates.</p>
+<h2 id="the-formulas">The formulas</h2>
+<p>Five simple formulas carry the model:</p>
+<div class="table"><table><thead><tr><th>Measure</th><th>Formula</th></tr></thead><tbody><tr><td>Revenue</td><td>average order × number of orders</td></tr><tr><td>Contribution</td><td>revenue − variable costs</td></tr><tr><td>Profit before tax</td><td>contribution − fixed costs</td></tr><tr><td>Break-even point</td><td>fixed costs ÷ contribution per order</td></tr><tr><td>Payback period</td><td>initial investment ÷ monthly profit</td></tr></tbody></table></div>
+<p>The tax regime and rate depend on your activity, so do not ask the AI for them. Confirm at <a href="https://soliq.uz" target="_blank" rel="noopener">soliq.uz</a> or with an accountant and add tax as a separate line.</p>
+<h2 id="a-worked-example-in-som-a-small-coffee-shop">A worked example in so'm: a small coffee shop</h2>
+<p>This is an illustrative example. Assumptions: average order 35,000 so'm, 80 orders a day, 30 days a month, variable costs 35%.</p>
+<div class="table"><table><thead><tr><th>Line</th><th>Poor (60/day)</th><th>Base (80/day)</th><th>Good (100/day)</th></tr></thead><tbody><tr><td>Revenue</td><td>63,000,000</td><td>84,000,000</td><td>105,000,000</td></tr><tr><td>Variable costs</td><td>22,050,000</td><td>29,400,000</td><td>36,750,000</td></tr><tr><td>Fixed costs</td><td>43,000,000</td><td>43,000,000</td><td>43,000,000</td></tr><tr><td>Profit before tax</td><td>−2,050,000</td><td>11,600,000</td><td>25,250,000</td></tr></tbody></table></div>
+<p>Fixed costs are rent 15 million, pay 20 million, utilities and other 5 million and marketing 3 million. Each order contributes 22,750 so'm, so break-even needs 1,891 orders a month, about 63 a day. With an investment of 120 million so'm, the base case pays back in roughly 10.3 months, before tax and without allowing for a slow opening.</p>
+<h2 id="from-level-marketings-experience-filling-in-the-marketing-li">From Level Marketing's experience: filling in the marketing line</h2>
+<p>We are a marketing agency in Tashkent, three years old, and have managed more than $600,000 in ad budgets in Meta accounts. In financial models, marketing is often one round number such as "3 million a month". We advise breaking it into a chain: number of enquiries, cost per enquiry, and the share that turns into purchases.</p>
+<p>As a reference for lead-form enquiry cost, these are averages from our own ad accounts: education $1.59, furniture and interiors $4.39, B2B and production $1.89. We have worked with restaurants and cafes, but we have no reliable average for them, so in that kind of business measure your own cost with a small test budget first and put that figure in the model. To look at your numbers together, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="prompts-to-give-the-ai">Prompts to give the AI</h2>
+<p>State the role, your assumptions and the output you want:</p>
+<ol><li>"I am opening a [type of business]. List every assumption a financial model needs. Do not invent figures."</li><li>"Using these assumptions, give me a 12-month Google Sheets layout with the cell formulas."</li><li>"Check my formulas: where is a number typed by hand, a cost counted twice or missing?"</li><li>"Which three assumptions affect profit most? Change each by 20% and recalculate."</li></ol>
+<p>Do not take arithmetic from a chat window on trust. Recalculate at least one month by hand. For help with formulas, see <a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p>The most dangerous one is expecting full sales from the first month. Also check that:</p>
+<ul><li>profit is not being confused with money in the bank (a <a href="/en/blog/cash-flow-statement/">cash flow statement</a> shows the gap);</li><li>the owner's pay, a repair reserve and returns are included;</li><li>seasonality is allowed for;</li><li>planned sales do not exceed your real capacity.</li></ul>
+<p>It is also worth testing the profit on a single sale with <a href="/en/blog/unit-economics-for-small-business/">unit economics</a>. Run all three scenarios again each time an assumption changes, and keep the old version so you can see what moved.</p>
+<h2 id="updating-the-model-with-actuals">Updating the model with actuals</h2>
+<p>At the end of each month, fill an actual column next to the plan. Where the gap is large, record the reason in one sentence: a smaller average order, fewer orders or higher costs. Then change the assumption, not the formula. You can give the AI a summary plan-versus-actual table and ask which assumption drifted most and how to test it next month.</p>
+<p>A quick integrity check helps too: set orders to zero, and profit should be negative by exactly the fixed costs. If it is not, a hand-typed number is hiding in one of the formulas.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-ai-build-the-whole-financial-model-on-its-own">Can AI build the whole financial model on its own?</h3>
+<p>It can draft the structure and formulas, but it does not know your assumptions better than you do. Do not base a loan or investment decision on an unchecked model.</p>
+<h3 id="how-far-ahead-should-the-model-go">How far ahead should the model go?</h3>
+<p>For a new business, a month-by-month view of 12 months is practical; later years can be quarterly.</p>
+<h3 id="is-this-enough-for-a-bank-or-an-investor">Is this enough for a bank or an investor?</h3>
+<p>Requirements differ, so ask for their format in advance and have a specialist review the file.</p>
+<h3 id="is-it-safe-to-upload-financial-data-to-a-chatbot">Is it safe to upload financial data to a chatbot?</h3>
+<p>Remove personal data about customers and staff. Working with totals is safer than pasting raw records.</p>
+<h2 id="the-bottom-line">The bottom line</h2>
+<p>A good model is a small, readable spreadsheet that you update with actual results every month. AI speeds up building it, while responsibility stays with the owner. If you want to pin down the marketing line, start with a free audit.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-business-plan/">A business plan with AI: structure, financial model, errors</a></li><li><a href="/en/blog/break-even-point/">Break-even point: in units and money, plus your ad budget</a></li><li><a href="/en/blog/finance-prompts/">Finance prompts: 20 ready templates and a manual check</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/how-to-open-a-wedding-hall-in-uzbekistan/">
+  <span class="thumb"><img src="/covers/en-how-to-open-a-wedding-hall-in-uzbekistan.svg" alt="How to open a wedding hall in Uzbekistan" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>How to open a wedding hall in Uzbekistan</h3>
+  <p>How to open a wedding hall in Uzbekistan: site and hall, guest and hour limits, the contract, profit per event and the break-even calculation in soum.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/how-to-open-a-somsa-bakery-in-uzbekistan/">
+  <span class="thumb"><img src="/covers/en-how-to-open-a-somsa-bakery-in-uzbekistan.svg" alt="How to open a somsa bakery in Uzbekistan: oven and costs" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>How to open a somsa bakery in Uzbekistan: oven and costs</h3>
+  <p>How to open a somsa bakery in Uzbekistan: tandoor or oven, location, registration, hygiene rules and an illustrative cost per somsa in so‘m.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/how-to-open-a-restaurant-in-uzbekistan/">
+  <span class="thumb"><img src="/covers/en-how-to-open-a-restaurant-in-uzbekistan.svg" alt="How to open a restaurant in Uzbekistan: steps and maths" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>How to open a restaurant in Uzbekistan: steps and maths</h3>
+  <p>How to open a restaurant in Uzbekistan: concept, premises, sanitary rules and notifications, team structure, seat-based revenue maths and a launch checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

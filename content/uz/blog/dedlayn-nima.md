@@ -44,7 +44,7 @@ Shartli misol: Toshkentdagi mebel do‘koni 1-martda bahorgi aksiyani boshlamoqc
 | Montaj va tuzatish | 3 kun | 26-fevral | Montajchi |
 | Zaxira va kabinet sozlash | 2 kun | 28-fevral | Targetolog |
 
-Demak, ish 17-fevralda boshlanishi kerak. Agar aksiya byudjeti, shartli ravishda, 6 000 000 so‘m va 10 kunga mo‘ljallangan bo‘lsa, ikki kunlik kechikish 1 200 000 so‘mlik reklama kunlari yo‘qolishi yoki shoshib sarflanishi degani.
+Demak, ish 18-fevralda boshlanishi kerak. Agar aksiya byudjeti, shartli ravishda, 6 000 000 so‘m va 10 kunga mo‘ljallangan bo‘lsa, ikki kunlik kechikish 1 200 000 so‘mlik reklama kunlari yo‘qolishi yoki shoshib sarflanishi degani.
 
 ## Level Marketing tajribasi: reklamada muddat qanday ishlaydi
 

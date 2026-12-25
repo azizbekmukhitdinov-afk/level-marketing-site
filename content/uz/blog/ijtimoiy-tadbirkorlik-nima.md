@@ -14,7 +14,7 @@ Ijtimoiy tadbirkorlik — bu ijtimoiy yoki ekologik muammoni hal qilishni yoki u
 
 ## O‘zbekistonda qonunda qanday belgilangan
 
-Tushuncha qonunga kiritilgan. [2026-yil 17-avgustdagi O‘RQ-1168-son Qonun](https://lex.uz/uz/docs/-8409757) ijtimoiy va ekologik muammolarni hal etishga yoki oqibatini yumshatishga qaratilgan tadbirkorlikni ijtimoiy tadbirkorlik deb e’tirof etadi va uni qo‘llab-quvvatlashni nazarda tutadi, jumladan subsidiya va grantlar. Qonun rasmiy e’londan uch oy o‘tib kuchga kirishi belgilangan. Sub’ekt maqomini olish mezonlari va yordam tartibini Vazirlar Mahkamasi belgilaydi — 2026-yil dekabr holatiga amaldagi shartlarni lex.uz dan tekshiring.
+Tushuncha qonunga kiritilgan. [2026-yil 17-avgustdagi O‘RQ-1168-son Qonun](https://lex.uz/uz/docs/-8409757) ijtimoiy va ekologik muammolarni hal etishga yoki oqibatini yumshatishga qaratilgan tadbirkorlikni ijtimoiy tadbirkorlik deb e’tirof etadi va uni qo‘llab-quvvatlashni nazarda tutadi, jumladan subsidiya va grantlar. Qonun rasmiy e’londan uch oy o‘tib, 2026-yil 18-noyabrdan kuchga kirgan. Sub’ekt maqomini olish mezonlari va yordam tartibini Vazirlar Mahkamasi belgilaydi — 2026-yil dekabr holatiga amaldagi shartlarni lex.uz dan tekshiring.
 
 ## Xayriya va oddiy biznesdan farqi
 

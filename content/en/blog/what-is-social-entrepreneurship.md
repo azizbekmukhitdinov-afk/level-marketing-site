@@ -14,7 +14,7 @@ Social entrepreneurship is business whose main purpose is to solve a social or e
 
 ## What Uzbek law says
 
-The concept is written into law. [Law No. ZRU-1168 of 17 August 2026](https://lex.uz/uz/docs/-8409757) recognises entrepreneurship aimed at solving social and environmental problems, or easing their consequences, as social entrepreneurship, and provides for support including subsidies and grants. It is set to take effect three months after official publication. The Cabinet of Ministers determines the criteria for recognition and the procedure for support, so check the conditions in force as of December 2026 on lex.uz.
+The concept is written into law. [Law No. ZRU-1168 of 17 August 2026](https://lex.uz/uz/docs/-8409757) recognises entrepreneurship aimed at solving social and environmental problems, or easing their consequences, as social entrepreneurship, and provides for support including subsidies and grants. It took effect on 18 November 2026, three months after official publication. The Cabinet of Ministers determines the criteria for recognition and the procedure for support, so check the conditions in force as of December 2026 on lex.uz.
 
 ## How it differs from charity and ordinary business
 
