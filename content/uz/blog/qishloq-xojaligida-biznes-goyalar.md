@@ -73,17 +73,17 @@ Har mavsum yakunida bu yozuvlarni ko‘rib chiqing va keyingi yil uchun uchta an
 
 ## Level Marketing tajribasi: agromahsulotni sotish
 
-Biz Toshkentdagi marketing agentligimiz va 30 dan ortiq brend bilan ishlaymiz. Meta kabinetlarimiz bo‘yicha ishlab chiqarish va B2B lidlari o‘rtacha $1,89, hududlarda $1,33 turgan; B2B da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi. Bu umumiy reklama ko‘rsatkichi, qishloq xo‘jaligiga oid alohida o‘lchov emas va sotuv natijasi ham emas.
+Biz — Toshkentdagi marketing agentligi, 30 dan ortiq brend bilan ishlaymiz. Meta kabinetlarimiz bo‘yicha ishlab chiqarish va B2B lidlari o‘rtacha $1,89, hududlarda $1,33 turgan; B2B da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi. Bu umumiy reklama ko‘rsatkichi, qishloq xo‘jaligiga oid alohida o‘lchov emas va sotuv natijasi ham emas.
 
 Fermerga maslahat: mahsulot turi, hajmi, narxi, yetkazish kunini bir xil shaklda yuboring, ulgurji xaridor bilan yozma kelishing. Telegramda buyurtma ro‘yxati ochib, qayta xaridorni saqlang. Sotuv rejasini birga ko‘rish uchun [bepul audit](/ariza/) so‘rash mumkin.
 
 Bizning jamoada 25 dan ortiq mutaxassis bor. Qaysi xaridor qayerdan kelganini va qancha olganini daftarda belgilang: keyingi mavsumda ekin rejasini shunga qarab tuzasiz.
 
-Bu oddiy odat.
+Daftarda sana, xaridor, hajm, narx, to‘lov va u siz haqingizda qayerdan bilgani ustunlari bo‘lsin.
 
 ## Davlat dasturlari
 
-Subsidiya, grant va imtiyozli kredit shartlari o‘zgarib turadi. 2026-yil dekabrdan keyingi amaldagi tartibni rasmiy portallar va hokim yordamchisidan so‘rang; [subsidiyalar haqidagi maqola](/blog/biznes-subsidiyalar/) qayerdan izlashni ko‘rsatadi.
+Subsidiya, grant va imtiyozli kredit shartlari o‘zgarib turadi. 2026-yil dekabr holatiga amaldagi tartibni rasmiy portallar va hokim yordamchisidan so‘rang; [subsidiyalar haqidagi maqola](/blog/biznes-subsidiyalar/) qayerdan izlashni ko‘rsatadi.
 
 ## Ko‘p uchraydigan xatolar
 

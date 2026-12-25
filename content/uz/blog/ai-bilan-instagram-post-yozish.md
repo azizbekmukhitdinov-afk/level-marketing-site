@@ -79,7 +79,7 @@ Bitta mavzuni ikki formatga moslash mumkin, faqat har biriga alohida topshiriq b
 
 AI’ga «har slaydda 12 so‘zdan oshirma» yoki «15 soniyaga sig‘adigan gaplar yoz» deb chegara qo‘ying. Matnni ovoz chiqarib o‘qib, vaqtini telefon sekundomeri bilan o‘lchang.
 
-## Natijani qanday hisoblanadi
+## Natija qanday hisoblanadi
 
 Postni layklar bilan emas, maqsadingizga yaqin ko‘rsatkich bilan baholang. Eng sodda formula: murojaat ulushi = direktdagi savollar ÷ qamrov × 100%.
 

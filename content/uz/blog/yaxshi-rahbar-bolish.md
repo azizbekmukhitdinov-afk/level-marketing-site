@@ -34,7 +34,7 @@ Vazifa berilgach, «tushundingizmi?» demang, «birinchi qadam nima bo‘ladi?»
 
 ## Topshirishni o‘rganish
 
-Ko‘p egalar «o‘zim tezroq qilaman» deydi va shu sababli o‘sa olmaydi. Shartli misol: rahbar kuniga 2 soatini takrorlanuvchi ishga sarflaydi, oyda 44 soat. Bu vaqtni xodimga o‘rgatishga 8 soat sarflasa, ikkinchi oydan boshlab 36 soat bo‘shaydi. Takrorlanadigan ishlarni [xodimlar uchun chek-listlar](/blog/xodimlar-uchun-chek-listlar/) bilan topshirish oson.
+Ko‘p egalar «o‘zim tezroq qilaman» deydi va shu sababli o‘sa olmaydi. Shartli misol: rahbar kuniga 2 soatini takrorlanuvchi ishga sarflaydi, oyda 44 soat. Xodimga bir marta 8 soat o‘rgatsa, birinchi oydayoq 36 soat, keyingi oylarda esa deyarli 44 soat bo‘shaydi. Takrorlanadigan ishlarni [xodimlar uchun chek-listlar](/blog/xodimlar-uchun-chek-listlar/) bilan topshirish oson.
 
 Topshirishning uch darajasi bor: «qil va ko‘rsat», «qil va keyin ayt», «to‘liq seniki». Xodimning tajribasiga qarab darajani oshiring.
 
@@ -63,7 +63,7 @@ Birinchi oyda hamma narsani o‘zgartirmang. Kichik va ko‘rinadigan yaxshilani
 
 ## O‘zingizni tekshiring
 
-Har «yo‘q» uchun bir ball: xodim bu oyning maqsadini aytib bera oladimi; oxirgi ikki haftada har biriga aniq fikr aytdingizmi; va’dalaringiz bajarildimi; siz ta’tilda bo‘lsangiz ish to‘xtamaydimi; xodim sizga yomon xabarni aytishdan qo‘rqmaydimi. 2 va undan ko‘p «yo‘q» bo‘lsa, aynan o‘sha banddan boshlang.
+Har «yo‘q» uchun bir ball: xodim bu oyning maqsadini aytib bera oladimi; oxirgi ikki haftada har biriga aniq fikr aytdingizmi; va’dalaringiz bajarildimi; siz ta’tilda bo‘lsangiz ish to‘xtamaydimi; xodim sizga yomon xabarni bemalol ayta oladimi. 2 va undan ko‘p «yo‘q» bo‘lsa, aynan o‘sha banddan boshlang.
 
 ## Ko‘p uchraydigan xatolar
 

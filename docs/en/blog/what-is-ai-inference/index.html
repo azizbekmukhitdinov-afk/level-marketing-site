@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is AI inference? How models answer and what it costs — Level Marketing</title>
+<meta name="description" content="AI inference is a trained model producing an answer from new input. How it differs from training, a cost calculation in so‘m, speed and where to run it.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-ai-inference/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/inferens-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-inferens/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-ai-inference/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/inferens-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is AI inference? How models answer and what it costs — Level Marketing">
+<meta property="og:description" content="AI inference is a trained model producing an answer from new input. How it differs from training, a cost calculation in so‘m, speed and where to run it.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-ai-inference/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is AI inference? How models answer and what it costs", "description": "AI inference is a trained model producing an answer from new input. How it differs from training, a cost calculation in so‘m, speed and where to run it.", "image": "https://levelm.uz/covers/en-what-is-ai-inference.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-ai-inference/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/inferens-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-inferens/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-ai-inference/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>What is AI inference? How models answer and what it costs</h1>
+  <p class="meta">December 25, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-what-is-ai-inference.svg" alt="What is AI inference? How models answer and what it costs" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#inference-versus-training">Inference versus training</a></li><li><a href="#how-an-answer-is-produced">How an answer is produced</a></li><li><a href="#where-inference-runs">Where inference runs</a></li><li><a href="#calculating-cost-in-som">Calculating cost in so‘m</a></li><li><a href="#lowering-the-cost">Lowering the cost</a></li><li><a href="#from-level-marketings-experience-every-request-has-a-price">From Level Marketing&#x27;s experience: every request has a price</a></li><li><a href="#speed-and-the-customer">Speed and the customer</a></li><li><a href="#your-own-server-questions">Your own server: questions</a></li><li><a href="#who-watches-the-spend">Who watches the spend</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>AI inference is the process in which a trained model takes new input and produces a result. You type a question to a chatbot and get a reply: that is inference. Recognising a photo, translating text or transcribing a call is inference too. Training happens rarely, while inference happens on every request.</p>
+<h2 id="inference-versus-training">Inference versus training</h2>
+<p>In training a model learns patterns from large data and its parameters change. In inference the parameters stay fixed and the model answers from what it learned.</p>
+<div class="table"><table><thead><tr><th>Aspect</th><th>Training</th><th>Inference</th></tr></thead><tbody><tr><td>When</td><td>when the model is built</td><td>on every request</td></tr><tr><td>Parameters</td><td>change</td><td>stay fixed</td></tr><tr><td>Cost</td><td>large one-off work</td><td>per request</td></tr><tr><td>Who does it</td><td>model developer</td><td>you or a provider</td></tr></tbody></table></div>
+<p>So inference cost matters most in practice: it grows with use. The basics are in <a href="/en/blog/how-artificial-intelligence-works/">how artificial intelligence works</a>.</p>
+<h2 id="how-an-answer-is-produced">How an answer is produced</h2>
+<p>A language model splits text into tokens, computes and writes the reply one token at a time, which is why it appears in pieces. A long question and long answer mean more computation, time and money.</p>
+<p>Two speed measures matter:</p>
+<ul><li>time to the first piece, how long a customer waits;</li><li>tokens per second, how fast the reply is written.</li></ul>
+<h2 id="where-inference-runs">Where inference runs</h2>
+<div class="table"><table><thead><tr><th>Option</th><th>Advantage</th><th>Drawback</th></tr></thead><tbody><tr><td>Cloud API</td><td>quick start, no server</td><td>pay per request</td></tr><tr><td>Subscription app</td><td>no setup</td><td>less control and limits</td></tr><tr><td>Your own server</td><td>data control</td><td>hardware and a specialist needed</td></tr><tr><td>On the device</td><td>works offline</td><td>small model, low power</td></tr></tbody></table></div>
+<p>Running models on your computer is covered in <a href="/en/blog/local-ai-models/">local AI models</a>.</p>
+<h2 id="calculating-cost-in-som">Calculating cost in so‘m</h2>
+<p>APIs usually charge by tokens. Take the real tariff from the official page of your service, since prices change. A fully illustrative tariff is used below.</p>
+<p>Illustrative example: 200 requests a day, each with 1,000 input tokens and 500 output tokens. Illustrative tariff: 1 million input tokens cost 12,000 so‘m and 1 million output tokens 48,000 so‘m.</p>
+<div class="table"><table><thead><tr><th>Line</th><th>Calculation</th><th>Result</th></tr></thead><tbody><tr><td>Daily input</td><td>200 × 1,000 = 200,000 tokens</td><td>2,400 so‘m</td></tr><tr><td>Daily output</td><td>200 × 500 = 100,000 tokens</td><td>4,800 so‘m</td></tr><tr><td>Daily total</td><td>2,400 + 4,800</td><td>7,200 so‘m</td></tr><tr><td>30 days</td><td>7,200 × 30</td><td>216,000 so‘m</td></tr></tbody></table></div>
+<p>These are not a real service’s prices. The formula works, though: (requests × input tokens × price) + (requests × output tokens × price). Integration, setup and oversight are extra.</p>
+<h2 id="lowering-the-cost">Lowering the cost</h2>
+<ul><li>Do not resend a long instruction and full history each time.</li><li>Cap answer length.</li><li>Try a smaller model for simple tasks.</li><li>Store ready answers to repeated questions.</li><li>Batch non-urgent work, cheaper on some services.</li><li>Review token use weekly.</li></ul>
+<p>Do not move to a cheap model without checking quality: a wrong answer can wipe out the saving.</p>
+<h2 id="from-level-marketings-experience-every-request-has-a-price">From Level Marketing's experience: every request has a price</h2>
+<p>We are a three-year-old Tashkent marketing agency trusted by more than 30 brands, and over 600,000 dollars of ad budgets have passed through our Meta accounts. In advertising we count the cost of each lead and we carry that habit to AI spend. For example, across our ad accounts an education lead cost 1.59 dollars on average (lead-form ads, up to November 2026). With such a figure you can see how small the share of an AI reply is in a lead’s cost.</p>
+<p>Our advice: first count how many questions arrive a day and how many repeat. Then put your own tariff into the formula above, and also estimate the price of a bot’s mistake. We can find where ads and sales lose money in a <a href="/en/request/">free audit</a>.</p>
+<h2 id="speed-and-the-customer">Speed and the customer</h2>
+<p>A long wait breaks a conversation, so speed matters as much as quality. During testing measure at working hours and in the evening, since load differs. If replies are slow, shorten them, enable streaming or choose a lighter model. In important decisions accuracy should beat speed.</p>
+<h2 id="your-own-server-questions">Your own server: questions</h2>
+<ol><li>How many requests a day, and how many at once?</li><li>Is there memory for the model weights?</li><li>Who looks after the server and power?</li><li>Who updates and secures it?</li><li>Is the hardware cheaper than a year of API fees?</li></ol>
+<p>With few requests an API is usually simpler. With large volume and sensitive data your own server is worth considering.</p>
+<h2 id="who-watches-the-spend">Who watches the spend</h2>
+<p>Without oversight one faulty integration can become a surprise bill at month end. Check for a monthly limit or alert in the service dashboard and name a responsible person. Keep the API key on the server side only, never in public site code or chats, and revoke it at once if you suspect a leak. Each month record requests, money spent and results in one table.</p>
+<p>An example of choosing a service: <a href="/en/blog/deepseek-for-business/">DeepSeek for business: API prices, privacy and 3 uses</a>. Related technologies: <a href="/en/blog/artificial-intelligence-technologies/">Artificial intelligence technologies: 9 types with examples</a>.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="can-inference-be-free">Can inference be free?</h3>
+<p>Some services give a limited free allowance. On your own device you still pay for power and hardware.</p>
+<h3 id="what-affects-speed">What affects speed?</h3>
+<p>Model size, request length, hardware and service load.</p>
+<h3 id="does-the-model-learn-from-me-during-inference">Does the model learn from me during inference?</h3>
+<p>Answering does not change parameters. Check in the terms whether the service may use conversations for later training.</p>
+<h3 id="where-should-a-small-business-start">Where should a small business start?</h3>
+<p>With a ready app or subscription, moving to an API as volume grows.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Inference is every use of AI, and it costs money. Calculate with the formula, measure quality and do not pick a bigger model than needed. A <a href="/en/request/">free audit</a> can review your processes.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/how-artificial-intelligence-works/">How artificial intelligence works: plain words and 7 rules</a></li><li><a href="/en/blog/local-ai-models/">Local AI models: when a business needs them and what they cost</a></li><li><a href="/en/blog/ai-chatbot-for-website/">AI chatbot for a website: when it pays off and how to set it up</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-vibe-coding/">
+  <span class="thumb"><img src="/covers/en-what-is-vibe-coding.svg" alt="What is vibe coding? Meaning, tools and a worked example" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is vibe coding? Meaning, tools and a worked example</h3>
+  <p>What is vibe coding: where the term came from, how it differs from programming and no-code, the main tools, a copyable prompt and a checklist before launch.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-the-turing-test/">
+  <span class="thumb"><img src="/covers/en-what-is-the-turing-test.svg" alt="What is the Turing test: meaning, example and critique" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 4 min read</span>
+  <h3>What is the Turing test: meaning, example and critique</h3>
+  <p>What the Turing test is, who proposed it and when, how it is run, whether AI has passed it, the criticism and a practical lesson for a business chatbot.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-synthetic-data/">
+  <span class="thumb"><img src="/covers/en-what-is-synthetic-data.svg" alt="What is synthetic data? Types, uses and risks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is synthetic data? Types, uses and risks</h3>
+  <p>Synthetic data is created by software or AI instead of being recorded from real people. Types, a sample test table, uses, risks and quality checks.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

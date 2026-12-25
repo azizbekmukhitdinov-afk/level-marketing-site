@@ -29,7 +29,7 @@ Manbalar: [Zoom tariflari](https://zoom.us/en/pricing), [Google Meet yordami](ht
 
 Zoom Pro oylik to‘lovda 16,99 dollar, yillik to‘lovda oyiga 14,16 dollar, Business 21,99 va 18,33 dollar ([rasmiy sahifa](https://zoom.us/en/pricing)). Google Meet pullik imkoniyatlari Google Workspace ichida, narxni [workspace.google.com/pricing](https://workspace.google.com/pricing) sahifasidan ko‘ring.
 
-Hisob: 3 kishi Zoom Pro’ni yillik tarifda olsa, 3 × 169,92 = 509,76 dollar, 12 058 kursda ([cbu.uz](https://cbu.uz/)) taxminan 6,15 million so‘m.
+Hisob: 3 kishi Zoom Pro’ni yillik tarifda olsa, 3 × 169,92 = 509,76 dollar, 12 058 kursda ([cbu.uz](https://cbu.uz/), 23.12.2026) taxminan 6,15 million so‘m.
 
 ## Bir haftalik uchrashuvlar xaritasi
 

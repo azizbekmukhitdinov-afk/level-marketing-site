@@ -46,7 +46,7 @@ Bu namuna, huquqiy hujjat emas. Ichki mehnat tartibi va intizomiy choralarni Meh
 
 ## Level Marketing tajribasi: javob vaqti kelishdan muhimroq
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 30 dan ortiq brend bizga ishonadi. Mijozlarimizning reklamasida bir narsa doim ko‘rinadi: arizaga kech javob berilsa, reklamaga ketgan pul kuyadi. Shuning uchun o‘zimiz lidga 30 daqiqa ichida javob berish qoidasiga tayanamiz, o‘z CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, 30 dan ortiq brend bizga ishonadi. Reklamada bir narsani yodda tuting: arizaga kech javob berilsa, reklamaga ketgan pul kuyishi mumkin. Shuning uchun o‘zimiz lidga 30 daqiqa ichida javob berish qoidasiga tayanamiz, o‘z CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Kechikish mavzusida bundan kelib chiqadigan maslahat: birinchi navbatda mijozga tegadigan smenalarni himoya qiling. Administrator yoki operator ertalab kechiksa, kechasi tushgan arizalar javobsiz turadi. Qolgan lavozimlarda natijani soatdan muhimroq ko‘rish mumkin. Arizalar kimga va qachon tushayotganini [bepul auditda](/ariza/) birga tekshirishimiz mumkin.
 
@@ -99,7 +99,7 @@ Ushlab qolish tartibi qonun bilan cheklangan. O‘zboshimchalik bilan jarima qo�
 
 ### Kechikish soni nechta bo‘lsa, chora ko‘rish kerak?
 
-Qonunda universal «uch marta» qoidasi sifatida emas, o‘z ichki tartibingizda belgilang va hammaga teng qo‘llang.
+Hamma uchun yagona «uch marta» qoidasiga tayanmang: chegarani o‘z ichki tartibingizda belgilang va hammaga teng qo‘llang.
 
 ### Masofaviy xodim uchun qoida qanday?
 

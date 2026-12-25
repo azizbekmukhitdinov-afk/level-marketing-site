@@ -1,6 +1,6 @@
 ---
-title: What is soft skills: list, examples and development
-description: What is soft skills, how they differ from hard skills and how to build them: a skill list, a CV example, an assessment table and a simple 30-day plan.
+title: What are soft skills: list, examples and development
+description: What are soft skills, how they differ from hard skills and how to build them: a skill list, a CV example, an assessment table and a simple 30-day plan.
 date: 2026-12-25
 slug: what-is-soft-skills
 type: article

@@ -45,7 +45,7 @@ Raqam o‘zgarmadi, qaror o‘zgardi. Shuning uchun hisobotda qaysi qoida ishlat
 
 ## Level Marketing tajribasi: platforma raqami va haqiqiy mijoz
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, 30 dan ortiq brend bizga ishonadi va ish jarayonimiz olti bosqichdan iborat: A nuqtani aniqlashdan B nuqta hisobotigacha. Strategiyada har doim reja va fakt yonma-yon yoziladi, oylik hisobotni esa mijoz ofisida o‘zimiz taqdim etamiz.
+Biz — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va ish jarayonimiz olti bosqichdan iborat: A nuqtani aniqlashdan B nuqta hisobotigacha. Strategiyada har doim reja va fakt yonma-yon yoziladi, oylik hisobotni esa mijoz ofisida o‘zimiz taqdim etamiz.
 
 Atributsiyada eng foydali odat — kabinet lidi bilan CRM’dagi mijozni aralashtirmaslik. Reklama kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid-forma orqali bitta lid o‘rtacha $4,39, DM’ga xabar narxi esa taxminan $1,2. Ikki format turlicha o‘lchanadi, shuning uchun ularni bitta «lid narxi»ga qo‘shib yubormaymiz va sizga ham shuni maslahat beramiz. Har bir arizaga manbani o‘sha kuni yozing: keyin eslab bo‘lmaydi. Hozirgi hisobingiz qaysi joyda uzilayotganini [bepul auditga ariza qoldirib](/ariza/) tekshirtirib olishingiz mumkin.
 

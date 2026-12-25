@@ -10,7 +10,7 @@ rubric: brend
 cohort: biz
 ---
 
-Fastfud uchun nom — bu ko‘chadan o‘tayotgan odam bir qarashda o‘qiydigan, kuryer va mehmon xatosiz aytadigan qisqa so‘z. Eng yaxshi variant 1–2 bo‘g‘indan 4 bo‘g‘ingacha bo‘ladi, taomni yoki tezlikni sezdiradi, qadoq va ilovadagi kichik kvadratda ham o‘qiladi hamda boshqa korxona nomiga o‘xshamaydi.
+Fastfud uchun nom — bu ko‘chadan o‘tayotgan odam bir qarashda o‘qiydigan, kuryer va mehmon xatosiz aytadigan qisqa so‘z. Eng yaxshi variant bir-ikki so‘zdan iborat bo‘ladi, taomni yoki tezlikni sezdiradi, qadoq va ilovadagi kichik kvadratda ham o‘qiladi hamda boshqa korxona nomiga o‘xshamaydi.
 
 ## Fastfud nomi turlari: mahsulot, tezlik yoki qahramon
 

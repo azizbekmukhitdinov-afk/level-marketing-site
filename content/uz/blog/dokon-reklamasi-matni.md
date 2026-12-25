@@ -77,7 +77,7 @@ Chegirma yagona sabab emas. Quyidagilar ham ishlaydi: yangi keltirilgan tovar, m
 
 ## To‘ldirilgan misol: maktab formasi savdosi
 
-Bitta takliftdan uch xil matn chiqarish mumkin. Quyidagi shartli misolda mahalladagi forma do‘koni avgust oyida sotuv boshlayapti.
+Bitta taklifdan uch xil matn chiqarish mumkin. Quyidagi shartli misolda mahalladagi forma do‘koni avgust oyida sotuv boshlayapti.
 
 | Kanal | Matn |
 |---|---|

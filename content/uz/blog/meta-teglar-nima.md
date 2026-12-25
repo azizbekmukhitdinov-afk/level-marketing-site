@@ -50,7 +50,7 @@ Quyidagi kodni nusxalab, o‘z ma’lumotingizga moslang. Shartli misol: Toshken
 
 ## Level Marketing tajribasi: kod emas, va’da muhim
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 30 dan ortiq brend bilan ishonch asosida ishlaymiz; jarayonimiz brifdan yakuniy hisobotgacha olti bosqich. Meta-teg masalasida amaliy maslahatimiz — uni reklama matni kabi yozish.
+Biz — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bilan ishonch asosida ishlaymiz; jarayonimiz brifdan yakuniy hisobotgacha olti bosqich. Meta-teg masalasida amaliy maslahatimiz — uni reklama matni kabi yozish.
 
 Qidiruvdagi sarlavha va tavsif ham e’lon kabi: odam bir necha variantdan birini tanlaydi. Shuning uchun mijoz chindan so‘raydigan narsani oldinga chiqaring: xizmat, shahar, narx tartibi yoki muddat. Sahifada bo‘lmagan va’dani yozmang, chunki kirgan odam darrov chiqib ketadi. Reklamada yaxshi javob bergan savol va iboralarni organik sahifalarga ham ko‘chirib ko‘ring. Ariza kelgach, unga 30 daqiqa ichida javob berish qoidasini unutmang, aks holda eng yaxshi tavsif ham foyda bermaydi. Sahifalaringiz qanday ko‘rinayotganini tekshirishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

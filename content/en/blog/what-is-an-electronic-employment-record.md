@@ -52,10 +52,7 @@ We suggest giving each new hire a pack on day one: contract, job description, re
 
 Before expanding a team, list the tasks too: when ownership is clear, the job title matches both the contract and the system entry.
 
-We find short written rules work best.
-+++
-
-If your marketing team needs help, [request a free audit](/en/request/).
+If your marketing team needs help, [request a free audit](/en/request/). Keep the list of documents for new hires in one shared place.
 
 ## Common mistakes
 

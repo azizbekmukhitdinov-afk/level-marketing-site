@@ -64,7 +64,7 @@ Taymer bilan 25 daqiqa ishlab, 5 daqiqa dam olish (pomodoro) ham boshlashni oson
 
 ## Level Marketing tajribasi: kechiktirilgan javob qanday ko‘rinadi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Marketingda prokrastinatsiya eng ko‘p ikki joyda seziladi: kontent «ertaga suratga olamiz» deb suriladi va reklamadan kelgan ariza javobsiz turadi. Ish tartibimizda ikkalasiga muddat qo‘yilgan: Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi. Bundan tashqari, o‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Marketingda ikki joyni tekshiring: kontent «ertaga suratga olamiz» deb surilmayaptimi va reklamadan kelgan ariza javobsiz turmayaptimi. Ish tartibimizda ikkalasiga muddat qo‘yilgan: Reels 48 soatda tayyorlanadi, lidga 30 daqiqa ichida javob beriladi. Bundan tashqari, o‘z CRM tizimimizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi.
 
 Bundan chiqadigan maslahat oddiy: «imkon qadar tez» o‘rniga aniq muddat yozing va uni kim tekshirishini belgilang. Muddat va tekshiruvchi bo‘lsa, ishni keyinga surish darrov ko‘rinadi. Reklama va arizalar oqimida qayerda vaqt yo‘qolayotganini bilmasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

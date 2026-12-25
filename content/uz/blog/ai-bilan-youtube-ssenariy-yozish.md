@@ -24,7 +24,7 @@ Tuzilma tomoshabin nega oxirigacha qolishi kerakligiga javob beradi. 8 daqiqalik
 | 6:30–7:30 | Xato yoki e’tiroz | tomoshabin shubhasiga javob |
 | 7:30–8:00 | Yakun | bitta harakatga chaqiriq |
 
-Daqiqasiga taxminan 130–150 so‘z gapiriladi deb olsak (shartli taxmin), 8 daqiqaga 1 050–1 200 so‘z kerak. O‘z tempingizni bir daqiqa ovoz chiqarib o‘qib o‘lchang.
+Daqiqasiga taxminan 130–150 so‘z gapiriladi deb olsak (shartli taxmin), 8 daqiqaga 1 040–1 200 so‘z kerak. O‘z tempingizni bir daqiqa ovoz chiqarib o‘qib o‘lchang.
 
 ## Ssenariy yozish uchun tayyor promptlar
 
@@ -99,7 +99,7 @@ AI ishonch bilan noto‘g‘ri ma’lumot yozishi mumkin. Narx, qonun, sana va s
 ## Savol-javob
 
 ### AI yozgan matnni o‘qisam, sezilib qoladimi
-Ko‘pincha sezilsa ham, o‘z so‘zlaringiz bilan qayta aytsangiz va misol qo‘shsangiz, tabiiy chiqadi.
+Matnni so‘zma-so‘z o‘qisangiz, ko‘pincha seziladi. O‘z so‘zlaringiz bilan qayta aytsangiz va misol qo‘shsangiz, tabiiy chiqadi.
 
 ### O‘zbek tilida yozdirsa bo‘ladimi
 Ha, lekin tahrir shart. Sifatni taqqoslash uchun rus tilida reja olib, o‘zbekcha matnni alohida yozdirib ko‘ring.

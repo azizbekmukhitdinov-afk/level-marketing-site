@@ -40,7 +40,7 @@ Shartli misol: go‘zallik saloni kanalda ish namunalari va bo‘sh vaqtlarni e�
 
 Biz Toshkentdagi 3 yoshli marketing agentligimiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. O‘z qoidamiz: lidga 30 daqiqa ichida javob berish. O‘z CRM’imizdagi sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
-Reklama kabinetlarimiz bo‘yicha mebel va interyerda Direct’ga xabar narxi taxminan $1,2, mebel va interyerda o‘rtacha lid-forma arizasi $4,39. Bu reklama raqamlari, sotuv emas. Xulosa: xabar arzon bo‘lsa ham, javobsiz qolsa, pul yo‘qoladi. Qaysi messenjer tanlansa ham, javobgar xodim va javob muddatini belgilang. Onlayn kurslar uchun Telegram auditoriyasi misoli: [keys](/blog/keys-onlayn-kurs-telegram-auditoriya/). Reklamangizni ko‘rib chiqishimiz uchun [bepul audit so‘rang](/ariza/).
+Reklama kabinetlarimiz bo‘yicha mebel va interyerda Direct’ga xabar narxi taxminan $1,2, lid-forma arizasi esa o‘rtacha $4,39. Bu reklama raqamlari, sotuv emas. Xulosa: xabar arzon bo‘lsa ham, javobsiz qolsa, pul yo‘qoladi. Qaysi messenjer tanlansa ham, javobgar xodim va javob muddatini belgilang. Onlayn kurslar uchun Telegram auditoriyasi misoli: [keys](/blog/keys-onlayn-kurs-telegram-auditoriya/). Reklamangizni ko‘rib chiqishimiz uchun [bepul audit so‘rang](/ariza/).
 
 Qo‘shimcha maslahat: chatga kelgan har bir yangi savolni jadvalga yozing va oyda bir marta eng ko‘p takrorlanganlarini tayyor javobga aylantiring.
 

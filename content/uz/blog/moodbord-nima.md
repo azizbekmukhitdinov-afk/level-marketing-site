@@ -60,7 +60,7 @@ Vosita sifatida Pinterest, Canva, Figma yoki oddiy devordagi bosma rasmlar ishla
 
 Level Marketing — Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Bizning ish tartibimiz olti bosqich: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Moodbord strategiya bilan kontent orasiga tabiiy tushadi: strategiyada kim uchun va nima haqida gapirish belgilanadi, moodbord esa u qanday ko‘rinishini aytadi.
 
-Maslahatimiz — moodbordga chiroyli rasmlar bilan birga reklama kadrining birinchi soniyasi qanday ko‘rinishini ham qo‘ying: odam yuzimi, mahsulot yaqin planidami, ekrandagi savolmi. Reels ishlab chiqarishda 48 soatlik muddat bilan ishlaganimiz uchun tasdiqlangan taxta qayta bahsni kamaytirishini yaxshi bilamiz, lekin u ssenariy o‘rnini bosmaydi. Moodbord estetikani, reklama natijasi esa takliflar va kreativlarni sinashni talab qiladi. Kontentingiz uslubi bilan sotuv o‘rtasidagi bog‘liqlikni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
+Maslahatimiz — moodbordga chiroyli rasmlar bilan birga reklama kadrining birinchi soniyasi qanday ko‘rinishini ham qo‘ying: odam yuzimi, mahsulot yaqin planidami, ekrandagi savolmi. Reels’ni 48 soatda tayyorlaymiz; maslahatimiz: did haqidagi bahsni kamaytirish uchun taxtani oldindan tasdiqlang, lekin u ssenariy o‘rnini bosmaydi. Moodbord estetikani, reklama natijasi esa takliflar va kreativlarni sinashni talab qiladi. Kontentingiz uslubi bilan sotuv o‘rtasidagi bog‘liqlikni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 
 ## Dizaynerga moodbord shabloni
 

@@ -45,7 +45,7 @@ Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 50 
 
 Reklama kabinetlarimizda elektronika va asbob do‘konlari uchun lid o‘rtacha 0,39 dollar, bo‘lib to‘lash taklifi bo‘lsa 0,16–0,47 dollargacha pasaygan. Bu reklama raqamlari, sotuv emas. Demak do‘konda lid arzon bo‘lishi mumkin, qolgan ish esa sotuv nuqtasida. Maslahatimiz: chekdagi mijoz telefonini rozilik bilan yozib oling va kafolat tugashidan oldin eslatma yuboring.
 
-Tajribamizdan kelib chiqib aytamiz: do‘kon reklamasi hisobotida faqat arizalar soni emas, kassadagi xaridlar bilan bog‘lanish ham bo‘lishi kerak. Sotuvchi chekni urganda «qayerdan eshitdingiz?» deb so‘rab, javobni yozsa, qaysi e’lon xaridor olib kelgani ko‘rinadi.
+Yana bir maslahatimiz: do‘kon reklamasi hisobotida faqat arizalar soni emas, kassadagi xaridlar bilan bog‘lanish ham bo‘lishi kerak. Sotuvchi chekni urganda «qayerdan eshitdingiz?» deb so‘rab, javobni yozsa, qaysi e’lon xaridor olib kelgani ko‘rinadi.
 
 Do‘koningiz reklamasini bepul ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 
@@ -85,7 +85,7 @@ Quyidagi xatolar keyinchalik vaqt va pulga tushadi.
 
 Tovar chek va kvitansiyalarni ketma-ket raqamlang. Bekor qilingan blankni yirtib tashlamang, «bekor qilindi» deb yozib qo‘ying. Hafta oxirida raqamlar ketma-ketligini tekshiring: tushib qolgan raqam odatda hisobdagi teshikning birinchi belgisi. Onlayn do‘kon bo‘lsa, buyurtma raqamini hujjat raqami bilan bog‘lang — yetkazishdan keyingi savollar tez hal bo‘ladi.
 
-Yangi sotuvchini ishga olganda shu tartibni bir sahifalik ko‘rsatmaga yozib, birinchi kuni mashq qildiring. Tajriba shuni ko‘rsatadiki, og‘zaki aytilgan qoida tez unutiladi, kassa yonidagi namuna esa har doim ko‘z oldida turadi.
+Yangi sotuvchini ishga olganda shu tartibni bir sahifalik ko‘rsatmaga yozib, birinchi kuni mashq qildiring. Odatda og‘zaki aytilgan qoida tez unutiladi, kassa yonidagi namuna esa har doim ko‘z oldida turadi.
 
 ## Savol-javob
 

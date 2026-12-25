@@ -10,7 +10,7 @@ rubric: target
 cohort: biz
 ---
 
-Telegram ads cost forms in two ways. In Telegram Ads you set a bid per thousand views (CPM), and the official guide gives a minimum CPM of 0.1 Toncoin. When you buy a post in a channel, the owner sets the price, which depends on views, topic and audience.
+Telegram ads cost forms in two ways. In Telegram Ads you set a bid per thousand views (CPM), and the official guide gives a minimum CPM of 0.1 Gram (formerly Toncoin). When you buy a post in a channel, the owner sets the price, which depends on views, topic and audience.
 
 ## Ways to advertise on Telegram
 
@@ -23,7 +23,7 @@ Telegram ads cost forms in two ways. In Telegram Ads you set a bid per thousand 
 
 ## How Telegram Ads pricing works
 
-According to the [official getting-started page](https://ads.telegram.org/getting-started), ads appear in public channels with 1,000 or more subscribers, the minimum CPM is 0.1 Toncoin and ads run until the budget is spent (as of December 2026). Partner accounts billed in euros or other currencies may have different terms and minimums, so ask for them in writing before paying. Toncoin's rate moves, so work out the soum cost on the day you pay.
+According to the [official getting-started page](https://ads.telegram.org/getting-started), ads appear in public channels with 1,000 or more subscribers, the minimum CPM is 0.1 Gram and ads run until the budget is spent (as of December 2026). Partner accounts billed in euros or other currencies may have different terms and minimums, so ask for them in writing before paying. Gram's rate moves, so work out the soum cost on the day you pay.
 
 ## Buying a post in a channel
 

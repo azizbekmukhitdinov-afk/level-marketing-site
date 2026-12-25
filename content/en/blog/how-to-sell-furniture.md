@@ -87,7 +87,7 @@ Give a short care guide and call a week later. Fix any flaw by a stated date. Wi
 
 ## A weekly sales report
 
-Every Monday record five numbers: leads, qualified leads, measurements, deposits and the average sum. Illustrative example: 60 leads, 30 qualified, 12 measurements, 4 deposits. The largest loss here is between lead and qualification, so work on questions and reply speed. Without numbers you end up saying "ads do not work" and fix the wrong thing.
+Every Monday record five numbers: leads, qualified leads, measurements, deposits and the average sum. Illustrative example: 60 leads, 30 qualified, 12 measurements, 4 deposits. In headcount the most people drop off between lead and qualification (30 of 60), so work on questions and reply speed. Without numbers you end up saying "ads do not work" and fix the wrong thing.
 
 | Stage | Why it is low | What to do |
 |---|---|---|

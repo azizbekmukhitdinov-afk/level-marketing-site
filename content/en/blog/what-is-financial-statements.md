@@ -1,6 +1,6 @@
 ---
-title: What is financial statements: types and how to read
-description: What is financial statements: what the balance sheet, profit and loss and cash flow reports show, who receives them, a simplified example in soums and five ratios.
+title: What are financial statements: types and how to read
+description: What are financial statements: what the balance sheet, profit and loss and cash flow reports show, who receives them, a simplified example in soums and five ratios.
 date: 2026-12-25
 slug: what-is-financial-statements
 type: article

@@ -92,7 +92,7 @@ Put the three most frequent answers into the offer. If everyone asks "when will 
 
 ## Check the economics
 
-An offer must not eat the profit. Illustrative case: a course costs 900,000 som with a 500,000 margin. A free trial lesson costs 30,000 som and three of ten visitors enrol, so one student carries 100,000 som of trial cost. With advertising at, say, 250,000 in total there is still profit, whereas a 50% discount would nearly erase the margin. Cost every gift and discount this way.
+An offer must not eat the profit. Illustrative case: a course costs 900,000 som with a 500,000 margin. A free trial lesson costs 30,000 som per visitor and three of ten visitors enrol, so one student carries 100,000 som of trial cost. With advertising at, say, 250,000 in total there is still profit, whereas a 50% discount would nearly erase the margin. Cost every gift and discount this way.
 
 State deadlines honestly. "Today only" followed by the same price tomorrow means no one believes you next time, and conditions should not hide in small print.
 

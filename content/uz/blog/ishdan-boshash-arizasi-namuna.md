@@ -63,7 +63,7 @@ Ish beruvchi muddat tugagach buyruq ko‘chirmasini, mehnat daftarchasi yoki ele
 
 ## Level Marketing tajribasi: ketayotgan xodim va mijozlar
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis va 30 dan ortiq brend ishonchi. Xodim almashganda eng ko‘p zarar mijoz yozishmalari bitta odamning telefonida qolganda bo‘ladi. Shuning uchun biz sotuv bilan ishlaydigan biznesga maslahat beramiz: arizalar va suhbatlar CRM’da yurisin, ikki hafta ichida esa har bir ochiq ish kimga o‘tishi yozib qo‘yilsin. O‘z CRM’imizda sun’iy intellekt yordamchisi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatadi. Bunday nazorat xodim ketgan davrda ham arizalar ochiq qolib ketmasligiga yordam beradi. Sotuv tizimingizni ko‘rib chiqishimizni istasangiz, [bepul audit](/ariza/) buyurtma qiling.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis va 30 dan ortiq brend ishonchi. Mijoz yozishmalari bitta odamning telefonida qolsa, xodim almashganda ular yo‘qolishi mumkin. Shuning uchun biz sotuv bilan ishlaydigan biznesga maslahat beramiz: arizalar va suhbatlar CRM’da yurisin, ikki hafta ichida esa har bir ochiq ish kimga o‘tishi yozib qo‘yilsin. O‘z CRM’imizda sun’iy intellekt yordamchisi qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatadi. Bunday nazorat xodim ketgan davrda ham arizalar ochiq qolib ketmasligiga yordam beradi. Sotuv tizimingizni ko‘rib chiqishimizni istasangiz, [bepul audit](/ariza/) buyurtma qiling.
 
 Ikki haftalik davrda reklamadan kelayotgan arizalar kimga yo‘naltirilishini o‘sha kuni o‘zgartiring: forma va bot xabarlari eski menejerning raqamiga borib turmasin.
 

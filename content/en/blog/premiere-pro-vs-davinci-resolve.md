@@ -37,7 +37,7 @@ When deciding, write down two things: your computer's power and your team's expe
 
 ## From Level Marketing's experience: the program name does not win
 
-Our Tashkent agency is three years old and keeps a 48-hour turnaround for Reels. Comparing about 3,000 of our own ad videos on hold rate and lead cost, we found that short, clear editing keeps the viewer, not the editor's brand.
+Our Tashkent agency is three years old and keeps a 48-hour turnaround for Reels. Comparing about 3,000 of our own ad videos on hold rate and lead cost. Our advice: focus on short, clear editing rather than on the editor's brand.
 
 So we advise choosing what your editor is already fast in. If you plan to switch, run a one-week trial and log the hours per video. Even in pricier niches such as real estate and construction (average lead across our accounts $2.02), results depend more on the offer and the first frame. To have your video approach checked, [request an audit](/en/request/).
 

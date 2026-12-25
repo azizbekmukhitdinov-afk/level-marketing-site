@@ -25,7 +25,7 @@ CapCut imkoniyatda kengroq, InShot o‘rganishda osonroq. Yakuniy sifat ilovadan
 
 ## Narxi qancha
 
-Narxlar ilova do‘koni va mintaqaga qarab farq qiladi. 2026-yil dekabr holatiga O‘zbekiston App Store sahifasida CapCut Pro oyiga 9,99 dollar (taxminan 120 500 so‘m), InShot Pro esa oylik 4,99 va yillik 19,99 dollar ko‘rsatilgan ([App Store](https://apps.apple.com/us/app/inshot-video-editor/id997362197)). To‘lovdan oldin o‘z telefoningizdagi narxni tasdiqlang. [CapCut narxlari sahifasi](https://www.capcut.com/pricing) veb-tariflarni beradi.
+Narxlar ilova do‘koni va mintaqaga qarab farq qiladi. 2026-yil dekabr holatiga O‘zbekiston App Store sahifasida CapCut Pro oyiga 9,99 dollar (taxminan 120 500 so‘m), InShot Pro esa oylik 4,99 va yillik 19,99 dollar ko‘rsatilgan ([App Store](https://apps.apple.com/uz/app/inshot-video-editor/id997362197)). To‘lovdan oldin o‘z telefoningizdagi narxni tasdiqlang. [CapCut narxlari sahifasi](https://www.capcut.com/pricing) veb-tariflarni beradi.
 
 ## Qaysi ilova kimga mos
 

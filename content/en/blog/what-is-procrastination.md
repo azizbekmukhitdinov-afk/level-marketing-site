@@ -64,7 +64,7 @@ Working in 25-minute blocks with 5-minute breaks, known as the Pomodoro techniqu
 
 ## From Level Marketing's experience: where delay hurts marketing
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. In clients' marketing we see delay most in two places: filming is moved to next week, and a lead from an ad sits unanswered. Both have a deadline in our process: Reels are produced in 48 hours and a lead gets a reply within 30 minutes. The AI assistant in our own CRM also reminds the team about leads that have not had a call.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. In marketing, check two places: whether filming keeps moving to next week, and whether a lead from an ad sits unanswered. Both have a deadline in our process: Reels are produced in 48 hours and a lead gets a reply within 30 minutes. The AI assistant in our own CRM also reminds the team about leads that have not had a call.
 
 The practical advice is simple. Replace "as soon as possible" with a specific time and name the person who will check it. With a deadline and a checker, putting things off becomes visible at once. If you cannot tell where time is being lost between your ads and your sales replies, [request a free audit](/en/request/). Put the reviewer next to each task in the weekly plan, so a slip shows the same day.
 

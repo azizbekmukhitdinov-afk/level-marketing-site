@@ -101,6 +101,8 @@ Then update the plan and send one version to the team.
 
 When the project ends, hold a one-hour meeting: which dates held, which cost was missed, what to do differently. Record the answers at the end of the plan file and start the next project from a copy.
 
+For team-level priorities above single projects, see [OKR basics](/en/blog/okr-basics-for-small-business/).
+
 ## Questions and answers
 
 ### How long should a project plan be?

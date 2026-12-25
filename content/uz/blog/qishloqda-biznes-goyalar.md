@@ -57,7 +57,7 @@ Sotuv kanali yetishtirishdan oldin topiladi. Variantlar: dehqon bozori, tuman os
 
 ## Davlat ko‘magi va ro‘yxatdan o‘tish
 
-Qishloqda tadbirkorlik uchun imtiyozli kredit va subsidiya dasturlari bo‘ladi, lekin shartlari tez-tez yangilanadi. Mahalladagi hokim yordamchisidan va rasmiy portallardan 2026-yil dekabrdan keyingi amaldagi tartibni so‘rang. Kredit olishdan oldin yuqoridagi yomon stsenariyda ham to‘lovni qoplay olishingizni tekshiring.
+Qishloqda tadbirkorlik uchun imtiyozli kredit va subsidiya dasturlari bo‘ladi, lekin shartlari tez-tez yangilanadi. Mahalladagi hokim yordamchisidan va rasmiy portallardan 2026-yil dekabr holatiga amaldagi tartibni so‘rang. Kredit olishdan oldin yuqoridagi yomon stsenariyda ham to‘lovni qoplay olishingizni tekshiring.
 
 ## Parranda boqishda qanday hisoblanadi
 

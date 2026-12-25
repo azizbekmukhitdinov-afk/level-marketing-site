@@ -55,7 +55,7 @@ Quyidagi misol shartli: o‘quv markazi bitta kursga lending buyurtma qilmoqda.
 
 ## Level Marketing tajribasi: ariza yo‘li TZ ichida bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha tajribasiga ega. Reklama olib borishda bir narsani doim ko‘ramiz: sahifa yoki forma tayyor bo‘lsa ham, ariza kim tomonidan va qachon qayta ishlanishi yozilmagan bo‘lsa, reklama puli behuda ketishi mumkin. Bizning o‘z ish tartibimizda lidga 30 daqiqada javob beriladi, o‘z CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha tajribasiga ega. Sahifa yoki forma tayyor bo‘lsa ham, ariza kim tomonidan va qachon qayta ishlanishi yozilmagan bo‘lsa, reklama puli behuda ketishi mumkin. Bizning o‘z ish tartibimizda lidga 30 daqiqada javob beriladi, o‘z CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Shuning uchun marketing bilan bog‘liq har qanday TZga uch band qo‘shishni maslahat beramiz: ariza qayerga tushadi, kim javob beradi va necha daqiqada. B2B sotuvda yana bir nuance bor: reklama kabinetlarimizda bu yo‘nalishda forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlagan, demak TZda ikkala variantni ham ko‘rib chiqish mumkin. Sayt va ariza yo‘lingizni tekshirishni xohlasangiz, [bepul audit so‘rang](/ariza/).
 

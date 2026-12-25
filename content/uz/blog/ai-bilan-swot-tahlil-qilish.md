@@ -86,7 +86,7 @@ Bandlarni ta’sir kuchi va ishonchlilik bo‘yicha ko‘paytirib saralang: eng 
 | 9–15 | ma’lumot yig‘iladi, egasi belgilanadi |
 | 1–8 | chorak oxirida qayta ko‘riladi |
 
-AI dan jadvalni shu natija bo‘yicha tartiblashni so‘rang, ammo ballarni jamoa bilan qo‘ying. Model o‘zi taklif qilgan baho ko‘pincha silliq chiqadi: hamma band 3 yoki 4 ball oladi va ustuvorlik yo‘qoladi. Buni oldini olish uchun promptga «har katakda faqat bitta bandga 5 ball ber va nima uchunligini yoz» degan shart qo‘shing. Yana bir foydali so‘rov: «Sen shubhali investor bo‘lsang, bu jadvalning qaysi uch bandiga ishonmasding?» Javob tekshirilishi kerak bo‘lgan joylarni ko‘rsatadi.
+AI dan jadvalni shu natija bo‘yicha tartiblashni so‘rang, ammo ballarni jamoa bilan qo‘ying. Model o‘zi taklif qilgan baho ko‘pincha silliq chiqadi: hamma band 3 yoki 4 ball oladi va ustuvorlik yo‘qoladi. Buning oldini olish uchun promptga «har katakda faqat bitta bandga 5 ball ber va nima uchunligini yoz» degan shart qo‘shing. Yana bir foydali so‘rov: «Sen shubhali investor bo‘lsang, bu jadvalning qaysi uch bandiga ishonmasding?» Javob tekshirilishi kerak bo‘lgan joylarni ko‘rsatadi.
 
 ## Savol-javob
 

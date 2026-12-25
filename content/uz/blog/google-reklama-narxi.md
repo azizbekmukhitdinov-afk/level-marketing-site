@@ -37,7 +37,7 @@ Karta va bank komissiyasi, soliq masalasi alohida bo‘lishi mumkin; [to‘lov q
 
 ## Byudjetni hisoblash
 
-Formula: **byudjet = kerakli mijoz ÷ konversiya ÷ sayt arizasi ulushi × bosish narxi**. Shartli misol: oyiga 20 ta mijoz kerak, arizaning 20 foizi mijoz bo‘ladi, demak 100 ta ariza; bosganlarning 5 foizi ariza qoldirsa, 2 000 bosish kerak. Bosish $0,20 bo‘lsa, byudjet $400 (taxminan 4 842 400 so‘m). Bu raqamlar misol uchun; o‘z sohangiz narxini Kalit so‘z rejalashtiruvchisidan ko‘ring.
+Formula: **byudjet = kerakli mijoz ÷ arizadan xaridga o‘tish ulushi ÷ bosishdan arizaga o‘tish ulushi × bosish narxi**. Shartli misol: oyiga 20 ta mijoz kerak, arizaning 20 foizi mijoz bo‘ladi, demak 100 ta ariza; bosganlarning 5 foizi ariza qoldirsa, 2 000 bosish kerak. Bosish $0,20 bo‘lsa, byudjet $400 (taxminan 4 842 400 so‘m). Bu raqamlar misol uchun; o‘z sohangiz narxini Kalit so‘z rejalashtiruvchisidan ko‘ring.
 
 ## Level Marketing tajribasi: narxni emas, ariza yo‘lini hisoblang
 
@@ -70,7 +70,7 @@ Bir xil byudjet so‘zlarga qarab turlicha ishlaydi. Shartli misol: konditsioner
 | Sotib olishga tayyor | «konditsioner o‘rnatish Toshkent» | birinchi navbatda byudjet |
 | Solishtirayotgan | «qaysi konditsioner yaxshi» | maqola va kichik stavka |
 | Ma’lumot izlayotgan | «konditsioner qanday ishlaydi» | odatda reklama qilinmaydi |
-| Ish yoki ta’mir | «konditsioner ustasi vakansiya» | minus so‘z |
+| Ish yoki o‘qish | «konditsioner ustasi vakansiya» | minus so‘z |
 
 Guruhlarni alohida yuritsangiz, qaysi niyat ariza olib kelayotgani ko‘rinadi va pulni o‘sha tomonga o‘tkazasiz.
 

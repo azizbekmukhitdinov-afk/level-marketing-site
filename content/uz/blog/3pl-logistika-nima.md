@@ -50,7 +50,7 @@ Bu misolda 3PL oyiga 1 800 000 so‘m tejaydi. Buyurtma 900 ga chiqsa, operator 
 
 ## Level Marketing tajribasi: reklama va yetkazish bir zanjir
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi, portfelda 50 dan ortiq loyiha bor. Biz reklamani sozlaganda ko‘rgan narsa: arizalar ko‘paysa, ombor va yetkazish bunga tayyor bo‘lmasa, pul behuda ketadi.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi, portfelda 50 dan ortiq loyiha bor. Reklamani sozlashdan oldin ombor va yetkazishni tekshiring: arizalar ko‘payib, ular tayyor bo‘lmasa, pul behuda ketadi.
 
 Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid 0,39 dollar — ya’ni buyurtma tez to‘planishi mumkin. Bu reklama raqami, sotuv emas. Maslahatimiz: aksiyadan oldin operator yoki ombor bilan kunlik maksimal buyurtma sonini kelishib oling va reklama byudjetini shu chegaraga moslang. Aks holda kechikkan yetkazish sharhlarga tushib, keyingi reklamani ham qimmatlashtiradi. Murojaatga javobni 30 daqiqa ichida bering.
 

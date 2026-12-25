@@ -56,7 +56,7 @@ First, repeat demand: is the item bought weekly or monthly. Second, transport: h
 
 ## Testing the first batch
 
-Keep the first batch small: the goal is feedback, not profit. Make 50–100 units and give them to three kinds of buyers: a small shop, a wholesaler and an end customer. From each note three things: was the price accepted, what disliked in the packaging and will they reorder. With no reorder in two weeks, do not scale up until you know why. Also time each stage: cutting, mixing, drying, packing. You will learn daily output and the bottleneck, which is often cheaper to fix than buying a new machine.
+Keep the first batch small: the goal is feedback, not profit. Make 50–100 units and give them to three kinds of buyers: a small shop, a wholesaler and an end customer. From each note three things: was the price accepted, what they disliked about the packaging and will they reorder. With no reorder in two weeks, do not scale up until you know why. Also time each stage: cutting, mixing, drying, packing. You will learn daily output and the bottleneck, which is often cheaper to fix than buying a new machine.
 
 ## Quality and packaging
 

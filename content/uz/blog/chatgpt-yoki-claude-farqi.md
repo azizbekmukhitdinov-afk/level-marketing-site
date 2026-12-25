@@ -54,7 +54,7 @@ Keyin 5 mezon bo‘yicha 1–5 ball qo‘ying: faktlar saqlandimi, til tabiiymi,
 
 ## Level Marketing tajribasi: AI javobini nima bilan tekshiramiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Bizning tajriba reklama tarafida: o‘z video roliklarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bu yondashuv AI tanlashda ham foydali: matn qanchalik chiroyli emas, qanday natija berishi muhim. Bir xil auditoriya va byudjetda sinalgan ikki matn orasidagi haqiqiy farq faqat shunday ko‘rinadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Bizning tajriba reklama tarafida: o‘z video roliklarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Bu yondashuv AI tanlashda ham foydali: matn qanchalik chiroyli ekani emas, qanday natija berishi muhim. Bir xil auditoriya va byudjetda sinalgan ikki matn orasidagi haqiqiy farq faqat shunday ko‘rinadi.
 
 ChatGPT yoki Claude yozgan ikki variantni reklamada sinang va ariza sifatiga qarab baholang. Reklama kabinetlarimiz bo‘yicha ta’lim sohasida lid formasining o‘rtacha narxi 1,59 dollar: ikki matn orasidagi farq aynan shu ko‘rsatkichda ko‘rinadi.
 

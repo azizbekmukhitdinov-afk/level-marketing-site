@@ -63,7 +63,7 @@ In a tie, ask shoppers: show box mock-ups with both names and a day later ask wh
 
 ## From Level Marketing's experience: store names and lead cost
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of ad budgets in Meta ad accounts. Our portfolio includes over 5 electronics and tool store projects. Across our accounts, lead-form spend in that group was about $12,000 for roughly 30,000 leads, an average of $0.39 each; with installment offers the cost per lead dropped to $0.16–0.47. These are advertising numbers, not sales, and they should not be carried directly to a store in another category.
+Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of ad budgets in Meta ad accounts. Our portfolio includes over 5 electronics and tool store projects. Across our accounts, lead-form spend in that group was about $12,000 for roughly 30,000 leads, an average of $0.39 each; with installment offers the cost per lead was $0.16–0.47. These are advertising numbers, not sales, and they should not be carried directly to a store in another category.
 
 The naming advice that follows: the offer brings cheap leads, so do not build "installments" or "discount" into the name. Terms change while the name stays. Put the offer in the ad copy and keep the name short. A public example from electronics: [iComfort advertising case](/en/blog/case-icomfort/).
 

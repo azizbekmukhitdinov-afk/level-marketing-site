@@ -35,7 +35,7 @@ Kerakli til juftligi tanlangan xizmatda borligini ham tekshiring: o‘zbek tili 
 
 ## Skan qilingan PDF qanday tarjima qilinadi
 
-Sichqoncha bilan so‘zni belgilay olmasangiz, fayl rasm ko‘rinishidagi skan. Unda avval OCR qiling: matnni tanib, Word yoki matnli PDF’ga o‘tkazing, xatolarni tuzating, keyin tarjima qiling. Yomon suratda «0» va «O», «1» va «l» adashadi, muhr ustidagi yozuv yo‘qoladi. Imkon bo‘lsa, yetkazuvchidan asl elektron faylni so‘rang: bu OCR’dan ham tez, ham xavfsiz.
+Sichqoncha bilan so‘zni belgilay olmasangiz, fayl rasm ko‘rinishidagi skan. Unda avval OCR qiling: matnni tanib, Word yoki matnli PDF’ga o‘tkazing, xatolarni tuzating, keyin tarjima qiling. Yomon suratda «0» va «O», «1» va «l» adashadi, muhr ustidagi yozuv yo‘qoladi. Imkon bo‘lsa, yetkazuvchidan asl elektron faylni so‘rang: bu OCR’ga qaraganda ham tezroq, ham ishonchliroq.
 
 OCR’dan keyin dastlabki ikki sahifa va bitta jadvalli sahifani ko‘zdan kechiring. Xato ko‘p bo‘lsa, tarjima qilmang: tarjima ularni ravon gaplar ostiga yashiradi. Hujjatni tekis yorug‘likda qayta suratga oling yoki yuqoriroq aniqlikda skanerlang. Qo‘shni ustunlar qo‘shilib ketmaganini tekshiring: bunday xato narx bilan miqdorni osongina almashtirib qo‘yadi.
 
@@ -78,7 +78,7 @@ Shartli misol: 12 betlik tijorat taklifini qo‘lda tarjima qilishga xodim 6 soa
 
 ### PDF’ni telefonda tarjima qilsa bo‘ladimi?
 
-Chat-ilovalarga fayl yuklash mumkin bo‘lgan tariflar bor, ammo Google Translate’ning hujjat tarjimasi kichik ekranlarda ishlamaydi. Uzun hujjat uchun kompyuter qulayroq.
+Ayrim chat-ilovalar fayl qabul qiladi, ammo Google Translate’ning hujjat tarjimasi kichik ekranlarda ishlamaydi. Uzun hujjat uchun kompyuter qulayroq.
 
 ### Formatlash saqlanadimi?
 

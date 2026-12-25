@@ -28,7 +28,7 @@ The difference lies in the billing unit and hosting. Make spends a credit for ea
 
 Make's free plan gives 1,000 credits a month and 2 active scenarios with a 15-minute minimum interval; Core starts at 9 dollars a month ([make.com](https://www.make.com/en/pricing), as of December 2026). n8n's cloud plans are on [n8n.io/pricing](https://n8n.io/pricing/), and there is [documentation](https://docs.n8n.io/hosting/) for self-hosting. Even where self-hosting is free, the server and setup cost money.
 
-Illustrative example: 500 leads a month with 4 actions each means 2,000 credits, more than the free 1,000. If a server is 10 dollars and upkeep takes 2 hours a month at 150,000 soums, self-hosted n8n costs about 420,000 soums (at 12,058, [cbu.uz](https://cbu.uz/)).
+Illustrative example: 500 leads a month with 4 actions each means 2,000 credits, more than the free 1,000. If a server is 10 dollars and upkeep takes 2 hours a month at 150,000 soums, self-hosted n8n costs about 420,000 soums (at 12,058, [cbu.uz](https://cbu.uz/), 23 December 2026).
 
 ## Example: a lead-to-CRM scenario
 

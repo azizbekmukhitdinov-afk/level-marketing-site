@@ -57,7 +57,7 @@ When is a custom reaction worth it? In a channel where the brand is well known a
 In August 2024 Telegram announced the Star reaction for channels: a subscriber sends Telegram Stars to a post to support the channel ([telegram.org/blog/superchannels-star-reactions-subscriptions](https://telegram.org/blog/superchannels-star-reactions-subscriptions)). According to the announcement:
 
 - You turn it on in channel settings, in the **Reactions** section, by enabling paid reactions.
-- The channel owner receives 100% of the Stars and can convert them to Toncoin or spend them on subsidised ads.
+- The channel owner receives 100% of the Stars and can convert them to Gram (formerly Toncoin) or spend them on subsidised ads.
 - Each post shows a leaderboard of top senders, but users can opt out of appearing there.
 
 The maximum number of Stars per post is set by Telegram's configuration. Conditions for cashing out Stars, taxes and availability in your country change, so before planning channel income check Telegram's current rules and talk to your accountant about tax.
@@ -133,7 +133,7 @@ To add a custom reaction to your channel, the channel needs a level, which means
 
 ### How can Stars from paid reactions be used?
 
-According to Telegram's announcement, the channel owner can convert Stars to Toncoin or spend them on subsidised ads. Conditions change, so check the current rules in Telegram.
+According to Telegram's announcement, the channel owner can convert Stars to Gram or spend them on subsidised ads. Conditions change, so check the current rules in Telegram.
 
 ### Do reactions affect how a post is shown?
 

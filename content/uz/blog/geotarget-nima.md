@@ -19,7 +19,7 @@ Geotarget (geografik targetlash) — reklamani faqat tanlangan hududdagi yoki sh
 | Mamlakat yoki viloyat | butun O‘zbekiston, Samarqand viloyati | yetkazib berish keng |
 | Shahar | Toshkent | bir shahardagi xizmat |
 | Radius | filial atrofida 5 km | kafe, salon, dorixona |
-| Istisno | hizmat ko‘rsatilmaydigan tuman | yetib bora olmasangiz |
+| Istisno | xizmat ko‘rsatilmaydigan tuman | yetib bora olmasangiz |
 | Qiziqishga qarab | boshqa joydagi, lekin shu shaharni izlayotgan | mehmonxona, ko‘chmas mulk |
 
 ## “U yerda bor” va “qiziqadi” farqi

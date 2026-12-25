@@ -28,7 +28,7 @@ Trello uses one clear method, kanban: columns are stages and cards are jobs. Not
 
 As of December 2026, [trello.com/pricing](https://trello.com/pricing) shows a free plan with up to 10 boards and 10 collaborators per workspace, and Standard at 5 dollars a month on annual billing. [notion.com/pricing](https://www.notion.com/pricing) lists a free plan, Plus at 10 dollars and Business at 20 per user. Prices depend on the billing period, so recheck before paying.
 
-Illustrative example: a team of 6 pays 6 × 5 = 30 dollars for Trello Standard or 60 for Notion Plus. At 12,058 soums ([cbu.uz](https://cbu.uz/)) that is about 362,000 and 723,000 soums a month.
+Illustrative example: a team of 6 pays 6 × 5 = 30 dollars for Trello Standard or 60 for Notion Plus. At 12,058 soums ([cbu.uz](https://cbu.uz/), 23 December 2026) that is about 362,000 and 723,000 soums a month.
 
 ## Example: a social media team's board
 

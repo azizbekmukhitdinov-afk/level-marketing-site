@@ -103,6 +103,8 @@ Nashr chiqqach, havolalarni bitta jadvalga yig‘ing: nashr nomi, sana, sarlavha
 
 Muharrirga tayyor rasmli yangilikni olish osonroq. Ustiga logotip qo‘yilmagan gorizontal surat, iqtibos bergan rahbarning portreti va chapdan o‘ngga ismlar yozilgan izoh qo‘shing. Suratdagi odamlar nashrga rozi bo‘lishi kerak, bolalar uchun ota-ona roziligi olinadi.
 
+Yangilikka ishonchni sharh va reytinglar kuchaytiradi: [ijtimoiy isbot](/blog/ijtimoiy-isbot/) haqida o‘qing.
+
 ## Savol-javob
 
 ### Press-reliz qancha uzun bo‘ladi?

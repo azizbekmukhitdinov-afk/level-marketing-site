@@ -49,11 +49,11 @@ Natijani baholashda faqat ijara tejovini emas, adashgan yuklar uchun ketgan xara
 
 ## Level Marketing tajribasi: talab rejasi reklamadan boshlanadi
 
-Level Marketing — 3 yillik agentlik, 30 dan ortiq brend bizga ishonadi. Ulgurji va do‘kon loyihalarida reklama bilan ta’minot bir-biriga bog‘liqligini ko‘ramiz: e’lon kutilganidan ko‘p buyurtma keltirsa, kross-doking kabi tez sxema ham jadval buzilsa to‘xtab qoladi.
+Level Marketing — 3 yillik agentlik, 30 dan ortiq brend bizga ishonadi. Ulgurji savdo va do‘konda reklamani ta’minot bilan birga rejalang: e’lon kutilganidan ko‘p buyurtma keltirsa, kross-doking kabi tez sxema ham jadval buzilsa to‘xtab qoladi.
 
 Reklama kabinetlarimizda B2B va ishlab chiqarish uchun o‘rtacha lid 1,89 dollar, viloyatlarda 1,33. Bu reklama natijasi, sotuv emas. Maslahat: aksiya sanasini yetkazib beruvchiga ikki hafta oldin ayting va byudjetni kunlik jo‘natish quvvatiga moslang. Ulgurji asboblar bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/) bilan tanishing. Buyurtma qabul qiladigan xodim javobni 30 daqiqadan kechiktirmasin.
 
-Yana bir amaliy gap: reklama byudjetini birdan ikki barobar qilmang. Avval bir haftalik sinovda kunlik ariza va jo‘natish sonini solishtiring, keyin asta-sekin oshiring.
+Yana bir amaliy gap: reklama byudjetini birdan ikki barobar qilmang. Avval bir haftalik sinovda kunlik ariza va jo‘natish sonini solishtiring, keyin asta-sekin oshiring. Natijani har kuni yozib boring.
 
 Reklama va so‘rovlar oqimini [bepul audit](/ariza/) orqali ko‘rib chiqamiz.
 

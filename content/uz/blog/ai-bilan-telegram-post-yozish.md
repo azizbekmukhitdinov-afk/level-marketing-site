@@ -14,7 +14,7 @@ AI bilan Telegram post yozish — bu sun’iy intellektga kanal auditoriyasi, bi
 
 ## Telegram post tuzilmasi
 
-Post sarlavha qator, asosiy fikr va bitta chaqiriqdan iborat bo‘ladi.
+Post birinchi qator, asosiy fikr va bitta chaqiriqdan iborat bo‘ladi.
 
 - **Birinchi qator:** obunachi bildirishnomada aynan shuni ko‘radi.
 - **Asosiy qism:** 2–4 qisqa abzas yoki ro‘yxat.
@@ -62,7 +62,7 @@ AI yozgan yulduzcha va belgilar Telegramda har doim ham to‘g‘ri ko‘rinmayd
 1. Matnni ko‘chirib, ortiqcha belgilarni o‘chiring.
 2. Faqat sarlavhani qalin qiling — usullari [Telegram post formatlash](/blog/telegram-post-formatlash/) maqolasida.
 3. Narx, sana va havolani tekshiring.
-4. O‘zingizga «Saqlangan xabarlar»ga yuborib, telefonda o‘qing.
+4. «Saqlangan xabarlar»ga yuborib, telefonda o‘qing.
 5. Kerak bo‘lsa, [postni rejalashtiring](/blog/telegram-post-rejalashtirish/).
 
 ## Haftalik reja namunasi
@@ -77,7 +77,7 @@ Postlarni bittalab o‘ylagandan ko‘ra, haftalik rejani bir o‘tirishda tuzis
 
 AI’ga shu jadvalni bering va har qator uchun bittadan qoralama so‘rang. Bir xil ibora bilan boshlanmasin deb alohida yozib qo‘ying, aks holda uchala post egizakdek chiqadi.
 
-## Natijani qanday hisoblanadi
+## Natija qanday hisoblanadi
 
 Ikki oddiy ko‘rsatkich yetadi: ko‘rish ulushi = post ko‘rishlari ÷ obunachilar × 100% va harakat ulushi = botga yozganlar ÷ ko‘rishlar × 100%. Shartli misol: 1 500 obunachi, post 600 marta ko‘rilgan — 40%; botga 9 kishi yozgan — 1,5%. Birinchi raqam past bo‘lsa, birinchi qator va chiqish vaqtini o‘zgartiring; ikkinchisi past bo‘lsa, taklif va chaqiriqni qayta yozing. Bir vaqtning o‘zida faqat bitta narsani o‘zgartiring, aks holda nima ta’sir qilganini bilmaysiz.
 

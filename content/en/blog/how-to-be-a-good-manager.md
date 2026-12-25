@@ -34,7 +34,7 @@ Instead of "Is that clear?", ask "What will your first step be?"
 
 ## Learning to delegate
 
-Many owners say "it is quicker if I do it myself" and so they stop growing. Illustrative example: a manager spends 2 hours a day on repeated work, or 44 hours a month. Spending 8 hours teaching someone frees 36 hours from the second month. Routine jobs are easier to hand over with [staff checklists](/en/blog/checklists-for-staff/).
+Many owners say "it is quicker if I do it myself" and so they stop growing. Illustrative example: a manager spends 2 hours a day on repeated work, or 44 hours a month. Spending 8 hours once on teaching someone frees 36 hours in the first month and almost all 44 after that. Routine jobs are easier to hand over with [staff checklists](/en/blog/checklists-for-staff/).
 
 Delegation has three levels: "do it and show me", "do it and tell me", and "it is fully yours". Raise the level as experience grows.
 

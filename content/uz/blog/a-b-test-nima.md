@@ -49,9 +49,9 @@ p = 3%, d = 1% bo‘lsa: 16 × 0,03 × 0,97 ÷ 0,0001 ≈ 4 650 tashrif, har bir
 
 ## Level Marketing tajribasi: rolik boshidan boshlab solishtirish
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqdik: matnini yozib oldik, ilgak ko‘rsatkichi (hook rate), ushlab qolish (hold rate) va lid narxini solishtirdik. Rolik boshlanishi va uzunligi bo‘yicha qoidalarimiz shundan kelib chiqadi.
+Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib chiqdik: matnini yozib oldik, ilgak ko‘rsatkichi (hook rate), ushlab qolish (hold rate) va lid narxini solishtirdik. Rolik boshlanishi va uzunligi bo‘yicha qoidalarimiz shundan kelib chiqadi.
 
-Bundan test o‘tkazayotgan biznesga amaliy maslahat: videoda avval faqat birinchi soniyalarni almashtiring, qolganini o‘zgartirmang. Shunda farq aynan boshlanishdan kelganini bilasiz. Ko‘rsatkichni lid narxi bilan birga qarang: ko‘p tomosha qilingan rolik har doim ham arzon ariza bermaydi. Kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid o‘rtacha $1,59 turadi, shu sababli kichik sinov byudjetida ham bir nechta o‘nlab lid yig‘ish mumkin, qimmat yo‘nalishda esa ko‘proq sabr kerak. Kreativlaringizni qaysi tartibda sinash kerakligini bilish uchun [bepul auditga ariza qoldiring](/ariza/).
+Bundan test o‘tkazayotgan biznesga amaliy maslahat: videoda avval faqat birinchi soniyalarni almashtiring, qolganini o‘zgartirmang. Shunda farq aynan boshlanishdan kelganini bilasiz. Ko‘rsatkichni lid narxi bilan birga qarang: ko‘p tomosha qilingan rolik har doim ham arzon ariza bermaydi. Kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid o‘rtacha $1,59 turadi, shu sababli kichik sinov byudjetida ham bir necha o‘nlab lid yig‘ish mumkin, qimmat yo‘nalishda esa ko‘proq sabr kerak. Kreativlaringizni qaysi tartibda sinash kerakligini bilish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## A/B testni qanday o‘tkazish: 6 qadam
 

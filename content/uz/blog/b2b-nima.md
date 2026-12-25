@@ -46,7 +46,7 @@ Korporativ xaridor sinovdan boshlashni yoqtiradi: kichik partiya, qisqa loyiha y
 
 Level Marketing — Toshkentdagi agentlik; 6 yillik marketing tajribasiga ega asoschi Aziz Muxitdinov boshqaradi, jamoada 25 dan ortiq mutaxassis bor. Portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor.
 
-Reklama kabinetlarimiz bo‘yicha B2B’da o‘rtacha lid narxi 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18 dollar. Korxona egasi forma to‘ldirishga erinishi mumkin, shuning uchun B2B’da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi. Ulgurji asboblar bo‘yicha [TEH keysi](X ko‘ring.
+Reklama kabinetlarimiz bo‘yicha B2B’da o‘rtacha lid narxi 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18 dollar. Korxona egasi forma to‘ldirishga erinishi mumkin, shuning uchun B2B’da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshi ishlaydi. Ulgurji asboblar bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/)ni ko‘ring.
 
 Yana bir amaliy gap: korxonadan kelgan murojaatga 30 daqiqada javob berishga harakat qiling va har bir qo‘ng‘iroqdan keyin keyingi qadamni sanasi bilan yozib qo‘ying. O‘z CRM’imizda qo‘ng‘iroqsiz qolgan lidlar eslatmasi aynan shu uzilishning oldini olish uchun ishlaydi.
 

@@ -55,7 +55,7 @@ The example is illustrative: a learning centre orders a page for one course.
 
 ## From Level Marketing's experience: put the lead route in the specification
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. When ads go live, one weak point keeps appearing: the page is ready, yet nobody has written down who handles a lead and when, so money can be wasted. In our own routine a lead is answered within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Before ads go live, check one weak point: if the page is ready but nobody has written down who handles a lead and when, money can be wasted. In our own routine a lead is answered within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
 
 So we advise adding three lines to any marketing-related specification: where the lead lands, who replies and within how many minutes. B2B has one more nuance: in our ad accounts a call button has often worked better than a form in that niche, so it is worth planning both and comparing them. If you would like your site and lead route checked, [ask for a free audit](/en/request/).
 

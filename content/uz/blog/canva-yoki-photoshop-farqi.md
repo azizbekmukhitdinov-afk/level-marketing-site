@@ -25,7 +25,7 @@ Canva’da tayyor tuzilma bor, Photoshop’da esa to‘liq erkinlik. Photoshop q
 
 ## Narxi qancha
 
-Photoshop Adobe’ning rasmiy [tariflar sahifasida](https://www.adobe.com/creativecloud/plans.html) O‘zbekistondan ochilganda oyiga 10,29 dollar (QQS bilan, yillik majburiyat, 2026-yil dekabr holatiga). 12 058 so‘mlik kursda bu taxminan 124 000 so‘m. Canva’da bepul daraja bor; pullik narxini [canva.com/pricing](https://www.canva.com/pricing/) sahifasidan tekshiring.
+Photoshop Adobe’ning rasmiy [tariflar sahifasida](https://www.adobe.com/creativecloud/plans.html) O‘zbekistondan ochilganda oyiga 10,29 dollar (QQS bilan, yillik majburiyat, 2026-yil dekabr holatiga). 12 058 so‘mlik kursda (23.12.2026) bu taxminan 124 000 so‘m. Canva’da bepul daraja bor; pullik narxini [canva.com/pricing](https://www.canva.com/pricing/) sahifasidan tekshiring.
 
 Shartli hisob: oyiga 20 ta banner chiqaradigan do‘kon uchun 124 000 so‘m har bannerga 6 200 so‘m qo‘shadi. Demak, qimmat narsa obuna emas, dizaynerning vaqti.
 

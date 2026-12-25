@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is a dataset: types, example and preparation — Level Marketing</title>
+<meta name="description" content="What a dataset is, how training, validation and test sets differ, a business dataset template, quality criteria and privacy rules before you use it.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-a-dataset/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dataset-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-dataset/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-a-dataset/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/dataset-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is a dataset: types, example and preparation — Level Marketing">
+<meta property="og:description" content="What a dataset is, how training, validation and test sets differ, a business dataset template, quality criteria and privacy rules before you use it.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-a-dataset/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is a dataset: types, example and preparation", "description": "What a dataset is, how training, validation and test sets differ, a business dataset template, quality criteria and privacy rules before you use it.", "image": "https://levelm.uz/covers/en-what-is-a-dataset.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-a-dataset/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/dataset-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-dataset/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-a-dataset/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>What is a dataset: types, example and preparation</h1>
+  <p class="meta">December 25, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-what-is-a-dataset.svg" alt="What is a dataset: types, example and preparation" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#types-of-dataset">Types of dataset</a></li><li><a href="#training-validation-and-test-sets">Training, validation and test sets</a></li><li><a href="#signs-of-a-good-dataset">Signs of a good dataset</a></li><li><a href="#a-business-dataset-template">A business dataset template</a></li><li><a href="#cleaning-the-data">Cleaning the data</a></li><li><a href="#checking-quality-five-questions">Checking quality: five questions</a></li><li><a href="#from-level-marketings-experience-a-set-of-ad-videos">From Level Marketing&#x27;s experience: a set of ad videos</a></li><li><a href="#where-to-get-ready-datasets">Where to get ready datasets</a></li><li><a href="#privacy-and-rights">Privacy and rights</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#labelling-giving-data-a-meaning">Labelling: giving data a meaning</a></li><li><a href="#a-one-page-dataset-passport">A one-page dataset passport</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>A dataset is data gathered in an organised way for analysis, training or testing a model: a customer list, ten thousand photos, call recordings or a sales table. Its quality directly shapes the result of a model or a report.</p>
+<h2 id="types-of-dataset">Types of dataset</h2>
+<p>They differ by the form of the data.</p>
+<div class="table"><table><thead><tr><th>Type</th><th>Example</th><th>Used for</th></tr></thead><tbody><tr><td>Tabular</td><td>Sales, leads</td><td>Reports, forecasts</td></tr><tr><td>Text</td><td>Reviews, chats</td><td>Classification, chatbot</td></tr><tr><td>Images</td><td>Product photos</td><td>Recognition</td></tr><tr><td>Audio</td><td>Calls</td><td>Speech to text</td></tr><tr><td>Mixed</td><td>Text and pictures</td><td>Large AI models</td></tr></tbody></table></div>
+<h2 id="training-validation-and-test-sets">Training, validation and test sets</h2>
+<p>When training, data is split into three parts. The model learns from the first, settings are chosen on the second and final quality is measured on the third. The test part must not take part in training, or the score looks falsely good.</p>
+<div class="table"><table><thead><tr><th>Part</th><th>Job</th><th>Rough share (illustrative)</th></tr></thead><tbody><tr><td>Training</td><td>Learning</td><td>70%</td></tr><tr><td>Validation</td><td>Tuning</td><td>15%</td></tr><tr><td>Test</td><td>Final score</td><td>15%</td></tr></tbody></table></div>
+<h2 id="signs-of-a-good-dataset">Signs of a good dataset</h2>
+<p>Completeness, accuracy, currency, no duplicates and representativeness matter. The last means data reflects reality: a set made only of Tashkent customers will describe the regions poorly.</p>
+<h2 id="a-business-dataset-template">A business dataset template</h2>
+<p>Start with a CRM or spreadsheet using these columns.</p>
+<div class="table"><table><thead><tr><th>Column</th><th>Format</th><th>Why</th></tr></thead><tbody><tr><td>Date</td><td>dd.mm.yyyy</td><td>Seasonality</td></tr><tr><td>Source</td><td>from a list</td><td>Ad effect</td></tr><tr><td>Product</td><td>from a list</td><td>Demand</td></tr><tr><td>Status</td><td>new, sold, lost</td><td>Outcome</td></tr><tr><td>Lost reason</td><td>from a list</td><td>Improvement</td></tr><tr><td>Amount</td><td>soum</td><td>Revenue</td></tr></tbody></table></div>
+<p>When values are picked from lists instead of typed, data stays clean. A <a href="/en/blog/crm-for-small-business/">CRM</a> makes this easy.</p>
+<h2 id="cleaning-the-data">Cleaning the data</h2>
+<ol><li>Merge duplicates by phone number.</li><li>Flag empty and wrongly formatted cells.</li><li>Unify spellings such as “Tashkent” and “Toshkent”.</li><li>Remove unneeded personal data.</li><li>Log changes and keep the original file.</li></ol>
+<p>Illustrative: of 1 000 rows, 120 are duplicates and 80 lack a source. Analysis is reliable on about 800 rows, and the report should say so.</p>
+<h2 id="checking-quality-five-questions">Checking quality: five questions</h2>
+<p>Before giving a table to a model or a report, answer these. Is every column filled, and what share of cells is empty? Are there duplicates? Are dates and amounts in one format? Which period is covered, and is the data outdated? Which customer group is missing? Write the answers as numbers, for example "the source column is 12% empty", so you can compare next month. Give the check to one person, or everyone will assume someone else does it.</p>
+<h2 id="from-level-marketings-experience-a-set-of-ad-videos">From Level Marketing's experience: a set of ad videos</h2>
+<p>We are a marketing agency in Tashkent with more than 25 specialists. We transcribed about 3 000 of our own ad videos and matched them with hook rate, hold rate and lead cost. That is effectively a large dataset: one video per row, one measure per column.</p>
+<p>A practical tip: keep numbers and texts in one table, or linking them later is hard. Describe on one sheet what each column means. We can organise your ad data together in a <a href="/en/request/">free audit</a>.</p>
+<p>The same order works for a small business: record the source and the outcome of every enquiry. After a few months you will see which advertising led to sales from your own data, not from a guess. We suggest starting with one small task and measuring what changed.</p>
+<h2 id="where-to-get-ready-datasets">Where to get ready datasets</h2>
+<p>Open platforms and government open data exist, but read the licence, since some forbid commercial use. Your own data is usually the most useful. For analysis, see <a href="/en/blog/ai-for-data-analysis/">AI for data analysis</a> or the tool <a href="/en/blog/julius-ai-for-business/">Julius AI</a>.</p>
+<h2 id="privacy-and-rights">Privacy and rights</h2>
+<p>Use personal data only with consent and a clear purpose. Remove or encode names, phones and passports that analysis does not need. Check a third-party service’s terms before uploading and ask a lawyer about legal duties.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p>Mixing test data into training, collecting only successful cases, blending old prices and products, leaving column meanings undescribed. Each leads to a convincing but wrong conclusion later.</p>
+<h2 id="labelling-giving-data-a-meaning">Labelling: giving data a meaning</h2>
+<p>Many tasks need more than raw data: every row also needs the right answer. To teach a model to sort 500 customer messages, each one is given a category. This work is called labelling or annotation.</p>
+<div class="table"><table><thead><tr><th>Message (illustrative)</th><th>Category</th><th>Urgency</th></tr></thead><tbody><tr><td>"How much is it?"</td><td>price</td><td>normal</td></tr><tr><td>"My order did not arrive"</td><td>complaint</td><td>high</td></tr><tr><td>"Which branch has it?"</td><td>address</td><td>normal</td></tr><tr><td>"Can I pay in instalments?"</td><td>payment</td><td>medium</td></tr></tbody></table></div>
+<p>Before labelling, write a short guide with a definition and two examples for each category. Let two colleagues label the same 50 messages separately and compare. If they disagree on 10 of 50, the problem is not the people but confusing categories: sharpen the definitions and try again. Mark doubtful rows as "unclear"; a forced choice misleads the model.</p>
+<p>In Uzbekistan messages often mix Uzbek and Russian, Latin and Cyrillic. Include such examples, otherwise testing will look better than real use.</p>
+<h2 id="a-one-page-dataset-passport">A one-page dataset passport</h2>
+<p>Someone opening the table months later must understand it. Copy this template:</p>
+<blockquote><p>Name: … Purpose: … Source: … Period: … Rows: … Meaning of columns: … Who has access: … Last update: … Known gaps: …</p></blockquote>
+<p>The last line is the most useful. A sentence such as "source was not recorded in March" or "few customers from the regions" protects you from a wrong conclusion. Put the date in the file name and keep the previous version, so you can later show which data a report came from.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-an-excel-file-a-dataset">Is an Excel file a dataset?</h3>
+<p>Yes, a tidy table is one.</p>
+<h3 id="how-much-data-is-needed">How much data is needed?</h3>
+<p>It depends on the task; quality and representativeness matter more than size.</p>
+<h3 id="what-is-synthetic-data">What is synthetic data?</h3>
+<p>Computer-generated records that fill rare cases but do not replace real testing.</p>
+<h3 id="who-is-responsible">Who is responsible?</h3>
+<p>The company that collects the data must protect it.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A dataset is the raw material of AI and analytics. Tidy columns first, remove duplicates and errors, then turn to a model.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-data-analysis/">AI for data analysis: cleaning, pivots and checking the maths</a></li><li><a href="/en/blog/julius-ai-for-business/">Julius AI: analysing Excel and CSV by chat, price and privacy</a></li><li><a href="/en/blog/crm-for-small-business/">What a CRM is and which one suits a small business</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-web-scraping/">
+  <span class="thumb"><img src="/covers/en-what-is-web-scraping.svg" alt="What is web scraping? Data collection, example and rules" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is web scraping? Data collection, example and rules</h3>
+  <p>What is web scraping: a program that extracts needed data from websites or files automatically. Types, a price-monitoring example, legal limits and a plan.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-the-conversions-api/">
+  <span class="thumb"><img src="/covers/en-what-is-the-conversions-api.svg" alt="What is the Conversions API? How it differs from the Pixel" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Paid ads</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is the Conversions API? How it differs from the Pixel</h3>
+  <p>What is the Conversions API: a way to send events to Meta from your server or CRM. Differences from the Pixel, deduplication, setup options and an event map.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-synthetic-data/">
+  <span class="thumb"><img src="/covers/en-what-is-synthetic-data.svg" alt="What is synthetic data? Types, uses and risks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 5 min read</span>
+  <h3>What is synthetic data? Types, uses and risks</h3>
+  <p>Synthetic data is created by software or AI instead of being recorded from real people. Types, a sample test table, uses, risks and quality checks.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

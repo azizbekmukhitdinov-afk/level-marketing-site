@@ -46,7 +46,7 @@ Keep only the necessary fields. Name and phone are often enough, and each extra 
 
 ## From Level Marketing's experience: what happens after the form
 
-We are a three-year-old Tashkent marketing agency and have worked on more than 50 projects. What we see with lead forms in our own ad accounts applies here too: the value of a cheap contact depends on the next step. We try to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds us about enquiries without a call.
+We are a three-year-old Tashkent marketing agency and have worked on more than 50 projects. One point to keep in mind here: the value of a cheap contact depends on the next step. We try to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds us about enquiries without a call.
 
 Our advice: before adding a pop-up, decide where contacts land — Telegram bot, CRM or sheet — and who follows up and how fast. Otherwise the window merely fills a list. Also make the on-site offer match the ad offer, or people lose trust. We can check the link between your site and ads in a [free audit](/en/request/).
 

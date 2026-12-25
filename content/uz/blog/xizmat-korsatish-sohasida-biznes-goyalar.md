@@ -66,7 +66,7 @@ Xizmat biznesiga maslahat: javob berish tezligi ko‘pincha reklamadan muhim —
 
 Biz 25 dan ortiq mutaxassisli jamoamiz. Har bir murojaat manbasini yozib boring va oyiga bir marta qaysi kanal pullik mijoz berganini solishtiring.
 
-Bu oddiy odat.
+Qo‘ng‘iroq ko‘p, pullik buyurtma kam kanal bo‘lsa, e’londa narx, hudud va muddatni aniqroq yozing.
 
 ## Mijozni qaytarish
 

@@ -60,7 +60,7 @@ Pinterest, Canva, Figma or printouts on a wall all work. The notes matter more t
 
 We are a marketing agency in Tashkent, three years old, and more than 30 brands trust us. Our process has six steps: brief, strategy, content, launch, optimisation and report. A moodboard fits naturally between strategy and content. Strategy decides whom to address and about what; the board shows how it will look.
 
-We suggest adding the first second of an ad frame to your board, not just attractive pictures: a person’s face, a product close-up or a question on screen. We produce Reels within 48 hours, and an approved board shortens arguments about taste, though it does not replace a script. The board covers looks, while ad results need testing of offers and creatives. If you want to review how your content style connects to enquiries, [request a free audit](/en/request/).
+We suggest adding the first second of an ad frame to your board, not just attractive pictures: a person’s face, a product close-up or a question on screen. We produce Reels within 48 hours; we advise approving the board early to limit arguments about taste, though it does not replace a script. The board covers looks, while ad results need testing of offers and creatives. If you want to review how your content style connects to enquiries, [request a free audit](/en/request/).
 
 ## A moodboard template for your designer
 

@@ -28,7 +28,7 @@ Farq qamrovda. amoCRM’da asosiy ekran — sdelkalar voronkasi va chatlar, Bitr
 
 Narxlar tarif, foydalanuvchi soni va to‘lov muddatiga bog‘liq, shuning uchun [bitrix24.ru](https://www.bitrix24.ru/prices/) va amoCRM saytidagi joriy sahifani tekshiring. Xalqaro versiya Kommo nomida: rasmiy [sahifada](https://www.kommo.com/pricing/) 2026-yil dekabr holatiga foydalanuvchiga oyiga 25, 35 va 45 dollar, eng qisqa muddat 6 oy ([nom o‘zgarishi haqida](https://kommo.com/blog/amocrm-rebranding)). Bitrix24’da bepul tarif mavjud, lekin cheklovlarini jamoangiz hajmi bilan solishtiring.
 
-Shartli hisob: 3 xodim uchun 35 dollarlik tarifda 6 oylik to‘lov 3 × 35 × 6 = 630 dollar, taxminan 7,6 million so‘m (12 058 kurs, [cbu.uz](https://cbu.uz/)). To‘liq xarajat hisobi uchun [CRM narxi](/blog/crm-narxi/) maqolasini o‘qing.
+Shartli hisob: 3 xodim uchun 35 dollarlik tarifda 6 oylik to‘lov 3 × 35 × 6 = 630 dollar, taxminan 7,6 million so‘m (12 058 kurs, [cbu.uz](https://cbu.uz/), 23.12.2026). To‘liq xarajat hisobi uchun [CRM narxi](/blog/crm-narxi/) maqolasini o‘qing.
 
 ## CRM’dan oldin jarayonni yozing
 

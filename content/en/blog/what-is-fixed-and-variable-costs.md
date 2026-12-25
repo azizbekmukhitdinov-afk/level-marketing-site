@@ -1,5 +1,5 @@
 ---
-title: What is fixed and variable costs: difference and example
+title: What are fixed and variable costs: difference and example
 description: Fixed versus variable costs explained with formulas, a filled table in Uzbek soum and a break-even calculation that a small business owner can copy.
 date: 2026-12-25
 slug: what-is-fixed-and-variable-costs

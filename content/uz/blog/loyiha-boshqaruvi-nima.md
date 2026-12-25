@@ -56,7 +56,7 @@ Shartli misol: Toshkentda ikkinchi nuqta ochish loyihasi 10 haftaga rejalangan.
 | Ish | Egasi | Hafta | Byudjet (shartli) |
 |---|---|---|---|
 | Joy tanlash va ijara | Egasi | 1–2 | 30 mln so‘m |
-| Ta’mir va jihoz | Ishlab chiqaruvchi | 3–7 | 120 mln so‘m |
+| Ta’mir va jihoz | Pudratchi | 3–7 | 120 mln so‘m |
 | Xodim yollash va o‘qitish | Administrator | 5–8 | 12 mln so‘m |
 | Ochilish marketingi | Marketolog | 7–10 | 18 mln so‘m |
 

@@ -60,7 +60,7 @@ Xaridorning buxgalteriyasi to‘lov qila olishi uchun quyidagilar kerak:
 
 ## To‘ldirilgan misol
 
-Shartli misol, rekvizitlar o‘ylab topilmagan — o‘rniga qavslar:
+Shartli misol (rekvizitlar o‘rniga qavslar qoldirilgan):
 
 | № | Nomi | Birlik | Soni | Narxi | Summa |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Jami: 5 100 000 so‘m (besh million bir yuz ming so‘m). Oldindan 50 foiz — 
 
 ## Level Marketing tajribasi: hisobvaraq ham sotuv bosqichi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Mijoz «ha» degandan keyin to‘lovgacha bo‘lgan yo‘l ham sotuvning bir qismi: hisobvaraq kech yuborilsa, issiqlik soviydi. Biz murojaatga 30 daqiqa ichida javob berishni me’yor qilamiz — hisobvaraqni ham shu kuni yuborish shu mantiqqa mos.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 30 dan ortiq brend bizga ishonadi. Mijoz «ha» degandan keyin to‘lovgacha bo‘lgan yo‘l ham sotuvning bir qismi: hisobvaraq kech yuborilsa, mijozning qiziqishi so‘nadi. Biz murojaatga 30 daqiqa ichida javob berishni me’yor qilamiz — hisobvaraqni ham shu kuni yuborish shu mantiqqa mos.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid formasidagi bitta lid o‘rtacha 1,89 dollar turadi, va bu sohada xarid ko‘pincha hisobvaraq orqali boradi. Lidni olish uchun pul to‘langan: hujjat bosqichida uni yo‘qotmang.
 

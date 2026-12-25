@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model distillyatsiyasi nima: katta modeldan kichigiga — Level Marketing</title>
+<meta name="description" content="Model distillyatsiyasi nima, o‘qituvchi va o‘quvchi modellar, fine-tuning’dan farqi, qachon tejamli, so‘mda hisob misoli va litsenziya shartlari.">
+<link rel="canonical" href="https://levelm.uz/blog/model-distillyatsiyasi-nima/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/model-distillyatsiyasi-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-distillyaciya-modeli/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-model-distillation/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/model-distillyatsiyasi-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Model distillyatsiyasi nima: katta modeldan kichigiga — Level Marketing">
+<meta property="og:description" content="Model distillyatsiyasi nima, o‘qituvchi va o‘quvchi modellar, fine-tuning’dan farqi, qachon tejamli, so‘mda hisob misoli va litsenziya shartlari.">
+<meta property="og:url" content="https://levelm.uz/blog/model-distillyatsiyasi-nima/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Model distillyatsiyasi nima: katta modeldan kichigiga", "description": "Model distillyatsiyasi nima, o‘qituvchi va o‘quvchi modellar, fine-tuning’dan farqi, qachon tejamli, so‘mda hisob misoli va litsenziya shartlari.", "image": "https://levelm.uz/covers/uz-model-distillyatsiyasi-nima.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/model-distillyatsiyasi-nima/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/model-distillyatsiyasi-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-distillyaciya-modeli/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-model-distillation/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Model distillyatsiyasi nima: katta modeldan kichigiga</h1>
+  <p class="meta">25 dekabr 2026 · 4 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-model-distillyatsiyasi-nima.svg" alt="Model distillyatsiyasi nima: katta modeldan kichigiga" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#distillyatsiya-qanday-ishlaydi">Distillyatsiya qanday ishlaydi</a></li><li><a href="#fine-tuning-lora-va-distillyatsiya-farqi">Fine-tuning, LoRA va distillyatsiya farqi</a></li><li><a href="#nega-kichik-model-kerak">Nega kichik model kerak</a></li><li><a href="#shartli-hisob-qachon-ozini-oqlaydi">Shartli hisob: qachon o‘zini oqlaydi</a></li><li><a href="#litsenziya-va-qoidalar">Litsenziya va qoidalar</a></li><li><a href="#boshlashdan-oldin-nimani-hisoblash-kerak">Boshlashdan oldin nimani hisoblash kerak</a></li><li><a href="#level-marketing-tajribasi-avval-xarajatni-olchang">Level Marketing tajribasi: avval xarajatni o‘lchang</a></li><li><a href="#qachon-tanlash-kerak">Qachon tanlash kerak</a></li><li><a href="#kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</a></li><li><a href="#misol-murojaatlarni-toifalash">Misol: murojaatlarni toifalash</a></li><li><a href="#aralash-sxema-ikkalasi-birga">Aralash sxema: ikkalasi birga</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Model distillyatsiyasi — bu katta va qimmat AI modelning («o‘qituvchi») javoblaridan foydalanib, kichikroq va arzonroq modelni («o‘quvchi») o‘qitish. Maqsad — ma’lum vazifada sifatni imkon qadar saqlab, tezlik va xarajatni yaxshilash. Natijada javob tezroq va arzonroq chiqadi, lekin model torroq ishlarga moslashadi.</p>
+<h2 id="distillyatsiya-qanday-ishlaydi">Distillyatsiya qanday ishlaydi</h2>
+<p>G‘oya <a href="https://arxiv.org/abs/1503.02531" target="_blank" rel="noopener">2015-yilgi ilmiy ishda</a> Hinton va hamkasblari tomonidan keng yoritilgan: o‘quvchi faqat to‘g‘ri javobni emas, o‘qituvchining har variantga bergan ehtimollarini ham o‘rganadi. Zamonaviy amaliyotda ko‘pincha katta modelning tayyor javoblari to‘planadi va kichik model shu juftliklarda moslanadi.</p>
+<div class="table"><table><thead><tr><th>Bosqich</th><th>Nima qilinadi</th></tr></thead><tbody><tr><td>1. Vazifa</td><td>Aniq ishni tanlash</td></tr><tr><td>2. Namunalar</td><td>Katta modelga savollar berish</td></tr><tr><td>3. Tekshiruv</td><td>Xato javoblarni olib tashlash</td></tr><tr><td>4. O‘qitish</td><td>Kichik modelni moslash</td></tr><tr><td>5. Sinov</td><td>Alohida savollarda solishtirish</td></tr></tbody></table></div>
+<h2 id="fine-tuning-lora-va-distillyatsiya-farqi">Fine-tuning, LoRA va distillyatsiya farqi</h2>
+<p>Fine-tuning — modelni o‘z ma’lumotingizga moslash. LoRA — buni kichik adapter bilan tejamli qilish. Distillyatsiya esa ma’lumot manbasi katta model ekanini bildiradi va maqsad kichik model olish. Uchchovi birga ishlatilishi ham mumkin.</p>
+<div class="table"><table><thead><tr><th>Usul</th><th>Ma’lumot manbasi</th><th>Natija</th></tr></thead><tbody><tr><td>Fine-tuning</td><td>Sizning namunalaringiz</td><td>Moslashgan model</td></tr><tr><td>Distillyatsiya</td><td>Katta model javoblari</td><td>Kichik, arzon model</td></tr><tr><td>RAG</td><td>Hujjatlar</td><td>Fakt bilan javob</td></tr></tbody></table></div>
+<h2 id="nega-kichik-model-kerak">Nega kichik model kerak</h2>
+<p>Javob tezroq keladi, har so‘rov arzonroq, o‘z serveringizda ishlatish imkoni kengayadi va ma’lumot tashqariga chiqmasligi mumkin. Kamchiligi: kichik model tor vazifada yaxshi, umumiy savollarda zaif.</p>
+<h2 id="shartli-hisob-qachon-ozini-oqlaydi">Shartli hisob: qachon o‘zini oqlaydi</h2>
+<p>Faraz qilaylik, oyiga 200 000 so‘rov bor. Katta modelda bir so‘rov 100 so‘m, kichigida 20 so‘m tursin (shartli).</p>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich</th><th>Hisob</th><th>Oyiga</th></tr></thead><tbody><tr><td>Katta model</td><td>200 000 × 100</td><td>20 000 000 so‘m</td></tr><tr><td>Kichik model</td><td>200 000 × 20</td><td>4 000 000 so‘m</td></tr><tr><td>Farq</td><td></td><td>16 000 000 so‘m</td></tr></tbody></table></div>
+<p>Endi tayyorlash va qo‘llab-quvvatlash xarajatini ayiring: u bir martalik 40 000 000 so‘m bo‘lsa, taxminan 2,5 oyda qoplanadi. So‘rov kam bo‘lsa, distillyatsiya foyda bermaydi. Narxlarni rasmiy sahifadan oling: <a href="/blog/ai-api-biznes-uchun/">AI API bo‘yicha</a> qanday hisoblanishi tushuntirilgan.</p>
+<h2 id="litsenziya-va-qoidalar">Litsenziya va qoidalar</h2>
+<p>Ko‘p xizmat shartlari o‘z modeli javoblaridan raqobatchi model o‘qitishni cheklaydi. Boshlashdan oldin foydalanish shartlari va ochiq model litsenziyasini o‘qing. Mijoz ma’lumoti o‘qitish to‘plamiga tushmasligi ham muhim.</p>
+<h2 id="boshlashdan-oldin-nimani-hisoblash-kerak">Boshlashdan oldin nimani hisoblash kerak</h2>
+<p>To‘rt raqamni yozing: oylik so‘rov soni, hozirgi bir so‘rov narxi, bir martalik tayyorlash xarajati va oylik qo‘llab-quvvatlash. Shartli misol: oyiga 16 000 000 so‘m tejaldi, qo‘llab-quvvatlash 4 000 000 so‘m bo‘lsa, sof foyda 12 000 000 so‘m, 40 000 000 so‘mlik bir martalik xarajat esa 2,5 emas, taxminan 3,3 oyda qoplanadi. Hajm barqaror bo‘lmasa, yarim yuklama bilan ham hisoblab ko‘ring.</p>
+<h2 id="level-marketing-tajribasi-avval-xarajatni-olchang">Level Marketing tajribasi: avval xarajatni o‘lchang</h2>
+<p>Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada har so‘mni hisoblash odatimiz bor va AI xarajatiga ham shunday qarashni maslahat beramiz: avval bir oylik so‘rovlar soni, har biri qiymati va natijasini yozing.</p>
+<p>Ko‘p kichik biznesda so‘rov hajmi kichik bo‘lgani uchun distillyatsiya emas, oddiy prompt va hujjat bazasi yetadi. Masalan, ko‘p savol-javob uchun <a href="/blog/dify-ai-biznes-uchun/">Dify AI</a> kabi vositalar kod yozmasdan boshlash imkonini beradi. Marketingingizdagi takroriy ishlarni ko‘rib chiqish uchun <a href="/ariza/">bepul auditga yoziling</a>.</p>
+<p>Yana bir maslahat: arzon modelga o‘tishdan oldin javob sifati tushsa, qaysi xato sizga qimmatga tushishini yozib qo‘ying. Narx noto‘g‘ri aytilgan bitta javob tejalgan so‘rov pulidan qimmat bo‘lishi mumkin. Boshlashdan oldin kutilgan natijani bir gap bilan yozib qo‘yish ham foydali.</p>
+<h2 id="qachon-tanlash-kerak">Qachon tanlash kerak</h2>
+<ol><li>So‘rovlar ko‘p va bir xil turda.</li><li>Tezlik muhim.</li><li>Ma’lumot kompaniyadan chiqmasligi kerak.</li><li>Sifatni o‘lchaydigan sinov bor.</li><li>Texnik mutaxassis mavjud.</li></ol>
+<p>Shu shartlardan biri bo‘lmasa, avval tayyor modellarning arzon variantini sinab ko‘ring.</p>
+<h2 id="kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</h2>
+<p>O‘qituvchi xatosini tekshirmay o‘tkazib yuborish, sinov savollarini o‘qitish to‘plamiga qo‘shib yuborish, narxni faqat so‘rov bo‘yicha hisoblab, mutaxassis va serverni unutish. Model yangilanganda jarayonni qaytadan baholang.</p>
+<h2 id="misol-murojaatlarni-toifalash">Misol: murojaatlarni toifalash</h2>
+<p>Shartli kompaniya har kuni 1 000 ta mijoz xabarini to‘rt toifaga ajratadi: narx, yetkazib berish, shikoyat va boshqa. Hozir buni katta model bajaradi. Distillyatsiya rejasi quyidagicha.</p>
+<ol><li>Turli kunlardan 5 000 ta xabar yig‘iladi va shaxsiy ma’lumot o‘chiriladi.</li><li>Katta model har biriga toifa qo‘yadi.</li><li>Xodim tasodifiy 500 tasini tekshirib, xatolarni tuzatadi.</li><li>Kichik model shu juftliklarda moslanadi.</li><li>Oldin ko‘rilmagan 500 ta xabarda ikkala model solishtiriladi.</li></ol>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich (shartli)</th><th>Katta model</th><th>Kichik model</th></tr></thead><tbody><tr><td>To‘g‘ri toifa</td><td>470 / 500</td><td>455 / 500</td></tr><tr><td>Topilgan shikoyatlar</td><td>48 / 50</td><td>41 / 50</td></tr><tr><td>Javob vaqti</td><td>3 soniya</td><td>1 soniya</td></tr></tbody></table></div>
+<p>Umumiy farq atigi 3 foiz, lekin shikoyatlarning yettitasi ko‘proq o‘tib ketyapti. Bu holatda yechim: shikoyatga oid namunalarni ko‘paytirish yoki shubhali xabarlarni katta modelga yuborish. Yakuniy qarorni bitta umumiy foizga qarab emas, biznes uchun qimmat toifaga qarab chiqaring.</p>
+<h2 id="aralash-sxema-ikkalasi-birga">Aralash sxema: ikkalasi birga</h2>
+<p>Ko‘p holda hammasini kichik modelga o‘tkazish shart emas. Oddiy so‘rovlar kichik modelga, ishonch past yoki mavzu nozik bo‘lsa, katta modelga yoki odamga boradi. Shartli misol: so‘rovlarning 80 foizi kichik modelda (20 so‘m), 20 foizi kattasida (100 so‘m) bo‘lsa, o‘rtacha narx 36 so‘m chiqadi. Bu to‘liq katta modeldan ancha arzon va xavfi pastroq.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="distillyatsiya-sifatni-yoqotadimi">Distillyatsiya sifatni yo‘qotadimi?</h3>
+<p>Odatda qisman; qancha yo‘qolishini o‘z sinovingizda o‘lchang.</p>
+<h3 id="uni-kompyuterda-qilsa-boladimi">Uni kompyuterda qilsa bo‘ladimi?</h3>
+<p>Kichik modellar uchun ba’zan mumkin, lekin grafik protsessor kerak bo‘ladi.</p>
+<h3 id="ochiq-modellar-distillyatsiya-qilinganmi">Ochiq modellar distillyatsiya qilinganmi?</h3>
+<p>Ayrimlari shunday e’lon qilinadi; har bir model kartasini tekshiring.</p>
+<h3 id="ozbek-tilida-ishlaydimi">O‘zbek tilida ishlaydimi?</h3>
+<p>O‘zbekcha namunalar sifatiga bog‘liq; alohida sinang.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Distillyatsiya katta modelning bilimini kichik va tejamli modelga ko‘chirish usuli. U faqat hajm katta va vazifa tor bo‘lganda o‘zini oqlaydi.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/ai-api-biznes-uchun/">AI API biznes uchun: tokenlar, integratsiya va xarajat nazorati</a></li><li><a href="/blog/dify-ai-biznes-uchun/">Dify AI nima: narxi, self-host va xodimlar uchun bilim bazasi</a></li><li><a href="/blog/suniy-intellekt-nima/">Sun’iy intellekt nima: tadbirkor uchun oddiy tilda</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/sotuvchini-oqitish/">
+  <span class="thumb"><img src="/covers/uz-sotuvchini-oqitish.svg" alt="Sotuvchini o‘qitish: 14 kunlik reja va baholash jadvali" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sotuv va analitika</b> · 25 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Sotuvchini o‘qitish: 14 kunlik reja va baholash jadvali</h3>
+  <p>Sotuvchini o‘qitish rejasi: 14 kunlik dastur, mahsulot va muomala mashqlari, baholash varaqasi, rahbar roli va o‘qitish xarajatini so‘mda hisoblash misoli.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/quizlet-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-quizlet-qanday-ishlatiladi.svg" alt="Quizlet qanday ishlatiladi: to‘plamdan 14 kunlik rejagacha" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 24 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>Quizlet qanday ishlatiladi: to‘plamdan 14 kunlik rejagacha</h3>
+  <p>Quizlet qanday ishlatiladi: to‘plam yaratish, import, o‘rganish rejimlari, maxfiylik, tayyor 12 kartochka, 14 kunlik takrorlash jadvali va so‘mdagi vaqt hisobi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/suniy-intellekt-kurslari/">
+  <span class="thumb"><img src="/covers/uz-suniy-intellekt-kurslari.svg" alt="Sun’iy intellekt kurslari: bepul variantlar va tanlash jadvali" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 11 dekabr 2026 · 9 daqiqa o‘qish</span>
+  <h3>Sun’iy intellekt kurslari: bepul variantlar va tanlash jadvali</h3>
+  <p>Sun’iy intellekt kurslari: bepul boshlash joylari, aileaders.uz dasturi, pullik kursni 14 ballik jadval bilan baholash, sotuvchiga xat namunasi va reja.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

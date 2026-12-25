@@ -56,7 +56,7 @@ A template to copy: "Project — … Task — … What I did — … Why this wa
 
 ## From Level Marketing's experience: clients look for their own problem
 
-Level Marketing is a marketing agency in Tashkent: in 3 years we have delivered more than 50 projects, and over 30 brands trust us. Our portfolio covers education (25+ projects), medicine (15+) and furniture and interiors (20+). The practical lesson is that a buyer wants to see work from their own field more than a long general list. So group your projects by the client's industry rather than by date.
+Level Marketing is a marketing agency in Tashkent: in 3 years we have delivered more than 50 projects, and over 30 brands trust us. Our portfolio covers education (25+ projects), medicine (15+) and furniture and interiors (20+). Our advice: show a buyer work from their own field rather than a long general list. So group your projects by the client's industry rather than by date.
 
 Experts can look at our [personal brand cases](/en/blog/case-personal-brand/), where the work is shown through the situation and the solution. One more rule we recommend: never publish a client's name, reports or sales without permission. If your examples are ready but enquiries are not coming, [ask for a free audit](/en/request/) and we will look at where prospects drop off.
 

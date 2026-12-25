@@ -46,7 +46,7 @@ Sinov darsi va to‘lov saytda ko‘rinmaydi. Ularni CRM’dan qaytarsangiz, qay
 
 ## Level Marketing tajribasi: arizadan sotuvgacha ma’lumot
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid-forma orqali bitta lid o‘rtacha $1,59 turadi: Toshkentda $1,27, hududlarda $2,13. Bu reklama raqami, sotuv emas.
+Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lid-forma orqali bitta lid o‘rtacha $1,59 turadi: Toshkentda $1,27, hududlarda $2,13. Bu reklama raqami, sotuv emas.
 
 Aynan shu chegara Konversiya API kerakligini ko‘rsatadi. Arzon lid beradigan e’lon to‘lovgacha yetadigan odamni ham beradimi, buni kabinet o‘zi bilmaydi. Shuning uchun maslahatimiz: avval CRM bosqichlarini tartibga keltiring, har bir lidga telefonni bir xil formatda yozing, keyin «sifatli lid» va «to‘lov» hodisalarini Meta’ga qaytaring. O‘z CRM’imizda qo‘ng‘iroqsiz qolgan lidlarni eslatib turadigan AI-yordamchi bor, chunki javobsiz lid hech qanday integratsiya bilan sotuvga aylanmaydi. Kuzatuvingiz to‘g‘ri yig‘ilayotganini tekshirib berishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

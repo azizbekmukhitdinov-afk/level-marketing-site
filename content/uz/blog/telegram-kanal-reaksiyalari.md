@@ -57,7 +57,7 @@ Maxsus reaksiya qachon kerak? Brend tanilgan va obunachilar uni «o‘zimizniki�
 2024-yil avgustda Telegram kanallar uchun yulduzcha reaksiyasini e’lon qildi: obunachi postga Telegram Stars yuborib, kanalni qo‘llab-quvvatlaydi ([telegram.org/blog/superchannels-star-reactions-subscriptions](https://telegram.org/blog/superchannels-star-reactions-subscriptions)). E’longa ko‘ra:
 
 - Funksiya kanal sozlamalarida, **Reaksiyalar** bo‘limida pullik reaksiyalarni yoqish orqali ishga tushadi.
-- Kanal egasi yuborilgan Stars’ning 100 foizini oladi va ularni Toncoin’ga almashtirishi yoki subsidiyalangan reklamaga ishlatishi mumkin.
+- Kanal egasi yuborilgan Stars’ning 100 foizini oladi va ularni Gram (avvalgi nomi Toncoin)’ga almashtirishi yoki subsidiyalangan reklamaga ishlatishi mumkin.
 - Har bir post ostida eng ko‘p yuborganlar reytingi chiqadi, lekin foydalanuvchi unda ko‘rinmaslikni tanlay oladi.
 
 Bitta postga yuborish mumkin bo‘lgan maksimal Stars soni Telegram sozlamalarida belgilanadi. Stars’ni naqd pulga chiqarish shartlari, soliq va mamlakatingizda mavjudligi o‘zgarib turadi — kanal nomidan daromad rejalashtirishdan oldin Telegram’ning joriy qoidalarini va buxgalteringiz bilan soliq masalasini tekshiring.
@@ -133,7 +133,7 @@ Kanalga maxsus reaksiya qo‘shish uchun kanal darajasi kerak, ya’ni boost. Te
 
 ### Pullik reaksiyadan tushgan Stars’ni qanday ishlatish mumkin?
 
-Telegram e’loniga ko‘ra kanal egasi Stars’ni Toncoin’ga almashtirishi yoki subsidiyalangan reklamaga sarflashi mumkin. Shartlar o‘zgaradi, joriy qoidani Telegram’da tekshiring.
+Telegram e’loniga ko‘ra kanal egasi Stars’ni Gram’ga almashtirishi yoki subsidiyalangan reklamaga sarflashi mumkin. Shartlar o‘zgaradi, joriy qoidani Telegram’da tekshiring.
 
 ### Reaksiyalar postning ko‘rinishiga ta’sir qiladimi?
 

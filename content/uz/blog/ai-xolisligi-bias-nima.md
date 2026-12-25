@@ -41,7 +41,7 @@ Biz Toshkentda ishlaydigan marketing agentligimiz, 25 dan ortiq mutaxassisimiz b
 
 Agar AI butun ma’lumotni bitta o‘rtacha deb baholasa, qaysidir hududni «qimmat» yoki «yaroqsiz» deb noto‘g‘ri chiqarib tashlashi mumkin. Maslahatimiz: AI xulosasini hudud, til va mahsulot bo‘yicha ajratib solishtiring va bitta segment bo‘yicha qaror qilishdan oldin odam tekshirsin. [Bepul auditga yoziling](/ariza/) — ma’lumotlaringizni birga ko‘ramiz.
 
-Bizning kuzatuvimizga ko‘ra, raqamni ajratib ko‘rish odati xulosani ham o‘zgartiradi: bir hududda qimmat ko‘ringan lid boshqa mezonda foydali chiqishi mumkin.
+Raqamni ajratib ko‘rish odati xulosani ham o‘zgartirishi mumkin: bir hududda qimmat ko‘ringan lid boshqa mezonda foydali chiqishi mumkin.
 
 ## Bias’ni qanday tekshirish mumkin
 

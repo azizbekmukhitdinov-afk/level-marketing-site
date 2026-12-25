@@ -106,7 +106,7 @@ Ochilayotgan biznes uchun 12 oylik, oyma-oy hisob qulay. Undan uzog‘ini chorak
 ### Bank yoki investorga bu yetadimi?
 Ularning talabi turlicha, shuning uchun shaklini oldindan so‘rang va mutaxassisga ko‘rsating.
 
-### Qoldiq moliyaviy ma’lumotni chatga yuklash mumkinmi?
+### Moliyaviy ma’lumotni chatga yuklash mumkinmi?
 Mijoz va xodimlarning shaxsiy ma’lumotini olib tashlang; umumlashgan summalar bilan ishlash xavfsizroq.
 
 ## Xulosa

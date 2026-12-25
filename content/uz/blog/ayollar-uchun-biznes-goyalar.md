@@ -49,7 +49,7 @@ Oyiga 25 ta ko‘ylak tiksangiz, 4 125 000 so‘m qoladi, lekin bu 150 soat ish.
 
 Level Marketing — Toshkentdagi agentlik, jamoamizda 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Portfolioda ta’lim yo‘nalishidagi 25 dan ortiq loyiha bor: reklama kabinetlarimiz bo‘yicha bu sohada bitta lid o‘rtacha $1,59 turgan, Toshkentda $1,27, viloyatlarda $2,13. Til markazlarida narx odatda $2–4 oralig‘ida. Bu reklama ko‘rsatkichlari, sotuv hajmi emas.
 
-Ayol tadbirkor uchun bundan amaliy xulosa chiqadi: bepul birinchi qadam — sinov darsi yoki kichik master-klass — lidni bir necha barobar arzonlashtiradi. Shuning uchun o‘quv guruhi yoki go‘zallik kursi ochayotganda avval bepul mashg‘ulot taklif qiling va kimlar pullik darsga qolganini yozib boring. Ekspert sifatida yuzingizni ko‘rsatishga tayyor bo‘lsangiz, [shaxsiy brend keyslarimiz](/blog/keys-shaxsiy-brend/) bilan tanishing. Qaysi takliftan boshlashni bilmasangiz, [bepul audit](/ariza/) so‘rang.
+Ayol tadbirkor uchun bundan amaliy xulosa chiqadi: bepul birinchi qadam — sinov darsi yoki kichik master-klass — lidni bir necha barobar arzonlashtiradi. Shuning uchun o‘quv guruhi yoki go‘zallik kursi ochayotganda avval bepul mashg‘ulot taklif qiling va kimlar pullik darsga qolganini yozib boring. Ekspert sifatida yuzingizni ko‘rsatishga tayyor bo‘lsangiz, [shaxsiy brend keyslarimiz](/blog/keys-shaxsiy-brend/) bilan tanishing. Qaysi taklifdan boshlashni bilmasangiz, [bepul audit](/ariza/) so‘rang.
 
 ## Qanday tanlash kerak: 4 ta savol
 

@@ -43,7 +43,7 @@ Shartli misol: xodim kuniga 60 ta chekni qo‘lda kiritsa va har biri 2 daqiqa o
 
 ## Qachon OCR kerak emas
 
-Hamma qog‘ozni avtomatlashtirish shart emas. Oyiga o‘ntacha hujjat bo‘lsa, qo‘lda kiritish arzonroq chiqadi: sozlash, tekshirish va xizmat haqi vaqt olmasdan qolmaydi. OCR ko‘p, bir xil shakldagi hujjatlar takrorlanganda o‘zini oqlaydi. Avval bir hafta davomida nechta hujjat kiritilayotganini va har biriga necha daqiqa ketayotganini yozib chiqing, keyin qaror qiling. Ma’lumot manbasini raqamlashtirish, masalan onlayn anketa joriy etish, ko‘pincha skanerlashdan yaxshiroq.
+Hamma qog‘ozni avtomatlashtirish shart emas. Oyiga o‘ntacha hujjat bo‘lsa, qo‘lda kiritish arzonroq chiqadi: sozlash va tekshirish vaqt oladi, xizmat uchun ham haq to‘lanadi. OCR ko‘p, bir xil shakldagi hujjatlar takrorlanganda o‘zini oqlaydi. Avval bir hafta davomida nechta hujjat kiritilayotganini va har biriga necha daqiqa ketayotganini yozib chiqing, keyin qaror qiling. Ma’lumot manbasini raqamlashtirish, masalan onlayn anketa joriy etish, ko‘pincha skanerlashdan yaxshiroq.
 
 ## Level Marketing tajribasi: qog‘ozdan CRM’ga yo‘l
 

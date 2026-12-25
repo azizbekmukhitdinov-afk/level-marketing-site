@@ -34,7 +34,7 @@ Common cases are unlocking phones and apps, identity checks in banking and payme
 
 ## From Level Marketing's experience: trust comes before technology
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 30 brands that trust us. We see that when it is clearly written who collects data and why, people fill in forms more calmly. Our ad accounts have handled more than $600,000 of budgets, largely lead-form ads that ask people for a name and phone number.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over 30 brands that trust us. State clearly who collects the data and why, so people can fill in the form with more confidence. Our ad accounts have handled more than $600,000 of budgets, largely lead-form ads that ask people for a name and phone number.
 
 Our advice: if you request a face photo or other sensitive data, state the purpose, retention period and way to refuse in the form itself, and offer an option without a face. We can look at how you collect enquiries in a [free audit](/en/request/).
 

@@ -100,7 +100,7 @@ Brifdagi ajralib turadigan jihat nomga yo‘l ko‘rsatadi. Xabar berish kuchli 
 
 ## Nom hamma joyda qanday yozilishi kerak
 
-Bitta yozuv qoidasini boshidanoq belgilang, aks holda shartnomada bir xil, bortda boshqacha ko‘rinish chiqadi. Asosiy shaklni lotinda, qo‘shimcha shaklni kirillda tasdiqlang, bosh harflar va bo‘sh joyni qat’iy yozib qo‘ying. Haydovchilar yubordigan hujjatlar, yuk xati, hisob-faktura va imzo blokida aynan shu shakl tursin. Xorijlik hamkor uchun nomning talaffuzini bir qatorda ko‘rsatish ham foydali. Belgi uchun esa bir rangli variant tayyorlang: u tentda, muhrda va kichik stikerda bir xil tanilishi kerak.
+Bitta yozuv qoidasini boshidanoq belgilang, aks holda shartnomada bir xil, bortda boshqacha ko‘rinish chiqadi. Asosiy shaklni lotinda, qo‘shimcha shaklni kirillda tasdiqlang, bosh harflar va bo‘sh joyni qat’iy yozib qo‘ying. Haydovchilar yuboradigan hujjatlar, yuk xati, hisob-faktura va imzo blokida aynan shu shakl tursin. Xorijlik hamkor uchun nomning talaffuzini bir qatorda ko‘rsatish ham foydali. Belgi uchun esa bir rangli variant tayyorlang: u tentda, muhrda va kichik stikerda bir xil tanilishi kerak.
 
 ## Logistika nomidagi tipik xatolar
 

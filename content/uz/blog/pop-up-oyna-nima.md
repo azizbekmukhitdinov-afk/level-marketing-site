@@ -31,7 +31,7 @@ Banner sahifaning bir qismi bo‘lib turadi va kontentni yopmaydi. Pop-up esa us
 
 ## Google qoidalari va mobil ekran
 
-Google qidiruv hujjatlarida kontentni to‘sib qo‘yadigan obtrusive interstitial oynalardan saqlanish tavsiya etiladi ([Google Search Central](https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials)). Mobil telefonda bu ayniqsa muhim: butun ekranni egallagan oyna odamni o‘qimoqchi bo‘lgan matndan ajratadi. Qonun talab qiladigan oynalar (masalan, yosh tekshiruvi yoki cookie roziligi) boshqa toifa, ularni yurist bilan aniqlang.
+Google qidiruv hujjatlarida kontentni to‘sib qo‘yadigan bezovta qiluvchi (interstitial) oynalardan saqlanish tavsiya etiladi ([Google Search Central](https://developers.google.com/search/docs/appearance/avoid-intrusive-interstitials)). Mobil telefonda bu ayniqsa muhim: butun ekranni egallagan oyna odamni o‘qimoqchi bo‘lgan matndan ajratadi. Qonun talab qiladigan oynalar (masalan, yosh tekshiruvi yoki cookie roziligi) boshqa toifa, ularni yurist bilan aniqlang.
 
 Amaliy qoida: telefonda kichik pastki panel yoki foydalanuvchi bosganda ochiladigan oyna afzal. Yopish tugmasi katta va ko‘rinadigan bo‘lsin, matn “Yo‘q, chegirma kerak emas” kabi kamsituvchi bo‘lmasin.
 
@@ -48,9 +48,9 @@ Formaga faqat kerakli maydonni qo‘ying. Ko‘p hollarda ism va telefon yetadi;
 
 ## Level Marketing tajribasi: formadan keyin nima bo‘ladi
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz va 50 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimizda lid-forma reklamalarida ko‘rgan narsamiz shu savolga ham tegishli: arzon kontaktning qiymati keyingi qadamga bog‘liq. Biz lidga 30 daqiqa ichida javob berishga harakat qilamiz, CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz arizalarni eslatadi.
+Biz Toshkentdagi 3 yillik marketing agentligimiz va 50 dan ortiq loyihada ishlaganmiz. Bu savolda bitta narsani yodda tuting: arzon kontaktning qiymati keyingi qadamga bog‘liq. Biz lidga 30 daqiqa ichida javob berishga harakat qilamiz, CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqsiz arizalarni eslatadi.
 
-Maslahatimiz: pop-up qo‘yishdan oldin yig‘ilgan kontakt qayerga tushishini hal qiling — Telegram bot, CRM yoki jadval — va kim, qancha vaqtda bog‘lanishini yozing. Aks holda oyna faqat ro‘yxatni to‘ldiradi. Yana bir narsa: saytdagi oyna va reklama taklifi bir xil bo‘lsin, odam reklamadan bir narsani ko‘rib, saytda boshqasini o‘qisa, ishonmaydi. Sayt va reklamani birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
+Maslahatimiz: pop-up qo‘yishdan oldin yig‘ilgan kontakt qayerga tushishini hal qiling — Telegram bot, CRM yoki jadval — va kim, qancha vaqtda bog‘lanishini yozing. Aks holda oyna faqat ro‘yxatni to‘ldiradi. Ishga tushirishdan oldin o‘zingiz bitta sinov arizasi qoldirib, uning qayerga yetib borganini tekshiring. Yana bir narsa: saytdagi oyna va reklama taklifi bir xil bo‘lsin, odam reklamadan bir narsani ko‘rib, saytda boshqasini o‘qisa, ishonmaydi. Sayt va reklamani birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Ko‘rsatish qoidalari
 

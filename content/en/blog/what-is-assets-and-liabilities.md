@@ -1,6 +1,6 @@
 ---
-title: What is assets and liabilities: meaning and example
-description: What is assets and liabilities in plain English: what goes on each side of a balance sheet, the core equation, a filled example in so‘m and four owner checks.
+title: What are assets and liabilities: meaning and example
+description: What are assets and liabilities in plain English: what goes on each side of a balance sheet, the core equation, a filled example in so‘m and four owner checks.
 date: 2026-12-25
 slug: what-is-assets-and-liabilities
 type: article

@@ -1,6 +1,6 @@
 ---
-title: What is fixed assets: types, criteria and records
-description: What is fixed assets: the tax criteria in Uzbekistan, depreciation groups and rates, how they differ from current assets and a sample asset register card.
+title: What are fixed assets: types, criteria and records
+description: What are fixed assets: the tax criteria in Uzbekistan, depreciation groups and rates, how they differ from current assets and a sample asset register card.
 date: 2026-12-25
 slug: what-is-fixed-assets
 type: article

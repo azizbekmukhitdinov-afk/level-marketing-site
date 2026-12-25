@@ -38,7 +38,7 @@ That 20 per cent is not an annual rate: the balance falls every month, so the ef
 
 ## Key 2026 rules
 
-As of December 2026, Presidential resolution PQ-265 ([lex.uz](https://lex.uz/docs/8329406)) requires credit and instalment ads to show the extra amount paid and the final price. Resolution PQ-294 ([lex.uz](https://lex.uz/ru/docs/-8407544)) regulates instalment services, including the buyer's right to repay early at any time without extra penalties or fees. Check commencement and details with a lawyer. See [instalment advertising](/en/blog/installment-advertising-rules/).
+As of December 2026, Presidential resolution PQ-265 ([lex.uz](https://lex.uz/docs/8329406)) orders a draft rule under which credit and instalment ads must show the extra amount paid and the final price. Check whether it has been adopted, and show both figures already. Resolution PQ-294 ([lex.uz](https://lex.uz/ru/docs/-8407544)) sets rules for instalment service operators, whose activity is launched from 1 January 2027. Under an operator's service the buyer may repay early at any time without extra penalties or fees, and the contract may not exceed 12 months. A shop's own direct instalment sale is not part of that service. Check the details with a lawyer. See [instalment advertising](/en/blog/installment-advertising-rules/).
 
 ## Benefits and risks for a shop
 

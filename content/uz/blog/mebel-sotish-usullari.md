@@ -87,7 +87,7 @@ Ish tugagach, mebelni parvarish qilish bo‘yicha qisqa yo‘riqnoma bering va b
 
 ## Haftalik sotuv hisoboti
 
-Har dushanba beshta raqamni yozing: nechta ariza keldi, nechtasi saralandi, nechta o‘lchov bo‘ldi, nechta avans olindi va o‘rtacha summa qancha. Shartli misol: 60 ariza, 30 saralangan, 12 o‘lchov, 4 avans. Bu yerda eng katta yo‘qotish arizadan saralashgacha — demak savol va tez javob ustida ishlash kerak. Raqamlarsiz esa «reklama ishlamayapti» degan umumiy xulosa chiqadi va xato joy tuzatiladi.
+Har dushanba beshta raqamni yozing: nechta ariza keldi, nechtasi saralandi, nechta o‘lchov bo‘ldi, nechta avans olindi va o‘rtacha summa qancha. Shartli misol: 60 ariza, 30 saralangan, 12 o‘lchov, 4 avans. Odam soni bo‘yicha eng ko‘p yo‘qotish arizadan saralashgacha (60 tadan 30 ta) — demak savol va tez javob ustida ishlash kerak. Raqamlarsiz esa «reklama ishlamayapti» degan umumiy xulosa chiqadi va xato joy tuzatiladi.
 
 | Bosqich | Past bo‘lsa sabab | Nima qilish |
 |---|---|---|

@@ -10,7 +10,7 @@ rubric: target
 cohort: biz
 ---
 
-Telegram reklama narxi ikki yo‘l bo‘yicha shakllanadi. Telegram Ads’da siz har ming ko‘rish uchun stavka (CPM) belgilaysiz; rasmiy yo‘riqnomada eng kam CPM 0,1 Toncoin deb ko‘rsatilgan. Kanallardan post sotib olganda esa narxni kanal egasi belgilaydi va u ko‘rishlar, mavzu hamda auditoriyaga bog‘liq.
+Telegram reklama narxi ikki yo‘l bo‘yicha shakllanadi. Telegram Ads’da siz har ming ko‘rish uchun stavka (CPM) belgilaysiz; rasmiy yo‘riqnomada eng kam CPM 0,1 Gram (avvalgi nomi Toncoin) deb ko‘rsatilgan. Kanallardan post sotib olganda esa narxni kanal egasi belgilaydi va u ko‘rishlar, mavzu hamda auditoriyaga bog‘liq.
 
 ## Telegram reklama turlari
 
@@ -23,7 +23,7 @@ Telegram reklama narxi ikki yo‘l bo‘yicha shakllanadi. Telegram Ads’da siz
 
 ## Telegram Ads’da narx qanday ishlaydi
 
-[Rasmiy boshlash sahifasiga](https://ads.telegram.org/getting-started) ko‘ra reklama obunachisi 1000 va undan ko‘p ochiq kanallarda ko‘rsatiladi, eng kam CPM 0,1 Toncoin, byudjet tugaguncha ko‘rsatish davom etadi (2026-yil dekabr holatiga). Yevro yoki boshqa valyutadagi hamkor kabinetlarida shartlar va minimumlar boshqacha bo‘lishi mumkin, ularni to‘lashdan oldin yozma so‘rang. Toncoin kursi o‘zgarib turgani uchun so‘mdagi xarajatni to‘lov kuni hisoblang.
+[Rasmiy boshlash sahifasiga](https://ads.telegram.org/getting-started) ko‘ra reklama obunachisi 1000 va undan ko‘p ochiq kanallarda ko‘rsatiladi, eng kam CPM 0,1 Gram, byudjet tugaguncha ko‘rsatish davom etadi (2026-yil dekabr holatiga). Yevro yoki boshqa valyutadagi hamkor kabinetlarida shartlar va minimumlar boshqacha bo‘lishi mumkin, ularni to‘lashdan oldin yozma so‘rang. Gram kursi o‘zgarib turgani uchun so‘mdagi xarajatni to‘lov kuni hisoblang.
 
 ## Kanaldan post sotib olish
 

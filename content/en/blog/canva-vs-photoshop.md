@@ -25,7 +25,7 @@ Canva gives you a ready structure, Photoshop gives you full freedom. Photoshop w
 
 ## How much does it cost
 
-On Adobe's official [plans page](https://www.adobe.com/creativecloud/plans.html), opened from Uzbekistan, Photoshop is 10.29 dollars a month (VAT included, annual commitment, as of December 2026). At 12,058 soums per dollar that is about 124,000 soums. Canva has a free level; check the paid price at [canva.com/pricing](https://www.canva.com/pricing/).
+On Adobe's official [plans page](https://www.adobe.com/creativecloud/plans.html), opened from Uzbekistan, Photoshop is 10.29 dollars a month (VAT included, annual commitment, as of December 2026). At 12,058 soums per dollar (23 December 2026) that is about 124,000 soums. Canva has a free level; check the paid price at [canva.com/pricing](https://www.canva.com/pricing/).
 
 Illustrative example: a shop that publishes 20 banners a month adds roughly 6,200 soums of subscription cost to each one. The real expense is the designer's time, not the software.
 

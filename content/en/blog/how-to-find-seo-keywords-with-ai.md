@@ -49,7 +49,7 @@ The best keywords are often heard in your own office. Sales staff know how custo
 
 ## From Level Marketing's experience: a query should lead to a sale
 
-We at Level Marketing have spent three years on marketing in Tashkent, with more than 30 brands trusting us. From advertising we see that attention is not yet an enquiry. In our Meta accounts, B2B and production leads cost $1.89 on average and furniture and interiors $4.39, so niches differ a lot.
+We at Level Marketing have spent three years on marketing in Tashkent, with more than 30 brands trusting us. In advertising and SEO alike, remember that attention is not yet an enquiry. In our Meta accounts, B2B and production leads cost $1.89 on average and furniture and interiors $4.39, so niches differ a lot.
 
 The same logic applies to SEO: choose words by the next step, not by traffic. Every page should have a form, call or chat button, and you should know which page brought the enquiry. Reply quickly; we aim for within 30 minutes. Checking one main page first and expanding with the results is enough to start. To look at your site and ad traffic together, [request a free audit](/en/request/).
 

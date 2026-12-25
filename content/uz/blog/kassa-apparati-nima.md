@@ -55,18 +55,13 @@ Chekni berayotganda xaridorga kafolat yoki qaytarish shartini qisqa eslating. Bu
 
 Qurilma yo‘riqnomasi, xizmat shartnomasi va zaxira qog‘ozni bir joyda saqlang, yangi xodim tez topsin. Aniq tartib har qanday qo‘shimcha funksiyadan ko‘proq vaqt tejaydi.
 
-Umid qilamizki, bu tartib sizga foyda beradi.
-
 ## Level Marketing tajribasi: chekdagi raqam marketingga xizmat qiladi
 
 Level Marketing — Toshkentdagi agentlik; 6 yillik tajribaga ega asoschi Aziz Muxitdinov boshqaradi, 25 dan ortiq mutaxassis ishlaydi. Do‘kon egalari kassadagi ma’lumotdan kam foydalanadi: holbuki, o‘rtacha chek va qaysi mahsulot bilan nima olinishi reklama taklifini tuzishga yordam beradi.
 
 Kabinetlarimizda asboblar do‘konlarida bo‘lib to‘lash taklifi lid narxini 0,16–0,47 dollargacha tushirgan; o‘rtacha esa 0,39. Bu reklama raqamlari, sotuv emas. Maslahatimiz: aksiyani boshlashdan oldin kassa hisobotidan eng ko‘p sotiladigan 5 mahsulotni ajrating va reklamani shulardan boshlang.
 
-Kassa ma’lumotini CRM yoki jadvalga haftada bir ko‘chirib tursangiz, qaysi aksiya chek summasini oshirganini ham ko‘rasiz.
-
-Buni reklama rejasiga yozib qo‘yishni maslahat beramiz.
-+++
+Kassa ma’lumotini CRM yoki jadvalga haftada bir ko‘chirib tursangiz, qaysi aksiya chek summasini oshirganini ham ko‘rasiz. Aksiya boshlangan va tugagan sanani jadvalga yozib qo‘ying: shunda taqqoslash uchun aniq davr bo‘ladi. Aksiyadan oldingi ikki haftadagi o‘rtacha chekni ham alohida qayd eting.
 
 Reklamani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

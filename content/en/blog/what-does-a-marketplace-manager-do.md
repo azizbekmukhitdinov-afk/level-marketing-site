@@ -49,7 +49,7 @@ Tax, returns and defects are not yet deducted. Check real fees in the official t
 
 ## Counting returns and defects
 
-In the illustrative table above, 25,000 so‘m is left per unit. If 8 of 100 orders are returned, logistics and packing are paid again and some goods may be damaged. If each return costs an assumed 15,000 so‘m, that is 120,000 so‘m in total, about 1,200 so‘m off every unit sold.
+In the illustrative table above, 25,000 so‘m is left per unit. If 8 of 100 orders are returned, logistics and packing are paid again and some goods may be damaged. If each return costs an assumed 15,000 so‘m, that is 120,000 so‘m in total, an average of 1,200 so‘m per order.
 
 When returns are high, look at the listing first: the size chart, colour or contents may be described wrongly.
 

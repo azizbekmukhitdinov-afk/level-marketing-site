@@ -49,7 +49,7 @@ Give both the same anonymised sales report and ask: "Write three main conclusion
 
 Level Marketing is a marketing agency in Tashkent with 3 years of work, trusted by more than 30 brands. Our six steps, from brief to report, help with choosing AI too: write down the task and the starting point first, then choose the tool.
 
-We present the monthly report in person at the client's office and begin with a plan-versus-actual table. An AI assistant can explain that table, but a person checks the figure in the ad account. Across more than 50 projects we have seen that messy data gives messy conclusions in any good model.
+We present the monthly report in person at the client's office and begin with a plan-versus-actual table. An AI assistant can explain that table, but a person checks the figure in the ad account. Our advice: tidy the data first, because messy data gives messy conclusions even in a good model.
 
 We suggest preparing a report template before buying a subscription. To tidy up your ad numbers, [request a free audit](/en/request/).
 

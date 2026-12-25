@@ -46,7 +46,7 @@ This is a template, not a legal document. Check internal regulations and discipl
 
 ## From Level Marketing's experience: reply time matters most
 
-Level Marketing is a Tashkent agency, three years old, trusted by more than 30 brands. In client advertising we keep seeing the same thing: when an enquiry is answered late, the ad money is wasted. So we work to the rule of replying to a lead within 30 minutes, and the AI assistant in our own CRM reminds the team about leads that have had no call.
+Level Marketing is a Tashkent agency, three years old, trusted by more than 30 brands. One thing to remember in advertising: when an enquiry is answered late, the ad money can be wasted. So we work to the rule of replying to a lead within 30 minutes, and the AI assistant in our own CRM reminds the team about leads that have had no call.
 
 The practical advice for lateness follows from that: protect the shifts where people deal directly with customers first. When an administrator or operator arrives late, overnight enquiries sit unanswered. In other roles the result often matters more than minutes at the door. If you want to see who receives your enquiries and when, we can check it together in a [free audit](/en/request/).
 

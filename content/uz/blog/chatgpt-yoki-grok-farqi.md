@@ -25,13 +25,13 @@ Farq avvalo ma’lumot manbasi va ish uslubida. ChatGPT’da loyihalar, fayllar 
 
 ## Narxi qancha
 
-Ikkalasida ham bepul daraja bor, pullik tariflar esa AQSH dollarida olinadi. 2026-yil dekabr holatiga [chatgpt.com/pricing](https://chatgpt.com/pricing) sahifasida Free, Go (8 dollar) va Plus (20 dollar) oylik darajalari, [grok.com/pricing](https://grok.com/pricing) sahifasida esa Free, Plus (8 dollar), Premium (30 dollar), Super va Ultra ko‘rsatilgan. Narx mamlakat, soliq va to‘lov usuliga qarab o‘zgarishi mumkin, shuning uchun to‘lovdan oldin o‘z akkauntingizdagi summani ko‘ring.
+Ikkalasida ham bepul daraja bor, pullik tariflar esa AQSH dollarida olinadi. 2026-yil dekabr holatiga [chatgpt.com/pricing](https://chatgpt.com/pricing) sahifasida Free, Go (Toshkentdan ochilgan sahifada 5 dollar) va Plus (20 dollar) oylik darajalari, [grok.com/pricing](https://grok.com/pricing) sahifasida esa Free, Plus (8 dollar), Premium (30 dollar), Super va Ultra ko‘rsatilgan. Narx mamlakat, soliq va to‘lov usuliga qarab o‘zgarishi mumkin, shuning uchun to‘lovdan oldin o‘z akkauntingizdagi summani ko‘ring.
 
 Shartli hisob: 1 dollar = 12 058 so‘m kursi bilan ([cbu.uz](https://cbu.uz/), 23-dekabr) 20 dollarlik obuna oyiga taxminan 241 000 so‘m, 30 dollarligi esa 362 000 so‘m bo‘ladi.
 
 ## Level Marketing tajribasi: chatbot tanlashdan oldin vazifani yozing
 
-Biz Toshkentdagi marketing agentligimiz, 3 yoshdamiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Reklama videolarimizning 3 000 ga yaqinini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bundan bir amaliy xulosa: matnni kim yozgani emas, u auditoriyada qanday ishlagani muhim.
+Biz Toshkentdagi marketing agentligimiz, 3 yoshdamiz, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz. Reklama videolarimizning 3 000 ga yaqinini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bizning amaliy maslahatimiz: matnni kim yozgani emas, u auditoriyada qanday ishlagani muhim.
 
 Maslahatimiz: ikkala chatbotga bir xil topshiriq bering — masalan, bitta mahsulot uchun 5 ta reklama boshlanmasi. Keyin ularni jamoada o‘qib chiqing va eng yaxshi ikkitasini reklamada sinang. Chatbot bahosiga emas, arizalar soni va sifatiga qarang. Lid narxi nishaga kuchli bog‘liq: reklama kabinetlarimiz bo‘yicha o‘rtacha ta’limda taxminan $1,59, klinikalarda $0,49. Reklamangiz bo‘yicha tashqi nigoh kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 
@@ -83,7 +83,7 @@ Chatbot ishonchli ohangda ham noto‘g‘ri raqam berishi mumkin. Shuning uchun 
 
 ## Jamoa uchun qisqa qoida namunasi
 
-Qaysi vositani tanlamang, bir varaqlik qoida yozib qo‘ying va xodimlarga imzolatib emas, muhokama qilib bering:
+Qaysi vositani tanlamang, bir varaqlik qoida yozib qo‘ying va uni imzolatish bilan cheklanmay, xodimlar bilan muhokama qiling:
 
 - Mijozning shaxsiy ma’lumoti va ichki narx jadvali chatga kiritilmaydi.
 - Chatbot yozgan har bir matnni e’lon qilishdan oldin mas’ul odam o‘qiydi.

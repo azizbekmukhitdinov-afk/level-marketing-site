@@ -46,7 +46,7 @@ Formula oddiy: boshlang‘ich xarajat ÷ (narx − o‘zgaruvchan xarajat) = qop
 
 ## Level Marketing tajribasi: kam budjetda mijoz qancha turadi
 
-Biz Toshkentdagi marketing agentligimiz: 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 ming dollardan ortiq budjetni boshqarganmiz. Kichik biznesga foydali bir kuzatuvimiz bor: ko‘p sohalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaratilganidan qimmatroq chiqadi. Masalan, asbob-uskuna do‘konida bitta murojaat Toshkentda $0,68, respublika bo‘ylab $0,45; kurslarda esa $1,58 va $0,55. Bular reklama kabinetlarimiz bo‘yicha lid-formalarning o‘rtacha narxi, sotuv emas.
+Biz — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 ming dollardan ortiq budjetni boshqarganmiz. Kichik biznesga foydali bir kuzatuvimiz bor: ko‘p sohalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaratilganidan qimmatroq chiqadi. Masalan, asbob-uskuna do‘konida bitta murojaat Toshkentda $0,68, respublika bo‘ylab $0,45; kurslarda esa $1,58 va $0,55. Bular reklama kabinetlarimiz bo‘yicha lid-formalarning o‘rtacha narxi, sotuv emas.
 
 Maslahatimiz: joyiga borib bajariladigan xizmat bo‘lsa, baribir o‘z shahringizdan chiqmang, lekin hisobga Toshkentning qimmatroq narxini qo‘ying. Masofadan sotiladigan narsa bo‘lsa, hududlarni ham sinab ko‘ring. Murojaatga 30 daqiqa ichida javob bering, aks holda reklamaga ketgan pul bekor ketadi. Reklamani boshlashdan oldin [bepul audit](/ariza/) orqali raqamlaringizni birga tekshirib olishingiz mumkin.
 

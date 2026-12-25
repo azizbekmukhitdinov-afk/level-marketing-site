@@ -50,7 +50,7 @@ Profit grew by 45 million while cash fell. The reason is visible: inventory rose
 
 Level Marketing is a marketing agency in Tashkent with 25+ specialists in targeting, SMM, video and analytics, and more than 30 brands trust us. We have worked with 5+ businesses in clothing, kids' goods and jewellery. For a shop like the one above, swollen inventory changes the job of advertising: first move the stock already in the warehouse, then promote new arrivals.
 
-A practical tip: when you plan a campaign, keep two balance sheet numbers in front of you, inventory and free cash. The first suggests what to promote, the second how large a budget you can carry. We compare plan with actual results and present the monthly report in person at the client's office, and that conversation moves much faster when the owner knows the stock figures. To check how your ads connect to sales, [request a free audit](/en/request/).
+A practical tip: when you plan a campaign, keep two balance sheet numbers in front of you, inventory and free cash. The first suggests what to promote, the second how large a budget you can carry. We compare plan with actual results and present the monthly report in person at the client's office. We advise owners to bring their stock figures to that conversation. To check how your ads connect to sales, [request a free audit](/en/request/).
 
 ## Balance sheet vs profit and loss statement
 

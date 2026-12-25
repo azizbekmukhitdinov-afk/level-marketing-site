@@ -38,7 +38,7 @@ Diqqat: «20 foiz» yillik stavka emas, chunki qarz har oy kamayib boradi va ama
 
 ## 2026-yilgi asosiy qoidalar
 
-2026-yil dekabr holatiga ko‘ra, Prezidentning PQ-265-son qarori ([lex.uz](https://lex.uz/docs/8329406)) kredit va muddatli to‘lov reklamasida qo‘shimcha to‘lanadigan summa va yakuniy narxni ko‘rsatishni talab qiladi. PQ-294-son qarorida ([lex.uz](https://lex.uz/ru/docs/-8407544)) muddatli to‘lov xizmati tartibga solingan, jumladan, iste’molchi qarzni istalgan vaqtda qo‘shimcha jarima va komissiyasiz muddatidan oldin yopish huquqiga ega bo‘lishi belgilangan. Kuchga kirish tartibi va detallarni huquqshunos bilan tekshiring. Reklama talablari [muddatli to‘lov reklamasi](/blog/muddatli-tolov-reklamasi/) maqolasida.
+2026-yil dekabr holatiga ko‘ra, PQ-265-son qarori ([lex.uz](https://lex.uz/docs/8329406)) kredit va muddatli to‘lov reklamasida qo‘shimcha to‘lanadigan summa va yakuniy narx ko‘rsatilishini nazarda tutuvchi hujjat loyihasini tayyorlashni topshirgan; u qabul qilinganini tekshiring, bu ikki raqamni esa hozirdanoq ko‘rsating. PQ-294-son qarori ([lex.uz](https://lex.uz/ru/docs/-8407544)) muddatli to‘lov xizmati operatorlari uchun qoidalar belgilaydi; ularning faoliyati 2027-yil 1-yanvardan yo‘lga qo‘yiladi. Jumladan, operator xizmatida iste’molchi qarzni istalgan vaqtda qo‘shimcha jarima va komissiyasiz muddatidan oldin yopishi mumkin, shartnoma muddati esa 12 oydan oshmaydi. Do‘konning o‘zi to‘g‘ridan-to‘g‘ri bo‘lib sotishi bu xizmatga kirmaydi. Detallarni huquqshunos bilan tekshiring. Reklama talablari [muddatli to‘lov reklamasi](/blog/muddatli-tolov-reklamasi/) maqolasida.
 
 ## Do‘kon uchun foyda va xavf
 
@@ -48,7 +48,7 @@ Onlayn do‘konga ulash [onlayn do‘konda muddatli to‘lov](/blog/onlayn-dokon
 
 ## Level Marketing tajribasi: muddatli to‘lov va reklama
 
-Biz — Level Marketing, Toshkent agentligimiz 3 yoshda, Meta reklama kabinetlarida 600 000 dollardan ko‘proq byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasidagi ariza o‘rtacha 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Biz — Level Marketing, Toshkentdagi agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ko‘proq byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasidagi ariza o‘rtacha 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Muddatli to‘lov ariza narxini tushirishi mumkin, ammo to‘lovga layoqatsiz arizalar ham ko‘payadi. Shuning uchun menejer birinchi qo‘ng‘iroqda shartni to‘liq aytsin va 30 daqiqada bog‘lansin. Reklama va sotuvni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 
@@ -73,7 +73,7 @@ Javoblarni bir oydan keyin qayta solishtiring.
 
 ## Do‘kon uchun hisob: komissiya marjani qanday yeydi
 
-Operator orqali sotishda do‘kon komissiya to‘laydi. Shartli misol: tovar 4 000 000 so‘m, tannarx 3 200 000, foyda 800 000. Komissiya 8 foiz bo‘lsa, 320 000 so‘m ketadi va foyda 480 000 so‘mga tushadi. Ikki barobarga yaqin kamayish, shuning uchun komissiyani oldindan hisoblang va shartnomadagi aniq stavkani operatordan oling.
+Operator orqali sotishda do‘kon komissiya to‘laydi. Shartli misol: tovar 4 000 000 so‘m, tannarx 3 200 000, foyda 800 000. Komissiya 8 foiz bo‘lsa, 320 000 so‘m ketadi va foyda 480 000 so‘mga tushadi. Bu foydaning 40 foizga kamayishi, shuning uchun komissiyani oldindan hisoblang va shartnomadagi aniq stavkani operatordan oling.
 
 Narxni oshirib yashirish yaxshi yo‘l emas: xaridor naqd va muddatli narxni solishtiradi. Afzalrog‘i — qaysi tovarda muddatli to‘lov foyda beradiganini tanlash: marjasi yuqori, sekin sotiladigan va mijoz uchun qimmat tuyuladigan mahsulotlar.
 

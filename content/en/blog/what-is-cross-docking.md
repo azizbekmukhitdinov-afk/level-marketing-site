@@ -51,7 +51,7 @@ Count not only the rent saved but also the cost of errors: redelivery, re-sortin
 
 ## From Level Marketing's experience: demand planning starts with ads
 
-Level Marketing has worked for three years and more than 30 brands trust us. In wholesale and retail projects we see that advertising and supply are linked: if an ad brings more orders than expected, even a fast flow stops when the schedule breaks.
+Level Marketing has worked for three years and more than 30 brands trust us. In wholesale and retail, plan advertising together with supply: if an ad brings more orders than expected, even a fast flow stops when the schedule breaks.
 
 In our ad accounts the average B2B and manufacturing lead costs 1.89 dollars, and 1.33 in the regions. This is an advertising result, not sales. Our advice: tell the supplier about a promotion two weeks ahead and match budget to daily shipping capacity. For wholesale tools see the [TEH case](/en/blog/case-teh-power-tools/). Make sure someone replies to enquiries within 30 minutes.
 

@@ -63,7 +63,7 @@ Durang chiqsa, qaror xaridorga qoldiriladi: ikkala nom bilan quti maketini ko‘
 
 ## Level Marketing tajribasi: do‘kon nomi va lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Portfelimizda elektronika va asbob do‘konlari yo‘nalishida 5 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu guruhda lid formasiga qariyb 12 000 dollar sarflanib, 30 000 atrofida lid olingan, o‘rtacha 0,39 dollardan; bo‘lib to‘lash taklif qilinganda lid narxi 0,16–0,47 dollargacha tushgan. Bu reklama raqamlari, sotuv emas, boshqa toifadagi do‘konga to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Portfelimizda elektronika va asbob do‘konlari yo‘nalishida 5 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha bu guruhda lid formasiga qariyb 12 000 dollar sarflanib, 30 000 atrofida lid olingan, o‘rtacha 0,39 dollardan; bo‘lib to‘lash taklif qilinganda lid narxi 0,16–0,47 dollar bo‘lgan. Bu reklama raqamlari, sotuv emas, boshqa toifadagi do‘konga to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi.
 
 Ulardan nom uchun chiqadigan maslahat: arzon lidni taklif olib keladi, shuning uchun nomga «bo‘lib to‘lash» yoki «chegirma» so‘zini tiqishtirmang. Shartlar o‘zgaradi, nom esa qoladi. Taklifni reklama matnida yozing, nomni qisqa saqlang. Elektronika do‘koni bo‘yicha ochiq misol: [iComfort reklama keysi](/blog/keys-icomfort/).
 

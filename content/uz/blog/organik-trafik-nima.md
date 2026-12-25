@@ -57,7 +57,7 @@ CTR = bosishlar ÷ ko‘rishlar. Zanjirning qaysi bo‘g‘ini past bo‘lsa, o�
 
 ## Level Marketing tajribasi: organik va reklama birga
 
-Biz Toshkentdagi marketing agentligimiz, 3 yildan beri ishlaymiz, jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. Video orqali organik ko‘rish yig‘ishga ham ochiq misolimiz bor: [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). Bu saytdagi qidiruv trafigi emas, video ko‘rishlari ekanini aralashtirmang.
+Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. Video orqali organik ko‘rish yig‘ishga ham ochiq misolimiz bor: [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). Bu saytdagi qidiruv trafigi emas, video ko‘rishlari ekanini aralashtirmang.
 
 Maslahatimiz: organikni reklama o‘rniga emas, yoniga qo‘ying. Sahifalar o‘sib borguncha mijoz reklamadan keladi, reklamadagi savollar esa keyingi maqola mavzusiga aylanadi. Kelgan har bir arizaga 30 daqiqa ichida javob berishni qoida qiling, chunki qidiruvdan kelgan odam odatda yonma-yon bir necha saytni ochadi. Hisobotda manbalarni alohida yozing, shunda qaysi kanal haqiqatan ariza berayotgani ko‘rinadi. Saytingiz qaysi bo‘g‘inda mijoz yo‘qotayotganini bilish uchun [bepul auditga ariza qoldiring](/ariza/).
 

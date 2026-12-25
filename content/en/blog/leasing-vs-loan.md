@@ -57,7 +57,7 @@ Totals are almost equal here, but leasing needs less cash at the start, while th
 
 ## From Level Marketing's experience: equipment still needs customers
 
-We do not finance machinery: Level Marketing is a marketing agency in Tashkent. Yet production and B2B projects show one thing clearly, new capacity does not bring orders by itself. Across our Meta ad accounts, a lead-form lead in B2B and production averaged about $1.89, with $1.33 in the regions and $2.18 in Tashkent. That is the price of an enquiry, not of a sale.
+We do not finance machinery: Level Marketing is a marketing agency in Tashkent. Yet our advice to production and B2B projects is clear: new capacity does not bring orders by itself. Across our Meta ad accounts, a lead-form lead in B2B and production averaged about $1.89, with $1.33 in the regions and $2.18 in Tashkent. That is the price of an enquiry, not of a sale.
 
 So next to your repayment schedule, work out how many leads it takes to keep the machine busy. If you need 40 orders a month and one enquiry in ten buys, plan for 400 leads. In B2B a call button often works better than a form. For help with the plan, [request a free audit](/en/request/).
 

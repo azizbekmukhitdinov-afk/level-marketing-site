@@ -78,7 +78,7 @@ Bugun gap nafaqat suhbatda: AI rasm, ovoz va video ham yaratadi. Shu sababli “
 
 Matbuotdagi shov-shuvli sarlavhaga ishonishdan oldin to‘rt narsani tekshiring: sinov necha daqiqa davom etgan, sinovchilar kim edi, modelga qanday rol berilgan va asl ish qayerda chop etilgan. Bu savollar har qanday AI yangiligini baholashga yaraydi, faqat Tyuring testiga emas. Shunday o‘qish reklama va’dalaridan ham himoya qiladi.
 
-## Qisqa xulosa uchun savollar
+## Nega botni yashirmaslik kerak
 
 Suhbatdoshingiz bot ekanini bilish mijozning huquqi va qulayligi: botni yashirmaslik ishonchni saqlaydi, shikoyatni kamaytiradi va xato bo‘lganda uni tuzatish imkonini beradi.
 

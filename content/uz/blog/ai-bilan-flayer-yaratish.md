@@ -41,7 +41,7 @@ Chatbot ichida rasm chiqarish usuli [ChatGPT’da rasm yaratish](/blog/chatgpt-d
 
 ## Flayer namunasi: to‘ldirilgan shablon
 
-Quyida shartli o‘quv markazi uchun to‘ldirilgan varaqa. O‘z ma’lumotingizni o‘ng ustunga almashtiring.
+Quyida shartli o‘quv markazi uchun to‘ldirilgan varaqa. O‘rtadagi ustunni o‘z ma’lumotingizga almashtiring.
 
 | Blok | Shartli misol | Tekshiruv |
 |---|---|---|
@@ -117,7 +117,7 @@ Odatda zaxirali PDF so‘raladi. Shriftlar fayl ichiga joylangan yoki egri chizi
 
 ### Dizayner kerakmi?
 
-Bir martalik kichik aksiya uchun shablon yetishi mumkin. Katta tiraj, firma uslubi yoki murakkab qadoqlash bo‘lsa, maketni mutaxassisga tekshirtiring.
+Bir martalik kichik aksiya uchun shablon yetishi mumkin. Katta tiraj, firma uslubi yoki murakkab qirqim shakli bo‘lsa, maketni mutaxassisga tekshirtiring.
 
 ## Xulosa
 

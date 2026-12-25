@@ -25,7 +25,7 @@ CapCut is broader, InShot is easier to learn. Final quality depends less on the 
 
 ## How much does it cost
 
-Prices differ by app store and region. As of December 2026 the Uzbekistan App Store showed CapCut Pro at 9.99 dollars a month (about 120,500 soums), and InShot Pro is listed at 4.99 a month or 19.99 a year ([App Store](https://apps.apple.com/us/app/inshot-video-editor/id997362197)). Confirm the price on your phone before paying. Web plans are on [CapCut's pricing page](https://www.capcut.com/pricing).
+Prices differ by app store and region. As of December 2026 the Uzbekistan App Store showed CapCut Pro at 9.99 dollars a month (about 120,500 soums), and InShot Pro is listed at 4.99 a month or 19.99 a year ([App Store](https://apps.apple.com/uz/app/inshot-video-editor/id997362197)). Confirm the price on your phone before paying. Web plans are on [CapCut's pricing page](https://www.capcut.com/pricing).
 
 ## Which app suits whom
 

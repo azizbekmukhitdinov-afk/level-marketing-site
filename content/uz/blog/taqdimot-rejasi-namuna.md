@@ -105,6 +105,8 @@ Videoqo‘ng‘iroqda tinglovchi boshqa oynaga tez o‘tadi. Slaydda matnni kama
 
 Taqdimotdan keyin rejaning o‘zini ham saqlang: qaysi slaydda savol ko‘p bo‘lganini va qayerda e’tibor susayganini yozib qo‘ying, keyingi safar o‘sha joyni qisqartiring yoki isbot bilan kuchaytiring.
 
+Mijoz bilan uchrashuv uchun [sotuv taqdimoti tuzilmasi](/blog/sotuv-taqdimoti/) batafsil yoritilgan.
+
 ## Savol-javob
 
 ### 10 daqiqaga nechta slayd kerak?

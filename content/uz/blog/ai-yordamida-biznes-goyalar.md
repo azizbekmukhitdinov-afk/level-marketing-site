@@ -57,9 +57,9 @@ Topshirishdan oldin har bir natijani uch savol bilan tekshiring: faktlar mijoz b
 
 ## Level Marketing tajribasi: AI ishda qayerga yaraydi
 
-Biz Toshkentdagi marketing agentligimiz, 30 dan ortiq brend bizga ishonadi. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Yana 3 000 ga yaqin reklama videomizni transkripsiya qilib, boshlanishini ushlab qolish, tomosha davomiyligi va lid narxini solishtirganmiz.
+Biz — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi. O‘z CRM tizimimizda sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Yana 3 000 ga yaqin reklama videomizni transkripsiya qilib, boshlanishini ushlab qolish, tomosha davomiyligi va lid narxini solishtirganmiz.
 
-Shu tajribadan maslahat: AI xizmatini «chiroyli imkoniyat» sifatida emas, o‘lchanadigan natija sifatida sotying — javob vaqti, yozilgan murojaat, tayyor kartochka soni. Mijoz ma’lumotini qaysi vositaga yuklayotganingizni unga ayting va ruxsat oling. Xizmatingizni reklama qilmoqchi bo‘lsangiz, [bepul audit](/ariza/) so‘rashingiz mumkin.
+Shu tajribadan maslahat: AI xizmatini «chiroyli imkoniyat» sifatida emas, o‘lchanadigan natija sifatida soting — javob vaqti, yozilgan murojaat, tayyor kartochka soni. Mijoz ma’lumotini qaysi vositaga yuklayotganingizni unga ayting va ruxsat oling. Xizmatingizni reklama qilmoqchi bo‘lsangiz, [bepul audit](/ariza/) so‘rashingiz mumkin.
 
 Agentligimiz haqida qisqa: Toshkentda 3 yil, 25 dan ortiq mutaxassis. Sinovni bitta mijozda o‘tkazing, o‘lchang va natija bo‘lsa, keyin boshqalarga taklif qiling.
 

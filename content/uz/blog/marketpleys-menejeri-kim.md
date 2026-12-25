@@ -49,7 +49,7 @@ Bu raqamdan soliq, qaytarish va brak hali chiqarilmagan. Haqiqiy komissiya va xi
 
 ## Qaytarish va brakni hisobga olish
 
-Yuqoridagi shartli jadvalda bir buyumdan 25 000 so‘m qoladi. Endi 100 ta buyurtmadan 8 tasi qaytsa, logistika va qadoq yana to‘lanadi, tovar qisman yaroqsiz bo‘lishi mumkin. Har qaytarish shartli 15 000 so‘m zarar keltirsa, jami 120 000 so‘m, ya’ni bir sotilgan buyumga taxminan 1 200 so‘mdan ayiriladi.
+Yuqoridagi shartli jadvalda bir buyumdan 25 000 so‘m qoladi. Endi 100 ta buyurtmadan 8 tasi qaytsa, logistika va qadoq yana to‘lanadi, tovar qisman yaroqsiz bo‘lishi mumkin. Har qaytarish shartli 15 000 so‘m zarar keltirsa, jami 120 000 so‘m, ya’ni har bir buyurtmaga o‘rtacha 1 200 so‘mdan to‘g‘ri keladi.
 
 Qaytarish ko‘paysa, sababni kartochkadan qidiring: o‘lcham jadvali, rang, to‘plam tarkibi noto‘g‘ri ko‘rsatilgan bo‘lishi mumkin. Arzon tuzatish ko‘pincha rasm va tavsifni yaxshilashdir.
 

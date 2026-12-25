@@ -97,6 +97,8 @@ These lines are illustrative: use your own figures and leave out what you cannot
 
 Add a one-page question sheet. People usually ask why now, whether there is a cheaper way, what happens if it fails, who is responsible and how long it takes. Prepare a two-sentence answer and, if needed, a backup slide. Do not guess: "I will check and send it tomorrow" keeps trust. The same day, email the agreed step, owner and date.
 
+For a client meeting, the [sales presentation structure](/en/blog/sales-presentation/) goes deeper.
+
 ## Questions and answers
 
 ### How many slides for ten minutes?

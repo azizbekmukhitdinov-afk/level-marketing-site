@@ -60,7 +60,7 @@ The Labour Code prohibits discrimination at work on grounds such as sex, age, na
 
 ## From Level Marketing's experience: measure the ad like any ad
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work and more than 25 specialists in targeting, SMM, video and analytics. What we see in advertising applies to vacancies too: if the first line does not tell a person "this is for you", the rest goes unread.
+Level Marketing is a marketing agency in Tashkent with 3 years of work and more than 25 specialists in targeting, SMM, video and analytics. A rule of ad copy applies to vacancies too: if the first line does not tell a person "this is for you", the rest goes unread.
 
 In a sales vacancy, state the real working standard. Our own benchmark is to answer a lead within 30 minutes; when a norm like that is in the ad, candidates know what they are agreeing to. Our specialists' bonus depends on whether the client renews with us. Saying just as plainly what your bonus depends on will reduce arguments at the interview.
 
@@ -89,6 +89,8 @@ A failing ad usually has one weak spot. Use the symptom to decide what to change
 | Leaving after probation | Promise did not match the job | Write tasks from a real working day |
 
 Change one thing at a time and watch for a few days, otherwise you will not know what helped. Track the channel as well: which site or Telegram channel produced the person you hired. That saves time and money on the next vacancy. Make sure the promises in the ad match the employment contract, because a bonus mentioned only in conversation turns into a dispute.
+
+Once the person is hired, fix duties in a [job description](/en/blog/writing-a-job-description/).
 
 ## Questions and answers
 

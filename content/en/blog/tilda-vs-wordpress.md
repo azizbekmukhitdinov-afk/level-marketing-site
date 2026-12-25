@@ -28,7 +28,7 @@ With Tilda the service handles hosting and updates, while with WordPress they ar
 
 WordPress itself is free under the [GPL licence](https://wordpress.org/about/license/), but hosting, domain, paid themes and plugins are extra. Tilda has a free plan: according to its [official answer](https://tilda.cc/ru/answers/a/free-website/) it allows one site with up to 50 pages. See paid plans at [tilda.cc/pricing](https://tilda.cc/pricing/), since they depend on the billing period.
 
-Illustrative example: if Tilda costs 10 dollars a month on annual billing, that is 120 dollars a year, about 1,450,000 soums at 12,058 soums per dollar ([cbu.uz](https://cbu.uz/)). For WordPress, add 5 dollars of hosting and one developer hour a month (assume 150,000 soums), for roughly 2,500,000 soums a year. These are example figures, so use your own.
+Illustrative example: if Tilda costs 10 dollars a month on annual billing, that is 120 dollars a year, about 1,450,000 soums at 12,058 soums per dollar ([cbu.uz](https://cbu.uz/), 23 December 2026). For WordPress, add 5 dollars of hosting and one developer hour a month (assume 150,000 soums), for roughly 2,500,000 soums a year. These are example figures, so use your own.
 
 ## What about SEO
 

@@ -24,7 +24,7 @@ Structure answers why a viewer should stay. A template for 8 minutes:
 | 6:30–7:30 | Mistake or objection | answer the viewer's doubt |
 | 7:30–8:00 | Close | one action |
 
-Assuming 130–150 spoken words a minute (an illustrative assumption), 8 minutes need 1,050–1,200 words. Measure your own pace by reading aloud for a minute.
+Assuming 130–150 spoken words a minute (an illustrative assumption), 8 minutes need 1,040–1,200 words. Measure your own pace by reading aloud for a minute.
 
 ## Copyable prompts for a script
 

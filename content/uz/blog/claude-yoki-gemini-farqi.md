@@ -49,7 +49,7 @@ Ikkalasiga bitta savdo hisobotini (ismsiz) bering va so‘rang: «Uchta asosiy x
 
 Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, 30 dan ortiq brend bizga ishonadi. Bizning 6 bosqichli ish tartibimiz — brifdan hisobotgacha — AI tanlashda ham yordam beradi: avval vazifa va boshlang‘ich holat yoziladi, keyin asbob tanlanadi.
 
-Oylik hisobotni mijoz ofisida shaxsan taqdim qilamiz va reja-fakt jadvalidan boshlaymiz. AI yordamchi bu jadvalni tushuntirib berishi mumkin, lekin raqamni reklama kabinetidan odam tekshiradi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59, tibbiyotda 0,49 dollar — soha farqi shunchalik katta bo‘lgani uchun AI’ga sohasiz, umumiy savol berish foydasiz. 50 dan ortiq loyihada ko‘rganimiz: tartibsiz ma’lumot yaxshi modelda ham tartibsiz xulosa beradi.
+Oylik hisobotni mijoz ofisida shaxsan taqdim qilamiz va reja-fakt jadvalidan boshlaymiz. AI yordamchi bu jadvalni tushuntirib berishi mumkin, lekin raqamni reklama kabinetidan odam tekshiradi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59, tibbiyotda 0,49 dollar — soha farqi shunchalik katta bo‘lgani uchun AI’ga sohasiz, umumiy savol berish foydasiz. Maslahatimiz: avval ma’lumotni tartibga keltiring, chunki tartibsiz ma’lumot yaxshi modelda ham tartibsiz xulosa beradi.
 
 Maslahatimiz: asbobni sotib olishdan oldin hisobot shablonini tayyorlang. Reklama raqamlarini tartibga solishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 

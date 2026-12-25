@@ -99,6 +99,8 @@ Journalists write for their readers, so what matters is not that you are glad bu
 
 Collect published links in a sheet with outlet, date, headline and enquiries received. Ask customers how they heard about you and record it in your CRM. If a story contains an error, send the newsroom a calm, precise correction.
 
+Reviews and ratings add trust to any news; see [social proof in ads](/en/blog/social-proof-in-ads/).
+
 ## Questions and answers
 
 ### How long should a press release be?

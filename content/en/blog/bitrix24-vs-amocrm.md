@@ -28,7 +28,7 @@ The difference is scope. In amoCRM the main screen is the deal pipeline and chat
 
 Price depends on the plan, number of users and billing term, so check the current pages: [bitrix24.ru](https://www.bitrix24.ru/prices/) and amoCRM's website. The international product is called Kommo: its [official pricing](https://www.kommo.com/pricing/) as of December 2026 shows 25, 35 and 45 dollars per user per month with a 6-month minimum ([about the rename](https://kommo.com/blog/amocrm-rebranding)). Bitrix24 has a free plan, but compare its limits with your team size.
 
-Illustrative example: three users on the 35-dollar plan pay 3 × 35 × 6 = 630 dollars for six months, about 7.6 million soums at 12,058 ([cbu.uz](https://cbu.uz/)). For the full budget see [how much a CRM costs](/en/blog/crm-cost/).
+Illustrative example: three users on the 35-dollar plan pay 3 × 35 × 6 = 630 dollars for six months, about 7.6 million soums at 12,058 ([cbu.uz](https://cbu.uz/), 23 December 2026). For the full budget see [how much a CRM costs](/en/blog/crm-cost/).
 
 ## From Level Marketing's experience: a CRM should expose slow replies
 

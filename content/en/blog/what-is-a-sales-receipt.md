@@ -41,7 +41,7 @@ Our Tashkent agency has more than 25 specialists and over 50 projects behind it.
 
 In our ad accounts, a lead for electronics and tools stores costs about 0.39 dollars on average, and with instalment offers it has gone as low as 0.16 to 0.47. These are advertising results, not revenue. Cheap enquiries are possible, and the rest is decided at the counter. We suggest saving the customer's phone number with consent and reaching out before the warranty ends.
 
-From practice we suggest counting more than leads in a shop's advertising report. If the cashier asks "where did you hear about us?" while printing the receipt and notes the answer, you can see which ad really brings buyers.
+We also suggest counting more than leads in a shop's advertising report. If the cashier asks "where did you hear about us?" while printing the receipt and notes the answer, you can see which ad really brings buyers.
 
 We will review your shop's advertising for free: [send a request](/en/request/).
 

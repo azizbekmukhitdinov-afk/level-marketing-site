@@ -1,5 +1,5 @@
 ---
-title: What is Porter's five forces: a worked example and scorecard
+title: What are Porter's five forces: a worked example and scorecard
 description: What Porter's five forces model is, the question behind each force, a 1–5 scored example of a Tashkent delivery service and a template to copy.
 date: 2026-12-25
 slug: what-is-porters-five-forces

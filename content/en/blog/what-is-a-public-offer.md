@@ -40,7 +40,7 @@ That is why a "Pay" button or an "I agree to the terms" box matters: the custome
 
 ## From Level Marketing's experience: ads and offers
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. We collect enquiries through lead forms in ad accounts, so we often point out something practical: the price in a post is not yet a contract, but to a customer it looks like a promise.
+We are a marketing agency in Tashkent, three years old, with more than 50 projects behind us. We collect enquiries through lead forms in ad accounts, and we advise keeping one practical point in mind: the price in a post is not yet a contract, but to a customer it looks like a promise.
 
 Our advice: state conditions such as "from" prices or discount deadlines openly in the ad and put the full rules behind the offer link. When an enquiry arrives, the manager should repeat the advertised condition exactly. We aim to reply to a lead within 30 minutes: while the customer still remembers the ad, misunderstandings are fewer.
 

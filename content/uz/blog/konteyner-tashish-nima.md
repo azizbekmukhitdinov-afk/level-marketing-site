@@ -54,7 +54,7 @@ Jamoada yetkazish muddatini kim kuzatishini va reklama mutaxassisiga kim xabar b
 
 Level Marketing — Toshkentdagi agentlik; 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz. Konteynerda keladigan tovar haftalab yo‘lda bo‘ladi, shuning uchun reklamani yuk kelishidan keyin emas, undan oldin rejalashtirish kerak.
 
-Mebel va interyer nishasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid 4,39 dollar, lid-forma xabarlari esa taxminan 1,2 dollar. Bu reklama ko‘rsatkichlari, sotuv emas. Maslahatimiz: yuk yo‘lda ekan, mahsulot rasmlari va videosini tayyorlang (Reels’ni 48 soatda tayyorlaymiz), oldindan buyurtma yig‘ib, tovar kelgan kuni sotuvni boshlang. Kechikish xavfini mijozga ochiq ayting.
+Mebel va interyer nishasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid 4,39 dollar, Direct’ga yozib murojaat qilish esa taxminan 1,2 dollarga tushgan. Bu reklama ko‘rsatkichlari, sotuv emas. Maslahatimiz: yuk yo‘lda ekan, mahsulot rasmlari va videosini tayyorlang (Reels’ni 48 soatda tayyorlaymiz), oldindan buyurtma yig‘ib, tovar kelgan kuni sotuvni boshlang. Kechikish xavfini mijozga ochiq ayting.
 
 Yana bir gap: reklamani yuk manzilga yetmasdan boshlasangiz, mijozga aniq kun va’da qilmang. “Kelishi bilan xabar beramiz” degan ro‘yxat to‘plang — bu lid ham bo‘ladi, tovarga talabni ham ko‘rsatadi.
 

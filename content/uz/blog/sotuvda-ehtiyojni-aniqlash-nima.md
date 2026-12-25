@@ -114,7 +114,7 @@ Haftada bir marta yarim soatlik mashq o‘tkazing: biri mijoz, biri sotuvchi, uc
 
 ## Yozuvdan taklifga o‘tish
 
-Suhbat tugagach, yozuvdagi uch so‘zni taklifga ko‘chiring: muammo, muddat va byudjet. Masalan: «Besh kishilik oila uchun sig‘imli oshxona, to‘ygacha tayyor, 8–10 million oralig‘ida». Mijoz o‘z holatini o‘qiydi va taklif unga yozilganini sezadi. Shundan keyin bitta aniq keyingi qadamni, masalan o‘lchov kunini, tasdiqlating.
+Suhbat tugagach, yozuvdagi uch narsani taklifga ko‘chiring: muammo, muddat va byudjet. Masalan: «Besh kishilik oila uchun sig‘imli oshxona, to‘ygacha tayyor, 8–10 million oralig‘ida». Mijoz o‘z holatini o‘qiydi va taklif unga yozilganini sezadi. Shundan keyin bitta aniq keyingi qadamni, masalan o‘lchov kunini, tasdiqlating.
 
 ## Savol-javob
 

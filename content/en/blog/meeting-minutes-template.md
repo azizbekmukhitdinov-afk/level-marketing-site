@@ -118,6 +118,8 @@ A short note is enough:
 
 Before the next meeting update the status column: done, moved with a new date, or cancelled with a reason. If a task slips twice in a row, the problem may be its size or resources rather than the person, so split it or add help.
 
+Tasks from the table are easier to check when written as [SMART goals](/en/blog/smart-goals/).
+
 ## Questions and answers
 
 ### Are minutes compulsory?

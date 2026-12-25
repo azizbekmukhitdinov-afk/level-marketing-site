@@ -41,7 +41,7 @@ Agree three levels of urgency: now, today and on the list. Only matters touching
 
 ## From Level Marketing's experience: owner time and reply speed
 
-Level Marketing is an agency in Tashkent; our founder Aziz Mukhitdinov has six years in marketing and the team has more than 25 specialists. We present monthly reports in person at the client’s office, so we see how crowded an owner’s week can be. A meeting with an exact time and a single list of questions runs shorter and produces more, which is worth building into the assistant’s routine.
+Level Marketing is an agency in Tashkent; our founder Aziz Mukhitdinov has six years in marketing and the team has more than 25 specialists. We present monthly reports in person at the client’s office. Allow for how crowded an owner’s week can be. A meeting with an exact time and a single list of questions runs shorter and produces more, which is worth building into the assistant’s routine.
 
 Our second piece of advice is not to leave a new enquiry until the boss is free. We keep to replying to leads within 30 minutes. When the leader is busy, the assistant can send the first message and propose a time to talk. If you want to find where advertising enquiries get lost, ask for our [free audit](/en/request/). Also, a daily report should say more than done: which enquiry went unanswered, which meeting moved and why, so that the leader spots a problem early.
 

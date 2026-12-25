@@ -94,7 +94,7 @@ Eng ko‘p takrorlangan uchta javobni taklifga kiriting. Masalan, mijozlar doim 
 
 ## Iqtisodiy tekshiruv
 
-Taklif foydani yemasligi kerak. Shartli misol: kurs narxi 900 000 so‘m, marja 500 000. Bepul sinov darsi 30 000 so‘mga tushadi va sinovga kelgan 10 kishidan 3 tasi yozilsa, bitta o‘quvchi uchun sinov xarajati 100 000 so‘m. Reklama bilan birga 250 000 so‘mga chiqsa, hali ham foyda qoladi. 50% chegirma esa marjani deyarli nolga tushirar edi. Har bir sovg‘a va chegirmani shunday hisoblang.
+Taklif foydani yemasligi kerak. Shartli misol: kurs narxi 900 000 so‘m, marja 500 000. Bepul sinov darsi har bir kelgan odamga 30 000 so‘mga tushadi va sinovga kelgan 10 kishidan 3 tasi yozilsa, bitta o‘quvchi uchun sinov xarajati 100 000 so‘m. Reklama bilan birga 250 000 so‘mga chiqsa, hali ham foyda qoladi. 50% chegirma esa marjani deyarli nolga tushirar edi. Har bir sovg‘a va chegirmani shunday hisoblang.
 
 ## Muddat va shartlarni halol yozing
 

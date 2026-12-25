@@ -66,7 +66,7 @@ To‘liq kitobdan oldin eng «qiyin» bobni tanlang: ko‘p ism, raqam va atama 
 
 ## Audio standartlari: namuna sifatida ACX
 
-Qaysi platformaga chiqarsangiz, o‘sha talabni o‘qing. Audible uchun ishlatiladigan [ACX talablari](https://help.acx.com/s/article/acx-audio-submission-requirements) ko‘p ishlatiladigan o‘lchov sifatida foydali (2026-yil dekabr holatiga): RMS −23…−18 dB, cho‘qqi −3 dB dan oshmaydi, fon shovqini −60 dB va past, MP3 192 kbit/s yoki yuqori, 44,1 kHz. Muhim: ACX’da odatiy qoida bo‘yicha kitobni odam o‘qishi kerak, AI ovoz faqat alohida ruxsat bilan. Google Play’ning [avtomatik o‘qish dasturi](https://support.google.com/books/partner/answer/14160094) esa o‘zbek va rus tillarini qo‘llamaydi hamda O‘zbekiston nashriyotlari ro‘yxatida yo‘q. Shuning uchun generatsiyadan oldin kitobni qayerda sotishni hal qiling: o‘z saytingiz, Telegram yoki sun’iy ovozni qabul qiladigan platforma.
+Qaysi platformaga chiqarsangiz, o‘sha talabni o‘qing. Audible uchun ishlatiladigan [ACX talablari](https://help.acx.com/s/article/acx-audio-submission-requirements) ko‘p ishlatiladigan o‘lchov sifatida foydali (2026-yil dekabr holatiga): RMS −23…−18 dB, cho‘qqi −3 dB dan oshmaydi, fon shovqini −60 dB va past, MP3 192 kbit/s yoki yuqori, 44,1 kHz. Muhim: ACX’da odatiy qoida bo‘yicha kitobni odam o‘qishi kerak, AI ovoz faqat alohida ruxsat bilan. Google Play’ning [avtomatik o‘qish dasturi](https://support.google.com/books/partner/answer/14160094) esa o‘zbek va rus tillarini qo‘llamaydi O‘zbekiston esa dastur ochiq bo‘lgan davlatlar ro‘yxatiga kirmagan. Shuning uchun generatsiyadan oldin kitobni qayerda sotishni hal qiling: o‘z saytingiz, Telegram yoki sun’iy ovozni qabul qiladigan platforma.
 
 ## Misol: 40 000 so‘zli kitob uchun hisob
 

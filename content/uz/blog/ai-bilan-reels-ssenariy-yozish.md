@@ -22,7 +22,7 @@ Javob sifati kirish ma’lumotiga bog‘liq. Quyidagi kartani bir marta to‘ldi
 | Auditoriya | 25–35 yoshli ishlaydigan odam, Chilonzor |
 | Bitta og‘riq | «ishdan keyin vaqtim yo‘q» |
 | Dalil | dars jadvali va sinov darsi |
-| Harakat | izohga emas, ariza formasiga |
+| Harakat | profildagi havolada ariza |
 | Uzunlik | 30 soniya |
 
 Og‘riqni o‘ylab topmang: mijozlarning haqiqiy xabarlari va qo‘ng‘iroqlaridan oling.
@@ -41,7 +41,7 @@ Shartli misol, ingliz tili kursi uchun.
 
 | Soniya | Kadr | Ovoz | Ekrandagi yozuv |
 |---|---|---|---|
-| 0–3 | soatga qarayotgan xodim | «Ishdan 7 da chiqasizmi?» | Kechki guruh |
+| 0–3 | soatga qarayotgan xodim | «Ishdan 6 da chiqasizmi?» | Kechki guruh |
 | 3–10 | o‘qituvchi doska oldida | «Unda ertalabki kurs sizga mos emas. Bizda kechki guruh bor» | 19:00–20:30 [TEKSHIR] |
 | 10–20 | dars jarayoni | «Darsda har kim gapiradi, uy vazifasi qisqa» | Kichik guruh |
 | 20–26 | sinov darsi | «Avval sinov darsiga keling va o‘zingiz ko‘ring» | Sinov darsi |

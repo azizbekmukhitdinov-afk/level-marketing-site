@@ -39,7 +39,7 @@ Geografik nom (masalan, Registon yoki dengiz nomi) tez tushuniladi, lekin boshqa
 
 Turagentlikka murojaat ko‘pincha do‘st tavsiyasidan boshlanadi. Shunday tekshiring:
 
-1. Nomni ovozda ayting va sinovchi Telegramda qidirsin: necha urinishda topadi?
+1. Nomni ovozda ayting va sinovchi Telegram yoki Instagram’da qidirsin: necha urinishda topadi?
 2. «Sayohat», «travel», «tour» qo‘shimchalarisiz nom o‘zi tanib olinadimi?
 3. Username’da raqam va ostki chiziqsiz yozish mumkinmi?
 4. Chipta yoki voucher sarlavhasida jiddiy ko‘rinadimi?

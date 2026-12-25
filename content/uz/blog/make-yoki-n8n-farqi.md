@@ -28,7 +28,7 @@ Farq narx birligi va joylashtirishda. Make har bir modul amali uchun kredit sarf
 
 Make’ning bepul tarifida oyiga 1 000 kredit va 2 ta faol ssenariy, eng qisqa oraliq 15 daqiqa; Core oyiga 9 dollardan boshlanadi ([make.com](https://www.make.com/en/pricing), 2026-yil dekabr holatiga). n8n bulut tariflari [n8n.io/pricing](https://n8n.io/pricing/) sahifasida, o‘z serveringizga o‘rnatish bo‘yicha [hujjatlar](https://docs.n8n.io/hosting/) bor. Self-hosted bepul bo‘lsa ham, server va sozlash pulga tushadi.
 
-Shartli hisob: oyiga 500 ariza, har biriga 4 modul amali — jami 2 000 kredit. Bepul 1 000 yetmaydi, pullik tarif kerak. Server 10 dollar va sozlashga oyiga 2 soat (soati 150 000 so‘m) bo‘lsa, n8n’ni o‘zingizda yuritish taxminan 420 000 so‘mga tushadi (12 058 kurs, [cbu.uz](https://cbu.uz/)).
+Shartli hisob: oyiga 500 ariza, har biriga 4 modul amali — jami 2 000 kredit. Bepul 1 000 yetmaydi, pullik tarif kerak. Server 10 dollar va sozlashga oyiga 2 soat (soati 150 000 so‘m) bo‘lsa, n8n’ni o‘zingizda yuritish taxminan 420 000 so‘mga tushadi (12 058 kurs, [cbu.uz](https://cbu.uz/), 23.12.2026).
 
 ## Misol: lid → CRM ssenariysi
 

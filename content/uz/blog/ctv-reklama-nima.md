@@ -22,11 +22,11 @@ CTV (connected TV) reklama — internetga ulangan televizorda, ya’ni Smart TV,
 | Hisobot | reyting bahosi | platforma statistikasi |
 | Harakat | esda qolish | esda qolish, QR, qidiruv |
 
-CTV’da odam odatda pult bilan tomosha qiladi, shuning uchun reklamani bosib o‘ta olmaydi. Buning o‘rniga u telefonida qidiradi yoki QR kodni skanerlaydi.
+CTV’da odam odatda pult bilan tomosha qiladi, shuning uchun reklamani bosib saytga o‘tishi qiyin. Buning o‘rniga u telefonida qidiradi yoki QR kodni skanerlaydi.
 
 ## Qayerda joylashtiriladi
 
-Google Ads hujjatlariga ko‘ra, TV ekranlari qurilma turi sifatida tanlanishi mumkin: unga Smart TV, o‘yin konsoli va Chromecast kabi qurilmalar kiradi ([Google yordami](https://support.google.com/google-ads/answer/1722028)). Bu imkoniyat Display va Video kampaniyalariga tegishli bo‘lib, joriy interfeysda o‘zgargan bo‘lishi mumkin — kabinetda tekshiring. O‘zbekistonda auditoriyaning katta qismi YouTube’ni televizorda ko‘rishi mumkin, ammo ulushni o‘z kanalingiz yoki kampaniya statistikasidan aniqlang, taxmin qilmang.
+Google Ads hujjatlariga ko‘ra, TV ekranlari qurilma turi sifatida tanlanishi mumkin: unga Smart TV, o‘yin konsoli va Chromecast kabi qurilmalar kiradi ([Google yordami](https://support.google.com/google-ads/answer/1722028)). Bu imkoniyat Display va Video kampaniyalariga tegishli bo‘lib, joriy interfeysda o‘zgargan bo‘lishi mumkin — kabinetda tekshiring. O‘zbekistonda auditoriyaning bir qismi YouTube’ni televizorda ko‘rishi mumkin, ammo ulushni o‘z kanalingiz yoki kampaniya statistikasidan aniqlang, taxmin qilmang.
 
 ## Rolik qanday bo‘lishi kerak
 
@@ -87,7 +87,7 @@ Ko‘rsatkichlar platformaga bog‘liq; bitta uyda bir necha kishi ko‘rishi mu
 | 10–16 s | usta o‘lchov olyapti | “O‘lchov va chizma bepul” |
 | 16–20 s | logotip, QR kod, manzil | brend nomi ovozda |
 
-Matnni ekran chetiga yopishtirmang: televizorda chetlar kesilishi mumkin. QR kod kamida besh soniya tursin va diagonali katta bo‘lsin. Ovoz balandligi efir rolik darajasida bo‘lsin, keskin shovqin zerikarli.
+Matnni ekran chetiga yopishtirmang: televizorda chetlar kesilishi mumkin. QR kod kamida besh soniya tursin va o‘lchami yetarlicha katta bo‘lsin. Ovoz balandligi efir rolik darajasida bo‘lsin, keskin shovqin bezovta qiladi.
 
 ## CTV’ni boshqa kanallar bilan qo‘shish
 

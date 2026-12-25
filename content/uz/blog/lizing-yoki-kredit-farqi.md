@@ -57,7 +57,7 @@ Bu misolda umumiy summa deyarli teng, lekin lizingda boshlang‘ich pul kam keta
 
 ## Level Marketing tajribasi: uskunadan keyin mijoz kerak
 
-Biz uskuna moliyalashtirmaymiz — Level Marketing Toshkentdagi marketing agentligi. Ammo ishlab chiqarish va B2B loyihalarda bir narsa aniq ko‘rinadi: yangi quvvat o‘zi buyurtma olib kelmaydi. Meta reklama kabinetlarimizda B2B va ishlab chiqarish bo‘yicha lid-formadagi ariza o‘rtacha taxminan 1,89 dollar chiqqan; hududlarda 1,33, Toshkentda 2,18 dollar. Bu ariza narxi, sotuv emas.
+Biz uskuna moliyalashtirmaymiz — Level Marketing Toshkentdagi marketing agentligi. Ammo ishlab chiqarish va B2B loyihalarga maslahatimiz bor: yangi quvvat o‘zi buyurtma olib kelmaydi. Meta reklama kabinetlarimizda B2B va ishlab chiqarish bo‘yicha lid-formadagi ariza o‘rtacha taxminan 1,89 dollar chiqqan; hududlarda 1,33, Toshkentda 2,18 dollar. Bu ariza narxi, sotuv emas.
 
 Shu sababli maslahatimiz: oylik to‘lovni hisoblaganda, yangi uskunani to‘ldirish uchun kerakli arizalar sonini ham chiqaring. Oyiga 40 ta buyurtma kerak bo‘lsa va arizaning o‘ntadan bittasi xaridga aylansa, 400 ta ariza rejalang. B2B’da ko‘pincha forma emas, qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Reja tuzishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

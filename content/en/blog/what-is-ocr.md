@@ -43,7 +43,7 @@ Illustrative example: a clerk keys 60 receipts a day at 2 minutes each, which is
 
 ## When you do not need OCR
 
-Not everything should be automated. With ten documents a month, typing them is cheaper, since setup, checking and fees also take time. OCR pays off when many similar papers repeat. First record for a week how many documents are entered and how many minutes each takes, then decide. Often it is better to digitise the source, for example with an online form instead of a paper one.
+Not everything should be automated. With ten documents a month, typing them is cheaper, since setup and checking take time and the service costs money. OCR pays off when many similar papers repeat. First record for a week how many documents are entered and how many minutes each takes, then decide. Often it is better to digitise the source, for example with an online form instead of a paper one.
 
 ## From Level Marketing's experience: from paper to CRM
 

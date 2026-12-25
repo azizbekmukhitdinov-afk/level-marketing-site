@@ -25,13 +25,13 @@ The difference lies mostly in sources and working style. ChatGPT lets you keep p
 
 ## How much do they cost
 
-Both have a free level, and paid plans are billed in US dollars. As of December 2026, [chatgpt.com/pricing](https://chatgpt.com/pricing) lists Free, Go at 8 dollars and Plus at 20 dollars a month, while [grok.com/pricing](https://grok.com/pricing) shows Free, Plus at 8, Premium at 30, plus Super and Ultra. The final amount depends on country, taxes and payment method, so check the figure in your own account.
+Both have a free level, and paid plans are billed in US dollars. As of December 2026, [chatgpt.com/pricing](https://chatgpt.com/pricing) lists Free, Go (5 dollars on the page opened from Tashkent) and Plus at 20 dollars a month, while [grok.com/pricing](https://grok.com/pricing) shows Free, Plus at 8, Premium at 30, plus Super and Ultra. The final amount depends on country, taxes and payment method, so check the figure in your own account.
 
 Illustrative example: at 12,058 soums per dollar ([cbu.uz](https://cbu.uz/), 23 December), a 20 dollar plan is about 241,000 soums a month and a 30 dollar plan about 362,000 soums.
 
 ## From Level Marketing's experience: name the task before the tool
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind us. We transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical lesson: what matters is not who drafted a line but how it performed with the audience.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists and over 50 projects behind us. We transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our practical advice: what matters is not who drafted a line but how it performed with the audience.
 
 Our advice is to give both bots the same job, for example five openings for one product's ad, pick the two best and test them in real advertising. Judge by the number and quality of enquiries, not by how clever the answer sounds. Lead cost depends heavily on niche: across our ad accounts it averages about $1.59 in education and $0.49 in clinics. If you would like a second pair of eyes on your ads, [request a free audit](/en/request/).
 

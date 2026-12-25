@@ -122,6 +122,8 @@ Keyingi yig‘ilish oldidan jadvalning holat ustunini yangilang: «bajarildi», 
 
 Har bir masalaga oldindan daqiqa ajrating va uni kun tartibi yoniga yozing. Mavzuga aloqasi yo‘q savol chiqsa, uni «keyin ko‘riladi» ro‘yxatiga qo‘shib, muhokamaga qayting. Qaror qabul qilish uchun kerakli raqam yo‘q bo‘lsa, bahslashmang: kim, qachon olib kelishini vazifa sifatida yozing. Yig‘ilishga qarori yo‘q odamlarni chaqirmang, ularga bayonnomani yuborish kifoya.
 
+Jadvaldagi vazifalar [SMART maqsad](/blog/smart-maqsad/) shaklida yozilsa, tekshirish osonlashadi.
+
 ## Savol-javob
 
 ### Bayonnoma majburiymi?

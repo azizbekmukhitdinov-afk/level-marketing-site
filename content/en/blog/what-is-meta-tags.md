@@ -1,6 +1,6 @@
 ---
-title: What is meta tags? Types, a code sample and SEO role
-description: What is meta tags: lines in a page's code that give search engines and browsers information. Main types, a code sample to copy, SEO value and how to check.
+title: What are meta tags? Types, a code sample and SEO role
+description: What are meta tags: lines in a page's code that give search engines and browsers information. Main types, a code sample to copy, SEO value and how to check.
 date: 2026-12-25
 slug: what-is-meta-tags
 type: article

@@ -10,7 +10,7 @@ rubric: sotuv
 cohort: biz
 ---
 
-Onlayn kurs sotish — bu aniq odamga aniq natija va’da qilib emas, natijaga olib boradigan yo‘lni ko‘rsatib sotishdir. Tartib shunday: talabni tekshirish, kurs taklifini yozish, bepul birinchi qadam berish, sotuv kunini tashkil qilish va o‘quvchi natijasini kuzatish. Auditoriya bo‘lmasa, avval uni yig‘ish kerak.
+Onlayn kurs sotish — bu natija va’da qilish emas, aniq odamga kerakli natijaga olib boradigan yo‘lni ko‘rsatishdir. Tartib shunday: talabni tekshirish, kurs taklifini yozish, bepul birinchi qadam berish, sotuv kunini tashkil qilish va o‘quvchi natijasini kuzatish. Auditoriya bo‘lmasa, avval uni yig‘ish kerak.
 
 ## Kursni yozishdan oldin talabni tekshiring
 
@@ -63,7 +63,7 @@ Kurs voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 
 ## Sotuv hisobi: shartli misol
 
-$200 reklama sarflandi, ariza $2 dan 100 kishi ro‘yxatdan o‘tdi. Jonli darsga 40 kishi keldi (40%), ulardan 6 kishi 790 000 so‘mlik paketni oldi: tushum 4 740 000 so‘m. Reklama taxminan 2 421 000 so‘m, demak qolgan summa dars o‘tish, platforma va soliqqa ketadi. Har bosqich ulushini o‘z ma’lumotingiz bilan almashtiring.
+$200 reklama sarflandi, ariza $2 dan 100 kishi ro‘yxatdan o‘tdi. Jonli darsga 40 kishi keldi (40%), ulardan 6 kishi 790 000 so‘mlik paketni oldi: tushum 4 740 000 so‘m. Reklama taxminan 2 421 000 so‘m, demak qolgan summa darsni o‘tkazish, platforma va soliqqa ketadi. Har bosqich ulushini o‘z ma’lumotingiz bilan almashtiring.
 
 ## Ko‘p uchraydigan xatolar
 
@@ -85,7 +85,7 @@ Sotuv darsi 40–60 daqiqadan oshmasin. Avval muammoni mijoz tili bilan ayting, 
 
 | Qism | Vaqt | Maqsad |
 |---|---|---|
-| Kirish va va’da emas, mavzu | 5 daqiqa | diqqat |
+| Kirish va mavzu | 5 daqiqa | diqqat |
 | Amaliy mashq | 25 daqiqa | foyda |
 | Kurs haqida | 10 daqiqa | taklif |
 | Savol-javob | 15 daqiqa | shubhani yo‘qotish |

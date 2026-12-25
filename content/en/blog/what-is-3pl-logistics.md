@@ -50,7 +50,7 @@ Here 3PL saves 1,800,000 UZS a month. At 900 orders the fee rises to 12,600,000 
 
 ## From Level Marketing's experience: advertising and delivery are one chain
 
-Level Marketing, a Tashkent agency, has more than 25 specialists and over 50 projects in its portfolio. When we set up advertising we see that if enquiries grow and warehouse and delivery are not ready, money is wasted.
+Level Marketing, a Tashkent agency, has more than 25 specialists and over 50 projects in its portfolio. Check the warehouse and delivery before setting up advertising: if enquiries grow and they are not ready, money is wasted.
 
 For electronics and tool stores the average lead in our accounts costs 0.39 dollars, so orders can pile up quickly. That is an advertising figure, not sales. We advise agreeing a daily order ceiling with the operator or warehouse before a promotion and fitting the budget to it. Otherwise late parcels appear in reviews and make the next campaign more expensive. Reply to enquiries within 30 minutes.
 

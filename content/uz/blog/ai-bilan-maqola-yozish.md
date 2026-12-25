@@ -99,7 +99,7 @@ Xatolarning ko‘pi prompt yomonligidan emas, tekshiruvsiz shoshilishdan chiqadi
 | Kalit so‘zni har gapga tiqish | o‘qish qiyin | tabiiy tilda yozish |
 | Sana qo‘ymaslik | eskirgan ma’lumot sezilmaydi | yangilangan sanani ko‘rsatish |
 
-Nashrdan bir necha hafta o‘tgach, maqolaga qaysi so‘rovlar bilan kirishayotganini ko‘ring va javobsiz qolgan savolni alohida bo‘lim qilib qo‘shing. Bunda ham AI yordam beradi: unga o‘quvchilar savollarini bering va matndagi bo‘shliqlarni toptiring.
+Nashrdan bir necha hafta o‘tgach, o‘quvchilar maqolaga qaysi so‘rovlar orqali kirayotganini ko‘ring va javobsiz qolgan savolni alohida bo‘lim qilib qo‘shing. Bunda ham AI yordam beradi: unga o‘quvchilar savollarini bering va matndagi bo‘shliqlarni toptiring.
 
 ## Savol-javob
 

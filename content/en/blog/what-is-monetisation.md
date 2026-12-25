@@ -33,7 +33,7 @@ Rules change often, so check official pages. As of December 2026:
 
 - **YouTube Partner Programme (YPP):** 1,000 subscribers plus 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days ([YouTube Help](https://support.google.com/youtube/answer/72851)). The terms are being updated from 1 February 2027, so read the page.
 - **Countries:** Uzbekistan is not on the [list of locations where YPP is available](https://support.google.com/youtube/answer/7101720). Do not plan on YouTube ad revenue from Uzbekistan.
-- **Telegram:** owners of public channels with at least 1,000 subscribers can receive 50% of ad revenue from their channel, paid in Toncoin ([Telegram blog](https://telegram.org/blog/monetization-for-channels)). Check the current rules on crypto assets first.
+- **Telegram:** owners of public channels with at least 1,000 subscribers can receive 50% of ad revenue from their channel, paid in the TON blockchain’s cryptocurrency (called Toncoin in the 2024 announcement, renamed Gram in 2026) ([Telegram blog](https://telegram.org/blog/monetization-for-channels)). Check the current rules on crypto assets first.
 - **Instagram:** monetisation tools open country by country, so look at what your professional dashboard offers.
 
 ## From Level Marketing's experience: enquiries from content are monetisation too

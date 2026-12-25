@@ -65,7 +65,7 @@ The same logic works in a shop. A buyer says a 9,000,000 soum fridge is too expe
 
 ## From Level Marketing's experience: a cheaper first step
 
-Level Marketing is a marketing agency in Tashkent that has managed over $600,000 of ad budgets in Meta ad accounts. Two observations from our accounts sit close to the idea of downselling, and both concern leads from ads. In education, a free first step such as a trial lesson or master class makes leads several times cheaper. For electronics and tool stores, adding instalments brought the lead cost down to $0.16–0.47, while the average for that niche across our accounts is $0.39.
+Level Marketing is a marketing agency in Tashkent that has managed over $600,000 of ad budgets in Meta ad accounts. Two observations from our accounts sit close to the idea of downselling, and both concern leads from ads. In education, a free first step such as a trial lesson or master class makes leads several times cheaper. For electronics and tool stores, with an instalment offer the lead cost was $0.16–0.47, while the average for that niche across our accounts is $0.39.
 
 These are lead costs, not sales or profit. Still, the practical lesson holds: instead of the single path "pay a large sum now", give people a smaller entry point and test it in your ads. See the [iComfort case](/en/blog/case-icomfort/) about an electronics store. To review your offer ladder together, request a [free audit](/en/request/).
 

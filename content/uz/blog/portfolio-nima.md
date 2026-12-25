@@ -56,7 +56,7 @@ Ko‘chirib oladigan qolip: «Loyiha — … Vazifa — … Men nima qildim — 
 
 ## Level Marketing tajribasi: ish so‘zdan ko‘ra ko‘proq gapiradi
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil davomida 50 dan ortiq loyiha bajarganmiz va 30 dan ortiq brend bizga ishongan. Portfoliomizda ta’lim (25 dan ortiq loyiha), tibbiyot (15 dan ortiq), mebel va interyer (20 dan ortiq) kabi yo‘nalishlar bor. Amaliy kuzatuvimiz shu: mijoz umumiy ro‘yxatdan ko‘ra o‘z sohasiga o‘xshash ishni ko‘rishni xohlaydi. Shuning uchun ishlaringizni sanasiga qarab emas, mijoz sohasiga qarab guruhlang.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil davomida 50 dan ortiq loyiha bajarganmiz va 30 dan ortiq brend bizga ishongan. Portfoliomizda ta’lim (25 dan ortiq loyiha), tibbiyot (15 dan ortiq), mebel va interyer (20 dan ortiq) kabi yo‘nalishlar bor. Maslahatimiz: mijozga umumiy ro‘yxat emas, uning sohasiga o‘xshash ishni ko‘rsating. Shuning uchun ishlaringizni sanasiga qarab emas, mijoz sohasiga qarab guruhlang.
 
 Ekspertlar uchun misol sifatida [shaxsiy brend keyslarimizni](/blog/keys-shaxsiy-brend/) ko‘ring: unda har bir ish vaziyat va yechim orqali ko‘rsatiladi. Yana bir qoida: mijoz ruxsatisiz nomi, hisoboti yoki sotuv raqamini e’lon qilmang. Ishlaringiz to‘plangan-u, mijoz kelmayotgan bo‘lsa, [bepul auditga yoziling](/ariza/).
 

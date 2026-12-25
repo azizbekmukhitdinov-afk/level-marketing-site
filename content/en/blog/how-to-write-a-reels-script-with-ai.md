@@ -41,7 +41,7 @@ An illustrative example for an English course in Tashkent.
 
 | Seconds | Shot | Voice | On screen |
 |---|---|---|---|
-| 0–3 | employee checks the time | "Do you finish work at seven?" | Evening group |
+| 0–3 | employee checks the time | "Do you finish work at six?" | Evening group |
 | 3–10 | teacher at the board | "Then a morning course won't work. We run an evening group" | 19:00–20:30 [CHECK] |
 | 10–20 | lesson in progress | "Everyone speaks, and homework is short" | Small group |
 | 20–26 | trial lesson | "Come to a trial lesson first" | Trial lesson |

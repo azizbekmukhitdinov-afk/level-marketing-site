@@ -18,12 +18,12 @@ Jarayon to‘rt bosqichdan iborat. Avval dastur tasvirda yuz borligini topadi. K
 
 Chegara qat’iy qo‘yilsa, haqiqiy egasini rad etish ko‘payadi; yumshoq qo‘yilsa, begona odamni o‘tkazib yuborish xavfi ortadi. Shu sababli sozlamani vazifaga qarab tanlashadi.
 
-## Turlari: tasdiqlash va aniqlash
+## Turlari: tasdiqlash va identifikatsiya
 
 | Turi | Savol | Misol | Xavf darajasi |
 |---|---|---|---|
 | Tasdiqlash (1:1) | Siz shu odammisiz? | telefon, bank ilovasi, onlayn identifikatsiya | o‘rtacha |
-| Aniqlash (1:N) | Bu kim? | ro‘yxatdagilarni qidirish | yuqori |
+| Identifikatsiya (1:N) | Bu kim? | ro‘yxatdagilarni qidirish | yuqori |
 | Tahlil | Yuzda nima bor? | yosh yoki kayfiyatni taxmin qilish | xato ko‘p bo‘lishi mumkin |
 
 O‘zbekistonda masofadan shaxsni tasdiqlash uchun [MyID tizimi](/blog/myid-biznes-uchun/) qo‘llanadi — u haqida alohida maqolamizda yozganmiz.
@@ -38,7 +38,7 @@ Kameralar arzonlashdi, telefonlarda yuz bilan ochish odatiy holga aylandi, onlay
 
 ## Level Marketing tajribasi: texnologiyadan oldin ishonch
 
-Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bilan ishonchli hamkorlik qilamiz. Ko‘rganimiz shuki, mijoz ma’lumotini kim va nima uchun olayotgani aniq yozilgan bo‘lsa, odam formani tinchroq to‘ldiradi. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, asosiy qismi lid-formali reklama — ya’ni odamdan ism va telefon so‘raydigan reklama.
+Biz Toshkentdagi 3 yillik marketing agentligimiz, jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bilan ishonchli hamkorlik qilamiz. Mijoz ma’lumotini kim va nima uchun olayotganini aniq yozing, shunda odam formani tinchroq to‘ldirishi mumkin. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, asosiy qismi lid-formali reklama — ya’ni odamdan ism va telefon so‘raydigan reklama.
 
 Maslahatimiz: yuz yoki boshqa sezgir ma’lumot so‘rasangiz, shaklning o‘zida maqsad, saqlash muddati va rad etish yo‘lini yozing hamda yuzsiz muqobil taklif qiling. Ariza qabul qilish tartibingizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 
@@ -97,9 +97,9 @@ Xodim roziligi, maqsad va himoya choralari bo‘lishi kerak. Qonun talabini teks
 
 Oddiy tizimlarda xavf bor. Tiriklik tekshiruvi buni qiyinlashtiradi, ammo to‘liq kafolat bermaydi.
 
-### Yuzni tanish va yuzni aniqlash bir xilmi?
+### Yuzni tanish va yuzni topish (detektsiya) bir xilmi?
 
-Yo‘q. Aniqlash (detektsiya) faqat yuz borligini topadi, tanish esa kimligini solishtiradi.
+Yo‘q. Detektsiya faqat yuz borligini topadi, tanish esa kimligini solishtiradi.
 
 ## Xulosa
 

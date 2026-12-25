@@ -62,7 +62,7 @@ Mehnat kodeksi mehnat sohasida jins, yosh, millat, til, din va ish sifatiga aloq
 
 ## Level Marketing tajribasi: e’lon ham reklama kabi o‘lchanadi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, jamoamizda 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika yo‘nalishlarida. Reklamada ko‘rganimiz vakansiyaga ham tegishli: odam birinchi satrdan «bu menga» deb bilmasa, qolganini o‘qimaydi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, jamoamizda 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika yo‘nalishlarida. Reklama matniga oid maslahat vakansiyaga ham tegishli: odam birinchi satrdan «bu menga» deb bilmasa, qolganini o‘qimaydi.
 
 Sotuv vakansiyasini yozayotganda ishning real talabini kiriting. Biz o‘z jarayonimizda lidga 30 daqiqa ichida javob berishga amal qilamiz, va menejer e’lonida bunday me’yor bo‘lsa, nomzod nimaga rozi bo‘layotganini biladi. Bizda mutaxassis bonusi mijoz xizmatni davom ettirishiga bog‘langan: bonusni nimaga bog‘lashingizni e’londa aniq yozsangiz, suhbatda bahs kamayadi.
 
@@ -95,6 +95,8 @@ Har safar bitta narsani o‘zgartiring va bir necha kun natijani kuzating, aks h
 ## E’londan oldin 4 ta savol
 
 Matn yozishdan oldin rahbar bilan quyidagilarni kelishib oling: bu odam birinchi oyda qanday natija berishi kerak; kimga bo‘ysunadi va ishni kimdan qabul qiladi; maosh uchun ajratilgan yuqori chegara qancha; qaysi talabdan voz kechish mumkin. Javoblar yozib qo‘yilsa, e’lon ham, suhbat ham bir xil mezonga tayanadi va nomzodga har kim har xil va’da bermaydi.
+
+Xodim ishga olingach, vazifalarni [lavozim yo‘riqnomasi](/blog/lavozim-yoriqnomasi/)da mustahkamlang.
 
 ## Savol-javob
 

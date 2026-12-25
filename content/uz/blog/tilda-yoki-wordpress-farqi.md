@@ -28,7 +28,7 @@ Tilda’da hosting va yangilashlarni servis o‘zi bajaradi, WordPress’da esa 
 
 WordPress dasturining o‘zi bepul va [GPL litsenziyasi](https://wordpress.org/about/license/) bilan tarqatiladi, lekin hosting, domen, pullik mavzu va plaginlar alohida to‘lanadi. Tilda’da bepul tarif bor: rasmiy [javobiga](https://tilda.cc/ru/answers/a/free-website/) ko‘ra bitta sayt va 50 sahifagacha. Pullik tariflarni [tilda.cc/pricing](https://tilda.cc/pricing/) sahifasidan ko‘ring — ular to‘lov davriga qarab farq qiladi.
 
-Shartli hisob: Tilda’da yillik to‘lov oyiga 10 dollar bo‘lsa, 12 oyda 120 dollar, 12 058 so‘mlik kursda ([cbu.uz](https://cbu.uz/)) taxminan 1 450 000 so‘m. WordPress’da hosting 5 dollar va yangilashga oyiga 1 soat dasturchi (shartli 150 000 so‘m) qo‘shilsa, yiliga taxminan 2 500 000 so‘m chiqadi. Raqamlar misol uchun, o‘z takliflaringizni qo‘ying.
+Shartli hisob: Tilda’da yillik to‘lov oyiga 10 dollar bo‘lsa, 12 oyda 120 dollar, 12 058 so‘mlik kursda ([cbu.uz](https://cbu.uz/), 23.12.2026) taxminan 1 450 000 so‘m. WordPress’da hosting 5 dollar va yangilashga oyiga 1 soat dasturchi (shartli 150 000 so‘m) qo‘shilsa, yiliga taxminan 2 500 000 so‘m chiqadi. Raqamlar misol uchun, o‘z takliflaringizni qo‘ying.
 
 ## Qidiruv (SEO) bo‘yicha farqi
 

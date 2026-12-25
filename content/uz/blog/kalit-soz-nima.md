@@ -59,7 +59,7 @@ Quyida konditsioner sotadigan do‘konning shartli misoli. O‘zbekistonda bir n
 | Ibora | Til | Niyat | Harakat |
 |---|---|---|---|
 | konditsioner narxi | uz | sotib olish | reklama + katalog |
-| konditsioner narxining ruscha yozilishi | ru | sotib olish | rus tilidagi sahifa |
+| sena konditsionera (ruscha) | ru | sotib olish | rus tilidagi sahifa |
 | konditsioner qanday tozalanadi | uz | bilish | blog maqolasi |
 | konditsioner ta’miri bepul | uz | boshqa xizmat | minus so‘z |
 

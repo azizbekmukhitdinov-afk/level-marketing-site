@@ -47,7 +47,7 @@ The username is the address in your link; the name field is the bold line in the
 
 ## From Level Marketing's experience: ad viewers search later
 
-Our Tashkent agency is three years old and more than 30 brands trust us. We see that a person does not always write right after seeing an ad; some look the name up later. A complicated username sends that customer to someone else's page.
+Our Tashkent agency is three years old and more than 30 brands trust us. A person does not always write right after seeing an ad; some may look the name up later. A complicated username sends that customer to someone else's page.
 
 Our tip: once you have a candidate, say it to three people and ask them to type it. If even one gets it wrong, change it. Take the same name for your Telegram channel and write it the same way on packaging, cards and the end of videos. Then answer enquiries within 30 minutes, because a neat username cannot make up for silence. We can review your profile together in a [free audit](/en/request/).
 

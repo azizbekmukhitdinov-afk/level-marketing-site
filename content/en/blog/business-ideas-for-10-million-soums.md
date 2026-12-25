@@ -51,7 +51,7 @@ Do not take on electrics, gas or work at height without qualification. Agree in 
 
 ## From Level Marketing's experience: starting ads on a small budget
 
-We are Level Marketing, three years in Tashkent with more than 25 specialists. In our accounts, for electronics and tool stores offering instalments, the lead price fell to $0.16–0.47 against a group average of $0.39. In education a free first step makes leads several times cheaper. These are enquiry costs, not sales results.
+We are Level Marketing, three years in Tashkent with more than 25 specialists. In our accounts, for electronics and tool stores offering instalments, the lead price was $0.16–0.47 against a group average of $0.39. In education a free first step makes leads several times cheaper. These are enquiry costs, not sales results.
 
 The lesson for a 10-million business: strengthen the offer before advertising with a free consultation, trial order, delivery or a clear guarantee. Offer instalments only through an official partner and after understanding the terms. Then run a small test and answer leads within 30 minutes. You can go through your numbers in a [free audit](/en/request/).
 

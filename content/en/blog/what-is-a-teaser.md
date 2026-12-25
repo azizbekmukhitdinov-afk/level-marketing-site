@@ -68,7 +68,7 @@ Sample lines: “Friday, 6 pm. Your lunch changes”, “We are opening a branch
 
 ## Measuring the result
 
-Track views, saves, guesses in comments, profile visits and reminder taps. On announcement day, count how many of those people bought or left an enquiry. Put the dates into a [Instagram content plan](/en/blog/instagram-content-plan/) and keep the date in your Stories highlights.
+Track views, saves, guesses in comments, profile visits and reminder taps. On announcement day, count how many of those people bought or left an enquiry. Put the dates into an [Instagram content plan](/en/blog/instagram-content-plan/) and keep the date in your Stories highlights.
 
 ## Adapting a teaser to each channel
 

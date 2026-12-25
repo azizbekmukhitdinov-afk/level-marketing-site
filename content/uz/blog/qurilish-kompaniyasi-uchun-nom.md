@@ -30,7 +30,7 @@ Quyidagilar taqlid uchun emas, o‘ylashni boshlash uchun.
 - **Mustahkamlik:** Poydevor, Tayanch, Ustun, Mahkam G‘isht, Qoya, Sinov Devor, Asosiy Qatlam, Sarhad.
 - **Aniqlik:** Aniq O‘lchov, Shoqul, Sath, To‘g‘ri Burchak, Chizma, Reja va Muddat, Nuqta Loyiha, Millimetr.
 - **Uy va makon:** Manzil, Koshona, Yorug‘ Peshayvon, Bunyod Makon, Darcha, Tom Ostida, Xonadon Quruvchi, Oltin Zina.
-- **Harakat:** Qad Rostlash, Bunyodkor Qo‘l, Ko‘tarildi, Yuksaliq Loyiha, Bosqichma, Kran 24, Sahro Quruvchi, Ertangi Shahar.
+- **Harakat:** Qad Rostlash, Bunyodkor Qo‘l, Ko‘tarildi, Yuksalish Loyiha, Bosqichma, Kran 24, Sahro Quruvchi, Ertangi Shahar.
 - **Qisqa brend:** Ark, Kubik, Gumbaz, Ravoq, Toq, Sinch, Minora, Peshtoq.
 
 Me’morchilik atamalari (ravoq, peshtoq, sinch) mahalliy ohang beradi va ko‘pchilikka tushunarli. Lekin «Gumbaz» kabi so‘zlar boshqa sohalarda ham ko‘p uchraydi.

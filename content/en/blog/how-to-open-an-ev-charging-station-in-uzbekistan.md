@@ -48,7 +48,7 @@ If equipment and connection cost 150,000,000 soums (illustrative), the first cas
 
 Level Marketing is a marketing agency in Tashkent: three years in business, more than 25 specialists and over 600,000 dollars of ad budgets managed. We have no data on charging stations, so we quote no lead cost and advise from general marketing logic.
 
-Drivers tend to look for a charger on a map rather than in an advert, so the first task is an accurate address, connector type, power, price and opening hours. Then turn waiting into a purchase through a joint offer with a nearby café or shop. For video we usually use short Reels, where the entrance and plugging in are clear within seconds. Answer fault reports quickly; our lead reply target is 30 minutes, and a driver on site should see a phone number at once. Our [AutoRobot case](/en/blog/case-autorobot/) is an example of organic content for a motoring audience.
+Drivers tend to look for a charger on a map rather than in an advert, so the first task is an accurate address, connector type, power, price and opening hours. Then turn waiting into a purchase through a joint offer with a nearby café or shop. For video we suggest short Reels that make the entrance and plugging in clear within seconds. Answer fault reports quickly; our lead reply target is 30 minutes, and a driver on site should see a phone number at once. Our [AutoRobot case](/en/blog/case-autorobot/) is an example of organic content for a motoring audience.
 
 We can discuss a launch plan in a [free audit](/en/request/).
 

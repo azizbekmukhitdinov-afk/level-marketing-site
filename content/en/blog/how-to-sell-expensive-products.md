@@ -99,9 +99,8 @@ Keep it short and precise: the period, what is included and excluded, how to get
 
 ## Typical mistakes
 
-Starting with price before knowing the task, listing features instead of benefits, offering a discount at once, pushing a fake deadline and forgetting the customer after the first talk.
+Starting with price before knowing the task, listing features instead of benefits, offering a discount at once, pushing a fake deadline and forgetting the customer after the first talk. Check which of these you do and fix them one at a time.
 
-Revisit the list once a month with your seller.
 
 ## Questions and answers
 

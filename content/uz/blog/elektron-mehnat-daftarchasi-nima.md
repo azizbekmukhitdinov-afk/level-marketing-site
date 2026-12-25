@@ -48,7 +48,7 @@ Ishga kirganda shartnoma tizimda ro‘yxatga olinganini so‘rang. Ko‘chirmani
 
 Level Marketing — Toshkentdagi agentlik; jamoamizda 25 dan ortiq mutaxassis ishlaydi: targetolog, SMM, video va tahlil bo‘yicha. Kichik jamoa kengayganda ko‘p tadbirkor kadr hujjatini oxirga qoldiradi, keyin esa bahs chiqadi.
 
-Bizning maslahatimiz: har bir yangi xodimga birinchi kuni bitta paket bering — shartnoma, lavozim yo‘riqnomasi, mas’uliyat va hisobot muddati. Marketing lavozimlarida bu ayniqsa muhim, chunki natija raqam bilan o‘lchanadi: o‘zimizda ijara emas, mijoz uzaytirishiga bog‘liq bonus tartibi bor. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Bizning maslahatimiz: har bir yangi xodimga birinchi kuni bitta paket bering — shartnoma, lavozim yo‘riqnomasi, mas’uliyat va hisobot muddati. Marketing lavozimlarida bu ayniqsa muhim, chunki natija raqam bilan o‘lchanadi: o‘zimizda mutaxassislarning bonusi mijoz hamkorlikni uzaytirishiga bog‘liq. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Jamoani kengaytirishdan oldin vazifalar ro‘yxatini yozib chiqish ham foydali: kim nimaga javob berishi aniq bo‘lsa, lavozim nomi shartnoma va tizimdagi yozuvda bir xil bo‘ladi.
 
@@ -86,7 +86,7 @@ Javoblardan biri noaniq bo‘lsa, shu haftada tekshiring — kechiktirilgan tuza
 ## Savol-javob
 
 ### Qog‘oz daftarcha kerakmi?
-Kodeks amaldagi tahririda qog‘oz daftarchani yuritish majburiyati ham ko‘rsatilgan. Yangi tartibni lex.uz va mehnat organidan aniqlang.
+Kodeksning amaldagi tahririda qog‘oz daftarchani yuritish majburiyati ham ko‘rsatilgan. Yangi tartibni lex.uz va mehnat organidan aniqlang.
 
 ### Frilanserga daftarcha yuritiladimi?
 Mehnat shartnomasi tuzilmagan bo‘lsa, bu mehnat munosabatlari emas. Holatni yurist bilan baholang.

@@ -24,7 +24,7 @@ Tamoyillar qaror qabul qilishda tayanch bo‘ladi. Kichik biznes uchun beshtasi 
 
 - **Odam javob beradi.** AI taklif qiladi, qarorni xodim tasdiqlaydi.
 - **Ochiqlik.** Mijoz bot bilan gaplashayotganini biladi.
-- **Ma’lumot himoyasi.** Shaxsiy va tijorat siri tashqi xizmatga bo‘yicha qoidasiz kiritilmaydi.
+- **Ma’lumot himoyasi.** Shaxsiy va tijorat siri tashqi xizmatga qoidasiz kiritilmaydi.
 - **Adolat.** Ishga olish, kredit yoki narx kabi qarorlarda AI xulosasi alohida tekshiriladi.
 - **Tushuntirish.** Nega shunday javob berilganini kimdir izohlay olishi kerak.
 

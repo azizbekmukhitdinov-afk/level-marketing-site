@@ -28,7 +28,7 @@ Trello bitta aniq usul — kanban — bilan ishlaydi: ustunlar bosqich, kartochk
 
 2026-yil dekabr holatiga [trello.com/pricing](https://trello.com/pricing) bo‘yicha bepul tarifda har bir ish maydonida 10 tagacha doska va 10 tagacha hamkor bo‘lishi mumkin; Standard yillik to‘lovda oyiga 5 dollar. [notion.com/pricing](https://www.notion.com/pricing) sahifasida bepul tarif, Plus 10 dollar va Business 20 dollar ko‘rsatilgan (foydalanuvchi boshiga). Narx to‘lov davriga bog‘liq, shuning uchun to‘lovdan oldin sahifani qayta tekshiring.
 
-Shartli hisob: 6 kishilik jamoa Trello Standard uchun 6 × 5 = 30 dollar, Notion Plus uchun 60 dollar to‘laydi. 12 058 kursda ([cbu.uz](https://cbu.uz/)) bu oyiga taxminan 362 000 va 723 000 so‘m.
+Shartli hisob: 6 kishilik jamoa Trello Standard uchun 6 × 5 = 30 dollar, Notion Plus uchun 60 dollar to‘laydi. 12 058 kursda ([cbu.uz](https://cbu.uz/), 23.12.2026) bu oyiga taxminan 362 000 va 723 000 so‘m.
 
 ## Misol: SMM jamoasining doskasi
 

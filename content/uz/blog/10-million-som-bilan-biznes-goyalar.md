@@ -51,7 +51,7 @@ Elektr, gaz va balandlikdagi ishlarni malakasiz bajarmang. Mijoz buyumiga zarar 
 
 ## Level Marketing tajribasi: kichik pulda reklama qanday boshlanadi
 
-Biz Level Marketing agentligimiz: Toshkentda 3 yil, 25 dan ortiq mutaxassis. Reklama kabinetlarimizdagi kuzatuvga ko‘ra elektronika va asbob do‘konlarida bo‘lib to‘lash taklifi bo‘lganda lid narxi $0,16–0,47 gacha pasaygan; shu guruhdagi umumiy o‘rtacha $0,39. Ta’limda esa bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu reklama murojaatlari narxi, sotuv natijasi emas.
+Biz — Level Marketing agentligi: Toshkentda 3 yil, 25 dan ortiq mutaxassis. Reklama kabinetlarimizdagi kuzatuvga ko‘ra elektronika va asbob do‘konlarida bo‘lib to‘lash taklifi bo‘lganda lid narxi $0,16–0,47 bo‘lgan; shu guruhdagi umumiy o‘rtacha $0,39. Ta’limda esa bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Bu reklama murojaatlari narxi, sotuv natijasi emas.
 
 10 million so‘mlik biznes uchun xulosa: reklamadan oldin taklifni kuchaytiring — bepul konsultatsiya, sinov, yetkazib berish yoki aniq kafolat. Bo‘lib to‘lash xizmatini faqat rasmiy hamkor orqali va shartlarni tushunib taklif qiling. So‘ng kichik sinov o‘tkazib, murojaatlarga 30 daqiqada javob bering. Raqamlaringizni ko‘rib chiqishni istasangiz, [bepul audit](/ariza/) so‘rang.
 

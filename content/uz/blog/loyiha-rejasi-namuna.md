@@ -101,6 +101,8 @@ Shundan keyin reja yangilanadi va jamoaga bir xil versiya yuboriladi. Bu yondash
 
 Loyiha tugagach, bir soatlik uchrashuv qiling: qaysi muddat to‘g‘ri chiqdi, qaysi xarajat ko‘zdan qochdi, keyingi safar nimani boshqacha qilamiz. Javoblarni reja faylining oxiriga yozing. Keyingi loyiha shu fayldan nusxa olib boshlanadi va baholashlar har safar aniqroq bo‘ladi. Topshirilgan hujjatlar, parollar o‘rniga kirish huquqlari va mas’ul shaxslar ro‘yxatini ham shu yerda qayd eting.
 
+Butun jamoaning ustuvor yo‘nalishlari alohida loyihalardan yuqorida [OKR](/blog/okr-asoslari/) orqali belgilanadi.
+
 ## Savol-javob
 
 ### Loyiha rejasi necha sahifa bo‘ladi?

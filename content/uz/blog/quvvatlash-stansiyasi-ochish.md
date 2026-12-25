@@ -48,7 +48,7 @@ Uskuna va ulanishga 150 000 000 so‘m ketsa (shartli), birinchi holatda pul ama
 
 Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 600 000 dollardan ko‘p boshqarilgan reklama byudjeti. Zaryad stansiyalari bo‘yicha reklama statistikamiz yo‘q, shuning uchun lid narxi aytmaymiz va umumiy marketing mantig‘idan maslahat beramiz.
 
-Haydovchi stansiyani reklamadan ko‘ra xaritadan qidiradi: manzil, ulagich turi, quvvat, narx va ish vaqti to‘g‘ri ko‘rsatilishi birinchi vazifa. Keyin kutish vaqtini sotuvga aylantiring: yaqindagi kafe yoki do‘kon bilan birga taklif qiling. Video kerak bo‘lsa, biz odatda qisqa Reels formatidan foydalanamiz — kirish yo‘li va ulash jarayoni bir necha soniyada ko‘rinsin. Nosozlik haqida yozganlarga tez javob bering: bizning ariza bo‘yicha me’yorimiz 30 daqiqa, yo‘lda qolgan haydovchiga esa telefon raqami darhol ko‘rinishi kerak. Avto auditoriyasiga organik kontent misoli [AutoRobot keysida](/blog/keys-autorobot/).
+Haydovchi stansiyani reklamadan ko‘ra xaritadan qidiradi: manzil, ulagich turi, quvvat, narx va ish vaqti to‘g‘ri ko‘rsatilishi birinchi vazifa. Keyin kutish vaqtini sotuvga aylantiring: yaqindagi kafe yoki do‘kon bilan birga taklif qiling. Video kerak bo‘lsa, qisqa Reels formatini maslahat beramiz — kirish yo‘li va ulash jarayoni bir necha soniyada ko‘rinsin. Nosozlik haqida yozganlarga tez javob bering: bizning ariza bo‘yicha me’yorimiz 30 daqiqa, yo‘lda qolgan haydovchiga esa telefon raqami darhol ko‘rinishi kerak. Avto auditoriyasiga organik kontent misoli [AutoRobot keysida](/blog/keys-autorobot/).
 
 Ishga tushirish rejasini [bepul auditda](/ariza/) muhokama qilishimiz mumkin.
 

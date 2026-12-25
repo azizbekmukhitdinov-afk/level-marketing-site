@@ -1,5 +1,5 @@
 ---
-title: What is operating expenses: items, formula, example
+title: What are operating expenses: items, formula, example
 description: What operating expenses include, how they differ from cost of goods, the operating profit formula and a filled monthly table with a soum example.
 date: 2026-12-25
 slug: what-is-operating-expenses

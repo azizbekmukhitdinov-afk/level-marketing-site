@@ -35,7 +35,7 @@ Kichik biznesga ko‘pincha bitta yirik o‘rniga bir nechta mikro bloger foydal
 
 ## Oddiy reklamadan farqi
 
-Ads kampaniyasida auditoriyani va byudjetni o‘zingiz boshqarasiz. Influenser ishida kreativ va ton bloger qo‘lida, shu sababli ishonchliroq, lekin nazorat kamroq. Amaliy jarayon — tanlash, kelishuv va o‘lchov — [blogerlar bilan reklama](/blog/blogerlar-bilan-reklama/) maqolasida.
+Reklama kampaniyasida auditoriyani va byudjetni o‘zingiz boshqarasiz. Influenser ishida kreativ va ton bloger qo‘lida, shu sababli ishonchliroq, lekin nazorat kamroq. Amaliy jarayon — tanlash, kelishuv va o‘lchov — [blogerlar bilan reklama](/blog/blogerlar-bilan-reklama/) maqolasida.
 
 ## Bloger tanlash mezonlari
 

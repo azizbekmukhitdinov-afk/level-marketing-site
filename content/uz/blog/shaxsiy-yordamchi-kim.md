@@ -41,7 +41,7 @@ Xabarlarni uchga bo‘lib saralashni kelishing: «darhol», «bugun», «ro‘yx
 
 ## Level Marketing tajribasi: rahbar vaqti va ariza tezligi
 
-Level Marketing — Toshkentdagi agentlik; asoschimiz Aziz Muxitdinov marketingda 6 yil ishlaydi, jamoamiz 25 dan ortiq mutaxassisdan iborat. Har oy mijozlar bilan hisobotni ularning ofisida, yuzma-yuz ko‘rib chiqamiz, shuning uchun rahbarning taqvimi qanchalik tig‘iz bo‘lishini yaxshi bilamiz. Uchrashuv oldindan aniq vaqt va bitta savol ro‘yxati bilan belgilansa, u qisqaroq va foydaliroq o‘tadi.
+Level Marketing — Toshkentdagi agentlik; asoschimiz Aziz Muxitdinov marketingda 6 yil ishlaydi, jamoamiz 25 dan ortiq mutaxassisdan iborat. Har oy mijozlar bilan hisobotni ularning ofisida, yuzma-yuz ko‘rib chiqamiz. Rahbarning taqvimi tig‘iz bo‘lishini hisobga oling. Uchrashuv oldindan aniq vaqt va bitta savol ro‘yxati bilan belgilansa, u qisqaroq va foydaliroq o‘tadi.
 
 Yordamchiga beradigan yana bir maslahatimiz: yangi mijoz murojaatini «rahbar bo‘sh bo‘lganda» qoldirmang. Biz arizaga 30 daqiqa ichida javob berishga amal qilamiz; rahbar band bo‘lsa, yordamchi birinchi javobni yozib, uchrashuv vaqtini taklif qilsin. Reklama arizalari qayerda yo‘qolayotganini aniqlamoqchi bo‘lsangiz, [bepul audit](/ariza/) so‘rang. Shu bilan birga, hisobot faqat «bajarildi» degan so‘zdan iborat bo‘lmasin: qaysi ariza javobsiz qoldi, qaysi uchrashuv ko‘chdi va nima uchun — bu savollar har kuni bir qatorda yozilsa, rahbar muammoni erta ko‘radi.
 

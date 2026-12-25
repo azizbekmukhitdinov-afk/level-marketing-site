@@ -29,7 +29,7 @@ Sources: [Zoom pricing](https://zoom.us/en/pricing), [Google Meet help](https://
 
 Zoom Pro is 16.99 dollars billed monthly or 14.16 a month billed annually, and Business is 21.99 or 18.33 ([official page](https://zoom.us/en/pricing)). Meet's paid features come with Google Workspace; see [workspace.google.com/pricing](https://workspace.google.com/pricing).
 
-Calculation: three people on annual Zoom Pro pay 3 × 169.92 = 509.76 dollars, about 6.15 million soums at 12,058 ([cbu.uz](https://cbu.uz/)).
+Calculation: three people on annual Zoom Pro pay 3 × 169.92 = 509.76 dollars, about 6.15 million soums at 12,058 ([cbu.uz](https://cbu.uz/), 23 December 2026).
 
 ## Map your meetings for one week
 

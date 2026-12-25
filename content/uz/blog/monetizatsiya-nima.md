@@ -33,7 +33,7 @@ Shartlar tez o‘zgaradi, shuning uchun rasmiy sahifadan tekshiring. 2026-yil de
 
 - **YouTube hamkorlik dasturi (YPP):** 1 000 obunachi va 12 oyda 4 000 soat ko‘rish yoki 90 kunda 10 million Shorts ko‘rishi ([YouTube yordam sahifasi](https://support.google.com/youtube/answer/72851)). 2027-yil 1-fevraldan dastur shartlari yangilanadi, sahifani o‘qing.
 - **Mamlakatlar ro‘yxati:** [YPP mavjud hududlar](https://support.google.com/youtube/answer/7101720) ro‘yxatida O‘zbekiston yo‘q. Ya’ni bu yerdan YouTube reklama daromadiga tayanib reja tuzmang.
-- **Telegram:** kamida 1 000 obunachisi bor ochiq kanal egalari kanaldagi reklama daromadining 50% ini olishi mumkin, to‘lov Toncoin’da ([Telegram blogi](https://telegram.org/blog/monetization-for-channels)). Kripto bilan bog‘liq amaldagi qoidalarni oldindan tekshiring.
+- **Telegram:** kamida 1 000 obunachisi bor ochiq kanal egalari kanaldagi reklama daromadining 50% ini olishi mumkin, to‘lov TON blokcheynidagi kriptovalyutada (2024-yilgi e’londa Toncoin, 2026-yilda Gram deb qayta nomlangan) ([Telegram blogi](https://telegram.org/blog/monetization-for-channels)). Kripto bilan bog‘liq amaldagi qoidalarni oldindan tekshiring.
 - **Instagram:** monetizatsiya vositalari mamlakatga qarab ochiladi; professional panelingizda nima ko‘rinishini tekshiring.
 
 ## Level Marketing tajribasi: kontent mijoz olib kelsa, u allaqachon monetizatsiya

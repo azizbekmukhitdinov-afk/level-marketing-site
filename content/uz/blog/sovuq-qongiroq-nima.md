@@ -65,7 +65,7 @@ Formula: **uchrashuv narxi = oylik xarajat ÷ uchrashuvlar soni**. Bu misolda 6 
 
 ## Level Marketing tajribasi: sovuq qo‘ng‘iroqdan oldin issiq oqim
 
-Biz Toshkentdagi marketing agentligimiz, 50 dan ortiq loyihada Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shu tajribadan B2B va ishlab chiqarish biznesiga bir nechta raqam: kabinetlarimiz bo‘yicha lid-formali reklamaga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin ariza kelgan, o‘rtacha ariza narxi 1,89 dollar. Viloyatlarda u 1,33, Toshkentda 2,18 dollar. Yana bir kuzatuv: B2B’da forma o‘rniga «qo‘ng‘iroq qilish» tugmasi ko‘pincha yaxshiroq ishlaydi. Bu reklama arizalari narxi, sotuv natijasi emas.
+Biz — Toshkentdagi marketing agentligi, 50 dan ortiq loyihada Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shu tajribadan B2B va ishlab chiqarish biznesiga bir nechta raqam: kabinetlarimiz bo‘yicha lid-formali reklamaga taxminan 37 000 dollar sarflanib, 20 000 ga yaqin ariza kelgan, o‘rtacha ariza narxi 1,89 dollar. Viloyatlarda u 1,33, Toshkentda 2,18 dollar. Yana bir kuzatuv: B2B’da forma o‘rniga «qo‘ng‘iroq qilish» tugmasi ko‘pincha yaxshiroq ishlaydi. Bu reklama arizalari narxi, sotuv natijasi emas.
 
 Xulosamiz shunday: ro‘yxat bo‘yicha qo‘ng‘iroq bilan birga kiruvchi oqimni ham sinab ko‘ring va ikkalasining uchrashuv narxini solishtiring. Kelgan arizaga 30 daqiqa ichida javob berishni maslahat beramiz. O‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi. Ulgurji savdoga oid [TEH elektr asboblari keysi](/blog/keys-teh-elektr-asboblar/) ham foydali bo‘lishi mumkin. Voronkangizni [bepul auditga](/ariza/) yuboring.
 

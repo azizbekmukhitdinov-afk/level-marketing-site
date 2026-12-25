@@ -1,6 +1,6 @@
 ---
-title: What is hard skills: examples and a skill check table
-description: What is hard skills: measurable job abilities, how they differ from soft skills, examples by role in Uzbekistan and a copyable table for checking candidates.
+title: What are hard skills: examples and a skill check table
+description: What are hard skills: measurable job abilities, how they differ from soft skills, examples by role in Uzbekistan and a copyable table for checking candidates.
 date: 2026-12-25
 slug: what-is-hard-skills
 type: article
