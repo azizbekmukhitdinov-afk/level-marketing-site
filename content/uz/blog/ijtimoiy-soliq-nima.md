@@ -81,7 +81,7 @@ Jadvalga bonus, mukofot va ta’til to‘lovlari qo‘shilsa, soliq ham shunga m
 
 ## YaTT uchun alohida hisob
 
-YaTT o‘zi uchun 2026-yil dekabrda oyiga kamida 440 000 so‘m, yilda kamida 5 280 000 so‘m to‘laydi (BHM o‘zgarmasa). Yollagan har bir xodim uchun yana yiliga kamida 1 BHM to‘laydi (408-modda). Oilaviy tadbirkorlikda qatnashuvchi boshqa oila a’zolari uchun stavka BHMning 50 foizi. Faoliyatni boshlamasdan oldin bu doimiy xarajatni oylik rejaga yozib qo‘ying: sotuv bo‘lmagan oyda ham to‘lov tushadi. Aylanma solig‘i bilan birga hisoblaganda ikkalasi alohida qator bo‘lib turishi kerak.
+YaTT o‘zi uchun 2026-yil dekabrda oyiga kamida 440 000 so‘m, yilda kamida 5 280 000 so‘m to‘laydi (BHM o‘zgarmasa). Yollagan har bir xodim uchun yana yiliga kamida 1 BHM to‘laydi (408-modda). Oilaviy tadbirkorlikda qatnashuvchi boshqa voyaga yetgan oila a’zolari uchun to‘lov oyiga BHMning 50 foizi. Faoliyatni boshlamasdan oldin bu doimiy xarajatni oylik rejaga yozib qo‘ying: sotuv bo‘lmagan oyda ham to‘lov tushadi. Aylanma solig‘i bilan birga hisoblaganda ikkalasi alohida qator bo‘lib turishi kerak.
 
 ## Ko‘p uchraydigan xatolar
 

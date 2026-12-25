@@ -53,7 +53,7 @@ To‘liq kod: 4780000123454. Bu faqat hisob namunasi, uni mahsulotga bosmang.
 
 Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, bizga 30 dan ortiq brend ishonadi. Elektronika va asbob-uskuna do‘konlari bo‘yicha Meta kabinetlarimizda o‘rtacha hisobda taxminan 12 000 dollarlik lid-forma reklamasidan 30 000 ga yaqin murojaat kelgan: bitta lid 0,39 dollar. Muddatli to‘lov taklif qilinganda lid narxi 0,16–0,47 dollargacha tushadi. Bular reklama ko‘rsatkichlari, sotuv emas.
 
-Shtrix-kod bilan bog‘liq maslahatimiz: reklamada ko‘rsatilgan har bir model hisob dasturida o‘z kodiga ega bo‘lsin. Shunda menejer «bormi?» degan savolga skaner va bazaga tayanib darhol javob beradi, tugagan tovarga esa reklama puli ketmaydi. Sohaga yaqin misol: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz reklamasini tekshirtirish uchun [bepul auditga yoziling](/ariza/). Kod tartibi reklamadan oldin hal qilinadigan ish.
+Shtrix-kod bilan bog‘liq maslahatimiz: reklamada ko‘rsatilgan har bir model hisob dasturida o‘z kodiga ega bo‘lsin. Shunda menejer «bormi?» degan savolga skaner va bazaga tayanib darhol javob beradi, tugagan tovarga esa reklama puli ketmaydi. Sohaga yaqin misol: [iComfort reklama keysi](/blog/keys-icomfort/). Do‘koningiz reklamasini tekshirtirish uchun [bepul auditga yoziling](/ariza/). Kod tartibi reklamadan oldin hal qilinadigan ish.
 
 ## O‘zbekistonda shtrix-kod qanday olinadi
 

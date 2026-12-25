@@ -67,7 +67,7 @@ Reklama hisobingizni bepul auditga yuborishingiz mumkin: [ariza qoldiring](/ariz
 
 ## Garov qachon bekor bo‘ladi
 
-Garov ta’minlangan majburiyat tugaganda bekor bo‘ladi. Shuningdek mulk nobud bo‘lib, egasi uni almashtirmasa yoki mulk sotilib (yoki sotib bo‘lmay) qolsa ham tugaydi. Qarzni yopgach, ipoteka va reyestrdagi yozuv bekor qilinganini tekshiring — aks holda mulkni sotishda muammo chiqadi.
+Garov ta’minlangan majburiyat tugaganda bekor bo‘ladi. Shuningdek mulk nobud bo‘lib, egasi uni almashtirmasa yoki garov mulki undirish tartibida sotilsa (yoki uni sotib bo‘lmasa) ham tugaydi. Oddiy oldi-sotdida mulk yangi egasiga o‘tsa, garov odatda saqlanib qoladi. Qarzni yopgach, ipoteka va reyestrdagi yozuv bekor qilinganini tekshiring — aks holda mulkni sotishda muammo chiqadi.
 
 ## Garov, zakalat va kafillik farqi
 
@@ -100,7 +100,7 @@ Yo‘q. Ko‘chmas mulkdan undirish odatda sud qarori bilan bo‘ladi, ayrim hol
 Ha, garovga beruvchi qarzdor bo‘lmasligi mumkin, ammo mulk egasining roziligi zarur.
 
 ### Garovga qo‘yilgan mulkni sug‘urtalash kerakmi?
-Buni shartnoma va kreditor talabi belgilaydi. Sug‘urta bo‘lsa, mulk zararlanganda to‘lov qarzni qoplashga yo‘naltirilishi mumkin, shuning uchun polisda kim foyda oluvchi ekanini o‘qing. Sug‘urta haqini yillik kredit xarajatlariga qo‘shib hisoblang va muddat tugashini kalendarga yozib qo‘ying, aks holda shartnoma sharti buzilishi mumkin.
+Ha, qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa. Kodeksning 274-moddasiga ko‘ra, mulk qaysi tarafda tursa, o‘sha uni garovga beruvchi hisobidan sug‘urtalaydi. Sug‘urta bo‘lsa, mulk zararlanganda to‘lov qarzni qoplashga yo‘naltirilishi mumkin, shuning uchun polisda kim foyda oluvchi ekanini o‘qing. Sug‘urta haqini yillik kredit xarajatlariga qo‘shib hisoblang va muddat tugashini kalendarga yozib qo‘ying, aks holda shartnoma sharti buzilishi mumkin.
 
 ## Xulosa
 

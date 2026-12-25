@@ -54,7 +54,7 @@ YaIMning o‘zi turmush darajasini to‘liq ko‘rsatmaydi. Solishtirish uchun a
 Farqlarni eslab qoling:
 
 - **YaIM** — mamlakat hududida yaratilgani;
-- **YaMM (milliy daromad)** — mamlakat rezidentlari olgan daromadi, chet eldan kelgani ham kiradi;
+- **YaMD (yalpi milliy daromad)** — mamlakat rezidentlari olgan daromadi, chet eldan kelgani ham kiradi;
 - **PPP bo‘yicha YaIM** — narx darajasi farqi hisobga olingan taqqoslash.
 
 ## Tadbirkorga YaIM nima beradi

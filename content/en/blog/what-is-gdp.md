@@ -54,7 +54,7 @@ GDP alone says little about living standards. For comparison, GDP per capita div
 Keep these distinctions in mind:
 
 - **GDP** counts what is produced within the country;
-- **GNI (national income)** counts residents' income, including what arrives from abroad;
+- **GNI (gross national income)** counts residents' income, including what arrives from abroad;
 - **GDP at PPP** adjusts for differences in price levels.
 
 ## What GDP tells an entrepreneur

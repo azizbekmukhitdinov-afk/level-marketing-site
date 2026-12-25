@@ -18,7 +18,7 @@ U g‘oyaning ifodalangan shaklini himoya qiladi. O‘zbekistonda asos — [«Mu
 
 | Himoyalanadi | Himoyalanmaydi |
 |---|---|
-| Matn, maqola, reklama shiori matni sifatida asar bo‘lsa | G‘oya, konsepsiya, usul, tamoyil |
+| Matn, maqola, ijodiy asar darajasidagi reklama shiori | G‘oya, konsepsiya, usul, tamoyil |
 | Foto, video, rasm, illyustratsiya | Rasmiy hujjatlar va ularning rasmiy tarjimasi |
 | Musiqa, audiovizual asar | Davlat ramzlari, pul belgilari |
 | Kompyuter dasturi (kodi ham) | Xalq og‘zaki ijodi |

@@ -23,7 +23,7 @@ Ro‘yxat va boshlanish sanalari [Vazirlar Mahkamasining 737-son qarorida](https
 | Alkogol (pivodan tashqari) | 2021-yil 1-yanvar |
 | Pivo | 2021-yil 1-aprel |
 | Maishiy texnika (kodlar ro‘yxati bo‘yicha) | 2022-yil 15-aprel |
-| Dori vositalari va tibbiy buyumlar | 2022-yil 1-sentabr |
+| Dori vositalari (tibbiy buyumlar — pastda) | 2022-yil 1-sentabr |
 | Suv va salqin ichimliklar | 2024-yil 1-mart |
 | Akkumulyatorlar | 2026-yil 1-yanvar |
 | Mineral o‘g‘itlar va o‘simlik himoyasi vositalari | 2026-yil 1-may |

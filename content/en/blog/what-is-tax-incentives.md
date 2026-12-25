@@ -23,7 +23,7 @@ In practice an incentive is one of several ways to reduce the amount you pay.
 | Smaller tax base | Certain amounts are deducted from the base | Supporting documents |
 | Accelerated depreciation | Fixed assets are written off faster | Which decision grants it |
 
-Under Article 75, a profit tax incentive granted by presidential decisions can only take the form of accelerated depreciation of fixed assets, for no longer than three years (as of December 2026).
+Under Article 75, a profit tax incentive granted by presidential decisions can only take the form of accelerated depreciation of fixed assets, for no longer than three years. Under an amendment of 11 December 2026, sector incentives introduced by presidential decisions are also written into the Code for as long as they run (as of December 2026).
 
 ## What does not count as a tax incentive
 

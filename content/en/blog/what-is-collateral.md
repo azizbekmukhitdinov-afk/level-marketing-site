@@ -67,7 +67,7 @@ Send us your account and funnel for a free review: [request an audit](/en/reques
 
 ## When a pledge ends
 
-A pledge ends when the secured obligation ends. It also ends if the asset is lost and not replaced, or if it is sold or cannot be sold under the rules. After repayment, check that the mortgage and register entries are removed, otherwise a later sale will stall.
+A pledge ends when the secured obligation ends. It also ends if the asset is lost and not replaced, or if it is sold in enforcement or cannot be sold. After an ordinary sale the pledge usually stays with the new owner. After repayment, check that the mortgage and register entries are removed, otherwise a later sale will stall.
 
 ## Collateral, deposit and surety compared
 
@@ -98,7 +98,7 @@ No. Enforcement against real estate normally goes through a court; an out-of-cou
 The pledgor need not be the borrower, but the owner must agree and sign.
 
 ### Does pledged property need insurance?
-The contract and the lender decide. If there is a policy, a payout for damage may go towards the debt, so check who is named as beneficiary and add the premium to your loan costs.
+Yes, unless the law or the contract provides otherwise. Under Article 274 of the Civil Code, the side holding the property insures it at the pledgor's expense. If there is a policy, a payout for damage may go towards the debt, so check who is named as beneficiary and add the premium to your loan costs.
 
 ## Conclusion
 

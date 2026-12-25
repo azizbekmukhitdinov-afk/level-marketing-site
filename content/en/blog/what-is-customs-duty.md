@@ -47,7 +47,7 @@ When goods for personal use, including postal and courier parcels, exceed the du
 
 ## From Level Marketing's experience: preparing imports for sale
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, social media and video. Duty sits inside your unit cost, so the ad budget should be planned after that calculation. Across our ad accounts the average cost per lead is about $0.39 for electronics and tool stores and about $1.89 for B2B and manufacturing. These are lead-form figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, social media and video. Duty sits inside your unit cost, so the ad budget should be planned after that calculation. Across our ad accounts the average cost per lead is about $0.39 for electronics and tool stores and about $1.89 for B2B and manufacturing. These are lead-form figures, not sales. If you sell in the regions, note that a B2B lead costs $1.33 there against $2.18 in Tashkent.
 
 Our advice to importers: first build the full unit cost with the table above, then work out how much advertising one sale can carry, and only then test a campaign on a small budget. In wholesale, a call button often works better than a form. We can review an advertising plan for your imported product in a [free audit](/en/request/).
 

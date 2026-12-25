@@ -42,7 +42,7 @@ Shuning uchun «to‘lash» tugmasi yoki «shartlarga roziman» belgisi muhim: m
 
 Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz va 50 dan ortiq loyihada qatnashganmiz. Reklama kabinetlarimizda lead-forma orqali ariza yig‘amiz, shu sababli bir amaliy farqni tez-tez eslatamiz: reklama postidagi narx hali shartnoma emas, lekin u mijozda va’da taassurotini qoldiradi.
 
-Maslahatimiz: e’londa «narxdan boshlab» yoki chegirma muddati kabi shartlarni ochiq yozing, to‘liq qoidani oferta havolasiga qo‘ying. Ariza kelgach, menejer e’londagi shartni aynan takrorlasin. Bizda arizaga 30 daqiqada javob berishga intilamiz — javob tez bo‘lsa, e’londagi shart hali mijoz esida va tushunmovchilik kamroq bo‘ladi.
+Maslahatimiz: e’londa «narxdan boshlab» yoki chegirma muddati kabi shartlarni ochiq yozing, to‘liq qoidani oferta havolasiga qo‘ying. Ariza kelgach, menejer e’londagi shartni aynan takrorlasin. Biz arizaga 30 daqiqada javob berishga intilamiz — javob tez bo‘lsa, e’londagi shart hali mijoz esida va tushunmovchilik kamroq bo‘ladi.
 
 Ta’limda lead-forma arizasining o‘rtacha narxi bizning kabinetlarimizda $1,59; bepul sinov darsi kabi birinchi qadam arizani arzonlashtiradi. Bunday takliflarda bepul qism va pullik qism chegarasini matnda aniq ko‘rsating. Reklama matni va sahifani birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

@@ -81,7 +81,7 @@ A subsidiary registers like any other LLC, except that a legal entity is the fou
 4. Put services and supplies between the two companies into contracts.
 5. Separate in your CRM, website and branding which customer belongs to whom.
 
-There is also a limit: a company cannot be the sole participant of another company that itself consists of one person (with an exception stated in the law). Check the founder structure early.
+There is also a limit: a company that itself consists of one person cannot be the sole participant of another company (a joint-stock company with a single shareholder is the exception). So if the parent LLC has one owner, the subsidiary needs a second participant. Check the founder structure early.
 
 Document dealings between the companies too. Fill in this mini template:
 

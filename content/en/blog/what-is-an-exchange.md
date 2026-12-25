@@ -27,7 +27,7 @@ Terms such as "crypto exchange" or "freelance exchange" mean something else; the
 
 Trading has four steps: registration, depositing money or security, placing an order and completing the deal. The buyer states the product, volume and highest acceptable price; the seller posts an offer. The system pairs compatible orders, then payment and delivery follow the exchange rules.
 
-In Uzbekistan, this activity is governed by the [law on exchanges and exchange activity](https://lex.uz/acts/-108854) (check the current wording on lex.uz). Participation rules, broker lists and fees are published by the exchange itself. They change, so verify the tariff in force as of December 2026 before you calculate.
+In Uzbekistan, this activity is governed by the [law on exchanges and exchange activity](https://lex.uz/acts/2462666) (check the current wording on lex.uz). Participation rules, broker lists and fees are published by the exchange itself. They change, so verify the tariff in force as of December 2026 before you calculate.
 
 ## Exchange versus a wholesale market
 

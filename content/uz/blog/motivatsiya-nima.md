@@ -33,7 +33,7 @@ Pulsiz usullar haqida alohida [qo‘llanma](/blog/pulsiz-motivatsiya/) bor.
 
 ## Motivatsiya misoli: sotuvchining bonusi
 
-Quyidagi misol shartli. Oklad 3 000 000 so‘m, reja oyiga 60 000 000 so‘m savdo, foiz 3%.
+Quyidagi misol shartli. Oklad 3 000 000 so‘m, reja oyiga 60 000 000 so‘m savdo. Reja to‘liq bajarilsa foiz 3%, kam yoki ortiq bajarilsa stavka o‘zgaradi.
 
 | Reja bajarilishi | Savdo | Foiz | Jami maosh |
 |---|---|---|---|

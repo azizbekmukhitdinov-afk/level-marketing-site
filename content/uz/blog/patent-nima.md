@@ -80,7 +80,7 @@ Uchinchi qator ko‘pincha unutiladi: boshqaning himoyalangan yechimi aks etgan 
 
 ## Patent xarajatini qanday hisoblash kerak
 
-Faqat davlat bojini emas, hamma qatorni yozing: qidiruv, hujjat tayyorlash, vakil xizmati, bojlar va keyingi yillardagi saqlash to‘lovlari. Shartli misol: tayyorlash 5 000 000 so‘m, yillik saqlash 1 000 000 so‘m deb olinsa, besh yillik sarf taxminan 10 000 000 so‘m bo‘ladi. Agar mahsulotdan yiliga 3 000 000 so‘m foyda kutilsa, hisob manfiy tomonga yaqin — bunda avval bozorni tekshirish to‘g‘ri. Haqiqiy summalar uchun rasmiy tarif va vakil taklifini oling.
+Faqat davlat bojini emas, hamma qatorni yozing: qidiruv, hujjat tayyorlash, vakil xizmati, bojlar va keyingi yillardagi saqlash to‘lovlari. Shartli misol: tayyorlash 5 000 000 so‘m, yillik saqlash 1 000 000 so‘m deb olinsa, besh yillik sarf taxminan 10 000 000 so‘m bo‘ladi. Agar mahsulotdan yiliga 3 000 000 so‘m foyda kutilsa, besh yilda 15 000 000 so‘m bo‘ladi va xarajatdan atigi 5 000 000 so‘mga ortadi — zaxira kichik, shuning uchun avval bozorni tekshirish to‘g‘ri. Haqiqiy summalar uchun rasmiy tarif va vakil taklifini oling.
 
 ## Savol-javob
 

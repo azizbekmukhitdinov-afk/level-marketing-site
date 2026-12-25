@@ -81,7 +81,7 @@ Bonuses and holiday pay raise the tax as well. So if a salesperson earns a perce
 
 ## A separate calculation for sole proprietors
 
-As of December 2026 a sole proprietor pays at least 440,000 so‘m a month for themselves, which is at least 5,280,000 a year while the base amount stays the same. For each hired worker there is a further minimum of 1 BCA a year (Article 408). Other family members taking part in family entrepreneurship are charged 50% of a BCA. Put this fixed cost into your monthly plan before you start, because it arrives even in a month with no sales, and keep it on a line separate from turnover tax.
+As of December 2026 a sole proprietor pays at least 440,000 so‘m a month for themselves, which is at least 5,280,000 a year while the base amount stays the same. For each hired worker there is a further minimum of 1 BCA a year (Article 408). Other adult family members taking part in family entrepreneurship are charged 50% of a BCA a month. Put this fixed cost into your monthly plan before you start, because it arrives even in a month with no sales, and keep it on a line separate from turnover tax.
 
 ## Common mistakes
 

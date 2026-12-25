@@ -51,7 +51,7 @@ Asosiy farq — MChJda ulush, AJda aksiya bor, AJning boshqaruvi va hisoboti esa
 | Egalik | Ulush (foiz) | Aksiya |
 | Ulushni sotish | Ishtirokchilarning imtiyozli huquqi muhim | Aksiya erkinroq o‘tadi |
 | Ma’lumot oshkor qilish | Kamroq | Ko‘proq: portal, sayt, audit |
-| Qachon tanlanadi | 1–10 sherikli biznes | Ko‘p investor, katta kapital kerak bo‘lganda |
+| Qachon tanlanadi | Bir nechta sherikli biznes | Ko‘p investor, katta kapital kerak bo‘lganda |
 
 ## Level Marketing tajribasi: ishlab chiqaruvchi jamiyatga mijoz qayerdan keladi
 

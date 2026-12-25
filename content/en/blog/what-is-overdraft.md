@@ -55,7 +55,7 @@ If sales are spread across several banks, the limit may come out smaller: discus
 
 Level Marketing is a Tashkent marketing agency: three years, over 25 specialists and more than 50 projects. Our portfolio has over 5 electronics and tool stores; across our accounts a Meta lead-form lead averages about $0.39, and $0.16 to $0.47 when instalments are offered. These are advertising figures, not sales.
 
-Our advice: do not tie your ad budget to an overdraft. Run a small daily test first, measure the lead price and the share that turns into sales, then raise spending. If leads are not answered within 30 minutes, borrowed money is wasted too. An electronics example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Our advice: do not tie your ad budget to an overdraft. Run a small daily test first, measure the lead price and the share that turns into sales, then raise spending. If leads are not answered within 30 minutes, borrowed money is wasted too. An electronics example: [iComfort advertising case](/en/blog/case-icomfort/).
 
 To see where budget leaks, [request a free audit](/en/request/).
 

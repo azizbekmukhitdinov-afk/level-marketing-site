@@ -23,7 +23,7 @@ Amalda imtiyoz soliqni kamaytirishning bir necha usuli ko‘rinishida uchraydi.
 | Soliq bazasini kamaytirish | Soliq solinadigan summadan ayrim xarajat chiqariladi | Tasdiqlovchi hujjatlar |
 | Tezlashtirilgan amortizatsiya | Asosiy vosita qiymati tezroq xarajatga o‘tadi | Qaysi qaror bilan berilgan |
 
-75-moddaga ko‘ra, foyda solig‘i bo‘yicha Prezident qarorlari bilan beriladigan imtiyoz faqat amortizatsiya qilinadigan asosiy vositalarni tezlashtirilgan tartibda amortizatsiya qilish huquqi ko‘rinishida va uch yildan oshmagan muddatga beriladi (2026-yil dekabr holatiga).
+75-moddaga ko‘ra, foyda solig‘i bo‘yicha Prezident qarorlari bilan beriladigan imtiyoz faqat amortizatsiya qilinadigan asosiy vositalarni tezlashtirilgan tartibda amortizatsiya qilish huquqi ko‘rinishida va uch yildan oshmagan muddatga beriladi. 2026-yil 11-dekabrdagi o‘zgartirishga ko‘ra esa Prezident qarorlari bilan ayrim tarmoqlarga beriladigan imtiyozlar amal qilish muddatida Soliq kodeksiga kiritiladi (2026-yil dekabr holatiga).
 
 ## Nima soliq imtiyozi hisoblanmaydi
 

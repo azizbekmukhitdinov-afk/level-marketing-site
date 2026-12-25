@@ -35,7 +35,7 @@ Turlar mazmuniga va tomonlarga qarab ajratiladi.
 | Mehnat | Ish beruvchi va xodim | Menejerni ishga olish |
 | Hamkorlik | Sheriklik, ulushlar | Ikki asoschi |
 
-Bundan tashqari, kodeks bunday turdagi nomlanmagan shartnomani ham, bir necha shartnoma elementi aralashgan shartnomani ham tuzishga ruxsat beradi (354-modda, shartnoma erkinligi). Korxonalar o‘rtasidagi aloqalar uchun alohida [xo‘jalik yurituvchi subyektlar shartnomalari to‘g‘risidagi qonun](https://lex.uz/uz/docs/10872) amal qiladi.
+Bundan tashqari, kodeks qonunchilikda to‘g‘ridan-to‘g‘ri nazarda tutilmagan shartnomani ham, bir necha shartnoma elementi aralashgan shartnomani ham tuzishga ruxsat beradi (354-modda, shartnoma erkinligi). Korxonalar o‘rtasidagi aloqalar uchun alohida [xo‘jalik yurituvchi subyektlar shartnomalari to‘g‘risidagi qonun](https://lex.uz/uz/docs/10872) amal qiladi.
 
 ## Shartnomada qaysi bandlar bo‘lishi kerak
 

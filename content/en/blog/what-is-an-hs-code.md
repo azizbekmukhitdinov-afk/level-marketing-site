@@ -22,7 +22,7 @@ The [World Customs Organization](https://www.wcoomd.org/en/topics/nomenclature/o
 | Subheading (HS) | 5–6 | The last international level |
 | National extension | 7–10 | Detail used in Uzbekistan |
 
-Uzbekistan uses a ten-digit code from its TN VED nomenclature. An [updated list of codes](https://lex.uz/docs/7558317) set out in a Cabinet resolution has applied since 1 June 2025, so do not copy a number from an old file.
+Uzbekistan uses a ten-digit code from its TN VED nomenclature. A Cabinet resolution sets out a [list of changed codes](https://lex.uz/docs/7558317), with the new ones applying since 1 June 2025, so do not copy a number from an old file.
 
 ## HS code versus TN VED code
 

@@ -22,7 +22,7 @@ Kodning dastlabki qismi xalqaro Uyg‘unlashtirilgan tizim (HS) bilan bir xil, q
 | Subpozitsiya (HS) | 5–6 | Xalqaro darajadagi oxirgi bo‘lim |
 | Milliy davomi | 7–10 | O‘zbekistondagi aniqlashtirish |
 
-O‘zbekistonda kodlar 10 xonali. Vazirlar Mahkamasi hujjatida ko‘rsatilgan [yangilangan kodlar ro‘yxati](https://lex.uz/docs/7558317) 2025-yil 1-iyundan qo‘llanadi, shuning uchun eski fayldagi kodni ko‘chirmang.
+O‘zbekistonda kodlar 10 xonali. Vazirlar Mahkamasi hujjatida ko‘rsatilgan [o‘zgargan kodlar ro‘yxati](https://lex.uz/docs/7558317) bo‘yicha yangi kodlar 2025-yil 1-iyundan qo‘llanadi, shuning uchun eski fayldagi kodni ko‘chirmang.
 
 ## TIF TN va HS kodi farqi
 

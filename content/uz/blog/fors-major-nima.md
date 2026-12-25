@@ -51,13 +51,13 @@ Biz Toshkentda 3 yildan beri ishlaydigan marketing agentligimiz va 50 dan ortiq 
 
 Maslahatimiz: reklama rejasida to‘xtatib turish, byudjetni qayta taqsimlash va mijozga xabar berish tartibini oldindan yozing. Yagona kanalga tayanmang — ariza boshqa yo‘l bilan ham kelsin. Bizning 6 bosqichli jarayonimizda «optimallashtirish» bosqichi shunday o‘zgarishlarga javob berish uchun xizmat qiladi.
 
-Tadbirlar, to‘qimachilik yoki savdo kabi biznesda ta’minot to‘xtasa, reklama ham to‘xtatilishi yoki taklif o‘zgartirilishi kerak: yo‘q tovarni targ‘ib qilish ishonchni kamaytiradi. Bunday rejani birga tuzish uchun [bepul auditga yoziling](/ariza/). Rejaga kim qaror qabul qilishi, reklama necha soatda to‘xtatilishi va mijozlarga qaysi xabar yuborilishini ham qo‘shing: shoshilinch paytda bu savollar bo‘yicha bahslashishga vaqt bo‘lmaydi.
+To‘qimachilik yoki savdo kabi biznesda ta’minot to‘xtasa, reklama ham to‘xtatilishi yoki taklif o‘zgartirilishi kerak: yo‘q tovarni targ‘ib qilish ishonchni kamaytiradi. Bunday rejani birga tuzish uchun [bepul auditga yoziling](/ariza/). Rejaga kim qaror qabul qilishi, reklama necha soatda to‘xtatilishi va mijozlarga qaysi xabar yuborilishini ham qo‘shing: shoshilinch paytda bu savollar bo‘yicha bahslashishga vaqt bo‘lmaydi.
 
 ## Shartnomaga namuna fors-major bandi
 
 > «Tomonlar o‘z majburiyatlarini favqulodda va oldini olib bo‘lmaydigan holatlar (tabiiy ofat, epidemiya, urush, davlat organlarining taqiqlovchi hujjatlari va boshqalar) tufayli bajara olmasa, javobgar bo‘lmaydi. Bunday holat yuz bergan tomon [5] kun ichida ikkinchi tomonga yozma xabar beradi va vakolatli tashkilot hujjatini taqdim etadi. Kontragent majburiyati buzilishi, tovar yo‘qligi va mablag‘ yetishmasligi fors-major hisoblanmaydi. Holat [30] kundan ortiq davom etsa, tomonlar shartnomani o‘zgartirish yoki bekor qilishni muhokama qiladi.»
 
-Qavsdagi muddatlar shartli, o‘zingizga moslang. Band haqida shartnoma tuzilmasining umumiy qismi [shartnoma nima](/blog/shartnoma-nima/) maqolasida.
+Qavsdagi muddatlar shartli, o‘zingizga moslang. Shartnomaning umumiy tuzilmasi [shartnoma nima](/blog/shartnoma-nima/) maqolasida.
 
 ## Fors-major yuz berganda nima qilish kerak
 
@@ -71,7 +71,7 @@ Agar qarshi tomon talabni baribir qo‘ysa, [da’vo xati](/blog/davo-xati-nima/
 
 ## Fors-major va boshqa tushunchalar farqi
 
-Uchta holat ko‘p aralashtiriladi. Fors-major javobgarlikdan ozod qiladi; og‘irlashgan sharoit esa majburiyatni bekor qilmaydi, faqat tomonlarni qayta kelishishga undaydi; aybsiz kechikish esa alohida isbot talab qiladi.
+Uchta holat ko‘p aralashtiriladi. Fors-major javobgarlikdan ozod qiladi; og‘irlashgan sharoit esa majburiyatni bekor qilmaydi, faqat tomonlarni qayta kelishishga undaydi; kontragent kechikishi esa qarzdorning o‘z xavfi hisoblanadi.
 
 | Holat | Bajarish mumkinmi | Nima qilinadi |
 |---|---|---|

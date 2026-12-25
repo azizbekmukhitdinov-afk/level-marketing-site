@@ -18,7 +18,7 @@ Legal entities, sole proprietors and self-employed people whose total annual inc
 
 Some activities cannot use the regime (Article 461), for instance:
 
-- importers of goods;
+- importers of goods (this is the wording of the code; [Decree PF-100](https://lex.uz/uz/docs/-8236831) cancelled the mandatory VAT registration of importers, so confirm the current rule for imports with the tax office);
 - legal entities producing goods subject to [excise tax](/en/blog/what-is-excise-tax/);
 - trade in medicines and medical services;
 - jewellery producers and sellers;

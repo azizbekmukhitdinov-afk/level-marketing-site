@@ -33,7 +33,7 @@ We have a separate guide on [motivating staff without money](/en/blog/motivating
 
 ## Motivation example: a salesperson's bonus
 
-This is an illustrative example. Base salary 3,000,000 so‘m, monthly sales plan 60,000,000 so‘m, commission 3%.
+This is an illustrative example. Base salary 3,000,000 so‘m, monthly sales plan 60,000,000 so‘m. Commission is 3% at 100% of plan and changes below or above it.
 
 | Plan achieved | Sales | Commission | Total pay |
 |---|---|---|---|

@@ -14,7 +14,7 @@ A customs declaration is a formal statement, submitted to customs in a set forma
 
 ## What a customs declaration is for
 
-It lets the state see what is moving in or out, which payments are due and which requirements apply. In Uzbekistan the concept and procedure are set out in the [Customs Code](https://lex.uz/uz/docs/5535133); as of December 2026 it covers the form, types, methods and deadlines of declaration in separate articles.
+It lets the state see what is moving in or out, which payments are due and which requirements apply. In Uzbekistan the concept and procedure are set out in the [Customs Code](https://lex.uz/docs/5535133); as of December 2026 it covers the form, types, methods and deadlines of declaration in separate articles.
 
 For a business the document stays useful after release. It shows the goods were imported legally, supports the cost calculation in your accounts and gives hard data if a dispute about quantity or payment comes up later.
 

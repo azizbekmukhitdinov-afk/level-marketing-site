@@ -81,7 +81,7 @@ Sho‘ba jamiyat oddiy MChJ kabi ro‘yxatdan o‘tadi, farqi — ta’sischi si
 4. Ikki kompaniya o‘rtasidagi xizmat va tovar shartnomalarini yozib qo‘yish.
 5. Brend, sayt va CRMda qaysi mijoz qaysi kompaniyaniki ekanini ajratish.
 
-Cheklov ham bor: jamiyat yagona ishtirokchi sifatida bitta shaxsdan iborat boshqa jamiyatga ega bo‘la olmaydi (qonun matnidagi istisno bilan). Shuning uchun ta’sischilar tarkibini oldindan tekshiring.
+Cheklov ham bor: o‘zi bitta shaxsdan iborat jamiyat boshqa jamiyatning yagona ishtirokchisi bo‘la olmaydi (bir aksiyadorli aksiyadorlik jamiyati bundan mustasno). Ya’ni bosh MChJning egasi bitta bo‘lsa, sho‘bada ikkinchi ishtirokchi kerak. Ta’sischilar tarkibini oldindan tekshiring.
 
 Kompaniyalar orasidagi hisob-kitobni ham yozma qiling. Quyidagi mini-namunani to‘ldiring:
 

@@ -87,7 +87,7 @@ O‘zingizga uchta savol bering: xaridor qaysi ishni o‘zi qilishni xohlamaydi,
 
 ## Qiymatni hisoblashni qanday tashkil qilish kerak
 
-Har oy bitta jadval yeting: tushum, sotilgan mahsulotga ketgan xomashyo, tashqi xizmatlar va natija. Manba sifatida ombor hisoboti, hisob-fakturalar va bank ko‘chirmasini ishlating. Jadvalni buxgalter bilan bir marta tekshirib oling, keyin o‘zingiz yurita olasiz. Natijani xodimlar soniga bo‘lib, bir kishiga to‘g‘ri keladigan qiymatni ham kuzatish mumkin: u pasaysa, jarayon yoki yuklamani ko‘rib chiqish vaqti kelgan.
+Har oy bitta jadval yuriting: tushum, sotilgan mahsulotga ketgan xomashyo, tashqi xizmatlar va natija. Manba sifatida ombor hisoboti, hisob-fakturalar va bank ko‘chirmasini ishlating. Jadvalni buxgalter bilan bir marta tekshirib oling, keyin o‘zingiz yurita olasiz. Natijani xodimlar soniga bo‘lib, bir kishiga to‘g‘ri keladigan qiymatni ham kuzatish mumkin: u pasaysa, jarayon yoki yuklamani ko‘rib chiqish vaqti kelgan.
 
 ## Xizmat sohasida qo‘shilgan qiymat
 

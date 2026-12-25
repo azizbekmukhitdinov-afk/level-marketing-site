@@ -14,7 +14,7 @@ Bojxona deklaratsiyasi — chegaradan olib o‘tilayotgan tovar va transport vos
 
 ## Bojxona deklaratsiyasi nima uchun kerak
 
-U davlatga uch narsani aniqlash imkonini beradi: nima kirib yoki chiqib ketyapti, undan qancha bojxona to‘lovi olinadi va qaysi talablar qo‘llanadi. Tushuncha va tartib [Bojxona kodeksida](https://lex.uz/uz/docs/5535133) belgilangan: 2026-yil dekabr holatiga Kodeksda deklaratsiya shakli, turlari, usullari va topshirish muddatlari alohida moddalarda yozilgan.
+U davlatga uch narsani aniqlash imkonini beradi: nima kirib yoki chiqib ketyapti, undan qancha bojxona to‘lovi olinadi va qaysi talablar qo‘llanadi. Tushuncha va tartib [Bojxona kodeksida](https://lex.uz/docs/-2876354) belgilangan: 2026-yil dekabr holatiga Kodeksda deklaratsiya shakli, turlari, usullari va topshirish muddatlari alohida moddalarda yozilgan.
 
 Tadbirkor uchun deklaratsiya hujjat sifatida ham qimmatli. U tovarni qonuniy olib kirganingizni ko‘rsatadi, buxgalteriyada tannarx hisoblashga asos bo‘ladi va keyinchalik sifat yoki to‘lov bo‘yicha savol tug‘ilsa, aniq ma’lumot beradi.
 

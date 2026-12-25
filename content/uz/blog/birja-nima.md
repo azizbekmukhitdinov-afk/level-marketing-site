@@ -27,7 +27,7 @@ Internetdagi «kripto birja» yoki «freelance birjasi» degan nomlar boshqa ma�
 
 Birjada savdo to‘rt bosqichda o‘tadi: ro‘yxatdan o‘tish, mablag‘ yoki kafolat kiritish, ariza berish va bitimni yakunlash. Xaridor «shu tovarni shu hajmda shu narxgacha olaman» deydi, sotuvchi o‘z taklifini qo‘yadi. Tizim mos arizalarni uchrashtiradi, keyin to‘lov va yetkazib berish birja qoidasiga muvofiq amalga oshadi.
 
-Faoliyat [«Birjalar va birja faoliyati to‘g‘risida»gi qonun](https://lex.uz/acts/-108854) bilan tartibga solinadi; amaldagi tahrirni lex.uz’dan tekshiring. Qatnashish tartibi, brokerlar ro‘yxati va komissiya tariflari esa birjaning rasmiy saytida e’lon qilinadi. Bu raqamlar o‘zgarib turadi, shuning uchun hisobdan oldin 2026-yil dekabr holatidagi tarifni o‘zingiz tekshiring.
+Faoliyat [«Birjalar va birja faoliyati to‘g‘risida»gi qonun](https://lex.uz/acts/2462666) bilan tartibga solinadi; amaldagi tahrirni lex.uz’dan tekshiring. Qatnashish tartibi, brokerlar ro‘yxati va komissiya tariflari esa birjaning rasmiy saytida e’lon qilinadi. Bu raqamlar o‘zgarib turadi, shuning uchun hisobdan oldin 2026-yil dekabr holatidagi tarifni o‘zingiz tekshiring.
 
 ## Birja va oddiy ulgurji bozor farqi
 
@@ -54,7 +54,7 @@ Amaliy yo‘l — oddiy jadval yuritish: har hafta bir kunda lotning o‘rtacha 
 
 ## Level Marketing tajribasi: birjada sotadigan korxonaga ham mijoz kerak
 
-Biz Toshkentdagi marketing agentligimiz bilan 30 dan ortiq brend ishongan jamoamiz va portfelimizda 10 dan ortiq ishlab chiqarish hamda B2B loyiha bor. Birja hajmli standart tovar uchun qulay, lekin xizmat ko‘rsatish, kichik partiya va qo‘shimcha shartlarni sotuvchi o‘zi tushuntirishi kerak.
+Biz Toshkentdagi marketing agentligimiz: bizga 30 dan ortiq brend ishonadi, portfelimizda esa 10 dan ortiq ishlab chiqarish hamda B2B loyiha bor. Birja hajmli standart tovar uchun qulay, lekin xizmat ko‘rsatish, kichik partiya va qo‘shimcha shartlarni sotuvchi o‘zi tushuntirishi kerak.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma arizasining o‘rtacha narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bundan amaliy qoida chiqadi: auditoriyani faqat poytaxt bilan cheklamang, viloyat xaridorini alohida e’lon bilan sinab ko‘ring. B2B’da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi, chunki xaridor narx va muddatni darhol so‘ramoqchi.
 

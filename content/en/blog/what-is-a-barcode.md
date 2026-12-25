@@ -53,7 +53,7 @@ The full code is 4780000123454. It only demonstrates the maths, so do not print 
 
 Level Marketing has worked in Tashkent for 3 years and is trusted by more than 30 brands. For electronics and tool stores in our Meta ad accounts, about $12,000 of lead-form spend produced roughly 30,000 enquiries, an average of $0.39 per lead. When instalment payment is part of the offer, lead cost drops to $0.16–0.47. These are advertising figures, not sales.
 
-Our barcode-related advice: give every model shown in your ads its own code in the stock system. Then a manager answers "is it available?" from the database instead of from memory, and budget stops going to items that have run out. A related public example is the [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To have your store's ads reviewed, [request a free audit](/en/request/).
+Our barcode-related advice: give every model shown in your ads its own code in the stock system. Then a manager answers "is it available?" from the database instead of from memory, and budget stops going to items that have run out. A related public example is the [iComfort advertising case](/en/blog/case-icomfort/). To have your store's ads reviewed, [request a free audit](/en/request/).
 
 ## How to get a barcode in Uzbekistan
 

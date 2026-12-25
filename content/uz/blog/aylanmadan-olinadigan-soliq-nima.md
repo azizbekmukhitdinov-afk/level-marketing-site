@@ -18,7 +18,7 @@ Yillik jami daromadi chegaradan oshmaydigan yuridik shaxslar, yakka tartibdagi t
 
 Ba’zi faoliyatlar bu rejimni qo‘llay olmaydi (461-modda), masalan:
 
-- tovar import qiluvchilar;
+- tovar import qiluvchilar (kodeks matnida shunday; [PF-100 Farmoni](https://lex.uz/uz/docs/-8236831) importyorlarni majburiy tartibda QQS to‘lovchisi deb e’tirof etishni bekor qilgan, shuning uchun import bo‘yicha amaldagi tartibni soliq organidan aniqlang);
 - [aksiz solig‘i](/blog/aksiz-soligi-nima/) to‘lanadigan mahsulot ishlab chiqaruvchi yuridik shaxslar;
 - dori vositalari savdosi va tibbiy xizmat ko‘rsatuvchi korxonalar;
 - zargarlik buyumlari ishlab chiqaruvchi va sotuvchilar;

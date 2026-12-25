@@ -80,7 +80,7 @@ The third row is often forgotten: selling goods that carry someone's protected s
 
 ## Counting the cost
 
-Count every line: search, drafting, agent fees, official fees and yearly maintenance. Illustrative example: 5,000,000 soums for preparation plus 1,000,000 a year in maintenance comes to about 10,000,000 over five years. If you expect 3,000,000 soums of yearly profit from the novelty, check demand first. Take real amounts from the official tariff and an agent's quote.
+Count every line: search, drafting, agent fees, official fees and yearly maintenance. Illustrative example: 5,000,000 soums for preparation plus 1,000,000 a year in maintenance comes to about 10,000,000 over five years. If you expect 3,000,000 soums of yearly profit from the novelty, that is 15,000,000 over five years, only 5,000,000 above the cost. The cushion is thin, so check demand first. Take real amounts from the official tariff and an agent's quote.
 
 ## Questions and answers
 

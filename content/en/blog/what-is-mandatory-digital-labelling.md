@@ -23,7 +23,7 @@ The list and start dates are set in [Cabinet of Ministers Resolution No. 737](ht
 | Alcohol (excluding beer) | 1 January 2021 |
 | Beer | 1 April 2021 |
 | Household appliances (by code list) | 15 April 2022 |
-| Medicines and medical devices | 1 September 2022 |
+| Medicines (medical devices: see below) | 1 September 2022 |
 | Water and soft drinks | 1 March 2024 |
 | Batteries | 1 January 2026 |
 | Mineral fertilisers and crop protection products | 1 May 2026 |

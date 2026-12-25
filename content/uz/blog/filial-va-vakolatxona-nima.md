@@ -119,9 +119,9 @@ Kodeks ta’rifida vakolatxona manfaatlarni ifodalaydi va himoya qiladi. Savdo v
 
 Ustav emas, bosh tashkilot tasdiqlagan nizom kerak. Filial haqida ma’lumot kompaniya hujjatlarida aks etishi lozimligini huquqshunos bilan aniqlang.
 
-### Filial va shu’ba korxona bir xilmi?
+### Filial va sho‘ba korxona bir xilmi?
 
-Yo‘q. Shu’ba korxona alohida yuridik shaxs, filial esa kompaniyaning o‘z bo‘linmasi.
+Yo‘q. Sho‘ba korxona alohida yuridik shaxs, filial esa kompaniyaning o‘z bo‘linmasi.
 
 ## Xulosa
 
