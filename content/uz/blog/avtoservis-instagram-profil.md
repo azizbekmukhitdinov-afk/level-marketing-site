@@ -78,7 +78,7 @@ Mijozning mashinasini suratga olish va joylash uchun egasidan ruxsat oling; davl
 
 ## Level Marketing tajribasi: avtoservis profili qo‘ng‘iroqqa aylanishi uchun
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. Avtomobil mahsulotlari yo‘nalishida AutoRobot loyihasi bor: u reklamasiz, organik yo‘l bilan o‘sgan — [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. Avtomobil detaylingi yo‘nalishida AutoRobot loyihasi bor: u reklamasiz, organik yo‘l bilan o‘sgan — [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
 
 Avtoservis profili uchun uchta qoida. Birinchi: profil mavzusi tor bo‘lsin — «mashina haqida hamma narsa» emas, «sizning markangiz va sizning muammongiz». Ikkinchi: mijoz yozsa, 30 daqiqa ichida javob bering; biz ham lidlarga shu muddatda javob beramiz, haydovchi esa odatda bir necha ustaxonaga yozadi. Uchinchi: video — avtoservis uchun eng kuchli format, chunki u ish jarayonini ko‘rsatadi.
 

@@ -97,7 +97,7 @@ Avtoservis uchun amaliy maslahatlar:
 
 - Reklama berishdan oldin sayt yoki ariza sahifasi tayyor bo‘lsin; aks holda pul bo‘sh sahifaga ketadi.
 - Biz lidga 30 daqiqa ichida javob beramiz; avtoservis ham telefon va yozishmaga shu tezlikda javob bersin, aks holda eng yaxshi sayt ham ishlamaydi.
-- Ustaxona videolari saytga ham kiradi: 3 000 ga yaqin o‘z reklama videomizni matnga aylantirib, hook va ushlab turishni lid narxi bilan solishtirganmiz, shuning uchun saytdagi videoning ham birinchi soniyasida ish jarayoni ko‘rinishini tavsiya qilamiz. Avtomobil tovarlari uchun organik video qanday ishlashini [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) maqolasida ko‘rishingiz mumkin.
+- Ustaxona videolari saytga ham kiradi: 3 000 ga yaqin o‘z reklama videomizni matnga aylantirib, hook va ushlab turishni lid narxi bilan solishtirganmiz, shuning uchun saytdagi videoning ham birinchi soniyasida ish jarayoni ko‘rinishini tavsiya qilamiz. Avtomobil detayling studiyasi uchun organik video qanday ishlashini [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) maqolasida ko‘rishingiz mumkin.
 
 Agar sizda sayt bor-u, lid kelmasa yoki hali yo‘q bo‘lsa, [bepul auditga ariza qoldiring](/ariza/): sahifa va reklama yo‘lini birga ko‘rib chiqamiz. Avtoservis uchun umumiy marketing rejasi: [Avtoservis va detailing marketingi: ishonch va doimiy mijozlar](/blog/avtoservis-marketing/).
 

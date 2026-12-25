@@ -87,7 +87,7 @@ Three practical conclusions for a car service:
 - **Hook and video-length rules come from analysis.** We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. The rule that came out: show the result in the first seconds and skip long intros. The before/after format fits that rule.
 - **Count cars.** Each month we present the report in person in the client's office; for a car shop the main question is how many cars the ads brought, not how many clicks there were.
 
-We also have experience with car-related organic video: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It is a car-goods shop rather than a service, but the logic of building trust with Reels and content is similar.
+We also have experience with car-related organic video: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It is a car detailing studio, a service close to auto repair, and the logic of building trust with Reels and content is similar.
 
 Want us to look at your shop's ads? [Request a free audit](/en/request/).
 

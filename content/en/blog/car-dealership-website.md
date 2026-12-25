@@ -78,7 +78,7 @@ Level Marketing is a Tashkent marketing agency, 3 years old, with 25+ specialist
 
 We can state general rules. First: a buyer waits for an answer after submitting a form, so replying to a lead within 30 minutes is part of our process. Second: we transcribed about 3,000 of our own ad videos and compared hold rate and lead cost; the practical conclusion is that a page, like a video, must make a clear promise in the first seconds. Third: our process has six steps — brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B; we think of a site as part of the strategy, not as decoration.
 
-Our closest public example is from car goods rather than dealerships: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). The lesson carries over: in the car topic, trust is built through content.
+Our closest public example is from car detailing rather than dealerships: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). The lesson carries over: in the car topic, trust is built through content.
 
 If you would like a free look at your site or Instagram, [leave a request](/en/request/) and we will review the first screen, the form and the link to your ads.
 

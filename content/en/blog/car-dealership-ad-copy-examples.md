@@ -111,7 +111,7 @@ OLX and Telegram can hold more figures; in Instagram ads the text is short and t
 
 ## From Level Marketing's experience: copy and video for a big-ticket product
 
-We are a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not quote a lead cost for car dealerships: there is no reliable average. We do have a public case from a neighbouring niche: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/), car goods and organic video (not a dealership).
+We are a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not quote a lead cost for car dealerships: there is no reliable average. We do have a public case from a neighbouring niche: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/), a car detailing studio and organic video (not a dealership).
 
 What from our practice applies to ad copy:
 

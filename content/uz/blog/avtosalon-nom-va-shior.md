@@ -76,7 +76,7 @@ Nomga oid bizning umumiy kuzatuvlarimiz — reklama jarayonidan. Birinchidan, bi
 
 Ikkinchidan, biz lidga 30 daqiqa ichida javob berishni o‘rganganmiz: nom ishonch uyg‘otadi, tezkor javob uni tasdiqlaydi. Uchinchidan, jarayonimiz oltita qadam: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot; nomni reklama ishga tushishidan oldin hal qiling, chunki reklama ishga tushgandan keyin nomni o‘zgartirish qimmatga tushadi.
 
-Avto tovarlar nishasidagi ochiq keysimiz: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) — avto tovarlar brendining pullik reklamasiz auditoriya yig‘ishi haqida.
+Avtomobil detaylingi nishasidagi ochiq keysimiz: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) — avtomobil detayling studiyasining pullik reklamasiz auditoriya yig‘ishi haqida.
 
 Amaliy maslahat: nom tanlayotganda uni telefonda aytib ko‘ring, signboard va avatar o‘lchamida chiqarib ko‘ring, ikki tilda (o‘zbekcha va ruscha) yozilishini tekshiring. Shior esa nomning o‘rniga emas, uning yonida ishlashi kerak: nom «kim», shior «nima uchun aynan shu salon» degan savolga javob beradi. Mashina kabi qimmat xaridda ishonch birinchi qarashda boshlanadi.
 

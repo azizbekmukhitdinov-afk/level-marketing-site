@@ -78,7 +78,7 @@ Photographing and posting a customer's car needs the owner's consent; the licenc
 
 ## From Level Marketing's experience: making a garage profile turn into a call
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed. In car goods we have the AutoRobot project, which grew organically, without paid ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed. In car detailing we have the AutoRobot project, a studio that grew organically, without paid ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
 
 Three rules for a car service profile. First: keep the profile narrow, not "everything about cars" but "your make and your problem". Second: when a client writes, reply within 30 minutes; that is how fast we answer leads, and a driver usually messages several workshops. Third: video is the strongest format for a garage, because it shows the process.
 

@@ -62,7 +62,7 @@ We are a 3-year-old marketing agency in Tashkent with 25+ specialists (target, S
 
 Rule one: ads are half of the process. We require a reply to every enquiry within 30 minutes, because on a large purchase the buyer writes to 3–4 showrooms at once and the first to answer leads the conversation. Rule two: we run our own CRM where an AI assistant checks the quality of sales calls and reminds the team about leads nobody called; a showroom needs the same "no lead without a call" order.
 
-Rule three is about creatives. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate with lead cost. The practical takeaway: the first seconds must contain a specific person, a specific car and a specific question, not a generic "our showroom" shot. Our organic result in a neighbouring niche, car goods, is the [AutoRobot case](/en/blog/case-autorobot/) (a neighbouring niche, not a dealership).
+Rule three is about creatives. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate with lead cost. The practical takeaway: the first seconds must contain a specific person, a specific car and a specific question, not a generic "our showroom" shot. Our organic result in a neighbouring niche, a car detailing studio, is the [AutoRobot case](/en/blog/case-autorobot/) (a neighbouring niche, not a dealership).
 
 Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. We present the report in person at the client's office. You can start with a free audit of your dealership ads: [leave a request](/en/request/).
 

@@ -97,7 +97,7 @@ Practical advice for a repair shop:
 
 - Have the site or enquiry page ready before you launch ads; otherwise the money goes to an empty page.
 - We reply to leads within 30 minutes; a repair shop should answer calls and messages just as fast, or even the best site will not work.
-- Put workshop video on the site too: we transcribed about 3 000 of our own ad videos and compared hook, hold and lead cost, so we advise showing the work process from the very first second. How organic video works for car goods is in [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
+- Put workshop video on the site too: we transcribed about 3 000 of our own ad videos and compared hook, hold and lead cost, so we advise showing the work process from the very first second. How organic video works for a car detailing studio is in [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
 
 If you have no site, or one that brings no enquiries, [leave a request for the free audit](/en/request/): we will look at the page and the ad path together. A general marketing plan for repair shops: [Car service and detailing marketing: trust and returning clients](/en/blog/marketing-a-car-service-and-detailing/).
 

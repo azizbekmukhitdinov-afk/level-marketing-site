@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPU для ИИ: что это, сколько памяти и как выбрать — Level Marketing</title>
+<meta name="description" content="Что такое GPU для ИИ: отличие от процессора, расчёт видеопамяти, таблица памяти видеокарт RTX и как решить, покупать карту или арендовать мощности.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/chto-takoe-gpu-dlya-ii/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/gpu-videokarta-ai-uchun-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-gpu-dlya-ii/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-a-gpu-for-ai/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/gpu-videokarta-ai-uchun-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GPU для ИИ: что это, сколько памяти и как выбрать — Level Marketing">
+<meta property="og:description" content="Что такое GPU для ИИ: отличие от процессора, расчёт видеопамяти, таблица памяти видеокарт RTX и как решить, покупать карту или арендовать мощности.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/chto-takoe-gpu-dlya-ii/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "GPU для ИИ: что это, сколько памяти и как выбрать", "description": "Что такое GPU для ИИ: отличие от процессора, расчёт видеопамяти, таблица памяти видеокарт RTX и как решить, покупать карту или арендовать мощности.", "image": "https://levelm.uz/covers/ru-chto-takoe-gpu-dlya-ii.svg", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/chto-takoe-gpu-dlya-ii/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/gpu-videokarta-ai-uchun-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/chto-takoe-gpu-dlya-ii/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-a-gpu-for-ai/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>GPU для ИИ: что это, сколько памяти и как выбрать</h1>
+  <p class="meta">25 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-chto-takoe-gpu-dlya-ii.svg" alt="GPU для ИИ: что это, сколько памяти и как выбрать" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#gpu-и-cpu-в-чём-разница">GPU и CPU: в чём разница</a></li><li><a href="#почему-важна-видеопамять">Почему важна видеопамять</a></li><li><a href="#как-примерно-посчитать-видеопамять">Как примерно посчитать видеопамять</a></li><li><a href="#память-nvidia-geforce-rtx-50">Память NVIDIA GeForce RTX 50</a></li><li><a href="#опыт-level-marketing-покупают-результат-а-не-железо">Опыт Level Marketing: покупают результат, а не железо</a></li><li><a href="#купить-или-арендовать-таблица-решения">Купить или арендовать: таблица решения</a></li><li><a href="#чек-лист-перед-покупкой">Чек-лист перед покупкой</a></li><li><a href="#аренда-или-покупка-расчёт-в-сумах-условный-пример">Аренда или покупка: расчёт в сумах (условный пример)</a></li><li><a href="#частые-ошибки">Частые ошибки</a></li><li><a href="#проверьте-имеющийся-компьютер">Проверьте имеющийся компьютер</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#коротко">Коротко</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>GPU — это графический процессор, чип, выполняющий множество простых вычислений одновременно. Благодаря этому он стал главным устройством для обучения и запуска моделей искусственного интеллекта. Выбирая видеокарту для ИИ, кроме скорости смотрят на объём видеопамяти (VRAM): модель должна в неё поместиться.</p>
+<h2 id="gpu-и-cpu-в-чём-разница">GPU и CPU: в чём разница</h2>
+<p>Центральный процессор быстро выполняет разные задачи по очереди, ядер у него немного, но они сильные. У GPU тысячи небольших вычислительных блоков, делающих одну и ту же операцию параллельно. Расчёты нейросети в основном состоят из умножения матриц, и это хорошо распараллеливается.</p>
+<div class="table"><table><thead><tr><th>Аспект</th><th>CPU</th><th>GPU</th></tr></thead><tbody><tr><td>Задача</td><td>обычные программы</td><td>параллельные вычисления</td></tr><tr><td>Ядра</td><td>мало, мощные</td><td>много, простые</td></tr><tr><td>В ИИ</td><td>малые модели, управление</td><td>основной расчёт</td></tr><tr><td>Память</td><td>оперативная память компьютера</td><td>своя видеопамять</td></tr></tbody></table></div>
+<p>В телефонах и ноутбуках встречается и отдельный ИИ-блок — <a href="/ru/blog/chto-takoe-neyroprocessor-npu/">нейропроцессор (NPU)</a>.</p>
+<h2 id="почему-важна-видеопамять">Почему важна видеопамять</h2>
+<p>Параметры модели во время работы должны лежать в памяти видеокарты. Если не помещаются, часть уходит в обычную память, и работа резко замедляется или не запускается. Чем больше бит на параметр, тем больше места: квантование (сжатие с понижением точности) уменьшает объём, но может сказаться на качестве.</p>
+<h2 id="как-примерно-посчитать-видеопамять">Как примерно посчитать видеопамять</h2>
+<p>Простая формула: <strong>число параметров × размер параметра в байтах + запас</strong>. В 16 битах параметр занимает 2 байта, в 8 битах — 1, в 4 битах — 0,5. Условный пример: модель на 8 миллиардов параметров.</p>
+<div class="table"><table><thead><tr><th>Точность</th><th>Веса</th><th>С запасом примерно</th></tr></thead><tbody><tr><td>16 бит</td><td>16 ГБ</td><td>19–20 ГБ</td></tr><tr><td>8 бит</td><td>8 ГБ</td><td>10–11 ГБ</td></tr><tr><td>4 бита</td><td>4 ГБ</td><td>6–7 ГБ</td></tr></tbody></table></div>
+<p>Запас зависит от длины диалога и программы, поэтому точное требование проверяйте на странице модели. Например, на <a href="https://huggingface.co/openai/gpt-oss-20b" target="_blank" rel="noopener">странице gpt-oss-20b</a> сказано, что квантованная модель работает в 16 ГБ памяти.</p>
+<h2 id="память-nvidia-geforce-rtx-50">Память NVIDIA GeForce RTX 50</h2>
+<p>По состоянию на декабрь 2026 года на <a href="https://www.nvidia.com/en-us/geforce/graphics-cards/compare/" target="_blank" rel="noopener">странице сравнения NVIDIA</a> стандартные объёмы такие:</p>
+<div class="table"><table><thead><tr><th>Модель</th><th>Память</th></tr></thead><tbody><tr><td>RTX 5090</td><td>32 ГБ</td></tr><tr><td>RTX 5080</td><td>16 ГБ</td></tr><tr><td>RTX 5070 Ti</td><td>16 ГБ</td></tr><tr><td>RTX 5070</td><td>12 ГБ</td></tr><tr><td>RTX 5060 Ti</td><td>16 или 8 ГБ</td></tr></tbody></table></div>
+<p>В ноутбуках объёмы могут отличаться. Цены не называем: они быстро меняются. Спрашивайте у продавца текущую цену в сумах, гарантию и требования к блоку питания.</p>
+<h2 id="опыт-level-marketing-покупают-результат-а-не-железо">Опыт Level Marketing: покупают результат, а не железо</h2>
+<p>В Level Marketing мы расшифровали около 3 000 своих рекламных роликов и сравнили удержание первых секунд и стоимость лида, а Reels готовим за 48 часов. В такой работе скорость задают и техника, и порядок: если материалы разбросаны, мощная карта не поможет.</p>
+<p>Наш практический совет: до покупки запишите задачу — монтаж, генерация изображений или текстовая модель. Требования к памяти и программам у них разные. Если нагрузка несколько раз в месяц, аренда или готовый сервис могут выйти дешевле; при ежедневной непрерывной работе считайте покупку. Разберём ваш процесс контента и рекламы на <a href="/ru/zayavka/">бесплатном аудите</a>.</p>
+<p>Сначала сделайте пару роликов на имеющейся технике и замерьте, какой этап занимает больше всего времени: рендер, расшифровка или согласование с заказчиком.</p>
+<p>Это убережёт от лишней покупки. С такими замерами разговор с продавцом получается предметным.</p>
+<h2 id="купить-или-арендовать-таблица-решения">Купить или арендовать: таблица решения</h2>
+<div class="table"><table><thead><tr><th>Ситуация</th><th>Совет</th></tr></thead><tbody><tr><td>Пользуетесь только чатом</td><td>GPU не нужен</td></tr><tr><td>Один-два теста в неделю</td><td>облачная аренда или сервис</td></tr><tr><td>Ежедневная работа с картинками и видео</td><td>станция с картой на 12–16 ГБ</td></tr><tr><td>Большая модель, секретные данные</td><td>серверный GPU и специалист</td></tr></tbody></table></div>
+<p>Есть и бесплатные облачные среды, но с лимитами. Экономику локального запуска разбирает статья <a href="/ru/blog/lokalnye-ai-modeli/">локальные ИИ-модели</a>, об открытых моделях — <a href="/ru/blog/chto-takoe-otkrytaya-model-ii/">здесь</a>.</p>
+<h2 id="чек-лист-перед-покупкой">Чек-лист перед покупкой</h2>
+<ol><li>Задача и программа записаны.</li><li>Проверено, какие карты и драйверы поддерживает программа.</li><li>Видеопамяти хватает на самую большую модель с запасом.</li><li>Блок питания, корпус и охлаждение подходят.</li><li>Известны гарантия и условия сервиса.</li><li>Б/у карту можно протестировать.</li></ol>
+<h2 id="аренда-или-покупка-расчёт-в-сумах-условный-пример">Аренда или покупка: расчёт в сумах (условный пример)</h2>
+<p>Решайте по цифрам. Все суммы условные, подставьте текущие цены продавца и облачного сервиса. Допустим, рабочая станция стоит 36 000 000 сумов и служит 3 года: 1 000 000 в месяц плюс 200 000 на электричество и обслуживание. Час GPU в облаке — 15 000 сумов:</p>
+<div class="table"><table><thead><tr><th>Часов в месяц</th><th>Аренда</th><th>Покупка</th></tr></thead><tbody><tr><td>20</td><td>300 000</td><td>1 200 000</td></tr><tr><td>80</td><td>1 200 000</td><td>1 200 000</td></tr><tr><td>200</td><td>3 000 000</td><td>1 200 000</td></tr></tbody></table></div>
+<p>Точка окупаемости в этом примере около 80 часов. Добавьте время человека, который настраивает технику, и проверьте, не упадёт ли нагрузка в течение года.</p>
+<h2 id="частые-ошибки">Частые ошибки</h2>
+<ul><li>Берут карту по скорости, а памяти не хватает.</li><li>После покупки выясняют, что слаб блок питания.</li><li>Выбирают карту другого производителя, не прочитав требования программы.</li><li>Покупают б/у без теста.</li><li>Тратятся на дорогое железо ради нескольких часов в месяц.</li></ul>
+<p>Пересмотрите решение через полгода: модели и тарифы меняются, и прежний расчёт может устареть. Если каждый месяц записывать в простую таблицу, сколько часов работала видеокарта и на каких задачах, следующую покупку вы обоснуете не догадкой, а своими данными и не переплатите за лишнюю мощность. Заодно будет видно, какие задачи проще отдать облаку, а какие действительно требуют своей машины в офисе.</p>
+<h2 id="проверьте-имеющийся-компьютер">Проверьте имеющийся компьютер</h2>
+<p>До покупки измерьте то, что есть. В Windows в разделе производительности диспетчера задач видны название видеокарты и объём выделенной памяти. Затем сравните с минимальными требованиями на официальной странице нужной программы. Иногда узкое место не в видеокарте, а в оперативной памяти или заполненном диске: следите, какой показатель во время работы доходит до 100 процентов. Тогда, возможно, достаточно обновить только его, а не весь компьютер.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="обязательно-ли-нужна-nvidia">Обязательно ли нужна NVIDIA?</h3>
+<p>Нет, есть и другие производители. Но многие программы поддерживают NVIDIA в первую очередь, поэтому проверяйте требования своей.</p>
+<h3 id="заработает-ли-ии-на-обычном-ноутбуке">Заработает ли ИИ на обычном ноутбуке?</h3>
+<p>Небольшие модели могут работать, но медленнее. Онлайн-сервисам мощное железо не нужно.</p>
+<h3 id="портит-ли-квантование-качество">Портит ли квантование качество?</h3>
+<p>В одних задачах разница незаметна, в других ошибок больше. Сравните на своих примерах.</p>
+<h3 id="можно-ли-расширить-видеопамять-позже">Можно ли расширить видеопамять позже?</h3>
+<p>Как правило нет: она распаяна на карте. Берите с запасом.</p>
+<h2 id="коротко">Коротко</h2>
+<p>Для ИИ сначала смотрят задачу и память, потом скорость и цену. Если нагрузка редкая — арендуйте. О контент-процессе поговорим на <a href="/ru/zayavka/">бесплатном аудите</a>.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/chto-takoe-otkrytaya-model-ii/">Открытая модель ИИ: что это и как выбрать для бизнеса</a></li><li><a href="/ru/blog/lokalnye-ai-modeli/">Локальные ИИ-модели: когда нужны бизнесу и сколько стоят</a></li><li><a href="/ru/blog/skolko-stoit-ai-dlya-biznesa/">Сколько стоит ИИ для бизнеса: подписки, API и скрытые расходы</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/tekst-na-kartinke-s-pomoschyu-ii/">
+  <span class="thumb"><img src="/covers/ru-tekst-na-kartinke-s-pomoschyu-ii.svg" alt="Текст на картинке с помощью ИИ: как сделать без ошибок" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 5 мин чтения</span>
+  <h3>Текст на картинке с помощью ИИ: как сделать без ошибок</h3>
+  <p>Как добавить текст на картинке с помощью ИИ: два способа, примеры промптов, ошибки в буквах, таблица размеров и чек-лист для рекламного баннера.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/sravnenie-dokumentov-s-pomoschyu-ii/">
+  <span class="thumb"><img src="/covers/ru-sravnenie-dokumentov-s-pomoschyu-ii.svg" alt="Сравнение документов с помощью ИИ: найти отличия быстро" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 5 мин чтения</span>
+  <h3>Сравнение документов с помощью ИИ: найти отличия быстро</h3>
+  <p>Сравнение документов с помощью ИИ: подготовка файлов, промпт, пример таблицы отличий, проверка цифр, конфиденциальность и расчёт времени.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/sozdanie-offera-s-pomoschyu-ii/">
+  <span class="thumb"><img src="/covers/ru-sozdanie-offera-s-pomoschyu-ii.svg" alt="Создание оффера с помощью ИИ: формула, промпт, примеры" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 25 декабря 2026 · 5 мин чтения</span>
+  <h3>Создание оффера с помощью ИИ: формула, промпт, примеры</h3>
+  <p>Создание оффера с помощью ИИ: из чего состоит оффер, формула, промпт, слабые и сильные примеры, таблица проверки и тест в рекламе.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

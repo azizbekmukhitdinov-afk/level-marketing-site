@@ -112,7 +112,7 @@ Katta xaridda biz uch qoidaga tayanamiz:
 
 Biz ishlashda 6 bosqichdan o‘tamiz: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Telegram kanal ham shu zanjirga kiradi: u mijozni “qiziqdim”dan “test-drayvga yozildim”gacha olib boradi.
 
-Reklamasiz, faqat kontent bilan obunachi yig‘ish mumkinligini ko‘rsatadigan ochiq namuna: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) (avto tovarlari — qo‘shni nisha). Salon kanalingizni qaerdan boshlashni birga ko‘rishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Reklamasiz, faqat kontent bilan obunachi yig‘ish mumkinligini ko‘rsatadigan ochiq namuna: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) (avtomobil detayling studiyasi — qo‘shni nisha). Salon kanalingizni qaerdan boshlashni birga ko‘rishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Birinchi 300–500 obunachini qaerdan olish
 

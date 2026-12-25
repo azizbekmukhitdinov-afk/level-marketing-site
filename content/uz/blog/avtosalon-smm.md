@@ -87,7 +87,7 @@ Yana uchta qoida avtosalonga ham mos:
 - **Tez video.** Reels 48 soatda tayyor bo‘ladi: bugun kelgan mashina haftadan keyin yangilik emas.
 - **Hisobot ofisda.** Oyiga bir marta hisobotni mijozning o‘z ofisida ko‘rsatamiz; mutaxassislarimiz bonusi mijoz bilan shartnoma yangilanishiga bog‘liq. Bu raqamlarni shishirishga yo‘l qo‘ymaydi.
 
-Mashina bilan yaqin sohadagi organik natija — [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/): u avto mahsulotlari haqida, salon emas, lekin organik videodan auditoriya yig‘ish tamoyili o‘xshash. Taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib o‘rganganmiz: hook va ushlab turish ko‘rsatkichlari shu yerdan chiqqan.
+Mashina bilan yaqin sohadagi organik natija — [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/): u avtomobil detayling studiyasi haqida, salon emas, lekin organik videodan auditoriya yig‘ish tamoyili o‘xshash. Taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib o‘rganganmiz: hook va ushlab turish ko‘rsatkichlari shu yerdan chiqqan.
 
 SMM’ingiz test-drayvga qancha ariza keltirayotganini bilmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

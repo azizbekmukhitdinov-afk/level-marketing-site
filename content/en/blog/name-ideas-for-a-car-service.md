@@ -63,7 +63,7 @@ The long all-purpose name wins on one criterion only. A short name with "body ·
 
 ## From Level Marketing's experience: the name and answering enquiries
 
-Level Marketing is a marketing agency in Tashkent; its founder Aziz Mukhitdinov has spent 6 years in marketing, and more than 30 brands trust the agency. We have not calculated a separate average lead cost for car services. Our closest public example in the auto field is about car products and organic video: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It shows how content can make a name familiar.
+Level Marketing is a marketing agency in Tashkent; its founder Aziz Mukhitdinov has spent 6 years in marketing, and more than 30 brands trust the agency. We have not calculated a separate average lead cost for car services. Our closest public example in the auto field is about a car detailing studio and organic video: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It shows how content can make a name familiar.
 
 One of our working rules is to reply to a lead within 30 minutes. We advise garage owners to do the same: a clever name does not help if nobody answers, and the driver will turn in at the next sign. While choosing, also write down the phone greeting and ask your mechanics to say it the same way, so customers pass on exactly that word. In our own CRM, an AI assistant reminds the team about leads that have had no call; in a small garage a notebook or spreadsheet can do that job.
 

@@ -80,7 +80,7 @@ Do not criticise other services by name: show only your own work. Film a client'
 
 ## From Level Marketing's experience: what video does for a car service
 
-In the auto field we have seen organic content work without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) is about organic videos for car goods. A goods store and a service are different businesses, but the principle is the same: a video where a specialist shows and explains builds trust.
+In the auto field we have seen organic content work without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) is about organic videos for a car detailing studio. Detailing is a service too, close to auto repair, and the principle is the same: a video where a specialist shows and explains builds trust.
 
 We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands, more than 50 projects and more than $600 000 in ad budgets in Meta accounts. Practical rules for a service owner:
 

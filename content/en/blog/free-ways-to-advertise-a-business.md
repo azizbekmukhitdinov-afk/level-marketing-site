@@ -49,7 +49,7 @@ Telegram subscribers do not appear by themselves, so put the channel link on rec
 
 ## From Level Marketing's experience: measure free content too
 
-Level Marketing is a three-year-old marketing agency with more than 25 specialists. We work with paid ads and with organic content. You can see organic video work in electronics in the [iTOPS case](/en/blog/case-itops/), and there is also an [Autorobot case](/en/blog/case-autorobot/) for car goods.
+Level Marketing is a three-year-old marketing agency with more than 25 specialists. We work with paid ads and with organic content. You can see organic video work in electronics in the [iTOPS case](/en/blog/case-itops/), and there is also an [Autorobot case](/en/blog/case-autorobot/) for a car detailing studio.
 
 Our practical advice is that free does not mean unmeasured. Give each method its own marker: a separate number, a code word or the question "where did you hear about us?". After a month, stop what does not repay your time and move effort to what does. Also set a rule to reply within 30 minutes, because a customer who arrived for free is easily lost to a slow answer.
 

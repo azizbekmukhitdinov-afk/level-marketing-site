@@ -111,7 +111,7 @@ Qatorlar aralash bo‘lsin: faqat mashina rasmlaridan iborat tarmoq “katalog�
 
 ## Level Marketing tajribasi: profil — bu reklama tushadigan sahifa
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihani yuritganmiz va Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Avtosalonlar bo‘yicha o‘rtacha lid narxini ko‘rsatmaymiz, chunki barqaror statistikamiz yo‘q. Qo‘shni sohadan ochiq keys bor: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) — avto-tovarlar va organik video.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 50 dan ortiq loyihani yuritganmiz va Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Avtosalonlar bo‘yicha o‘rtacha lid narxini ko‘rsatmaymiz, chunki barqaror statistikamiz yo‘q. Qo‘shni sohadan ochiq keys bor: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) — avtomobil detayling studiyasi va organik video.
 
 Profilga oid xulosalarimiz:
 

@@ -63,7 +63,7 @@ Uzun «universal» nom faqat bitta mezonda yutadi. Peshlavhada qisqa nom va osti
 
 ## Level Marketing tajribasi: nom va murojaatga javob
 
-Level Marketing — Toshkentdagi marketing agentligi; asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi, agentlikka esa 30 dan ortiq brend ishongan. Avtoservis bo‘yicha o‘rtacha lid narxini ajratib hisoblamaganmiz. Avto yo‘nalishiga yaqin ochiq misolimiz avtomobil mahsulotlari bo‘yicha organik videolar haqida: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). U yerdan kontent nomni tanitishda qanday ishlashini ko‘rish mumkin.
+Level Marketing — Toshkentdagi marketing agentligi; asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi, agentlikka esa 30 dan ortiq brend ishongan. Avtoservis bo‘yicha o‘rtacha lid narxini ajratib hisoblamaganmiz. Avto yo‘nalishiga yaqin ochiq misolimiz avtomobil detayling studiyasining organik videolari haqida: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). U yerdan kontent nomni tanitishda qanday ishlashini ko‘rish mumkin.
 
 Ish jarayonimizdagi qoida — lidga 30 daqiqa ichida javob berish. Ustaxona egasiga ham shuni maslahat beramiz: chiroyli nom topilgani bilan telefon ko‘tarilmasa, haydovchi keyingi peshlavhaga buriladi. Nomni tanlayotganda telefonda aytiladigan salomlashuvni ham yozib ko‘ring va ustalardan uni bir xil aytishni so‘rang. Shunda mijoz tanishiga aynan o‘sha nomni uzatadi. O‘z CRM tizimimizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi; kichik servisda shu vazifani oddiy daftar yoki jadval ham bajaradi.
 

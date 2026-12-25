@@ -64,7 +64,7 @@ Tayyor ssenariylar uchun [avtoservis uchun Reels](/blog/avtoservis-reels-ssenari
 
 ## Level Marketing tajribasi: avtoservis va AI
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan. 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Avto yo‘nalishida ishlaganmiz, ammo avtoservis uchun ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas. Avto tovarlar bo‘yicha ochiq keysimiz bor: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan. 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Avto yo‘nalishida ishlaganmiz, ammo avtoservis uchun ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas. Avtomobil detayling studiyasi bo‘yicha ochiq keysimiz bor: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/).
 
 Bizdan tajribadan qoida: avtoservisga mijoz «arzonroq» deb emas, «ishonchli» deb keladi. Shuning uchun ariza kelgach 30 daqiqa ichida javob beramiz, AI esa qoralama tayyorlab bu vaqtni qisqartiradi. Lekin narx va diagnozni yozishdan oldin odam tekshiradi.
 

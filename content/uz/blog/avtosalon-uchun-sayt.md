@@ -78,7 +78,7 @@ Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 50 
 
 Umumiy qoidalarni aytish mumkin. Birinchi: mijoz arizadan keyin javobni kutadi, shuning uchun biz lidga 30 daqiqa ichida javob beramiz. Ikkinchi: biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, qarashni ushlab qolish va lid narxi bo‘yicha solishtirganmiz; bundan chiqadigan amaliy xulosa shu: sahifa ham reklama kabi birinchi soniyalarda aniq va’da berishi kerak. Uchinchi: ish jarayonimiz oltita qadamdan iborat — brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta; saytni strategiyaning bir bo‘lagi deb o‘ylang, alohida bezak deb emas.
 
-Avto tovarlar bo‘yicha ochiq keysni ko‘rib chiqing: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Bu salon emas, avto tovarlar keysi va u pullik reklamasiz auditoriya yig‘ish haqida, lekin salon uchun ham foydali: avto mavzuda ishonch kontent orqali quriladi.
+Avtomobil detayling studiyasi bo‘yicha ochiq keysni ko‘rib chiqing: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Bu salon emas, detayling studiyasi keysi va u pullik reklamasiz auditoriya yig‘ish haqida, lekin salon uchun ham foydali: avto mavzuda ishonch kontent orqali quriladi.
 
 Salonning joriy saytini yoki Instagram’ini bepul auditdan o‘tkazishni xohlasangiz, [ariza qoldiring](/ariza/): birinchi ekran, forma va reklama bog‘lanishini ko‘rib chiqamiz.
 

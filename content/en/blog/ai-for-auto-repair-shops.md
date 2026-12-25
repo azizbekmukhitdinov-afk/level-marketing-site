@@ -64,7 +64,7 @@ For ready scripts see [Car service Reels](/en/blog/car-service-reels-scripts/), 
 
 ## From Level Marketing's experience: car services and AI
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, with 25+ specialists (targeting, SMM, video, analytics). Across more than 50 projects we have managed over $600,000 of ad budgets in Meta ad accounts. We have worked in the automotive field, but we do not quote a reliable average lead cost for car services: there is not enough data. For car goods we have a public case: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
+Level Marketing is a marketing agency in Tashkent: 3 years in business, with 25+ specialists (targeting, SMM, video, analytics). Across more than 50 projects we have managed over $600,000 of ad budgets in Meta ad accounts. We have worked in the automotive field, but we do not quote a reliable average lead cost for car services: there is not enough data. For a car detailing studio we have a public case: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/).
 
 A rule from practice: customers come to a car service not for "cheaper" but for "more trustworthy". That is why we reply to a lead within 30 minutes, and AI shortens that time by preparing a draft. But a human checks the price and the diagnosis before sending.
 

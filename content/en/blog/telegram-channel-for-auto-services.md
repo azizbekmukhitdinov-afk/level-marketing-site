@@ -53,7 +53,7 @@ One button per post: "Book", "Ask the price" or "See on the map". For a ready mo
 
 ## From Level Marketing's experience: trust in a service is built on video
 
-One clear lesson comes from our work with car goods: people read trust from faces and from the work process. [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) is about an audience built with organic video. It is a pointer for a car service too: a short clip of a mechanic at work can go into Telegram as well.
+One clear lesson comes from our work with a car detailing studio: people read trust from faces and from the work process. [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) is about an audience built with organic video. It is a pointer for a car service too: a short clip of a mechanic at work can go into Telegram as well.
 
 Our agency has worked in Tashkent for 3 years, with 25+ specialists, and 30+ brands trust us. From that experience come three rules that suit a car service channel.
 

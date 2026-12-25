@@ -76,7 +76,7 @@ Our general observations come from advertising. First, we transcribed about 3,00
 
 Second, we reply to a lead within 30 minutes: a name builds trust and a fast reply confirms it. Third, our process has six steps — brief and point A, strategy, content, launch, optimisation and report; our advice is to settle the name before ads start, because changing it later is expensive.
 
-A related public example, from car goods: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/), where a brand gathered an audience without paid ads.
+A related public example, from car detailing: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/), where a detailing studio gathered an audience without paid ads.
 
 Want to know whether your name and slogan work in ads? [Leave a request for a free audit](/en/request/).
 

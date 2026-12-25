@@ -87,7 +87,7 @@ Shu tajribadan avtoservis uchun uchta amaliy xulosa:
 - **Video uzunligi va hook — tajribadan qoida.** Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, ushlab turish va lid narxini solishtirganmiz. Bu tahlildan chiqqan qoida: birinchi soniyalarda natijani ko‘rsating, uzun kirish qo‘shmang. «Oldin/keyin» formati shu qoidaga mos keladi.
 - **Hisob mashinalar bilan yuritiladi.** Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz; avtoservis uchun asosiy savol — reklama nechta mashinani olib keldi, nechta klik bo‘ldi emas.
 
-Avtomobil mavzusidagi organik video tajribamiz bor: [AutoRobot keysi](/blog/keys-autorobot/) avto tovarlar sahifasi bo‘yicha reklamasiz 11 ming obunachi to‘plash haqida. Bu servis emas, lekin Reels va kontent bilan ishonch qurish mantig‘i o‘xshash.
+Avtomobil mavzusidagi organik video tajribamiz bor: [AutoRobot keysi](/blog/keys-autorobot/) avtomobil detayling studiyasi sahifasida reklamasiz 11 ming obunachi to‘plash haqida. Detayling ham avtoservisga yaqin xizmat, Reels va kontent bilan ishonch qurish mantig‘i o‘xshash.
 
 Servisingiz uchun reklamani bepul audit orqali ko‘rib chiqmoqchi bo‘lsangiz — [ariza qoldiring](/ariza/).
 

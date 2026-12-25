@@ -53,7 +53,7 @@ Har postda bitta tugma: «Yozilish», «Narxni so‘rash» yoki «Xaritada ko‘
 
 ## Level Marketing tajribasi: servis uchun ishonch videoda quriladi
 
-Avtomobil mahsulotlari bilan ishlagan loyihamizdan bitta aniq xulosa bor: ishonchni odamlar yuz va ish jarayonida ko‘radi. [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) — bu organik video orqali yig‘ilgan auditoriya haqida, va u servis uchun ham o‘rnak: usta ishlayotgan qisqa video Telegram’ga ham qo‘yiladi.
+Avtomobil detayling studiyasi bilan ishlagan loyihamizdan bitta aniq xulosa bor: ishonchni odamlar yuz va ish jarayonida ko‘radi. [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) — bu organik video orqali yig‘ilgan auditoriya haqida, va u servis uchun ham o‘rnak: usta ishlayotgan qisqa video Telegram’ga ham qo‘yiladi.
 
 Agentligimiz Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Quyida shu tajribadan avtoservis kanaliga mos uchta amaliy qoida.
 

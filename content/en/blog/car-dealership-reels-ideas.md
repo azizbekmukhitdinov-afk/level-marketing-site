@@ -94,7 +94,7 @@ Our advice for a dealership:
 - **One video, one idea.** With a big purchase a person gets an answer to one question and moves on to the next clip.
 - **Short, fast, with a voice.** On length see [Instagram Reels length: how long should a Reel be?](/en/blog/instagram-reels-length/).
 
-A close example from a neighbouring topic, organic content about car goods: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). The practical takeaway: for an expensive purchase the showroom has to publish content people trust on a regular basis, since a person returns to your page several times before deciding. We produce Reels in 48 hours and reply to a lead within 30 minutes. We present the report in person at the client's office. Need a plan for your showroom? [Leave a request for a free audit](/en/request/).
+A close example from a neighbouring topic, organic content from a car detailing studio: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). The practical takeaway: for an expensive purchase the showroom has to publish content people trust on a regular basis, since a person returns to your page several times before deciding. We produce Reels in 48 hours and reply to a lead within 30 minutes. We present the report in person at the client's office. Need a plan for your showroom? [Leave a request for a free audit](/en/request/).
 
 ## A one-day shoot on a phone
 

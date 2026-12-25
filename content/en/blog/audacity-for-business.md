@@ -108,7 +108,7 @@ We transcribed about 3,000 of our own ad videos and compared hook rate, hold rat
 
 Another rule: poor sound lowers trust, because people hear the service before they judge the picture. Before spending ad budget on a video, test a 15-second sample against the list above; it costs nothing. A second tip: record the sound properly on set and far fewer fixes are needed later. Microphone close to the mouth, a closed room, 5 seconds of silence at the start of the recording (exactly what the noise profile needs).
 
-We produce Reels in 48 hours and answer a new lead within 30 minutes, because speed decides in sales. For public video results see the [iTOPS case](/en/blog/case-itops/): 6 million organic views in 3 months, and the [AutoRobot case](/en/blog/case-autorobot/) on organic growth in car goods.
+We produce Reels in 48 hours and answer a new lead within 30 minutes, because speed decides in sales. For public video results see the [iTOPS case](/en/blog/case-itops/): 6 million organic views in 3 months, and the [AutoRobot case](/en/blog/case-autorobot/) on the organic growth of a car detailing studio.
 
 If your videos are watched but leads do not come, we will find where the result leaks: [request a free audit](/en/request/).
 

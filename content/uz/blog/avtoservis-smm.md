@@ -66,7 +66,7 @@ Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan o
 
 Shu sababli biz lidga 30 daqiqa ichida javob berishni standart qilganmiz, o‘z CRM’imizdagi AI-yordamchi esa qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi. Ustaxona uchun ma’no oddiy: Direct’ga yozgan odamni «navbat» deb emas, issiq lid deb ko‘ring va javobni administratorga vazifa sifatida bering.
 
-Avtotovarlar yo‘nalishida targetsiz, faqat kontent bilan o‘sgan hamkorlik tajribamiz bor: [AutoRobot keysi](/blog/keys-autorobot/). Avtoservis uchun lid narxi raqamini keltirmaymiz: bu soha bo‘yicha yetarli statistika yo‘q. Lekin shunga o‘xshash xizmat sohalari bilan ishlash tajribamiz ko‘p, jumladan restoran, kiyim va xizmat ko‘rsatish biznesi.
+Avtomobil detaylingi yo‘nalishida targetsiz, faqat kontent bilan o‘sgan hamkorlik tajribamiz bor: [AutoRobot keysi](/blog/keys-autorobot/). Avtoservis uchun lid narxi raqamini keltirmaymiz: bu soha bo‘yicha yetarli statistika yo‘q. Lekin shunga o‘xshash xizmat sohalari bilan ishlash tajribamiz ko‘p, jumladan restoran, kiyim va xizmat ko‘rsatish biznesi.
 
 Ustaxona uchun ikkinchi xulosa: reklama byudjetini oshirishdan oldin Direct’dagi javob tezligini bir hafta kuzating. Ko‘p hollarda yo‘qotish reklamada emas, birinchi xabardan keyingi pauzada bo‘ladi.
 

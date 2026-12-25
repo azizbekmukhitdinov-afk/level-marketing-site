@@ -49,7 +49,7 @@ Telegramda obunachi o‘z-o‘zidan kelmaydi: kanal havolasini chek, qadoq, vizi
 
 ## Level Marketing tajribasi: bepul kontent ham o‘lchanadi
 
-Level Marketing — 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor. Biz pullik reklama bilan ham, organik kontent bilan ham ishlaymiz. Elektronika sohasida organik video orqali ishlashni [iTOPS keysi](/blog/keys-itops/) sahifasida ko‘rishingiz mumkin, avtomobil mahsulotlari bo‘yicha esa [Autorobot keysi](/blog/keys-autorobot/) bor.
+Level Marketing — 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor. Biz pullik reklama bilan ham, organik kontent bilan ham ishlaymiz. Elektronika sohasida organik video orqali ishlashni [iTOPS keysi](/blog/keys-itops/) sahifasida ko‘rishingiz mumkin, avtomobil detayling studiyasi bo‘yicha esa [Autorobot keysi](/blog/keys-autorobot/) bor.
 
 Amaliy maslahatimiz: «bepul» degani o‘lchovsiz degani emas. Har bir usul uchun alohida belgi qo‘ying — boshqa telefon raqami, kod so‘z yoki «qayerdan eshitdingiz?» savoli. Bir oydan keyin vaqtingizni qaytarmayotgan usulni to‘xtating va kuchni natija berayotganiga o‘tkazing. Kelgan murojaatga 30 daqiqa ichida javob berish qoidasini ham joriy qiling: bepul kelgan mijoz sekin javob tufayli bir zumda yo‘qoladi.
 

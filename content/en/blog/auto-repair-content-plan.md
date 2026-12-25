@@ -82,7 +82,7 @@ We are a marketing agency in Tashkent, three years old, with more than 25 specia
 
 That is why the case, the mechanic's explanation and the price breakdown always come first in the plan. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost: a video is watched longer when the person on screen says in the first second what it is about. In a workshop that is a line such as "here is why this brake squeals".
 
-We also have experience in an adjacent niche: car goods grown on content alone, without paid ads. The details are in the [AutoRobot case](/en/blog/case-autorobot/). We do not quote a lead cost for auto repair itself: we do not have reliable enough statistics for this niche, and promising "a lead for $1" would be dishonest.
+We also have experience in an adjacent niche: a car detailing studio grown on content alone, without paid ads. The details are in the [AutoRobot case](/en/blog/case-autorobot/). We do not quote a lead cost for auto repair itself: we do not have reliable enough statistics for this niche, and promising "a lead for $1" would be dishonest.
 
 Our process is simple: brief and point A, strategy, content, launch, optimisation, report. We present the report in person at the client's office, and our specialists' bonus depends on whether the client renews. We reply to a lead within 30 minutes. We can look at your workshop's content in a free audit: [leave a request](/en/request/).
 

@@ -108,7 +108,7 @@ Reklama kabinetlarimizdagi o‘z videolarimizdan taxminan 3 000 tasini matnga o�
 
 Savdo nuqtasi uchun yana bir qoida: ovoz sifatsiz bo‘lsa, yaxshi kadr ham ishonchni tushiradi, chunki odam xizmatni avvalo eshitadi. Shu sababli ovozli videoga ketadigan reklama byudjetini sarflashdan oldin 15 soniyalik sinov roligini yuqoridagi ro‘yxat bo‘yicha tekshiring: bu bepul. Ikkinchi maslahat: Reels uchun ovozni suratga olish paytida to‘g‘ri yozing, keyin tuzatish ancha kam kerak bo‘ladi. Mikrofonni og‘izga yaqin qo‘ying, xonani yoping, yozuv boshida 5 soniya jimlik qoldiring (noise profile uchun aynan shu kerak).
 
-Biz Reels’ni 48 soat ichida tayyorlaymiz va yangi lidga 30 daqiqa ichida javob beramiz, chunki sotuvda tezlik qaror qiladi. Ovoz sifatli videolarning ochiq natijalari uchun [iTOPS keysi](/blog/keys-itops/)ni ko‘ring: 3 oyda 6 million organik ko‘rish. Avto tovarlar bo‘yicha organik o‘sish uchun [AutoRobot keysi](/blog/keys-autorobot/) bor.
+Biz Reels’ni 48 soat ichida tayyorlaymiz va yangi lidga 30 daqiqa ichida javob beramiz, chunki sotuvda tezlik qaror qiladi. Ovoz sifatli videolarning ochiq natijalari uchun [iTOPS keysi](/blog/keys-itops/)ni ko‘ring: 3 oyda 6 million organik ko‘rish. Avtomobil detayling studiyasining organik o‘sishi uchun [AutoRobot keysi](/blog/keys-autorobot/) bor.
 
 Agar videolaringiz ko‘rilsa-yu ariza kelmasa, sababni birgalikda topamiz: bepul audit uchun [ariza qoldiring](/ariza/).
 

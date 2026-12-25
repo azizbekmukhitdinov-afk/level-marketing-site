@@ -66,7 +66,7 @@ We are a marketing agency in Tashkent: three years on the market, more than 25 s
 
 That is why our standard is to reply to a lead within 30 minutes, and the AI assistant in our own CRM reminds the team about leads with no call. For a workshop the lesson is simple: treat a person who wrote in DM as a hot lead, not "the queue", and assign the reply to the administrator as a task.
 
-We also have experience in a neighbouring niche: car goods grown on content alone, without paid traffic, in the [AutoRobot case](/en/blog/case-autorobot/). We do not quote a lead cost for auto repair itself, because we have no reliable statistics for this niche. We do have a lot of experience with other service businesses: more than 10 projects among restaurants and food, and over 5 in clothing and kids' goods.
+We also have experience in a neighbouring niche: a car detailing studio grown on content alone, without paid traffic, in the [AutoRobot case](/en/blog/case-autorobot/). We do not quote a lead cost for auto repair itself, because we have no reliable statistics for this niche. We do have a lot of experience with other service businesses: more than 10 projects among restaurants and food, and over 5 in clothing and kids' goods.
 
 A second lesson for a workshop owner: before raising the ad budget, watch your DM reply speed for a week. Most often the loss is not in the ads but in the pause after the first message.
 

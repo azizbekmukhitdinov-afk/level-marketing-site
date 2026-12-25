@@ -85,7 +85,7 @@ Three more rules fit a dealership too:
 - **Fast video.** Reels are ready in 48 hours; a car that arrived today is no longer news in a week.
 - **A report in the office.** Once a month we present the report in person at the client's office, and our specialists' bonus depends on the client renewing. That discourages dressing up numbers.
 
-For an organic result in a nearby area see [the AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It is about car goods rather than a dealership, but the principle of building an audience with organic video is the same. We also transcribed about 3,000 of our own ad videos and compared how they held attention; our hook rules come from that.
+For an organic result in a nearby area see [the AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It is about a car detailing studio rather than a dealership, but the principle of building an audience with organic video is the same. We also transcribed about 3,000 of our own ad videos and compared how they held attention; our hook rules come from that.
 
 Want to know how many test-drive requests your social media brings? [Request a free audit](/en/request/).
 

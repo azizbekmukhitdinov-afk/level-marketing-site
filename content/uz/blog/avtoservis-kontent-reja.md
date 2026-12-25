@@ -82,7 +82,7 @@ Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz: 25 dan ortiq mut
 
 Shuning uchun reja ichida keys, usta tushuntirishi va narx tarkibi hamma vaqt birinchi o‘rinda turadi. Biz o‘z 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini solishtirganmiz: kadrdagi odam birinchi soniyada nima haqida gapirayotganini aytsa, video oxirigacha ko‘proq ko‘riladi. Ustaxona videosida bu «Mana bu tormoz nega ovoz chiqaradi» degan birinchi jumla.
 
-Avtotovarlar yo‘nalishida targetsiz, faqat kontent bilan o‘sgan hamkorlik tajribamiz bor: [AutoRobot keysi](/blog/keys-autorobot/) shu yondashuv bo‘yicha batafsil yozilgan. Avtoservis uchun alohida lid narxi raqamini keltirmaymiz: bu soha bo‘yicha yetarli ishonchli statistikamiz yo‘q, shuning uchun hech kimga «sizda lid $1 bo‘ladi» deb va’da bermaymiz.
+Avtomobil detaylingi yo‘nalishida targetsiz, faqat kontent bilan o‘sgan hamkorlik tajribamiz bor: [AutoRobot keysi](/blog/keys-autorobot/) shu yondashuv bo‘yicha batafsil yozilgan. Avtoservis uchun alohida lid narxi raqamini keltirmaymiz: bu soha bo‘yicha yetarli ishonchli statistikamiz yo‘q, shuning uchun hech kimga «sizda lid $1 bo‘ladi» deb va’da bermaymiz.
 
 Ish tartibimiz oddiy: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Hisobotni mijoz ofisida shaxsan taqdim etamiz, mutaxassislarning bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq. Lidga 30 daqiqa ichida javob berish ham bizning standartimiz. Avtoservisingiz kontentini bepul audit orqali ko‘rib chiqishimiz mumkin: [ariza qoldiring](/ariza/).
 

@@ -80,7 +80,7 @@ Boshqa servislarni nom bilan tanqid qilmang: faqat o‘z ishingizni ko‘rsating
 
 ## Level Marketing tajribasi: avtoservisda video nimaga xizmat qiladi
 
-Avto mavzusida biz reklamasiz ham natija berishini o‘zimiz ko‘rganmiz: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) avtomobil mahsulotlari bo‘yicha organik videolar haqida. Servis bilan mahsulot do‘koni ishi boshqa, lekin tamoyil bitta: mutaxassis ko‘rsatib tushuntirgan video ishonch yaratadi.
+Avto mavzusida biz reklamasiz ham natija berishini o‘zimiz ko‘rganmiz: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) avtomobil detayling studiyasining organik videolari haqida. Detayling ham xizmat, avtoservisga yaqin soha, tamoyil esa bitta: mutaxassis ko‘rsatib tushuntirgan video ishonch yaratadi.
 
 Biz Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq byudjet. Servis egasi uchun amaliy qoidalar:
 

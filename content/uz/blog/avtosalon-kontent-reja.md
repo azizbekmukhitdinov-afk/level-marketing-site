@@ -127,7 +127,7 @@ Kontent-rejada ishlayotgan uchta qoidamiz:
 
 Ishimiz 6 bosqichdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Kontent-reja uchinchi bosqichda tuziladi, lekin avval A nuqta (hozirgi ariza soni) aniqlanadi.
 
-Reklamasiz kontent bilan obunachi yig‘ilgan ochiq namuna: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) (avto tovarlari — qo‘shni nisha). Salon uchun rejani birga ko‘rib chiqish uchun [bepul audit arizasini qoldiring](/ariza/).
+Reklamasiz kontent bilan obunachi yig‘ilgan ochiq namuna: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/) (avtomobil detayling studiyasi — qo‘shni nisha). Salon uchun rejani birga ko‘rib chiqish uchun [bepul audit arizasini qoldiring](/ariza/).
 
 ## Ombordagi va buyurtma bo‘yicha mashina: kontent qanday farq qiladi
 

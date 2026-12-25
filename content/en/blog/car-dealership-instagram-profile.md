@@ -111,7 +111,7 @@ Mix the formats: a grid made only of cars looks like a catalogue and does not bu
 
 ## From Level Marketing's experience: the profile is where the ad lands
 
-We are a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We publish no average lead cost for dealerships, because our data on them is too thin. There is a public case from a neighbouring niche: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/), car goods and organic video.
+We are a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We publish no average lead cost for dealerships, because our data on them is too thin. There is a public case from a neighbouring niche: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/), a car detailing studio and organic video.
 
 What from our practice applies to the profile:
 

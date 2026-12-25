@@ -44,7 +44,7 @@ You can ask customers to post their photos with your tag. Write the rules first:
 
 ## A two-language audience
 
-In Tashkent many people search in both Uzbek and Russian. You may use tags in two languages, but stay within the limit.
+In Tashkent many people search in both Uzbek and Russian. You may use tags in two languages, but stay within the limit. Illustrative example: two Uzbek tags, two Russian ones and one brand tag make five, leaving no room for more.
 
 ## From Level Marketing's experience: order, not reach
 

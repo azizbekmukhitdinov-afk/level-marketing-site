@@ -94,7 +94,7 @@ Avtosalonga maslahatimiz:
 - **Bitta video — bitta fikr.** Katta xaridda odam bitta savolga javob oladi, so‘ng keyingi videoga o‘tadi.
 - **Qisqa, tez, ovozli.** Davomiylik haqida [Reels davomiyligi: qancha bo‘lishi kerak va qanday hisoblash](/blog/reels-davomiyligi/) maqolasida.
 
-Tashqi tomondan yaqin misol — avtomobil mahsulotlari bo‘yicha organik kontent: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Amaliy xulosa: katta xaridda reklama bilan bir qatorda salonning o‘zi ham ishonch beradigan kontent chiqarib turishi kerak, chunki odam qaror qilishdan oldin sahifangizga bir necha marta qaytadi. Biz Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqada javob beramiz. Hisobotni mijoz ofisida shaxsan taqdim etamiz. Salon uchun reja kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
+Tashqi tomondan yaqin misol — avtomobil detayling studiyasining organik kontenti: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Amaliy xulosa: katta xaridda reklama bilan bir qatorda salonning o‘zi ham ishonch beradigan kontent chiqarib turishi kerak, chunki odam qaror qilishdan oldin sahifangizga bir necha marta qaytadi. Biz Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqada javob beramiz. Hisobotni mijoz ofisida shaxsan taqdim etamiz. Salon uchun reja kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Bir kunlik suratga olish ro‘yxati (telefonda)
 

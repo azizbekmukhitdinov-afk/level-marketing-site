@@ -127,7 +127,7 @@ Three rules work for us in a content plan:
 
 Our work has 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. The content plan is built at step three, but point A (today's number of enquiries) is fixed first.
 
-An open example of building an audience with content, without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) (car goods, a neighbouring niche). To go through a plan for your dealership together, [leave a request for a free audit](/en/request/).
+An open example of building an audience with content, without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) (a car detailing studio, a neighbouring niche). To go through a plan for your dealership together, [leave a request for a free audit](/en/request/).
 
 ## Cars in stock and cars to order: how content differs
 

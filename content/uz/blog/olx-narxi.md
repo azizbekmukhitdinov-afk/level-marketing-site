@@ -57,7 +57,7 @@ Shartli misol: telefonlar 2,4; 2,5; 2,6; 2,7; 3,9 million so‘m bo‘lsa, media
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyiha. Bizning qoidamizda arizaga 30 daqiqa ichida javob beriladi. OLX’da ham pullik ko‘tarish qo‘ng‘iroq olib keladi, lekin javobsiz qo‘ng‘iroq pulni kuydiradi.
 
-Shuning uchun xizmat sotib olishdan oldin kim javob berishini, qaysi soatlarda va necha daqiqada qaytishini belgilang. Uchta ko‘p savolga qisqa javob tayyorlang: tovar bormi, yakuniy narx qancha, qanday olinadi. Keyin bitta e’londan boshlang: 3 kunlik Top’dan oldin va keyin kelgan qo‘ng‘iroqlarni yozib boring, shunda xizmat o‘zini oqlayaptimi, ko‘rinadi. Avto tovarlar uchun organik kontentga misol: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Reklama va arizalaringizni bepul ko‘rib chiqishimiz uchun [ariza qoldiring](/ariza/).
+Shuning uchun xizmat sotib olishdan oldin kim javob berishini, qaysi soatlarda va necha daqiqada qaytishini belgilang. Uchta ko‘p savolga qisqa javob tayyorlang: tovar bormi, yakuniy narx qancha, qanday olinadi. Keyin bitta e’londan boshlang: 3 kunlik Top’dan oldin va keyin kelgan qo‘ng‘iroqlarni yozib boring, shunda xizmat o‘zini oqlayaptimi, ko‘rinadi. Avtomobil detayling studiyasi uchun organik kontentga misol: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). Reklama va arizalaringizni bepul ko‘rib chiqishimiz uchun [ariza qoldiring](/ariza/).
 
 ## Muammo, sabab va yechim
 

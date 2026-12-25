@@ -44,7 +44,7 @@ Mijozlardan o‘z suratini yorliq bilan joylashni so‘rash mumkin. Qoidani oldi
 
 ## Ikki tildagi auditoriya
 
-Toshkentda ko‘p mijoz o‘zbek va rus tilida aralash qidiradi. Ikki tilda ikki xil yorliq ishlatish mumkin, lekin umumiy son cheklovdan oshmasin. Qaysi tildagi izohlar ko‘p kelsa, keyingi postda shu tilga ko‘proq e’tibor bering. Lotin va kirill yozuvi alohida teg hisoblanadi.
+Toshkentda ko‘p mijoz o‘zbek va rus tilida aralash qidiradi. Ikki tilda ikki xil yorliq ishlatish mumkin, lekin umumiy son cheklovdan oshmasin. Qaysi tildagi izohlar ko‘p kelsa, keyingi postda shu tilga ko‘proq e’tibor bering. Lotin va kirill yozuvi alohida teg hisoblanadi. Shartli misol: o‘zbekcha ikki, ruscha ikki va bitta brend yorlig‘i — jami beshta, demak boshqa yorliqqa joy qolmaydi.
 
 ## Level Marketing tajribasi: heshteg qamrov emas, tartib
 

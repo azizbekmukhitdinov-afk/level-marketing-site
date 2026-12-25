@@ -112,7 +112,7 @@ For a big purchase we rely on three rules:
 
 We work in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. A Telegram channel fits into this chain: it moves a person from "interested" to "booked a test drive".
 
-An open example of building an audience with content, without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) (car goods, a neighbouring niche). If you would like to look together at where your dealership's channel should start, [leave a request for a free audit](/en/request/).
+An open example of building an audience with content, without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) (a car detailing studio, a neighbouring niche). If you would like to look together at where your dealership's channel should start, [leave a request for a free audit](/en/request/).
 
 ## Where to get the first 300-500 subscribers
 
