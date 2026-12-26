@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is Power Query and how to use it in Excel — Level Marketing</title>
+<meta name="description" content="Power Query is the data cleaning and combining tool in Excel and Power BI. Four phases, a branch sales example, common errors and a checking list.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-power-query-and-how-to-use-it/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/power-query-nima-va-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/power-query-chto-eto-i-kak-polzovatsya/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-power-query-and-how-to-use-it/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/power-query-nima-va-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is Power Query and how to use it in Excel — Level Marketing">
+<meta property="og:description" content="Power Query is the data cleaning and combining tool in Excel and Power BI. Four phases, a branch sales example, common errors and a checking list.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-power-query-and-how-to-use-it/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is Power Query and how to use it in Excel", "description": "Power Query is the data cleaning and combining tool in Excel and Power BI. Four phases, a branch sales example, common errors and a checking list.", "image": "https://levelm.uz/covers/en-what-is-power-query-and-how-to-use-it.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-power-query-and-how-to-use-it/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/power-query-nima-va-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/power-query-chto-eto-i-kak-polzovatsya/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-power-query-and-how-to-use-it/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>What is Power Query and how to use it in Excel</h1>
+  <p class="meta">December 26, 2026 · 4 min read</p>
+  <img class="cover" src="/covers/en-what-is-power-query-and-how-to-use-it.svg" alt="What is Power Query and how to use it in Excel" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-power-query-does">What Power Query does</a></li><li><a href="#where-it-is-available">Where it is available</a></li><li><a href="#the-four-phases">The four phases</a></li><li><a href="#example-three-branches">Example: three branches</a></li><li><a href="#common-errors">Common errors</a></li><li><a href="#keeping-queries-tidy">Keeping queries tidy</a></li><li><a href="#power-query-or-formulas">Power Query or formulas</a></li><li><a href="#from-level-marketings-experience-reports-and-real-numbers">From Level Marketing&#x27;s experience: reports and real numbers</a></li><li><a href="#checklist">Checklist</a></li><li><a href="#a-first-week-practice-plan">A first-week practice plan</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Power Query is a Microsoft tool that pulls data from different sources, cleans it, combines it and loads it into a table. In Excel it is also known as Get &amp; Transform, and it is built into Power BI. Its main benefit is that steps are set up once and repeated next month with a refresh.</p>
+<h2 id="what-power-query-does">What Power Query does</h2>
+<p>According to <a href="https://learn.microsoft.com/en-us/power-query/power-query-what-is-power-query" target="_blank" rel="noopener">Microsoft Learn</a>, it is a data transformation and preparation engine that connects to hundreds of sources and offers more than 350 transformations. You can work without code. It does not store data itself: results go to Excel, Power BI or another service. The source file stays unchanged.</p>
+<h2 id="where-it-is-available">Where it is available</h2>
+<p>The <a href="https://support.microsoft.com/en-us/excel/about-power-query-in-excel" target="_blank" rel="noopener">Microsoft help page</a> lists Excel for Microsoft 365 and Excel 2016 to 2024, on Windows, Mac and the web. Available connectors may differ between versions.</p>
+<h2 id="the-four-phases">The four phases</h2>
+<div class="table"><table><thead><tr><th>Phase</th><th>What happens</th><th>Example</th></tr></thead><tbody><tr><td>Connect</td><td>choose a file, folder, site or database</td><td>12 monthly sales files</td></tr><tr><td>Transform</td><td>remove columns, set types, filter</td><td>drop empty rows</td></tr><tr><td>Combine</td><td>append or merge tables</td><td>join a price list</td></tr><tr><td>Load</td><td>send to a sheet or data model</td><td>feed a pivot table</td></tr></tbody></table></div>
+<h2 id="example-three-branches">Example: three branches</h2>
+<p>Three branches in Tashkent send separate Excel files with date, product, quantity and amount.</p>
+<ol><li>Put the files in one folder with identical column names.</li><li>On the Data tab choose Get Data from a folder.</li><li>Combine the files into one table.</li><li>Set the date and number types.</li><li>Remove duplicates and "Total" rows.</li><li>Make a Branch column from the file name.</li><li>Close and load, then build a pivot table.</li></ol>
+<p>Illustrative result:</p>
+<div class="table"><table><thead><tr><th>Branch</th><th>Sales</th><th>Amount</th></tr></thead><tbody><tr><td>Chilanzar</td><td>210</td><td>84,000,000 soums</td></tr><tr><td>Yunusabad</td><td>180</td><td>90,000,000 soums</td></tr><tr><td>Sergeli</td><td>140</td><td>49,000,000 soums</td></tr></tbody></table></div>
+<p>That is 530 sales and 223,000,000 soums, an average ticket of about 420,755 soums. Next month add the new file and press Refresh All.</p>
+<h2 id="common-errors">Common errors</h2>
+<p>A column renamed by one letter breaks a step. Amounts read as text do not sum. "1.000" and "1,000" are read differently by regional settings. A moved file needs a new source path. After each query compare row count and total with the source.</p>
+<h2 id="keeping-queries-tidy">Keeping queries tidy</h2>
+<p>Give queries clear names, remove unneeded columns early and never edit values by hand, because a manual fix disappears at the next refresh. Correct errors at the source or in a query step. When handing the file to a colleague, note which folder is needed. For large tables, load to the data model rather than a sheet.</p>
+<h2 id="power-query-or-formulas">Power Query or formulas</h2>
+<p>For a one-off job a formula is faster; for monthly cleaning across files Power Query wins. For dashboards see <a href="/en/blog/how-to-build-a-dashboard-with-ai/">How to build a dashboard with AI: from sheet to panel</a>.</p>
+<h2 id="from-level-marketings-experience-reports-and-real-numbers">From Level Marketing's experience: reports and real numbers</h2>
+<p>Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. In our six-step process the strategy stage compares plan with actual, and we present the monthly report at the client's office. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost.</p>
+<p>Often the problem is inconsistent spelling: one source says "insta", another "Instagram", a third "IG", and the report counts three channels. Replace values with one name and use one phone format.</p>
+<p>A practical tip: join the ad report, CRM export and sales file in Power Query on one key such as date, source or phone, so you see whether cheap leads became sales. Keep customer data out of shared folders. To review your report structure, ask for a <a href="/en/request/">free audit</a>.</p>
+<h2 id="checklist">Checklist</h2>
+<p>Matching column names, correct types, totals equal to the source, clearly named steps, a stable folder path and a second person able to refresh.</p>
+<h2 id="a-first-week-practice-plan">A first-week practice plan</h2>
+<p>Connect one CSV file and fix column types, then remove empty and duplicate rows, merge two tables on a product code, combine a folder of files and finally add a new file to test Refresh All. Practise on a copy without confidential data. If stuck, click through the query steps one by one to see where the table went wrong. When several departments rely on many linked tables, consider Power BI or a database.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-power-query-free">Is Power Query free?</h3>
+<p>It is part of Excel and is not sold separately, but you need an Excel licence.</p>
+<h3 id="does-it-work-on-a-mac">Does it work on a Mac?</h3>
+<p>Microsoft lists Excel for Mac, though some sources may differ.</p>
+<h3 id="do-i-need-code">Do I need code?</h3>
+<p>No. The M language is there for advanced work.</p>
+<h3 id="can-i-use-google-sheets-files">Can I use Google Sheets files?</h3>
+<p>Download them as CSV or Excel and place them in the folder.</p>
+<p>Note how long the report took before and how long it takes now.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Power Query turns repeated cleaning into a process set up once. Test on one report, check the figures and then expand.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets: formulas, cleaning, pivots</a></li><li><a href="/en/blog/excel-vs-google-sheets/">Excel vs Google Sheets: which one for business</a></li><li><a href="/en/blog/how-to-build-a-dashboard-with-ai/">How to build a dashboard with AI: from sheet to panel</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/sales-forecasting-with-ai/">
+  <span class="thumb"><img src="/covers/en-sales-forecasting-with-ai.svg" alt="Sales forecasting with AI: data, prompts and checks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 26, 2026 · 5 min read</span>
+  <h3>Sales forecasting with AI: data, prompts and checks</h3>
+  <p>Sales forecasting with AI: which data you need, four prompts, an illustrative calculation in soums, how to measure error and what not to upload.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/content-plan-excel-template/">
+  <span class="thumb"><img src="/covers/en-content-plan-excel-template.svg" alt="Content plan Excel template: columns and formulas" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>SMM</b> · December 26, 2026 · 4 min read</span>
+  <h3>Content plan Excel template: columns and formulas</h3>
+  <p>Content plan Excel template: ready columns, a filled week, drop-down lists and formulas, overdue highlighting and simple rules for keeping it alive.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/clean-spreadsheets-with-ai/">
+  <span class="thumb"><img src="/covers/en-clean-spreadsheets-with-ai.svg" alt="Clean spreadsheets with AI: a method and ready prompts" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 26, 2026 · 5 min read</span>
+  <h3>Clean spreadsheets with AI: a method and ready prompts</h3>
+  <p>Clean spreadsheets with AI: duplicates, blank cells and phone formats, ready prompts, built-in Google Sheets and Excel tools and how to check.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

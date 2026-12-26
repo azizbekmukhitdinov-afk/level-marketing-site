@@ -21,7 +21,7 @@ ChatGPT или Claude — что выбрать: ChatGPT (OpenAI) это уни�
 | Личные платные | Go $5, Plus $20, Pro от $100 | Pro $20, Max $100 |
 | Для команд | Business $20–25 за место | Team $20–25 за место |
 | Генерация картинок | есть | нет (схемы и графики рисует кодом) |
-| Рабочая среда | Projects и GPT | Projects |
+| Рабочая среда | Projects | Projects |
 
 Цены — на декабрь 2026; окончательная сумма та, что в окне оплаты: [chatgpt.com/pricing](https://chatgpt.com/pricing), [claude.com/pricing](https://claude.com/pricing). То, что Claude не создаёт фотографии, указано в справке Anthropic ([support.claude.com](https://support.claude.com/en/articles/9002504-can-claude-produce-images)).
 

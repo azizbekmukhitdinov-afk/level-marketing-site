@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Groq nima va qanday ishlatiladi: tez AI API va limitlar — Level Marketing</title>
+<meta name="description" content="Groq nima: AI modellarini juda tez ishga tushiradigan bulut API. Grok’dan farqi, bepul limit, narx, kod namunasi va qachon mos.">
+<link rel="canonical" href="https://levelm.uz/blog/groq-nima-va-qanday-ishlatiladi/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/groq-nima-va-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/groq-chto-eto-i-kak-polzovatsya/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-groq-and-how-to-use-it/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/groq-nima-va-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Groq nima va qanday ishlatiladi: tez AI API va limitlar — Level Marketing">
+<meta property="og:description" content="Groq nima: AI modellarini juda tez ishga tushiradigan bulut API. Grok’dan farqi, bepul limit, narx, kod namunasi va qachon mos.">
+<meta property="og:url" content="https://levelm.uz/blog/groq-nima-va-qanday-ishlatiladi/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Groq nima va qanday ishlatiladi: tez AI API va limitlar", "description": "Groq nima: AI modellarini juda tez ishga tushiradigan bulut API. Grok’dan farqi, bepul limit, narx, kod namunasi va qachon mos.", "image": "https://levelm.uz/covers/uz-groq-nima-va-qanday-ishlatiladi.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/groq-nima-va-qanday-ishlatiladi/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/groq-nima-va-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/groq-chto-eto-i-kak-polzovatsya/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-groq-and-how-to-use-it/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Groq nima va qanday ishlatiladi: tez AI API va limitlar</h1>
+  <p class="meta">26 dekabr 2026 · 4 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-groq-nima-va-qanday-ishlatiladi.svg" alt="Groq nima va qanday ishlatiladi: tez AI API va limitlar" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#groq-nima-uchun-kerak">Groq nima uchun kerak</a></li><li><a href="#groq-va-grok-farqi">Groq va Grok farqi</a></li><li><a href="#modellar-va-narx">Modellar va narx</a></li><li><a href="#bepul-reja-va-limitlar">Bepul reja va limitlar</a></li><li><a href="#qanday-boshlanadi">Qanday boshlanadi</a></li><li><a href="#level-marketing-tajribasi-tezlik-kimga-kerak">Level Marketing tajribasi: tezlik kimga kerak</a></li><li><a href="#misol-arizani-tasniflash">Misol: arizani tasniflash</a></li><li><a href="#bepul-limitdan-pullik-rejaga-qachon-otish-kerak">Bepul limitdan pullik rejaga qachon o‘tish kerak</a></li><li><a href="#cheklovlar-va-xavf">Cheklovlar va xavf</a></li><li><a href="#muqobillar">Muqobillar</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Groq — ochiq AI modellarini juda tez javob beradigan tarzda ishga tushiradigan bulut xizmati (GroqCloud). U o‘zining LPU deb ataladigan chiplaridan foydalanadi va modellarga API orqali ulanish beradi. Groq — Elon Muskning Grok chat-boti emas, nomlari o‘xshash, xolos. Asosiy foydalanuvchisi — tez javob kerak bo‘lgan ilova quruvchi dasturchi.</p>
+<h2 id="groq-nima-uchun-kerak">Groq nima uchun kerak</h2>
+<p>U javob tezligi muhim joyda kerak: ovozli yordamchi, jonli chat, katta hajmdagi matnni qayta ishlash. <a href="https://groq.com/" target="_blank" rel="noopener">Groq saytida</a> kompaniya o‘zini ishlab chiqarish uchun AI inference buluti deb tavsiflaydi. Inference — tayyor modelning so‘rovga javob berishi; model o‘qitish emas. Vazifalar:</p>
+<ul><li>chatbot javobini kutmasdan ko‘rsatish;</li><li>audio yozuvni matnga aylantirish (Whisper modellari);</li><li>ko‘p sonli arizani tasniflash;</li><li>agentning ko‘p qadamli ishini tezlashtirish.</li></ul>
+<h2 id="groq-va-grok-farqi">Groq va Grok farqi</h2>
+<div class="table"><table><thead><tr><th>Mezon</th><th>Groq</th><th>Grok</th></tr></thead><tbody><tr><td>Nima</td><td>inference xizmati va chip</td><td>chat-bot va model</td></tr><tr><td>Kimdan</td><td>Groq kompaniyasi</td><td>xAI</td></tr><tr><td>Foydalanuvchi</td><td>asosan dasturchi</td><td>oddiy foydalanuvchi ham</td></tr><tr><td>Kirish</td><td>API kalit</td><td>ilova yoki sayt</td></tr></tbody></table></div>
+<h2 id="modellar-va-narx">Modellar va narx</h2>
+<p>Ro‘yxat o‘zgarib turadi. <a href="https://console.groq.com/docs/models" target="_blank" rel="noopener">GroqDocs modellar sahifasi</a>, 2026-yil dekabr holatiga, ishlab chiqarish modellari sifatida quyidagilarni (Developer reja narxi) ko‘rsatadi:</p>
+<div class="table"><table><thead><tr><th>Model</th><th>Kirish / chiqish (1 mln token)</th></tr></thead><tbody><tr><td>GPT OSS 120B</td><td>$0,33 / $0,71</td></tr><tr><td>GPT OSS 20B</td><td>$0,17 / $0,36</td></tr><tr><td>Whisper Large V3</td><td>soatiga $0,111</td></tr><tr><td>Whisper Large V3 Turbo</td><td>soatiga $0,04</td></tr></tbody></table></div>
+<p>Llama 3.1 8B va 3.3 70B modellari sahifada korxona mijozlari uchun, narxi so‘rov asosida deb ko‘rsatilgan. Shartli hisob: GPT OSS 120B’da 1 mln kirish va 0,5 mln chiqish tokeni $0,33 + $0,355 = $0,685 turadi.</p>
+<h2 id="bepul-reja-va-limitlar">Bepul reja va limitlar</h2>
+<p>Bepul reja bor, lekin limit kichik. <a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener">Rate limits sahifasi</a> limitlar minut va kun bo‘yicha so‘rov hamda token bilan o‘lchanishini aytadi; bepul rejada GPT OSS 120B uchun jadvalda daqiqasiga 10 so‘rov va 8 000 token, kuniga 100 so‘rov va 200 000 token ko‘rsatilgan. O‘z hisobingizdagi aniq limit kabinet «Limits» sahifasida. Bu ishlab chiqarishga emas, sinovga yetadi.</p>
+<h2 id="qanday-boshlanadi">Qanday boshlanadi</h2>
+<ol><li>console.groq.com’da hisob oching.</li><li>API kalit yarating va muhit o‘zgaruvchisiga saqlang.</li><li><code>pip install groq</code> bilan kutubxonani o‘rnating.</li><li>So‘rov yuboring.</li></ol>
+<p>```python import os from groq import Groq</p>
+<p>client = Groq(api_key=os.environ.get("GROQ_API_KEY")) javob = client.chat.completions.create( model="openai/gpt-oss-20b", messages=[{"role": "user", "content": "Mijozga xush kelibsiz xabarini yoz."}], ) print(javob.choices[0].message.content) ```</p>
+<p>Model ID’sini ishlatishdan oldin modellar sahifasidan tekshiring.</p>
+<h2 id="level-marketing-tajribasi-tezlik-kimga-kerak">Level Marketing tajribasi: tezlik kimga kerak</h2>
+<p>Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri 50 dan ortiq loyiha qildik. Ishimizda tezlik talabi bor: lidga 30 daqiqa ichida javob beriladi, Reels 48 soatda tayyorlanadi. Groq bo‘yicha xizmat ko‘rsatmaymiz.</p>
+<p>Maslahatimiz: AI tezligi faqat odamning javobi bilan birga foyda beradi. Bot bir soniyada javob bersa-yu, menejer bir kundan keyin qo‘ng‘iroq qilsa, lid yo‘qoladi. Reklama kabinetlarimiz bo‘yicha Meta lid formasida ta’limda o‘rtacha lid narxi $1,59, klinikalarda $0,49 — bular reklama raqamlari, sotuv emas. Arizaning har biri pul, shuning uchun avval javob tartibini quring, keyin modelni tezlashtiring. Bir haftalik arizalarni olib, har biri necha daqiqada javob olganini yozing — qayerda vaqt yo‘qolayotgani darrov ko‘rinadi. Voronkangizni birga ko‘rish uchun <a href="/ariza/">bepul auditga yoziling</a>. Buni bir hafta kuzating.</p>
+<h2 id="misol-arizani-tasniflash">Misol: arizani tasniflash</h2>
+<p>Shartli misol: o‘quv markazi kuniga 60 ta ariza oladi. Model har arizaga «kurs», «yosh», «shoshilinchlik» belgisini qo‘yadi. Har so‘rov 400 token bo‘lsa, kunlik sarf 24 000 token — bepul rejadagi kunlik token limitiga sig‘adi, lekin kuniga 100 so‘rov chegarasini ham hisobga olish kerak: 60 ariza sig‘adi, 150 ariza sig‘maydi. Natijani bir hafta qo‘lda tekshiring.</p>
+<h2 id="bepul-limitdan-pullik-rejaga-qachon-otish-kerak">Bepul limitdan pullik rejaga qachon o‘tish kerak</h2>
+<p>Belgi oddiy: foydalanuvchilar «limit tugadi» xatosiga duch kela boshlasa yoki kunlik so‘rov soni chegaraga yaqinlashsa. Xato kelganda ilova qotib qolmasligi kerak: so‘rovni biroz kutib qayta yuboring va mijozga «operator javob beradi» degan xabar ko‘rsating. Shuningdek, bitta modelga bog‘lanib qolmang. Model nomini sozlama fayliga chiqaring, shunda model ro‘yxatdan chiqsa, kodni emas, bitta qatorni o‘zgartirasiz. Preview deb belgilangan modellarni ishchi tizimga qo‘ymang: hujjatda ular qisqa ogohlantirish bilan to‘xtatilishi mumkinligi yozilgan.</p>
+<div class="table"><table><thead><tr><th>Vaziyat</th><th>Harakat</th></tr></thead><tbody><tr><td>Limit xatosi</td><td>qayta urinish va navbat</td></tr><tr><td>Model o‘chirildi</td><td>sozlamada muqobil model</td></tr><tr><td>Sifat past</td><td>boshqa modelni sinov to‘plamida solishtirish</td></tr><tr><td>Javob sekin</td><td>tarmoq va so‘rov hajmini tekshirish</td></tr></tbody></table></div>
+<p>Har o‘zgarishdan keyin o‘sha 30–50 savollik to‘plamni qayta ishga tushiring.</p>
+<h2 id="cheklovlar-va-xavf">Cheklovlar va xavf</h2>
+<p>Limit, model ro‘yxati va narx o‘zgaradi. Shaxsiy ma’lumotni yuborishdan oldin Groq’ning ma’lumot shartlarini o‘qing. Kalitni kodga yozmang. Model sifati tanlanganiga bog‘liq: tezlik to‘g‘rilikni anglatmaydi. To‘lov O‘zbekiston kartasi bilan o‘tishi haqida rasmiy ma’lumot topmadik.</p>
+<h2 id="muqobillar">Muqobillar</h2>
+<p>Model o‘z kompyuteringizda bo‘lsin desangiz <a href="/blog/ollama-biznes-uchun/">Ollama</a>, ko‘p provayder kerak bo‘lsa bulut platformalari yoki model kompaniyasining o‘z API’si. Ulanish mantig‘i <a href="/blog/api-nima/">API nima</a> maqolasida.</p>
+<p>Sinov natijalarini bitta jadvalga yozing: model nomi, javob vaqti, to‘g‘ri javoblar soni va sarflangan token. Ikki modelni faqat shunday jadval bo‘yicha solishtiring, taassurot bo‘yicha emas. Tezlik farqi mijozga sezilmasa, sifatliroq modelni tanlang.</p>
+<p>Mijozga ko‘rinadigan javoblarni esa birinchi hafta odam ko‘rib chiqsin.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="groq-bepulmi">Groq bepulmi?</h3>
+<p>Bepul reja bor, limitlar bilan. Ko‘proq hajm uchun Developer reja.</p>
+<h3 id="groq-va-grok-bir-xilmi">Groq va Grok bir xilmi?</h3>
+<p>Yo‘q. Groq — inference xizmati, Grok — xAI chat-boti.</p>
+<h3 id="ozbek-tilida-ishlaydimi">O‘zbek tilida ishlaydimi?</h3>
+<p>Model imkoniyatiga bog‘liq; o‘zbekcha sinov savollari bilan tekshiring.</p>
+<h3 id="kodsiz-ishlatsa-boladimi">Kodsiz ishlatsa bo‘ladimi?</h3>
+<p>Sinov maydonida ha; o‘z ilovangizga ulash uchun dasturchi yoki avtomatlashtirish vositasi kerak.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Groq tez va arzon ochiq modellarni API orqali sinash uchun qulay. Avval bepul limitda sifat va tezlikni o‘lchang, keyin hajmni hisoblang. Marketingdagi qaysi qadam tezlikdan yutishini bilmasangiz, <a href="/ariza/">bepul auditdan</a> boshlang.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/api-nima/">API nima: oddiy misollar bilan biznes uchun tushuntirish</a></li><li><a href="/blog/llm-katta-til-modeli-nima/">LLM katta til modeli nima: ishlashi va biznesda misol</a></li><li><a href="/blog/ollama-biznes-uchun/">Ollama nima: o‘z kompyuteringizda AI, modellar va talablar</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/langchain-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-langchain-nima-va-qanday-ishlatiladi.svg" alt="LangChain nima va qanday ishlatiladi: kod va narx" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 5 daqiqa o‘qish</span>
+  <h3>LangChain nima va qanday ishlatiladi: kod va narx</h3>
+  <p>LangChain nima: AI-agent quradigan ochiq kodli kutubxona, LangGraph va LangSmith farqi, o‘rnatish, kod namunasi va narxlar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/amazon-bedrock-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-amazon-bedrock-nima-va-qanday-ishlatiladi.svg" alt="Amazon Bedrock nima va qanday ishlatiladi: narx va start" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Amazon Bedrock nima va qanday ishlatiladi: narx va start</h3>
+  <p>Amazon Bedrock nima: AWS orqali tayyor AI modellarni API bilan ishlatish xizmati. Narx mantig‘i, boshlash, bepul kredit va xavfsizlik.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/gptunnel-biznes-uchun/">
+  <span class="thumb"><img src="/covers/uz-gptunnel-biznes-uchun.svg" alt="GPTunnel nima: token narxi, API va agregator tanlash ro‘yxati" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 11 dekabr 2026 · 7 daqiqa o‘qish</span>
+  <h3>GPTunnel nima: token narxi, API va agregator tanlash ro‘yxati</h3>
+  <p>GPTunnel nima, to‘lov token bo‘yicha qanday hisoblanadi (2026-yil dekabr), kimga kerak, vositachi xavflari va AI agregatorni tanlash ro‘yxati. Narx hisobi bilan.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

@@ -14,7 +14,7 @@ ChatGPT is the general-purpose assistant from OpenAI, while Grok is the chatbot 
 
 ## What is the difference between ChatGPT and Grok
 
-The difference lies mostly in sources and working style. ChatGPT lets you keep projects, upload files and build custom GPTs for repeated tasks. Grok runs on grok.com and inside X and can draw on posts from that network. Both make mistakes, so verify numbers, prices and legal points with official sources.
+The difference lies mostly in sources and working style. ChatGPT lets you keep projects, upload files and set standing instructions for repeated tasks. Grok runs on grok.com and inside X and can draw on posts from that network. Both make mistakes, so verify numbers, prices and legal points with official sources.
 
 | Criterion | ChatGPT | Grok |
 |---|---|---|

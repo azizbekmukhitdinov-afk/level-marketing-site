@@ -14,7 +14,7 @@ ChatGPT — OpenAI’ning umumiy maqsadli yordamchisi, Grok esa xAI’ning X (Tw
 
 ## ChatGPT va Grok farqi nimada
 
-Farq avvalo ma’lumot manbasi va ish uslubida. ChatGPT’da loyihalar, fayllar va maxsus GPT’lar bilan ish tartibini qurish mumkin. Grok esa grok.com va X ichida ishlaydi hamda X’dagi postlarga tayanib javob bera oladi. Ikkalasi ham xato qiladi: raqam, narx va qonun bo‘yicha javobni rasmiy manbadan tekshiring.
+Farq avvalo ma’lumot manbasi va ish uslubida. ChatGPT’da loyihalar, fayllar va doimiy ko‘rsatmalar bilan ish tartibini qurish mumkin. Grok esa grok.com va X ichida ishlaydi hamda X’dagi postlarga tayanib javob bera oladi. Ikkalasi ham xato qiladi: raqam, narx va qonun bo‘yicha javobni rasmiy manbadan tekshiring.
 
 | Mezon | ChatGPT | Grok |
 |---|---|---|

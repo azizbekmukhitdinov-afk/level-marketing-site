@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LangChain nima va qanday ishlatiladi: kod va narx — Level Marketing</title>
+<meta name="description" content="LangChain nima: AI-agent quradigan ochiq kodli kutubxona, LangGraph va LangSmith farqi, o‘rnatish, kod namunasi va narxlar.">
+<link rel="canonical" href="https://levelm.uz/blog/langchain-nima-va-qanday-ishlatiladi/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/langchain-nima-va-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/langchain-chto-eto-i-kak-polzovatsya/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-langchain-and-how-to-use-it/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/langchain-nima-va-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="LangChain nima va qanday ishlatiladi: kod va narx — Level Marketing">
+<meta property="og:description" content="LangChain nima: AI-agent quradigan ochiq kodli kutubxona, LangGraph va LangSmith farqi, o‘rnatish, kod namunasi va narxlar.">
+<meta property="og:url" content="https://levelm.uz/blog/langchain-nima-va-qanday-ishlatiladi/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "LangChain nima va qanday ishlatiladi: kod va narx", "description": "LangChain nima: AI-agent quradigan ochiq kodli kutubxona, LangGraph va LangSmith farqi, o‘rnatish, kod namunasi va narxlar.", "image": "https://levelm.uz/covers/uz-langchain-nima-va-qanday-ishlatiladi.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/langchain-nima-va-qanday-ishlatiladi/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/langchain-nima-va-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/langchain-chto-eto-i-kak-polzovatsya/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-langchain-and-how-to-use-it/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>LangChain nima va qanday ishlatiladi: kod va narx</h1>
+  <p class="meta">26 dekabr 2026 · 5 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-langchain-nima-va-qanday-ishlatiladi.svg" alt="LangChain nima va qanday ishlatiladi: kod va narx" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#langchain-nima-uchun-kerak">LangChain nima uchun kerak</a></li><li><a href="#langchain-langgraph-va-langsmith-farqi">LangChain, LangGraph va LangSmith farqi</a></li><li><a href="#narxi">Narxi</a></li><li><a href="#qanday-boshlanadi-ornatish-va-kod">Qanday boshlanadi: o‘rnatish va kod</a></li><li><a href="#level-marketing-tajribasi-agentdan-oldin-qoidani-yozing">Level Marketing tajribasi: agentdan oldin qoidani yozing</a></li><li><a href="#kichik-biznes-uchun-qachon-arziydi">Kichik biznes uchun qachon arziydi</a></li><li><a href="#xavf-va-tekshiruv">Xavf va tekshiruv</a></li><li><a href="#xarajatni-oldindan-qanday-hisoblash-kerak">Xarajatni oldindan qanday hisoblash kerak</a></li><li><a href="#ishga-tushirishdan-oldingi-tekshiruv-royxati">Ishga tushirishdan oldingi tekshiruv ro‘yxati</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>LangChain — til modellari asosida AI-agent va ilovalar quradigan ochiq kodli kutubxona. U model, prompt, vositalar va oraliq qoidalarni (middleware) bitta tizimga yig‘adi. Dasturlashni, asosan Python yoki JavaScript’ni biladiganlar uchun mo‘ljallangan; tayyor tugma bosiladigan dastur emas.</p>
+<h2 id="langchain-nima-uchun-kerak">LangChain nima uchun kerak</h2>
+<p>LangChain modelni o‘z ma’lumot va vositalaringizga ulash uchun kerak. Model o‘zi faqat matn yozadi; agent esa jadvaldan narxni o‘qishi, kalendarni tekshirishi yoki hujjat qidirishi uchun unga vosita beriladi. <a href="https://docs.langchain.com/oss/python/langchain/overview" target="_blank" rel="noopener">Rasmiy hujjat</a> buni «agent = model + harness» formulasi bilan tushuntiradi: harness — model atrofidagi prompt, vosita va qoidalar. OpenAI, Anthropic, Google va boshqa provayderlar qo‘llab-quvvatlanadi. Model tushunchasi uchun <a href="/blog/llm-katta-til-modeli-nima/">LLM haqida maqola</a> foydali.</p>
+<h2 id="langchain-langgraph-va-langsmith-farqi">LangChain, LangGraph va LangSmith farqi</h2>
+<p>Uchtasi bir oilaga tegishli, ammo vazifasi boshqa.</p>
+<div class="table"><table><thead><tr><th>Nomi</th><th>Nima</th><th>Qachon kerak</th></tr></thead><tbody><tr><td>LangChain</td><td>agent qurish uchun kutubxona</td><td>tez va moslashuvchan boshlash</td></tr><tr><td>LangGraph</td><td>past darajadagi orkestratsiya</td><td>qat’iy bosqichlar va agent birga</td></tr><tr><td>Deep Agents</td><td>ko‘proq tayyor imkoniyatli agent</td><td>uzun va murakkab topshiriqlar</td></tr><tr><td>LangSmith</td><td>kuzatish va baholash platformasi</td><td>xatoni topish, sifatni o‘lchash</td></tr></tbody></table></div>
+<p>LangChain va LangGraph kodi ochiq; LangChain <a href="https://github.com/langchain-ai/langchain/blob/master/LICENSE" target="_blank" rel="noopener">MIT litsenziyasida</a> tarqatiladi. LangSmith esa alohida bulutli xizmat.</p>
+<h2 id="narxi">Narxi</h2>
+<p>Kutubxonaning o‘zi bepul, pul model so‘rovlari va ixtiyoriy xizmatlarga ketadi. <a href="https://www.langchain.com/pricing" target="_blank" rel="noopener">LangChain narx sahifasi</a>, 2026-yil dekabr holatiga, LangSmith uchun quyidagini ko‘rsatadi: Developer rejasi o‘rin uchun $0, 1 ta o‘rin va oyiga 5 000 tagacha asosiy trace; Plus o‘rin uchun oyiga $39 va 10 000 trace; bundan tashqari foydalanishga qarab to‘lanadi. Model provayderining token narxi bunga kirmaydi.</p>
+<h2 id="qanday-boshlanadi-ornatish-va-kod">Qanday boshlanadi: o‘rnatish va kod</h2>
+<p>Birinchi agent bir necha qatorda yoziladi. Python o‘rnatilgan kompyuterda:</p>
+<ol><li>Terminalda paketni o‘rnating: <code>pip install -U langchain "langchain[openai]"</code>.</li><li>Model provayderidan API kalit oling va uni muhit o‘zgaruvchisiga yozing.</li><li>Vosita — oddiy funksiya yozing.</li><li>Agent yarating va savol bering.</li></ol>
+<p>Rasmiy hujjat uslubidagi shartli namuna (model nomini o‘zingizdagi mavjud modelga almashtiring):</p>
+<p>```python from langchain.agents import create_agent</p>
+<p>def narx_top(xizmat: str) -&gt; str: """Xizmat narxini qaytaradi.""" narxlar = {"soch olish": "80 000 so‘m", "bo‘yash": "250 000 so‘m"} return narxlar.get(xizmat, "topilmadi")</p>
+<p>agent = create_agent( model="openai:MODEL_NOMI", tools=[narx_top], system_prompt="Salon administratorisan. Narxni faqat vositadan ol.", ) ```</p>
+<p>Narxni kodga yozib qo‘yish faqat sinov uchun; amalda u jadval yoki bazadan o‘qiladi.</p>
+<h2 id="level-marketing-tajribasi-agentdan-oldin-qoidani-yozing">Level Marketing tajribasi: agentdan oldin qoidani yozing</h2>
+<p>Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis ishlaydi. O‘z CRM tizimimizda AI-yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Qanday kutubxonada yozilganini bu yerda muhokama qilmaymiz, lekin vazifaning tanlanishi muhim: yordamchi aniq va tekshiriladigan ikki ishni qiladi.</p>
+<p>LangChain bilan agent qurmoqchi bo‘lsangiz, maslahatimiz shu: «hamma savolga javob bersin» demang. Bitta o‘lchanadigan vazifa oling — narx aytish, navbatga yozish yoki arizani saralash. Keyin to‘g‘ri javoblar ro‘yxatini tuzib, agentni har o‘zgarishdan keyin shu ro‘yxatda sinang. Lid bilan ishlashda tezlik ham qiymat: bizda javob muddati 30 daqiqa. Agent sotuvchiga yordam bersin, mas’uliyat esa odamda qolsin. Qayerdan boshlashni birga ko‘rib chiqish uchun <a href="/ariza/">bepul auditga yoziling</a>. Sinov natijasini yozma saqlasangiz, keyingi o‘zgarish foyda berdimi yoki zarar — buni bahssiz ko‘rasiz.</p>
+<h2 id="kichik-biznes-uchun-qachon-arziydi">Kichik biznes uchun qachon arziydi</h2>
+<p>LangChain jamoada dasturchi bo‘lsa va vazifa tayyor vositalarga sig‘masa arziydi. Qaror uchun jadval:</p>
+<div class="table"><table><thead><tr><th>Vaziyat</th><th>Tavsiya</th></tr></thead><tbody><tr><td>Bitta chatbot va oddiy savol-javob</td><td>tayyor chatbot xizmati</td></tr><tr><td>Ilovalar orasida ma’lumot ko‘chirish</td><td><a href="/blog/n8n-biznes-uchun/">n8n</a> yoki Make</td></tr><tr><td>O‘z bazangiz, maxsus mantiq, nazorat</td><td>LangChain yoki LangGraph</td></tr><tr><td>Dasturchi yo‘q, byudjet kichik</td><td>kodsiz yechimdan boshlash</td></tr></tbody></table></div>
+<p>Toshkentdagi shartli stomatologiya klinikasini olaylik: agent bo‘sh soatlarni ko‘rsatadi va arizani CRM’ga yozadi. Bunda tibbiy maslahat bermasligi, noaniq savolni administratorga o‘tkazishi prompt va kodda yozilgan bo‘lishi shart.</p>
+<h2 id="xavf-va-tekshiruv">Xavf va tekshiruv</h2>
+<p>Agent ishonch bilan noto‘g‘ri javob berishi mumkin. API kalitni kodga yozmang, mijoz ma’lumotini kerakidan ortiq yubormang, to‘lov yoki o‘chirish kabi amallarni odam tasdig‘isiz bajartirmang. Kutubxona tez yangilanadi, shuning uchun eski darsliklardagi kod ishlamasligi mumkin: versiyani qotiring va rasmiy hujjatdan tekshiring. O‘z hujjatlaringizga tayangan javob kerak bo‘lsa, <a href="/blog/rag-nima/">RAG usulini</a> o‘rganing.</p>
+<h2 id="xarajatni-oldindan-qanday-hisoblash-kerak">Xarajatni oldindan qanday hisoblash kerak</h2>
+<p>Agent bitta savolga modelni bir necha marta chaqirishi mumkin, shuning uchun xarajat «savollar soni»dan katta chiqadi. Avval vositasiz sinov qiling, keyin har suhbatdagi token sarfini provayder kabinetidan yozib oling. Shartli misol: kuniga 100 suhbat, har suhbatda 3 ta model chaqiruvi va har chaqiruvda 2 000 token bo‘lsa, kunlik sarf 100 × 3 × 2 000 = 600 000 token, oyiga esa 18 million token bo‘ladi. Bu sonni tanlangan modelning rasmiy 1 million token narxiga ko‘paytiring va kirish bilan chiqish narxini alohida hisoblang. Ustiga kuzatuv xizmati, server va dasturchi vaqtini qo‘shing. Sarfni kamaytirishning oddiy yo‘llari: promptni qisqartirish, suhbat tarixini cheksiz yubormaslik, oson savollarga arzonroq model ishlatish.</p>
+<h2 id="ishga-tushirishdan-oldingi-tekshiruv-royxati">Ishga tushirishdan oldingi tekshiruv ro‘yxati</h2>
+<p>Quyidagi ro‘yxatni dasturchiga topshiriq bilan birga bering:</p>
+<ul><li>30 ta real savol va ularning to‘g‘ri javoblari yozilgan;</li><li>agent bilmasa, «aniqlab beraman» deydi va odamga uzatadi;</li><li>har bir vosita faqat o‘ziga kerakli ma’lumotni o‘qiydi;</li><li>suhbatlar jurnali saqlanadi, shaxsiy ma’lumot esa minimal;</li><li>oylik xarajat limiti va ogohlantirish qo‘yilgan;</li><li>agentni bir tugma bilan o‘chirib, menejerga o‘tish mumkin.</li></ul>
+<p>Ro‘yxatning biror bandi bo‘sh bo‘lsa, mijozlarga ochishga hali erta.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="langchain-bepulmi">LangChain bepulmi?</h3>
+<p>Kutubxona ochiq kodli va bepul. Model API so‘rovlari va LangSmith kabi xizmatlar uchun alohida to‘lanadi.</p>
+<h3 id="kod-bilmasdan-ishlatsa-boladimi">Kod bilmasdan ishlatsa bo‘ladimi?</h3>
+<p>Yo‘q, u dasturchilar uchun. Kodsiz variant kerak bo‘lsa, avtomatlashtirish yoki chatbot platformalarini ko‘ring.</p>
+<h3 id="langchain-va-chatgpt-bitta-narsami">LangChain va ChatGPT bitta narsami?</h3>
+<p>Yo‘q. ChatGPT — tayyor suhbat mahsuloti, LangChain esa modellarni o‘z ilovangizga ulash uchun kutubxona.</p>
+<h3 id="ozbek-tilidagi-savolga-javob-beradimi">O‘zbek tilidagi savolga javob beradimi?</h3>
+<p>Til sifati tanlangan modelga bog‘liq. O‘zbekcha 30–50 ta real savoldan sinov to‘plami tuzib tekshiring.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>LangChain dasturchi bor jamoaga o‘z agentini nazorat bilan qurish imkonini beradi. Kichik vazifa, sinov to‘plami va xarajat hisobidan boshlang. Marketing va sotuvdagi qaysi ishni agentga berish mumkinligini bilmasangiz, <a href="/ariza/">bepul auditdan</a> boshlang.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/rag-nima/">RAG nima: AI’ni o‘z hujjatlaringizga ulash usuli</a></li><li><a href="/blog/llm-katta-til-modeli-nima/">LLM katta til modeli nima: ishlashi va biznesda misol</a></li><li><a href="/blog/ai-agent-yaratish/">AI agent yaratish: biznes uchun kodsiz birinchi agent</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/vertex-ai-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-vertex-ai-nima-va-qanday-ishlatiladi.svg" alt="Vertex AI nima va qanday ishlatiladi: yangi nomi va narxi" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Vertex AI nima va qanday ishlatiladi: yangi nomi va narxi</h3>
+  <p>Vertex AI nima: Google Cloud platformasi, endi Gemini platform deb ataladi. Kimga kerak, qanday boshlanadi va xarajat qancha.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/gumloop-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-gumloop-nima-va-qanday-ishlatiladi.svg" alt="Gumloop nima va qanday ishlatiladi: agentlar va narx" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Gumloop nima va qanday ishlatiladi: agentlar va narx</h3>
+  <p>Gumloop nima: kompaniya ichida AI-agent va avtomatlashtirish quradigan platforma. Pro narxi, sinov muddati, birinchi agent va muqobillar.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/groq-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-groq-nima-va-qanday-ishlatiladi.svg" alt="Groq nima va qanday ishlatiladi: tez AI API va limitlar" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Groq nima va qanday ishlatiladi: tez AI API va limitlar</h3>
+  <p>Groq nima: AI modellarini juda tez ishga tushiradigan bulut API. Grok’dan farqi, bepul limit, narx, kod namunasi va qachon mos.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

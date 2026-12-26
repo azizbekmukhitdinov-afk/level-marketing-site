@@ -9,7 +9,7 @@ key: chatgpt-loyihalar-va-gpts
 rubric: biznes
 ---
 
-Ko‘p jamoalarda ChatGPT bilan ishlash bir xil tugaydi: har bir xodim har safar kompaniya haqida qaytadan tushuntiradi, ohang har xil chiqadi, yaxshi prompt esa kimningdir shaxsiy chatida yo‘qolib ketadi. Buni hal qilish uchun ChatGPT’da qayta ishlatiladigan muhit bor — Projects (loyihalar) va maxsus GPT’lar. Ammo 2026-yil oxirida bu vositalarning holati o‘zgarmoqda: OpenAI GPT’larni nafaqaga chiqarishni rejalashtirgan. Bu maqolada nima ishlaydi, nimani tanlash kerak va jamoa uchun yordamchini qanday qurishni ko‘rib chiqamiz.
+Ko‘p jamoalarda ChatGPT bilan ishlash bir xil tugaydi: har bir xodim har safar kompaniya haqida qaytadan tushuntiradi, ohang har xil chiqadi, yaxshi prompt esa kimningdir shaxsiy chatida yo‘qolib ketadi. Buni hal qilish uchun ChatGPT’da qayta ishlatiladigan muhit bor — Projects (loyihalar). Ilgari shu vazifaga maxsus GPT’lar ham ishlatilardi, lekin OpenAI ularni 2026-yil 11-dekabrda yopdi. Bu maqolada hozir nima ishlaydi, eski GPT o‘rniga nimani tanlash kerak va jamoa uchun yordamchini qanday qurishni ko‘rib chiqamiz.
 
 ## Uch vosita: Project, GPT va plagin
 
@@ -18,22 +18,23 @@ Avval nomlarni ajratib olaylik, chunki ular tez-tez aralashib ketadi.
 | Vosita | Nima u | Kimga mos | Holati (2026-yil dekabr) |
 |---|---|---|---|
 | Project | Chatlar, fayllar va ko‘rsatmalar bir joyda | Bitta yo‘nalishdagi doimiy ish | Barcha tariflarda bor |
-| Maxsus GPT | Ko‘rsatma va bilim fayllari bilan sozlangan alohida yordamchi | Bir xil vazifani ko‘p marta bajarish | Shaxsiy akkauntlarda yangi GPT yaratish yopilgan, nafaqaga chiqish rejalashtirilgan |
+| Maxsus GPT | Ko‘rsatma va bilim fayllari bilan sozlangan alohida yordamchi | Ilgari: bir xil vazifani ko‘p marta bajarish | 2026-yil 11-dekabrda yopilgan (istisnolar pastda) |
 | Plagin | Ko‘rsatmalar, ma’lumot fayllari va ulangan ilovalar to‘plami | GPT o‘rnini bosuvchi format | Mavjudligi akkauntga bog‘liq |
 
 OpenAI yordam markaziga ko‘ra, Project — bu bog‘liq chatlar, fayllar va ko‘rsatmalarni guruhlaydigan joy; loyiha ko‘rsatmalari faqat shu loyiha ichida ishlaydi va umumiy shaxsiy sozlamalardan ustun turadi ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521)). Fayl limiti tarifga bog‘liq: Free’da 5 ta, Go va Plus’da 25 ta, Pro, Business, Enterprise va Edu’da 40 ta, bir vaqtda 10 tagacha yuklanadi. Raqamlar o‘zgarishi mumkin, ishga tushirishdan oldin sahifani tekshiring.
 
-## GPT’lar bilan nima bo‘lyapti
+## GPT’lar bilan nima bo‘ldi
 
-Bu maqolani yozish vaqtida OpenAI’ning [GPT yaratish sahifasida](https://help.openai.com/en/articles/8554397) quyidagilar aytilgan:
+OpenAI’ning [GPT’larni yopish bo‘yicha savol-javob sahifasiga](https://help.openai.com/en/articles/20001519) ko‘ra (2026-yil dekabr holatiga):
 
-- shaxsiy akkauntlarda (Free, Go, Plus, Pro) yangi GPT yaratish va nashr qilish mavjud emas, lekin mavjud GPT’lardan foydalanish mumkin;
-- kompaniya maxsus GPT’larni nafaqaga chiqarib, ularni plaginlarga ko‘chirishni rejalashtirgan;
-- bitta GPT’ga 20 tagacha fayl biriktiriladi.
+- maxsus GPT’lar 2026-yil 11-dekabrda yopilgan;
+- tasdiqlangan muddat uzaytirishi bor Enterprise ish maydonlari va FedRAMP maydonlari uchun sana — 2027-yil 28-fevral; qaysi sana sizga tegishli ekani akkaunt yoki ish maydoni bildirishnomasida ko‘rsatiladi;
+- yopilgan GPT ishlamaydi, lekin u bilan yozilgan chatlar tarixi saqlanadi; pullik tarifga o‘tish GPT’ni qaytarmaydi.
 
-[Nafaqaga chiqish bo‘yicha FAQ](https://help.openai.com/en/articles/20001519)da rejalashtirilgan sana — 2026-yil 11-dekabr. Ko‘chirishda GPT ko‘rsatmalari plagin ichidagi «skill»ga, bilim fayllari ma’lumot fayllariga aylanadi, ammo maxsus action’lar (tashqi API chaqiruvlari) ko‘chmaydi va ularni qayta qurish kerak. Sanalar o‘zgarishi mumkin, shuning uchun akkauntingizdagi bildirishnomani tekshiring.
+O‘rnini plaginlar va loyihalar bosadi ([OpenAI yordam markazi](https://help.openai.com/en/articles/8554407)). Ko‘chirishda bilim fayllari plaginning ma’lumot fayllariga aylanadi, maxsus action’lar (tashqi API chaqiruvlari) esa ko‘chmaydi va ularni qayta qurish kerak. 11-dekabrdan keyin ChatGPT interfeysida ko‘chirish faqat muddati uzaytirilgan mijozlarga ochiq.
 
-Amaliy xulosa oddiy: **bugun yangi yordamchini GPT sifatida qurmang.** Kichik biznes uchun asosiy vosita — Project. Agar jamoangiz allaqachon GPT ishlatayotgan bo‘lsa, uning ko‘rsatmalari va fayllarini alohida hujjatda saqlang — ular qaysi formatga o‘tsangiz ham kerak bo‘ladi.
+Amaliy xulosa oddiy: **yangi yordamchini GPT sifatida emas, loyiha sifatida quring.** Kichik biznes uchun asosiy vosita — Project. Eski GPT’ingizning ko‘rsatmalari va fayllari saqlangan bo‘lsa, ularni loyihaga ko‘chiring.
+
 
 ## Qanday yordamchi qurishga arziydi
 
@@ -131,9 +132,9 @@ Yordamchini jamoaga ochishdan oldin unga 10 ta «qiyin» savol bering va javobla
 
 Sinash uchun — ha, Free tarifida ham Projects bor. Lekin fayl limiti kichik va ishtirokchilar 5 kishigacha. Doimiy jamoaviy ish uchun pullik tarif qulayroq; narx va limitlarni OpenAI saytida tekshiring.
 
-### Mavjud GPT’larimiz bilan nima qilamiz?
+### Eski GPT’larimiz bilan nima qilamiz?
 
-Ko‘rsatmalar va fayllarni hozir alohida saqlab qo‘ying. Akkauntingizda ko‘chirish imkoni paydo bo‘lsa, plaginga o‘tkazing va sinab ko‘ring; tashqi API action’lari qayta sozlanishi kerak.
+Shaxsiy va oddiy jamoa akkauntlarida ular endi ishlamaydi. Ko‘rsatma va fayllar nusxasi bo‘lsa, yangi loyiha oching, ularni joylang va 10 ta savol bilan sinang. Loyihaga eski GPT chatlarini ko‘chirib bo‘lmaydi. Ish maydoningizda muddat uzaytirilgan bo‘lsa, administrator bilan 2027-yil 28-fevralgacha ko‘chirishni rejalang.
 
 ### Yordamchi mijozga o‘zi javob bera oladimi?
 

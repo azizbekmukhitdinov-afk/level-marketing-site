@@ -113,14 +113,16 @@ A practical tip: before writing the instruction, take 10 real customer chats and
 
 If you want an outside view of how customer correspondence works in your business, leave a request for a [free audit](/en/request/).
 
-## Gemini Gems and ChatGPT GPTs: what is the difference
+## Gemini Gems and ChatGPT Projects: what is the difference
+
+Custom GPTs were [retired on 11 December 2026](https://help.openai.com/en/articles/20001519) (apart from some Enterprise and government workspaces), so the comparison is with Projects.
 
 A short comparison (December 2026):
 
-| Criterion | Gemini (Gems / Skills) | ChatGPT (GPTs) |
+| Criterion | Gemini (Gems / Skills) | ChatGPT (Projects) |
 |---|---|---|
-| What it is | Instructions + files; now Skills | Instructions + files + actions |
-| Sharing | Drive-like permissions | Link or inside a team |
+| What it is | Instructions + files; now Skills | Chats + files + instructions |
+| Sharing | Drive-like permissions | Inviting people to a project |
 | Strength | Link with Google Workspace | Wide ecosystem |
 
 More: [ChatGPT Projects and GPTs: a reusable assistant for your team](/en/blog/chatgpt-projects-and-gpts/). Platforms change fast, so test current features before you decide.

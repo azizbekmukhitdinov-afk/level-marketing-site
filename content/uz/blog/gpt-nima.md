@@ -30,7 +30,7 @@ Model sizning matningizni [tokenlarga](/blog/token-ai-nima/) bo‘ladi va javobn
 
 ## GPT, ChatGPT va LLM farqi
 
-[LLM](/blog/llm-katta-til-modeli-nima/) — butun sinf nomi: turli kompaniyalarning katta til modellari shunga kiradi. GPT — shu sinfdagi bir model oilasi. ChatGPT — foydalanuvchi ochadigan xizmat. «GPT’lar» so‘zi esa ChatGPT ichida aniq vazifaga sozlab qo‘yiladigan yordamchilarni ham anglatadi.
+[LLM](/blog/llm-katta-til-modeli-nima/) — butun sinf nomi: turli kompaniyalarning katta til modellari shunga kiradi. GPT — shu sinfdagi bir model oilasi. ChatGPT — foydalanuvchi ochadigan xizmat. «GPT’lar» deb ChatGPT ichida aniq vazifaga sozlangan yordamchilar ham atalgan; OpenAI ularni [2026-yil 11-dekabrda yopdi](https://help.openai.com/en/articles/20001519) (ayrim Enterprise va davlat ish maydonlarida 2027-yil 28-fevralgacha qoladi).
 
 Qaysi model versiyasi va limit qaysi tarifda ekani tez o‘zgaradi: 2026-yil dekabr holatini [OpenAI yordam markazidan](https://help.openai.com/) tekshiring. Bepul imkoniyatlar haqida [ChatGPT bepul](/blog/chatgpt-bepul/) maqolasida yozilgan.
 

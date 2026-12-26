@@ -21,7 +21,7 @@ ChatGPT vs Claude comes down to this: ChatGPT from OpenAI is a broad assistant w
 | Individual paid | Go $5, Plus $20, Pro from $100 | Pro $20, Max $100 |
 | Teams | Business $20–25 per seat | Team $20–25 per seat |
 | Image generation | yes | no (draws diagrams and charts with code) |
-| Workspace | Projects and GPTs | Projects |
+| Workspace | Projects | Projects |
 
 Prices are as of December 2026; the amount at checkout is final: [chatgpt.com/pricing](https://chatgpt.com/pricing), [claude.com/pricing](https://claude.com/pricing). Anthropic's help centre states that Claude does not create photos ([support.claude.com](https://support.claude.com/en/articles/9002504-can-claude-produce-images)).
 

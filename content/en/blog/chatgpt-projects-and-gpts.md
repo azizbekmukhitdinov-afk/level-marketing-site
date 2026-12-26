@@ -9,7 +9,7 @@ key: chatgpt-loyihalar-va-gpts
 rubric: biznes
 ---
 
-In many teams, working with ChatGPT ends the same way: every employee re-explains the company each time, the tone varies from person to person, and a good prompt gets lost in someone's personal chat. ChatGPT has a reusable workspace for this — Projects and custom GPTs. But at the end of 2026 the picture is changing: OpenAI plans to retire GPTs. This article covers what works now, what to choose and how to build an assistant for your team.
+In many teams, working with ChatGPT ends the same way: every employee re-explains the company each time, the tone varies from person to person, and a good prompt gets lost in someone's personal chat. ChatGPT has a reusable workspace for this — Projects. Custom GPTs used to do the same job, but OpenAI retired them on 11 December 2026. This article covers what works now, what to use instead of an old GPT and how to build an assistant for your team.
 
 ## Three tools: Project, GPT and plugin
 
@@ -18,22 +18,23 @@ First, let's separate the names, because they are often mixed up.
 | Tool | What it is | Best for | Status (December 2026) |
 |---|---|---|---|
 | Project | Chats, files and instructions in one place | Ongoing work in one area | Available on all plans |
-| Custom GPT | A separate assistant with instructions and knowledge files | The same task repeated many times | New GPT creation closed on personal accounts, retirement scheduled |
+| Custom GPT | A separate assistant with instructions and knowledge files | Formerly: the same task repeated many times | Retired on 11 December 2026 (exceptions below) |
 | Plugin | A bundle of instructions, reference files and connected apps | The replacement for GPTs | Availability depends on the account |
 
 According to the OpenAI Help Center, a project groups related chats, files and instructions; project instructions apply only inside that project and override your global custom instructions ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521)). The file limit depends on the plan: 5 on Free, 25 on Go and Plus, 40 on Pro, Business, Enterprise and Edu, with up to 10 uploaded at once. Numbers change, so check the page before you start.
 
-## What is happening to GPTs
+## What happened to GPTs
 
-At the time of writing, OpenAI's [page on creating GPTs](https://help.openai.com/en/articles/8554397) says:
+According to OpenAI's [GPT retirement FAQ](https://help.openai.com/en/articles/20001519) (as of December 2026):
 
-- new GPT creation and publishing are not available on personal accounts (Free, Go, Plus, Pro), but existing GPTs can still be used;
-- the company plans to retire custom GPTs and move them to plugins;
-- a GPT can have up to 20 attached files.
+- custom GPTs were retired on 11 December 2026;
+- Enterprise workspaces with an approved deferral and FedRAMP workspaces retire on 28 February 2027; your account or workspace notice shows which date applies;
+- a retired GPT no longer works, although its chat history stays; upgrading to a paid plan does not restore it.
 
-The [retirement FAQ](https://help.openai.com/en/articles/20001519) gives a scheduled date of 11 December 2026. In migration, a GPT's instructions become a "skill" inside the plugin and knowledge files become reference files, but custom actions (calls to external APIs) do not transfer and must be rebuilt. Dates may shift, so check the notice in your own account.
+Plugins and Projects take its place ([OpenAI help](https://help.openai.com/en/articles/8554407)). In migration, knowledge files become the plugin's reference files, but custom actions (calls to external APIs) do not transfer and must be rebuilt. Since 11 December, migration in the ChatGPT interface is open only to deferred customers.
 
-The practical conclusion is simple: **don't build a new assistant as a GPT today.** For a small business the main tool is a Project. If your team already uses a GPT, save its instructions and files in a separate document — you will need them whatever format you move to.
+The practical conclusion is simple: **build a new assistant as a Project, not as a GPT.** For a small business the main tool is a Project. If you kept the instructions and files of an old GPT, move them into a project.
+
 
 ## Which assistants are worth building
 
@@ -131,9 +132,9 @@ Don't hand the assistant to the team until at least 9 out of 10 answers are corr
 
 For a trial, yes — Projects exist on Free too. But the file limit is small and collaborators are capped at 5. For ongoing team work a paid plan is more practical; check prices and limits on OpenAI's site.
 
-### What do we do with our existing GPTs?
+### What do we do with our old GPTs?
 
-Save the instructions and files separately now. When migration appears in your account, move the GPT to a plugin and test it; actions that call external APIs will need to be set up again.
+On personal and ordinary team accounts they no longer work. If you have a copy of the instructions and files, create a project, add them and test it with 10 questions. Old GPT chats cannot be moved into a project. If your workspace has a deferral, plan the migration with your admin before 28 February 2027.
 
 ### Can the assistant reply to customers on its own?
 

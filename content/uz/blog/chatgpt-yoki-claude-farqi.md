@@ -21,7 +21,7 @@ ChatGPT yoki Claude farqi shundaki, ChatGPT (OpenAI) rasm yaratish va ovoz bilan
 | Shaxsiy pullik | Go $5, Plus $20, Pro $100 dan | Pro $20, Max $100 |
 | Jamoa | Business $20–25 o‘rin | Team $20–25 o‘rin |
 | Rasm yaratish | bor | yo‘q (diagramma va chizmalarni kod bilan yasaydi) |
-| Loyiha muhiti | Projects va GPT’lar | Projects |
+| Loyiha muhiti | Projects | Projects |
 
 Narxlar 2026-yil dekabr holatiga; to‘lov oynasidagi summa ustun: [chatgpt.com/pricing](https://chatgpt.com/pricing), [claude.com/pricing](https://claude.com/pricing). Rasm masalasida Anthropic yordam sahifasi Claude fotosurat yaratmasligini aytadi ([support.claude.com](https://support.claude.com/en/articles/9002504-can-claude-produce-images)).
 

@@ -36,7 +36,7 @@ Bepul tarifda kundalik matnli suhbatlar cheklanmagan deb ko‘rsatilgan (suiiste
 
 ## ChatGPT Go narxi va ChatGPT Go vs Plus
 
-[Go yordam sahifasiga](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go) ko‘ra, Go bepul tarifdagi hamma narsaga qo‘shimcha ravishda vositalar, rasm yaratish, fayl yuklash va ma’lumot tahlili bo‘yicha yuqoriroq limit, uzunroq xotira, loyihalar va maxsus GPT’larni beradi. U ChatGPT ishlaydigan barcha mamlakatlarda mavjud, hisob har oy avtomatik yechiladi.
+[Go yordam sahifasiga](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go) ko‘ra, Go bepul tarifdagi hamma narsaga qo‘shimcha ravishda vositalar, rasm yaratish, fayl yuklash va ma’lumot tahlili bo‘yicha yuqoriroq limit, uzunroq xotira, loyihalarni beradi. U ChatGPT ishlaydigan barcha mamlakatlarda mavjud, hisob har oy avtomatik yechiladi.
 
 | Savol | Go | Plus |
 |---|---|---|
@@ -58,7 +58,7 @@ ChatGPT Plus narxi oyiga 20 dollar, faqat oylik to‘lanadi. [Plus yordam sahifa
 - kengaytirilgan Deep Research, loyihalar va rejalashtirilgan vazifalar;
 - Codex’ga kengroq kirish va "dots" deb ataladigan faol yordamchi (18 yoshdan katta, qo‘llab-quvvatlanadigan hududlarda).
 
-API Plus’ga kirmaydi va alohida to‘lanadi: Plus obunasi bilan saytingizga bot ulab bo‘lmaydi. Loyihalar va maxsus GPT’larni jamoa uchun sozlash: [ChatGPT Projects va GPT’lar](/blog/chatgpt-loyihalar-va-gpts/).
+API Plus’ga kirmaydi va alohida to‘lanadi: Plus obunasi bilan saytingizga bot ulab bo‘lmaydi. Loyihalarni jamoa uchun sozlash: [ChatGPT Projects va GPT’lar](/blog/chatgpt-loyihalar-va-gpts/).
 
 ## ChatGPT Pro narxi: kimga kerak
 

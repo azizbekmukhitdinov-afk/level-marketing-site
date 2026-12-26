@@ -30,7 +30,7 @@ The model splits your text into [tokens](/en/blog/what-is-an-ai-token/) and writ
 
 ## GPT versus ChatGPT and LLM
 
-[LLM](/en/blog/what-is-an-llm/) is the name for the whole class of large language models from many companies. GPT is one family in that class. ChatGPT is the service people open. The word "GPTs" also means custom assistants set up inside ChatGPT for a specific task.
+[LLM](/en/blog/what-is-an-llm/) is the name for the whole class of large language models from many companies. GPT is one family in that class. ChatGPT is the service people open. The word "GPTs" also referred to custom assistants set up inside ChatGPT for a specific task; OpenAI [retired them on 11 December 2026](https://help.openai.com/en/articles/20001519) (some Enterprise and government workspaces keep them until 28 February 2027).
 
 Model versions and plan limits change often, so check the current position (as of December 2026) in the [OpenAI help centre](https://help.openai.com/). For real-world setup, see [how to use ChatGPT for business](/en/blog/how-to-use-chatgpt-for-business/).
 

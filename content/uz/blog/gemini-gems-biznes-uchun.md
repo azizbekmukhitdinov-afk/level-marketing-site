@@ -119,14 +119,16 @@ Biznesingizda mijoz bilan yozishmani tartibga solish bo‘yicha fikr kerak bo‘
 
 Ko‘rsatmani jamoaga berishdan oldin 10 ta haqiqiy xabarni unga yuboring va har javobni uchta savol bilan baholang: narx yoki muddat to‘qilmaganmi, ohang brendga mosmi, oxirida aniq keyingi qadam bormi. 10 tadan kamida 8 tasi uchala savolga «ha» bo‘lsa, ko‘rsatma ishga yaroqli; aks holda qoida qatorlarini qo‘shing. Bu shartli me’yor, o‘z biznesingizga qarab qat’iylashtiring.
 
-## Gemini Gems va ChatGPT GPT’lari: farqi nimada
+## Gemini Gems va ChatGPT loyihalari: farqi nimada
+
+Maxsus GPT’lar [2026-yil 11-dekabrda yopilgan](https://help.openai.com/en/articles/20001519) (ayrim Enterprise va davlat maydonlaridan tashqari), shuning uchun taqqoslash loyihalar bilan.
 
 Qisqa taqqoslash (2026-yil dekabr holati):
 
-| Mezon | Gemini (Gems / Skills) | ChatGPT (GPT’lar) |
+| Mezon | Gemini (Gems / Skills) | ChatGPT (Projects) |
 |---|---|---|
-| Nima | Ko‘rsatma + fayllar; endi Skills | Ko‘rsatma + fayllar + amallar |
-| Ulashish | Drive kabi ruxsatlar | Havola yoki jamoa ichida |
+| Nima | Ko‘rsatma + fayllar; endi Skills | Chatlar + fayllar + ko‘rsatma |
+| Ulashish | Drive kabi ruxsatlar | Loyihaga ishtirokchi taklif qilish |
 | Kuchli tomoni | Google Workspace bilan ulanish | Keng ekotizim |
 
 Batafsil: [ChatGPT Projects va GPT’lar: jamoa uchun yordamchi qurish](/blog/chatgpt-loyihalar-va-gpts/). Platformalar tez o‘zgaradi, shuning uchun qaror qilishdan oldin joriy imkoniyatni sinab ko‘ring.

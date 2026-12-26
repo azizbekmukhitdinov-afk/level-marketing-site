@@ -19,7 +19,7 @@ Prices are US list prices in dollars. Local-currency pricing exists only in some
 |---|---|---|---|
 | Free | 0 | trying it out | limited files, images, voice, deep research |
 | Go | $8 in the US | light daily work | clearly more messages, uploads and images than Free; may show ads |
-| Plus | $20 | owner, marketer | extended reasoning models, projects, custom GPTs |
+| Plus | $20 | owner, marketer | extended reasoning models, projects |
 | Pro | shown as "from" on the pricing page | all-day heavy users | highest limits |
 | Business | $25 per seat billed monthly, $20 billed annually | a team | shared workspace, your data is not used to train models |
 | Enterprise | contact sales | large company | contract, invoicing, admin control |
