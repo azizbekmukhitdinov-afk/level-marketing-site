@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Формула Уилсона: оптимальный размер заказа с примером — Level Marketing</title>
+<meta name="description" content="Формула Уилсона для расчёта оптимального размера заказа: обозначения, пример в сумах, расчёт в Excel, точка заказа и когда формулу применять нельзя.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/formula-uilsona-optimalnyy-razmer-zakaza/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/eoq-formulasi-optimal-buyurtma-miqdori/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/formula-uilsona-optimalnyy-razmer-zakaza/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/eoq-formula-economic-order-quantity/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/eoq-formulasi-optimal-buyurtma-miqdori/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Формула Уилсона: оптимальный размер заказа с примером — Level Marketing">
+<meta property="og:description" content="Формула Уилсона для расчёта оптимального размера заказа: обозначения, пример в сумах, расчёт в Excel, точка заказа и когда формулу применять нельзя.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/formula-uilsona-optimalnyy-razmer-zakaza/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Формула Уилсона: оптимальный размер заказа с примером", "description": "Формула Уилсона для расчёта оптимального размера заказа: обозначения, пример в сумах, расчёт в Excel, точка заказа и когда формулу применять нельзя.", "image": "https://levelm.uz/covers/ru-formula-uilsona-optimalnyy-razmer-zakaza.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/formula-uilsona-optimalnyy-razmer-zakaza/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/eoq-formulasi-optimal-buyurtma-miqdori/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/formula-uilsona-optimalnyy-razmer-zakaza/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/eoq-formula-economic-order-quantity/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Формула Уилсона: оптимальный размер заказа с примером</h1>
+  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-formula-uilsona-optimalnyy-razmer-zakaza.svg" alt="Формула Уилсона: оптимальный размер заказа с примером" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#что-означают-буквы-в-формуле">Что означают буквы в формуле</a></li><li><a href="#пример-расчёта-в-сумах">Пример расчёта в сумах</a></li><li><a href="#сравнение-с-другими-партиями">Сравнение с другими партиями</a></li><li><a href="#расчёт-в-excel-и-google-таблицах">Расчёт в Excel и Google Таблицах</a></li><li><a href="#опыт-level-marketing-реклама-меняет-спрос">Опыт Level Marketing: реклама меняет спрос</a></li><li><a href="#точка-заказа-когда-заказывать">Точка заказа: когда заказывать</a></li><li><a href="#когда-формула-не-подходит">Когда формула не подходит</a></li><li><a href="#как-подготовить-данные-перед-расчётом">Как подготовить данные перед расчётом</a></li><li><a href="#выбор-при-скидке-за-объём">Выбор при скидке за объём</a></li><li><a href="#как-проверить-результат-на-практике">Как проверить результат на практике</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Формула Уилсона (оптимальный размер заказа, EOQ) находит партию, при которой сумма затрат на оформление заказов и хранение минимальна: EOQ = √(2 × D × S ÷ H). Здесь D — годовой спрос, S — постоянные затраты на один заказ, H — стоимость хранения единицы товара за год. Подход восходит к работе Форда Харриса 1913 года.</p>
+<h2 id="что-означают-буквы-в-формуле">Что означают буквы в формуле</h2>
+<p>Все величины должны относиться к одному периоду, иначе результат искажается.</p>
+<div class="table"><table><thead><tr><th>Обозначение</th><th>Что это</th><th>Откуда взять</th></tr></thead><tbody><tr><td>D</td><td>годовой спрос, штук</td><td>расход за 12 месяцев из журнала продаж</td></tr><tr><td>S</td><td>затраты на один заказ</td><td>доставка, документы, приёмка</td></tr><tr><td>H</td><td>хранение единицы в год</td><td>доля аренды склада, порча, страховка, цена замороженных денег</td></tr></tbody></table></div>
+<p>Стоимость самого товара в S не входит. H часто оценивают процентом от закупочной цены; выведите этот процент из своих расходов, а не копируйте чужой.</p>
+<h2 id="пример-расчёта-в-сумах">Пример расчёта в сумах</h2>
+<p>Условный пример. Магазин продаёт 3 600 светильников в год. Каждый заказ с доставкой и приёмкой обходится в 200 000 сумов, хранение одного светильника за год — 4 000 сумов.</p>
+<ol><li>2 × 3 600 × 200 000 = 1 440 000 000.</li><li>1 440 000 000 ÷ 4 000 = 360 000.</li><li>√360 000 = 600 штук.</li></ol>
+<p>В год получается 3 600 ÷ 600 = 6 заказов, примерно раз в два месяца. Затраты на заказы: 6 × 200 000 = 1 200 000 сумов. Средний запас 600 ÷ 2 = 300 штук, хранение: 300 × 4 000 = 1 200 000 сумов. Равенство двух сумм показывает, что расчёт сделан верно.</p>
+<h2 id="сравнение-с-другими-партиями">Сравнение с другими партиями</h2>
+<p>Таблица объясняет, почему оптимальны именно 600 штук.</p>
+<div class="table"><table><thead><tr><th>Партия</th><th>Заказов в год</th><th>Затраты на заказы</th><th>Хранение</th><th>Всего</th></tr></thead><tbody><tr><td>300</td><td>12</td><td>2 400 000</td><td>600 000</td><td>3 000 000</td></tr><tr><td>600</td><td>6</td><td>1 200 000</td><td>1 200 000</td><td>2 400 000</td></tr><tr><td>900</td><td>4</td><td>800 000</td><td>1 800 000</td><td>2 600 000</td></tr><tr><td>1 200</td><td>3</td><td>600 000</td><td>2 400 000</td><td>3 000 000</td></tr></tbody></table></div>
+<p>Вокруг минимума кривая пологая. Партия в 900 штук дороже лишь на 200 000 сумов, поэтому результат можно округлить под упаковку или вместимость машины.</p>
+<h2 id="расчёт-в-excel-и-google-таблицах">Расчёт в Excel и Google Таблицах</h2>
+<p>В B1 запишите D, в B2 — S, в B3 — H, а в B4 формулу <code>=КОРЕНЬ(2*B1*B2/B3)</code> (в английской версии SQRT). Число заказов: <code>=B1/B4</code>, общие затраты: <code>=B1/B4*B2+B4/2*B3</code>.</p>
+<h2 id="опыт-level-marketing-реклама-меняет-спрос">Опыт Level Marketing: реклама меняет спрос</h2>
+<p>Level Marketing 3 года работает в Ташкенте: более 25 специалистов, более 50 проектов и свыше 600 000 долларов рекламных бюджетов под управлением. Формула Уилсона предполагает ровный спрос, а рекламная кампания способна изменить его за несколько недель. Поэтому советуем заранее передавать план акций закупщику и считать D для месяцев кампании отдельно.</p>
+<p>В магазинах электроники и инструментов по нашим рекламным кабинетам заявка из лид-формы в среднем стоит 0,39 доллара, при рассрочке — в диапазоне 0,16–0,47. Если дешёвых заявок много, точку заказа на время стоит поднять. Число заявок — не продажи: долю покупок берите из своего учёта.</p>
+<p>Публичный пример по электронике — <a href="/ru/blog/keys-icomfort/">кейс iComfort</a>. Согласовать рекламу с запасами можно на <a href="/ru/zayavka/">бесплатном аудите</a>.</p>
+<p>После окончания акции вернитесь к обычному спросу и пересчитайте партию, чтобы не накопить лишний товар.</p>
+<h2 id="точка-заказа-когда-заказывать">Точка заказа: когда заказывать</h2>
+<p>EOQ отвечает на вопрос «сколько», а на вопрос «когда» — точка заказа: дневной спрос × срок поставки в днях + страховой запас. Если в нашем примере спрос около 10 штук в день, поставка занимает 12 дней, а страховой запас равен 50 штукам, заказ на 600 штук оформляют при остатке 170. Виды запасов разобраны в статье о <a href="/ru/blog/planirovanie-tovarnyh-zapasov/">планировании товарных запасов</a>.</p>
+<h2 id="когда-формула-не-подходит">Когда формула не подходит</h2>
+<ul><li>При резкой сезонности годовое среднее вводит в заблуждение.</li><li>Если поставщик даёт скидку за объём, сравнивайте полные затраты по каждому порогу отдельно.</li><li>Для скоропортящихся товаров партию ограничивает срок годности.</li><li>При нехватке денег или места расчётное число может просто не поместиться.</li><li>Для импорта нужно учесть минимальную партию и таможенные расходы.</li></ul>
+<p>Самая частая ошибка — смешать годовой спрос с месячной стоимостью хранения. Вторая — включить в S цену товара: тогда партия необоснованно растёт.</p>
+<h2 id="как-подготовить-данные-перед-расчётом">Как подготовить данные перед расчётом</h2>
+<p>Точность формулы зависит от исходных цифр. Для D возьмите расход за 12 месяцев и отметьте дни, когда товара не было на складе: нулевые продажи в это время не означают отсутствия спроса. Чтобы найти S, выпишите всю работу по одному заказу: запрос цены, оплата, доставка, разгрузка, пересчёт. Время сотрудника тоже стоит денег. В H включите часть аренды, занятую этим товаром, страховку, долю порчи и стоимость денег, связанных в запасе.</p>
+<h2 id="выбор-при-скидке-за-объём">Выбор при скидке за объём</h2>
+<p>Пусть светильник стоит 30 000 сумов, а с 900 штук поставщик даёт скидку 2 % (условный пример).</p>
+<div class="table"><table><thead><tr><th>Вариант</th><th>Закупка за год</th><th>Заказы и хранение</th><th>Всего</th></tr></thead><tbody><tr><td>600 штук без скидки</td><td>108 000 000</td><td>2 400 000</td><td>110 400 000</td></tr><tr><td>900 штук со скидкой 2 %</td><td>105 840 000</td><td>2 600 000</td><td>108 440 000</td></tr></tbody></table></div>
+<p>Здесь крупная партия экономит 1 960 000 сумов в год, поэтому выгоднее 900 штук. Но под неё нужны дополнительные деньги и место — проверьте это отдельно. Как быстро партия расходуется, удобно контролировать через <a href="/ru/blog/kak-rasschitat-oborachivaemost-tovara/">оборачиваемость товара</a>.</p>
+<h2 id="как-проверить-результат-на-практике">Как проверить результат на практике</h2>
+<p>После первых двух-трёх заказов сравните фактический расход с планом. Если товар заканчивается раньше срока, значит D занижен или поставка затянулась; если на складе копятся остатки, спрос переоценён. Записывайте расхождения и учитывайте их в следующем расчёте.</p>
+<p>Закрепите результат в регламенте закупок: кто, при каком остатке и сколько заказывает. Тогда расчёт не останется файлом, о котором вспоминают раз в год, а станет частью ежедневной работы.</p>
+<p>Отдельно отметьте, когда данные пересматриваются, например после сезона или смены поставщика.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="eoq-и-формула-уилсона-это-одно-и-то-же">EOQ и формула Уилсона — это одно и то же?</h3>
+<p>Да, на практике оба названия означают эту формулу с квадратным корнем.</p>
+<h3 id="как-быть-со-скидками-за-объём">Как быть со скидками за объём?</h3>
+<p>Для каждого варианта сложите годовую сумму закупки, затраты на заказы и хранение и выберите наименьший итог.</p>
+<h3 id="полезна-ли-формула-маленькому-магазину">Полезна ли формула маленькому магазину?</h3>
+<p>Полезна для нескольких самых оборачиваемых товаров. Остальным достаточно правила минимального остатка.</p>
+<h2 id="итог">Итог</h2>
+<p>Формула Уилсона позволяет планировать закупку расчётом, а не на глаз. Берите D, S и H из своих записей, округляйте результат под упаковку и пересчитывайте хотя бы раз в год.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/planirovanie-tovarnyh-zapasov/">Планирование товарных запасов: точка заказа и страховой запас</a></li><li><a href="/ru/blog/kak-rasschitat-oborachivaemost-tovara/">Как рассчитать оборачиваемость товара: формулы и пример</a></li><li><a href="/ru/blog/chto-takoe-skladskoy-uchet/">Что такое складской учёт: методы, формула и шаблон</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/kto-takoy-snabzhenec/">
+  <span class="thumb"><img src="/covers/ru-kto-takoy-snabzhenec.svg" alt="Кто такой снабженец: обязанности, расчёт и образец" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 26 декабря 2026 · 5 мин чтения</span>
+  <h3>Кто такой снабженец: обязанности, расчёт и образец</h3>
+  <p>Кто такой снабженец: обеспечение материалами вовремя, выбор поставщика, расчёт точки заказа, навыки и образец должностной инструкции для бизнеса.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/kak-vybrat-postavschika/">
+  <span class="thumb"><img src="/covers/ru-kak-vybrat-postavschika.svg" alt="Как выбрать поставщика: 7 критериев и лист оценки" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 26 декабря 2026 · 5 мин чтения</span>
+  <h3>Как выбрать поставщика: 7 критериев и лист оценки</h3>
+  <p>Как выбрать поставщика: описать требования, собрать предложения, проверить компанию и образцы, посчитать полную стоимость. Лист оценки и вопросы.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/kak-torgovatsya-s-postavschikom/">
+  <span class="thumb"><img src="/covers/ru-kak-torgovatsya-s-postavschikom.svg" alt="Как торговаться с поставщиком: 6 шагов и фразы" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 26 декабря 2026 · 5 мин чтения</span>
+  <h3>Как торговаться с поставщиком: 6 шагов и фразы</h3>
+  <p>Как торговаться с поставщиком: подготовка, альтернатива, условия помимо скидки, готовые фразы и расчёт экономии в сумах без порчи отношений.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>
