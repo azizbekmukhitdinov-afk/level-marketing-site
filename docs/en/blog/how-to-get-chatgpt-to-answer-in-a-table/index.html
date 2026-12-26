@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to get ChatGPT to answer in a table you can use — Level Marketing</title>
+<meta name="description" content="How to get ChatGPT to answer in a table: name the columns, ready prompts, CSV for Excel and Google Sheets, long lists, number checks and data safety.">
+<link rel="canonical" href="https://levelm.uz/en/blog/how-to-get-chatgpt-to-answer-in-a-table/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/chatgpt-javobini-kerakli-formatda-jadval-qilib-olish/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-poluchit-ot-chatgpt-otvet-v-vide-tablicy/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-get-chatgpt-to-answer-in-a-table/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/chatgpt-javobini-kerakli-formatda-jadval-qilib-olish/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to get ChatGPT to answer in a table you can use — Level Marketing">
+<meta property="og:description" content="How to get ChatGPT to answer in a table: name the columns, ready prompts, CSV for Excel and Google Sheets, long lists, number checks and data safety.">
+<meta property="og:url" content="https://levelm.uz/en/blog/how-to-get-chatgpt-to-answer-in-a-table/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to get ChatGPT to answer in a table you can use", "description": "How to get ChatGPT to answer in a table: name the columns, ready prompts, CSV for Excel and Google Sheets, long lists, number checks and data safety.", "image": "https://levelm.uz/covers/en-how-to-get-chatgpt-to-answer-in-a-table.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-get-chatgpt-to-answer-in-a-table/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/chatgpt-javobini-kerakli-formatda-jadval-qilib-olish/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-poluchit-ot-chatgpt-otvet-v-vide-tablicy/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-get-chatgpt-to-answer-in-a-table/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>How to get ChatGPT to answer in a table you can use</h1>
+  <p class="meta">December 27, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-how-to-get-chatgpt-to-answer-in-a-table.svg" alt="How to get ChatGPT to answer in a table you can use" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-make-a-table-is-not-enough">Why &quot;make a table&quot; is not enough</a></li><li><a href="#format-types">Format types</a></li><li><a href="#a-base-prompt">A base prompt</a></li><li><a href="#example-illustrative">Example (illustrative)</a></li><li><a href="#moving-it-into-excel-and-sheets">Moving it into Excel and Sheets</a></li><li><a href="#long-lists">Long lists</a></li><li><a href="#follow-up-requests">Follow-up requests</a></li><li><a href="#tables-an-office-needs-often">Tables an office needs often</a></li><li><a href="#when-the-reply-stops-halfway">When the reply stops halfway</a></li><li><a href="#from-level-marketings-experience-same-columns-make-compariso">From Level Marketing&#x27;s experience: same columns make comparison possible</a></li><li><a href="#checking-the-output">Checking the output</a></li><li><a href="#data-safety">Data safety</a></li><li><a href="#when-a-program-reads-the-table">When a program reads the table</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#the-bottom-line">The bottom line</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>How to get ChatGPT to answer in a table of the shape you need: name the columns and their order, say what goes in each cell and what to do when data is missing. If the table is going to Excel or Google Sheets, ask for CSV and check the numbers separately.</p>
+<h2 id="why-make-a-table-is-not-enough">Why "make a table" is not enough</h2>
+<p>Without details the model picks the columns itself, three one time and seven the next. Cells fill with long sentences and prices mix with words. A precise instruction gives the same shape each time and makes later work easy.</p>
+<h2 id="format-types">Format types</h2>
+<div class="table"><table><thead><tr><th>Format</th><th>When it helps</th><th>Sample request</th></tr></thead><tbody><tr><td>Table in the chat</td><td>Reading, pasting into a document</td><td>"Give this as a table"</td></tr><tr><td>CSV</td><td>Excel, Sheets, CRM import</td><td>"CSV only, semicolon separator"</td></tr><tr><td>TSV</td><td>Pasting straight into cells</td><td>"Separate columns with tabs"</td></tr><tr><td>JSON</td><td>Passing to a program</td><td>"Return JSON with these keys"</td></tr></tbody></table></div>
+<p>If decimals use a comma, a semicolon or tab works better as the separator.</p>
+<h2 id="a-base-prompt">A base prompt</h2>
+<p>``<code> Turn the data below into a table. Columns in this order: [1], [2], [3], [4]. Keep each cell short, no more than 6 words. In the price column give only a number in so‘m, no spaces. If data is missing write "none"; do not invent it. Add no explanation outside the table. Data: [text] </code>``</p>
+<h2 id="example-illustrative">Example (illustrative)</h2>
+<p>Input: "Aziza bought 2 chairs for 400 thousand. Bekzod asked about a sofa for 3 million 200 thousand, not paid yet. Sardor bought a table."</p>
+<p>Request: "Columns: client, item, quantity, amount (so‘m), status."</p>
+<div class="table"><table><thead><tr><th>Client</th><th>Item</th><th>Quantity</th><th>Amount</th><th>Status</th></tr></thead><tbody><tr><td>Aziza</td><td>Chair</td><td>2</td><td>400000</td><td>bought</td></tr><tr><td>Bekzod</td><td>Sofa</td><td>none</td><td>3200000</td><td>unpaid</td></tr><tr><td>Sardor</td><td>Table</td><td>none</td><td>none</td><td>bought</td></tr></tbody></table></div>
+<p>Where quantity was not stated the model did not guess, which is why the "do not invent" rule matters.</p>
+<h2 id="moving-it-into-excel-and-sheets">Moving it into Excel and Sheets</h2>
+<p>Ask for CSV, paste it and split into columns. If Uzbek or Cyrillic letters break, save the file as UTF-8. Set phone numbers and codes with a leading zero to text format. For formulas and cleaning see <a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets</a>.</p>
+<h2 id="long-lists">Long lists</h2>
+<p>Do not send hundreds of rows at once: the model may shorten the end or write "and so on". Split into blocks of 30–50 rows with identical columns. At the end compare the row count with the source.</p>
+<h2 id="follow-up-requests">Follow-up requests</h2>
+<ul><li>"Sort by amount, largest first."</li><li>"Flag repeated clients, do not delete them."</li><li>"Add a column with the source sentence for each row."</li><li>"Keep the columns and fix only the wrong cell."</li></ul>
+<h2 id="tables-an-office-needs-often">Tables an office needs often</h2>
+<p>Define the columns once for each job and keep them inside the prompt. This set is a good start.</p>
+<div class="table"><table><thead><tr><th>Task</th><th>Columns</th><th>Extra rule</th></tr></thead><tbody><tr><td>Incoming enquiries</td><td>date, name, product, source, stage</td><td>Do not alter phone numbers</td></tr><tr><td>Meeting results</td><td>decision, owner, deadline</td><td>Unstated deadline is "none"</td></tr><tr><td>Suppliers</td><td>name, price, unit, delivery time</td><td>Do not mix units</td></tr><tr><td>Content plan</td><td>date, topic, format, owner</td><td>One row per day</td></tr><tr><td>Client objections</td><td>objection, count, reply option</td><td>Count only from the text</td></tr></tbody></table></div>
+<p>Name each template and share it, so a new colleague uses a ready one. Before adding a column, say which decision you will take from it; with no answer you do not need it.</p>
+<h2 id="when-the-reply-stops-halfway">When the reply stops halfway</h2>
+<p>If a long table breaks off, write "continue from the last row, do not repeat the header, same columns". After joining, check the numbering, since rows may repeat or vanish. A running number or source code in the first column helps.</p>
+<h2 id="from-level-marketings-experience-same-columns-make-compariso">From Level Marketing's experience: same columns make comparison possible</h2>
+<p>Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 25 specialists including analytics. In strategy work we compare plan with actual and report monthly, and comparison only makes sense when the columns are the same each time. For instance, across our ad accounts the average lead cost is about 1.59 dollars in education and about 2.02 dollars in real estate; such figures sit side by side only because one formula and period produced them.</p>
+<p>Our advice: agree a report template once and give the AI exactly those columns each time. A free audit shows where your numbers get lost: <a href="/en/request/">send a request</a>.</p>
+<p>Review the template monthly: drop columns nobody opens and add to the prompt whatever people keep typing by hand, so the table serves decisions rather than paperwork.</p>
+<h2 id="checking-the-output">Checking the output</h2>
+<p>Check at least three things: row count, the total and five random rows against the original. Do calculations with spreadsheet formulas, since a language model can slip on large numbers. On invented data see <a href="/en/blog/ai-hallucinations/">AI hallucinations</a>.</p>
+<h2 id="data-safety">Data safety</h2>
+<p>Do not upload passports, cards or a full phone base. Replace names with "Client 1" and the table still works. Use the account and settings your company permits.</p>
+<h2 id="when-a-program-reads-the-table">When a program reads the table</h2>
+<p>If the result should flow into a bot or CRM automatically, a text table is unreliable. For API use OpenAI describes <a href="https://developers.openai.com/api/docs/guides/structured-outputs" target="_blank" rel="noopener">Structured Outputs</a>: replies follow your JSON schema, but refusals and incomplete replies must still be checked by your program.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p>Not naming columns; asking for analysis and a table in one request; allowing comments inside cells; letting numbers be rounded; not keeping the source.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="what-if-the-table-comes-out-crooked">What if the table comes out crooked?</h3>
+<p>Ask for the same number of columns in every row with no extra text, or switch to CSV.</p>
+<h3 id="can-i-upload-a-file-and-get-a-table">Can I upload a file and get a table?</h3>
+<p>Uploading depends on your plan, so check your account and compare the result with the source.</p>
+<h3 id="does-this-work-in-other-tools">Does this work in other tools?</h3>
+<p>Yes, exact columns and rules help with other assistants too.</p>
+<h2 id="the-bottom-line">The bottom line</h2>
+<p>Name the columns, the order, the rule for empty cells and the format, and results become stable. For help with reports and leads, <a href="/en/request/">book a free audit</a>.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/ai-for-spreadsheets/">AI for Excel and Google Sheets: formulas, cleaning, pivots</a></li><li><a href="/en/blog/chatgpt-prompts/">ChatGPT prompts: a formula and 40 copy-paste prompts</a></li><li><a href="/en/blog/ai-hallucinations/">AI hallucinations: why AI invents facts and how to check them</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/why-chatgpt-makes-math-mistakes/">
+  <span class="thumb"><img src="/covers/en-why-chatgpt-makes-math-mistakes.svg" alt="Why ChatGPT makes math mistakes and how to prevent them" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 4 min read</span>
+  <h3>Why ChatGPT makes math mistakes and how to prevent them</h3>
+  <p>Why ChatGPT makes math mistakes: how a language model works, common errors, better prompts, the Python tool and a worked check of a discounted sale.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/why-chatgpt-forgets-earlier-messages/">
+  <span class="thumb"><img src="/covers/en-why-chatgpt-forgets-earlier-messages.svg" alt="Why ChatGPT forgets earlier messages and how to fix it" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
+  <h3>Why ChatGPT forgets earlier messages and how to fix it</h3>
+  <p>Why ChatGPT forgets earlier messages: the context window, how it differs from memory, warning signs, a summary template and moving to a new chat.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/why-chatgpt-always-agrees-with-you/">
+  <span class="thumb"><img src="/covers/en-why-chatgpt-always-agrees-with-you.svg" alt="Why ChatGPT always agrees with you, and what to do" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
+  <h3>Why ChatGPT always agrees with you, and what to do</h3>
+  <p>Why ChatGPT always agrees with you: causes of sycophancy, the 2025 OpenAI rollback, a quick test, settings and prompts that get honest answers.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>

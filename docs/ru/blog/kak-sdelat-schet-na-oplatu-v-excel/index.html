@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как сделать счёт на оплату в Excel: формулы и форма — Level Marketing</title>
+<meta name="description" content="Как сделать счёт на оплату в Excel: макет по ячейкам, подстановка цен из прайса, НДС и итог формулами, нумерация и сохранение в PDF.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-da-hisob-faktura-shakli-tayyorlash/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/excel-da-hisob-faktura-shakli-tayyorlash/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Как сделать счёт на оплату в Excel: формулы и форма — Level Marketing">
+<meta property="og:description" content="Как сделать счёт на оплату в Excel: макет по ячейкам, подстановка цен из прайса, НДС и итог формулами, нумерация и сохранение в PDF.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Как сделать счёт на оплату в Excel: формулы и форма", "description": "Как сделать счёт на оплату в Excel: макет по ячейкам, подстановка цен из прайса, НДС и итог формулами, нумерация и сохранение в PDF.", "image": "https://levelm.uz/covers/ru-kak-sdelat-schet-na-oplatu-v-excel.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/excel-da-hisob-faktura-shakli-tayyorlash/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/how-to-make-an-invoice-in-excel/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Как сделать счёт на оплату в Excel: формулы и форма</h1>
+  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-kak-sdelat-schet-na-oplatu-v-excel.svg" alt="Как сделать счёт на оплату в Excel: формулы и форма" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#не-путайте-два-документа">Не путайте два документа</a></li><li><a href="#макет-по-ячейкам">Макет по ячейкам</a></li><li><a href="#формулы">Формулы</a></li><li><a href="#нумерация-и-сохранение">Нумерация и сохранение</a></li><li><a href="#опыт-level-marketing-счёт-не-должен-ждать">Опыт Level Marketing: счёт не должен ждать</a></li><li><a href="#заполненный-пример">Заполненный пример</a></li><li><a href="#проверка-перед-отправкой">Проверка перед отправкой</a></li><li><a href="#защита-шаблона-и-порядок-работы">Защита шаблона и порядок работы</a></li><li><a href="#контроль-неоплаченных-счетов">Контроль неоплаченных счетов</a></li><li><a href="#несколько-реквизитов">Несколько реквизитов</a></li><li><a href="#скидка-и-предоплата">Скидка и предоплата</a></li><li><a href="#пробный-запуск">Пробный запуск</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#итог">Итог</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Чтобы сделать счёт на оплату в Excel, разместите сверху реквизиты, посередине таблицу позиций (количество × цена), снизу итог, НДС и срок оплаты, а цены подставляйте формулой из прайса. Такой файл служит для оплаты; официальная электронная счёт-фактура оформляется в системе оператора.</p>
+<h2 id="не-путайте-два-документа">Не путайте два документа</h2>
+<p>В Узбекистане счета-фактуры для налоговых целей выставляются в электронном виде (<a href="/ru/blog/elektronnye-schet-faktury/">электронные счета-фактуры</a>). Excel-форма подходит для счёта, который сообщает клиенту, сколько и куда платить. Так и назовите: «Счёт на оплату».</p>
+<h2 id="макет-по-ячейкам">Макет по ячейкам</h2>
+<div class="table"><table><thead><tr><th>Ячейки</th><th>Содержимое</th></tr></thead><tbody><tr><td>A1:F1</td><td>«Счёт на оплату № … от …»</td></tr><tr><td>A3:F6</td><td>Поставщик: название, ИНН, адрес, банк, р/с, МФО</td></tr><tr><td>A8:F9</td><td>Покупатель: название, ИНН, номер договора</td></tr><tr><td>A11:F11</td><td>№, Наименование, Ед., Кол-во, Цена, Сумма</td></tr><tr><td>A12:F21</td><td>Позиции</td></tr><tr><td>E22:F24</td><td>Итого, НДС, к оплате</td></tr><tr><td>A26:F28</td><td>Срок, подпись, примечание</td></tr></tbody></table></div>
+<h2 id="формулы">Формулы</h2>
+<p>На листе «Прайс» в столбце A названия, в B цены, в C единицы. Название позиции выбирайте из <a href="https://support.microsoft.com/en-us/excel/get-started/create-a-drop-down-list" target="_blank" rel="noopener">выпадающего списка</a> («Данные» → «Проверка данных»).</p>
+<ul><li>Цена (E12): <code>=ЕСЛИ(B12="";"";ПРОСМОТРX(B12;Прайс!A:A;Прайс!B:B))</code></li><li>Сумма (F12): <code>=ЕСЛИ(B12="";"";D12*E12)</code></li><li>Итого (F22): <code>=СУММ(F12:F21)</code></li><li>НДС (F23): <code>=ОКРУГЛ(F22*$H$1;2)</code>, ставка в H1</li><li>К оплате (F24): <code>=F22+F23</code></li></ul>
+<p>В старом Excel вместо ПРОСМОТРX берите =ВПР(B12;Прайс!A:B;2;0). Если вы не плательщик НДС, уберите F23 и напишите «без НДС»; ставки разобраны в статье <a href="/ru/blog/kak-vydelit-i-nachislit-nds-v-excel/">про НДС в Excel</a>. Итог словами добавит функция из материала <a href="/ru/blog/summa-propisyu-v-excel-kak-sdelat/">«Сумма прописью»</a>.</p>
+<h2 id="нумерация-и-сохранение">Нумерация и сохранение</h2>
+<p>Ведите отдельный лист «Реестр»: A — номер, B — клиент, C — сумма, D — срок оплаты, E — статус, F — дата. Следующий номер: =МАКС(Реестр!A:A)+1. Готовый документ отправляйте в PDF, а саму форму сохраните как шаблон .xltx, чтобы каждый раз открывалась чистая копия. Перед печатью <a href="/ru/blog/kak-raspechatat-tablicu-excel-na-odnoy-stranice/">впишите лист в одну страницу</a>.</p>
+<h2 id="опыт-level-marketing-счёт-не-должен-ждать">Опыт Level Marketing: счёт не должен ждать</h2>
+<p>Level Marketing — маркетинговое агентство из Ташкента, нам 3 года, за плечами более 50 проектов. Реклама даёт заявку, а продажа заканчивается оплатой. Когда клиент просит счёт и долго ждёт, решение остывает. Наша норма ответа лиду — 30 минут, и счёт советуем отправлять в тот же день.</p>
+<p>По нашим рекламным кабинетам в мебели и интерьере заявка из лид-формы стоит в среднем 4,39 доллара, а заказные изделия клиент может оплачивать по счёту. Когда прайс лежит на одном листе, менеджер не отправит документ со старой ценой.</p>
+<p>Чтобы разобрать путь от заявки до оплаты, <a href="/ru/zayavka/">запишитесь на бесплатный аудит</a>.</p>
+<p>Назначьте срок для выставления счёта так же явно, как срок первого звонка: например, в течение того же дня после согласования заказа.</p>
+<p>Назначьте и ответственного, и замену на время отпуска, чтобы счета не зависали.</p>
+<h2 id="заполненный-пример">Заполненный пример</h2>
+<p>Условные данные, H1 = 12 %:</p>
+<div class="table"><table><thead><tr><th>№</th><th>Наименование</th><th>Ед.</th><th>Кол-во</th><th>Цена</th><th>Сумма</th></tr></thead><tbody><tr><td>1</td><td>Письменный стол</td><td>шт</td><td>4</td><td>950 000</td><td>3 800 000</td></tr><tr><td>2</td><td>Офисное кресло</td><td>шт</td><td>4</td><td>620 000</td><td>2 480 000</td></tr><tr><td>3</td><td>Доставка</td><td>услуга</td><td>1</td><td>220 000</td><td>220 000</td></tr></tbody></table></div>
+<p>Итого 6 500 000, НДС 780 000, к оплате 7 280 000 сумов.</p>
+<h2 id="проверка-перед-отправкой">Проверка перед отправкой</h2>
+<ul><li>Реквизиты и ИНН совпадают с договором.</li><li>Сумма строк равна итогу, пустые строки не выводят нулей.</li><li>Номер не повторяется, дата верна.</li><li>Указаны срок оплаты и срок действия цены.</li><li>Ячейки с формулами защищены: «Рецензирование» → «Защитить лист», а у полей для ввода заранее снят флажок «Защищаемая ячейка».</li></ul>
+<h2 id="защита-шаблона-и-порядок-работы">Защита шаблона и порядок работы</h2>
+<p>Когда форма расходится по сотрудникам, формулы быстро ломаются. Оставьте все ячейки защищаемыми, снимите флажок только с полей ввода (покупатель, позиция, количество, дата) и включите «Рецензирование» → «Защитить лист». Менеджер не затрёт цену или итог случайно.</p>
+<p>Порядок действий:</p>
+<ol><li>Открыть новую копию из шаблона.</li><li>Взять следующий номер из реестра.</li><li>Ввести покупателя и позиции.</li><li>Сверить итог с договорённостью.</li><li>Сохранить PDF и отправить клиенту.</li><li>Отметить в реестре «отправлен», после поступления денег — «оплачен».</li></ol>
+<h2 id="контроль-неоплаченных-счетов">Контроль неоплаченных счетов</h2>
+<p>В реестре для этого есть столбец срока. Просрочку покажет =ЕСЛИ(И(E2&lt;&gt;"оплачен";D2&lt;СЕГОДНЯ());"просрочен";""), где D — срок, E — статус. Ожидаемая сумма: =СУММЕСЛИМН(C:C;E:E;"&lt;&gt;оплачен"). Эти две формулы дают готовый список звонков на неделю.</p>
+<h2 id="несколько-реквизитов">Несколько реквизитов</h2>
+<p>Если у компании два расчётных счёта или два юрлица, держите оба набора на листе «Реквизиты», выбирайте нужный из списка, а остальные строки подтягивайте через ПРОСМОТРX. Так клиенту не уйдёт старый счёт. Проверяйте реквизиты после любого изменения в банке и заранее назначьте, кто отвечает за обновление шаблона.</p>
+<h2 id="скидка-и-предоплата">Скидка и предоплата</h2>
+<p>Скидку показывайте отдельной строкой под итогом, а не прячьте в цену и не вставляйте в диапазон суммирования, иначе получите циклическую ссылку. Например, G22 = F22 (сумма позиций), G23 = G22*5% (скидка), G24 = G22-G23, G25 = ОКРУГЛ(G24*$H$1;2) (НДС уже от суммы со скидкой), G26 = G24+G25 (к оплате). Если нужна предоплата, выведите строку «К оплате сейчас»: =ОКРУГЛ(G26*50%;0), а остаток укажите рядом. Клиент сразу видит, сколько и когда платить, и задаёт меньше уточняющих вопросов. Проценты скидки и предоплаты здесь условные, берите те, что записаны в вашем договоре.</p>
+<h2 id="пробный-запуск">Пробный запуск</h2>
+<p>Перед тем как отдать форму менеджерам, выставьте тестовый счёт: заполните все строки, оставьте часть пустыми, сохраните PDF и откройте его на телефоне. Убедитесь, что суммы не обрезаны, реквизиты читаются, а лишние нули не выводятся. Один такой прогон дешевле, чем исправленный документ у клиента.</p>
+<p>После проверки сохраните эталонную копию формы отдельно, чтобы к ней можно было вернуться.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="где-взять-готовый-шаблон">Где взять готовый шаблон?</h3>
+<p>В «Файл» → «Создать» поищите «счёт», но реквизиты и строки налога поправьте под себя.</p>
+<h3 id="нужны-ли-подпись-и-печать">Нужны ли подпись и печать?</h3>
+<p>Требования зависят от договора и бухгалтерии покупателя, согласуйте заранее.</p>
+<h3 id="можно-ли-выставить-счёт-в-валюте">Можно ли выставить счёт в валюте?</h3>
+<p>Условия валюты платежа проверьте с юристом. Для внутренних расчётов есть формулы <a href="/ru/blog/pereschet-cen-po-kursu-valyuty-v-excel/">пересчёта по курсу</a>.</p>
+<h3 id="а-если-позиций-очень-много">А если позиций очень много?</h3>
+<p>Оформите диапазон как таблицу (Ctrl+T): итог будет захватывать новые строки.</p>
+<h2 id="итог">Итог</h2>
+<p>Реквизиты — один раз, цены — из прайса, итог и НДС — формулами, номера — в реестре, клиенту — PDF.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/summa-propisyu-v-excel-kak-sdelat/">Сумма прописью в Excel: как сделать в сумах, готовый код</a></li><li><a href="/ru/blog/kak-vydelit-i-nachislit-nds-v-excel/">Как выделить и начислить НДС в Excel: формулы</a></li><li><a href="/ru/blog/schet-na-oplatu-obrazec/">Счёт на оплату: образец и шаблон</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/uslovnoe-formatirovanie-v-excel-dlya-srokov-oplaty/">
+  <span class="thumb"><img src="/covers/ru-uslovnoe-formatirovanie-v-excel-dlya-srokov-oplaty.svg" alt="Условное форматирование в Excel для сроков оплаты" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Условное форматирование в Excel для сроков оплаты</h3>
+  <p>Как подсветить просроченные и скорые платежи в Excel: формулы условного форматирования, пример таблицы, правила и Google Таблицы.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/uchet-lichnyh-rashodov-v-excel/">
+  <span class="thumb"><img src="/covers/ru-uchet-lichnyh-rashodov-v-excel.svg" alt="Учёт личных расходов в Excel: таблица и формулы" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Учёт личных расходов в Excel: таблица и формулы</h3>
+  <p>Учёт личных расходов в Excel: категории, журнал операций, месячная сводка через СУММЕСЛИМН, лимиты и диаграмма с примером в сумах.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/tablica-ucheta-zakazov-v-excel/">
+  <span class="thumb"><img src="/covers/ru-tablica-ucheta-zakazov-v-excel.svg" alt="Таблица учёта заказов в Excel: колонки и формулы" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 4 мин чтения</span>
+  <h3>Таблица учёта заказов в Excel: колонки и формулы</h3>
+  <p>Таблица учёта заказов в Excel: нужные колонки, список статусов, подсветка просроченных заказов, формулы долга и месячного отчёта.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

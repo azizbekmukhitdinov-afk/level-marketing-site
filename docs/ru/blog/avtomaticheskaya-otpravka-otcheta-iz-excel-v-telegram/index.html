@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автоматическая отправка отчёта из Excel в Telegram — Level Marketing</title>
+<meta name="description" content="Автоматическая отправка отчёта из Excel в телеграм: три способа — Google Таблицы и Apps Script, Python и n8n, готовый код, расписание и защита от сбоев.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-dan-telegramga-hisobotni-avtomatik-yuborish/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-send-spreadsheet-reports-to-telegram-automatically/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/excel-dan-telegramga-hisobotni-avtomatik-yuborish/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Автоматическая отправка отчёта из Excel в Telegram — Level Marketing">
+<meta property="og:description" content="Автоматическая отправка отчёта из Excel в телеграм: три способа — Google Таблицы и Apps Script, Python и n8n, готовый код, расписание и защита от сбоев.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Автоматическая отправка отчёта из Excel в Telegram", "description": "Автоматическая отправка отчёта из Excel в телеграм: три способа — Google Таблицы и Apps Script, Python и n8n, готовый код, расписание и защита от сбоев.", "image": "https://levelm.uz/covers/ru-avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/excel-dan-telegramga-hisobotni-avtomatik-yuborish/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/how-to-send-spreadsheet-reports-to-telegram-automatically/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Автоматическая отправка отчёта из Excel в Telegram</h1>
+  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-avtomaticheskaya-otpravka-otcheta-iz-excel-v-telegram.svg" alt="Автоматическая отправка отчёта из Excel в Telegram" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#какой-способ-выбрать">Какой способ выбрать</a></li><li><a href="#бот-и-chat-id">Бот и chat ID</a></li><li><a href="#способ-1-google-таблицы-и-apps-script">Способ 1: Google Таблицы и Apps Script</a></li><li><a href="#способ-2-python-и-планировщик">Способ 2: Python и планировщик</a></li><li><a href="#способ-3-сценарий-в-n8n">Способ 3: сценарий в n8n</a></li><li><a href="#опыт-level-marketing-отчёт-должен-быть-коротким-и-с-действие">Опыт Level Marketing: отчёт должен быть коротким и с действием</a></li><li><a href="#как-сделать-текст-читаемым">Как сделать текст читаемым</a></li><li><a href="#ошибки-и-защита">Ошибки и защита</a></li><li><a href="#как-подготовить-таблицу">Как подготовить таблицу</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#коротко-о-главном">Коротко о главном</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Автоматическая отправка отчёта из Excel в телеграм настраивается тремя способами: перенести файл в Google Таблицы и отправлять по расписанию через Apps Script, запускать на компьютере скрипт на Python через планировщик задач или собрать сценарий в n8n. Во всех случаях нужны телеграм-бот и chat ID получателя.</p>
+<h2 id="какой-способ-выбрать">Какой способ выбрать</h2>
+<div class="table"><table><thead><tr><th>Способ</th><th>Когда подходит</th><th>Ограничение</th></tr></thead><tbody><tr><td>Google Таблицы + Apps Script</td><td>файл можно держать в облаке</td><td>проверить формулы после переноса</td></tr><tr><td>Python + планировщик</td><td>файл остаётся на компьютере</td><td>компьютер должен быть включён</td></tr><tr><td>n8n или Make</td><td>объединяются несколько источников</td><td>настройка и тариф</td></tr></tbody></table></div>
+<p>Без навыков программирования проще первый. Если файл не должен покидать офисный компьютер — второй.</p>
+<h2 id="бот-и-chat-id">Бот и chat ID</h2>
+<ol><li>Создайте бота через <a href="https://core.telegram.org/bots/features#botfather" target="_blank" rel="noopener">@BotFather</a> и получите токен.</li><li>Добавьте бота в группу для отчётов или напишите ему в личном чате.</li><li>Возьмите chat ID из ответа метода <code>getUpdates</code> или из вывода Telegram Trigger в n8n.</li></ol>
+<p>Токен — это пароль, не вписывайте его в файл, который пересылают. По <a href="https://core.telegram.org/bots/api" target="_blank" rel="noopener">документации Bot API</a> одно текстовое сообщение вмещает до 4096 символов, а файл, отправляемый ботом, — до 50 МБ.</p>
+<h2 id="способ-1-google-таблицы-и-apps-script">Способ 1: Google Таблицы и Apps Script</h2>
+<p>Загрузите файл Excel на Google Диск и откройте в формате Google Таблиц. На листе «Отчет» пусть в столбце A стоят названия показателей, в столбце B — значения. Затем откройте Расширения → Apps Script и вставьте:</p>
+<p>``<code>javascript function sendReport() { const p = PropertiesService.getScriptProperties(); const rows = SpreadsheetApp.getActive() .getSheetByName('Отчет').getDataRange().getDisplayValues(); const text = 'Ежедневный отчёт\n' + rows.map(r =&gt; r[0] + ': ' + r[1]).join('\n'); const res = UrlFetchApp.fetch('https://api.telegram.org/bot' + p.getProperty('TOKEN') + '/sendMessage', { method: 'post', payload: { chat_id: p.getProperty('CHAT_ID'), text: text }, muteHttpExceptions: true }); if (res.getResponseCode() !== 200) { throw new Error('Telegram: ' + res.getContentText()); } } </code>``</p>
+<p><code>TOKEN</code> и <code>CHAT_ID</code> добавьте в свойства скрипта в настройках проекта, не в код. Один раз запустите функцию вручную и выдайте разрешение.</p>
+<p>Расписание: Триггеры → Добавить триггер → по времени. По <a href="https://developers.google.com/apps-script/guides/triggers/installable" target="_blank" rel="noopener">документации Google</a> время запуска немного смещается: триггер «на 9 часов» может сработать между 9 и 10, но затем держит выбранное время. Подробнее о скриптах — в статье <a href="/ru/blog/google-apps-script-chto-eto-i-kak-polzovatsya/">Google Apps Script</a>.</p>
+<h2 id="способ-2-python-и-планировщик">Способ 2: Python и планировщик</h2>
+<p>На компьютере должны быть Python и библиотеки <code>openpyxl</code> и <code>requests</code>.</p>
+<p>```python import os, requests, openpyxl</p>
+<p>path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'report.xlsx') wb = openpyxl.load_workbook(path, data_only=True) ws = wb['Отчет'] lines = [f'{a}: {"нет данных" if b is None else b}' for a, b in ws.iter_rows(max_col=2, values_only=True) if a] try: r = requests.post( f"https://api.telegram.org/bot{os.environ['TG_TOKEN']}/sendMessage", data={'chat_id': os.environ['TG_CHAT'], 'text': '\n'.join(lines)}, timeout=30) except requests.RequestException: raise SystemExit('Telegram: ошибка сети') from None if not r.ok: raise SystemExit(f'Ошибка Telegram: {r.status_code} {r.text}') ```</p>
+<p>Сохраните скрипт как <code>report.py</code> в одной папке с таблицей. <code>data_only=True</code> читает сохранённый Excel результат формулы: если файл не пересчитывался и не сохранялся в Excel, значения могут быть пустыми. Для ежедневного запуска в 9:00 в Windows подойдёт <a href="https://learn.microsoft.com/en-us/windows/win32/taskschd/schtasks" target="_blank" rel="noopener">команда schtasks</a> (пути замените на свои): <code>schtasks /Create /SC DAILY /ST 09:00 /TN report /TR "C:\Python\python.exe C:\report\report.py"</code>. В macOS и Linux добавьте через <code>crontab -e</code> строку <code>0 9 * * * /usr/bin/python3 /home/user/report/report.py</code>. <code>TG_TOKEN</code> и <code>TG_CHAT</code> задайте в Windows в переменных среды пользователя, а в cron — строками <code>TG_TOKEN=...</code> выше расписания: переменные из вашего терминала cron не видит. Указывайте тот Python, в который установлены библиотеки. Выключенный компьютер отчёт не отправит. Чтобы переслать сам файл, используйте метод <code>sendDocument</code>.</p>
+<h2 id="способ-3-сценарий-в-n8n">Способ 3: сценарий в n8n</h2>
+<p>Соедините узел запуска по расписанию, чтение файла (например, из OneDrive или Google Диска), подготовку текста и узел Telegram. Это удобно при нескольких источниках. О платформе — <a href="/ru/blog/n8n-dlya-biznesa/">n8n что это</a>, о выводе от ИИ — в статье <a href="/ru/blog/avtomatizaciya-ezhednevnyh-otchetov-s-ii-agentom/">ежедневные отчёты с ИИ-агентом</a>.</p>
+<h2 id="опыт-level-marketing-отчёт-должен-быть-коротким-и-с-действие">Опыт Level Marketing: отчёт должен быть коротким и с действием</h2>
+<p>Level Marketing — маркетинговое агентство в Ташкенте: работаем 3 года, нам доверяют более 30 брендов. Месячный отчёт мы представляем клиенту лично в его офисе.</p>
+<p>Совет из практики: не втискивайте всю таблицу в ежедневное сообщение. Достаточно пяти показателей и строки вывода, подробности пусть остаются в файле. В рекламном отчёте ставьте рядом расход, число лидов и цену лида. По нашим кабинетам средняя цена лида в клиниках $0,49, в образовании $1,59, в мебели и интерьере $4,39: одна и та же цифра в одной нише хороша, в другой дорога.</p>
+<p>Наш норматив — ответ на лид за 30 минут, поэтому добавьте строку «лиды без звонка». Связать отчётность с рекламой поможет <a href="/ru/zayavka/">бесплатный аудит</a>.</p>
+<p>Заранее договоритесь и о том, кто читает сообщение и кто по нему действует: иначе отчёт в группе просто отмечают просмотренным. Для каждого показателя назовите человека, который отвечает за отклонение, и срок, к которому он пишет, что сделано. Тогда сообщение становится рабочим инструментом, а не фоновым шумом.</p>
+<h2 id="как-сделать-текст-читаемым">Как сделать текст читаемым</h2>
+<p>Крупные числа разделяйте пробелами, указывайте единицы, пустые строки пропускайте. Первой строкой ставьте дату, отклонения от плана помечайте. Условный пример:</p>
+<blockquote><p>Отчёт за 27.12 Лиды: 18 (план 25) Без звонка: 4 Продажи: 3 на 2 400 000 сумов Действие: позвонить непрозвоненным до 11:00</p></blockquote>
+<h2 id="ошибки-и-защита">Ошибки и защита</h2>
+<ul><li><strong>401:</strong> токен неверный или отозван.</li><li><strong>400 chat not found:</strong> неверный chat ID или бота нет в группе.</li><li><strong>Пустые значения:</strong> формула не пересчитана или лист назван иначе.</li><li><strong>Отчёт не пришёл:</strong> триггер отключён или компьютер выключен.</li></ul>
+<p>Чтобы замечать тишину, поручите ответственному сообщать, если отчёта не было. Полезно отправлять ошибки скрипта в отдельный чат. Телефоны и имена клиентов в группу не отправляйте, достаточно итогов.</p>
+<h2 id="как-подготовить-таблицу">Как подготовить таблицу</h2>
+<p>Чтобы скрипт не путался, заведите отдельный лист «Отчет» и формулами соберите на нём только отправляемые строки. Читать прямо из рабочих листов опасно: сотрудник добавит столбец, и отчёт сломается. Договоритесь, что названия листов и столбцов не меняют.</p>
+<p>Сначала неделю отправляйте отчёт себе в тестовый чат, затем переключайте на группу. За это время сверьте цифры с исходной таблицей.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="есть-ли-в-excel-готовая-кнопка-отправить-в-telegram">Есть ли в Excel готовая кнопка «отправить в Telegram»?</h3>
+<p>Такую встроенную кнопку мы не описываем; нужен один из трёх способов выше.</p>
+<h3 id="можно-ли-отправить-диаграмму">Можно ли отправить диаграмму?</h3>
+<p>Да, картинкой или файлом через <code>sendPhoto</code> или <code>sendDocument</code>; картинку придётся подготовить отдельным шагом.</p>
+<h3 id="можно-ли-слать-в-несколько-групп">Можно ли слать в несколько групп?</h3>
+<p>Да, переберите список chat ID, но проверьте, кому какие цифры видны.</p>
+<h3 id="бот-платный">Бот платный?</h3>
+<p>Создание бота бесплатно, расходы на платформу или сервер отдельные.</p>
+<h2 id="коротко-о-главном">Коротко о главном</h2>
+<p>Для небольшой таблицы — Apps Script, для локального файла — Python, для нескольких источников — n8n. Сначала тестовый чат и уведомление об ошибке. Какие показатели нужны, поможет решить бесплатный аудит.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/google-apps-script-chto-eto-i-kak-polzovatsya/">Google Apps Script что это и как пользоваться: примеры</a></li><li><a href="/ru/blog/ai-dlya-excel-i-google-tablic/">ИИ для Excel и Google Таблиц: формулы, очистка, сводные</a></li><li><a href="/ru/blog/ezhenedelnyy-otchet-obrazec/">Еженедельный отчёт образец: шаблон на одну страницу</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/zadachi-po-raspisaniyu-v-chatgpt-kak-nastroit/">
+  <span class="thumb"><img src="/covers/ru-zadachi-po-raspisaniyu-v-chatgpt-kak-nastroit.svg" alt="Задачи по расписанию в ChatGPT: как настроить и где лимиты" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Задачи по расписанию в ChatGPT: как настроить и где лимиты</h3>
+  <p>Задачи по расписанию в ChatGPT: как создать, лимиты по тарифам, частота запуска, готовые поручения для бизнеса и меры предосторожности.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/uchet-dolzhnikov-v-excel-tablica/">
+  <span class="thumb"><img src="/covers/ru-uchet-dolzhnikov-v-excel-tablica.svg" alt="Учёт должников в Excel: таблица, формулы, напоминания" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Учёт должников в Excel: таблица, формулы, напоминания</h3>
+  <p>Учёт должников в Excel: таблица клиентов, формулы остатка и дней просрочки, разбивка долгов по возрасту, тексты напоминаний и еженедельный порядок контроля.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/tochka-bezubytochnosti-raschet-v-excel/">
+  <span class="thumb"><img src="/covers/ru-tochka-bezubytochnosti-raschet-v-excel.svg" alt="Точка безубыточности: расчёт в Excel по шагам с формулой" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Точка безубыточности: расчёт в Excel по шагам с формулой</h3>
+  <p>Точка безубыточности расчёт в Excel: постоянные и переменные расходы, формула, заполненный пример в сумах, подбор параметра, чувствительность и ошибки.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>
