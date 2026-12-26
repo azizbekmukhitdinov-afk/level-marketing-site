@@ -29,7 +29,7 @@ The most useful part for our task is the growth chart. It shows whether an influ
 
 ## Which platforms Social Blade supports
 
-The site is best known for YouTube statistics. Data on other platforms (for example Instagram, Twitch, X and others) may also appear, but the set changes over time: Instagram data depends on that network's own rules for giving out information. TikTok can be mentioned as a platform the service tracks, but nothing here claims TikTok is available or unblocked in Uzbekistan.
+The site is best known for YouTube statistics. Data on other platforms (for example Instagram, Twitch, X and others) may also appear, but the set changes over time: Instagram data depends on that network's own rules for giving out information. The service also tracks TikTok, although access to that network is officially restricted in Uzbekistan.
 
 Practical advice: first confirm by search that your influencer's platform is currently on the site. If not, use other tools such as [LiveDune: Pricing, Features and an ER Calculation](/en/blog/livedune-for-business/) or [Popsters: pricing, competitor analysis and a 40-minute audit](/en/blog/popsters-for-business/).
 

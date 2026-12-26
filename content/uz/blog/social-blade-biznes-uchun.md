@@ -29,7 +29,7 @@ Bizning vazifa uchun eng foydali qism — o‘sish dinamikasi grafigi. Bloger ha
 
 ## Social Blade qaysi platformalarni qo‘llaydi
 
-Sayt asosan YouTube statistikasi bilan mashhur. Boshqa platformalar (masalan, Instagram, Twitch, X va boshqalar) bo‘yicha ma’lumot ham bo‘lishi mumkin, lekin to‘plam vaqt o‘tishi bilan o‘zgaradi: Instagram ma’lumotlari tarmoqning ma’lumot berish qoidalariga bog‘liq. TikTok’ni ham kuzatish platformasi sifatida tilga olish mumkin, lekin O‘zbekistonda TikTok mavjud yoki ochiq degan da’vo yo‘q.
+Sayt asosan YouTube statistikasi bilan mashhur. Boshqa platformalar (masalan, Instagram, Twitch, X va boshqalar) bo‘yicha ma’lumot ham bo‘lishi mumkin, lekin to‘plam vaqt o‘tishi bilan o‘zgaradi: Instagram ma’lumotlari tarmoqning ma’lumot berish qoidalariga bog‘liq. Servis TikTok’ni ham kuzatadi, ammo O‘zbekistonda bu tarmoqqa kirish rasman cheklangan.
 
 Amaliy yo‘riq: tekshirmoqchi bo‘lgan blogeringizning platformasi saytda hozir borligini avval qidiruvda tekshiring. Yo‘q bo‘lsa, boshqa vositalarga o‘ting — masalan, [LiveDune nima: narxi, tarif va ER hisoblash misoli](/blog/livedune-biznes-uchun/) yoki [Popsters nima: tarif, raqobatchilar tahlili va 40 daqiqalik audit](/blog/popsters-biznes-uchun/).
 
