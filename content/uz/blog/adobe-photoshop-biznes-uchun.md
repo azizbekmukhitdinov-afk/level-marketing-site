@@ -65,7 +65,7 @@ Amaliyotchi qoidasi: banner retushiga ko‘p vaqt sarflashdan oldin taklifni tek
 | Ta’lim | $1,59 |
 | Mebel va interyer | $4,39 |
 
-Elektronika do‘konlarida bo‘lib to‘lash taklifi bilan lid narxi $0,16–0,47 gacha tushganini ko‘rganmiz; ta’limda bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtiradi. Xulosa: bannerda mukammal fon emas, birinchi navbatda narx, bo‘lib to‘lash yoki bepul qadam aniq ko‘rinsin; retushni keyin sayqallang. Bu reklama raqamlari, sotuv emas. Ish jarayonimizdagi 6 qadamning to‘rtinchisi — ishga tushirish, beshinchisi — optimallashtirish: ya’ni birinchi banner yakuniy emas, u test uchun variant.
+Elektronika do‘konlarida bo‘lib to‘lash taklifi bilan lid narxi $0,16–0,47 oralig‘ida bo‘lganini ko‘rganmiz; ta’limda bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtiradi. Xulosa: bannerda mukammal fon emas, birinchi navbatda narx, bo‘lib to‘lash yoki bepul qadam aniq ko‘rinsin; retushni keyin sayqallang. Bu reklama raqamlari, sotuv emas. Ish jarayonimizdagi 6 qadamning to‘rtinchisi — ishga tushirish, beshinchisi — optimallashtirish: ya’ni birinchi banner yakuniy emas, u test uchun variant.
 
 Reklama kreativlarini ishlab chiqarish va tekshirish bo‘yicha: biz Reels’ni 48 soatda tayyorlaymiz, arizaga 30 daqiqa ichida javob beramiz, shuning uchun PSD maketlar o‘zgaruvchan bo‘lishi (narx va matn osongina almashadigan) kerak. Elektronika do‘koni misolida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasiga qarang. Banner va fayllaringizni bepul auditdan o‘tkazish uchun [ariza qoldiring](/ariza/).
 

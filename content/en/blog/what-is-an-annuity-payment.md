@@ -50,7 +50,7 @@ Stretch the same loan to 24 months and the payment drops to about 1,268,900 soum
 
 ## From Level Marketing's experience: explaining instalments in ads
 
-Level Marketing is a marketing agency in Tashkent: three years old, over 25 specialists and experience with more than $600,000 in ad budgets. Working with shops, we see that an instalment offer makes leads much cheaper: in electronics and tools it goes down to $0.16–0.47 in our ad accounts.
+Level Marketing is a marketing agency in Tashkent: three years old, over 25 specialists and experience with more than $600,000 in ad budgets. Working with shops, we see that an instalment offer makes leads much cheaper: in electronics and tools it is $0.16–0.47 in our ad accounts.
 
 Our advice is not to write only "from so much a month". Show the down payment, term and total, or reveal them immediately on the page. A customer who understands the maths is not surprised in the shop. See the rules for [instalment advertising](/en/blog/installment-advertising-rules/). Try to answer an enquiry within 30 minutes. To have your ads checked, [request a free audit](/en/request/). Open maths builds trust.
 

@@ -59,7 +59,7 @@ In a steady month profit is 9.56 million so‘m. Without the reserve the 180 mil
 
 ## From Level Marketing's experience: lead cost and radius
 
-Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 50 projects. For electronics and tool stores a lead-form lead costs $0.39 on average in our ad accounts, and with an instalment offer it falls to $0.16–0.47. Do not copy that to household goods, since product and ticket differ. But put one rule in the plan: if you sell expensive items, state the payment terms openly in the ad. A Tashkent-only audience costs more than country-wide in many niches, yet shoppers who walk in live nearby, so choose a narrow radius. An electronics example is in [this case](/en/blog/case-icomfort/). To have us check the marketing section, [request a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over 50 projects. For electronics and tool stores a lead-form lead costs $0.39 on average in our ad accounts, and with an instalment offer it is $0.16–0.47. Do not copy that to household goods, since product and ticket differ. But put one rule in the plan: if you sell expensive items, state the payment terms openly in the ad. A Tashkent-only audience costs more than country-wide in many niches, yet shoppers who walk in live nearby, so choose a narrow radius. An electronics example is in [this case](/en/blog/case-icomfort/). To have us check the marketing section, [request a free audit](/en/request/).
 
 ## What goes into the marketing section
 

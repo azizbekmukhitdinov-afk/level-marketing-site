@@ -42,7 +42,7 @@ Temporary import is used for an exhibition stand, test equipment or samples that
 
 ## From Level Marketing's experience: advertising imported goods
 
-Our Tashkent agency, Level Marketing, has over 25 specialists and works with the trust of 30+ brands. In our Meta ad accounts the average lead cost for electronics and tool shops is $0.39, falling to $0.16 to $0.47 with instalment offers. For home textiles it is $1.17. Both are lead costs from advertising, not revenue.
+Our Tashkent agency, Level Marketing, has over 25 specialists and works with the trust of 30+ brands. In our Meta ad accounts the average lead cost for electronics and tool shops is $0.39, and $0.16 to $0.47 with instalment offers. For home textiles it is $1.17. Both are lead costs from advertising, not revenue.
 
 Our advice to importers: do not run ads while goods are in transit, or say "expected" honestly, or enquiries go unanswered. Test price and region on a small budget with the first batch before ordering big. Electronics sellers may find the [iComfort case](/en/blog/case-icomfort/) relevant. To align your ad plan with stock, [request a free audit](/en/request/).
 

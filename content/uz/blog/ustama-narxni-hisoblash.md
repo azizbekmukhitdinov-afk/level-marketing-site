@@ -51,7 +51,7 @@ Yaxlitlash uchun 89 700 ni 89 000 yoki 90 000 qilish mumkin, lekin foyda o‘zga
 
 ## Level Marketing tajribasi: reklama xarajati ham narxda
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida taxminan 30 000 ta lid-forma arizasi o‘rtacha 0,39 dollardan tushgan; bo‘lib to‘lash bilan bu 0,16–0,47 dollarga tushgan. Mebel va uy tovarlarida esa o‘rtacha 4,39 dollar. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida taxminan 30 000 ta lid-forma arizasi o‘rtacha 0,39 dollardan tushgan; bo‘lib to‘lash bilan bu 0,16–0,47 dollar oralig‘ida bo‘lgan. Mebel va uy tovarlarida esa o‘rtacha 4,39 dollar. Bular reklama raqamlari, sotuv emas.
 
 Amaliy xulosa: bir mahsulotga ariza narxi juda arzon, boshqasiga qimmat bo‘ladi va bitta umumiy ustama foizi ikkalasiga to‘g‘ri kelmaydi. Maslahatimiz: bitta sotuvning reklama xarajatini hisoblang (ariza narxi ÷ konversiya) va uni tannarxdan keyingi qatorda ko‘rsating; qolgan marja shu xarajatni ko‘tarishini tekshiring. Masalan, ariza 20 000 so‘m, har 10 arizadan 1 tasi sotib olsa, bir sotuvga 200 000 so‘m ketadi (shartli misol). Hisobni [bepul audit](/ariza/)da birga ko‘ramiz.
 

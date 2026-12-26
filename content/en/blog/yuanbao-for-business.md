@@ -82,7 +82,7 @@ Averages across our ad accounts (lead-form ads, up to November 2026; these are a
 | B2B and production | $1.89 |
 | Furniture and interior | $4.39 |
 
-Practical conclusions. First, in electronics and tools an installment offer brought the lead cost down to $0.16–0.47, so when choosing a product, think in advance about whether it can be sold on installments. Second, in B2B a call button often works better than a form: a wholesale buyer would rather talk than type. Third, a Tashkent-only audience costs more than the whole country in most niches, so show an imported product to the regions too.
+Practical conclusions. First, in electronics and tools an installment offer brought the lead cost to the $0.16–0.47 range, so when choosing a product, think in advance about whether it can be sold on installments. Second, in B2B a call button often works better than a form: a wholesale buyer would rather talk than type. Third, a Tashkent-only audience costs more than the whole country in most niches, so show an imported product to the regions too.
 
 We applied these rules in wholesale power tools: [TEH case: a power tools wholesaler goes online](/en/blog/case-teh-power-tools/). You can check the direction for your imported product in our free audit: [request a free audit](/en/request/).
 

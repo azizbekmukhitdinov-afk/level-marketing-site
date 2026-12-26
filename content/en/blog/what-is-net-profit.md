@@ -48,7 +48,7 @@ Keep a [cash flow statement](/en/blog/cash-flow-statement/) next to your profit 
 
 ## From Level Marketing's experience: leads and profit in electronics
 
-Level Marketing was founded by Aziz Mukhitdinov, who has six years in marketing, and the agency has managed more than $600,000 of Meta ad budgets. Across our ad accounts the average cost per lead for electronics and tool stores is $0.39, and with an instalment offer it drops to $0.16–0.47.
+Level Marketing was founded by Aziz Mukhitdinov, who has six years in marketing, and the agency has managed more than $600,000 of Meta ad budgets. Across our ad accounts the average cost per lead for electronics and tool stores is $0.39, and with an instalment offer it is $0.16–0.47.
 
 A cheap lead does not guarantee profit. With instalments, service commissions, refusals and delayed payouts all affect the net result, so calculate them before making instalments your headline offer. Replying to a lead within 30 minutes is our working standard, because slow replies waste advertising you have already paid for. A related read is the [iComfort case](/en/blog/case-icomfort/).
 

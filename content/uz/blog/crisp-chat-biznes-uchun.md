@@ -89,7 +89,7 @@ Shu oqim bilan chat oddiy yozishma emas, **lid manbasiga** aylanadi. Lid nimalig
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlarga qarasak, ta’lim sohasida (25 dan ortiq loyiha) Meta lead-form reklamasidan bitta lid o‘rtacha $1,59 ga tushadi, Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4. Bepul birinchi qadam — sinov darsi yoki master-klass — lid narxini bir necha barobar pasaytiradi. Bundan chat uchun xulosa: saytdagi chatning birinchi savoli ham “bepul birinchi qadam” bo‘lsin: “Sinov darsiga yozilamizmi?” — telefon so‘rashdan oldin.
 
-Elektronika va asbob-uskuna do‘konlarida (5 dan ortiq loyiha) o‘rtacha lid narxi $0,39, muddatli to‘lov bo‘lsa $0,16–0,47 gacha tushadi. Lid arzon bo‘lganda javob tezligi hal qiluvchi bo‘ladi: biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz, chatda esa bu kutish daqiqalar bilan o‘lchanadi.
+Elektronika va asbob-uskuna do‘konlarida (5 dan ortiq loyiha) o‘rtacha lid narxi $0,39, muddatli to‘lov bo‘lsa $0,16–0,47 oralig‘ida bo‘ladi. Lid arzon bo‘lganda javob tezligi hal qiluvchi bo‘ladi: biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz, chatda esa bu kutish daqiqalar bilan o‘lchanadi.
 
 | Soha | O‘rtacha lid narxi (reklama raqami, sotuv emas) |
 |---|---|

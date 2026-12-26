@@ -64,7 +64,7 @@ If the banner cost 600,000 soums and brought 3 requests, each request cost 200,0
 
 Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 50 projects behind us. Our advice is to treat a code or an advert only as a door, with the result decided at the next step. That is why we treat answering a lead within 30 minutes as a basic rule.
 
-Across our ad accounts, lead-form leads for electronics and tool stores averaged about $0.39, and when instalments were offered the cost fell to $0.16–0.47. These are online advertising figures, not QR code figures, but the lesson carries over: people respond to a concrete benefit. So next to the code we suggest writing something like "see the instalment terms" instead of "follow us".
+Across our ad accounts, lead-form leads for electronics and tool stores averaged about $0.39, and when instalments were offered the cost was $0.16–0.47. These are online advertising figures, not QR code figures, but the lesson carries over: people respond to a concrete benefit. So next to the code we suggest writing something like "see the instalment terms" instead of "follow us".
 
 To find where customers drop off between your offline points and a request, you can [ask for a free audit](/en/request/).
 

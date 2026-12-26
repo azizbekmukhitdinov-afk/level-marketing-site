@@ -103,7 +103,7 @@ Hech narsani va’da qilib bo‘lmaydi. Soliq va to‘lov bo‘yicha qaror qabul
 
 Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz.
 
-Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi $0,39; muddatli to‘lov (bo‘lib to‘lash) bilan u $0,16–0,47 gacha tushadi. Bundan amaliy xulosa: CPA dasturidagi komissiya sizning o‘z reklamangizdagi buyurtma narxidan qimmat bo‘lmasligi kerak, aks holda hamkor kanali o‘zingiz yurgizadigan targetdan qimmatroq bo‘ladi. Shuning uchun avval o‘z narxingizni biling, so‘ng komissiya foizini belgilang.
+Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi $0,39; muddatli to‘lov (bo‘lib to‘lash) bilan u $0,16–0,47 oralig‘ida bo‘ladi. Bundan amaliy xulosa: CPA dasturidagi komissiya sizning o‘z reklamangizdagi buyurtma narxidan qimmat bo‘lmasligi kerak, aks holda hamkor kanali o‘zingiz yurgizadigan targetdan qimmatroq bo‘ladi. Shuning uchun avval o‘z narxingizni biling, so‘ng komissiya foizini belgilang.
 
 Hisob tizimi ham muhim: bizning CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘irog‘i yo‘q lidlar haqida eslatadi. Affiliate’da ham xuddi shunday: har bir buyurtma holatini kuzatish va mijozga tez javob berish natijani hal qiladi. Elektronika do‘koni bilan ishlagan tajribamiz bu yerda: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
 

@@ -65,7 +65,7 @@ The difference is 135,000 soums, and for that money the customer buys a guarante
 
 Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 50+ projects and more than $600,000 of ad budgets. Competing with a marketplace price is not only a sales question but an advertising one: a shopper must understand your offer in three seconds.
 
-Across our ad accounts the average cost of a lead-form lead in electronics and tools shops is about $0.39; when instalments are offered it falls to $0.16–0.47. These are ad numbers, not sales. Instalments lowered lead cost in our accounts, so put the monthly payment in the first line of the ad, "from ... soums a month", not the word "cheap". Add the guarantee as separate advice: "guarantee ... months".
+Across our ad accounts the average cost of a lead-form lead in electronics and tools shops is about $0.39; when instalments are offered it is $0.16–0.47. These are ad numbers, not sales. Instalments lowered lead cost in our accounts, so put the monthly payment in the first line of the ad, "from ... soums a month", not the word "cheap". Add the guarantee as separate advice: "guarantee ... months".
 
 | Main message of the ad | Why |
 |---|---|

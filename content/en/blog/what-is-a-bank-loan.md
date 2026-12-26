@@ -56,7 +56,7 @@ Level Marketing is a three-year-old agency in Tashkent that has managed more tha
 | B2B and production | $1.89 |
 | Furniture and interior | $4.39 |
 
-These are averages from our ad accounts and describe ads, not sales. In electronics, offering installments brought leads down to $0.16–0.47. Our advice: test on a small budget first, measure your own lead cost and share of buyers, and only then decide how much to borrow. We can estimate the picture for your niche in a [free audit](/en/request/).
+These are averages from our ad accounts and describe ads, not sales. In electronics, offering installments brought leads to the $0.16–0.47 range. Our advice: test on a small budget first, measure your own lead cost and share of buyers, and only then decide how much to borrow. We can estimate the picture for your niche in a [free audit](/en/request/).
 
 ## Debt burden and limits
 

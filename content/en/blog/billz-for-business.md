@@ -62,7 +62,7 @@ Illustrative example: 1,200 cheques a month, average cheque 180,000 soums, reven
 
 ## From Level Marketing's experience: shop data and ads in one number
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, and we have managed more than $600,000 of ad budgets in Meta accounts. We have 5+ projects with electronics and tools stores: across our ad accounts the average lead cost is about $0.39 (roughly $12,000 spent, close to 30,000 leads). When the ad offered instalments, the lead cost fell to $0.16–0.47. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old, and we have managed more than $600,000 of ad budgets in Meta accounts. We have 5+ projects with electronics and tools stores: across our ad accounts the average lead cost is about $0.39 (roughly $12,000 spent, close to 30,000 leads). When the ad offered instalments, the lead cost was $0.16–0.47. These are ad numbers, not sales.
 
 A working rule follows: a cheap lead is not a sale. Only you can link lead cost to the cheque, because the second number lives in your till software. The routine: match people from the ad form or Telegram to customer cards in the program by phone number, collect data for a month, then calculate not "cost per lead" but "cost per lead that reached a purchase". For that the BILLZ customer export must contain a phone column, so ask about it at the demo.
 

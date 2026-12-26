@@ -38,7 +38,7 @@ Ikkinchi o‘lchov — qaytish (retention). Har oy kelgan mijozlar guruhini aloh
 
 ## Level Marketing tajribasi: arzon lid hali fit emas
 
-Level Marketing Toshkentda ishlaydigan marketing agentligi; bizga 30 dan ortiq brend ishonch bildirgan. Meta reklama kabinetlarimizda shuni ko‘ramiz: lid narxi taklifga kuchli bog‘liq. Elektronika va asbob do‘konlarida o‘rtacha lid $0.39 atrofida, bo‘lib to‘lash taklifi bilan $0.16–0.47 gacha tushadi. Ta’limda o‘rtacha $1.59, bepul sinov darsi bo‘lsa lid bir necha barobar arzonlaydi.
+Level Marketing Toshkentda ishlaydigan marketing agentligi; bizga 30 dan ortiq brend ishonch bildirgan. Meta reklama kabinetlarimizda shuni ko‘ramiz: lid narxi taklifga kuchli bog‘liq. Elektronika va asbob do‘konlarida o‘rtacha lid $0.39 atrofida, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida bo‘ladi. Ta’limda o‘rtacha $1.59, bepul sinov darsi bo‘lsa lid bir necha barobar arzonlaydi.
 
 Bu raqamlar qiziqishni o‘lchaydi, sotuvni yoki qaytishni emas. Shuning uchun maslahatimiz: reklamadan kelgan lidni oxirigacha kuzating — nechtasi to‘ladi, nechtasi ikkinchi marta keldi. Arizaga javobni 30 daqiqa ichida berishga intiling, aks holda zaif natijani mahsulotga ag‘darib qo‘yish mumkin. Onlayn kurs uchun auditoriya qanday yig‘ilganini [onlayn kurs keysida](/blog/keys-onlayn-kurs-telegram-auditoriya/) ko‘rasiz. O‘z voronkangizdagi uzilish qayerdaligini bilish uchun [bepul auditga yoziling](/ariza/).
 

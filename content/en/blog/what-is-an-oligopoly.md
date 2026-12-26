@@ -43,7 +43,7 @@ The difference lies in the number of sellers and their power over price. A monop
 
 ## From Level Marketing's experience: advertising next to big players
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 600,000 US dollars of ad budgets managed in Meta accounts. Electronics and tool stores compete intensely, yet across our ad accounts the average cost of a lead-form lead there is $0.39, and with an instalment offer it falls in the range of $0.16–0.47. The practical rule: before starting a price war with a bigger rival, change the terms of your offer, for example instalments, delivery or installation.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 600,000 US dollars of ad budgets managed in Meta accounts. Electronics and tool stores compete intensely, yet across our ad accounts the average cost of a lead-form lead there is $0.39, and with an instalment offer it is $0.16–0.47. The practical rule: before starting a price war with a bigger rival, change the terms of your offer, for example instalments, delivery or installation.
 
 Geography is the second lever. In most niches an audience limited to Tashkent costs more than a countrywide one; for a tool store it is $0.68 against $0.45. A firm squeezed in the capital can test the regions separately. For a local competitive market, see the [driving school case](/en/blog/case-express-school-driving-school/). You can ask us to review your market in a [free audit](/en/request/).
 

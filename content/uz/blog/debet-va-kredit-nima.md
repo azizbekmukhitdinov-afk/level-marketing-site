@@ -46,7 +46,7 @@ Rasmiy schyotlar va raqamlari buxgalteriya hisobining milliy standartida (21-son
 
 ## Level Marketing tajribasi: nasiya va qarzni ko‘rish
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi. Ko‘p savdo kompaniyalarida mijoz muddatli to‘lov bilan xarid qiladi, demak hisobda debitor qarz paydo bo‘ladi. Reklama kabinetlarimiz bo‘yicha elektronika va asboblar do‘konlarida lid-forma narxi o‘rtacha $0,39, muddatli to‘lov bilan esa $0,16–0,47 gacha tushadi. Bu reklama raqami, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi. Ko‘p savdo kompaniyalarida mijoz muddatli to‘lov bilan xarid qiladi, demak hisobda debitor qarz paydo bo‘ladi. Reklama kabinetlarimiz bo‘yicha elektronika va asboblar do‘konlarida lid-forma narxi o‘rtacha $0,39, muddatli to‘lov bilan esa $0,16–0,47 oralig‘ida bo‘ladi. Bu reklama raqami, sotuv emas.
 
 Amaliy qoida: arzon arizalar kelganda nasiya shartini va to‘lov muddatini sotuvchi aniq aytsin, aks holda sotuv bor-u pul yo‘q holat paydo bo‘ladi. Ochiq keys: [iComfort](/blog/keys-icomfort/). Strategiyada ham reja va haqiqat farqini ko‘rib boramiz, shuning uchun har oy raqamlarni taqqoslashni tavsiya qilamiz. Reklama xarajatingiz va arizalar oqimini tekshirish uchun [bepul auditga yoziling](/ariza/).
 

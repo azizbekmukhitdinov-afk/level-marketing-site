@@ -85,7 +85,7 @@ Averages across our ad accounts (ad numbers, not sales):
 | B2B and production | $1.89 |
 | Furniture and interior | $4.39 |
 
-A practical rule follows: an understandable, inexpensive product (electronics, tools) gives a cheap lead, a complex and expensive one gives a costly lead. Before committing money to a batch, test demand with an ad: 20–30 real enquiries tell more than any forecast. For electronics sold in instalments, our lead cost fell to $0.16–0.47.
+A practical rule follows: an understandable, inexpensive product (electronics, tools) gives a cheap lead, a complex and expensive one gives a costly lead. Before committing money to a batch, test demand with an ad: 20–30 real enquiries tell more than any forecast. For electronics sold in instalments, our lead cost was $0.16–0.47.
 
 The second rule is speed. An enquiry cools quickly, so in our projects incoming leads get a reply within 30 minutes, and for video that shows the product live we produce Reels in 48 hours. If you have a Taobao sample, film it in hand: a live clip persuades a buyer better than the Chinese seller's storefront photo. We also work in six steps: brief and point A, strategy with plan versus actual, content, launch, optimisation, report and point B. For goods from China, point A is your landed cost and point B is sales above it.
 

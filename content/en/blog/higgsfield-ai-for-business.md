@@ -74,7 +74,7 @@ Average lead cost across our ad accounts (Meta lead-form ads, through November 2
 | Furniture and interior | $4.39 |
 | Education | $1.59 |
 
-For electronics stores with installments, lead cost has gone down to $0.16–0.47. Public experience in this niche: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To discuss video and advertising for your store, [leave a request for a free audit](/en/request/).
+For electronics stores with installments, lead cost was $0.16–0.47. Public experience in this niche: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To discuss video and advertising for your store, [leave a request for a free audit](/en/request/).
 
 ## Higgsfield for a store: 3 tasks and prompts
 

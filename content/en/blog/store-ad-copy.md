@@ -55,7 +55,7 @@ In Uzbekistan advertising is distributed in the state language, with a translati
 
 ## From Level Marketing's experience: test copy with leads
 
-Level Marketing is a Tashkent agency with more than 50 projects behind it. Across our Meta ad accounts, electronics and tool stores had an average lead-form cost of about $0.39, and with an instalment offer it went down to a range of $0.16–0.47. These are advertising figures, not sales, and yours may differ.
+Level Marketing is a Tashkent agency with more than 50 projects behind it. Across our Meta ad accounts, electronics and tool stores had an average lead-form cost of about $0.39, and with an instalment offer it was $0.16–0.47. These are advertising figures, not sales, and yours may differ.
 
 The practical lesson: the strongest part of a text is usually not a nice adjective but a payment term, a deadline or an exact price. Run two texts with the same photo, one saying "quality at low prices" and one stating a concrete condition. You can read about an electronics shop in the [iComfort case](/en/blog/case-icomfort/).
 

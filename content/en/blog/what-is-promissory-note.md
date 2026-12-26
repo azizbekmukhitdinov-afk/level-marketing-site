@@ -56,7 +56,7 @@ Alongside any note you need a contract, an invoice and a [receivables table](/en
 
 ## From Level Marketing's experience: before you offer credit
 
-Level Marketing is a Tashkent agency, three years old, with more than 25 specialists and over 50 projects. In electronics and tool stores we have worked on more than five projects: across our ad accounts an enquiry there averaged $0.39, and with an instalment offer it dropped to $0.16–0.47.
+Level Marketing is a Tashkent agency, three years old, with more than 25 specialists and over 50 projects. In electronics and tool stores we have worked on more than five projects: across our ad accounts an enquiry there averaged $0.39, and with an instalment offer it was $0.16–0.47.
 
 The lesson: deferred and instalment payment attracts buyers but loads the seller's cash flow. Before promising "pay later" in an advert, decide who carries the risk: a bank, a partner or you. Our own CRM reminds the team about leads with no call, and anyone selling on credit needs the same discipline, with a reminder before the due date rather than after. Our clients receive a monthly report in person, and a regular monthly check with debtors serves the same purpose for a seller.
 

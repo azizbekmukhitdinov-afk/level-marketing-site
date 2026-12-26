@@ -94,7 +94,7 @@ Taklif xatlari uchun [AI bilan tijorat taklifi va follow-up xatlar: shablon, tek
 
 Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob-uskuna do‘konlarida lid-forma orqali bitta lid taxminan $0,39 turadi. Bo‘lib to‘lash (installment) taklifi bo‘lganda lid narxi $0,16–0,47 oralig‘iga tushadi. Bu reklama raqamlari, sotuv emas.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob-uskuna do‘konlarida lid-forma orqali bitta lid taxminan $0,39 turadi. Bo‘lib to‘lash (installment) taklifi bo‘lganda lid narxi $0,16–0,47 oralig‘ida bo‘ladi. Bu reklama raqamlari, sotuv emas.
 
 | Soha | Lid narxi (o‘rtacha) |
 |---|---|

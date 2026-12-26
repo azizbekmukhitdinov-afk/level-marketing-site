@@ -64,7 +64,7 @@ When three managers answer the same customer twice, or nobody does, ad money bur
 
 Average cost per lead-form lead across our ad accounts (ad numbers, not sales): electronics and tools stores $0.39, education $1.59, B2B $1.89, furniture and interior $4.39. A message into Direct in furniture costs about $1.2. Two conclusions follow:
 
-- The cheaper the lead, the bigger the stream. When instalments push lead cost in electronics and tools down to $0.16–0.47, the stream grows further and the inbox queue gets longer. One WhatsApp on one phone cannot hold that: you need a shared inbox, assignment and canned replies.
+- The cheaper the lead, the bigger the stream. When instalments push lead cost in electronics and tools to the $0.16–0.47 range, the stream grows further and the inbox queue gets longer. One WhatsApp on one phone cannot hold that: you need a shared inbox, assignment and canned replies.
 - The more expensive the lead (furniture, interior), the more a lost conversation hurts. Here the key metric is first-reply time. In B2B a call button often beats a form, so you must control calls as well as messages.
 
 We keep a 30-minute reply rule for leads, and an inbox report lets you check it: such tools show first-reply time. An example for electronics stores: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). We will review your message flow and reply speed in a free audit: [request it here](/en/request/).

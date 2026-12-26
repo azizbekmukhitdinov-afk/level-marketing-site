@@ -56,7 +56,7 @@ If the old phone sells for only 1,900,000 soum, it loses 250,000 soum and the to
 
 ## From Level Marketing's experience: testing a trade-in offer in ads
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $600,000 of Meta ad budget managed. In our accounts, electronics and tool stores averaged $0.39 per lead, and offers with instalments brought it down to $0.16–0.47. That is not a trade-in result but an advertising figure, and it suggests that terms which make payment easier strongly affect response.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $600,000 of Meta ad budget managed. In our accounts, electronics and tool stores averaged $0.39 per lead, and offers with instalments brought it to the $0.16–0.47 range. That is not a trade-in result but an advertising figure, and it suggests that terms which make payment easier strongly affect response.
 
 We advise turning trade-in into a separate offer. The video shows one specific model, an approximate valuation range and the call “send a photo and we will name the price”. Reply fast: our rule is to answer a lead within 30 minutes. We can review how to test such an offer during a [free audit](/en/request/). The [iComfort case](/en/blog/case-icomfort/) is relevant for electronics.
 

@@ -59,7 +59,7 @@ Step three is a stress test. If the estimate proves twice too optimistic, 90 uni
 
 Level Marketing is a marketing agency in Tashkent, three years in business, trusted by 30+ brands, with 50+ projects and over $600,000 of ad budgets (Meta accounts). This is advertising experience, not marketplace sales.
 
-Two useful ratios from our practice. First: across our ad accounts for electronics and tool shops the average lead-form cost is about $0.39, and with an instalment offer it falls to $0.16–0.47. So even with an expensive product, splitting the payment opens demand more cheaply. Test the same logic on a marketplace: compare a card that shows the instalment terms with a plain one.
+Two useful ratios from our practice. First: across our ad accounts for electronics and tool shops the average lead-form cost is about $0.39, and with an instalment offer it is $0.16–0.47. So even with an expensive product, splitting the payment opens demand more cheaply. Test the same logic on a marketplace: compare a card that shows the instalment terms with a plain one.
 
 Second: in advertising we always record point A first and then compare plan and actual. Do the same with a marketplace: an MPSTATS estimate is not point A, so replace it with your first real sales. The first 30 days of sales, ad spend and returns are your true unit economics.
 

@@ -58,7 +58,7 @@ Kichik summadagi qarz ham tarixga kiradi: do‘kondan bo‘lib to‘lashga oling
 
 ## Level Marketing tajribasi: kredit bilan sotadigan biznesning arizasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Elektronika va asbob-uskuna do‘konlari bilan tajribamiz shuni ko‘rsatadiki, bo‘lib to‘lash taklifi bilan reklama arizasining narxi $0,16–0,47 gacha tushadi; bu sohada o‘rtacha $0,39. Lekin arzon ariza sotuv degani emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha. Elektronika va asbob-uskuna do‘konlari bilan tajribamiz shuni ko‘rsatadiki, bo‘lib to‘lash taklifi bilan reklama arizasining narxi $0,16–0,47 oralig‘ida bo‘ladi; bu sohada o‘rtacha $0,39. Lekin arzon ariza sotuv degani emas.
 
 Bo‘lib to‘lash bilan ishlaydigan biznesga maslahatimiz: e’londa shartni aniq yozing — boshlang‘ich to‘lov, muddat va rad etilishi mumkinligi. Shunda mijoz tekshiruvdan o‘tmay qolganda xafa bo‘lmaydi. Elektronika sohasidagi ishimizni [iComfort keysi](/blog/keys-icomfort/)da ko‘rishingiz mumkin. Javobni 30 daqiqa ichida bering. Reklamangizni ko‘rib chiqishimiz uchun [bepul auditga yoziling](/ariza/). Matnda va’da bermang, shartni ayting. Mijoz buni qadrlaydi.
 

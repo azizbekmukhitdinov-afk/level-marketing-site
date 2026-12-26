@@ -103,7 +103,7 @@ Nothing can be promised. Check taxes and payments with your accountant and on so
 
 We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 50 projects, more than $600,000 of Meta ad budgets managed.
 
-For electronics and tools stores the average lead cost across our ad accounts is $0.39; with installments it falls to $0.16 to $0.47. The practical conclusion: commission in a CPA programme should not cost more than an order costs in your own ads, or the affiliate channel ends up dearer than your paid social. So learn your own cost per order first, then set the commission rate.
+For electronics and tools stores the average lead cost across our ad accounts is $0.39; with installments it is $0.16 to $0.47. The practical conclusion: commission in a CPA programme should not cost more than an order costs in your own ads, or the affiliate channel ends up dearer than your paid social. So learn your own cost per order first, then set the commission rate.
 
 The tracking system matters too: in our CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. Affiliate programmes work the same way: watching each order's status and replying to the customer quickly decides the result. Another rule from practice: a lead needs a fast reply, and we answer a lead within 30 minutes. In an affiliate channel it matters even more, since the customer came via someone else's link and, without a quick answer, will go to a competitor while the commission is never earned. Our experience with an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
 

@@ -98,9 +98,9 @@ Our accounts show a difference by customer path: in furniture a message to the D
 |---|---|
 | Furniture: message to DM | about $1.2 per enquiry |
 | B2B: call button | often better than a form |
-| Electronics with instalments | lead cost falls to $0.16–0.47 |
+| Electronics with instalments | lead cost is $0.16–0.47 |
 
-These are averages across our ad accounts, so do not copy them mechanically into your business, but the logic is the same: put the shortest customer path first. In furniture a lead and the chat cost more, while in electronics instalments bring the lead cost down to $0.16–0.47, so the offer itself outweighs the button. The practical rule for a link page: the customer's path decides the first button, not the design. For an expert it is a form or Telegram, for B2B a call. And reply to a lead within 30 minutes: the page brings the customer in, speed keeps them. We work by this rule ourselves.
+These are averages across our ad accounts, so do not copy them mechanically into your business, but the logic is the same: put the shortest customer path first. In furniture a lead and the chat cost more, while in electronics instalments bring the lead cost to the $0.16–0.47 range, so the offer itself outweighs the button. The practical rule for a link page: the customer's path decides the first button, not the design. For an expert it is a form or Telegram, for B2B a call. And reply to a lead within 30 minutes: the page brings the customer in, speed keeps them. We work by this rule ourselves.
 
 Our public case on experts and personal brands: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). We can go through the path from profile to lead together: [request a free audit](/en/request/).
 

@@ -70,7 +70,7 @@ Demak, saytda “60 dollar” deb turgan tovar sizga taxminan 35% qimmatroq tush
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan. Namuna xarid qiladigan tadbirkorga bizning asosiy maslahatimiz bitta: tovarni bozorga olib kirishdan oldin talabni reklama bilan tekshiring, xaridni emas.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlarga ko‘ra, elektronika va uskuna do‘konlarida lead-forma orqali bitta murojaat narxi taxminan 0,39 dollar; bo‘lib to‘lash taklif qilinganda u 0,16–0,47 dollargacha tushadi. Bu — reklama raqami, sotuv emas, lekin xulosa amaliy: kichik byudjetli test bir necha kunda tovarga qiziqish bor-yo‘qligini ko‘rsatadi, ulgurji partiya esa oylar davomida pulni muzlatadi.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlarga ko‘ra, elektronika va uskuna do‘konlarida lead-forma orqali bitta murojaat narxi taxminan 0,39 dollar; bo‘lib to‘lash taklif qilinganda u 0,16–0,47 dollar oralig‘ida bo‘ladi. Bu — reklama raqami, sotuv emas, lekin xulosa amaliy: kichik byudjetli test bir necha kunda tovarga qiziqish bor-yo‘qligini ko‘rsatadi, ulgurji partiya esa oylar davomida pulni muzlatadi.
 
 | Qadam | Nima qilasiz | Nima ko‘rasiz |
 |---|---|---|

@@ -83,7 +83,7 @@ Ofertaning davlat tilidagi nusxasi bo‘lsin, ruscha nusxa unga qo‘shimcha. Ma
 
 ## Level Marketing tajribasi: onlayn do‘konda reklama qayerga tiqiladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Elektronika va asbob do‘konlari bo‘yicha portfelimizda 5 dan ortiq loyiha bor: kabinetlarimiz bo‘yicha forma orqali bitta ariza o‘rtacha $0,39 turgan, bo‘lib to‘lash taklif qilinganda $0,16–0,47 gacha tushgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Elektronika va asbob do‘konlari bo‘yicha portfelimizda 5 dan ortiq loyiha bor: kabinetlarimiz bo‘yicha forma orqali bitta ariza o‘rtacha $0,39 turgan, bo‘lib to‘lash taklif qilinganda $0,16–0,47 oralig‘ida bo‘lgan.
 
 | Auditoriya | Asbob do‘konida ariza narxi |
 |---|---|

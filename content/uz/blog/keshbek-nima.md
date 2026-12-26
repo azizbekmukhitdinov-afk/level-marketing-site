@@ -50,7 +50,7 @@ Bu fiskal chekni Soliq ilovasida ro‘yxatdan o‘tkazgan xaridorga davlat qayta
 
 Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Keshbek haqida eng muhim amaliy xulosa shuki, xaridor «dastur»ga emas, aniq foydaga javob beradi.
 
-Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, muddatli to‘lov taklifi bilan esa 0,16–0,47 dollar oralig‘iga tushgan. Bu keshbek haqidagi raqam emas, lekin to‘lovni yengillashtiradigan shart reklamaga ta’sir qilishini ko‘rsatadi. Maslahatimiz: «bizda keshbek bor» deb yozmang, «300 000 so‘mlik xariddan 15 000 so‘m keyingi safarga» kabi shartli, tushunarli summani sinab ko‘ring va oddiy taklif bilan solishtiring. O‘lchov arizaning narxi bilan tugamasin: necha kishi ikkinchi marta kelganini ham sanang.
+Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, muddatli to‘lov taklifi bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu keshbek haqidagi raqam emas, lekin to‘lovni yengillashtiradigan shart reklamaga ta’sir qilishini ko‘rsatadi. Maslahatimiz: «bizda keshbek bor» deb yozmang, «300 000 so‘mlik xariddan 15 000 so‘m keyingi safarga» kabi shartli, tushunarli summani sinab ko‘ring va oddiy taklif bilan solishtiring. O‘lchov arizaning narxi bilan tugamasin: necha kishi ikkinchi marta kelganini ham sanang.
 
 Do‘koningiz uchun qaysi taklifni sinash kerakligini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

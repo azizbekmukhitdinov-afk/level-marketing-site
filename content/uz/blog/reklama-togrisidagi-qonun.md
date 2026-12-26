@@ -123,7 +123,7 @@ Tajribamizda qonun talablari eng ko‘p uchta nishada uchraydi. Quyidagi raqamla
 
 Bundan uchta amaliy qoida chiqadi:
 
-- **Muddatli to‘lov — kuchli taklif, shuning uchun ochiq yozing.** Elektronika do‘konlarida muddatli to‘lov taklifi bilan lid narxi kabinetlarimizda 0,16–0,47 dollargacha tushgan. Aynan shu taklifga yangi talablar qo‘yilgan. Ustama va yakuniy narxni kreativ shabloniga boshidan qo‘ying, mayda izohga emas.
+- **Muddatli to‘lov — kuchli taklif, shuning uchun ochiq yozing.** Elektronika do‘konlarida muddatli to‘lov taklifi bilan lid narxi kabinetlarimizda 0,16–0,47 dollar oralig‘ida bo‘lgan. Aynan shu taklifga yangi talablar qo‘yilgan. Ustama va yakuniy narxni kreativ shabloniga boshidan qo‘ying, mayda izohga emas.
 - **Narx kursga bog‘liq bo‘lsa, uni formadan keyin ayting.** Ko‘chmas mulkda dollardagi raqamni bannerga yozish odati kuchli. Xavfsiz yo‘l — so‘mdagi narx yoki «narxni menejer aytadi» va lid-forma.
 - **Litsenziyani brif bosqichida tayyorlang.** Klinika reklamasida hujjat so‘ralishi mumkin (12-modda). Nusxasi oldindan papkada tursa, ishga tushirish kechikmaydi.
 

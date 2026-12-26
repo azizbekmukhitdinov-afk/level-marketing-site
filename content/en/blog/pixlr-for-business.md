@@ -94,7 +94,7 @@ Illustrative example (calculation): a shop with 150 products, one AI edit per pr
 
 Level Marketing is a marketing agency in Tashkent, 3 years old. We have run more than 50 projects with 30+ brands using 25+ specialists, and managed more than $600,000 of Meta ad budgets.
 
-Our advice for cards and banners: offer first, design second. Across our ad accounts the average cost of a lead-form lead in electronics and tool stores is about $0.39, and with instalments it falls to $0.16–0.47 (an ad figure, not sales). So what stops the buyer is not a pretty background but a clear price and payment condition on the banner.
+Our advice for cards and banners: offer first, design second. Across our ad accounts the average cost of a lead-form lead in electronics and tool stores is about $0.39, and with instalments it is $0.16–0.47 (an ad figure, not sales). So what stops the buyer is not a pretty background but a clear price and payment condition on the banner.
 
 That is why we suggest testing banners not one at a time but in several versions of the offer: with a price, with instalments, with a guarantee. The second tip is one style: prepare a template once, then change only the product and price; this helps you release banners faster. Our Reels are produced in 48 hours.
 

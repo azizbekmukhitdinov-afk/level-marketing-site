@@ -58,7 +58,7 @@ Cheklar ma’lumotini jadvalga o‘tkazing: sana, chek raqami, mahsulot. So‘ng
 
 Biz Toshkentda ishlaydigan marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ijtimoiy tarmoqlarning o‘zi ham tavsiya tizimi: reklama kimga chiqishini algoritm tanlaydi, biznes esa unga aniq signal va yaxshi material beradi.
 
-Kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid o‘rtacha 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollargacha tushadi. Bu yerda taklifning to‘g‘ri mosligi muhim: mahsulot, narx va to‘lov sharti birga ko‘rsatilsa, algoritm mos odamni topishi osonlashadi. Maslahatimiz: avval 2–3 ta taklifni reklamada sinang. [Bepul auditga yoziling](/ariza/).
+Kabinetlarimizda elektronika va asbob do‘konlari bo‘yicha lid o‘rtacha 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida bo‘ladi. Bu yerda taklifning to‘g‘ri mosligi muhim: mahsulot, narx va to‘lov sharti birga ko‘rsatilsa, algoritm mos odamni topishi osonlashadi. Maslahatimiz: avval 2–3 ta taklifni reklamada sinang. [Bepul auditga yoziling](/ariza/).
 
 Taklifni ko‘rsatish bilan cheklanmang: kassir yoki bot uni qanday aytishi ham natijaga ta’sir qiladi.
 

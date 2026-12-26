@@ -67,7 +67,7 @@ Takeaway: free delivery eats 30% of the margin. Rule: if delivery is above 8–1
 
 ## From Level Marketing's experience: an online shop and delivery
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands that work with us, and more than $600,000 of ad budgets managed in Meta accounts. For electronics and tools stores the average cost per lead across our ad accounts is about $0.39 (lead-form ads), falling to $0.16–0.47 when installments are offered.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands that work with us, and more than $600,000 of ad budgets managed in Meta accounts. For electronics and tools stores the average cost per lead across our ad accounts is about $0.39 (lead-form ads), and $0.16–0.47 when installments are offered.
 
 The rule that follows: advertising brings cheap leads, but if delivery and payment terms are unclear, the order is lost. A customer asking "how much and when" should get an answer within 30 minutes, so keep a ready table of delivery prices and times. For a regional customer the delivery price often decides the purchase. In many niches in our accounts a nationwide audience gives cheaper leads than the capital alone (tools store: $0.45 versus $0.68), so once delivery works it pays to show ads in the regions too.
 

@@ -58,7 +58,7 @@ Do not ask people to tag friends every time: mechanics and their risks are expla
 
 Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 30 brands that trust us. We work in six stages: starting point, strategy with plan versus actual, content, launch, optimisation and a report on the end point. We advise planning a promotion the same way: first decide how many customer conversations you need, then choose the prize.
 
-Across our ad accounts, electronics and tool stores paid about $0.39 per lead-form lead on average, and with instalment offers it went down to $0.16–0.47. Where enquiries are that cheap, an instalment or consultation offer may do more than a gift. To calculate this with your own numbers, [request a free audit](/en/request/).
+Across our ad accounts, electronics and tool stores paid about $0.39 per lead-form lead on average, and with instalment offers it was $0.16–0.47. Where enquiries are that cheap, an instalment or consultation offer may do more than a gift. To calculate this with your own numbers, [request a free audit](/en/request/).
 
 ## Winner selection record
 

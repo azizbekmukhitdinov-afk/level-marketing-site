@@ -91,7 +91,7 @@ Ikkinchi maslahat: o‘z rasmlaringizni asl fayl, sana va suratga olgan odam nom
 
 Uchinchi: biz taxminan 3 000 ta o‘z reklama videomizni transkriptga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz; shundan reklama boshlanishi haqidagi qoidalarimiz chiqqan. Kreativ qanchalik o‘ziga xos va birinchi soniyalari qanchalik aniq bo‘lsa, uni boshqalar bilan adashtirishmaydi.
 
-Elektronika va asboblar do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha [lid](/blog/lid-nima/) narxi 0,39 dollar, bo‘lib to‘lash taklif qilinsa 0,16–0,47 dollargacha tushadi. Bunday narxda har bir lidni tushunarli mahsulot rasmi bilan kutib olish foydali: mijoz «aynan shu model»ni ko‘rishi kerak.
+Elektronika va asboblar do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha [lid](/blog/lid-nima/) narxi 0,39 dollar, bo‘lib to‘lash taklif qilinsa 0,16–0,47 dollar oralig‘ida bo‘ladi. Bunday narxda har bir lidni tushunarli mahsulot rasmi bilan kutib olish foydali: mijoz «aynan shu model»ni ko‘rishi kerak.
 
 Elektronika do‘koni bilan ishlagan ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Reklama va mahsulot rasmlaringizni birga ko‘rib chiqishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 

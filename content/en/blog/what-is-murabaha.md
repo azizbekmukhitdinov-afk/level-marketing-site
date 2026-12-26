@@ -51,7 +51,7 @@ Islamic banking was introduced by [Law No. ORQ-1126 of 27 March 2026](https://le
 
 ## From Level Marketing's experience: showing instalments in ads
 
-Level Marketing is a marketing agency in Tashkent: three years on the market, more than 30 brands and over 600,000 dollars of ad budgets managed. Across our ad accounts a lead for electronics and tool stores costs $0.39 on average, and with instalments it falls within $0.16–0.47. That is the price of a lead, not of a sale, but the lesson is clear: seeing a monthly payment makes it easier to send a message.
+Level Marketing is a marketing agency in Tashkent: three years on the market, more than 30 brands and over 600,000 dollars of ad budgets managed. Across our ad accounts a lead for electronics and tool stores costs $0.39 on average, and with instalments it is $0.16–0.47. That is the price of a lead, not of a sale, but the lesson is clear: seeing a monthly payment makes it easier to send a message.
 
 If you offer murabaha or instalments, we advise putting the total price and the down payment next to the monthly figure. Do not call an offer "no overpayment" when it carries a markup. Reply to enquiries within 30 minutes and have the manager send the calculation straight away. For an electronics example, see [iComfort advertising case](/en/blog/case-icomfort/). To have your offer reviewed, ask for a [free audit](/en/request/).
 

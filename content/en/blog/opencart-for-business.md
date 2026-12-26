@@ -90,7 +90,7 @@ Averages across our ad accounts (lead-form ads, all periods to November 2026; th
 | Electronics and tools stores | $0.39 |
 | Furniture and interior | $4.39 |
 
-What follows in practice. First, the product category changes lead cost many times over, so plan the ad budget by your category's price, not by the engine you chose. Second, in shops with instalments the cost of an electronics lead goes down to $0.16–0.47, so show the instalment block early instead of hiding it in the cart. Third, a Tashkent-only audience costs more than the whole country in most niches, so split the geography into two tests in the first week.
+What follows in practice. First, the product category changes lead cost many times over, so plan the ad budget by your category's price, not by the engine you chose. Second, in shops with instalments the cost of an electronics lead is $0.16–0.47, so show the instalment block early instead of hiding it in the cart. Third, a Tashkent-only audience costs more than the whole country in most niches, so split the geography into two tests in the first week.
 
 Back to the engine: if the site opens slowly or the order form fails, the ad money is lost. Before launch, place an order from your phone all the way to the end. A public case of an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
 

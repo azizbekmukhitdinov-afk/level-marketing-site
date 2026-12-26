@@ -48,7 +48,7 @@ Masalan, qimmat va tez-tez olinmaydigan tovarda maslahat muhim — ixtisoslashga
 
 ## Level Marketing tajribasi: format reklamaga qanday ta’sir qiladi
 
-Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida taxminan 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollargacha tushadi. Mebel va interyer do‘konlarida u taxminan 4,39 dollar, tayyor mebel va matraslarda 0,2–3 dollar. Bu reklama ko‘rsatkichi, sotuv emas. Maslahatimiz: qimmat va o‘ylab olinadigan tovar formatida arzon liddan ko‘ra uni sotib olishga yaqin mijozni izlang, kundalik formatda esa auditoriyani do‘kon atrofi bilan cheklang. Elektronika do‘koni misolini [iComfort keysi](/blog/keys-icomfort/)da ko‘rishingiz mumkin. Qaysi format uchun qanday reklama to‘g‘ri kelishini [bepul auditga ariza qoldirib](/ariza/) tekshiring.
+Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida taxminan 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘ladi. Mebel va interyer do‘konlarida u taxminan 4,39 dollar, tayyor mebel va matraslarda 0,2–3 dollar. Bu reklama ko‘rsatkichi, sotuv emas. Maslahatimiz: qimmat va o‘ylab olinadigan tovar formatida arzon liddan ko‘ra uni sotib olishga yaqin mijozni izlang, kundalik formatda esa auditoriyani do‘kon atrofi bilan cheklang. Elektronika do‘koni misolini [iComfort keysi](/blog/keys-icomfort/)da ko‘rishingiz mumkin. Qaysi format uchun qanday reklama to‘g‘ri kelishini [bepul auditga ariza qoldirib](/ariza/) tekshiring.
 
 Format o‘zgarsa, reklama hududi, matni va qo‘ng‘iroqqa javob tartibini ham qayta ko‘rib chiqing.
 

@@ -39,7 +39,7 @@ As of December 2026, Uzbekistan's [Tax Code](https://lex.uz/docs/4674902) descri
 
 Our Tashkent agency has more than 25 specialists and over 50 projects behind it. Advertising brings a shopper to the store, but whether they return depends on tidy paperwork and service. When buyers can see what they bought and how long the warranty lasts, complaints drop.
 
-In our ad accounts, a lead for electronics and tools stores costs about 0.39 dollars on average, and with instalment offers it has gone as low as 0.16 to 0.47. These are advertising results, not revenue. Cheap enquiries are possible, and the rest is decided at the counter. We suggest saving the customer's phone number with consent and reaching out before the warranty ends.
+In our ad accounts, a lead for electronics and tools stores costs about 0.39 dollars on average, and with instalment offers it was 0.16 to 0.47. These are advertising results, not revenue. Cheap enquiries are possible, and the rest is decided at the counter. We suggest saving the customer's phone number with consent and reaching out before the warranty ends.
 
 We also suggest counting more than leads in a shop's advertising report. If the cashier asks "where did you hear about us?" while printing the receipt and notes the answer, you can see which ad really brings buyers.
 

@@ -98,7 +98,7 @@ Practical rule: let free stock play only the supporting role: background, cover,
 |---|---|---|
 | Clinics and medicine | $0.49 | A stock photo with a recognisable face is the riskiest spot |
 | Education | $1.59 | A free first step (trial lesson) makes leads several times cheaper |
-| Electronics stores | $0.39 | With instalments it drops to $0.16–0.47 |
+| Electronics stores | $0.39 | With instalments it is $0.16–0.47 |
 
 What follows from the table: in education ads the picture should show the main offer, a trial lesson or master class; a background shot of "books and a pen" is not enough. In medicine, avoid stock faces. For a personal brand (lawyer, doctor) the expert must be in the frame and stock cannot replace that: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

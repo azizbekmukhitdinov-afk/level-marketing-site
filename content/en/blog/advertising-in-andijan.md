@@ -74,7 +74,7 @@ Level Marketing is a marketing agency in Tashkent. We are 3 years old, have 25+ 
 
 The practical rule: regions are not always cheaper. In education a regional lead costs more, in B2B less, and for clinics there is almost no difference. In furniture we have seen roughly $2 in Tashkent against about $0.4 in the regions, so a furniture seller in Andijan should plan on neither the "Tashkent" nor the "regional" price until they run their own test. Overall, in most niches a Tashkent-only audience cost more than the whole country in our accounts.
 
-For an electronics store an instalment offer pushed lead cost down to $0.16–0.47. Details: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). You can leave a request for a free audit on the [request page](/en/request/): we will look at your account and plan.
+For an electronics store an instalment offer pushed lead cost to the $0.16–0.47 range. Details: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). You can leave a request for a free audit on the [request page](/en/request/): we will look at your account and plan.
 
 ## When a lead arrives: the first 30 minutes
 

@@ -70,7 +70,7 @@ Printers usually expect about 3 mm of bleed on each side, CMYK colours and text 
 
 We are Level Marketing, an agency in Tashkent. We have worked for 3 years, our team has more than 25 specialists and we have run over 50 projects. Most of our data comes from online advertising rather than print, but in both cases the leaflet or creative is only the first step.
 
-Across our Meta ad accounts (lead-form ads, up to November 2026) an education lead costs $1.59 on average, and a free first step such as a trial lesson makes leads several times cheaper. For electronics and tools stores the average is $0.39, falling to $0.16–0.47 with instalment offers. These are online ad figures, not flyer results. The practical lesson: print one concrete, easy first action instead of a general slogan.
+Across our Meta ad accounts (lead-form ads, up to November 2026) an education lead costs $1.59 on average, and a free first step such as a trial lesson makes leads several times cheaper. For electronics and tools stores the average is $0.39, and $0.16–0.47 with instalment offers. These are online ad figures, not flyer results. The practical lesson: print one concrete, easy first action instead of a general slogan.
 
 Our second piece of advice concerns speed. We ourselves reply to a lead within 30 minutes. If someone messages through your QR code and waits until tomorrow, the print run may be wasted. If you also want an online stream of enquiries alongside handouts, [request a free audit](/en/request/).
 

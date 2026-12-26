@@ -82,7 +82,7 @@ Do‘kon mahsulotni ko‘rsatadi, tomoshabin izohda savol beradi. Chat bitta joy
 
 Jonli efir mijozni olib kelmaydi, uni reklama va tayyor so‘rov oqimi olib keladi. Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, 25 dan ortiq mutaxassis (target, SMM, video, tahlil).
 
-Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, bu nishada lead-forma orqali kelgan bitta so‘rov narxi 0,39 dollar (taxminan 12 000 dollar xarajat va 30 000 ga yaqin so‘rov). Muddatli to‘lov (rassrochka) taklifi bo‘lganda so‘rov narxi 0,16–0,47 dollargacha tushgan. Bular reklama raqamlari, sotuv emas.
+Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, bu nishada lead-forma orqali kelgan bitta so‘rov narxi 0,39 dollar (taxminan 12 000 dollar xarajat va 30 000 ga yaqin so‘rov). Muddatli to‘lov (rassrochka) taklifi bo‘lganda so‘rov narxi 0,16–0,47 dollar oralig‘ida bo‘lgan. Bular reklama raqamlari, sotuv emas.
 
 | Nisha | O‘rtacha so‘rov narxi | Muddatli to‘lov bilan |
 |---|---|---|

@@ -57,7 +57,7 @@ Oziq-ovqat va dorida FEFO ham qo‘llanadi: muddati avval tugaydigan tovar avval
 
 ## Level Marketing tajribasi: eski qoldiq va reklama
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yillik tajriba va 30 dan ortiq brend bilan ishlaymiz. Qoldiq hisobi marketingga to‘g‘ridan-to‘g‘ri bog‘liq: muddati yaqinlashayotgan partiyani bilsangiz, aksiyani vaqtida rejalaysiz. Meta reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi $0,39, muddatli to‘lov bilan $0,16–0,47 gacha tushgan. Bu ariza narxi, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yillik tajriba va 30 dan ortiq brend bilan ishlaymiz. Qoldiq hisobi marketingga to‘g‘ridan-to‘g‘ri bog‘liq: muddati yaqinlashayotgan partiyani bilsangiz, aksiyani vaqtida rejalaysiz. Meta reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi $0,39, muddatli to‘lov bilan $0,16–0,47 oralig‘ida bo‘lgan. Bu ariza narxi, sotuv emas.
 
 Maslahat: reklama boshlashdan oldin omborda qancha dona borligini va qaysi partiya eski ekanini tekshiring, aks holda arizalar kelib, tovar topilmaydi. Elektronika do‘koni misoli uchun [iComfort keysi](/blog/keys-icomfort/) bilan tanishing. Reklama rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

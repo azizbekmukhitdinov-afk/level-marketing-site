@@ -45,7 +45,7 @@ The platform may leave less per sale, yet more orders can raise total profit. On
 
 ## From Level Marketing's experience: not relying on one channel
 
-We are a marketing agency in Tashkent with more than 50 projects and over $600,000 of Meta ad budgets managed. Across our ad accounts the average cost per lead for electronics and tool stores is $0.39, and with instalment payment it falls to $0.16–0.47. That is the price of an enquiry, not of a sale.
+We are a marketing agency in Tashkent with more than 50 projects and over $600,000 of Meta ad budgets managed. Across our ad accounts the average cost per lead for electronics and tool stores is $0.39, and with instalment payment it is $0.16–0.47. That is the price of an enquiry, not of a sale.
 
 If you sell on platforms, we advise testing your own lead channel alongside. When the customer's number stays with you, the repeat sale is easier. Run one product in both channels for a month and compare what is left. Reply to enquiries quickly; we aim for 30 minutes. A store example is in the [iComfort case](/en/blog/case-icomfort/).
 

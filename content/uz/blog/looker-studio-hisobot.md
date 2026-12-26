@@ -11,6 +11,8 @@ rubric: target
 
 Ko‘p biznes egalari oyiga bir marta uchta faylni ochadi: reklama kabinetidan skrinshot, CRM’dan eksport va menejerning Excel jadvali. Raqamlar bir-biriga mos kelmaydi, solishtirishga esa vaqt yo‘q. Looker Studio — Google’ning bepul vositasi bo‘lib, shu manbalarni bitta havolada, har safar yangilanib turadigan hisobotga yig‘adi. Bu maqolada qaysi ma’lumot manbalarini ulash, sahifalarni qanday joylashtirish, reklama va CRM ma’lumotini qanday birlashtirish va hisobotni kimga qanday ulashishni ko‘rib chiqamiz.
 
+**Nom o‘zgardi:** 2026-yil aprelidan Google bu vositani yana [Data Studio](https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio) deb ataydi. Quyida eski, ko‘pchilikka tanish «Looker Studio» nomini ishlatamiz.
+
 ## Looker Studio nima beradi va nima bermaydi
 
 Looker Studio ma’lumotni saqlamaydi va hisoblamaydi — u boshqa joyda turgan ma’lumotni grafik va jadvalga aylantiradi. Agar CRM’da manba maydoni bo‘sh bo‘lsa yoki reklama sarfi jadvalga kiritilmagan bo‘lsa, eng chiroyli hisobot ham noto‘g‘ri xulosa beradi. Shuning uchun ish hisobotdan emas, ma’lumot tartibidan boshlanadi.

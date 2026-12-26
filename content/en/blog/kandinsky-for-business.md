@@ -86,7 +86,7 @@ Average cost per lead across our ad accounts (lead-form ads, all periods to Nove
 | Electronics stores | $0.39 |
 | Clinics and medicine | $0.49 |
 
-Interior design is the most expensive niche, and there trust comes from a photo of real work, not a "drawn" one. In electronics, instalments bring the lead cost down to $0.16-0.47: the offer matters more than a nice picture.
+Interior design is the most expensive niche, and there trust comes from a photo of real work, not a "drawn" one. In electronics, instalments bring the lead cost to the $0.16-0.47 range: the offer matters more than a nice picture.
 
 Our process: brief and "point A", strategy, content, launch, optimisation and a monthly report. We reply to a lead within 30 minutes and produce Reels in 48 hours. If you want your visuals and ads reviewed, [leave a request for the free audit](/en/request/).
 

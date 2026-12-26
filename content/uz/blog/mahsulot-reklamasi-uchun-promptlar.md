@@ -112,7 +112,7 @@ Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50
 | Mebel va interer | $4,39 |
 | B2B va ishlab chiqarish | $1,89 |
 
-Mebelda lid elektronikadan taxminan 11 baravar qimmat, shuning uchun mebel promptlarida (18–20) arizani formada saralash muhimroq. Elektronikada nasiya bilan lid narxi $0,16–0,47 gacha tushganini ko‘rganmiz: 22-prompt shundan chiqqan. Toshkentning o‘zida mebel lidi taxminan $2, viloyatlarda esa $0,4 atrofida. Kiyim, bolalar tovarlari va taqinchoq bilan 5 dan ortiq loyihada ishlaganmiz, lekin bu toifa uchun ishonchli o‘rtacha raqam keltirmaymiz.
+Mebelda lid elektronikadan taxminan 11 baravar qimmat, shuning uchun mebel promptlarida (18–20) arizani formada saralash muhimroq. Elektronikada nasiya bilan lid narxi $0,16–0,47 oralig‘ida bo‘lganini ko‘rganmiz: 22-prompt shundan chiqqan. Toshkentning o‘zida mebel lidi taxminan $2, viloyatlarda esa $0,4 atrofida. Kiyim, bolalar tovarlari va taqinchoq bilan 5 dan ortiq loyihada ishlaganmiz, lekin bu toifa uchun ishonchli o‘rtacha raqam keltirmaymiz.
 
 Taxminan 3 000 reklama videomizni yozib olib, hook rate, hold rate va lid narxini solishtirganmiz; hook va video uzunligi qoidalarimiz shundan. Prompt bitta ssenariydan 10 ta variant beradi, qaysi biri sotishini esa test hal qiladi. Reels’ni 48 soatda ishlab chiqaramiz, lidga 30 daqiqa ichida javob beramiz. Elektronika toifasidagi ishimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
 

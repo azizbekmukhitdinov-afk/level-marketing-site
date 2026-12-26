@@ -61,7 +61,7 @@ Once that sum is built into the price, generous terms look far less risky. A log
 
 ## From Level Marketing's experience: terms in ads and sales talk
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists and 30+ brands that trust us. Across our Meta ad accounts, the average lead-form cost for electronics and tool stores is $0.39, and when instalments were offered it fell into the $0.16–0.47 range. These are advertising figures rather than sales, yet they suggest something useful: when purchase terms are stated plainly in the ad, leaving a request feels easier.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists and 30+ brands that trust us. Across our Meta ad accounts, the average lead-form cost for electronics and tool stores is $0.39, and when instalments were offered it was $0.16–0.47. These are advertising figures rather than sales, yet they suggest something useful: when purchase terms are stated plainly in the ad, leaving a request feels easier.
 
 Our advice is to add one short line about returns or exchanges to the ad text, to the message sent after the lead form and to the manager's script. Reply to each lead within 30 minutes as well, because a buyer still waiting for an answer will not read your rules. You can [request a free audit](/en/request/) and we will look at where the terms get lost between the ad and the sale.
 

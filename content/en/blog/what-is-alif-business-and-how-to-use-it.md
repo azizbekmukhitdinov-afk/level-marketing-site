@@ -54,7 +54,7 @@ Sales rose 30% and profit fell. To get back to the old level you need about 55 u
 
 ## From Level Marketing's experience: instalments and lead cost
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $600,000 of ad budgets managed in Meta accounts. For electronics and tool stores, the average lead-form lead across our ad accounts costs about $0.39, and with an instalment offer it went as low as $0.16–0.47. That is an advertising figure, not sales: a cheap lead is not yet a paid order.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $600,000 of ad budgets managed in Meta accounts. For electronics and tool stores, the average lead-form lead across our ad accounts costs about $0.39, and with an instalment offer it was $0.16–0.47. That is an advertising figure, not sales: a cheap lead is not yet a paid order.
 
 Our advice is to state the monthly payment, the term and the main condition in the ad, explain the limit check to the lead early, and count refused limits as a separate reason in your CRM. One example of our work with an electronics store: [iComfort advertising case](/en/blog/case-icomfort/). To go through your own numbers, ask for a [free audit](/en/request/).
 

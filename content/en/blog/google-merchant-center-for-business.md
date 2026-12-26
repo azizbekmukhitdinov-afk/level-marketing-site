@@ -95,7 +95,7 @@ We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, mor
 | Electronics and tool stores | $0.39 |
 | Furniture and interior | $4.39 |
 
-In electronics stores an instalment offer brings the lead cost down to $0.16–0.47. For a tool store a Tashkent-only audience cost $0.68 against $0.45 country-wide. The practical rule: the more exact the product data (price, availability, photo), the clearer the offer, so advertising works better on top of a tidy product card.
+In electronics stores an instalment offer brings the lead cost to the $0.16–0.47 range. For a tool store a Tashkent-only audience cost $0.68 against $0.45 country-wide. The practical rule: the more exact the product data (price, availability, photo), the clearer the offer, so advertising works better on top of a tidy product card.
 
 For a local seller the main channel is often Meta and Instagram, and those need the same inputs: a clean photo, the right price, real stock. Learning to build a feed forces that discipline. For what this looks like in a store, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
 

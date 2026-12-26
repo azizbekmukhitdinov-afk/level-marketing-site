@@ -96,7 +96,7 @@ Across our ad accounts the average lead cost (lead-form ads) is $0.39 in electro
 | Electronics and tools | $0.39 | share of refusals and delivery |
 | Furniture and interior | $4.39 | lead cost and bulky delivery |
 
-These are ad numbers, not sales. Instalments brought lead cost in electronics stores down to $0.16–0.47. For a project in this niche see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). We reply to a lead within 30 minutes; we advise you to state delivery price, time and zone in your first reply.
+These are ad numbers, not sales. Instalments brought lead cost in electronics stores to the $0.16–0.47 range. For a project in this niche see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). We reply to a lead within 30 minutes; we advise you to state delivery price, time and zone in your first reply.
 
 If you want a calculation for your shop, [request a free audit](/en/request/).
 

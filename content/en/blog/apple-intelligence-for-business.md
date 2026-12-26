@@ -76,7 +76,7 @@ If three of the four answers are "no", these features will not noticeably affect
 
 Level Marketing is a marketing agency in Tashkent, 3 years old. We have more than 25 specialists, more than 50 projects and have managed over $600,000 of ad budgets in Meta accounts. When a new iPhone launches, one question comes up: what do we tell the customer?
 
-Across our ad accounts, a lead for electronics and tools stores costs about $0.39 on average. That is the price of a lead-form enquiry, not of a sale. With installments the price drops to $0.16–0.47. The practical rule: what pushes a customer to fill in the form is the payment term, not the "AI feature" of the new model.
+Across our ad accounts, a lead for electronics and tools stores costs about $0.39 on average. That is the price of a lead-form enquiry, not of a sale. With installments the price is $0.16–0.47. The practical rule: what pushes a customer to fill in the form is the payment term, not the "AI feature" of the new model.
 
 | Niche | Average lead cost across our ad accounts |
 |---|---|

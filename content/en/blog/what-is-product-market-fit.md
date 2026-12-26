@@ -38,7 +38,7 @@ The second measure is retention. Group customers by the month they arrived and t
 
 ## From Level Marketing's experience: a cheap lead is not fit
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands. Across our Meta ad accounts the cost of a lead depends heavily on the offer. In electronics and tools stores a lead averaged about $0.39, and with installment payment in the offer it fell to $0.16–0.47. In education the average was $1.59, and a free trial lesson made leads several times cheaper.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands. Across our Meta ad accounts the cost of a lead depends heavily on the offer. In electronics and tools stores a lead averaged about $0.39, and with installment payment in the offer it was $0.16–0.47. In education the average was $1.59, and a free trial lesson made leads several times cheaper.
 
 These figures measure interest, though, not sales and certainly not repeat purchases. Our advice is to follow each ad lead to the end: how many paid and how many returned. Try to answer a lead within 30 minutes, otherwise it is easy to blame the product for a weak result that came from slow follow-up. The [online course case](/en/blog/case-online-courses-telegram-audience/) shows how an audience was gathered for one. To find where your own funnel breaks, [ask for a free audit](/en/request/).
 

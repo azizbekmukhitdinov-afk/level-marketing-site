@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jupyter Notebook nima va qanday ishlatiladi: o‘rnatish — Level Marketing</title>
+<meta name="description" content="Jupyter Notebook — kod, natija va izohni bitta hujjatda yozadigan vosita: o‘rnatish, birinchi katak, savdo tahlili misoli, JupyterLab va Colab farqi.">
+<link rel="canonical" href="https://levelm.uz/blog/jupyter-notebook-nima-va-qanday-ishlatiladi/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/jupyter-notebook-nima-va-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/jupyter-notebook-chto-eto-i-kak-polzovatsya/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-jupyter-notebook-and-how-to-use-it/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/jupyter-notebook-nima-va-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Jupyter Notebook nima va qanday ishlatiladi: o‘rnatish — Level Marketing">
+<meta property="og:description" content="Jupyter Notebook — kod, natija va izohni bitta hujjatda yozadigan vosita: o‘rnatish, birinchi katak, savdo tahlili misoli, JupyterLab va Colab farqi.">
+<meta property="og:url" content="https://levelm.uz/blog/jupyter-notebook-nima-va-qanday-ishlatiladi/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Jupyter Notebook nima va qanday ishlatiladi: o‘rnatish", "description": "Jupyter Notebook — kod, natija va izohni bitta hujjatda yozadigan vosita: o‘rnatish, birinchi katak, savdo tahlili misoli, JupyterLab va Colab farqi.", "image": "https://levelm.uz/covers/uz-jupyter-notebook-nima-va-qanday-ishlatiladi.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/jupyter-notebook-nima-va-qanday-ishlatiladi/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/jupyter-notebook-nima-va-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/jupyter-notebook-chto-eto-i-kak-polzovatsya/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-jupyter-notebook-and-how-to-use-it/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Jupyter Notebook nima va qanday ishlatiladi: o‘rnatish</h1>
+  <p class="meta">26 dekabr 2026 · 4 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-jupyter-notebook-nima-va-qanday-ishlatiladi.svg" alt="Jupyter Notebook nima va qanday ishlatiladi: o‘rnatish" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#jupyter-notebook-nima-uchun-kerak">Jupyter Notebook nima uchun kerak</a></li><li><a href="#qanday-ornatiladi">Qanday o‘rnatiladi</a></li><li><a href="#birinchi-daftar-kataklar">Birinchi daftar: kataklar</a></li><li><a href="#savdo-tahlili-misoli">Savdo tahlili misoli</a></li><li><a href="#kutubxonalar-nima-bilan-ishlanadi">Kutubxonalar: nima bilan ishlanadi</a></li><li><a href="#xatolar-bilan-qanday-ishlash">Xatolar bilan qanday ishlash</a></li><li><a href="#takrorlanadigan-hisobot-tartibi">Takrorlanadigan hisobot tartibi</a></li><li><a href="#level-marketing-tajribasi-raqamlarni-bir-joyda-korish">Level Marketing tajribasi: raqamlarni bir joyda ko‘rish</a></li><li><a href="#jupyter-notebook-jupyterlab-va-google-colab">Jupyter Notebook, JupyterLab va Google Colab</a></li><li><a href="#daftarni-ulashish-va-tartib">Daftarni ulashish va tartib</a></li><li><a href="#qachon-excel-yaxshiroq">Qachon Excel yaxshiroq</a></li><li><a href="#bir-haftalik-organish-rejasi">Bir haftalik o‘rganish rejasi</a></li><li><a href="#jamoada-ishlaganda">Jamoada ishlaganda</a></li><li><a href="#nimadan-ehtiyot-bolish-kerak">Nimadan ehtiyot bo‘lish kerak</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Jupyter Notebook — brauzerda ishlaydigan ochiq kodli vosita: kod kataklarda yoziladi, natija, jadval va grafik shu yerning o‘zida chiqadi, yoniga matnli izoh qo‘shiladi. Uni ma’lumot tahlili, o‘rganish va hisobot tayyorlashda, ko‘pincha Python bilan ishlatadilar.</p>
+<h2 id="jupyter-notebook-nima-uchun-kerak">Jupyter Notebook nima uchun kerak</h2>
+<p>Kodni bo‘laklab bajarib, har qadam natijasini ko‘rish uchun. Oddiy dasturda butun fayl ishga tushadi; daftarda esa katak-katak sinaysiz. Tahlilchi fayl yuklaydi, tozalaydi, grafik chizadi va xulosani izoh qilib yozadi — hujjatning o‘zi hisobotga aylanadi. <a href="https://jupyter.org/" target="_blank" rel="noopener">Project Jupyter</a> 40 dan ortiq tilni qo‘llab-quvvatlashini yozadi, Python eng mashhuri.</p>
+<h2 id="qanday-ornatiladi">Qanday o‘rnatiladi</h2>
+<p><a href="https://jupyter.org/install" target="_blank" rel="noopener">Rasmiy sahifa</a> pip orqali o‘rnatishni ko‘rsatadi. Avval Python kerak (<a href="/blog/python-nima/">Python nima</a>).</p>
+<p>``<code> pip install notebook jupyter notebook </code>``</p>
+<p>Buyruqdan keyin brauzerda fayllar ro‘yxati ochiladi, u yerda yangi daftar yaratasiz. O‘rnatmasdan sinash uchun <a href="https://jupyter.org/try" target="_blank" rel="noopener">jupyter.org/try</a> bor. Ishchi kompyuterda virtual muhit ochish foydali: loyihalar kutubxonalari aralashmaydi.</p>
+<h2 id="birinchi-daftar-kataklar">Birinchi daftar: kataklar</h2>
+<p>Daftarda ikki asosiy katak turi bor: kod va Markdown (matn). Kod katagini Shift+Enter bilan bajarasiz. Misol:</p>
+<p>``<code> prices = [120000, 95000, 180000] total = sum(prices) print(total) </code>``</p>
+<p>Natija 395000 bo‘ladi. Kataklarni tartibsiz bajarsangiz, o‘zgaruvchi eski qiymatda qolishi mumkin; yakunda «hammasini qayta ishga tushirish» bilan tekshiring.</p>
+<h2 id="savdo-tahlili-misoli">Savdo tahlili misoli</h2>
+<p>Shartli misol: do‘konning <code>sales.csv</code> faylida <code>sana</code>, <code>mahsulot</code>, <code>summa</code> ustunlari bor. pandas bilan:</p>
+<p>``<code> import pandas as pd df = pd.read_csv("sales.csv", parse_dates=["sana"]) by_product = df.groupby("mahsulot")["summa"].sum().sort_values(ascending=False) by_product.head(5) </code>``</p>
+<p>Natija eng ko‘p tushum bergan besh mahsulotni beradi. Yonidagi Markdown katagiga xulosani yozing: «birinchi uch mahsulot tushumning katta qismini beradi» degan gapni faqat raqam tasdiqlasa yozing.</p>
+<h2 id="kutubxonalar-nima-bilan-ishlanadi">Kutubxonalar: nima bilan ishlanadi</h2>
+<p>Daftarning o‘zi faqat kod bajaradi, asosiy ishni kutubxonalar qiladi. Eng ko‘p uchraydiganlari quyidagicha.</p>
+<div class="table"><table><thead><tr><th>Kutubxona</th><th>Vazifasi</th></tr></thead><tbody><tr><td>pandas</td><td>Jadvallarni o‘qish va guruhlash</td></tr><tr><td>matplotlib</td><td>Grafik chizish</td></tr><tr><td>openpyxl</td><td>Excel faylini o‘qish</td></tr><tr><td>requests</td><td>API’dan ma’lumot olish</td></tr></tbody></table></div>
+<p>O‘rnatish uchun <code>pip install pandas matplotlib</code> yetarli. Grafik qo‘shish uchun savdo misoliga <code>by_product.head(5).plot(kind="bar")</code> qatorini yozing: ustunli diagramma katak ostida chiqadi.</p>
+<h2 id="xatolar-bilan-qanday-ishlash">Xatolar bilan qanday ishlash</h2>
+<p>Xato xabarini pastidan o‘qing: oxirgi qatorda sababi yozilgan. Ko‘p uchraydigani — fayl nomi noto‘g‘ri, ustun nomida ortiqcha bo‘shliq yoki raqam matn sifatida o‘qilgani. <code>df.dtypes</code> bilan ustun turlarini tekshiring va <code>df.head()</code> bilan dastlabki qatorlarga qarang. Natija g‘alati bo‘lsa, avval manba faylni ko‘ring.</p>
+<h2 id="takrorlanadigan-hisobot-tartibi">Takrorlanadigan hisobot tartibi</h2>
+<p>Har hafta bir xil hisobot qilsangiz, fayl nomini birinchi katakda o‘zgaruvchiga yozing, qolgan kataklar o‘zgarmasin. Ishga tushirgach, jami summani kassa hisoboti bilan solishtiring. Mos kelmasa, natijani rahbarga yubormang, farq sababini toping.</p>
+<h2 id="level-marketing-tajribasi-raqamlarni-bir-joyda-korish">Level Marketing tajribasi: raqamlarni bir joyda ko‘rish</h2>
+<p>Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor. 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz — hook va video davomiyligi bo‘yicha qoidalarimiz shundan kelgan. Bunday tahlil takrorlanadigan bo‘lishi kerak: daftar aynan shunga qulay.</p>
+<p>Maslahat: har bir reklama tahlilida bir xil ustunlar saqlang va xulosani kod yonida yozing. Mebel va interyerda reklama kabinetlarimizda o‘rtacha lid narxi taxminan $4,39, elektronika do‘konlarida $0,39 bo‘lgan: sohalarni bitta o‘lchovda solishtirib bo‘lmaydi, shuning uchun tarmoq ustunini ham kiriting. Raqamlaringizni tushunishda yordam kerakmi — <a href="/ariza/">bepul auditga ariza</a> qoldiring.</p>
+<p>Har bir daftar oxiriga uchta qator yozing: nima tekshirildi, nima topildi va keyingi hafta nimani o‘zgartirasiz. Shunda tahlil qarorga aylanadi. Xulosani hamkasbingizga ovoz chiqarib tushuntirib bering: tushunmasa, hisobot hali tayyor emas.</p>
+<h2 id="jupyter-notebook-jupyterlab-va-google-colab">Jupyter Notebook, JupyterLab va Google Colab</h2>
+<div class="table"><table><thead><tr><th>Vosita</th><th>Qayerda ishlaydi</th><th>Qachon qulay</th></tr></thead><tbody><tr><td>Jupyter Notebook</td><td>Kompyuteringizda</td><td>Oddiy, bitta daftar</td></tr><tr><td>JupyterLab</td><td>Kompyuteringizda</td><td>Bir nechta fayl va oynalar</td></tr><tr><td>Google Colab</td><td>Bulutda</td><td>O‘rnatishsiz, ulashish oson</td></tr></tbody></table></div>
+<p><a href="https://research.google.com/colaboratory/faq.html" target="_blank" rel="noopener">Colab savol-javobi</a> uni o‘rnatish talab qilmaydigan, bepul foydalanish mumkin bo‘lgan Jupyter xizmati deb ta’riflaydi; resurslar cheklangan. Mijoz ma’lumotini bulutga yuklashdan oldin ruxsat va kompaniya qoidasini tekshiring.</p>
+<h2 id="daftarni-ulashish-va-tartib">Daftarni ulashish va tartib</h2>
+<p>Daftar fayli <code>.ipynb</code> kengaytmasida saqlanadi. Uni yuborishdan oldin parollar, API kalitlari va telefon raqamlari kataklarda yoki natijalarda qolmaganini tekshiring. Katta natijalarni tozalang. Boshida maqsad, ma’lumot manbasi va sanasini yozing: bir oydan keyin o‘zingizga ham kerak bo‘ladi.</p>
+<h2 id="qachon-excel-yaxshiroq">Qachon Excel yaxshiroq</h2>
+<p>Bir martalik kichik hisobda jadval tezroq. Takroriy hisobot, katta fayl va bir nechta manba bo‘lsa, daftar ustun. <a href="/blog/data-analitik-kim/">Data analitik</a> kasbi ham shunday vositalardan foydalanadi; <a href="/blog/sql-nima/">SQL</a> bilan birga o‘rganish foydali.</p>
+<h2 id="bir-haftalik-organish-rejasi">Bir haftalik o‘rganish rejasi</h2>
+<p>Birinchi kuni o‘rnating va oddiy hisob bajaring. Ikkinchi va uchinchi kuni ro‘yxat, lug‘at va sikl bilan tanishing. To‘rtinchi kuni CSV o‘qing, beshinchi kuni guruhlash va saralashni sinang. Oltinchi kuni bitta grafik chizing, yettinchi kuni topganingizni Markdown katagida uch jumla bilan yozing. Har kuni 30–40 daqiqa yetarli.</p>
+<h2 id="jamoada-ishlaganda">Jamoada ishlaganda</h2>
+<p>Daftarlarni umumiy papkada saqlang va nomiga sana bilan mavzuni yozing: <code>2026-12-savdo-tahlili.ipynb</code>. Kim yozgani va qaysi fayldan olingani birinchi katakda tursin. Ikki kishi bitta faylni bir vaqtda tahrirlamasin — o‘zgarishlar yo‘qolishi mumkin. Kod takrorlana boshlasa, uni dasturchi alohida skriptga o‘tkazsin: daftar tahlil uchun, avtomatik har kunlik ish uchun esa skript qulayroq. Mijoz ma’lumoti bo‘lsa, telefon va ismlarni o‘chirib, identifikator qoldiring.</p>
+<h2 id="nimadan-ehtiyot-bolish-kerak">Nimadan ehtiyot bo‘lish kerak</h2>
+<p>Internetdan olingan daftarni tushunmasdan ishga tushirmang: undagi kod kompyuteringizdagi fayllarga kira oladi. Notanish kutubxonani o‘rnatishdan oldin nomini tekshiring. Jupyter serverini parolsiz tashqi tarmoqqa ochmang. Bu oddiy qoidalar ma’lumotingizni himoya qiladi.</p>
+<p>Birinchi daftaringiz mukammal bo‘lishi shart emas: muhimi, uni kelasi haftada ham qayta ishga tushira olishingiz.</p>
+<p>Biznes egasi uchun savol oddiy: bir xil fayllarni har hafta qo‘lda birlashtirasizmi? Ha bo‘lsa, daftar vaqtni tejashi mumkin.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="jupyter-bepulmi">Jupyter bepulmi</h3>
+<p>Ha, Project Jupyter ochiq kodli.</p>
+<h3 id="dasturlashni-bilmasam-ham-ishlataymi">Dasturlashni bilmasam ham ishlataymi</h3>
+<p>Python asoslarini o‘rganish kerak, lekin bir necha haftada sodda tahlilga yetasiz.</p>
+<h3 id="telefonda-ishlaydimi">Telefonda ishlaydimi</h3>
+<p>Bulutli xizmatni brauzerda ochish mumkin, lekin kompyuter qulayroq.</p>
+<h3 id="ai-yordam-bera-oladimi">AI yordam bera oladimi</h3>
+<p>Kodni tushuntirishda yordam beradi, natijani o‘zingiz tekshiring.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Jupyter Notebook kod, natija va izohni birga saqlaydi. O‘rnatib, kichik CSV bilan boshlang; ulashishda maxfiy ma’lumotni olib tashlang.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/python-nima/">Python nima: nima uchun ishlatiladi va qanday o‘rganiladi</a></li><li><a href="/blog/data-analitik-kim/">Data analitik kim: vazifalari, SQL misoli va o‘rganish</a></li><li><a href="/blog/sql-nima/">SQL nima: buyruqlari, misollari va kimga kerak</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/statistik-kim/">
+  <span class="thumb"><img src="/covers/uz-statistik-kim.svg" alt="Statistik kim: vazifalari, ko‘nikmalar va misol" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 5 daqiqa o‘qish</span>
+  <h3>Statistik kim: vazifalari, ko‘nikmalar va misol</h3>
+  <p>Statistik kim: ma’lumot yig‘ish va tahlil qilish vazifalari, ish kuni, kerakli ko‘nikmalar, o‘rganish yo‘li, hisob misoli va nusxa olinadigan lavozim tavsifi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/rows-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-rows-nima-va-qanday-ishlatiladi.svg" alt="Rows nima va qanday ishlatiladi: yopildi, o‘rniga nima" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Rows nima va qanday ishlatiladi: yopildi, o‘rniga nima</h3>
+  <p>Rows nima: AI jadval xizmati 2026-yil may oyida yopildi. Nima bo‘lgani, ma’lumotni qanday qutqarish va qaysi muqobilni tanlash.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/matlab-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-matlab-nima-va-qanday-ishlatiladi.svg" alt="MATLAB nima va qanday ishlatiladi: narxi va muqobillari" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>MATLAB nima va qanday ishlatiladi: narxi va muqobillari</h3>
+  <p>MATLAB nima, kimga kerak, bepul MATLAB Online limiti, litsenziya turlari, birinchi qadamlar va do‘kon savdosi bo‘yicha tayyor kod misoli.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

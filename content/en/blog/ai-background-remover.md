@@ -102,7 +102,7 @@ Level Marketing is a marketing agency in Tashkent: 3 years in business, more tha
 What follows in practice:
 
 - **When leads are cheap, listings are many.** In electronics at $0.39 per lead people see many products in a row, so a catalogue needs one background, one framing and one shadow style: a uniform set earns more trust.
-- **With an instalment offer** the cost per lead in electronics fell to $0.16–0.47. Put the price and the word "instalments" in a separate element, not as part of the background, or the text vanishes when you replace the background.
+- **With an instalment offer** the cost per lead in electronics was $0.16–0.47. Put the price and the word "instalments" in a separate element, not as part of the background, or the text vanishes when you replace the background.
 - **Furniture and interior is an expensive niche** ($4.39; interior design is the priciest). Every click costs more there, so a badly cut or blurry frame wastes ad money. Checking at 200% takes a few minutes; a blurry frame slows the whole campaign.
 
 For an electronics store example, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want to know whether your catalogue photos and your ads work together, [request a free audit](/en/request/).

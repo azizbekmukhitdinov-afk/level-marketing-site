@@ -72,7 +72,7 @@ The balance formula is previous balance + in − out. Here 100 + 50 − 36 = 114
 
 ## From Level Marketing's experience: ads and stock are linked
 
-Level Marketing is a Tashkent marketing agency, three years old, with 30+ brands. For electronics and tools stores the average lead cost in our ad accounts is 0.39 dollars, falling to 0.16–0.47 when instalments are offered. In furniture and interiors it is 4.39.
+Level Marketing is a Tashkent marketing agency, three years old, with 30+ brands. For electronics and tools stores the average lead cost in our ad accounts is 0.39 dollars, and 0.16–0.47 when instalments are offered. In furniture and interiors it is 4.39.
 
 If many cheap leads arrive while the stock figure is wrong, the manager promises a product that is not there and the customer leaves. So before a promotion check stock with the storekeeper, do not advertise a sold-out model and answer leads within 30 minutes with real availability. We can review how your ads and stock connect in a [free audit](/en/request/). A short weekly check helps too: which items drew enquiries and whether they were actually in stock.
 

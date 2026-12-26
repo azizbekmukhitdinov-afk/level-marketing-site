@@ -79,7 +79,7 @@ Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, Meta reklama kab
 | B2B va ishlab chiqarish | $1,89 |
 | Mebel va interyer | $4,39 |
 
-Bular kabinetlarimiz bo‘yicha o‘rtacha reklama ko‘rsatkichlari, sotuv emas. B2B loyihalarida hududlarda lid $1,33, Toshkentda $2,18 chiqqan, shuning uchun ulgurji partiya sotsangiz, faqat poytaxtni nishonga olmang. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi $0,16–0,47 oralig‘iga tushgan.
+Bular kabinetlarimiz bo‘yicha o‘rtacha reklama ko‘rsatkichlari, sotuv emas. B2B loyihalarida hududlarda lid $1,33, Toshkentda $2,18 chiqqan, shuning uchun ulgurji partiya sotsangiz, faqat poytaxtni nishonga olmang. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi $0,16–0,47 oralig‘ida bo‘lgan.
 
 Amaliy maslahatimiz: tannarx jadvaliga «bitta sotuvga reklama» degan qator qo‘shing. Sinov reklamasida bitta murojaat qanchaga tushishini va nechta murojaatdan bittasi sotib olishini yozib boring. Shu ikki son bo‘lmasa, 300 dona tovar buyurtma qilish taxminga aylanadi. Murojaatga 30 daqiqa ichida javob bering: kechikkan javob arzon lidni ham behudaga chiqaradi.
 

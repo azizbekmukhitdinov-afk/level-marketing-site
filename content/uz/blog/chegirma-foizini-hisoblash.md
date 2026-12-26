@@ -47,7 +47,7 @@ Chegirma narxdan emas, foydadan ko‘proq ulush oladi. Shartli misol: narx 100 0
 
 ## Level Marketing tajribasi: aksiya reklamasining narxi
 
-Level Marketing — 50 dan ortiq loyihada ishlagan Toshkent marketing agentligi. Aksiya paytida faqat chegirmani emas, reklama xarajatini ham qo‘shib hisoblash kerak. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha ariza $0,39, muddatli to‘lov taklifida esa $0,16–0,47 oralig‘iga tushadi. Bu ariza narxi, sotuv emas.
+Level Marketing — 50 dan ortiq loyihada ishlagan Toshkent marketing agentligi. Aksiya paytida faqat chegirmani emas, reklama xarajatini ham qo‘shib hisoblash kerak. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha ariza $0,39, muddatli to‘lov taklifida esa $0,16–0,47 oralig‘ida bo‘ladi. Bu ariza narxi, sotuv emas.
 
 Maslahat: chegirma berishdan oldin boshqa taklifni — muddatli to‘lov, bonus xizmat yoki to‘plam — sinab ko‘ring va ariza narxi hamda marjani yonma-yon yozing. Qaysi taklif sizning auditoriyada ishlashini [bepul auditda](/ariza/) muhokama qilamiz.
 

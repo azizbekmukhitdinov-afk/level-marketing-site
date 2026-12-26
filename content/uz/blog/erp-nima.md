@@ -82,7 +82,7 @@ Reklama kabinetlarimiz bo‘yicha lid-formadan kelgan bitta arizaning o‘rtacha
 |---|---|---|
 | B2B va ishlab chiqarish | $1,89 | viloyatlarda $1,33, Toshkentda $2,18; ko‘pincha qo‘ng‘iroq tugmasi formadan yaxshi ishlaydi |
 | Mebel va interyer | $4,39 | interyer dizayni eng qimmati, tayyor mebel va matras ancha arzon |
-| Elektronika va asbob do‘konlari | $0,39 | bo‘lib to‘lash bilan $0,16–0,47 gacha tushadi |
+| Elektronika va asbob do‘konlari | $0,39 | bo‘lib to‘lash bilan $0,16–0,47 oralig‘ida bo‘ladi |
 
 Bular reklama raqamlari, sotuv emas. Lekin ulardan bitta qoida chiqadi: oyiga yuzlab ariza kelsa va ularning bir qismi javobsiz qolsa, pul omborda emas, voronkaning boshida yo‘qoladi. Bunday holatda ERP hech narsani tuzatmaydi. Avval CRM’da har bir arizaning holatini yuriting, birinchi javob vaqtini o‘lchang: biz o‘zimizda arizaga 30 daqiqa ichida javob berishga intilamiz. O‘z CRM’imizdagi sun’iy intellekt yordamchisi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan arizalarni eslatadi.
 

@@ -55,9 +55,9 @@ Food and medicine also use FEFO: what expires first goes first. If a later batch
 
 ## From Level Marketing's experience: old stock and advertising
 
-We are a marketing agency in Tashkent, 3 years old, working with more than 30 brands. Stock records connect straight to marketing: knowing which batch is ageing lets you plan a promotion in time. Across our Meta ad accounts, electronics and tools stores average $0.39 per lead, and with instalments it has gone down to $0.16–0.47. That is the cost of an enquiry, not a sale.
+We are a marketing agency in Tashkent, 3 years old, working with more than 30 brands. Stock records connect straight to marketing: knowing which batch is ageing lets you plan a promotion in time. Across our Meta ad accounts, electronics and tools stores average $0.39 per lead, and with instalments it was $0.16–0.47. That is the cost of an enquiry, not a sale.
 
-Our tip: before launching ads, check units on hand and which batches are old, or enquiries arrive and the product is missing. For an electronics store, see the [iComfort case](/en/blog/case-icomfort/). We can review your ad plan in a [free audit](/en/request/).
+Our tip: before launching ads, check how many units are on hand and which batches are old, or enquiries arrive and the product is missing. For an electronics store, see the [iComfort case](/en/blog/case-icomfort/). We can review your ad plan in a [free audit](/en/request/).
 
 ## Checking stock
 

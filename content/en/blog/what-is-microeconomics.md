@@ -37,7 +37,7 @@ Illustrative example: a café sells 100 cups a day at 20,000 soums, with a varia
 
 ## From Level Marketing's experience: buyer choice in advertising
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists. The logic of buyer choice shows clearly in the lead-form campaigns across our ad accounts. In education the average cost per lead is about $1.59, and a free first step such as a trial lesson or a master class makes leads several times cheaper. In electronics stores an instalment offer brings the lead cost down to $0.16–0.47. These are advertising figures, not sales volumes.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists. The logic of buyer choice shows clearly in the lead-form campaigns across our ad accounts. In education the average cost per lead is about $1.59, and a free first step such as a trial lesson or a master class makes leads several times cheaper. In electronics stores an instalment offer brings the lead cost to the $0.16–0.47 range. These are advertising figures, not sales volumes.
 
 In microeconomic terms, interest grows when risk and the first payment shrink. Our practical advice: before cutting a price, test an offer that lowers the entry barrier, and for each version count how many enquiries reach payment. A cheap lead is not yet profit. We can review your offer together during a [free audit](/en/request/).
 

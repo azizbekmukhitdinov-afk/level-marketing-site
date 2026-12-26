@@ -70,7 +70,7 @@ More on photos and search: [marketplace product photos](/en/blog/marketplace-pro
 
 Level Marketing is a marketing agency in Tashkent, 3 years old, with 50+ projects and 30+ brands. We have managed more than $600,000 of ad budgets in Meta ad accounts. Electronics and tool stores are 5+ projects in our portfolio.
 
-Across our ad accounts, on average (these are ad numbers, not sales): lead-form ads for electronics and tool stores cost about $12,000 and brought about 30,000 leads, an average of $0.39 per lead. When instalments were part of the offer, the lead cost dropped to $0.16–0.47. A country-wide audience is cheaper than Tashkent alone: for a tool store $0.45 against $0.68.
+Across our ad accounts, on average (these are ad numbers, not sales): lead-form ads for electronics and tool stores cost about $12,000 and brought about 30,000 leads, an average of $0.39 per lead. When instalments were part of the offer, the lead cost was $0.16–0.47. A country-wide audience is cheaper than Tashkent alone: for a tool store $0.45 against $0.68.
 
 | Metric | In our accounts |
 |---|---|

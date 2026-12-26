@@ -61,7 +61,7 @@ We are Level Marketing, an agency in Tashkent: three years in business, 25+ spec
 
 Our rule for judging a creative: offer first, picture second. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. What stops and holds a person is the line in the first seconds, not how smooth the image is. Static images are the same: a beautiful frame is nice, but the customer needs an answer to “what do I get and why now”.
 
-Across our ad accounts, the average lead cost for electronics and tools stores is $0.39 (with instalments it drops to $0.16–0.47) and for furniture and interior $4.39. These are average ad numbers, not sales. What follows: an AI picture for a product card or background cuts production time, not lead cost; the offer, the audience and the customer's first step set that.
+Across our ad accounts, the average lead cost for electronics and tools stores is $0.39 (with instalments it is $0.16–0.47) and for furniture and interior $4.39. These are average ad numbers, not sales. What follows: an AI picture for a product card or background cuts production time, not lead cost; the offer, the audience and the customer's first step set that.
 
 Practical advice: use GPT Image to clean up the original product shot and quickly test 3–4 backgrounds, then confirm winners with an A/B test in the ad account. Our work in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). A plan for many creatives from one shoot: [10 ad creatives from one video shoot: an editing plan](/en/blog/one-shoot-10-ad-creatives/). To review your visuals and offer with us, [request a free audit](/en/request/).
 

@@ -42,7 +42,7 @@ Vaqtincha olib kirish ko‘rgazma stendi, sinov uskunasi yoki namuna kabi holatl
 
 ## Level Marketing tajribasi: import tovarini sotish reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Meta lid-formali reklamalarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida o‘rtacha lid narxi 0,39 dollar, bo‘lib to‘lash taklifi bo‘lsa 0,16–0,47 dollarga tushadi. Uy tekstili bo‘yicha esa 1,17 dollar. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Meta lid-formali reklamalarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida o‘rtacha lid narxi 0,39 dollar, bo‘lib to‘lash taklifi bo‘lsa 0,16–0,47 dollar oralig‘ida bo‘ladi. Uy tekstili bo‘yicha esa 1,17 dollar. Bu reklama raqamlari, sotuv emas.
 
 Importchi uchun amaliy maslahat: tovar yo‘lda ekanida reklama boshlamang yoki «kutilmoqda» deb ochiq yozing; aks holda murojaatlar javobsiz qoladi. Birinchi partiyada kichik byudjet bilan narx va hududni sinang, keyin katta buyurtma bering. Elektron tovar sotadiganlar uchun [iComfort keysi](/blog/keys-icomfort/) mavzuga yaqin. Reklama va ombor rejasini moslashni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

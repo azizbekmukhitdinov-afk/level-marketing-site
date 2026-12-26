@@ -93,7 +93,7 @@ Asl fayllarni alohida papkada saqlang: o‘lchami o‘zgargan nusxani asl fayl u
 
 Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va $600 000 dan ziyod reklama byudjeti bilan. Banner o‘zi sotmaydi: uni taklif, aniq maqsad va tezkor javob quvvatlaydi.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkich (lid-forma reklamasi, 2026-yil noyabrgacha): elektronika va asbob-uskuna do‘konlarida lid o‘rtacha $0,39 turadi (taxminan $12 000 sarf, ≈ 30 000 lid). Bo‘lib to‘lash taklifi bo‘lganda lid narxi $0,16–0,47 oralig‘iga tushadi. Bu raqamlar reklama natijasi, sotuv emas. Xulosa: bannerga qulay dizayn emas, aniq taklif qo‘ying, masalan to‘lov sharti yoki bepul birinchi qadam.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkich (lid-forma reklamasi, 2026-yil noyabrgacha): elektronika va asbob-uskuna do‘konlarida lid o‘rtacha $0,39 turadi (taxminan $12 000 sarf, ≈ 30 000 lid). Bo‘lib to‘lash taklifi bo‘lganda lid narxi $0,16–0,47 oralig‘ida bo‘ladi. Bu raqamlar reklama natijasi, sotuv emas. Xulosa: bannerga qulay dizayn emas, aniq taklif qo‘ying, masalan to‘lov sharti yoki bepul birinchi qadam.
 
 3 000 ga yaqin o‘z reklama videomizni yozib olib, hook rate, hold rate va lid narxini solishtirganmiz; video hook va davomiyligi bo‘yicha qoidalarimiz shundan chiqqan. Bannerda ham bir xil fikr: avval diqqatni tortadigan bitta so‘z yoki raqam, so‘ng taklif.
 

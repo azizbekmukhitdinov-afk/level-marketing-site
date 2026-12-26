@@ -56,7 +56,7 @@ Rule: an app pays off when the customer returns often and gains something for th
 
 ## From Level Marketing's experience: measure lead cost before you order an app
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. Across our ad accounts, the average lead-form lead for electronics and tools stores costs about $0.39, and with instalments it drops to $0.16–0.47.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. Across our ad accounts, the average lead-form lead for electronics and tools stores costs about $0.39, and with instalments it is $0.16–0.47.
 
 The practical conclusion: before spending hundreds of dollars on an app, spend part of that money collecting leads and see which customers come back. Installing an app is one more step after the ad, and every extra step loses people. If you want a loyalty programme, start with a bonus balance in a Telegram bot: in 2–3 months you will see the return rate and can justify the app budget with real numbers.
 

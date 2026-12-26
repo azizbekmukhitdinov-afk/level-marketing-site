@@ -111,7 +111,7 @@ The saving is about half, but one part cannot be cut: checking. Comparing 120 de
 
 Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We have worked with many catalog-style businesses, including electronics and tool stores.
 
-Across our ad accounts, on average: in electronics and tool stores one lead-form lead costs about $0.39 (roughly 30,000 leads on about $12,000 of spend). In ads that offered installments, the figure fell to $0.16–0.47. These are ad numbers, not sales.
+Across our ad accounts, on average: in electronics and tool stores one lead-form lead costs about $0.39 (roughly 30,000 leads on about $12,000 of spend). In ads that offered installments, the figure was $0.16–0.47. These are ad numbers, not sales.
 
 A practical catalog rule follows: **a clear price and payment term brings the enquiry, not elegant wording**. When the catalog says «installments available» or «price as of 12.12», there are fewer questions and the manager gets a lead ready to talk. So after AI has drafted descriptions, enter the price, payment terms and price date by hand.
 

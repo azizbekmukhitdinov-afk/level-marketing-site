@@ -99,7 +99,7 @@ Averages across our ad accounts (lead-form ads; these are ad numbers, not sales)
 
 | Direction | Average cost per lead | Note |
 |---|---|---|
-| Electronics and tool stores | $0.39 | drops to $0.16–0.47 with installments |
+| Electronics and tool stores | $0.39 | is $0.16–0.47 with installments |
 | Furniture and interior | $4.39 | interior design is the most expensive |
 | B2B and production | $1.89 | a call button often beats a form |
 

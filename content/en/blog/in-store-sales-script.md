@@ -59,7 +59,7 @@ For more replies, see [handling objections](/en/blog/handling-objections/).
 
 ## From Level Marketing's experience: ads bring them in, the floor sells
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists and more than 50 projects. Across our ad accounts, a lead-form enquiry for electronics and tools stores averaged $0.39, and with instalment offers it fell to $0.16–0.47. These are advertising figures, not sales. The practical lesson: even a cheap enquiry is wasted if the store answers slowly. We advise that every assistant states the advertised offer the same way and that calls and messages are answered within 30 minutes. Organic video can also bring shoppers, as the [iTOPS case](/en/blog/case-itops/) shows. To find out which channel your store should start with, [request a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent with 25+ specialists and more than 50 projects. Across our ad accounts, a lead-form enquiry for electronics and tools stores averaged $0.39, and with instalment offers it was $0.16–0.47. These are advertising figures, not sales. The practical lesson: even a cheap enquiry is wasted if the store answers slowly. We advise that every assistant states the advertised offer the same way and that calls and messages are answered within 30 minutes. Organic video can also bring shoppers, as the [iTOPS case](/en/blog/case-itops/) shows. To find out which channel your store should start with, [request a free audit](/en/request/).
 
 Start with one product group first.
 

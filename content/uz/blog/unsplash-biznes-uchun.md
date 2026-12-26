@@ -98,7 +98,7 @@ Amaliy qoida: bepul stok faqat rolni bajarsin — fon, muqova, tekstura. Mahsulo
 |---|---|---|
 | Klinikalar va tibbiyot | $0,49 | Taniladigan yuz bilan stok-rasm eng xavfli joy |
 | Ta’lim | $1,59 | Bepul birinchi qadam (sinov dars) lidni bir necha baravar arzonlashtiradi |
-| Elektronika do‘konlari | $0,39 | Taqsimlab to‘lov bilan $0,16–0,47 gacha tushadi |
+| Elektronika do‘konlari | $0,39 | Taqsimlab to‘lov bilan $0,16–0,47 oralig‘ida bo‘ladi |
 
 Bu jadvaldan xulosa: ta’lim reklamasida rasm asosiy va’dani — sinov darsi yoki master-klassni — ko‘rsatsin; unga “kitob va qalam” fon rasmini qo‘yish yetmaydi. Sog‘liq sohasida esa stok yuzidan qoching. Shaxsiy brend (yurist, shifokor) uchun egasining o‘zi kadrda bo‘lishi shart, bu yerda stok o‘rnini bosa olmaydi: [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/).
 

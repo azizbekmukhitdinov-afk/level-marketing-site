@@ -47,7 +47,7 @@ A discount takes a far bigger share of profit than of price. Illustrative exampl
 
 ## From Level Marketing's experience: the cost of promoting a sale
 
-Level Marketing is a Tashkent agency with more than 50 projects behind it. During a sale count the advertising cost, not just the discount. Across our ad accounts an average lead in electronics and tool stores costs $0.39, and with instalments it falls to $0.16–0.47. That is the price of a lead, not a sale.
+Level Marketing is a Tashkent agency with more than 50 projects behind it. During a sale count the advertising cost, not just the discount. Across our ad accounts an average lead in electronics and tool stores costs $0.39, and with instalments it is $0.16–0.47. That is the price of a lead, not a sale.
 
 Advice: before cutting the price try another offer, such as instalments, a free service or a bundle, and record lead cost and margin side by side. We can discuss what would work for your audience in a [free audit](/en/request/).
 

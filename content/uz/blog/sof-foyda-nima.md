@@ -48,7 +48,7 @@ Shuning uchun foyda hisoboti yoniga [pul oqimi hisobotini](/blog/pul-oqimi-hisob
 
 ## Level Marketing tajribasi: elektronika do‘konida lid va foyda
 
-Level Marketing agentligiga 6 yillik marketing tajribasiga ega Aziz Muxitdinov asos solgan, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob do‘konlari uchun reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, bo‘lib to‘lash taklifi bilan esa 0,16–0,47 dollargacha tushadi.
+Level Marketing agentligiga 6 yillik marketing tajribasiga ega Aziz Muxitdinov asos solgan, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob do‘konlari uchun reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, bo‘lib to‘lash taklifi bilan esa 0,16–0,47 dollar oralig‘ida bo‘ladi.
 
 Arzon lid foyda kafolati emas. Bo‘lib to‘lashda xizmat komissiyasi, rad etishlar va kechikkan pullar sof foydaga ta’sir qiladi; shu xarajatlarni reklama taklifini tanlashdan oldin hisoblang. Arizaga 30 daqiqa ichida javob berishni o‘z ish standartimiz qilganmiz — javob kechiksa, to‘langan reklama isrof bo‘ladi. Soha bo‘yicha [iComfort keysini](/blog/keys-icomfort/) ham o‘qishingiz mumkin.
 

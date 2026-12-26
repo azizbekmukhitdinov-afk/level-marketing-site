@@ -90,7 +90,7 @@ To capture leads: once the bot takes a phone number, the data must reach a sheet
 
 We are a marketing agency in Tashkent: 3 years on the market, 25+ specialists, 30+ brands and more than 50 projects, with over $600,000 of Meta ad budgets managed. The numbers below are ad numbers, not sales: averages across our ad accounts, lead-form ads.
 
-In electronics and tools stores a lead costs $0.39 on average, and with instalments switched on it falls to $0.16–0.47. In furniture and interior it averages $4.39, and interior design is the most expensive direction. What it means for a bot: the price of a lead differs about tenfold, so judge a bot against the cost of your own lead. With a cheap lead (electronics) the $0.075 per bot answer is noticeable, with an expensive one (furniture) it is negligible.
+In electronics and tools stores a lead costs $0.39 on average, and with instalments switched on it is $0.16–0.47. In furniture and interior it averages $4.39, and interior design is the most expensive direction. What it means for a bot: the price of a lead differs about tenfold, so judge a bot against the cost of your own lead. With a cheap lead (electronics) the $0.075 per bot answer is noticeable, with an expensive one (furniture) it is negligible.
 
 Second takeaway: a person coming from an ad usually writes first to the site or to Direct. If there is no immediate answer, they go to another shop. That is why we reply to a lead within 30 minutes, and the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. A bot can close questions outside working hours, but discussing price and arranging instalments is a person's job.
 

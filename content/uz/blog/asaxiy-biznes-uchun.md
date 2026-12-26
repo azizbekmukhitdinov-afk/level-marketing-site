@@ -70,7 +70,7 @@ Rasm va qidiruv bo‘yicha alohida maqolalar bor: [marketpleys uchun mahsulot fo
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 30 dan ortiq brend bilan. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Elektronika va asboblar do‘konlari bizning portfelimizda 5 dan ortiq loyiha.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha (bu reklama raqamlari, sotuv emas): elektronika va asboblar do‘konlarida lid-forma reklamasidan taxminan 12 000 dollar sarflanib, taxminan 30 000 ta lid olingan, o‘rtacha lid narxi 0,39 dollar. Muddatli to‘lov taklif qilinganda bu narx 0,16–0,47 dollargacha tushgan. Butun mamlakat bo‘yicha auditoriya Toshkentdagi auditoriyadan arzon: asboblar do‘konida 0,45 dollarga qarshi 0,68 dollar.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha (bu reklama raqamlari, sotuv emas): elektronika va asboblar do‘konlarida lid-forma reklamasidan taxminan 12 000 dollar sarflanib, taxminan 30 000 ta lid olingan, o‘rtacha lid narxi 0,39 dollar. Muddatli to‘lov taklif qilinganda bu narx 0,16–0,47 dollar oralig‘ida bo‘lgan. Butun mamlakat bo‘yicha auditoriya Toshkentdagi auditoriyadan arzon: asboblar do‘konida 0,45 dollarga qarshi 0,68 dollar.
 
 | Ko‘rsatkich | Bizning kabinetlarda |
 |---|---|

@@ -94,7 +94,7 @@ Shartli misol (hisob): 150 ta mahsulotli do‘kon, har biriga 1 ta AI tahrir va 
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan 50 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
 
-Savdo kartochkasi va narx banneri uchun tavsiyamiz: avval taklif, keyin dizayn. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma lidining o‘rtacha narxi taxminan $0,39, bo‘lib-bo‘lib to‘lov (rassrochka) bo‘lsa $0,16–0,47 gacha tushadi (bu reklama raqami, savdo emas). Ya’ni xaridorni to‘xtatadigan narsa chiroyli fon emas, banner ustidagi aniq narx va to‘lov sharti.
+Savdo kartochkasi va narx banneri uchun tavsiyamiz: avval taklif, keyin dizayn. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma lidining o‘rtacha narxi taxminan $0,39, bo‘lib-bo‘lib to‘lov (rassrochka) bo‘lsa $0,16–0,47 oralig‘ida bo‘ladi (bu reklama raqami, savdo emas). Ya’ni xaridorni to‘xtatadigan narsa chiroyli fon emas, banner ustidagi aniq narx va to‘lov sharti.
 
 Shuning uchun tavsiyamiz: bannerni bittadan emas, bir nechta taklif bilan sinang: narx bilan, bo‘lib to‘lov bilan, kafolat bilan. Ikkinchi tavsiya — bir xil uslub: shablonni bir marta tayyorlab qo‘ying, keyin faqat mahsulot va narxni almashtiring; bu bannerlarni tezroq chiqarishga yordam beradi. Bizda Reels 48 soatda tayyorlanadi.
 

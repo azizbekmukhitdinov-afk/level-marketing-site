@@ -63,7 +63,7 @@ Agar 700 donaning hammasi 1 200 000 so‘mda sotilganida, foyda 210 000 000 bo�
 
 ## Level Marketing tajribasi: ilk xaridorlarga qanday murojaat qilish
 
-Biz Level Marketing — Toshkentdagi agentlik, 6 yil marketingda ishlagan asoschimiz boshchiligida, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob-uskuna do‘konlarida kabinetlarimizdagi o‘rtacha lid $0.39 bo‘lgan, muddatli to‘lov bilan $0.16–0.47 gacha tushgan. Bu reklama ko‘rsatkichi, sotuv emas, lekin yuqori narxli yangi tovarda ham bo‘lib to‘lash shartini ko‘rsatish arizani osonlashtirishi mumkin, degan fikrga asos beradi.
+Biz Level Marketing — Toshkentdagi agentlik, 6 yil marketingda ishlagan asoschimiz boshchiligida, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob-uskuna do‘konlarida kabinetlarimizdagi o‘rtacha lid $0.39 bo‘lgan, muddatli to‘lov bilan $0.16–0.47 oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichi, sotuv emas, lekin yuqori narxli yangi tovarda ham bo‘lib to‘lash shartini ko‘rsatish arizani osonlashtirishi mumkin, degan fikrga asos beradi.
 
 Maslahatimiz: avval yangilikni ko‘rsatadigan qisqa video va to‘liq narxni ochiq ayting. Keyin narx tushsa, eski xaridorni ranjitmaslik uchun unga alohida bonus bering. Reklamada kimga va qachon ko‘rsatishni ham rejalashtiring: ilk kunlarda yangilikka qiziqadigan auditoriya, keyin kengroq hudud. Arizada odam qaysi narxni ko‘rib kelganini yozib boring. Rejani [bepul auditda](/ariza/) ko‘rib chiqamiz. Elektronikadagi [iComfort keysi](/blog/keys-icomfort/) ham tanishib chiqishga arziydi.
 

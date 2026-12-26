@@ -56,7 +56,7 @@ Level Marketing — Toshkentdagi 3 yillik agentlik; reklama kabinetlarimizda 600
 | B2B va ishlab chiqarish | $1,89 |
 | Mebel va interyer | $4,39 |
 
-Bu reklama kabinetlarimiz bo‘yicha o‘rtacha sonlar, sotuv emas. Elektronikada bo‘lib to‘lash sharti bilan lid narxi $0,16–0,47 gacha tushgan. Maslahatimiz: qarz olishdan oldin kichik byudjetda sinov o‘tkazib, lid narxini va sotuvga aylanish foizini o‘z raqamlaringizda o‘lchang, keyingina summani hisoblang. Nishangiz uchun taxminni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
+Bu reklama kabinetlarimiz bo‘yicha o‘rtacha sonlar, sotuv emas. Elektronikada bo‘lib to‘lash sharti bilan lid narxi $0,16–0,47 oralig‘ida bo‘lgan. Maslahatimiz: qarz olishdan oldin kichik byudjetda sinov o‘tkazib, lid narxini va sotuvga aylanish foizini o‘z raqamlaringizda o‘lchang, keyingina summani hisoblang. Nishangiz uchun taxminni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 
 ## Qarz yuki va chegaralar
 

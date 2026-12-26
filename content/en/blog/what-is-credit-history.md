@@ -49,7 +49,7 @@ Small debts count too: a late instalment on a phone or an unsecured microloan ca
 
 ## From Level Marketing's experience: enquiries for businesses selling on instalments
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. Our work with electronics and tool shops shows that with an instalment offer the cost of an ad lead falls to $0.16–0.47, against an average of $0.39 in that niche. But a cheap lead is not yet a sale.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than 50 projects. Our work with electronics and tool shops shows that with an instalment offer the cost of an ad lead is $0.16–0.47, against an average of $0.39 in that niche. But a cheap lead is not yet a sale.
 
 We advise businesses offering instalments to state the down payment, term and possibility of refusal in the ad, so that a customer who fails the check is not offended. You can see our electronics work in the [iComfort case](/en/blog/case-icomfort/). Reply within 30 minutes. To have your advertising reviewed, [book a free audit](/en/request/). Promise terms, not approval.
 

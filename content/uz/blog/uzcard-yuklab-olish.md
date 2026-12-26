@@ -82,7 +82,7 @@ Telefon yo‘qolsa, avval bankka qo‘ng‘iroq qilib kartani bloklang, keyin SI
 
 ## Level Marketing tajribasi: to‘lovni mijoz uchun oson qiling
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Reklama kabinetlarimiz bo‘yicha elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi $0,16–0,47 gacha tushgan: odamga to‘lov qanday bo‘lishi oldindan aytilsa, ariza qoldirish osonlashadi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Reklama kabinetlarimiz bo‘yicha elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi $0,16–0,47 oralig‘ida bo‘lgan: odamga to‘lov qanday bo‘lishi oldindan aytilsa, ariza qoldirish osonlashadi.
 
 Do‘kon egasiga amaliy maslahat: reklama va sotuvchi javobida qaysi karta va usulni qabul qilishingizni aniq ayting — Uzcard, Humo, NFC yoki QR. Kassada «ishlamaydi» degan javob arzon arizani ham yo‘qqa chiqaradi. Yangi usul ulasangiz, avval o‘zingiz kichik summaga sinab ko‘ring. Arizadan to‘lovgacha yo‘lda mijoz qayerda to‘xtayotganini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

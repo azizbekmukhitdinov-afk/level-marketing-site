@@ -85,7 +85,7 @@ Instead of "write a word in the comments", put the link to a lead form: the cust
 
 Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have run 50+ projects and more than $600,000 of ad budgets in Meta accounts.
 
-Electronics and tools stores are a niche of 5+ projects for us. Across our ad accounts the average is about $12,000 of spend, about 30,000 leads and an average lead cost of $0.39 (these are ad numbers, not sales). In ads that offered instalments the lead cost fell to $0.16–0.47. The takeaway for you: a buyer needs a clear offer and instalment terms, not a pretty cover. Put the benefit on the first line of the layout, not decoration.
+Electronics and tools stores are a niche of 5+ projects for us. Across our ad accounts the average is about $12,000 of spend, about 30,000 leads and an average lead cost of $0.39 (these are ad numbers, not sales). In ads that offered instalments the lead cost was $0.16–0.47. The takeaway for you: a buyer needs a clear offer and instalment terms, not a pretty cover. Put the benefit on the first line of the layout, not decoration.
 
 | Niche | Average lead cost (Meta lead forms) |
 |---|---|

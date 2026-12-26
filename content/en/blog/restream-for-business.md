@@ -82,7 +82,7 @@ A shop shows a product and viewers ask questions in the comments. When the chat 
 
 A live stream does not bring buyers by itself: advertising and a ready flow of enquiries do. Level Marketing is a marketing agency in Tashkent: 3 years, 50+ projects, 25+ specialists (targeting, SMM, video, analytics).
 
-We have worked with more than 5 electronics and tools stores. Across our ad accounts, the average lead from a lead form in this niche costs $0.39 (about $12,000 of spend and around 30,000 leads). When instalments were offered, the cost per lead fell to $0.16–0.47. These are ad numbers, not sales.
+We have worked with more than 5 electronics and tools stores. Across our ad accounts, the average lead from a lead form in this niche costs $0.39 (about $12,000 of spend and around 30,000 leads). When instalments were offered, the cost per lead was $0.16–0.47. These are ad numbers, not sales.
 
 | Niche | Average cost per lead | With instalments |
 |---|---|---|

@@ -70,7 +70,7 @@ So the "60 dollars" on the screen cost about 35% more. Add unplanned costs: retu
 
 Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed. Our advice to anyone ordering samples is one thing: test demand with advertising, not with a purchase.
 
-Across our ad accounts, the average cost of a lead-form lead for electronics and tools stores is about $0.39, and it falls to $0.16–0.47 when instalments are offered. These are ad numbers, not sales, but the conclusion is practical: a small test budget shows within days whether there is interest in the product, while a wholesale batch freezes cash for months.
+Across our ad accounts, the average cost of a lead-form lead for electronics and tools stores is about $0.39, and it is $0.16–0.47 when instalments are offered. These are ad numbers, not sales, but the conclusion is practical: a small test budget shows within days whether there is interest in the product, while a wholesale batch freezes cash for months.
 
 | Step | What you do | What you see |
 |---|---|---|

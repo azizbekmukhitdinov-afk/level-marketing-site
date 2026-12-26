@@ -46,7 +46,7 @@ Official account names and codes are set by the national accounting standard (BH
 
 ## From Level Marketing's experience: instalments and customer debts
 
-Level Marketing is a Tashkent agency trusted by 30+ brands. In many retail businesses customers buy on instalments, so receivables appear in the books. Across our ad accounts, the average lead-form cost for electronics and tool stores is $0.39, and with instalment offers it falls to $0.16–0.47. That is an advertising figure, not sales.
+Level Marketing is a Tashkent agency trusted by 30+ brands. In many retail businesses customers buy on instalments, so receivables appear in the books. Across our ad accounts, the average lead-form cost for electronics and tool stores is $0.39, and with instalment offers it is $0.16–0.47. That is an advertising figure, not sales.
 
 A practical rule: when cheap enquiries arrive in volume, the salesperson must state the payment terms and dates clearly, or you will have sales and no money. A public case: [iComfort](/en/blog/case-icomfort/). Our strategy work compares plan with actual, and we suggest you compare your figures monthly too. To check ad spend and the flow of enquiries, [book a free audit](/en/request/).
 

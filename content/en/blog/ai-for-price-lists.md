@@ -94,7 +94,7 @@ For proposal letters use [AI commercial proposals and follow-up emails: a templa
 
 Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and more than $600,000 of ad budgets in Meta ad accounts.
 
-Across our ad accounts, in electronics and tools stores one lead-form lead costs about $0.39 on average. When the offer includes instalments, the lead cost falls to a range of $0.16–0.47. These are ad numbers, not sales.
+Across our ad accounts, in electronics and tools stores one lead-form lead costs about $0.39 on average. When the offer includes instalments, the lead cost is $0.16–0.47. These are ad numbers, not sales.
 
 | Niche | Lead cost (average) |
 |---|---|

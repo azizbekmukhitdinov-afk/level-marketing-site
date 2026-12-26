@@ -82,7 +82,7 @@ Lekin ikki ogohlantirish bor. Birinchi: fotograf narxi retush va studiyani ham q
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Portfelimizda elektronika va asboblar do‘konlari bo‘yicha 5 dan ortiq loyiha bor.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkich (lid shakli reklamalari, 2026-yil noyabrgacha): elektronika va asbob-uskuna do‘konlarida bitta lid narxi taxminan $0,39. Bo‘lib to‘lash taklif qilinganda u $0,16–0,47 oralig‘iga tushadi. Bu reklama raqamlari, sotuv emas. Xulosa o‘quvchi uchun: rasm sifati reklama narxiga ta’sir qiladi, lekin taklif (bo‘lib to‘lash, narx) rasmdan kuchliroq ishlaydi, shuning uchun avval taklifni sinang, keyin rasmni sayqallang.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkich (lid shakli reklamalari, 2026-yil noyabrgacha): elektronika va asbob-uskuna do‘konlarida bitta lid narxi taxminan $0,39. Bo‘lib to‘lash taklif qilinganda u $0,16–0,47 oralig‘ida bo‘ladi. Bu reklama raqamlari, sotuv emas. Xulosa o‘quvchi uchun: rasm sifati reklama narxiga ta’sir qiladi, lekin taklif (bo‘lib to‘lash, narx) rasmdan kuchliroq ishlaydi, shuning uchun avval taklifni sinang, keyin rasmni sayqallang.
 
 | Soha | Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi |
 |---|---|

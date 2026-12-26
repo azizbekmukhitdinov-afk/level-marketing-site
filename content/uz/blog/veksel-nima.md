@@ -56,7 +56,7 @@ Bunday holda shartnoma, hisob-faktura va [debitor qarz jadvali](/blog/debitor-va
 
 ## Level Marketing tajribasi: qarzga sotuvdan oldin nimaga qarash
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Elektronika va asbob-uskuna do‘konlarida 5 dan ortiq loyihada ishlaganmiz; reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0.39, bo‘lib to‘lash taklifi bilan esa $0.16–0.47 gacha tushgan.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Elektronika va asbob-uskuna do‘konlarida 5 dan ortiq loyihada ishlaganmiz; reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0.39, bo‘lib to‘lash taklifi bilan esa $0.16–0.47 oralig‘ida bo‘lgan.
 
 Xulosamiz shunday: kechiktirilgan to‘lov xaridorni jalb qiladi, lekin u sotuvchining pul oqimiga yuk bo‘ladi. Shuning uchun reklamada “muddatli to‘lov” va’da qilishdan oldin kim xavfni oladi (bank, hamkor yoki siz) hal qiling. O‘z CRM’imizda qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatma yuboriladi — qarzga beruvchiga ham o‘xshash intizom kerak: to‘lov sanasidan oldin eslatma.
 

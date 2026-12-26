@@ -55,7 +55,7 @@ O‘zbekistonda reklama davlat tilida tarqatiladi, boshqa tildagi tarjima qo‘s
 
 ## Level Marketing tajribasi: matnni bahsda emas, arizada tekshiramiz
 
-Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlagan. Meta reklama kabinetlarimizda elektronika va asbob-uskuna do‘konlari bo‘yicha lid-forma arizasining o‘rtacha narxi $0,39 atrofida bo‘lgan, bo‘lib to‘lash taklifi qo‘shilganda esa $0,16–0,47 oralig‘iga tushgan. Bu reklama raqamlari, sotuv emas, va sizda boshqacha chiqishi mumkin.
+Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlagan. Meta reklama kabinetlarimizda elektronika va asbob-uskuna do‘konlari bo‘yicha lid-forma arizasining o‘rtacha narxi $0,39 atrofida bo‘lgan, bo‘lib to‘lash taklifi qo‘shilganda esa $0,16–0,47 oralig‘ida bo‘lgan. Bu reklama raqamlari, sotuv emas, va sizda boshqacha chiqishi mumkin.
 
 Bundan kelib chiqadigan maslahat: matndagi eng kuchli element ko‘pincha chiroyli sifat so‘zi emas, to‘lov sharti, muddat yoki aniq narx. Ikki matnni bir xil surat bilan sinang: birida «sifatli va arzon», ikkinchisida aniq shart yozilsin. Elektronika do‘koni bo‘yicha ishimizni [iComfort keysida](/blog/keys-icomfort/) o‘qishingiz mumkin.
 

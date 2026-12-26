@@ -46,7 +46,7 @@ With a limited budget, a small trial lowers the risk: a kiosk in a shopping cent
 
 ## From Level Marketing's experience: advertising brings people in too
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 600,000 US dollars of managed budgets. Across our ad accounts a lead-form lead for electronics and tool shops cost $0.39 on average, and with instalments fell to $0.16–0.47: that is the price of a lead, not of a purchase.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 600,000 US dollars of managed budgets. Across our ad accounts a lead-form lead for electronics and tool shops cost $0.39 on average, and with instalments was $0.16–0.47: that is the price of a lead, not of a purchase.
 
 Our advice: count passers-by when choosing a site, then test interest with a small ad aimed at the surrounding area. Knowing the cost of a purchase for one point makes the next branch an easier decision. We can plan your shop in a [free audit](/en/request/).
 

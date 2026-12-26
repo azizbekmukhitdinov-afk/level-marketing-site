@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twilio nima va qanday ishlatiladi: SMS va API — Level Marketing</title>
+<meta name="description" content="Twilio nima va qanday ishlatiladi: SMS, qo‘ng‘iroq va WhatsApp API, sinov akkaunti, O‘zbekistonga SMS narxi va sender ID talabi.">
+<link rel="canonical" href="https://levelm.uz/blog/twilio-nima-va-qanday-ishlatiladi/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/twilio-nima-va-qanday-ishlatiladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/twilio-chto-eto-i-kak-polzovatsya/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-twilio-and-how-to-use-it/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/twilio-nima-va-qanday-ishlatiladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Twilio nima va qanday ishlatiladi: SMS va API — Level Marketing">
+<meta property="og:description" content="Twilio nima va qanday ishlatiladi: SMS, qo‘ng‘iroq va WhatsApp API, sinov akkaunti, O‘zbekistonga SMS narxi va sender ID talabi.">
+<meta property="og:url" content="https://levelm.uz/blog/twilio-nima-va-qanday-ishlatiladi/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Twilio nima va qanday ishlatiladi: SMS va API", "description": "Twilio nima va qanday ishlatiladi: SMS, qo‘ng‘iroq va WhatsApp API, sinov akkaunti, O‘zbekistonga SMS narxi va sender ID talabi.", "image": "https://levelm.uz/covers/uz-twilio-nima-va-qanday-ishlatiladi.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/twilio-nima-va-qanday-ishlatiladi/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/twilio-nima-va-qanday-ishlatiladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/twilio-chto-eto-i-kak-polzovatsya/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-twilio-and-how-to-use-it/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/biznes/">O‘z biznesingiz</a></p>
+  <h1>Twilio nima va qanday ishlatiladi: SMS va API</h1>
+  <p class="meta">26 dekabr 2026 · 4 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-twilio-nima-va-qanday-ishlatiladi.svg" alt="Twilio nima va qanday ishlatiladi: SMS va API" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#twilio-nima-uchun-kerak">Twilio nima uchun kerak</a></li><li><a href="#twilio-mahsulot-turlari">Twilio mahsulot turlari</a></li><li><a href="#sinov-akkaunti">Sinov akkaunti</a></li><li><a href="#twiliodan-ozbekistonga-sms-qancha-turadi">Twilio’dan O‘zbekistonga SMS qancha turadi</a></li><li><a href="#ozbekiston-uchun-talablar">O‘zbekiston uchun talablar</a></li><li><a href="#level-marketing-tajribasi-xabar-javob-ornini-bosmaydi">Level Marketing tajribasi: xabar javob o‘rnini bosmaydi</a></li><li><a href="#qanday-ulanadi">Qanday ulanadi</a></li><li><a href="#xarajatni-kamaytirish">Xarajatni kamaytirish</a></li><li><a href="#muqobillar">Muqobillar</a></li><li><a href="#xabar-shablonlari">Xabar shablonlari</a></li><li><a href="#segment-xarajatini-hisoblash">Segment xarajatini hisoblash</a></li><li><a href="#xatolarni-kuzatish">Xatolarni kuzatish</a></li><li><a href="#toshkentdagi-klinika-uchun-misol-shartli">Toshkentdagi klinika uchun misol (shartli)</a></li><li><a href="#rozilik-va-malumot-bilan-ishlash-tartibi">Rozilik va ma’lumot bilan ishlash tartibi</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Twilio — bu dasturchilar uchun aloqa platformasi: bitta API orqali SMS, ovozli qo‘ng‘iroq, WhatsApp va email xabarlarini sayt, ilova yoki CRM’dan yuborish mumkin. U tayyor marketing kabineti emas, shuning uchun integratsiya qiladigan odam kerak.</p>
+<h2 id="twilio-nima-uchun-kerak">Twilio nima uchun kerak</h2>
+<p>Buyurtma tasdiqlanishi, tashrif eslatmasi, kirish kodi va mijoz bilan qo‘ng‘iroqni avtomatlashtirish uchun. Xalqaro auditoriyaga xabar yuborishda ko‘p davlat bitta API bilan qamraladi.</p>
+<h2 id="twilio-mahsulot-turlari">Twilio mahsulot turlari</h2>
+<div class="table"><table><thead><tr><th>Mahsulot</th><th>Vazifasi</th><th>Misol</th></tr></thead><tbody><tr><td>SMS / Messaging</td><td>matnli xabar</td><td>buyurtma holati</td></tr><tr><td>Voice</td><td>qo‘ng‘iroq</td><td>avtomatik eslatma</td></tr><tr><td>WhatsApp</td><td>messenjer orqali xabar</td><td>xalqaro mijoz</td></tr><tr><td>Email</td><td>pochta yuborish</td><td>chek va xat</td></tr></tbody></table></div>
+<h2 id="sinov-akkaunti">Sinov akkaunti</h2>
+<p><a href="https://www.twilio.com/docs/usage/tutorials/how-to-use-your-free-trial-account" target="_blank" rel="noopener">Twilio hujjatiga</a> ko‘ra, sinov kartasiz ochiladi va 30 kun amal qiladi; mahsulot bo‘yicha bepul birliklar beriladi — jumladan 100 SMS, 100 WhatsApp xabar, 3 000 email va 75 daqiqa ovoz. Sinovdagi cheklovlar va qo‘llanadigan davlatlarni hujjatdan tekshiring.</p>
+<h2 id="twiliodan-ozbekistonga-sms-qancha-turadi">Twilio’dan O‘zbekistonga SMS qancha turadi</h2>
+<p><a href="https://www.twilio.com/en-us/sms/pricing/uz" target="_blank" rel="noopener">Narx sahifasida</a> 2026-yil noyabr holatiga O‘zbekistonga chiquvchi SMS bir segment uchun 0,4571 dollar ko‘rsatilgan. Narx o‘zgarishi va operator to‘lovlari qo‘shilishi mumkin.</p>
+<p><strong>Segment qoidasi muhim.</strong> Lotin alifbosidagi standart kodlashda bir SMS 160 belgigacha, lekin o‘zbekcha «o‘», «g‘» harflaridagi ‘ belgisi standart jadvalga kirmaydi: bunda butun xabar Unicode bo‘lib, segment 70 belgiga tushadi. Kirill matnda ham shunday.</p>
+<p>Misol (shartli): 1 000 mijozga 2 segmentli xabar = 2 000 segment × 0,4571 = taxminan 914 dollar. Matnni qisqartirib yoki oddiy apostrof (') bilan yozib bitta segmentga sig‘dirsangiz, xarajat ikki barobar kamayadi.</p>
+<h2 id="ozbekiston-uchun-talablar">O‘zbekiston uchun talablar</h2>
+<p><a href="https://www.twilio.com/en-us/guidelines/uz/sms" target="_blank" rel="noopener">Twilio O‘zbekiston yo‘riqnomasida</a> yozilgan:</p>
+<ul><li>Ucell tarmog‘ida ro‘yxatdan o‘tgan sender ID shart, 2026-yil 3-avgustdan ro‘yxatsiz xabarlar bloklanadi;</li><li>ikki tomonlama SMS qo‘llanmaydi;</li><li>oldindan rozilik olish, kunduzi yuborish va rad etish imkonini berish tavsiya qilinadi.</li></ul>
+<p>Mahalliy tartib uchun yurist bilan tekshiring va <a href="/blog/mijozlar-bazasi-shaxsiy-malumotlar/">SMS marketing rozilik qoidalari</a> bilan tanishing.</p>
+<h2 id="level-marketing-tajribasi-xabar-javob-ornini-bosmaydi">Level Marketing tajribasi: xabar javob o‘rnini bosmaydi</h2>
+<p>Level Marketing — Toshkentdagi marketing agentligi; jamoamizda 25 dan ortiq mutaxassis bor va lidga 30 daqiqa ichida javob berishni o‘zimizga qoida qilganmiz. Avtomatik SMS arizani qabul qilganingizni bildiradi, ammo sotuv odamning javobida hal bo‘ladi.</p>
+<p>Maslahatimiz: reklamadan kelgan lidga bitta qisqa tasdiq yuboring va menejerga vazifa oching. CRM’imizda qo‘ng‘iroqsiz qolgan lidlarni eslatadigan sun’iy intellekt yordamchisi bor — xuddi shu mantiqni har qanday tizimda tashkil etish mumkin. Kabinetlarimiz bo‘yicha klinikalarda o‘rtacha lid 0,49 dollar; arzon lid ham javobsiz qolsa, behuda. Ariza va eslatma yo‘lini tekshirish uchun <a href="/ariza/">bepul auditga yoziling</a>. Bir oydan keyin yuborilgan xabarlar sonini javob bergan mijozlar soni bilan solishtirib, matn va vaqtni tuzating. Natijani oyda bir marta ko‘rib chiqing.</p>
+<h2 id="qanday-ulanadi">Qanday ulanadi</h2>
+<ol><li>Akkaunt ochib, telefon va emailni tasdiqlang.</li><li>Konsolda kalitlarni oling va ularni serverda saqlang.</li><li>Test raqamiga xabar yuboring.</li><li>Sender ID ro‘yxatdan o‘tkazing.</li><li>Rozilik oling va rad etish yo‘lini (havola yoki telefon raqami) qo‘shing: ikki tomonlama SMS qo‘llanmagani uchun STOP javobi kelmaydi.</li><li>Yetkazilish holatini (delivered/failed) kuzating.</li></ol>
+<p>Kodga oid tushuncha uchun <a href="/blog/api-nima/">API nima</a> maqolasini o‘qing.</p>
+<h2 id="xarajatni-kamaytirish">Xarajatni kamaytirish</h2>
+<ul><li>Faqat zarur xabarni yuboring.</li><li>Matnni bir segmentga sig‘diring.</li><li>Havolani qisqartiring.</li><li>Takroriy yuborishni bloklang.</li><li>Arzonroq kanal bo‘lsa (Telegram bot) uni taklif qiling.</li></ul>
+<h2 id="muqobillar">Muqobillar</h2>
+<p>Faqat O‘zbekiston ichida SMS yuborsangiz, mahalliy SMS provayderlari tarifi va sender ID tartibini solishtiring — ko‘pincha qulayroq bo‘ladi. Mijozlar Telegram’da bo‘lsa, bot orqali eslatma bepulroq variant. Xalqaro qamrov kerak bo‘lsa, Twilio kabi platforma o‘rinli.</p>
+<h2 id="xabar-shablonlari">Xabar shablonlari</h2>
+<p>Qisqa va aniq matn xarajat va shikoyatni kamaytiradi:</p>
+<blockquote><p><strong>Buyurtma:</strong> [Do‘kon]: №123 buyurtma qabul qilindi. Summa 250 000 so‘m. <strong>Eslatma:</strong> [Klinika]: ertaga 10:00 da qabul. Bekor qilish: [raqam]. <strong>Tasdiq:</strong> Arizangiz qabul qilindi. 30 daqiqada qo‘ng‘iroq qilamiz.</p></blockquote>
+<p>Matnni yuborishdan oldin belgilar sonini sanang: ‘ belgisi, emoji yoki kirill harfi bo‘lsa, segment 70 belgiga tushadi.</p>
+<h2 id="segment-xarajatini-hisoblash">Segment xarajatini hisoblash</h2>
+<div class="table"><table><thead><tr><th>Matn uzunligi</th><th>Kodlash</th><th>Segmentlar</th></tr></thead><tbody><tr><td>140 belgi</td><td>standart lotin</td><td>1</td></tr><tr><td>140 belgi</td><td>Unicode (‘ yoki kirill)</td><td>3</td></tr><tr><td>200 belgi</td><td>standart lotin</td><td>2</td></tr></tbody></table></div>
+<p>Ulangan uzun xabarda har qismning bir qismi xizmat ma’lumotiga ketadi (standartda 153, Unicode’da 67 belgi), shuning uchun chegara atrofida yozmang. 1 000 qabul qiluvchi va 3 segment — taxminan 1 371 dollar, 1 segment — 457 dollar.</p>
+<h2 id="xatolarni-kuzatish">Xatolarni kuzatish</h2>
+<p>Yuborilmagan xabarlarni konsoldagi statuslardan ko‘ring: noto‘g‘ri raqam, operator filtri yoki sender ID ro‘yxati sababli rad etilishi mumkin. Hech qachon muhim xabarni bitta kanalga bog‘lab qo‘ymang: yetmasa, menejer qo‘ng‘iroq qilishi kerak. Kalitlar kodga tushib qolsa, darhol yangisini yarating.</p>
+<h2 id="toshkentdagi-klinika-uchun-misol-shartli">Toshkentdagi klinika uchun misol (shartli)</h2>
+<p>Klinikada kuniga 40 ta yozilish bo‘ladi va bemorlarning bir qismi kelmay qoladi. Tizim qabuldan bir kun oldin eslatma yuboradi: matn 1 segmentga sig‘sa, oyiga 1 000 xabar taxminan 457 dollar turadi. Shu pulni bot orqali eslatma, qo‘ng‘iroq qiluvchi administrator vaqti yoki mahalliy SMS tarifi bilan solishtiring. Kelmay qolishlar soni kamayganini o‘z jurnalingizdan o‘lchang va faqat shunda kanalni kengaytiring.</p>
+<h2 id="rozilik-va-malumot-bilan-ishlash-tartibi">Rozilik va ma’lumot bilan ishlash tartibi</h2>
+<p>Telefon raqamini qanday olganingizni yozib boring: forma belgisi, sana, matn. Reklama xabarlarini xizmat xabarlaridan ajrating va faqat rozilik berganlarga yuboring. Har reklama xabarida to‘xtatish usulini ko‘rsating. «To‘xtatish» deganlarni bazadan darhol belgilang. Xabar tanasiga tibbiy tashxis, karta raqami yoki parol yozmang.</p>
+<p>Shablonlarni yilda bir necha marta qayta ko‘rib chiqing.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="twilio-bepulmi">Twilio bepulmi?</h3>
+<p>30 kunlik sinovdan keyin foydalanganingizga qarab to‘laysiz.</p>
+<h3 id="dasturchi-kerakmi">Dasturchi kerakmi?</h3>
+<p>API bilan ishlash uchun ha; oddiy test konsoldan qilinadi.</p>
+<h3 id="ozbekistonga-sms-boradimi">O‘zbekistonga SMS boradimi?</h3>
+<p>Narx va yo‘riqnoma sahifalari bor, ammo Ucell uchun sender ID ro‘yxati shart.</p>
+<h3 id="whatsappni-ham-ulasa-boladimi">WhatsApp’ni ham ulasa bo‘ladimi?</h3>
+<p>Ha, lekin Meta qoidalari va shablon tasdig‘i talab qilinadi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Twilio xalqaro xabarlar va moslashuvchan integratsiya uchun kuchli, lekin O‘zbekistonga SMS qimmat tushishi mumkin — avval hisoblang va mahalliy variantni solishtiring. Arizalar javobsiz qolsa, <a href="/ariza/">bepul audit</a> yordam beradi.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/api-nima/">API nima: oddiy misollar bilan biznes uchun tushuntirish</a></li><li><a href="/blog/mijozlar-bazasi-shaxsiy-malumotlar/">Mijozlar bazasi va shaxsga doir ma’lumotlar: tadbirkor uchun</a></li><li><a href="/blog/power-automate-nima-va-qanday-ishlatiladi/">Power Automate nima va qanday ishlatiladi: flow yaratish</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/zapier-yoki-make-farqi/">
+  <span class="thumb"><img src="/covers/uz-zapier-yoki-make-farqi.svg" alt="Zapier yoki Make farqi: avtomatlashtirish tanlovi" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Zapier yoki Make farqi: avtomatlashtirish tanlovi</h3>
+  <p>Zapier yoki Make farqi: hisoblash birligi, tariflar, qulaylik va murakkab ssenariylar. Lidlar oqimi bo‘yicha so‘mda hisob va tanlov qoidasi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/multicard-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-multicard-nima-va-qanday-ishlatiladi.svg" alt="Multicard nima va qanday ishlatiladi: to‘lov shlyuzi" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Multicard nima va qanday ishlatiladi: to‘lov shlyuzi</h3>
+  <p>Multicard nima va qanday ishlatiladi: to‘lov shlyuzi imkoniyatlari, invoys havolasi, kartani bog‘lash, sinov muhiti va ulanish rejasi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/webhook-nima/">
+  <span class="thumb"><img src="/covers/uz-webhook-nima.svg" alt="Webhook nima: oddiy tushuntirish, misol va sozlash" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 25 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Webhook nima: oddiy tushuntirish, misol va sozlash</h3>
+  <p>Webhook nima, API so‘rovidan nimasi farq qiladi va lidni CRM hamda Telegram’ga darhol yetkazish uchun uni qanday sozlash mumkin — misol va jadval bilan.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>

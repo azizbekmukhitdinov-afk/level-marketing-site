@@ -58,7 +58,7 @@ Move receipt data into a sheet: date, receipt number, item. Then count the recei
 
 We are a marketing agency in Tashkent, and more than 600 000 dollars of budget has gone through our Meta ad accounts. Social networks are recommendation systems themselves: the algorithm picks who sees an ad, while the business supplies clear signals and good material.
 
-In our accounts, electronics and tool stores average 0.39 dollars per lead, and with instalments it drops to 0.16–0.47. A matching offer matters: product, price and payment terms together help the algorithm find the right people. Our advice: test two or three offers in ads first. [Request a free audit](/en/request/).
+In our accounts, electronics and tool stores average 0.39 dollars per lead, and with instalments it is 0.16–0.47. A matching offer matters: product, price and payment terms together help the algorithm find the right people. Our advice: test two or three offers in ads first. [Request a free audit](/en/request/).
 
 Do not stop at the offer itself: how a cashier or bot words it also affects results.
 

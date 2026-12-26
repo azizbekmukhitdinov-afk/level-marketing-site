@@ -52,7 +52,7 @@ Example: a case bought at 20,000 and sold at 45,000 leaves 25,000, a 56% margin 
 
 ## From Level Marketing's experience: lead cost in electronics
 
-Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than 50 projects. For electronics and tool shops, with over 5 projects, the average Meta lead-form lead across our ad accounts costs $0.39, and with installment offers it fell to $0.16–0.47. For accessories the price must be tested separately: this is not a promise of results.
+Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than 50 projects. For electronics and tool shops, with over 5 projects, the average Meta lead-form lead across our ad accounts costs $0.39, and with installment offers it was $0.16–0.47. For accessories the price must be tested separately: this is not a promise of results.
 
 Practical advice: name the model and price in the ad, and if you deliver to the regions, test a country-wide audience, which is cheaper than Tashkent in many niches. Look at the [iComfort case](/en/blog/case-icomfort/) and book a [free audit](/en/request/).
 

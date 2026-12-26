@@ -98,7 +98,7 @@ For a small city this matters: there is no spare audience for mistakes, and ever
 
 Level Marketing is a marketing agency in Tashkent, three years old, and has managed over $600,000 of ad budgets. We do not break our figures down by city, and the numbers below are averages for the regions, not for the city itself.
 
-Across our ad accounts (Meta lead-form ads, all periods to November 2026), the average lead cost in electronics and tool stores is about $0.39, and with instalments it dropped to $0.16–0.47. In medicine there is almost no gap between Tashkent and the regions, but by service the spread runs from $0.15 to $3. In real estate it is $1.29 for the whole country and $2.75 in the regions.
+Across our ad accounts (Meta lead-form ads, all periods to November 2026), the average lead cost in electronics and tool stores is about $0.39, and with instalments it was $0.16–0.47. In medicine there is almost no gap between Tashkent and the regions, but by service the spread runs from $0.15 to $3. In real estate it is $1.29 for the whole country and $2.75 in the regions.
 
 | Niche | Our average lead cost |
 |---|---|

@@ -82,7 +82,7 @@ Two caveats. First, a photographer's price includes retouching and a studio, whi
 
 Level Marketing is a marketing agency in Tashkent: 3 years in the market, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets across Meta accounts. Our portfolio includes 5+ projects for electronics and tools stores.
 
-Across our ad accounts (lead-form ads, periods up to November 2026) the average cost per lead for electronics and tools stores is about $0.39. When an instalment offer is included it falls to $0.16–0.47. These are ad numbers, not sales. The takeaway for you: photo quality affects ad cost, but the offer itself (instalments, price) works harder than the picture, so test the offer first and polish the photo afterwards.
+Across our ad accounts (lead-form ads, periods up to November 2026) the average cost per lead for electronics and tools stores is about $0.39. When an instalment offer is included it is $0.16–0.47. These are ad numbers, not sales. The takeaway for you: photo quality affects ad cost, but the offer itself (instalments, price) works harder than the picture, so test the offer first and polish the photo afterwards.
 
 | Niche | Average cost per lead across our ad accounts |
 |---|---|

@@ -45,7 +45,7 @@ Platforma har bir sotuvdan kamroq qoldirishi mumkin, lekin buyurtma soni ko‘p 
 
 ## Level Marketing tajribasi: faqat platformaga tayanmaslik
 
-Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida o‘rtacha lid narxi $0,39, muddatli to‘lov bilan $0,16–0,47 gacha tushadi. Bu sotuv emas, ariza narxi.
+Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida o‘rtacha lid narxi $0,39, muddatli to‘lov bilan $0,16–0,47 oralig‘ida bo‘ladi. Bu sotuv emas, ariza narxi.
 
 Platformada savdo qilayotganlarga maslahatimiz: platforma ichidagi e’lon bilan bir qatorda o‘z ariza kanalingizni ham sinab ko‘ring. Mijoz raqami o‘zingizda qolsa, qayta sotuv osonlashadi. Ikkala kanalda bitta mahsulotni bir oy yuritib, qoladigan foydani yonma-yon solishtiring. Murojaat kelsa, unga tez javob bering: biz 30 daqiqani mo‘ljal qilamiz. Qaysi kanaldan kim yozgani va nima sotib olgani bitta jadvalda tursin, aks holda bir oydan keyin solishtirish mumkin bo‘lmaydi. Shunda reklama puli qaysi tomonga ko‘proq ajratilishi kerakligi taxminga emas, raqamga tayanadi. Elektronika do‘koni misoli [iComfort keysi](/blog/keys-icomfort/)da.
 

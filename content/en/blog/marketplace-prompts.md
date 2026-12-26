@@ -167,7 +167,7 @@ What our numbers give a marketplace seller: knowing what a customer costs in you
 | Real estate and construction | ≈ $2.02 |
 | B2B and production | ≈ $1.89 |
 
-These are ad numbers, not sales. In electronics stores, with installments offered, the lead cost went down to $0.16–0.47. The takeaway: a seller who counted what remains after marketplace commission and logistics can compare it with the customer price in their own channel and decide which product to push where. How to count: [Marketplace unit economics: fees, logistics and profit per unit](/en/blog/marketplace-unit-economics/).
+These are ad numbers, not sales. In electronics stores, with installments offered, the lead cost was $0.16–0.47. The takeaway: a seller who counted what remains after marketplace commission and logistics can compare it with the customer price in their own channel and decide which product to push where. How to count: [Marketplace unit economics: fees, logistics and profit per unit](/en/blog/marketplace-unit-economics/).
 
 For how we built ads and sales around an electronics store see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). We will review your marketplace listing and ads in your own channel in a free audit: [leave a request](/en/request/).
 

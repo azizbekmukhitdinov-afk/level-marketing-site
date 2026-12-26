@@ -69,7 +69,7 @@ Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ spec
 | B2B and production, average lead cost | $2.18 | $1.33 |
 | Electronics and tool stores (overall average) | — | $0.39 |
 
-In B2B our regional leads came out cheaper than Tashkent ones, but that is an overall regional average, not a separate figure for the city of Kokand. Two rules follow. First: in B2B a call button often beats a form. Second: an instalment offer pushed lead cost in equipment stores down to $0.16–0.47.
+In B2B our regional leads came out cheaper than Tashkent ones, but that is an overall regional average, not a separate figure for the city of Kokand. Two rules follow. First: in B2B a call button often beats a form. Second: an instalment offer pushed lead cost in equipment stores to the $0.16–0.47 range.
 
 We have a public case of a power-tool wholesaler moving online: [TEH case: a power tools wholesaler goes online](/en/blog/case-teh-power-tools/). We have also worked with 10+ food projects and 20+ home-goods and furniture projects, but we do not quote their numbers here. With a new client we first write down point A (current sales, customer flow) and then compare plan and actual once a month. For a wholesaler this means: before advertising, write down "new partners per month", or you will not know whether there is growth. For a free review of your ad account, [leave a request](/en/request/).
 

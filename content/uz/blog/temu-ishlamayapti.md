@@ -57,7 +57,7 @@ Blokdan oldin buyurtma bergan yoki boshqa davlatda to‘lov qilgan bo‘lsangiz:
 
 Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi. Do‘kon egalariga maslahatimiz: platforma bloklangan bo‘lsa ham, mijoz uning narxini eslab keladi. Javobni oldindan tayyorlang: bor tovar, kafolat, almashtirish, yetkazib berish muddati.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob do‘konlarida bitta lid-forma arizasi $0,39 atrofida (reklama raqami, sotuv emas). Arzon ariza olish oson bo‘lishi mumkin, lekin unga 30 daqiqa ichida javob bermasangiz, mijoz boshqa joyga yozadi. Reklama matnida kafolat, muddat va bo‘lib to‘lash shartini aniq yozing: elektronika do‘konlarida bo‘lib to‘lash taklifi bilan bitta ariza narxi $0,16–0,47 gacha tushgan. Sotuvchiga «u yerda arzon» degan gapga tayyor javob yozib bering va narx bilan bahslashmasdan, mijozga nima olishini sanab berishni o‘rgating. Taklifingizni tekshirish uchun [bepul auditga yoziling](/ariza/).
+Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob do‘konlarida bitta lid-forma arizasi $0,39 atrofida (reklama raqami, sotuv emas). Arzon ariza olish oson bo‘lishi mumkin, lekin unga 30 daqiqa ichida javob bermasangiz, mijoz boshqa joyga yozadi. Reklama matnida kafolat, muddat va bo‘lib to‘lash shartini aniq yozing: elektronika do‘konlarida bo‘lib to‘lash taklifi bilan bitta ariza narxi $0,16–0,47 oralig‘ida bo‘lgan. Sotuvchiga «u yerda arzon» degan gapga tayyor javob yozib bering va narx bilan bahslashmasdan, mijozga nima olishini sanab berishni o‘rgating. Taklifingizni tekshirish uchun [bepul auditga yoziling](/ariza/).
 
 ## Bankka yoki yordamga yozish uchun qisqa namuna
 

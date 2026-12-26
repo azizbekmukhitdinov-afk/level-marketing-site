@@ -114,7 +114,7 @@ These are ad numbers, not sales. The takeaway for OLX: in an expensive niche (fu
 
 Second, a free first step (a trial lesson, a free measurement) makes enquiries several times cheaper. Add "free measurement" or "trial class" to the listing and the number of calls grows.
 
-Third, in niches such as electronics, instalments brought the lead cost down to $0.16–0.47. If you offer instalments, say so in the ad.
+Third, in niches such as electronics, instalments brought the lead cost to the $0.16–0.47 range. If you offer instalments, say so in the ad.
 
 For an open case from an electronics store see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Want a free audit of your listings and overall marketing? Leave a request: [/en/request/](/en/request/).
 

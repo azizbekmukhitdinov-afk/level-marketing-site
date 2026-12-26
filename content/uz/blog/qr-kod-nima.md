@@ -64,7 +64,7 @@ Banner 600 000 so‘mga tushib, 3 ta ariza bersa, bitta ariza 200 000 so‘m. Ka
 
 Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Maslahatimiz: kod yoki reklamani faqat eshik deb qarang, natija undan keyingi qadamda hal bo‘ladi. Shu sabab arizaga 30 daqiqa ichida javob berishni ish qoidamiz deb hisoblaymiz.
 
-Elektronika va asbob do‘konlari bo‘yicha reklama kabinetlarimizda lead-forma arizasining o‘rtacha narxi $0.39 atrofida bo‘lgan, muddatli to‘lov taklif qilinganda esa $0.16–0.47 oralig‘iga tushgan. Bu onlayn reklama raqamlari, QR kodniki emas, ammo undan olinadigan qoida o‘xshash: taklif aniq va foydali bo‘lsa, odam harakat qiladi. Shuning uchun kod yoniga «bizni kuzating» emas, «bo‘lib to‘lash shartlarini ko‘ring» kabi konkret foyda yozishni maslahat beramiz.
+Elektronika va asbob do‘konlari bo‘yicha reklama kabinetlarimizda lead-forma arizasining o‘rtacha narxi $0.39 atrofida bo‘lgan, muddatli to‘lov taklif qilinganda esa $0.16–0.47 oralig‘ida bo‘lgan. Bu onlayn reklama raqamlari, QR kodniki emas, ammo undan olinadigan qoida o‘xshash: taklif aniq va foydali bo‘lsa, odam harakat qiladi. Shuning uchun kod yoniga «bizni kuzating» emas, «bo‘lib to‘lash shartlarini ko‘ring» kabi konkret foyda yozishni maslahat beramiz.
 
 Oflayn va onlayn kanallaringiz qaysi joyda mijoz yo‘qotayotganini birga ko‘rib chiqish uchun [bepul auditga yozilishingiz](/ariza/) mumkin.
 

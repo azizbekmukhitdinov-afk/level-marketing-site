@@ -112,7 +112,7 @@ Level Marketing is a marketing agency in Tashkent, three years old: more than 50
 | Furniture and interior | $4.39 |
 | B2B and production | $1.89 |
 
-A furniture lead costs roughly 11 times an electronics lead, which is why filtering by form matters so much in the furniture prompts (18–20). In electronics, instalments brought lead cost down to $0.16–0.47: that is where prompt 22 comes from. In Tashkent alone a furniture lead is about $2, in the regions about $0.4. We have worked on more than five clothing, kids' goods and jewellery projects, but we do not quote a reliable average for that category.
+A furniture lead costs roughly 11 times an electronics lead, which is why filtering by form matters so much in the furniture prompts (18–20). In electronics, instalments brought lead cost to the $0.16–0.47 range: that is where prompt 22 comes from. In Tashkent alone a furniture lead is about $2, in the regions about $0.4. We have worked on more than five clothing, kids' goods and jewellery projects, but we do not quote a reliable average for that category.
 
 We studied about 3,000 of our own ad videos, transcribing them and comparing hook rate, hold rate and lead cost; our rules on hooks and video length come from that. A prompt gives you 10 versions of one script; the test decides which one sells. We produce Reels in 48 hours and reply to a lead within 30 minutes. Our electronics work: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
 

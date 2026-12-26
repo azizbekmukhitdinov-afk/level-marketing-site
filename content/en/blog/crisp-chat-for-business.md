@@ -89,7 +89,7 @@ That turns a chat from plain correspondence into a **lead source**. What a lead 
 
 Across our ad accounts (more than 25 education projects), an average Meta lead-form lead costs $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually see $2–4. A free first step, such as a trial lesson or a master class, makes leads several times cheaper. For your chat the lesson is: make the first question in the window a free first step too, "Shall we book you a trial lesson?", before you ask for a phone number.
 
-In electronics and tools stores (more than 5 projects) an average lead costs $0.39, and with instalments it drops to $0.16–0.47. When leads are cheap, reply speed decides: our rule is to answer a lead within 30 minutes, and in chat the wait is measured in minutes.
+In electronics and tools stores (more than 5 projects) an average lead costs $0.39, and with instalments it is $0.16–0.47. When leads are cheap, reply speed decides: our rule is to answer a lead within 30 minutes, and in chat the wait is measured in minutes.
 
 | Niche | Average cost per lead (ad number, not sales) |
 |---|---|

@@ -74,7 +74,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma reklamala
 | Mebel va interyer | $4,39 |
 | Ta’lim | $1,59 |
 
-Elektronika do‘konlarida installment bo‘lsa, lid narxi $0,16–0,47 gacha tushganini ko‘rganmiz. Shu sohadagi ochiq tajriba: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz uchun video va reklama rejasini ko‘rsatish uchun [bepul audit uchun ariza qoldiring](/ariza/).
+Elektronika do‘konlarida installment bo‘lsa, lid narxi $0,16–0,47 oralig‘ida bo‘lganini ko‘rganmiz. Shu sohadagi ochiq tajriba: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz uchun video va reklama rejasini ko‘rsatish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Higgsfield bilan do‘kon uchun 3 ta ish va prompt
 

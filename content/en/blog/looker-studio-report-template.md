@@ -11,6 +11,8 @@ rubric: target
 
 Many business owners open three files once a month: a screenshot from the ad account, a CRM export and a manager's spreadsheet. The numbers never match, and nobody has time to reconcile them. Looker Studio is Google's free tool that pulls those sources into one report behind one link and keeps it updated. This article covers which data sources to connect, how to lay out the pages, how to blend ad data with CRM data, and how to share the report safely.
 
+**The name has changed:** since April 2026 Google calls this tool [Data Studio](https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio) again. Below we keep the familiar name, Looker Studio.
+
 ## What Looker Studio does and does not do
 
 Looker Studio does not store or calculate your data. It turns data that lives somewhere else into charts and tables. If the source field in your CRM is empty, or ad spend never made it into the sheet, even the prettiest report will lead to the wrong conclusion. So the work starts with clean data, not with the report.

@@ -85,7 +85,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (bu reklama raqaml
 | B2B va ishlab chiqarish | $1,89 |
 | Mebel va interyer | $4,39 |
 
-Bundan amaliy qoida kelib chiqadi: arzon va tushunarli tovar (elektronika, asboblar) uchun lid arzon, murakkab va qimmat yo‘nalish uchun qimmat. Partiyaga pul tikishdan oldin reklamada 20–30 ta so‘rovni sinab ko‘ring: qancha odam so‘rasa, shuncha dona buyurtma berasiz. Muddatli to‘lov berilsa, elektronikada lid narxi $0,16–0,47 gacha tushganini ham ko‘rganmiz.
+Bundan amaliy qoida kelib chiqadi: arzon va tushunarli tovar (elektronika, asboblar) uchun lid arzon, murakkab va qimmat yo‘nalish uchun qimmat. Partiyaga pul tikishdan oldin reklamada 20–30 ta so‘rovni sinab ko‘ring: qancha odam so‘rasa, shuncha dona buyurtma berasiz. Muddatli to‘lov berilsa, elektronikada lid narxi $0,16–0,47 oralig‘ida bo‘lganini ham ko‘rganmiz.
 
 B2B yo‘nalishdagi ochiq misol: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Tovaringizni onlayn sotish rejasini birga ko‘rib chiqish uchun [bepul audit uchun ariza qoldiring](/ariza/): lid kelganda 30 daqiqa ichida javob berish tizimini ham tuzamiz.
 

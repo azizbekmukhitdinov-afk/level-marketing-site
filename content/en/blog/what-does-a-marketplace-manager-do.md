@@ -55,7 +55,7 @@ When returns are high, look at the listing first: the size chart, colour or cont
 
 ## From Level Marketing's experience: a cheap lead is not profit
 
-Level Marketing has worked in Tashkent for three years with more than 25 specialists. Across our ad accounts, the average lead cost for electronics and tool stores is about $0.39, and with instalment offers it fell to $0.16–0.47. Those are Meta lead-form ads, not marketplace ads and not sales, so a low figure must not be read as profit.
+Level Marketing has worked in Tashkent for three years with more than 25 specialists. Across our ad accounts, the average lead cost for electronics and tool stores is about $0.39, and with instalment offers it was $0.16–0.47. Those are Meta lead-form ads, not marketplace ads and not sales, so a low figure must not be read as profit.
 
 Our advice is to tag buyers from outside advertising with a separate link or promo code and calculate real profit per channel. If you add video, we produce Reels in 48 hours. To review your shop advertising, request a [free audit](/en/request/). Keep ad spend in a separate column per product, because one strong seller can hide another that loses money.
 

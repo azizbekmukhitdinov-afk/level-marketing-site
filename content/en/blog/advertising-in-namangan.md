@@ -54,7 +54,7 @@ More: [Creative fatigue: when ads burn out and how to replace them](/en/blog/cre
 Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $600,000 of budgets in Meta accounts. We do not break our figures down by city. The numbers below are averages across our own ad accounts (Meta lead-form ads, up to November 2026) and a general figure for the regions, not for Namangan.
 
 - **Education** (25+ projects): average cost per lead $1.59; Tashkent $1.27, regions $2.13. Language schools usually $2–4. A free first step (a trial lesson, a master class) makes leads several times cheaper.
-- **Electronics and tool stores:** about $0.39 on average; with instalments it drops to $0.16–0.47.
+- **Electronics and tool stores:** about $0.39 on average; with instalments it is $0.16–0.47.
 - **B2B and production:** Tashkent $2.18, regions $1.33. In B2B a call button often works better than a form.
 
 The takeaway: to lower the cost per lead, a learning centre in Namangan should first make the first step free, then test creatives. Every month we present the client's report in person at their office, and our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. Specialists' bonuses depend on the client renewing. A full example of our work: [Express School driving school case: from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/). For a free audit of your city, [leave a request](/en/request/). Our rules for ad videos came from analysing about 3,000 of our own videos.

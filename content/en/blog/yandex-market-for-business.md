@@ -98,7 +98,7 @@ This list is not an official requirement but a working order: official requireme
 
 Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 in ad budgets. We also work with electronics and tool stores, and that experience helps a seller entering a marketplace.
 
-Across our ad accounts (Meta, lead-form ads; these are ad numbers, not sales) the average lead cost for electronics and tool stores is about $0.39. When the offer includes instalments, lead cost falls to $0.16–0.47. For tool stores in Tashkent a lead costs $0.68, country-wide $0.45. Rules for a seller:
+Across our ad accounts (Meta, lead-form ads; these are ad numbers, not sales) the average lead cost for electronics and tool stores is about $0.39. When the offer includes instalments, lead cost is $0.16–0.47. For tool stores in Tashkent a lead costs $0.68, country-wide $0.45. Rules for a seller:
 
 | Decision | Rule |
 |---|---|

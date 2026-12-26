@@ -61,7 +61,7 @@ Parol uchun bank oddiy maslahatlar beradi: ketma-ket raqamlar, tug‘ilgan sana 
 
 Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi. Reklama orqali sotadigan kichik bizneslarga maslahatimiz: mijoz pulini xodimning shaxsiy kartasiga yig‘dirmang. Kirish paroli bitta odamda, telefon ham unda bo‘lsa, u kasal bo‘lsa yoki ketsa, to‘lovlarni ko‘ra olmay qolasiz.
 
-Raqamlar tarafi ham bor. Meta kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha $0,39, muddatli to‘lov bilan $0,16–0,47 gacha tushadi. Bu reklama ko‘rsatkichi, sotuv emas. Lekin xulosa amaliy: to‘lov yo‘li mijozga tushunarli va tez bo‘lsa, reklama va to‘lov birga ishlaydi. To‘lovlarni biznesga ulash haqida [Click va Payme ulash](/blog/click-payme-ulash/) maqolasida.
+Raqamlar tarafi ham bor. Meta kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha $0,39, muddatli to‘lov bilan $0,16–0,47 oralig‘ida bo‘ladi. Bu reklama ko‘rsatkichi, sotuv emas. Lekin xulosa amaliy: to‘lov yo‘li mijozga tushunarli va tez bo‘lsa, reklama va to‘lov birga ishlaydi. To‘lovlarni biznesga ulash haqida [Click va Payme ulash](/blog/click-payme-ulash/) maqolasida.
 
 Reklamadan to‘lovgacha yo‘lingizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

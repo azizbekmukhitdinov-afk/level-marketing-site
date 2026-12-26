@@ -99,7 +99,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklama
 
 | Yo‘nalish | Lid narxi (o‘rtacha) | Eslatma |
 |---|---|---|
-| Elektronika va asboblar do‘konlari | $0,39 | bo‘lib to‘lash bilan $0,16–0,47 gacha tushadi |
+| Elektronika va asboblar do‘konlari | $0,39 | bo‘lib to‘lash bilan $0,16–0,47 oralig‘ida bo‘ladi |
 | Mebel va interyer | $4,39 | interyer dizayni eng qimmati |
 | B2B va ishlab chiqarish | $1,89 | chaqiruv tugmasi ko‘pincha formadan yaxshi ishlaydi |
 

@@ -167,7 +167,7 @@ Marketpleys sotuvchisi uchun bizning raqamlarimizdan foydali narsa: o‘z kanali
 | Ko‘chmas mulk va qurilish | ≈ 2,02 dollar |
 | B2B va ishlab chiqarish | ≈ 1,89 dollar |
 
-Bu reklama raqamlari, sotuv emas. Elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi 0,16–0,47 dollargacha tushgan. Xulosa: marketpleysda komissiya va logistikadan keyin foyda qancha qolishini hisoblagan sotuvchi, o‘z kanalidagi mijoz narxi bilan solishtirib, qaysi mahsulotga qayerda sarflashni hal qila oladi. Hisob usuli: [Marketpleys unit-ekonomikasi: komissiya, logistika va foyda](/blog/marketpleys-unit-ekonomikasi/).
+Bu reklama raqamlari, sotuv emas. Elektronika do‘konlarida bo‘lib to‘lash taklif qilinganda lid narxi 0,16–0,47 dollar oralig‘ida bo‘lgan. Xulosa: marketpleysda komissiya va logistikadan keyin foyda qancha qolishini hisoblagan sotuvchi, o‘z kanalidagi mijoz narxi bilan solishtirib, qaysi mahsulotga qayerda sarflashni hal qila oladi. Hisob usuli: [Marketpleys unit-ekonomikasi: komissiya, logistika va foyda](/blog/marketpleys-unit-ekonomikasi/).
 
 Yana bir qoida: Toshkent bo‘yicha auditoriya ko‘pchilik sohalarda butun respublikadan qimmatroq turadi (asbob do‘konida 0,68 dollarga qarshi 0,45). Shuning uchun viloyatlarga yetkazib berish imkoniyati bor mahsulotni marketpleysda ham, o‘z kanalingizda ham butun mamlakat bo‘yicha sinab ko‘ring. Elektronika do‘koni misolida reklama va sotuvni qanday qurganimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Marketpleys kartochkangiz va o‘z kanalingizdagi reklamani bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

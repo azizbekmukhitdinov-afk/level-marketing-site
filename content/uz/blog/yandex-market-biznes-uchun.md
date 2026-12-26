@@ -116,7 +116,7 @@ Komissiya 20 % emas, 25 % bo‘lsa, narx 195 000 ÷ 0,59 ≈ 330 500 so‘m bo�
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta, lid-forma reklamasi; bu reklama raqamlari, sotuv emas) elektronika va asbob do‘konlarida bitta lid taxminan 0,39 dollar turadi. Muddatli to‘lov taklifi bo‘lsa, lid narxi 0,16–0,47 dollargacha tushadi. Asbob do‘konlarida Toshkent uchun lid 0,68 dollar, butun mamlakat uchun 0,45 dollar.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta, lid-forma reklamasi; bu reklama raqamlari, sotuv emas) elektronika va asbob do‘konlarida bitta lid taxminan 0,39 dollar turadi. Muddatli to‘lov taklifi bo‘lsa, lid narxi 0,16–0,47 dollar oralig‘ida bo‘ladi. Asbob do‘konlarida Toshkent uchun lid 0,68 dollar, butun mamlakat uchun 0,45 dollar.
 
 Market Yandex Go’ning yopilishi bir narsani ko‘rsatadi: maydoncha qarori sizga bog‘liq emas. Shuning uchun maslahatimiz:
 

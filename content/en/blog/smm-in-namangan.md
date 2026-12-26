@@ -92,7 +92,7 @@ Meta lead-form numbers across our ad accounts (data up to November 2026):
 Practical conclusions:
 
 - In education a lead in the regions costs more than in Tashkent. If the first step is free (a trial lesson, a master class), lead cost falls several times over.
-- For a shop an instalment offer lowers lead cost: for electronics shops down to $0.16–0.47.
+- For a shop an instalment offer lowers lead cost: for electronics shops to the $0.16–0.47 range.
 - We derived our rules on video length and hooks by analysing about 3,000 of our own ad videos: we compared hook, hold rate and lead cost side by side.
 
 A close example in education: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). For shops: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For a free audit, [leave a request](/en/request/) and we will look at your account and suggest the first 14 days.

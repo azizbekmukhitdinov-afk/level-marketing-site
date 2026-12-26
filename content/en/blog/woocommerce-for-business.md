@@ -52,7 +52,7 @@ For courses, templates, PDFs and files WooCommerce has "virtual" and "downloadab
 
 ## From Level Marketing's experience: building the store is half the job, traffic is the other half
 
-An online store without advertising is an empty window. Level Marketing is a Tashkent agency: in 3 years a team of 25+ specialists has run 50+ projects and managed over $600,000 of Meta ad budgets. For electronics and tools stores the average cost per lead across our own ad accounts is $0.39 (Meta lead-form ads; these are ad numbers, not sales), and with installments connected it falls to $0.16–0.47. Furniture and interior average $4.39.
+An online store without advertising is an empty window. Level Marketing is a Tashkent agency: in 3 years a team of 25+ specialists has run 50+ projects and managed over $600,000 of Meta ad budgets. For electronics and tools stores the average cost per lead across our own ad accounts is $0.39 (Meta lead-form ads; these are ad numbers, not sales), and with installments connected it is $0.16–0.47. Furniture and interior average $4.39.
 
 What follows for a store owner:
 - Connecting installments to the cart can make a lead noticeably cheaper: when choosing a payment module also ask about paying in parts. More: [Installments for an online store](/en/blog/installments-for-online-store/).

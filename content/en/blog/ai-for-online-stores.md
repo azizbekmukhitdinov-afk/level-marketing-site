@@ -61,7 +61,7 @@ Search queries are the words people type into your store's own search box. If "t
 
 We are Level Marketing, an agency in Tashkent: three years in business, more than 50 projects and over $600,000 of ad budgets managed. Working with online stores, we have seen where AI helps and where it adds risk.
 
-Across our ad accounts, the average lead cost for electronics and tool stores is about $0.39, and with installments connected it falls to $0.16–0.47. These are ad numbers, not sales. The practitioner's takeaway: when leads are cheap, the biggest loss happens at the reply. That is why we ask clients to answer within 30 minutes and suggest putting AI exactly on the first reply.
+Across our ad accounts, the average lead cost for electronics and tool stores is about $0.39, and with installments connected it is $0.16–0.47. These are ad numbers, not sales. The practitioner's takeaway: when leads are cheap, the biggest loss happens at the reply. That is why we ask clients to answer within 30 minutes and suggest putting AI exactly on the first reply.
 
 | Niche | Average lead cost |
 |---|---|

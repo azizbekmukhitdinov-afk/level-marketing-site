@@ -39,7 +39,7 @@ With purchases of 8 million so‘m a day, a 35-day cycle needs about 280 million
 
 ## From Level Marketing's experience: count stock before chasing leads
 
-Level Marketing is a marketing agency in Tashkent; our founder Aziz Mukhitdinov has 6 years in marketing and the team counts 25+ specialists. Across our ad accounts, the average cost per lead-form lead for electronics and tool stores is about $0.39, and with instalment offers it has gone as low as $0.16–0.47. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent; our founder Aziz Mukhitdinov has 6 years in marketing and the team counts 25+ specialists. Across our ad accounts, the average cost per lead-form lead for electronics and tool stores is about $0.39, and with instalment offers it was $0.16–0.47. These are advertising figures, not sales.
 
 The lesson for an owner is that a stream of cheap enquiries puts pressure on working capital. You need goods on the shelf and sales staff with time, and with instalments the date your money returns depends on the contract. Before launching, list stock by item and the supplier's delivery time, then size the budget to match. Plan response speed as well: we reply to a lead within 30 minutes. If you want this worked through for your shop, [request a free audit](/en/request/).
 

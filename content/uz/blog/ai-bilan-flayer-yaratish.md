@@ -70,7 +70,7 @@ Odatda har tomondan 3 mm zaxira (bleed) qoldiriladi, ranglar CMYK’ga o‘tkazi
 
 Biz Toshkentdagi Level Marketing agentlikmiz: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ko‘p loyihada qatnashganmiz. Tajribamizning asosiy qismi bosma emas, onlayn reklama bo‘yicha, lekin ikkalasida ham varaqa yoki kreativ faqat birinchi qadam.
 
-Meta reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) ta’lim sohasida bitta lead $1,59 turadi va bepul sinov darsi kabi birinchi qadam uni bir necha baravar arzonlashtiradi. Elektronika va asbob do‘konlarida o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan $0,16–0,47 gacha tushadi. Bu flayer natijasi emas, onlayn reklama raqami. Undan olinadigan maslahat: varaqaga umumiy shior emas, qabul qilish oson bo‘lgan aniq birinchi qadamni yozing.
+Meta reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) ta’lim sohasida bitta lead $1,59 turadi va bepul sinov darsi kabi birinchi qadam uni bir necha baravar arzonlashtiradi. Elektronika va asbob do‘konlarida o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan $0,16–0,47 oralig‘ida bo‘ladi. Bu flayer natijasi emas, onlayn reklama raqami. Undan olinadigan maslahat: varaqaga umumiy shior emas, qabul qilish oson bo‘lgan aniq birinchi qadamni yozing.
 
 Ikkinchi maslahat — javob tezligi. Biz o‘zimiz arizaga 30 daqiqa ichida javob beramiz. QR orqali yozgan odam ertagacha kutsa, chop etishga ketgan pul zoye bo‘lishi mumkin. Flayer bilan birga onlayn oqimni ham yo‘lga qo‘ymoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

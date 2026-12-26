@@ -67,7 +67,7 @@ Xulosa: bepul yetkazib berish marjadan 30 % ni yeydi. Qoida: yetkazish narxi buy
 
 ## Level Marketing tajribasi: onlayn do‘kon va yetkazish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil faoliyat yuritadi, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend bizga ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi taxminan $0,39 (lid-forma reklamasi), bo‘lib-bo‘lib to‘lov bo‘lsa $0,16–0,47 gacha tushadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil faoliyat yuritadi, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend bizga ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi taxminan $0,39 (lid-forma reklamasi), bo‘lib-bo‘lib to‘lov bo‘lsa $0,16–0,47 oralig‘ida bo‘ladi.
 
 Bundan chiqadigan qoida: reklama lidni arzon beradi, lekin yetkazish va to‘lov shartlari aniq bo‘lmasa, buyurtma yo‘qoladi. Mijoz «necha pul, qachon keladi» deb so‘raganda javob 30 daqiqa ichida bo‘lishi kerak: shuning uchun yetkazish narxi va muddatini tayyor jadval sifatida saqlang. Ayniqsa viloyat mijozi uchun yetkazish narxi qarorni hal qiladi. Bizning kabinetlarda ko‘p sohalarda butun mamlakat auditoriyasi faqat Toshkentga nisbatan arzonroq lid beradi (asbob-uskuna do‘konida $0,45 va $0,68), shuning uchun yetkazish tizimi tayyor bo‘lsa, viloyatga ham reklama berish mantiqli.
 

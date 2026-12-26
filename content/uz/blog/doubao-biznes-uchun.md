@@ -84,7 +84,7 @@ Keyin shu yuanni kunning kursi bo‘yicha so‘mga o‘giring va bojxona hamda y
 
 Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan. Bizning fikrimizcha, Xitoydan tovar olib keladigan biznes uchun asosiy qiyinchilik odatda tarjima emas, **taklifni mijozga qanday yetkazish**.
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lid narxi taxminan $0,39, taqsitga to‘lov taklif qilinganda $0,16–0,47 gacha tushadi. Bu — reklama raqami, sotuv emas. Bundan amaliy qoida: import qilgan tovaringizni narx va muddat bilan emas, mijozga **birinchi qadam** bilan taklif qiling (narxni hisoblash, namuna, bepul maslahat).
+Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lid narxi taxminan $0,39, taqsitga to‘lov taklif qilinganda $0,16–0,47 oralig‘ida bo‘ladi. Bu — reklama raqami, sotuv emas. Bundan amaliy qoida: import qilgan tovaringizni narx va muddat bilan emas, mijozga **birinchi qadam** bilan taklif qiling (narxni hisoblash, namuna, bepul maslahat).
 
 | Soha | Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi |
 |---|---|

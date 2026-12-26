@@ -123,7 +123,7 @@ In our experience, the legal requirements come up most often in three niches. Th
 
 Three practical rules follow from this:
 
-- **Installments are a strong offer, so state them openly.** In electronics stores, with an installment offer the cost per lead in our accounts went down to $0.16–0.47. This is exactly the offer the new requirements target. Put the overpayment and the final price into the creative template from the start, not into a footnote.
+- **Installments are a strong offer, so state them openly.** In electronics stores, with an installment offer the cost per lead in our accounts was $0.16–0.47. This is exactly the offer the new requirements target. Put the overpayment and the final price into the creative template from the start, not into a footnote.
 - **If the price depends on the exchange rate, give it after the form.** In real estate the habit of putting a dollar figure on the banner is strong. The safe way is a price in soums, or "the manager will tell you the price" plus a lead form.
 - **Get the licence ready at the brief stage.** In a clinic ad the document may be requested (Article 12). If a copy is already in the folder, the launch is not delayed.
 

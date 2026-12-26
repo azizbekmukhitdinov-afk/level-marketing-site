@@ -72,7 +72,7 @@ Qoldiq formulasi: oldingi qoldiq + kirim − chiqim. Misolda 100 + 50 − 36 = 1
 
 ## Level Marketing tajribasi: reklama va qoldiq bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, bizga 30 dan ortiq brend ishonadi. Elektronika va asbob do‘konlari nishasida reklama kabinetlarimizda o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bo‘lsa 0,16–0,47 dollargacha tushadi. Mebel va interyerda esa 4,39 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, bizga 30 dan ortiq brend ishonadi. Elektronika va asbob do‘konlari nishasida reklama kabinetlarimizda o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bo‘lsa 0,16–0,47 dollar oralig‘ida bo‘ladi. Mebel va interyerda esa 4,39 dollar.
 
 Arzon arizalar ko‘p kelsa-yu, ombor qoldig‘i noto‘g‘ri bo‘lsa, menejer yo‘q tovarni va’da qiladi va mijoz ketadi. Shuning uchun maslahatimiz: aksiya boshlashdan oldin omborchi bilan qoldiqni tekshiring, reklamada tugagan modelni ko‘rsatmang va arizalarga 30 daqiqa ichida aniq mavjudlik bilan javob bering. Reklama va qoldiq aloqasini ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang. Haftalik qisqa solishtiruv ham foydali: qaysi tovarga ariza keldi va u omborda bormidi.
 

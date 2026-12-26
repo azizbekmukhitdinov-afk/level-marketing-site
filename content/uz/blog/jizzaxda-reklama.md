@@ -100,7 +100,7 @@ Bu ro‘yxat kichik shahar uchun muhim: xato qilish uchun auditoriya zaxirasi yo
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi va $600 000 dan ortiq reklama byudjetini boshqargan. Shaharlar kesimida alohida raqam ajratmaymiz, quyidagi raqamlar viloyatlar bo‘yicha o‘rtacha, shaharning o‘ziga tegishli emas.
 
-Reklama kabinetlarimiz bo‘yicha (Meta lid-forma reklamalari, 2026-yil noyabrigacha) elektronika va asbob-uskuna do‘konlarida o‘rtacha lid taxminan $0,39 bo‘lgan, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘iga tushgan. Tibbiyotda Toshkent va viloyat o‘rtasida deyarli farq yo‘q, lekin xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Ko‘chmas mulkda butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75.
+Reklama kabinetlarimiz bo‘yicha (Meta lid-forma reklamalari, 2026-yil noyabrigacha) elektronika va asbob-uskuna do‘konlarida o‘rtacha lid taxminan $0,39 bo‘lgan, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘ida bo‘lgan. Tibbiyotda Toshkent va viloyat o‘rtasida deyarli farq yo‘q, lekin xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Ko‘chmas mulkda butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75.
 
 | Yo‘nalish | Bizning o‘rtacha lid narxi |
 |---|---|

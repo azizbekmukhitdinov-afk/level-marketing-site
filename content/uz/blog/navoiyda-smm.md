@@ -66,7 +66,7 @@ Sanoat shahrida xaridor ikki xil bo‘ladi: oila (chakana) va korxona yoki ustax
 |---|---|---|
 | B2B va ishlab chiqarish | $2,18 | $1,33 |
 
-Bu «viloyatlar» bo‘yicha umumiy o‘rtacha, Navoiy shahri uchun emas. Ko‘chmas mulkda esa aksincha: butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Texnika va asbob do‘konlarida esa faqat Toshkentga qaratilgan reklama $0,68, butun mamlakatga qaratilgani $0,45 turgan. Bundan chiqadigan qoida: B2B’da viloyat auditoriyasi arzonroq lid beradi, ammo bunday xaridor formadan ko‘ra qo‘ng‘iroqni ma’qul ko‘radi, shuning uchun profilda «qo‘ng‘iroq» tugmasi bo‘lsin. Taqsimlab to‘lash bo‘lsa, texnika sohasida lid narxi $0,16–0,47 gacha tushganini ko‘rganmiz.
+Bu «viloyatlar» bo‘yicha umumiy o‘rtacha, Navoiy shahri uchun emas. Ko‘chmas mulkda esa aksincha: butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Texnika va asbob do‘konlarida esa faqat Toshkentga qaratilgan reklama $0,68, butun mamlakatga qaratilgani $0,45 turgan. Bundan chiqadigan qoida: B2B’da viloyat auditoriyasi arzonroq lid beradi, ammo bunday xaridor formadan ko‘ra qo‘ng‘iroqni ma’qul ko‘radi, shuning uchun profilda «qo‘ng‘iroq» tugmasi bo‘lsin. Taqsimlab to‘lash bo‘lsa, texnika sohasida lid narxi $0,16–0,47 oralig‘ida bo‘lganini ko‘rganmiz.
 
 Texnika do‘koni uchun kontent qanday ishlaganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasidan o‘qing. Umumiy tamoyil: Toshkent bilan cheklangan auditoriya ko‘pchilik sohada butun mamlakatdagidan qimmatroq, tibbiyot esa istisno.
 

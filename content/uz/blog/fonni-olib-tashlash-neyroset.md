@@ -91,7 +91,7 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 5
 Bu jadvaldan amaliy qoidalar:
 
 - **Lid arzon bo‘lsa, kartochkalar soni ko‘p bo‘ladi.** Elektronikada $0,39 o‘rtacha narx bilan ko‘p odam ko‘p tovarni ko‘radi, shuning uchun katalogda bir xil fon, bir xil kadr va bir xil soya kerak: partiya bir ko‘rinishda bo‘lsa, ishonch oshadi.
-- **Muddatli to‘lov taklifi bilan** elektronikada lid narxi $0,16–0,47 gacha tushgan. Rasmda narx yoki «rassrochka» yozuvini fonga emas, alohida elementga qo‘ying, aks holda fon almashtirilganda yozuv yo‘qoladi.
+- **Muddatli to‘lov taklifi bilan** elektronikada lid narxi $0,16–0,47 oralig‘ida bo‘lgan. Rasmda narx yoki «rassrochka» yozuvini fonga emas, alohida elementga qo‘ying, aks holda fon almashtirilganda yozuv yo‘qoladi.
 - **Mebel va interyer qimmat nisha** ($4,39 — interyer dizayni eng qimmati). Bunday nishada har bir klik qimmat, shuning uchun noto‘g‘ri kesilgan yoki xira rasm uchun ketadigan reklama pulini oldindan hisoblab qo‘ying: rasmni 200 % da tekshirish bir necha daqiqa oladi, xira rasm esa butun kampaniyani sekinlashtiradi.
 
 Elektronika do‘koni misoli sifatida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasini ko‘ring. Katalog rasmlari va reklamangiz birga ishlayaptimi, [bepul auditga ariza qoldirib](/ariza/) zaif joylarni birga ko‘rib chiqamiz.

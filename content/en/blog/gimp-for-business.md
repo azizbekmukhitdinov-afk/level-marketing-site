@@ -99,7 +99,7 @@ Check fonts too: Uzbek Latin letters (o‘, g‘) and Cyrillic are not in every 
 
 Level Marketing is a marketing agency in Tashkent, 3 years old, trusted by 30+ brands, with 25+ specialists and more than $600,000 of ad budgets managed. A banner does not sell by itself: it is supported by an offer, a clear goal and a fast reply to the customer.
 
-Averages across our ad accounts (lead-form ads, through November 2026): in electronics and tool stores a lead costs $0.39 on average (about $12,000 of spend, ≈ 30,000 leads). When the offer includes instalments, the lead cost falls to $0.16–0.47. These are ad numbers, not sales. The conclusion: put a concrete offer on the banner rather than clever design, for example payment terms or a free first step.
+Averages across our ad accounts (lead-form ads, through November 2026): in electronics and tool stores a lead costs $0.39 on average (about $12,000 of spend, ≈ 30,000 leads). When the offer includes instalments, the lead cost is $0.16–0.47. These are ad numbers, not sales. The conclusion: put a concrete offer on the banner rather than clever design, for example payment terms or a free first step.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that. For a banner the idea is the same: first one word or number that catches the eye, then the offer.
 

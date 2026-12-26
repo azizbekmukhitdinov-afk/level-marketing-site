@@ -56,7 +56,7 @@ Bu holatda sotuv 30 % oshsa ham foyda kamaydi. Hisob nol nuqtaga chiqishi uchun 
 
 ## Level Marketing tajribasi: muddatli to‘lov va lid narxi
 
-Level Marketing — Toshkentdagi marketing agentlik; 30 dan ortiq brend bizga ishonadi va Meta kabinetlarimizda 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 0,39 dollar, muddatli to‘lov taklifi bilan esa 0,16–0,47 dollargacha tushgan holatlar bor. Bu reklama raqami, sotuv emas: arzon lid hali to‘langan xarid degani emas.
+Level Marketing — Toshkentdagi marketing agentlik; 30 dan ortiq brend bizga ishonadi va Meta kabinetlarimizda 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 0,39 dollar, muddatli to‘lov taklifi bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama raqami, sotuv emas: arzon lid hali to‘langan xarid degani emas.
 
 Shuning uchun maslahatimiz: reklamada «bo‘lib to‘lash mumkin»ni yozsangiz, oylik summani, muddatni va shartni aniq ko‘rsating, lidga esa limit tekshiruvini qanday o‘tishini oldindan tushuntiring. Rad etilgan arizalarni ham CRM’da alohida sanang, aks holda arzon lid byudjetni yeb qo‘yadi. Elektronika do‘koni uchun ishimizdan misol: [iComfort reklama keysi](/blog/keys-icomfort/). O‘z do‘koningiz raqamlarini birga ko‘rib chiqish uchun [bepul audit](/ariza/) qoldiring.
 

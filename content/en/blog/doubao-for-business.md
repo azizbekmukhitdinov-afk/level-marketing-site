@@ -84,7 +84,7 @@ Then convert yuan to soums at the day's rate and add customs and delivery to you
 
 We are a marketing agency in Tashkent, working for 3 years: more than 50 projects and over $600,000 of ad budgets in Meta ad accounts. In our view, for a business that imports from China the hard part is usually not translation but **how the offer reaches the customer**.
 
-Across our ad accounts, a lead in electronics and tools stores costs about $0.39 on average, and drops to $0.16–0.47 when instalments are offered. These are ad numbers, not sales. The practical rule: offer imported goods not by price and delivery time but by a **first step** for the customer: a price calculation, a sample, a free consultation.
+Across our ad accounts, a lead in electronics and tools stores costs about $0.39 on average, and is $0.16–0.47 when instalments are offered. These are ad numbers, not sales. The practical rule: offer imported goods not by price and delivery time but by a **first step** for the customer: a price calculation, a sample, a free consultation.
 
 | Niche | Average lead cost across our ad accounts |
 |---|---|

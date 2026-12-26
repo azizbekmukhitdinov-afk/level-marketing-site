@@ -46,7 +46,7 @@ Byudjet cheklangan bo‘lsa, avval kichik formatni sinash xatarni kamaytiradi: s
 
 ## Level Marketing tajribasi: nuqtaga odam reklama bilan ham keladi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz bor va 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektron va asbob do‘konlari uchun lid-forma lidi o‘rtacha $0,39 turgan, muddatli to‘lov qo‘shilsa $0,16–0,47 gacha tushgan — bu lid narxi, xarid emas.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz bor va 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektron va asbob do‘konlari uchun lid-forma lidi o‘rtacha $0,39 turgan, muddatli to‘lov qo‘shilsa $0,16–0,47 oralig‘ida bo‘lgan — bu lid narxi, xarid emas.
 
 Maslahatimiz: joy tanlashda o‘tuvchi oqimini sanang, keyin yaqin atrofga mo‘ljallangan kichik reklama sinovi bilan qiziqishni tekshiring. Bitta nuqtaga xarid narxini bilish keyingi filial qarorini osonlashtiradi. Do‘koningiz uchun rejani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

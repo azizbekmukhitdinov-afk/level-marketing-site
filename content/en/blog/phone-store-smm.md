@@ -63,7 +63,7 @@ You can shoot on a phone: [shooting Reels on a phone](/en/blog/shooting-reels-on
 
 ## From Level Marketing's experience: what in electronics SMM depends on us, and what on the shop
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects behind us. Electronics and tools stores account for 5+ of them: across our ad accounts the average lead costs about $0.39, and when an installment offer is in the ad it drops to $0.16 to $0.47.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects behind us. Electronics and tools stores account for 5+ of them: across our ad accounts the average lead costs about $0.39, and when an installment offer is in the ad it is $0.16 to $0.47.
 
 These are advertising numbers, not sales. Still, the conclusion holds for SMM too: installments are the strongest reason to enquire, so at least a quarter of your content should show payment terms plainly and lead to an "apply" button.
 

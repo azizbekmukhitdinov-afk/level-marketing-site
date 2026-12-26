@@ -56,7 +56,7 @@ Qoida: ilova mijoz tez-tez va o‘zi uchun foyda olgani uchun qaytsa kerak. Bir 
 
 ## Level Marketing tajribasi: ilovadan oldin ariza narxini o‘lchang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lead-forma arizasi ≈ $0,39 turadi, rassrochka bo‘lsa $0,16–0,47 gacha tushadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob-uskuna do‘konlarida lead-forma arizasi ≈ $0,39 turadi, rassrochka bo‘lsa $0,16–0,47 oralig‘ida bo‘ladi.
 
 Bundan amaliy xulosa: ilovaga yuzlab dollar ketkazishdan oldin, shu pulga arizalar yig‘ib, qaysi mijoz qaytib kelishini ko‘ring. Ilova o‘rnatish uchun odam reklamadan keyin yana bir qadam qo‘yishi kerak, bu esa yo‘qotilgan mijozlar demak. Sadoqat dasturi kerak bo‘lsa, birinchi sinov sifatida Telegram botda bonus hisobini yuriting, 2–3 oy ichida qaytish foizini ko‘rasiz, shundan keyingina ilova byudjetini asoslang.
 

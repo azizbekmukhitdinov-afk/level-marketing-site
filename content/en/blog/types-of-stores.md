@@ -48,7 +48,7 @@ An expensive, rarely bought product needs advice, so a specialty format fits. Fo
 
 ## From Level Marketing's experience: format changes the advertising
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands. Across our ad accounts, the average lead cost for electronics and tool stores is about $0.39, and with instalments it drops to $0.16–0.47. For furniture and interior it is about $4.39, and for ready-made furniture and mattresses $0.2–3. These are advertising figures, not sales. Our advice: for an expensive, considered purchase look for a buyer close to deciding rather than the cheapest lead; for a daily-goods format, limit the audience to the area around the shop. If you want to see which ads suit your format, [request a free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands. Across our ad accounts, the average lead cost for electronics and tool stores is about $0.39, and with instalments it is $0.16–0.47. For furniture and interior it is about $4.39, and for ready-made furniture and mattresses $0.2–3. These are advertising figures, not sales. Our advice: for an expensive, considered purchase look for a buyer close to deciding rather than the cheapest lead; for a daily-goods format, limit the audience to the area around the shop. If you want to see which ads suit your format, [request a free audit](/en/request/).
 
 Remember that sales in a shop depend on more than advertising: range, layout and speed of service decide whether a person comes back.
 

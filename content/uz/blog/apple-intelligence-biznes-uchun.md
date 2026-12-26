@@ -76,7 +76,7 @@ Agar to‘rt javobning kamida uchtasi “yo‘q” bo‘lsa, bu funksiyalar sizn
 
 Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Yangi iPhone chiqqanda eng ko‘p savol shu: “mijozga nima deyish kerak?”
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asboblar do‘konlari uchun lid narxi taxminan $0,39. Bu sotuv emas, lid shaklidagi murojaat narxi. Nasiya (bo‘lib to‘lash) taklifi bilan u $0,16–0,47 gacha tushadi. Xulosa oddiy: yangi modelning “AI” xususiyati emas, aynan to‘lov sharti mijozni forma to‘ldirishga undaydi.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asboblar do‘konlari uchun lid narxi taxminan $0,39. Bu sotuv emas, lid shaklidagi murojaat narxi. Nasiya (bo‘lib to‘lash) taklifi bilan u $0,16–0,47 oralig‘ida bo‘ladi. Xulosa oddiy: yangi modelning “AI” xususiyati emas, aynan to‘lov sharti mijozni forma to‘ldirishga undaydi.
 
 | Soha | Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi |
 |---|---|

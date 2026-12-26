@@ -39,7 +39,7 @@ Kunlik sotib olish xarajati 8 mln so‘m bo‘lsa, 35 kunlik sikl uchun taxminan
 
 ## Level Marketing tajribasi: reklamadan oldin zaxirani sanang
 
-Level Marketing — 3 yillik Toshkent agentligi, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma orqali bitta lidning o‘rtacha narxi taxminan 0,39 dollar, muddatli to‘lov taklif qilinganda esa 0,16–0,47 dollargacha tushgan. Bular reklama raqamlari, sotuv emas.
+Level Marketing — 3 yillik Toshkent agentligi, asoschimiz Aziz Muxitdinov marketingda 6 yildan beri ishlaydi. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma orqali bitta lidning o‘rtacha narxi taxminan 0,39 dollar, muddatli to‘lov taklif qilinganda esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bular reklama raqamlari, sotuv emas.
 
 Amaliy xulosa: arzon lidlar oqimi aylanma mablag‘ga yuk tushiradi. So‘rov ko‘paysa, omborda tovar va sotuvchida vaqt bo‘lishi kerak; muddatli to‘lovda esa pul qachon qaytishi shartnomaga bog‘liq. Kampaniyani boshlashdan oldin qaysi tovardan qancha borligini, ta’minotchi necha kunda yetkazishini yozib chiqing va byudjetni shunga moslang. Lidga 30 daqiqa ichida javob berishni ham rejalashtiring. Do‘koningiz uchun reja kerak bo‘lsa, [bepul auditga yoziling](/ariza/). Jihoz va elektronika bozoriga oid misol sifatida [iComfort keysini](/blog/keys-icomfort/) ko‘rish mumkin.
 

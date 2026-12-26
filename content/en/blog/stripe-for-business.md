@@ -95,7 +95,7 @@ Across our ad accounts the average cost of a lead depends heavily on the niche: 
 | Electronics and tools | $0.39 |
 | Furniture and interior | $4.39 |
 
-A practical rule: answer an enquiry within 30 minutes and send the payment link at the end of the conversation, not in the first message. In electronics stores an instalment offer brought the lead cost down to $0.16–0.47: payment terms are part of the customer's decision. How this looked for an online shop is in [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+A practical rule: answer an enquiry within 30 minutes and send the payment link at the end of the conversation, not in the first message. In electronics stores an instalment offer brought the lead cost to the $0.16–0.47 range: payment terms are part of the customer's decision. How this looked for an online shop is in [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
 
 We work in 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. Before choosing a payment service it is more useful to learn where your funnel loses customers. For a free audit, [leave a request](/en/request/): we will look at your ads and the path of an enquiry.
 

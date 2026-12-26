@@ -37,7 +37,7 @@ Shartli misol: qahvaxona kuniga 100 stakan kofe sotadi, narxi 20 000 so‘m, bit
 
 ## Level Marketing tajribasi: xaridor tanlovi reklamada
 
-Level Marketing — Toshkentdagi marketing agentligi, bizda 25 dan ortiq mutaxassis ishlaydi. Reklama kabinetlarimizdagi lid-forma kampaniyalarida xaridorning tanlov mantig‘i aniq ko‘rinadi. Ta’lim sohasida o‘rtacha lid narxi taxminan $1,59 va bepul birinchi qadam, masalan sinov darsi yoki master-klass, lidni bir necha barobar arzonlashtiradi. Elektronika do‘konlarida bo‘lib to‘lash taklifi qo‘shilganda lid narxi $0,16–0,47 oralig‘iga tushadi. Bu reklama ko‘rsatkichlari, sotuv hajmi emas.
+Level Marketing — Toshkentdagi marketing agentligi, bizda 25 dan ortiq mutaxassis ishlaydi. Reklama kabinetlarimizdagi lid-forma kampaniyalarida xaridorning tanlov mantig‘i aniq ko‘rinadi. Ta’lim sohasida o‘rtacha lid narxi taxminan $1,59 va bepul birinchi qadam, masalan sinov darsi yoki master-klass, lidni bir necha barobar arzonlashtiradi. Elektronika do‘konlarida bo‘lib to‘lash taklifi qo‘shilganda lid narxi $0,16–0,47 oralig‘ida bo‘ladi. Bu reklama ko‘rsatkichlari, sotuv hajmi emas.
 
 Mikroiqtisodiy til bilan aytganda, xavf va birinchi to‘lov kamayganda qiziqish ortadi. Amaliy maslahatimiz: narxni pasaytirishdan oldin kirish to‘sig‘ini kamaytiradigan taklifni sinang va har variantda lidning sotuvga aylanishini sanang. Arzon lid foyda degani emas. Taklifingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

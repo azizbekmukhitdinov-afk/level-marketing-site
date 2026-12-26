@@ -95,7 +95,7 @@ Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mu
 | Elektronika va asbob do‘konlari | $0,39 |
 | Mebel va interer | $4,39 |
 
-Elektronika do‘konlarida muddatli to‘lov (rassrochka) taklifi bilan lid narxi $0,16–0,47 oralig‘iga tushadi. Asbob do‘koni bo‘yicha Toshkent auditoriyasi $0,68, butun mamlakat bo‘yicha $0,45 chiqqan. Amaliy xulosa: tovar ma’lumoti qanchalik aniq bo‘lsa (narx, mavjudlik, rasm), taklif shunchalik tushunarli bo‘ladi, shuning uchun reklama kuchi tovar kartochkasidagi tartibga ham bog‘liq.
+Elektronika do‘konlarida muddatli to‘lov (rassrochka) taklifi bilan lid narxi $0,16–0,47 oralig‘ida bo‘ladi. Asbob do‘koni bo‘yicha Toshkent auditoriyasi $0,68, butun mamlakat bo‘yicha $0,45 chiqqan. Amaliy xulosa: tovar ma’lumoti qanchalik aniq bo‘lsa (narx, mavjudlik, rasm), taklif shunchalik tushunarli bo‘ladi, shuning uchun reklama kuchi tovar kartochkasidagi tartibga ham bog‘liq.
 
 Bizning xulosamiz oddiy: mahalliy sotuvchi uchun asosiy kanal ko‘pincha Meta va Instagram reklamasi, va u yerda ham xuddi shu ma’lumot kerak — toza rasm, to‘g‘ri narx, haqiqiy qoldiq. Feed tuzishni o‘rganish shu tartibni majbur qiladi. Do‘kon uchun natija qanday bo‘lishi mumkinligini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida ko‘rishingiz mumkin.
 
