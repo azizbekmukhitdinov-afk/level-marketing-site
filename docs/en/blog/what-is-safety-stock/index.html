@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is safety stock: formula and worked calculation — Level Marketing</title>
+<meta name="description" content="What is safety stock, the formulas using demand and delivery swings, an example in soums, the reorder point and the mistakes to avoid.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-safety-stock/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/xavfsizlik-zaxirasi-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-strahovoy-zapas/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-safety-stock/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/xavfsizlik-zaxirasi-nima/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is safety stock: formula and worked calculation — Level Marketing">
+<meta property="og:description" content="What is safety stock, the formulas using demand and delivery swings, an example in soums, the reorder point and the mistakes to avoid.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-safety-stock/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is safety stock: formula and worked calculation", "description": "What is safety stock, the formulas using demand and delivery swings, an example in soums, the reorder point and the mistakes to avoid.", "image": "https://levelm.uz/covers/en-what-is-safety-stock.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-safety-stock/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/xavfsizlik-zaxirasi-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-strahovoy-zapas/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-safety-stock/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>What is safety stock: formula and worked calculation</h1>
+  <p class="meta">December 26, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-what-is-safety-stock.svg" alt="What is safety stock: formula and worked calculation" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#why-you-need-it">Why you need it</a></li><li><a href="#simple-formula-and-example">Simple formula and example</a></li><li><a href="#the-statistical-formula">The statistical formula</a></li><li><a href="#which-method-to-choose">Which method to choose</a></li><li><a href="#service-level-and-money">Service level and money</a></li><li><a href="#from-level-marketings-experience-check-stock-before-advertis">From Level Marketing&#x27;s experience: check stock before advertising</a></li><li><a href="#putting-it-to-work">Putting it to work</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#imported-goods">Imported goods</a></li><li><a href="#reducing-the-buffer">Reducing the buffer</a></li><li><a href="#is-the-buffer-enough">Is the buffer enough?</a></li><li><a href="#where-to-start-recording">Where to start recording</a></li><li><a href="#start-small">Start small</a></li><li><a href="#review-note">Review note</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>What is safety stock: it is extra inventory held so you do not run out if demand is higher than expected or a delivery is late. In simple form: (maximum daily sales × longest delivery time) − (average daily sales × average delivery time). It is part of the reorder point.</p>
+<h2 id="why-you-need-it">Why you need it</h2>
+<p>Without it a popular item runs out and the customer goes elsewhere. With too much, money sits on the shelf and some goods age. The aim is a sensible line between the two.</p>
+<h2 id="simple-formula-and-example">Simple formula and example</h2>
+<p>Illustrative example, packaged tea:</p>
+<div class="table"><table><thead><tr><th>Measure</th><th>Value</th></tr></thead><tbody><tr><td>Average daily sales</td><td>20 units</td></tr><tr><td>Maximum daily sales</td><td>30 units</td></tr><tr><td>Average delivery time</td><td>7 days</td></tr><tr><td>Longest delivery time</td><td>10 days</td></tr><tr><td>Cost per unit</td><td>25,000 soums</td></tr></tbody></table></div>
+<p>Safety stock = 30 × 10 − 20 × 7 = 300 − 140 = <strong>160 units</strong>, or 4,000,000 soums.</p>
+<p>Reorder point = average demand × lead time + safety stock = 20 × 7 + 160 = <strong>300 units</strong>. Reorder when stock falls to 300.</p>
+<h2 id="the-statistical-formula">The statistical formula</h2>
+<p>With enough data, a more precise version is:</p>
+<p><strong>SS = z × σ_demand × √L</strong></p>
+<p>z is the service level factor, σ the standard deviation of daily demand and L the lead time in days. It suits a stable lead time and roughly normal demand.</p>
+<div class="table"><table><thead><tr><th>Service level</th><th>z</th></tr></thead><tbody><tr><td>90%</td><td>1.28</td></tr><tr><td>95%</td><td>1.65</td></tr><tr><td>98%</td><td>2.05</td></tr><tr><td>99%</td><td>2.33</td></tr></tbody></table></div>
+<p>With σ = 5 and L = 7 days at 95%, SS = 1.65 × 5 × 2.65 ≈ 22 units. The gap with the simple method is large: that one assumes the worst cases coincide, while this one uses probability. If lead time also varies, this formula is not enough.</p>
+<h2 id="which-method-to-choose">Which method to choose</h2>
+<div class="table"><table><thead><tr><th>Situation</th><th>Method</th></tr></thead><tbody><tr><td>Little data, important item</td><td>Simple formula</td></tr><tr><td>3–6 months of daily sales</td><td>Statistical formula</td></tr><tr><td>Unstable lead time, imports</td><td>Include both swings or raise stock by hand</td></tr><tr><td>Cheap item that can be overstocked</td><td>A rule of a few days' sales</td></tr></tbody></table></div>
+<p>Check demand stability with <a href="/en/blog/what-is-xyz-analysis/">What is XYZ analysis: formula and Excel calculation</a>.</p>
+<h2 id="service-level-and-money">Service level and money</h2>
+<p>Moving from 95% to 99% raises stock noticeably: z goes from 1.65 to 2.33, roughly 40% more. Reserve high levels for the most important and profitable items.</p>
+<h2 id="from-level-marketings-experience-check-stock-before-advertis">From Level Marketing's experience: check stock before advertising</h2>
+<p>We are a marketing agency in Tashkent, 3 years old, and have managed more than $600,000 of Meta ad budgets. When ads work, demand can jump beyond its normal swings, so usual safety stock is not enough during a promotion.</p>
+<p>In electronics and tools stores our accounts show an average cost per lead of $0.39, so enquiries are cheap and quick. That is the cost of an enquiry, not a sale. Before launching, calculate how many days of sales your stock covers, get the delivery time from the supplier in writing and name someone who pauses ads when stock runs out. We can review your ad plan in a <a href="/en/request/">free audit</a>.</p>
+<p>The check takes half an hour and saves wasted budget.</p>
+<h2 id="putting-it-to-work">Putting it to work</h2>
+<ol><li>List important products.</li><li>Record daily sales and delivery times for at least three months.</li><li>Choose a formula and set a stock threshold.</li><li>Add a spreadsheet condition that flags the threshold.</li><li>Recalculate quarterly, and at once when the supplier changes.</li></ol>
+<p>In Excel: <code>=1.65*STDEV.S(B2:B91)*SQRT(7)</code> for the statistical method and <code>=AVERAGE(B2:B91)*7+H2</code> for the reorder point.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p>Counting out-of-stock days as zero sales; recording the promised rather than the actual delivery time; ignoring holidays and promotions; giving every item the same buffer. Log the real days for each delivery and a true figure will emerge within months.</p>
+<h2 id="imported-goods">Imported goods</h2>
+<p>Lead time has several stages: production, shipping, border and customs, warehouse receipt, and each can stretch. Record actual days for recent orders. Illustrative example: average 30 days, longest 45, daily sales 10, maximum 14, so 14 × 45 − 10 × 30 = 330 units. That is real money, so apply it only to key items or find a backup supplier.</p>
+<h2 id="reducing-the-buffer">Reducing the buffer</h2>
+<p>Agree delivery times in writing, order more often in smaller lots, add a second supplier, tell the warehouse about promotions early and update stock daily. Name one person who checks items below the threshold each week.</p>
+<h2 id="is-the-buffer-enough">Is the buffer enough?</h2>
+<p>Watch two figures monthly: days out of stock, which rise when the threshold is too low, and months in which the buffer was never touched, which suggest too much. Reduce gradually, by ten to twenty percent, and check after the next delivery.</p>
+<h2 id="where-to-start-recording">Where to start recording</h2>
+<p>With no data yet, open a simple sheet: date, product, units sold, stock left, order date and arrival date. A month gives a first estimate and three months a far more reliable one. Fill it in at the end of each shift and begin with your five most important items.</p>
+<h2 id="start-small">Start small</h2>
+<p>Try the calculation on your single most important item first. Once the threshold works and orders arrive in time, extend it to the rest, so data mistakes stay cheap.</p>
+<h2 id="review-note">Review note</h2>
+<p>Record the chosen level, the reason for it and the next review date beside the figure.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-is-safety-stock-different-from-the-reorder-point">How is safety stock different from the reorder point?</h3>
+<p>Safety stock is the buffer; the reorder point is demand during lead time plus that buffer.</p>
+<h3 id="what-if-i-dip-into-it-often">What if I dip into it often?</h3>
+<p>The threshold is too low or lead time has grown, so recalculate.</p>
+<h3 id="does-a-small-shop-need-a-formula">Does a small shop need a formula?</h3>
+<p>The simple one is a good start.</p>
+<h3 id="what-about-seasonal-goods">What about seasonal goods?</h3>
+<p>Calculate separately before the season and reduce afterwards.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Safety stock is the price of peace of mind. Record demand and lead times, pick a formula and judge the result in money.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/inventory-planning/">Inventory planning: reorder point, safety stock and lead time</a></li><li><a href="/en/blog/what-is-xyz-analysis/">What is XYZ analysis: formula and Excel calculation</a></li><li><a href="/en/blog/what-is-stock-balance/">What is stock balance: formula and stock count</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-xyz-analysis/">
+  <span class="thumb"><img src="/covers/en-what-is-xyz-analysis.svg" alt="What is XYZ analysis: formula and Excel calculation" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 26, 2026 · 5 min read</span>
+  <h3>What is XYZ analysis: formula and Excel calculation</h3>
+  <p>What is XYZ analysis, the coefficient of variation formula, groups X, Y and Z, a worked Excel example and a decision table combined with ABC.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/types-of-warehouses/">
+  <span class="thumb"><img src="/covers/en-types-of-warehouses.svg" alt="Types of warehouses: purpose, conditions and choice" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 26, 2026 · 4 min read</span>
+  <h3>Types of warehouses: purpose, conditions and choice</h3>
+  <p>Types of warehouses: supply, distribution, cold storage, open yard, automated and fulfilment. Comparison table, floor space estimate and a checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/storekeeper-kpis/">
+  <span class="thumb"><img src="/covers/en-storekeeper-kpis.svg" alt="Storekeeper KPIs: accuracy, speed and stock safety" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 26, 2026 · 4 min read</span>
+  <h3>Storekeeper KPIs: accuracy, speed and stock safety</h3>
+  <p>Storekeeper KPIs: stock record accuracy, picking errors, receiving time and damaged goods, formulas, a filled table and how to run a stocktake in the warehouse.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
