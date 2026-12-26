@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to calculate inventory turnover: formulas and example — Level Marketing</title>
+<meta name="description" content="How to calculate inventory turnover: the ratio and days of stock, a group-by-group example in soums, finding slow movers, a decision table and typical errors.">
+<link rel="canonical" href="https://levelm.uz/en/blog/how-to-calculate-inventory-turnover/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/tovar-aylanmasini-hisoblash/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-rasschitat-oborachivaemost-tovara/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-calculate-inventory-turnover/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/tovar-aylanmasini-hisoblash/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to calculate inventory turnover: formulas and example — Level Marketing">
+<meta property="og:description" content="How to calculate inventory turnover: the ratio and days of stock, a group-by-group example in soums, finding slow movers, a decision table and typical errors.">
+<meta property="og:url" content="https://levelm.uz/en/blog/how-to-calculate-inventory-turnover/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to calculate inventory turnover: formulas and example", "description": "How to calculate inventory turnover: the ratio and days of stock, a group-by-group example in soums, finding slow movers, a decision table and typical errors.", "image": "https://levelm.uz/covers/en-how-to-calculate-inventory-turnover.svg", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-calculate-inventory-turnover/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/tovar-aylanmasini-hisoblash/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-rasschitat-oborachivaemost-tovara/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-calculate-inventory-turnover/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>How to calculate inventory turnover: formulas and example</h1>
+  <p class="meta">December 26, 2026 · 5 min read</p>
+  <img class="cover" src="/covers/en-how-to-calculate-inventory-turnover.svg" alt="How to calculate inventory turnover: formulas and example" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#formulas">Formulas</a></li><li><a href="#a-group-by-group-example">A group-by-group example</a></li><li><a href="#how-to-read-the-result">How to read the result</a></li><li><a href="#from-level-marketings-experience-advertising-slow-stock">From Level Marketing&#x27;s experience: advertising slow stock</a></li><li><a href="#how-to-speed-up-turnover">How to speed up turnover</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#sharing-attention-by-abc">Sharing attention by ABC</a></li><li><a href="#why-turnover-is-money">Why turnover is money</a></li><li><a href="#calculation-form">Calculation form</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>Inventory turnover shows how many times stock is sold and replaced during a period. The ratio is cost of goods sold divided by average stock value; days of stock equal the days in the period divided by the ratio. If you sell goods costing 90 million soums in a month and hold 45 million on average, the ratio is 2 and stock turns in 15 days.</p>
+<h2 id="formulas">Formulas</h2>
+<p>You need three numbers: cost of goods sold in the period and the stock at its start and end. Use cost prices throughout.</p>
+<ul><li>Average stock = (opening + closing) ÷ 2</li><li>Turnover ratio = cost of goods sold ÷ average stock</li><li>Days of stock = average stock ÷ cost of goods sold × days in period</li></ul>
+<p>Using sales at selling prices against stock at cost inflates the ratio. How to keep records is covered in <a href="/en/blog/what-is-inventory-accounting/">What is inventory accounting? Methods, formula, template</a>.</p>
+<h2 id="a-group-by-group-example">A group-by-group example</h2>
+<p>One total figure hides problems, so calculate each group. Illustrative example: a home appliance shop, 30 days.</p>
+<div class="table"><table><thead><tr><th>Group</th><th>Cost of sales, million</th><th>Average stock, million</th><th>Ratio</th><th>Days</th><th>Decision</th></tr></thead><tbody><tr><td>Kettles and small appliances</td><td>60</td><td>20</td><td>3.0</td><td>10</td><td>Watch that stock does not run out</td></tr><tr><td>Refrigerators</td><td>90</td><td>90</td><td>1.0</td><td>30</td><td>Normal, compare with lead time</td></tr><tr><td>Air conditioners (in winter)</td><td>10</td><td>80</td><td>0.13</td><td>240</td><td>Stop ordering, run a promotion</td></tr><tr><td>Accessories</td><td>8</td><td>4</td><td>2.0</td><td>15</td><td>Room to expand</td></tr></tbody></table></div>
+<p>In total sales cost 168 million and stock 194 million, giving 0.87, or 35 days. The real problem, though, is only the air conditioners. Checking stock balances is described in <a href="/en/blog/what-is-stock-balance/">What is stock balance: formula and stock count</a>.</p>
+<h2 id="how-to-read-the-result">How to read the result</h2>
+<p>A good value depends on the trade: bread turns in very few days, furniture in far more. Compare your shop with earlier months and the same season.</p>
+<div class="table"><table><thead><tr><th>Situation</th><th>Possible cause</th><th>What to do</th></tr></thead><tbody><tr><td>Days rising</td><td>Falling sales or over-buying</td><td>Cut orders, check price and display</td></tr><tr><td>Very few days</td><td>Stock too low</td><td>Set a reorder point</td></tr><tr><td>Groups differ sharply</td><td>Wrong assortment</td><td>Give each group its own norm</td></tr></tbody></table></div>
+<p>Reorder points and safety stock are covered in <a href="/en/blog/inventory-planning/">Inventory planning: reorder point, safety stock and lead time</a>.</p>
+<h2 id="from-level-marketings-experience-advertising-slow-stock">From Level Marketing's experience: advertising slow stock</h2>
+<p>Level Marketing is an agency in Tashkent trusted by more than 30 brands. For electronics and tool stores our ad accounts show an average lead cost of $0.39, and $0.16–0.47 with instalment offers (about $12,000 of spend). That is lead cost, not sales.</p>
+<p>The lesson for advertising: push goods that sit on the shelf and still carry margin, and do not advertise what is running out. Before a promotion the salesperson and the media buyer should know the balance. If a popular model sells out, leads arrive and the sale is lost. An electronics example is in <a href="/en/blog/case-icomfort/">iComfort case</a>. If you need help choosing what to advertise, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="how-to-speed-up-turnover">How to speed up turnover</h2>
+<p>Reduce idle stock with bundles, discounts or returns to the supplier. Buy smaller and more often, but allow for lead time. Set a standing minimum for best sellers. Calculate on the same day each month and keep the numbers in a table.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p>Using only closing stock instead of the average, mixing price types, forgetting returns and deciding from one store-wide average. Judge seasonal goods within the season, not over a year.</p>
+<h2 id="sharing-attention-by-abc">Sharing attention by ABC</h2>
+<p>You need not spend equal time on every item. Group by contribution to sales: A for the few lines that bring most revenue, B for the middle, C for the many slow sellers. Watch group A weekly and avoid stock-outs; review group C monthly and order only when there is demand. Build the groups from your own data: add up three months of cost of sales and compute shares.</p>
+<h2 id="why-turnover-is-money">Why turnover is money</h2>
+<p>Stock on the shelf is frozen cash. In the illustrative shop 80 million soums are tied up in air conditioners. While they do not turn, that money cannot go into fast sellers. An extra 20 million in a group with 10-day turnover could sell three times a month if demand is there.</p>
+<h2 id="calculation-form">Calculation form</h2>
+<blockquote><p>Group: ____. Period: ____. Opening stock at cost: ____. Closing stock: ____. Average stock: ____. Cost of sales in period: ____. Ratio: ____. Days: ____. Change on previous period: ____. Decision: cut order / raise / promotion / no change. Owner: ____.</p></blockquote>
+<p>Fill it in for each group and discuss only those that changed at the monthly meeting. The talk stays short and decisions clear. If you build stock before a season, days will rise temporarily; that is normal, but record why.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="how-does-turnover-differ-from-sales-revenue">How does turnover differ from sales revenue</h3>
+<p>Revenue is the total sold in a period. Turnover shows how quickly stock is renewed.</p>
+<h3 id="what-ratio-is-good">What ratio is good</h3>
+<p>There is no universal norm. Compare with your lead time and your own past periods.</p>
+<h3 id="how-often-to-calculate">How often to calculate</h3>
+<p>Weekly for fast movers and monthly for the overview.</p>
+<h3 id="how-to-do-it-in-excel">How to do it in Excel</h3>
+<p>Put cost of sales and both balances in one row per group, enter the formula once and drag it down.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>Calculate turnover by group, at cost and on a regular schedule, and tie decisions to the numbers. A <a href="/en/request/">free audit</a> can help check your sales channel.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/inventory-planning/">Inventory planning: reorder point, safety stock and lead time</a></li><li><a href="/en/blog/what-is-stock-balance/">What is stock balance: formula and stock count</a></li><li><a href="/en/blog/what-is-inventory-accounting/">What is inventory accounting? Methods, formula, template</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/what-is-scent-marketing/">
+  <span class="thumb"><img src="/covers/en-what-is-scent-marketing.svg" alt="What is scent marketing: aroma and in-store sales" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brand and personal brand</b> · December 26, 2026 · 4 min read</span>
+  <h3>What is scent marketing: aroma and in-store sales</h3>
+  <p>What scent marketing is, which businesses it suits, how to choose an aroma and equipment, safety rules, an illustrative cost sum and a 4-week test.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-impulse-buying/">
+  <span class="thumb"><img src="/covers/en-what-is-impulse-buying.svg" alt="What is impulse buying: triggers, examples and tactics" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 26, 2026 · 5 min read</span>
+  <h3>What is impulse buying: triggers, examples and tactics</h3>
+  <p>What is impulse buying: an unplanned decision made in seconds. Types, checkout and online tactics, soum math, a test plan and where the ethical line is.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/what-is-a-product-category/">
+  <span class="thumb"><img src="/covers/en-what-is-a-product-category.svg" alt="What is a product category: levels and management" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Sales and analytics</b> · December 26, 2026 · 5 min read</span>
+  <h3>What is a product category: levels and management</h3>
+  <p>What is a product category: a group of goods that meet one need. Levels, category roles, a soum analysis and steps for a small shop to manage them.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
