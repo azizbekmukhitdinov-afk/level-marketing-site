@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is SKU and how to create product codes — Level Marketing</title>
+<meta name="description" content="What is SKU and how to create product codes: definition, difference from barcodes, a ready code scheme, rules and a Google Sheets formula.">
+<link rel="canonical" href="https://levelm.uz/en/blog/what-is-sku-and-how-to-create-codes/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/sku-nima-va-artikul-qanday-tuziladi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-sku-i-kak-sozdat-artikuly/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-sku-and-how-to-create-codes/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/sku-nima-va-artikul-qanday-tuziladi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What is SKU and how to create product codes — Level Marketing">
+<meta property="og:description" content="What is SKU and how to create product codes: definition, difference from barcodes, a ready code scheme, rules and a Google Sheets formula.">
+<meta property="og:url" content="https://levelm.uz/en/blog/what-is-sku-and-how-to-create-codes/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What is SKU and how to create product codes", "description": "What is SKU and how to create product codes: definition, difference from barcodes, a ready code scheme, rules and a Google Sheets formula.", "image": "https://levelm.uz/covers/en-what-is-sku-and-how-to-create-codes.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/what-is-sku-and-how-to-create-codes/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/sku-nima-va-artikul-qanday-tuziladi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/chto-takoe-sku-i-kak-sozdat-artikuly/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/what-is-sku-and-how-to-create-codes/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/sotuv/">Sales and analytics</a></p>
+  <h1>What is SKU and how to create product codes</h1>
+  <p class="meta">December 27, 2026 · 4 min read</p>
+  <img class="cover" src="/covers/en-what-is-sku-and-how-to-create-codes.svg" alt="What is SKU and how to create product codes" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#what-sku-stands-for">What SKU stands for</a></li><li><a href="#sku-makers-code-and-barcode">SKU, maker&#x27;s code and barcode</a></li><li><a href="#how-to-design-the-code">How to design the code</a></li><li><a href="#rules">Rules</a></li><li><a href="#from-level-marketings-experience-codes-help-ads-too">From Level Marketing&#x27;s experience: codes help ads too</a></li><li><a href="#build-codes-in-google-sheets">Build codes in Google Sheets</a></li><li><a href="#coding-existing-stock">Coding existing stock</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#a-filled-example">A filled example</a></li><li><a href="#teaching-the-team">Teaching the team</a></li><li><a href="#when-codes-change">When codes change</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>An SKU is a single product variant that is counted on its own, together with the internal code you give it: change the model, colour, size or volume and you have a new SKU. You build the code yourself from short readable parts such as category, model, colour and size.</p>
+<h2 id="what-sku-stands-for">What SKU stands for</h2>
+<p>SKU means stock keeping unit. A T-shirt model is not one SKU; the black, size M version is. So 3 models, 4 colours and 5 sizes give 3 × 4 × 5 = 60 SKUs. Sorting the range and spotting slow items is covered in <a href="/en/blog/sku-assortment-management/">SKU and assortment management: ABC/XYZ analysis and dead stock</a>; this page is about creating the code.</p>
+<h2 id="sku-makers-code-and-barcode">SKU, maker's code and barcode</h2>
+<div class="table"><table><thead><tr><th>Mark</th><th>Who assigns it</th><th>Purpose</th><th>Example</th></tr></thead><tbody><tr><td>SKU</td><td>You</td><td>Identify goods in stock and reports</td><td>TSH-CL-BK-M</td></tr><tr><td>Manufacturer's code</td><td>Factory</td><td>Ordering from the factory</td><td>TS-204B</td></tr><tr><td>Barcode (GTIN)</td><td>Through a registering body</td><td>Scanning across shops</td><td>13 digits</td></tr></tbody></table></div>
+<p>Keep the supplier's code alongside yours so that reordering is easy. Do not invent barcodes; if an official one is required, obtain it from the relevant body.</p>
+<h2 id="how-to-design-the-code">How to design the code</h2>
+<p>Go from general to specific: category, model, colour, size.</p>
+<div class="table"><table><thead><tr><th>Part</th><th>Characters</th><th>Values</th></tr></thead><tbody><tr><td>Category</td><td>3</td><td>TSH T-shirt, SUT suit, JKT jacket</td></tr><tr><td>Model</td><td>2</td><td>CL classic, OV oversized</td></tr><tr><td>Colour</td><td>2</td><td>BK black, WH white, NV navy</td></tr><tr><td>Size</td><td>1–3</td><td>S, M, L, XL or 46, 48</td></tr></tbody></table></div>
+<p>The result is TSH-CL-BK-M, readable without a lookup table.</p>
+<h2 id="rules">Rules</h2>
+<ol><li>Keep it short, usually 8 to 16 characters.</li><li>Avoid confusing pairs such as O and 0, I and 1.</li><li>Use hyphens instead of spaces and symbols.</li><li>Leave out things that change, such as price, supplier or date.</li><li>Never reuse the code of a discontinued item.</li><li>Write the rule on one page for all staff.</li></ol>
+<h2 id="from-level-marketings-experience-codes-help-ads-too">From Level Marketing's experience: codes help ads too</h2>
+<p>Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists. Across our ad accounts the average lead costs 0.39 dollars for electronics and tool shops and 4.39 dollars for furniture and home goods. When enquiries are many, buyers ask for "that model in the video".</p>
+<p>Our advice: put the code in every ad video or caption, and have the salesperson use the same code in replies, so you see which model brings enquiries. We have studied about 3,000 of our own ad videos; storing each with a product code makes later review easier. See the <a href="/en/blog/case-icomfort/">iComfort case</a>. To review ads and sales tracking together, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="build-codes-in-google-sheets">Build codes in Google Sheets</h2>
+<p>With category in A, model in B, colour in C and size in D, put in E:</p>
+<p>``<code> =UPPER(TEXTJOIN("-", TRUE, A2, B2, C2, D2)) </code>``</p>
+<p>To flag duplicates, put in F:</p>
+<p>``<code> =IF(COUNTIF(E:E, E2)&gt;1, "DUPLICATE", "") </code>``</p>
+<p>The argument separator may be a semicolon, depending on the sheet's locale. A receipts and issues layout is in <a href="/en/blog/stock-table-template/">Stock table template: receipts, issues and balance</a>.</p>
+<h2 id="coding-existing-stock">Coding existing stock</h2>
+<p>List every variant, merge duplicates and test the scheme on 10 to 15 items. Then print labels, apply them and record balances. Keep the old name in a separate column for a while. Linking the code to a shelf address speeds searching, see <a href="/en/blog/how-to-set-up-bin-location-storage/">How to set up bin location storage in a warehouse</a>.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<p>Two codes for one item break balances. A price inside the code forces relabelling. Very long codes get mistyped. Mixed colour abbreviations cannot be filtered. Marketplace codes without a mapping table mix up orders.</p>
+<h2 id="a-filled-example">A filled example</h2>
+<p>The rows below are illustrative.</p>
+<div class="table"><table><thead><tr><th>SKU</th><th>Item</th><th>Colour</th><th>Size</th><th>Factory code</th><th>Stock</th></tr></thead><tbody><tr><td>TSH-CL-BK-M</td><td>Classic T-shirt</td><td>black</td><td>M</td><td>TS-204B</td><td>14</td></tr><tr><td>TSH-CL-BK-L</td><td>Classic T-shirt</td><td>black</td><td>L</td><td>TS-204B</td><td>3</td></tr><tr><td>TSH-CL-WH-M</td><td>Classic T-shirt</td><td>white</td><td>M</td><td>TS-204W</td><td>22</td></tr><tr><td>JKT-OV-NV-L</td><td>Oversized jacket</td><td>navy</td><td>L</td><td>JK-77</td><td>5</td></tr></tbody></table></div>
+<p>Black L is nearly gone while white M is plentiful, a difference a single "T-shirts in stock" figure would hide.</p>
+<h2 id="teaching-the-team">Teaching the team</h2>
+<p>Write a one-page dictionary of codes and name one person who creates new ones. Check duplicates weekly and have staff match label and document codes at receiving.</p>
+<h2 id="when-codes-change">When codes change</h2>
+<p>If you extend the scheme, keep a table of old and new codes and relabel in batches, so past sales reports stay readable.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-the-same-item-in-another-pack-one-sku">Is the same item in another pack one SKU?</h3>
+<p>If sold and counted separately, it is another SKU, such as a single and a pack of six.</p>
+<h3 id="do-services-need-skus">Do services need SKUs?</h3>
+<p>An internal code is optional if it helps reporting.</p>
+<h3 id="how-long-does-coding-take">How long does coding take?</h3>
+<p>It depends on the number of variants. Approve the scheme first, then fill in bulk with a formula.</p>
+<h3 id="what-about-many-colours">What about many colours?</h3>
+<p>Make a colour dictionary with one two-letter code each.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>A good code is short, stable and clear. Write down the scheme, check duplicates by formula and use the same code in ads and reports.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/sku-assortment-management/">SKU and assortment management: ABC/XYZ analysis and dead stock</a></li><li><a href="/en/blog/how-to-set-up-bin-location-storage/">How to set up bin location storage in a warehouse</a></li><li><a href="/en/blog/stock-table-template/">Stock table template: receipts, issues and balance</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/stock-write-off-certificate-template/">
+  <span class="thumb"><img src="/covers/en-stock-write-off-certificate-template.svg" alt="Stock write-off certificate template and rules" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
+  <h3>Stock write-off certificate template and rules</h3>
+  <p>Stock write-off certificate template for Uzbekistan: the commission, inventory standard rules, VAT and profit tax effects and a worked example.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/inventory-management-in-excel/">
+  <span class="thumb"><img src="/covers/en-inventory-management-in-excel.svg" alt="Inventory management in Excel: setup, formulas, example" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
+  <h3>Inventory management in Excel: setup, formulas, example</h3>
+  <p>Inventory management in Excel step by step: a three-sheet structure, SUMIFS formulas for stock balance, a worked example, common errors and stock counts.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/how-to-start-barcode-inventory-tracking/">
+  <span class="thumb"><img src="/covers/en-how-to-start-barcode-inventory-tracking.svg" alt="How to Start Barcode Inventory Tracking in 7 Steps" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
+  <h3>How to Start Barcode Inventory Tracking in 7 Steps</h3>
+  <p>How to start barcode inventory tracking: product records, codes, scanner and label printer, a pilot and an opening count. Cost table and checklist.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
