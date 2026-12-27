@@ -84,7 +84,7 @@ The first two lines matter most, because the rest hides behind "more".
 
 No, not officially. YouTube's [country list](https://support.google.com/youtube/answer/7101720?hl=en) includes Kazakhstan but not Uzbekistan; we checked on 6 December 2026. A launch was discussed with Google in September 2026, but [no date was given](https://uz.kursiv.media/en/2026-09-23/youtube-monetisation-uzbekistan-google/).
 
-If the list changes, these are the [requirements](https://support.google.com/youtube/answer/72851?hl=en):
+If the list changes, you will need to meet the [requirements](https://support.google.com/youtube/answer/72851?hl=en). The table shows the figures valid until 31 January 2027. From 1 February 2027 [the threshold for new channels goes up](https://support.google.com/youtube/answer/12843009): 8,000 watch hours in 12 months or 20 million Shorts views in 90 days.
 
 | Requirement | Long-video route | Shorts route |
 |---|---|---|

@@ -34,7 +34,7 @@ CPM — reklama beruvchi 1000 reklama ko‘rsatilishi uchun to‘laydigan summa.
 
 ## Hamkorlik dasturi talablari
 
-Reklamadan daromad olish uchun [rasmiy talablar](https://support.google.com/youtube/answer/72851): 1000 obunachi va so‘nggi 12 oyda 4000 soat ko‘rish yoki 90 kunda 10 million Shorts ko‘rishi. Kengaytirilgan dasturda ([tavsifi](https://support.google.com/youtube/answer/13429240)) 500 obunachi, 3 ta yangi video va 3000 soat yoki 3 million Shorts ko‘rishi bilan faqat homiylik funksiyalariga kirish mumkin. Qoida, sharoit va hududlar o‘zgaradi.
+Reklamadan daromad olish uchun [rasmiy talablar](https://support.google.com/youtube/answer/72851): 1000 obunachi va so‘nggi 12 oyda 4000 soat ko‘rish yoki 90 kunda 10 million Shorts ko‘rishi. 2027-yil 1-fevraldan [yangi kanallar uchun talab oshadi](https://support.google.com/youtube/answer/12843009): 12 oyda 8 000 soat ko‘rish yoki 90 kunda 20 million Shorts ko‘rishi. Kengaytirilgan dasturda ([tavsifi](https://support.google.com/youtube/answer/13429240)) 500 obunachi, 3 ta yangi video va 3000 soat yoki 3 million Shorts ko‘rishi bilan faqat homiylik funksiyalariga kirish mumkin. Qoida, sharoit va hududlar o‘zgaradi.
 
 ## O‘zbekistondan kanal yuritganlar uchun
 

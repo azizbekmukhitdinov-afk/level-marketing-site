@@ -65,7 +65,7 @@ Organic video results are shown in the [iTOPS case](/en/blog/case-itops/). If yo
 - Title within 100 characters.
 - Audience setting chosen correctly.
 
-To join the Partner Program through Shorts, the official threshold is 1,000 subscribers and 10 million qualified views in 90 days. For a small business the real value is reaching new people. Compare formats in [Shorts vs Reels](/en/blog/youtube-shorts-vs-reels/) and [Shorts for business](/en/blog/youtube-shorts-for-business/).
+To join the Partner Program through Shorts, the official threshold is 1,000 subscribers and 10 million qualified views in 90 days. From 1 February 2027 [new channels will need 20 million](https://support.google.com/youtube/answer/12843009). For a small business the real value is reaching new people. Compare formats in [Shorts vs Reels](/en/blog/youtube-shorts-vs-reels/) and [Shorts for business](/en/blog/youtube-shorts-for-business/).
 
 ## A sample month of Shorts
 

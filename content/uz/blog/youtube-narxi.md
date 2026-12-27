@@ -64,7 +64,7 @@ Qoida oddiy: avval soatlarni hisoblang, keyingina kanalga pullik trafik kerakmi,
 
 ## Bitta ko‘rish qancha turadi va kim pul oladi
 
-YouTube bitta ko‘rish uchun qat’iy summa to‘lamaydi. Kanal [Hamkorlik dasturiga](https://support.google.com/youtube/answer/72851) kirsa, reklama daromadidan ulush oladi: [rasmiy shartlarga ko‘ra](https://support.google.com/youtube/answer/72902) uzun videolardagi reklamadan sof daromadning 55 foizi, Shorts’da ajratilgan daromadning 45 foizi. Kirish uchun 1 000 obunachi va oxirgi 12 oyda 4 000 soat tomosha yoki 90 kunda 10 million Shorts ko‘rishi kerak, qoidalar 2027-yil 1-fevraldan yangilanadi.
+YouTube bitta ko‘rish uchun qat’iy summa to‘lamaydi. Kanal [Hamkorlik dasturiga](https://support.google.com/youtube/answer/72851) kirsa, reklama daromadidan ulush oladi: [rasmiy shartlarga ko‘ra](https://support.google.com/youtube/answer/72902) uzun videolardagi reklamadan sof daromadning 55 foizi, Shorts’da ajratilgan daromadning 45 foizi. Kirish uchun 1 000 obunachi va oxirgi 12 oyda 4 000 soat tomosha yoki 90 kunda 10 million Shorts ko‘rishi kerak. 2027-yil 1-fevraldan [yangi kanallar uchun talab oshadi](https://support.google.com/youtube/answer/12843009): 12 oyda 8 000 soat ko‘rish yoki 90 kunda 20 million Shorts ko‘rishi.
 
 Muhim cheklov: dastur mavjud [davlatlar ro‘yxatida](https://support.google.com/youtube/answer/7101720) O‘zbekiston ko‘rinmaydi. Shuning uchun YouTube’dan reklama daromadiga tayanib reja tuzmang. Biznes kanali foydasi ko‘rsatuvlardan emas, mijoz arizasidan keladi.
 

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Что такое файрвол и нужен ли он офису: виды и настройка — Level Marketing</title>
+<meta name="description" content="Что такое файрвол и нужен ли он офису: как работает сетевой экран, виды, роутер и брандмауэр Windows, образец правил для офиса и чек-лист проверки.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/chto-takoe-fayrvol-i-nuzhen-li-on-ofisu/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/firewall-nima-va-ofisga-kerakmi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-fayrvol-i-nuzhen-li-on-ofisu/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-a-firewall-and-does-an-office-need-it/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/firewall-nima-va-ofisga-kerakmi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Что такое файрвол и нужен ли он офису: виды и настройка — Level Marketing">
+<meta property="og:description" content="Что такое файрвол и нужен ли он офису: как работает сетевой экран, виды, роутер и брандмауэр Windows, образец правил для офиса и чек-лист проверки.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/chto-takoe-fayrvol-i-nuzhen-li-on-ofisu/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Что такое файрвол и нужен ли он офису: виды и настройка", "description": "Что такое файрвол и нужен ли он офису: как работает сетевой экран, виды, роутер и брандмауэр Windows, образец правил для офиса и чек-лист проверки.", "image": "https://levelm.uz/covers/ru-chto-takoe-fayrvol-i-nuzhen-li-on-ofisu.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/chto-takoe-fayrvol-i-nuzhen-li-on-ofisu/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/firewall-nima-va-ofisga-kerakmi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/chto-takoe-fayrvol-i-nuzhen-li-on-ofisu/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-a-firewall-and-does-an-office-need-it/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>Что такое файрвол и нужен ли он офису: виды и настройка</h1>
+  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-chto-takoe-fayrvol-i-nuzhen-li-on-ofisu.svg" alt="Что такое файрвол и нужен ли он офису: виды и настройка" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#как-работает-файрвол">Как работает файрвол</a></li><li><a href="#виды-файрволов">Виды файрволов</a></li><li><a href="#нужен-ли-он-вашему-офису">Нужен ли он вашему офису</a></li><li><a href="#что-проверить-в-роутере-и-windows">Что проверить в роутере и Windows</a></li><li><a href="#образец-правила-для-офиса">Образец правила для офиса</a></li><li><a href="#опыт-level-marketing-начинать-с-того-где-лежат-данные">Опыт Level Marketing: начинать с того, где лежат данные</a></li><li><a href="#образец-разделения-офисной-сети">Образец разделения офисной сети</a></li><li><a href="#образец-журнала-изменений">Образец журнала изменений</a></li><li><a href="#от-чего-файрвол-не-защищает">От чего файрвол не защищает</a></li><li><a href="#вопросы-перед-покупкой-устройства">Вопросы перед покупкой устройства</a></li><li><a href="#если-что-то-перестало-работать">Если что-то перестало работать</a></li><li><a href="#когда-звать-специалиста">Когда звать специалиста</a></li><li><a href="#как-убедиться-что-экран-работает">Как убедиться, что экран работает</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#сохраняйте-результат">Сохраняйте результат</a></li><li><a href="#коротко">Коротко</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Файрвол (сетевой экран, брандмауэр) — это устройство или программа, которые по правилам пропускают или блокируют трафик между сетями. Офису он нужен, но часто уже есть: в роутере и в самой Windows. Главное, чтобы они были включены, обновлены и верно настроены; отдельное дорогое устройство требуется не всегда.</p>
+<p>В <a href="https://csrc.nist.gov/pubs/sp/800/41/r1/final" target="_blank" rel="noopener">публикации NIST SP 800-41</a> файрвол определён как устройство или программа, управляющие потоком трафика между сетями или узлами с разным уровнем защиты.</p>
+<h2 id="как-работает-файрвол">Как работает файрвол</h2>
+<p>У каждого соединения есть источник, адрес назначения, порт и протокол. Экран сравнивает их с правилами: разрешённое проходит, остальное блокируется. Например, выход из офиса на сайты разрешён, а самовольный вход из интернета на компьютер — нет. Обман внутри письма экран не видит: если сотрудник сам вводит пароль на поддельной странице, он обычно не поможет.</p>
+<h2 id="виды-файрволов">Виды файрволов</h2>
+<p><a href="https://www.cisa.gov/news-events/news/understanding-firewalls-home-and-small-office-use" target="_blank" rel="noopener">CISA выделяет</a> две основные категории: аппаратные и программные.</p>
+<div class="table"><table><thead><tr><th>Вид</th><th>Где стоит</th><th>Что защищает</th></tr></thead><tbody><tr><td>Встроенный в роутер</td><td>на входе сети</td><td>весь офис снаружи</td></tr><tr><td>Отдельное устройство</td><td>на входе сети</td><td>больше контроля, филиалы, VPN</td></tr><tr><td>Программный на устройстве</td><td>на каждом компьютере</td><td>сам компьютер, в том числе вне офиса</td></tr><tr><td>Экран веб-приложений (WAF)</td><td>перед сайтом</td><td>сайт от вредных запросов</td></tr></tbody></table></div>
+<p>Брандмауэр Windows, по <a href="https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/windows-firewall/" target="_blank" rel="noopener">документации Microsoft</a>, фильтрует входящий и исходящий трафик устройства и поставляется вместе с системой.</p>
+<h2 id="нужен-ли-он-вашему-офису">Нужен ли он вашему офису</h2>
+<div class="table"><table><thead><tr><th>Ситуация</th><th>Достаточное решение</th></tr></thead><tbody><tr><td>3–5 ноутбуков, всё в облаке</td><td>экран роутера и брандмауэры устройств</td></tr><tr><td>В офисе сервер или файловое хранилище</td><td>настройка роутера и пересмотр правил</td></tr><tr><td>Много камер, принтеров, гостевой Wi-Fi</td><td>разделение сети на сегменты</td></tr><tr><td>Филиалы, удалённый доступ</td><td>управляемое устройство и специалист</td></tr><tr><td>Сайт и оплата</td><td>защита хостинга или CDN</td></tr></tbody></table></div>
+<h2 id="что-проверить-в-роутере-и-windows">Что проверить в роутере и Windows</h2>
+<ol><li>Пароль администратора роутера не заводской.</li><li>Прошивка роутера обновлена.</li><li>Управление из интернета выключено, если не нужно.</li><li>Список проброса портов просмотрен.</li><li>UPnP отключён без необходимости.</li><li>Гостевой Wi-Fi отделён от рабочей сети.</li><li>Брандмауэр Windows включён во всех профилях.</li><li>«Отключил на минутку» — включено обратно.</li></ol>
+<h2 id="образец-правила-для-офиса">Образец правила для офиса</h2>
+<blockquote><p>Брандмауэр на рабочих компьютерах не отключаем. Если новая программа просит разрешение, решает ответственный. Настройки роутера меняют только он и его заместитель, каждое изменение записывается с датой. Гости подключаются к отдельному Wi-Fi. Удалённый доступ — только через согласованный инструмент.</p></blockquote>
+<h2 id="опыт-level-marketing-начинать-с-того-где-лежат-данные">Опыт Level Marketing: начинать с того, где лежат данные</h2>
+<p>Level Marketing — маркетинговое агентство из Ташкента, где более 25 специалистов; нам доверяют более 30 брендов. Заявки из лид-форм всегда куда-то попадают: в CRM, таблицу или Telegram. В нашей CRM ИИ-помощник проверяет качество звонков продаж и напоминает о лидах без звонка.</p>
+<p>Наш совет: план защиты начинайте с вопроса, где находятся данные клиентов. Если база на компьютере в офисе, важнее экран и резервная копия; если в облаке, на первом месте аккаунты и второй фактор. Файрвол нужен в обоих случаях, но не заменяет остального.</p>
+<p>Полезна и простая схема на бумаге: через какие сервисы и устройства проходит заявка от рекламы, кто её видит, где остаётся копия. Если на схеме обнаружится устройство без ответственного или общий пароль, начинайте с него.</p>
+<p>Чтобы вместе посмотреть путь заявки и порядок доступов, <a href="/ru/zayavka/">запишитесь на бесплатный аудит</a>.</p>
+<h2 id="образец-разделения-офисной-сети">Образец разделения офисной сети</h2>
+<p>В небольшом офисе самый полезный шаг часто не новое устройство, а разделение сети:</p>
+<div class="table"><table><thead><tr><th>Сеть</th><th>Кто подключается</th><th>К чему есть доступ</th></tr></thead><tbody><tr><td>Рабочая</td><td>ноутбуки сотрудников</td><td>интернет, принтер, файлы</td></tr><tr><td>Гостевой Wi-Fi</td><td>клиенты, личные телефоны</td><td>только интернет</td></tr><tr><td>Устройства</td><td>камеры, телевизор, умная техника</td><td>только свой сервис</td></tr></tbody></table></div>
+<p>Гостевая сеть во многих роутерах есть готовой функцией; для третьего сегмента проверьте возможности устройства. Цель простая: если взломают дешёвую камеру или чужой телефон, злоумышленник не должен добраться до компьютера бухгалтера.</p>
+<h2 id="образец-журнала-изменений">Образец журнала изменений</h2>
+<div class="table"><table><thead><tr><th>Дата</th><th>Что изменили</th><th>Почему</th><th>Кто</th></tr></thead><tbody><tr><td>____</td><td>включили гостевой Wi-Fi</td><td>клиенты сидели в рабочей сети</td><td>____</td></tr><tr><td>____</td><td>убрали проброс порта</td><td>не используется</td><td>____</td></tr></tbody></table></div>
+<p>С журналом при сбое вы сразу найдёте последнее изменение и откатите его. Перед правками сохраните копию настроек роутера, если устройство это позволяет. Делайте изменения после рабочего дня: при ошибке офис не останется без интернета в разгар работы.</p>
+<h2 id="от-чего-файрвол-не-защищает">От чего файрвол не защищает</h2>
+<p>От фишинга, украденного пароля, уязвимости в разрешённой программе, действий своего сотрудника и заражённой флешки. Поэтому он работает вместе с <a href="/ru/blog/nuzhen-li-antivirus-na-rabochem-kompyutere/">антивирусом</a>, обновлениями и <a href="/ru/blog/chto-takoe-dvuhfaktornaya-autentifikaciya/">двухфакторным входом</a>.</p>
+<h2 id="вопросы-перед-покупкой-устройства">Вопросы перед покупкой устройства</h2>
+<p>На сколько пользователей и какую скорость рассчитано, платится ли лицензия ежегодно, кто настроит, кто заменит при поломке, сколько хранятся журналы. Дорогое, но не настроенное устройство может оказаться не лучше обычного роутера.</p>
+<h2 id="если-что-то-перестало-работать">Если что-то перестало работать</h2>
+<p>Когда не подключается принтер или кассовая программа, не отключайте экран целиком. Выясните, какая программа и порт заблокированы, добавьте узкое правило только для внутренней сети и запишите дату.</p>
+<h2 id="когда-звать-специалиста">Когда звать специалиста</h2>
+<p>Если сервер должен быть доступен из интернета, объединяются филиалы или в журналах видны непонятные попытки входа, не действуйте наугад. Передайте специалисту схему сети, список устройств и модель роутера: так он точнее оценит время и стоимость. После работ попросите оставить вам описание правил простыми словами и доступы администратора, чтобы вы не зависели от одного исполнителя и могли передать дела другому без долгих поисков.</p>
+<h2 id="как-убедиться-что-экран-работает">Как убедиться, что экран работает</h2>
+<p>Откройте настройки брандмауэра на каждом компьютере и убедитесь, что он включён для всех типов сетей. В панели роутера проверьте, нет ли незнакомых правил и подключённых устройств. Результат отметьте датой в таблице.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="нужен-ли-брандмауэр-windows-если-есть-роутер">Нужен ли брандмауэр Windows, если есть роутер?</h3>
+<p>Да. В чужой сети роутер офиса ноутбук не защитит.</p>
+<h3 id="vpn-заменяет-файрвол">VPN заменяет файрвол?</h3>
+<p>Нет, у них разные задачи: один шифрует путь, другой фильтрует трафик.</p>
+<h3 id="хватит-ли-встроенного">Хватит ли встроенного?</h3>
+<p>В небольшом офисе чаще всего да, если он правильно настроен.</p>
+<h3 id="как-часто-пересматривать-правила">Как часто пересматривать правила?</h3>
+<p>После каждого изменения и не реже раза в полгода.</p>
+<h2 id="сохраняйте-результат">Сохраняйте результат</h2>
+<p>Запишите дату проверки и найденные замечания: в следующий раз смотреть придётся только изменения.</p>
+<h2 id="коротко">Коротко</h2>
+<p>Сначала проверьте то, что уже есть: роутер, брандмауэр Windows, гостевую сеть. При усложнении подключайте специалиста и управляемое решение.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/chto-takoe-kiberbezopasnost/">Что такое кибербезопасность: угрозы и план для бизнеса</a></li><li><a href="/ru/blog/chto-takoe-server/">Что такое сервер: виды, задачи и какой нужен бизнесу</a></li><li><a href="/ru/blog/chto-takoe-dvuhfaktornaya-autentifikaciya/">Что такое двухфакторная аутентификация и как включить</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/vidy-autentifikacii/">
+  <span class="thumb"><img src="/covers/ru-vidy-autentifikacii.svg" alt="Виды аутентификации: пароль, SMS, приложение, passkey" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Виды аутентификации: пароль, SMS, приложение, passkey</h3>
+  <p>Виды аутентификации: пароль, SMS-код, код из приложения, push, passkey, биометрия и ЭЦП. Таблица надёжности, выбор для команды и порядок включения.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/tenevoy-ii-sotrudniki-tayno-ispolzuyut-neyroseti/">
+  <span class="thumb"><img src="/covers/ru-tenevoy-ii-sotrudniki-tayno-ispolzuyut-neyroseti.svg" alt="Теневой ИИ: сотрудники тайно используют нейросети" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Теневой ИИ: сотрудники тайно используют нейросети</h3>
+  <p>Теневой ИИ: что делать, если сотрудники тайно используют нейросети — риски, анонимный опрос, таблица разрешений, образец правила и план на 30 дней.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/sohranyaet-li-chatgpt-perepisku-i-kto-ee-vidit/">
+  <span class="thumb"><img src="/covers/ru-sohranyaet-li-chatgpt-perepisku-i-kto-ee-vidit.svg" alt="Сохраняет ли ChatGPT переписку и кто её видит" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Сохраняет ли ChatGPT переписку и кто её видит</h3>
+  <p>Сохраняет ли ChatGPT переписку и кто её видит: сроки хранения и удаления, настройка обучения, общие ссылки, рабочий аккаунт и порядок безопасной работы.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

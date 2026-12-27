@@ -102,7 +102,7 @@ Birinchi ikki qator eng muhim: qolgani «yana» tugmasi ortida yashirinadi. Vaqt
 
 Yo‘q, hozircha rasmiy monetizatsiya O‘zbekistonda ishlamaydi. YouTube’ning [mamlakatlar ro‘yxatida](https://support.google.com/youtube/answer/7101720?hl=en) Qozog‘iston bor, O‘zbekiston yo‘q (2026-yil 23-dekabrda tekshirdik). 2026-yil sentabrda dasturni ishga tushirish Google bilan muhokama qilingan, lekin [sana e’lon qilinmagan](https://uz.kursiv.media/en/2026-09-23/youtube-monetisation-uzbekistan-google/).
 
-Ro‘yxat o‘zgarsa, [dastur talablari](https://support.google.com/youtube/answer/72851?hl=en) quyidagicha. Diqqat: YouTube 2027-yil 1-fevraldan hamkorlik dasturiga o‘zgarishlar kiritishini e’lon qilgan, shuning uchun ariza berishdan oldin sahifani qayta o‘qing:
+Ro‘yxat o‘zgarsa, [dastur talablari](https://support.google.com/youtube/answer/72851?hl=en) quyidagicha. Jadvalda 2027-yil 31-yanvargacha amal qiladigan raqamlar berilgan. 2027-yil 1-fevraldan [yangi kanallar uchun talab oshadi](https://support.google.com/youtube/answer/12843009): 12 oyda 8 000 soat ko‘rish yoki 90 kunda 20 million Shorts ko‘rishi. Ariza berishdan oldin sahifani qayta o‘qing:
 
 | Talab | Uzun video yo‘li | Shorts yo‘li |
 |---|---|---|

@@ -70,7 +70,7 @@ Organik qisqa video natijasiga misol: [iTOPS keysi](/blog/keys-itops/). Qisqa vi
 - Auditoriya sozlamasi to‘g‘ri belgilangan.
 - Narx va telefon ovozda va matnda bir xil.
 
-Daromad masalasi ham ko‘p so‘raladi: Shorts orqali hamkorlik dasturiga kirish uchun rasmiy shart — 1000 obunachi va so‘nggi 90 kunda 10 million hisobga olinadigan ko‘rish. Kichik biznes uchun Shorts’ning asosiy foydasi daromad emas, yangi odamlarning kanalni ko‘rishi. Formatlarni solishtirish uchun [Shorts yoki Reels](/blog/youtube-shorts-yoki-reels-farqi/) va [biznes uchun Shorts](/blog/youtube-shorts-biznes/) maqolalarini o‘qing.
+Daromad masalasi ham ko‘p so‘raladi: Shorts orqali hamkorlik dasturiga kirish uchun rasmiy shart — 1000 obunachi va so‘nggi 90 kunda 10 million hisobga olinadigan ko‘rish. 2027-yil 1-fevraldan [yangi kanallarga 20 million ko‘rish kerak bo‘ladi](https://support.google.com/youtube/answer/12843009). Kichik biznes uchun Shorts’ning asosiy foydasi daromad emas, yangi odamlarning kanalni ko‘rishi. Formatlarni solishtirish uchun [Shorts yoki Reels](/blog/youtube-shorts-yoki-reels-farqi/) va [biznes uchun Shorts](/blog/youtube-shorts-biznes/) maqolalarini o‘qing.
 
 ## Bir oylik Shorts rejasi namunasi
 

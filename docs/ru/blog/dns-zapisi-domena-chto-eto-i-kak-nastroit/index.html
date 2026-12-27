@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DNS-записи домена: что это и как настроить A, CNAME, MX — Level Marketing</title>
+<meta name="description" content="DNS-записи домена, что это и как настроить: таблица A, AAAA, CNAME, MX, TXT и NS, защита почты SPF, DKIM, DMARC, порядок изменений, TTL и ошибки.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/dns-zapisi-domena-chto-eto-i-kak-nastroit/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/dns-yozuvlari-nima-va-qanday-sozlanadi/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/dns-zapisi-domena-chto-eto-i-kak-nastroit/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/dns-records-explained-for-website-owners/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/dns-yozuvlari-nima-va-qanday-sozlanadi/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DNS-записи домена: что это и как настроить A, CNAME, MX — Level Marketing">
+<meta property="og:description" content="DNS-записи домена, что это и как настроить: таблица A, AAAA, CNAME, MX, TXT и NS, защита почты SPF, DKIM, DMARC, порядок изменений, TTL и ошибки.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/dns-zapisi-domena-chto-eto-i-kak-nastroit/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "DNS-записи домена: что это и как настроить A, CNAME, MX", "description": "DNS-записи домена, что это и как настроить: таблица A, AAAA, CNAME, MX, TXT и NS, защита почты SPF, DKIM, DMARC, порядок изменений, TTL и ошибки.", "image": "https://levelm.uz/covers/ru-dns-zapisi-domena-chto-eto-i-kak-nastroit.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/dns-zapisi-domena-chto-eto-i-kak-nastroit/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/dns-yozuvlari-nima-va-qanday-sozlanadi/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/dns-zapisi-domena-chto-eto-i-kak-nastroit/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/dns-records-explained-for-website-owners/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <h1>DNS-записи домена: что это и как настроить A, CNAME, MX</h1>
+  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-dns-zapisi-domena-chto-eto-i-kak-nastroit.svg" alt="DNS-записи домена: что это и как настроить A, CNAME, MX" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#таблица-основных-dns-записей">Таблица основных DNS-записей</a></li><li><a href="#где-настраивать-dns">Где настраивать DNS</a></li><li><a href="#порядок-настройки">Порядок настройки</a></li><li><a href="#почта-spf-dkim-и-dmarc">Почта: SPF, DKIM и DMARC</a></li><li><a href="#опыт-level-marketing-подтверждение-домена-нужно-и-рекламе">Опыт Level Marketing: подтверждение домена нужно и рекламе</a></li><li><a href="#три-частые-задачи">Три частые задачи</a></li><li><a href="#образец-журнала-записей">Образец журнала записей</a></li><li><a href="#типичные-ошибки">Типичные ошибки</a></li><li><a href="#образец-запроса-разработчику">Образец запроса разработчику</a></li><li><a href="#когда-менять-и-как-проверить">Когда менять и как проверить</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#уборка-старых-записей">Уборка старых записей</a></li><li><a href="#коротко">Коротко</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>DNS-записи — это правила, которые связывают доменное имя с сервером и сервисами: запись A направляет сайт на IP-адрес, CNAME — одно имя на другое, MX указывает почтовый сервер, TXT хранит тексты для подтверждения и защиты. Добавляют их там, где управляется DNS: в панели регистратора, хостинга или CDN.</p>
+<p>Если путаетесь в понятиях, начните со статьи <a href="/ru/blog/chto-takoe-domen-i-hosting/">домен и хостинг</a>.</p>
+<h2 id="таблица-основных-dns-записей">Таблица основных DNS-записей</h2>
+<p>Типы записей подробно описаны в <a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/dns-record-types/" target="_blank" rel="noopener">документации Cloudflare</a>.</p>
+<div class="table"><table><thead><tr><th>Запись</th><th>Назначение</th><th>Пример значения (условный)</th><th>Когда нужна</th></tr></thead><tbody><tr><td>A</td><td>связывает имя с IPv4</td><td>203.0.113.10</td><td>подключить сайт к серверу</td></tr><tr><td>AAAA</td><td>связывает с IPv6</td><td>2001:db8::10</td><td>если сервер даёт IPv6</td></tr><tr><td>CNAME</td><td>переадресует имя на другое имя</td><td>shop.example.net</td><td>поддомен, внешний сервис</td></tr><tr><td>MX</td><td>сервер приёма почты</td><td>mail.example.net, приоритет 10</td><td>корпоративная почта</td></tr><tr><td>TXT</td><td>текстовые данные</td><td>код подтверждения, SPF</td><td>права на домен, защита почты</td></tr><tr><td>NS</td><td>где управляется DNS</td><td>ns1.example.net</td><td>перенос DNS</td></tr></tbody></table></div>
+<p>Знак «@» обычно означает основной домен, а «www» или «shop» — поддомен.</p>
+<h2 id="где-настраивать-dns">Где настраивать DNS</h2>
+<p>Сначала выясните, где он находится: это показывают NS-записи. Домен можно купить в одном месте, а DNS держать в другом. Отсюда частая путаница: человек меняет запись в панели хостинга, а домен смотрит на другие серверы, и ничего не происходит.</p>
+<h2 id="порядок-настройки">Порядок настройки</h2>
+<ol><li>Сделайте скриншот или таблицу всех текущих записей.</li><li>Берите значения из официальной инструкции сервиса и копируйте, не перепечатывая.</li><li>Вносите по одному изменению за раз.</li><li>Обратите внимание на TTL: он задаёт, сколько запись хранится в кеше.</li><li>Сохраните и проверьте сайт и почту.</li><li>Если не заработало, верните прежнее значение.</li></ol>
+<p>Как сказано в <a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/ttl/" target="_blank" rel="noopener">документации о TTL</a>, длинный TTL ускоряет поиск, но изменения доходят до людей позже. Перед переездом его полезно уменьшить. Новое значение может стать видно и через несколько минут, и через несколько часов.</p>
+<h2 id="почта-spf-dkim-и-dmarc">Почта: SPF, DKIM и DMARC</h2>
+<p>Чтобы письма компании не улетали в спам, а подделать отправителя было труднее, настраивают три механизма на TXT-записях. SPF перечисляет, какие серверы вправе отправлять письма от имени домена. DKIM добавляет цифровую подпись. DMARC говорит, что делать с письмом, не прошедшим проверку. Для Google Workspace есть <a href="https://support.google.com/a/answer/33786" target="_blank" rel="noopener">инструкция по SPF</a> с примером записи и проверкой; по ней SPF может заработать не сразу, а в течение 48 часов.</p>
+<p>SPF-запись у домена должна быть одна: новый сервис добавляют внутрь существующей.</p>
+<h2 id="опыт-level-marketing-подтверждение-домена-нужно-и-рекламе">Опыт Level Marketing: подтверждение домена нужно и рекламе</h2>
+<p>Level Marketing — маркетинговое агентство из Ташкента, работающее 3 года; за нами более 50 проектов, а в кабинетах Meta мы управляли бюджетами свыше 600 000 долларов. DNS — не только забота программиста: подтверждение домена на рекламной платформе часто делают именно TXT-записью.</p>
+<p>Советуем оформлять домен и доступы к DNS на саму компанию, а не на личный аккаунт подрядчика. Логины, даты оплаты и список записей храните в одном документе. При смене исполнителя он экономит несколько дней поисков. Варианты проверки прав описаны в статье <a href="/ru/blog/podtverzhdenie-domena-meta/">подтверждение домена в Meta</a>.</p>
+<p>Ещё одна привычка: после любого изменения в DNS проверяйте не только сайт, но и корпоративную почту, и путь заявки с рекламной страницы. Одного открытого сайта мало, потому что почта может перестать работать незаметно.</p>
+<p>Чтобы вместе проверить связки сайта и рекламы, <a href="/ru/zayavka/">запишитесь на бесплатный аудит</a>.</p>
+<h2 id="три-частые-задачи">Три частые задачи</h2>
+<p><strong>Переезд на новый хостинг.</strong> Сначала полностью подготовьте и проверьте сайт на новом сервере. Затем уменьшите TTL и замените адрес в A-записи. Старый сервер сразу не выключайте: те, у кого в кеше прежний адрес, ещё приходят туда. Убедитесь, что на новом сервере работает сертификат, — об этом статья <a href="/ru/blog/chto-takoe-ssl-sertifikat/">что такое SSL-сертификат</a>.</p>
+<p><strong>Подключение корпоративной почты.</strong> Добавляете MX-записи от почтового сервиса, убираете старые, затем настраиваете SPF, DKIM и DMARC. Для проверки отправьте письмо на внешний адрес и получите ответ.</p>
+<p><strong>Новый поддомен.</strong> Если магазин или страница заявок живут в другом сервисе, обычно добавляют CNAME для shop или promo. Тот же адрес нужно указать в панели сервиса, иначе страница выдаст ошибку.</p>
+<h2 id="образец-журнала-записей">Образец журнала записей</h2>
+<div class="table"><table><thead><tr><th>Тип</th><th>Имя</th><th>Значение</th><th>Зачем</th><th>Кто добавил</th><th>Дата</th></tr></thead><tbody><tr><td>A</td><td>@</td><td>203.0.113.10</td><td>основной сайт</td><td>разработчик</td><td>____</td></tr><tr><td>CNAME</td><td>shop</td><td>shop.example.net</td><td>магазин</td><td>маркетолог</td><td>____</td></tr><tr><td>TXT</td><td>@</td><td>код подтверждения</td><td>рекламный кабинет</td><td>маркетолог</td><td>____</td></tr></tbody></table></div>
+<p>Значения условные. С такой таблицей через полгода не придётся гадать, что это за запись.</p>
+<h2 id="типичные-ошибки">Типичные ошибки</h2>
+<ul><li>добавить новую A-запись, не убрав старую: посетители разойдутся по двум серверам;</li><li>перенести DNS и забыть MX: письма перестанут приходить;</li><li>повесить на одно имя CNAME вместе с другой записью;</li><li>лишний пробел в значении или дважды написанный домен;</li><li>удалить TXT-запись подтверждения как «ненужную».</li></ul>
+<h2 id="образец-запроса-разработчику">Образец запроса разработчику</h2>
+<blockquote><p>Пришлите, где управляется DNS домена [домен], и полный список записей. Напротив каждой одной строкой — зачем она. Откройте доступ к панели регистратора и DNS на аккаунт компании. Отдельно укажите состояние SPF, DKIM и DMARC.</p></blockquote>
+<h2 id="когда-менять-и-как-проверить">Когда менять и как проверить</h2>
+<p>Не планируйте переезд на вечер пятницы: если что-то сломается, связаться с поддержкой хостинга и почты будет труднее. Выберите спокойный будний день, предупредите сотрудников и держите старые значения под рукой. После изменения откройте сайт с мобильного интернета, отправьте тестовое письмо в обе стороны и заполните форму заявки. Если всё работает, допишите в журнал дату и имя исполнителя.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="почему-изменение-не-видно-сразу">Почему изменение не видно сразу?</h3>
+<p>Старое значение держится в кеше до окончания TTL. Кешируют и ваш телефон с компьютером.</p>
+<h3 id="обязательно-переносить-dns-в-cloudflare">Обязательно переносить DNS в Cloudflare?</h3>
+<p>Нет. Это удобно ради защиты и скорости, подробнее — <a href="/ru/blog/cloudflare-dlya-biznesa/">что такое Cloudflare</a>.</p>
+<h3 id="хранит-ли-dns-файлы-сайта">Хранит ли DNS файлы сайта?</h3>
+<p>Нет. Он только указывает, куда идти, а файлы лежат на хостинге.</p>
+<h3 id="что-за-приоритет-у-mx">Что за приоритет у MX?</h3>
+<p>Сначала используется меньшее число, остальные — запасные.</p>
+<h2 id="уборка-старых-записей">Уборка старых записей</h2>
+<p>Раз в год просматривайте список. Поддомен, ведущий на отключённый сервис, сначала согласуйте с владельцем, а затем удалите.</p>
+<h2 id="коротко">Коротко</h2>
+<p>Сохраните список, копируйте официальные значения, меняйте по одному и проверяйте. Доступы к DNS держите у себя.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/chto-takoe-domen-i-hosting/">Домен и хостинг: что это, как купить .uz и расходы на год</a></li><li><a href="/ru/blog/podtverzhdenie-domena-meta/">Подтверждение домена в Meta: DNS, метатег или файл</a></li><li><a href="/ru/blog/cloudflare-dlya-biznesa/">Cloudflare что это: DNS, SSL и защита сайта, настройка</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/wordpress-ili-wix-dlya-sayta-biznesa/">
+  <span class="thumb"><img src="/covers/ru-wordpress-ili-wix-dlya-sayta-biznesa.svg" alt="WordPress или Wix для сайта бизнеса: что выбрать" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>WordPress или Wix для сайта бизнеса: что выбрать</h3>
+  <p>WordPress или Wix для сайта бизнеса: таблица по владению, простоте, цене и переносу, три ситуации, пример расходов за год в сумах и вопросы до старта.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/spor-o-domene-i-tovarnom-znake-chto-delat/">
+  <span class="thumb"><img src="/covers/ru-spor-o-domene-i-tovarnom-znake-chto-delat.svg" alt="Спор о домене и товарном знаке: что делать" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Спор о домене и товарном знаке: что делать</h3>
+  <p>Спор о домене и товарном знаке: сбор доказательств, переговоры, суд, правила зоны .uz, процедура UDRP для .com и образец претензии.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/sayt-ne-otkryvaetsya-chto-proverit-vladelcu/">
+  <span class="thumb"><img src="/covers/ru-sayt-ne-otkryvaetsya-chto-proverit-vladelcu.svg" alt="Сайт не открывается: что проверить владельцу бизнеса" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Сайт не открывается: что проверить владельцу бизнеса</h3>
+  <p>Сайт не открывается: что проверить владельцу за 10 минут, таблица ошибок, проверка домена и хостинга и готовый шаблон обращения в поддержку.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

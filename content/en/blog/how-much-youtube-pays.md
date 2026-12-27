@@ -34,7 +34,7 @@ According to [YouTube's official page](https://support.google.com/youtube/answer
 
 ## Partner Programme requirements
 
-For ad revenue the [official thresholds](https://support.google.com/youtube/answer/72851) are 1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days. The [expanded programme](https://support.google.com/youtube/answer/13429240) with 500 subscribers, 3 recent uploads and 3,000 hours or 3 million Shorts views unlocks fan funding only. Rules and countries change.
+For ad revenue the [official thresholds](https://support.google.com/youtube/answer/72851) are 1,000 subscribers with 4,000 watch hours in 12 months, or 10 million Shorts views in 90 days. From 1 February 2027 [the threshold for new channels goes up](https://support.google.com/youtube/answer/12843009): 8,000 watch hours in 12 months or 20 million Shorts views in 90 days. The [expanded programme](https://support.google.com/youtube/answer/13429240) with 500 subscribers, 3 recent uploads and 3,000 hours or 3 million Shorts views unlocks fan funding only. Rules and countries change.
 
 ## Creators based in Uzbekistan
 

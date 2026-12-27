@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run DeepSeek locally on your computer — Level Marketing</title>
+<meta name="description" content="How to run DeepSeek locally on your computer: Ollama and LM Studio, model sizes, hardware needs, commands and a check that it works offline.">
+<link rel="canonical" href="https://levelm.uz/en/blog/how-to-run-deepseek-locally-on-your-computer/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/deepseek-ni-kompyuterda-internetsiz-ishga-tushirish/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-zapustit-deepseek-lokalno-na-kompyutere/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-run-deepseek-locally-on-your-computer/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/deepseek-ni-kompyuterda-internetsiz-ishga-tushirish/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to run DeepSeek locally on your computer — Level Marketing">
+<meta property="og:description" content="How to run DeepSeek locally on your computer: Ollama and LM Studio, model sizes, hardware needs, commands and a check that it works offline.">
+<meta property="og:url" content="https://levelm.uz/en/blog/how-to-run-deepseek-locally-on-your-computer/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to run DeepSeek locally on your computer", "description": "How to run DeepSeek locally on your computer: Ollama and LM Studio, model sizes, hardware needs, commands and a check that it works offline.", "image": "https://levelm.uz/covers/en-how-to-run-deepseek-locally-on-your-computer.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-run-deepseek-locally-on-your-computer/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/deepseek-ni-kompyuterda-internetsiz-ishga-tushirish/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-zapustit-deepseek-lokalno-na-kompyutere/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-run-deepseek-locally-on-your-computer/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/en/services/">Services</a>
+    <a href="/en/cases/">Cases</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/blog/">Articles</a>
+    <a href="/en/#location">Location</a>
+    <a href="/en/#contact">Contact</a>
+    <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <h1>How to run DeepSeek locally on your computer</h1>
+  <p class="meta">December 27, 2026 · 4 min read</p>
+  <img class="cover" src="/covers/en-how-to-run-deepseek-locally-on-your-computer.svg" alt="How to run DeepSeek locally on your computer" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#will-your-computer-cope">Will your computer cope</a></li><li><a href="#with-ollama">With Ollama</a></li><li><a href="#with-lm-studio">With LM Studio</a></li><li><a href="#which-size-for-which-task">Which size for which task</a></li><li><a href="#from-level-marketings-experience-not-every-job-needs-a-local">From Level Marketing&#x27;s experience: not every job needs a local model</a></li><li><a href="#check-that-it-really-works-offline">Check that it really works offline</a></li><li><a href="#prompts-to-try">Prompts to try</a></li><li><a href="#if-the-computer-struggles">If the computer struggles</a></li><li><a href="#sharing-it-in-an-office">Sharing it in an office</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#bottom-line">Bottom line</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <div class="prose"><p>To run DeepSeek locally on your computer, install Ollama or LM Studio and download a DeepSeek-R1 model of a suitable size once. After that it answers without the internet and what you type stays on the device. You only need a connection to install the program and fetch the model.</p>
+<h2 id="will-your-computer-cope">Will your computer cope</h2>
+<p>Bigger models need more memory. <a href="https://lmstudio.ai/docs/app/system-requirements" target="_blank" rel="noopener">LM Studio's requirements</a> recommend at least 16 GB of RAM and 4 GB of video memory on Windows, and on a Mac an Apple Silicon chip, macOS 14.0 or newer and 16 GB or more. File sizes from the <a href="https://ollama.com/library/deepseek-r1/tags" target="_blank" rel="noopener">Ollama library</a>:</p>
+<div class="table"><table><thead><tr><th>Model</th><th>Download size</th><th>Suits (our rough advice)</th></tr></thead><tbody><tr><td>deepseek-r1:1.5b</td><td>1.1 GB</td><td>Trying it on an old laptop</td></tr><tr><td>deepseek-r1:8b</td><td>5.2 GB</td><td>A machine with 16 GB of memory</td></tr><tr><td>deepseek-r1:14b</td><td>9 GB</td><td>A good graphics card</td></tr><tr><td>deepseek-r1:32b</td><td>20 GB</td><td>A powerful workstation</td></tr><tr><td>deepseek-r1:70b</td><td>43 GB</td><td>Server-class hardware</td></tr></tbody></table></div>
+<p>The last column is not a guarantee: speed depends on processor, graphics card and open programs. Start small and measure.</p>
+<h2 id="with-ollama">With Ollama</h2>
+<p><a href="https://ollama.com/download" target="_blank" rel="noopener">Ollama</a> exists for Windows, macOS and Linux.</p>
+<ol><li>Download it from the official site and install.</li><li>Open a terminal or PowerShell.</li><li>Run <code>ollama run deepseek-r1:8b</code></li><li>Once the model has downloaded, type your question.</li><li>Type <code>/bye</code> to leave.</li></ol>
+<p>The <a href="https://docs.ollama.com/faq" target="_blank" rel="noopener">Ollama FAQ</a> says it does not see your prompts or data when you run locally. Cloud models are processed on servers, so avoid variants with cloud in the name. Cloud features can be disabled with <code>"disable_ollama_cloud": true</code> in <code>~/.ollama/server.json</code> or the variable <code>OLLAMA_NO_CLOUD=1</code>.</p>
+<h2 id="with-lm-studio">With LM Studio</h2>
+<p>If you prefer windows to a terminal, search for DeepSeek in the Discover tab, download a suitable version and open it in chat. According to the <a href="https://lmstudio.ai/docs/app/offline" target="_blank" rel="noopener">documentation</a>, once a model is on your machine chatting, working with documents and the local server need no internet, and nothing you enter leaves the device.</p>
+<h2 id="which-size-for-which-task">Which size for which task</h2>
+<p>A small model handles clearly instructed work such as sorting, shortening and simple drafts. Long documents, multi-step reasoning and code need a bigger one and stronger hardware. DeepSeek-R1 also writes its reasoning before the answer, so replies look longer and slower.</p>
+<div class="table"><table><thead><tr><th>Task</th><th>Start with</th><th>Check</th></tr></thead><tbody><tr><td>Sorting reviews</td><td>1.5b or 8b</td><td>Read 2 of every 10</td></tr><tr><td>Letter draft</td><td>8b</td><td>Compare dates and amounts</td></tr><tr><td>Document summary</td><td>8b or 14b</td><td>Compare with the original</td></tr><tr><td>Code help</td><td>14b and up</td><td>Run on a test copy</td></tr></tbody></table></div>
+<h2 id="from-level-marketings-experience-not-every-job-needs-a-local">From Level Marketing's experience: not every job needs a local model</h2>
+<p>Level Marketing is a marketing agency in Tashkent. We studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost. In work like that the value is tidy data, with the video, its numbers and the conclusion kept together, more than the model itself. Before installing, write down what the model will actually do: sort texts, draft replies or summarise internal documents.</p>
+<p>Files with customer details are better handled locally because the text does not travel. Protect the computer too with a password, disk encryption and a backup, and compare any figure in an answer with its source.</p>
+<p>Keep a short list of 10 questions of your own and test each new model with it.</p>
+<p>To discuss how to organise ad and CRM data, <a href="/en/request/">request a free audit</a>.</p>
+<h2 id="check-that-it-really-works-offline">Check that it really works offline</h2>
+<ol><li>Run the model once.</li><li>Disconnect Wi-Fi and cable.</li><li>Ask a new question; if it answers, the computation is local.</li><li>Confirm by the name that it is not a cloud model.</li></ol>
+<p>A small local model is weaker than a large cloud service, with more mistakes in long reasoning and possibly in Uzbek. Test it on your own questions first.</p>
+<h2 id="prompts-to-try">Prompts to try</h2>
+<ol><li>"Sort these customer reviews into positive, negative and questions."</li><li>"Shorten this internal instruction to 5 points."</li><li>"Draft a formal reply to this letter without adding dates or amounts."</li></ol>
+<p>Illustrative example: given 10 reviews, the model groups them into three sets and you verify each one.</p>
+<h2 id="if-the-computer-struggles">If the computer struggles</h2>
+<p>Choose a smaller model, close heavy programs and shorten the context. When video memory is short, Ollama uses system memory and answers slow down. Free disk space with <code>ollama rm deepseek-r1:8b</code>.</p>
+<h2 id="sharing-it-in-an-office">Sharing it in an office</h2>
+<p>By default Ollama accepts connections only from the same computer (127.0.0.1, port 11434). Opening it to a network lets others send requests, so leave that to someone who understands network security and never expose it to the internet.</p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<h3 id="is-it-completely-free">Is it completely free?</h3>
+<p>You pay no per-token fee for local runs in Ollama; the costs are hardware, electricity and time. DeepSeek-R1 weights are released under the MIT licence, and distilled variants carry extra terms.</p>
+<h3 id="will-it-run-with-8-gb-of-memory">Will it run with 8 GB of memory?</h3>
+<p>You can try the smallest model, with limited comfort and quality.</p>
+<h3 id="can-i-install-it-on-a-phone">Can I install it on a phone?</h3>
+<p>This guide covers computers. Be careful with third-party phone apps.</p>
+<h3 id="does-it-answer-in-uzbek">Does it answer in Uzbek?</h3>
+<p>Test it; small models may make grammar mistakes.</p>
+<h2 id="bottom-line">Bottom line</h2>
+<p>A local DeepSeek is a good way to handle confidential text. Start small, confirm it works offline and judge whether the quality is enough. Background: <a href="/en/blog/what-is-an-open-source-ai-model/">open-source AI models</a>.</p>
+<h2 id="more-on-this-topic">More on this topic</h2>
+<ul><li><a href="/en/blog/what-is-an-open-source-ai-model/">What is an open-source AI model? Types, licences, choosing</a></li><li><a href="/en/blog/is-deepseek-safe-to-use-for-business/">Is DeepSeek safe to use for business?</a></li><li><a href="/en/blog/what-is-open-source/">What is open source: licences, examples and business use</a></li></ul></div>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/is-deepseek-safe-to-use-for-business/">
+  <span class="thumb"><img src="/covers/en-is-deepseek-safe-to-use-for-business.svg" alt="Is DeepSeek safe to use for business?" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
+  <h3>Is DeepSeek safe to use for business?</h3>
+  <p>Is DeepSeek safe to use for business: where data is stored, what never to type, what Uzbek law says, safer set-ups and a decision table.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/chatgpt-vs-deepseek/">
+  <span class="thumb"><img src="/covers/en-chatgpt-vs-deepseek.svg" alt="ChatGPT vs DeepSeek: price, safety and tasks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 25, 2026 · 4 min read</span>
+  <h3>ChatGPT vs DeepSeek: price, safety and tasks</h3>
+  <p>ChatGPT vs DeepSeek compared: chat and API costs in soum, which task suits which, data safety in China and a 50-example test for a small business.</p>
+  <span class="more">Read →</span>
+  </span>
+</a><a class="card" href="/en/blog/open-webui-for-business/">
+  <span class="thumb"><img src="/covers/en-open-webui-for-business.svg" alt="Open WebUI explained: your own AI chat for a team, setup, risks" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Running a business</b> · December 11, 2026 · 7 min read</span>
+  <h3>Open WebUI explained: your own AI chat for a team, setup, risks</h3>
+  <p>What Open WebUI is, how to install it with Docker, how it connects to Ollama and APIs, and what its licence says. A guide to one internal AI chat for staff.</p>
+  <span class="more">Read →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Book a free audit</h2>
+      <p class="muted">We call back within 30 minutes</p>
+      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
+      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Send request</button>
+      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
+      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Marketing agency in Tashkent, Uzbekistan</p>
+    <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+</div></footer>
+</body>
+</html>
