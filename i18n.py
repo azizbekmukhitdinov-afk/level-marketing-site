@@ -20,8 +20,8 @@ TEAM = [
 
 # Article rubrics: slug -> name per language. Each article sets `rubric: <slug>` in its front matter.
 RUBRICS = [
-    ("target", {"uz": "Target reklama", "ru": "Таргет и реклама", "en": "Paid ads"}),
-    ("smm", {"uz": "SMM", "ru": "SMM", "en": "SMM"}),
+    ("target", {"uz": "Reklama va arizalar", "ru": "Реклама и заявки", "en": "Ads and leads"}),
+    ("smm", {"uz": "SMM va ijtimoiy tarmoqlar", "ru": "SMM и соцсети", "en": "SMM and social media"}),
     ("video", {"uz": "Reels va video", "ru": "Reels и видео", "en": "Reels and video"}),
     ("brend", {"uz": "Brend va shaxsiy brend", "ru": "Бренд и личный бренд", "en": "Brand and personal brand"}),
     ("sotuv", {"uz": "Sotuv va analitika", "ru": "Продажи и аналитика", "en": "Sales and analytics"}),
@@ -30,7 +30,7 @@ RUBRICS = [
 
 CLIENTS = [
     "Chorsu Gold Center", "iComfort", "iTOPS", "TEH", "Global Avenue", "AutoRobot", "Express School",
-    "TowerUp", "UZBIC", "O‘zbegim", "Dekos", "Gazelle", "Amorini", "Profi Pharm Service", "Ziyo Ta'lim",
+    "TowerUp", "UZBIC", "O‘zbegim", "Dekos", "Gazelle", "Amorini", "Profi Pharm Service", "Ziyo Ta’lim",
     "Datafin", "Isfaxon", "Gamma Polymers", "Shifo Sado", "Asiasun", "Faktor", "Discovery Consult",
     "Modern Pharm", "Unica", "Nano Decor", "MegaStroy", "Nominis", "Grippomiks", "Loxen", "Greenwich",
     "Educorp", "Twins", "Parda Tashkent", "Bonush Kids", "Ferroline", "Campus", "Beki",
@@ -57,13 +57,13 @@ T = {
         "stats": [
             ["$600 000+", "boshqarilgan reklama byudjeti"],
             ["30+", "brend bizga ishonadi"],
-            ["25+", "jamoa a'zolari"],
+            ["25+", "jamoa a’zosi"],
             ["2 mln+", "iComfort oylik qamrovi"],
         ],
         "clients_h": "Bizga ishonch bildirgan brendlar",
         "services_h": "Xizmatlar",
         "services": [
-            ["Performance marketing", "Meta, Google va TikTok'da target reklama: o‘lchanadigan natija, ariza narxini doimiy optimallashtirish."],
+            ["Performance marketing", "Meta, Google va TikTok’da target reklama: o‘lchanadigan natija, ariza narxini doimiy optimallashtirish."],
             ["SMM", "Instagram, Telegram va YouTube kanallarini professional boshqarish: kontent-reja, dizayn, Stories va Reels."],
             ["Shaxsiy brend", "Ekspert va rahbarlar uchun shaxsiy brend strategiyasi: profil, kontent va auditoriya o‘sishi."],
             ["Media production", "Reels, video va foto kontent: ssenariy, suratga olish va montaj. Tayyor Reels 48 soat ichida."],
@@ -98,7 +98,7 @@ T = {
         "blog_all": "Barcha maqolalar",
         "contact_h": "Bog‘lanish",
         "contact_p": "Reklamangiz haqida yozing yoki qo‘ng‘iroq qiling — 30 daqiqa ichida javob beramiz va bepul audit vaqtini kelishib olamiz.",
-        "contact_tg": "Telegram'da yozish",
+        "contact_tg": "Telegram’da yozish",
         "contact_call": "Qo‘ng‘iroq qilish",
         "contact_ig": "Instagram",
         "location_h": "Lokatsiya",
@@ -120,7 +120,7 @@ T = {
         "cases_title": "Keyslar — Level Marketing",
         "cases_desc": "Level Marketing mijozlari uchun target reklama, SMM, brending va shaxsiy brend loyihalari natijalari.",
         "read_more": "O‘qish",
-        "min_read": "daqiqa o‘qish",
+        "min_read": "daqiqada o‘qiladi",
         "case_label": "Keys",
         "article_label": "Maqola",
         "related": "Yana o‘qing",
@@ -275,7 +275,7 @@ T = {
             ["Content", "Our videographers and designers produce Reels, ad creatives and posts."],
             ["Launch", "Campaigns go live and cost per lead is tracked every day."],
             ["Optimisation", "A/B test results tell us where to move the budget."],
-            ["Report and point B", "Every month we present results in your office along with next month's plan."],
+            ["Report and point B", "Every month we present results in your office along with next month’s plan."],
         ],
         "why_h": "Why Level Marketing",
         "why": [

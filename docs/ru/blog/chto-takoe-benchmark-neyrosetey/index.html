@@ -3,86 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Что такое бенчмарк нейросетей и как читать рейтинги — Level Marketing</title>
+<title>Что такое бенчмарк нейросетей и как читать рейтинги</title>
 <meta name="description" content="Что такое бенчмарк нейросетей: что измеряют MMLU, SWE-bench и Arena, как читать рейтинги моделей и составить свой тест для задач бизнеса.">
 <link rel="canonical" href="https://levelm.uz/ru/blog/chto-takoe-benchmark-neyrosetey/">
 <link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/ai-benchmark-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-benchmark-neyrosetey/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-an-ai-benchmark/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/ai-benchmark-nima/">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Что такое бенчмарк нейросетей и как читать рейтинги — Level Marketing">
+<meta property="og:title" content="Что такое бенчмарк нейросетей и как читать рейтинги">
 <meta property="og:description" content="Что такое бенчмарк нейросетей: что измеряют MMLU, SWE-bench и Arena, как читать рейтинги моделей и составить свой тест для задач бизнеса.">
 <meta property="og:url" content="https://levelm.uz/ru/blog/chto-takoe-benchmark-neyrosetey/">
 <meta property="og:site_name" content="Level Marketing">
 <meta property="og:locale" content="ru_RU">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://levelm.uz/p/106438026.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Цифровой мозг на фоне микросхем">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c2549">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="article:published_time" content="2026-12-27T09:00:00+05:00">
+<meta property="article:modified_time" content="2026-12-27T09:00:00+05:00">
+<meta property="article:section" content="Нейросети">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=cfbee5ec">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Что такое бенчмарк нейросетей и как читать рейтинги", "description": "Что такое бенчмарк нейросетей: что измеряют MMLU, SWE-bench и Arena, как читать рейтинги моделей и составить свой тест для задач бизнеса.", "image": "https://levelm.uz/covers/ru-chto-takoe-benchmark-neyrosetey.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/chto-takoe-benchmark-neyrosetey/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+<link rel="preload" href="/fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=fd071464">
+<script src="/js/ru.js?v=6ab97668" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Что такое бенчмарк нейросетей и как читать рейтинги", "description": "Что такое бенчмарк нейросетей: что измеряют MMLU, SWE-bench и Arena, как читать рейтинги моделей и составить свой тест для задач бизнеса.", "image": {"@type": "ImageObject", "url": "https://levelm.uz/p/106438026.jpg", "width": 1280, "height": 720}, "datePublished": "2026-12-27T09:00:00+05:00", "dateModified": "2026-12-27T09:00:00+05:00", "inLanguage": "ru", "articleSection": "Нейросети", "wordCount": 983, "mainEntityOfPage": "https://levelm.uz/ru/blog/chto-takoe-benchmark-neyrosetey/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/ru/redakciya/"}, "publisher": {"@type": "Organization", "@id": "https://levelm.uz/#org", "name": "Level Marketing", "url": "https://levelm.uz/", "logo": {"@type": "ImageObject", "url": "https://levelm.uz/logo.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Level Marketing", "item": "https://levelm.uz/ru/"}, {"@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://levelm.uz/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "ИИ и нейросети", "item": "https://levelm.uz/ru/tema/nejroseti/"}, {"@type": "ListItem", "position": 4, "name": "Что такое бенчмарк нейросетей и как читать рейтинги", "item": "https://levelm.uz/ru/blog/chto-takoe-benchmark-neyrosetey/"}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Перейти к тексту</a>
 <header class="top"><div class="wrap nav">
   <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
-  <div class="langs"><a class="lang" href="/blog/ai-benchmark-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/chto-takoe-benchmark-neyrosetey/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-an-ai-benchmark/" hreflang="en" title="English">EN</a></div>
-  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <nav id="menu">
     <a href="/ru/uslugi/">Услуги</a>
     <a href="/ru/keysy/">Кейсы</a>
-    <a href="/ru/#team">Команда</a>
     <a href="/ru/blog/">Статьи</a>
-    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/rekvizity/">Реквизиты</a>
     <a href="/ru/#contact">Связаться</a>
     <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
   </nav>
+  <div class="langs"><a class="lang" href="/blog/ai-benchmark-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/chto-takoe-benchmark-neyrosetey/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-an-ai-benchmark/" hreflang="en" title="English">EN</a></div>
+  <a class="sbtn" href="/ru/blog/#search" data-search aria-label="Поиск"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg></a>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </div></header>
-<script>
-document.querySelector('.burger').addEventListener('click', function () {
-  var open = document.body.classList.toggle('menu-open');
-  this.setAttribute('aria-expanded', open);
-});
-document.querySelectorAll('#menu a').forEach(function (a) {
-  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
-});
-</script>
-<main>
+<main id="main">
 
 <article class="wrap post">
-  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <div class="post-head"><nav class="crumbs"><a href="/ru/">Level Marketing</a> <i>/</i> <a href="/ru/blog/">Статьи</a> <i>/</i> <a href="/ru/tema/nejroseti/">ИИ и нейросети</a></nav>
   <h1>Что такое бенчмарк нейросетей и как читать рейтинги</h1>
-  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
-  <img class="cover" src="/covers/ru-chto-takoe-benchmark-neyrosetey.svg" alt="Что такое бенчмарк нейросетей и как читать рейтинги" width="1200" height="630">
-  <nav class="toc"><ol><li><a href="#из-чего-состоит-бенчмарк">Из чего состоит бенчмарк</a></li><li><a href="#известные-бенчмарки-нейросетей">Известные бенчмарки нейросетей</a></li><li><a href="#как-читать-результаты-бенчмарков">Как читать результаты бенчмарков</a></li><li><a href="#опыт-level-marketing-смотреть-на-результат-а-не-на-рейтинг">Опыт Level Marketing: смотреть на результат, а не на рейтинг</a></li><li><a href="#как-составить-свой-бенчмарк">Как составить свой бенчмарк</a></li><li><a href="#какой-тест-ближе-к-вашей-задаче">Какой тест ближе к вашей задаче</a></li><li><a href="#образец-листа-оценки">Образец листа оценки</a></li><li><a href="#кто-и-когда-проводит-тест">Кто и когда проводит тест</a></li><li><a href="#типичные-ошибки-при-выборе-по-бенчмарку">Типичные ошибки при выборе по бенчмарку</a></li><li><a href="#как-обновлять-свой-тест">Как обновлять свой тест</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <p class="stand">Что такое бенчмарк нейросетей: что измеряют MMLU, SWE-bench и Arena, как читать рейтинги моделей и составить свой тест для задач бизнеса.</p>
+  <p class="by"><a href="/ru/redakciya/">Редакция Level Marketing</a><time datetime="2026-12-27">27 декабря 2026</time><span>5 мин чтения</span></p></div>
+  <figure class="hero-pic"><img src="/p/106438026.jpg" srcset="/p/106438026-s.webp 400w, /p/106438026-m.webp 800w, /p/106438026.jpg 1280w" sizes="(max-width:700px) 62vw, 700px" alt="Цифровой мозг на фоне микросхем" width="1280" height="720" fetchpriority="high"></figure>
+  <div class="side"><details class="toc"><summary>Содержание статьи <small>разделов: 13</small></summary><ol><li><a href="#из-чего-состоит-бенчмарк">Из чего состоит бенчмарк</a></li><li><a href="#известные-бенчмарки-нейросетей">Известные бенчмарки нейросетей</a></li><li><a href="#как-читать-результаты-бенчмарков">Как читать результаты бенчмарков</a></li><li><a href="#опыт-level-marketing-смотреть-на-результат-а-не-на-рейтинг">Опыт Level Marketing: смотреть на результат, а не на рейтинг</a></li><li><a href="#как-составить-свой-бенчмарк">Как составить свой бенчмарк</a></li><li><a href="#какой-тест-ближе-к-вашей-задаче">Какой тест ближе к вашей задаче</a></li><li><a href="#образец-листа-оценки">Образец листа оценки</a></li><li><a href="#кто-и-когда-проводит-тест">Кто и когда проводит тест</a></li><li><a href="#типичные-ошибки-при-выборе-по-бенчмарку">Типичные ошибки при выборе по бенчмарку</a></li><li><a href="#как-обновлять-свой-тест">Как обновлять свой тест</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></details><script>if(innerWidth>1040)document.querySelector('.toc').open=true</script><div class="side-cta"><b>Бесплатно разберём вашу рекламу</b><p>Посмотрим текущую рекламу и страницу и скажем, что изменить в первую очередь.</p><a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></div></div>
   <div class="prose"><p>Бенчмарк нейросетей — это проверка разных моделей на одном и том же наборе вопросов и задач с числовой оценкой результата. Он показывает, какая модель сильнее в определённом виде работы, но не гарантирует качество на ваших клиентах, вашем языке и ваших документах.</p>
 <h2 id="из-чего-состоит-бенчмарк">Из чего состоит бенчмарк</h2>
 <p>В любом тесте три части: набор заданий, эталон или правила оценки и способ подсчёта. Часто результат дают в процентах: верные ответы ÷ все вопросы × 100.</p>
 <p>«Бенчмарк» в маркетинге — другое, это ваша собственная норма; о ней отдельно: <a href="/ru/blog/chto-takoe-benchmark/">что такое бенчмарк</a>.</p>
 <h2 id="известные-бенчмарки-нейросетей">Известные бенчмарки нейросетей</h2>
 <p>Каждый измеряет свой навык, поэтому одно число не описывает модель целиком.</p>
-<div class="table"><table><thead><tr><th>Бенчмарк</th><th>Что проверяет</th><th>Источник</th></tr></thead><tbody><tr><td>MMLU</td><td>вопросы по 57 областям знаний</td><td><a href="https://arxiv.org/abs/2009.03300" target="_blank" rel="noopener">Hendrycks и соавторы</a></td></tr><tr><td>SWE-bench</td><td>исправление реальных задач из GitHub</td><td><a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener">Jimenez и соавторы</a></td></tr><tr><td>Humanity’s Last Exam</td><td>2 500 вопросов экспертного уровня</td><td><a href="https://lastexam.ai/" target="_blank" rel="noopener">сайт проекта</a></td></tr><tr><td>Arena (бывшая LMArena)</td><td>люди голосуют за один из двух ответов</td><td><a href="https://arena.ai/about" target="_blank" rel="noopener">arena.ai</a></td></tr></tbody></table></div>
-<p>На момент публикации SWE-bench содержал 2 294 задачи, и лучшая тогда модель решала лишь 1,96 %. За следующие годы результаты резко выросли — поэтому старые таблицы быстро теряют смысл.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Бенчмарк</th><th>Что проверяет</th><th>Источник</th></tr></thead><tbody><tr><td>MMLU</td><td>вопросы по 57 областям знаний</td><td><a href="https://arxiv.org/abs/2009.03300" target="_blank" rel="noopener">Hendrycks и соавторы</a></td></tr><tr><td>SWE-bench</td><td>исправление реальных задач из GitHub</td><td><a href="https://arxiv.org/abs/2310.06770" target="_blank" rel="noopener">Jimenez и соавторы</a></td></tr><tr><td>Humanity’s Last Exam</td><td>2 500 вопросов экспертного уровня</td><td><a href="https://lastexam.ai/" target="_blank" rel="noopener">сайт проекта</a></td></tr><tr><td>Arena (бывшая LMArena)</td><td>люди голосуют за один из двух ответов</td><td><a href="https://arena.ai/about" target="_blank" rel="noopener">arena.ai</a></td></tr></tbody></table></div>
+<p>На момент публикации SWE-bench содержал 2 294 задачи, и лучшая тогда модель решала лишь 1,96 %. За следующие годы результаты резко выросли — поэтому старые таблицы быстро теряют смысл.</p>
 <h2 id="как-читать-результаты-бенчмарков">Как читать результаты бенчмарков</h2>
 <p>Перед выводом задайте четыре вопроса: какой тест, на какую дату, в каком режиме (например, с поиском или инструментами) и кто измерял. Таблица разработчика и независимый замер могут расходиться.</p>
 <p>Есть ещё три ловушки. Вопросы теста могли попасть в обучающие данные. Разница в 1–2 пункта на практике может не ощущаться. Узбекского языка во многих тестах нет вовсе.</p>
 <h2 id="опыт-level-marketing-смотреть-на-результат-а-не-на-рейтинг">Опыт Level Marketing: смотреть на результат, а не на рейтинг</h2>
-<p>Level Marketing — маркетинговое агентство в Ташкенте. Мы транскрибировали около 3 000 своих рекламных роликов, сравнили удержание первых секунд, досмотры и стоимость лида и из этого вывели правила для хуков и длины видео. Тот же подход советуем и при выборе модели: мерить на своих данных, а не на общем балле.</p>
+<p>Level Marketing — маркетинговое агентство в Ташкенте. Мы транскрибировали около 3 000 своих рекламных роликов, сравнили удержание первых секунд, досмотры и стоимость лида и из этого вывели правила для хуков и длины видео. Тот же подход советуем и при выборе модели: мерить на своих данных, а не на общем балле.</p>
 <p>Возьмите 30 настоящих задач прошлого месяца, дайте двум моделям одинаковую инструкцию и попросите коллегу оценить ответы, не зная авторов. Если речь о рекламных текстах, окончательный судья — заявки из рекламы. Настроить такой тест поможем разговором на аудите: <a href="/ru/zayavka/">оставьте заявку</a>.</p>
 <p>Один раз собрав свой тест, при выходе новой модели вы примете решение за полдня: те же 30 заданий, те же критерии, тот же проверяющий. Храните результаты с датами.</p>
 <h2 id="как-составить-свой-бенчмарк">Как составить свой бенчмарк</h2>
 <p>Малому бизнесу хватит 30–50 реальных заданий.</p>
 <ol><li>Разделите задачи на группы: ответ клиенту, описание товара, разбор таблицы, перевод.</li><li>Заранее запишите, что считать правильным.</li><li>Давайте моделям одинаковый <a href="/ru/blog/chto-takoe-prompt/">промпт</a>.</li><li>Ставьте 0–2 балла: 0 — негодно, 1 — после правки, 2 — готово.</li><li>Фиксируйте время и цену.</li></ol>
-<div class="table"><table><thead><tr><th>Модель</th><th>Баллы за 30 заданий</th><th>Средняя правка</th><th>Расход в месяц</th></tr></thead><tbody><tr><td>A</td><td>48 из 60 = 80 %</td><td>3 минуты</td><td>250 000 сум</td></tr><tr><td>B</td><td>42 из 60 = 70 %</td><td>5 минут</td><td>60 000 сум</td></tr></tbody></table></div>
-<p>Цифры — условный пример. При 600 заданиях в месяц модель B требует на 600 × 2 = 1 200 минут, то есть на 20 часов, больше правок. Дешёвая подписка может обойтись дороже этих часов.</p>
+<div class="table" tabindex="0"><table><thead><tr><th>Модель</th><th>Баллы за 30 заданий</th><th>Средняя правка</th><th>Расход в месяц</th></tr></thead><tbody><tr><td>A</td><td>48 из 60 = 80 %</td><td>3 минуты</td><td>250 000 сум</td></tr><tr><td>B</td><td>42 из 60 = 70 %</td><td>5 минут</td><td>60 000 сум</td></tr></tbody></table></div>
+<p>Цифры — условный пример. При 600 заданиях в месяц модель B требует на 600 × 2 = 1 200 минут, то есть на 20 часов, больше правок. Дешёвая подписка может обойтись дороже этих часов.</p>
 <h2 id="какой-тест-ближе-к-вашей-задаче">Какой тест ближе к вашей задаче</h2>
 <p>Для кода ориентиром служит SWE-bench, для общих знаний — MMLU и HLE, для качества диалога — Arena. Для ответов клиентам на узбекском и русском надёжен только собственный тест.</p>
+<figure class="illus photo"><img src="/p/53875601.jpg" srcset="/p/53875601-s.webp 400w, /p/53875601-m.webp 800w, /p/53875601.jpg 1280w" sizes="(max-width:700px) 62vw, 700px" alt="Цифровой шар из нулей и единиц" width="1280" height="720" loading="lazy" decoding="async"></figure>
 <h2 id="образец-листа-оценки">Образец листа оценки</h2>
 <p>Когда критерии записаны заранее, оценки двух сотрудников расходятся меньше. Ниже условный лист для ответов клиентам.</p>
-<div class="table"><table><thead><tr><th>Критерий</th><th>0 баллов</th><th>1 балл</th><th>2 балла</th></tr></thead><tbody><tr><td>Факты (цена, срок)</td><td>неверно или выдумано</td><td>нужно уточнение</td><td>всё точно</td></tr><tr><td>Язык</td><td>непонятно</td><td>нужна правка</td><td>естественный узбекский или русский</td></tr><tr><td>Задача</td><td>ответа нет</td><td>частично</td><td>полно и коротко</td></tr><tr><td>Следующий шаг</td><td>нет</td><td>расплывчато</td><td>конкретное предложение</td></tr></tbody></table></div>
+<div class="table" tabindex="0"><table><thead><tr><th>Критерий</th><th>0 баллов</th><th>1 балл</th><th>2 балла</th></tr></thead><tbody><tr><td>Факты (цена, срок)</td><td>неверно или выдумано</td><td>нужно уточнение</td><td>всё точно</td></tr><tr><td>Язык</td><td>непонятно</td><td>нужна правка</td><td>естественный узбекский или русский</td></tr><tr><td>Задача</td><td>ответа нет</td><td>частично</td><td>полно и коротко</td></tr><tr><td>Следующий шаг</td><td>нет</td><td>расплывчато</td><td>конкретное предложение</td></tr></tbody></table></div>
 <p>Один ответ получает максимум 8 баллов, 30 ответов — 240. Модель со 180 баллами набрала 75 %.</p>
 <p>Отдельно считайте нули по фактам. Даже при высоком среднем балле три выдуманные цены из 30 ответов означают 10 % риска — там, где ответ уходит клиенту автоматически, это неприемлемо.</p>
 <h2 id="кто-и-когда-проводит-тест">Кто и когда проводит тест</h2>
@@ -106,125 +105,24 @@ document.querySelectorAll('#menu a').forEach(function (a) {
 <p>Бенчмарк сужает выбор, но не принимает решение за вас. Отберите два-три кандидата по таблицам и прогоните на своих задачах. Для компании в Узбекистане важнее всего проверка на местных языках.</p>
 <h2 id="ещё-по-теме">Ещё по теме</h2>
 <ul><li><a href="/ru/blog/vidy-modeley-ii/">Виды моделей ИИ: LLM, картинки, речь и таблица выбора</a></li><li><a href="/ru/blog/chto-takoe-llm-bolshaya-yazykovaya-model/">Что такое LLM (большая языковая модель) простыми словами</a></li><li><a href="/ru/blog/chatgpt-ili-gemini/">ChatGPT или Gemini: какой ИИ выбрать для бизнеса</a></li></ul></div>
-  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+  <div class="post-end">
+  <p class="share"><button type="button" data-share>Поделиться</button><button type="button" data-copy data-done="Скопировано">Скопировать ссылку</button><a href="https://t.me/levelhr" target="_blank" rel="noopener nofollow">Нашли ошибку? Напишите нам — исправим.</a></p>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside></div>
 </article>
-<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/zachem-nuzhen-chelovecheskiy-kontrol-nad-resheniyami-ii/">
-  <span class="thumb"><img src="/covers/ru-zachem-nuzhen-chelovecheskiy-kontrol-nad-resheniyami-ii.svg" alt="Зачем нужен человеческий контроль над решениями ИИ" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
-  <h3>Зачем нужен человеческий контроль над решениями ИИ</h3>
-  <p>Зачем нужен человеческий контроль над решениями ИИ: требования закона, уровни контроля, таблица согласования решений и отличие настоящей проверки от формальной.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a><a class="card" href="/ru/blog/voprosy-dlya-lid-formy-s-pomoschyu-neyroseti/">
-  <span class="thumb"><img src="/covers/ru-voprosy-dlya-lid-formy-s-pomoschyu-neyroseti.svg" alt="Вопросы для лид-формы с помощью нейросети" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Таргет и реклама</b> · 27 декабря 2026 · 5 мин чтения</span>
-  <h3>Вопросы для лид-формы с помощью нейросети</h3>
-  <p>Вопросы для лид-формы с помощью нейросети: готовые промпты, пример для учебного центра, таблица отбора вопросов и проверка результата теста.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a><a class="card" href="/ru/blog/vidy-mashinnogo-obucheniya/">
-  <span class="thumb"><img src="/covers/ru-vidy-mashinnogo-obucheniya.svg" alt="Виды машинного обучения: 4 типа и примеры для бизнеса" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
-  <h3>Виды машинного обучения: 4 типа и примеры для бизнеса</h3>
-  <p>Виды машинного обучения: с учителем, без учителя, с подкреплением и генеративный ИИ. Различия, таблица, примеры для бизнеса и порядок выбора.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a></div></section>
+<section class="wrap block after"><div class="head"><h2>Читайте дальше</h2><a href="/ru/tema/nejroseti/">ИИ и нейросети →</a></div><div class="cards"><a class="card" href="/ru/blog/lmarena-dlya-biznesa/"><img src="/img/blog/illus/instagram-algoritmi-1-s.webp" srcset="/img/blog/illus/instagram-algoritmi-1-s.webp 400w, /img/blog/illus/instagram-algoritmi-1-m.webp 800w" sizes="(max-width:700px) 62vw, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 12 декабря 2026</span><h3>LMArena что это: как выбрать ИИ-модель за 30 минут</h3></div></a><a class="card" href="/ru/blog/chto-takoe-benchmark/"><img src="/img/blog/illus/smm-menejer-vazifalari-3-s.webp" srcset="/img/blog/illus/smm-menejer-vazifalari-3-s.webp 400w, /img/blog/illus/smm-menejer-vazifalari-3-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Заявки</b> · 30 ноября 2026</span><h3>Что такое бенчмарк: как построить свою норму по истории</h3></div></a><a class="card" href="/ru/blog/vidy-iskusstvennogo-intellekta/"><img src="/p/61802100-s.webp" srcset="/p/61802100-s.webp 400w, /p/61802100-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 12 декабря 2026</span><h3>Виды искусственного интеллекта: 8 типов и примеры для бизнеса</h3></div></a><a class="card" href="/ru/blog/diagnostika-relevantnosti-meta/"><img src="/p/62156260-s.webp" srcset="/p/62156260-s.webp 400w, /p/62156260-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Таргет</b> · 30 ноября 2026</span><h3>Диагностика релевантности Meta: как читать 3 рейтинга</h3></div></a><a class="card" href="/ru/blog/reyting-marketingovyh-agentstv-tashkenta/"><img src="/p/112672262-s.webp" srcset="/p/112672262-s.webp 400w, /p/112672262-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Выбор агентства</b> · 20 декабря 2026</span><h3>Рейтинг маркетинговых агентств Ташкента: как им пользоваться</h3></div></a><a class="card" href="/ru/blog/vidy-modeley-ii/"><img src="/p/44623550-s.webp" srcset="/p/44623550-s.webp 400w, /p/44623550-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 26 декабря 2026</span><h3>Виды моделей ИИ: LLM, картинки, речь и таблица выбора</h3></div></a></div><div class="near"><h2 class="h-sm">Полезное рядом</h2><ul class="lines cols"><li><a href="/ru/blog/chto-takoe-temperatura-modeli-ii/">Что такое температура модели ИИ и на что она влияет</a></li><li><a href="/ru/blog/otkrytye-i-zakrytye-neyroseti-v-chem-raznica/">Открытые и закрытые нейросети: в чём разница и что взять</a></li><li><a href="/ru/blog/biznes-idei-s-iskusstvennym-intellektom/">Бизнес-идеи с искусственным интеллектом: 10 услуг</a></li><li><a href="/ru/blog/tehnologii-iskusstvennogo-intellekta/">Технологии искусственного интеллекта: 9 видов и примеры</a></li><li><a href="/ru/blog/kak-obuchayut-neyroseti-prostymi-slovami/">Как обучают нейросети простыми словами: по шагам</a></li><li><a href="/ru/blog/kakaya-neyroset-luchshe-pishet-teksty/">Какая нейросеть лучше пишет тексты: как выбрать</a></li></ul></div>
+<nav class="prevnext"><a class="pn-prev" href="/ru/blog/kakie-dostupy-nelzya-davat-ii-agentu/"><small>Предыдущая статья</small>Какие доступы нельзя давать ИИ-агенту: 8 запретов</a><a class="pn-next" href="/ru/blog/perevod-kitayskih-dokumentov-i-etiketok-s-ii/"><small>Следующая статья</small>Перевод китайских документов и этикеток с ИИ: порядок</a></nav></section>
 
 </main>
-<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
-  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
-    <button class="lm-x" type="button" aria-label="×">×</button>
-    <div class="lf-fields">
-      <h2>Записаться на бесплатный аудит</h2>
-      <p class="muted">Перезвоним в течение 30 минут</p>
-      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
-      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
-      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
-      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
-      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">Отправить заявку</button>
-      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
-      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
-    </div>
-    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
-  </form>
-</div>
-<script>
-(function () {
-  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
-  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
-  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
-  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
-  else if (us.indexOf('facebook') > -1) src = 'Facebook';
-  var keep = {};
-  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
-  try {
-    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
-    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
-  } catch (e) {}
-  document.querySelectorAll('form.lead-form').forEach(function (f) {
-    var phone = f.querySelector('[name=phone]');
-    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var v = phone.value.replace(/[^\d+]/g, ''), n;
-      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
-      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
-      if (n.length === 9 && v[0] !== '+') n = '998' + n;
-      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
-        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
-      }
-      var d = new URLSearchParams(new FormData(f));
-      d.set('phone', '+' + n);
-      var need = f.querySelector('[name=need]:checked');
-      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
-      d.delete('need');
-      d.set('source', keep.source || 'Sayt levelm.uz');
-      d.set('utm_source', keep.utm_source || '');
-      d.set('utm_campaign', keep.utm_campaign || '');
-      d.set('utm_term', keep.utm_term || '');
-      d.set('lang', f.dataset.lang);
-      d.set('page', location.origin + location.pathname);
-      var btn = f.querySelector('button[type=submit]');
-      btn.disabled = true; f.classList.remove('failed');
-      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        f.classList.add('sent');
-        try {
-          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
-          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
-        } catch (x) {}
-      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
-    });
-  });
-  var m = document.getElementById('lead-modal');
-  if (!m) return;
-  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
-  document.querySelectorAll('a[data-lead]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
-      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
-      m.hidden = false; document.body.classList.add('lm-open');
-      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
-    });
-  });
-  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
-})();
-</script>
 <footer class="foot"><div class="wrap">
-  <div>
-    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="f-brand">
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28" loading="lazy"><span class="tag">marketing</span></a>
     <p>Маркетинговое агентство в Ташкенте</p>
     <p>г. Ташкент, 5-й квартал, 29</p>
   </div>
-  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
-  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+  <nav class="f-col" aria-label="Темы статей"><b>Темы статей</b><a href="/ru/tema/targetirovannaya-reklama/">Таргет</a><a href="/ru/tema/instagram/">Instagram</a><a href="/ru/tema/video-i-reels/">Видео и Reels</a><a href="/ru/tema/zayavki-i-lidy/">Заявки</a><a href="/ru/tema/smm-i-kontent/">SMM</a><a href="/ru/tema/telegram/">Telegram</a><a href="/ru/tema/google-i-seo/">Google и SEO</a><a href="/ru/tema/marketing-po-nisham/">Ниши</a><a href="/ru/tema/marketingovoe-agentstvo/">Выбор агентства</a><a href="/ru/tema/brend-i-dizajn/">Бренд</a></nav>
+  <nav class="f-col" aria-label="Компания"><b>Компания</b><a href="/ru/uslugi/">Услуги</a><a href="/ru/keysy/">Кейсы</a><a href="/ru/blog/">Статьи</a><a href="/ru/kalkulyator-reklamy/">Калькулятор рекламы</a><a href="/ru/slovar/">Словарь терминов</a><a href="/ru/rekvizity/">Реквизиты</a><a href="/ru/redakciya/">О блоге</a><a href="/ru/konfidencialnost/">Политика конфиденциальности</a></nav>
+  <div class="f-col"><b>Контакты</b><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram-канал</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 ООО «LEVEL MARKETING» · ИНН (СТИР): 312 311 563 · Юридический адрес: г. Ташкент, Шайхантахурский район, МСГ Илгор, ул. Матлубот, 129А</p>
 </div></footer>
 </body>
 </html>

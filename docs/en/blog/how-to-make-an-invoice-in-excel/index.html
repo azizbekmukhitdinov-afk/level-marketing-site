@@ -3,66 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How to make an invoice in Excel: layout and formulas — Level Marketing</title>
+<title>How to make an invoice in Excel: layout and formulas</title>
 <meta name="description" content="How to make an invoice in Excel: cell-by-cell layout, prices pulled from a price list, VAT and total formulas, numbering and PDF export.">
 <link rel="canonical" href="https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/">
 <link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/excel-da-hisob-faktura-shakli-tayyorlash/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/excel-da-hisob-faktura-shakli-tayyorlash/">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How to make an invoice in Excel: layout and formulas — Level Marketing">
+<meta property="og:title" content="How to make an invoice in Excel: layout and formulas">
 <meta property="og:description" content="How to make an invoice in Excel: cell-by-cell layout, prices pulled from a price list, VAT and total formulas, numbering and PDF export.">
 <meta property="og:url" content="https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/">
 <meta property="og:site_name" content="Level Marketing">
 <meta property="og:locale" content="en_US">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://levelm.uz/p/61681627.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="Desk with computer and wall calendar">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c2549">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="article:published_time" content="2026-12-27T09:00:00+05:00">
+<meta property="article:modified_time" content="2026-12-27T09:00:00+05:00">
+<meta property="article:section" content="Apps">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/en/rss.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=cfbee5ec">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to make an invoice in Excel: layout and formulas", "description": "How to make an invoice in Excel: cell-by-cell layout, prices pulled from a price list, VAT and total formulas, numbering and PDF export.", "image": "https://levelm.uz/covers/en-how-to-make-an-invoice-in-excel.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "en", "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+<link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=fd071464">
+<script src="/js/en.js?v=41d64e68" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to make an invoice in Excel: layout and formulas", "description": "How to make an invoice in Excel: cell-by-cell layout, prices pulled from a price list, VAT and total formulas, numbering and PDF export.", "image": {"@type": "ImageObject", "url": "https://levelm.uz/p/61681627.jpg", "width": 1280, "height": 720}, "datePublished": "2026-12-27T09:00:00+05:00", "dateModified": "2026-12-27T09:00:00+05:00", "inLanguage": "en", "articleSection": "Apps", "wordCount": 801, "mainEntityOfPage": "https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/en/editorial/"}, "publisher": {"@type": "Organization", "@id": "https://levelm.uz/#org", "name": "Level Marketing", "url": "https://levelm.uz/", "logo": {"@type": "ImageObject", "url": "https://levelm.uz/logo.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Level Marketing", "item": "https://levelm.uz/en/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://levelm.uz/en/blog/"}, {"@type": "ListItem", "position": 3, "name": "Apps and services", "item": "https://levelm.uz/en/topic/apps-and-services/"}, {"@type": "ListItem", "position": 4, "name": "How to make an invoice in Excel: layout and formulas", "item": "https://levelm.uz/en/blog/how-to-make-an-invoice-in-excel/"}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap nav">
   <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
-  <div class="langs"><a class="lang" href="/blog/excel-da-hisob-faktura-shakli-tayyorlash/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-make-an-invoice-in-excel/" hreflang="en" title="English">EN</a></div>
-  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <nav id="menu">
     <a href="/en/services/">Services</a>
     <a href="/en/cases/">Cases</a>
-    <a href="/en/#team">Team</a>
     <a href="/en/blog/">Articles</a>
-    <a href="/en/#location">Location</a>
+    <a href="/en/#team">Team</a>
+    <a href="/en/company-details/">Company details</a>
     <a href="/en/#contact">Contact</a>
     <a class="btn small" href="/en/request/" data-lead>Get a free audit</a>
   </nav>
+  <div class="langs"><a class="lang" href="/blog/excel-da-hisob-faktura-shakli-tayyorlash/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-sdelat-schet-na-oplatu-v-excel/" hreflang="ru" title="Русский">RU</a><a class="lang on" href="/en/blog/how-to-make-an-invoice-in-excel/" hreflang="en" title="English">EN</a></div>
+  <a class="sbtn" href="/en/blog/#search" data-search aria-label="Search"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg></a>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </div></header>
-<script>
-document.querySelector('.burger').addEventListener('click', function () {
-  var open = document.body.classList.toggle('menu-open');
-  this.setAttribute('aria-expanded', open);
-});
-document.querySelectorAll('#menu a').forEach(function (a) {
-  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
-});
-</script>
-<main>
+<main id="main">
 
 <article class="wrap post">
-  <p class="crumbs"><a href="/en/">Level Marketing</a> / <a href="/en/blog/">Articles</a> / <a href="/en/rubric/biznes/">Running a business</a></p>
+  <div class="post-head"><nav class="crumbs"><a href="/en/">Level Marketing</a> <i>/</i> <a href="/en/blog/">Articles</a> <i>/</i> <a href="/en/topic/apps-and-services/">Apps and services</a></nav>
   <h1>How to make an invoice in Excel: layout and formulas</h1>
-  <p class="meta">December 27, 2026 · 4 min read</p>
-  <img class="cover" src="/covers/en-how-to-make-an-invoice-in-excel.svg" alt="How to make an invoice in Excel: layout and formulas" width="1200" height="630">
-  <nav class="toc"><ol><li><a href="#two-documents-not-one">Two documents, not one</a></li><li><a href="#cell-layout">Cell layout</a></li><li><a href="#formulas">Formulas</a></li><li><a href="#numbering-and-saving">Numbering and saving</a></li><li><a href="#from-level-marketings-experience-do-not-keep-the-invoice-wai">From Level Marketing&#x27;s experience: do not keep the invoice waiting</a></li><li><a href="#a-filled-example">A filled example</a></li><li><a href="#check-before-sending">Check before sending</a></li><li><a href="#protecting-the-template">Protecting the template</a></li><li><a href="#watching-unpaid-invoices">Watching unpaid invoices</a></li><li><a href="#discounts-and-deposits">Discounts and deposits</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></nav>
+  <p class="stand">How to make an invoice in Excel: cell-by-cell layout, prices pulled from a price list, VAT and total formulas, numbering and PDF export.</p>
+  <p class="by"><a href="/en/editorial/">Level Marketing editors</a><time datetime="2026-12-27">27 December 2026</time><span>4 min read</span></p></div>
+  <figure class="hero-pic"><img src="/p/61681627.jpg" srcset="/p/61681627-s.webp 400w, /p/61681627-m.webp 800w, /p/61681627.jpg 1280w" sizes="(max-width:700px) 62vw, 700px" alt="Desk with computer and wall calendar" width="1280" height="720" fetchpriority="high"></figure>
+  <div class="side"><details class="toc"><summary>In this article <small>13 sections</small></summary><ol><li><a href="#two-documents-not-one">Two documents, not one</a></li><li><a href="#cell-layout">Cell layout</a></li><li><a href="#formulas">Formulas</a></li><li><a href="#numbering-and-saving">Numbering and saving</a></li><li><a href="#from-level-marketings-experience-do-not-keep-the-invoice-wai">From Level Marketing&#x27;s experience: do not keep the invoice waiting</a></li><li><a href="#a-filled-example">A filled example</a></li><li><a href="#check-before-sending">Check before sending</a></li><li><a href="#protecting-the-template">Protecting the template</a></li><li><a href="#watching-unpaid-invoices">Watching unpaid invoices</a></li><li><a href="#discounts-and-deposits">Discounts and deposits</a></li><li><a href="#questions-and-answers">Questions and answers</a></li><li><a href="#conclusion">Conclusion</a></li><li><a href="#more-on-this-topic">More on this topic</a></li></ol></details><script>if(innerWidth>1040)document.querySelector('.toc').open=true</script><div class="side-cta"><b>Get a free review of your ads</b><p>We look at your current ads and page and tell you what to change first.</p><a class="btn small" href="/en/request/" data-lead>Get a free audit</a></div></div>
   <div class="prose"><p>To make an invoice in Excel, put company details at the top, a line-item table with quantity times price in the middle and totals, VAT and due date at the bottom, pulling prices from a price list by formula. This is a request for payment; the official electronic tax invoice is issued through an operator system.</p>
 <h2 id="two-documents-not-one">Two documents, not one</h2>
 <p>In Uzbekistan tax invoices are issued electronically (<a href="/en/blog/electronic-invoices-uzbekistan/">electronic invoices</a>). An Excel form suits the document that tells a customer how much to pay and where. Title it "Invoice for payment".</p>
 <h2 id="cell-layout">Cell layout</h2>
-<div class="table"><table><thead><tr><th>Cells</th><th>Content</th></tr></thead><tbody><tr><td>A1:F1</td><td>"Invoice No. … dated …"</td></tr><tr><td>A3:F6</td><td>Seller: name, tax ID, address, bank, account</td></tr><tr><td>A8:F9</td><td>Buyer: name, tax ID, contract number</td></tr><tr><td>A11:F11</td><td>No., Description, Unit, Qty, Price, Amount</td></tr><tr><td>A12:F21</td><td>Items</td></tr><tr><td>E22:F24</td><td>Subtotal, VAT, total due</td></tr><tr><td>A26:F28</td><td>Due date, signature, note</td></tr></tbody></table></div>
+<div class="table" tabindex="0"><table><thead><tr><th>Cells</th><th>Content</th></tr></thead><tbody><tr><td>A1:F1</td><td>"Invoice No. … dated …"</td></tr><tr><td>A3:F6</td><td>Seller: name, tax ID, address, bank, account</td></tr><tr><td>A8:F9</td><td>Buyer: name, tax ID, contract number</td></tr><tr><td>A11:F11</td><td>No., Description, Unit, Qty, Price, Amount</td></tr><tr><td>A12:F21</td><td>Items</td></tr><tr><td>E22:F24</td><td>Subtotal, VAT, total due</td></tr><tr><td>A26:F28</td><td>Due date, signature, note</td></tr></tbody></table></div>
 <h2 id="formulas">Formulas</h2>
 <p>On a "Prices" sheet keep names in A, prices in B and units in C. Make the item name a <a href="https://support.microsoft.com/en-us/excel/get-started/create-a-drop-down-list" target="_blank" rel="noopener">drop-down list</a> through Data &gt; Data Validation.</p>
 <ul><li>Price (E12): <code>=IF(B12="","",XLOOKUP(B12,Prices!A:A,Prices!B:B))</code></li><li>Amount (F12): <code>=IF(B12="","",D12*E12)</code></li><li>Subtotal (F22): <code>=SUM(F12:F21)</code></li><li>VAT (F23): <code>=ROUND(F22*$H$1,2)</code>, rate in H1</li><li>Total (F24): <code>=F22+F23</code></li></ul>
@@ -76,8 +74,9 @@ document.querySelectorAll('#menu a').forEach(function (a) {
 <p>Name who sends it and who covers when that person is away.</p>
 <h2 id="a-filled-example">A filled example</h2>
 <p>Illustrative figures, H1 = 12%:</p>
-<div class="table"><table><thead><tr><th>No.</th><th>Description</th><th>Unit</th><th>Qty</th><th>Price</th><th>Amount</th></tr></thead><tbody><tr><td>1</td><td>Writing desk</td><td>pc</td><td>4</td><td>950,000</td><td>3,800,000</td></tr><tr><td>2</td><td>Office chair</td><td>pc</td><td>4</td><td>620,000</td><td>2,480,000</td></tr><tr><td>3</td><td>Delivery</td><td>service</td><td>1</td><td>220,000</td><td>220,000</td></tr></tbody></table></div>
+<div class="table" tabindex="0"><table><thead><tr><th>No.</th><th>Description</th><th>Unit</th><th>Qty</th><th>Price</th><th>Amount</th></tr></thead><tbody><tr><td>1</td><td>Writing desk</td><td>pc</td><td>4</td><td>950,000</td><td>3,800,000</td></tr><tr><td>2</td><td>Office chair</td><td>pc</td><td>4</td><td>620,000</td><td>2,480,000</td></tr><tr><td>3</td><td>Delivery</td><td>service</td><td>1</td><td>220,000</td><td>220,000</td></tr></tbody></table></div>
 <p>Subtotal 6,500,000, VAT 780,000, total due 7,280,000 soums.</p>
+<figure class="illus photo"><img src="/p/61802715.jpg" srcset="/p/61802715-s.webp 400w, /p/61802715-m.webp 800w, /p/61802715.jpg 1280w" sizes="(max-width:700px) 62vw, 700px" alt="Computer desk with purple backlight" width="1280" height="720" loading="lazy" decoding="async"></figure>
 <h2 id="check-before-sending">Check before sending</h2>
 <ul><li>Details and tax ID match the contract.</li><li>Lines add up to the subtotal and empty rows show nothing.</li><li>The number is unique and the date correct.</li><li>Payment deadline and price validity are stated.</li><li>Formula cells are locked: Review &gt; Protect Sheet, after unticking Locked for the input cells.</li></ul>
 <h2 id="protecting-the-template">Protecting the template</h2>
@@ -99,125 +98,24 @@ document.querySelectorAll('#menu a').forEach(function (a) {
 <p>Enter company details once, pull prices from a list, let formulas total and tax, number in a register and send a PDF.</p>
 <h2 id="more-on-this-topic">More on this topic</h2>
 <ul><li><a href="/en/blog/how-to-convert-numbers-to-words-in-excel/">How to convert numbers to words in Excel: VBA code</a></li><li><a href="/en/blog/how-to-add-and-extract-vat-in-excel/">How to add and extract VAT in Excel: formulas</a></li><li><a href="/en/blog/payment-invoice-template/">Payment invoice template for Uzbekistan</a></li></ul></div>
-  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside>
+  <div class="post-end">
+  <p class="share"><button type="button" data-share>Share</button><button type="button" data-copy data-done="Copied">Copy link</button><a href="https://t.me/levelhr" target="_blank" rel="noopener nofollow">Found a mistake? Tell us and we will fix it.</a></p>
+  <aside class="post-cta"><h2>Want results like this for your business?</h2><p>Message us for a free audit — we will review your marketing and give concrete recommendations.</p><a class="btn" href="/en/request/" data-lead>Get a free audit</a></aside></div>
 </article>
-<section class="wrap block"><h2>Read next</h2><div class="cards"><a class="card" href="/en/blog/xlookup-vs-vlookup-which-to-use/">
-  <span class="thumb"><img src="/covers/en-xlookup-vs-vlookup-which-to-use.svg" alt="XLOOKUP vs VLOOKUP: which one to use and when" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
-  <h3>XLOOKUP vs VLOOKUP: which one to use and when</h3>
-  <p>XLOOKUP vs VLOOKUP compared: syntax, a table of differences, a branch lookup example, last-order search and which Excel versions support it.</p>
-  <span class="more">Read →</span>
-  </span>
-</a><a class="card" href="/en/blog/why-is-excel-so-slow-and-how-to-fix/">
-  <span class="thumb"><img src="/covers/en-why-is-excel-so-slow-and-how-to-fix.svg" alt="Why is Excel so slow and how to fix it" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Running a business</b> · December 27, 2026 · 4 min read</span>
-  <h3>Why is Excel so slow and how to fix it</h3>
-  <p>Why is Excel so slow and how to fix it: find the cause, remove excess formatting and volatile formulas, try the .xlsb format and verify your totals.</p>
-  <span class="more">Read →</span>
-  </span>
-</a><a class="card" href="/en/blog/warranty-card-template-and-how-to-fill-it/">
-  <span class="thumb"><img src="/covers/en-warranty-card-template-and-how-to-fill-it.svg" alt="Warranty card template and how to fill it in" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Running a business</b> · December 27, 2026 · 5 min read</span>
-  <h3>Warranty card template and how to fill it in</h3>
-  <p>Warranty card template and filling rules: required fields, a ready form, consumer law deadlines in Uzbekistan and common seller mistakes.</p>
-  <span class="more">Read →</span>
-  </span>
-</a></div></section>
+<section class="wrap block after"><div class="head"><h2>Keep reading</h2><a href="/en/topic/apps-and-services/">Apps and services →</a></div><div class="cards"><a class="card" href="/en/blog/payment-invoice-template/"><img src="/p/69854953-s.webp" srcset="/p/69854953-s.webp 400w, /p/69854953-m.webp 800w" sizes="(max-width:700px) 62vw, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Finance</b> · 25 December 2026</span><h3>Payment invoice template for Uzbekistan</h3></div></a><a class="card" href="/en/blog/how-a-self-employed-person-gets-paid-by-a-company/"><img src="/img/blog/illus/uzum-market-sotuvchi-1-s.webp" srcset="/img/blog/illus/uzum-market-sotuvchi-1-s.webp 400w, /img/blog/illus/uzum-market-sotuvchi-1-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Start a business</b> · 27 December 2026</span><h3>How a self-employed person gets paid by a company</h3></div></a><a class="card" href="/en/blog/how-to-convert-numbers-to-words-in-excel/"><img src="/p/61681505-s.webp" srcset="/p/61681505-s.webp 400w, /p/61681505-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Apps</b> · 27 December 2026</span><h3>How to convert numbers to words in Excel: VBA code</h3></div></a><a class="card" href="/en/blog/how-to-add-and-extract-vat-in-excel/"><img src="/p/61802100-s.webp" srcset="/p/61802100-s.webp 400w, /p/61802100-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Tax and law</b> · 27 December 2026</span><h3>How to add and extract VAT in Excel: formulas</h3></div></a><a class="card" href="/en/blog/how-to-use-vlookup-in-excel/"><img src="/p/61802214-s.webp" srcset="/p/61802214-s.webp 400w, /p/61802214-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Apps</b> · 27 December 2026</span><h3>How to use VLOOKUP in Excel: syntax and example</h3></div></a><a class="card" href="/en/blog/what-is-a-settlement-account/"><img src="/img/blog/illus/agentlik-bilan-birinchi-30-kun-1-s.webp" srcset="/img/blog/illus/agentlik-bilan-birinchi-30-kun-1-s.webp 400w, /img/blog/illus/agentlik-bilan-birinchi-30-kun-1-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Start a business</b> · 25 December 2026</span><h3>What is a settlement account and how to open one</h3></div></a></div><div class="near"><h2 class="h-sm">Also useful</h2><ul class="lines cols"><li><a href="/en/blog/converting-prices-by-exchange-rate-in-excel/">Converting prices by exchange rate in Excel</a></li><li><a href="/en/blog/how-to-round-numbers-in-excel/">How to round numbers in Excel: functions and examples</a></li><li><a href="/en/blog/how-to-track-daily-ad-results-in-excel/">How to track daily ad results in Excel: template, formulas</a></li><li><a href="/en/blog/how-to-filter-and-sort-data-in-excel/">How to filter and sort data in Excel: steps and formulas</a></li><li><a href="/en/blog/how-to-create-a-drop-down-list-in-excel/">How to create a drop down list in Excel step by step</a></li><li><a href="/en/blog/break-even-point-calculation-in-excel/">Break-Even Point Calculation in Excel: Formula and Table</a></li></ul></div>
+<nav class="prevnext"><a class="pn-prev" href="/en/blog/how-to-fix-n-a-and-ref-errors-in-excel/"><small>Previous article</small>How to fix #N/A and #REF! errors in Excel</a><a class="pn-next" href="/en/blog/excel-if-function-with-business-examples/"><small>Next article</small>Excel IF function with business examples</a></nav></section>
 
 </main>
-<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Book a free audit">
-  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="en" data-phone-bad="Please enter the full phone number" data-need-label="What do you need?">
-    <button class="lm-x" type="button" aria-label="×">×</button>
-    <div class="lf-fields">
-      <h2>Book a free audit</h2>
-      <p class="muted">We call back within 30 minutes</p>
-      <label>Your name<input name="name" required maxlength="80" autocomplete="name"></label>
-      <label>Phone<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
-      <label>Your business and goal<input name="niche" required maxlength="200" placeholder="E.g.: restaurant, need more leads from Instagram"></label>
-      <fieldset class="need"><legend>What do you need?</legend><label class="opt"><input type="radio" name="need" value="Paid social ads" required><span>Paid social ads</span></label><label class="opt"><input type="radio" name="need" value="SMM and content"><span>SMM and content</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="All of it"><span>All of it</span></label></fieldset>
-      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">Send request</button>
-      <p class="consent">By clicking the button you agree to the <a href="/en/privacy/">privacy policy</a>.</p>
-      <p class="lf-err">Could not send. Please call us or write on Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
-    </div>
-    <div class="lf-ok"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>
-  </form>
-</div>
-<script>
-(function () {
-  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
-  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
-  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
-  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
-  else if (us.indexOf('facebook') > -1) src = 'Facebook';
-  var keep = {};
-  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
-  try {
-    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
-    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
-  } catch (e) {}
-  document.querySelectorAll('form.lead-form').forEach(function (f) {
-    var phone = f.querySelector('[name=phone]');
-    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var v = phone.value.replace(/[^\d+]/g, ''), n;
-      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
-      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
-      if (n.length === 9 && v[0] !== '+') n = '998' + n;
-      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
-        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
-      }
-      var d = new URLSearchParams(new FormData(f));
-      d.set('phone', '+' + n);
-      var need = f.querySelector('[name=need]:checked');
-      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
-      d.delete('need');
-      d.set('source', keep.source || 'Sayt levelm.uz');
-      d.set('utm_source', keep.utm_source || '');
-      d.set('utm_campaign', keep.utm_campaign || '');
-      d.set('utm_term', keep.utm_term || '');
-      d.set('lang', f.dataset.lang);
-      d.set('page', location.origin + location.pathname);
-      var btn = f.querySelector('button[type=submit]');
-      btn.disabled = true; f.classList.remove('failed');
-      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        f.classList.add('sent');
-        try {
-          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
-          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
-        } catch (x) {}
-      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
-    });
-  });
-  var m = document.getElementById('lead-modal');
-  if (!m) return;
-  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
-  document.querySelectorAll('a[data-lead]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
-      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
-      m.hidden = false; document.body.classList.add('lm-open');
-      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
-    });
-  });
-  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
-})();
-</script>
 <footer class="foot"><div class="wrap">
-  <div>
-    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="f-brand">
+    <a class="logo" href="/en/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28" loading="lazy"><span class="tag">marketing</span></a>
     <p>Marketing agency in Tashkent, Uzbekistan</p>
     <p>29, 5th Kvartal, Tashkent, Uzbekistan</p>
   </div>
-  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
-  <p class="copy">© 2026 Level Marketing · <a href="/en/privacy/">Privacy policy</a></p>
+  <nav class="f-col" aria-label="Article topics"><b>Article topics</b><a href="/en/topic/social-ads/">Social ads</a><a href="/en/topic/instagram/">Instagram</a><a href="/en/topic/video-and-reels/">Video</a><a href="/en/topic/leads/">Leads</a><a href="/en/topic/smm-and-content/">SMM</a><a href="/en/topic/telegram/">Telegram</a><a href="/en/topic/google-and-seo/">Google and SEO</a><a href="/en/topic/marketing-by-industry/">Industries</a><a href="/en/topic/marketing-agency/">Choosing an agency</a><a href="/en/topic/brand-and-design/">Brand</a></nav>
+  <nav class="f-col" aria-label="Company"><b>Company</b><a href="/en/services/">Services</a><a href="/en/cases/">Cases</a><a href="/en/blog/">Articles</a><a href="/en/ad-budget-calculator/">Ad calculator</a><a href="/en/glossary/">Glossary</a><a href="/en/company-details/">Company details</a><a href="/en/editorial/">About the blog</a><a href="/en/privacy/">Privacy policy</a></nav>
+  <div class="f-col"><b>Contact</b><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram channel</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 LEVEL MARKETING LLC · Tax ID (STIR): 312 311 563 · Registered address: 129A Matlubot street, Ilgor mahalla, Shaykhontohur district, Tashkent, Uzbekistan</p>
 </div></footer>
 </body>
 </html>

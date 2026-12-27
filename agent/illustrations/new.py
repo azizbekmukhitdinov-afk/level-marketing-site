@@ -8,6 +8,7 @@
 import subprocess
 import sys
 import urllib.request
+from pathlib import Path
 
 from insert import ILLUS, insert
 from plan import ROOT, slots, split
@@ -65,6 +66,10 @@ def save(key, urls):
         print("saved", dst.relative_to(ROOT))
     changed = [lang for lang, p in f.items() if insert(p, key, picks)]
     print("inserted into:", ", ".join(changed) or "nothing (already there)")
+    # Small copies for the lists of articles; without them the site shows the full picture
+    python = Path.home() / "video-tools" / "venvpw" / "bin" / "python"
+    if python.exists():
+        subprocess.run([str(python), str(ROOT / "agent" / "pictures.py")])
 
 
 if __name__ == "__main__":

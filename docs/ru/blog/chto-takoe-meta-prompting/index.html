@@ -3,93 +3,92 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Что такое мета-промптинг: когда ИИ пишет промпты — Level Marketing</title>
+<title>Что такое мета-промптинг: когда ИИ пишет промпты</title>
 <meta name="description" content="Что такое мета-промптинг: как попросить модель написать или улучшить промпт, готовый шаблон мета-промпта, пример, порядок проверки и меры осторожности.">
 <link rel="canonical" href="https://levelm.uz/ru/blog/chto-takoe-meta-prompting/">
 <link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/meta-prompting-nima/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/chto-takoe-meta-prompting/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/what-is-meta-prompting/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/meta-prompting-nima/">
+<meta name="robots" content="max-image-preview:large, max-snippet:-1">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Что такое мета-промптинг: когда ИИ пишет промпты — Level Marketing">
+<meta property="og:title" content="Что такое мета-промптинг: когда ИИ пишет промпты">
 <meta property="og:description" content="Что такое мета-промптинг: как попросить модель написать или улучшить промпт, готовый шаблон мета-промпта, пример, порядок проверки и меры осторожности.">
 <meta property="og:url" content="https://levelm.uz/ru/blog/chto-takoe-meta-prompting/">
 <meta property="og:site_name" content="Level Marketing">
 <meta property="og:locale" content="ru_RU">
-
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://levelm.uz/img/blog/illus/learning-limited-meta-1.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Светящийся стеклянный мозг">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0c2549">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="article:published_time" content="2026-12-27T09:00:00+05:00">
+<meta property="article:modified_time" content="2026-12-27T09:00:00+05:00">
+<meta property="article:section" content="Нейросети">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=cfbee5ec">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Что такое мета-промптинг: когда ИИ пишет промпты", "description": "Что такое мета-промптинг: как попросить модель написать или улучшить промпт, готовый шаблон мета-промпта, пример, порядок проверки и меры осторожности.", "image": "https://levelm.uz/covers/ru-chto-takoe-meta-prompting.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/chto-takoe-meta-prompting/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+<link rel="preload" href="/fonts/manrope-cyr.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=fd071464">
+<script src="/js/ru.js?v=6ab97668" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Что такое мета-промптинг: когда ИИ пишет промпты", "description": "Что такое мета-промптинг: как попросить модель написать или улучшить промпт, готовый шаблон мета-промпта, пример, порядок проверки и меры осторожности.", "image": {"@type": "ImageObject", "url": "https://levelm.uz/img/blog/illus/learning-limited-meta-1.jpg", "width": 1200, "height": 675}, "datePublished": "2026-12-27T09:00:00+05:00", "dateModified": "2026-12-27T09:00:00+05:00", "inLanguage": "ru", "articleSection": "Нейросети", "wordCount": 937, "mainEntityOfPage": "https://levelm.uz/ru/blog/chto-takoe-meta-prompting/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/ru/redakciya/"}, "publisher": {"@type": "Organization", "@id": "https://levelm.uz/#org", "name": "Level Marketing", "url": "https://levelm.uz/", "logo": {"@type": "ImageObject", "url": "https://levelm.uz/logo.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Level Marketing", "item": "https://levelm.uz/ru/"}, {"@type": "ListItem", "position": 2, "name": "Статьи", "item": "https://levelm.uz/ru/blog/"}, {"@type": "ListItem", "position": 3, "name": "ИИ и нейросети", "item": "https://levelm.uz/ru/tema/nejroseti/"}, {"@type": "ListItem", "position": 4, "name": "Что такое мета-промптинг: когда ИИ пишет промпты", "item": "https://levelm.uz/ru/blog/chto-takoe-meta-prompting/"}]}</script>
 </head>
 <body>
+<a class="skip" href="#main">Перейти к тексту</a>
 <header class="top"><div class="wrap nav">
   <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
-  <div class="langs"><a class="lang" href="/blog/meta-prompting-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/chto-takoe-meta-prompting/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-meta-prompting/" hreflang="en" title="English">EN</a></div>
-  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
   <nav id="menu">
     <a href="/ru/uslugi/">Услуги</a>
     <a href="/ru/keysy/">Кейсы</a>
-    <a href="/ru/#team">Команда</a>
     <a href="/ru/blog/">Статьи</a>
-    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/rekvizity/">Реквизиты</a>
     <a href="/ru/#contact">Связаться</a>
     <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
   </nav>
+  <div class="langs"><a class="lang" href="/blog/meta-prompting-nima/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/chto-takoe-meta-prompting/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/what-is-meta-prompting/" hreflang="en" title="English">EN</a></div>
+  <a class="sbtn" href="/ru/blog/#search" data-search aria-label="Поиск"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2 21 21"/></svg></a>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
 </div></header>
-<script>
-document.querySelector('.burger').addEventListener('click', function () {
-  var open = document.body.classList.toggle('menu-open');
-  this.setAttribute('aria-expanded', open);
-});
-document.querySelectorAll('#menu a').forEach(function (a) {
-  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
-});
-</script>
-<main>
+<main id="main">
 
 <article class="wrap post">
-  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/biznes/">Своё дело</a></p>
+  <div class="post-head"><nav class="crumbs"><a href="/ru/">Level Marketing</a> <i>/</i> <a href="/ru/blog/">Статьи</a> <i>/</i> <a href="/ru/tema/nejroseti/">ИИ и нейросети</a></nav>
   <h1>Что такое мета-промптинг: когда ИИ пишет промпты</h1>
-  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
-  <img class="cover" src="/covers/ru-chto-takoe-meta-prompting.svg" alt="Что такое мета-промптинг: когда ИИ пишет промпты" width="1200" height="630">
-  <nav class="toc"><ol><li><a href="#как-работает-мета-промптинг">Как работает мета-промптинг</a></li><li><a href="#обычный-промпт-и-мета-промпт">Обычный промпт и мета-промпт</a></li><li><a href="#пример-мета-промпта">Пример мета-промпта</a></li><li><a href="#опыт-level-marketing-без-критериев-промпт-не-улучшить">Опыт Level Marketing: без критериев промпт не улучшить</a></li><li><a href="#пошаговый-пример">Пошаговый пример</a></li><li><a href="#когда-применять-и-когда-нет">Когда применять и когда нет</a></li><li><a href="#как-улучшить-уже-имеющийся-промпт">Как улучшить уже имеющийся промпт</a></li><li><a href="#по-каким-критериям-оценить-мета-промпт">По каким критериям оценить мета-промпт</a></li><li><a href="#как-внедрить-в-команде">Как внедрить в команде</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <p class="stand">Что такое мета-промптинг: как попросить модель написать или улучшить промпт, готовый шаблон мета-промпта, пример, порядок проверки и меры осторожности.</p>
+  <p class="by"><a href="/ru/redakciya/">Редакция Level Marketing</a><time datetime="2026-12-27">27 декабря 2026</time><span>5 мин чтения</span></p></div>
+  <figure class="hero-pic"><img src="/img/blog/illus/learning-limited-meta-1.jpg" srcset="/img/blog/illus/learning-limited-meta-1-s.webp 400w, /img/blog/illus/learning-limited-meta-1-m.webp 800w, /img/blog/illus/learning-limited-meta-1.jpg 1200w" sizes="(max-width:700px) 62vw, 700px" alt="Светящийся стеклянный мозг" width="1200" height="675" fetchpriority="high"></figure>
+  <div class="side"><details class="toc"><summary>Содержание статьи <small>разделов: 12</small></summary><ol><li><a href="#как-работает-мета-промптинг">Как работает мета-промптинг</a></li><li><a href="#обычный-промпт-и-мета-промпт">Обычный промпт и мета-промпт</a></li><li><a href="#пример-мета-промпта">Пример мета-промпта</a></li><li><a href="#опыт-level-marketing-без-критериев-промпт-не-улучшить">Опыт Level Marketing: без критериев промпт не улучшить</a></li><li><a href="#пошаговый-пример">Пошаговый пример</a></li><li><a href="#когда-применять-и-когда-нет">Когда применять и когда нет</a></li><li><a href="#как-улучшить-уже-имеющийся-промпт">Как улучшить уже имеющийся промпт</a></li><li><a href="#по-каким-критериям-оценить-мета-промпт">По каким критериям оценить мета-промпт</a></li><li><a href="#как-внедрить-в-команде">Как внедрить в команде</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></details><script>if(innerWidth>1040)document.querySelector('.toc').open=true</script><div class="side-cta"><b>Бесплатно разберём вашу рекламу</b><p>Посмотрим текущую рекламу и страницу и скажем, что изменить в первую очередь.</p><a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></div></div>
   <div class="prose"><p>Мета-промптинг — это приём, когда нейросеть просят не сразу дать ответ, а сначала написать или улучшить промпт, то есть инструкцию для этого ответа. Вы описываете задачу, аудиторию и критерии результата, модель составляет полную инструкцию, а вы читаете её, проверяете и превращаете в рабочий шаблон.</p>
 <h2 id="как-работает-мета-промптинг">Как работает мета-промптинг</h2>
 <p>Работа идёт в два слоя: в первом запросе модель пишет промпт, во втором он выполняется. <a href="https://developers.openai.com/api/docs/guides/prompt-generation" target="_blank" rel="noopener">Руководство OpenAI</a> объясняет мета-промпт как инструкцию, по которой модель создаёт хороший промпт из описания задачи или улучшает имеющийся.</p>
 <p>В научной литературе у термина есть и более узкий смысл: в <a href="https://arxiv.org/abs/2401.12954" target="_blank" rel="noopener">статье Сузгуна и соавтора</a> одна модель выступает «дирижёром», делит задачу на части и поручает каждую часть отдельному «эксперту» со своей инструкцией. В повседневной работе обычно имеют в виду первый, простой смысл.</p>
 <h2 id="обычный-промпт-и-мета-промпт">Обычный промпт и мета-промпт</h2>
 <p>В обычном промпте вы просите результат, в мета-промпте — инструкцию, которая к нему приведёт.</p>
-<div class="table"><table><thead><tr><th>Критерий</th><th>Обычный промпт</th><th>Мета-промпт</th></tr></thead><tbody><tr><td>Что просят</td><td>готовый текст</td><td>инструкцию-шаблон</td></tr><tr><td>Повторное использование</td><td>часто разовое</td><td>много раз</td></tr><tr><td>Кому полезен</td><td>быстрый вопрос</td><td>повторяющаяся работа</td></tr><tr><td>Время</td><td>меньше</td><td>больше на старте</td></tr></tbody></table></div>
+<div class="table" tabindex="0"><table><thead><tr><th>Критерий</th><th>Обычный промпт</th><th>Мета-промпт</th></tr></thead><tbody><tr><td>Что просят</td><td>готовый текст</td><td>инструкцию-шаблон</td></tr><tr><td>Повторное использование</td><td>часто разовое</td><td>много раз</td></tr><tr><td>Кому полезен</td><td>быстрый вопрос</td><td>повторяющаяся работа</td></tr><tr><td>Время</td><td>меньше</td><td>больше на старте</td></tr></tbody></table></div>
 <p>Как устроен обычный запрос — в статье <a href="/ru/blog/chto-takoe-prompt/">что такое промпт</a>.</p>
 <h2 id="пример-мета-промпта">Пример мета-промпта</h2>
 <p>Скопируйте шаблон и заполните квадратные скобки.</p>
 <blockquote><p>Ты специалист по составлению промптов. Моя задача: [что нужно сделать]. Результат читает: [кто]. Критерии хорошего результата: [три критерия]. Ограничения: [язык, объём, чего не писать]. Сначала задай мне не более 5 вопросов о недостающей информации. После моих ответов напиши готовый промпт: роль, контекст, задача, шаги, формат и один пример.</p></blockquote>
 <p>Самая важная фраза — «сначала задай вопросы». Без неё модель может сама заполнить пробелы, например выдумать цену или срок.</p>
 <h2 id="опыт-level-marketing-без-критериев-промпт-не-улучшить">Опыт Level Marketing: без критериев промпт не улучшить</h2>
-<p>Level Marketing — маркетинговое агентство в Ташкенте: работаем 3 года, в команде более 25 специалистов. Мы транскрибировали около 3 000 собственных рекламных роликов и сравнили удержание первых секунд, досмотры и стоимость лида. Из этой работы выросли наши правила для хуков и длины видео.</p>
+<p>Level Marketing — маркетинговое агентство в Ташкенте: работаем 3 года, в команде более 25 специалистов. Мы транскрибировали около 3 000 собственных рекламных роликов и сравнили удержание первых секунд, досмотры и стоимость лида. Из этой работы выросли наши правила для хуков и длины видео.</p>
 <p>Практический вывод: давайте мета-промпту не «напиши хорошо», а измеримые требования. Например, «первая фраза не длиннее 12 слов, в ней проблема клиента, без скидок и обещаний результата». Промпт, написанный моделью, проверьте в двух-трёх вариантах и смотрите в рекламе, какой приносит заявки. Если хотите разобрать тексты и рекламный процесс, <a href="/ru/zayavka/">оставьте заявку на бесплатный аудит</a>.</p>
 <p>Ещё одна привычка: храните рабочий промпт в общем файле с версией и датой. Если записано, кто и зачем его менял, вернуться к прошлому варианту при ухудшении просто. После обновления модели откройте тот же файл и прогоните проверочные вопросы заново.</p>
 <p>Заранее определите, кто в команде проверяет ответы по этому промпту.</p>
 <h2 id="пошаговый-пример">Пошаговый пример</h2>
 <p>Условный пример: мебельный магазин на Юнусабаде готовит шаблон ответа на вопросы клиентов.</p>
 <ol><li>В мета-промпт пишут задачу: «ответ на вопрос о цене в Instagram».</li><li>Модель спрашивает: какой диапазон цен, есть ли доставка, на каком языке отвечать?</li><li>Владелец даёт настоящие данные.</li><li>Модель пишет промпт: роль менеджера, ответ до 4 предложений, в конце уточнить размеры, при отсутствии данных написать «уточню».</li><li>Проверяют на 10 старых вопросах и возвращают ошибки: «почему эти 3 ответа плохие, исправь промпт».</li></ol>
-<div class="table"><table><thead><tr><th>Этап проверки</th><th>Верных ответов из 10</th></tr></thead><tbody><tr><td>Первый промпт</td><td>6</td></tr><tr><td>После разбора ошибок</td><td>8</td></tr><tr><td>После добавления примера</td><td>9</td></tr></tbody></table></div>
+<div class="table" tabindex="0"><table><thead><tr><th>Этап проверки</th><th>Верных ответов из 10</th></tr></thead><tbody><tr><td>Первый промпт</td><td>6</td></tr><tr><td>После разбора ошибок</td><td>8</td></tr><tr><td>После добавления примера</td><td>9</td></tr></tbody></table></div>
 <p>Цифры условные, а порядок полезен: после каждой правки проверяйте на тех же вопросах.</p>
 <h2 id="когда-применять-и-когда-нет">Когда применять и когда нет</h2>
 <p>Приём окупается там, где задача повторяется и качество можно оценить: ответы клиентам, описания товаров, выводы к отчёту. Для разового простого вопроса он не нужен. Постоянные правила держите в <a href="/ru/blog/chto-takoe-sistemnyy-prompt/">системном промпте</a>.</p>
 <p>Меры осторожности: не оставляйте выдуманные моделью примеры как настоящие; сокращайте длинные повторы; не вставляйте в проверочные тексты имена и телефоны клиентов; после смены модели проверяйте промпт заново.</p>
+<figure class="illus photo"><img src="/img/blog/illus/telegram-bot-orqali-arizalar-2.jpg" srcset="/img/blog/illus/telegram-bot-orqali-arizalar-2-s.webp 400w, /img/blog/illus/telegram-bot-orqali-arizalar-2-m.webp 800w, /img/blog/illus/telegram-bot-orqali-arizalar-2.jpg 1200w" sizes="(max-width:700px) 62vw, 700px" alt="Робот, соединённый с карточками товаров" width="1200" height="675" loading="lazy" decoding="async"></figure>
 <h2 id="как-улучшить-уже-имеющийся-промпт">Как улучшить уже имеющийся промпт</h2>
 <p>Чаще нужно не писать с нуля, а поправить рабочую инструкцию. Дайте модели старый промпт, результаты и претензию вместе. Если просто сказать «сделай лучше», она может лишь удлинить текст.</p>
 <blockquote><p>Ниже мой текущий промпт и 3 ответа по нему. Проблема: [например, ответы слишком длинные и выдумывают цену]. Сначала объясни причину в 3 предложениях. Затем внеси минимальные изменения, покажи изменённые строки отдельно и не увеличивай длину.</p></blockquote>
 <p>Требование «минимальных изменений» важно: тогда понятно, какая правка дала эффект. Если меняется сразу десять вещей, причина теряется.</p>
 <h2 id="по-каким-критериям-оценить-мета-промпт">По каким критериям оценить мета-промпт</h2>
 <p>Перед использованием инструкции, которую написала модель, проверьте её по вопросам.</p>
-<div class="table"><table><thead><tr><th>Проверка</th><th>Хороший признак</th><th>Плохой признак</th></tr></thead><tbody><tr><td>Задача</td><td>одно ясное действие</td><td>несколько целей вперемешку</td></tr><tr><td>Контекст</td><td>настоящие данные</td><td>выдуманные моделью факты</td></tr><tr><td>Формат</td><td>указаны объём и структура</td><td>«напиши красиво»</td></tr><tr><td>Ограничения</td><td>сказано, чего не делать</td><td>ограничений нет</td></tr><tr><td>Неизвестное</td><td>правило «не знаю — спрашиваю»</td><td>разрешено гадать</td></tr></tbody></table></div>
+<div class="table" tabindex="0"><table><thead><tr><th>Проверка</th><th>Хороший признак</th><th>Плохой признак</th></tr></thead><tbody><tr><td>Задача</td><td>одно ясное действие</td><td>несколько целей вперемешку</td></tr><tr><td>Контекст</td><td>настоящие данные</td><td>выдуманные моделью факты</td></tr><tr><td>Формат</td><td>указаны объём и структура</td><td>«напиши красиво»</td></tr><tr><td>Ограничения</td><td>сказано, чего не делать</td><td>ограничений нет</td></tr><tr><td>Неизвестное</td><td>правило «не знаю — спрашиваю»</td><td>разрешено гадать</td></tr></tbody></table></div>
 <p>Если две из пяти строк на плохой стороне, не раздавайте промпт команде. Короткая и точная инструкция обычно работает лучше длинной и повторяющейся. Отдельно проверьте, не противоречат ли пункты друг другу: например, «отвечай кратко» и «объясни всё подробно» в одном тексте заставят модель выбирать самой, и результат будет нестабильным.</p>
 <h2 id="как-внедрить-в-команде">Как внедрить в команде</h2>
 <p>Начните с одной задачи и назначьте ответственного на неделю. Он получает промпт от модели, проверяет его и выдаёт сотрудникам только проверенный вариант. Если каждый пишет по-своему, ответы клиентам получаются разными по тону и содержанию. Через неделю соберите замечания и обновите общий шаблон.</p>
@@ -106,125 +105,24 @@ document.querySelectorAll('#menu a').forEach(function (a) {
 <p>Мета-промптинг использует ИИ как автора инструкции. Чётко назовите задачу и критерии, заставьте задать вопросы, проверьте на 10 реальных примерах и сохраните рабочий вариант с датой в общем файле команды.</p>
 <h2 id="ещё-по-теме">Ещё по теме</h2>
 <ul><li><a href="/ru/blog/kak-pisat-prompty/">Как писать промпты: роль, контекст, задача и формат</a></li><li><a href="/ru/blog/chto-takoe-prompt-inzhiniring/">Что такое промпт-инжиниринг: приёмы, пример и навык</a></li><li><a href="/ru/blog/chto-takoe-sistemnyy-prompt/">Что такое системный промпт: пример и как составить</a></li></ul></div>
-  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+  <div class="post-end">
+  <p class="share"><button type="button" data-share>Поделиться</button><button type="button" data-copy data-done="Скопировано">Скопировать ссылку</button><a href="https://t.me/levelhr" target="_blank" rel="noopener nofollow">Нашли ошибку? Напишите нам — исправим.</a></p>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside></div>
 </article>
-<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/zachem-zadavat-neyroseti-rol-v-prompte/">
-  <span class="thumb"><img src="/covers/ru-zachem-zadavat-neyroseti-rol-v-prompte.svg" alt="Зачем задавать нейросети роль в промпте: примеры" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
-  <h3>Зачем задавать нейросети роль в промпте: примеры</h3>
-  <p>Зачем задавать нейросети роль в промпте, когда это помогает, а когда лишнее: сильные и слабые примеры, таблица решений, 5 готовых шаблонов и проверка ответа.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a><a class="card" href="/ru/blog/zachem-nuzhen-chelovecheskiy-kontrol-nad-resheniyami-ii/">
-  <span class="thumb"><img src="/covers/ru-zachem-nuzhen-chelovecheskiy-kontrol-nad-resheniyami-ii.svg" alt="Зачем нужен человеческий контроль над решениями ИИ" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Своё дело</b> · 27 декабря 2026 · 5 мин чтения</span>
-  <h3>Зачем нужен человеческий контроль над решениями ИИ</h3>
-  <p>Зачем нужен человеческий контроль над решениями ИИ: требования закона, уровни контроля, таблица согласования решений и отличие настоящей проверки от формальной.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a><a class="card" href="/ru/blog/voprosy-dlya-lid-formy-s-pomoschyu-neyroseti/">
-  <span class="thumb"><img src="/covers/ru-voprosy-dlya-lid-formy-s-pomoschyu-neyroseti.svg" alt="Вопросы для лид-формы с помощью нейросети" loading="lazy" width="600" height="315"></span>
-  <span class="card-body">
-  <span class="meta"><b>Таргет и реклама</b> · 27 декабря 2026 · 5 мин чтения</span>
-  <h3>Вопросы для лид-формы с помощью нейросети</h3>
-  <p>Вопросы для лид-формы с помощью нейросети: готовые промпты, пример для учебного центра, таблица отбора вопросов и проверка результата теста.</p>
-  <span class="more">Читать →</span>
-  </span>
-</a></div></section>
+<section class="wrap block after"><div class="head"><h2>Читайте дальше</h2><a href="/ru/tema/nejroseti/">ИИ и нейросети →</a></div><div class="cards"><a class="card" href="/ru/blog/kak-poprosit-chatgpt-napisat-prompt/"><img src="/p/61802331-s.webp" srcset="/p/61802331-s.webp 400w, /p/61802331-m.webp 800w" sizes="(max-width:700px) 62vw, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 27 декабря 2026</span><h3>Как попросить ChatGPT написать промпт</h3></div></a><a class="card" href="/ru/blog/chto-takoe-meta-tegi/"><img src="/p/61684741-s.webp" srcset="/p/61684741-s.webp 400w, /p/61684741-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Google и SEO</b> · 25 декабря 2026</span><h3>Что такое мета-теги: виды, пример кода и роль в SEO</h3></div></a><a class="card" href="/ru/blog/gemini-ili-grok-chto-vybrat/"><img src="/img/blog/illus/ads-manager-avtomatik-qoidalar-1-s.webp" srcset="/img/blog/illus/ads-manager-avtomatik-qoidalar-1-s.webp 400w, /img/blog/illus/ads-manager-avtomatik-qoidalar-1-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 27 декабря 2026</span><h3>Gemini или Grok что выбрать для бизнеса и работы</h3></div></a><a class="card" href="/ru/blog/kakaya-neyroset-luchshe-pishet-teksty/"><img src="/p/61807042-s.webp" srcset="/p/61807042-s.webp 400w, /p/61807042-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 27 декабря 2026</span><h3>Какая нейросеть лучше пишет тексты: как выбрать</h3></div></a><a class="card" href="/ru/blog/kto-takoy-ii-trener/"><img src="/p/61768482-s.webp" srcset="/p/61768482-s.webp 400w, /p/61768482-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 25 декабря 2026</span><h3>Кто такой ИИ-тренер: как оценивает ответы моделей</h3></div></a><a class="card" href="/ru/blog/kto-takoy-prompt-inzhener/"><img src="/p/61879256-s.webp" srcset="/p/61879256-s.webp 400w, /p/61879256-m.webp 800w" sizes="(max-width:700px) 116px, (max-width:1000px) 45vw, 350px" alt="" width="400" height="225" loading="lazy" decoding="async"><div class="card-body"><span class="meta"><b>Нейросети</b> · 25 декабря 2026</span><h3>Кто такой промпт-инженер: задачи и шаблон промпта</h3></div></a></div><div class="near"><h2 class="h-sm">Полезное рядом</h2><ul class="lines cols"><li><a href="/ru/blog/chto-takoe-prompt-inzhiniring/">Что такое промпт-инжиниринг: приёмы, пример и навык</a></li><li><a href="/ru/blog/kak-rabotaet-iskusstvennyy-intellekt/">Как работает искусственный интеллект: простыми словами, 7 правил</a></li><li><a href="/ru/blog/chto-takoe-iskusstvennyy-intellekt/">Что такое искусственный интеллект: простыми словами для бизнеса</a></li><li><a href="/ru/blog/chto-takoe-token-v-ii/">Что такое токен в ИИ: определение, подсчёт и цена</a></li><li><a href="/ru/blog/vidy-iskusstvennogo-intellekta/">Виды искусственного интеллекта: 8 типов и примеры для бизнеса</a></li><li><a href="/ru/blog/kak-opredelit-tekst-napisannyy-ii/">Как определить текст, написанный ИИ: признаки и проверка</a></li></ul></div>
+<nav class="prevnext"><a class="pn-prev" href="/ru/blog/kakaya-neyroset-luchshe-pishet-teksty/"><small>Предыдущая статья</small>Какая нейросеть лучше пишет тексты: как выбрать</a><a class="pn-next" href="/ru/blog/kakie-rutinnye-zadachi-ofisa-otdat-neyroseti/"><small>Следующая статья</small>Какие рутинные задачи офиса отдать нейросети</a></nav></section>
 
 </main>
-<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
-  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
-    <button class="lm-x" type="button" aria-label="×">×</button>
-    <div class="lf-fields">
-      <h2>Записаться на бесплатный аудит</h2>
-      <p class="muted">Перезвоним в течение 30 минут</p>
-      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
-      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
-      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
-      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
-      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button class="btn" type="submit">Отправить заявку</button>
-      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
-      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
-    </div>
-    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
-  </form>
-</div>
-<script>
-(function () {
-  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
-  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
-  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
-  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
-  else if (us.indexOf('facebook') > -1) src = 'Facebook';
-  var keep = {};
-  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
-  try {
-    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
-    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
-  } catch (e) {}
-  document.querySelectorAll('form.lead-form').forEach(function (f) {
-    var phone = f.querySelector('[name=phone]');
-    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var v = phone.value.replace(/[^\d+]/g, ''), n;
-      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
-      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
-      if (n.length === 9 && v[0] !== '+') n = '998' + n;
-      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
-        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
-      }
-      var d = new URLSearchParams(new FormData(f));
-      d.set('phone', '+' + n);
-      var need = f.querySelector('[name=need]:checked');
-      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
-      d.delete('need');
-      d.set('source', keep.source || 'Sayt levelm.uz');
-      d.set('utm_source', keep.utm_source || '');
-      d.set('utm_campaign', keep.utm_campaign || '');
-      d.set('utm_term', keep.utm_term || '');
-      d.set('lang', f.dataset.lang);
-      d.set('page', location.origin + location.pathname);
-      var btn = f.querySelector('button[type=submit]');
-      btn.disabled = true; f.classList.remove('failed');
-      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
-        if (!r.ok) throw new Error(r.status);
-        f.classList.add('sent');
-        try {
-          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
-          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
-        } catch (x) {}
-      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
-    });
-  });
-  var m = document.getElementById('lead-modal');
-  if (!m) return;
-  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
-  document.querySelectorAll('a[data-lead]').forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      e.preventDefault();
-      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
-      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
-      m.hidden = false; document.body.classList.add('lm-open');
-      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
-    });
-  });
-  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
-})();
-</script>
 <footer class="foot"><div class="wrap">
-  <div>
-    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="f-brand">
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28" loading="lazy"><span class="tag">marketing</span></a>
     <p>Маркетинговое агентство в Ташкенте</p>
     <p>г. Ташкент, 5-й квартал, 29</p>
   </div>
-  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
-  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+  <nav class="f-col" aria-label="Темы статей"><b>Темы статей</b><a href="/ru/tema/targetirovannaya-reklama/">Таргет</a><a href="/ru/tema/instagram/">Instagram</a><a href="/ru/tema/video-i-reels/">Видео и Reels</a><a href="/ru/tema/zayavki-i-lidy/">Заявки</a><a href="/ru/tema/smm-i-kontent/">SMM</a><a href="/ru/tema/telegram/">Telegram</a><a href="/ru/tema/google-i-seo/">Google и SEO</a><a href="/ru/tema/marketing-po-nisham/">Ниши</a><a href="/ru/tema/marketingovoe-agentstvo/">Выбор агентства</a><a href="/ru/tema/brend-i-dizajn/">Бренд</a></nav>
+  <nav class="f-col" aria-label="Компания"><b>Компания</b><a href="/ru/uslugi/">Услуги</a><a href="/ru/keysy/">Кейсы</a><a href="/ru/blog/">Статьи</a><a href="/ru/kalkulyator-reklamy/">Калькулятор рекламы</a><a href="/ru/slovar/">Словарь терминов</a><a href="/ru/rekvizity/">Реквизиты</a><a href="/ru/redakciya/">О блоге</a><a href="/ru/konfidencialnost/">Политика конфиденциальности</a></nav>
+  <div class="f-col"><b>Контакты</b><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram-канал</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 ООО «LEVEL MARKETING» · ИНН (СТИР): 312 311 563 · Юридический адрес: г. Ташкент, Шайхантахурский район, МСГ Илгор, ул. Матлубот, 129А</p>
 </div></footer>
 </body>
 </html>

@@ -13,7 +13,7 @@
     "youtube": "https://www.youtube.com/@levelmarketinguz",
     "linkedin": "https://www.linkedin.com/in/azizbek-mukhitdinov/"
   },
-  "legal_name": "ООО «Level Marketing»",
+  "legal_name": "ООО «LEVEL MARKETING»",
   "geo": {
     "lat": 41.294498,
     "lon": 69.215248
@@ -21,5 +21,6 @@
   "street": "5-kvartal, 29",
   "lead_webhook": "https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi",
   "gads_id": "AW-300446964",
-  "gads_lead": "AW-300446964/h2TSCL_Im7YdEPTpoY8B"
+  "gads_lead": "AW-300446964/h2TSCL_Im7YdEPTpoY8B",
+  "stir": "312 311 563"
 }
