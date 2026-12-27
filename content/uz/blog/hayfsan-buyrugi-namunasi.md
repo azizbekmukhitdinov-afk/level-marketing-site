@@ -107,8 +107,6 @@ Buyruqdan keyin kelishilgan sanada ish qanday o‘zgarganini xodim bilan ko‘ri
 
 Har safar bir xil tartibga amal qiling, shunda xodimlar adolatni ko‘radi.
 
-Bu tartibni jamoaga bir marta tushuntirib qo‘ysangiz, keyingi safar ishlar ancha tez va xotirjam kechadi hamda savollar kamayadi.
-
 ## Savol-javob
 
 ### Hayfsan mehnat daftarchasiga yoziladimi?

@@ -99,8 +99,6 @@ Javob olganingizdan keyin qanday qadam qo‘yganingizni va natijasini yozib qo�
 
 Bir xil savol takrorlansa, shu yozuvdan boshlang va ortiqcha qidirmang.
 
-Bu tartibni jamoaga bir marta tushuntirib qo‘ysangiz, keyingi safar ishlar ancha tez va xotirjam kechadi hamda savollar kamayadi.
-
 ## Savol-javob
 
 ### Ombudsman pul oladimi?

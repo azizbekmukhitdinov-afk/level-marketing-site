@@ -98,8 +98,6 @@ Muhrsiz ishlayotganingizni shartnomadan oldin xat bilan bildiring va vakolat huj
 
 Qarorni bir marta yozib qo‘ysangiz, keyingi shartnomada qayta bahslashmaysiz.
 
-Bu tartibni jamoaga bir marta tushuntirib qo‘ysangiz, keyingi safar ishlar ancha tez va xotirjam kechadi hamda savollar kamayadi.
-
 ## Savol-javob
 
 ### Yakka tadbirkorda muhr bo‘lishi mumkinmi?

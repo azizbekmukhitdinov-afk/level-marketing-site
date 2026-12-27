@@ -98,8 +98,6 @@ Arxiv qoidasini bir sahifaga yozib, mas’ulni buyruq bilan tayinlang. Yangi xod
 
 Nusxani ham yangilab boring va eski ro‘yxatni o‘chirib yubormang.
 
-Bu tartibni jamoaga bir marta tushuntirib qo‘ysangiz, keyingi safar ishlar ancha tez va xotirjam kechadi hamda savollar kamayadi.
-
 ## Savol-javob
 
 ### Korxona yopilsa kadr hujjatlari nima bo‘ladi?
