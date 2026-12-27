@@ -54,7 +54,7 @@ Narxni boshqa do‘konlar bilan solishtirganda ham jami summani oling: tovar, ye
 
 ## Chet eldan buyurtmada boj qancha
 
-[Ozon sahifasiga](https://docs.ozon.uz/common/dostavka/customs-duty/?country=UZ) ko‘ra, xalqaro kuryer orqali oyiga 200 dollargacha shaxsiy tovar bojsiz kiradi. Oshgan qismidan 30%, lekin har kilogrammga kamida 3 dollar olinadi, bundan tashqari rasmiylashtirish yig‘imi bor (bazaviy hisoblash miqdorining 25%).
+[Ozon sahifasiga](https://docs.ozon.uz/common/dostavka/customs-duty/?country=UZ) ko‘ra, xalqaro kuryer orqali oyiga 200 dollargacha shaxsiy tovar bojsiz kiradi. Oshgan qismidan 30%, lekin har kilogrammga kamida 3 dollar olinadi, bundan tashqari rasmiylashtirish yig‘imi bor (bazaviy hisoblash miqdorining 25%). 2027-yil 1-yanvardan [stavka pasayadi](https://lex.uz/uz/docs/-8444993): 20%, har kilogrammga kamida 2 dollar.
 
 Shartli misol: oy davomida xorijdan 260 dollarlik tovar, umumiy og‘irligi 2 kg. Oshgan qism 60 dollar, uning 30% i 18 dollar. Kilogramm bo‘yicha minimum 6 dollar, demak 18 dollar va yig‘im to‘lanadi. Limitni my.gov.uz’da kuzating.
 

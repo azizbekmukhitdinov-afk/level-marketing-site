@@ -58,7 +58,7 @@ O‘zbekiston foydalanuvchilari uchun [rasmiy to‘lov usullari](https://docs.oz
 
 ## Chet eldan buyurtma va boj
 
-[Rasmiy sahifaga ko‘ra](https://docs.ozon.uz/common/dostavka/customs-duty/?country=UZ), xalqaro kuryer orqali oyiga 200 dollargacha shaxsiy tovar bojsiz kiradi. Chegaradan oshsa, oshgan qismdan 30% (kamida kilogrammiga 3 dollar) va rasmiylashtirish yig‘imi to‘lanadi. Shuning uchun «yetkazish bepul» degani boj yo‘q degani emas. Limitni my.gov.uz orqali kuzating.
+[Rasmiy sahifaga ko‘ra](https://docs.ozon.uz/common/dostavka/customs-duty/?country=UZ), xalqaro kuryer orqali oyiga 200 dollargacha shaxsiy tovar bojsiz kiradi. Chegaradan oshsa, oshgan qismdan 30% (kamida kilogrammiga 3 dollar) va rasmiylashtirish yig‘imi to‘lanadi. 2027-yil 1-yanvardan [stavka pasayadi](https://lex.uz/uz/docs/-8444993): 20%, kamida kilogrammiga 2 dollar. Shuning uchun «yetkazish bepul» degani boj yo‘q degani emas. Limitni my.gov.uz orqali kuzating.
 
 ## Sotuvchi uchun bepul narsalar
 

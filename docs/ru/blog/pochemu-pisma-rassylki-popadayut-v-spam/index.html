@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Почему письма рассылки попадают в спам и как это исправить — Level Marketing</title>
+<meta name="description" content="Почему письма рассылки попадают в спам: SPF, DKIM и DMARC, согласие подписчиков, чистота базы, отписка в один клик, чек-лист перед отправкой и план восстановления.">
+<link rel="canonical" href="https://levelm.uz/ru/blog/pochemu-pisma-rassylki-popadayut-v-spam/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/email-xat-spamga-tushmasligi-uchun-nima-qilish/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/pochemu-pisma-rassylki-popadayut-v-spam/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/why-marketing-emails-go-to-spam/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/email-xat-spamga-tushmasligi-uchun-nima-qilish/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Почему письма рассылки попадают в спам и как это исправить — Level Marketing">
+<meta property="og:description" content="Почему письма рассылки попадают в спам: SPF, DKIM и DMARC, согласие подписчиков, чистота базы, отписка в один клик, чек-лист перед отправкой и план восстановления.">
+<meta property="og:url" content="https://levelm.uz/ru/blog/pochemu-pisma-rassylki-popadayut-v-spam/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="ru_RU">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/ru/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Почему письма рассылки попадают в спам и как это исправить", "description": "Почему письма рассылки попадают в спам: SPF, DKIM и DMARC, согласие подписчиков, чистота базы, отписка в один клик, чек-лист перед отправкой и план восстановления.", "image": "https://levelm.uz/covers/ru-pochemu-pisma-rassylki-popadayut-v-spam.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "ru", "mainEntityOfPage": "https://levelm.uz/ru/blog/pochemu-pisma-rassylki-popadayut-v-spam/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang" href="/blog/email-xat-spamga-tushmasligi-uchun-nima-qilish/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang on" href="/ru/blog/pochemu-pisma-rassylki-popadayut-v-spam/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/why-marketing-emails-go-to-spam/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/ru/uslugi/">Услуги</a>
+    <a href="/ru/keysy/">Кейсы</a>
+    <a href="/ru/#team">Команда</a>
+    <a href="/ru/blog/">Статьи</a>
+    <a href="/ru/#location">Локация</a>
+    <a href="/ru/#contact">Связаться</a>
+    <a class="btn small" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/ru/">Level Marketing</a> / <a href="/ru/blog/">Статьи</a> / <a href="/ru/rubric/sotuv/">Продажи и аналитика</a></p>
+  <h1>Почему письма рассылки попадают в спам и как это исправить</h1>
+  <p class="meta">27 декабря 2026 · 5 мин чтения</p>
+  <img class="cover" src="/covers/ru-pochemu-pisma-rassylki-popadayut-v-spam.svg" alt="Почему письма рассылки попадают в спам и как это исправить" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#причины-и-что-с-ними-делать">Причины и что с ними делать</a></li><li><a href="#что-требует-google">Что требует Google</a></li><li><a href="#spf-dkim-dmarc-простыми-словами">SPF, DKIM, DMARC простыми словами</a></li><li><a href="#как-держать-базу-чистой">Как держать базу чистой</a></li><li><a href="#чек-лист-перед-отправкой">Чек-лист перед отправкой</a></li><li><a href="#опыт-level-marketing-сначала-зафиксировать-точку-старта">Опыт Level Marketing: сначала зафиксировать точку старта</a></li><li><a href="#если-письма-уже-в-спаме">Если письма уже в спаме</a></li><li><a href="#план-восстановления-по-этапам-условный-пример">План восстановления по этапам: условный пример</a></li><li><a href="#текст-и-оформление">Текст и оформление</a></li><li><a href="#какой-должна-быть-форма-подписки">Какой должна быть форма подписки</a></li><li><a href="#регулярная-проверка">Регулярная проверка</a></li><li><a href="#вопросы-и-ответы">Вопросы и ответы</a></li><li><a href="#вывод">Вывод</a></li><li><a href="#ещё-по-теме">Ещё по теме</a></li></ol></nav>
+  <div class="prose"><p>Письма рассылки попадают в спам по трём главным причинам: домен отправителя не подтверждён записями SPF, DKIM и DMARC, получатели не давали согласия и жмут «Спам», а отписаться от писем трудно. Дальше влияют старые адреса и темы, не совпадающие с содержимым. Списка «запрещённых слов» для спасения недостаточно.</p>
+<h2 id="причины-и-что-с-ними-делать">Причины и что с ними делать</h2>
+<p>Почтовая служба оценивает отправителя и реакцию получателей.</p>
+<div class="table"><table><thead><tr><th>Причина</th><th>Как проявляется</th><th>Решение</th></tr></thead><tbody><tr><td>Домен не подтверждён</td><td>письмо отклоняют или помечают</td><td>настроить SPF, DKIM, DMARC</td></tr><tr><td>Нет согласия</td><td>люди нажимают «Спам»</td><td>собирать базу через подписку</td></tr><tr><td>Мёртвые адреса</td><td>много возвратов</td><td>чистить базу</td></tr><tr><td>Сложная отписка</td><td>растут жалобы</td><td>выход в один клик</td></tr><tr><td>Обманчивая тема</td><td>открыли и сразу закрыли</td><td>тема должна отвечать тексту</td></tr><tr><td>Резкий большой объём</td><td>новый домен выглядит подозрительно</td><td>наращивать постепенно</td></tr></tbody></table></div>
+<h2 id="что-требует-google">Что требует Google</h2>
+<p>В <a href="https://support.google.com/a/answer/81126?hl=ru" target="_blank" rel="noopener">правилах для отправителей в Gmail</a> (на декабрь 2026) всем отправителям нужны SPF или DKIM, а доля жалоб на спам в Postmaster Tools должна быть ниже 0,3%. Тем, кто шлёт больше 5 000 писем в день, нужны SPF, DKIM и DMARC, а в рекламных письмах — отписка в один клик и заметная ссылка на отказ в тексте.</p>
+<p>У других почтовых служб свои правила, но этот порядок полезен как общая гигиена.</p>
+<h2 id="spf-dkim-dmarc-простыми-словами">SPF, DKIM, DMARC простыми словами</h2>
+<ul><li><strong>SPF</strong> — список серверов, которым разрешено слать письма от вашего домена.</li><li><strong>DKIM</strong> — цифровая подпись, показывающая, что письмо не меняли по пути.</li><li><strong>DMARC</strong> — правило, что делать с непрошедшим проверку письмом, и куда присылать отчёты.</li></ul>
+<p>Все три добавляются в DNS домена. Точные записи выдаёт сервис рассылок, их вносят в панель домена. Если сами не справляетесь, поручите специалисту, который управляет доменом или почтой. Массовые письма отправляйте со своего домена, а не с личного бесплатного ящика.</p>
+<h2 id="как-держать-базу-чистой">Как держать базу чистой</h2>
+<p>Не пишите по купленным или собранным в интернете адресам. В форме подписки укажите, что и как часто будете присылать. Убирайте адреса, с которых письма возвращаются. Тем, кто давно не открывает, отправьте письмо «вам это ещё интересно?» и при молчании прекратите писать. Базовые вещи о сборе контактов — в статье <a href="/ru/blog/email-marketing/">email-маркетинг</a>.</p>
+<h2 id="чек-лист-перед-отправкой">Чек-лист перед отправкой</h2>
+<ol><li>Имя отправителя узнаваемо: название компании.</li><li>Тема соответствует содержимому.</li><li>Письмо не состоит из одной большой картинки.</li><li>Ссылки ведут на ваш домен и работают.</li><li>Ссылка отписки видна.</li><li>Тестовое письмо отправлено себе и коллеге.</li><li>Письмо читается с телефона.</li></ol>
+<p>Если тест попал в спам, сначала посмотрите в заголовках письма результаты SPF и DKIM.</p>
+<h2 id="опыт-level-marketing-сначала-зафиксировать-точку-старта">Опыт Level Marketing: сначала зафиксировать точку старта</h2>
+<p>Level Marketing — маркетинговое агентство из Ташкента: 3 года работы, более 25 специалистов и свыше 50 проектов. Проекты у нас начинаются с брифа и точки А, а в стратегии записываются план и факт. Для email это значит: до первого письма запишите, сколько адресов в базе, откуда они взялись и когда вы писали в последний раз.</p>
+<p>Если эти три ответа туманны, техническая настройка не спасёт. А для малого бизнеса почта часто не главный, а вспомогательный канал: проверяйте по данным, где клиент действительно отвечает. Разобрать ваши каналы вместе можно на <a href="/ru/zayavka/">бесплатном аудите</a>.</p>
+<p>Ещё один практичный шаг: запишите, у кого есть доступ к домену, почте и сервису рассылок. Если при смене подрядчика потеряется доступ к DNS, исправление одной записи растянется на недели.</p>
+<h2 id="если-письма-уже-в-спаме">Если письма уже в спаме</h2>
+<p>Временно сократите объём и пишите только тем, кто открывал письма в последние месяцы или сам подписался на сайте. Проверьте DNS-записи, долю жалоб и уберите возвраты. Можно попросить подписчиков отметить письмо как «не спам», но главное лекарство — качество базы. За один день ничего не изменится: репутация восстанавливается постепенно.</p>
+<h2 id="план-восстановления-по-этапам-условный-пример">План восстановления по этапам: условный пример</h2>
+<p>Допустим, у учебного центра в Ташкенте есть старая база на 4 000 адресов, и последние письма уходят в спам. Писать всем сразу — значит ухудшить положение. Вот образец плана.</p>
+<div class="table"><table><thead><tr><th>Этап</th><th>Кому</th><th>Объём</th><th>Что смотрим</th><th>Условие перехода</th></tr></thead><tbody><tr><td>Неделя 1</td><td>открывавшим или кликавшим за 3 месяца</td><td>300</td><td>возвраты, жалобы</td><td>жалоб меньше 0,3%</td></tr><tr><td>Недели 2–3</td><td>подписавшимся на сайте, но неактивным</td><td>800</td><td>открытия, клики, отписки</td><td>нет резкого роста отписок</td></tr><tr><td>Неделя 4</td><td>остальным письмо «вам это ещё интересно?»</td><td>остаток</td><td>ответы</td><td>промолчавших убираем</td></tr></tbody></table></div>
+<p>Объёмы приведены для примера, это не норматив. Если на этапе показатели ухудшаются, остановитесь и найдите причину.</p>
+<h2 id="текст-и-оформление">Текст и оформление</h2>
+<p>Пусть письмо выглядит как обычное сообщение. Оставьте одно главное действие, вместо тяжёлых вложений дайте ссылку, добавьте и текстовую версию. Незнакомые сокращённые ссылки, сплошные заглавные буквы и восклицательные знаки снижают доверие. В конце напомните название компании, контакты и откуда адрес в базе: «Вы получили это письмо, потому что подписались на нашем сайте». Когда человек вспоминает, кто вы, он реже нажимает «Спам».</p>
+<h2 id="какой-должна-быть-форма-подписки">Какой должна быть форма подписки</h2>
+<p>Чистая база начинается здесь. Рядом с полем email одной фразой напишите, что будете присылать: «два раза в месяц — новые группы и полезные статьи». Галочка согласия на рекламу не должна стоять заранее: человек ставит её сам. Если после регистрации отправлять ссылку подтверждения, в базу не попадут адреса с опечатками и чужие. Храните у каждого адреса дату и источник: контакт неизвестного происхождения позже становится источником жалоб. Тем, чьи адреса собраны на бумаге или на выставке, в первом письме напомните, где вы познакомились. Тогда получатель поймёт, почему ему пишут, и не нажмёт «Спам» от удивления. Раз в квартал проверяйте, что форма работает и письмо с подтверждением действительно приходит.</p>
+<h2 id="регулярная-проверка">Регулярная проверка</h2>
+<p>Раз в месяц смотрите долю жалоб, возвратов и отписок по каждой отправке. Резкий скачок после конкретного письма подсказывает, что не понравилось: тема, частота или сегмент.</p>
+<h2 id="вопросы-и-ответы">Вопросы и ответы</h2>
+<h3 id="слова-скидка-и-бесплатно-отправляют-в-спам">Слова «скидка» и «бесплатно» отправляют в спам?</h3>
+<p>Одно слово обычно не решает. Репутация отправителя и реакция получателей важнее.</p>
+<h3 id="не-потеряю-ли-я-клиентов-из-за-ссылки-отписки">Не потеряю ли я клиентов из-за ссылки отписки?</h3>
+<p>Желающий уйти без ссылки нажмёт «Спам», а это гораздо вреднее.</p>
+<h3 id="где-увидеть-долю-жалоб">Где увидеть долю жалоб?</h3>
+<p>Для Gmail — в Google Postmaster Tools после подтверждения домена.</p>
+<h3 id="нужен-ли-dmarc-маленькой-базе">Нужен ли DMARC маленькой базе?</h3>
+<p>Даже при отправке меньше 5 000 писем его советуют настроить: он защищает домен от подделки писем.</p>
+<h2 id="вывод">Вывод</h2>
+<p>Подтвердите домен, пишите только согласившимся, сделайте отписку простой и следите за жалобами. Так шанс попасть во «Входящие» заметно вырастет, хотя стопроцентной гарантии не даст никто.</p>
+<h2 id="ещё-по-теме">Ещё по теме</h2>
+<ul><li><a href="/ru/blog/email-marketing/">Email-маркетинг: кому он нужен в Узбекистане и как начать</a></li><li><a href="/ru/blog/chto-takoe-spam/">Что такое спам: виды, признаки и защита</a></li><li><a href="/ru/blog/tablica-klientskoy-bazy-obrazec/">Таблица клиентской базы образец: колонки и статусы</a></li></ul></div>
+  <aside class="post-cta"><h2>Нужен такой же результат для вашего бизнеса?</h2><p>Напишите для бесплатного аудита — разберём ваш маркетинг и дадим конкретные рекомендации.</p><a class="btn" href="/ru/zayavka/" data-lead>Получить бесплатный аудит</a></aside>
+</article>
+<section class="wrap block"><h2>Читайте также</h2><div class="cards"><a class="card" href="/ru/blog/segmentaciya-klientskoy-bazy-s-pomoschyu-ii/">
+  <span class="thumb"><img src="/covers/ru-segmentaciya-klientskoy-bazy-s-pomoschyu-ii.svg" alt="Сегментация клиентской базы с помощью ИИ: 5 шагов" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Продажи и аналитика</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Сегментация клиентской базы с помощью ИИ: 5 шагов</h3>
+  <p>Сегментация клиентской базы с помощью ИИ без утечки персональных данных: какие колонки выгрузить из CRM, готовые промпты и проверка результата.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/menedzher-uvolilsya-i-uvel-klientov-kak-zaschititsya/">
+  <span class="thumb"><img src="/covers/ru-menedzher-uvolilsya-i-uvel-klientov-kak-zaschititsya.svg" alt="Менеджер уволился и увел клиентов: как защититься" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Продажи и аналитика</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Менеджер уволился и увел клиентов: как защититься</h3>
+  <p>Менеджер уволился и увел клиентов — как защититься: права в CRM, режим коммерческой тайны по закону Узбекистана, чек-лист увольнения и письмо клиентам.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a><a class="card" href="/ru/blog/kak-uvelichit-prodazhi-v-optovoy-torgovle/">
+  <span class="thumb"><img src="/covers/ru-kak-uvelichit-prodazhi-v-optovoy-torgovle.svg" alt="Как увеличить продажи в оптовой торговле: формула и план" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Продажи и аналитика</b> · 27 декабря 2026 · 5 мин чтения</span>
+  <h3>Как увеличить продажи в оптовой торговле: формула и план</h3>
+  <p>Как увеличить продажи в оптовой торговле: расчёт активных клиентов, частоты и суммы заказа, ABC-таблица и план действий на 30 дней.</p>
+  <span class="more">Читать →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Записаться на бесплатный аудит">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="ru" data-phone-bad="Введите номер телефона полностью" data-need-label="Что вам нужно?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Записаться на бесплатный аудит</h2>
+      <p class="muted">Перезвоним в течение 30 минут</p>
+      <label>Ваше имя<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Ваш бизнес и задача<input name="niche" required maxlength="200" placeholder="Например: ресторан, нужно больше заявок из Instagram"></label>
+      <fieldset class="need"><legend>Что вам нужно?</legend><label class="opt"><input type="radio" name="need" value="Таргетированная реклама" required><span>Таргетированная реклама</span></label><label class="opt"><input type="radio" name="need" value="SMM и контент"><span>SMM и контент</span></label><label class="opt"><input type="radio" name="need" value="Reels / видео"><span>Reels / видео</span></label><label class="opt"><input type="radio" name="need" value="Всё вместе"><span>Всё вместе</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="consent">Нажимая кнопку, вы соглашаетесь с <a href="/ru/konfidencialnost/">политикой конфиденциальности</a>.</p>
+      <p class="lf-err">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/ru/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Маркетинговое агентство в Ташкенте</p>
+    <p>г. Ташкент, 5-й квартал, 29</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/ru/konfidencialnost/">Политика конфиденциальности</a></p>
+</div></footer>
+</body>
+</html>

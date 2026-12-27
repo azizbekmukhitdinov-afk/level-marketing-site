@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mijozni ushlab qolish darajasini hisoblash: formula va misol — Level Marketing</title>
+<meta name="description" content="Mijozni ushlab qolish darajasini hisoblash: formula, so‘mda va sonlarda misol, davrni tanlash, churn bilan bog‘liqlik, jadval shabloni va ko‘p uchraydigan xatolar.">
+<link rel="canonical" href="https://levelm.uz/blog/mijozni-ushlab-qolish-darajasini-hisoblash/">
+<link rel="alternate" hreflang="uz" href="https://levelm.uz/blog/mijozni-ushlab-qolish-darajasini-hisoblash/"><link rel="alternate" hreflang="ru" href="https://levelm.uz/ru/blog/kak-rasschitat-koefficient-uderzhaniya-klientov/"><link rel="alternate" hreflang="en" href="https://levelm.uz/en/blog/how-to-calculate-customer-retention-rate/"><link rel="alternate" hreflang="x-default" href="https://levelm.uz/blog/mijozni-ushlab-qolish-darajasini-hisoblash/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mijozni ushlab qolish darajasini hisoblash: formula va misol — Level Marketing">
+<meta property="og:description" content="Mijozni ushlab qolish darajasini hisoblash: formula, so‘mda va sonlarda misol, davrni tanlash, churn bilan bog‘liqlik, jadval shabloni va ko‘p uchraydigan xatolar.">
+<meta property="og:url" content="https://levelm.uz/blog/mijozni-ushlab-qolish-darajasini-hisoblash/">
+<meta property="og:site_name" content="Level Marketing">
+<meta property="og:locale" content="uz_UZ">
+
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0c2549">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="Level Marketing" href="/rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=cfbee5ec">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mijozni ushlab qolish darajasini hisoblash: formula va misol", "description": "Mijozni ushlab qolish darajasini hisoblash: formula, so‘mda va sonlarda misol, davrni tanlash, churn bilan bog‘liqlik, jadval shabloni va ko‘p uchraydigan xatolar.", "image": "https://levelm.uz/covers/uz-mijozni-ushlab-qolish-darajasini-hisoblash.svg", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "uz", "mainEntityOfPage": "https://levelm.uz/blog/mijozni-ushlab-qolish-darajasini-hisoblash/", "author": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}, "publisher": {"@type": "Organization", "name": "Level Marketing", "url": "https://levelm.uz/"}}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-300446964"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','AW-300446964');window.LM_GADS='AW-300446964/h2TSCL_Im7YdEPTpoY8B';</script>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+  <div class="langs"><a class="lang on" href="/blog/mijozni-ushlab-qolish-darajasini-hisoblash/" hreflang="uz" title="O‘zbekcha">UZ</a><a class="lang" href="/ru/blog/kak-rasschitat-koefficient-uderzhaniya-klientov/" hreflang="ru" title="Русский">RU</a><a class="lang" href="/en/blog/how-to-calculate-customer-retention-rate/" hreflang="en" title="English">EN</a></div>
+  <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="/xizmatlar/">Xizmatlar</a>
+    <a href="/keyslar/">Keyslar</a>
+    <a href="/#team">Jamoa</a>
+    <a href="/blog/">Maqolalar</a>
+    <a href="/#location">Lokatsiya</a>
+    <a href="/#contact">Bog‘lanish</a>
+    <a class="btn small" href="/ariza/" data-lead>Bepul audit olish</a>
+  </nav>
+</div></header>
+<script>
+document.querySelector('.burger').addEventListener('click', function () {
+  var open = document.body.classList.toggle('menu-open');
+  this.setAttribute('aria-expanded', open);
+});
+document.querySelectorAll('#menu a').forEach(function (a) {
+  a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+});
+</script>
+<main>
+
+<article class="wrap post">
+  <p class="crumbs"><a href="/">Level Marketing</a> / <a href="/blog/">Maqolalar</a> / <a href="/rubric/sotuv/">Sotuv va analitika</a></p>
+  <h1>Mijozni ushlab qolish darajasini hisoblash: formula va misol</h1>
+  <p class="meta">27 dekabr 2026 · 4 daqiqa o‘qish</p>
+  <img class="cover" src="/covers/uz-mijozni-ushlab-qolish-darajasini-hisoblash.svg" alt="Mijozni ushlab qolish darajasini hisoblash: formula va misol" width="1200" height="630">
+  <nav class="toc"><ol><li><a href="#formulasi-va-nima-uchun-yangilar-ayiriladi">Formulasi va nima uchun yangilar ayiriladi</a></li><li><a href="#hisoblash-misoli-toshkentdagi-fitnes-klubi">Hisoblash misoli: Toshkentdagi fitnes klubi</a></li><li><a href="#davr-va-faol-mijozni-qanday-belgilash">Davr va «faol mijoz»ni qanday belgilash</a></li><li><a href="#churn-bilan-farqi">Churn bilan farqi</a></li><li><a href="#level-marketing-tajribasi-mijoz-qolishi-bizning-ham-olchovim">Level Marketing tajribasi: mijoz qolishi bizning ham o‘lchovimiz</a></li><li><a href="#jadval-shabloni-kochirib-oling">Jadval shabloni: ko‘chirib oling</a></li><li><a href="#korsatkichni-qanday-oshirish">Ko‘rsatkichni qanday oshirish</a></li><li><a href="#kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</a></li><li><a href="#daromad-boyicha-ushlab-qolish-ikkinchi-hisob">Daromad bo‘yicha ushlab qolish: ikkinchi hisob</a></li><li><a href="#savol-javob">Savol-javob</a></li><li><a href="#xulosa">Xulosa</a></li><li><a href="#shu-mavzuda-yana">Shu mavzuda yana</a></li></ol></nav>
+  <div class="prose"><p>Mijozni ushlab qolish darajasi — davr boshida bor mijozlarning qanchasi davr oxirida ham siz bilan qolganini ko‘rsatadigan foiz. Formula: (davr oxiridagi mijozlar − davr ichida kelgan yangi mijozlar) ÷ davr boshidagi mijozlar × 100. Masalan, 400 mijozdan 340 nafari qolsa, ushlab qolish darajasi 85 foiz.</p>
+<h2 id="formulasi-va-nima-uchun-yangilar-ayiriladi">Formulasi va nima uchun yangilar ayiriladi</h2>
+<p>Yangi mijozlar ayirilmasa, reklama orqali kelgan odamlar ketganlarni yashirib yuboradi va ko‘rsatkich sun’iy ravishda chiroyli chiqadi.</p>
+<p><strong>Ushlab qolish darajasi = (O − Y) ÷ B × 100</strong></p>
+<p>Bu yerda B — davr boshidagi mijozlar, O — davr oxiridagi mijozlar, Y — davr ichida birinchi marta kelganlar.</p>
+<h2 id="hisoblash-misoli-toshkentdagi-fitnes-klubi">Hisoblash misoli: Toshkentdagi fitnes klubi</h2>
+<p>Quyidagi raqamlar shartli misol.</p>
+<div class="table"><table><thead><tr><th>Ko‘rsatkich</th><th>Belgisi</th><th>Qiymat</th></tr></thead><tbody><tr><td>1-sentabrda faol a’zolar</td><td>B</td><td>400</td></tr><tr><td>30-sentabrda faol a’zolar</td><td>O</td><td>430</td></tr><tr><td>Sentabrda qo‘shilgan yangi a’zolar</td><td>Y</td><td>90</td></tr><tr><td>Qolgan eski a’zolar</td><td>O − Y</td><td>340</td></tr><tr><td>Ushlab qolish darajasi</td><td>(O − Y) ÷ B</td><td>85%</td></tr></tbody></table></div>
+<p>A’zolar soni 400 dan 430 ga o‘sdi, lekin 60 nafar eski a’zo ketdi. Umumiy sonning o‘sishi muammoni yashiradi, formula esa uni ochib beradi.</p>
+<p>Pulda ko‘ramiz: oylik abonement 300 000 so‘m bo‘lsa, ketgan 60 kishi oyiga 18 000 000 so‘m daromad demakdir. Ushlab qolishni 85 dan 90 foizga ko‘tarish 20 nafar qo‘shimcha a’zoni saqlaydi, ya’ni oyiga 6 000 000 so‘m.</p>
+<h2 id="davr-va-faol-mijozni-qanday-belgilash">Davr va «faol mijoz»ni qanday belgilash</h2>
+<p>Ko‘rsatkichning ma’nosi davrga va faollik ta’rifiga bog‘liq. Abonementli xizmatda faol mijoz — to‘lagan odam. Do‘konda esa obuna yo‘q, shuning uchun o‘zingiz chegara qo‘yasiz.</p>
+<div class="table"><table><thead><tr><th>Biznes</th><th>Faol mijoz ta’rifi (namuna)</th><th>Hisoblash davri</th></tr></thead><tbody><tr><td>Fitnes, o‘quv markazi</td><td>Joriy oyda to‘lagan</td><td>Oylik</td></tr><tr><td>Go‘zallik saloni</td><td>Oxirgi 90 kunda kelgan</td><td>Chorak</td></tr><tr><td>Kiyim do‘koni</td><td>Oxirgi 180 kunda xarid qilgan</td><td>Yarim yil</td></tr><tr><td>B2B yetkazib beruvchi</td><td>Oxirgi 60 kunda buyurtma bergan</td><td>Chorak</td></tr></tbody></table></div>
+<p>Jadvaldagi muddatlar tavsiya, qoida emas: o‘z mijozlaringiz odatda necha kunda qaytishiga qarab belgilang. Ta’rifni bir marta tanlang va o‘zgartirmang, aks holda oylarni solishtirib bo‘lmaydi.</p>
+<h2 id="churn-bilan-farqi">Churn bilan farqi</h2>
+<p>Churn — ketganlar ulushi, ya’ni ushlab qolishning teskari tomoni. Yuqoridagi misolda churn = 60 ÷ 400 = 15%, ushlab qolish 85%, ikkalasining yig‘indisi 100%. Ketish sabablarini va erta belgilarni <a href="/blog/mijozlar-ketishi-churn/">mijozlar ketishi (churn)</a> maqolasida ko‘ring.</p>
+<h2 id="level-marketing-tajribasi-mijoz-qolishi-bizning-ham-olchovim">Level Marketing tajribasi: mijoz qolishi bizning ham o‘lchovimiz</h2>
+<p>Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis. Bizda mutaxassislarning mukofoti mijoz hamkorlikni davom ettirishiga bog‘langan, oylik hisobot esa mijoz ofisida shaxsan taqdim etiladi. Ya’ni ushlab qolish biz uchun ham kunlik ish mavzusi.</p>
+<p>Shu tajribadan maslahat: ushlab qolishni yiliga bir marta emas, har oy bitta doimiy suhbatda ko‘ring. Raqam yoniga doim sabab yozilsin: nechta mijoz ketdi, ulardan nechtasi bilan gaplashildi, keyingi oyda nima qilinadi. Sabab yozilmagan foiz hech narsani o‘zgartirmaydi. Savdo va marketing raqamlarini birga ko‘rib chiqmoqchi bo‘lsangiz, <a href="/ariza/">bepul auditga yozing</a>.</p>
+<p>Kichik biznesda buni murakkab dastursiz ham qilsa bo‘ladi: mijozlar jadvaliga «oxirgi to‘lov sanasi» va «ketish sababi» ustunlarini qo‘shing. Oy oxirida shu ikki ustunni ko‘rib, eng ko‘p takrorlangan sababni bitta aniq vazifaga aylantiring va javobgar xodimni yozing.</p>
+<h2 id="jadval-shabloni-kochirib-oling">Jadval shabloni: ko‘chirib oling</h2>
+<p>Google Sheets yoki Excel’da quyidagi ustunlarni oching.</p>
+<div class="table"><table><thead><tr><th>Oy</th><th>Boshida (B)</th><th>Oxirida (O)</th><th>Yangi (Y)</th><th>Ushlab qolish</th></tr></thead><tbody><tr><td>Sentabr (misol)</td><td>400</td><td>430</td><td>90</td><td>85%</td></tr><tr><td>Oktabr (misol)</td><td>430</td><td>450</td><td>75</td><td>87%</td></tr><tr><td>Noyabr (misol)</td><td>450</td><td>440</td><td>50</td><td>87%</td></tr></tbody></table></div>
+<p>Formula (E2 katakda): =(C2-D2)/B2 va katakni foiz formatiga o‘tkazing. Noyabrda umumiy son kamaygan bo‘lsa ham, ushlab qolish 87% atrofida: muammo yangi mijoz oqimida. Guruhlar bo‘yicha chuqurroq ko‘rish uchun <a href="/blog/kogorta-tahlili/">kogorta tahlili</a> foydali.</p>
+<h2 id="korsatkichni-qanday-oshirish">Ko‘rsatkichni qanday oshirish</h2>
+<p>Avval qachon ketishayotganini toping: birinchi oydami yoki uchinchi oydami. Birinchi oyda ketsa, muammo kutish va haqiqat farqida; keyinroq bo‘lsa, qiziqish so‘nishida. Har holat uchun bitta harakat tanlang va bir oy kuting. Amaliy usullar <a href="/blog/mijozlarni-ushlab-qolish-usullari/">mijozlarni ushlab qolish usullari</a> maqolasida.</p>
+<h2 id="kop-uchraydigan-xatolar">Ko‘p uchraydigan xatolar</h2>
+<ul><li>Yangi mijozlarni ayirmaslik.</li><li>Har oy faollik ta’rifini o‘zgartirish.</li><li>Juda kichik bazada foizga ortiqcha ishonish: 20 mijozdan 2 tasi ketishi 10 foizdek katta ko‘rinadi.</li><li>Mavsumni unutish: yozda o‘quv markazida ketish tabiiy ravishda ko‘payishi mumkin, o‘tgan yilning shu oyi bilan solishtiring.</li></ul>
+<h2 id="daromad-boyicha-ushlab-qolish-ikkinchi-hisob">Daromad bo‘yicha ushlab qolish: ikkinchi hisob</h2>
+<p>Son bo‘yicha foiz hamma mijozni teng deb hisoblaydi. Aslida bitta katta buyurtmachi o‘nta kichigidan ko‘proq pul keltirishi mumkin. Shuning uchun B2B va xizmat biznesida pul bo‘yicha ham hisoblang: davr boshidagi mijozlardan davr oxirida kelgan daromadni shu mijozlarning davr boshidagi daromadiga bo‘ling.</p>
+<div class="table"><table><thead><tr><th>Mijoz (shartli misol)</th><th>Sentabr to‘lovi</th><th>Oktabr to‘lovi</th></tr></thead><tbody><tr><td>A firma</td><td>6 000 000 so‘m</td><td>6 000 000 so‘m</td></tr><tr><td>B firma</td><td>2 000 000 so‘m</td><td>1 500 000 so‘m</td></tr><tr><td>C firma</td><td>2 000 000 so‘m</td><td>0</td></tr><tr><td>Jami</td><td>10 000 000 so‘m</td><td>7 500 000 so‘m</td></tr></tbody></table></div>
+<p>Son bo‘yicha uchta mijozdan ikkitasi qoldi, ya’ni taxminan 67 foiz. Pul bo‘yicha esa 75 foiz. Agar C o‘rniga A firma ketib, C oldingidek 2 000 000 so‘m to‘laganida, son bo‘yicha natija o‘sha-o‘sha 67 foiz bo‘lardi, daromad bo‘yicha esa 35 foizga tushardi. Ikki raqamni yonma-yon ko‘rsangiz, qaysi mijoz bilan birinchi gaplashish kerakligi aniq bo‘ladi. Yangi mijozlar va ularning to‘lovi bu hisobga kirmaydi.</p>
+<h2 id="savol-javob">Savol-javob</h2>
+<h3 id="yaxshi-korsatkich-nechchi-foiz">Yaxshi ko‘rsatkich nechchi foiz?</h3>
+<p>Yagona norma yo‘q: sohaga, narxga va davrga bog‘liq. O‘zingizning oldingi davrlaringiz bilan solishtiring.</p>
+<h3 id="korsatkich-100-dan-oshishi-mumkinmi">Ko‘rsatkich 100% dan oshishi mumkinmi?</h3>
+<p>Mijozlar soni bo‘yicha yo‘q. Oshsa, yangi mijozlar noto‘g‘ri ayirilgan.</p>
+<h3 id="qaytib-kelgan-eski-mijoz-yangimi">Qaytib kelgan eski mijoz yangimi?</h3>
+<p>Buni qoidangizda oldindan belgilang va bir xil qo‘llang. Ko‘pincha ularni alohida ustunda ko‘rsatish qulay.</p>
+<h3 id="pul-boyicha-ham-hisoblasa-boladimi">Pul bo‘yicha ham hisoblasa bo‘ladimi?</h3>
+<p>Ha: davr boshidagi mijozlar keltirgan daromadning qanchasi saqlanganini hisoblang. Qimmat mijoz ketsa, son bo‘yicha foiz buni sezdirmaydi.</p>
+<h2 id="xulosa">Xulosa</h2>
+<p>Formulani bir marta sozlang, faollik ta’rifini yozib qo‘ying va har oy bir xil kunda hisoblang. Raqam yonida sabab va keyingi qadam bo‘lsin. Shunda ko‘rsatkich hisobot emas, qaror vositasiga aylanadi.</p>
+<h2 id="shu-mavzuda-yana">Shu mavzuda yana</h2>
+<ul><li><a href="/blog/mijozlar-ketishi-churn/">Mijozlar ketishi (churn): formula, erta signallar va qaytarish</a></li><li><a href="/blog/mijozni-ushlab-qolish-strategiyasi/">Mijozni ushlab qolish strategiyasi: 90 kunlik reja</a></li><li><a href="/blog/takroriy-sotuv-ltv/">Takroriy sotuv va LTV: mavjud mijozlardan ko‘proq daromad</a></li></ul></div>
+  <aside class="post-cta"><h2>Biznesingiz uchun shunday natija kerakmi?</h2><p>Bepul audit uchun yozing — marketingingizni ko‘rib chiqib, aniq tavsiyalar beramiz.</p><a class="btn" href="/ariza/" data-lead>Bepul audit olish</a></aside>
+</article>
+<section class="wrap block"><h2>Yana o‘qing</h2><div class="cards"><a class="card" href="/blog/brend-sodiqligi-nima/">
+  <span class="thumb"><img src="/covers/uz-brend-sodiqligi-nima.svg" alt="Brend sodiqligi nima: darajalari, o‘lchash va oshirish" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Brend va shaxsiy brend</b> · 26 dekabr 2026 · 5 daqiqa o‘qish</span>
+  <h3>Brend sodiqligi nima: darajalari, o‘lchash va oshirish</h3>
+  <p>Brend sodiqligi nima, uning darajalari, qaytib kelish ulushini hisoblash formulasi, so‘mdagi misol va kichik biznes uchun 30 kunlik oshirish rejasi.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/amplitude-nima-va-qanday-ishlatiladi/">
+  <span class="thumb"><img src="/covers/uz-amplitude-nima-va-qanday-ishlatiladi.svg" alt="Amplitude nima va qanday ishlatiladi: analitika" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>Target reklama</b> · 26 dekabr 2026 · 4 daqiqa o‘qish</span>
+  <h3>Amplitude nima va qanday ishlatiladi: analitika</h3>
+  <p>Amplitude — mahsulot va sayt ichidagi harakatlarni kuzatadigan analitika xizmati. Bepul tarif limiti, hodisalar rejasi, voronka va retention misoli.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a><a class="card" href="/blog/smeta-nima/">
+  <span class="thumb"><img src="/covers/uz-smeta-nima.svg" alt="Smeta nima: tuzilishi, turlari va so‘mda namuna" loading="lazy" width="600" height="315"></span>
+  <span class="card-body">
+  <span class="meta"><b>O‘z biznesingiz</b> · 25 dekabr 2026 · 5 daqiqa o‘qish</span>
+  <h3>Smeta nima: tuzilishi, turlari va so‘mda namuna</h3>
+  <p>Smeta nima, unda qaysi bandlar bo‘ladi, qanday turlari bor va qanday tuziladi: ta’mirlash misolida so‘mdagi hisob, nusxa olinadigan shablon va tekshiruv ro‘yxati.</p>
+  <span class="more">O‘qish →</span>
+  </span>
+</a></div></section>
+
+</main>
+<div class="lm-modal" id="lead-modal" hidden role="dialog" aria-modal="true" aria-label="Bepul auditga yozilish">
+  <form class="lead-form lm-box" action="https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi" method="post" data-lang="uz" data-phone-bad="Telefon raqamini to‘liq kiriting" data-need-label="Sizga nima kerak?">
+    <button class="lm-x" type="button" aria-label="×">×</button>
+    <div class="lf-fields">
+      <h2>Bepul auditga yozilish</h2>
+      <p class="muted">30 daqiqa ichida qo‘ng‘iroq qilamiz</p>
+      <label>Ismingiz<input name="name" required maxlength="80" autocomplete="name"></label>
+      <label>Telefon raqamingiz<input name="phone" type="tel" required maxlength="25" autocomplete="tel" value="+998 " inputmode="tel"></label>
+      <label>Biznesingiz va vazifangiz<input name="niche" required maxlength="200" placeholder="Masalan: restoran, Instagram’dan ko‘proq ariza kerak"></label>
+      <fieldset class="need"><legend>Sizga nima kerak?</legend><label class="opt"><input type="radio" name="need" value="Target reklama" required><span>Target reklama</span></label><label class="opt"><input type="radio" name="need" value="SMM va kontent"><span>SMM va kontent</span></label><label class="opt"><input type="radio" name="need" value="Reels / video"><span>Reels / video</span></label><label class="opt"><input type="radio" name="need" value="Hammasi — kompleks"><span>Hammasi — kompleks</span></label></fieldset>
+      <input class="hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Ariza yuborish</button>
+      <p class="consent">Tugmani bosib, <a href="/maxfiylik/">maxfiylik siyosati</a>ga rozilik bildirasiz.</p>
+      <p class="lf-err">Yuborib bo‘lmadi. Iltimos, qo‘ng‘iroq qiling yoki Telegram’da yozing: <a href="tel:+998874259090">+998 87 425 90 90</a> · <a href="https://t.me/levelhr" target="_blank" rel="noopener">@levelhr</a></p>
+    </div>
+    <div class="lf-ok"><h2>Rahmat, arizangiz qabul qilindi!</h2><p>Marketologimiz ish vaqtida 30 daqiqa ichida bog‘lanadi.</p></div>
+  </form>
+</div>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
+  if (us.indexOf('yandex') > -1 || q.get('yclid')) src = 'Yandex';
+  else if (us.indexOf('google') > -1 || q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google';
+  else if (us.indexOf('linkedin') > -1) src = 'LinkedIn';
+  else if (us.indexOf('facebook') > -1) src = 'Facebook';
+  var keep = {};
+  if (src) keep = {source: src, utm_source: us, utm_campaign: q.get('utm_campaign') || '', utm_term: q.get('utm_term') || ''};
+  try {
+    if (src) localStorage.setItem('lm_src', JSON.stringify(keep));
+    else keep = JSON.parse(localStorage.getItem('lm_src') || '{}') || {};
+  } catch (e) {}
+  document.querySelectorAll('form.lead-form').forEach(function (f) {
+    var phone = f.querySelector('[name=phone]');
+    phone.addEventListener('input', function () { phone.setCustomValidity(''); });
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = phone.value.replace(/[^\d+]/g, ''), n;
+      while (/^\+?998(\+\d{11}|00\d{10}|998\d{8}|[78][79]\d{9}$)/.test(v)) v = v.replace(/^\+?998/, '');
+      n = v.replace(/\D/g, '').replace(/^00/, '').replace(/^8(?=[79]\d{9}$)/, '7');
+      if (n.length === 9 && v[0] !== '+') n = '998' + n;
+      if (n.length < (v[0] === '+' ? 10 : 11) || n.length > 15 || /^(998)?0/.test(n) || (n.indexOf('998') === 0 && n.length !== 12)) {
+        phone.setCustomValidity(f.dataset.phoneBad); phone.reportValidity(); return;
+      }
+      var d = new URLSearchParams(new FormData(f));
+      d.set('phone', '+' + n);
+      var need = f.querySelector('[name=need]:checked');
+      if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
+      d.delete('need');
+      d.set('source', keep.source || 'Sayt levelm.uz');
+      d.set('utm_source', keep.utm_source || '');
+      d.set('utm_campaign', keep.utm_campaign || '');
+      d.set('utm_term', keep.utm_term || '');
+      d.set('lang', f.dataset.lang);
+      d.set('page', location.origin + location.pathname);
+      var btn = f.querySelector('button[type=submit]');
+      btn.disabled = true; f.classList.remove('failed');
+      fetch(f.action, {method: 'POST', body: d}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        f.classList.add('sent');
+        try {
+          if (window.ym && window.LM_YM) ym(window.LM_YM, 'reachGoal', 'lead');
+          if (window.gtag && window.LM_GADS) gtag('event', 'conversion', {send_to: window.LM_GADS});
+        } catch (x) {}
+      }).catch(function () { f.classList.add('failed'); btn.disabled = false; });
+    });
+  });
+  var m = document.getElementById('lead-modal');
+  if (!m) return;
+  function close() { m.hidden = true; document.body.classList.remove('lm-open'); }
+  document.querySelectorAll('a[data-lead]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var own = document.querySelector('.lead-hero .lead-form input[name=name]');
+      if (own) { own.scrollIntoView({behavior: 'smooth', block: 'center'}); own.focus(); return; }
+      m.hidden = false; document.body.classList.add('lm-open');
+      var first = m.querySelector('input[name=name]'); if (first) setTimeout(function () { first.focus(); }, 50);
+    });
+  });
+  m.addEventListener('click', function (e) { if (e.target === m || e.target.closest('.lm-x')) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !m.hidden) close(); });
+})();
+</script>
+<footer class="foot"><div class="wrap">
+  <div>
+    <a class="logo" href="/" aria-label="Level Marketing"><img class="mark" src="/logo.svg" alt="" width="95" height="28"><span class="tag">marketing</span></a>
+    <p>Toshkentdagi marketing agentligi</p>
+    <p>Toshkent sh., 5-kvartal, 29-uy</p>
+  </div>
+  <div class="contacts"><a href="https://t.me/levelhr" target="_blank" rel="noopener">Telegram</a><a href="https://instagram.com/levelmarketing.uz" target="_blank" rel="noopener">Instagram</a><a href="https://t.me/levelmarketing_uz" target="_blank" rel="noopener">Telegram kanal</a><a href="https://www.facebook.com/profile.php?id=61570322103016" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@levelmarketinguz" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/in/azizbek-mukhitdinov/" target="_blank" rel="noopener">LinkedIn</a><a href="tel:+998874259090">+998 87 425 90 90</a></div>
+  <p class="copy">© 2026 Level Marketing · <a href="/maxfiylik/">Maxfiylik siyosati</a></p>
+</div></footer>
+</body>
+</html>
