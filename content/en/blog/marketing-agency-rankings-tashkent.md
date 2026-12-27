@@ -81,7 +81,7 @@ Want to check us against your own table? [Request a free audit](/en/request/): a
 
 The evening goes on steps 1–4. Steps 5–6 take another week of messages and meetings, and there is no point rushing them.
 
-An example of a case that would score highly for clarity in the table: [a jewellery store, $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). Look not only at the final figure but at what exactly was done: the identity, the offer and creatives in one consistent style.
+An example of a case that would score highly for clarity in the table: [a jewellery store, a 5-year interest-free instalment plan](/en/blog/case-chorsu-gold-center/). Look not only at the final figure but at what exactly was done: the identity, the offer and creatives in one consistent style.
 
 ## When you do not need a ranking
 

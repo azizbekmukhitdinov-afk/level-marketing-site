@@ -106,7 +106,7 @@ Marketolog o‘zi xulosaga yetmagan bo‘lsa ham, ularni oxirgi 15 daqiqada beri
 - Hozirning o‘zida nimani qilishni to‘xtatgan bo‘lardingiz?
 - Sizningcha, eng ko‘p mijozni qayerda yo‘qotyapman: reklamadami, profildami yoki yozishmadami?
 
-Yaxshi javoblar aniq bo‘ladi: «roliktagi birinchi gapni almashtiring», «kartochkaga oylik to‘lovni qo‘shing», «Direct’da 10 daqiqada javob bering». Bitta shunday o‘zgarish qolganlari bilan birga qanday ishlashini [iComfort do‘koni keysida](/blog/keys-icomfort/) ko‘rish mumkin: profil hamda narx va muddatli to‘lov haqidagi kontent qayta yig‘ilgach, sotuvlar oyiga 100 tadan 700+ tagacha o‘sdi.
+Yaxshi javoblar aniq bo‘ladi: «roliktagi birinchi gapni almashtiring», «kartochkaga oylik to‘lovni qo‘shing», «Direct’da 10 daqiqada javob bering». Bitta shunday o‘zgarish qolganlari bilan birga qanday ishlashini [iComfort do‘koni keysida](/blog/keys-icomfort/) ko‘rish mumkin: profil hamda narx va muddatli to‘lov haqidagi kontent qayta yig‘ilgach, qamrov oyiga 2 mln+ ga yetdi.
 
 ## Bir martalik maslahat kimga yordam bermaydi
 

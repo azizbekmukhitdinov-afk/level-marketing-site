@@ -86,7 +86,7 @@ If you build a landing or calculator in Canvas, check:
 | Education | about $1.59 |
 | Furniture and interior | about $4.39 |
 
-These are averages for lead-form ads, not sales. A practical example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want a prototype reviewed together with ads, leave a request for a [free audit](/en/request/).
+These are averages for lead-form ads, not sales. A practical example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want a prototype reviewed together with ads, leave a request for a [free audit](/en/request/).
 
 ## Limits of Gemini Canvas
 

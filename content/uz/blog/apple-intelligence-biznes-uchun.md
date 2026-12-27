@@ -85,7 +85,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asboblar do‘konla
 
 Shuning uchun Apple Intelligence haqida reklama yozsangiz, o‘zbek va rus tillarida ishlamasligini yashirmang: va’da qilingan, lekin ishlamagan funksiya shikoyat va qaytarishga olib keladi. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Undan olgan qoidamiz: birinchi sekundlarda mijoz oladigan foyda aytilishi kerak, texnologiya nomi emas.
 
-Telefon sotuvchilari uchun amaliy misol — iComfort: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Sohangiz bo‘yicha batafsil o‘qish uchun [Telefon do‘koni marketingi: yangi modellar, trade-in va nasiya](/blog/telefon-dokoni-marketing/) maqolasiga qarang.
+Telefon sotuvchilari uchun amaliy misol — iComfort: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Sohangiz bo‘yicha batafsil o‘qish uchun [Telefon do‘koni marketingi: yangi modellar, trade-in va nasiya](/blog/telefon-dokoni-marketing/) maqolasiga qarang.
 
 Reklamangiz yoki sotuv jarayoningizni tekshirtirmoqchimisiz? Bepul audit uchun [ariza qoldiring](/ariza/).
 

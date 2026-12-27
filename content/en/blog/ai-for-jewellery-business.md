@@ -100,7 +100,7 @@ Practical takeaways:
 
 Our own experience with AI: we transcribed about 3,000 of our own ad videos and compared hook rate and hold rate with lead cost. Our conclusion: AI is good for ideas and drafts, and a person checks the hook and the trust.
 
-Results from working with a jewellery store are on an open case page: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). For a free ad audit of your shop, [leave a request](/en/request/).
+Results from working with a jewellery store are on an open case page: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). For a free ad audit of your shop, [leave a request](/en/request/).
 
 ## What a jeweller should not give to AI
 

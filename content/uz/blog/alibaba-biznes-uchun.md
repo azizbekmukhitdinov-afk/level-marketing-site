@@ -96,7 +96,7 @@ Sizga bundan nima kelib chiqadi:
 - Avval sinov partiyasini buyurtma qiling, kichik byudjet bilan sinang, keyin buyurtmani oshiring. Reklama sinovi bilan 100 dona noto‘g‘ri 1 000 donadan arzon.
 - Dona tannarxini yuqoridagidek hisoblang va ariza narxi maqsadini marjadan chiqarib belgilang.
 
-Biznesda bu qanday ko‘rinishini ommaviy keyslar ko‘rsatadi: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) va [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Partiyani buyurtma qilishdan oldin taklifni tekshirish uchun [bepul audit uchun ariza](/ariza/) qoldiring; arizaga 30 daqiqa ichida javob beramiz.
+Biznesda bu qanday ko‘rinishini ommaviy keyslar ko‘rsatadi: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/) va [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Partiyani buyurtma qilishdan oldin taklifni tekshirish uchun [bepul audit uchun ariza](/ariza/) qoldiring; arizaga 30 daqiqa ichida javob beramiz.
 
 ## Savol-javob
 

@@ -127,7 +127,7 @@ Three practical rules follow from this:
 - **If the price depends on the exchange rate, give it after the form.** In real estate the habit of putting a dollar figure on the banner is strong. The safe way is a price in soums, or "the manager will tell you the price" plus a lead form.
 - **Get the licence ready at the brief stage.** In a clinic ad the document may be requested (Article 12). If a copy is already in the folder, the launch is not delayed.
 
-How ads and the sales team worked together in an electronics store is described on the page [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+How ads and the sales team worked together in an electronics store is described on the page [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 If you want us to look at your ads from both sides, results and rules, [leave a request](/en/request/) for a free audit.
 

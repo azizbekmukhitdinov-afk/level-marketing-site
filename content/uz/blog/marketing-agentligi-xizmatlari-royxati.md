@@ -46,7 +46,7 @@ Xizmatdan emas, o‘sishga xalaqit berayotgan muammodan boshlang. Toshkentdagi d
 | Ekspert odamlar shaxsan unga kelishini xohlaydi | Shaxsiy brend, prodakshn | Haftasiga bir necha soat suratga olishga vaqtingiz bormi |
 | Sotuv qayerdan kelayotgani ko‘rinmaydi | Analitika va CRM, performance | Menejerlar har bir arizaning manbasini yozib boradimi |
 
-Uchinchi qatordan misol — Chorsu Gold Center zargarlik do‘koni. U yerda avval aydentika qilindi va mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifi ishlab chiqildi, kampaniya esa shundan keyingina ishga tushdi; [zargarlik markazi keysida](/blog/keys-chorsu-gold-center/) ko‘rsatilganidek, 3 oyda sotuv $600 000 ni tashkil etdi. Taklifsiz o‘sha reklama oddiy taqinchoqlarni oddiy narxda sotgan bo‘lardi.
+Uchinchi qatordan misol — Chorsu Gold Center zargarlik do‘koni. U yerda avval aydentika qilindi va mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifi ishlab chiqildi, 3 oylik kampaniya esa shundan keyingina ishga tushdi — tafsilotlar [zargarlik markazi keysida](/blog/keys-chorsu-gold-center/). Taklifsiz o‘sha reklama oddiy taqinchoqlarni oddiy narxda sotgan bo‘lardi.
 
 Agar vazifangiz birdaniga ikki qatorga tushsa, pul oldinroq yo‘qolayotgan qatorni tanlang. Masalan, arizalar qimmat va profilga ishonishmasa, avval profil tuzatiladi: aks holda reklama odamlarni ular chiqib ketadigan joyga olib boraveradi.
 

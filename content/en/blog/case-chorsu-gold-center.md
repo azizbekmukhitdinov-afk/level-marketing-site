@@ -1,8 +1,8 @@
 ---
-title: Chorsu Gold Center case: $600,000 in sales in 3 months
-description: Visual identity, a unique offer and an ad campaign for the Chorsu Gold Center jewellery store: $600,000 in sales in 3 months.
+title: Chorsu Gold Center case: a 5-year interest-free instalment offer
+description: Visual identity, a unique offer and an ad campaign for the Chorsu Gold Center jewellery store: how a 5-year interest-free instalment plan became the main offer.
 date: 2026-10-22
-updated: 2026-10-23
+updated: 2026-12-28
 slug: case-chorsu-gold-center
 type: case
 tags: case, branding, paid ads
@@ -32,7 +32,7 @@ Create a visual identity that reflects what makes the store unique, communicate 
 | Metric | Result |
 |---|---|
 | Campaign length | 3 months |
-| Sales | **$600,000** |
+| Main offer | **5-year interest-free instalment plan** |
 
 ## How to apply this approach
 

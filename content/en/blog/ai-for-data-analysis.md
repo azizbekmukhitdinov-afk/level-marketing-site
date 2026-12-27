@@ -99,7 +99,7 @@ These are ad numbers, not sales. Practical rules that follow:
 - Split by geography. In our accounts a Tashkent-only audience is more expensive than the whole country in many niches: courses $1.58 against $0.55, a tool store $0.68 against $0.45. Medicine is the exception.
 - Look at the next stage, not at the cost per lead. That is why a CRM matters: the AI assistant in ours checks the quality of sales calls and reminds the team about leads with no call.
 
-We also transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. The same rule applied there: AI lays out the text and helps with counting, and the conclusion is drawn by a person who checked the numbers by hand. You can see our electronics work here: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want to see where an average hides an error in your own tables, [leave a request for a free audit](/en/request/).
+We also transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. The same rule applied there: AI lays out the text and helps with counting, and the conclusion is drawn by a person who checked the numbers by hand. You can see our electronics work here: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want to see where an average hides an error in your own tables, [leave a request for a free audit](/en/request/).
 
 ## What data never to upload to AI
 

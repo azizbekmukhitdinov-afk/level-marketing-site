@@ -44,7 +44,7 @@ Whatever your niche, three things are worth building into your promotion from th
 
 - **Buyers write.** Many questions are asked in Direct and on Telegram rather than by phone. So the speed and tone of replies in messages are part of promotion, not just the salesperson's job.
 - **Two languages.** Your buyers speak Uzbek and Russian. A profile, videos and ads in one language cut off part of the audience; which one to lead with is better checked with a test than guessed.
-- **Instalments as an offer.** For expensive goods, a monthly payment is often easier to grasp than the full price. The electronics shop iComfort, which sells on instalment plans, rebuilt its Instagram around clear content about prices and instalments; the result is in [the iComfort case: from 100 to 700+ sales a month](/en/blog/case-icomfort/).
+- **Instalments as an offer.** For expensive goods, a monthly payment is often easier to grasp than the full price. The electronics shop iComfort, which sells on instalment plans, rebuilt its Instagram around clear content about prices and instalments; the result is in [the iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 None of these things costs money in itself. They are decisions about how you talk to buyers, and they are worth making before the first money goes into advertising.
 

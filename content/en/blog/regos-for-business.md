@@ -124,7 +124,7 @@ Second rule: reply to a lead within 30 minutes. For a shop that means knowing st
 
 Third rule: check ad results against the till. The number of leads and sales do not always match; see in the report which products were asked about most and strengthen their availability next month.
 
-A public example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). A free audit for your shop: [request an audit](/en/request/).
+A public example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). A free audit for your shop: [request an audit](/en/request/).
 
 ## Who REGOS suits
 

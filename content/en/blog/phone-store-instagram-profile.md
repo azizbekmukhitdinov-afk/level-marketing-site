@@ -115,7 +115,7 @@ Across our ad accounts, the average lead-form cost in this niche is about $0.39;
 | Electronics and tools stores | 5+ | ≈ $0.39 |
 | With an installment offer | in the same niche | $0.16–0.47 |
 
-Two public cases from neighbouring tasks: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). The second shows how organic views were collected through video.
+Two public cases from neighbouring tasks: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). The second shows how organic views were collected through video.
 
 We studied about 3,000 of our own ad videos by transcribing them; our hook and length rules come from that. We reply to a lead within 30 minutes. For a free audit of your profile and ads, [leave a request](/en/request/).
 

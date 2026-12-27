@@ -102,7 +102,7 @@ Three rules from this experience:
 | Furniture and interior | $4.39 |
 | Real estate and construction | $2.02 |
 
-See how an electronics seller grew in [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to review the product offer before you order a batch, request the [free audit](/en/request/).
+See how an electronics seller grew in [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to review the product offer before you order a batch, request the [free audit](/en/request/).
 
 ## Questions and answers
 

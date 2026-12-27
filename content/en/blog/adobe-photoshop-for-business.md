@@ -67,7 +67,7 @@ A practical rule: before spending long on retouching a banner, test the offer. A
 
 In electronics stores with installments the lead cost was $0.16–0.47, and in education a free first step (trial lesson, master class) makes leads several times cheaper. The conclusion: on a banner, price, installments or the free step must be clearly visible first, and the perfect background can be polished later. These are ad numbers, not sales. In our six-step process the fourth step is launch and the fifth is optimisation: the first banner is not final, it is a variant for testing.
 
-On producing creatives: we make Reels in 48 hours and reply to a lead within 30 minutes, so PSD layouts must be swappable, with price and text changing without a rebuild. For an electronics store example, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To have your banners and files reviewed for free, [leave a request](/en/request/).
+On producing creatives: we make Reels in 48 hours and reply to a lead within 30 minutes, so PSD layouts must be swappable, with price and text changing without a rebuild. For an electronics store example, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To have your banners and files reviewed for free, [leave a request](/en/request/).
 
 ## Three practical business uses of Photoshop
 

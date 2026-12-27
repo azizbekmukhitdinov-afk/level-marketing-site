@@ -101,7 +101,7 @@ If the catalogue has many items, catalogue ads are added: the system itself show
 
 Now, counting sales. The number of leads on its own says nothing about money. So the report should show the full chain: impressions → enquiries → cost per enquiry → purchases → sales revenue. Only the shop knows the last two figures, which is why sales are counted together.
 
-What this kind of work delivers over the long run can be seen in our cases. In the [TEH case](/en/blog/case-teh-power-tools/) there were no online sales at all at the start, and by the end of the collaboration they came to an estimated 300–500 million soums a month. In the [iComfort case](/en/blog/case-icomfort/) sales grew from 100 to 700+ a month. These are the results of specific projects with their own products, prices and sales teams, not a promise for every shop.
+What this kind of work delivers over the long run can be seen in our cases. In the [TEH case](/en/blog/case-teh-power-tools/) there were no online sales at all at the start, and by the end of the collaboration they came to an estimated 300–500 million soums a month. In the [iComfort case](/en/blog/case-icomfort/) reach grew to 2 million+ a month. These are the results of specific projects with their own products, prices and sales teams, not a promise for every shop.
 
 ## Who turnkey advertising will not suit yet
 

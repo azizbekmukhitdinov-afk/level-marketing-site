@@ -92,7 +92,7 @@ Our advice about such tools is simple: the tool speeds you up, the process produ
 
 The second tip is to measure. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice: a creative should be tidy, but the phrase in the first seconds and the offer itself decide more. So when you make a banner with AI, do not bet on one version: test 2–3 different offers and see which one brought leads.
 
-The third tip is to judge by ad numbers. For example, in electronics and tool stores the average lead cost across our ad accounts is about $0.39 (an ad figure, not sales). In such a niche, product photo quality and a clear price in the offer matter. How we approach this work is visible in the case [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+The third tip is to judge by ad numbers. For example, in electronics and tool stores the average lead cost across our ad accounts is about $0.39 (an ad figure, not sales). In such a niche, product photo quality and a clear price in the offer matter. How we approach this work is visible in the case [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Want us to review your shop's creatives and ads for free? [Leave a request](/en/request/) and we will show what works and what to replace.
 

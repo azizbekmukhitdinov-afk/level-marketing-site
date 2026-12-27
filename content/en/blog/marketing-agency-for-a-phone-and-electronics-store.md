@@ -80,7 +80,7 @@ Illustrative example (the figures are invented for the calculation):
 
 The table shows that a lead twice as expensive, handled twice as well, gives the same cost per sale. That is why a strong seller in Direct often matters more than saving another cent on advertising.
 
-As a reference point for results: in the [iComfort case study](/en/blog/case-icomfort/) sales grew from 100 to 700+ a month. That figure came from strategy, profile, Reels and targeted ads working together, and it cannot be transferred directly to another shop.
+As a reference point for results: in the [iComfort case study](/en/blog/case-icomfort/) reach grew to 2 million+ a month. That figure came from strategy, profile, Reels and targeted ads working together, and it cannot be transferred directly to another shop.
 
 ## What the shop prepares before launch
 

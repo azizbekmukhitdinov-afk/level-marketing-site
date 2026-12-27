@@ -46,7 +46,7 @@ Asosiy mezon oddiy. Odam reklamadan yoki do‘stining havolasi orqali keldi va p
 | Qadalgan post | Bayram tabrigi | Asosiy taklif va mijoz sharhi |
 | Lenta | Har bir rasm o‘z uslubida | Qayerda tovar, qayerda aksiya, qayerda sharh ekani ko‘rinib turadigan shablonlar |
 
-Agar uchta savoldan biriga mehmon «tushunmadim» deb javob bersa, qanchalik chiroyli ko‘rinmasin, bezash tugallanmagan. Profil va reklama qanday birga ishlashi [iComfort texnika do‘koni keysida](/blog/keys-icomfort/) ko‘rinadi: profil qayta yig‘ilib, Reels va target ishga tushirilgandan keyin sotuv oyiga 100 tadan 700+ taga o‘sdi. Lenta uchun shablonlarni post turlari bo‘yicha yig‘ish qulay — ularning tahlili [post dizayni shablonlari](/blog/post-dizayni-shablonlari/) haqidagi maqolada.
+Agar uchta savoldan biriga mehmon «tushunmadim» deb javob bersa, qanchalik chiroyli ko‘rinmasin, bezash tugallanmagan. Profil va reklama qanday birga ishlashi [iComfort texnika do‘koni keysida](/blog/keys-icomfort/) ko‘rinadi: profil qayta yig‘ilib, Reels va target ishga tushirilgandan keyin qamrov oyiga 2 mln+ ga yetdi. Lenta uchun shablonlarni post turlari bo‘yicha yig‘ish qulay — ularning tahlili [post dizayni shablonlari](/blog/post-dizayni-shablonlari/) haqidagi maqolada.
 
 ## Ish boshlanishidan oldin biznesdan nima kerak
 

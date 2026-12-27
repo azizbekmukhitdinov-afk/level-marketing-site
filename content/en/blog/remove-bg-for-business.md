@@ -88,7 +88,7 @@ The practical rule: for a low-priced item, a clean photo on a uniform background
 
 Analysing creatives is part of our daily work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is why we keep a separate check step before publishing, even when the photo and the video are ready.
 
-Public case in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Public case in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Want us to look at your product photos and ads? [Request a free audit](/en/request/).
 

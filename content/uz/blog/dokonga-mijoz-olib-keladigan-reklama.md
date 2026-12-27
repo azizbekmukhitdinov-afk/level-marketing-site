@@ -39,7 +39,7 @@ Yo‘lga chiqishdan oldin odam deyarli har doim ikki narsani tekshiradi: qayerda
 
 **Xarita.** Aniq manzil, ish vaqti, kirish fotosi va sharhlar bilan do‘kon kartochkasi — siz unga pul to‘lamasangiz ham, reklamaning bir qismi. Rolikda «metro yonidamiz» deyilgan bo‘lsa-yu, xaritada belgi boshqa joyda tursa, odam shubhalanadi. Kartochkani qanday rasmiylashtirish [kompaniyani Google xaritaga qo‘shish](/blog/google-biznes-profil/) haqidagi maqolada bosqichma-bosqich yozilgan, mahalliy qidiruvda qanday yuqoriga chiqish esa [lokal SEO](/blog/lokal-seo/) haqidagi materialda.
 
-**Profil.** Reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. Bu [iComfort texnika do‘koni](/blog/keys-icomfort/)ning e’lon qilingan keysida yaxshi ko‘rinadi: u yerda profil qayta yig‘ildi, narxlar va muddatli to‘lov haqida tushunarli kontent qo‘shildi, sotuvlar esa oyiga 100 tadan 700+ taga o‘sdi. Oflayn nuqta profilida quyidagilar bo‘lishi shart:
+**Profil.** Reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. Bu [iComfort texnika do‘koni](/blog/keys-icomfort/)ning e’lon qilingan keysida yaxshi ko‘rinadi: u yerda profil qayta yig‘ildi, narxlar va muddatli to‘lov haqida tushunarli kontent qo‘shildi, qamrov esa oyiga 2 mln+ ga yetdi. Oflayn nuqta profilida quyidagilar bo‘lishi shart:
 
 - sarlavhada va qadab qo‘yilgan postda manzil va mo‘ljal;
 - narxlar yoki, muddatli to‘lovga sotsangiz, hech bo‘lmasa oylik to‘lov;

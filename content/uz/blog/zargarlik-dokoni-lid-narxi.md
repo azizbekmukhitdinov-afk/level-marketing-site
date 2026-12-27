@@ -83,7 +83,7 @@ Amaliyotdan xulosalar:
 - **Jarayon 6 qadamda ketadi.** Brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. Oyiga bir marta natijani mijoz ofisida taqdim etamiz, shuning uchun raqam qog‘ozda emas, gaplashib ko‘riladi.
 - **Nazorat.** O‘z CRM’imizda AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi, sotuv suhbatlari sifatini tekshiradi.
 
-Zargarlik bo‘yicha ochiq keys: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Do‘koningiz reklamasi va hisobini bepul ko‘rib chiqish uchun [auditga ariza qoldiring](/ariza/).
+Zargarlik bo‘yicha ochiq keys: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Do‘koningiz reklamasi va hisobini bepul ko‘rib chiqish uchun [auditga ariza qoldiring](/ariza/).
 
 ## Qabul qilinadigan lid narxi: o‘rtacha chek va marjadan hisob
 

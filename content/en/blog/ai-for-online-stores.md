@@ -70,7 +70,7 @@ Across our ad accounts, the average lead cost for electronics and tool stores is
 
 A second rule: our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody called. So we use AI as a controller and reminder, not as a salesperson replacement. We also transcribed and compared about 3,000 of our own ad videos (hook rate, hold rate, lead cost), and we apply the same checks to scripts written by AI.
 
-A real example from this niche: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Want a free audit of your store? [Leave a request](/en/request/).
+A real example from this niche: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Want a free audit of your store? [Leave a request](/en/request/).
 
 ## Returns analysis and review replies
 

@@ -80,7 +80,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha (bu reklama raqamlari, sotuv emas):
 
 Bundan sotuvchi uchun uch qoida kelib chiqadi. Birinchi: reklamani marketpleys kartochkasiga olib kirishdan oldin, kartochkada nasiya ko‘rinishini tekshiring — nasiya taklifi bo‘lgan reklamada lid narxi pastroq bo‘lgan. Ikkinchi: viloyatlarga yetkazish bor bo‘lsa, reklamani butun mamlakatga yoqing, narx arzonroq. Uchinchi: reklama natijasini lid narxi bilan emas, bitta tovardan qolgan foyda bilan solishtiring.
 
-Elektronika do‘koni misolini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida o‘qing. O‘z savdongiz uchun bepul audit olish uchun [ariza qoldiring](/ariza/): arizaga 30 daqiqa ichida javob beramiz.
+Elektronika do‘koni misolini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida o‘qing. O‘z savdongiz uchun bepul audit olish uchun [ariza qoldiring](/ariza/): arizaga 30 daqiqa ichida javob beramiz.
 
 ## Misol: 1 200 000 so‘mlik tovardan qancha qoladi
 

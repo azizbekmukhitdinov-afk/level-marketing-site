@@ -98,7 +98,7 @@ Audit umuman marketing haqida emas, aynan sizning biznesingiz haqida bo‘lishi 
 
 Audit pul qayerda yo‘qolayotganini ko‘rsatadi, lekin qaysi kreativ otilib chiqishini, mavsumda talab qanday o‘zgarishini va yangi taklif qancha sotuv olib kelishini oldindan ayta olmaydi. Bu faqat ishga tushirish va testlar bilan tekshiriladi, shuning uchun audit natijasi — kafolat emas, ish boshlash uchun yo‘nalish. Shuningdek, audit sotuv raqamlaringiz o‘rnini bosmaydi: ular bo‘lmasa, xulosalar to‘liq bo‘lmaydi.
 
-Agar reklama hali ishga tushirilmagan va tekshiradigan narsa bo‘lmasa, muammoni allaqachon bilsangiz va sizga ijrochi kerak bo‘lsa yoki natijalar bo‘yicha hech narsani o‘zgartirishga tayyor bo‘lmasangiz, bepul audit sizga kerak bo‘lmasligi mumkin. Audit topilmalari qanday qilib ishga aylanishiga misol — [iComfort do‘koni keysi](/blog/keys-icomfort/): strategiya va profilni qayta yig‘ishdan keyin sotuvlar oyiga 100 tadan 700+ tagacha o‘sdi.
+Agar reklama hali ishga tushirilmagan va tekshiradigan narsa bo‘lmasa, muammoni allaqachon bilsangiz va sizga ijrochi kerak bo‘lsa yoki natijalar bo‘yicha hech narsani o‘zgartirishga tayyor bo‘lmasangiz, bepul audit sizga kerak bo‘lmasligi mumkin. Audit topilmalari qanday qilib ishga aylanishiga misol — [iComfort do‘koni keysi](/blog/keys-icomfort/): strategiya va profilni qayta yig‘ishdan keyin qamrov oyiga 2 mln+ ga yetdi.
 
 ## Savol-javob
 

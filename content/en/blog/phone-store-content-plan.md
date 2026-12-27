@@ -78,7 +78,7 @@ We plan around three rules:
 
 Topics come from real questions: once a week the salesperson writes down the 5 most frequent customer questions, and they go into next week's table.
 
-Public cases in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and, for organic video, [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
+Public cases in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and, for organic video, [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 
 | Niche | Our average cost per enquiry |
 |---|---|

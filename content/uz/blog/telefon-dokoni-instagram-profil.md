@@ -115,7 +115,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi bu sohada taxminan 
 | Elektronika va asboblar do‘konlari | 5+ | ≈ 0,39 $ |
 | Nasiya taklifi bilan | shu sohada | 0,16–0,47 $ |
 
-Ommaviy keyslardan ikkitasi shu tarmoqqa yaqin: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). Ikkinchisida reklamasiz, faqat video orqali organik ko‘rish qanday yig‘ilgani aytilgan.
+Ommaviy keyslardan ikkitasi shu tarmoqqa yaqin: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). Ikkinchisida reklamasiz, faqat video orqali organik ko‘rish qanday yig‘ilgani aytilgan.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib o‘rganganmiz; shundan hook va davomiylik qoidalarimiz chiqqan. Ariza kelganda esa 30 daqiqa ichida javob beramiz. Profilingiz va reklamangiz uchun bepul audit: [ariza qoldiring](/ariza/).
 

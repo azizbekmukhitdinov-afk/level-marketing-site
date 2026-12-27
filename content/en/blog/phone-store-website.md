@@ -89,7 +89,7 @@ Practical rules for a website follow from this:
 
 Every month we present the report to the client in person at their office; we produce Reels in 48 hours, so the creative on the first screen can be replaced quickly.
 
-Our public cases in this niche: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
+Our public cases in this niche: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 
 If your site loses enquiries, [request a free audit](/en/request/): we will look at the page, the form and the ads together.
 

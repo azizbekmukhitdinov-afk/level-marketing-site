@@ -63,7 +63,7 @@ Bizning amaliyotdan ikki foydali nisbat. Birinchi: elektronika va asbob-uskuna d
 
 Ikkinchi: biz reklama bilan ishlaganda hamisha oldin A nuqtani qayd qilamiz, keyin reja va fakt bo‘yicha taqqoslaymiz. Marketpleys uchun ham shunday qiling: MPSTATS taxmini A nuqta emas, uni birinchi real sotuv bilan almashtiring. Birinchi 30 kun sotuvi, reklama xarajati va qaytarilishlar sizning haqiqiy unit-ekonomikangiz.
 
-Uchinchi: tovar tanlashda faqat dona hisobiga qarab qolmang, takroriy xaridni ham o‘ylang. Mijoz bazasi bo‘lgan sotuvchi (Instagram, Telegram) marketpleysga tashqaridan trafik olib keladi va reklamaga kam bog‘lanadi. Elektronika do‘konining real misoli [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida bor.
+Uchinchi: tovar tanlashda faqat dona hisobiga qarab qolmang, takroriy xaridni ham o‘ylang. Mijoz bazasi bo‘lgan sotuvchi (Instagram, Telegram) marketpleysga tashqaridan trafik olib keladi va reklamaga kam bog‘lanadi. Elektronika do‘konining real misoli [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida bor.
 
 Tovaringiz uchun reklama va sotuv rejasi kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -76,7 +76,7 @@ These are advertising numbers, not sales. Still, the conclusion holds for SMM to
 
 One more conclusion: in an electronics shop, content and ads should not live apart. If a person saw an installment sum in a Reel and then meets the same offer in an ad, trust grows. Our specialists' bonus depends on the client renewing, so what matters is not pretty numbers but a result that is useful to the client. Ask your own SMM person to report not the number of leads but whether a lead reached a purchase.
 
-Two public cases sit close to this niche: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). The second is about views without ads, from video alone. If you want us to look at your page, [request a free audit](/en/request/).
+Two public cases sit close to this niche: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). The second is about views without ads, from video alone. If you want us to look at your page, [request a free audit](/en/request/).
 
 ## Who runs it: the owner, an in-house SMM, a freelancer or an agency
 

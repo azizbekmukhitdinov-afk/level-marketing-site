@@ -89,7 +89,7 @@ Across our ad accounts the average cost per lead (lead-form ads, all periods up 
 
 The practical rule that follows: when a furniture lead costs $4 and a course lead $1.6, the cheapest enquiry is not the point; the cost of a lead that reached a call in the CRM is. So for a lead-form business the core of tracking is the ad account plus the CRM, not a tracker. If you want to test landing pages, start with a plain A/B test: [A/B vs multivariate testing: which to use and when](/en/blog/ab-vs-multivariate-testing/).
 
-Replying to an enquiry within 30 minutes is our own standard, because a slow reply makes even a cheap lead expensive. For how ads, content and sales work together in an electronics store, read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Replying to an enquiry within 30 minutes is our own standard, because a slow reply makes even a cheap lead expensive. For how ads, content and sales work together in an electronics store, read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 We can work out which tracking you actually need in a free audit: [leave a request](/en/request/).
 

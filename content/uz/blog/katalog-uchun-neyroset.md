@@ -117,7 +117,7 @@ Bundan katalog uchun amaliy qoida kelib chiqadi: **xaridorni lidga aylantiradiga
 
 Ikkinchi qoida — tezlik: biz lidga 30 daqiqa ichida javob berishni standart qilganmiz, katalog esa shu javobni osonlashtirishi kerak: har bir mahsulotda SKU bo‘lsa, mijoz «123-kod bormi?» deb so‘raydi va menejer vaqt yo‘qotmaydi.
 
-Elektronika sohasidagi real natijalar — [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Katalogingiz reklamaga tayyormi — buni [bepul audit](/ariza/)da ko‘rib chiqamiz.
+Elektronika sohasidagi real natijalar — [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Katalogingiz reklamaga tayyormi — buni [bepul audit](/ariza/)da ko‘rib chiqamiz.
 
 ## Katalogda AI qiladigan 6 ta xato
 

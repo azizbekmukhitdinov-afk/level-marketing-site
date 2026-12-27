@@ -86,7 +86,7 @@ Our rule: in B2B a call button often works better than a form, so the number of 
 
 Our CRM also has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call; we also transcribed about 3,000 of our own ad videos. What follows from this: AI points out who has a problem, but the conversation with the manager and the fix stay with a person, and rewards must be tied to results (for us, specialists' bonuses depend on the client renewing).
 
-For an electronics example see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To review your lead flow and call control together, ask for a [free audit](/en/request/).
+For an electronics example see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To review your lead flow and call control together, ask for a [free audit](/en/request/).
 
 ## Uzbek and Russian speech quality: a 20-call test rule
 

@@ -100,7 +100,7 @@ A second rule: put instalment terms into the input card too. In our ads an insta
 
 A third: our rule is to answer a lead within 30 minutes. Every promise in a description (delivery, warranty) should be one your sales team can actually keep; otherwise the copy multiplies objections, not leads.
 
-One public case in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To review your ads and listings together, [request a free audit](/en/request/).
+One public case in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To review your ads and listings together, [request a free audit](/en/request/).
 
 ## 100 products: bulk work through a table
 

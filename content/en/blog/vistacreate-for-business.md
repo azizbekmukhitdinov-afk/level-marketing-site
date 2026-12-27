@@ -93,7 +93,7 @@ Electronics and tools stores are a niche of 5+ projects for us. Across our ad ac
 | Furniture and interior | $4.39 |
 | Real estate and construction | $2.02 |
 
-Advice: keep one template for posts, build a separate creative for ads and judge it by lead cost, not likes. For an electronics retailer see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). And keep the rule of replying to a lead within 30 minutes: a good picture does not rescue an unanswered enquiry.
+Advice: keep one template for posts, build a separate creative for ads and judge it by lead cost, not likes. For an electronics retailer see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). And keep the rule of replying to a lead within 30 minutes: a good picture does not rescue an unanswered enquiry.
 
 Free audit: [leave a request with Level Marketing](/en/request/).
 

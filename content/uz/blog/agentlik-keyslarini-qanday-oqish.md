@@ -10,7 +10,7 @@ key: agentlik-keyslarini-qanday-oqish
 rubric: biznes
 ---
 
-Agentlik keysi natijadan emas, uning atrofidagi to‘rt qatordan o‘qiladi: qancha muddatda, qanday byudjetga, qaysi A nuqtadan va raqamni kim hisoblagan. Ularsiz «18 661 ta murojaat» yoki «$600 000 sotuv» shunchaki katta sonlar: ular siz nima olishingizni aytmaydi.
+Agentlik keysi natijadan emas, uning atrofidagi to‘rt qatordan o‘qiladi: qancha muddatda, qanday byudjetga, qaysi A nuqtadan va raqamni kim hisoblagan. Ularsiz «18 661 ta murojaat» yoki «2 mln+ qamrov» shunchaki katta sonlar: ular siz nima olishingizni aytmaydi.
 
 Quyida — keysdagi har qanday raqamga berish kerak bo‘lgan 8 ta savol. Ularni Level Marketing’ning o‘z keyslarida ko‘rib chiqamiz: sahifalarimiz qaysi savollarga javob berishini, qaysilariga bermasligini va bunday holda uchrashuvda nima so‘rash kerakligini ko‘rsatamiz.
 
@@ -74,7 +74,7 @@ Hatto o‘lchangan raqam ham hisobot sozlamalariga bog‘liq: bitta kampaniya tu
 
 Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Asoschimiz Aziz Muxitdinov boshlovchi targetologlarga shunday deydi: «Keys — bu pasport». Pasport bezatilmaydi: unda tekshirsa bo‘ladigan ma’lumotlar turadi. Qoidalarimiz shundan.
 
-- **A nuqtani boshida yozib olamiz.** Jarayonimizning birinchi qadami — «Brif va A nuqta»: joriy sotuvlar, auditoriya, maqsadlar. Boshlang‘ich raqam bo‘lmasa, iComfort keysidagi «oyiga 100 tadan 700+ ta sotuvga» natijasini nimadan hisoblashni bilib bo‘lmasdi.
+- **A nuqtani boshida yozib olamiz.** Jarayonimizning birinchi qadami — «Brif va A nuqta»: joriy sotuvlar, auditoriya, maqsadlar. Boshlang‘ich raqam bo‘lmasa, Express School keysidagi «40 tadan 300+ o‘quvchiga» natijasini nimadan hisoblashni bilib bo‘lmasdi.
 - **Har oy — reja va fakt.** Oltinchi qadam — «Hisobot va B nuqta»: natijalarni va keyingi oy rejasini mijozning ofisida ko‘rsatamiz. Hisobotda — qamrov, arizalar, ariza narxi va sotuvlar.
 - **Sotuvlarni mijoz bilan birga hisoblaymiz.** TEH’da 2025-yil fevralda arizalardan kelgan xaridlarni hisobladik va sotuv bo‘limi bilan murojaatlar qanday qayta ishlanishini ko‘rib chiqdik. Ariza narxi — biznesning emas, reklamaning raqami.
 - **Ish bermagan narsa haqida ham yozamiz.** Bitta murojaati $3,03 turgan obzor video keysda qoldi: muvaffaqiyatsiz test testlar o‘tkazilganini ko‘rsatadi.
@@ -89,12 +89,12 @@ Har bir keys ham batafsil yozilmagan. Bizda ham qisqalari bor — va savollar ro
 
 | Keys | Sahifada nima bor | Nima haqida so‘rash kerak |
 |---|---|---|
-| [Chorsu Gold Center](/blog/keys-chorsu-gold-center/) | 3 oy, $600 000 sotuv, yechim — 5 yilga foizsiz muddatli to‘lov | Byudjet, A nuqta, raqam manbai |
+| [Chorsu Gold Center](/blog/keys-chorsu-gold-center/) | 3 oylik kampaniya, yechim — 5 yilga foizsiz muddatli to‘lov | Byudjet, A nuqta, natija |
 | [Global Avenue](/blog/keys-global-avenue/) | 6 oy, 100 ta kvartira, yechim — brending va 3 yilga muddatli to‘lov | Byudjet, A nuqta |
-| [iComfort](/blog/keys-icomfort/) | Oyiga 100 tadan 700+ ta sotuvga, byudjet oyiga $3 000 | Sotuvlar qancha muddatda o‘sgan |
+| [iComfort](/blog/keys-icomfort/) | Oyiga 2 mln+ qamrov, byudjet oyiga $3 000 | A nuqtadagi qamrov, o‘sish muddati |
 | [Express School](/blog/keys-express-school-avtomaktab/) | Oyiga 40 tadan 300+ ta sotuvga, A nuqtadagi byudjet — $2 000 | Muddat va B nuqtadagi byudjet |
 
-Qisqa keysdan raqam emas, yechim olinadi. «3 oyda $600 000» 5 yillik muddatli to‘lov qimmat tovardagi narx to‘sig‘ini olib tashlaganini aytadi. Reklama o‘zini qanchalik oqlaganini ikki qatordan hisoblab bo‘lmaydi — bular uchrashuv uchun savollar.
+Qisqa keysdan raqam emas, yechim olinadi. Chorsu Gold Center keysi 5 yillik muddatli to‘lov qimmat tovardagi narx to‘sig‘ini olib tashlaganini aytadi. Reklama o‘zini qanchalik oqlaganini ikki qatordan hisoblab bo‘lmaydi — bular uchrashuv uchun savollar.
 
 Ba’zan keys o‘zingiz hisoblab chiqishga imkon beradi. [Onlayn kurslar keysida](/blog/keys-onlayn-kurs-telegram-auditoriya/) xarajati bir xil — $6 000 dan bo‘lgan ikkita loyiha bor. Dietologda shunday ko‘rsatilgan: target orqali noldan 25 000 obunachi, demak, bitta obunachi $0,24 ga tushgan. Psixologda — noldan 35 000 obunachi, lekin «target orqali» degan so‘zlar yo‘q, shuning uchun u yerda xarajatni obunachilar soniga bo‘lib bo‘lmaydi: bir qismi reklamasiz kelgan bo‘lishi mumkin. Jadvaldagi bitta so‘z nimani hisoblash mumkinligini o‘zgartiradi.
 

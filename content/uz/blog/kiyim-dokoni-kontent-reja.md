@@ -113,7 +113,7 @@ Ikkinchi qoidamiz — Reels’ni 48 soatda chiqarish. Kiyim do‘koniga bu juda 
 | Ariza (lid) ga javob | 30 daqiqa ichida |
 | Hisobot | har oy mijoz ofisida |
 
-Reklama bo‘yicha misol uchun: zargarlik savdosidagi ishimizni [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/) sahifasida ko‘rishingiz mumkin. Kontent-rejangizni bizning ko‘z bilan tekshirtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Reklama bo‘yicha misol uchun: zargarlik savdosidagi ishimizni [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/) sahifasida ko‘rishingiz mumkin. Kontent-rejangizni bizning ko‘z bilan tekshirtirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Shartli misol: bir oylik reja nimaga olib keladi
 

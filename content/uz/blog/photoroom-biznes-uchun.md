@@ -71,7 +71,7 @@ Bular reklama raqamlari, sotuv emas. Amaliy qoidamiz: lid arzon bo‘lgan nishad
 
 Biz reklama bilan ishlaganimizda ham shu tartibga amal qilamiz: avval brif va nuqta A, so‘ng strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Mahsulot suratlari kontent bosqichiga kiradi va reklamadan oldin tayyor bo‘lishi kerak. Reklamaga javob berishni ham unutmang: lidga 30 daqiqa ichida javob berishni tavsiya qilamiz, aks holda chiroyli rasm ham yordam bermaydi.
 
-Elektronika do‘koni misolini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida o‘qing. Katalog va reklamangizni birga ko‘rib chiqishni xohlasangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
+Elektronika do‘koni misolini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida o‘qing. Katalog va reklamangizni birga ko‘rib chiqishni xohlasangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
 
 ## Photoroom uchun 3 ta biznes vazifa
 

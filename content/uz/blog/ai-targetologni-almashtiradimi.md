@@ -76,7 +76,7 @@ Lid narxi nishaga qarab keskin farq qiladi. Reklama kabinetlarimiz bo‘yicha o�
 
 Bundan targetolog uchun qoida: bir xil avtomatika turli nishada butunlay boshqacha natija beradi. Shuning uchun «o‘rtacha lid narxi» uchun maqsad qo‘ymang, o‘z nishangiz va shahringizdagi ko‘rsatkich bilan solishtiring. Ko‘p nishada faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmat (masalan, kurslarda $1,58 va $0,55); tibbiyot bundan istisno.
 
-Reklamani elektronika do‘konida qanday yuritganimizni [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida ko‘rishingiz mumkin. Sizning nishangizda AI va targetolog qanday birga ishlashini bepul auditda ko‘rsatamiz: [ariza qoldiring](/ariza/).
+Reklamani elektronika do‘konida qanday yuritganimizni [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida ko‘rishingiz mumkin. Sizning nishangizda AI va targetolog qanday birga ishlashini bepul auditda ko‘rsatamiz: [ariza qoldiring](/ariza/).
 
 ## AI nimani qila olmaydi: taklif, g‘oya, voronka
 

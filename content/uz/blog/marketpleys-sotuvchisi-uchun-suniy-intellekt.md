@@ -81,7 +81,7 @@ Elektronika va asboblar do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rta
 
 AI bo‘yicha o‘z tajribamiz: reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz. Shundan marketpleys uchun qoida: kartochka videosi va birinchi kadr birinchi soniyalarda tovar foydasini ko‘rsatsin, AI esa matn variantlarini tayyorlasin, tanlovni raqamlar qiladi. Bundan tashqari, o‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va javobsiz qolgan lidlarni eslatadigan AI-yordamchi ishlaydi; shu tajriba sotuvchilarga ham tegishli — savollarga javob tezligi tizimdan emas, odatdan kelib chiqadi.
 
-Onlayn do‘kon bilan ishlash misoli: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Kartochka va reklamangizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
+Onlayn do‘kon bilan ishlash misoli: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Kartochka va reklamangizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 
 ## AI’ga nima topshirib bo‘lmaydi
 

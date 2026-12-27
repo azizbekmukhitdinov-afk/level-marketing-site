@@ -71,7 +71,7 @@ Across our ad accounts there is a clear gap in cost per lead between Tashkent-on
 | Courses | $1.58 | $0.55 |
 | Furniture | ≈ $2 | ≈ $0.4 (regions) |
 
-The takeaway: when the audience goes beyond Tashkent, a lead often gets cheaper, but check that quality and delivery terms do not suffer. These are ad numbers, not sales. For an electronics store, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Once a month we present the report to the client in person in their office, and we reply to leads within 30 minutes.
+The takeaway: when the audience goes beyond Tashkent, a lead often gets cheaper, but check that quality and delivery terms do not suffer. These are ad numbers, not sales. For an electronics store, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Once a month we present the report to the client in person in their office, and we reply to leads within 30 minutes.
 
 You cannot derive your own Termez price from these figures: they mix many cities and niches. They show only a direction: widen the geography and the lead price may fall. A sensible way to check it is a small test: two geographies for 7–10 days, then a decision. Our process begins with a brief, continues through strategy, content, launch and optimisation, and ends with a report.
 

@@ -75,7 +75,7 @@ Tannarx hisobi sizga narxni beradi, lekin sotuvni reklama va javob tezligi hal q
 | 3 | so‘rovlardan e’tirozlarni ro‘yxatga olasiz |
 | 4 | faqat shundan keyin partiyaga buyurtma berasiz |
 
-Zargarlik sohasi uchun ochiq keys: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Modellar va reklamani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
+Zargarlik sohasi uchun ochiq keys: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Modellar va reklamani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Xarid oldidan 10 ta savol
 

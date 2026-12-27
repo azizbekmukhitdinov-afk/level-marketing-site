@@ -101,7 +101,7 @@ Ikkinchi qoida: arizaga 30 daqiqa ichida javob berish. Arzon ariza javobsiz qols
 
 Uchinchi qoida jarayondan: strategiya bosqichida reja va haqiqiy natijani solishtiramiz, har oy hisobotni mijoz ofisida taqdim etamiz. Mutaxassislarimizning bonusi mijoz shartnomani yangilashiga bog‘liq, shuning uchun ular arzon, lekin sotuv bermaydigan arizadan emas, mijozning real natijasidan manfaatdor.
 
-Shu sohadagi ochiq keyslarimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). O‘z hisobingizni birga ko‘rib chiqish uchun [bepul audit uchun ariza qoldiring](/ariza/).
+Shu sohadagi ochiq keyslarimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). O‘z hisobingizni birga ko‘rib chiqish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Arzon lid nega yomon lid bo‘lishi mumkin
 

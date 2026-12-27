@@ -100,7 +100,7 @@ That is why we suggest testing banners not one at a time but in several versions
 
 The third tip is to look at the process. We work in 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, and report (point B). A creative is only one link in that chain: if the banner is beautiful but the lead is not answered within 30 minutes, the ad money is wasted. We reply to leads within 30 minutes and present the report to the client in person at their office. Our specialists' bonus depends on the client renewing, so they look at results, not at a pretty picture. We advise you to judge a banner by the number of leads, not by a designer's taste.
 
-How advertising and content for an electronics store were built is visible in the case [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Want us to review your banners and ads for free? [Leave a request](/en/request/).
+How advertising and content for an electronics store were built is visible in the case [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Want us to review your banners and ads for free? [Leave a request](/en/request/).
 
 ## Limits and caution
 

@@ -98,7 +98,7 @@ Ikkinchi qoida mintaqa haqida. Kabinetlarimizda faqat Toshkentga qaratilgan audi
 
 Uchinchi qoida jarayon haqida. Ishimiz olti qadamdan iborat: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Maslahatimiz: A nuqtani yozayotganda hisob valyutasi va vaqt mintaqasini ham bir qator qilib qayd eting. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, shuning uchun raqamlar har ikki tomonga bir xil tushunarli bo‘lishi kerak: qaysi kun, qaysi soatgacha va qaysi valyutada.
 
-Elektronika do‘konida reklama bilan qanday ishlaganimizni [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida o‘qishingiz mumkin.
+Elektronika do‘konida reklama bilan qanday ishlaganimizni [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida o‘qishingiz mumkin.
 
 Hisobingiz sozlamalariga ishonchingiz komil bo‘lmasa, [bepul auditga ariza qoldiring](/ariza/) — birga ko‘rib chiqamiz.
 

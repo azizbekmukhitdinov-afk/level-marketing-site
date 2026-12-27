@@ -95,7 +95,7 @@ Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold 
 | Ta’lim | $1,59 |
 | Mebel va interyer | $4,39 |
 
-Bu reklama raqamlari, sotuv emas. Xulosa: banner arzon mahsulotli nishada ham, qimmat nishada ham test qilinadi, lekin “yaxshi banner” narxni nishaning o‘rtachasidan sezilarli pasaytiradi deb va’da bera olmaymiz: kreativni kamida 2–3 variantda sinash va raqamga qarab qaror qilish kerak. Real misol — elektronika sotuvchisi: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Bu reklama raqamlari, sotuv emas. Xulosa: banner arzon mahsulotli nishada ham, qimmat nishada ham test qilinadi, lekin “yaxshi banner” narxni nishaning o‘rtachasidan sezilarli pasaytiradi deb va’da bera olmaymiz: kreativni kamida 2–3 variantda sinash va raqamga qarab qaror qilish kerak. Real misol — elektronika sotuvchisi: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Bizning jarayonimiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Reels’ni 48 soatda tayyorlaymiz, lidga 30 daqiqa ichida javob beramiz, hisobotni ofisda taqdim etamiz. Reklamangiz bo‘yicha bepul audit uchun [ariza qoldiring](/ariza/).
 

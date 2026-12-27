@@ -65,7 +65,7 @@ A full cycle is an expensive format in both time and money. It will not pay off 
 - **you are not ready for a filming day.** You need time, a location and the product; otherwise the content will come from a stock library;
 - **one person makes all the decisions and has no time for it.** Agreeing the offer will drag on for weeks.
 
-A separate word on sales. Even with a full cycle, it is your business that makes the sales. In the electronics store case, [sales grew from 100 to 700+ a month](/en/blog/case-icomfort/), but the prices and instalment plans that convinced buyers were set by the store itself. The agency helped present them clearly and bring people to the profile.
+A separate word on sales. Even with a full cycle, it is your business that makes the sales. In the electronics store case, [reach grew to 2 million+ a month](/en/blog/case-icomfort/), but the prices and instalment plans that convinced buyers were set by the store itself. The agency helped present them clearly and bring people to the profile.
 
 ## From Level Marketing's experience: what the full cycle looks like from the inside
 

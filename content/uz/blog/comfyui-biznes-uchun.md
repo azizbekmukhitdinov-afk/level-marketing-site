@@ -68,7 +68,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lead-forma reklamas
 | Mebel va interer | $4,39 |
 | Elektronika va asbob do‘konlari | $0,39 |
 
-Bu reklama raqamlari, sotuv emas. Amaliy qoida: katalogi katta do‘kon (elektronika, uy buyumlari) uchun mahsulot fonlarini seriya bilan tayyorlash ma’noli, chunki ko‘p kreativ sinash lid narxini tushiradi. Interer kabi qimmat sohada esa bitta ishonchli real foto AI-rasmdan kuchli. Elektronika sohasidagi ishimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Bu reklama raqamlari, sotuv emas. Amaliy qoida: katalogi katta do‘kon (elektronika, uy buyumlari) uchun mahsulot fonlarini seriya bilan tayyorlash ma’noli, chunki ko‘p kreativ sinash lid narxini tushiradi. Interer kabi qimmat sohada esa bitta ishonchli real foto AI-rasmdan kuchli. Elektronika sohasidagi ishimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Brendingiz uchun kreativ ishlab chiqarishni qanday qurishni bepul auditda birga ko‘ramiz: [/ariza/](/ariza/).
 

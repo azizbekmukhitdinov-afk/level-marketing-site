@@ -84,7 +84,7 @@ Level Marketing is a marketing agency in Tashkent: we are 3 years old and have r
 
 Some practical rules follow. First, an installment offer lowers the cost per lead, because the customer's main barrier is one big upfront payment. Second, a Tashkent-only lead costs more than a countrywide one (in a tools store $0.68 against $0.45), so do not spend on districts the customer will never travel from. Third, a cheap enquiry is not a sale, so count the people who actually came to the shop next to the CPL.
 
-Our public electronics cases: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). We can review your shop's ads in a free audit: [leave a request](/en/request/).
+Our public electronics cases: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). We can review your shop's ads in a free audit: [leave a request](/en/request/).
 
 ## Budget calculation: an illustrative example
 

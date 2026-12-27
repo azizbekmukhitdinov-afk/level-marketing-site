@@ -95,7 +95,7 @@ Bundan amaliy xulosalar:
 - Do‘kon uchun muddatli to‘lov taklifi lid narxini pasaytiradi: elektronika do‘konlarida 0,16–0,47 dollargacha.
 - Video uzunligi va hook qoidalarini 3 000 ga yaqin o‘z reklama videolarimizni tahlil qilib chiqarganmiz: hook, ushlab turish va lid narxini yonma-yon solishtirganmiz.
 
-Ta’lim sohasida yaqin namuna: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Do‘konlar uchun: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Bepul audit uchun [ariza qoldiring](/ariza/): akkauntingizni ko‘rib chiqib, birinchi 14 kunlik rejani aytamiz.
+Ta’lim sohasida yaqin namuna: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Do‘konlar uchun: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Bepul audit uchun [ariza qoldiring](/ariza/): akkauntingizni ko‘rib chiqib, birinchi 14 kunlik rejani aytamiz.
 
 ## 14 kunlik start: Namangan biznesi uchun
 

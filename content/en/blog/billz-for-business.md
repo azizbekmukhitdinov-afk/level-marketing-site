@@ -68,7 +68,7 @@ A working rule follows: a cheap lead is not a sale. Only you can link lead cost 
 
 The second rule is stock. Before launching ads, check that you have at least 10 days of goods, otherwise the customer hears "out of stock" and the lead is wasted. We insist on replying to a lead within 30 minutes, but speed does not help if there is nothing to offer in the reply.
 
-For an electronics store example read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want your ads and shop data reviewed together, [request a free audit](/en/request/).
+For an electronics store example read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want your ads and shop data reviewed together, [request a free audit](/en/request/).
 
 ## 10 questions for the BILLZ demo
 

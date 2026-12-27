@@ -71,7 +71,7 @@ These are ad numbers, not sales. Our practical rule: even in a niche with cheap 
 
 We follow the same order with advertising: first the brief and point A, then strategy, content, launch, optimisation and a report. Product photos belong to the content stage and must be ready before launch. And do not forget the reply to the customer: we recommend answering a lead within 30 minutes, otherwise even a beautiful picture will not help.
 
-An electronics shop example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to review your catalogue and ads together, leave a [request for a free audit](/en/request/).
+An electronics shop example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to review your catalogue and ads together, leave a [request for a free audit](/en/request/).
 
 ## Three business tasks for Photoroom
 

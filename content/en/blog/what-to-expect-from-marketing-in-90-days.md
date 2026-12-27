@@ -78,7 +78,7 @@ For long-cycle businesses the main 90-day result is a base of quality leads and 
 
 ## From our case studies: what three months can bring
 
-Some projects show big results within three months. iTOPS reached 6 million organic views in 3 months — [iTOPS case](/en/blog/case-itops/) — and Chorsu Gold Center made $600,000 in sales in 3 months — [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/). But every business is different: these numbers aren't a promise, they show what the right system can do.
+Some projects show big results within three months. iTOPS reached 6 million organic views in 3 months — [iTOPS case](/en/blog/case-itops/). But every business is different: these numbers aren't a promise, they show what the right system can do.
 
 ## What results depend on: your side
 

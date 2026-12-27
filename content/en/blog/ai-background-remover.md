@@ -105,7 +105,7 @@ What follows in practice:
 - **With an instalment offer** the cost per lead in electronics was $0.16–0.47. Put the price and the word "instalments" in a separate element, not as part of the background, or the text vanishes when you replace the background.
 - **Furniture and interior is an expensive niche** ($4.39; interior design is the priciest). Every click costs more there, so a badly cut or blurry frame wastes ad money. Checking at 200% takes a few minutes; a blurry frame slows the whole campaign.
 
-For an electronics store example, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want to know whether your catalogue photos and your ads work together, [request a free audit](/en/request/).
+For an electronics store example, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want to know whether your catalogue photos and your ads work together, [request a free audit](/en/request/).
 
 ## Example: time estimate for 120 products (illustrative example)
 

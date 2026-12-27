@@ -85,7 +85,7 @@ Across our ad accounts, a lead for electronics and tools stores costs about $0.3
 
 So if you advertise Apple Intelligence, do not hide that it does not work in Russian or Uzbek: a promised feature that fails brings complaints and returns. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rule from that work: in the first seconds talk about the customer's benefit, not the name of the technology.
 
-An example for phone sellers: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). More on the niche: [Phone store marketing: launches, trade-in and installments](/en/blog/phone-store-marketing/).
+An example for phone sellers: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). More on the niche: [Phone store marketing: launches, trade-in and installments](/en/blog/phone-store-marketing/).
 
 Want us to look at your advertising and sales process? Leave [a request for a free audit](/en/request/).
 

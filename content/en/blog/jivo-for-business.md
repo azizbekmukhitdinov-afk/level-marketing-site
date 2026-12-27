@@ -69,7 +69,7 @@ Rules:
 - In a niche with an expensive lead (furniture, interior) every enquiry costs a lot, so an evening request must be caught with an auto-reply and a phone number.
 - If neither chat nor form produces results, look for the cause in reply speed: more here — [Lead response time: how it affects sales](/en/blog/lead-response-time/).
 
-An electronics store example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+An electronics store example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 To find where enquiries from ads get lost, [request a free audit](/en/request/).
 

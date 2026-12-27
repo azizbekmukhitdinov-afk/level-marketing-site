@@ -89,7 +89,7 @@ These are ad numbers, not sales. The practical conclusion: the store platform do
 
 Two more things. First: in our accounts a Tashkent-only audience costs more than country-wide (tool store $0.68 vs $0.45), so if delivery allows it, do not limit targeting to one city. Second: for a B2B buyer a request form is often weaker than a call button, so a wholesale storefront should show the phone number without scrolling. Neither depends on the platform, yet these are the things most often forgotten when a new store launches.
 
-An open example in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To have your store page and ads checked, leave a request for a [free audit](/en/request/).
+An open example in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To have your store page and ads checked, leave a request for a [free audit](/en/request/).
 
 ## Platform cost versus orders: a calculation (illustrative example)
 

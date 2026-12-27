@@ -100,7 +100,7 @@ A second observation: across our ad accounts, average lead cost in electronics a
 | Real photo/video | the main frame of the ad |
 | A/B test | learn which variant brings leads |
 
-We produce Reels in 48 hours and answer a client's leads within 30 minutes. For a real electronics example, read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Want an opinion on your visual direction? Leave a [request for a free audit](/en/request/).
+We produce Reels in 48 hours and answer a client's leads within 30 minutes. For a real electronics example, read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Want an opinion on your visual direction? Leave a [request for a free audit](/en/request/).
 
 ## Google Whisk, Flow and Nano Banana: which one when (google whisk vs flow, google whisk nano banana)
 

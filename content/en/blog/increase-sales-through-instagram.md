@@ -46,7 +46,7 @@ Order matters, because each link strengthens the one before it. If you start wit
 
 What not to do at the start: change the logo and feed colours, buy followers, run giveaways for reach. These change the numbers on the page, but not the buyer's path. If the table above points to replies in Direct as your weak spot, that is where to begin, not with a new design.
 
-You can see this order at work in the iComfort project, a shop selling Apple and other equipment on instalment plans. At point A the shop had no strategy and its page did not inspire trust; it was selling around 100 units a month. We built a strategy from scratch, rebuilt the Instagram page (expert videos, reviews, clear content about prices and instalments) and grew reach through Reels and paid ads. With a marketing budget of $3,000 a month and reach of 2M+ a month, sales rose to 700+ a month. Details are in the [iComfort case study](/en/blog/case-icomfort/). The project's main lesson: the ad brings a person to the profile, and the decision is made there.
+You can see this order at work in the iComfort project, a shop selling Apple and other equipment on instalment plans. At point A the shop had no strategy and its page did not inspire trust; it was selling around 100 units a month. We built a strategy from scratch, rebuilt the Instagram page (expert videos, reviews, clear content about prices and instalments) and grew reach through Reels and paid ads. The marketing budget was $3,000 a month, and reach grew to 2M+ a month. Details are in the [iComfort case study](/en/blog/case-icomfort/). The project's main lesson: the ad brings a person to the profile, and the decision is made there.
 
 ## From Level Marketing's experience: what content grows reach and enquiries
 

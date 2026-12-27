@@ -92,7 +92,7 @@ Ikkinchi qoida — reklamani rejalashtirish. Bayram byudjetini kalendar bo‘yic
 
 Uchinchi qoida — hook’lar. Taxminan 3 000 ta o‘z reklama videolarimizni tahlil qilib, hook va tutib turishni solishtirganmiz; shu sababli gul reklamasida birinchi soniyalarda aniq taklif (vaqt va narx) bo‘lishini talab qilamiz.
 
-Sovg‘a toifasidagi biznes keysi — [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Reklamangizni birga ko‘rib chiqishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Sovg‘a toifasidagi biznes keysi — [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Reklamangizni birga ko‘rib chiqishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Cho‘qqi byudjeti: shartli misol
 

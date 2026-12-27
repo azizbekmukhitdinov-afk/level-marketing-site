@@ -88,7 +88,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi) ele
 | Elektronika va asbob-uskuna | $0,39 | rad etish va yetkazish ulushi |
 | Mebel va interyer | $4,39 | lid narxi va o‘lchamli yetkazish |
 
-Bu raqamlar reklama raqamlari, sotuv emas. Muddatli to‘lov elektronika do‘konlarida lid narxini $0,16–0,47 gacha tushirgan; sotuv natijasi uchun iComfort holatiga qarang: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Lidga 30 daqiqa ichida javob beramiz; siz ham birinchi javobdayoq yetkazish narxi, muddati va hududini yozing.
+Bu raqamlar reklama raqamlari, sotuv emas. Muddatli to‘lov elektronika do‘konlarida lid narxini $0,16–0,47 gacha tushirgan; sotuv natijasi uchun iComfort holatiga qarang: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Lidga 30 daqiqa ichida javob beramiz; siz ham birinchi javobdayoq yetkazish narxi, muddati va hududini yozing.
 
 O‘z do‘koningiz uchun hisob-kitob kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

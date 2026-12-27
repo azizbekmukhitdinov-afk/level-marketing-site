@@ -104,7 +104,7 @@ What we concluded:
 
 Our process has 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. Visual tools, AI included, belong to step three (content), while success is measured in optimisation: which photo and video made leads cheaper. We present the report in person at the client's office every month, so what is needed is numbers, not "it turned out nice". We reply to a lead within 30 minutes: a good visual brings the lead, but a slow reply loses it.
 
-Our work in the jewellery niche: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/).
+Our work in the jewellery niche: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/).
 
 If you want a specialist's view of your visuals: [request a free audit](/en/request/).
 

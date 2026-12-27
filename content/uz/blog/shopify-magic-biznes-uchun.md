@@ -89,7 +89,7 @@ Amaliy xulosa: mahsulot arzon va tez qaror qilinadigan bo‘lsa, lid ham arzon; 
 
 AI bo‘yicha o‘z tajribamiz: taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz, o‘z CRM’imizda esa sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi ishlaydi. Shuning uchun biz AI’ni vosita sifatida ko‘ramiz: u ishni tezlatadi, lekin javobgarlik odamda qoladi.
 
-Elektronika do‘koni misolida batafsil o‘qish mumkin: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz uchun to‘g‘ri kanalni birga tanlash uchun [bepul audit](/ariza/) so‘rang.
+Elektronika do‘koni misolida batafsil o‘qish mumkin: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Do‘koningiz uchun to‘g‘ri kanalni birga tanlash uchun [bepul audit](/ariza/) so‘rang.
 
 ## Shopify kimga kerak: Uzum, Telegram yoki o‘z sayt
 

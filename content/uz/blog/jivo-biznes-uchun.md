@@ -69,7 +69,7 @@ Qoidalar:
 - Lid qimmat sohada (mebel, interyer) har bir murojaat qimmat, shuning uchun kechgi so‘rovni avtojavob va telefon raqami bilan «ushlab qolish» kerak.
 - Chat ham, forma ham ayni natijaga olib kelmasa, sababni javob tezligidan qidiring: bu mavzuda batafsil — [Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi](/blog/arizaga-javob-tezligi/).
 
-Elektronika do‘koni misoli: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Elektronika do‘koni misoli: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Reklamadan keladigan murojaatlar qayerda yo‘qolayotganini bilmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

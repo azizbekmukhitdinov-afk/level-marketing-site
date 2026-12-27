@@ -89,7 +89,7 @@ O‘z reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-
 
 Bu raqamlardan amaliy qoida: agar mebel lidi $4, kurs lidi $1,6 turadigan bo‘lsa, “eng arzon lid” emas, “CRM’da qo‘ng‘iroqqa yetgan lid narxi” muhim. Shuning uchun lid-formali biznes uchun asosiy hisob kabinet + CRM’dir, tracker emas. Agar lid-formani saytga o‘tkazib landing sinab ko‘rmoqchi bo‘lsangiz, avval oddiy A/B yo‘lini tanlang: [A/B va multivariant test](/blog/ab-va-multivariant-test/) qoidalariga qarang.
 
-Lidga 30 daqiqa ichida javob berish bizning ichki talabimiz: sekin javob arzon lidni ham qimmatga aylantiradi. Elektronika do‘konida reklama, kontent va sotuv birga qanday ishlaganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida o‘qing.
+Lidga 30 daqiqa ichida javob berish bizning ichki talabimiz: sekin javob arzon lidni ham qimmatga aylantiradi. Elektronika do‘konida reklama, kontent va sotuv birga qanday ishlaganini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida o‘qing.
 
 Reklamangiz bo‘yicha qaysi hisob sizga kerakligini bepul auditda birga ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

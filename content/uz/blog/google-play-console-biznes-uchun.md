@@ -119,7 +119,7 @@ Amaliy qoidalar:
 
 - Ilova yuklashga reklama bergan bo‘lsangiz, reklama havolasi to‘g‘ridan-to‘g‘ri Google Play sahifasiga olib borsin va qo‘shimcha forma ham bo‘lsin: ilovani o‘rnatmagan, lekin qiziqqan odamning kontaktini yo‘qotmaysiz.
 
-Elektronika sohasidagi ishimizdan namuna: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Elektronika sohasidagi ishimizdan namuna: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Ilova kerakmi yoki Telegram yetadimi, birga hisoblab chiqamiz: [bepul audit uchun ariza qoldiring](/ariza/).
 

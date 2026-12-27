@@ -94,7 +94,7 @@ What else a report should contain so that you can make decisions from it is list
 Performance measures the path from impression to lead well and, with your help, the path to a sale. But not everything in marketing is measured by cost per lead.
 
 - **Trust in the brand.** Someone may have watched your Reels for a month and then bought through a friend. That will not appear in a lead report.
-- **The profile.** Ads bring a person to the profile, and the decision is made there. In the electronics store case where [sales grew from 100 to 700+ a month](/en/blog/case-icomfort/), the Instagram profile was rebuilt first, with expert videos, reviews and clear content about prices and instalment plans, and only then was reach increased.
+- **The profile.** Ads bring a person to the profile, and the decision is made there. In the electronics store case where [reach grew to 2 million+ a month](/en/blog/case-icomfort/), the Instagram profile was rebuilt first, with expert videos, reviews and clear content about prices and instalment plans, and only then was reach increased.
 - **Branding and personal brand.** Their results take longer to show and are measured differently: recognition, the share of enquiries that come "by recommendation", willingness to pay more.
 
 Who a performance marketing agency will not suit: a business with no sales tracking, a business that replies to leads late, and those who need awareness right now rather than a flow of leads. In the first case nobody will see the result, in the second the result will burn out, and in the third you will be measuring with the wrong ruler.

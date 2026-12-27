@@ -98,7 +98,7 @@ Average cost per lead across our ad accounts depends heavily on the niche:
 
 These are ad numbers, not sales. The practical rule that follows: in niches where the product is expensive and the choice is complex (furniture, interior), picture quality and an honest look of the product matter more, because if someone leaves a request and later sees a mismatch, trust is lost. So when you use an AI background, take the product itself from the original photo. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, so we are used to judging a creative by numbers. The same rule applies to an AI image: test it A/B against the original photo and decide by cost per lead.
 
-About our work for an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+About our work for an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 If you want your ad creatives reviewed, [request a free audit](/en/request/): we will look at the images, copy and lead form together.
 

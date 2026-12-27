@@ -43,7 +43,7 @@ For more on choosing a format, see [types of video ads](/en/blog/types-of-video-
 
 ## Instalments: a strong offer
 
-A price of "from X som a month" is easier to accept for an expensive item. Our cases show how strong a financial offer is for big-ticket purchases: for the [Global Avenue](/en/blog/case-global-avenue/) residential complex, a 3-year interest-free instalment offer helped sell 100 apartments in 6 months, and for the [iComfort](/en/blog/case-icomfort/) store we rebuilt the Instagram page — expert videos, product reviews, clear content about prices and instalments — and monthly sales grew from 100 to 700+.
+A price of "from X som a month" is easier to accept for an expensive item. Our cases show how strong a financial offer is for big-ticket purchases: for the [Global Avenue](/en/blog/case-global-avenue/) residential complex, a 3-year interest-free instalment offer helped sell 100 apartments in 6 months, and for the [iComfort](/en/blog/case-icomfort/) store we rebuilt the Instagram page — expert videos, product reviews, clear content about prices and instalments — and reach grew to 2 million+ a month.
 
 ## Maps
 

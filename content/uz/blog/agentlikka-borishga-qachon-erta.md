@@ -87,7 +87,7 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, j
 - **Asoschining mo‘ljali.** Aziz Muxitdinov targetologlarga mijozni ikki savol bilan tekshirishni o‘rgatadi: biznes reklamaga oyiga $500 dan sarflashga tayyormi va mahsuloti $100 dan turadimi. Raqamlar shartli, mantiq aniq: kichik kafega ham, stomatologiyaga ham bir xil kuch ketadi, marja va chek esa ularda har xil.
 - **Bozor → taklif → vositalar.** Loyihaga shu tartibda qaraymiz. To‘g‘ri bozor va taklif zaif sozlamalarni kechiradi; ideal sozlamalar noto‘g‘ri bozorni qutqarmaydi.
 - **A nuqtadan boshlaymiz.** Jarayonimizning birinchi qadami — «Brif va A nuqta»: joriy sotuvlar, auditoriya, maqsadlar. Ikkinchisi — strategiya: platformalar, taklif, byudjet va oylik reja.
-- **Avval asos, keyin byudjet.** [iComfort](/blog/keys-icomfort/) keysida avval strategiya tuzdik va Instagram’ni qayta yig‘dik, qamrovni esa keyin oshirdik. Sotuvlar oyiga 100 tadan 700+ ga o‘sdi; keys xulosasi — reklama byudjetini profil tayyor bo‘lgandan keyin oshiring.
+- **Avval asos, keyin byudjet.** [iComfort](/blog/keys-icomfort/) keysida avval strategiya tuzdik va Instagram’ni qayta yig‘dik, qamrovni esa keyin oyiga 2 mln+ ga yetkazdik. Keys xulosasi: reklama byudjetini profil tayyor bo‘lgandan keyin oshiring.
 - **Sotuvlarni mijoz bilan birga hisoblaymiz.** TEH keysida mijozning sotuv bo‘limi bilan murojaatlar qanday qayta ishlanishini tahlil qildik: 2025-yil fevralida 1 063 ta arizadan 97 tasi xaridga aylandi.
 - **Mijoz qolishi biz uchun muhim.** Mutaxassislarimizning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq, ko‘p mijozlar esa biz bilan 2, 3 va 4 yildan ortiq ishlaydi. O‘zini oqlamaydigan loyiha bizga ham foydasiz.
 

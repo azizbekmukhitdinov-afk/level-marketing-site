@@ -127,7 +127,7 @@ Bundan uchta amaliy qoida chiqadi:
 - **Narx kursga bog‘liq bo‘lsa, uni formadan keyin ayting.** Ko‘chmas mulkda dollardagi raqamni bannerga yozish odati kuchli. Xavfsiz yo‘l — so‘mdagi narx yoki «narxni menejer aytadi» va lid-forma.
 - **Litsenziyani brif bosqichida tayyorlang.** Klinika reklamasida hujjat so‘ralishi mumkin (12-modda). Nusxasi oldindan papkada tursa, ishga tushirish kechikmaydi.
 
-Elektronika do‘konida reklama va sotuv bo‘limi qanday birga ishlagani — [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida.
+Elektronika do‘konida reklama va sotuv bo‘limi qanday birga ishlagani — [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida.
 
 Reklamangizga ham natija, ham qoidalar tomonidan qarab chiqishimizni istasangiz, bepul auditga [ariza qoldiring](/ariza/).
 

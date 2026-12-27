@@ -79,7 +79,7 @@ Amaliy qoidalar:
 
 Jarayon ham muhim: ishimizni 6 bosqichda olib boramiz — brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Landing rasmlarini qolgan kontent bilan birga tayyorlang, sahifa tezligi va forma ko‘rsatkichlarini esa har bir o‘zgarishdan keyin qayta o‘lchang. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Sahifa va reklama natijalarini siz ham bir joyda ko‘ring. Egasi sifatida: reklamani yoqishdan oldin sahifaning mobil tezligini yozib qo‘ying, o‘zgartirishdan keyin yana o‘lchang.
 
-Elektronika do‘konida reklama va sahifa birgalikda qanday ishlaganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida o‘qing. Landingingizni bepul auditdan o‘tkazishni xohlasangiz, [ariza qoldiring](/ariza/).
+Elektronika do‘konida reklama va sahifa birgalikda qanday ishlaganini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida o‘qing. Landingingizni bepul auditdan o‘tkazishni xohlasangiz, [ariza qoldiring](/ariza/).
 
 ## Qaysi rasmga qaysi format: qaror jadvali
 

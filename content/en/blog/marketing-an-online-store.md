@@ -54,7 +54,7 @@ A photo shows what a product looks like; a video shows how it works. The most us
 
 Typical product video mistakes — [product video mistakes](/en/blog/product-video-mistakes/); customer content — [UGC content](/en/blog/ugc-content/).
 
-The iComfort case shows content's impact well: we rebuilt an electronics store's profile around expert videos, product reviews and clear content on prices and instalments, and grew reach with Reels and ads — monthly sales rose from 100 to 700+. Details — [iComfort case](/en/blog/case-icomfort/).
+The iComfort case shows content's impact well: we rebuilt an electronics store's profile around expert videos, product reviews and clear content on prices and instalments, and grew reach with Reels and ads to 2 million+ a month. Details — [iComfort case](/en/blog/case-icomfort/).
 
 ## Step 3. Paid ads
 

@@ -77,7 +77,7 @@ Practical rules:
 
 Process matters too: our work follows 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. Prepare landing images together with the rest of the content, and re-measure page speed and form numbers after every change. We present the monthly report to the client in person at their office. Look at your page and your ad results together too. As an owner: before switching ads on, write down the page's mobile speed, and measure again after changes.
 
-To see how ads and a page worked together for an electronics store, read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For a free landing audit, [leave a request](/en/request/).
+To see how ads and a page worked together for an electronics store, read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). For a free landing audit, [leave a request](/en/request/).
 
 ## Which format for which image: a decision table
 

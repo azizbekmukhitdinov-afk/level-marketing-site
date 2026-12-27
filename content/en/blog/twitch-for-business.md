@@ -69,7 +69,7 @@ Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ spec
 
 These are ad numbers across our ad accounts, not sales. The rule is simple: convert what you pay the streamer into the price of one visit or one enquiry. If a 2,000,000 soum integration brings fewer than 20 enquiries, each costs over 100,000 soums, several times the average ad lead price. Then the stream works for image and ads should collect the leads: do not mix the two goals.
 
-Our process has six steps: brief and point A, strategy, content, launch, optimisation, report. Once a month we present plan versus actual in person at the client’s office. For an electronics store example, read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Our process has six steps: brief and point A, strategy, content, launch, optimisation, report. Once a month we present plan versus actual in person at the client’s office. For an electronics store example, read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Free audit of your advertising: [leave a request](/en/request/).
 

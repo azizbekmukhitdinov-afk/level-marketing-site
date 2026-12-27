@@ -101,7 +101,7 @@ Katalogda pozitsiyalar ko‘p bo‘lsa, katalog reklamasi ulanadi: tizim odamga 
 
 Endi sotuvlar hisobi haqida. Arizalar sonining o‘zi pul haqida hech narsa aytmaydi. Shuning uchun hisobotda zanjir bo‘lishi kerak: ko‘rsatuvlar → murojaatlar → murojaat narxi → xaridlar → sotuvlar summasi. Oxirgi ikki raqamni faqat do‘kon biladi, shuning uchun sotuvlar birga hisoblanadi.
 
-Bunday ish uzoq masofada nima berishi keyslarda ko‘rinadi. [TEH keysida](/blog/keys-teh-elektr-asboblar/) boshida onlayn sotuvlar umuman yo‘q edi, hamkorlik oxiriga kelib esa ular bizning bahomizga ko‘ra oyiga 300–500 mln so‘mni tashkil etdi. [iComfort keysida](/blog/keys-icomfort/) sotuvlar oyiga 100 tadan 700+ tagacha o‘sdi. Bu har qanday do‘kon uchun va’da emas, o‘z tovari, narxlari va sotuv bo‘limiga ega aniq loyihalar natijalari.
+Bunday ish uzoq masofada nima berishi keyslarda ko‘rinadi. [TEH keysida](/blog/keys-teh-elektr-asboblar/) boshida onlayn sotuvlar umuman yo‘q edi, hamkorlik oxiriga kelib esa ular bizning bahomizga ko‘ra oyiga 300–500 mln so‘mni tashkil etdi. [iComfort keysida](/blog/keys-icomfort/) qamrov oyiga 2 mln+ ga yetdi. Bu har qanday do‘kon uchun va’da emas, o‘z tovari, narxlari va sotuv bo‘limiga ega aniq loyihalar natijalari.
 
 ## «Kalit topshirish» reklamasi hozircha kimga mos kelmaydi
 

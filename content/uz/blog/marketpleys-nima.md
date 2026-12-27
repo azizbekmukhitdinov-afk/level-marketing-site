@@ -121,7 +121,7 @@ Bundan amaliy qoida: tashqi reklamani hamma tovarga bir xil yoqmang. Arzon, tez 
 
 Marketpleys sotuvchisi uchun tekshiruvni quyidagicha qurishni maslahat beramiz. Bitta mahsulotni tanlang, unga 2–3 xil qisqa video tayyorlang va har birining havolasini o‘sha kartochkaga yoki Telegram kanalingizga olib boring. Haftalik jadvalda to‘rt ustun yetadi: reklama xarajati, murojaatlar, buyurtmalar va sof qoldiq. Video ko‘p ko‘rilsa-yu buyurtma bo‘lmasa, muammo odatda narxda yoki kartochkada: reklamani oshirishdan oldin shuni tuzating. O‘zimizning reklama videolarimizdan 3 000 ga yaqinini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz, shuning uchun videoni «chiroyli» yoki «chiroyli emas» deb emas, raqam bilan baholashni tavsiya qilamiz.
 
-Lid forma — bu ariza, sotuv emas, shuning uchun hisobga konversiyani qo‘shing. O‘xshash loyiha sifatida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasini ko‘rishingiz mumkin. Kanallaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
+Lid forma — bu ariza, sotuv emas, shuning uchun hisobga konversiyani qo‘shing. O‘xshash loyiha sifatida [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasini ko‘rishingiz mumkin. Kanallaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Marketpleys va o‘z do‘koningiz: afzallik va kamchiliklar
 

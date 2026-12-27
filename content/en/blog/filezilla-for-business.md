@@ -99,7 +99,7 @@ Practical rules for an owner that follow from our facts:
 
 Our specialists' bonus depends on the client renewing; tie every change on your site to a result too, because a broken site loses leads. Takeaway for an owner: do not leave file replacement to "someone will do it". Have answers to three questions: who replaced it, when, and how it was checked. When working with a freelancer, the criteria in [How to build a business website: site builder, AI or developer](/en/blog/how-to-build-a-business-website/) help.
 
-If you want to know whether your site loses ad leads, [leave a request for a free audit](/en/request/). A public case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+If you want to know whether your site loses ad leads, [leave a request for a free audit](/en/request/). A public case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 ## Safety: password, SFTP and a freelancer's access
 

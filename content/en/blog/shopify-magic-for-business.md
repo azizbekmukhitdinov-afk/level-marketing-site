@@ -89,7 +89,7 @@ A practitioner's conclusion: when the product is cheap and decided quickly, the 
 
 On our own AI use: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. That is why we treat AI as a tool: it speeds work up, but responsibility stays with a person.
 
-For a detailed electronics example see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To choose the right channel for your store together, ask for a [free audit](/en/request/).
+For a detailed electronics example see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To choose the right channel for your store together, ask for a [free audit](/en/request/).
 
 ## Who needs Shopify: Uzum, Telegram or your own site
 

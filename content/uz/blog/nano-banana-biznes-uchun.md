@@ -98,7 +98,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq
 
 Bu reklama raqamlari, sotuv emas. Ulardan olinadigan qoida: mahsulot qimmat va tanlash murakkab bo‘lgan nishada (mebel, interer) rasm sifati va mahsulotning haqiqiy ko‘rinishi ko‘proq ahamiyatli, chunki mijoz ariza qoldirgach, tafovutni ko‘rsa, ishonch yo‘qoladi. Shu sababli AI-fonni ishlatganda mahsulotning o‘zini asl fotodan oling. Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook, ushlab turish va lid narxini solishtirganmiz, shuning uchun kreativni raqam bilan baholashga o‘rganganmiz. AI-rasmga ham shu qoida: uni asl foto bilan A/B testda sinab, lid narxiga qarab qaror qiling.
 
-Elektronika do‘koni uchun ishimiz haqida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida yozilgan.
+Elektronika do‘koni uchun ishimiz haqida [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida yozilgan.
 
 Reklama kreativlaringizni tekshirishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/): rasmlar, matnlar va lid shaklingizni birga ko‘rib chiqamiz.
 

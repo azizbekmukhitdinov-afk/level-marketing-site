@@ -101,7 +101,7 @@ The second rule: reply to an enquiry within 30 minutes. A cheap enquiry with no 
 
 The third is about process: at the strategy step we compare plan with actual, and each month we present the report to the client in person at their office. Our specialists' bonus depends on the client renewing, so we care about the client's real result, not a cheap enquiry with no sales.
 
-Public cases in this niche: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). To go through your own numbers together, [request a free audit](/en/request/).
+Public cases in this niche: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). To go through your own numbers together, [request a free audit](/en/request/).
 
 ## Why a cheap lead can be a bad lead
 

@@ -79,7 +79,7 @@ Bu reklama raqamlari, sotuv emas. Xulosa: lid $0,4 turadigan sohada sahifani 10 
 
 Ikkinchi qoida: ma’lumot kam bo‘lsa (kuniga o‘nlab sessiya), natijani “qonun” deb qabul qilmang, faqat gipoteza deb qarang. 30 ta yozuvdan ko‘rilgan muammo uchun avval soddaroq tuzatish qiling (maydonni olib tashlash, tugmani ko‘tarish), keyin ikki hafta o‘tib lid sonini solishtiring.
 
-Uchinchi: 3 000 ga yaqin o‘z reklama videomizni tahlil qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirdik. Sahifa uchun ham mantiq o‘xshash: birinchi soniyalar va birinchi ekran hal qiladi. Bu ishni sizning sohangiz uchun qanday qilish mumkinligini bilmoqchi bo‘lsangiz, [bepul audit](/ariza/) uchun ariza qoldiring. Savdo sohasidagi natija misoli: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Uchinchi: 3 000 ga yaqin o‘z reklama videomizni tahlil qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirdik. Sahifa uchun ham mantiq o‘xshash: birinchi soniyalar va birinchi ekran hal qiladi. Bu ishni sizning sohangiz uchun qanday qilish mumkinligini bilmoqchi bo‘lsangiz, [bepul audit](/ariza/) uchun ariza qoldiring. Savdo sohasidagi natija misoli: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 ## Birinchi hafta: 30 ta yozuvda nimani ko‘rish kerak
 

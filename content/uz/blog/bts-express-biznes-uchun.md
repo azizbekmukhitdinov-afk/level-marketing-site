@@ -72,7 +72,7 @@ Raqamlar (Meta lid-forma reklamasi, kabinetlarimiz bo‘yicha o‘rtacha): asbob
 
 Amaliy qoida: viloyatga reklama berishdan oldin yetkazish tizimi tayyor bo‘lsin. Aks holda arzon lid pul olib kelmaydi: mijoz narx va muddatni so‘rab javob topolmaydi. Reklama so‘rovlariga javob — 30 daqiqa ichida.
 
-Eslatma: bu raqamlar reklama ko‘rsatkichlari, sotuv emas. Viloyat reklamasi misoli uchun [Farg‘onada reklama: til testi, byudjet va xarita (14 kun)](/blog/fargonada-reklama/) maqolasini ko‘ring. Ommaviy keys: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Eslatma: bu raqamlar reklama ko‘rsatkichlari, sotuv emas. Viloyat reklamasi misoli uchun [Farg‘onada reklama: til testi, byudjet va xarita (14 kun)](/blog/fargonada-reklama/) maqolasini ko‘ring. Ommaviy keys: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Bepul audit: [ariza qoldiring](/ariza/) — reklama va yetkazish jarayonini birga ko‘rib chiqamiz.
 

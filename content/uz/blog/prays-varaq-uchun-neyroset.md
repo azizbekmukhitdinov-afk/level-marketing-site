@@ -105,7 +105,7 @@ Bundan prays uchun qoida chiqadi: mijozni qiziqtirgan narsa ko‘pincha umumiy n
 
 Bundan tashqari bizda 30 dan ortiq brend ishonadi va mijozlarga ishlayotgan mutaxassislarning bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. Shu sababli biz narxni emas, mijozga beriladigan qiymatni oldinga qo‘yamiz: prays varaqda ham har bir pozitsiya ostida «nima olasiz» qatori bo‘lsin.
 
-Elektronika bo‘yicha tajribamiz haqida: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Elektronika bo‘yicha tajribamiz haqida: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Ikkinchi qoida tezlikka oid: biz lidga 30 daqiqa ichida javob beramiz. Prays varaqni yuborgan mijozga kunlab javobsiz qolmang. Uchinchisi: agentligimiz hisobotni mijoz ofisida shaxsan taqdim etadi; prays varaqni ham oyiga bir marta ko‘rib chiqing, eskirgan narxni yangilang.
 

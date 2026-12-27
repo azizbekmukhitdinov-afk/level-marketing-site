@@ -98,7 +98,7 @@ Bundan tarjima uchun qoida: reklama matni qanchalik qimmat nishonga ketsa, tarji
 
 Biz o‘z kuzatuvimizga tayanamiz: taxminan 3 000 ta reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli maslahatimiz: reklamaning birinchi jumlasini tarjimadan keyin alohida o‘qib chiqing — ma’no ham, ritm ham saqlanishi kerak. Bepul birinchi qadam (sinov darsi, bepul konsultatsiya) taklifini barcha tilda bir xil, aniq yozing.
 
-Elektronika do‘koni misolini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida ko‘ring. Matn va reklamangizni bepul auditdan o‘tkazish uchun [ariza qoldiring](/ariza/): mijoz lidiga 30 daqiqa ichida javob beramiz.
+Elektronika do‘koni misolini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida ko‘ring. Matn va reklamangizni bepul auditdan o‘tkazish uchun [ariza qoldiring](/ariza/): mijoz lidiga 30 daqiqa ichida javob beramiz.
 
 ## Tarjimadan keyin: atamalar jadvali va tahrir tartibi
 

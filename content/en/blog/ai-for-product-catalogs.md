@@ -117,7 +117,7 @@ A practical catalog rule follows: **a clear price and payment term brings the en
 
 A second rule is speed: our standard is to answer a lead within 30 minutes, and the catalog should make that answer easier. When every item has an SKU, the customer asks «is code 123 in stock?» and the manager loses no time.
 
-For real results in electronics see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Whether your catalog is ready for ads can be looked at in a [free audit](/en/request/).
+For real results in electronics see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Whether your catalog is ready for ads can be looked at in a [free audit](/en/request/).
 
 ## Six AI mistakes in a catalog
 

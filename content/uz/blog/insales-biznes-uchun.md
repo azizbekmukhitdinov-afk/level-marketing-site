@@ -89,7 +89,7 @@ Bu reklama raqamlari, sotuv emas. Amaliy xulosa: do‘kon platformasi lid narxig
 
 Yana ikkita narsa. Birinchisi: kabinetlarimizda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq (asbob do‘koni $0,68 va $0,45), shuning uchun yetkazib berish imkon bersa, ko‘rsatishni bitta shahar bilan cheklamang. Ikkinchisi: B2B xaridor uchun ariza formasi ko‘pincha qo‘ng‘iroq tugmasidan zaifroq, ulgurji do‘kon vitrinasida telefon scrollsiz ko‘rinib turishi kerak. Ikkalasi ham platformaga bog‘liq emas, ammo do‘kon ochilganda aynan shular unutiladi.
 
-Elektronika do‘koni yo‘nalishidagi ochiq misol: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz sahifasi va reklamangizni tekshirtirish uchun [bepul audit](/ariza/) qoldiring.
+Elektronika do‘koni yo‘nalishidagi ochiq misol: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Do‘koningiz sahifasi va reklamangizni tekshirtirish uchun [bepul audit](/ariza/) qoldiring.
 
 ## Oylik xarajat va buyurtmalar: hisob (shartli misol)
 

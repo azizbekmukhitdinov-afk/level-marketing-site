@@ -65,7 +65,7 @@ To‘liq sikl — vaqt va pul jihatidan qimmat format. U quyidagi holatlarda o�
 - **suratga olish kuniga tayyor emassiz.** Vaqt, joy va mahsulot kerak, aks holda kontent fotostokdan bo‘ladi;
 - **kompaniyada qarorni bitta odam qabul qiladi va uning bunga vaqti yo‘q.** Taklifni kelishish haftalab cho‘ziladi.
 
-Sotuv haqida alohida. To‘liq siklda ham sotuvni sizning biznesingiz qiladi. Texnika do‘koni keysida [sotuv oyiga 100 tadan 700+ taga o‘sdi](/blog/keys-icomfort/), lekin xaridorlarni ishontirgan narx va muddatli to‘lovni do‘konning o‘zi belgilagan. Agentlik ularni tushunarli ko‘rsatishga va odamlarni profilga olib kelishga yordam berdi.
+Sotuv haqida alohida. To‘liq siklda ham sotuvni sizning biznesingiz qiladi. Texnika do‘koni keysida [qamrov oyiga 2 mln+ ga yetdi](/blog/keys-icomfort/), lekin xaridorlarni ishontirgan narx va muddatli to‘lovni do‘konning o‘zi belgilagan. Agentlik ularni tushunarli ko‘rsatishga va odamlarni profilga olib kelishga yordam berdi.
 
 ## Level Marketing tajribasi: to‘liq sikl ichkaridan qanday ko‘rinadi
 

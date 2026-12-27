@@ -86,7 +86,7 @@ What our facts mean for a client:
 | Plan vs actual | tasks and what was completed (issues) |
 | Report, point B | version/tag, documentation and access list |
 
-Ordered a site or bot and want to accept the technical side without surprises? [Leave a request for a free audit](/en/request/). A public case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Ordered a site or bot and want to accept the technical side without surprises? [Leave a request for a free audit](/en/request/). A public case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 ## The owner's rule: the repository belongs in the company's account
 

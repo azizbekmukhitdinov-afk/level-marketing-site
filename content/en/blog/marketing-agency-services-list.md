@@ -46,7 +46,7 @@ Start not with a service but with the problem that is holding back growth. For a
 | An expert wants people to come to them personally | Personal brand, production | Do you have a few hours a week for filming |
 | You cannot see where sales come from | Analytics and CRM, performance | Do your managers record the source of every lead |
 
-An example from the third row is the jewellery store Chorsu Gold Center. There, the visual identity came first, and together with the client the team shaped the offer "an interest-free instalment plan for 5 years"; only then did the campaign start. Over 3 months, as the [jewellery centre case](/en/blog/case-chorsu-gold-center/) shows, sales reached $600,000. Without the offer, the same ads would have been selling ordinary jewellery at an ordinary price.
+An example from the third row is the jewellery store Chorsu Gold Center. There, the visual identity came first, and together with the client the team shaped the offer "an interest-free instalment plan for 5 years"; only then did the 3-month campaign start; details are in the [jewellery centre case](/en/blog/case-chorsu-gold-center/). Without the offer, the same ads would have been selling ordinary jewellery at an ordinary price.
 
 If your problem fits two rows at once, pick the one where money is lost earlier. For example, if leads are expensive and people do not trust the profile, fix the profile first: otherwise the ads keep sending people to a place they leave.
 

@@ -98,7 +98,7 @@ That is enough to make the audit about your business rather than marketing in ge
 
 An audit shows where money is being lost, but it cannot say in advance which creative will take off, how demand will shift with the season or how many sales a new offer will bring. Those are tested only by launching and testing. An audit also cannot replace your sales figures: without them, the conclusions will be incomplete.
 
-You probably do not need a free audit if no ads have run yet and there is nothing to check, if you already know the problem and need someone to do the work, or if you are not prepared to change anything based on the findings. An example of audit findings turning into work is the [iComfort shop case](/en/blog/case-icomfort/): after a strategy and a rebuilt profile, sales grew from 100 to 700+ a month.
+You probably do not need a free audit if no ads have run yet and there is nothing to check, if you already know the problem and need someone to do the work, or if you are not prepared to change anything based on the findings. An example of audit findings turning into work is the [iComfort shop case](/en/blog/case-icomfort/): after a strategy and a rebuilt profile, reach grew to 2 million+ a month.
 
 ## Questions and answers
 

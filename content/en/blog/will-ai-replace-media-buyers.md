@@ -76,7 +76,7 @@ Lead cost depends sharply on the niche. Averages across our ad accounts (lead-fo
 
 A rule for the media buyer follows: the same automation gives very different results in different niches. Do not set a goal at an «average lead cost»; compare with the figure for your niche and city. In most niches a Tashkent-only audience costs more than the whole country (courses, for example, $1.58 against $0.55); medicine is the exception.
 
-How we ran ads for an electronics store is in the case [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). How AI and a media buyer work together in your niche, we will show in a free audit: [leave a request](/en/request/).
+How we ran ads for an electronics store is in the case [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). How AI and a media buyer work together in your niche, we will show in a free audit: [leave a request](/en/request/).
 
 ## What AI cannot do: offer, idea, funnel
 

@@ -93,7 +93,7 @@ A review for your profile and a review for ads are shot on the same day but edit
 
 If you have hundreds of items, it is worth linking the reviews to catalogue ads: products from the feed, product sets and showing items to people who have already viewed them. How that works is covered in the article on [Meta catalogue ads](/en/blog/meta-catalog-ads/).
 
-Do not confuse ads with your profile. In the [iComfort case](/en/blog/case-icomfort/), a tech shop selling on instalment plans, the strategy was built from scratch and the Instagram profile was rebuilt: expert videos, reviews, clear content about prices and instalments. Sales grew from 100 to 700+ a month. The takeaway from that case: ads bring a person to the profile, and the decision is made there. That is why reviews are needed both in ads and in the feed.
+Do not confuse ads with your profile. In the [iComfort case](/en/blog/case-icomfort/), a tech shop selling on instalment plans, the strategy was built from scratch and the Instagram profile was rebuilt: expert videos, reviews, clear content about prices and instalments. Reach grew to 2 million+ a month. The takeaway from that case: ads bring a person to the profile, and the decision is made there. That is why reviews are needed both in ads and in the feed.
 
 ## What a shop needs to prepare for the shoot day
 

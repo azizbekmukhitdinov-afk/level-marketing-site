@@ -104,7 +104,7 @@ Bu ishdan chiqargan xulosalarimiz:
 
 Ish jarayonimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Vizual vositalar, jumladan AI, uchinchi bosqichda, ya’ni kontentda ishlatiladi, lekin muvaffaqiyat optimallashtirish bosqichida o‘lchanadi: qaysi foto va video arizani arzonlashtirdi. Har oy hisobotni mijozning ofisida shaxsan taqdim etamiz, shuning uchun «chiroyli chiqdi» degan gap emas, raqam kerak bo‘ladi. Lidga 30 daqiqa ichida javob berishni ham shu sababli talab qilamiz: yaxshi vizual arizani olib keladi, lekin javob sekin bo‘lsa, ariza yo‘qoladi.
 
-Zargarlik nishasidagi ishimiz bilan tanishing: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/).
+Zargarlik nishasidagi ishimiz bilan tanishing: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/).
 
 Vizuallaringiz haqida mutaxassis fikri kerak bo‘lsa: [bepul auditga ariza qoldiring](/ariza/).
 

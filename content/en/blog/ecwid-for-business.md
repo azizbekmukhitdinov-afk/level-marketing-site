@@ -105,7 +105,7 @@ Averages across our ad accounts (lead-form ads; these are ad numbers, not sales)
 
 The rule that follows: for a cheap, easy-to-understand product (accessories, cosmetics, tools) a cart and fast payment work. For an expensive product or a service (furniture, equipment, wholesale) people usually leave an enquiry first and do not pay in the cart. In such a shop, use Ecwid as a catalogue and send the button to a "Get the price" form.
 
-How ads and sales connect in an electronics store is shown in [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to review the ads, site and order path of your shop, [request a free audit](/en/request/): we reply to leads within 30 minutes.
+How ads and sales connect in an electronics store is shown in [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to review the ads, site and order path of your shop, [request a free audit](/en/request/): we reply to leads within 30 minutes.
 
 ## Ecwid, WooCommerce, OpenCart and Shopify: a neutral comparison
 

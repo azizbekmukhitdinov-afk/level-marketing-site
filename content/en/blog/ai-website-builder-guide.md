@@ -79,7 +79,7 @@ These are advertising numbers, not sales. Practical site rules follow:
 - In education a free first step (trial lesson, master class) makes leads several times cheaper: put it on the first screen.
 - A lead should get an answer within 30 minutes: name a person who answers website forms.
 
-A public case for an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Want your site and ads reviewed together? [Leave a request for a free audit](/en/request/).
+A public case for an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Want your site and ads reviewed together? [Leave a request for a free audit](/en/request/).
 
 ## An illustrative example: a landing page in 2 days
 

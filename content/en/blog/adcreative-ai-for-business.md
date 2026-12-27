@@ -78,7 +78,7 @@ Average lead cost across our ad accounts (Meta lead-form ads, periods to Novembe
 
 From this a practical rule: a $249 tool only makes sense with a matching ad budget. If an electronics store gets a lead for $0.39, then on a $500 monthly budget the tool costs close to half of it. So on a small budget we first work on the creative idea and a real photo, and only then move to automation. In education a free first step such as a trial lesson makes leads several times cheaper, so the offer inside the creative matters more than the banner itself.
 
-Another rule: we reply to a lead within 30 minutes, because even the best banner does not pay for a slow answer. For our work in electronics read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to look at your creatives, [request a free audit](/en/request/).
+Another rule: we reply to a lead within 30 minutes, because even the best banner does not pay for a slow answer. For our work in electronics read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to look at your creatives, [request a free audit](/en/request/).
 
 ## A 5-line brief for the tool
 

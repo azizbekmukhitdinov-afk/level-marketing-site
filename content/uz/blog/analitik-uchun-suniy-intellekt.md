@@ -99,7 +99,7 @@ Bu raqamlar reklama natijasi, sotuv emas. Ulardan amaliy qoidalar:
 - Hududni ajrating. Kabinetlarimizda Toshkent bo‘yicha auditoriya ko‘p sohada butun mamlakatdan qimmat: kurslarda $1,58 va $0,55, asboblar do‘konida $0,68 va $0,45. Tibbiyot — istisno.
 - Lid narxiga emas, keyingi bosqichga qarang. Shuning uchun CRM kerak: u yerdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
-O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bu ishda ham aynan shu qoida: AI matnni ajratadi va hisoblashga yordam beradi, xulosani esa raqamni qo‘lda tekshirgan inson chiqaradi. Elektronika sohasidagi ishimiz bilan tanishing: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). O‘z jadvallaringiz bo‘yicha qayerda xato o‘rtacha yashiringanini ko‘rishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bu ishda ham aynan shu qoida: AI matnni ajratadi va hisoblashga yordam beradi, xulosani esa raqamni qo‘lda tekshirgan inson chiqaradi. Elektronika sohasidagi ishimiz bilan tanishing: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). O‘z jadvallaringiz bo‘yicha qayerda xato o‘rtacha yashiringanini ko‘rishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## AI’ga qanday ma’lumot bermaslik kerak
 

@@ -78,7 +78,7 @@ Reja tuzishda uchta qoidaga tayanamiz:
 
 Mijozlarning mavzularini real savollardan olamiz: sotuvchi har haftada eng ko‘p so‘ralgan 5 savolni yozib boradi, ular keyingi haftaning jadvaliga kiradi.
 
-Elektronika bo‘yicha ochiq keyslar: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va organik video uchun [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
+Elektronika bo‘yicha ochiq keyslar: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va organik video uchun [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
 
 | Nishon | Biz ko‘rgan o‘rtacha so‘rov narxi |
 |---|---|

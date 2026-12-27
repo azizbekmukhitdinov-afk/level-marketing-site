@@ -96,7 +96,7 @@ Samarqand uchun alohida raqamimiz yo‘q. Lekin «Toshkent va viloyatlar» farqi
 
 Umuman olganda, ko‘pgina sohalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq tushadi, tibbiyot esa istisno. Amaliy xulosa: shahar kichik bo‘lsa, auditoriya tez «charchaydi», shuning uchun kreativni muntazam yangilab turing va chastotani kuzating. Videolarda esa o‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilib olgan qoidalarga tayanamiz.
 
-Chakana savdo namunasi uchun [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasini o‘qing — u elektronika do‘konining ishi haqida. Biz sizning shahringiz bo‘yicha bepul audit qilamiz: [ariza qoldiring](/ariza/).
+Chakana savdo namunasi uchun [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasini o‘qing — u elektronika do‘konining ishi haqida. Biz sizning shahringiz bo‘yicha bepul audit qilamiz: [ariza qoldiring](/ariza/).
 
 ## Samarqandda reklamada 5 ta keng tarqalgan xato
 

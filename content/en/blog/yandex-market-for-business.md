@@ -106,7 +106,7 @@ Across our ad accounts (Meta, lead-form ads; these are ad numbers, not sales) th
 | Instalments | test an instalment offer separately on your own page |
 | Audience | compare Tashkent and the whole country in separate campaigns |
 
-Do not rely on one channel: marketplace conditions can change (the terms, for example, say the service may change delivery prices unilaterally), while your customer base stays yours. Read the platform's rules on contacting buyers. A public electronics-store case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To have your sales channels reviewed, ask for a [free audit](/en/request/).
+Do not rely on one channel: marketplace conditions can change (the terms, for example, say the service may change delivery prices unilaterally), while your customer base stays yours. Read the platform's rules on contacting buyers. A public electronics-store case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To have your sales channels reviewed, ask for a [free audit](/en/request/).
 
 ## Yandex Market, Uzum Market, Wildberries and Ozon: a criteria comparison
 

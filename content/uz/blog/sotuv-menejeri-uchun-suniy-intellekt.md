@@ -105,7 +105,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma, reklama raqam
 
 Bu raqamlardan sotuv bo‘limi uchun xulosa: har bir lid taxminan 1,5–2 dollar turadi, ko‘tarilmagan telefon yoki kechikkan javob esa shu pulni yo‘qotadi. Shuning uchun AI tezlik beradigan joyni birinchi navbatda tanlang: tezkor javob, eslatma, qayd. Qo‘ng‘iroqqa javob bermaydigan lidlar haqida: [Lidlar telefon ko‘tarmaydi: «bo‘sh» arizalarning 7 sababi va nima qilish kerak](/blog/lidlar-telefon-kotarmaydi/).
 
-Sotuv bilan bog‘liq jamoa tajribasidan ochiq keys: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Sotuv bo‘limingiz va reklamangizni birga tekshirishimizni xohlasangiz — [bepul audit uchun ariza qoldiring](/ariza/).
+Sotuv bilan bog‘liq jamoa tajribasidan ochiq keys: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Sotuv bo‘limingiz va reklamangizni birga tekshirishimizni xohlasangiz — [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## AI’ga nimani topshirmaslik kerak
 

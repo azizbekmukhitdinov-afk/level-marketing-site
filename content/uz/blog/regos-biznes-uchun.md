@@ -124,7 +124,7 @@ Ikkinchi qoida: lidga 30 daqiqa ichida javob bering. Do‘kon uchun bu qoldiqni 
 
 Uchinchi qoida: reklama natijasini kassadan tekshiring. Lidlar soni va sotuv har doim ham mos kelmaydi; hisobotda qaysi tovarlarga so‘rov ko‘p bo‘lganini ko‘rib, keyingi oyda ularni qoldiqda kuchaytiring.
 
-Ochiq misol: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz uchun bepul audit: [/ariza/](/ariza/).
+Ochiq misol: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Do‘koningiz uchun bepul audit: [/ariza/](/ariza/).
 
 ## Kimga REGOS kerak
 

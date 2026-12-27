@@ -75,7 +75,7 @@ Bundan foto bo‘yicha amaliy xulosalar:
 3. Reklama rasmini bitta ko‘rinishda emas, 2–3 variantda sinang va natijani lid narxi bo‘yicha solishtiring, “chiroyli” deb emas.
 4. Brifdan boshlang: ishimiz 6 qadamdan iborat (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot), foto esa “kontent” qadamiga kiradi. Reja bo‘lmasa, chiroyli rasm ham lid keltirmaydi: avval nima sotilishini va mijoz nimaga qarab qaror qilishini yozib oling, keyin kadr rejasini tuzing.
 
-Foto bilan ishlayotgan vizual brend misoli sifatida [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/) sahifamizni ko‘ring. Rasmlaringiz reklamada qanday ishlayotganini bepul auditda ko‘rib chiqamiz, shuningdek Reels’ni 48 soatda tayyorlaymiz: [ariza qoldiring](/ariza/).
+Foto bilan ishlayotgan vizual brend misoli sifatida [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/) sahifamizni ko‘ring. Rasmlaringiz reklamada qanday ishlayotganini bepul auditda ko‘rib chiqamiz, shuningdek Reels’ni 48 soatda tayyorlaymiz: [ariza qoldiring](/ariza/).
 
 ## Telefonda mahsulot va ovqat fotosi: 6 qadam
 

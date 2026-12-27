@@ -94,7 +94,7 @@ Hisobotga yana nima kirishi kerakki, u bo‘yicha qaror qabul qilish mumkin bo�
 Performance ko‘rsatishdan arizagacha, sizning yordamingiz bilan esa sotuvgacha bo‘lgan yo‘lni yaxshi hisoblaydi. Lekin marketingdagi hamma narsa ariza narxi bilan o‘lchanmaydi.
 
 - **Brendga ishonch.** Odam Reels’ingizni bir oy ko‘rib, tanishi orqali sotib olgan bo‘lishi mumkin. Arizalar hisobotida bu bo‘lmaydi.
-- **Profil.** Reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. [Sotuv oyiga 100 tadan 700+ taga o‘sgan](/blog/keys-icomfort/) texnika do‘koni keysida avval Instagram qayta yig‘ildi — ekspert videolar, obzorlar, narxlar va muddatli to‘lov haqida tushunarli kontent — va shundan keyingina qamrov oshirildi.
+- **Profil.** Reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. [Qamrov oyiga 2 mln+ ga yetgan](/blog/keys-icomfort/) texnika do‘koni keysida avval Instagram qayta yig‘ildi — ekspert videolar, obzorlar, narxlar va muddatli to‘lov haqida tushunarli kontent — va shundan keyingina qamrov oshirildi.
 - **Brending va shaxsiy brend.** Ularning natijasi uzoqroq namoyon bo‘ladi va boshqacha hisoblanadi: taniqlilik, «tavsiya bo‘yicha» kelgan murojaatlar ulushi, ko‘proq to‘lashga tayyorlik.
 
 Performance agentlik kimga mos kelmaydi: sotuv hisobi yo‘q biznesga, arizalarga kechikib javob beradigan biznesga va hozir ariza oqimi emas, taniqlilik kerak bo‘lganlarga. Birinchi holatda natijani hech kim ko‘rmaydi, ikkinchisida natija behuda yonib ketadi, uchinchisida esa noto‘g‘ri chizg‘ich bilan o‘lchaysiz.

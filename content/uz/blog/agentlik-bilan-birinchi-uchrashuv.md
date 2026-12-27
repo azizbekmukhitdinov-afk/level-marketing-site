@@ -73,7 +73,7 @@ Savollarni to‘rt mavzuga bo‘lish qulay. Javoblarni yozib boring — keyin bi
 11. Ish tugagach, reklama kabinetlari, sahifalar va materiallar kimniki bo‘ladi?
 12. Keyin o‘zimiz ishlashga qaror qilsak, bizga nimalarni topshirasiz?
 
-Sakkizinchi savolga izoh: yaxshi keys faqat yakunni emas, boshlang‘ich nuqtani ham ko‘rsatadi. Masalan, [iComfort texnika do‘koni keysida](/blog/keys-icomfort/) nimadan boshlangani ham, natija ham ko‘rinadi — oyiga 100 tadan 700+ sotuvgacha.
+Sakkizinchi savolga izoh: yaxshi keys faqat yakunni emas, boshlang‘ich nuqtani ham ko‘rsatadi. Masalan, [iComfort texnika do‘koni keysida](/blog/keys-icomfort/) nimadan boshlangani ham, natija ham ko‘rinadi — oyiga 2 mln+ qamrov.
 
 Oxirgi uchta savolni berishga ko‘pincha istihola qilishadi. Bekorga: normal agentlik ularga xotirjam va darhol javob beradi.
 

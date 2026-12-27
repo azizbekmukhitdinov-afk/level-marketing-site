@@ -59,7 +59,7 @@ Bu [kichik biznes uchun vizual uslub](/blog/vizual-uslub-aydentika/) maqolasidag
 
 Ko‘chmas mulkda xaridor o‘nlab bir xil renderlarni ko‘radi. [Global Avenue keysida](/blog/keys-global-avenue/) turar joy majmuasi o‘ziga xos geraldikali Marokash uslubidagi brend oldi, mijoz bilan birgalikda esa taklif ishlab chiqdik — 3 yilga foizsiz muddatli to‘lov. Reklama kampaniyasi 6 oy davom etdi, 100 ta kvartira sotildi.
 
-Zargarlik savdosida ham shunday. [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/) vazifada birinchi bo‘lib aydentika turgan, taklif 5 yilga foizsiz muddatli to‘lov bo‘lgan, barcha kreativlar va kontent esa firma uslubida ishlangan. Kampaniya 3 oy davom etgan, sotuvlar $600 000 ni tashkil etgan.
+Zargarlik savdosida ham shunday. [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/) vazifada birinchi bo‘lib aydentika turgan, taklif 5 yilga foizsiz muddatli to‘lov bo‘lgan, barcha kreativlar va kontent esa firma uslubida ishlangan. Kampaniya 3 oy davom etgan.
 
 Ikkala loyihadagi umumiy jihatga e’tibor bering: uslub yolg‘iz emas, taklif bilan birga borgan. Esda qoladigan ko‘rinish o‘xshashlar orasida ajratadi, tushunarli shart esa qaror qilishga sabab beradi. Alohida-alohida ular kuchsizroq.
 

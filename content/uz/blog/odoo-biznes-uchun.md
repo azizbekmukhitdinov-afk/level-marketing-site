@@ -95,7 +95,7 @@ Biz Toshkent marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq
 
 Amaliy xulosa. Birinchi: lid narxi soha bo‘yicha o‘n barobar farq qiladi, shuning uchun ERP tanlayotganda «qaysi mahsulot haqiqatan foyda beradi» savoliga javob beradigan hisobot (tovar bo‘yicha marja) kerak. Odoo’da bu savdo va ombor ma’lumotidan chiqadi, reklama kabinetida esa yo‘q. Ikkinchi: har bir ilova — qo‘shimcha o‘rganish va xarajat; reklamaga kerak bo‘lgan 3 ta raqam (buyurtma, to‘lov, takroriy xarid) bitta hisobotga tushsa, ERPning birinchi bosqichi yetarli.
 
-ERP’ni joriy etish hamkor-dasturchilarning ishi, bizning qismimiz reklama: oyiga bir marta hisobotni mijoz ofisida shaxsan taqdim etamiz, lidga 30 daqiqa ichida javob beramiz. Elektronika do‘konida reklama savdoni qanday oshirganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida o‘qing. O‘z reklamangizni savdo hisobi bilan bog‘lash uchun [bepul audit uchun ariza qoldiring](/ariza/).
+ERP’ni joriy etish hamkor-dasturchilarning ishi, bizning qismimiz reklama: oyiga bir marta hisobotni mijoz ofisida shaxsan taqdim etamiz, lidga 30 daqiqa ichida javob beramiz. Elektronika do‘konida reklama savdoni qanday oshirganini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida o‘qing. O‘z reklamangizni savdo hisobi bilan bog‘lash uchun [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Odoo qachon ortiqcha
 

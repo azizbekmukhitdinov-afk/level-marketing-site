@@ -82,7 +82,7 @@ The second rule: a creative is judged by a comparable metric, not by beauty. The
 
 These are ad numbers, not sales. The takeaway: in a cheap niche refresh the creative weekly, and in an expensive niche every mistake in a picture eats budget, so a person must check an AI image before launch.
 
-For a real electronics shop and its product visuals see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to review your creatives, leave a [request for a free audit](/en/request/).
+For a real electronics shop and its product visuals see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to review your creatives, leave a [request for a free audit](/en/request/).
 
 ## Commercial use: rights and safety
 

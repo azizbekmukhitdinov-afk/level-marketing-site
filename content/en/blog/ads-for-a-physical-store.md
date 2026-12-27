@@ -39,7 +39,7 @@ Before setting off, people almost always check two things: where you are and wha
 
 **Maps.** A store listing with the exact address, opening hours, a photo of the entrance and reviews is part of your advertising, even if you do not pay for it. If the video says "we're next to the metro" but the pin is somewhere else, people start to doubt. How to set up the listing step by step is described in the article on [adding your company to Google Maps](/en/blog/google-business-profile-guide/), and how to rank higher in local results in the piece on [local SEO](/en/blog/local-seo/).
 
-**Profile.** Ads bring people to the profile, and they make their decision there. This is clear in the published case of the [electronics shop iComfort](/en/blog/case-icomfort/): the profile was rebuilt with clear content about prices and instalments, and sales grew from 100 to 700+ a month. For a physical store, the profile must have:
+**Profile.** Ads bring people to the profile, and they make their decision there. This is clear in the published case of the [electronics shop iComfort](/en/blog/case-icomfort/): the profile was rebuilt with clear content about prices and instalments, and reach grew to 2 million+ a month. For a physical store, the profile must have:
 
 - the address and a landmark in the bio and in a pinned post;
 - prices, or at least the monthly payment if you sell on instalments;

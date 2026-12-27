@@ -81,7 +81,7 @@ We work in 6 steps: brief and point A, strategy, content, launch, optimisation a
 
 Every month we present the report to the client in person at their office, and we reply to an ad enquiry within 30 minutes, so we do not promise that a name alone brings customers. The name is one part of a system that also includes the offer, reply speed and the quality of the ad itself.
 
-Public cases in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
+Public cases in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 
 To check a name together with your ads, [request a free audit](/en/request/).
 

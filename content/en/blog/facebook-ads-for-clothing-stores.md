@@ -90,7 +90,7 @@ The second rule is about video and hooks. We transcribed about 3,000 of our own 
 
 Our own CRM has an AI assistant that reminds the team about leads with no call. We present the monthly report to the client in person at their office.
 
-Public retail cases: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). For a free audit of your store's ads, [leave a request](/en/request/).
+Public retail cases: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). For a free audit of your store's ads, [leave a request](/en/request/).
 
 ## Retargeting: bring back people who looked at sizes
 

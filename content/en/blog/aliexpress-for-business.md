@@ -79,7 +79,7 @@ Across our ad accounts, the average cost of a lead-form lead for electronics and
 | 3 | Collect the questions in a list | objections: price, warranty, delivery time |
 | 4 | Only then discuss a batch | MOQ and price |
 
-There is also a speed rule: reply to a lead within 30 minutes. If an interested customer waits, the ad money is wasted. If you want a test plan for your product, [leave a request for a free audit](/en/request/). For an example of ads for an electronics store, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+There is also a speed rule: reply to a lead within 30 minutes. If an interested customer waits, the ad money is wasted. If you want a test plan for your product, [leave a request for a free audit](/en/request/). For an example of ads for an electronics store, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 ## How to choose a seller: 6 checks
 

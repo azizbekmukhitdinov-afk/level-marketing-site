@@ -78,7 +78,7 @@ Level Marketing — Toshkentdagi marketing agentligi, 3 yil: 25 dan ortiq mutaxa
 
 Shu tajribadan o‘quvchi uchun qoida: AI video reklamani “chiroyli” emas, uchta son bilan baholang — hook rate (birinchi 3 soniyani ko‘rganlar ulushi), hold rate (ko‘rishni davom ettirganlar) va lid narxi. Lid narxi nishaga qarab farq qiladi: reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, sotuv emas) elektronika va asboblar do‘konlarida $0,39, tibbiyotda $0,49, ta’limda $1,59, ko‘chmas mulkda $2,02, mebel va intererda $4,39. Demak, bir xil AI video turli nishada turlicha natija beradi: $0,4 lidli nishada 100 ta variant sinash mantiqli, $4 lidli nishada esa har sinov qimmat.
 
-Yana bir qoida: mijozga ishlaydigan jamoada javob tezligi video sifatidan ko‘ra ko‘p narsani hal qiladi, biz lidga 30 daqiqa ichida javob beramiz. Elektronika do‘koni uchun reklama va sotuv natijasi misoli: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Reklama videolaringizni bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
+Yana bir qoida: mijozga ishlaydigan jamoada javob tezligi video sifatidan ko‘ra ko‘p narsani hal qiladi, biz lidga 30 daqiqa ichida javob beramiz. Elektronika do‘koni uchun reklama va sotuv natijasi misoli: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Reklama videolaringizni bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 
 ## Nimani o‘lchash: hook rate, hold rate, lid narxi (shartli misol)
 

@@ -43,7 +43,7 @@ Format tanlash haqida batafsil — [video reklama turlari](/blog/video-reklama-t
 
 ## Muddatli to‘lov — kuchli taklif
 
-Qimmat mahsulotda «oyiga X so‘mdan» degan narxni qabul qilish osonroq. Moliyaviy taklif qimmat xaridlarda qanchalik kuchli ishlashini keyslarimiz ko‘rsatadi: [Global Avenue](/blog/keys-global-avenue/) turar-joy majmuasi uchun 3 yillik foizsiz muddatli to‘lov taklifi bilan 6 oyda 100 ta xonadon sotildi, [iComfort](/blog/keys-icomfort/) do‘koni uchun esa Instagram sahifasini qayta qurdik — ekspert videolar, obzorlar, narx va muddatli to‘lov haqida tushunarli kontent — va oylik sotuvlar 100 tadan 700+ taga o‘sdi.
+Qimmat mahsulotda «oyiga X so‘mdan» degan narxni qabul qilish osonroq. Moliyaviy taklif qimmat xaridlarda qanchalik kuchli ishlashini keyslarimiz ko‘rsatadi: [Global Avenue](/blog/keys-global-avenue/) turar-joy majmuasi uchun 3 yillik foizsiz muddatli to‘lov taklifi bilan 6 oyda 100 ta xonadon sotildi, [iComfort](/blog/keys-icomfort/) do‘koni uchun esa Instagram sahifasini qayta qurdik — ekspert videolar, obzorlar, narx va muddatli to‘lov haqida tushunarli kontent — va qamrov oyiga 2 mln+ ga yetdi.
 
 ## Xaritalar
 

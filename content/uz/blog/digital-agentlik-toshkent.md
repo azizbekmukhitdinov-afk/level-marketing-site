@@ -87,7 +87,7 @@ Digital agentlik bor narsani kuchaytiradi. U quyidagilar o‘rnini bosmaydi:
 - bozordagi qo‘shnilarnikidan yomonroq bo‘lsa, **narx va taklif**;
 - takroriy sotuv bog‘liq bo‘lgan **xariddan keyingi servis**.
 
-Digital oflayn bilan birga qanday ishlashiga yaxshi misol — [sotuv oyiga 100 tadan 700+ taga o‘sgan](/blog/keys-icomfort/) texnika do‘koni keysi. Reklama va Reels odamlarni profilga olib keldi, lekin ularni xaridga tushunarli narxlar va muddatli to‘lov yetakladi — bularni agentlik emas, biznesning o‘zi belgilaydi.
+Digital oflayn bilan birga qanday ishlashiga yaxshi misol — [qamrov oyiga 2 mln+ ga yetgan](/blog/keys-icomfort/) texnika do‘koni keysi. Reklama va Reels odamlarni profilga olib keldi, lekin ularni xaridga tushunarli narxlar va muddatli to‘lov yetakladi — bularni agentlik emas, biznesning o‘zi belgilaydi.
 
 Digital agentlik hozircha kimga kerak emas: Direct va telefonda tez javob berish imkoni yo‘q biznesga, faqat tanishlar doirasiga sotadigan biznesga va mahsuloti hali shakllanmagan loyihalarga. Avval jarayonni yo‘lga qo‘ying, keyin trafik sotib oling.
 

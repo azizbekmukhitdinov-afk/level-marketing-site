@@ -83,7 +83,7 @@ Takeaways from practice:
 - **A 6-step process.** Brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. Once a month we present the result in person at the client's office so that the numbers are discussed live.
 - **Control.** In our own CRM an AI assistant reminds the team about leads with no call and checks the quality of sales calls.
 
-A public case in the jewellery field: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). To get your shop's ads and calculation reviewed for free, [request an audit](/en/request/).
+A public case in the jewellery field: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). To get your shop's ads and calculation reviewed for free, [request an audit](/en/request/).
 
 ## Acceptable lead cost: from check and margin
 

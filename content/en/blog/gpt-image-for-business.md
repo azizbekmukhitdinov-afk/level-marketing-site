@@ -63,7 +63,7 @@ Our rule for judging a creative: offer first, picture second. We transcribed abo
 
 Across our ad accounts, the average lead cost for electronics and tools stores is $0.39 (with instalments it is $0.16–0.47) and for furniture and interior $4.39. These are average ad numbers, not sales. What follows: an AI picture for a product card or background cuts production time, not lead cost; the offer, the audience and the customer's first step set that.
 
-Practical advice: use GPT Image to clean up the original product shot and quickly test 3–4 backgrounds, then confirm winners with an A/B test in the ad account. Our work in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). A plan for many creatives from one shoot: [10 ad creatives from one video shoot: an editing plan](/en/blog/one-shoot-10-ad-creatives/). To review your visuals and offer with us, [request a free audit](/en/request/).
+Practical advice: use GPT Image to clean up the original product shot and quickly test 3–4 backgrounds, then confirm winners with an A/B test in the ad account. Our work in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). A plan for many creatives from one shoot: [10 ad creatives from one video shoot: an editing plan](/en/blog/one-shoot-10-ad-creatives/). To review your visuals and offer with us, [request a free audit](/en/request/).
 
 ## A one-week plan for a small shop
 

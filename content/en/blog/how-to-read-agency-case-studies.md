@@ -10,7 +10,7 @@ key: agentlik-keyslarini-qanday-oqish
 rubric: biznes
 ---
 
-You read an agency case study not from the result but from the four lines around it: over what period, on what budget, from what point A, and who counted the number. Without them, "18,661 enquiries" or "$600,000 in sales" are just big numbers: they don't tell you what you will get.
+You read an agency case study not from the result but from the four lines around it: over what period, on what budget, from what point A, and who counted the number. Without them, "18,661 enquiries" or "reach of 2 million+" are just big numbers: they don't tell you what you will get.
 
 Below are 8 questions to ask of any number in a case study. We work through them on Level Marketing's own cases: which questions our pages answer, which they don't, and what to ask in a meeting then.
 
@@ -74,7 +74,7 @@ Even a measured number depends on report settings: the same campaign shows a dif
 
 Level Marketing is a marketing agency in Tashkent: 3 years in business, a team of 25+ specialists, 30+ brands that trust us and more than $600,000 in ad budget managed. Our founder, Aziz Mukhitdinov, tells beginner paid ads specialists: "A case study is a passport." Nobody decorates a passport: it holds data that can be checked. Our rules follow from that.
 
-- **We record point A at the start.** The first step of our process is "Brief and point A": current sales, audience, goals. Without a starting figure, "from 100 to 700+ sales a month" in the iComfort case would have nothing to be measured from.
+- **We record point A at the start.** The first step of our process is "Brief and point A": current sales, audience, goals. Without a starting figure, "from 40 to 300+ students" in the Express School case would have nothing to be measured from.
 - **Plan and actual every month.** The sixth step is "Report and point B": we present the results at the client's office, along with the plan for the next month. The report covers reach, leads, cost per lead and sales.
 - **We count sales together with the client.** At TEH in February 2025 we counted purchases from leads and went through with the sales team how enquiries are handled. Cost per lead is an advertising number, not a business number.
 - **We also write about what didn't work.** The review video at $3.03 per enquiry stayed in the case: a failed test shows that tests were run.
@@ -89,12 +89,12 @@ Not every case is written up in detail. We have short ones too, and the list of 
 
 | Case | What the page gives | What to ask |
 |---|---|---|
-| [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/) | 3 months, $600,000 in sales; the move: a 5-year interest-free instalment plan | Budget, point A, source of the number |
+| [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/) | A 3-month campaign; the move: a 5-year interest-free instalment plan | Budget, point A, result |
 | [Global Avenue](/en/blog/case-global-avenue/) | 6 months, 100 apartments; the move: branding and a 3-year instalment plan | Budget, point A |
-| [iComfort](/en/blog/case-icomfort/) | From 100 to 700+ sales a month, budget of $3,000 a month | How long the growth took |
+| [iComfort](/en/blog/case-icomfort/) | Reach of 2 million+ a month, budget of $3,000 a month | Reach at point A, how long the growth took |
 | [Express School](/en/blog/case-express-school-driving-school/) | From 40 to 300+ sales a month, budget at point A: $2,000 | The timeframe and the budget at point B |
 
-From a short case you take the move, not the number. "$600,000 in 3 months" tells you that a 5-year instalment plan removed the price barrier for an expensive product. You can't work out the payback from two lines: those are questions for the meeting.
+From a short case you take the move, not the number. The Chorsu Gold Center case tells you that a 5-year instalment plan removed the price barrier for an expensive product. You can't work out the payback from two lines: those are questions for the meeting.
 
 Sometimes a case lets you finish the sum yourself. The [online courses case](/en/blog/case-online-courses-telegram-audience/) has two projects with the same spend, $6,000 each. The dietitian's line reads: 25,000 subscribers from zero via paid ads, so a subscriber cost $0.24. The psychologist's reads 35,000 subscribers from zero, without the words "via paid ads", so you can't divide the spend by subscribers there: some may have come without ads. One word in a table changes what you can calculate.
 

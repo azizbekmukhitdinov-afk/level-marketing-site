@@ -94,7 +94,7 @@ Elektronika do‘konlarida lid arzon, chunki mahsulot tushunarli va narx raqami 
 
 Biz reklama videolarini ham o‘rganganmiz: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, ushlab turish va lid narxini solishtirdik. Hook va video davomiyligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Rasmli reklamada ham xuddi shunday: birinchi qarashda mahsulot va taklif ko‘rinishi kerak, qolgan bezak keyin.
 
-Elektronika do‘konlari bilan ishlash misolini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin. Rasmlaringiz va reklamangizni bepul ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Elektronika do‘konlari bilan ishlash misolini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin. Rasmlaringiz va reklamangizni bepul ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Fotor va Canva, Picsart, Pixlr: neytral taqqoslash
 

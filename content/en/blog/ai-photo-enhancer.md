@@ -92,7 +92,7 @@ These are ad figures, not sales. The practical rule: in a niche where the decisi
 
 One more rule for the reader: before processing, ask whether this frame is worth advertising money. In a niche with an expensive lead, one weak picture slows the whole ad budget, so choose the 3–5 strongest frames and perfect only those; replace the rest rather than rescue them.
 
-Two of our public cases are in niches where photos matter a lot: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) (electronics) and [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/) (jewellery). Read the figures on the case pages.
+Two of our public cases are in niches where photos matter a lot: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) (electronics) and [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/) (jewellery). Read the figures on the case pages.
 
 Want us to look at how your photos perform in ads? [Request a free audit](/en/request/).
 

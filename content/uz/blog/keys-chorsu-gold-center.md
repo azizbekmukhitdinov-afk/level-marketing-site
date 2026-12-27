@@ -1,8 +1,8 @@
 ---
-title: Chorsu Gold Center keysi: 3 oyda $600 000 sotuv
-description: Zargarlik do‘koni Chorsu Gold Center uchun aydentika, noyob taklif va reklama kampaniyasi: 3 oyda $600 000 sotuv.
+title: Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi
+description: Zargarlik do‘koni Chorsu Gold Center uchun aydentika, noyob taklif va reklama kampaniyasi: 5 yilga foizsiz muddatli to‘lov asosiy taklifga aylandi.
 date: 2026-10-22
-updated: 2026-10-23
+updated: 2026-12-28
 slug: keys-chorsu-gold-center
 type: case
 tags: keys, brending, target reklama
@@ -32,7 +32,7 @@ Loyihaning o‘ziga xosligini aks ettiradigan aydentika yaratish, do‘kon afzal
 | Ko‘rsatkich | Natija |
 |---|---|
 | Kampaniya davomiyligi | 3 oy |
-| Sotuvlar | **$600 000** |
+| Asosiy taklif | **5 yilga foizsiz muddatli to‘lov** |
 
 ## Bu yondashuvni qanday qo‘llash
 

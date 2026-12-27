@@ -80,7 +80,7 @@ Shartli misol (raqamlar hisob-kitob uchun o‘ylab topilgan):
 
 Jadvaldan ko‘rinib turibdi: ikki baravar qimmat ariza, agar ikki baravar yaxshi ishlov berilsa, xuddi shu sotuv narxini beradi. Shuning uchun Direct’dagi kuchli sotuvchi ko‘pincha reklamadan yana bir tiyin tejashdan muhimroq.
 
-Natija bo‘yicha mo‘ljal uchun: [iComfort keysida](/blog/keys-icomfort/) sotuvlar oyiga 100 tadan 700+ taga o‘sdi. Bu raqam strategiya, profil, Reels va targetning birgalikdagi ishidan olingan va uni boshqa do‘konga to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi.
+Natija bo‘yicha mo‘ljal uchun: [iComfort keysida](/blog/keys-icomfort/) qamrov oyiga 2 mln+ ga yetdi. Bu raqam strategiya, profil, Reels va targetning birgalikdagi ishidan olingan va uni boshqa do‘konga to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi.
 
 ## Do‘kon ishga tushirishdan oldin nimani tayyorlaydi
 

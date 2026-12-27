@@ -89,7 +89,7 @@ Bu raqamlardan sayt uchun amaliy qoida kelib chiqadi:
 
 Yana bir amaliy kuzatuv: mijozlarimiz bilan har oy hisobotni ofisda yuzma-yuz taqdim etamiz. Siz ham saytdan kelgan arizalarni alohida hisoblab boring: shunda sahifadagi qaysi blok arizani kamaytirayotgani ko‘rinadi. Reels’ni biz 48 soatda tayyorlaymiz, shuning uchun birinchi ekrandagi kreativni almashtirish uzoq kutishni talab qilmaydi.
 
-Aynan shu soha bo‘yicha ochiq keyslarimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
+Aynan shu soha bo‘yicha ochiq keyslarimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
 
 Saytingiz arizani yo‘qotayotgan bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/): sahifa, forma va reklamani birga ko‘rib chiqamiz.
 

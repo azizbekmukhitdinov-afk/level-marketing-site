@@ -103,7 +103,7 @@ Bu reklama raqamlari, sotuv emas. Ulardan bitta xulosa chiqadi: Toshkent auditor
 
 Amaliy maslahat: yangi landingni yoqishdan oldin uni o‘z telefoningizda mobil internetda oching va PSI’da mobil testni 2–3 marta o‘tkazing. Sahifa 2–3 soniyada ko‘rinmasa, reklamani hali yoqmang. Formani ham tekshiring: lid yo‘qotishning katta qismi sahifaga kirgandan keyin sodir bo‘ladi. Mijozga 30 daqiqa ichida javob berish ham shu mantiqning davomi: tez sahifa va tez javob birga ishlaydi.
 
-Elektronika do‘konlari bo‘yicha ommaviy keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Landingingiz tezligi yoki reklamangiz natijasi tushunarsiz bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
+Elektronika do‘konlari bo‘yicha ommaviy keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Landingingiz tezligi yoki reklamangiz natijasi tushunarsiz bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Misol: landing «oldin» va «keyin» (shartli)
 

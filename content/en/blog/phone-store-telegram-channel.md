@@ -94,7 +94,7 @@ Practical rules for the channel:
 - we reply to an enquiry within 30 minutes, and someone coming from the channel expects the same;
 - count the source of each subscriber with a separate invite link.
 
-In electronics we worked with iComfort, and the results are in a public case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For the organic video side see [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
+In electronics we worked with iComfort, and the results are in a public case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). For the organic video side see [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 
 Want us to review your Telegram channel for installment and price posts? [Leave a request for a free audit](/en/request/).
 

@@ -92,7 +92,7 @@ Hisobot slaydi misolida: elektronika va asbob-uskuna do‘konlari bo‘yicha kab
 | O‘rtacha lid narxi | «o‘rtacha, sotuv emas» |
 | Shartli hisob | «shartli misol» |
 
-Elektronika sohasidagi ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Infografika, kartochka yoki hisobotingiz qanday ko‘rinishda bo‘lishi kerakligini bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
+Elektronika sohasidagi ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Infografika, kartochka yoki hisobotingiz qanday ko‘rinishda bo‘lishi kerakligini bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 
 ## Rasm modeli matn va raqamda nega xato qiladi
 

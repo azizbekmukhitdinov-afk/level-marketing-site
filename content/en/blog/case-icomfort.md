@@ -1,8 +1,8 @@
 ---
-title: iComfort case: monthly sales from 100 to 700+
-description: Marketing strategy, a trustworthy Instagram page and paid ads for the iComfort phone store: 700+ sales a month.
+title: iComfort case: Instagram and paid ads for an electronics store
+description: Marketing strategy, a trustworthy Instagram page and paid ads for the iComfort phone store: reach of 2 million+ a month.
 date: 2026-10-22
-updated: 2026-10-23
+updated: 2026-12-28
 slug: case-icomfort
 type: case
 tags: case, smm, paid ads
@@ -17,7 +17,6 @@ image: /img/cases/icomfort.jpg
 
 ## Point A
 
-- Monthly sales: **100**
 - No marketing strategy
 - The social media page did not inspire trust
 
@@ -33,7 +32,6 @@ image: /img/cases/icomfort.jpg
 
 | Metric | Point A | Point B |
 |---|---|---|
-| Monthly sales | 100 | **700+** |
 | Monthly reach | — | **2 million+** |
 | Marketing budget | — | $3,000 / month |
 

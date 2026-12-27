@@ -74,7 +74,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asboblar do‘konla
 | Bugun yetkazish | marketpleysdagi uzoq kutishga javob |
 | Haqiqiy foto va video | ishonch uchun |
 
-Ishimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta; narx bosimi ostida ham tartib shu: avval nuqtani aniqlang, keyin taklifni sinang. Murojaatga 30 daqiqa ichida javob bering: tezlik sizning asosiy ustunligingiz, uni reklamadan keyin yo‘qotmang. Elektronika do‘koni uchun reklama misoli: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Narx va tovar bo‘yicha reklamani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
+Ishimiz 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta; narx bosimi ostida ham tartib shu: avval nuqtani aniqlang, keyin taklifni sinang. Murojaatga 30 daqiqa ichida javob bering: tezlik sizning asosiy ustunligingiz, uni reklamadan keyin yo‘qotmang. Elektronika do‘koni uchun reklama misoli: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Narx va tovar bo‘yicha reklamani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Do‘kon egasi uchun 30 kunlik reja
 

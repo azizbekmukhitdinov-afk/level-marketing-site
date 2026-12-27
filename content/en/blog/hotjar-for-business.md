@@ -79,7 +79,7 @@ These are ad numbers, not sales. The takeaway: where a lead costs $0.40, a 10% p
 
 Second rule: if data is thin (a few dozen sessions a day), treat findings as hypotheses, not laws. Make a simple fix first (drop a field, lift a button), then compare lead counts two weeks later.
 
-Third: we studied about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Pages work on a similar logic: the first seconds and the first screen decide most. If you want us to look at your landing page and ads, request a [free audit](/en/request/). A retail example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Third: we studied about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Pages work on a similar logic: the first seconds and the first screen decide most. If you want us to look at your landing page and ads, request a [free audit](/en/request/). A retail example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 ## Week one: what to look for in 30 recordings
 

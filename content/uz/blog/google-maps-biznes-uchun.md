@@ -63,7 +63,7 @@ Bundan reklama beruvchi uchun amaliy qoida chiqadi: **siz arizaning har bir doll
 
 Ikkinchi qoida tezlikka tegishli: biz ariza kelgach 30 daqiqa ichida javob berishni tartib qilganmiz. Javobga joylashuv havolasini qo‘shish — eng arzon xizmat: «Manzil: [havola], kirish orqa tomondan».
 
-Restoran, mehmonxona va xizmat ko‘rsatish bizneslarida 10 dan ortiq loyiha bilan ishlaganmiz; bunday joylarda mijoz ko‘pincha avval xaritani ochadi, keyin yozadi. Elektronika do‘konining ochiq keysini ko‘rish uchun: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Restoran, mehmonxona va xizmat ko‘rsatish bizneslarida 10 dan ortiq loyiha bilan ishlaganmiz; bunday joylarda mijoz ko‘pincha avval xaritani ochadi, keyin yozadi. Elektronika do‘konining ochiq keysini ko‘rish uchun: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 | Nisha (lid-forma, reklama kabinetlarimiz bo‘yicha o‘rtacha) | Bitta ariza narxi |
 |---|---|

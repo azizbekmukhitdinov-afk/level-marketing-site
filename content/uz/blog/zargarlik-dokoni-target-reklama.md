@@ -93,7 +93,7 @@ Amaliyotdan 3 ta qoida:
 - **Reklama jarayon ichida ishlaydi.** Biz 6 qadamda ishlaymiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimizatsiya, hisobot va B nuqta. Zargarlik do‘konida eng ko‘p vaqt kontent va optimizatsiyaga ketadi, chunki kreativ tez eskiradi.
 - **Hook’ni o‘lchab tanlaymiz.** Taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, ushlab turish va lid narxini solishtirganmiz; zargarlikda ham birinchi soniyalar mahsulot yoki qo‘l bilan boshlanishini tavsiya qilamiz.
 
-Bu toifadagi ochiq keys: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/) — qanday tuzilma va kontent ishlaganini u yerda o‘qing. Oyiga bir marta hisobotni mijoz ofisida taqdim etamiz. Do‘koningiz reklamasini bepul ko‘rib chiqish uchun [bepul audit arizasini qoldiring](/ariza/).
+Bu toifadagi ochiq keys: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/) — qanday tuzilma va kontent ishlaganini u yerda o‘qing. Oyiga bir marta hisobotni mijoz ofisida taqdim etamiz. Do‘koningiz reklamasini bepul ko‘rib chiqish uchun [bepul audit arizasini qoldiring](/ariza/).
 
 ## Byudjet hisobi: shartli misol
 
@@ -178,4 +178,4 @@ Zargarlik reklamasi — ishonch va tezlik o‘yini: to‘g‘ri maqsad, 2 kampan
 
 - [Zargarlik do‘koni marketingi: ishonch, bayramlar va Instagram](/blog/zargarlik-dokoni-marketing/)
 - [Instagram'da target reklama qanday sozlanadi: bosqichma-bosqich qo‘llanma](/blog/instagramda-target-reklama-sozlash/)
-- [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/)
+- [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/)

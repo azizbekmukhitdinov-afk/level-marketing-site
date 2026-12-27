@@ -90,7 +90,7 @@ Canvas bilan landing yoki kalkulyator yasasangiz, quyidagilarni tekshiring:
 
 Qoida shunday: kalkulyator mijozdan faqat 2–3 ta maydon so‘rasin. Maydon qancha ko‘p bo‘lsa, ariza shuncha kam tugaydi. Telefon raqami ariza formasida so‘raladi, kalkulyatorning o‘zida emas, shunda odam natijani ko‘rib, ishonch bilan raqam qoldiradi.
 
-Bu raqamlar lid-forma reklamalari bo‘yicha o‘rtacha ko‘rsatkich, sotuv emas. Amaliy misol: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Prototipni dizayner va reklama bilan birga ko‘rib chiqishni xohlasangiz, [bepul audit](/ariza/) uchun ariza qoldiring.
+Bu raqamlar lid-forma reklamalari bo‘yicha o‘rtacha ko‘rsatkich, sotuv emas. Amaliy misol: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Prototipni dizayner va reklama bilan birga ko‘rib chiqishni xohlasangiz, [bepul audit](/ariza/) uchun ariza qoldiring.
 
 ## Canvas natijasini saytga qo‘yishdan oldin tekshiruv ro‘yxati
 

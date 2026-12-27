@@ -113,7 +113,7 @@ Our second rule is Reels within 48 hours. For a clothing store this matters: the
 | Reply to a lead | within 30 minutes |
 | Report | every month at the client's office |
 
-As an example of ad work in jewellery retail, see [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). If you want us to review your content plan with our eyes, [leave a request for a free audit](/en/request/).
+As an example of ad work in jewellery retail, see [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). If you want us to review your content plan with our eyes, [leave a request for a free audit](/en/request/).
 
 ## Illustrative example: what a monthly plan changes
 

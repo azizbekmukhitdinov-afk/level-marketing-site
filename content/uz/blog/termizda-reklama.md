@@ -71,7 +71,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxida Toshkent va butun mam
 | Kurslar | $1,58 | $0,55 |
 | Mebel | ≈ $2 | ≈ $0,4 (viloyatlar) |
 
-Xulosa: auditoriya Toshkentdan tashqariga chiqqanda ariza ko‘pincha arzonlashadi, lekin sifati va yetkazish shartlari yomonlashmasligini tekshirish kerak. Bu — reklama raqami, sotuv emas. Elektronika do‘koni uchun [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) ni ko‘rishingiz mumkin. Hisobotni oyiga bir marta mijoz ofisida o‘zimiz taqdim qilamiz, arizaga 30 daqiqada javob beramiz.
+Xulosa: auditoriya Toshkentdan tashqariga chiqqanda ariza ko‘pincha arzonlashadi, lekin sifati va yetkazish shartlari yomonlashmasligini tekshirish kerak. Bu — reklama raqami, sotuv emas. Elektronika do‘koni uchun [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) ni ko‘rishingiz mumkin. Hisobotni oyiga bir marta mijoz ofisida o‘zimiz taqdim qilamiz, arizaga 30 daqiqada javob beramiz.
 
 Bu raqamlardan Termiz uchun o‘z narxingizni chiqarib bo‘lmaydi: ular boshqa shaharlar va sohalar aralashmasi. Ular faqat yo‘nalishni ko‘rsatadi — geografiyani kengaytirsangiz, ariza narxi tushishi mumkin. Buni kichik sinov bilan tekshirish oson: avval 7–10 kun ikkita geografiya, keyin qaror. Jarayonimiz brifdan boshlanadi, strategiya, kontent, ishga tushirish va optimallashtirishdan keyin hisobot bilan tugaydi.
 

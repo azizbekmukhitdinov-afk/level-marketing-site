@@ -96,7 +96,7 @@ We have no separate statistics for Samarkand. What we do have is averages across
 
 Overall, in most niches a Tashkent-only audience costs more than the whole country; medicine is the exception. The practical takeaway: in a small city the audience wears out faster, so refresh creatives and watch frequency. For video we rely on rules drawn from analysing about 3,000 of our own ad videos.
 
-For a retail example see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/), the story of an electronics store. We run a free audit for your city: [leave a request](/en/request/).
+For a retail example see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/), the story of an electronics store. We run a free audit for your city: [leave a request](/en/request/).
 
 ## Five common mistakes when advertising in Samarkand
 

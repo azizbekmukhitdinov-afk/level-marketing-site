@@ -41,7 +41,7 @@ Start not with names but with one sentence: "In three months I want…". The res
 | A style and packaging for a launch | A branding bureau | Whether an offer the business can sustain is ready |
 | To see where sales come from and grow them | A full-service agency | Whether you count sales by source |
 
-Two of our published cases show how different the tasks can be. The AutoRobot detailing centre needed to show the quality of its work, and systematic content alone was enough: [11,000 followers from zero in 8 months with no paid ads](/en/blog/case-autorobot/). The iComfort electronics store needed sales, and that took everything at once: strategy, a rebuilt profile, Reels and paid ads; the result was [from 100 to 700+ sales a month](/en/blog/case-icomfort/). One type of provider solves the first task; only a combination solves the second.
+Two of our published cases show how different the tasks can be. The AutoRobot detailing centre needed to show the quality of its work, and systematic content alone was enough: [11,000 followers from zero in 8 months with no paid ads](/en/blog/case-autorobot/). The iComfort electronics store needed sales, and that took everything at once: strategy, a rebuilt profile, Reels and paid ads; the result was [reach of 2 million+ a month](/en/blog/case-icomfort/). One type of provider solves the first task; only a combination solves the second.
 
 If your sentence contains the word "sales" rather than "followers" or "videos", one service is almost never enough. Ads bring a person to the profile, the profile has to convince them, and someone has to answer the enquiry quickly.
 

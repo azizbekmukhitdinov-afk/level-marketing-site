@@ -104,7 +104,7 @@ Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab farq q
 | Ta’lim | $1,59 |
 | Mebel va interer | $4,39 |
 
-Bu reklama raqamlari, sotuv emas. Elektronika do‘koni misolida: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Reklama va videolaringizni bepul audit bilan ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
+Bu reklama raqamlari, sotuv emas. Elektronika do‘koni misolida: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Reklama va videolaringizni bepul audit bilan ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 
 ## Envato shabloni bilan Reels: 6 qadamli tartib
 

@@ -93,7 +93,7 @@ Uchinchi: biz taxminan 3 000 ta o‘z reklama videomizni transkriptga aylantirib
 
 Elektronika va asboblar do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha [lid](/blog/lid-nima/) narxi 0,39 dollar, bo‘lib to‘lash taklif qilinsa 0,16–0,47 dollar oralig‘ida bo‘ladi. Bunday narxda har bir lidni tushunarli mahsulot rasmi bilan kutib olish foydali: mijoz «aynan shu model»ni ko‘rishi kerak.
 
-Elektronika do‘koni bilan ishlagan ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Reklama va mahsulot rasmlaringizni birga ko‘rib chiqishni xohlasangiz, [bepul auditga yoziling](/ariza/).
+Elektronika do‘koni bilan ishlagan ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Reklama va mahsulot rasmlaringizni birga ko‘rib chiqishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 
 ## Shartli misol: yetkazib beruvchini rasm orqali solishtirish
 

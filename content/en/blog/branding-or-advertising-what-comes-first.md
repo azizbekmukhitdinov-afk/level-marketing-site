@@ -59,7 +59,7 @@ This is the minimum set from [visual identity for small business](/en/blog/visua
 
 In real estate a buyer sees dozens of identical renders. In the [Global Avenue case](/en/blog/case-global-avenue/) the residential complex got a brand in a Moroccan style with its own heraldry, and together with the client we developed an offer: a 3-year interest-free instalment plan. The ad campaign ran for 6 months, and 100 apartments were sold.
 
-The same goes for jewellery. In the [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/) visual identity stood first in the goal, the offer was a 5-year interest-free instalment plan, and all creatives and content followed the brand's visual identity. The campaign ran for 3 months, with $600,000 in sales.
+The same goes for jewellery. In the [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/) visual identity stood first in the goal, the offer was a 5-year interest-free instalment plan, and all creatives and content followed the brand's visual identity. The campaign ran for 3 months.
 
 Note what the two projects share: the style did not go alone but together with an offer. A memorable look sets you apart from lookalikes, a clear condition gives a reason to decide. Separately they are weaker.
 

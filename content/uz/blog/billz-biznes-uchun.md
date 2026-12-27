@@ -106,7 +106,7 @@ Bular reklama raqamlari, sotuv emas. Shundan amaliy qoida kelib chiqadi: arzon l
 
 Ikkinchi maslahat qoldiqqa tegishli. Reklamani yoqishdan oldin e’londagi tovardan kamida 10 kunlik zaxira borligini hisobotda tekshiring, aks holda mijoz «tugagan» degan javob oladi va pul behuda ketadi. Uchinchisi javob tezligi haqida: arizaga 30 daqiqa ichida javob berish kerak, sotuvchi esa qoldiq va narxni bitta ekrandan ko‘rib turishi lozim. Shuning uchun reklama boshlanishidan oldin javob beradigan xodimga BILLZ’da tovar va qoldiqni ko‘rish huquqini bering, tannarxni ko‘rsatish esa shart emas.
 
-Elektronika do‘konimiz bo‘yicha misolni [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida o‘qing. Reklamangiz va kassa raqamlarini birga ko‘rishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Elektronika do‘konimiz bo‘yicha misolni [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida o‘qing. Reklamangiz va kassa raqamlarini birga ko‘rishni istasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Reklama manbasini kassada belgilash: tayyor jadval
 

@@ -100,7 +100,7 @@ Amaliy xulosalarimiz:
 
 O‘z AI tajribamiz: biz o‘zimizning taxminan 3 000 reklama videomizni matnga aylantirib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirdik. Shundan xulosa: neyroset g‘oya va qoralama uchun yaxshi, lekin reklamaning hook’i va ishonchi uchun tekshiruvni odam qiladi.
 
-Zargarlik do‘koni bilan ishlash natijalari ochiq keys sahifasida: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Do‘koningiz uchun bepul reklama auditi: [ariza qoldiring](/ariza/).
+Zargarlik do‘koni bilan ishlash natijalari ochiq keys sahifasida: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Do‘koningiz uchun bepul reklama auditi: [ariza qoldiring](/ariza/).
 
 ## Zargarlik biznesi AI’ga nimani bermasligi kerak
 

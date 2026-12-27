@@ -124,7 +124,7 @@ Here is what we notice when working with a name:
 | Lead form | Clear without explanation |
 | Phone answer | Easy to pronounce |
 
-A public case in the jewellery field: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). To get your name and profile reviewed for free, [request an audit](/en/request/).
+A public case in the jewellery field: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). To get your name and profile reviewed for free, [request an audit](/en/request/).
 
 ## How to check a name: 6 steps
 

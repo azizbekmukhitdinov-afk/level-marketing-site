@@ -119,7 +119,7 @@ Practical rules:
 
 - If you run ads for app installs, let the link lead to the Google Play page and put a form next to it: a person who is interested but has not installed will not be lost.
 
-An example of our work in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+An example of our work in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Whether you need an app or Telegram is enough, we will work it out together: [request a free audit](/en/request/).
 

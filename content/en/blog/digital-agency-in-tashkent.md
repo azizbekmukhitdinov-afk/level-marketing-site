@@ -87,7 +87,7 @@ A digital agency amplifies what is already there. It will not replace:
 - **price and offer**, if they are weaker than those of your neighbours in the market;
 - **after-sales service**, which repeat sales depend on.
 
-A good example of digital working together with offline is the electronics store case in which [sales grew from 100 to 700+ a month](/en/blog/case-icomfort/). Ads and Reels brought people to the profile, but what led them to buy was clear pricing and instalment plans, which the business itself sets, not the agency.
+A good example of digital working together with offline is the electronics store case in which [reach grew to 2 million+ a month](/en/blog/case-icomfort/). Ads and Reels brought people to the profile, but what led them to buy was clear pricing and instalment plans, which the business itself sets, not the agency.
 
 Who does not need a digital agency yet: a business that cannot reply quickly in Direct and by phone, a business that sells only to a small circle of acquaintances, and projects where the product has not settled. Fix the process first, then buy traffic.
 

@@ -78,7 +78,7 @@ Another piece of our experience: in our own CRM an AI assistant checks the quali
 | Spreadsheet | formula, explanation | tests the result by hand |
 | Meeting | notes, task list | gets consent, fixes errors |
 
-If leads arrive but replies are slow, we will review your process in a [free audit](/en/request/). For an example of demand growth, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+If leads arrive but replies are slow, we will review your process in a [free audit](/en/request/). For an example of demand growth, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 ## Use 2: formulas and tables in Sheets (gemini google sheets)
 

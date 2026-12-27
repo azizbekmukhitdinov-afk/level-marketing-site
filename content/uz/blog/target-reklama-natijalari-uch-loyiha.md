@@ -18,20 +18,20 @@ Uchala loyiha ham Toshkentda xususiy mijozlarga sotadigan bizneslar. Lekin A nuq
 | Loyiha | A nuqta | Byudjet | Reklama natijasi | Biznes uchun yakun |
 |---|---|---|---|---|
 | TEH, elektr asboblar | Faqat ulgurji, onlayn sotuv yo‘q | 15 oyda $9 473 | $0,51 dan 18 661 ta murojaat | Noldan onlayn sotuv |
-| iComfort, Apple texnikasi | Strategiya yo‘q, sahifa ishonch uyg‘otmaydi | Oyiga $3 000 | Oyiga 2 mln+ qamrov | Oyiga 100 tadan 700+ ta sotuvga |
+| iComfort, Apple texnikasi | Strategiya yo‘q, sahifa ishonch uyg‘otmaydi | Oyiga $3 000 | Oyiga 2 mln+ qamrov | Ishonch uyg‘otadigan profil |
 | Express School, avtomaktab | Boshlang‘ich reklama byudjeti $2 000 | Keysda boshlang‘ichi ko‘rsatilgan | 5 mln+ qamrov | Oyiga 40 tadan 300+ ta o‘quvchiga, 4 ta filial |
 
 Jadvalga sig‘magan bir nechta tafsilot.
 
 **TEH.** Toshkentda ikkita do‘koni bo‘lgan elektr asboblar va qurilish texnikasi do‘koni bizgacha faqat ulgurji sotgan. 18 661 ta murojaatdan 13 734 tasi forma orqali, 4 927 tasi Direct’ga keldi. Shu davrda reklama 17,7 mln ko‘rsatish berdi, 217 ta Reels esa 13,7 mln ko‘rish yig‘di. 2025-yil fevralida 1 063 ta arizadan 97 tasi o‘rtacha cheki taxminan 1 mln so‘m bo‘lgan xaridga aylandi va reklama bir oyda 10 barobar o‘zini oqladi. Butun yo‘l [TEH keysida](/blog/keys-teh-elektr-asboblar/) to‘liq yozilgan.
 
-**iComfort.** Muddatli to‘lovga sotadigan Apple va boshqa texnika do‘koni. Bu yerda reklama ishning faqat bir qismi edi: strategiyani noldan qurdik, Instagram’ni qayta yig‘dik — ekspert videolar, obzorlar, narx va muddatli to‘lov haqida tushunarli kontent, — oyiga 2 mln+ qamrovni esa Reels va target birgalikda yig‘di. Natijada sotuv oyiga 100 tadan 700+ taga o‘sdi. Batafsil — [iComfort keysida](/blog/keys-icomfort/).
+**iComfort.** Muddatli to‘lovga sotadigan Apple va boshqa texnika do‘koni. Bu yerda reklama ishning faqat bir qismi edi: strategiyani noldan qurdik, Instagram’ni qayta yig‘dik — ekspert videolar, obzorlar, narx va muddatli to‘lov haqida tushunarli kontent, — oyiga 2 mln+ qamrovni esa Reels va target birgalikda yig‘di. Batafsil — [iComfort keysida](/blog/keys-icomfort/).
 
 **Express School.** Toshkentdagi avtomaktab. Oyiga 40 tadan 300+ ta o‘quvchigacha o‘sish va shaharning gavjum joylarida to‘rtta filial; bunga qanday erishilgani — [avtomaktab keysida](/blog/keys-express-school-avtomaktab/).
 
 ## Har bir loyihada target emas, nima ish qildi
 
-«100 tadan 700+ taga» degan raqamni ko‘rganda, «qanday sozlamalar?» deb so‘ragingiz keladi. Lekin uchala loyihada ham reklama e’lonidan oldin va keyin nima bo‘lgani hal qiluvchi bo‘ldi.
+«$0,51 dan 18 661 ta murojaat» degan raqamni ko‘rganda, «qanday sozlamalar?» deb so‘ragingiz keladi. Lekin uchala loyihada ham reklama e’lonidan oldin va keyin nima bo‘lgani hal qiluvchi bo‘ldi.
 
 | Loyiha | Taklif | Profil va kontent | Targetning roli |
 |---|---|---|---|

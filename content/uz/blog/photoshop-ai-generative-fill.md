@@ -59,7 +59,7 @@ Nega? Reklamada odam ko‘rgan narsani oladi. Rasm bilan haqiqiy mahsulot orasid
 
 Uchinchi qoida — sinov. Biz o‘z reklama videolarimizning 3 000 ga yaqinini tahlil qilganmiz va kreativlarni faqat chiroyli emas, ko‘rsatkichi bo‘yicha (hook rate, hold rate, lid narxi) baholaymiz. Maslahatimiz: yangi banner formatini reklama kabinetida alohida sinab ko‘ring, “chiroyli ko‘rindi” deb qo‘yib yubormang.
 
-Elektronika do‘konida mahsulot rasmi va aniq taklif qanday birga ishlaganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida ko‘ring. Reklamangizdagi kreativlarni baholatmoqchi bo‘lsangiz, [bepul audit](/ariza/) uchun ariza qoldiring.
+Elektronika do‘konida mahsulot rasmi va aniq taklif qanday birga ishlaganini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida ko‘ring. Reklamangizdagi kreativlarni baholatmoqchi bo‘lsangiz, [bepul audit](/ariza/) uchun ariza qoldiring.
 
 ## Ish tartibi: xatosiz natija uchun 5 qadam
 

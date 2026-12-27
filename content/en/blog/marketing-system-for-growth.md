@@ -81,7 +81,7 @@ A system means regularity. A simple rhythm:
 
 At Level Marketing every project follows the same system: **brief and point A → strategy → content → launch → optimisation → report and point B**. Then the cycle starts again, this time with new data.
 
-A system's results often show over time. iComfort, for example, grew sales from 100 to 700+ a month — [iComfort case](/en/blog/case-icomfort/) — and Express School driving school went from 40 to 300+ students — [Express School case](/en/blog/case-express-school-driving-school/). Results like these come not from one "lucky" ad but from a process repeated every month.
+A system's results often show over time. iComfort, for example, grew its reach to 2 million+ a month — [iComfort case](/en/blog/case-icomfort/) — and Express School driving school went from 40 to 300+ students — [Express School case](/en/blog/case-express-school-driving-school/). Results like these come not from one "lucky" ad but from a process repeated every month.
 
 ## How to move to a system: 5 steps
 

@@ -93,7 +93,7 @@ Elektronika va asbob-uskuna do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor. R
 | Mebel va interer | $4,39 |
 | Ko‘chmas mulk va qurilish | $2,02 |
 
-Maslahat: post uchun bitta shablon, reklama uchun alohida kreativ tayyorlang va natijani lid narxi bilan o‘lchang, layk bilan emas. Tayyor dizaynga o‘xshash natijani ko‘rish uchun [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasini oching. Lidga 30 daqiqa ichida javob berish qoidasini ham saqlang: yaxshi rasm javobsiz so‘rovni qutqarmaydi.
+Maslahat: post uchun bitta shablon, reklama uchun alohida kreativ tayyorlang va natijani lid narxi bilan o‘lchang, layk bilan emas. Tayyor dizaynga o‘xshash natijani ko‘rish uchun [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasini oching. Lidga 30 daqiqa ichida javob berish qoidasini ham saqlang: yaxshi rasm javobsiz so‘rovni qutqarmaydi.
 
 Bepul auditga ariza qoldiring: [Level Marketing’ga ariza](/ariza/).
 

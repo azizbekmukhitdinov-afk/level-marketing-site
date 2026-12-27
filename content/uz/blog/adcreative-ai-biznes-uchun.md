@@ -78,7 +78,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma, 2026-yil
 
 Bundan amaliy qoida: $249 lik xizmat faqat reklama byudjeti kattaligiga mos bo‘lsa mantiqli. Agar elektronika do‘koni lidni $0,39 dan olsa, bir oylik byudjet $500 bo‘lganda ham xizmat narxi byudjetning yarmiga yaqin bo‘ladi. Shuning uchun kichik byudjetda avval kreativ g‘oyasi va haqiqiy foto ustida ishlaymiz, keyin avtomatlashtirishga o‘tamiz. Ta’limda sinov darsi kabi bepul birinchi qadam lidni bir necha barobar arzonlashtirgani uchun ham kreativdagi taklif bannerdan muhimroq.
 
-Yana bir qoida: lidga 30 daqiqa ichida javob beramiz, chunki hatto eng yaxshi banner sekin javobni qoplamaydi. Elektronika sohasidagi ishimiz bilan [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida tanishing. Kreativlaringizni ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Yana bir qoida: lidga 30 daqiqa ichida javob beramiz, chunki hatto eng yaxshi banner sekin javobni qoplamaydi. Elektronika sohasidagi ishimiz bilan [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida tanishing. Kreativlaringizni ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Xizmatga nima kiritish kerak: 5 qatorli brif
 

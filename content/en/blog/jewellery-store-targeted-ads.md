@@ -93,7 +93,7 @@ Three rules from practice:
 - **Ads work inside a process.** We follow 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. In jewellery most time goes to content and optimisation, because creatives wear out fast.
 - **Hooks are chosen from data.** We transcribed about 3 000 of our own ad videos and compared hold rate and lead cost; for jewellery we recommend opening the first seconds on the piece or a hand.
 
-A public case from this category: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/) shows which structure and content worked. Once a month we present the report in person at the client's office. To have us look at your ads, [leave a request for a free audit](/en/request/).
+A public case from this category: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/) shows which structure and content worked. Once a month we present the report in person at the client's office. To have us look at your ads, [leave a request for a free audit](/en/request/).
 
 ## Budget maths: an illustrative example
 
@@ -178,4 +178,4 @@ Jewellery advertising is a game of trust and speed: the right objective, two cam
 
 - [Jewelry store marketing: trust, gifting seasons and Instagram](/en/blog/jewelry-store-marketing/)
 - [How to set up Instagram ads: a step-by-step guide](/en/blog/how-to-set-up-instagram-ads/)
-- [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/)
+- [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/)

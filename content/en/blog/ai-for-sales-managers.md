@@ -105,7 +105,7 @@ Average lead cost across our ad accounts (lead-form ads, ad numbers, not sales):
 
 A conclusion for a sales team: each lead costs about $1.5–2, and an unanswered phone or a late reply burns that money. So put AI first where it gives speed: a fast reply, a reminder, a note. On leads who don't pick up: [Leads don't answer the phone: 7 reasons for "empty" leads and what to do](/en/blog/leads-dont-answer-the-phone/).
 
-A public case where both ads and sales matter: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to look at your ads and your sales team together, [send a request for a free audit](/en/request/).
+A public case where both ads and sales matter: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to look at your ads and your sales team together, [send a request for a free audit](/en/request/).
 
 ## What not to give to AI
 

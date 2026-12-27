@@ -92,7 +92,7 @@ Shu sababli Flux kabi modelga biz mana bu qoidalar bilan yondashamiz:
 | Mebel va interyer | 20+ | $4,39 |
 | Ta’lim | 25+ | $1,59 |
 
-Bu — reklama raqamlari, sotuv emas. Elektronika uchun amaliy ishimiz bilan tanishing: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Bu — reklama raqamlari, sotuv emas. Elektronika uchun amaliy ishimiz bilan tanishing: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Reklama vizuallaringizni qanday sinash kerakligini birga ko‘rib chiqamiz: [bepul auditga ariza qoldiring](/ariza/).
 

@@ -74,7 +74,7 @@ Bundan nima kelib chiqadi:
 - keyin hozir konversiyangiz qanday ekanini: o‘tgan oydagi arizalardan nechtasi shartnomaga aylangan;
 - agar konversiya past bo‘lsa, birinchi pulni byudjetni oshirishga emas, javob tezligi va o‘lchov bilan ishlashga sarflash oqilonaroq.
 
-Taklif qimmat xarid ostonasini pasaytirsa, yaxshi. Chorsu Gold Center’da bunday taklif 5 yilga foizsiz muddatli to‘lov bo‘ldi, kampaniyaning 3 oyidagi sotuv esa $600 000 ni tashkil qildi — batafsil [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/). Mebelingiz uchun bu va’da emas, xarid shartlari chegirmadan kuchliroq bo‘lishi mumkinligiga misol.
+Taklif qimmat xarid ostonasini pasaytirsa, yaxshi. Chorsu Gold Center’da bunday taklif 5 yilga foizsiz muddatli to‘lov bo‘ldi — batafsil [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/). Mebelingiz uchun bu va’da emas, xarid shartlari chegirmadan kuchliroq bo‘lishi mumkinligiga misol.
 
 Taqqoslash uchun boshqa sohalardagi ariza narxlari [sohalar bo‘yicha lid narxi jadvalida](/blog/lid-narxi-sohalar-boyicha/) yig‘ilgan.
 

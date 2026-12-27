@@ -91,7 +91,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkich (lid shakli reklamala
 
 Keng tarqalgan xato: do‘kon chiroyli rasm tayyorlaydi, lekin ariza qoldirganlarga kech javob beradi. Shuning uchun bizda lidga 30 daqiqa ichida javob berish qoidasi bor; rasmlar tayyor bo‘lgach, reklamani yoqishdan oldin shu jarayonni tekshiring. Reklama videosi kerak bo‘lsa, Reels’ni 48 soat ichida chiqarishga odatlanganmiz, ya’ni rasmlar bilan bir qatorda qisqa video ham rejalashtiring. Bizning ishimiz 6 qadamda boradi: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta; rasm tayyorlash «kontent» qadamiga to‘g‘ri keladi.
 
-Amaliy qoida: bitta mahsulot uchun 2–3 xil rasm variantini reklamada sinab, hook va ushlab turish ko‘rsatkichiga qarang; yaxshi natija bergan kadr uslubini katalogda ham takrorlang. Elektronika sohasidagi ishimizdan [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasini ochib ko‘rishingiz mumkin. Do‘koningiz uchun bepul audit: [ariza qoldiring](/ariza/).
+Amaliy qoida: bitta mahsulot uchun 2–3 xil rasm variantini reklamada sinab, hook va ushlab turish ko‘rsatkichiga qarang; yaxshi natija bergan kadr uslubini katalogda ham takrorlang. Elektronika sohasidagi ishimizdan [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasini ochib ko‘rishingiz mumkin. Do‘koningiz uchun bepul audit: [ariza qoldiring](/ariza/).
 
 ## AI fon uchun tayyor ko‘rsatma
 

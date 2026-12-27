@@ -88,7 +88,7 @@ These are two different checks, and they are often confused.
 | Access needed | Screenshots of statistics and conversations | An invitation to the ad account |
 | Who does it | SMM specialist and marketer | Paid ads specialist and marketer |
 
-If ads bring cheap clicks but no messages, check the profile first. If there are lots of messages but no sales, check the conversations and the offer. You can see how a profile and advertising work as a pair in the [iComfort case study](/en/blog/case-icomfort/): after the profile was rebuilt and Reels and paid ads were launched, the shop's sales grew from 100 to 700+ a month.
+If ads bring cheap clicks but no messages, check the profile first. If there are lots of messages but no sales, check the conversations and the offer. You can see how a profile and advertising work as a pair in the [iComfort case study](/en/blog/case-icomfort/): after the profile was rebuilt and Reels and paid ads were launched, the shop's reach grew to 2 million+ a month.
 
 ## When you do not need an audit
 

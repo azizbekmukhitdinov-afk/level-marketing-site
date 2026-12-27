@@ -70,7 +70,7 @@ Across our ad accounts (Meta lead-form ads, to November 2026) the average cost o
 
 One more fact: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We advise carrying the same habit over to images: treat an AI picture as raw material only, and let ad metrics decide which creative stays. Before launch, compare the picture with the product on the shelf: colour, kit contents, size, the text on the packaging. If even one detail differs, redo the picture, not the description. Then run a plain photo and the AI variant side by side and after a week keep the one that brings leads at a lower cost.
 
-Our public electronics case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To review your pictures and ads together, [leave a request for a free audit](/en/request/).
+Our public electronics case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To review your pictures and ads together, [leave a request for a free audit](/en/request/).
 
 ## Text on images and restoring old photos
 

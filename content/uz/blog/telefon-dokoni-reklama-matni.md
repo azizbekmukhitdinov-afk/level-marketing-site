@@ -127,7 +127,7 @@ Elektronika va asbob-uskunalar do‘konlari bilan 5 dan ortiq loyiha qilganmiz. 
 |---|---|---|---|
 | Elektronika va asbob do‘konlari | 5+ | $0,39 | $0,16–0,47 |
 
-Bu reklama raqamlari, sotuv emas. Xulosa: muddatli to‘lov taklifi lid narxini pasaytiradi, lekin telefondagi yupqa marja sababli lid sifatini sotuvga aylanish bo‘yicha o‘lchang, faqat narx bo‘yicha emas. Amaliy qoida: 30 daqiqa ichida javob bering va lid bilan birinchi qo‘ng‘iroqda umumiy to‘lov summasini ayting. Yaqin tajribamiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va organik video bo‘yicha [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
+Bu reklama raqamlari, sotuv emas. Xulosa: muddatli to‘lov taklifi lid narxini pasaytiradi, lekin telefondagi yupqa marja sababli lid sifatini sotuvga aylanish bo‘yicha o‘lchang, faqat narx bo‘yicha emas. Amaliy qoida: 30 daqiqa ichida javob bering va lid bilan birinchi qo‘ng‘iroqda umumiy to‘lov summasini ayting. Yaqin tajribamiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va organik video bo‘yicha [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
 
 Biz 3 000 ga yaqin o‘z reklama videolarimizni transkripsiya qilib, hook va ushlab turishni lid narxi bilan solishtirganmiz; matn va video hooklari shu yerdan. Do‘koningiz reklamasini bepul tekshirtirish uchun [ariza qoldiring](/ariza/).
 

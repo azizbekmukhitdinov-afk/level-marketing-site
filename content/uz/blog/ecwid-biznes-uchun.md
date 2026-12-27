@@ -105,7 +105,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklama
 
 Bundan kelib chiqadigan qoida: arzon va tushunarli tovar (aksessuar, kosmetika, asbob) uchun savat va tezkor to‘lov ishlaydi. Qimmat tovar yoki xizmat uchun (mebel, jihoz, ulgurji) odamlar odatda avval so‘rov qoldiradi, savatda to‘lamaydi. Bunday do‘konda Ecwid’dan katalog sifatida foydalaning, tugmani esa «Narxni so‘rash» formasiga yo‘naltiring.
 
-Elektronika do‘koni misolida reklama va sotuvni qanday bog‘lash mumkinligi bu yerda: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz uchun reklama va sayt rejasini ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/): so‘rovga 30 daqiqa ichida javob beramiz.
+Elektronika do‘koni misolida reklama va sotuvni qanday bog‘lash mumkinligi bu yerda: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Do‘koningiz uchun reklama va sayt rejasini ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/): so‘rovga 30 daqiqa ichida javob beramiz.
 
 ## Ecwid, WooCommerce, OpenCart va Shopify: neytral taqqoslash
 

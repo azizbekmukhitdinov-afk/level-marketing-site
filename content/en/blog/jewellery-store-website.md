@@ -88,7 +88,7 @@ Takeaways from practice:
 
 - **A request must not get lost.** In our own CRM an AI assistant reminds the team about leads with no call; every request from a shop's page needs the same control, otherwise the ad budget is wasted.
 
-A public case in the jewellery field: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). If you want a free review of your shop's page and ads, [request a free audit](/en/request/).
+A public case in the jewellery field: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). If you want a free review of your shop's page and ads, [request a free audit](/en/request/).
 
 ## Updating the page by season
 

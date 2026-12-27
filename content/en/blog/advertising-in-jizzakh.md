@@ -106,7 +106,7 @@ Across our ad accounts (Meta lead-form ads, all periods to November 2026), the a
 | Medicine | about $0.49 (by service $0.15–3) |
 | Real estate | whole country $1.29, regions $2.75 |
 
-The conclusion for a small city: a cheap lead is not the same as many leads. With an audience of 30,000, a large flow of leads runs out in a week or two, and then the speed of turning a lead into a sale (the call) matters more than lead cost. Our rule is to answer a lead within 30 minutes. Our electronics experience: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For a free audit, [request one here](/en/request/).
+The conclusion for a small city: a cheap lead is not the same as many leads. With an audience of 30,000, a large flow of leads runs out in a week or two, and then the speed of turning a lead into a sale (the call) matters more than lead cost. Our rule is to answer a lead within 30 minutes. Our electronics experience: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). For a free audit, [request one here](/en/request/).
 
 ## Sign, banner and Instagram location tag
 

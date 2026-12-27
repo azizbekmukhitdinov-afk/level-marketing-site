@@ -73,7 +73,7 @@ Bundan chiqadigan qoida: reklama lidni arzon beradi, lekin yetkazish va to‘lov
 
 Ishimiz 6 bosqichda boradi: brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Onlayn do‘kon uchun yetkazish shartlari birinchi bosqichda, brifda aniqlanadi: aks holda reklama matniga noto‘g‘ri va’da tushadi. Har oy hisobotni mijozning ofisida shaxsan taqdim etamiz, mutaxassislarimizning bonusi esa mijoz hamkorlikni davom ettirishiga bog‘liq. Mahsulot videosi kerak bo‘lsa, Reels’ni 48 soatda tayyorlaymiz; 3 000 ga yaqin o‘z reklama videomizni tahlil qilib, hook va video uzunligi bo‘yicha qoidalarimizni shu asosda yozganmiz.
 
-Bu raqamlar reklama ko‘rsatkichlari, sotuv emas. Ommaviy keys sifatida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasini ko‘rishingiz mumkin.
+Bu raqamlar reklama ko‘rsatkichlari, sotuv emas. Ommaviy keys sifatida [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasini ko‘rishingiz mumkin.
 
 Bepul audit uchun [ariza qoldiring](/ariza/): reklama va sotuv jarayoningizni birga ko‘rib chiqamiz.
 

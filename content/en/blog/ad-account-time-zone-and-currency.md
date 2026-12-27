@@ -98,7 +98,7 @@ The second rule is about the zone. In our accounts a Tashkent-only audience cost
 
 The third rule is about process. Our work has six steps: brief and point A, strategy, content, launch, optimisation, report and point B. Our advice: when you write down point A, record the account currency and time zone as a separate line. We present the monthly report in person at the client's office, so the numbers must read the same way for both sides: which day, up to which hour, and in which currency.
 
-You can read how we worked on ads for an electronics store in [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+You can read how we worked on ads for an electronics store in [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 If you are not sure about your account settings, [request a free audit](/en/request/) and we will look at them together.
 

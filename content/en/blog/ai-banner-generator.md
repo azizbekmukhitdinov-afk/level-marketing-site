@@ -95,7 +95,7 @@ We transcribed about 3,000 of our own ad videos and compared hook rate, hold rat
 | Education | $1.59 |
 | Furniture and interior | $4.39 |
 
-These are ad numbers, not sales. The takeaway: test banners in a cheap niche and an expensive one alike, but we cannot promise that a "good banner" will cut the price noticeably below the niche average: test at least 2–3 variants and decide by the number. An electronics example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+These are ad numbers, not sales. The takeaway: test banners in a cheap niche and an expensive one alike, but we cannot promise that a "good banner" will cut the price noticeably below the niche average: test at least 2–3 variants and decide by the number. An electronics example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Our process: brief and point A, strategy (plan versus actual), content, launch, optimisation, report. We produce Reels in 48 hours, reply to a lead within 30 minutes and present the report in your office. For a free ad audit, [leave a request](/en/request/).
 

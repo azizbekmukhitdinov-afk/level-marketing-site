@@ -75,7 +75,7 @@ A landed-cost sheet gives you a price, but ads and reply speed decide the sale. 
 | 3 | list the objections from enquiries |
 | 4 | only then order a batch |
 
-For jewellery there is a public case: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). To go through models and ads together, [leave a request for a free audit](/en/request/).
+For jewellery there is a public case: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). To go through models and ads together, [leave a request for a free audit](/en/request/).
 
 ## 10 questions before buying
 

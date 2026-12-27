@@ -124,7 +124,7 @@ Nom bilan ishlaganda quyidagilarga e’tibor bering:
 | Lid forma | Aniq, tanishtirish kerak emas |
 | Telefon javobi | Oson talaffuz |
 
-Zargarlik bo‘yicha ochiq keys: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Nom va profilingizni bepul audit bilan ko‘rib chiqish uchun [ariza qoldiring](/ariza/).
+Zargarlik bo‘yicha ochiq keys: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Nom va profilingizni bepul audit bilan ko‘rib chiqish uchun [ariza qoldiring](/ariza/).
 
 ## Nomni qanday tekshirish: 6 qadam
 

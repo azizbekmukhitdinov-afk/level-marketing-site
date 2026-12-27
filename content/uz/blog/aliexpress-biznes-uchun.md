@@ -79,7 +79,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlarga ko‘ra, elektronik
 | 3 | Savollarni javoblar ro‘yxatiga yig‘asiz | e’tirozlar: narx, kafolat, muddat |
 | 4 | Faqat shundan keyin partiya haqida gaplashasiz | MOQ va narx |
 
-Bir qoida ham bor: lidga 30 daqiqa ichida javob berish. Qiziqqan mijoz kutib qolsa, reklamaga ketgan pul behuda ketadi. Aniq tovaringiz uchun test rejasini ko‘rmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/). Elektronika do‘koni misolida reklama natijasini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin.
+Bir qoida ham bor: lidga 30 daqiqa ichida javob berish. Qiziqqan mijoz kutib qolsa, reklamaga ketgan pul behuda ketadi. Aniq tovaringiz uchun test rejasini ko‘rmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/). Elektronika do‘koni misolida reklama natijasini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin.
 
 ## Sotuvchini tanlash: 6 ta tekshiruv
 

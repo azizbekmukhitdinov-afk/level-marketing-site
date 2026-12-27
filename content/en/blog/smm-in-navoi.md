@@ -68,7 +68,7 @@ In an industrial city buyers come in two kinds: families (retail) and enterprise
 
 That is the general average for "regions", not for Navoi. In real estate the picture is the opposite: $1.29 across the country, $2.75 in the regions. In tools and electronics stores, ads aimed only at Tashkent cost $0.68 per lead, against $0.45 for the whole country. The practical rule: in B2B a regional audience gives cheaper leads, but this buyer often prefers a call to a form, so put a "call" button in the profile. With instalments in electronics we have seen lead cost fall to $0.16–0.47.
 
-For how content worked for an electronics store, read the [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). The general principle: an audience limited to Tashkent costs more than the whole country in most niches; medicine is the exception.
+For how content worked for an electronics store, read the [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). The general principle: an audience limited to Tashkent costs more than the whole country in most niches; medicine is the exception.
 
 We also present the monthly report in person in the client's office, make Reels in 48 hours and require a reply to a lead within 30 minutes. If you would like SMM and ads for a Navoi business reviewed together, [request a free audit](/en/request/).
 

@@ -106,7 +106,7 @@ Ask them in the last 15 minutes, even if the marketer has not reached conclusion
 - What would you stop doing right now?
 - Where do you think I lose the most customers: in the ads, the profile or the chats?
 
-Good answers are specific: "change the opening line of the video", "put the monthly payment on the product card", "reply in Direct within 10 minutes". How one such change works together with the others can be seen in the [iComfort shop case](/en/blog/case-icomfort/): after the profile and the content about prices and instalments were rebuilt, sales grew from 100 to 700+ a month.
+Good answers are specific: "change the opening line of the video", "put the monthly payment on the product card", "reply in Direct within 10 minutes". How one such change works together with the others can be seen in the [iComfort shop case](/en/blog/case-icomfort/): after the profile and the content about prices and instalments were rebuilt, reach grew to 2 million+ a month.
 
 ## Who a one-off consultation will not help
 

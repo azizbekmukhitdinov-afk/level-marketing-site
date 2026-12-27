@@ -91,7 +91,7 @@ Across our ad accounts (lead-form ads, periods up to November 2026) the average 
 
 A common mistake: beautiful photos are ready, but people who left a request get a late reply. That is why our rule is to answer a lead within 30 minutes; when the photos are ready, check that process before switching ads on. If you need an ad video, we are used to producing Reels within 48 hours, so plan a short video alongside the photos. Our work follows 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B; photo preparation belongs to the "content" step.
 
-A practical rule: for one product, test 2–3 photo variants in ads and watch hook and hold rate; repeat the style that worked in the catalogue too. From our electronics work you can open the case [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For a free audit of your shop, [leave a request](/en/request/).
+A practical rule: for one product, test 2–3 photo variants in ads and watch hook and hold rate; repeat the style that worked in the catalogue too. From our electronics work you can open the case [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). For a free audit of your shop, [leave a request](/en/request/).
 
 ## A ready instruction for an AI background
 

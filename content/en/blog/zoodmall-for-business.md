@@ -89,7 +89,7 @@ What follows for a seller, as a practitioner's rule:
 - A cheap lead is not yet a sale. Measure two lines: cost per lead and the share of leads who reach a purchase. If instalment drops the lead cost but the share of buyers falls, the offer attracts people who only look.
 - A Tashkent-only audience in a tools store cost $0.68 per lead against $0.45 for the whole country in our accounts, so check the city split before you promise instalment everywhere.
 
-If you want to see how an electronics store grows when advertising and the sales process are tuned together, read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). We reply to a lead within 30 minutes and present a report on results in person in the client's office every month. For a free review of your store's offer and ads, leave a request on the [request page](/en/request/).
+If you want to see how an electronics store grows when advertising and the sales process are tuned together, read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). We reply to a lead within 30 minutes and present a report on results in person in the client's office every month. For a free review of your store's offer and ads, leave a request on the [request page](/en/request/).
 
 ## Where AI helps next to this topic
 
@@ -137,4 +137,4 @@ ZoodMall and ZoodPay are two different things: a marketplace and a payment metho
 
 - [What is a marketplace: how it works in Uzbekistan, who it suits](/en/blog/what-is-a-marketplace/)
 - [Marketplace promotions: joining sales without losing margin](/en/blog/marketplace-promotions/)
-- [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/)
+- [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/)

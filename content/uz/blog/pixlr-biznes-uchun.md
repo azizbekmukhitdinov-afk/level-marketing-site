@@ -100,7 +100,7 @@ Shuning uchun tavsiyamiz: bannerni bittadan emas, bir nechta taklif bilan sinang
 
 Uchinchi tavsiya — jarayonga qarang. Biz 6 bosqich bo‘yicha ishlaymiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish va hisobot (B nuqta). Kreativ shu zanjirning faqat bitta bo‘g‘ini: banner chiroyli bo‘lsa-yu, lidga 30 daqiqa ichida javob berilmasa, reklama puli behuda ketadi. Biz lidga 30 daqiqa ichida javob beramiz, hisobotni esa mijoz ofisida shaxsan taqdim etamiz. Mutaxassislar bonusi mijoz bilan hamkorlik davom etishiga bog‘liq, shu sababli ular chiroyli rasmga emas, natijaga qaraydi. Sizga ham tavsiya: bannerni dizaynerning didi bilan emas, lidlar soni bilan baholang.
 
-Elektronika do‘konida reklama va kontent qanday qurilganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin. Bannerlaringiz va reklamangizni bepul auditdan o‘tkazmoqchi bo‘lsangiz, [ariza qoldiring](/ariza/).
+Elektronika do‘konida reklama va kontent qanday qurilganini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin. Bannerlaringiz va reklamangizni bepul auditdan o‘tkazmoqchi bo‘lsangiz, [ariza qoldiring](/ariza/).
 
 ## Cheklovlar va ehtiyotkorlik
 

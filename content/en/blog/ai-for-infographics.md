@@ -92,7 +92,7 @@ An example for a report slide: for electronics and tools stores, the average lea
 | Average cost per lead | "average, not sales" |
 | Calculation example | "illustrative example" |
 
-Our public electronics case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To see how your infographics, product cards or reports should look, book the free audit: [leave a request](/en/request/).
+Our public electronics case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To see how your infographics, product cards or reports should look, book the free audit: [leave a request](/en/request/).
 
 ## Why image models break text and numbers
 

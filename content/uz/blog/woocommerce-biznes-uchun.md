@@ -60,7 +60,7 @@ Shundan do‘kon egasi uchun xulosa:
 - Lidga 30 daqiqa ichida javob bering: bu bizning standartimiz, chunki do‘konda ham so‘rov sovib ketadi.
 - Reklama sahifasi sayt tezligiga bog‘liq: sekin WooCommerce do‘kon lidni yo‘qotadi.
 
-Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Do‘koningiz va reklamangizni bepul ko‘rib chiqishimizni xohlasangiz, [ariza qoldiring](/ariza/).
+Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Do‘koningiz va reklamangizni bepul ko‘rib chiqishimizni xohlasangiz, [ariza qoldiring](/ariza/).
 
 ## Ishga tushirish chek-listi
 

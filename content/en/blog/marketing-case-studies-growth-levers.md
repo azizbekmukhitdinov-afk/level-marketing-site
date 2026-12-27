@@ -20,10 +20,10 @@ All figures come from the case pages on our site.
 
 | Project | Niche | What sat at the centre | Published result |
 |---|---|---|---|
-| [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/) | Jewellery store | A 5-year interest-free instalment plan and a visual identity | $600,000 in sales in 3 months |
+| [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/) | Jewellery store | A 5-year interest-free instalment plan and a visual identity | The offer removed the price barrier |
 | [Global Avenue](/en/blog/case-global-avenue/) | Residential complex | Moroccan-style branding and a 3-year interest-free instalment plan | 100 apartments in 6 months |
 | [TEH](/en/blog/case-teh-power-tools/) | Power tools | Instalments with no down payment, the monthly payment instead of the price on the card, 217 Reels | 18,661 enquiries at $0.51 each in 15 months |
-| [iComfort](/en/blog/case-icomfort/) | Electronics store | A strategy from scratch and a profile people trust | From 100 to 700+ sales a month |
+| [iComfort](/en/blog/case-icomfort/) | Electronics store | A strategy from scratch and a profile people trust | Reach of 2 million+ a month |
 | [Express School](/en/blog/case-express-school-driving-school/) | Driving school | Reels with graduates and answers to the top questions | From 40 to 300+ students a month |
 | [iTOPS](/en/blog/case-itops/) | Apple gadgets, wholesale | Live videos with a face on camera | 6M and 4M organic views in 3 months |
 | [AutoRobot](/en/blog/case-autorobot/) | Premium detailing | A content matrix and before/after videos | 11,000 followers from zero in 8 months without paid ads |
@@ -60,7 +60,7 @@ Two limits:
 
 ## Lever 2. Proof: the decision is made in the profile, not in the ad
 
-At point A, iComfort had 100 sales a month, no strategy, and a social media page that did not inspire trust. First came the strategy and a rebuilt page: expert videos, product reviews and clear content about prices and instalments. Reach was then grown through Reels and paid ads. At point B: 700+ sales a month on a budget of $3,000 a month. The case's conclusion: ads bring a person to the profile, and the decision is made there.
+At point A, iComfort had no strategy and a social media page that did not inspire trust. First came the strategy and a rebuilt page: expert videos, product reviews and clear content about prices and instalments. Reach was then grown through Reels and paid ads. At point B: reach of 2 million+ a month on a budget of $3,000 a month. The case's conclusion: ads bring a person to the profile, and the decision is made there.
 
 Proof differs by business, but in every case it is specific:
 
@@ -100,7 +100,7 @@ Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ people on th
 What follows from this order in practice:
 
 - **The offer appears at step two — before filming and before launch.** At Chorsu Gold Center and Global Avenue the unique offer was developed together with the client. Ads can promise only what the business can deliver.
-- **Point A is there so you have something to compare with.** “From 100 to 700+ sales” and “from 40 to 300+ students” can be stated only because the starting figure was written down at the beginning.
+- **Point A is there so you have something to compare with.** “From 40 to 300+ students” can be stated only because the starting figure was written down at the beginning.
 - **We count sales together with the client.** At TEH in February 2025, 97 of 1,063 leads became purchases. Without that count, a cheap lead would have stayed just a nice number.
 - **We need the client to stay.** Our specialists' bonuses depend on the client renewing with us. A pretty report without sales does us no good.
 

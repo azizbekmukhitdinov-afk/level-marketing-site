@@ -58,7 +58,7 @@ Average lead-form cost across our ad accounts (ad numbers, not sales):
 
 Three rules follow. First, a cheap lead is not a cheap sale: judge a channel by cost per deal, not cost per lead. Second, a Tashkent-only audience is dearer than the whole country in many niches (courses $1.58 against $0.55), so count geography separately. Third, report quality depends on the "source" field in the CRM: if the manager does not record where the customer came from, even the most expensive system cannot help. For Meta lead forms, set this up with [Connect a Meta lead form to your CRM: 4 ways and a checklist](/en/blog/connect-meta-lead-form-to-crm/).
 
-For an example of the road from ads to sales in electronics, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To build your reports together, leave a [request for a free audit](/en/request/).
+For an example of the road from ads to sales in electronics, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To build your reports together, leave a [request for a free audit](/en/request/).
 
 ## Worked example: what an end-to-end calculation looks like (illustrative example)
 

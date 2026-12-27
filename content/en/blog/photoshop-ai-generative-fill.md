@@ -59,7 +59,7 @@ Why? In advertising people buy what they saw. A gap between the picture and the 
 
 The third rule is testing. We analysed about 3 000 of our own ad videos and judge creatives not by beauty but by numbers (hook rate, hold rate, lead cost). Our advice: test a new banner format separately in the ad account rather than shipping it just because it "looks good".
 
-To see how a product picture and a clear offer work together for an electronics store, open [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to review your ad creatives, leave a request for a [free audit](/en/request/).
+To see how a product picture and a clear offer work together for an electronics store, open [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to review your ad creatives, leave a request for a [free audit](/en/request/).
 
 ## Commercial licence and the "do not alter the product" rule
 

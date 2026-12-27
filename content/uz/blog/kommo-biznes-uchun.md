@@ -65,7 +65,7 @@ Bundan CRM tanlovi uchun amaliy qoida kelib chiqadi: sizga «chiroyli CRM» emas
 | Ta’lim | $1,59 |
 | B2B va ishlab chiqarish | $1,89 |
 
-Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). O‘z lid oqimingizni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
+Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). O‘z lid oqimingizni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 
 ## 3 ta amaliy qo‘llanish
 

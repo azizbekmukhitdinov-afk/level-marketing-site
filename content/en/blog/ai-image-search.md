@@ -77,7 +77,7 @@ Third: we studied about 3,000 of our own ad videos, transcribed them and compare
 
 In electronics and tools stores the average lead cost across our ad accounts is about $0.39, and with instalments offered it is $0.16-0.47. At that price every lead deserves a clear product photo: the customer must see the exact model.
 
-A public case with an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+A public case with an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 If you want your ads and product photos reviewed together, book the free audit: [/en/request/](/en/request/).
 

@@ -68,7 +68,7 @@ Average lead cost across our ad accounts (Meta lead-form ads, all periods to Nov
 | Furniture and interior | $4.39 |
 | Electronics and tool stores | $0.39 |
 
-These are ad numbers, not sales. A practical rule: for a store with a large catalogue (electronics, home goods) batch product backgrounds make sense, because many creative tests lower the cost per lead. In an expensive niche like interior design, one real photo is more convincing than an AI image. Our work in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+These are ad numbers, not sales. A practical rule: for a store with a large catalogue (electronics, home goods) batch product backgrounds make sense, because many creative tests lower the cost per lead. In an expensive niche like interior design, one real photo is more convincing than an AI image. Our work in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 We can work out your creative production and ads together in a free audit: [/en/request/](/en/request/).
 

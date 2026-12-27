@@ -96,7 +96,7 @@ Kanal uchun amaliy qoidalar:
 - bizda lidga 30 daqiqa ichida javob beriladi; kanal postidan kelgan odam ham shunday kutadi;
 - kanalga kelgan odamni qaysi manbadan kelganini alohida havola bilan hisoblash.
 
-Elektronika savdosida iComfort bilan ishlaganmiz, natijalar ochiq keysda: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Organik video yo‘nalishi uchun [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) mos keladi.
+Elektronika savdosida iComfort bilan ishlaganmiz, natijalar ochiq keysda: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Organik video yo‘nalishi uchun [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) mos keladi.
 
 Do‘koningiz Telegram kanalini nasiya va narx postlari bo‘yicha ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

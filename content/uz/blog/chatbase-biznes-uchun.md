@@ -94,7 +94,7 @@ Elektronika va asbob-uskuna do‘konlarida bitta ariza o‘rtacha $0,39 turadi, 
 
 Ikkinchi xulosa: reklamadan keladigan odam odatda avval saytga yoki Direct’ga yozadi. Savoliga bir zumda javob olmasa, boshqa do‘konga o‘tadi. Shuning uchun jarayonimizda arizaga 30 daqiqa ichida javob beramiz, o‘z CRM’imizdagi AI-yordamchi esa qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Bot «tungi» savollarni yopishi mumkin, ammo narxni kelishish va muddatli to‘lovni rasmiylashtirish — odam ishi.
 
-Elektronika do‘koni bilan ishlash tajribamiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Elektronika do‘koni bilan ishlash tajribamiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Reklama yaxshi ishlayapti, lekin arizalar sotuvga aylanmayaptimi? Bepul auditda buni ko‘rib chiqamiz: [ariza qoldiring](/ariza/).
 

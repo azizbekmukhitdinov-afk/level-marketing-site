@@ -73,7 +73,7 @@ Elektronika va uskuna do‘konlari bo‘yicha kabinetlarimizda lid-forma reklama
 | Eski reklama ishlayaptimi? | Narx almashganda reklamani yangi banner bilan yangilang, eskisini o‘chiring |
 | Kim tasdiqlaydi? | Bitta mas’ul: o‘zgargan banner reklamaga chiqishidan oldin ikkinchi odam tekshiradi |
 
-Biz o‘z reklama videolaridan taxminan 3 000 tasini tahlil qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz; bu tajriba shuni ko‘rsatadi: birinchi soniyalarda aniq taklif turishi kerak. Statik banner uchun ham xuddi shunday: narx va foyda birinchi qarashda o‘qilsin. Elektronika sohasidagi ochiq keysni bu yerda ko‘rishingiz mumkin: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Biz o‘z reklama videolaridan taxminan 3 000 tasini tahlil qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz; bu tajriba shuni ko‘rsatadi: birinchi soniyalarda aniq taklif turishi kerak. Statik banner uchun ham xuddi shunday: narx va foyda birinchi qarashda o‘qilsin. Elektronika sohasidagi ochiq keysni bu yerda ko‘rishingiz mumkin: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Reklama va banneringiz qanday ishlayotganini bilmoqchi bo‘lsangiz, bepul audit uchun [ariza qoldiring](/ariza/): lidga 30 daqiqa ichida javob beramiz.
 

@@ -74,7 +74,7 @@ Umumiy tajribamizdan buxorolik tadbirkorga foydali narsalar:
 | Hisobot | har oy mijoz ofisida, shaxsan |
 | Mutaxassis bonusi | mijoz shartnomani uzaytirishiga bog‘liq |
 
-Hunarmandchilik va zargarlik kabi vizual nishaga yaqin misol sifatida [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/) keysini ko‘rib chiqing. Buxorodagi biznesingiz uchun bepul audit kerak bo‘lsa, [ariza qoldiring](/ariza/): profilingizni ko‘rib, nimadan boshlashni aytamiz.
+Hunarmandchilik va zargarlik kabi vizual nishaga yaqin misol sifatida [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/) keysini ko‘rib chiqing. Buxorodagi biznesingiz uchun bepul audit kerak bo‘lsa, [ariza qoldiring](/ariza/): profilingizni ko‘rib, nimadan boshlashni aytamiz.
 
 ## Buxoroda SMM mutaxassisini qanday tanlash
 

@@ -73,7 +73,7 @@ It helps to split the questions into four topics. Write down the answers; it wil
 11. Who owns the ad accounts, pages and materials once the work ends?
 12. What will you hand over if we decide to carry on by ourselves?
 
-A note on question eight: a good case shows not only the outcome but also the starting point. In the [iComfort electronics shop case](/en/blog/case-icomfort/), for instance, you can see both where things began and the result: from 100 to 700+ sales a month.
+A note on question eight: a good case shows not only the outcome but also the starting point. In the [iComfort electronics shop case](/en/blog/case-icomfort/), for instance, you can see both where things began and the result: reach of 2 million+ a month.
 
 People are often shy about asking the last three questions. There is no need: a normal agency answers them calmly and straight away.
 

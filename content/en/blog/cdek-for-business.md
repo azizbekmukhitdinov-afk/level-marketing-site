@@ -71,7 +71,7 @@ Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ spec
 
 The rule that follows: advertising brings cheap leads, but if delivery and payment terms are unclear, the order is lost. A customer asking "how much and when" should get an answer within 30 minutes, so keep a ready table of delivery prices and times. For a regional customer the delivery price often decides the purchase. In many niches in our accounts a nationwide audience gives cheaper leads than the capital alone (tools store: $0.45 versus $0.68), so once delivery works it pays to show ads in the regions too.
 
-These are advertising numbers, not sales. A public example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+These are advertising numbers, not sales. A public example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Free audit: [leave a request](/en/request/) and we will go through your advertising and sales process together.
 

@@ -85,7 +85,7 @@ A practical rule for translation: the more expensive a lead is in a niche, the s
 
 We rely on our own observations: we transcribed about 3,000 of our ad videos and compared hook rate, hold rate and lead cost. So our advice: after translating, read the first line of the ad separately; both meaning and rhythm must survive. Word a free first step (a trial lesson or a free consultation) identically and concretely in every language.
 
-For an electronics-store example see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want a free audit of your copy and ads, [leave a request](/en/request/): we reply to a lead within 30 minutes.
+For an electronics-store example see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want a free audit of your copy and ads, [leave a request](/en/request/): we reply to a lead within 30 minutes.
 
 ## After translation: a term table and an editing routine
 

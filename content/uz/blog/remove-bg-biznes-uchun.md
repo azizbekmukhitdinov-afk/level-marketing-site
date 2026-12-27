@@ -88,7 +88,7 @@ Bundan amaliy qoida kelib chiqadi: arzon mahsulotda ham toza, bir xil fonli rasm
 
 Reklama kreativlarini tahlil qilish ham bizning kundalik ishimiz: o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli rasm va rolik tayyor bo‘lgandan keyin ham, nashrdan oldin natijani alohida tekshirish bosqichini qoldiramiz.
 
-Ochiq keysimizda elektronika do‘koni o‘sishi tasvirlangan: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Ochiq keysimizda elektronika do‘koni o‘sishi tasvirlangan: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 Mahsulot rasmingiz va reklamangizni bepul ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

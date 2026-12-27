@@ -94,7 +94,7 @@ In electronics a lead is cheap: the product is clear and the price is visible at
 
 We studied about 3,000 of our own ad videos: transcribed them and compared hook rate, hold rate and cost per lead. Our rules for hooks and video length come from that work. For pictures the logic is similar: the product and the offer must read at first glance, and decoration comes after.
 
-For an example of working with an electronics store see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want us to look at your pictures and ads, [request a free audit](/en/request/).
+For an example of working with an electronics store see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want us to look at your pictures and ads, [request a free audit](/en/request/).
 
 ## Fotor vs Canva, Picsart and Pixlr: a neutral comparison
 

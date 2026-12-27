@@ -132,7 +132,7 @@ Shu tajribadan uchta qoida:
 | Mebel va interer | $4,39 |
 | Ko‘chmas mulk va qurilish | $2,02 |
 
-Elektronika sotuvchisi qanday o‘sganini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida ko‘ring. Partiya buyurtma qilishdan oldin taklifni ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
+Elektronika sotuvchisi qanday o‘sganini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida ko‘ring. Partiya buyurtma qilishdan oldin taklifni ko‘rib chiqishimizni xohlasangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
 
 ## Savol-javob
 

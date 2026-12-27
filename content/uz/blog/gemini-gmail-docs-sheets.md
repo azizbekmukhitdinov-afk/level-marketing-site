@@ -78,7 +78,7 @@ Yana bir tajriba: o‘zimizning CRM’imizda AI yordamchi sotuv qo‘ng‘iroqla
 | Jadval | formula, tushuntirish | natijani qo‘lda sinash |
 | Uchrashuv | qayd, vazifalar ro‘yxati | rozilik olish, xatolarni to‘g‘rilash |
 
-Agar mijoz oqimi bor-u javob sekin bo‘lsa, [bepul audit](/ariza/) orqali jarayoningizni birga ko‘rib chiqamiz. Xizmat sifati bo‘yicha misolimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Agar mijoz oqimi bor-u javob sekin bo‘lsa, [bepul audit](/ariza/) orqali jarayoningizni birga ko‘rib chiqamiz. Xizmat sifati bo‘yicha misolimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 ## 2-vazifa: Sheets’da formula va jadval (gemini google sheets)
 

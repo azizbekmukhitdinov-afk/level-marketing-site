@@ -90,7 +90,7 @@ Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
 
 Bundan jonli sotuv uchun amaliy qoida chiqadi. Efirda «rassrochka bor» deb aytib, yoniga bitta so‘rov havolasini qo‘yish arzon so‘rovni tez yig‘adi. Efirdan keyin so‘rovlarga 30 daqiqa ichida javob bering, aks holda qiziqish sovuydi. Efir yozuvidan qisqa kliplar kesishni ham kechiktirmang. Biz Reels’ni 48 soat ichida tayyorlaymiz; xuddi shu tezlikni efir kliplariga qo‘llab ko‘ring: klip efir kuni yoki ertasiga chiqsa, savdo sovumaydi.
 
-Elektronika do‘konida onlayn savdo misoli: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Efir va reklamani birga rejalashtirish uchun [bepul audit so‘rang](/ariza/).
+Elektronika do‘konida onlayn savdo misoli: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Efir va reklamani birga rejalashtirish uchun [bepul audit so‘rang](/ariza/).
 
 ## 40 daqiqalik efir rejasi (run-of-show)
 

@@ -115,7 +115,7 @@ Sotuvchi uchun bundan amaliy qoida:
 - Arzon ariza hali sotuv emas. Ikki qatorni hisoblang: ariza narxi va xaridgacha yetgan arizalar ulushi. Muddatli to‘lov ariza narxini tushirsa-yu, xaridorlar ulushi pasaysa, taklif faqat qarab yuradiganlarni jalb qiladi.
 - Kabinetlarimizda asbob do‘konida faqat Toshkent auditoriyasi arizasi $0,68 turdi, butun mamlakat bo‘yicha esa $0,45, shuning uchun hamma joyda muddatli to‘lov va’da qilishdan oldin shahar kesimini tekshiring.
 
-Reklama va arizalar bilan ishlash birga sozlanganda elektronika do‘koni qanday o‘sishini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) maqolasida o‘qing. Biz arizaga 30 daqiqa ichida javob beramiz va natijalar hisobotini har oy mijoz ofisida shaxsan taqdim etamiz. Do‘koningiz taklifi va reklamasi bo‘yicha bepul tahlil uchun [ariza qoldiring](/ariza/).
+Reklama va arizalar bilan ishlash birga sozlanganda elektronika do‘koni qanday o‘sishini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) maqolasida o‘qing. Biz arizaga 30 daqiqa ichida javob beramiz va natijalar hisobotini har oy mijoz ofisida shaxsan taqdim etamiz. Do‘koningiz taklifi va reklamasi bo‘yicha bepul tahlil uchun [ariza qoldiring](/ariza/).
 
 ## Yonida sun’iy intellekt qayerda yordam beradi
 
@@ -163,4 +163,4 @@ ZoodMall va ZoodPay — ikki xil narsa: savdo nomi va to‘lov usuli. Ikkalasida
 
 - [Marketpleys nima: O‘zbekistonda qanday ishlaydi va kimga mos](/blog/marketpleys-nima/)
 - [Marketpleys aksiyalari: qatnashish, marja hisobi va tayyorgarlik](/blog/marketpleys-aksiyalari/)
-- [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/)
+- [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/)

@@ -44,7 +44,7 @@ Nisha qanday bo‘lishidan qat’i nazar, uchta narsani boshidanoq hisobga olish
 
 - **Xaridorlar yozadi.** Ko‘p savollarni telefonda emas, Direct va Telegram’da berishadi. Demak, yozishmadagi javob tezligi va ohangi faqat sotuvchining ishi emas, balki biznesni ilgari surishning bir qismi.
 - **Ikki til.** Xaridorlaringiz o‘zbek va rus tillarida gaplashadi. Bitta tildagi profil, rolik va reklama auditoriyaning bir qismini kesib tashlaydi; qaysi tilga urg‘u berishni taxmin qilmasdan, test bilan tekshirgan ma’qul.
-- **Taklif sifatida muddatli to‘lov.** Qimmat mahsulotlar uchun oylik to‘lov ko‘pincha umumiy narxdan tushunarliroq. Muddatli to‘lovga sotadigan iComfort texnika do‘koni Instagram’ni narxlar va muddatli to‘lov haqidagi tushunarli kontent uchun qayta yig‘di; natija — [iComfort keysida: oyiga 100 tadan 700+ sotuvgacha](/blog/keys-icomfort/).
+- **Taklif sifatida muddatli to‘lov.** Qimmat mahsulotlar uchun oylik to‘lov ko‘pincha umumiy narxdan tushunarliroq. Muddatli to‘lovga sotadigan iComfort texnika do‘koni Instagram’ni narxlar va muddatli to‘lov haqidagi tushunarli kontent uchun qayta yig‘di; natija — [iComfort keysida: oyiga 2 mln+ qamrov](/blog/keys-icomfort/).
 
 Bularning hech biri o‘z-o‘zidan pul talab qilmaydi. Bu xaridor bilan qanday gaplashishingiz haqidagi qarorlar va ularni reklamaga birinchi pul tikilgunga qadar qabul qilish kerak.
 

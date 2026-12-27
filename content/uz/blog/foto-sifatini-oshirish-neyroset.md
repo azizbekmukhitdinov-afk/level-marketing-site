@@ -92,7 +92,7 @@ Bu reklama raqamlari, sotuv emas. Ulardan amaliy qoida: mahsulot ko‘rinishi qa
 
 Bundan o‘quvchi uchun yana bir qoida: rasm ustida ishlashdan oldin savol bering — bu kadr reklamada pulga arzirmi? Lead narxi yuqori sohada bitta zaif rasm butun reklama byudjetini sekinlashtiradi, shuning uchun eng kuchli 3–5 ta kadrni tanlab, faqat ularni puxta ishlang. Qolganini ishlab o‘tirmay, almashtiring.
 
-Ochiq keyslarimizdan ikkitasi rasmga aloqador sohalarda: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) (elektronika) va [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/) (zargarlik). Raqamlarni keys sahifasida o‘qing.
+Ochiq keyslarimizdan ikkitasi rasmga aloqador sohalarda: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) (elektronika) va [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/) (zargarlik). Raqamlarni keys sahifasida o‘qing.
 
 Rasmlaringiz reklamada qanday ishlayotganini ko‘rishni xohlasangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

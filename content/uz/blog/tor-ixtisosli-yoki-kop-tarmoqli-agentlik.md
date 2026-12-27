@@ -44,7 +44,7 @@ Ko‘p tarmoqli jamoaning afzalligi — usullarni ko‘chirish. Bir sohada odati
 E’lon qilingan keyslarimizdan misol — asosiy taklif sifatida muddatli to‘lov. U uchta turli sohada uchraydi:
 
 - **texnika va asboblar** — [TEH](/blog/keys-teh-elektr-asboblar/) do‘koni: boshlang‘ich to‘lovsiz muddatli to‘lov, tovar kartochkasida katta qilib narx emas, oylik to‘lov: «72 000 so‘m × 12 oy»;
-- **zargarlik do‘koni** — [Chorsu Gold Center](/blog/keys-chorsu-gold-center/): mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifini shakllantirdik va 3 oylik kampaniya davomida sotuv $600 000 ni tashkil qildi;
+- **zargarlik do‘koni** — [Chorsu Gold Center](/blog/keys-chorsu-gold-center/): mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifini shakllantirdik va 3 oylik kampaniyani shu taklif asosida qurdik;
 - **ko‘chmas mulk** — Global Avenue turar-joy majmuasi: mijoz bilan birga «3 yilga foizsiz muddatli to‘lov» taklifi.
 
 Ikkinchi misol — savollarga javob formati. [Express School](/blog/keys-express-school-avtomaktab/) avtomaktabi uchun asosiy savollarga video-javoblar suratga oldik: «haydovchilik guvohnomasini necha kunda olsa bo‘ladi», «Toshkentda guvohnoma qancha turadi». O‘quvchilar soni oyiga 40 tadan 300+ tagacha o‘sdi. Bu format avtomaktabga bog‘lanib qolmagan: mijozlar Direct’da bir xil savollarni beradigan har qanday biznes ularga roliklar bilan javob berishi mumkin.

@@ -79,7 +79,7 @@ Bu reklama raqamlari, sotuv emas. Ulardan sayt uchun amaliy qoidalar chiqadi:
 - Ta’limda bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtiradi: bu taklifni saytning birinchi ekraniga chiqaring.
 - Lid kelgach 30 daqiqa ichida javob berish kerak: saytdagi forma uchun javob beruvchi odam tayinlang.
 
-Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Ishlayotgan landing va reklama tuzilmasi uchun [bepul audit uchun ariza qoldiring](/ariza/).
+Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Ishlayotgan landing va reklama tuzilmasi uchun [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Shartli misol: landing 2 kunda
 

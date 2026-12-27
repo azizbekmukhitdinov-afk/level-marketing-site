@@ -94,7 +94,7 @@ Bu jadvaldan amaliy qoidalar:
 - **Muddatli to‘lov taklifi bilan** elektronikada lid narxi $0,16–0,47 oralig‘ida bo‘lgan. Rasmda narx yoki «rassrochka» yozuvini fonga emas, alohida elementga qo‘ying, aks holda fon almashtirilganda yozuv yo‘qoladi.
 - **Mebel va interyer qimmat nisha** ($4,39 — interyer dizayni eng qimmati). Bunday nishada har bir klik qimmat, shuning uchun noto‘g‘ri kesilgan yoki xira rasm uchun ketadigan reklama pulini oldindan hisoblab qo‘ying: rasmni 200 % da tekshirish bir necha daqiqa oladi, xira rasm esa butun kampaniyani sekinlashtiradi.
 
-Elektronika do‘koni misoli sifatida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasini ko‘ring. Katalog rasmlari va reklamangiz birga ishlayaptimi, [bepul auditga ariza qoldirib](/ariza/) zaif joylarni birga ko‘rib chiqamiz.
+Elektronika do‘koni misoli sifatida [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasini ko‘ring. Katalog rasmlari va reklamangiz birga ishlayaptimi, [bepul auditga ariza qoldirib](/ariza/) zaif joylarni birga ko‘rib chiqamiz.
 
 ## Misol: 120 ta tovar uchun vaqt hisobi (shartli misol)
 

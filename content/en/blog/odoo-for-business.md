@@ -95,7 +95,7 @@ Level Marketing is a Tashkent agency trusted by 30+ brands; in 3 years more than
 
 The practical conclusion. First: the lead cost differs about tenfold between niches, so when choosing an ERP you need a report that answers "which product actually earns profit" (margin by product). In Odoo it comes from sales and stock data; the ad account does not have it. Second: every app is extra learning and cost; if the three numbers advertising needs (order, payment, repeat purchase) land in one report, the first stage of an ERP is enough.
 
-ERP implementation is the work of developer partners; our part is advertising: we present the report in person in the client's office once a month and reply to a lead within 30 minutes. For how ads lifted an electronics store's sales, read the case [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To tie your ads to sales records, [leave a request for a free audit](/en/request/).
+ERP implementation is the work of developer partners; our part is advertising: we present the report in person in the client's office once a month and reply to a lead within 30 minutes. For how ads lifted an electronics store's sales, read the case [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To tie your ads to sales records, [leave a request for a free audit](/en/request/).
 
 ## When Odoo is too much
 

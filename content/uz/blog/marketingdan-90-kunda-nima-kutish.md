@@ -78,7 +78,7 @@ Uzoq sikl bo‘lgan bizneslarda 90 kun ichida asosiy natija — sifatli arizalar
 
 ## Bizning keyslardan: 3 oyda nima bo‘lishi mumkin
 
-Ba’zi loyihalarda uch oy ichida katta natija ko‘rinadi. Masalan, iTOPS 3 oyda 6 million organik ko‘rishga erishdi — [iTOPS keysi](/blog/keys-itops/), Chorsu Gold Center esa 3 oyda $600 000 sotuvga — [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/). Lekin har bir biznes har xil: bu raqamlar va’da emas, balki to‘g‘ri tizim nimaga qodirligini ko‘rsatadi.
+Ba’zi loyihalarda uch oy ichida katta natija ko‘rinadi. Masalan, iTOPS 3 oyda 6 million organik ko‘rishga erishdi — [iTOPS keysi](/blog/keys-itops/). Lekin har bir biznes har xil: bu raqamlar va’da emas, balki to‘g‘ri tizim nimaga qodirligini ko‘rsatadi.
 
 ## Natija nimaga bog‘liq: sizning tomoningiz
 

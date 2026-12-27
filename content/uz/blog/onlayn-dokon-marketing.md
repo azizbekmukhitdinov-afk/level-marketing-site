@@ -54,7 +54,7 @@ Rasm mahsulot qanday ko‘rinishini ko‘rsatadi, video esa qanday ishlashini. O
 
 Mahsulot videosidagi tipik xatolar — [mahsulot videosi](/blog/mahsulot-videosi/), mijozlar kontenti — [UGC kontent](/blog/ugc-kontent/).
 
-iComfort keysi kontentning ta’sirini yaxshi ko‘rsatadi: texnika do‘koni sahifasini ekspert videolar, mahsulot obzorlari va narx hamda muddatli to‘lov haqida aniq kontent bilan qayta qurdik, Reels va reklama orqali qamrovni oshirdik — oylik sotuv 100 tadan 700+ taga yetdi. Batafsil — [iComfort keysi](/blog/keys-icomfort/).
+iComfort keysi kontentning ta’sirini yaxshi ko‘rsatadi: texnika do‘koni sahifasini ekspert videolar, mahsulot obzorlari va narx hamda muddatli to‘lov haqida aniq kontent bilan qayta qurdik, Reels va reklama orqali qamrovni oyiga 2 mln+ ga yetkazdik. Batafsil — [iComfort keysi](/blog/keys-icomfort/).
 
 ## 3-qadam: target reklama
 

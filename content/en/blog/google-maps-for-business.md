@@ -63,7 +63,7 @@ The practical rule for anyone paying for ads: **every enquiry costs money, and a
 
 The second rule is speed: our standard is to reply to a lead within 30 minutes. The cheapest upgrade to a reply is adding the location link: "Address: [link], entrance from the courtyard".
 
-We have worked with 10+ restaurant, hotel and service businesses; for places like these the customer often opens the map first and writes second. A public case from an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+We have worked with 10+ restaurant, hotel and service businesses; for places like these the customer often opens the map first and writes second. A public case from an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 | Niche (lead-form ads, average across our ad accounts) | Cost per lead |
 |---|---|

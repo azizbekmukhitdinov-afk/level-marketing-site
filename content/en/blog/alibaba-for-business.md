@@ -96,7 +96,7 @@ What follows for you:
 - Order a trial batch first, test it with a small budget, then increase the order. A trial of 100 units with an ad test costs less than a wrong batch of 1,000.
 - Calculate the unit cost as above and set your lead cost target from the margin.
 
-Public cases show how this looks in a business: [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/) and [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To check an offer before the batch is ordered, request the [free audit](/en/request/); we reply to a lead within 30 minutes.
+Public cases show how this looks in a business: [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/) and [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To check an offer before the batch is ordered, request the [free audit](/en/request/); we reply to a lead within 30 minutes.
 
 ## Questions and answers
 

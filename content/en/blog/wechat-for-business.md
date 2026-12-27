@@ -79,7 +79,7 @@ For an importer the takeaway is this: finding goods in China is half the task; s
 
 A practical rule: before negotiating with a supplier, add advertising cost to the landed cost, meaning the cost per lead divided by the share of leads that reach a purchase. The second rule is reply speed. We recommend answering a lead within 30 minutes, because leads go cold. The same applies in the chat with a Chinese partner: a quick, clear reply builds trust.
 
-For how promotion of imported electronics can look, see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you want to plan sales for the goods you intend to import in advance, [request a free audit](/en/request/).
+For how promotion of imported electronics can look, see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you want to plan sales for the goods you intend to import in advance, [request a free audit](/en/request/).
 
 ## Message templates (plain English)
 

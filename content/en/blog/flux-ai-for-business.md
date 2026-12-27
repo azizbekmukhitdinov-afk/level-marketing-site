@@ -92,7 +92,7 @@ So we treat Flux and similar models by these rules:
 | Furniture and interior | 20+ | $4.39 |
 | Education | 25+ | $1.59 |
 
-These are ad numbers, not sales. For our work in electronics see: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+These are ad numbers, not sales. For our work in electronics see: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 We can look at how to test your ad visuals together: [request a free audit](/en/request/).
 

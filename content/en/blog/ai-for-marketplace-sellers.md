@@ -81,7 +81,7 @@ In electronics and tools stores, the average cost per lead across our ad account
 
 We also have our own AI experience: we transcribed about 3,000 of our ad videos and compared hook, hold rate and lead cost. For a marketplace the rule that follows: the listing video and its first frame show the benefit at once, AI prepares text variants and the numbers choose. In addition, our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. For a seller the same applies: the speed of answering questions depends on habit, not on a system.
 
-An example of working with an online store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). Want to review your listings and ads together? Request a [free audit](/en/request/).
+An example of working with an online store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). Want to review your listings and ads together? Request a [free audit](/en/request/).
 
 ## What not to give AI
 

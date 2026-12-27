@@ -99,7 +99,7 @@ These are ad numbers, not sales. One conclusion follows: a Tashkent-only audienc
 
 A practical tip: before launching a new landing page, open it on your own phone over mobile internet and run the mobile test in PSI 2–3 times. If the page is not visible within 2–3 seconds, hold the ads. Check the form as well: a large share of lost leads is lost after the visitor has already arrived. Replying to a lead within 30 minutes is the same logic continued: a fast page and a fast answer work together.
 
-Our public case for an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If your landing page speed or your ad results are unclear, [leave a request for a free audit](/en/request/).
+Our public case for an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If your landing page speed or your ad results are unclear, [leave a request for a free audit](/en/request/).
 
 ## Example: a landing page before and after (illustrative)
 

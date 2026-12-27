@@ -95,7 +95,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab farq qiladi:
 | Elektronika va asboblar | 0,39 dollar |
 | Mebel va interyer | 4,39 dollar |
 
-Amaliy qoida: ariza kelgach 30 daqiqa ichida javob bering, to‘lov havolasini esa suhbat tugaganda yuboring, oldindan emas. Elektronika do‘konlarida bo‘lib to‘lash taklifi lid narxini 0,16–0,47 dollargacha tushirganini ko‘rganmiz: demak, to‘lash shartlari mijoz qarorining bir qismi. Onlayn do‘kon uchun nima ish bergani haqida [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida o‘qing.
+Amaliy qoida: ariza kelgach 30 daqiqa ichida javob bering, to‘lov havolasini esa suhbat tugaganda yuboring, oldindan emas. Elektronika do‘konlarida bo‘lib to‘lash taklifi lid narxini 0,16–0,47 dollargacha tushirganini ko‘rganmiz: demak, to‘lash shartlari mijoz qarorining bir qismi. Onlayn do‘kon uchun nima ish bergani haqida [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida o‘qing.
 
 Sotuv oldidan bosqichlar bor: aniq maqsad, reklama, ariza, javob, to‘lov. Biz jarayonni 6 qadamga ajratamiz: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. To‘lov usulini tanlashdan oldin voronkangiz qayerda yo‘qotayotganini bilish foydaliroq. Bepul audit uchun [ariza qoldiring](/ariza/): reklama va ariza oqimini ko‘rib chiqamiz.
 

@@ -80,7 +80,7 @@ Across our ad accounts, on average (these are ad numbers, not sales): lead-form 
 
 Three rules follow for a seller. First, before sending ads to a marketplace listing, check that instalments are visible on it: with instalments our lead cost was lower. Second, if you deliver to the regions, run ads country-wide, where leads are cheaper. Third, judge ads by the profit per unit, not by lead cost.
 
-For an electronics example, read [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To go through your own sales, [leave a request](/en/request/) for a free audit: we answer a request within 30 minutes.
+For an electronics example, read [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To go through your own sales, [leave a request](/en/request/) for a free audit: we answer a request within 30 minutes.
 
 ## Worked example: what is left from a 1,200,000 soum item
 

@@ -88,7 +88,7 @@ Amaliyotdagi xulosalar:
 
 - **Ariza esdan chiqmasligi kerak.** O‘z CRM’imizda AI yordamchi javobsiz qolgan lidlarni eslatadi; do‘kon sahifasidan kelgan har bir ariza ham shunday nazoratga muhtoj, aks holda reklama puli bekorga ketadi.
 
-Zargarlik bo‘yicha ochiq tajriba: [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Do‘koningiz sahifasi va reklamasini bepul tahlil qilishni xohlasangiz, [bepul audit arizasini qoldiring](/ariza/).
+Zargarlik bo‘yicha ochiq tajriba: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Do‘koningiz sahifasi va reklamasini bepul tahlil qilishni xohlasangiz, [bepul audit arizasini qoldiring](/ariza/).
 
 ## Mavsumga qarab sahifani yangilash
 

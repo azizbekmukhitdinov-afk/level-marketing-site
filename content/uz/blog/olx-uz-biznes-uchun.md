@@ -118,7 +118,7 @@ Ikkinchi qoida: bepul birinchi qadam (sinov darsi, bepul o‘lchov) so‘rovni b
 
 Uchinchi qoida: elektronika kabi nishalarda to‘lovni bo‘lib to‘lash imkoniyati lid narxini $0.16–0.47 gacha tushirgan. E’londa «bo‘lib to‘lash» borligini yozing.
 
-Elektronika do‘konining reklama natijasini ochiq keysda ko‘rishingiz mumkin: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). OLX’dagi e’lonlaringiz va umumiy marketingingizni bepul audit qilishni xohlasangiz, [/ariza/](/ariza/) orqali so‘rov qoldiring.
+Elektronika do‘konining reklama natijasini ochiq keysda ko‘rishingiz mumkin: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). OLX’dagi e’lonlaringiz va umumiy marketingingizni bepul audit qilishni xohlasangiz, [/ariza/](/ariza/) orqali so‘rov qoldiring.
 
 ## OLX uz tayyor biznes va gazel biznes e’lonlari
 

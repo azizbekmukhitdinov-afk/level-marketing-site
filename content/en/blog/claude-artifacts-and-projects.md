@@ -99,7 +99,7 @@ Illustrative example: a manager pastes a customer's Telegram message and gets a 
 
 Level Marketing is a marketing agency in Tashkent, 3 years in business, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. AI is part of our daily work: in our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call, and we transcribed about 3,000 of our own ad videos and compared hook and hold rates with lead cost.
 
-The practical rule from this: a tool pays off only when it shortens the customer's path. An installment calculator is such a path. Across our ad accounts, electronics and tool stores that offer installments see lead cost fall to $0.16–0.47, against an overall average of about $0.39. When the page answers "how much will I pay a month?" straight away, leaving a request is easier. You can see this logic in a store example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+The practical rule from this: a tool pays off only when it shortens the customer's path. An installment calculator is such a path. Across our ad accounts, electronics and tool stores that offer installments see lead cost fall to $0.16–0.47, against an overall average of about $0.39. When the page answers "how much will I pay a month?" straight away, leaving a request is easier. You can see this logic in a store example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 | Question | Rule |
 |---|---|

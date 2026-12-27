@@ -60,7 +60,7 @@ What follows for a store owner:
 - Reply to a lead within 30 minutes: that is our standard, because in a store an enquiry also goes cold.
 - An ad landing page depends on site speed: a slow WooCommerce store loses leads.
 
-Our public case of an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). If you would like us to look at your store and ads for free, [leave a request](/en/request/).
+Our public case of an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). If you would like us to look at your store and ads for free, [leave a request](/en/request/).
 
 ## Launch checklist
 

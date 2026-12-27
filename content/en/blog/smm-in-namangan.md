@@ -95,7 +95,7 @@ Practical conclusions:
 - For a shop an instalment offer lowers lead cost: for electronics shops to the $0.16–0.47 range.
 - We derived our rules on video length and hooks by analysing about 3,000 of our own ad videos: we compared hook, hold rate and lead cost side by side.
 
-A close example in education: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). For shops: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For a free audit, [leave a request](/en/request/) and we will look at your account and suggest the first 14 days.
+A close example in education: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). For shops: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). For a free audit, [leave a request](/en/request/) and we will look at your account and suggest the first 14 days.
 
 ## A 14-day start for a Namangan business
 

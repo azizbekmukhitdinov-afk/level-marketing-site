@@ -92,7 +92,7 @@ Second, planning. Splitting the holiday budget by the calendar and preparing cre
 
 Third, hooks. We transcribed and compared about 3 000 of our own ad videos on hook and hold rate; that is why we insist that a flower ad shows a concrete offer (time and price) in the first seconds.
 
-A business from the gift category is in the case [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). Want us to go through your ads? [Request a free audit](/en/request/).
+A business from the gift category is in the case [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). Want us to go through your ads? [Request a free audit](/en/request/).
 
 ## Peak budget: an illustrative example
 

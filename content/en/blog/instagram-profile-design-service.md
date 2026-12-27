@@ -46,7 +46,7 @@ The main criterion is simple. Someone arrives from an ad or a friend's link and 
 | Pinned post | A holiday greeting | The main offer and a customer review |
 | Feed | Every image in its own style | Templates that show at a glance which post is a product, an offer or a review |
 
-If the visitor answers "I don't know" to any of the three questions, the design is not finished, however good it looks. You can see how a profile and advertising work together in our [case study of the iComfort electronics shop](/en/blog/case-icomfort/): after the profile was rebuilt and Reels and paid ads were launched, sales grew from 100 to 700+ a month. Feed templates are easiest to build by post type; they are covered in our article on [post templates](/en/blog/social-media-post-templates/).
+If the visitor answers "I don't know" to any of the three questions, the design is not finished, however good it looks. You can see how a profile and advertising work together in our [case study of the iComfort electronics shop](/en/blog/case-icomfort/): after the profile was rebuilt and Reels and paid ads were launched, reach grew to 2 million+ a month. Feed templates are easiest to build by post type; they are covered in our article on [post templates](/en/blog/social-media-post-templates/).
 
 ## What the business needs to provide before work starts
 

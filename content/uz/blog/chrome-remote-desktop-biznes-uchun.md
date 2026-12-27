@@ -80,7 +80,7 @@ Bizning amaliyotimizdan olingan faktlar tadbirkor uchun shunday xulosa beradi:
 | Qayerdan | shaxsiy qurilmadan, jamoat kompyuteridan emas |
 | Qachon | kerak bo‘lganda; ishdan keyin seans yopiladi |
 
-Reklama va sotuvni nazorat qilishda yordam kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/). Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Reklama va sotuvni nazorat qilishda yordam kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/). Elektronika do‘koni bo‘yicha ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 ## Chrome Remote Desktop: uchta holat
 

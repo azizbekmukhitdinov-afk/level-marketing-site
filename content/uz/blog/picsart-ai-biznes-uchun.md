@@ -92,7 +92,7 @@ Picsart kabi vositalar haqida tavsiyamiz oddiy: vosita tezlikni beradi, natijani
 
 Ikkinchi tavsiya — o‘lchash. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini ssenariyga yozib chiqib, hook rate, hold rate va lid narxini solishtirganmiz. Tavsiyamiz: ijodiy fayl chiroyli bo‘lishi kerak, lekin birinchi soniyalardagi gap va taklif ko‘proq hal qiladi. Shuning uchun AI bilan banner yasaganingizda bitta variantga ishonmang: 2–3 xil taklifni sinab, qaysi biri lid olib kelganini ko‘ring.
 
-Uchinchi tavsiya — natijani reklama raqamlari bilan o‘lchang. Masalan, elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan $0,39 (bu reklama raqami, savdo emas). Bunday nishada mahsulot fotosining sifati va aniq narx taklifi muhim: ish uslubini [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin.
+Uchinchi tavsiya — natijani reklama raqamlari bilan o‘lchang. Masalan, elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi taxminan $0,39 (bu reklama raqami, savdo emas). Bunday nishada mahsulot fotosining sifati va aniq narx taklifi muhim: ish uslubini [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasida ko‘rishingiz mumkin.
 
 Do‘koningiz kreativlari va reklamasini bepul auditdan o‘tkazmoqchi bo‘lsangiz, [ariza qoldiring](/ariza/): nima ishlayotganini va nimani almashtirish kerakligini ko‘rsatamiz.
 

@@ -129,7 +129,7 @@ Three Reels a week is enough; before holidays you can raise it to 4–5.
 
 We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed. Among our projects, clothing, kids' goods and jewellery stores number more than five. We do not quote a separate lead-cost figure for this niche: there is no reliable average, so this block covers experience only.
 
-We also have a public case: [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). From it we take the approach, not the figures: content, ads and reply speed work as one system.
+We also have a public case: [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). From it we take the approach, not the figures: content, ads and reply speed work as one system.
 
 Our video rules come from transcribing about 3,000 of our own ad videos and comparing hooks, hold rate and lead cost. For jewellery Reels they look like this:
 

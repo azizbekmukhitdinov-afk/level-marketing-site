@@ -20,10 +20,10 @@ Barcha raqamlar saytimizdagi keys sahifalaridan olingan.
 
 | Loyiha | Soha | Markazda nima turdi | E’lon qilingan natija |
 |---|---|---|---|
-| [Chorsu Gold Center](/blog/keys-chorsu-gold-center/) | Zargarlik do‘koni | 5 yilga foizsiz muddatli to‘lov va aydentika | 3 oyda $600 000 sotuv |
+| [Chorsu Gold Center](/blog/keys-chorsu-gold-center/) | Zargarlik do‘koni | 5 yilga foizsiz muddatli to‘lov va aydentika | Taklif narx to‘sig‘ini olib tashladi |
 | [Global Avenue](/blog/keys-global-avenue/) | Turar joy majmuasi | Marokash uslubidagi brending va 3 yilga foizsiz muddatli to‘lov | 6 oyda 100 ta kvartira |
 | [TEH](/blog/keys-teh-elektr-asboblar/) | Elektr asboblari | Boshlang‘ich to‘lovsiz muddatli to‘lov, kartochkada narx o‘rniga oylik to‘lov, 217 ta Reels | 15 oyda $0,51 dan 18 661 ta murojaat |
-| [iComfort](/blog/keys-icomfort/) | Texnika do‘koni | Noldan tuzilgan strategiya va ishonch uyg‘otadigan profil | Oyiga 100 tadan 700+ ta sotuvga |
+| [iComfort](/blog/keys-icomfort/) | Texnika do‘koni | Noldan tuzilgan strategiya va ishonch uyg‘otadigan profil | Oyiga 2 mln+ qamrov |
 | [Express School](/blog/keys-express-school-avtomaktab/) | Avtomaktab | Bitiruvchilar bilan Reels va asosiy savollarga javoblar | Oyiga 40 tadan 300+ o‘quvchiga |
 | [iTOPS](/blog/keys-itops/) | Apple gadjetlari, ulgurji savdo | Yuzi bor jonli videolar | 3 oyda 6 mln va 4 mln organik ko‘rish |
 | [AutoRobot](/blog/keys-autorobot/) | Premium detailing | Kontent-matritsa va «oldin / keyin» videolar | 8 oyda targetsiz noldan 11 000 obunachi |
@@ -60,7 +60,7 @@ Ikki cheklov:
 
 ## 2-richag. Isbot: qaror reklamada emas, profilda qabul qilinadi
 
-iComfort do‘konida A nuqtada oyiga 100 ta sotuv bor edi, strategiya yo‘q edi, ijtimoiy tarmoqdagi sahifa esa ishonch uyg‘otmasdi. Avval strategiya tuzildi va sahifa qayta qurildi: ekspert videolar, mahsulot obzorlari, narx va muddatli to‘lov haqida aniq kontent. Qamrov shundan keyin Reels va target orqali oshirildi. B nuqtada — oyiga $3 000 byudjet bilan 700+ ta sotuv. Keys xulosasi: reklama odamni profilga olib keladi, qaror esa profilda qabul qilinadi.
+iComfort do‘konida A nuqtada strategiya yo‘q edi, ijtimoiy tarmoqdagi sahifa esa ishonch uyg‘otmasdi. Avval strategiya tuzildi va sahifa qayta qurildi: ekspert videolar, mahsulot obzorlari, narx va muddatli to‘lov haqida aniq kontent. Qamrov shundan keyin Reels va target orqali oshirildi. B nuqtada — oyiga $3 000 byudjet bilan 2 mln+ qamrov. Keys xulosasi: reklama odamni profilga olib keladi, qaror esa profilda qabul qilinadi.
 
 Isbot har xil ko‘rinadi, lekin har bir keysda u aniq:
 
@@ -100,7 +100,7 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, j
 Bu tartibdan amalda nima kelib chiqadi:
 
 - **Taklif ikkinchi qadamda — suratga olish va ishga tushirishdan oldin paydo bo‘ladi.** Chorsu Gold Center va Global Avenue loyihalarida noyob taklif mijoz bilan birgalikda ishlab chiqilgan. Reklamada faqat biznes bajara oladigan narsani va’da qilish mumkin.
-- **A nuqta solishtirish uchun kerak.** «Oyiga 100 tadan 700+ ta sotuvga» va «40 tadan 300+ o‘quvchiga» deb ayta olishimizning sababi — boshlang‘ich raqam boshida yozib qo‘yilgan.
+- **A nuqta solishtirish uchun kerak.** «40 tadan 300+ o‘quvchiga» deb ayta olishimizning sababi — boshlang‘ich raqam boshida yozib qo‘yilgan.
 - **Sotuvni mijoz bilan birga hisoblaymiz.** TEH loyihasida 2025-yil fevralda 1 063 ta arizadan 97 tasi xaridga aylandi. Bu hisobsiz arzon ariza shunchaki chiroyli raqam bo‘lib qolardi.
 - **Mijoz biz bilan qolishi biz uchun muhim.** Mutaxassislarimiz bonusi mijoz hamkorlikni davom ettirishiga bog‘liq. Biz uchun chiroyli hisobot emas, mijozning sotuvlari muhim.
 

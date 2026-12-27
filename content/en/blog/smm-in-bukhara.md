@@ -74,7 +74,7 @@ What from our general experience helps a business owner in Bukhara:
 | Report | monthly, in person at the client's office |
 | Specialists' bonus | depends on the client renewing |
 
-For a visual niche close to crafts and jewellery, see the [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/) case. If you want a free audit of your Bukhara business, [leave a request](/en/request/) and we will review your profile and tell you where to start.
+For a visual niche close to crafts and jewellery, see the [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/) case. If you want a free audit of your Bukhara business, [leave a request](/en/request/) and we will review your profile and tell you where to start.
 
 ## How to choose an SMM specialist in Bukhara
 

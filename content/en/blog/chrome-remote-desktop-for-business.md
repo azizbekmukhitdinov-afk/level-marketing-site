@@ -80,7 +80,7 @@ What our facts mean for an owner:
 | From where | a personal device, not a shared computer |
 | When | when needed; the session is closed after work |
 
-If you need help with ads and sales, [leave a request for a free audit](/en/request/). Our public electronics-store story: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+If you need help with ads and sales, [leave a request for a free audit](/en/request/). Our public electronics-store story: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 ## The arithmetic: how much time remote access saves (illustrative example)
 

@@ -66,7 +66,7 @@ Importyor uchun xulosa shu: tovarni Xitoydan topish — vazifaning yarmi, ikkinc
 
 Amaliy qoida: yetkazib beruvchi bilan kelishishdan oldin tannarxga reklama xarajatini ham qo‘shing — lid narxi × (lid → sotuv konversiyasining teskarisi). Ikkinchi qoida: mijozga javob berish tezligi. Biz lidga 30 daqiqa ichida javob berishni tavsiya qilamiz, chunki lid sovib qoladi; xuddi shu qoida xitoylik hamkor bilan yozishmada ham ishlaydi — tezkor, aniq javob ishonchni oshiradi.
 
-Import qilingan elektronika yoki uy-ro‘zg‘or mahsulotini sotish kampaniyasi qanday ko‘rinishi uchun [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) sahifasini ko‘ring. Tovaringizni olib kelishdan oldin sotuv rejasini birga hisoblab chiqmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Import qilingan elektronika yoki uy-ro‘zg‘or mahsulotini sotish kampaniyasi qanday ko‘rinishi uchun [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) sahifasini ko‘ring. Tovaringizni olib kelishdan oldin sotuv rejasini birga hisoblab chiqmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Shartli misol: namunadan partiyagacha hisob
 

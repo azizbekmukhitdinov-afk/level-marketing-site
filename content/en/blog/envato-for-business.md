@@ -123,7 +123,7 @@ Average lead cost across our ad accounts (Meta lead-form ads) varies by niche:
 | Education | $1.59 |
 | Furniture and interiors | $4.39 |
 
-These are ad numbers, not sales. An electronics-store example: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). We can review your videos and ads in a free audit: [request an audit](/en/request/).
+These are ad numbers, not sales. An electronics-store example: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). We can review your videos and ads in a free audit: [request an audit](/en/request/).
 
 ## Common Envato mistakes
 

@@ -74,7 +74,7 @@ Across our ad accounts the average cost of a lead-form lead in electronics and t
 | Delivery today | answers the long wait |
 | Real photos and video | trust |
 
-Our work follows 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B; under price pressure the order is the same: fix your starting point first, then test the offer. Reply to a lead within 30 minutes: speed is your main advantage, do not lose it after the ad. An ad example for an electronics shop: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To go through your ads on price and product together, [leave a request for a free audit](/en/request/).
+Our work follows 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B; under price pressure the order is the same: fix your starting point first, then test the offer. Reply to a lead within 30 minutes: speed is your main advantage, do not lose it after the ad. An ad example for an electronics shop: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To go through your ads on price and product together, [leave a request for a free audit](/en/request/).
 
 ## A 30-day plan for a shop owner
 

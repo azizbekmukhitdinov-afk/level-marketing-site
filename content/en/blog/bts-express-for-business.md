@@ -72,7 +72,7 @@ The numbers (Meta lead-form ads, averages across our accounts): for tools stores
 
 A practical rule: set up delivery before advertising to the regions. Otherwise a cheap lead will not turn into money: the customer asks for price and time and gets no answer. Reply to leads within 30 minutes.
 
-Again, these are advertising metrics, not sales. An example of regional advertising: [Advertising in Fergana: a 14-day language test, budget, maps](/en/blog/advertising-in-fergana/). A public case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Again, these are advertising metrics, not sales. An example of regional advertising: [Advertising in Fergana: a 14-day language test, budget, maps](/en/blog/advertising-in-fergana/). A public case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Free audit: [leave a request](/en/request/) and we will go through your advertising and delivery process together.
 

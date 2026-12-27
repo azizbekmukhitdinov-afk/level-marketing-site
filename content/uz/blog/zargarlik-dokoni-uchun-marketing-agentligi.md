@@ -41,7 +41,7 @@ Muddatli to‘lov haqida alohida. Bu nishada kuchli vosita, lekin uning reklamas
 
 ## Chorsu Gold Center keysi: chegirma o‘rniga taklif va uslub
 
-Bu ishlar birgalikda qanday ishlashini e’lon qilingan keysimizda ko‘rish mumkin. Toshkentdagi Chorsu Gold Center zargarlik do‘koni uchun biz aydentika ishlab chiqdik va mijoz bilan birga unikal taklifni ifodaladik — 5 yilga foizsiz muddatli to‘lov. Barcha kreativlarni firma uslubida qildik, kampaniya 3 oy davom etdi. Shu 3 oyda do‘kon $600 000 lik sotuv qildi — tafsilotlar [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/).
+Bu ishlar birgalikda qanday ishlashini e’lon qilingan keysimizda ko‘rish mumkin. Toshkentdagi Chorsu Gold Center zargarlik do‘koni uchun biz aydentika ishlab chiqdik va mijoz bilan birga unikal taklifni ifodaladik — 5 yilga foizsiz muddatli to‘lov. Barcha kreativlarni firma uslubida qildik, kampaniya 3 oy davom etdi. Tafsilotlar — [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/).
 
 Aynan nima ishlagani muhim. Chegirma ham, «hafta aksiyasi» ham emas, balki xaridorning asosiy qo‘rquvini — katta summani birdaniga berishni — olib tashlaydigan taklif. Va bu taklifni har bir kreativda taniladigan qiladigan uslub.
 

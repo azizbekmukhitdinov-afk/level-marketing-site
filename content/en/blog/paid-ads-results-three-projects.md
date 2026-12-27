@@ -18,20 +18,20 @@ All three are businesses selling to private customers in Tashkent. But their sta
 | Project | Point A | Budget | Ad result | Outcome for the business |
 |---|---|---|---|---|
 | TEH, power tools | Wholesale only, no online sales | $9,473 over 15 months | 18,661 enquiries at $0.51 | Online sales from zero |
-| iComfort, Apple equipment | No strategy, a page that did not inspire trust | $3,000 a month | Reach of 2M+ a month | From 100 to 700+ sales a month |
+| iComfort, Apple equipment | No strategy, a page that did not inspire trust | $3,000 a month | Reach of 2M+ a month | A profile people trust |
 | Express School, driving school | Starting ad budget of $2,000 | The case gives the starting figure | Reach of 5M+ | From 40 to 300+ students a month, 4 branches |
 
 A few details that do not fit in the table.
 
 **TEH.** A power tool and construction equipment shop with two outlets in Tashkent, it had sold only wholesale before working with us. Of the 18,661 enquiries, 13,734 came through the form and 4,927 via Direct. Over the same period the ads delivered 17.7 million impressions, and 217 Reels collected 13.7 million views. In February 2025, of 1,063 leads, 97 became purchases with an average order of about 1 million soums, and the month's advertising paid for itself ten times over. The full story is in the [TEH case study](/en/blog/case-teh-power-tools/).
 
-**iComfort.** A shop selling Apple and other equipment on instalment plans. Here the ads were only part of the work: we built the strategy from scratch, rebuilt the Instagram page (expert videos, reviews, clear content about prices and instalments), and reached 2M+ people a month through Reels and paid ads together. As a result, sales grew from 100 to 700+ a month. Details are in the [iComfort case study](/en/blog/case-icomfort/).
+**iComfort.** A shop selling Apple and other equipment on instalment plans. Here the ads were only part of the work: we built the strategy from scratch, rebuilt the Instagram page (expert videos, reviews, clear content about prices and instalments), and reached 2M+ people a month through Reels and paid ads together. Details are in the [iComfort case study](/en/blog/case-icomfort/).
 
 **Express School.** A driving school in Tashkent. Growth from 40 to 300+ students a month and four branches in busy parts of the city; how it got there is described in the [driving school case study](/en/blog/case-express-school-driving-school/).
 
 ## What did the work in each project besides the ads
 
-When you see "from 100 to 700+", the natural question is: which settings? But in all three projects the decisive part was what happened before and after the ad itself.
+When you see "18,661 enquiries at $0.51", the natural question is: which settings? But in all three projects the decisive part was what happened before and after the ad itself.
 
 | Project | Offer | Profile and content | Role of the paid ads |
 |---|---|---|---|

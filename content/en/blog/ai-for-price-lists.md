@@ -103,7 +103,7 @@ Across our ad accounts, in electronics and tools stores one lead-form lead costs
 
 A price-list rule follows: customers often care less about the total than about the monthly payment. If you offer instalments, show them in the price list: "from … soums a month", and put the terms (period, first payment) under the price.
 
-Our experience in electronics: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Our experience in electronics: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 The second rule is about speed: we reply to a lead within 30 minutes. Do not leave a customer who received your price list in silence for days. Third: we present the monthly report to clients in person at their office; review your price list monthly too and update stale prices.
 

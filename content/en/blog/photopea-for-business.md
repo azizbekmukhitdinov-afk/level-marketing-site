@@ -73,7 +73,7 @@ For electronics and tool stores, the average cost of a lead-form lead across our
 | Is the old ad still running? | When the price changes, update the banner and switch the old one off |
 | Who checks? | One owner; a second person looks at the new banner before launch |
 
-We studied about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; the takeaway is that a clear offer must stand in the first seconds. The same logic holds for a static banner: price and benefit read at first glance. A public electronics case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+We studied about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; the takeaway is that a clear offer must stand in the first seconds. The same logic holds for a static banner: price and benefit read at first glance. A public electronics case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Want to know why your banners do not bring leads? [Request a free audit](/en/request/); we reply to a lead within 30 minutes.
 

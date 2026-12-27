@@ -79,7 +79,7 @@ Biz taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook va ushl
 
 Ish jarayonimiz 6 bosqichdan iborat: brief va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Nom va shiorni auditoriya va taklif aniq bo‘lgandan keyin tanlang, aksincha emas.
 
-Ochiq keyslardan elektronika bo‘yicha: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
+Ochiq keyslardan elektronika bo‘yicha: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/).
 
 Nom va shiorni reklama bilan birga tekshirmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

@@ -58,7 +58,7 @@ Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi (bu reklama raqamla
 
 Bu jadvaldan uchta qoida chiqadi. Birinchi: arzon lid arzon sotuv degani emas, kanalni faqat lid narxi bilan baholamang — bitim narxigacha hisoblang. Ikkinchi: Toshkent auditoriyasi ko‘p sohada butun mamlakatdagidan qimmat (masalan, kurslar $1,58 ga qarshi $0,55), shuning uchun geografiya bo‘yicha alohida hisob yuriting. Uchinchi: hisobotning sifati CRMdagi «manba» maydoni to‘ldirilishiga bog‘liq — mijoz qayerdan kelganini menejer yozmasa, eng qimmat tizim ham yordam bermaydi. Meta lid-formalari uchun buni [Lid formani CRM’ga ulash: 4 usul va tekshiruv ro‘yxati](/blog/lid-formani-crmga-ulash/) maqolasi bilan sozlang.
 
-Reklamadan sotuvgacha yo‘lning amaliy namunalari — [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). O‘z hisobotlaringizni birga qurish uchun [bepul audit uchun ariza](/ariza/) qoldiring.
+Reklamadan sotuvgacha yo‘lning amaliy namunalari — [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). O‘z hisobotlaringizni birga qurish uchun [bepul audit uchun ariza](/ariza/) qoldiring.
 
 ## Namuna: uchdan-uchgacha hisob qanday ko‘rinadi (shartli misol)
 

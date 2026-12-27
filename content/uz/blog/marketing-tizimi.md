@@ -81,7 +81,7 @@ Tizim — bu muntazamlik. Oddiy ritm:
 
 Level Marketing'da har bir loyiha bir xil tizim bo‘yicha ishlaydi: **brif va A nuqta → strategiya → kontent → ishga tushirish → optimallashtirish → hisobot va B nuqta**. Keyin sikl qaytadan boshlanadi, lekin endi yangi ma’lumot bilan.
 
-Tizim natijasi ko‘pincha vaqt o‘tishi bilan ko‘rinadi. Masalan, iComfort oylik sotuvlarini 100 tadan 700+ taga oshirdi — [iComfort keysi](/blog/keys-icomfort/), Express School avtomaktabi esa 40 tadan 300+ o‘quvchiga — [Express School keysi](/blog/keys-express-school-avtomaktab/). Bunday natijalar bitta «omadli» reklamadan emas, har oy takrorlanadigan jarayondan keladi.
+Tizim natijasi ko‘pincha vaqt o‘tishi bilan ko‘rinadi. Masalan, iComfort qamrovini oyiga 2 mln+ ga yetkazdi — [iComfort keysi](/blog/keys-icomfort/), Express School avtomaktabi esa 40 tadan 300+ o‘quvchiga — [Express School keysi](/blog/keys-express-school-avtomaktab/). Bunday natijalar bitta «omadli» reklamadan emas, har oy takrorlanadigan jarayondan keladi.
 
 ## Tizimga qanday o‘tish: 5 qadam
 

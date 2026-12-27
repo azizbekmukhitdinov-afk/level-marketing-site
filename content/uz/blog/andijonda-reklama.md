@@ -74,7 +74,7 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25 dan or
 
 Bundan amaliy qoida: viloyat har doim «arzonroq» emas. Ta’limda viloyatda lid qimmatroq, B2B’da arzonroq; klinikalarda farq deyarli yo‘q. Mebel uchun biz umumiy hisobda Toshkentda taxminan 2 USD, viloyatlarda 0,4 USD atrofida lid ko‘rganmiz — shuning uchun Andijondagi mebelchi «Toshkent narxi»ni emas, o‘z sinovini kutishi kerak. Umuman olganda Toshkent bilan cheklangan auditoriya ko‘p yo‘nalishda butun mamlakatdan qimmat.
 
-Elektronika do‘koni uchun muddatli to‘lov taklifi lid narxini 0,16–0,47 USD gacha tushirgan; bu haqda to‘liq: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Bepul auditni [ariza sahifasida](/ariza/) qoldirishingiz mumkin: kabinetingiz va rejangizni ko‘rib chiqamiz.
+Elektronika do‘koni uchun muddatli to‘lov taklifi lid narxini 0,16–0,47 USD gacha tushirgan; bu haqda to‘liq: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Bepul auditni [ariza sahifasida](/ariza/) qoldirishingiz mumkin: kabinetingiz va rejangizni ko‘rib chiqamiz.
 
 ## Lid kelganda: birinchi 30 daqiqa
 

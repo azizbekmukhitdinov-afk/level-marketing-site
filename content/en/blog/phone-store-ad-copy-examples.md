@@ -127,7 +127,7 @@ We have done more than 5 projects with electronics and tools stores. On average 
 |---|---|---|---|
 | Electronics and tools stores | 5+ | $0.39 | $0.16–0.47 |
 
-These are ad numbers, not sales. What follows: an installment offer lowers lead cost, but because margins on phones are thin, measure lead quality by what reaches a sale, not by price alone. A practical rule: reply within 30 minutes and state the total payment amount on the first call. Related experience: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/) and, for organic video, [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
+These are ad numbers, not sales. What follows: an installment offer lowers lead cost, but because margins on phones are thin, measure lead quality by what reaches a sale, not by price alone. A practical rule: reply within 30 minutes and state the total payment amount on the first call. Related experience: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/) and, for organic video, [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/).
 
 We studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost; the hooks for text and video come from there. To get your store's ads checked for free, [leave a request](/en/request/).
 

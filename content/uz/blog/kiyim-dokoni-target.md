@@ -90,7 +90,7 @@ Ikkinchi qoida video uzunligi va hook haqida: 3 000 ga yaqin o‘z reklama video
 
 Jamoamiz o‘z CRM’imizda AI yordamchisi bilan qo‘ng‘irog‘i bo‘lmagan lidlarni eslatib turadi. Mijozga har oy hisobotni ofisida shaxsan taqdim etamiz.
 
-Savdo nishasidagi ochiq keyslar: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va [Chorsu Gold Center keysi: 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Do‘koningiz reklamasini bepul audit qilishimiz mumkin: [ariza qoldiring](/ariza/).
+Savdo nishasidagi ochiq keyslar: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/). Do‘koningiz reklamasini bepul audit qilishimiz mumkin: [ariza qoldiring](/ariza/).
 
 ## Retargeting: o‘lchamni ko‘rib ketganlarni qaytarish
 

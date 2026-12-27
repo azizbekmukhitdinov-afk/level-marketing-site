@@ -93,7 +93,7 @@ Profil uchun obzor va reklama uchun obzor bir kunda suratga olinadi, lekin turli
 
 Agar sizda yuzlab pozitsiyalar bo‘lsa, obzorlarni katalog reklamasi bilan bog‘lash kerak: fiddagi mahsulotlar, to‘plamlar va mahsulotni allaqachon ko‘rganlarga ko‘rsatish. Bu qanday tuzilgani [Meta’da katalog reklamasi](/blog/katalog-reklamasi/) haqidagi maqolada tahlil qilingan.
 
-Reklama va profilni adashtirmang. Muddatli to‘lovga sotadigan texnika do‘koni — [iComfort keysida](/blog/keys-icomfort/) strategiya noldan qurildi va Instagram qayta yig‘ildi: ekspert videolar, obzorlar, narxlar va muddatli to‘lov haqida tushunarli kontent. Sotuv oyiga 100 tadan 700+ tagacha o‘sdi. Bu keysdan xulosa: reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. Shuning uchun obzorlar ham reklamada, ham lentada kerak.
+Reklama va profilni adashtirmang. Muddatli to‘lovga sotadigan texnika do‘koni — [iComfort keysida](/blog/keys-icomfort/) strategiya noldan qurildi va Instagram qayta yig‘ildi: ekspert videolar, obzorlar, narxlar va muddatli to‘lov haqida tushunarli kontent. Qamrov oyiga 2 mln+ ga yetdi. Bu keysdan xulosa: reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. Shuning uchun obzorlar ham reklamada, ham lentada kerak.
 
 ## Do‘kon suratga olish kuniga nimani tayyorlashi kerak
 

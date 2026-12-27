@@ -129,7 +129,7 @@ Market Yandex Go’ning yopilishi bir narsani ko‘rsatadi: maydoncha qarori siz
 
 Amalda shunday qiling: bitta hafta davomida yangi kanaldagi har bir so‘rovni manbasi bilan yozib boring, oxirida qaysi kanal nechta savdo va qancha foyda berganini solishtiring. Arzon lid hali sotuv degani emas, shuning uchun qarorni foydaga qarab qabul qiling.
 
-Elektronika do‘koni bo‘yicha ochiq keys: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Yopilgan kanal o‘rnini nima bilan to‘ldirishni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
+Elektronika do‘koni bo‘yicha ochiq keys: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Yopilgan kanal o‘rnini nima bilan to‘ldirishni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## 12-dekabrdan kuchga kirgan qoidalar
 

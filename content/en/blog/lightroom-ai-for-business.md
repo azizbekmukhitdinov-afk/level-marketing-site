@@ -75,7 +75,7 @@ What this means for photos:
 3. Test an ad photo in 2–3 versions and compare them by cost per lead, not by "it looks nice".
 4. Start from the brief: our work follows 6 steps (brief, strategy, content, launch, optimisation, report), and photography belongs to the content step. Without a plan a pretty picture brings no leads, so write down what you sell and what the customer decides by, then plan the shots.
 
-For an example of a visual brand built around photography, see [Chorsu Gold Center case: $600,000 in sales in 3 months](/en/blog/case-chorsu-gold-center/). We will look at how your photos perform in ads during a free audit, and we produce Reels in 48 hours: [leave a request](/en/request/).
+For an example of a visual brand built around photography, see [Chorsu Gold Center case: a 5-year interest-free instalment offer](/en/blog/case-chorsu-gold-center/). We will look at how your photos perform in ads during a free audit, and we produce Reels in 48 hours: [leave a request](/en/request/).
 
 ## Product and food photos on a phone: 6 steps
 

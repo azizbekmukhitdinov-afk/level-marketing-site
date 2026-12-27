@@ -94,7 +94,7 @@ In electronics and tools stores a lead costs $0.39 on average, and with instalme
 
 Second takeaway: a person coming from an ad usually writes first to the site or to Direct. If there is no immediate answer, they go to another shop. That is why we reply to a lead within 30 minutes, and the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. A bot can close questions outside working hours, but discussing price and arranging instalments is a person's job.
 
-Our experience with an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Our experience with an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Ads work but leads do not turn into sales? We will look at it in a free audit: [leave a request](/en/request/).
 

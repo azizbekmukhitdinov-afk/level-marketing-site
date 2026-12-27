@@ -41,7 +41,7 @@ Nomlardan emas, bitta gapdan boshlang: «Uch oydan keyin men … xohlayman». Ga
 | Ishga tushirish uchun uslub va qadoq | Brending byurosi | Biznes ko‘tara oladigan taklif tayyormi |
 | Sotuv qayerdan kelayotganini tushunish va uni o‘stirish | To‘liq sikl | Sotuvni manbalar bo‘yicha hisoblaysizmi |
 
-E’lon qilingan ikkita keysimiz vazifalar qanchalik turlicha bo‘lishini ko‘rsatadi. AutoRobot deteyling markazi ish sifatini ko‘rsatishi kerak edi va tizimli kontentning o‘zi yetarli bo‘ldi: [targetsiz 8 oyda noldan 11 000 obunachi](/blog/keys-autorobot/). iComfort texnika do‘koniga esa sotuv kerak edi va u yerda hammasi birdaniga talab qilindi — strategiya, profilni qayta yig‘ish, Reels va target; natija — [oyiga 100 tadan 700+ ta sotuvga](/blog/keys-icomfort/). Birinchi vazifani bitta turdagi ijrochi hal qiladi, ikkinchisini — faqat bog‘lam.
+E’lon qilingan ikkita keysimiz vazifalar qanchalik turlicha bo‘lishini ko‘rsatadi. AutoRobot deteyling markazi ish sifatini ko‘rsatishi kerak edi va tizimli kontentning o‘zi yetarli bo‘ldi: [targetsiz 8 oyda noldan 11 000 obunachi](/blog/keys-autorobot/). iComfort texnika do‘koniga esa sotuv kerak edi va u yerda hammasi birdaniga talab qilindi — strategiya, profilni qayta yig‘ish, Reels va target; natija — [oyiga 2 mln+ qamrov](/blog/keys-icomfort/). Birinchi vazifani bitta turdagi ijrochi hal qiladi, ikkinchisini — faqat bog‘lam.
 
 Agar gapingizda «obunachi» yoki «rolik» emas, «sotuv» so‘zi tursa, bitta xizmat deyarli har doim kamlik qiladi. Reklama odamni profilga olib keladi, profil uni ishontirishi kerak, murojaatga esa kimdir tez javob berishi lozim.
 

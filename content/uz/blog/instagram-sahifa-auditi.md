@@ -88,7 +88,7 @@ Bular ikki xil tekshiruv va ularni ko‘pincha adashtirishadi.
 | Qanday kirish huquqi | Statistika va yozishmalar skrinshotlari | Reklama kabinetiga taklif |
 | Kim qiladi | SMM mutaxassisi va marketolog | Targetolog va marketolog |
 
-Agar reklama arzon o‘tishlar bersa-yu, xabarlar bo‘lmasa, avval profilni tekshiring. Xabarlar ko‘p, sotuv esa yo‘q bo‘lsa — yozishma va taklifni. Profil va reklama juftlikda qanday ishlashi [iComfort keysida](/blog/keys-icomfort/) ko‘rinadi: profil qayta yig‘ilib, Reels va target ishga tushirilgandan keyin do‘kon sotuvi oyiga 100 tadan 700+ taga o‘sdi.
+Agar reklama arzon o‘tishlar bersa-yu, xabarlar bo‘lmasa, avval profilni tekshiring. Xabarlar ko‘p, sotuv esa yo‘q bo‘lsa — yozishma va taklifni. Profil va reklama juftlikda qanday ishlashi [iComfort keysida](/blog/keys-icomfort/) ko‘rinadi: profil qayta yig‘ilib, Reels va target ishga tushirilgandan keyin qamrov oyiga 2 mln+ ga yetdi.
 
 ## Audit sizga qachon kerak emas
 

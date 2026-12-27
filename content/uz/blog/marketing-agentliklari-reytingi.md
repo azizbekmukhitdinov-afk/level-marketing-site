@@ -81,7 +81,7 @@ Bizni o‘z jadvalingiz bo‘yicha, boshqa jamoalar bilan bir xil savollar orqal
 
 Kecha 1–4 qadamlarga ketadi. 5–6 qadamlar yana bir hafta yozishma va uchrashuvlarni oladi, bu yerda shoshilishning hojati yo‘q.
 
-Jadvalda tushunarliligi uchun yuqori ball oladigan keys namunasi: [zargarlik do‘koni, 3 oyda $600 000 sotuv](/blog/keys-chorsu-gold-center/). Faqat yakuniy raqamga emas, aynan nima qilinganiga ham qarang: aydentika, taklif va bitta uslubdagi kreativlar.
+Jadvalda tushunarliligi uchun yuqori ball oladigan keys namunasi: [zargarlik do‘koni, 5 yilga foizsiz muddatli to‘lov](/blog/keys-chorsu-gold-center/). Faqat yakuniy raqamga emas, aynan nima qilinganiga ham qarang: aydentika, taklif va bitta uslubdagi kreativlar.
 
 ## Reyting sizga qachon kerak emas
 

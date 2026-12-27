@@ -63,7 +63,7 @@ Two useful ratios from our practice. First: across our ad accounts for electroni
 
 Second: in advertising we always record point A first and then compare plan and actual. Do the same with a marketplace: an MPSTATS estimate is not point A, so replace it with your first real sales. The first 30 days of sales, ad spend and returns are your true unit economics.
 
-Third: when choosing a product think not only about units but about repeat purchases. A seller with their own audience (Instagram, Telegram) brings outside traffic to the marketplace and depends less on the platform's ads. An example of an electronics store is in [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+Third: when choosing a product think not only about units but about repeat purchases. A seller with their own audience (Instagram, Telegram) brings outside traffic to the marketplace and depends less on the platform's ads. An example of an electronics store is in [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Need an ad and sales plan for your product? [Request a free audit](/en/request/).
 

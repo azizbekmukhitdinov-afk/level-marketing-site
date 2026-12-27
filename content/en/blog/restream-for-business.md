@@ -90,7 +90,7 @@ We have worked with more than 5 electronics and tools stores. Across our ad acco
 
 A practical rule for a live sale follows. Saying "instalments available" on air and placing one form link beside it collects cheap enquiries fast. Reply to enquiries within 30 minutes after the stream, or interest cools. Do not delay cutting short clips from the stream recording either. Our Reels are produced in 48 hours; try the same pace for stream clips: if the clip goes out on the day of the stream or the next day, the sales have no time to cool.
 
-An example of online sales for an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To plan the stream and the advertising together, [request a free audit](/en/request/).
+An example of online sales for an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To plan the stream and the advertising together, [request a free audit](/en/request/).
 
 ## A 40-minute run of show
 

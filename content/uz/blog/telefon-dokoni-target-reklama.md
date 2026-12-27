@@ -84,7 +84,7 @@ Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 5
 
 Jamoamizda 25 dan ortiq mutaxassis bor: targetologlar, SMM va video mutaxassislari, analitiklar. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz, shuning uchun raqamlar «chiroyli ko‘rsatkich» bo‘lib qolmaydi. Bundan amaliy qoidalar chiqadi. Birinchisi: nasiya taklifi lid narxini pasaytiradi, chunki mijozning asosiy to‘sig‘i — bir martalik katta to‘lov. Ikkinchisi: Toshkent bo‘yicha lid butun mamlakat bo‘yicha lidga qaraganda qimmatroq (asboblar do‘konida 0,68 va 0,45 dollar), shuning uchun do‘kon kelmaydigan hududlarga pul sarflamang. Uchinchisi: arzon lid sotuv degani emas, shuning uchun CPL bilan birga kelganlar sonini ham sanang.
 
-Elektronika bo‘yicha ochiq keyslarimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). Telefon bo‘yicha Reels g‘oyalari kerak bo‘lsa, keyslardagi organik video yondashuviga qarang. Telefon do‘koningiz uchun reklama hisobini bepul audit orqali ko‘rib chiqishimiz mumkin: [arizani qoldiring](/ariza/).
+Elektronika bo‘yicha ochiq keyslarimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/) va [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/). Telefon bo‘yicha Reels g‘oyalari kerak bo‘lsa, keyslardagi organik video yondashuviga qarang. Telefon do‘koningiz uchun reklama hisobini bepul audit orqali ko‘rib chiqishimiz mumkin: [arizani qoldiring](/ariza/).
 
 ## Byudjet hisobi: shartli misol
 

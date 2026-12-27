@@ -131,7 +131,7 @@ Ready-made icons and illustrations speed up creative work, but they must be tied
 - Our process has 6 steps: brief, strategy, content, launch, optimisation, report. Approve icons and illustrations at the content step, not after the ad is live.
 - When a lead arrives, reply within 30 minutes: a beautiful landing page does not make up for a slow answer.
 
-We also have a public case in electronics retail: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). For a free audit of your ads and creatives, [leave a request](/en/request/).
+We also have a public case in electronics retail: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). For a free audit of your ads and creatives, [leave a request](/en/request/).
 
 ## Questions and answers
 

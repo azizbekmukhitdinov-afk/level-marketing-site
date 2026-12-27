@@ -115,7 +115,7 @@ Average lead cost across our ad accounts (Meta lead-form ads, to November 2026) 
 
 These are ad numbers, not sales. The takeaway: in the most expensive niches (interior) it is the offer and the form that decide, not clip quality, so once you have generated clips from the 20 prompts, fill them with a real offer. Check three things: what is seen in the first second, whether the benefit is named and where the button leads. If one of them is missing, the clip stays a pretty draft, so finish it before launch.
 
-We produce Reels in 48 hours, reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. For electronics see [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/); for real estate there is the [Global Avenue case: 100 apartments sold in 6 months](/en/blog/case-global-avenue/). To go through your videos together, [leave a request for a free audit](/en/request/).
+We produce Reels in 48 hours, reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. For electronics see [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/); for real estate there is the [Global Avenue case: 100 apartments sold in 6 months](/en/blog/case-global-avenue/). To go through your videos together, [leave a request for a free audit](/en/request/).
 
 ## Worked example: rough cost of 20 shots
 

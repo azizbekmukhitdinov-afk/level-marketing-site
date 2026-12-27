@@ -100,7 +100,7 @@ Ikkinchi qoida: muddatli to‘lov shartlarini ham kirish kartochkasiga qo‘shin
 
 Uchinchisi: biz mijozga arizaga 30 daqiqa ichida javob berishni qoida qilganmiz. Tavsifdagi har bir va’da (yetkazish, kafolat) sotuvchi jamoasi bajara oladigan darajada bo‘lsin, aks holda matn lidni emas, e’tirozni ko‘paytiradi.
 
-Elektronika sohasidagi ommaviy keyslarimizdan biri: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Sizning do‘koningiz uchun reklama va kartochkalarni birga tahlil qilamiz: [bepul audit uchun ariza qoldiring](/ariza/).
+Elektronika sohasidagi ommaviy keyslarimizdan biri: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Sizning do‘koningiz uchun reklama va kartochkalarni birga tahlil qilamiz: [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## 100 ta mahsulot: jadval orqali ommaviy ish
 

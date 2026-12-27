@@ -86,7 +86,7 @@ Bizdan olingan faktlar tadbirkorga quyidagicha tushuntiriladi:
 | Reja va fakt | vazifalar va bajarilganlari (issues) |
 | Hisobot, B nuqta | tag/versiya, hujjat va kirishlar ro‘yxati |
 
-Sayt yoki botni buyurtma qilib, texnik tomonini ishonchli qabul qilmoqchimisiz? [Bepul audit uchun ariza qoldiring](/ariza/). Ochiq keysimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/).
+Sayt yoki botni buyurtma qilib, texnik tomonini ishonchli qabul qilmoqchimisiz? [Bepul audit uchun ariza qoldiring](/ariza/). Ochiq keysimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/).
 
 ## Egasi qoidasi: ombor kompaniya hisobida bo‘lsin
 

@@ -65,7 +65,7 @@ That gives a practical rule for choosing a CRM: you do not need a beautiful syst
 | Education | $1.59 |
 | B2B and production | $1.89 |
 
-Our public case for an electronics store: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/). To go through your own lead flow together, [request a free audit](/en/request/).
+Our public case for an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To go through your own lead flow together, [request a free audit](/en/request/).
 
 ## 3 practical uses
 

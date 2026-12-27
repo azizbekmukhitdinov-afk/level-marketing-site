@@ -63,7 +63,7 @@ Kreativni baholash qoidamiz: avval taklif, keyin rasm. O‘z reklama videolarimi
 
 Elektronika va asboblar do‘konlari bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi $0,39 (bo‘lib to‘lash taklifi bilan $0,16–0,47 oralig‘ida bo‘ladi), mebel va interyerda esa $4,39. Bu o‘rtacha ko‘rsatkichlar, sotuv emas, faqat reklama raqami. Ma’nosi: mahsulot kartochkasi yoki fon uchun AI rasmi lid narxini emas, ishlab chiqarish vaqtini kamaytiradi — lid narxini taklif, auditoriya va birinchi qadam belgilaydi.
 
-Amaliy tavsiya: GPT Image’ni mahsulotning asl suratini tozalash va 3–4 fon variantini tez sinash uchun ishlating, so‘ng reklama kabinetida A/B test qiling. Elektronika do‘koni misolida ishimiz: [iComfort keysi: oylik sotuv 100 tadan 700+ taga](/blog/keys-icomfort/). Bitta suratga olishdan ko‘p kreativ chiqarish rejasi: [Bitta suratga olishdan 10 ta reklama kreativi: montaj rejasi](/blog/bitta-suratga-olish-10-kreativ/). Rasm va taklifingizni birga ko‘rib chiqishimizni xohlasangiz — [bepul auditga ariza qoldiring](/ariza/).
+Amaliy tavsiya: GPT Image’ni mahsulotning asl suratini tozalash va 3–4 fon variantini tez sinash uchun ishlating, so‘ng reklama kabinetida A/B test qiling. Elektronika do‘koni misolida ishimiz: [iComfort keysi: texnika do‘koni uchun Instagram va target](/blog/keys-icomfort/). Bitta suratga olishdan ko‘p kreativ chiqarish rejasi: [Bitta suratga olishdan 10 ta reklama kreativi: montaj rejasi](/blog/bitta-suratga-olish-10-kreativ/). Rasm va taklifingizni birga ko‘rib chiqishimizni xohlasangiz — [bepul auditga ariza qoldiring](/ariza/).
 
 ## Bir haftalik ish tartibi: do‘kon uchun reja
 

@@ -111,7 +111,7 @@ From our ad accounts (averages across lead-form ads; these are ad numbers, not s
 
 The best form does nothing without a quick reply. Our rule is to answer a lead within 30 minutes, and our own CRM has an AI assistant that reminds the team about leads nobody has called. Whatever stack you choose, set up the same check: a lead with no call by the end of the day goes to the owner. See also [lead response time](/en/blog/lead-response-time/).
 
-For an electronics store, read our public case: [iComfort case: monthly sales from 100 to 700+](/en/blog/case-icomfort/).
+For an electronics store, read our public case: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/).
 
 Not sure what your page should say? Ask for the free audit: [request an audit](/en/request/).
 
