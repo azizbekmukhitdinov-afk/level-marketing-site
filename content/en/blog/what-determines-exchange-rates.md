@@ -54,7 +54,7 @@ A 5% rise in the rate raises cost by 5%. If the price stays at 156,000, the mark
 
 ## From Level Marketing's experience: the rate and ad budgets
 
-Meta ads are often paid in dollars while sales come in soums. Level Marketing is a three-year-old agency in Tashkent that has managed more than $600,000 of ad budgets. Across our ad accounts electronics and tool stores average $0.39 per lead-form lead; for a tool store a Tashkent-only audience cost $0.68 against $0.45 country-wide.
+Meta ads are often paid in dollars while sales come in soums. Level Marketing is a three-year-old agency in Tashkent that has managed more than $700,000 of ad budgets. Across our ad accounts electronics and tool stores average $0.39 per lead-form lead; for a tool store a Tashkent-only audience cost $0.68 against $0.45 country-wide.
 
 In a week of sharp rate moves, check the prices in your ads: an enquiry based on an old price needs extra explaining and costs trust.
 

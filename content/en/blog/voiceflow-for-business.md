@@ -48,7 +48,7 @@ An important difference: we did not find Telegram or WhatsApp in the documentati
 
 ## From Level Marketing's experience: what happens after the lead arrives
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and over 600,000 dollars of ad budgets managed. We see a bot or AI agent as the step after the ads: once a lead arrives, reply speed decides.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and over 700,000 dollars of ad budgets managed. We see a bot or AI agent as the step after the ads: once a lead arrives, reply speed decides.
 
 Across our ad accounts the average lead costs about 1.59 dollars in education centres (Tashkent 1.27, regions 2.13) and 0.49 dollars in clinics. A free first step (a trial lesson, a master class) makes leads several times cheaper. Because the lead is cheap, losing it is the most expensive mistake: a person who gets an answer after 5 hours has already written somewhere else.
 

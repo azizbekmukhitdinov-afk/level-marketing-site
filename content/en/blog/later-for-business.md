@@ -67,7 +67,7 @@ Calculation: 20 publications against a limit of 30, so Starter fits. Price: $18.
 
 ## From Level Marketing's experience: plan rhythm and reply speed
 
-We are a marketing agency in Tashkent: three years on the market, 25+ specialists (targeting, SMM, video, analytics), and more than $600,000 of ad budgets managed in Meta accounts. We have worked with more than 5 businesses in clothing, kids' goods and jewellery. Below is practical advice on the rhythm of a content plan.
+We are a marketing agency in Tashkent: three years on the market, 25+ specialists (targeting, SMM, video, analytics), and more than $700,000 of ad budgets managed in Meta accounts. We have worked with more than 5 businesses in clothing, kids' goods and jewellery. Below is practical advice on the rhythm of a content plan.
 
 A calendar tool frees you from watching the clock, but the hours after publication decide the sale. Our rule: a lead should get a reply within 30 minutes, so fit the posting time to the working hours of the person who replies. A post that goes live at 21:00 and waits for an answer until morning is a planning error, not a tool problem.
 

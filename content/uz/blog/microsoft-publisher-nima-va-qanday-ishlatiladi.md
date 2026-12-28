@@ -42,7 +42,7 @@ Publisher umuman yo‘q bo‘lsa, maketni yangidan yig‘ish yoki dizaynerdan so
 
 ## Level Marketing tajribasi: bosma material ham sinovdan o‘tsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik tajribada 30 dan ortiq brend bizga ishongan va Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarilgan. Flayer ham reklama: u odamni bitta aniq harakatga olib borishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik tajribada 30 dan ortiq brend bizga ishongan va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarilgan. Flayer ham reklama: u odamni bitta aniq harakatga olib borishi kerak.
 
 Maslahatimiz: maketga bitta taklif, bitta telefon va bitta QR kod qo‘ying; QR alohida havolaga olib borsin, shunda flayerdan kelgan odamlarni sanaysiz. Reklama kabinetlarimiz bo‘yicha o‘quv sohasida bepul sinov darsi taklifi lidni bir necha barobar arzonlashtirgan — bosma varaqda ham shunday «bepul birinchi qadam» ishlashi mumkin, lekin uni o‘zingiz sinab ko‘ring. Taklifni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/). Tarqatishdan oldin bir necha tanishingizga varaqni 5 soniya ko‘rsating va nimani taklif qilayotganingizni so‘rang: javob noaniq bo‘lsa, matnni soddalashtiring.
 

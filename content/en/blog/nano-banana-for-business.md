@@ -86,7 +86,7 @@ At an illustrative staff cost of 40,000 soums an hour, the second route costs 20
 
 ## From Level Marketing's experience: images in ads and how the product looks
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. Ad creatives are everyday work for us, so we look at AI images in a practical way.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. Ad creatives are everyday work for us, so we look at AI images in a practical way.
 
 Average cost per lead across our ad accounts depends heavily on the niche:
 

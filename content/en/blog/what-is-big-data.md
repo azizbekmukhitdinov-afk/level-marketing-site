@@ -40,7 +40,7 @@ Take a simple inventory: for each source note what it records, who owns it, how 
 
 ## From Level Marketing's experience: turning volume into a rule
 
-Level Marketing is a marketing agency in Tashkent. We have worked with more than 30 brands and managed over $600,000 of ad budgets in Meta ad accounts. That is not big data in the engineering sense, yet the lesson carries over: numbers become useful when you compare them. We transcribed about 3,000 of our own ad videos and put hook rate, hold rate and lead cost side by side. Our working rules on hooks and video length came out of that review.
+Level Marketing is a marketing agency in Tashkent. We have worked with more than 30 brands and managed over $700,000 of ad budgets in Meta ad accounts. That is not big data in the engineering sense, yet the lesson carries over: numbers become useful when you compare them. We transcribed about 3,000 of our own ad videos and put hook rate, hold rate and lead cost side by side. Our working rules on hooks and video length came out of that review.
 
 Our advice: before paying for a complex platform, bring three sources into one table: the ad account, the list of leads and the sales. If questions remain that you cannot answer by hand, then consider the next level. We can look at your data together in a [free audit](/en/request/).
 

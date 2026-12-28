@@ -49,7 +49,7 @@ Reja uch oyga bo‘linadi va har oyning bitta asosiy vazifasi bo‘ladi.
 
 ## Level Marketing tajribasi: strategiya qog‘ozda emas, hisobotda tekshiriladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlagan va 600 000 dollardan ko‘p reklama byudjetini boshqargan. Bizda ish olti bosqichda yuradi: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlagan va 700 000 dollardan ko‘p reklama byudjetini boshqargan. Bizda ish olti bosqichda yuradi: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot.
 
 Ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha lid formasi arizasi o‘rtacha 1,59 dollarga tushgan: Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar. Til markazlarida esa odatda 2–4 dollar. Bepul sinov darsi yoki master-klass kabi birinchi qadam arizani bir necha barobar arzonlashtiradi. Bu raqamlar reklama ko‘rsatkichi, sotuv emas, shuning uchun strategiyangizga darsga kelish va to‘lov ustunlarini alohida qo‘shing.
 

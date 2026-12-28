@@ -82,7 +82,7 @@ Say a shop has only low-quality pictures from past years. Use Photo Restoration 
 
 ## From Level Marketing's experience: one image style and your ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 30+ brands and 25+ specialists. We have managed more than $600,000 of ad budgets in Meta accounts. The figures below are averages across our ad accounts (lead-form ads) and describe advertising, not sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 30+ brands and 25+ specialists. We have managed more than $700,000 of ad budgets in Meta accounts. The figures below are averages across our ad accounts (lead-form ads) and describe advertising, not sales.
 
 | Niche | Average CPL, lead-form ads |
 |---|---|

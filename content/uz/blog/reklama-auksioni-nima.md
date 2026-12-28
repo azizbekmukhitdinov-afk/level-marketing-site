@@ -51,7 +51,7 @@ Ko‘rsatish narxiga nima ta’sir qilishini [CPM nima](/blog/cpm-nima/) maqolas
 
 ## Level Marketing tajribasi: nima uchun nishaga qarab narx farq qiladi
 
-Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Lid formasi bo‘yicha o‘rtacha ariza narxi kabinetlarimizda nishaga qarab keskin farq qiladi (2026-yil noyabrgacha bo‘lgan o‘rtacha; bu reklama ko‘rsatkichi, sotuv emas):
+Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Lid formasi bo‘yicha o‘rtacha ariza narxi kabinetlarimizda nishaga qarab keskin farq qiladi (2026-yil noyabrgacha bo‘lgan o‘rtacha; bu reklama ko‘rsatkichi, sotuv emas):
 
 | Nisha | O‘rtacha ariza narxi |
 |---|---|

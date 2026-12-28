@@ -103,7 +103,7 @@ Qaror mezoni oddiy: agar bu hafta ichida kamida bitta qaror (masalan, «Reels’
 
 ## Level Marketing tajribasi: hisobot qanday bo‘lishi kerak
 
-Biz har oy mijozning o‘z ofisida hisobotni yuzma-yuz taqdim etamiz. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va $600 000 dan ortiq boshqarilgan reklama byudjeti.
+Biz har oy mijozning o‘z ofisida hisobotni yuzma-yuz taqdim etamiz. Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va $700 000 dan ortiq boshqarilgan reklama byudjeti.
 
 Shu tajribadan hisobot uchun uchta qoida:
 

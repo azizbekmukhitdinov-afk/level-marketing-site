@@ -59,7 +59,7 @@ Ikkinchi havolada `utm_campaign=katalog` deb yozing. Sayt analitikasida kampaniy
 
 ## Level Marketing tajribasi: profildan arizagacha
 
-Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis ishlaydi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jarayonimizning oxirgi bosqichi — hisobot va natijani boshlang‘ich nuqta bilan solishtirish, shuning uchun havolalarni ham o‘lchanadigan qilishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis ishlaydi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jarayonimizning oxirgi bosqichi — hisobot va natijani boshlang‘ich nuqta bilan solishtirish, shuning uchun havolalarni ham o‘lchanadigan qilishni maslahat beramiz.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi ta’limda 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi — profilingizda ham qo‘ng‘iroq yo‘li ko‘rinsin. Reklamadan profilga kelgan odam havolani bosib, ishlamaydigan sahifaga tushsa, to‘langan e’tibor yo‘qoladi. Shu sababli reklamani yoqishdan oldin har bir havolani telefondan o‘zingiz bosib chiqing va forma yuborilganda u kimga borib tushishini sinab ko‘ring. Profil va ariza yo‘lini birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

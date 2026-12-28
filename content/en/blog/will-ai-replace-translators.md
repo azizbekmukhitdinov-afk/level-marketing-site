@@ -63,7 +63,7 @@ Post-editing rule: the editor must read the source too. Polishing only the trans
 
 ## From Level Marketing's experience: the machine drafts, a person is accountable
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed.
 
 Translation is not our core service, but we use AI every day. The best example is the study of our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. The machine did the bulk of the work (producing the text); analysis and conclusions stayed with a specialist. The same applies to translation: the machine drafts, the decision and the responsibility stay with a person.
 

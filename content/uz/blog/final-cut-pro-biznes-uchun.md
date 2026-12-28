@@ -96,7 +96,7 @@ Aytaylik, ichki montajchi oyiga 24 ta Reels qiladi. Har biri qo‘lda subtitrlas
 
 ## Level Marketing tajribasi: ichki montajchi va natija
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Ichki video mutaxassisi uchun bu raqamlardan amaliy qoidalar chiqadi. Birinchi qoida: videoni ham reklama kabi hisobot bilan boshqaring. Bizda oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislar mukofoti esa mijoz hamkorlikni yangilashiga bog‘liq. Montajchingiz uchun ham shunday jadval tuzing: oyda nechta video chiqdi, nechtasi ariza keltirdi.
 

@@ -47,7 +47,7 @@ Bu yerda Instagram va qidiruvda ariza narxi teng, lekin qidiruv trafigi ancha si
 
 ## Level Marketing tajribasi: raqamni sotuvgacha olib borish
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjetni boshqarganmiz. Kabinetlarimiz bo‘yicha lid-forma reklamasida ariza narxi sohaga qarab keskin farq qiladi: ta’limda o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar, elektronika do‘konlarida 0,39 dollar. Bular reklama raqamlari, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz. Kabinetlarimiz bo‘yicha lid-forma reklamasida ariza narxi sohaga qarab keskin farq qiladi: ta’limda o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar, elektronika do‘konlarida 0,39 dollar. Bular reklama raqamlari, sotuv emas.
 
 Shundan amaliy xulosa: web-analitik hisobotida «ariza arzonmi» degan savolni boshqa soha bilan emas, o‘z sohangizdagi ko‘rsatkich bilan solishtiring. Ikkinchi qoida — arizaga 30 daqiqa ichida javob berish: aks holda saytdagi konversiyani yaxshilashdan foyda kam. Saytingiz va reklamangiz qayerda pul yo‘qotayotganini ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

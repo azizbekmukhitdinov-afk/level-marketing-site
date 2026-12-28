@@ -50,7 +50,7 @@ Illustrative example: a manager changes row 5 to "Called", and D5 shows the curr
 
 ## From Level Marketing's experience: a reminder is part of the process
 
-Level Marketing is a three-year-old agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. We work to a rule of replying to a lead within 30 minutes, and our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a three-year-old agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. We work to a rule of replying to a lead within 30 minutes, and our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call.
 
 The takeaway for a small business: before you have a CRM, a time stamp and a daily reminder script can be a first step. Yet if nobody has agreed in writing who receives the email and what they do next, it just piles up. Set one owner, one deadline and one action. To review your lead flow together with advertising results, [request a free audit](/en/request/).
 

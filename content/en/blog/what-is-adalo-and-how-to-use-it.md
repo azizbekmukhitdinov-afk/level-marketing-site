@@ -55,7 +55,7 @@ Builder billed yearly is $624 and the two store accounts $124, $748 in total, or
 
 ## From Level Marketing's experience: audience before app
 
-Level Marketing is a marketing agency in Tashkent; founder Aziz Mukhitdinov has six years in marketing and the team has more than 25 specialists. Over $600,000 of ad budgets has passed through our accounts. The rule is simple: an app does not bring customers by itself, it needs traffic.
+Level Marketing is a marketing agency in Tashkent; founder Aziz Mukhitdinov has six years in marketing and the team has more than 25 specialists. Over $700,000 of ad budgets has passed through our accounts. The rule is simple: an app does not bring customers by itself, it needs traffic.
 
 In our ad accounts the average lead cost in education is $1.59, with $1.27 in Tashkent and $2.13 in the regions. A free first step, such as a trial lesson or master class, makes leads several times cheaper. If you plan an app, test demand that way first: how many sign up and come back.
 

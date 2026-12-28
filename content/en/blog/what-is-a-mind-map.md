@@ -53,7 +53,7 @@ It puts scattered thoughts onto one visible surface. Links are hard to spot in a
 
 ## From Level Marketing's experience: filling in the budget branch
 
-Level Marketing is a Tashkent agency that has managed more than $600,000 in ad budgets. On a marketing map the budget branch is usually the emptiest, because lead cost is hard to guess. Averages for lead-form ads across our ad accounts can serve as a starting point (advertising figures, not sales):
+Level Marketing is a Tashkent agency that has managed more than $700,000 in ad budgets. On a marketing map the budget branch is usually the emptiest, because lead cost is hard to guess. Averages for lead-form ads across our ad accounts can serve as a starting point (advertising figures, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

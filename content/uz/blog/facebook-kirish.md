@@ -67,7 +67,7 @@ Buzilganlik belgilari: profil rasmi o‘zgargan, siz yozmagan post va xabarlar, 
 
 ## Level Marketing tajribasi: biznes sahifasini shaxsiy parolga bog‘lamang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Biznes uchun Facebook kirish oddiy savol emas: sahifa va reklama kabineti xodimning shaxsiy profiliga bog‘langan bo‘ladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Biznes uchun Facebook kirish oddiy savol emas: sahifa va reklama kabineti xodimning shaxsiy profiliga bog‘langan bo‘ladi.
 
 Amaliy qoida: parolni hech kimga bermang, SMM va targetologga rol bilan ruxsat bering. Sahifa va reklama hisobi kompaniyaning [Meta biznes portfelida](/blog/meta-business-portfolio/) tursin va kamida ikki kishida to‘liq huquq bo‘lsin. Shunda bitta profil bloklansa ham ish to‘xtamaydi.
 

@@ -63,7 +63,7 @@ Settings behave the same way. One district, office hours only, phones only and a
 
 ## From Level Marketing's experience: use a checklist, not guesses
 
-Level Marketing is a marketing agency in Tashkent that has worked for 3 years with more than 25 specialists. The ad budgets of over $600,000 that we have managed sit in Meta ad accounts, so we quote no Google auction figures. Our working sequence, however, does not depend on the platform: brief and starting point, strategy with plan against actual, content, launch, optimisation, and a report on where you ended up.
+Level Marketing is a marketing agency in Tashkent that has worked for 3 years with more than 25 specialists. The ad budgets of over $700,000 that we have managed sit in Meta ad accounts, so we quote no Google auction figures. Our working sequence, however, does not depend on the platform: brief and starting point, strategy with plan against actual, content, launch, optimisation, and a report on where you ended up.
 
 For zero impressions this leads to a practical piece of advice: treat launch day as an inspection day. Tick billing, ad status, location, language and the conversion tag on a written checklist, then go through it again 24 hours later. Do not change three settings at once, or you will never know which one helped. If nobody on your side can inspect the account, send a [request for a free audit](/en/request/) and we will look at where the chain breaks.
 

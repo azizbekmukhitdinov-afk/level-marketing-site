@@ -68,7 +68,7 @@ Calculation for the price slide (illustrative): 10 tables × 1,800,000 = 18,000,
 
 ## From Level Marketing's experience: presenting the monthly report in the client's office
 
-Showing a presentation is part of our monthly routine: at Level Marketing we present the monthly report in person at the client's office. We have worked in Tashkent for 3 years with 25+ specialists, 30+ brands and 50+ projects, and have managed more than 600,000 USD of ad budgets in Meta ad accounts. A practical rule for report slides follows from that.
+Showing a presentation is part of our monthly routine: at Level Marketing we present the monthly report in person at the client's office. We have worked in Tashkent for 3 years with 25+ specialists, 30+ brands and 50+ projects, and have managed more than 700,000 USD of ad budgets in Meta ad accounts. A practical rule for report slides follows from that.
 
 An owner needs a decision, not numbers. Build the slides as "plan vs actual": the monthly goal and the result side by side. In our 6-step process this is the second step (strategy: plan vs actual), and the final step is the report and a new point B. Order your slides the same way: brief and point A, strategy, content, launch, optimisation, report.
 

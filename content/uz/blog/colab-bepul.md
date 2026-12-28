@@ -66,7 +66,7 @@ Colab Pro, Pro+ va Pay As You Go ko‘proq hisoblash birligi (compute units) va 
 
 ## Level Marketing tajribasi: hisobot uchun kichik notebook
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini tahlil qilganmiz.
 
 Maslahat: biznes uchun Colab’ni reklama eksportini (CSV) jamlashda ishlating: kampaniya bo‘yicha sarf va ariza sonini qo‘shib, bitta ariza narxini hisoblang. Mijoz telefoni va ismi bor ustunlarni yuklashdan oldin o‘chiring. Formula to‘g‘riligini bitta kampaniyada qo‘lda tekshirmaguncha natijaga ishonmang. Reklama raqamlaringizni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

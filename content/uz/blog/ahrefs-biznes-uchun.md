@@ -59,7 +59,7 @@ Ahrefs yordam markazining Keywords Explorer tillari ro‘yxatida «Uzbekistan �
 
 ## Level Marketing tajribasi: havola va so‘zdan lidgacha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Hisobotni har oy mijoz ofisida yuzma-yuz taqdim etamiz va «ko‘rsatkich» bilan «natija»ni aralashtirmaslikni qoida qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Hisobotni har oy mijoz ofisida yuzma-yuz taqdim etamiz va «ko‘rsatkich» bilan «natija»ni aralashtirmaslikni qoida qilganmiz.
 
 Ahrefs’da ko‘rinadigan DR, trafik, backlink soni — vositaning baholari, mijoz arizasi emas. Shuning uchun SEO sahifa uchun qancha sarflash mumkinligini reklama raqami bilan o‘lchang. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari, 2026-yil noyabrgacha): ta’lim — $1,59, klinikalar — $0,49, B2B va ishlab chiqarish — $1,89, mebel va interyer — $4,39. Bu reklama raqamlari, sotuv emas.
 

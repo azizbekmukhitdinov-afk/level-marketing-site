@@ -110,7 +110,7 @@ The difference is ≈ 1 million soums, with a condition: you shoot the product y
 
 ## From Level Marketing's experience: photos for content and their results
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than $700,000 of ad budgets managed in Meta accounts.
 
 Four rules from our practice with photos and AI.
 

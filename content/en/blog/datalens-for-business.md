@@ -73,7 +73,7 @@ The "check" cells are deliberate: we could not confirm them on official pages, a
 
 ## From Level Marketing's experience: which numbers belong on the dashboard
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We work in 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. The monthly report is presented in person in the client's office. A dashboard is useful when it shows exactly that: plan against actual.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We work in 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. The monthly report is presented in person in the client's office. A dashboard is useful when it shows exactly that: plan against actual.
 
 The numbers below are averages across our ad accounts (lead-form ads), ad figures rather than sales. Compare your CPL with benchmarks like these:
 

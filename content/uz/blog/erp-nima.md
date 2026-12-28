@@ -74,7 +74,7 @@ ERP bo‘limlar orasidagi xato dastur narxidan qimmatga tushganda kerak. Har “
 
 ## Level Marketing tajribasi: ERP’dan oldin ariza yo‘lini tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Biz ERP o‘rnatmaymiz. Bizning ishimiz tizimga kiradigan eshikda: reklama ariza olib keladi, sotuvchi uni buyurtmaga aylantiradi, ombor va sex esa bajaradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Biz ERP o‘rnatmaymiz. Bizning ishimiz tizimga kiradigan eshikda: reklama ariza olib keladi, sotuvchi uni buyurtmaga aylantiradi, ombor va sex esa bajaradi.
 
 Reklama kabinetlarimiz bo‘yicha lid-formadan kelgan bitta arizaning o‘rtacha narxi:
 

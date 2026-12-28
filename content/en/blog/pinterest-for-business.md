@@ -93,7 +93,7 @@ It is not much, but pins keep working, and a new pin costs only time. The main c
 
 ## From Level Marketing's experience: furniture and interior as a visual niche
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Furniture and interior is the niche where Pinterest-style ideas fit best, so these are our numbers for it.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Furniture and interior is the niche where Pinterest-style ideas fit best, so these are our numbers for it.
 
 Across our ad accounts (lead-form ads, all periods up to November 2026), about $20,000 was spent on furniture and interior and about 4,600 leads were received, an average cost per lead of $4.39. Interior design is the most expensive direction; ready furniture and mattresses give leads at $0.2–3, and a message to Direct costs about $1.2. These are ad numbers, not sales.
 

@@ -49,7 +49,7 @@ Prompt namunasi darajalarni yozish uchun:
 
 ## Level Marketing tajribasi: a’zolik uchun avval ishonch kerak
 
-Biz Toshkentda 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Bular reklama byudjeti raqamlari.
+Biz Toshkentda 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Bular reklama byudjeti raqamlari.
 
 Shaxsiy brend va ekspertlar bilan 5 tadan ortiq loyihada ishlaganmiz. Qoida sodda: kishi pul to‘lashdan oldin sizni ko‘radi, tinglaydi va ishonadi. Shuning uchun Patreon’ni “yangi daromad kanali” sifatida emas, mavjud sodiq auditoriya uchun yopiq qavat sifatida ko‘ring. Ochiq postlar, Reels va qisqa videolar auditoriya keltiradi; a’zolik esa eng yaqin qismni ushlab qoladi.
 

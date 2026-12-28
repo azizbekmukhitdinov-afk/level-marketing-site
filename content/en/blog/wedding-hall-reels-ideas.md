@@ -88,7 +88,7 @@ How to build a script is in [Reels scripts: 5 ready-made templates](/en/blog/ree
 
 ## From Level Marketing's experience: video for service and event businesses
 
-We are a marketing agency in Tashkent, working for 3 years, with 25+ specialists (target, SMM, video, analytics), and across more than 50 projects we have managed over $600,000 of budgets in Meta ad accounts. We have worked with 10+ businesses in restaurants, food and hotels, so we know the logic of places that are booked in advance, like a wedding hall. We do not give a reliable average lead cost for this niche.
+We are a marketing agency in Tashkent, working for 3 years, with 25+ specialists (target, SMM, video, analytics), and across more than 50 projects we have managed over $700,000 of budgets in Meta ad accounts. We have worked with 10+ businesses in restaurants, food and hotels, so we know the logic of places that are booked in advance, like a wedding hall. We do not give a reliable average lead cost for this niche.
 
 Practical conclusions. First, we studied about 3,000 of our own ad videos, transcribed them and compared hook rate, hold rate and lead cost, so we watch the first 3 seconds closely: for a hall it should be a question about the hall, a date or a price, not a general introduction. Second, our process has 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B; for a hall, the brief stage clarifies taken dates, the season and capacity.
 

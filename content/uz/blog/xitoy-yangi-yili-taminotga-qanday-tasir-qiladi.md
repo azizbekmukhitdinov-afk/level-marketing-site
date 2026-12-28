@@ -50,7 +50,7 @@ Javoblarni bitta taqvimga kiriting va har partiyaga mas’ul odamni belgilang. J
 
 ## Level Marketing tajribasi: zaxira tugasa, reklama ham to‘xtaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, mebel va interyerda 4,39 dollar. Bular ariza narxlari; tovar omborda bo‘lmasa, to‘langan ariza savdoga aylanmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, mebel va interyerda 4,39 dollar. Bular ariza narxlari; tovar omborda bo‘lmasa, to‘langan ariza savdoga aylanmaydi.
 
 Maslahatimiz: reklama rejasini yetkazib berish taqvimi bilan bitta jadvalda yuriting. Bayram oralig‘ida qolgan tovar kam bo‘lsa, eng marjali modelni reklama qiling va boshqalarini oldindan buyurtmaga qo‘ying. Bizning 6 bosqichli jarayonimizda reja va fakt solishtiriladi, shuning uchun zaxira cheklovi strategiya bosqichida aytilishi kerak. Mavsumiy rejani birga tuzish uchun [bepul auditga ariza qoldiring](/ariza/). Tovar kamayayotgan kunlarda savdo jamoasiga qaysi modellar tugaganini har kuni ayting, shunda arizaga javob berayotgan xodim yo‘q narsani va’da qilmaydi.
 

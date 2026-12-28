@@ -121,7 +121,7 @@ Abonement 450 000 so‘m bo‘lsa, birinchi sotuvning o‘zi reklama xarajatidan
 
 ## Level Marketing tajribasi: reklama matni va birinchi qadam
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 50 dan ortiq loyiha bajarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 50 dan ortiq loyiha bajarilgan.
 
 Fitnes uchun alohida lid narxi jadvalimiz yo‘q, shuning uchun raqamni to‘qimaymiz. Lekin yaqin soha — ta’lim bo‘yicha reklama kabinetlarimizdagi o‘rtacha: lid formali reklamada lid narxi 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar. Undan amaliy qoida chiqadi: bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtiradi. Fitnesda bu — sinov mashg‘uloti yoki mehmon kuni, shuning uchun 10 matnning ko‘pi shunga tayanadi.
 

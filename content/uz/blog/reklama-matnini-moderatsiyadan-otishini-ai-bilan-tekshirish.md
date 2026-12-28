@@ -80,7 +80,7 @@ Jadval qaror emas, tekshirishda nimadan boshlashni ko‘rsatadi. Moliya, ko‘ch
 
 ## Level Marketing tajribasi: sog‘liq va ta’lim nishalarida matn
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha arizaning o‘rtacha narxi tibbiyot va klinikalarda 0,49 dollar, ta’limda 1,59 dollar atrofida. Bunday sohalarda matn ko‘pincha sog‘liq yoki muvaffaqiyat haqida va’da berishga yaqin boradi, shuning uchun moderatsiyani oldindan o‘ylash foydali.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha arizaning o‘rtacha narxi tibbiyot va klinikalarda 0,49 dollar, ta’limda 1,59 dollar atrofida. Bunday sohalarda matn ko‘pincha sog‘liq yoki muvaffaqiyat haqida va’da berishga yaqin boradi, shuning uchun moderatsiyani oldindan o‘ylash foydali.
 
 Maslahatimiz: bitta taklifning bir necha variantini tayyorlang va rad etilgan so‘zlarni ro‘yxat qilib boring. Reklama kabinetidagi muammo va ariza narxini bepul auditda birga ko‘ramiz: [ariza qoldiring](/ariza/).
 

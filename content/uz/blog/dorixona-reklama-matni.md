@@ -98,7 +98,7 @@ Birinchi qatorda dorixona nomi yoki joyi bo‘lsin: odam «bu menga yaqinmi?» d
 
 ## Level Marketing tajribasi: matn qoidalari va farmatsevtika mavzusi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bor; Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Dorixona uchun alohida CPL berolmaymiz, shuning uchun klinikalar yoki boshqa soha raqamini bu yerga qo‘shmaymiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bor; Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Dorixona uchun alohida CPL berolmaymiz, shuning uchun klinikalar yoki boshqa soha raqamini bu yerga qo‘shmaymiz.
 
 Matn bo‘yicha nimani bilamiz. Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini solishtirgan edik. Undan chiqqan amaliy xulosa dorixonaga ham tegishli: birinchi soniyalarda aniq savol yoki foyda bo‘lsin, uzun kirish esa tomoshabinni yo‘qotadi. Shu sababli yuqoridagi namunalar savol yoki aniq foyda bilan boshlanadi.
 

@@ -114,7 +114,7 @@ On writing menu text with a neural network: [AI for menu design: dish copy, pric
 
 ## From Level Marketing's experience: from an aggregator order to your own guest base
 
-An aggregator brings a new guest, but where the second order lands is the owner's decision. We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands, more than 50 projects, and over $600 000 of Meta ad budgets managed. We have worked with more than 10 restaurant, food and hotel businesses.
+An aggregator brings a new guest, but where the second order lands is the owner's decision. We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands, more than 50 projects, and over $700 000 of Meta ad budgets managed. We have worked with more than 10 restaurant, food and hotel businesses.
 
 Practical rules for owners:
 

@@ -63,7 +63,7 @@ Javoblarda shaxsiy ma’lumot yig‘mang: tadqiqot uchun ism va telefon kerak em
 
 ## Level Marketing tajribasi: eslab qolish uchun avval ko‘rilishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz va 30 dan ortiq brend bizga ishonadi. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirib o‘rganganmiz; videoning boshlanishi va davomiyligiga oid qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi; Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz va 30 dan ortiq brend bizga ishonadi. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirib o‘rganganmiz; videoning boshlanishi va davomiyligiga oid qoidalarimiz shundan chiqqan.
 
 Top of mind uchun amaliy xulosa: odam birinchi soniyalarda to‘xtamasa, brend nomingizni eslab qolishi ham qiyin. Maslahatimiz — nomni faqat videoning oxiriga qoldirmang, uni boshida ko‘rsating yoki ayting va bir xil ko‘rinishni takrorlang. Bu yondashuvni o‘z reklamangizda qanday sinashni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Ta’sirini faqat so‘rov va brend qidiruvlari bilan tekshiring. Videoni tekshirishda birinchi kadrni ovozsiz ham ko‘rib chiqing: nom va toifa tushunarlimi, degan savolga javob shu yerda bilinadi.
 

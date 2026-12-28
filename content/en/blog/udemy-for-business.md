@@ -75,7 +75,7 @@ If you are an expert, you can sell a course on Udemy. The instructor's share dep
 
 ## From Level Marketing's experience: what sells a learning product
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $600,000 of Meta ad budgets managed. We have 25+ projects with schools, learning centres, courses and trainers, so we look at the instructor side of Udemy through advertising practice.
+We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of Meta ad budgets managed. We have 25+ projects with schools, learning centres, courses and trainers, so we look at the instructor side of Udemy through advertising practice.
 
 Across our ad accounts, the average cost of a lead-form lead in education is about $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually land at $2–4. The main rule: when the first step is free (a trial lesson, a master class), leads get several times cheaper.
 

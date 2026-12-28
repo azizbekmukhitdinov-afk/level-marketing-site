@@ -70,7 +70,7 @@ Instagram yangi odamni topadi, Telegram esa uni qabul oynasigacha “isitadi”.
 
 ## Level Marketing tajribasi: ta’lim sohasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ta’lim yo‘nalishida (maktablar, o‘quv markazlari, kurslar, trenerlar) portfelimizda 25 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ta’lim yo‘nalishida (maktablar, o‘quv markazlari, kurslar, trenerlar) portfelimizda 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha:
 

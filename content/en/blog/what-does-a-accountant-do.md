@@ -53,7 +53,7 @@ An accountant records what has happened, a finance manager plans future cash flo
 
 ## From Level Marketing's experience: marketing spend must be visible too
 
-Level Marketing is a Tashkent agency, three years old, working with more than 30 brands. Over 600,000 dollars of budget has passed through our Meta ad accounts. We have handled more than five projects in legal, accounting and business services; here we speak of experience only, without numbers.
+Level Marketing is a Tashkent agency, three years old, working with more than 30 brands. Over 700,000 dollars of budget has passed through our Meta ad accounts. We have handled more than five projects in legal, accounting and business services; here we speak of experience only, without numbers.
 
 To accounting firms we suggest replacing “we do everything” with a specific client and pain, such as monthly books for a shop with 5 to 15 staff. To owners we suggest booking advertising as a separate line and putting leads, sales and cost side by side every month. We present our reports in person at the client’s office and recommend the same openness. We can review your marketing in a [free audit](/en/request/).
 

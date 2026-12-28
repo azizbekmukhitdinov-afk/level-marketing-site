@@ -57,7 +57,7 @@ Guruhlar 70 foiz to‘lsa, tushum 37 800 000 so‘mga tushadi, o‘qituvchi ulus
 
 ## Level Marketing tajribasi: ta’lim reklamasining arifmetikasi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Ta’lim yo‘nalishida taxminan $146 000 lid-forma xarajatiga 92 000 ga yaqin ariza kelgan, o‘rtacha $1,59. Toshkentda $1,27, viloyatlarda $2,13, til maktablarida esa odatda $2–4.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Ta’lim yo‘nalishida taxminan $146 000 lid-forma xarajatiga 92 000 ga yaqin ariza kelgan, o‘rtacha $1,59. Toshkentda $1,27, viloyatlarda $2,13, til maktablarida esa odatda $2–4.
 
 Amaliy qoida: bepul birinchi qadam — sinov darsi yoki master-klass — arizani bir necha barobar arzonlashtiradi. Lekin ariza hali o‘quvchi emas: kim tashrif buyurdi, kim to‘ladi, shuni hisoblang va 30 daqiqa ichida qo‘ng‘iroq qiling. Onlayn kurslar bo‘yicha Telegram auditoriyasi tajribasi [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasida. Guruhlaringizni to‘ldirish rejasini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

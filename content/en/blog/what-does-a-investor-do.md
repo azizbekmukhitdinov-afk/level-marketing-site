@@ -46,7 +46,7 @@ The team, a real problem and customer, the market, revenue model, unit economics
 
 ## From Level Marketing's experience: back up your numbers
 
-Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and we have delivered over 50 projects. We have managed more than 600,000 dollars in Meta ad accounts. Our advice: do not tell an investor “the ads work”; show evidence from your own channel.
+Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and we have delivered over 50 projects. We have managed more than 700,000 dollars in Meta ad accounts. Our advice: do not tell an investor “the ads work”; show evidence from your own channel.
 
 Run a small test and record the chain: ad, lead, call, sale. Lead cost varies by niche: in our accounts it averages 0.39 dollars in electronics stores and 2.02 in real estate. But a lead is not a sale; an investor cares what a customer costs and what profit they bring. We can look at how to set up such a test in a [free audit](/en/request/). We will separate figures you can already show from those that are still assumptions.
 

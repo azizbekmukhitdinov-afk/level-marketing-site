@@ -115,7 +115,7 @@ If guests appear in the video, get consent: [Photo and video consent for adverti
 
 ## From Level Marketing's experience: advertising restaurants and cafes
 
-Level Marketing is a marketing agency in Tashkent: 30+ brands, 50+ projects and more than $600 000 of ad budgets in Meta accounts. We have worked with 10+ restaurants, food and hotel businesses. We do not quote a reliable average cost per lead for this niche: you first have to decide the goal of the ad (a booking, an order or a profile visit), and a single number would only mislead.
+Level Marketing is a marketing agency in Tashkent: 30+ brands, 50+ projects and more than $700 000 of ad budgets in Meta accounts. We have worked with 10+ restaurants, food and hotel businesses. We do not quote a reliable average cost per lead for this niche: you first have to decide the goal of the ad (a booking, an order or a profile visit), and a single number would only mislead.
 
 Rules from practice:
 

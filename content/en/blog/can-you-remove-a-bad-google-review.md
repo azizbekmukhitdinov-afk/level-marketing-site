@@ -47,7 +47,7 @@ If someone demands money to remove reviews, do not pay or engage: Google has a s
 
 ## From Level Marketing's experience: replying is part of advertising
 
-Level Marketing is a Tashkent marketing agency that has managed more than $600,000 of ad budgets. Across our ad accounts an average clinic lead costs $0.49 and a furniture and interior lead $4.39. Where leads are expensive, an unanswered review stands out, because people read reviews before ordering.
+Level Marketing is a Tashkent marketing agency that has managed more than $700,000 of ad budgets. Across our ad accounts an average clinic lead costs $0.49 and a furniture and interior lead $4.39. Where leads are expensive, an unanswered review stands out, because people read reviews before ordering.
 
 Our advice is to write a reply before looking for a way to delete. We answer leads within 30 minutes; set yourself a goal of answering a negative review the same working day. To lift your rating, send the same request to every customer and do not pick only the happy ones. How expert experience becomes trust is shown in our [personal brand cases](/en/blog/case-personal-brand/). We can review the gap between ads and reputation in a [free audit](/en/request/).
 

@@ -63,7 +63,7 @@ Put prices on the page only if they rarely change. Weekly promo prices belong in
 
 ## From Level Marketing's experience: turning a long text into an enquiry
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists, and we have managed over $600,000 of ad budgets in Meta accounts. For tools like Telegraph that experience gives one practical rule: however good a page looks, its job is to get the reader to an enquiry.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists, and we have managed over $700,000 of ad budgets in Meta accounts. For tools like Telegraph that experience gives one practical rule: however good a page looks, its job is to get the reader to an enquiry.
 
 Average cost per lead across our ad accounts (lead-form ads) differs sharply by niche:
 

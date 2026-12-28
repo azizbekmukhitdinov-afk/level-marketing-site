@@ -59,7 +59,7 @@ Use `utm_campaign=catalogue` for the second. Then compare visits and enquiries b
 
 ## From Level Marketing's experience: from profile to enquiry
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. The last step of our process is the report and a comparison with the starting point, so we advise making links measurable.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. The last step of our process is the report and a comparison with the starting point, so we advise making links measurable.
 
 Across our ad accounts the average lead-form lead costs $1.59 in education and $1.89 in B2B and production. For B2B a call button often works better than a form, so keep a way to call visible on the profile too. If a person taps a link after your ad and lands on a broken page, attention you paid for is gone. So before launching an ad, tap every link on a phone yourself and check where a submitted form ends up. To check the profile and the enquiry path together, [request a free audit](/en/request/).
 

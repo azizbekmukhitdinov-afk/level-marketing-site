@@ -77,7 +77,7 @@ When a season ends, move its highlight to the archive. If a winter menu hangs ar
 
 ## From Level Marketing's experience: a coffee profile leads to a pin on the map
 
-We have worked with 10+ restaurant, food and hotel businesses, so a coffee shop's daily rhythm is familiar. In general we are a marketing agency in Tashkent: three years, 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets in Meta accounts.
+We have worked with 10+ restaurant, food and hotel businesses, so a coffee shop's daily rhythm is familiar. In general we are a marketing agency in Tashkent: three years, 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets in Meta accounts.
 
 For a venue like this the profile has one job: pull a person out of the phone and onto the map pin. Three practical rules follow.
 

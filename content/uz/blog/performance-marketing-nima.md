@@ -79,7 +79,7 @@ Birinchi arizalar tez, lekin barqaror tizim 2–3 oyda shakllanadi — [marketin
 
 ## Xulosa
 
-Performance marketing — har bir so‘mni ariza, sotuv va foydagacha o‘lchash: to‘g‘ri kanallar, o‘lchash tizimi va sotuv bo‘limi bilan hamkorlik. Level Marketing 600 ming dollardan ortiq reklama byudjetini boshqargan — bepul auditda reklamangiz natijasini tahlil qilamiz.
+Performance marketing — har bir so‘mni ariza, sotuv va foydagacha o‘lchash: to‘g‘ri kanallar, o‘lchash tizimi va sotuv bo‘limi bilan hamkorlik. Level Marketing 700 ming dollardan ortiq reklama byudjetini boshqargan — bepul auditda reklamangiz natijasini tahlil qilamiz.
 
 ## Shu mavzuda yana
 

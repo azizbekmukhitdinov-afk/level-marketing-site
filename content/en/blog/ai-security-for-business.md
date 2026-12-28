@@ -43,7 +43,7 @@ Three lists are enough: allowed services, forbidden data types and replies that 
 
 ## From Level Marketing's experience: order in access
 
-Level Marketing has worked in Tashkent for three years, is trusted by more than 30 brands and has managed over $600,000 of ad budgets in Meta accounts. When ad money is involved, access is the most delicate point: who can enter the ad account, page and CRM should always be written down. In our own CRM an AI assistant checks call quality and reminds the team about forgotten leads.
+Level Marketing has worked in Tashkent for three years, is trusted by more than 30 brands and has managed over $700,000 of ad budgets in Meta accounts. When ad money is involved, access is the most delicate point: who can enter the ad account, page and CRM should always be written down. In our own CRM an AI assistant checks call quality and reminds the team about forgotten leads.
 
 Our advice to owners: do not hand passwords to an agency or employee; assign a separate role inside the platform and remove it when the contract ends. Treat AI services the same way. To find weak spots in advertising and sales, [request a free audit](/en/request/).
 

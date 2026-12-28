@@ -63,7 +63,7 @@ Ikki ssenariy orasida faqat ketish foizi farq qiladi, ammo LTV ikki barobar o‘
 
 ## Level Marketing tajribasi: CAC lid narxidan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Jadvaldagi CAC katagini to‘ldirayotganlarga bitta narsani eslatamiz: reklama kabineti ko‘rsatadigan raqam — lid narxi, mijoz narxi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Jadvaldagi CAC katagini to‘ldirayotganlarga bitta narsani eslatamiz: reklama kabineti ko‘rsatadigan raqam — lid narxi, mijoz narxi emas.
 
 Meta lid-formalari bo‘yicha kabinetlarimizda ta’lim yo‘nalishida bitta lid o‘rtacha 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Ta’limda Toshkentda 1,27, hududlarda 2,13 dollar chiqqan. Bu raqamlar arizalarni bildiradi, to‘lagan mijozni emas.
 

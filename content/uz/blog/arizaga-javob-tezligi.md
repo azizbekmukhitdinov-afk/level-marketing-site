@@ -1,5 +1,5 @@
 ---
-title: Arizaga javob berish tezligi sotuvga qanday ta'sir qiladi
+title: Arizaga javob berish tezligi sotuvga qanday ta’sir qiladi
 description: Nega birinchi javob bergan yutadi, javob standartini qanday joriy qilish, avtojavoblar va menejerlar nazorati.
 date: 2026-10-22
 updated: 2026-10-23

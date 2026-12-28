@@ -98,7 +98,7 @@ Put the name or district in the first line: people ask "is this near me?". Gener
 
 ## From Level Marketing's experience: copy rules and the pharmacy subject
 
-Level Marketing is a Tashkent agency, three years in business. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not publish a pharmacy lead cost, and we do not carry clinic or other-niche figures over.
+Level Marketing is a Tashkent agency, three years in business. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not publish a pharmacy lead cost, and we do not carry clinic or other-niche figures over.
 
 What we know about copy. We transcribed about 3,000 of our own ad videos and compared hooks and hold rate. The practical lesson applies to a pharmacy too: the first seconds need a concrete question or benefit, because a long preamble loses the viewer. That is why the examples above open with a question or a clear gain.
 

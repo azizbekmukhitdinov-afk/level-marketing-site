@@ -139,7 +139,7 @@ Tekshiruv: bu faqat savollar ro‘yxati, xulosani yurist beradi.
 
 ## Level Marketing tajribasi: ko‘chmas mulk reklamasi va savdo
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha): ko‘chmas mulk va qurilishda taxminan 9 000 dollar sarflanib, 4 600 ga yaqin lid olingan, o‘rtacha lid narxi 2,02 dollar.
 

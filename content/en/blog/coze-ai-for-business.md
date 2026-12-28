@@ -71,7 +71,7 @@ Rule: if more than 2 of 20 are "wrong", do not launch; fix the base. To judge Uz
 
 ## From Level Marketing's experience: the bot is the first step to a lead, not the last
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, more than 50 projects and over $600,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, more than 50 projects and over $700,000 of ad budgets managed.
 
 Our numbers for learning centres: across our ad accounts (averages, Meta lead-form ads) a lead in education costs $1.59, $1.27 in Tashkent and $2.13 in the regions. A free first step (a trial lesson, a master class) makes leads several times cheaper. Two rules for a bot follow:
 

@@ -56,7 +56,7 @@ Kompaniya nuqtai nazaridan savol boshqa: ulush berasizmi yoki qarz olasizmi. Aks
 
 ## Level Marketing tajribasi: raqamni reja bilan solishtirish
 
-Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz, portfelimizda 50 dan ortiq loyiha bor. Investitsiya maslahati bermaymiz, ammo pul sarflash qarori qanday o‘lchanishini yaxshi bilamiz: avval boshlang‘ich nuqta yoziladi, keyin reja va haqiqiy natija yonma-yon qo‘yiladi.
+Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz, portfelimizda 50 dan ortiq loyiha bor. Investitsiya maslahati bermaymiz, ammo pul sarflash qarori qanday o‘lchanishini yaxshi bilamiz: avval boshlang‘ich nuqta yoziladi, keyin reja va haqiqiy natija yonma-yon qo‘yiladi.
 
 Xuddi shu mantiq marketingda ham ishlaydi. Reklamaga ajratilgan pulni «investitsiya» deb atash oson, lekin natija o‘lchanmasa, bu shunchaki xarajat. Har kanal bo‘yicha sarf, ariza soni va sotuvga aylanganlarni alohida yozib boring. Oy oxirida rejadan og‘ishni ko‘rib, byudjetni ishlagan yo‘nalishga o‘tkazing. Kichik biznesda bunga oddiy jadval yetadi, muhimi, u har hafta to‘ldirilsin.
 

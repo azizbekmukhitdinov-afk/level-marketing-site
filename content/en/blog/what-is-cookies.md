@@ -39,7 +39,7 @@ For advertisers the lesson is that measurement based only on browser cookies is 
 
 ## From Level Marketing's experience: statistics and real leads
 
-Level Marketing is a marketing agency in Tashkent that has managed over $600,000 of ad budgets in Meta ad accounts. Conversions in the ad account and enquiries at the sales desk may not match, because of browser limits, people switching devices and phone calls the pixel never sees.
+Level Marketing is a marketing agency in Tashkent that has managed over $700,000 of ad budgets in Meta ad accounts. Conversions in the ad account and enquiries at the sales desk may not match, because of browser limits, people switching devices and phone calls the pixel never sees.
 
 Browser limits can keep some conversions out of the ad account, so do not switch an ad off on one figure. With a lead form the request is recorded inside Meta and does not depend on your site’s cookies; allow for that when comparing it with a website campaign. Show the two sources on separate lines in the monthly report.
 

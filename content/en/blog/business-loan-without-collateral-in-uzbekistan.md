@@ -51,7 +51,7 @@ Our advice, not a bank rule: net profit in the weakest month should be at least 
 
 ## From Level Marketing's experience: before borrowing for ads
 
-Level Marketing is a three-year-old Tashkent agency with more than 50 projects and over $600,000 of managed ad budgets. In our ad accounts the cost of a lead-form lead varies widely by niche: on average $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. That is a lead cost, not a sale. So before borrowing for large advertising, run a small test, measure your own lead cost and the share that buys, and only then set the loan amount. We present a monthly report in the client's office and compare plan with actual; if you borrow, make the same comparison a habit. To have us look at your advertising plan, [request a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent agency with more than 50 projects and over $700,000 of managed ad budgets. In our ad accounts the cost of a lead-form lead varies widely by niche: on average $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. That is a lead cost, not a sale. So before borrowing for large advertising, run a small test, measure your own lead cost and the share that buys, and only then set the loan amount. We present a monthly report in the client's office and compare plan with actual; if you borrow, make the same comparison a habit. To have us look at your advertising plan, [request a free audit](/en/request/).
 
 ## Documents for the bank
 

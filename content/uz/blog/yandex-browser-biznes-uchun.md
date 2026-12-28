@@ -66,7 +66,7 @@ Yordamda «Neyroprotekt» o‘rnatilgan himoya tizimi sifatida ta’riflangan; u
 
 ## Level Marketing tajribasi: bir nechta loyiha bilan brauzerda tartib
 
-Level Marketing’ni Aziz Muxitdinov asos solgan, u marketingda 6 yildan beri ishlaydi; agentlik Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqargan. Ko‘p loyiha bilan ishlaganda brauzer tartibi to‘g‘ridan-to‘g‘ri xatolarga ta’sir qiladi: noto‘g‘ri kabinetga tushib qolish ham mumkin.
+Level Marketing’ni Aziz Muxitdinov asos solgan, u marketingda 6 yildan beri ishlaydi; agentlik Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan. Ko‘p loyiha bilan ishlaganda brauzer tartibi to‘g‘ridan-to‘g‘ri xatolarga ta’sir qiladi: noto‘g‘ri kabinetga tushib qolish ham mumkin.
 
 Tavsiyamiz: har bir loyiha uchun alohida profil yoki alohida brauzer oynasi, parollar — faqat parol menejerida, hech qachon chatda. Biz reja bo‘yicha oylik hisobotni mijoz ofisida shaxsan taqdim etamiz, shuning uchun raqamlarning manbasi aniq bo‘lishi kerak: qaysi kabinet, qaysi davr.
 

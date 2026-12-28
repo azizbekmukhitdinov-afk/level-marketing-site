@@ -2,6 +2,7 @@
 title: Interior design studio case: nearly 11,000 enquiries at $4 over three years
 description: Advertising for an interior design and turnkey renovation studio: about $43,000 in ad spend, nearly 11,000 enquiries and 285 creatives. Why a $4 enquiry is a normal price here.
 date: 2026-12-24
+updated: 2026-12-28
 slug: case-interior-design-studio
 type: case
 tags: case, paid ads, interior design
@@ -43,7 +44,7 @@ weight: 19
 
 ## Key points
 
-- **A $4 enquiry is a normal price, not a failure.** Across our ad accounts a lead in furniture and interiors costs about $5 on average, and about $7 in interior design. It cannot be compared with a lead for an inexpensive product.
+- **A $4 enquiry is a normal price, not a failure.** Across our ad accounts a lead in furniture and interiors costs about $4.40 on average, and about $7 in interior design. It cannot be compared with a lead for an inexpensive product.
 - **The call was the cheapest entry point — about $3.** Chats and forms cost about $4. Someone who has decided to renovate wants to talk right away.
 - **A tour of a finished apartment.** A one-minute walk through a three-room apartment with renovation and custom furniture: about $2,900 of ad spend, 817 enquiries at $3.50.
 - **A video for a narrow task.** A video about a design concept for a restaurant: about $1,000, nearly 500 enquiries at $2.10 — half the average cost.

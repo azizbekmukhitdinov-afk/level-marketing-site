@@ -68,7 +68,7 @@ Replace what is in square brackets. Mention a discount or deadline only if it re
 
 ## From Level Marketing's experience: answering fast
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists. We have managed over $600,000 of Meta ad budgets and keep a rule of replying to a lead within 30 minutes. Questions from Stories and Direct messages are enquiries too: answer late and warm interest cools.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists. We have managed over $700,000 of Meta ad budgets and keep a rule of replying to a lead within 30 minutes. Questions from Stories and Direct messages are enquiries too: answer late and warm interest cools.
 
 In our furniture and interior accounts a Direct message costs about $1.2 while a lead-form enquiry averages $4.39, which is worth weighing when you choose a format. These are advertising figures, not sales, and your niche may differ.
 

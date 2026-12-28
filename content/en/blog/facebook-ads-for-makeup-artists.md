@@ -72,7 +72,7 @@ Short seasons work differently: graduation, 8 March, New Year. The decision take
 
 ## From Level Marketing's experience: beauty services, fast replies and video
 
-Level Marketing is a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 A make-up artist's service is tied to the calendar, so plan ads by the week. That matches our process: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. For a make-up artist point A is the number of free days and point B is the number of booked days.
 

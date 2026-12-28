@@ -78,7 +78,7 @@ Pastki chegarani belgilang: minimal loyiha narxi har doim mijoz bilan muloqot, t
 
 ## Level Marketing tajribasi: kreativ — raqam bilan sinaladigan ish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Dizayner uchun asosiy saboq shu byudjetlardan chiqqan: kreativning yaxshi yoki yomonligini did emas, raqam hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Dizayner uchun asosiy saboq shu byudjetlardan chiqqan: kreativning yaxshi yoki yomonligini did emas, raqam hal qiladi.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, ilk soniyani ushlab turish ko‘rsatkichi (hook rate), oxirigacha ko‘rish (hold rate) va lid narxini bir-biriga solishtirganmiz; ana shu ishdan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan. Dizayner uchun amaliy xulosa: reklama dizaynini bitta «ideal» variant sifatida emas, **sinaladigan bir nechta variant** sifatida tayyorlang. Aynan shu yerda neyroset foyda beradi: variantlar tezroq chiqadi, g‘olibni esa reklama kabineti ko‘rsatadi. Sinov tartibi: [reklama kreativlari uchun A/B test](/blog/kreativlar-ab-test/), tayyorlash jarayoni: [reklama kreativlari qanday tayyorlanadi](/blog/kreativ-ishlab-chiqarish/).
 

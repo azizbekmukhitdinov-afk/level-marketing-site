@@ -48,7 +48,7 @@ Barqaror ko‘rsatma yaratish haqida [Tizimli prompt nima: namuna va yozish tart
 
 ## Level Marketing tajribasi: raqam bilan tekshiramiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; bizga 30 dan ortiq brend ishonadi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Mijozga hisobot oyda bir ofisida, reja va fakt raqamlari bilan beriladi. Chatbot bilan ishlashda ham shu odatni tavsiya qilamiz: «yaxshi g‘oya» degan so‘z dalil emas. Har bir maqtovga «qaysi raqam buni ko‘rsatadi?» deb savol bering, javob bo‘lmasa, uni sinov qiling. Reklama rejangizni raqamlar bilan ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; bizga 30 dan ortiq brend ishonadi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Mijozga hisobot oyda bir ofisida, reja va fakt raqamlari bilan beriladi. Chatbot bilan ishlashda ham shu odatni tavsiya qilamiz: «yaxshi g‘oya» degan so‘z dalil emas. Har bir maqtovga «qaysi raqam buni ko‘rsatadi?» deb savol bering, javob bo‘lmasa, uni sinov qiling. Reklama rejangizni raqamlar bilan ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 
 Reklama matnida ham shunday: modelga «zo‘r matn» degizish oson, mijozning javobi esa faqat ishga tushirilgandan keyin ko‘rinadi. Ikkita variantni bir xil auditoriyada sinab, lid narxini solishtiring va shundan keyin xulosa qiling.
 

@@ -63,7 +63,7 @@ One rule affects your timeline: personal Google Play accounts created after 13 N
 
 ## From Level Marketing's experience: measure demand before you order an app
 
-Level Marketing is a three-year-old marketing agency in Tashkent, and more than 600,000 dollars of Meta ad budgets have passed through our hands. The lesson from advertising is simple: check which offer people respond to before spending heavily, and compare the plan with the facts.
+Level Marketing is a three-year-old marketing agency in Tashkent, and more than 700,000 dollars of Meta ad budgets have passed through our hands. The lesson from advertising is simple: check which offer people respond to before spending heavily, and compare the plan with the facts.
 
 We advise the same to a business thinking about an app. Pick one main action: ordering, booking or paying. Launch it through a website form or a Telegram bot and record for a month or two how many people use it. If customers repeat that action, an app budget is justified. If they do not, the problem may be the offer rather than the missing icon on their phone. To go through the path from ad to order together, [request a free audit](/en/request/). We can discuss which step of that path can be improved now, without any development.
 

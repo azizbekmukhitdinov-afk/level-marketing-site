@@ -74,7 +74,7 @@ Kafillik yoki kompensatsiya rad etilsa, sababini yozma so‘rang va uni uch guru
 
 ## Level Marketing tajribasi: kafillik qarzni yo‘q qilmaydi
 
-Level Marketing — Toshkentdagi marketing agentlik; 3 yil ishlaymiz, 30 dan ortiq brend bizga ishonadi va $600 000 dan ortiq reklama byudjetini boshqarganmiz. Meta reklama kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida ariza o‘rtacha $1,89 bo‘lgan; bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik; 3 yil ishlaymiz, 30 dan ortiq brend bizga ishonadi va $700 000 dan ortiq reklama byudjetini boshqarganmiz. Meta reklama kabinetlarimizda B2B va ishlab chiqarish yo‘nalishida ariza o‘rtacha $1,89 bo‘lgan; bu ariza narxi, sotuv emas.
 
 Kredit to‘lovi boshlanishidan oldin sotuv hisobotini haftalik yuritishni odat qiling: kechikish xavfi shunda erta ko‘rinadi.
 

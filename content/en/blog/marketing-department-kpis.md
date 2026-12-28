@@ -45,7 +45,7 @@ The total is 94.5 points. For lower-is-better metrics, invert the ratio: target 
 
 ## From Level Marketing's experience: tying reports to results
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $600,000 of advertising budgets managed. We present a monthly report in person at the client's office, and our specialists' bonus depends on the client renewing.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $700,000 of advertising budgets managed. We present a monthly report in person at the client's office, and our specialists' bonus depends on the client renewing.
 
 An internal department can borrow the idea: a KPI should reflect what matters to the customer of the department, the business owner, rather than numbers that are comfortable for the team. Another habit of ours is replying to a lead within 30 minutes. We advise making response time a shared metric for marketing and sales, because a late call wastes the ad spend that produced the lead.
 

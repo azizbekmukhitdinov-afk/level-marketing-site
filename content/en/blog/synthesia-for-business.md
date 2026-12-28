@@ -39,7 +39,7 @@ What to do: look up Uzbek and Russian on the [languages page](https://www.synthe
 
 ## From Level Marketing's experience: a training video is a hold-rate question
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The takeaway: retention depends not on the video's length but on how often, every 5–8 seconds, the viewer gets something new. For a training video this becomes a simple rule: one lesson, one idea, with text and an example alternating on screen. If a talking head reads for 3 minutes, no plan will save it.
 

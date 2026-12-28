@@ -59,7 +59,7 @@ Savollarni Stories’da to‘plang va javoblarni «Eng ko‘p so‘raladigan» h
 
 ## Level Marketing tajribasi: viloyat bozori va mehmondo‘stlik biznesi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti bilan ishlagan tajriba bor. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun shahar bo‘yicha raqam keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan ishlagan tajriba bor. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun shahar bo‘yicha raqam keltirmaymiz.
 
 Umumiy tajribamizdan buxorolik tadbirkorga foydali narsalar:
 

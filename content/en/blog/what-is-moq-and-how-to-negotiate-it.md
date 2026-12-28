@@ -53,7 +53,7 @@ Be polite, specific and numeric, and keep it impersonal.
 
 ## From Level Marketing's experience: match the minimum to demand
 
-Level Marketing is a marketing agency in Tashkent with over $600,000 of Meta ad budgets managed. A large MOQ usually comes down to one question: will your customers buy that volume? In our ad accounts a lead-form lead averaged $4.39 for furniture and interiors and $0.39 for electronics and tools stores.
+Level Marketing is a marketing agency in Tashkent with over $700,000 of Meta ad budgets managed. A large MOQ usually comes down to one question: will your customers buy that volume? In our ad accounts a lead-form lead averaged $4.39 for furniture and interiors and $0.39 for electronics and tools stores.
 
 Before accepting a large minimum, we advise testing a sample with ads and measuring what interest costs. That is a cost per enquiry, not a sale, but confirmed interest is the best basis for sizing a first batch. For a wholesale example see the [TEH case study](/en/blog/case-teh-power-tools/). If you need a test plan, [request a free audit](/en/request/).
 

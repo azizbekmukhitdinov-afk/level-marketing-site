@@ -50,7 +50,7 @@ Shu jami summadan keyin bojxona, yetkazib berish va ustama qo‘shiladi. Batafsi
 
 ## Level Marketing tajribasi: dollarlik reklama byudjetini so‘mda rejalashtirish
 
-Level Marketing — Toshkentdagi marketing agentligi; biz Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz va 50 dan ortiq loyihada ishlaganmiz. Reklama platformalarida xarajat ko‘pincha dollarda ko‘rinadi, tadbirkor esa daromadni so‘mda sanaydi. Shuning uchun byudjetni faqat kurs bo‘yicha emas, natija narxi bo‘yicha ham o‘ylash kerak.
+Level Marketing — Toshkentdagi marketing agentligi; biz Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz va 50 dan ortiq loyihada ishlaganmiz. Reklama platformalarida xarajat ko‘pincha dollarda ko‘rinadi, tadbirkor esa daromadni so‘mda sanaydi. Shuning uchun byudjetni faqat kurs bo‘yicha emas, natija narxi bo‘yicha ham o‘ylash kerak.
 
 Kabinetlarimiz bo‘yicha lid-formadagi o‘rtacha ariza narxi ta’limda 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar, mebel va interyerda 4,39 dollar. Bular reklama raqamlari, sotuv emas, lekin ular bilan «500 dollar qancha ariza beradi?» degan savolni taxminan baholash mumkin.
 

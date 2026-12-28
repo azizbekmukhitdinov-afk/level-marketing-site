@@ -104,7 +104,7 @@ Total: 8.5 hours became 4, a saving of 4.5 hours a month. At 40,000 soums an hou
 
 ## From Level Marketing's experience: 1C numbers next to the ad report
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Below is how to put 1C sales next to ad numbers.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Below is how to put 1C sales next to ad numbers.
 
 Across our ad accounts (lead-form ads, all periods to November 2026), B2B and production leads cost $1.89 on average ($1.33 in the regions, $2.18 in Tashkent). That is an ad number, not sales. Sales sit in your 1C database. The rule that follows: until a lead is linked to a contract and a payment in 1C, the cost per lead says nothing about profit.
 

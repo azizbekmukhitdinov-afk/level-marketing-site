@@ -59,7 +59,7 @@ The first reply in Direct is not a number in answer to "How much?" but a way to 
 
 ## From Level Marketing's experience: tourism, reply speed and reporting
 
-We are Level Marketing in Tashkent: three years on the market, 25+ specialists, trusted by 30+ brands, with more than $600,000 of budgets managed in Meta ad accounts. In tourism we have run 5 projects. We don't quote an average lead cost for this niche because the data is thin, so we share practice only.
+We are Level Marketing in Tashkent: three years on the market, 25+ specialists, trusted by 30+ brands, with more than $700,000 of budgets managed in Meta ad accounts. In tourism we have run 5 projects. We don't quote an average lead cost for this niche because the data is thin, so we share practice only.
 
 Three principles behind how we assemble SMM for a travel agency:
 

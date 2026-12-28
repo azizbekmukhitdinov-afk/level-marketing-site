@@ -103,7 +103,7 @@ Restoranga ko‘pincha «yaqin atrofdagi» qidiruvi orqali kelishadi. Shuning uc
 
 ## Level Marketing tajribasi: restoran va kafe uchun sayt va kontent
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq boshqarilgan byudjet. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas, shuning uchun faqat tajribani aytamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Bu sohada ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas, shuning uchun faqat tajribani aytamiz.
 
 Tajribamizdan uch qoida. Birinchisi: reklama odamni qiziqtiradi, sayt esa uni stolga o‘tqazadi, shuning uchun reklamada taom va zal ko‘rsatiladi, saytda esa menyu, bron va manzil. Ikkinchisi: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz; shundan sayt uchun ham oddiy qoida chiqadi: birinchi ekranda mehmon nima izlayotgan bo‘lsa, shu ko‘rinsin. Uchinchisi: Reels’ni 48 soatda tayyorlaymiz, bu menyu yangilanganda yoki aksiya boshlanganda juda kerak.
 

@@ -82,7 +82,7 @@ Before: 12 × 60,000 = 720,000 soums. With AI: 8 × 60,000 = 480,000 soums plus 
 
 ## From Level Marketing's experience: how design and AI work together in ads
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed. Our observations mostly concern ad creatives.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed. Our observations mostly concern ad creatives.
 
 Rule one. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The conclusion applies to design too: the first second and first screen decide whether people keep watching, so that is where most of the time goes. Even if AI gives 50 variants, a person must screen them by this criterion.
 

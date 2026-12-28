@@ -53,7 +53,7 @@ A 5% rise cuts profit by 20%. This is not a rate forecast, only an illustration 
 
 ## From Level Marketing's experience: ads are counted in dollars too
 
-Meta ad accounts often track spend in dollars while the client counts in soums. Level Marketing works from Tashkent and has managed over $600,000 in advertising budgets. Across our ad accounts the average lead cost is $0.39 for electronics stores and $4.39 in furniture and interiors; these are advertising figures, not sales.
+Meta ad accounts often track spend in dollars while the client counts in soums. Level Marketing works from Tashkent and has managed over $700,000 in advertising budgets. Across our ad accounts the average lead cost is $0.39 for electronics stores and $4.39 in furniture and interiors; these are advertising figures, not sales.
 
 Our advice: if you track lead cost in dollars and sales in soums, record the rate used each month and keep a currency buffer in the budget. A [free audit](/en/request/) can help review it. Payment errors are covered in [Paying for Meta ads from Uzbekistan: cards, currency, failures](/en/blog/meta-ads-payment-uzbekistan/).
 

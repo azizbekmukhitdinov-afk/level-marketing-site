@@ -80,7 +80,7 @@ Bot oyiga 1 500 ta suhbat, har birida 6 ta xabar almashinuvi, har almashinuvda ~
 
 ## Level Marketing tajribasi: bot lid bilan ishlaganda nimaga e’tibor berish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va ular sotuv emas, lid-forma reklamasi ko‘rsatkichi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va ular sotuv emas, lid-forma reklamasi ko‘rsatkichi.
 
 Lid bilan ishlashda amaliyotdan bir qoida: ariza kelgach 30 daqiqa ichida javob berish. Chatbot yoki agent shu birinchi javobni tezlashtirishi mumkin, lekin ishonchli qiymat odam bilan suhbatga o‘tkazganda paydo bo‘ladi: bot qiziqqan mijozni yo‘qotmasligi, menejerga to‘liq ma’lumot bilan yetkazishi kerak. O‘z CRM’imizda ham AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi; bundan xulosa: avtomatika odamning o‘rnini bosmaydi, uning ishini kuzatadi.
 

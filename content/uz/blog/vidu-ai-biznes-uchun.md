@@ -75,7 +75,7 @@ Reklama roligida «bo‘sh» joylarni to‘ldirish uchun 3–5 soniyalik kadrlar
 
 ## Level Marketing tajribasi: AI-video reklamada qayerga qo‘yiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan tajriba. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkriptga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tahlildan chiqqan asosiy qoida: videoning qiymatini birinchi soniyalar va g‘oya belgilaydi, generatsiya vositasi emas.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan tajriba. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkriptga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tahlildan chiqqan asosiy qoida: videoning qiymatini birinchi soniyalar va g‘oya belgilaydi, generatsiya vositasi emas.
 
 Shu sababli AI-klipni biz «ishlab chiqarish tezlatgichi» deb qaraymiz, ssenariy o‘rnini bosuvchi deb emas. Praktik xulosa:
 

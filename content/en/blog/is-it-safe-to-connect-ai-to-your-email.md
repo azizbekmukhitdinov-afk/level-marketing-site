@@ -48,7 +48,7 @@ Menu names may differ by version.
 
 ## From Level Marketing's experience: keep access minimal
 
-Level Marketing is a three-year-old Tashkent agency trusted by over 30 brands, with more than $600,000 of Meta ad budgets managed. On access to customer assets our advice is simple: give each tool and person only what the job needs, keep a list of connected apps and review it quarterly. If you do not know who has access, you cannot find the cause of a problem. We can look at your advertising and data flow [in a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent agency trusted by over 30 brands, with more than $700,000 of Meta ad budgets managed. On access to customer assets our advice is simple: give each tool and person only what the job needs, keep a list of connected apps and review it quarterly. If you do not know who has access, you cannot find the cause of a problem. We can look at your advertising and data flow [in a free audit](/en/request/).
 
 The same applies to agencies and freelancers: keep the ad account, page and files in your own name, grant roles and remove them when work ends, and never send passwords in messages. Treat an AI tool like a new employee: narrow access first, widen only if needed.
 

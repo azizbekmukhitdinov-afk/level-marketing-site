@@ -61,7 +61,7 @@ Each source has its own rules. Test one at first, or you will not know which one
 
 ## From Level Marketing's experience: cheap traffic is not enough
 
-We are a Tashkent agency with more than 25 specialists, and we have managed over $600,000 of Meta ad budgets. The main lesson for anyone buying traffic with their own money: lead cost changes sharply by niche and region.
+We are a Tashkent agency with more than 25 specialists, and we have managed over $700,000 of Meta ad budgets. The main lesson for anyone buying traffic with their own money: lead cost changes sharply by niche and region.
 
 Across our lead-form accounts, tool and electronics shops average $0.39, education $1.59 and real estate $2.02. In real estate the country-wide average is $1.29 and the regions $2.75. These are costs of enquiries, not sales: a cheap but unconfirmed lead earns nothing. If you need honest, transparent advertising for your own business, [request a free audit](/en/request/).
 

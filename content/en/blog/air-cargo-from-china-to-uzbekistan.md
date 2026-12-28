@@ -52,7 +52,7 @@ With a 5,000 divisor the carton counts as 12 kg, 240 kg in total and 1,200 dolla
 
 ## From Level Marketing's experience: a small batch tests demand
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by more than 30 brands, with over 600,000 dollars of managed budget in Meta accounts. In our accounts an average enquiry costs $0.39 for electronics and tool shops and $4.39 for furniture and home goods.
+Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by more than 30 brands, with over 700,000 dollars of managed budget in Meta accounts. In our accounts an average enquiry costs $0.39 for electronics and tool shops and $4.39 for furniture and home goods.
 
 Air suits a first small batch: goods arrive quickly, and once demand shows you can move the big order to rail or sea. During the test we advise counting units sold and net margin, not the price of an enquiry. Plan a short ad video early; we make Reels within 48 hours. Plan the ad budget with the batch: work out how many days the stock lasts, or enquiries will arrive at an empty warehouse.
 

@@ -59,7 +59,7 @@ Direct’da birinchi javob «Narxi qancha?» savoliga raqam yozish emas, balki a
 
 ## Level Marketing tajribasi: turizm, javob tezligi va hisobot
 
-Biz — Toshkentdagi Level Marketing: 3 yildan beri bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, Meta kabinetlarida 600 000 dollardan ortiq byudjet yuritilgan. Turizm sohasida 5 ta loyiha bilan ishlaganmiz. Bu nish bo‘yicha lid narxining o‘rtacha raqamini keltirmaymiz: ma’lumot yetarli emas, shuning uchun faqat amaliyotdan xulosa qilamiz.
+Biz — Toshkentdagi Level Marketing: 3 yildan beri bozorda, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, Meta kabinetlarida 700 000 dollardan ortiq byudjet yuritilgan. Turizm sohasida 5 ta loyiha bilan ishlaganmiz. Bu nish bo‘yicha lid narxining o‘rtacha raqamini keltirmaymiz: ma’lumot yetarli emas, shuning uchun faqat amaliyotdan xulosa qilamiz.
 
 Turagentlikka SMM’ni yig‘ayotganda biz ishlaydigan uchta tamoyil:
 

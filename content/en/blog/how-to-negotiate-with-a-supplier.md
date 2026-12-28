@@ -65,7 +65,7 @@ Meet when the order is not urgent and find out who can decide. Tie every concess
 
 ## From Level Marketing's experience: write terms down
 
-Level Marketing is a three-year-old Tashkent agency whose ad accounts have carried more than $600,000 of budgets. We present the monthly report in person with plan and actual side by side.
+Level Marketing is a three-year-old Tashkent agency whose ad accounts have carried more than $700,000 of budgets. We present the monthly report in person with plan and actual side by side.
 
 So our advice is not to leave a price deal verbal, and to check the result in numbers some months later. With suppliers and with advertising services alike, unwritten expectations are remembered differently by each side. If you promise volume for a discount, make sure your sales plan can carry it, or stock piles up.
 

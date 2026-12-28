@@ -88,7 +88,7 @@ Ask AI for a draft of "5 tips for brushing teeth" cards, then have a doctor chec
 
 ## From Level Marketing's experience: the offer brings leads, not the design
 
-Level Marketing is a marketing agency in Tashkent: 3 years of experience, 25+ specialists, 30+ brands, more than 50 projects and over $600,000 in Meta ad budgets managed. A beautiful creative and a fast way to make it will not bring leads if the first thing, the offer, is weak.
+Level Marketing is a marketing agency in Tashkent: 3 years of experience, 25+ specialists, 30+ brands, more than 50 projects and over $700,000 in Meta ad budgets managed. A beautiful creative and a fast way to make it will not bring leads if the first thing, the offer, is weak.
 
 Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
 

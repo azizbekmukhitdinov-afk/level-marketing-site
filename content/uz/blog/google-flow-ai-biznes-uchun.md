@@ -72,7 +72,7 @@ Ikkinchi usul uch baravar tejaydi: avval arzon qoralamada kompozitsiya va haraka
 
 ## Level Marketing tajribasi: AI klip va real kadr
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet. Bu reklama byudjeti, sotuv natijasi emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 $ dan ortiq byudjet. Bu reklama byudjeti, sotuv natijasi emas.
 
 Video bo‘yicha asosiy tajribamiz: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi qoidalarimiz shu yerdan chiqqan; ko‘rsatkichlarning ma’nosi [Meta video reklama metrikalari](/blog/meta-video-metrikalari/) maqolasida. Flow uchun xulosa shunday: AI klip chiroyli bo‘lishi mumkin, lekin reklamani birinchi soniyalardagi ushlab turish va keyin kelgan arizalar baholaydi, generatsiyaning o‘zi emas.
 

@@ -79,7 +79,7 @@ An AI image comes out small: for A3 and larger it must be upscaled, which can di
 
 ## From Level Marketing's experience: a poster works through registration
 
-We are Level Marketing, a Tashkent agency: 3 years old, 25+ specialists, more than $600 000 of Meta ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses, and in education our portfolio holds 25+ projects.
+We are Level Marketing, a Tashkent agency: 3 years old, 25+ specialists, more than $700 000 of Meta ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses, and in education our portfolio holds 25+ projects.
 
 Across our education ad accounts the average cost per lead is $1.59 (lead-form ads, to November 2026; these are ad numbers, not sales), and $1.27 in Tashkent. A free first step such as an open lesson or a workshop makes leads several times cheaper. Three poster rules follow:
 

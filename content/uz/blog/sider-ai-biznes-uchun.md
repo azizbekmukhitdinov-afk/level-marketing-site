@@ -74,7 +74,7 @@ Chuqurroq ro‘yxat uchun [AI va maxfiy ma’lumotlar: nimani kiritmaslik va qay
 
 ## Level Marketing tajribasi: jamoaga AI yordamchi berishdan oldin nimani tekshirish kerak
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Reklama bilan ishlaganimiz uchun har qanday vositaga reklama kabi qaraymiz: kiritilgan xarajat va olingan natija.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Reklama bilan ishlaganimiz uchun har qanday vositaga reklama kabi qaraymiz: kiritilgan xarajat va olingan natija.
 
 Brauzer AI yordamchisini jamoaga ochishdan oldin quyidagilarni tavsiya qilamiz:
 

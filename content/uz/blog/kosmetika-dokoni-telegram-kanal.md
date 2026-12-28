@@ -82,7 +82,7 @@ Rubrikalar bir-biriga ko‘p o‘xshab ketsa, xuddi shu jadvalni oy sayin yangil
 
 ## Level Marketing tajribasi: arzon tovarda qayta xarid va kontent tizimi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqargan tajribamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis bor (target, SMM, video, analitika), 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini boshqargan tajribamiz bor.
 
 Kosmetika do‘konlari uchun alohida lid narxi raqamini bermaymiz: o‘zimizning tasdiqlangan hisobimiz yo‘q, soxta raqam yozmaymiz. Bizda boshqa narsa bor: o‘zimizning taxminan 3 000 ta reklama videomizni yozib chiqib, ushlab turish va birinchi soniyalar bo‘yicha taqqosladik. Undan bitta amaliy xulosa Telegram’ga ham tegishli: birinchi satr post taqdirini hal qiladi. Shuning uchun har bir post shablonida birinchi satrga alohida vaqt ajratamiz.
 

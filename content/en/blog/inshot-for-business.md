@@ -87,7 +87,7 @@ On CapCut's AI features see [CapCut AI: captions and AI video for business, Dec 
 
 ## From Level Marketing's experience: what to watch for when editing Reels
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands who trust us, and more than $600,000 of Meta ad budgets managed. Below are general rules for phone-made video drawn from agency experience.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands who trust us, and more than $700,000 of Meta ad budgets managed. Below are general rules for phone-made video drawn from agency experience.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical takeaway: in editing, the first seconds matter more than the app. In InShot or any other app, the first frame should carry a clear offer or question, and pauses should be cut.
 

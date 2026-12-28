@@ -37,7 +37,7 @@ Kredit bashorat qilish osonroq, token esa loyiha kattalashgan sari tezroq sarfla
 
 ## Level Marketing tajribasi: sahifa emas, ariza kerak
 
-Level Marketing Toshkentda ishlaydigan marketing agentlik; asoschimiz Aziz Muxitdinov marketingda 6 yildan beri. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Shu nuqtadan qaraganda, sayt quruvchi vosita ikkinchi darajali: muhimi, odam ariza qoldiradimi va u menejerga yetib boradimi.
+Level Marketing Toshkentda ishlaydigan marketing agentlik; asoschimiz Aziz Muxitdinov marketingda 6 yildan beri. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Shu nuqtadan qaraganda, sayt quruvchi vosita ikkinchi darajali: muhimi, odam ariza qoldiradimi va u menejerga yetib boradimi.
 
 Kabinetlarimiz bo‘yicha mebel va interyer nishasida o‘rtacha lid narxi 4,39 dollar. Shartli misol: forma ishlamay, atigi o‘nta ariza yo‘qolsa, bu taxminan 44 dollar, ya’ni Pro obunadan qimmat. Shuning uchun maslahatimiz: Lovable yoki Bolt’da yasagan sahifani reklamaga ulashdan oldin telefondan uch marta sinov arizasi yuboring va u qayerga tushganini tekshiring.
 

@@ -68,7 +68,7 @@ Social tax and other obligations are added: ask an accountant. Then add the loan
 
 ## From Level Marketing's experience: the demand plan is part of the loan plan
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed. In our Meta accounts a lead-form lead cost on average $1.59 in education and $4.39 in furniture and interiors; that is lead cost, not sales.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. In our Meta accounts a lead-form lead cost on average $1.59 in education and $4.39 in furniture and interiors; that is lead cost, not sales.
 
 Our advice is to base sales figures in the plan on a test, not a guess. A small ad test or pre-orders show demand and help in the bank meeting. Stabilise the flow of orders before hiring ten people.
 

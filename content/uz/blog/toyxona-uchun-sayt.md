@@ -90,7 +90,7 @@ Arizaning ketadigan joyi ham muhim: u CRM yoki menejerning Telegramiga darhol tu
 
 ## Level Marketing tajribasi: sayt reklamadan keyin nima qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, loyihalarimiz 50 tadan oshgan. Restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; to‘yxona ham shu qatorga yaqin, chunki u ham “band qilish” va “oilaviy qaror” bilan ishlaydi. Bu nisha uchun lid narxi bo‘yicha ishonchli raqamimiz yo‘q, shuning uchun uni yozmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz, loyihalarimiz 50 tadan oshgan. Restoran, ovqatlanish va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz; to‘yxona ham shu qatorga yaqin, chunki u ham “band qilish” va “oilaviy qaror” bilan ishlaydi. Bu nisha uchun lid narxi bo‘yicha ishonchli raqamimiz yo‘q, shuning uchun uni yozmaymiz.
 
 Reklama bilan ishlash tajribamizdan sayt haqida uch amaliy qoida:
 

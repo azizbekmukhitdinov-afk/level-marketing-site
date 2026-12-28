@@ -64,7 +64,7 @@ Maths: gross margin was 400 / 1,000 = 40% and is now 455 / 1,300 = 35%. Revenue 
 
 ## From Level Marketing's experience: check the source first
 
-We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, over $600,000 of ad budgets managed. Financial analysis is not our service, but one rule from advertising applies here too: match the number to its source first, then draw conclusions.
+We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, over $700,000 of ad budgets managed. Financial analysis is not our service, but one rule from advertising applies here too: match the number to its source first, then draw conclusions.
 
 We present reports to clients in person at their office and build our process from point A to point B. Do the same with finances: first the baseline period, then the change and its cause. If you want to see how ad spend affects your profit, [request a free audit](/en/request/).
 

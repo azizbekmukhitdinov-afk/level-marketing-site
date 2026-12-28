@@ -58,7 +58,7 @@ Suppose AI says a lead will cost 2,000 soum. If last month you spent 6,000,000 s
 
 ## From Level Marketing's experience: your own figure beats general advice
 
-Level Marketing has worked in Tashkent for three years with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. Across our ad accounts average lead cost depends strongly on niche: $1.59 in education and $4.39 in furniture and interiors. One "average benchmark" does not fit every business.
+Level Marketing has worked in Tashkent for three years with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts average lead cost depends strongly on niche: $1.59 in education and $4.39 in furniture and interiors. One "average benchmark" does not fit every business.
 
 So we advise treating a benchmark from AI as a question rather than a plan, and finding your own number with a small test. To plan such a test together, [request a free audit](/en/request/). Log test results with dates; after a few campaigns you will have a dependable range for your own niche and can judge any AI figure against it at once. Set a small budget and an end date in advance, and judge quality as well as the number of enquiries.
 

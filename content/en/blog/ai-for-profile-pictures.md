@@ -69,7 +69,7 @@ Three more typical errors: the shape of fingers and ears, a "similar" face of a 
 
 ## From Level Marketing's experience: personal brands and the first impression
 
-Level Marketing is a marketing agency in Tashkent, three years on the market. We have 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years on the market. We have 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts.
 
 We have worked on more than five personal-brand projects (lawyers, doctors, experts). One thing is clear from that work: people first meet a specialist in a tiny circle, in the feed, in a chat list or under a comment. That is the moment they decide whether the person looks trustworthy.
 

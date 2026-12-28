@@ -73,7 +73,7 @@ Kafe, klinika va salon jismoniy dunyoda yashaydi. Peshlavhadagi nom, menyu, xodi
 
 ## Level Marketing tajribasi: nimadan boshlashni qanday hal qilamiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Brending va strategiya, target reklama, SMM va video bizda bitta jamoada, shuning uchun mijozga «avval brending» yoki «avval reklama»ni sotishimiz shart emas: istalgan tomondan boshlay olamiz va vazifaga qarab tanlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Brending va strategiya, target reklama, SMM va video bizda bitta jamoada, shuning uchun mijozga «avval brending» yoki «avval reklama»ni sotishimiz shart emas: istalgan tomondan boshlay olamiz va vazifaga qarab tanlaymiz.
 
 Tanlov ish jarayonimizdagi olti qadamning eng birinchisida, ya’ni brifda qilinadi:
 

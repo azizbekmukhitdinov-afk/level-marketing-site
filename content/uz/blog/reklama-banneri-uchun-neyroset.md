@@ -85,7 +85,7 @@ Meta joylashuvlari bo‘yicha — [Meta reklama joylashuvlari](/blog/meta-reklam
 
 ## Level Marketing tajribasi: kreativ va lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti (Meta kabinetlari).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti (Meta kabinetlari).
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Banner uchun bundan amaliy xulosa: birinchi soniya (bannerda — birinchi qarash) hal qiladi, shuning uchun bitta aniq taklif va bitta vizual yetarli. Lid narxi esa nishaga ko‘p bog‘liq. Reklama kabinetlarimiz bo‘yicha lid shaklli reklamalarda o‘rtacha:
 

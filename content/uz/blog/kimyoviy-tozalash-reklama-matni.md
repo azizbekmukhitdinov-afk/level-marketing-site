@@ -85,7 +85,7 @@ Meta reklama qoidalari shaxsiy xususiyatlarga ishora qilish, isbotlanmagan va’
 
 ## Level Marketing tajribasi: matn video bilan birga o‘ylanadi
 
-Level Marketing — Toshkentdagi marketing agentligi. Uch yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 50 dan ortiq loyiha o‘tgan va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kimyoviy tozalash bo‘yicha o‘rtacha lid narxi ko‘rsatkichimiz yo‘q, shuning uchun bu nishaga boshqa sohalarning raqamini bog‘lamaymiz.
+Level Marketing — Toshkentdagi marketing agentligi. Uch yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 50 dan ortiq loyiha o‘tgan va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kimyoviy tozalash bo‘yicha o‘rtacha lid narxi ko‘rsatkichimiz yo‘q, shuning uchun bu nishaga boshqa sohalarning raqamini bog‘lamaymiz.
 
 Matnga ta’sir qiladigan bir tajriba bor: o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, birinchi soniyalar va lid narxini solishtirganmiz. Undan chiqqan qoida oddiy — birinchi gap ham, birinchi kadr ham bitta narsani aytishi kerak. Kimyoviy tozalashda bu «dog‘ bor edi — yo‘q bo‘ldi». Shuning uchun matn videoni takrorlamasin, balki unga javob bersin: kadrda oldin/keyin bo‘lsa, matnda narx va keyingi qadam bo‘lsin.
 

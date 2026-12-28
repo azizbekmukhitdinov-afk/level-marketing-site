@@ -76,7 +76,7 @@ Mantiq: Trip.com’dan kelgan 45 kechaning 20 tasi aslida boshqa kanalda ham bro
 
 ## Level Marketing tajribasi: kanalni ulashdan oldin to‘g‘ridan-to‘g‘ri so‘rovni sozlash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Mehmonxona, restoran va ovqatlanish bilan 10 dan ortiq biznes, turizm bilan 5 ta loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Mehmonxona, restoran va ovqatlanish bilan 10 dan ortiq biznes, turizm bilan 5 ta loyihada ishlaganmiz.
 
 Mehmonxona egalariga amaliy maslahat shunday: tashqi kanal — bu «ijaraga olingan» auditoriya, uning narxi komissiya. O‘zingizning sahifangiz va Instagramingizdan kelgan so‘rov komissiyasiz keladi, shuning uchun har bir yangi platformadan oldin o‘z so‘rov oqimingiz tartibli ekaniga ishonch hosil qiling. Bizda ishlaydigan qoidalar:
 

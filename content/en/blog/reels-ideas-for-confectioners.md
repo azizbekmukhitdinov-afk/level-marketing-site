@@ -93,7 +93,7 @@ For a shot list prepared in advance, the template in [shot list for a video shoo
 
 ## From Level Marketing's experience: video for food and confectionery
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses. We name no separate lead-cost figure for confectioners: we have no reliable statistics for them.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses. We name no separate lead-cost figure for confectioners: we have no reliable statistics for them.
 
 Our video rules come from studying about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. The practical conclusion for a confectioner: a visible result and concrete steps in the first seconds keep viewers watching, a long intro loses them. That is why the hooks in the table start with an action in the frame.
 

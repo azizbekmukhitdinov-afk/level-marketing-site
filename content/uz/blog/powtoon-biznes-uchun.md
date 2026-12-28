@@ -74,7 +74,7 @@ Jami taxminan 130 so‘z, bu sekin ovozda 60 soniyaga yaqin. Ikki narsani tekshi
 
 ## Level Marketing tajribasi: tushuntiruvchi videoning ilk soniyalari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozordamiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) ishlaydi, 50 dan ortiq loyiha va 30 dan ortiq brend bilan hamkorlik qilganmiz. Reklama byudjetlarida $600 000 dan ortiq mablag‘ni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozordamiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) ishlaydi, 50 dan ortiq loyiha va 30 dan ortiq brend bilan hamkorlik qilganmiz. Reklama byudjetlarida $700 000 dan ortiq mablag‘ni boshqarganmiz.
 
 Eng yaxshi ssenariy haqida bizning tayanchimiz — o‘z reklama videolarimiz: taxminan 3 000 tasini transkripsiyaga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan kelib chiqqan. Sizga amaliy xulosa: tushuntiruvchi videoda ham birinchi soniyalar hal qiladi, shuning uchun yuqoridagi formulada «Muammo» qismini eng aniq yozing, kompaniya tarixi bilan boshlamang.
 

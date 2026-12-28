@@ -85,7 +85,7 @@ The commonest mistake is leaving generic phrases the AI wrote ("quality service"
 
 ## From Level Marketing's experience: report and proposal decks
 
-We are Level Marketing, a marketing agency in Tashkent, three years in business: 25+ specialists, 30+ brands, 50+ projects and over $600,000 of Meta ad budgets managed. For us a presentation is a working tool, not decoration: every month we present the report to the client in person at their office.
+We are Level Marketing, a marketing agency in Tashkent, three years in business: 25+ specialists, 30+ brands, 50+ projects and over $700,000 of Meta ad budgets managed. For us a presentation is a working tool, not decoration: every month we present the report to the client in person at their office.
 
 Three rules from practice. First, a deck's structure comes from the process. We work in 6 steps, and the report repeats them:
 

@@ -51,7 +51,7 @@ When choosing an influencer, audience fit and real conversation in comments matt
 
 ## From Level Marketing's experience: lead cost depends on niche
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with more than $600,000 of ad budgets managed in Meta accounts. The costliest mistake online is planning with another niche's prices.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with more than $700,000 of ad budgets managed in Meta accounts. The costliest mistake online is planning with another niche's prices.
 
 Across our ad accounts the average Meta lead-form cost was $0.39 in electronics and tools stores, $0.49 in medicine, $1.59 in education, $1.89 in B2B and $4.39 in furniture and interiors. These are ad metrics, not sales. In learning centres a free first step such as a trial lesson makes leads several times cheaper. See the [iComfort case](/en/blog/case-icomfort/). Until you have your own numbers, use these only as a reference and update the plan after the first results. We can review a starting plan for your niche in a [free audit](/en/request/).
 

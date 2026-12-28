@@ -67,7 +67,7 @@ O‘z mehnatingizni xarajatga yozmasangiz, biznes aslidagidan foydaliroq ko‘ri
 
 ## Level Marketing tajribasi: talabni reklama ma’lumotidan o‘qish
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjetini boshqargan. Meta lid-formalari bo‘yicha kabinetlarimizda o‘rtacha ariza narxi sohaga qarab keskin farq qiladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqargan. Meta lid-formalari bo‘yicha kabinetlarimizda o‘rtacha ariza narxi sohaga qarab keskin farq qiladi.
 
 | Soha | O‘rtacha ariza narxi |
 |---|---|

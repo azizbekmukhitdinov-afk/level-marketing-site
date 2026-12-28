@@ -56,7 +56,7 @@ The channel leaves their list, posts become unavailable and old links stop worki
 
 ## From Level Marketing's experience: the audience is an asset
 
-Some background on us first. Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 600,000 dollars of ad budgets managed in Meta accounts. Our six-step process runs from brief and strategy to report.
+Some background on us first. Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 700,000 dollars of ad budgets managed in Meta accounts. Our six-step process runs from brief and strategy to report.
 
 Our advice: do not rush to delete. Collecting subscribers costs money and time, and one tap erases it. Review strategy first: if the channel brings no customers, the cause may be topic, rhythm or unanswered messages. Check whether leads are answered within 30 minutes, whom posts are for and whether contacts are clear. If you still close it, show people the new way in advance.
 

@@ -119,7 +119,7 @@ The last two questions matter more than the text: different terms in the ad and 
 
 ## From Level Marketing's experience: advertising electronics stores
 
-We are a marketing agency in Tashkent, working for 3 years, with 25+ specialists, and across more than 50 projects we have managed over $600,000 of budgets in Meta ad accounts.
+We are a marketing agency in Tashkent, working for 3 years, with 25+ specialists, and across more than 50 projects we have managed over $700,000 of budgets in Meta ad accounts.
 
 We have done more than 5 projects with electronics and tools stores. On average across our ad accounts, a lead-form lead in this niche costs about $0.39 (≈ $12,000 of spend, ≈ 30,000 leads), and when an installment offer was used it stayed in the range of $0.16–0.47.
 

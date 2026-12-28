@@ -51,7 +51,7 @@ Korxonaning reja-moliya bo‘limi, bank, savdo tarmog‘i, davlat idorasi, tadqi
 
 ## Level Marketing tajribasi: lid narxi ham iqtisodiyot
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 30 dan ortiq brend bilan ishlagan, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Iqtisodchi uchun bizdagi o‘rtacha raqamlar foydali namuna: elektronika va asbob-uskunalar do‘konlarida o‘rtacha lid 0,39 dollar, ko‘chmas mulkda 2,02 dollar, mebel va interyerda 4,39 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 30 dan ortiq brend bilan ishlagan, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Iqtisodchi uchun bizdagi o‘rtacha raqamlar foydali namuna: elektronika va asbob-uskunalar do‘konlarida o‘rtacha lid 0,39 dollar, ko‘chmas mulkda 2,02 dollar, mebel va interyerda 4,39 dollar.
 
 Maslahatimiz: lid narxini yakka o‘zi emas, mijoz foydasi bilan birga qarang. Arizadan sotuvga o‘tish foizini va bitta sotuvdan qoladigan marjani qo‘shing, shunda reklama qaysi nuqtada zararsiz ekanini hisoblaysiz. Yuqoridagi zararsizlik jadvaliga o‘xshash hisobni reklamangiz uchun birga tuzmoqchi bo‘lsangiz, [bepul auditga](/ariza/) yoziling. Raqamlar o‘tgan davr o‘rtachasi, kafolat emas. Natija taklif, narx va qo‘ng‘iroq sifatiga ham bog‘liq.
 

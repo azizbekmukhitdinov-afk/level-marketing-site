@@ -51,7 +51,7 @@ Keep date, volume, chargeable weight, total cost and problems for each lot in on
 
 ## From Level Marketing's experience: testing demand on small imports
 
-Level Marketing has more than 25 specialists and has managed over 600,000 dollars in ad budgets. Groupage lets you start with a small batch, and advertising quickly checks interest.
+Level Marketing has more than 25 specialists and has managed over 700,000 dollars in ad budgets. Groupage lets you start with a small batch, and advertising quickly checks interest.
 
 Lead costs differ sharply by niche: around 0.39 dollars for electronics and tools shops and 4.39 for furniture. So before buying big, collect enquiries on a small budget and calculate cost per lead. It is an ad figure, not a sales guarantee. See the wholesale tools [TEH case](/en/blog/case-teh-power-tools/).
 

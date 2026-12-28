@@ -57,7 +57,7 @@ The answer may be a warranty, fast delivery, a bundle or service. Keep [margin a
 
 ## From Level Marketing's experience: advertising during a price war
 
-Level Marketing is an agency in Tashkent trusted by more than 30 brands, with over $600,000 of Meta ad budget managed. In our accounts, electronics and tools averaged $0.39 per lead and furniture and interiors $4.39. These are ad figures, not sales, but they show how differently it costs to win a customer.
+Level Marketing is an agency in Tashkent trusted by more than 30 brands, with over $700,000 of Meta ad budget managed. In our accounts, electronics and tools averaged $0.39 per lead and furniture and interiors $4.39. These are ad figures, not sales, but they show how differently it costs to win a customer.
 
 Before writing “cheaper than others”, we advise comparing your lead cost and margin: a request attracted by price may turn out expensive and unprofitable. Show an advantage besides price, such as warranty, installation or delivery speed. We can choose which to test at a [free audit](/en/request/). The [TEH case](/en/blog/case-teh-power-tools/) is relevant for tools.
 

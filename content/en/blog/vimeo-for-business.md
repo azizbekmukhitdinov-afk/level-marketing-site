@@ -90,7 +90,7 @@ Conclusion: one copy fits in Creator's 50 GB, but a second version (a re-edit) m
 
 ## From Level Marketing's experience: the first seconds decide, not the hosting
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics) and more than $600,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical rule from that: hosting displays the video, but the first seconds decide whether it is watched.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics) and more than $700,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical rule from that: hosting displays the video, but the first seconds decide whether it is watched.
 
 So before publishing on Vimeo, look at the start of the clip: title, first sentence, first frame. The intro video on a course sales page works the same way: if a viewer does not stay through the first seconds, even the best player will not help. Our hook and length rules are in [10 Reels hooks: how to hold attention in the first 3 seconds](/en/blog/reels-hooks/).
 

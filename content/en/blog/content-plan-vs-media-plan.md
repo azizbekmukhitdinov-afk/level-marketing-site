@@ -49,7 +49,7 @@ Goal and offer first, then a draft media plan, then the content plan. Until mone
 
 ## From Level Marketing's experience: plan next to actual
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 600,000 dollars of ad budgets managed in Meta accounts. In our six-step process the strategy is built as plan versus actual, so the report shows the real figure beside the planned one. Across our accounts a lead-form lead in education averaged $1.59 ($1.27 in Tashkent, $2.13 in the regions), so we advise against writing one price for every region into a media plan. These are ad figures, not sales. To review your content and budget together, request a [free audit](/en/request/). In practice this comparison saves the most time, because you immediately see which row to change. We advise opening both plans in one weekly review so that content and money do not drift apart.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 700,000 dollars of ad budgets managed in Meta accounts. In our six-step process the strategy is built as plan versus actual, so the report shows the real figure beside the planned one. Across our accounts a lead-form lead in education averaged $1.59 ($1.27 in Tashkent, $2.13 in the regions), so we advise against writing one price for every region into a media plan. These are ad figures, not sales. To review your content and budget together, request a [free audit](/en/request/). In practice this comparison saves the most time, because you immediately see which row to change. We advise opening both plans in one weekly review so that content and money do not drift apart.
 
 ## When one document is enough
 

@@ -48,7 +48,7 @@ Demak, ilova sayt ko‘rinishidagi oynadan iborat bo‘lsa, do‘kon uni qabul q
 
 ## Level Marketing tajribasi: ilova mijoz olib kelmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Maslahatimiz: ilova o‘zi mijoz topib bermaydi, odamlar uni bilishi va o‘rnatishi kerak. Shuning uchun byudjetni rejalashtirganda yaratishdan tashqari tarqatishni ham hisoblang.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Maslahatimiz: ilova o‘zi mijoz topib bermaydi, odamlar uni bilishi va o‘rnatishi kerak. Shuning uchun byudjetni rejalashtirganda yaratishdan tashqari tarqatishni ham hisoblang.
 
 Avval talab borligini oddiy sahifa yoki lid formasi bilan tekshiring. Masalan, hisoblarimizda ta’lim nishasida lid formasi o‘rtacha $1,59, mebel va interyerda $4,39 turadi — bular reklama ko‘rsatkichi, sotuv emas va sizda farq qilishi mumkin. Talab tasdiqlansa, ilovaga o‘tish mantiqliroq bo‘ladi.
 

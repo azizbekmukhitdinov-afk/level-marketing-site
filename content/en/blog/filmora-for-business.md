@@ -99,7 +99,7 @@ Rule: the call to action is a link to a lead form, not "write a word in the comm
 
 ## From Level Marketing's experience: the first 3 seconds matter more than the editor
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Our team has 25+ specialists across targeting, social media, video and analytics.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our team has 25+ specialists across targeting, social media, video and analytics.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate (who did not scroll away at the start), hold rate (who watched to the end) and lead cost. Our rules for hooks and video length come from that work. The practical conclusion: a video's result is set by the opening line and the rhythm, not the software. The gap between Filmora, CapCut and DaVinci is secondary.
 

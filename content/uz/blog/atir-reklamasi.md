@@ -67,7 +67,7 @@ Probnik deyarli foyda bermaydi, uning vazifasi flakon xaridiga olib kelish. 100 
 
 ## Level Marketing tajribasi: bitta video, uch savol
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va reklama kabinetlarida $600 000 dan ortiq boshqarilgan byudjet. Atir uchun o‘zimizning ishonchli ariza narxi raqamimiz yo‘q, shuning uchun uni aytmaymiz va sizga ham boshqa sohaning raqamiga qarab reja qilmaslikni maslahat beramiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Atir uchun o‘zimizning ishonchli ariza narxi raqamimiz yo‘q, shuning uchun uni aytmaymiz va sizga ham boshqa sohaning raqamiga qarab reja qilmaslikni maslahat beramiz.
 
 Biz 3 000 ga yaqin o‘z reklama videomizni matnga o‘girib, boshida ushlab qolish, oxirigacha ko‘rish va ariza narxini solishtirganmiz. Atirga moslab aytsak: avval birinchi 3 soniyada kimga mo‘ljallanganini ayting, keyin hidni tasvirlang, oxirida probnikni taklif qiling. Uchta boshlanishni bir xil byudjetda sinang. Qaysi biri ko‘p ko‘rilganiga emas, qaysi biri arzonroq buyurtma berganiga qarang va xulosani kamida bir haftadan keyin chiqaring. Videolaringizni va reklama kabinetingizni bepul ko‘rib chiqamiz — [ariza qoldiring](/ariza/).
 

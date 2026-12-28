@@ -68,7 +68,7 @@ Obuna olmoqchi bo‘lsangiz, qayerdan olganingizni yodda tuting: ilova ichidan o
 
 ## Level Marketing tajribasi: ilovadan oldin vazifa
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti bilan ishlaganmiz. Reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, hook rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti bilan ishlaganmiz. Reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, hook rate va lid narxini solishtirganmiz.
 
 Shu ishdan kelib chiqqan maslahat: ilovani o‘rnatgach, «chiroyli rasm» emas, bitta reklama vazifasini sinang. Masalan, bir mahsulotga uch xil fon yasang va qaysi biri e’tiborni mahsulotga qaratishini solishtiring. Mahsulotning o‘zini AI o‘zgartirib yuborgan bo‘lsa, bunday rasmni reklamaga qo‘ymang. Qarorni chiroy bo‘yicha emas, reklama natijasi bo‘yicha qabul qiling: bitta auditoriyada ikki variantni ishga tushirib, lid narxini ko‘ring.
 

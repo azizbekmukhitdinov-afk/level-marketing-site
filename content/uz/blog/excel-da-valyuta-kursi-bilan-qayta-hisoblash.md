@@ -40,7 +40,7 @@ WEBSERVICE Mac’da natija qaytarmaydi ([Microsoft qo‘llanmasi](https://suppor
 
 ## Level Marketing tajribasi: dollarda sarf, so‘mda daromad
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 600 ming dollardan ortiq byudjetni boshqarganmiz. Meta’da sarf dollarda, mijozning tushumi esa so‘mda bo‘lgani uchun hisobotda ikkalasini bitta kurs bilan keltirmasa, taqqoslash chalkashadi.
+Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz. Meta’da sarf dollarda, mijozning tushumi esa so‘mda bo‘lgani uchun hisobotda ikkalasini bitta kurs bilan keltirmasa, taqqoslash chalkashadi.
 
 Misol: kabinetlarimiz bo‘yicha ko‘chmas mulk va qurilishda lid formasidagi bitta lid o‘rtacha 2,02 dollar. Uni so‘mda ko‘rish uchun =2,02*$B$1 yoziladi, yuqoridagi kurs bilan taxminan 24 600 so‘m chiqadi. Bu reklama lidi narxi, sotuv narxi emas: har bir sotuv qancha turishini bilish uchun so‘mdagi sarfni sotuvlar soniga bo‘lish kerak.
 

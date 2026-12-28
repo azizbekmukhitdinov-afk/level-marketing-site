@@ -2,6 +2,7 @@
 title: O‘quv markazi keysi: bir dollardan 17 000 ta ariza — narx birinchi jumlada
 description: O‘quv markazi reklamasi: 15 oyda taxminan $17 500 byudjet va 17 000 ta ariza. Narx rolikning birinchi jumlasida aytilgan, aksiya — tushunarli hisob bilan, butun reklama — ariza formasiga.
 date: 2026-12-24
+updated: 2026-12-28
 slug: keys-oquv-markazi
 type: case
 tags: keys, target reklama, ta’lim
@@ -41,7 +42,7 @@ weight: 11
 | Reklama ko‘rsatishlari | 11,8 mln |
 | Reklama kreativlari | 794 ta |
 
-Solishtirish uchun: bizning kabinetlar bo‘yicha ta’limda ariza o‘rtacha 1,9 dollar atrofida turadi.
+Solishtirish uchun: bizning kabinetlar bo‘yicha ta’limda ariza o‘rtacha 1,6 dollar atrofida turadi.
 
 ## Asosiy jihatlar
 

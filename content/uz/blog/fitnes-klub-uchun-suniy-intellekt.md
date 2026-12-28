@@ -75,7 +75,7 @@ AI jismoniy yuklamani mijozning holatiga moslab bera olmaydi, chunki u mijozni k
 
 ## Level Marketing tajribasi: fitnes va xizmat biznesida tezlik
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
 
 Fitnes bo‘yicha alohida lid narxi raqamini keltirmaymiz: bu soha uchun ishonchli o‘rtacha yo‘q. O‘zimizning umumiy amaliyotimizdan quyidagilarni aytamiz:
 

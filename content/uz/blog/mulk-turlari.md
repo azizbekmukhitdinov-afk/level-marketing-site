@@ -57,7 +57,7 @@ Oxirgi qator e’tibordan chetda qoladi. Domen, reklama kabineti va ijtimoiy tar
 
 ## Level Marketing tajribasi: raqamli mulk kimda
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Huquqiy xizmat ko‘rsatmaymiz, ammo marketingda ham mulk savolini oldindan hal qilish kerak: reklama kabineti, sahifa, video va mijozlar bazasi kimga tegishli?
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Huquqiy xizmat ko‘rsatmaymiz, ammo marketingda ham mulk savolini oldindan hal qilish kerak: reklama kabineti, sahifa, video va mijozlar bazasi kimga tegishli?
 
 Maslahatimiz: hamma kirish huquqini kompaniya egasi nomida ochib, mutaxassisga faqat rol bering. Videolar va dizayn fayllari qayerda saqlanishini shartnomada yozing. Biz Reels’ni 48 soatda tayyorlaymiz va materiallarni topshirish tartibini oldindan kelishishni tavsiya qilamiz. Har oylik hisobotni mijozning ofisida topshiramiz, shunday uchrashuvda kirishlar ro‘yxatini tekshirish qulay. Agar kabinet boshqa odam nomida bo‘lsa, u ketganda reklama tarixi, auditoriyalar va to‘lov sozlamalari ham yo‘qolishi mumkin. Shuning uchun yangi hamkorlikni boshlashdan oldin kirishlar kimda ekanini yozib oling va xodim ishdan ketganda ularni shu kuni yangilang. Kabinet va sahifalaringizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

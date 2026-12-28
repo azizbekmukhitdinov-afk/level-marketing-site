@@ -44,7 +44,7 @@ Uzun sikldagi mahsulotda dekabr arizalarining bir qismi yanvarda to‘laydi. Oy 
 
 ## Level Marketing tajribasi: arizaning narxi va konversiya
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqargan. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida taxminan 92 000 ta lid-forma arizasi o‘rtacha 1,59 dollar: Toshkentda 1,27, hududlarda 2,13. Bu reklama ko‘rsatkichi, sotuv konversiyasi emas.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida taxminan 92 000 ta lid-forma arizasi o‘rtacha 1,59 dollar: Toshkentda 1,27, hududlarda 2,13. Bu reklama ko‘rsatkichi, sotuv konversiyasi emas.
 
 Shundan amaliy xulosa: arzon ariza va yuqori konversiya bir xil narsa emas, shuning uchun har ikkala raqamni birga o‘qing. Maslahatimiz: manbani CRMda har bir arizaga yozing, qo‘ng‘iroqsiz qolganini alohida ko‘ring va sinov darsi kabi bepul birinchi qadam bersangiz, unga kelish foizini ham o‘lchang. O‘z CRMimizdagi AI yordamchi qo‘ng‘iroqsiz lidlarni eslatadi. Reklamadan to‘lovgacha yo‘lni [bepul audit](/ariza/)da tekshiramiz.
 

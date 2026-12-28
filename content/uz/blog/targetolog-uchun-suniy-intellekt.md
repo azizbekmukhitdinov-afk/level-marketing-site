@@ -79,7 +79,7 @@ AI to‘g‘ri payqaydi: C va D byudjetning 43 % ini (1 500 000 / 3 500 000) olg
 
 ## Level Marketing tajribasi: AI, kreativ va raqamlar
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan targetologlar uchun uchta amaliy xulosa bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan targetologlar uchun uchta amaliy xulosa bor.
 
 Birinchisi — video reklamani tahlil qilishda AI emas, o‘z raqamlaringiz hal qiladi. Biz o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirdik va hook rate, hold rate hamda lid narxini taqqosladik; hook va video uzunligi bo‘yicha qoidalarimiz ana shundan chiqqan. AI shu ishni tezlashtirdi, lekin xulosani jadvaldagi real lid narxi tasdiqladi.
 

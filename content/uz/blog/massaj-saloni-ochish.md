@@ -67,7 +67,7 @@ Bu ro‘yxat rasmiy sanitariya talablarining o‘rnini bosmaydi, ularni alohida 
 
 ## Level Marketing tajribasi: lid narxi va bandlik bog‘liqligi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonch bildirgan, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Massaj saloni uchun alohida ishonchli o‘rtacha raqamimiz yo‘q, eng yaqin yo‘nalish — tibbiyot: u yerda lid-forma arizasi o‘rtacha $0,49, lekin xizmatga qarab $0,15–3 oralig‘ida. Bu raqamni sizning saloningizga kafolat deb qabul qilmang.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonch bildirgan, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Massaj saloni uchun alohida ishonchli o‘rtacha raqamimiz yo‘q, eng yaqin yo‘nalish — tibbiyot: u yerda lid-forma arizasi o‘rtacha $0,49, lekin xizmatga qarab $0,15–3 oralig‘ida. Bu raqamni sizning saloningizga kafolat deb qabul qilmang.
 
 Amaliy maslahatimiz: reklamani bo‘sh soatlarga qarab boshqaring. Ertalabki xonalar bo‘sh bo‘lsa, aynan shu vaqtga chegirma yoki paket taklif qiling va uni alohida e’londa sinang. Har bir arizaga 30 daqiqa ichida javob bering, aks holda mijoz qo‘shni salonga yozadi. Ishni brif va boshlang‘ich nuqtadan boshlab, keyin natijani shu nuqta bilan solishtirishni tavsiya qilamiz. Saloningiz uchun buni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

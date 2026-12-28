@@ -63,7 +63,7 @@ Buyurtma nuqtasining sodda formulasi: kunlik o‘rtacha sotuv × yetkazib berish
 
 ## Level Marketing tajribasi: matritsa va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend ishonadi, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha elektronika va asbob do‘konlarida lid narxi 0,39 dollar, bo‘lib to‘lash shartida esa 0,16–0,47 dollar. Ulgurji asboblar bo‘yicha batafsil misol — [TEH keysi](/blog/keys-teh-elektr-asboblar/).
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend ishonadi, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha elektronika va asbob do‘konlarida lid narxi 0,39 dollar, bo‘lib to‘lash shartida esa 0,16–0,47 dollar. Ulgurji asboblar bo‘yicha batafsil misol — [TEH keysi](/blog/keys-teh-elektr-asboblar/).
 
 Bizning maslahatimiz: reklamaga matritsadagi «asosiy» va omborda bor tovarlarni qo‘ying, tugab qolgan yoki sinovdagi pozitsiyani emas. Aks holda arizalar keladi, lekin sotadigan narsa bo‘lmaydi va byudjet bekor ketadi. Qaysi tovar bilan reklamani boshlashni muhokama qilish uchun [bepul auditga yozing](/ariza/). Shu bilan birga, reklama bergandan keyin har hafta omborni tekshiring: ommalashgan tovar tez tugashi mumkin. Matritsadagi har bir asosiy tovar uchun rasm va narxni ham tayyor saqlang.
 

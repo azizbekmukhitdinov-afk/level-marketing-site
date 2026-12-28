@@ -80,7 +80,7 @@ How to add a link sticker is covered in [Instagram Stories stickers](/en/blog/in
 
 ## From Level Marketing's experience: what to measure so the plan works
 
-Three years of work, more than 50 projects and over $600,000 of ad budgets managed have taught us one thing: a content plan is judged by bookings, not by how pretty the table is. So at the end of each month answer a single question: how many new clients came from Instagram?
+Three years of work, more than 50 projects and over $700,000 of ad budgets managed have taught us one thing: a content plan is judged by bookings, not by how pretty the table is. So at the end of each month answer a single question: how many new clients came from Instagram?
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The most practical result for a nail tech is that the strongest thing must sit in the first seconds. That means a close-up of a finished hand or the moment of applying the coating, not "Hi everyone, today I will show you...". Let every Reels from the table follow that rule.
 

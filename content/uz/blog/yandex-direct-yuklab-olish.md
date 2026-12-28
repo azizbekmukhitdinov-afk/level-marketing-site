@@ -89,7 +89,7 @@ Haqiqiy ilova Google Play yoki App Store’da ko‘rsatilgan ishlab chiquvchinik
 
 ## Level Marketing tajribasi: ilova nazorat uchun, hisob-kitob o‘rniga emas
 
-Level Marketing Toshkentdagi agentlik: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Raqamlar Meta bo‘yicha, ammo qoida qidiruv reklamasiga ham mos.
+Level Marketing Toshkentdagi agentlik: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Raqamlar Meta bo‘yicha, ammo qoida qidiruv reklamasiga ham mos.
 
 Ilova kechqurun qoldiqni tekshirish va kampaniya to‘xtaganini o‘tkazib yubormaslik uchun qulay. Byudjet qarorini kliklarga emas, ariza va sotuvga qarab qabul qiling: har bir mijoz qayerdan kelganini yozib boring. Biz arizaga 30 daqiqa ichida javob beramiz va shu mezonni maslahat beramiz: ertasi kuni qo‘ng‘iroq qilinsa, pullik klik behuda ketadi.
 

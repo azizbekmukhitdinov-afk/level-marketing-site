@@ -50,7 +50,7 @@ Auditor o‘zi tayyorlagan hisobotni o‘zi tekshirsa, mustaqillik yo‘qoladi. 
 
 ## Level Marketing tajribasi: marketingda ham audit kerak
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Bepul auditdan boshlaymiz: avval hozirgi holatni, ya’ni nuqta A ni, ko‘ramiz va keyin rejani fakt bilan solishtiramiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Bepul auditdan boshlaymiz: avval hozirgi holatni, ya’ni nuqta A ni, ko‘ramiz va keyin rejani fakt bilan solishtiramiz.
 
 Marketing tekshiruvida moliyaviy auditdagi kabi dalil kerak: reklama xarajati, lid soni, qo‘ng‘iroq qilingan lidlar va sotuv bir jadvalda tursin. Kabinetdagi o‘rtacha raqamni o‘z sohangiz bilan solishtiring: masalan, klinikalarda bizdagi o‘rtacha lid 0,49 dollar, mebel va interyerda 4,39 dollar, shuning uchun bitta umumiy “yaxshi narx” yo‘q. Raqamlaringizni birga ko‘rish uchun [bepul audit](/ariza/) so‘rang — bu moliyaviy auditorlik xizmati emas, marketing tahlili. Unda qaysi e’lon lid olib kelayotgani va lidlar qayerda yo‘qolayotgani ko‘rinadi.
 

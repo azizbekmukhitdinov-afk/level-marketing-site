@@ -52,7 +52,7 @@ A stablecoin is a token whose price is kept close to a currency such as the doll
 
 ## From Level Marketing's experience: advertising rules in a risky subject
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 25 specialists and over $600,000 of ad budgets handled. In finance and crypto we advise reading platform rules and local requirements first and writing the text afterwards. A promise of income can get an ad rejected and mislead people.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 25 specialists and over $700,000 of ad budgets handled. In finance and crypto we advise reading platform rules and local requirements first and writing the text afterwards. A promise of income can get an ad rejected and mislead people.
 
 For a licensed company the best route is also explanatory content, a clear warning and answers to questions within 30 minutes. In such subjects we recommend promising no results. To have your content reviewed, [request a free audit](/en/request/). Because the subject is complex, have a lawyer or responsible employee check each piece before publishing, and keep the warning visible rather than hidden in small print.
 

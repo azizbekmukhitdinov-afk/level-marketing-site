@@ -73,7 +73,7 @@ Reelsni qanday qilib telefonda suratga olish va uzunligini tanlash bo‘yicha [t
 
 ## Level Marketing tajribasi: ta’lim sohasida SMM va reklamani birga yuritish
 
-Level Marketing — Toshkentdagi marketing agentligi; uch yil ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bilan ishlaganmiz. Ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar, trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi; uch yil ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet bilan ishlaganmiz. Ta’lim yo‘nalishida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar, trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi) ta’limda $1,59 ni tashkil qiladi. Toshkentda bu $1,27, viloyatlarda $2,13. Bu reklama raqamlari, sotuv emas. Repetitor uchun uch xulosa chiqadi:
 

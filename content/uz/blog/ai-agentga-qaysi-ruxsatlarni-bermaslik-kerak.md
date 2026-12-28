@@ -86,7 +86,7 @@ Avval agentning kalitini bekor qiling, keyin jurnaldan qaysi amallar bajarilgani
 
 ## Level Marketing tajribasi: har kirishning egasi bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis bilan 30 dan ortiq brendga xizmat qilamiz. Reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis bilan 30 dan ortiq brendga xizmat qilamiz. Reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Reklama byudjeti bor joyda bizning maslahatimiz qat’iy: agent byudjetni o‘zi oshirmasin, kampaniyani o‘zi o‘chirmasin. U anomaliyani ko‘rsatsin, qarorni mutaxassis bersin. Masalan, kabinetlarimiz bo‘yicha o‘rtacha lid narxi klinikalarda $0,49, mebel va interyerda $4,39: agent bir sohaning normasini boshqasiga qo‘llasa, yaxshi kampaniyani to‘xtatib qo‘yishi mumkin.
 

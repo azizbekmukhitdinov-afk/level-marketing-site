@@ -83,7 +83,7 @@ Misol: `/browser Sahifani 390px telefon kengligida oching, 2,4 va 2,6 kiriting, 
 
 ## Level Marketing tajribasi: agent yozgan sahifani reklamaga qo‘yishdan oldin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Meta kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Meta kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Kalkulyator sahifasi reklamadan keladigan odam uchun yasaladi, shuning uchun uni lid narxi bilan birga o‘ylash kerak. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, 2026-yil noyabrgacha):
 

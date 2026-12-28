@@ -51,7 +51,7 @@ On TikTok the first frame and sound hold attention, and videos that look like an
 
 ## From Level Marketing's experience: the hook and the lead cost
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have managed over 600,000 dollars of Meta budgets. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules for hooks and length came from that work. We produce Reels within 48 hours and reply to leads within 30 minutes.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us and we have managed over 700,000 dollars of Meta budgets. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules for hooks and length came from that work. We produce Reels within 48 hours and reply to leads within 30 minutes.
 
 A practical tip: do not attach yourself to a platform. Name the customer's problem in the first second, ask for one action at the end and count enquiries, not views. For how organic video can grow, see [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). To decide together which channel to start with, [request a free audit](/en/request/).
 

@@ -86,7 +86,7 @@ The seat number must be real: a fake "last 2 seats" works once and then costs yo
 
 ## From Level Marketing's experience: trust and the timetable
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists, more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts. We have worked with a driving school, and the result is public: [Express School driving school case: from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/).
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. We have worked with a driving school, and the result is public: [Express School driving school case: from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/).
 
 Education overall, across our ad accounts (these are niche averages, not a driving school's own numbers, and they are ad numbers, not sales):
 

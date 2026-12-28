@@ -92,7 +92,7 @@ The main work here is not generating but selecting and editing. So cutting the n
 
 ## From Level Marketing's experience: clips and the first seconds
 
-We studied about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and cost per lead. Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $600,000 of Meta ad budgets managed.
+We studied about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and cost per lead. Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $700,000 of Meta ad budgets managed.
 
 For anyone making a clip, this review points to practical conclusions that match the rules in our articles:
 

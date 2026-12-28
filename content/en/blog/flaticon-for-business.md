@@ -101,7 +101,7 @@ The practical rule: add a number and a period to the icon, using your own real f
 
 Two more rules for advertising pages. First: the icon must not be brighter than the button, since the page's job is to lead to a request, not to show off an icon. Second: keep four to six icons in an advantages block; the longer the list, the weaker every item. When working with lead-form ads, these two details keep attention on the request button.
 
-And one more point: the icon style should carry over into ad creatives. The same line weight, colours and corners tie the symbols on the site, in the deck and in ads into one system. From experience managing more than $600,000 of ad budgets: this detail affects recognition, not sales, so it is enough to settle it once and write it into the brand rules.
+And one more point: the icon style should carry over into ad creatives. The same line weight, colours and corners tie the symbols on the site, in the deck and in ads into one system. From experience managing more than $700,000 of ad budgets: this detail affects recognition, not sales, so it is enough to settle it once and write it into the brand rules.
 
 If you want someone to look at the visual order of your site and ads, [request a free audit](/en/request/).
 

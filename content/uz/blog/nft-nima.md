@@ -43,7 +43,7 @@ Umumiy qadamlar shunday: hamyon ochiladi, blokcheyn tarmog‘i tanlanadi, fayl v
 
 ## Level Marketing tajribasi: ishonch va aniqlik sotadi
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bu tajribadan bizning maslahatimiz: yangi texnologiya nomini reklama sarlavhasi qilishdan oldin mijoz aynan nima olishini yozing. “NFT chipta” deganda xaridor qanday kirishini, qaytarishni va yo‘qotish holatini bilishi kerak.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bu tajribadan bizning maslahatimiz: yangi texnologiya nomini reklama sarlavhasi qilishdan oldin mijoz aynan nima olishini yozing. “NFT chipta” deganda xaridor qanday kirishini, qaytarishni va yo‘qotish holatini bilishi kerak.
 
 Sinovni kichik boshlang va o‘lchovni oldindan belgilang: nechta odam hamyon bosqichida to‘xtab qolmasdan jarayonni tugatadi, nechtasi savol beradi. Reklama va landing matnini [bepul auditda](/ariza/) birga tekshiramiz. Yig‘ilgan lidlarga 30 daqiqa ichida javob berish qoidasi ham foydali.
 

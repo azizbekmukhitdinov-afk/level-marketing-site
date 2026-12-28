@@ -53,7 +53,7 @@ Unless the agreement says otherwise, the Code splits profit and losses in propor
 
 ## From Level Marketing's experience: whose marketing is it
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over $600,000 of Meta ad budget managed, working in six steps: brief, strategy, content, launch, optimisation and report. In real estate and construction our average lead cost $2.02 and in B2B and manufacturing $1.89. These are ad figures, not sales.
+Level Marketing is a Tashkent agency with more than 25 specialists and over $700,000 of Meta ad budget managed, working in six steps: brief, strategy, content, launch, optimisation and report. In real estate and construction our average lead cost $2.02 and in B2B and manufacturing $1.89. These are ad figures, not sales.
 
 For a consortium we advise writing down who receives the leads, who pays for ads and how the brand name appears, otherwise a request gets lost between partners. Name one owner and one CRM. Record the source of every request too. We can review the campaign plan at a [free audit](/en/request/).
 

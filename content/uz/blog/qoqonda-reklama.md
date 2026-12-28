@@ -62,7 +62,7 @@ Faraz qilaylik, bitta qo‘ng‘iroq 4 USD turdi. 220 USD → 55 ta qo‘ng‘ir
 
 ## Level Marketing tajribasi: ulgurji va B2B reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz. Quyidagilar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasi uchun; ular sotuv emas, reklama ko‘rsatkichi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz. Quyidagilar reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasi uchun; ular sotuv emas, reklama ko‘rsatkichi.
 
 | Yo‘nalish | Toshkent | Viloyatlar (umumiy o‘rtacha) |
 |---|---|---|

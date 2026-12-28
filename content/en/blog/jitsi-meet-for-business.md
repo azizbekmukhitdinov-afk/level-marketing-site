@@ -86,7 +86,7 @@ Caution: get consent or remove names before sending a client's personal or comme
 
 ## From Level Marketing's experience: how to run meetings and client contact
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and 30+ brands. Across 50+ projects we have managed more than $600,000 in ad budgets.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and 30+ brands. Across 50+ projects we have managed more than $700,000 in ad budgets.
 
 When choosing a video tool, speed and routine matter more than the tool itself. Our rule is to answer a lead within 30 minutes. The first reply sets the tone, so the meeting link must be ready in advance: the client joins in one tap. Put the link, password and time in a single message.
 

@@ -72,7 +72,7 @@ Hatto o‘lchangan raqam ham hisobot sozlamalariga bog‘liq: bitta kampaniya tu
 
 ## Level Marketing tajribasi: keyslarni qanday yozamiz va uchrashuvda nimani ko‘rsatamiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Asoschimiz Aziz Muxitdinov boshlovchi targetologlarga shunday deydi: «Keys — bu pasport». Pasport bezatilmaydi: unda tekshirsa bo‘ladigan ma’lumotlar turadi. Qoidalarimiz shundan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Asoschimiz Aziz Muxitdinov boshlovchi targetologlarga shunday deydi: «Keys — bu pasport». Pasport bezatilmaydi: unda tekshirsa bo‘ladigan ma’lumotlar turadi. Qoidalarimiz shundan.
 
 - **A nuqtani boshida yozib olamiz.** Jarayonimizning birinchi qadami — «Brif va A nuqta»: joriy sotuvlar, auditoriya, maqsadlar. Boshlang‘ich raqam bo‘lmasa, Express School keysidagi «40 tadan 300+ o‘quvchiga» natijasini nimadan hisoblashni bilib bo‘lmasdi.
 - **Har oy — reja va fakt.** Oltinchi qadam — «Hisobot va B nuqta»: natijalarni va keyingi oy rejasini mijozning ofisida ko‘rsatamiz. Hisobotda — qamrov, arizalar, ariza narxi va sotuvlar.

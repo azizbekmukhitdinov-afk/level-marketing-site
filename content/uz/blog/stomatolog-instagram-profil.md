@@ -118,7 +118,7 @@ Kamida 3 tasi video bo‘lsin: shifokorning gapirayotganini ko‘rish ishonchni 
 
 ## Level Marketing tajribasi: stomatologiya profili va reklama
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlar (lid-forma reklamasi, 2026-yil noyabrgacha):
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 
 | Yo‘nalish | Lid-forma sarfi | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

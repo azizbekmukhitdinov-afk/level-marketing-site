@@ -51,7 +51,7 @@ A nominal rate is not enough; fees and insurance are money too. In a loan agreem
 
 ## From Level Marketing's experience: borrowing and advertising
 
-Level Marketing is a Tashkent marketing agency with more than 25 specialists that has managed over $600,000 of Meta ad budgets. Some owners think of putting borrowed money straight into ads. Our advice is to start with a small test budget, measure lead cost and the share that buys, and only then scale.
+Level Marketing is a Tashkent marketing agency with more than 25 specialists that has managed over $700,000 of Meta ad budgets. Some owners think of putting borrowed money straight into ads. Our advice is to start with a small test budget, measure lead cost and the share that buys, and only then scale.
 
 Across our ad accounts a lead in furniture and interiors averages $4.39 and in B2B and manufacturing $1.89; that is not the cost of a sale. The monthly loan payment should be smaller than net margin. We can go through your funnel in a [free audit](/en/request/).
 

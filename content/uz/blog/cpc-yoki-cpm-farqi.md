@@ -59,7 +59,7 @@ CPM keskin oshsa: auditoriya juda tor, mavsumiy raqobat yoki takroriy ko‘rsati
 
 ## Level Marketing tajribasi: arzon bosish emas, ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentlik, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimizda Toshkent auditoriyasi ko‘p sohalarda butun mamlakatdan qimmatroq tushadi: masalan, asbob-uskuna do‘konida 0,68 va 0,45 dollar, kurslarda 1,58 va 0,55 dollar. Tibbiyot bundan mustasno. Bular lid narxi, bosish narxi emas.
+Level Marketing — Toshkentdagi marketing agentlik, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimizda Toshkent auditoriyasi ko‘p sohalarda butun mamlakatdan qimmatroq tushadi: masalan, asbob-uskuna do‘konida 0,68 va 0,45 dollar, kurslarda 1,58 va 0,55 dollar. Tibbiyot bundan mustasno. Bular lid narxi, bosish narxi emas.
 
 25 dan ortiq mutaxassisimiz orasida target va analitika yo‘nalishi bor, oylik hisobotni mijozning ofisida shaxsan taqdim etamiz. Hisobotda har doim bir savolga javob berish kerak: sarflangan pul nechta ariza keltirdi va bu o‘tgan oydan yaxshimi. CPC va CPM shu javobni tushuntirish uchun yordamchi raqam.
 

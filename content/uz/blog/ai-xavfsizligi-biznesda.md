@@ -43,7 +43,7 @@ Unda uchta ro‘yxat bo‘lsin: ruxsat etilgan xizmatlar, taqiqlangan ma’lumot
 
 ## Level Marketing tajribasi: hisob va ruxsat tartibi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Byudjet bilan ishlaganda kirish huquqi eng nozik joy: kabinet, sahifa va CRM’ga kim kira olishi doim yozilgan bo‘lishi kerak. CRM’imizdagi AI yordamchi ham sotuv qo‘ng‘iroqlari sifatini tekshiradi va unutilgan lidlarni eslatadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Byudjet bilan ishlaganda kirish huquqi eng nozik joy: kabinet, sahifa va CRM’ga kim kira olishi doim yozilgan bo‘lishi kerak. CRM’imizdagi AI yordamchi ham sotuv qo‘ng‘iroqlari sifatini tekshiradi va unutilgan lidlarni eslatadi.
 
 Tadbirkorlarga maslahatimiz: agentlik yoki xodimga parol bermang, platforma ichida alohida rol bering va shartnoma tugagach uni o‘chiring. AI xizmatlariga ham xuddi shunday munosabatda bo‘ling. Reklama va sotuv jarayonida zaif joylarni ko‘rish uchun [bepul audit uchun ariza](/ariza/) qoldiring.
 

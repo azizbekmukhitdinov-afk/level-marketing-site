@@ -52,7 +52,7 @@ Muntazam sotuv, buyurtma olib xizmat ko‘rsatish, reklama qilib mijoz qidirish 
 
 ## Level Marketing tajribasi: rasmiy biznesga reklama
 
-Level Marketing — Toshkentdagi marketing agentlik; 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama boshlashni rejalashtirgan tadbirkorga marketing tomonidan shuni maslahat beramiz: avval maqom va to‘lov tartibini yo‘lga qo‘ying, keyin byudjetni oshiring.
+Level Marketing — Toshkentdagi marketing agentlik; 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama boshlashni rejalashtirgan tadbirkorga marketing tomonidan shuni maslahat beramiz: avval maqom va to‘lov tartibini yo‘lga qo‘ying, keyin byudjetni oshiring.
 
 Sababi oddiy: reklama ko‘proq ko‘rinish va ko‘proq tushum demak, hujjatsiz pul esa keyinchalik muammo bo‘ladi. Boshlang‘ich byudjetni hisoblashda bizning kabinetlardagi o‘rtacha ko‘rsatkichlar mo‘ljal bo‘ladi: ta’lim yo‘nalishida bitta ariza taxminan 1,59, ko‘chmas mulkda 2,02 dollar. Bu ariza narxi, sotuv emas. Rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

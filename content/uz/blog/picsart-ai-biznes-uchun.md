@@ -86,7 +86,7 @@ Matnni AI rasm ichida emas, alohida qatlam sifatida qo‘shing: generatsiya qili
 
 ## Level Marketing tajribasi: rasm vositasi emas, jarayon hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 30 dan ortiq brendga xizmat qilamiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan 30 dan ortiq brendga xizmat qilamiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Picsart kabi vositalar haqida tavsiyamiz oddiy: vosita tezlikni beradi, natijani esa jarayon beradi. Bizda Reels 48 soatda tayyorlanadi. Sizga maslahat: tezlikni bitta ilovadan kutmang, oldindan kelishilgan shablon, kontent-reja va bir xil brend qoidalari tuzing. Rasm yoki bannerni 5 daqiqada yasash mumkin, ammo agar unda nima taklif qilinayotgani va qayerga bosish kerakligi noaniq bo‘lsa, u baribir sotmaydi.
 

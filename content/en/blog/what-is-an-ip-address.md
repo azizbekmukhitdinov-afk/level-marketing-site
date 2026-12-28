@@ -41,7 +41,7 @@ The internal address appears in the device's Wi-Fi settings; `ipconfig` works on
 
 ## From Level Marketing's experience: choosing geography
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over $600,000 of budgets in ad accounts. Platforms judge location from several signals, including device and network data, and the accuracy is not absolute.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over $700,000 of budgets in ad accounts. Platforms judge location from several signals, including device and network data, and the accuracy is not absolute.
 
 Our figures show that in a tool store a Tashkent-only audience gave a lead at $0.68 against $0.45 country-wide, in courses $1.58 against $0.55, while in medicine there is almost no difference. Test geography according to where your customers come from and check results in your CRM. We can review the settings in a [free audit](/en/request/).
 

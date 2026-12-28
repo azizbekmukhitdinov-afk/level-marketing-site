@@ -55,7 +55,7 @@ Free tarifda kuniga 5, oyiga 30 kredit, shuning uchun «ishlamay qoldi» ko‘pi
 
 ## Level Marketing tajribasi: tekshirilmagan saytga reklama qo‘ymang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Maslahatimiz: reklamadan oldin saytni telefonda tekshiring, sinov arizasini yuboring va u yetib kelganiga ishonch hosil qiling. Arizaga 30 daqiqada javob berishga harakat qilamiz, lekin forma jim tursa va ariza hech qayerga kelmasa, bu befoyda. Har publishdan keyin sinovni takrorlang: buzuq forma «reklama ishlamayapti»ga o‘xshab ko‘rinadi. Yana bir odat: jamoada bitta odam haftada bir marta formani oddiy mehmondek to‘ldirib, ariza qayerga tushganini va kim javob berganini ko‘rsin. Bu besh daqiqa oladi va reklama byudjetini saqlaydi. Sayt va reklamani birga tekshirish uchun [bepul auditga yoziling](/ariza/).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Maslahatimiz: reklamadan oldin saytni telefonda tekshiring, sinov arizasini yuboring va u yetib kelganiga ishonch hosil qiling. Arizaga 30 daqiqada javob berishga harakat qilamiz, lekin forma jim tursa va ariza hech qayerga kelmasa, bu befoyda. Har publishdan keyin sinovni takrorlang: buzuq forma «reklama ishlamayapti»ga o‘xshab ko‘rinadi. Yana bir odat: jamoada bitta odam haftada bir marta formani oddiy mehmondek to‘ldirib, ariza qayerga tushganini va kim javob berganini ko‘rsin. Bu besh daqiqa oladi va reklama byudjetini saqlaydi. Sayt va reklamani birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 
 ## Muammo, sabab, yechim
 

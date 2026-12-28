@@ -85,7 +85,7 @@ Replace the square brackets with your data. Write a price or a deadline only if 
 
 ## From Level Marketing's experience: what we counted in clinic ads
 
-In the clinics and medicine niche Level Marketing has worked on 15+ projects; overall more than 30 brands trust us, and we have managed more than $600,000 of ad budgets in Meta accounts. Averages across our ad accounts (lead-form ads, all periods to November 2026):
+In the clinics and medicine niche Level Marketing has worked on 15+ projects; overall more than 30 brands trust us, and we have managed more than $700,000 of ad budgets in Meta accounts. Averages across our ad accounts (lead-form ads, all periods to November 2026):
 
 | Metric | Value |
 |---|---|

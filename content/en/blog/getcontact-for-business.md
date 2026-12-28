@@ -72,7 +72,7 @@ Keep a separate number for cold calling, apart from the one you use for people w
 
 ## From Level Marketing's experience: money is lost on the call after the ad
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads), ad figures rather than sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads), ad figures rather than sales.
 
 | Niche | Average cost per lead |
 |---|---|

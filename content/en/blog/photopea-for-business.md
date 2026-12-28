@@ -63,7 +63,7 @@ For a heavier generative fill, compare Adobe's option: [Photoshop AI: Generative
 
 ## From Level Marketing's experience: the price on a banner and how fast you can change it
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands who trust us, and more than $600,000 of Meta ad budgets managed. This experience shapes the conclusions below: observations and practical rules about ad banners.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands who trust us, and more than $700,000 of Meta ad budgets managed. This experience shapes the conclusions below: observations and practical rules about ad banners.
 
 For electronics and tool stores, the average cost of a lead-form lead across our Meta ad accounts is about $0.39. In a niche like that, the price and the instalment terms sit at the centre of the banner, so a delay in updating the price shows up directly in advertising. A practical rule: keep the PSD source of every ad banner and put the price on its own text layer, so it can be changed in 5 minutes.
 

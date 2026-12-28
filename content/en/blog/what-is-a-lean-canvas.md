@@ -65,7 +65,7 @@ The classic template is explained in [Business model canvas: your business on on
 
 ## From Level Marketing's experience: testing the channels block
 
-Our Tashkent agency is 3 years old and has managed more than $600,000 of Meta ad budgets. Writing "Instagram" in the channels block is easy, but one word does not prove the channel will bring customers.
+Our Tashkent agency is 3 years old and has managed more than $700,000 of Meta ad budgets. Writing "Instagram" in the channels block is easy, but one word does not prove the channel will bring customers.
 
 Across our ad accounts, an education lead averages $1.27 in Tashkent and $2.13 in the regions, and language schools usually see $2–4. Furniture and interiors average $4.39. These are costs per enquiry, not per purchase. A reference like this connects your cost and revenue blocks: divide the cost per lead by the share of enquiries that pay, and you get a rough cost per customer.
 

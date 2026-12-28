@@ -67,7 +67,7 @@ A working order: get 5–10 drafts in Pomelli, then finish the best one in Canva
 
 ## From Level Marketing's experience: an AI draft is not real content
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, have run more than 50 projects and manage over $600,000 of ad budgets. The team has 25+ specialists across targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, have run more than 50 projects and manage over $700,000 of ad budgets. The team has 25+ specialists across targeting, SMM, video and analytics.
 
 Our main conclusion about content: what decides the result is not the design of the finished creative but the hook in the first seconds and a clear offer. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead; our rules on hooks and video length come from that analysis. That is why we do not treat a pretty draft from Pomelli or similar tools as finished: it does not replace a hook and an offer.
 

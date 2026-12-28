@@ -65,7 +65,7 @@ Ish qoidasi: lidga 30 daqiqa ichida qo‘ng‘iroq. Qo‘ng‘iroqda maqsad — 
 
 ## Level Marketing tajribasi: ta’lim reklamasi raqamlarda
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq byudjet. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Ta’lim sohasida portfelimizda 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha): taxminan 146 000 dollar sarflangan, taxminan 92 000 lid olingan, o‘rtacha lid narxi 1,59 dollar.
 

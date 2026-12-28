@@ -85,7 +85,7 @@ AI assistant extensions (for example [Merlin AI](/en/blog/merlin-ai-for-business
 
 ## From Level Marketing's experience: the browser of whoever runs the ad accounts
 
-We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. With budgets of that size, access to an ad account is access to money, and a cluttered browser (ten ad accounts in one window, half-forgotten extensions) is a risk worth removing.
+We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. With budgets of that size, access to an ad account is access to money, and a cluttered browser (ten ad accounts in one window, half-forgotten extensions) is a risk worth removing.
 
 Practical rules for anyone who works with ads:
 

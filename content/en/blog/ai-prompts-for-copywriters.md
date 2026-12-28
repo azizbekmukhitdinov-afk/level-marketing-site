@@ -114,7 +114,7 @@ Check: fill every "[fact needed]"; check each number in the text against its sou
 
 ## From Level Marketing's experience: how we test hooks and copy
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 50+ projects, and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands and 50+ projects, and more than $700,000 of ad budgets managed in Meta accounts.
 
 The most useful thing we know about copy comes from studying about 3 000 of our own ad videos. We transcribed them and compared hook rate, hold rate and lead cost side by side. The conclusion for text: the first line decides the fate of the rest, so write several hooks rather than one and test them. For a copywriter: take the 15 headlines from prompt 8, pick 3 and test them on a live audience; the feeling of "I like it" should not outweigh measurement.
 

@@ -59,7 +59,7 @@ Get consent before working with photos of people. What not to upload to AI: [AI 
 
 ## From Level Marketing's experience: how a picture behaves in ads
 
-We are a Tashkent marketing agency, three years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. A product photo is the base of an ad creative for us, so our attitude to AI images is simple: they must show the real product.
+We are a Tashkent marketing agency, three years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. A product photo is the base of an ad creative for us, so our attitude to AI images is simple: they must show the real product.
 
 Across our ad accounts (Meta lead-form ads, to November 2026) the average cost of a lead is $0.39 for electronics and tool stores and $4.39 for furniture and interior. The spread is huge, and in an electronics store a buyer who arrives on a cheap lead and sees a different product simply leaves. These are ad numbers, not sales.
 

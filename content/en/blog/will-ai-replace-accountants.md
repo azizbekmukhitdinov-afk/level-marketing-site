@@ -87,7 +87,7 @@ If needed, anonymise: "Employee A" instead of a name, a range instead of an amou
 
 ## From Level Marketing's experience: accounting businesses and AI
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed. In legal, accounting and business services we have worked with 5+ clients, but we do not give a reliable lead cost for this niche: there is not enough data.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed. In legal, accounting and business services we have worked with 5+ clients, but we do not give a reliable lead cost for this niche: there is not enough data.
 
 One observation from that experience, a practical opinion and not a statistic: for an accounting service the client pays with trust, not with a low price. A promise of "twice as cheap with AI" is dangerous in such a niche, because the client knows the price of a mistake. On finding subscription clients: [accounting services marketing](/en/blog/accounting-services-marketing/).
 

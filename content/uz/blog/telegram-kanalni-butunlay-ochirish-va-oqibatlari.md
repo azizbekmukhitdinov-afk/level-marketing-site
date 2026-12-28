@@ -60,7 +60,7 @@ Shartli misol: restoran eski kanalini yopib, yangi nomda davom etdi. U eski kana
 
 ## Level Marketing tajribasi: auditoriya — aktiv
 
-Gap o‘z ishimizdan: Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. 6 bosqichli jarayonimiz brief va strategiyadan hisobotgacha boradi.
+Gap o‘z ishimizdan: Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. 6 bosqichli jarayonimiz brief va strategiyadan hisobotgacha boradi.
 
 Maslahatimiz: kanalni o‘chirishga shoshilmang. Obunachi yig‘ish pul va vaqt talab qiladi, o‘chirish esa bir bosishda hammasini yo‘qotadi. Avval strategiyani ko‘rib chiqing: kanal mijoz olib kelmayotgan bo‘lsa, sabab mavzu, ritm yoki javob bermaslikda bo‘lishi mumkin. Arizaga 30 daqiqa ichida javob berilyaptimi, post kim uchun yozilyapti, aloqa ma’lumoti aniqmi — shuni tekshiring. Baribir yopishga qaror qilsangiz, obunachilarga boradigan yo‘lni oldindan ko‘rsating.
 

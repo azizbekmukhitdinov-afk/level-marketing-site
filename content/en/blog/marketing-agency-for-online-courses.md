@@ -2,6 +2,7 @@
 title: Marketing agency for online courses: audience and advertising
 description: A marketing agency for online courses: what to hand to the team, what stays with the expert, and how to measure audience, warm-up and the sales window.
 date: 2026-12-20
+updated: 2026-12-28
 slug: marketing-agency-for-online-courses
 type: article
 tags: online courses, online school, Telegram, marketing agency
@@ -55,9 +56,9 @@ One more detail: the warm-up runs in two languages. If the course is taught in U
 
 Our published case in this niche is work with two experts: a psychology course and a dietitian's own programme. In both cases the task was the same: to gather a warm audience on Telegram before sales opened.
 
-**The psychology course.** The collaboration lasted more than 6 months. $6,000 was spent on advertising, and the Telegram channel grew from zero to 35,000 subscribers.
+**The psychology course.** $6,000 was spent on advertising, and the Telegram channel grew from zero to 35,000 subscribers.
 
-**The dietitian's programme.** 4 months of work, $6,000 on advertising, 25,000 subscribers from zero through targeted ads. By our own calculation that is about $0.24 per subscriber. The remaining data for both projects is confidential at the client's request; more on what can be shown is in the [online courses case study](/en/blog/case-online-courses-telegram-audience/).
+**The dietitian's programme.** $6,000 on advertising, 25,000 subscribers from zero through targeted ads. By our own calculation that is about $0.24 per subscriber. The remaining data for both projects is confidential at the client's request; more on what can be shown is in the [online courses case study](/en/blog/case-online-courses-telegram-audience/).
 
 We work with lawyers, doctors, experts and executives, and our process with them is the same. The brief is a 1–2 hour conversation about the product, the audience and what sets the expert apart. One shoot day covers 2–3 videos a week. We need a few hours a week from the expert; scripts, editing and publishing are handled by our team. We switch on advertising once the content is ready: sending people to an empty channel means paying for subscribers who will leave.
 

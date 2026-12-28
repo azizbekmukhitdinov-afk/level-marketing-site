@@ -77,7 +77,7 @@ A simple rule: replies (Direct, calls) stay inside the shop, because the consult
 
 ## From Level Marketing's experience: tying SMM to sales
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of Meta ad budgets managed. We do not quote a separate figure for cosmetics: we have no reliable statistics for this niche, and an invented number only misleads.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed. We do not quote a separate figure for cosmetics: we have no reliable statistics for this niche, and an invented number only misleads.
 
 Three rules from our practice:
 

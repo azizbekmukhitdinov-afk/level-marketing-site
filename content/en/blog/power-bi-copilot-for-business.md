@@ -76,7 +76,7 @@ An example fact table (illustrative example):
 
 ## From Level Marketing's experience: which numbers go on a dashboard
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics). We have managed more than $600,000 of ad budgets in Meta ad accounts. Practical advice on dashboards and reports follows.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics). We have managed more than $700,000 of ad budgets in Meta ad accounts. Practical advice on dashboards and reports follows.
 
 1. **Start a dashboard from a question, not from sales.** "How much did we spend, how many leads, what did each cost, was there a call, who became a sale?" As long as this chain is unbroken, the report works.
 2. **Join ads and CRM in one table.** If the lead count in the ad account and in the CRM differ, you will find it first. The AI assistant in our own CRM checks the quality of sales calls and reminds the team about leads with no call; your model should also have a "lead without a call" column.

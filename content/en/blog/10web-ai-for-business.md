@@ -95,7 +95,7 @@ People search for "10web booster": it is a separate 10Web tool for speeding up a
 
 ## From Level Marketing's experience: your site must keep the ad lead
 
-We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $600,000 of ad budgets managed in Meta accounts. We reply to a lead within 30 minutes, and that rule applies to enquiries from a website form too.
+We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $700,000 of ad budgets managed in Meta accounts. We reply to a lead within 30 minutes, and that rule applies to enquiries from a website form too.
 
 Average cost per lead across our ad accounts (Meta lead-form ads; these are ad metrics, not sales):
 

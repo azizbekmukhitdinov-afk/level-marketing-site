@@ -50,7 +50,7 @@ Sanash uchun yuzni tanimang va videoni keragidan uzoq saqlamang. O‘zbekistonda
 
 ## Level Marketing tajribasi: oqim va reklamani bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Elektronika va asboblar do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid 0,39 dollar. Ammo bu onlayn ariza narxi: do‘konga kim kelgani reklama kabinetida ko‘rinmaydi. Shuning uchun eshik sanog‘ini reklama sanalari bilan bitta jadvalga yozishni va aksiya haftasini oddiy hafta bilan solishtirishni maslahat beramiz. Farq bo‘lsa ham, ob-havo yoki bayram ta’sirini unutmang. Elektronika do‘koni bo‘yicha ochiq misol: [iComfort keysi](/blog/keys-icomfort/). Reklama va do‘kon oqimini birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Elektronika va asboblar do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid 0,39 dollar. Ammo bu onlayn ariza narxi: do‘konga kim kelgani reklama kabinetida ko‘rinmaydi. Shuning uchun eshik sanog‘ini reklama sanalari bilan bitta jadvalga yozishni va aksiya haftasini oddiy hafta bilan solishtirishni maslahat beramiz. Farq bo‘lsa ham, ob-havo yoki bayram ta’sirini unutmang. Elektronika do‘koni bo‘yicha ochiq misol: [iComfort keysi](/blog/keys-icomfort/). Reklama va do‘kon oqimini birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 
 Yana bir maslahat: kassada xaridordan bizni qayerdan bilganini qisqa so‘rang va javobni sanoq yoniga yozing.
 

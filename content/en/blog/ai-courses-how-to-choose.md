@@ -87,7 +87,7 @@ So the course pays back in 3–4 months, provided what was learned is used every
 
 ## From Level Marketing's experience: we see education advertising from the inside
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets managed in Meta. In education (schools, learning centres, courses, trainers) we have 25+ projects, so we know how course advertising is built.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta. In education (schools, learning centres, courses, trainers) we have 25+ projects, so we know how course advertising is built.
 
 Averages across our ad accounts (lead-form ads):
 

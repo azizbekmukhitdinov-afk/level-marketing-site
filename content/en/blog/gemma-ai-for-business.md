@@ -95,7 +95,7 @@ Gemma tags a message in 1–2 seconds. The manager looks only at "COMPLAINT" and
 
 ## From Level Marketing's experience: AI and working with leads
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets across Meta accounts. More than 30 brands trust us.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets across Meta accounts. More than 30 brands trust us.
 
 When handling leads we always watch two things. The first is speed: our rule is to reply to a lead within 30 minutes, because a request cools with every hour. The second is control: our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that have had no call. The practical lesson for you: AI does not make the call for you, it only shows who has been forgotten.
 

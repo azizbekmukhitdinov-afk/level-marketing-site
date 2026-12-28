@@ -94,7 +94,7 @@ If you dislike the result, change one field, not all of them, so you see what ca
 
 ## From Level Marketing's experience: choosing music for ad video
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (target, SMM, video, analytics), more than $600,000 of ad budgets managed in Meta ad accounts. Here are our practical rules about music.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (target, SMM, video, analytics), more than $700,000 of ad budgets managed in Meta ad accounts. Here are our practical rules about music.
 
 Our Reels are produced in 48 hours, so choosing music must not hold up delivery. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice on music: the first seconds decide in an ad, so music should support the words and the picture, not compete with them. So a rhythmic bed without lyrics is usually the safest choice.
 

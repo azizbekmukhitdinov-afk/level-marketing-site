@@ -51,7 +51,7 @@ Calculation: if the owner spends 8 hours a week on box three work and values an 
 
 ## From Level Marketing's experience: leads and priorities
 
-Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects and managed over 600,000 dollars in ad budgets. For a business with running ads, box one is most often new leads: if a paid-for enquiry gets no answer, the other boxes hardly matter. That is why we aim to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects and managed over 700,000 dollars in ad budgets. For a business with running ads, box one is most often new leads: if a paid-for enquiry gets no answer, the other boxes hardly matter. That is why we aim to reply to a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
 
 Strategy, content and report review belong in box two. In our six-step process, strategy comes before launch: the starting point for plan and actual is fixed first, and only then are the ads switched on.
 

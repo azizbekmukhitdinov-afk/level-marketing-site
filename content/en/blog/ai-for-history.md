@@ -101,7 +101,7 @@ Result: of 5 claims, 4 are confirmed and one (the quotation) is removed. Time: d
 
 ## From Level Marketing's experience: content for education and tours
 
-We start with the education numbers. Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 50+ projects and over $600,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
+We start with the education numbers. Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 50+ projects and over $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
 
 Across our ad accounts, on average (lead-form ads, all periods to November 2026):
 

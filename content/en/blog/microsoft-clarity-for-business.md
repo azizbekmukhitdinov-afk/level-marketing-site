@@ -72,7 +72,7 @@ The fix: the phone field accepts a number without the "+998" mask, and the price
 
 ## From Level Marketing's experience: if cost per lead will not fall, check the landing page
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (media buying, SMM, video, analytics), more than 50 projects and more than $600,000 of budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads), ad figures rather than sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (media buying, SMM, video, analytics), more than 50 projects and more than $700,000 of budgets managed in Meta accounts. The numbers below are averages across our ad accounts (lead-form ads), ad figures rather than sales.
 
 | Niche | Average CPL |
 |---|---|

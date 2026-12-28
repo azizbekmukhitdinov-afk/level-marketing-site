@@ -36,7 +36,7 @@ Illustrative example: a course centre spends 4,000,000 soums a month. Option A: 
 
 ## From Level Marketing's experience: numbers by niche
 
-We are a three-year-old Tashkent agency with more than 25 specialists in targeting, SMM, video and analytics, and over $600,000 of ad budgets managed in Meta accounts. The averages below come from our own accounts for lead-form ads; they are not sales.
+We are a three-year-old Tashkent agency with more than 25 specialists in targeting, SMM, video and analytics, and over $700,000 of ad budgets managed in Meta accounts. The averages below come from our own accounts for lead-form ads; they are not sales.
 
 | Niche | Average lead cost |
 |---|---|

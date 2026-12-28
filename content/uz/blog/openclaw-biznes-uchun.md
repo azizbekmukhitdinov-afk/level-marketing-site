@@ -61,7 +61,7 @@ Bir gateway = bir ishonch chegarasi: rasmiy hujjatga ko‘ra loyiha o‘zaro dus
 
 ## Level Marketing tajribasi: agent bilan ishlashda amaliy qoidalar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Quyida o‘z agentini o‘rnatishni o‘ylayotgan biznes egasiga amaliyotchi maslahati.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti boshqarilgan. Quyida o‘z agentini o‘rnatishni o‘ylayotgan biznes egasiga amaliyotchi maslahati.
 
 Birinchi: **avtomatlashtirishdan oldin jarayonni yozing.** Bizning ish tartibimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Agent faqat yaxshi yozilgan jarayonga yordam beradi; tartibsiz jarayonni tezlashtirsa, tartibsizlik tezlashadi.
 

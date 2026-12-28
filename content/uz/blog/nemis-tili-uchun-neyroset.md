@@ -62,7 +62,7 @@ Neyroset imtihon «namunasi»ni ixtiro qilishi mumkin, lekin u rasmiy format ema
 
 ## Level Marketing tajribasi: til maktabi uchun talab narxi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 600 000 dollardan ortiq reklama byudjeti bilan ishlagan tajriba. Portfelimizda 25 dan ortiq ta’lim loyihasi bor (maktablar, o‘quv markazlari, kurslar, trenerlar), shuning uchun til markazi egasiga raqamlar bilan gapira olamiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 700 000 dollardan ortiq reklama byudjeti bilan ishlagan tajriba. Portfelimizda 25 dan ortiq ta’lim loyihasi bor (maktablar, o‘quv markazlari, kurslar, trenerlar), shuning uchun til markazi egasiga raqamlar bilan gapira olamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha) ta’lim yo‘nalishida taxminan 146 000 dollar sarflanib, taxminan 92 000 ta ariza olingan:
 

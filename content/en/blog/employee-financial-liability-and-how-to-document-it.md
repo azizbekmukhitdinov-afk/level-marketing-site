@@ -58,7 +58,7 @@ In every case fault and an inquiry must be proven.
 
 Level Marketing is a Tashkent agency, three years old with more than 25 specialists. We are not a law firm, so this is advice.
 
-"Who handed it over and who received it" should always have a written answer, in a shop or an office. Marketing has money and access too: we have handled more than $600,000 of Meta ad budgets, and at that scale each action needs a visible owner. We suggest that the ad account, payment card and social pages belong to the company, that staff get a role rather than a shared personal login, and that access is removed the day they leave. It leaves less to argue about later. To compare roles see [types of employees](/en/blog/types-of-employees/).
+"Who handed it over and who received it" should always have a written answer, in a shop or an office. Marketing has money and access too: we have handled more than $700,000 of Meta ad budgets, and at that scale each action needs a visible owner. We suggest that the ad account, payment card and social pages belong to the company, that staff get a role rather than a shared personal login, and that access is removed the day they leave. It leaves less to argue about later. To compare roles see [types of employees](/en/blog/types-of-employees/).
 
 To check control over your ad spend, [request a free audit](/en/request/).
 

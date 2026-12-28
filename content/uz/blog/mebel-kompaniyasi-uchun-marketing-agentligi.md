@@ -2,7 +2,7 @@
 title: Mebel kompaniyasi uchun agentlik: qimmat ariza va o‘lchov
 description: Mebel kompaniyasi uchun marketing agentligi: mebelda ariza nega qimmat, uni o‘lchov va shartnomagacha qanday yetkazish va sotuv narxini konversiyadan hisoblash.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: mebel-kompaniyasi-uchun-marketing-agentligi
 type: article
 tags: mebel, target reklama, marketing agentligi, o‘lchov
@@ -41,19 +41,19 @@ Mahalliy xususiyatlar ham bor. Toshkentda mebel xaridori deyarli har doim muddat
 
 Reklama formatini tanlash — lid-forma, Direct’dagi yozishma yoki katalog — mebel turiga bog‘liq; Toshkent uchun variantlar [mebel uchun target](/blog/mebel-target-reklama/) haqidagi maqolada tahlil qilingan. Yozishma o‘lchov tomon borishi uchun profilni qanday yuritish va Direct’da nima javob berish esa [mebel uchun SMM](/blog/mebel-smm/) haqidagi materialda.
 
-Yaxshi agentlik brefda sizdan so‘raydi: o‘rtacha chek qancha, o‘lchovlarning qanchasi odatda shartnomagacha yetadi, o‘lchovga kim boradi va haftasiga jismonan nechta o‘lchov o‘tkaza olasiz. Bu raqamlarsiz na reja qo‘yib bo‘ladi, na natija yaxshimi-yo‘qmi tushunib bo‘ladi.
+Yaxshi agentlik brifda sizdan so‘raydi: o‘rtacha chek qancha, o‘lchovlarning qanchasi odatda shartnomagacha yetadi, o‘lchovga kim boradi va haftasiga jismonan nechta o‘lchov o‘tkaza olasiz. Bu raqamlarsiz na reja qo‘yib bo‘ladi, na natija yaxshimi-yo‘qmi tushunib bo‘ladi.
 
 Oldindan muhokama qilish kerak bo‘lgan yana bir savol — mavsumiylik va sex yuklamasi. Agar ishlab chiqarish allaqachon chegarada ishlayotgan bo‘lsa, yangi buyurtmalarga reklama navbat yaratadi, mebeldagi navbat esa — bu rad etishlar va yomon sharhlar. Ba’zan ombordagi tayyor pozitsiyalarni reklama qilgan yoki mijoz buyurtmani qachon olishini darhol bilishi uchun formaga tayyorlash muddatini qo‘ygan ma’qul.
 
-## Level Marketing tajribasi: mebel va qimmat xaridlar bo‘yicha raqamlar
+## Level Marketing tajribasi: interyer studiyasi va matras brendi
 
 Mijozlarimizning so‘nggi taxminan uch yillik reklama kabinetlari ma’lumotlariga ko‘ra, mebel va interyerda o‘rtacha ariza narxi taxminan $4,39. Soha ichida farq katta: interyer dizaynida taxminan $7,2, tayyor mebelda — $1–3. Bu Meta lid-formalari va reklama narxi, agentlik ishi va suratga olish kirmaydi. Taqqoslash uchun, klinikalarda o‘rtacha ariza narxi taxminan $0,49, B2B va ishlab chiqarishda — taxminan $1,89: bu qatorda mebel eng qimmati.
 
-Shuning uchun mebelda taklif odatdagidan muhimroq. Boshqa qimmat xarid bilan bog‘liq amaliyotimizdan misol — Chorsu Gold Center zargarlik do‘koni. U yerda biz aydentika qildik, mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» degan noyob taklifni ishlab chiqdik va barcha kreativlarni firma uslubida bajardik; kampaniya 3 oy davom etdi.
+Buyurtma mebelga eng yaqin misol — [interyer dizayni studiyasi keysi](/blog/keys-interyer-dizayn-studiyasi/): studiya dizayn-loyiha, ta’mir va buyurtma mebel qiladi. Taxminan $43 000 reklama byudjeti bilan deyarli 11 000 ta murojaat keldi — yozishmalar, forma orqali arizalar va qo‘ng‘iroqlar, har biri taxminan $4 dan. Tayyor xonadon bo‘ylab olingan roliklar eng yaxshi ishladi: shulardan biri $3,5 dan 817 ta murojaat berdi. Restoran dizayni haqidagi rolikda esa murojaat $2,1 ga tushdi — o‘rtachadan ikki barobar arzon.
 
-Muddatli to‘lovni qanday taqdim etishimiz TEH asboblar do‘koni keysida ham ko‘rinadi: mahsulot kartochkasida yirik qilib to‘liq narx emas, oylik to‘lov turardi — «72 000 so‘m × 12 oy». «Elektr arra, boshlang‘ich to‘lovsiz, oyiga 72 000 so‘m» kartochkasi $0,24 dan 895 ta murojaat berdi, taklifsiz oddiy obzor esa $3,03 dan murojaat berdi. Mebel uchun xulosa oddiy: reklamada ham, profilda ham faqat to‘liq narxni emas, oylik to‘lovni ham ko‘rsating.
+Tayyor mahsulot boshqacha sotiladi, buni [matras brendi keysida](/blog/keys-matras-brendi/) ko‘rish mumkin. Matraslar rasmda bir xil ko‘rinadi, shuning uchun reklamada bitta modelni batafsil ko‘rsatdik: balandligi, qattiqligi, ichida nima bor, g‘ilofi qanday matodan. Natija — taxminan $15 000 reklama byudjeti bilan 26 500 ta murojaat, har biri $0,56 dan. Yozishma ariza formasidan ikki barobar arzon chiqdi: xarid oldidan odam o‘lcham va narxni aniqlashtirmoqchi bo‘ladi. Tayyor mebel uchun xulosa oddiy: bitta modelni batafsil ko‘rsating va yozishmada tez javob bering.
 
-Ish umuman qanday tuzilgan. Brefda A nuqtani tahlil qilamiz: joriy sotuv, o‘rtacha chek va shartnomagacha yo‘l. Keyin bir oylik rejaga ega strategiya, tayyor loyihalarni sizning joyingizda suratga olish — vaqt, joy va mahsulot kerak, — ishga tushirish va ariza narxini har kuni nazorat qilish. Testlar natijasida byudjetni yaxshiroq ishlayotgan joyga o‘tkazamiz. Har oy hisobotni ofisingizda ko‘rsatamiz: qamrov, arizalar, ariza narxi va birga hisoblaydigan sotuv.
+Ish umuman qanday tuzilgan. Brifda A nuqtani tahlil qilamiz: joriy sotuv, o‘rtacha chek va shartnomagacha yo‘l. Keyin bir oylik rejaga ega strategiya, tayyor loyihalarni sizning joyingizda suratga olish — vaqt, joy va mahsulot kerak, — ishga tushirish va ariza narxini har kuni nazorat qilish. Testlar natijasida byudjetni yaxshiroq ishlayotgan joyga o‘tkazamiz. Har oy hisobotni ofisingizda ko‘rsatamiz: qamrov, arizalar, ariza narxi va birga hisoblaydigan sotuv.
 
 Sotuv sizga qanchaga tushishi mumkinligini hisoblamoqchimisiz? [Bepul auditga ariza qoldiring](/ariza/): 30 daqiqa ichida javob beramiz, reklamangiz, Instagram va sotuv voronkangizni ko‘rib chiqamiz va bir oylik reja taklif qilamiz. Hech qanday majburiyatsiz.
 
@@ -74,7 +74,7 @@ Bundan nima kelib chiqadi:
 - keyin hozir konversiyangiz qanday ekanini: o‘tgan oydagi arizalardan nechtasi shartnomaga aylangan;
 - agar konversiya past bo‘lsa, birinchi pulni byudjetni oshirishga emas, javob tezligi va o‘lchov bilan ishlashga sarflash oqilonaroq.
 
-Taklif qimmat xarid ostonasini pasaytirsa, yaxshi. Chorsu Gold Center’da bunday taklif 5 yilga foizsiz muddatli to‘lov bo‘ldi — batafsil [Chorsu Gold Center keysida](/blog/keys-chorsu-gold-center/). Mebelingiz uchun bu va’da emas, xarid shartlari chegirmadan kuchliroq bo‘lishi mumkinligiga misol.
+Taklif qimmat xaridni yengillashtirsa, yaxshi. [TEH asboblar do‘koni keysida](/blog/keys-teh-elektr-asboblar/) mahsulot kartochkasida yirik qilib to‘liq narx emas, oylik to‘lov yozilgan edi. Bunday kartochka $0,24 dan 895 ta murojaat berdi, taklifsiz oddiy obzorda esa murojaat $3,03 turdi. Mebelingiz uchun bu va’da emas, xarid shartlari chegirmadan kuchliroq bo‘lishi mumkinligiga misol.
 
 Taqqoslash uchun boshqa sohalardagi ariza narxlari [sohalar bo‘yicha lid narxi jadvalida](/blog/lid-narxi-sohalar-boyicha/) yig‘ilgan.
 

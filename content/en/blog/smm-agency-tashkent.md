@@ -117,7 +117,7 @@ The clauses themselves are covered in [contract with a marketing agency](/en/blo
 
 ## How Level Marketing works
 
-We are a marketing agency in Tashkent with more than 25 specialists, more than 30 brands and over $600,000 of ad budget managed. Here is how we answer the questions above:
+We are a marketing agency in Tashkent with more than 25 specialists, more than 30 brands and over $700,000 of ad budget managed. Here is how we answer the questions above:
 
 - **Six steps:** brief and point A → strategy (plan vs actual) → content → launch → optimisation → report and point B.
 - **The report is presented in your office** every month.

@@ -111,7 +111,7 @@ That is a separate channel too, especially in niches with a strong Telegram audi
 
 ## Conclusion
 
-The niche decides the channel: search leads in demand niches, Meta in impulse niches, and both work together in mixed ones. Start with the shares in the table, compare cost per customer in the CRM after a month, and send the next soum where it brings the most. Level Marketing has managed $600k+ in ad budgets and treats replying to leads within 30 minutes as standard. To review the channel split for your niche, book a free audit.
+The niche decides the channel: search leads in demand niches, Meta in impulse niches, and both work together in mixed ones. Start with the shares in the table, compare cost per customer in the CRM after a month, and send the next soum where it brings the most. Level Marketing has managed $700k+ in ad budgets and treats replying to leads within 30 minutes as standard. To review the channel split for your niche, book a free audit.
 
 ## More on this topic
 

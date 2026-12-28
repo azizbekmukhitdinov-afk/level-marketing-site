@@ -75,7 +75,7 @@ Umumiy tamoyil: AI’ga topshirib bo‘lmaydigan narsalar ro‘yxati [AI’ga ni
 
 ## Level Marketing tajribasi: tibbiyot va farmatsevtika bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet — bu bizning umumiy tajribamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet — bu bizning umumiy tajribamiz.
 
 Tibbiyot yo‘nalishida 15 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrigacha) klinika va tibbiyot sohasida bitta lid narxi taxminan $0,49 bo‘ldi, Toshkent va viloyatlar o‘rtasida deyarli farq yo‘q; xizmatga qarab $0,15 dan $3 gacha o‘zgaradi. Bu reklama raqamlari, sotuv emas.
 

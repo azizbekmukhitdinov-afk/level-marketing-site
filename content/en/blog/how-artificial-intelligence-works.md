@@ -73,7 +73,7 @@ These analogies explain why the same tool works brilliantly for one person and s
 
 ## From Level Marketing's experience: AI works on your data
 
-We are a marketing agency in Tashkent: more than 25 specialists (media buying, SMM, video, analytics), more than 30 brands trust us, and we have managed more than $600 000 of ad budgets in Meta accounts. The most practical conclusion from how a model works: quality depends on your data, not on the name of the tool.
+We are a marketing agency in Tashkent: more than 25 specialists (media buying, SMM, video, analytics), more than 30 brands trust us, and we have managed more than $700 000 of ad budgets in Meta accounts. The most practical conclusion from how a model works: quality depends on your data, not on the name of the tool.
 
 Two facts show it. First, we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from our own data, not from generic advice. The rule for you: a model is useful when it analyses your material; asked "in general", it answers on average.
 

@@ -71,7 +71,7 @@ Xulosa: 100 so‘rovni haftalik kuzatish xarajati ko‘pchilik hollarda tarif na
 
 ## Level Marketing tajribasi: pozitsiyadan lidgacha
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti bilan. Reklamadagi qoida pozitsiyalarga ham mos: raqam maqsad emas, o‘rta oraliq belgi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti bilan. Reklamadagi qoida pozitsiyalarga ham mos: raqam maqsad emas, o‘rta oraliq belgi.
 
 Reklama kabinetlarimiz bo‘yicha lid narxi niyaga qarab keskin farq qiladi: ta’limda o‘rtacha $1,59, klinika va tibbiyotda $0,49, mebel va interyerda $4,39 (lead-forma reklamasi bo‘yicha). Xuddi shunday, qidiruvdagi o‘rin ham har bir so‘rovda turlicha qiymatga ega: "implant narxi" kabi qaror oldi so‘rovi 1-o‘rinda bo‘lsa, "tish nima uchun og‘riydi" so‘rovi 1-o‘rinda bo‘lgandan ancha qimmat. Shuning uchun kuzatuvga avval pul olib keladigan so‘rovlarni qo‘shing.
 

@@ -95,7 +95,7 @@ Psixologlar uchun axloq kodeksi va reklama qoidalari bor; ularning amaldagi matn
 
 ## Level Marketing tajribasi: psixolog va ekspertlar bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz, shuning uchun bu mavzuni amaliyotdan bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz, shuning uchun bu mavzuni amaliyotdan bilamiz.
 
 Bizning qoidamiz: psixologning kontenti **Reels bilan boshlanadi, kanal keyin keladi**. Bitta psixologning Telegram kanali ustida ishlaganimizda avval Reels ssenariylari yozilgan, suratga olingan va faqat keyin kanal ochilgan; bu haqda [Psixolog kanaliga 15 kunda 30 000 obunachi: qanday qildim](/blog/psixolog-kanaliga-15-kunda-30-ming-obunachi/) maqolasida to‘liq yozilgan. Shaxsiy brend yo‘nalishidagi boshqa loyihalar — [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida.
 

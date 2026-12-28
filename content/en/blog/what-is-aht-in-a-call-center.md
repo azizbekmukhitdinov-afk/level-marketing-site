@@ -52,7 +52,7 @@ Overall AHT = 1,950 ÷ 300 = 6.5 minutes. A plain average of the three averages,
 
 ## From Level Marketing's experience: quality and speed of answer first
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of ad budgets. Across our ad accounts an average clinic lead costs $0.49, while furniture and interior leads cost $4.39. That changes what matters on the phone: with many cheap leads, agent speed matters more, and with expensive ones, shortening a conversation does not always pay.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 of ad budgets. Across our ad accounts an average clinic lead costs $0.49, while furniture and interior leads cost $4.39. That changes what matters on the phone: with many cheap leads, agent speed matters more, and with expensive ones, shortening a conversation does not always pay.
 
 We advise against tying bonuses to AHT on its own. Watch it together with response speed and quality. We aim to answer a lead within 30 minutes, and the AI assistant in our CRM checks call quality and reminds the team about leads with no call. In a [free audit](/en/request/) we can look at what your phone system records and how it connects to advertising.
 

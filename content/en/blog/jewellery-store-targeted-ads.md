@@ -85,7 +85,7 @@ Do not raise the budget sharply before a season: test creatives for 1–2 weeks 
 
 ## From Level Marketing's experience: ads for jewellery and gift categories
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, 50+ projects and more than $600 000 of ad budgets managed in Meta accounts. In the «clothing, kids goods, jewellery» group we have 5+ projects; we do not quote a cost per lead for this niche because the sample is small and the gold price moves daily.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts. In the «clothing, kids goods, jewellery» group we have 5+ projects; we do not quote a cost per lead for this niche because the sample is small and the gold price moves daily.
 
 Three rules from practice:
 

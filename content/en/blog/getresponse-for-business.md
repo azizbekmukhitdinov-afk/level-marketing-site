@@ -71,7 +71,7 @@ On Creator, the webinar, the landing page and the emails live in one place: sign
 
 ## From Level Marketing's experience: the email is the third layer after the lead
 
-We are a marketing agency in Tashkent: three years in business, more than 50 projects, over $600,000 of ad budgets managed in Meta ad accounts. One conclusion from those numbers: ads bring the enquiry, but the sale depends on what happens after it.
+We are a marketing agency in Tashkent: three years in business, more than 50 projects, over $700,000 of ad budgets managed in Meta ad accounts. One conclusion from those numbers: ads bring the enquiry, but the sale depends on what happens after it.
 
 Average lead cost across our ad accounts (lead-form ads, to November 2026): education $1.59, clinics $0.49, B2B and production $1.89, furniture and interior $4.39. These are ad numbers, not sales.
 

@@ -42,7 +42,7 @@ A small edit meant to speed things up can therefore do the opposite and start th
 
 ## From Level Marketing's experience: leave a time buffer
 
-Level Marketing is a marketing agency in Tashkent. More than $600,000 of ad budgets has gone through our Meta accounts. We work in six steps: brief, strategy, content, launch, optimisation and report.
+Level Marketing is a marketing agency in Tashkent. More than $700,000 of ad budgets has gone through our Meta accounts. We work in six steps: brief, strategy, content, launch, optimisation and report.
 
 Our advice from that: never schedule the launch for the day the promotion starts. Submit at least one or two working days early and set the start time to the date you need. Widen the buffer before holidays and big sales. Keep two creatives rather than one, so you can start with the second if the first is held up. To look together at what is holding your account back, request a [free audit](/en/request/).
 

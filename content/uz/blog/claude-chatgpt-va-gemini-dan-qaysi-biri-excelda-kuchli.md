@@ -35,7 +35,7 @@ Bu yerda halol xulosa shunday: hech bir kompaniyaning tavsifi sizning faylingizd
 
 ## Level Marketing tajribasi: raqamlarni tekshirish odati
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, shuning uchun jadvaldagi bitta noto‘g‘ri formula qanchaga tushishi biz uchun nazariy savol emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz, shuning uchun jadvaldagi bitta noto‘g‘ri formula qanchaga tushishi biz uchun nazariy savol emas.
 
 Bizning jarayonimizda strategiya «reja va fakt» taqqoslashiga tayanadi, oylik hisobot esa mijoz ofisida shaxsan taqdim etiladi. Sun’iy intellekt tayyorlagan jadvalni rahbarga ko‘rsatishdan oldin shu savolni bering: bu raqamni ovoz chiqarib tushuntira olamanmi? Tushuntira olmasangiz, formulani katakchama-katakcha tekshiring.
 

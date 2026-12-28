@@ -149,7 +149,7 @@ Check: image generators often break Uzbek letters (o‘, g‘, ’). Don't ask t
 
 ## From Level Marketing's experience: working with Stories and short video
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with 25+ specialists (targeting, SMM, video, analytics) and 30+ brands that trust us. Across 50+ projects we have managed more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with 25+ specialists (targeting, SMM, video, analytics) and 30+ brands that trust us. Across 50+ projects we have managed more than $700,000 of ad budgets in Meta ad accounts.
 
 Practical lessons for Stories:
 

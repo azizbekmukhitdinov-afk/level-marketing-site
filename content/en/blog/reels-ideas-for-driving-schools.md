@@ -76,7 +76,7 @@ State only the real, current price in a video and add the date; an outdated pric
 
 ## From Level Marketing's experience: what education numbers tell a driving-school video
 
-Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists and 50+ projects, and we have managed more than $600,000 of Meta ad budgets. We have worked with 25+ education projects, which is the nearest category to a driving school.
+Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists and 50+ projects, and we have managed more than $700,000 of Meta ad budgets. We have worked with 25+ education projects, which is the nearest category to a driving school.
 
 Across our ad accounts, on average, in lead-form ads:
 

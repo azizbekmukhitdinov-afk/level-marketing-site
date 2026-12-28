@@ -72,7 +72,7 @@ Even a measured number depends on report settings: the same campaign shows a dif
 
 ## From Level Marketing's experience: how we write case studies and what we show in a meeting
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, a team of 25+ specialists, 30+ brands that trust us and more than $600,000 in ad budget managed. Our founder, Aziz Mukhitdinov, tells beginner paid ads specialists: "A case study is a passport." Nobody decorates a passport: it holds data that can be checked. Our rules follow from that.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, a team of 25+ specialists, 30+ brands that trust us and more than $700,000 in ad budget managed. Our founder, Aziz Mukhitdinov, tells beginner paid ads specialists: "A case study is a passport." Nobody decorates a passport: it holds data that can be checked. Our rules follow from that.
 
 - **We record point A at the start.** The first step of our process is "Brief and point A": current sales, audience, goals. Without a starting figure, "from 40 to 300+ students" in the Express School case would have nothing to be measured from.
 - **Plan and actual every month.** The sixth step is "Report and point B": we present the results at the client's office, along with the plan for the next month. The report covers reach, leads, cost per lead and sales.

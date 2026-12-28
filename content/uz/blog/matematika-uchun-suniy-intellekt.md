@@ -74,7 +74,7 @@ Talabalar va o‘quvchilar uchun umumiy halol o‘qish qoidalari: [Talaba uchun 
 
 ## Level Marketing tajribasi: raqamlar bilan ishlash
 
-Biz — Level Marketing, Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyiha, 25 dan ortiq mutaxassis va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Reklamada har qaror oddiy arifmetikaga tayanadi: lead narxi = xarajat / leadlar soni. Bu kasr bo‘lib, undagi xato byudjetni yo‘qotishga olib keladi.
+Biz — Level Marketing, Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyiha, 25 dan ortiq mutaxassis va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Reklamada har qaror oddiy arifmetikaga tayanadi: lead narxi = xarajat / leadlar soni. Bu kasr bo‘lib, undagi xato byudjetni yo‘qotishga olib keladi.
 
 Reklama kabinetlarimiz bo‘yicha (Meta lead-form reklamalari) o‘rtacha lead narxi sohalarda juda farq qiladi — bu reklama raqamlari, sotuv emas:
 

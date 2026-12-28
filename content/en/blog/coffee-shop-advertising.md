@@ -117,7 +117,7 @@ For such points a 150–300 metre radius around the building works well, plus a 
 
 ## From Level Marketing's experience: small-radius ads and the food-and-drink sector
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, over $600,000 of ad budgets managed in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses; we have no reliable average cost per lead for this sector, so we give no numbers.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, over $700,000 of ad budgets managed in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses; we have no reliable average cost per lead for this sector, so we give no numbers.
 
 What we can say that applies to a coffee shop:
 

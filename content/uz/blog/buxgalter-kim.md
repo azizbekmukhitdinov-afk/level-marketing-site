@@ -53,7 +53,7 @@ Buxgalter sodir bo‘lgan operatsiyalarni aniq yozadi, moliyachi kelajakdagi pul
 
 ## Level Marketing tajribasi: marketing xarajati ham hujjatda ko‘rinsin
 
-Level Marketing — Toshkentdagi agentlik, 3 yoshda, 30 dan ortiq brend bilan ishlaydi. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Yuridik, buxgalteriya va biznes xizmatlari nishasida portfelimizda 5 dan ortiq loyiha bor — bu yerda raqam emas, tajribaning o‘zi haqida aytamiz.
+Level Marketing — Toshkentdagi agentlik, 3 yoshda, 30 dan ortiq brend bilan ishlaydi. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Yuridik, buxgalteriya va biznes xizmatlari nishasida portfelimizda 5 dan ortiq loyiha bor — bu yerda raqam emas, tajribaning o‘zi haqida aytamiz.
 
 Buxgalteriya xizmatini sotuvchilarga maslahatimiz: “biz hamma narsani qilamiz” o‘rniga aniq mijoz va muammoni yozing, masalan “5–15 xodimli savdo do‘koni uchun oylik hisobot”. Rahbarlarga esa: reklama xarajatini alohida modda qilib yuriting va har oy lid soni, sotuv va xarajatni yonma-yon qo‘ying. Har oylik hisobotni biz mijoz ofisida taqdim etamiz — shu shaffoflikni sizga ham tavsiya qilamiz. Marketing qismini [bepul auditda](/ariza/) ko‘rib chiqamiz. Unda qaysi reklama qancha lid va sotuv berayotganini birga solishtiramiz.
 

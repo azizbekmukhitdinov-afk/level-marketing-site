@@ -106,7 +106,7 @@ Farq yiliga taxminan 683 000 so‘m, bu bitta mavzu uchun. Mavzu beshta bo‘lsa
 
 ## Level Marketing tajribasi: o‘quv va demo videoni sotuvga ulash
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ko‘p loyiha. Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ko‘p loyiha. Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz; hook va davomiylik qoidalarimiz shu ishdan chiqqan. Ekran yozuvidan reklama parchasi tayyorlayotganlarga maslahatimiz: natijani birinchi soniyalarda ko‘rsating, menyu bo‘ylab sayohatdan boshlamang.
 

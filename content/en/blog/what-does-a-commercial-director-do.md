@@ -51,7 +51,7 @@ Illustrative example: a company wants 600 million soum of revenue next month. Wi
 
 ## From Level Marketing's experience: marketing and sales in one chain
 
-Level Marketing is a marketing agency in Tashkent with 3 years on the market, more than 25 specialists and over 30 brands that trust us. More than 600,000 dollars of ad budgets have passed through our ad accounts. The lesson we took from it: a cheap lead is not yet revenue, and money is lost when leads are not handled.
+Level Marketing is a marketing agency in Tashkent with 3 years on the market, more than 25 specialists and over 30 brands that trust us. More than 700,000 dollars of ad budgets have passed through our ad accounts. The lesson we took from it: a cheap lead is not yet revenue, and money is lost when leads are not handled.
 
 So we suggest two rules to a commercial director. First, make sure leads are answered within 30 minutes. Second, keep marketing and sales in one table: budget, leads, qualified leads, sales. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. [We can go through your sales plan in a free audit](/en/request/) alongside your ad figures.
 

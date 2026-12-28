@@ -51,7 +51,7 @@ This is an illustrative example. A home baker in Tashkent photographed a cake on
 
 ## From Level Marketing's experience: judge the picture by enquiries
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than $600,000 of Meta ad budgets managed. Across our ad accounts, the average lead in furniture and interiors costs about $4.39; ready furniture and mattresses range from $0.2 to $3, and interior design is the most expensive part. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than $700,000 of Meta ad budgets managed. Across our ad accounts, the average lead in furniture and interiors costs about $4.39; ready furniture and mattresses range from $0.2 to $3, and interior design is the most expensive part. These are advertising figures, not sales.
 
 Our advice is to judge a new background by the enquiries it brings, not by how pretty it looks. Test two versions of one product, on white and in a room, with the same text and audience. Where size matters, keep a familiar object or a real room in view so buyers can understand the dimensions. If you would like us to review the visuals in your ads together, [request a free audit](/en/request/).
 

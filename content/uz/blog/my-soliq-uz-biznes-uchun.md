@@ -89,7 +89,7 @@ Buxgalter bor bo‘lsa ham, egasi soliq holatini "ko‘rishi" kerak. Bu maslahat
 
 ## Level Marketing tajribasi: to‘rt xil jadvalni yonma-yon qo‘yish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Egasi raqamlarga qaraganda ular ikki dunyodan keladi: reklama hisoboti va buxgalteriya.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Egasi raqamlarga qaraganda ular ikki dunyodan keladi: reklama hisoboti va buxgalteriya.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lead-forma reklamalari, 2026-yil noyabrgacha):
 

@@ -65,7 +65,7 @@ Do not start with hundreds of queries. Day 1: list your 10 main services and pul
 
 ## From Level Marketing's experience: Tashkent or the whole country
 
-Level Marketing has worked in Tashkent for 3 years, with 50+ projects and over $600,000 of ad budgets managed in Meta accounts. One finding from our ad accounts helps when you read search data: the cost of a lead in Tashkent and in the country as a whole differs a lot in many niches.
+Level Marketing has worked in Tashkent for 3 years, with 50+ projects and over $700,000 of ad budgets managed in Meta accounts. One finding from our ad accounts helps when you read search data: the cost of a lead in Tashkent and in the country as a whole differs a lot in many niches.
 
 Across our ad accounts, the average lead cost (Meta lead-form ads, data to November 2026):
 

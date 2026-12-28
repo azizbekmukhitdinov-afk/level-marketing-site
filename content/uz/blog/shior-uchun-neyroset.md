@@ -89,7 +89,7 @@ Tanlashni jadval bilan qiling, «yoqdi-yoqmadi» bo‘yicha emas. Har bir varian
 
 ## Level Marketing tajribasi: shiorni raqam bilan sinash
 
-Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shiorni sinashda qaysi taqqoslash to‘g‘ri bo‘lishini ko‘rsatadi. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama byudjetlari bo‘yicha 600 000 dollardan ortiq mablag‘ni boshqarganmiz.
+Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shiorni sinashda qaysi taqqoslash to‘g‘ri bo‘lishini ko‘rsatadi. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama byudjetlari bo‘yicha 700 000 dollardan ortiq mablag‘ni boshqarganmiz.
 
 Meta’dagi lid-forma reklamalari bo‘yicha o‘rtacha narx niyaga qarab juda farq qiladi:
 

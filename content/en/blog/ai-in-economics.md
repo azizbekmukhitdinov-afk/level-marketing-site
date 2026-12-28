@@ -53,7 +53,7 @@ Here is what AI does: it proposes 3 cause hypotheses (traffic dropped, conversio
 
 ## From Level Marketing's experience: an economist's look at ad numbers
 
-To an economist, advertising is plain unit economics: cost, lead, sale, profit. Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over $600,000 of ad budgets managed (Meta ad accounts).
+To an economist, advertising is plain unit economics: cost, lead, sale, profit. Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over $700,000 of ad budgets managed (Meta ad accounts).
 
 One rule follows from this: do not build a forecast or a plan-vs-actual on a single average, take it by niche. Across our ad accounts, the average cost per lead (lead-form ads, all periods to November 2026) differs a lot between niches:
 

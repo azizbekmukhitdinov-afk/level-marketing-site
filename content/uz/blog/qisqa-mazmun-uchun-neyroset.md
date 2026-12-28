@@ -67,7 +67,7 @@ Rahbar vaqti 40 daqiqadan 8 daqiqaga tushadi, ya’ni 6 qo‘ng‘iroqqa 4 soat 
 
 ## Level Marketing tajribasi: qo‘ng‘iroq va videodan xulosa chiqarish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqargan. Bizda lid kelganda 30 daqiqa ichida javob berish va oyiga bir marta hisobotni mijoz ofisida shaxsan topshirish qoidasi bor, shuning uchun matn va suhbatlarni tez va to‘g‘ri tushunish kundalik ehtiyoj.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan. Bizda lid kelganda 30 daqiqa ichida javob berish va oyiga bir marta hisobotni mijoz ofisida shaxsan topshirish qoidasi bor, shuning uchun matn va suhbatlarni tez va to‘g‘ri tushunish kundalik ehtiyoj.
 
 Ikkita faktimiz bu mavzuga bevosita tegishli. Birinchisi: o‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlar haqida eslatadigan AI yordamchi bor. Ikkinchisi: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girdik va ularni hook rate, hold rate va lid narxi bo‘yicha solishtirdik; hook va video uzunligi qoidalarimiz shu yerdan chiqqan.
 

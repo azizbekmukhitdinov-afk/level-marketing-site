@@ -63,7 +63,7 @@ A seller cares less about the card type than about the way payment is accepted a
 
 ## From Level Marketing's experience: instalments and lead cost
 
-Level Marketing is a marketing agency in Tashkent that has managed more than 600,000 dollars of Meta ad budgets. We do not sell banking products. Across our ad accounts the average lead cost for electronics and tool stores is about 0.39 dollars, and with an instalment offer it is 0.16 to 0.47. These are advertising figures, not a promise of sales.
+Level Marketing is a marketing agency in Tashkent that has managed more than 700,000 dollars of Meta ad budgets. We do not sell banking products. Across our ad accounts the average lead cost for electronics and tool stores is about 0.39 dollars, and with an instalment offer it is 0.16 to 0.47. These are advertising figures, not a promise of sales.
 
 The practical point: if you offer instalments or another convenient way to pay, state it plainly in the ad with the term, the monthly amount and the conditions. Hidden terms bring leads and cost you trust. An electronics example is in [iComfort advertising case](/en/blog/case-icomfort/). If you would like us to review your offer, [request a free audit](/en/request/).
 

@@ -93,7 +93,7 @@ This checklist turns the model's draft into a working document instead of a nice
 
 ## From Level Marketing's experience: in a learning centre the lesson plan and the ads are linked
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 50 projects and managed more than $600,000 in Meta ad budgets. Education is one of our largest areas: our portfolio includes more than 25 schools, learning centres, course providers and trainers.
+Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 50 projects and managed more than $700,000 in Meta ad budgets. Education is one of our largest areas: our portfolio includes more than 25 schools, learning centres, course providers and trainers.
 
 Averages across our ad accounts (lead-form ads, all periods up to November 2026; these are ad numbers, not sales):
 

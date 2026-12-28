@@ -44,7 +44,7 @@ Shartli misol: internet do‘kon egasi har kuni buyurtmalar jadvalini qo‘lda h
 
 ## Level Marketing tajribasi: kod marketingda qayerda kerak
 
-Level Marketing Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor: target, SMM, video va analitika. Meta reklama kabinetlari orqali 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bunday hajmda raqamlar bilan ishlash asosiy ko‘nikma.
+Level Marketing Toshkentdagi marketing agentligi, jamoamizda 25 dan ortiq mutaxassis bor: target, SMM, video va analitika. Meta reklama kabinetlari orqali 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bunday hajmda raqamlar bilan ishlash asosiy ko‘nikma.
 
 O‘z CRM tizimimizda savdo qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadigan AI yordamchi bor. Bundan kelib chiqadigan maslahat: dasturlashni «dasturchi bo‘lish» uchungina emas, takrorlanadigan ishni avtomatlashtirish uchun o‘rganing. Avval jarayonni qog‘ozda chizing, qaysi qadam takrorlanayotganini belgilang, keyin kod yoki tayyor vosita tanlang. Lidlarni qayta ishlash va reklama hisobotida qaysi joy vaqt yeyayotganini ko‘rish uchun [bepul auditga yoziling](/ariza/). Yana bir amaliy qoida: avtomatlashtirishdan oldin bir hafta davomida vazifani qo‘lda yozib boring — qancha vaqt ketdi, qayerda xato chiqdi. Shu yozuv kurs tanlashni ham, keyin natijani o‘lchashni ham osonlashtiradi.
 

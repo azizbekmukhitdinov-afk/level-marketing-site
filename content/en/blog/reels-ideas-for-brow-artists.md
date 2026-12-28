@@ -90,7 +90,7 @@ Quote how long results last from your own practice: be specific, «on my clients
 
 ## From Level Marketing's experience: one format, many repeats
 
-Level Marketing has 25+ specialists (targeting, SMM, video, analytics); the agency is 3 years old, with more than 50 projects behind it and over $600 000 of ad budgets managed in Meta ad accounts.
+Level Marketing has 25+ specialists (targeting, SMM, video, analytics); the agency is 3 years old, with more than 50 projects behind it and over $700 000 of ad budgets managed in Meta ad accounts.
 
 Our video work starts with analysing our own ads: we transcribed about 3 000 of them and compared hook rate, hold rate and lead cost. A brow artist can take a practical rule from that: «one idea, one variable». If you change the hook, length and music at once, you will not know what worked.
 

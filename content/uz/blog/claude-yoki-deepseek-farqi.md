@@ -55,7 +55,7 @@ Toshkentdagi mebel do‘koni misolida: katalog tavsiflarini arzon model yozadi, 
 
 ## Level Marketing tajribasi: AI arzonligi emas, natija narxi
 
-Level Marketing — Toshkentdagi marketing agentlik, uch yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har qanday vositani bitta savol bilan o‘lchashni maslahat beramiz: bitta ariza yoki sotuv qanchaga tushdi?
+Level Marketing — Toshkentdagi marketing agentlik, uch yildan beri ishlaymiz va 50 dan ortiq loyiha qildik. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har qanday vositani bitta savol bilan o‘lchashni maslahat beramiz: bitta ariza yoki sotuv qanchaga tushdi?
 
 AI tanlashda ham shu qoida ishlaydi. Ta’lim nishasida kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar. Yuqoridagi shartli misolda eng qimmat variant oyiga 9 dollar, ya’ni taxminan olti lidning narxi. Demak, bot noto‘g‘ri javob berib bir necha mijozni qochirsa, model arzonligidan foyda qolmaydi. Maslahatimiz: avval javob sifatini tekshiring, keyin narxni solishtiring.
 

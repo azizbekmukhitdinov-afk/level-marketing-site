@@ -68,7 +68,7 @@ SERVICES = [
             "kicker": "Таргет · Ташкент",
             "h1": "Таргетированная реклама в Ташкенте",
             "lead": "Настраиваем и ведём рекламу в Instagram, Facebook, Google и TikTok. Считаем не охваты, а заявки, цену заявки и продажи — и каждый месяц показываем это у вас в офисе.",
-            "ticks": ["Более $600 000 рекламного бюджета под управлением", "Креативы снимает наша же команда: Reels за 48 часов", "Цену заявки контролируем каждый день", "Бонус специалиста зависит от того, продлеваете ли вы работу с нами"],
+            "ticks": ["Более $700 000 рекламного бюджета под управлением", "Креативы снимает наша же команда: Reels за 48 часов", "Цену заявки контролируем каждый день", "Бонус специалиста зависит от того, продлеваете ли вы работу с нами"],
             "incl_h": "Что входит в услугу",
             "incl": [
                 ["Бриф и точка А", "Разбираем бизнес, текущие продажи, аудиторию и цели, чтобы результат было с чем сравнить."],
@@ -85,11 +85,11 @@ SERVICES = [
 | Ниша | Средняя цена заявки |
 |---|---|
 | Магазины электроники и инструментов | около $0,39 |
-| Клиники и медицина | около $0,48 |
+| Клиники и медицина | около $0,49 |
+| Образование | около $1,59 |
 | B2B и производство | около $1,89 |
-| Образование | около $1,90 |
 | Недвижимость | около $2,02 |
-| Мебель и интерьер | около $5,26 |
+| Мебель и интерьер | около $4,39 |
 
 Полная таблица с пояснениями — в статье [стоимость лида по нишам]({a:lid-narxi-sohalar-boyicha}).
 
@@ -115,7 +115,7 @@ SERVICES = [
             "kicker": "Target reklama · Toshkent",
             "h1": "Toshkentda target reklama xizmati",
             "lead": "Instagram, Facebook, Google va TikTok’da reklamani sozlaymiz va yuritamiz. Qamrovni emas, arizalar, ariza narxi va sotuvlarni hisoblaymiz — har oy ofisingizda ko‘rsatamiz.",
-            "ticks": ["$600 000 dan ortiq reklama byudjeti boshqaruvimizda bo‘lgan", "Kreativlarni o‘z jamoamiz suratga oladi: Reels 48 soatda", "Ariza narxini har kuni nazorat qilamiz", "Mutaxassis bonusi hamkorlikni davom ettirishingizga bog‘liq"],
+            "ticks": ["$700 000 dan ortiq reklama byudjeti boshqaruvimizda bo‘lgan", "Kreativlarni o‘z jamoamiz suratga oladi: Reels 48 soatda", "Ariza narxini har kuni nazorat qilamiz", "Mutaxassis bonusi hamkorlikni davom ettirishingizga bog‘liq"],
             "incl_h": "Xizmatga nimalar kiradi",
             "incl": [
                 ["Brif va A nuqta", "Biznes, hozirgi sotuvlar, auditoriya va maqsadlarni aniqlaymiz — natijani solishtirish uchun."],
@@ -132,11 +132,11 @@ Mijozlarimiz reklama kabinetlari bo‘yicha o‘rtacha ariza narxi (Meta lid-for
 | Soha | O‘rtacha ariza narxi |
 |---|---|
 | Elektronika va asbob do‘konlari | taxminan $0,39 |
-| Klinikalar va tibbiyot | taxminan $0,48 |
+| Klinikalar va tibbiyot | taxminan $0,49 |
+| Ta’lim | taxminan $1,59 |
 | B2B va ishlab chiqarish | taxminan $1,89 |
-| Ta’lim | taxminan $1,90 |
 | Ko‘chmas mulk | taxminan $2,02 |
-| Mebel va interyer | taxminan $5,26 |
+| Mebel va interyer | taxminan $4,39 |
 
 To‘liq jadval va izohlar — [sohalar bo‘yicha lid narxi]({a:lid-narxi-sohalar-boyicha}) maqolasida.
 
@@ -162,7 +162,7 @@ Sizning tomoningizda qoladigani: reklama byudjeti va arizalarga tez javob. Sotuv
             "kicker": "Paid ads · Tashkent",
             "h1": "Paid social ads in Tashkent",
             "lead": "We set up and run ads on Instagram, Facebook, Google and TikTok. We count leads, cost per lead and sales rather than reach, and present the numbers in your office every month.",
-            "ticks": ["More than $600,000 in ad budgets managed", "Creatives come from our own team: Reels in 48 hours", "Cost per lead is checked every day", "Our specialist's bonus depends on you renewing"],
+            "ticks": ["More than $700,000 in ad budgets managed", "Creatives come from our own team: Reels in 48 hours", "Cost per lead is checked every day", "Our specialist's bonus depends on you renewing"],
             "incl_h": "What the service includes",
             "incl": [
                 ["Brief and point A", "We map your business, current sales, audience and goals, so results have a baseline."],
@@ -179,11 +179,11 @@ Average cost per lead across our clients' ad accounts (Meta lead forms). These a
 | Industry | Average cost per lead |
 |---|---|
 | Electronics and tools stores | about $0.39 |
-| Clinics and healthcare | about $0.48 |
+| Clinics and healthcare | about $0.49 |
+| Education | about $1.59 |
 | B2B and manufacturing | about $1.89 |
-| Education | about $1.90 |
 | Real estate | about $2.02 |
-| Furniture and interiors | about $5.26 |
+| Furniture and interiors | about $4.39 |
 
 The full table with notes is in [cost per lead by industry]({a:lid-narxi-sohalar-boyicha}).
 

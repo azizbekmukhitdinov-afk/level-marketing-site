@@ -59,7 +59,7 @@ Katakka foiz formatini bering. Tannarxni aniq hisoblash uchun [tannarx hisoblash
 
 ## Level Marketing tajribasi: reklama sarfini marjaga solishtirish
 
-Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligi, biz boshqargan Meta reklama byudjeti 600 000 dollardan oshgan. Reklama kabinetlarimiz bo‘yicha elektronika do‘konlarida o‘rtacha ariza narxi $0,39, mebel va interyerda $4,39. Bu ariza narxi: sotuvga aylanadigan ulush har biznesda boshqa.
+Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligi, biz boshqargan Meta reklama byudjeti 700 000 dollardan oshgan. Reklama kabinetlarimiz bo‘yicha elektronika do‘konlarida o‘rtacha ariza narxi $0,39, mebel va interyerda $4,39. Bu ariza narxi: sotuvga aylanadigan ulush har biznesda boshqa.
 
 Maslahat: arizadan sotuvga o‘tish ulushini bilib, bir sotuvning reklama narxini hisoblang va buyurtma marjasi bilan solishtiring. Shartli misol: ariza 20 000 so‘m, har 5 arizadan bittasi sotuv bo‘lsa, sotuv 100 000 so‘mga tushadi. Marja 68 000 bo‘lsa, kampaniya zarar keltiradi. Sizning raqamlaringizni [bepul auditda](/ariza/) birga hisoblaymiz.
 

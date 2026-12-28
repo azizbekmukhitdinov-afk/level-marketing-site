@@ -66,7 +66,7 @@ Three things usually cause trouble: no price on the receipt, several items witho
 
 ## From Level Marketing's experience: a personal limit is no business plan
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 50 projects and over 600,000 dollars of ad budget in our Meta accounts. Across our accounts an average lead-form enquiry for electronics and tool shops costs $0.39.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, more than 50 projects and over 700,000 dollars of ad budget in our Meta accounts. Across our accounts an average lead-form enquiry for electronics and tool shops costs $0.39.
 
 We advise new online shops not to calculate unit cost by personal parcel rules. Write down the full cost with official import charges, delivery and advertising, and only then set a price. A cheap enquiry does not mean profit: if the margin is too small, more sales only add to the loss. See the [iComfort case](/en/blog/case-icomfort/) for an electronics shop and discuss your plan in a [free audit](/en/request/).
 

@@ -102,7 +102,7 @@ Rozilikning oddiy matni uchun shartli namuna: «Men, [F.I.Sh.], [kompaniya] meni
 
 ## Level Marketing tajribasi: sintetik yuz va reklama ishonchi
 
-Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqargan tajriba. Reklama roliklarimizdan taxminan 3 000 tasini tahlil qilib, hook rate va hold rate bo‘yicha taqqosladik. Bundan chiqadigan xulosa shaxsiy brend va ekspert reklamalari uchun muhim: ko‘ruvchi ishonchi real yuz va real ovozdan keladi.
+Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan tajriba. Reklama roliklarimizdan taxminan 3 000 tasini tahlil qilib, hook rate va hold rate bo‘yicha taqqosladik. Bundan chiqadigan xulosa shaxsiy brend va ekspert reklamalari uchun muhim: ko‘ruvchi ishonchi real yuz va real ovozdan keladi.
 
 Shuning uchun biz o‘z loyihalarimizda quyidagicha yondashamiz:
 

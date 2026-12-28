@@ -82,7 +82,7 @@ Setting up Gems: [Gemini Gems: the move to Skills](/en/blog/gemini-gems-for-busi
 
 ## From Level Marketing's experience: prompts and ad material
 
-Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. A useful rule: treat a picture or text from a prompt as raw material, not finished advertising.
+Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. A useful rule: treat a picture or text from a prompt as raw material, not finished advertising.
 
 First fact: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical lesson for you: liking the material does not decide anything; the ad number does. Ask Gemini for 5 headlines or 3 picture variants, but choose which one stays after a test.
 

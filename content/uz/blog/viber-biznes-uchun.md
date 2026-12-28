@@ -67,7 +67,7 @@ Hisob: 6 / 120 = 5 %. Qoidamiz: Viber’ni javob berganlarning kamida 15–20 fo
 
 ## Level Marketing tajribasi: kanal tanlashda mijoz so‘rovi nimani hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan bir qoida: yozishma kanali reklamadan keyingi bosqich, lekin lid shu yerda yo‘qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan bir qoida: yozishma kanali reklamadan keyingi bosqich, lekin lid shu yerda yo‘qoladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, lead-form reklamasidagi bitta lid narxi ta’lim yo‘nalishida taxminan 1,59 dollar, tibbiyotda 0,49 dollar, B2B va ishlab chiqarishda 1,89 dollar. Mebel yo‘nalishida DM’ga xabar (lead-form emas) taxminan 1,2 dollar turgan. Bular reklama raqamlari, sotuv emas. Ulardan amaliy xulosa: lid qimmatroq bo‘lgan joyda bitta javobsiz qolgan murojaat ko‘proq pul yo‘qotadi.
 

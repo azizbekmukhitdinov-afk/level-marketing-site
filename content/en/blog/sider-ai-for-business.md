@@ -74,7 +74,7 @@ For a detailed list read [AI and data privacy: what never to paste and which pla
 
 ## From Level Marketing's experience: what to check before giving an AI assistant to the team
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects, over $600,000 of ad budgets in Meta accounts. We work with advertising, so we look at any tool as an ad: input and result.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects, over $700,000 of ad budgets in Meta accounts. We work with advertising, so we look at any tool as an ad: input and result.
 
 Before you open a browser AI assistant to the whole team, we suggest you do the following:
 

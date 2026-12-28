@@ -72,7 +72,7 @@ Sovg‘a sertifikati sotib olinadi, «so‘rovnoma»da tarqatilmaydi. «Katta su
 
 ## Level Marketing tajribasi: bepul degani foydali degani emas
 
-Level Marketing Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqargan. Sotuvchiga bepul imkonlarni emas, bitta tovardan qoladigan pulni sanashni maslahat beramiz: komissiya, logistika, saqlash, qaytarish va reklama. «Zaxira uchun» ortiqcha jo‘natma tarif arzon ko‘rinsa ham aylanma pulni muzlatib qo‘yadi.
+Level Marketing Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan. Sotuvchiga bepul imkonlarni emas, bitta tovardan qoladigan pulni sanashni maslahat beramiz: komissiya, logistika, saqlash, qaytarish va reklama. «Zaxira uchun» ortiqcha jo‘natma tarif arzon ko‘rinsa ham aylanma pulni muzlatib qo‘yadi.
 
 Pullik obunani ulashdan oldin o‘zingizdan so‘rang: hisobotga qarab qanday qaror qabul qilaman? Hech qanday bo‘lsa, bepul raqamlardan boshlang. Meta reklama kabinetlarimizda B2B va ishlab chiqarishda o‘rtacha ariza $1,89 turadi; bu marketpleys ko‘rsatkichi emas, lekin har bir kanalni hisoblash kerakligini eslatadi. Birga hisoblashni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

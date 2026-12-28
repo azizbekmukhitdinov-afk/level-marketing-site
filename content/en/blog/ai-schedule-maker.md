@@ -67,7 +67,7 @@ Also check the total: the lesson hours a group is owed must equal the number of 
 
 ## From Level Marketing's experience: an empty seat is money, in the timetable and in ads
 
-A timetable is really a map of seats: every empty seat is lost income. For a learning centre this ties into advertising. Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, on more than 50 projects, for more than 30 brands, and managed more than $600,000 of ad budgets in Meta accounts. In education we have more than 25 projects.
+A timetable is really a map of seats: every empty seat is lost income. For a learning centre this ties into advertising. Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, on more than 50 projects, for more than 30 brands, and managed more than $700,000 of ad budgets in Meta accounts. In education we have more than 25 projects.
 
 Averages across our ad accounts (lead-form ads, through November 2026): in education about $146,000 of spend, about 92,000 leads, an average cost per lead of $1.59.
 

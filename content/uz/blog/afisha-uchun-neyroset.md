@@ -79,7 +79,7 @@ Neyroset rasmi kichik o‘lchamda chiqadi: A3 va undan kattaga o‘tish uchun un
 
 ## Level Marketing tajribasi: tadbir uchun afisha ro‘yxatdan o‘tish orqali ishlaydi
 
-Biz — Toshkentdagi Level Marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti bilan ishlaganmiz. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ham ishlaganmiz, ta’lim yo‘nalishida esa portfelimizda 25 dan ortiq loyiha bor.
+Biz — Toshkentdagi Level Marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti bilan ishlaganmiz. Restoran, ovqat va mehmonxona yo‘nalishidagi 10 dan ortiq biznes bilan ham ishlaganmiz, ta’lim yo‘nalishida esa portfelimizda 25 dan ortiq loyiha bor.
 
 Ta’lim sohasidagi reklama kabinetlarimiz bo‘yicha o‘rtacha lead narxi $1,59 (lead-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqami, sotuv emas), Toshkentda $1,27. Ochiq dars yoki master-klass kabi bepul birinchi qadam lead narxini bir necha baravar kamaytiradi. Shundan afisha uchun uch qoida kelib chiqadi:
 

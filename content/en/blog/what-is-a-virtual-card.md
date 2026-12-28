@@ -42,7 +42,7 @@ Do not use "ready-made" cards from strangers or accounts opened in someone else'
 
 ## From Level Marketing's experience: a separate card for ads
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 25 specialists and over $600,000 of ad budgets managed. Our practical advice is to keep a separate card for advertising. It does not mix with personal purchases, the spend is easy to see in reports and a limit protects against accidental charges.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 25 specialists and over $700,000 of ad budgets managed. Our practical advice is to keep a separate card for advertising. It does not mix with personal purchases, the spend is easy to see in reports and a limit protects against accidental charges.
 
 Keep a small reserve on it, because a failed payment can stop your ads. Illustrative example: at $20 a day a week's reserve is $140. In education the average lead costs $1.59 in our ad accounts, so a day offline can cost several enquiries. See [paying for Meta ads](/en/blog/meta-ads-payment-uzbekistan/). To have your ad account checked, [request a free audit](/en/request/). At month end compare the card statement with the ad account total.
 

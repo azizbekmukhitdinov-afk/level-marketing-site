@@ -68,7 +68,7 @@ And the sixth. If ads have already run and did not work, a second attempt on you
 
 ## From Level Marketing's experience: where ads lose money
 
-We run ads on Meta, Google, TikTok, Telegram and YouTube. Over three years of work we have managed more than $600,000 of ad budget. The advice from that experience for anyone setting up ads themselves: start your checks not with the buttons in the ad account but with the offer and the creative.
+We run ads on Meta, Google, TikTok, Telegram and YouTube. Over three years of work we have managed more than $700,000 of ad budget. The advice from that experience for anyone setting up ads themselves: start your checks not with the buttons in the ad account but with the offer and the creative.
 
 You can see this clearly in [the case of the power tools shop TEH](/en/blog/case-teh-power-tools/). Over 15 months, on a budget of $9,473, the ads brought in 18,661 enquiries at $0.51 each. But within those figures there is a huge spread between creatives:
 

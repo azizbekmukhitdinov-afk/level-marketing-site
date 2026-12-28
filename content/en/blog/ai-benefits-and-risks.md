@@ -63,7 +63,7 @@ The conclusion: at small volume the gain is modest; it shows at larger volume an
 
 ## From Level Marketing's experience: benefit in analysis, risk in missing control
 
-Level Marketing has worked in Tashkent for 3 years. Its founder has 6 years in marketing; today the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing has worked in Tashkent for 3 years. Its founder has 6 years in marketing; today the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 of ad budgets in Meta ad accounts.
 
 We saw the benefit of AI in our own work. First: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The machine produced the text quickly; specialists drew the conclusions. Our rules on hooks and video length grew out of that analysis.
 

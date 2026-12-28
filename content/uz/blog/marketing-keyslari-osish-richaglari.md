@@ -88,7 +88,7 @@ Reklama bu yerda tayyor narsani kuchaytiradi. Express School loyihasida allaqach
 
 ## Level Marketing tajribasi: loyihani nimadan boshlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqargan reklama byudjetimiz $600 000 dan oshadi. Jarayonimiz olti qadamdan iborat va tartibi yuqoridagi keyslardagi bilan bir xil:
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqargan reklama byudjetimiz $700 000 dan oshadi. Jarayonimiz olti qadamdan iborat va tartibi yuqoridagi keyslardagi bilan bir xil:
 
 1. **Brif va A nuqta.** Biznes, hozirgi sotuvlar, auditoriya va maqsadlarni aniqlaymiz.
 2. **Strategiya.** Platformalar, taklif, byudjet va oylik reja (fakt / reja).

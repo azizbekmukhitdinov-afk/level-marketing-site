@@ -107,7 +107,7 @@ Shior kerak bo‘lsa, nom tayyor bo‘lgandan keyin [slogan yaratish](/blog/slog
 
 ## Level Marketing tajribasi: nom — bu brendning boshlanishi, lekin tugashi emas
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz (Meta reklama kabinetlarimiz bo‘yicha).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz (Meta reklama kabinetlarimiz bo‘yicha).
 
 Shu tajribadan chiqqan bir qoida: nom reklamada eng ko‘p takrorlanadigan element. Reklamada ismni bir necha marta eshittirishga to‘g‘ri keladi, shuning uchun nom bir eshitishda tushunilishi kerak. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz; bu ishdan keyin brendni reklamaning birinchi soniyalarida aytish usullariga alohida e’tibor beramiz. Nom murakkab bo‘lsa, ushbu soniyalar behuda ketadi.
 

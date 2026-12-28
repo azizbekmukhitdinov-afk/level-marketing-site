@@ -101,7 +101,7 @@ Use only your own customers' data and do not upload it to third-party services.
 
 ## From Level Marketing's experience: document speed is part of B2B sales
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, over $600,000 of ad budgets managed in Meta ad accounts. We have more than 10 B2B and production projects.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, over $700,000 of ad budgets managed in Meta ad accounts. We have more than 10 B2B and production projects.
 
 Across our ad accounts the average cost per lead-form lead in B2B and production is $1.89: $2.18 in Tashkent and $1.33 in the regions. These are ad numbers, not sales. The practical conclusion: in B2B a lead is cheap to get, but turning it into a contract depends on process speed.
 

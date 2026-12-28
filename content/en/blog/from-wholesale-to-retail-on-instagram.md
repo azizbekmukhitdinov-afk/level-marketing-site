@@ -78,7 +78,7 @@ Now look at these figures as a sales team would. More than a thousand enquiries 
 
 ## From Level Marketing's experience: where we start a move into retail
 
-Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 in ad budgets. Strategy, video, SMM and paid ads sit in one team. Our public cases include wholesalers and manufacturers: TEH power tools, [iTOPS](/en/blog/case-itops/) gadgets, pharmaceutical brands.
+Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 in ad budgets. Strategy, video, SMM and paid ads sit in one team. Our public cases include wholesalers and manufacturers: TEH power tools, [iTOPS](/en/blog/case-itops/) gadgets, pharmaceutical brands.
 
 With a wholesaler we follow the same six steps as with any client, adjusted for retail:
 

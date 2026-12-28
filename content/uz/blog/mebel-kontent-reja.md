@@ -121,7 +121,7 @@ Bu raqamlar ixtiyoriy; o‘zingizning voronkangizni hisoblang: arizadan o‘lcho
 
 ## Level Marketing tajribasi: mebel va interyer
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti.
 
 Mebel va interyer yo‘nalishida portfelimizda 20 dan ortiq loyiha (uy buyumlari bilan). Meta lid-forma reklamasi bo‘yicha reklama kabinetlarimizdagi o‘rtacha ko‘rsatkichlar:
 

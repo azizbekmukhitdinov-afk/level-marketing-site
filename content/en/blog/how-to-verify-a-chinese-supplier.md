@@ -48,7 +48,7 @@ The classic fraud is a mid-conversation message saying the bank details have cha
 
 ## From Level Marketing's experience: check the supplier before the demand
 
-Level Marketing is a Tashkent marketing agency, three years in business, trusted by more than 30 brands, with over 600,000 dollars of Meta ad budgets managed. One figure is relevant if you sell Chinese goods: across our ad accounts, electronics and tool stores averaged 0.39 dollars per lead, and with instalment offers it ranged from 0.16 to 0.47 dollars. That is the cost of an enquiry, not of a sale.
+Level Marketing is a Tashkent marketing agency, three years in business, trusted by more than 30 brands, with over 700,000 dollars of Meta ad budgets managed. One figure is relevant if you sell Chinese goods: across our ad accounts, electronics and tool stores averaged 0.39 dollars per lead, and with instalment offers it ranged from 0.16 to 0.47 dollars. That is the cost of an enquiry, not of a sale.
 
 The practical lesson: demand can be tested cheaply, but with an unreliable supplier you cannot fill the orders you collect. We suggest this order: sample and registry check, then a small test campaign, then the large batch. Answer incoming enquiries quickly; we work to a 30-minute rule. We can go through your sales plan in a [free audit](/en/request/).
 

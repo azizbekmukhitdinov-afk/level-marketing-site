@@ -73,7 +73,7 @@ If a client must come back in 3 weeks, put it in the spreadsheet and ask AI for 
 
 ## From Level Marketing's experience: AI and advertising in the medical niche
 
-We are a marketing agency in Tashkent, 3 years in business, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. In clinics and medicine we have run 15+ projects.
+We are a marketing agency in Tashkent, 3 years in business, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. In clinics and medicine we have run 15+ projects.
 
 Averages across our ad accounts (lead-form ads, up to November 2026):
 

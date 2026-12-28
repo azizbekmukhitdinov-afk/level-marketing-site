@@ -71,7 +71,7 @@ Practical conclusion: give the agent reading tasks only, and confirm actions you
 
 ## From Level Marketing's experience: account discipline when working with ad accounts
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. A practical rule from that experience: an ad account, a bank and a CRM are a company's main assets, and handing them to an automatic agent "already signed in" is unnecessary risk.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. A practical rule from that experience: an ad account, a bank and a CRM are a company's main assets, and handing them to an automatic agent "already signed in" is unnecessary risk.
 
 So we recommend splitting the work: an AI tool helps with analysis and preparation, while the decision and the action stay with a specialist. Once a month we present the report in person at the client's office. The AI assistant in our own CRM checks sales call quality and reminds the team about leads with no call.
 

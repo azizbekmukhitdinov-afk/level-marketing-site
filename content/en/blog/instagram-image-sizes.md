@@ -36,7 +36,7 @@ The profile grid is now vertical, so keep key wording away from the very edges. 
 
 ## From Level Marketing's experience: size and ad creatives
 
-We are a marketing agency in Tashkent with more than $600,000 of ad budgets managed in Meta accounts and more than 50 projects behind us. Our video rules come from studying about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost.
+We are a marketing agency in Tashkent with more than $700,000 of ad budgets managed in Meta accounts and more than 50 projects behind us. Our video rules come from studying about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost.
 
 Our advice is to produce every idea in two versions at once, 4:5 for the feed and 9:16 for Stories and Reels. Otherwise Stories show empty bars, or the price and phone number slide under a button. Leave space around the subject while shooting, so both crops come out of one frame. If you want a second pair of eyes on your layouts, ask for a [free audit](/en/request/).
 

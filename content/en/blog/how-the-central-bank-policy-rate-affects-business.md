@@ -46,7 +46,7 @@ A four-point gap is roughly 2.17 million soums here.
 
 ## From Level Marketing's experience: advertising when money is dear
 
-When credit is expensive, the return on every soum of advertising matters more. Level Marketing is a three-year-old agency in Tashkent that has managed over $600,000 of Meta ad budgets. In real estate and construction our ad accounts show an average lead-form lead of $2.02, $1.29 nationwide and $2.75 in the regions. Where purchases depend on instalments, rate changes affect the customer's decision.
+When credit is expensive, the return on every soum of advertising matters more. Level Marketing is a three-year-old agency in Tashkent that has managed over $700,000 of Meta ad budgets. In real estate and construction our ad accounts show an average lead-form lead of $2.02, $1.29 nationwide and $2.75 in the regions. Where purchases depend on instalments, rate changes affect the customer's decision.
 
 If you offer instalments, state the terms clearly in the ad, so the operator answers fewer repeated questions.
 

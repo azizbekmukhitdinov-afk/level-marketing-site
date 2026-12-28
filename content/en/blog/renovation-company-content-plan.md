@@ -97,7 +97,7 @@ The dates of Ramadan and holidays shift every year, so check them against the cu
 
 ## From Level Marketing's experience: putting content and ads into one plan
 
-Level Marketing is an agency in Tashkent: 25+ specialists, more than 50 projects, over $600 000 of ad budgets in Meta accounts. We have worked on 10+ real-estate and construction projects. The average cost of a lead-form lead across our ad accounts is $2.02 for construction and real estate ($1.29 for the whole country, $2.75 for the regions) and $4.39 for furniture and interior, where interior design is the most expensive. These are figures for **neighbouring niches**, not renovation alone, and they are advertising metrics, not sales.
+Level Marketing is an agency in Tashkent: 25+ specialists, more than 50 projects, over $700 000 of ad budgets in Meta accounts. We have worked on 10+ real-estate and construction projects. The average cost of a lead-form lead across our ad accounts is $2.02 for construction and real estate ($1.29 for the whole country, $2.75 for the regions) and $4.39 for furniture and interior, where interior design is the most expensive. These are figures for **neighbouring niches**, not renovation alone, and they are advertising metrics, not sales.
 
 What does this give a plan? An enquiry is expensive, so every person who arrives from an ad must find proof on your page. That is why, when we prepare a plan, we first open a "plan versus actual" table: how many posts per month and how many enquiries are needed, and at the end of the month we compare them. Practical rules for renovation:
 

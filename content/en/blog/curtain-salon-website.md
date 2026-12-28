@@ -82,7 +82,7 @@ Where the lead lands matters too: a CRM, or at least a Telegram group with a not
 
 ## From Level Marketing's experience: leads for curtains and home textiles
 
-Aziz Mukhitdinov, who founded Level Marketing, has worked in marketing for 6 years; the agency itself is 3 years old, based in Tashkent, with 25+ specialists and over $600,000 of ad budgets managed.
+Aziz Mukhitdinov, who founded Level Marketing, has worked in marketing for 6 years; the agency itself is 3 years old, based in Tashkent, with 25+ specialists and over $700,000 of ad budgets managed.
 
 For curtains and home textiles our sample is small: about 500 leads from roughly $600 of lead-form spend. The average cost per lead across our ad accounts was $1.17, and $0.81 in Tashkent. Treat it as a reference point, not a promise. In furniture and home goods we have worked with 20+ projects.
 

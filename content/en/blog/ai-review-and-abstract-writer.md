@@ -81,7 +81,7 @@ We do not teach how to get around detectors; the point is to use AI as a reading
 
 ## From Level Marketing's experience: splitting long material into comparable fields
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics); more than 30 brands trust us, and we have managed more than $600 000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics); more than 30 brands trust us, and we have managed more than $700 000 of ad budgets in Meta ad accounts.
 
 Our experience closest to abstracts is studying our own ad videos. We transcribed about 3 000 videos and compared each one on the same fields: hook rate, hold rate and lead cost. This taught us two things that apply to abstracts too:
 

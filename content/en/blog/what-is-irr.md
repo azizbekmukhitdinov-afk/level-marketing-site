@@ -43,7 +43,7 @@ If payments fall on irregular dates, use XIRR, which takes the date of each amou
 
 ## From Level Marketing's experience: testing money spent on ads
 
-IRR suits long projects, while advertising is usually expected to pay back within weeks. It makes more sense to check ads as a chain: spend → lead → sale → margin. Level Marketing is a Tashkent agency with more than 25 specialists, and we have managed over $600,000 of Meta ad budgets.
+IRR suits long projects, while advertising is usually expected to pay back within weeks. It makes more sense to check ads as a chain: spend → lead → sale → margin. Level Marketing is a Tashkent agency with more than 25 specialists, and we have managed over $700,000 of Meta ad budgets.
 
 Across our accounts the average lead in education costs about $1.59, and in real estate and construction about $2.02. This is the price of a lead, not of a sale. When you estimate IRR for a new branch or service line, treat such a figure only as an assumption and take conversion from your own sales team. Our process starts strategy with a plan-versus-actual comparison, and we suggest adding an actual column beside the plan in your IRR sheet every month. We can go through your numbers in a [free audit](/en/request/).
 

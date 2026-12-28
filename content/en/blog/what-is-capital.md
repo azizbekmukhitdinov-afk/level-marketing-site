@@ -71,7 +71,7 @@ Review this list each quarter and update your table.
 
 ## From Level Marketing's experience: capital and ad budgets
 
-Level Marketing is a three-year-old marketing agency in Tashkent; its founder has six years in marketing and the team has more than 25 specialists. Over $600,000 of ad budgets have been managed through our Meta ad accounts.
+Level Marketing is a three-year-old marketing agency in Tashkent; its founder has six years in marketing and the team has more than 25 specialists. Over $700,000 of ad budgets have been managed through our Meta ad accounts.
 
 When working capital is tight, knowing your lead price matters. Across our accounts the average lead in electronics and tool stores costs $0.39, and with installment offers it is $0.16–0.47. That is the price of an enquiry, not of a sale: more enquiries also need money for stock and staff.
 

@@ -68,7 +68,7 @@ Ko‘rishdagi muammo bilan yuklashdagi muammo boshqa-boshqa. Yuklash to‘xtasa,
 
 ## Level Marketing tajribasi: reklama va kontent bitta platformaga bog‘lanmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Platforma vaqtincha ishlamay qolganda eng ko‘p zarar ko‘radigan narsa — faqat bitta manbaga qurilgan savdo.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Platforma vaqtincha ishlamay qolganda eng ko‘p zarar ko‘radigan narsa — faqat bitta manbaga qurilgan savdo.
 
 Maslahatimiz: videoning asl faylini o‘zingizda saqlang, muhim roliklarni boshqa kanalda ham joylang, mijoz arizasi esa o‘z ro‘yxatingizga tushsin. Reklama to‘xtaganda lidlar bazasi ishlashda davom etadi. O‘zimizning CRM yordamchimiz qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatib turadi, shuning uchun eski arizalar ham yo‘qolib qolmaydi. Kanal va reklamani birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

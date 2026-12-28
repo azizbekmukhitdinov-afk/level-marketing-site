@@ -71,7 +71,7 @@ Quyida uchta ish va ularga tayyor so‘rovlar. Bu so‘rovlar Notta ichidagi ema
 
 ## Level Marketing tajribasi: nutqni matnga o‘girib nimani o‘rgandik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ishlagan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlagan.
 
 Transkripsiya bizga nazariya emas. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girdik va hook rate, hold rate hamda lid narxini solishtirdik. Shu ish ko‘rsatdi: matn bo‘lmasa, videoni qiyoslab bo‘lmaydi, chunki “birinchi 8 so‘z nima edi” degan savolga faqat yozilgan matn javob beradi.
 

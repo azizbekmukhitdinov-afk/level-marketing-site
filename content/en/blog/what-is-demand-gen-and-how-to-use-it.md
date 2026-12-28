@@ -48,7 +48,7 @@ Set up [conversion tracking](/en/blog/google-ads-conversion-tracking/) before la
 
 ## From Level Marketing's experience: video works in the first seconds
 
-Level Marketing is a Tashkent agency: 3 years, 25+ specialists, over $600,000 of Meta ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules for length and openings come from. We produce Reels within 48 hours.
+Level Marketing is a Tashkent agency: 3 years, 25+ specialists, over $700,000 of Meta ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules for length and openings come from. We produce Reels within 48 hours.
 
 Demand Gen also relies on video and images, so test one idea with two or three openings. In our Meta lead-form accounts the average lead cost is $4.39 in furniture and $1.59 in education (not Google figures). A [free audit](/en/request/) can help plan the test.
 

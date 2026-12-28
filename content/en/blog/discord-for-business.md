@@ -57,7 +57,7 @@ Not needed: a shop, clinic, restaurant, real estate agency or driving school. Th
 
 ## From Level Marketing's experience: the community exists, but where does the customer come from
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. Before choosing a platform we ask one question: where does the student come from **before** joining the server?
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Before choosing a platform we ask one question: where does the student come from **before** joining the server?
 
 Across our education projects (25+: schools, learning centres, courses, trainers), lead-form ads spent about $146,000 and brought roughly 92,000 leads. The average cost per lead across our ad accounts is $1.59: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
 

@@ -42,7 +42,7 @@ O‘zbekistonda qaror qabul qilishda mahalliy xususiyatlarni ham hisobga oling: 
 
 ## Level Marketing tajribasi: strategiyani raqam bilan tekshirish
 
-Toshkentdagi Level Marketing agentligimiz 30 dan ortiq brend bilan ishlaydi va Meta reklama kabinetlari orqali $600 000 dan ortiq byudjetni boshqargan. Strategiya ustida ishlashda avval boshlang‘ich nuqtani aniqlaymiz, keyin reja va faktni solishtirib boramiz, oy yakunida hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Toshkentdagi Level Marketing agentligimiz 30 dan ortiq brend bilan ishlaydi va Meta reklama kabinetlari orqali $700 000 dan ortiq byudjetni boshqargan. Strategiya ustida ishlashda avval boshlang‘ich nuqtani aniqlaymiz, keyin reja va faktni solishtirib boramiz, oy yakunida hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Kabinetlarimizdagi o‘rtacha ariza narxi yo‘nalishga qarab keskin farq qiladi: tibbiyotda taxminan $0.49, ko‘chmas mulkda $2.02, mebel va interyerda $4.39. Shu sababli bitta byudjet ikki xil biznesda butunlay boshqa hajm beradi. Maslahatimiz: strategiyadagi savdo maqsadini kutilayotgan ariza narxi va sotuvga aylanish ulushi bilan solishtiring, aks holda reja qog‘ozda qoladi. Raqamlar reklama arizalari narxi, sotuv emas. Rejani tuzayotganda har bir maqsad yoniga shu maqsadga kerak bo‘ladigan arizalar sonini ham yozib qo‘ying: keyin byudjet yetadimi, yo‘qmi, oldindan ko‘rinadi. Hisobni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

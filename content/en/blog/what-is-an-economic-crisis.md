@@ -44,7 +44,7 @@ These are not proof, only a reason to look for the cause. Compare at least three
 
 ## From Level Marketing's experience: measure before cutting
 
-We are a marketing agency in Tashkent, three years old, and our founder Aziz Mukhitdinov has six years in marketing. More than $600,000 of budgets has been managed in our Meta ad accounts. Across those accounts the average cost per lead depends heavily on the niche: $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. These are ad figures, not sales.
+We are a marketing agency in Tashkent, three years old, and our founder Aziz Mukhitdinov has six years in marketing. More than $700,000 of budgets has been managed in our Meta ad accounts. Across those accounts the average cost per lead depends heavily on the niche: $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. These are ad figures, not sales.
 
 The practical lesson: in hard times, instead of switching off all ads, first work out what one enquiry and one sale cost in each channel. Cut the channels that bring no sales and keep the ones that do. Do not lose incoming enquiries; we aim to reply within 30 minutes. Review the monthly report as plan against actual.
 

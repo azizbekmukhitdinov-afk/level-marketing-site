@@ -79,7 +79,7 @@ Keyingi qadam: 1000 ko‘rishni so‘rovga aylantiring. Landing yoki forma bosis
 
 ## Level Marketing tajribasi: Telegram’da auditoriya va reklama pulini hisoblash
 
-Biz Level Marketing — Toshkentdagi 3 yillik agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Telegram kanalda reklama postini sotib olishdan oldin eng ko‘p xato qilinadigan joy — obunachi soniga qarab qaror qilish. Reklama kabinetida ham biz «ko‘rsatma raqam»ga emas, har bir lidga ketgan pulga qaraymiz; kanal tanlashda ham shu qoida ishlaydi: avval post ko‘rishlari va ularning narxi, keyin obunachilar.
+Biz Level Marketing — Toshkentdagi 3 yillik agentlikmiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Telegram kanalda reklama postini sotib olishdan oldin eng ko‘p xato qilinadigan joy — obunachi soniga qarab qaror qilish. Reklama kabinetida ham biz «ko‘rsatma raqam»ga emas, har bir lidga ketgan pulga qaraymiz; kanal tanlashda ham shu qoida ishlaydi: avval post ko‘rishlari va ularning narxi, keyin obunachilar.
 
 Ommaviy keysimizda onlayn kurslar uchun Telegram’da noldan 35 000 va 25 000 obunachi to‘plangan: [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Bu tajribadan xulosa: obunachi soni faqat boshlang‘ich nuqta, haqiqiy ko‘rsatkich — kanal ichidagi harakat va undan keyingi ariza.
 

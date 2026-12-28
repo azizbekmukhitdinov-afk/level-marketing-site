@@ -61,7 +61,7 @@ Do not simply add organic and paid reach: the same person may be counted in both
 
 ## From Level Marketing's experience: who you reach beats how many
 
-Level Marketing is a marketing agency in Tashkent, and more than $600,000 of ad budgets has gone through our Meta ad accounts. Across lead-form ads there we see a pattern: targeting Tashkent only costs more than targeting the whole country in most niches.
+Level Marketing is a marketing agency in Tashkent, and more than $700,000 of ad budgets has gone through our Meta ad accounts. Across lead-form ads there we see a pattern: targeting Tashkent only costs more than targeting the whole country in most niches.
 
 | Niche (average cost per lead) | Tashkent | Whole country |
 |---|---|---|

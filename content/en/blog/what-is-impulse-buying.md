@@ -51,7 +51,7 @@ In online shops and Telegram sales the tactics differ: a “bought together” b
 
 ## From Level Marketing's experience: a quick decision needs a quick reply
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $600,000 of Meta ad budget managed. Impulse intent is short-lived, so our rule is to answer a lead within 30 minutes. Cheap, easy-to-understand products can also bring low-cost leads: in our accounts electronics and tool stores averaged $0.39 per lead. That is an ad figure, not sales.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $700,000 of Meta ad budget managed. Impulse intent is short-lived, so our rule is to answer a lead within 30 minutes. Cheap, easy-to-understand products can also bring low-cost leads: in our accounts electronics and tool stores averaged $0.39 per lead. That is an ad figure, not sales.
 
 We advise one product, its price and one action button per creative. Long explanations are out of place, because the person decides while looking, and each extra step, such as a long form or “message us for the price”, lowers the odds. Start with an item that is always in stock. We can choose which product to advertise at a [free audit](/en/request/).
 

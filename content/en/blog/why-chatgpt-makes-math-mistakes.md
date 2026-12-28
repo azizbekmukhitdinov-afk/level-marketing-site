@@ -53,7 +53,7 @@ Repeat the lines as Excel formulas, for instance `=A2*(1-B2)*C2`. If it matches 
 
 ## From Level Marketing's experience: averages do not simply add up
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. In ad reporting, a calculation error can also appear when averages are combined. Across our accounts, for instance, the average education lead costs $1.27 in Tashkent and $2.13 in the regions. The plain average of those two need not equal the overall figure, because the groups contain different numbers of leads.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. In ad reporting, a calculation error can also appear when averages are combined. Across our accounts, for instance, the average education lead costs $1.27 in Tashkent and $2.13 in the regions. The plain average of those two need not equal the overall figure, because the groups contain different numbers of leads.
 
 The rule: compute an overall lead cost by dividing total spend by total leads, not from the averages. When you ask AI to calculate, supply that formula yourself. To review the figures in your report together, [request a free audit](/en/request/). Keep the source table so the figure can be rebuilt.
 

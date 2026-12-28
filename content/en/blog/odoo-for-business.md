@@ -85,7 +85,7 @@ The figure is for orientation: a real calculation consists of a partner's offer 
 
 ## From Level Marketing's experience: what an ERP gives advertising
 
-Level Marketing is a Tashkent agency trusted by 30+ brands; in 3 years more than $600,000 of ad budgets have gone through our Meta ad accounts. The table shows averages across those accounts for lead-form ads: ad numbers, not sales.
+Level Marketing is a Tashkent agency trusted by 30+ brands; in 3 years more than $700,000 of ad budgets have gone through our Meta ad accounts. The table shows averages across those accounts for lead-form ads: ad numbers, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

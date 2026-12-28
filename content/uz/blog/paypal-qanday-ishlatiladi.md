@@ -94,7 +94,7 @@ Balansni bank hisobidan to‘ldirish ([Add money](https://www.paypal.com/us/cshe
 
 ## Level Marketing tajribasi: to‘lov sahifasi ham sotuvning qismi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Xorijiy auditoriyaga chiqmoqchi bo‘lganlarda eng tez-tez so‘raladigan narsa: «mijoz qanday to‘laydi?»
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Xorijiy auditoriyaga chiqmoqchi bo‘lganlarda eng tez-tez so‘raladigan narsa: «mijoz qanday to‘laydi?»
 
 Bu savolga javobni reklamadan oldin tayyorlang. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma arizasi o‘rtacha $1,89 turadi (bu reklama raqami, sotuv emas). Ariza kelib, «PayPal bormi?» deb so‘rasa-yu menejer javobni kechiktirsa, pul behuda ketadi: biz arizaga 30 daqiqada javob beramiz.
 

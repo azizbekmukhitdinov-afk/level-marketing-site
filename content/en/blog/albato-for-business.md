@@ -69,7 +69,7 @@ Albato's log (kept from 7 to 60 days depending on the plan) shows what went wron
 
 ## From Level Marketing's experience: speed and lead cost before integration
 
-We are a marketing agency in Tashkent, three years old, with more than 30 brands, more than 50 projects and more than $600,000 of ad budgets managed in Meta ad accounts. The figures below are the average cost per lead across our ad accounts for lead-form ads (ad numbers, not sales):
+We are a marketing agency in Tashkent, three years old, with more than 30 brands, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. The figures below are the average cost per lead across our ad accounts for lead-form ads (ad numbers, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

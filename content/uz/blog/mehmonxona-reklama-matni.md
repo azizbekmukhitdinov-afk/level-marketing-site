@@ -97,7 +97,7 @@ Yozilgan narxlar va shartlar mehmonxonaning haqiqiy shartiga mos kelsin: reklama
 
 3 000 ga yaqin o‘z reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va davomiylik qoidalarimiz shu tahlildan chiqqan, ular [Reels uchun hooklar](/blog/reels-uchun-hooklar/) maqolasida yozilgan. Matnli reklamaga ham shu mantiq o‘tadi: birinchi qator yoki kadr mehmon savoliga javob berishi kerak, brendning o‘zini maqtashi emas.
 
-Biz 3 yoshli Toshkent agentligimiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, shu jumladan 10 dan ortiq restoran, oziq-ovqat va mehmonxona biznesi bilan ishlaganmiz. Meta reklama kabinetlarimizdagi $600 000 dan ortiq byudjet tajribasidan bitta amaliy qoida: bitta reklama bitta mehmon turiga yozilsin. “Hamma uchun” matn biznes safaridagi odamga ham, oilaga ham mos kelmaydi.
+Biz 3 yoshli Toshkent agentligimiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, shu jumladan 10 dan ortiq restoran, oziq-ovqat va mehmonxona biznesi bilan ishlaganmiz. Meta reklama kabinetlarimizdagi $700 000 dan ortiq byudjet tajribasidan bitta amaliy qoida: bitta reklama bitta mehmon turiga yozilsin. “Hamma uchun” matn biznes safaridagi odamga ham, oilaga ham mos kelmaydi.
 
 Ikkinchi qoida: matn va sahifa mos tushsin. Reklama “oilaviy xona” desa, havola ham oilaviy xona sahifasiga olib borsin. Uchinchi: so‘rov kelganda tez javob bering, bizda lidga javob muddati 30 daqiqa.
 

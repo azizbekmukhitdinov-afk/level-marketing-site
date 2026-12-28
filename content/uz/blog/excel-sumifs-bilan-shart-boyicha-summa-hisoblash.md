@@ -53,7 +53,7 @@ Dollar belgisining joyiga e’tibor bering: `$F2` ustunni, `G$1` qatorni mahkaml
 
 ## Level Marketing tajribasi: reklama xarajatini kesimlarga ajratish
 
-Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Bunday uchrashuvda bitta jami raqam yetmaydi: xarajat va arizalar kanal, mahsulot va hudud bo‘yicha ajratilgan bo‘lishi kerak.
+Biz Toshkentdagi marketing agentlikmiz, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz va oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Bunday uchrashuvda bitta jami raqam yetmaydi: xarajat va arizalar kanal, mahsulot va hudud bo‘yicha ajratilgan bo‘lishi kerak.
 
 Hudud kesimi nega kerakligini raqam ko‘rsatadi. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma arizasi o‘rtacha $1.89: viloyatlarda $1.33, Toshkentda $2.18. Ikki SUMIFS (xarajat va arizalar) bo‘linmasi har bir hudud uchun o‘z narxini beradi. Maslahatimiz: o‘rtacha narxlarni o‘rtachalamang, avval summalarni yig‘ib, keyin bo‘ling.
 

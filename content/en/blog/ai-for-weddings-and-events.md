@@ -79,7 +79,7 @@ Do not paste a guest list with phone numbers into a public chat: see [AI and dat
 
 ## From Level Marketing's experience: a client flow for event businesses
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (target, SMM, video, analytics). Across more than 50 projects we have managed over $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (target, SMM, video, analytics). Across more than 50 projects we have managed over $700,000 of ad budgets in Meta ad accounts.
 
 We have no separate cost-per-lead figure for weddings and events, so we will not invent one. We have worked with 10+ businesses in restaurants, food and hotels, and their funnel is close to an event business: the family decides, the decision is slow, and the speed of the first reply matters most. What follows in practice:
 

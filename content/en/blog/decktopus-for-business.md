@@ -68,7 +68,7 @@ Forms and lead capture inside Decktopus are not confirmed on its pricing page. I
 
 ## From Level Marketing's experience: a deck closes a question, it does not sell
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We see a presentation not as a sales tool but as an answer to the client's question: can I trust these people.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We see a presentation not as a sales tool but as an answer to the client's question: can I trust these people.
 
 Our practical rules:
 

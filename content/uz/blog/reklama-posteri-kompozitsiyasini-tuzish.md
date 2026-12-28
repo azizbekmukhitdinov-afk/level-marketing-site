@@ -58,7 +58,7 @@ Ikki asosiy rang va bitta urg‘u rangi yetadi. Urg‘u rangi faqat taklif va tu
 
 ## Level Marketing tajribasi: poster ham sinab ko‘riladi
 
-Level Marketing Toshkentdagi marketing agentligi; Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan va 30 dan ortiq brend bizga ishonadi. Reklama materiallarida biz birinchi soniyaga katta e’tibor beramiz: o‘zimizning taxminan 3 000 ta video reklamamizni o‘rganib, boshlanishni qanday qurish qoidalarimizni shundan olganmiz.
+Level Marketing Toshkentdagi marketing agentligi; Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan va 30 dan ortiq brend bizga ishonadi. Reklama materiallarida biz birinchi soniyaga katta e’tibor beramiz: o‘zimizning taxminan 3 000 ta video reklamamizni o‘rganib, boshlanishni qanday qurish qoidalarimizni shundan olganmiz.
 
 Posterga o‘tkazsak, maslahat quyidagicha: bitta maket bilan qolmang. Sarlavhasi yoki asosiy fotosi farq qiladigan ikki variant tayyorlang, qolgan hammasi bir xil bo‘lsin, va raqamli reklamada ikkalasini sinang. Bosmaga g‘olib bo‘lgan g‘oyani bering — chop etilgan posterni keyin o‘zgartirib bo‘lmaydi. Qaysi variantni sinashni birga tanlashni istasangiz, [bepul audit uchun yozing](/ariza/).
 

@@ -50,7 +50,7 @@ There is no fixed ratio. Most often the larger part goes to prospecting, which g
 
 ## From Level Marketing's experience: newcomers like an easy step
 
-We are a three-year-old Tashkent marketing agency and have managed over $600,000 of ad budgets in Meta accounts. Our observation: a free first step lowers the barrier for a stranger; in education a trial lesson or master class makes leads several times cheaper, and the average cost per lead there is $1.59.
+We are a three-year-old Tashkent marketing agency and have managed over $700,000 of ad budgets in Meta accounts. Our observation: a free first step lowers the barrier for a stranger; in education a trial lesson or master class makes leads several times cheaper, and the average cost per lead there is $1.59.
 
 Our advice: do not stop prospecting on lead counts alone; measure how many are qualified. A new person does not trust you yet, so a fast reply matters, and we aim for 30 minutes. We can review audience and offer in a [free audit](/en/request/). Before widening the audience we advise making sure someone can handle enquiries, or new people are left without an answer.
 

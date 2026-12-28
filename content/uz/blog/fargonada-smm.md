@@ -87,7 +87,7 @@ Sakkizinchi qator eng muhimi: raqamli maqsad bo‘lmasa, hisobot ham mazmunsiz b
 
 ## Level Marketing tajribasi: viloyat va Toshkent o‘rtasidagi farq
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti ortida turibdi. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyidagi raqamlar bu shaharga tegishli emas: ular bizning reklama kabinetlarimiz bo‘yicha Toshkent va «viloyatlar»ning umumiy o‘rtachasi (Meta lid-formalar, 2026-yil noyabrgacha).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti ortida turibdi. Shaharlar kesimida alohida raqam ajratmaymiz, shuning uchun quyidagi raqamlar bu shaharga tegishli emas: ular bizning reklama kabinetlarimiz bo‘yicha Toshkent va «viloyatlar»ning umumiy o‘rtachasi (Meta lid-formalar, 2026-yil noyabrgacha).
 
 | Soha | Toshkent | Viloyatlar |
 |---|---|---|

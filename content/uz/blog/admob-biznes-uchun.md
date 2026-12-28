@@ -82,7 +82,7 @@ O‘rnatish narxi haqida: [CPI nima](/blog/cpi-nima/). Qaysi platforma sizga mos
 
 ## Level Marketing tajribasi: o‘rnatishdan oldin foydalanuvchining narxi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, $600 000 dan ko‘p reklama byudjeti. AdMob daromadi foydalanuvchi soniga bog‘liq bo‘lgani uchun, ilova egasi uchun asosiy savol — foydalanuvchini qancha turadigan qilib olib kelish. Biz o‘z reklama kabinetlarimizda kuzatganlarimiz asosida bir nechta qoidani aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, $700 000 dan ko‘p reklama byudjeti. AdMob daromadi foydalanuvchi soniga bog‘liq bo‘lgani uchun, ilova egasi uchun asosiy savol — foydalanuvchini qancha turadigan qilib olib kelish. Biz o‘z reklama kabinetlarimizda kuzatganlarimiz asosida bir nechta qoidani aytamiz.
 
 Birinchi qoida: lid yoki o‘rnatish narxini bitta raqamga ishonmay, o‘lchang. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate (dastlabki soniyalarda to‘xtab qolish), hold rate (oxirigacha ko‘rish) va lid narxini solishtirdik. Siz ham o‘rnatish videosini ana shu uch ko‘rsatkich bo‘yicha taqqoslang.
 

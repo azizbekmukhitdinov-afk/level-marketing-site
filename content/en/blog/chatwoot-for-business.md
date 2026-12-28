@@ -60,7 +60,7 @@ Takeaway: for a small team of 3–5 agents Cloud is often cheaper and safer; you
 
 ## From Level Marketing's experience: three managers must not write to the same customer
 
-When three managers answer the same customer twice, or nobody does, ad money burns. Level Marketing is a three-year-old Tashkent agency; we have worked with 30+ brands on 50+ projects and managed more than $600 000 of ad budgets. A few practical rules came out of it.
+When three managers answer the same customer twice, or nobody does, ad money burns. Level Marketing is a three-year-old Tashkent agency; we have worked with 30+ brands on 50+ projects and managed more than $700 000 of ad budgets. A few practical rules came out of it.
 
 Average cost per lead-form lead across our ad accounts (ad numbers, not sales): electronics and tools stores $0.39, education $1.59, B2B $1.89, furniture and interior $4.39. A message into Direct in furniture costs about $1.2. Two conclusions follow:
 

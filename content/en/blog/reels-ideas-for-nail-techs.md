@@ -66,7 +66,7 @@ Do not apply filters to the coating colour: the client sees another shade in rea
 
 ## From Level Marketing's experience: how hook and length are chosen
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects, and we have managed over $600,000 in ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects, and we have managed over $700,000 in ad budgets.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length grew out of that work. The practical takeaway for a nail tech: one idea per video, the strongest shot (a finished hand or removing the coat) in the first seconds, and a long explanation split into 2–3 short videos. More on length in [Reels length](/en/blog/instagram-reels-length/).
 

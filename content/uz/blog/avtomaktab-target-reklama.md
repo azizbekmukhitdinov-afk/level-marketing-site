@@ -93,7 +93,7 @@ Sana, narx va filiallarni o‘zingiznikiga almashtiring. CTA — forma yoki havo
 
 ## Level Marketing tajribasi: avtomaktab va ta’lim reklamasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Bizda 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha bajarilgan, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Bizda 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha bajarilgan, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Avtomaktab bilan ishlash tajribamiz jamoatchilik oldida ochiq: [Express School avtomaktabi keysi: oyiga 40 tadan 300+ o‘quvchiga](/blog/keys-express-school-avtomaktab/). Qaysi yo‘l bilan borilgani o‘sha sahifada yozilgan.
 

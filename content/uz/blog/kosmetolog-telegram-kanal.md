@@ -101,7 +101,7 @@ Protsedura postida “nima beradi” o‘rniga “qanday kechadi” yozing: bu d
 
 ## Level Marketing tajribasi: kanal ishonchi va yozilish tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Quyida yakka mutaxassis kanaliga ham mos uchta qoida.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Quyida yakka mutaxassis kanaliga ham mos uchta qoida.
 
 Birinchi: yozilishni tezlik hal qiladi. Bizda qoida: lidga 30 daqiqa ichida javob. Kanalda bu “Yozilish” tugmasini bosgan odamga tez javob beradigan inson yoki bot bo‘lishini anglatadi. Kosmetolog qabulda bo‘lsa, kanalga “Javob vaqti: 12:00 va 18:00” deb yozib qo‘ying: kutish aniq bo‘lsa, odam sabr qiladi. Bizning CRM’imizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi; yakka mutaxassis uchun oddiy daftar yetadi: so‘rov, sana, “javob berildi”.
 

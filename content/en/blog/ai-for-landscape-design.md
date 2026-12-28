@@ -62,7 +62,7 @@ Replace the parts in [square brackets]. General prompt rules are in [how to writ
 
 ## From Level Marketing's experience: from visual to enquiry
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have numbers for niches close to landscaping.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have numbers for niches close to landscaping.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026):
 

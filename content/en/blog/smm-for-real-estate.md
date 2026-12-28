@@ -66,7 +66,7 @@ A phone is enough: vertical, steady, in daylight. Get the owner's consent before
 
 ## From Level Marketing's experience: real estate projects
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands, more than 50 projects and over $600 000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands, more than 50 projects and over $700 000 of ad budgets in Meta accounts.
 
 Our real estate and construction portfolio has more than 10 projects. Across our ad accounts (Meta lead-form ads, averages to November 2026) the numbers are:
 

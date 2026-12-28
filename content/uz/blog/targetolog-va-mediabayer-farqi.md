@@ -54,7 +54,7 @@ Ishga olishdan oldin [test topshiriq](/blog/targetolog-test-topshirigi/) bering.
 
 ## Level Marketing tajribasi: raqamni kontekstda o‘qing
 
-Biz 3 yillik Toshkent agentlikmiz, reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Meta lid-forma reklamalari bo‘yicha ta’lim sohasida (25 dan ortiq loyiha, taxminan $146 000 sarf, 92 000 lid) o‘rtacha lid $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til markazlarida odatda $2–4 bo‘ladi, bepul sinov darsi esa lidni bir necha barobar arzonlashtiradi. Bu ariza narxi, sotuv emas — shuning uchun sotuv bo‘limi natijasi bilan bog‘lab baholang.
+Biz 3 yillik Toshkent agentlikmiz, reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Meta lid-forma reklamalari bo‘yicha ta’lim sohasida (25 dan ortiq loyiha, taxminan $146 000 sarf, 92 000 lid) o‘rtacha lid $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til markazlarida odatda $2–4 bo‘ladi, bepul sinov darsi esa lidni bir necha barobar arzonlashtiradi. Bu ariza narxi, sotuv emas — shuning uchun sotuv bo‘limi natijasi bilan bog‘lab baholang.
 
 Maslahat: mutaxassisdan lid emas, mijoz narxini hisoblashni so‘rang. Ta’lim yoki boshqa sohangiz uchun [bepul auditga ariza](/ariza/) qoldiring.
 

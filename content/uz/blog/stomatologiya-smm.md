@@ -87,7 +87,7 @@ Bu shartli taqsimot, qat’iy qoida emas: oyiga 10 000 000 so‘m umumiy byudjet
 
 ## Level Marketing tajribasi: stomatologiya va tibbiyotda reklama bilan SMM
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet. Klinika va tibbiyot yo‘nalishida portfelimizda 15+ loyiha bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Klinika va tibbiyot yo‘nalishida portfelimizda 15+ loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi): klinika va tibbiyot umuman olganda $0.49, xizmatga qarab $0.15–3. Stomatologiya bo‘yicha ma’lumot kam: taxminan $2 200 sarflangan, taxminan 1 300 lid, o‘rtacha $1.71. Amaliy qoida sifatida Toshkentda taxminan $2, butun mamlakat bo‘yicha $0.5–1 ni taxmin qilamiz. Bular reklama raqamlari, sotuv emas, va ma’lumot ozligi uchun aniq bashorat emas.
 

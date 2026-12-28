@@ -45,7 +45,7 @@ Claude lets you switch off writing tools and approve each call. Do not choose "a
 
 ## From Level Marketing's experience: know where numbers come from
 
-Level Marketing is a marketing agency in Tashkent that has managed over $600,000 of budgets in Meta ad accounts. Our reporting rests on comparing plan with actual result, and the monthly report is presented in person at the client's office. So we advise against treating an AI table as the final report: it sees the ad account, not the sales.
+Level Marketing is a marketing agency in Tashkent that has managed over $700,000 of budgets in Meta ad accounts. Our reporting rests on comparing plan with actual result, and the monthly report is presented in person at the client's office. So we advise against treating an AI table as the final report: it sees the ad account, not the sales.
 
 Lead cost in an account depends strongly on the niche: across our ad accounts it averages $0.49 in clinics and $2.02 in real estate. These are advertising figures, not sales. The AI assistant in our CRM reminds the team about leads with no call, and we suggest you keep your ad report next to your CRM too. We can check your report together in a [free audit](/en/request/).
 

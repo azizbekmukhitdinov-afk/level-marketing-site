@@ -84,7 +84,7 @@ Hisob: 400 000 − 310 000 − 20 000 − 60 000 = 10 000 so‘m. Mijoz yil davo
 
 ## Level Marketing tajribasi: takror sotuvni ko‘rinadigan qiling
 
-Level Marketing Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor, 30 dan ortiq brend bizga ishonadi. Meta reklama kabinetlarimizda boshqargan byudjetimiz 600 000 dollardan oshgan. Ozuqa sohasi uchun alohida o‘rtacha lid narxini bermaymiz.
+Level Marketing Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor, 30 dan ortiq brend bizga ishonadi. Meta reklama kabinetlarimizda boshqargan byudjetimiz 700 000 dollardan oshgan. Ozuqa sohasi uchun alohida o‘rtacha lid narxini bermaymiz.
 
 Umumiy tajribadan maslahat: reklama natijasini birinchi buyurtma bilan yopmang. Har bir mijozning birinchi xarid sanasini va kanalini yozib qo‘ying, ikkinchi xaridgacha qancha kun o‘tganini kuzating. Bizning CRM’imizda qo‘ng‘iroqsiz qolgan lidlarni eslatadigan yordamchi bor; kichik do‘konda esa jadval va haftalik qo‘ng‘iroq ro‘yxati shu vazifani bajaradi. Savolga 30 daqiqada javob berishni maqsad qiling: ega ozuqani shoshilinch qidiradi.
 

@@ -80,7 +80,7 @@ Tuzilma namunasi — [reklama hisobotida nimalar bo‘lishi kerak](/blog/reklama
 
 ## Level Marketing tajribasi: bizning «kalit» qanday tuzilgan
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Strategiya, video, SMM, target reklama va analitika bizda bitta jamoada — mijoz frilanserlar orasida yugurishi shart emas. Jarayon olti qadamdan iborat va har biri tekshirsa bo‘ladigan narsa qoldiradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Strategiya, video, SMM, target reklama va analitika bizda bitta jamoada — mijoz frilanserlar orasida yugurishi shart emas. Jarayon olti qadamdan iborat va har biri tekshirsa bo‘ladigan narsa qoldiradi.
 
 | Qadam | Nima qilamiz | Nimani tekshirish mumkin |
 |---|---|---|

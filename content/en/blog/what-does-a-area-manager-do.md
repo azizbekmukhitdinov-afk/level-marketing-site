@@ -56,7 +56,7 @@ The role needs numeracy, people development, negotiation, planning and willingne
 
 ## From Level Marketing's experience: regions differ in ads
 
-Level Marketing is a Tashkent agency that in three years has managed more than $600,000 of Meta ad budgets. In our accounts a Tashkent-only audience costs more than country-wide in most niches: for a tool store $0.68 against $0.45, for courses $1.58 against $0.55. Medicine is the exception.
+Level Marketing is a Tashkent agency that in three years has managed more than $700,000 of Meta ad budgets. In our accounts a Tashkent-only audience costs more than country-wide in most niches: for a tool store $0.68 against $0.45, for courses $1.58 against $0.55. Medicine is the exception.
 
 Our advice to an area manager: count advertising leads separately by region and track which branch received which. One shared budget may overfeed one city and starve another. A [free audit](/en/request/) can review branch advertising together.
 

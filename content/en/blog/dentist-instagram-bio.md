@@ -116,7 +116,7 @@ At least 3 should be video: seeing the doctor speak builds trust faster than a p
 
 ## From Level Marketing's experience: profile and dental advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have worked with clinics and medicine on 15+ projects. Averages across our ad accounts (lead-form ads, up to November 2026):
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with clinics and medicine on 15+ projects. Averages across our ad accounts (lead-form ads, up to November 2026):
 
 | Direction | Lead-form spend | Leads | Average cost per lead |
 |---|---|---|---|

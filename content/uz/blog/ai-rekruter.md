@@ -67,7 +67,7 @@ Muhim jihatlar: ism va aloqa ma’lumotini matndan olib tashlang (nomer bilan al
 
 ## Level Marketing tajribasi: hajm, tezlik va tekshiruv
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Reklama arizalari bilan ishimizdagi uchta fakt yollash uchun uchta maslahat beradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Reklama arizalari bilan ishimizdagi uchta fakt yollash uchun uchta maslahat beradi.
 
 Birinchi qoida — tezlik. Reklama arizasiga biz 30 daqiqa ichida javob beramiz, chunki kechikkan lid sovib ketadi. Nomzod ham xuddi shunday: vakansiyaga ariza qoldirgan odam bir necha joyga yozadi, birinchi javob bergan kompaniya ustun bo‘ladi. Shuning uchun AI rekruterning eng foydali qismi ko‘pincha «saralash» emas, «hech kim javobsiz qolmasin»: avtomatik qabul xabari va aniq muddat.
 

@@ -90,7 +90,7 @@ Qaysi xizmat qancha turishini o‘z ishingiz bo‘yicha ayting va uni raqam bila
 
 ## Level Marketing tajribasi: bitta format, ko‘p marta
 
-Level Marketing’da 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi; agentlik Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyiha o‘tgan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing’da 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi; agentlik Toshkentda 3 yildan beri ishlaydi, 50 dan ortiq loyiha o‘tgan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Videoda bizning ishimizning asosi — o‘z reklama videolarimizni tahlil qilish: taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini yonma-yon qo‘yib chiqqanmiz. Brovistga bundan chiqadigan amaliy usul — «bitta g‘oya, bitta o‘zgaruvchi» qoidasi. Bir vaqtda hook’ni, davomiylikni va musiqani almashtirsangiz, nima ishlaganini bilmay qolasiz.
 

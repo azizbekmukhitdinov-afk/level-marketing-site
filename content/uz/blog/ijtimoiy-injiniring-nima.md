@@ -39,7 +39,7 @@ Uchta signal deyarli har doim birga keladi: shoshiltirish, maxfiy tutish talabi 
 
 ## Level Marketing tajribasi: reklama akkaunti va lidlar
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabineti va sahifa — pul turgan joy, shuning uchun unga kirish so‘ragan har qanday xabarga bank kartasidek qarash kerak.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabineti va sahifa — pul turgan joy, shuning uchun unga kirish so‘ragan har qanday xabarga bank kartasidek qarash kerak.
 
 Maslahatimiz: agentlik yoki xodimga parol bermang, kabinetga rol orqali ruxsat bering; hamkorlik tugasa, ruxsatni o‘sha kuni olib tashlang; lid formasi ma’lumotini begona so‘rovga yubormang. Bizda oylik hisobot mijoz ofisida yuzma-yuz topshiriladi — sizga ham muhim qarorlarni yozishmadan tashqarida tasdiqlashni tavsiya qilamiz. Reklama jarayoningizni ko‘rib chiqish kerak bo‘lsa, [bepul auditga ariza bering](/ariza/).
 

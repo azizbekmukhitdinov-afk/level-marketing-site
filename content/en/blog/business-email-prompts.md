@@ -106,7 +106,7 @@ The saving already includes checking time (it sits inside the 4 minutes). If one
 
 ## From Level Marketing's experience: B2B letters and fast replies
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. In our B2B and production projects the average cost per lead for lead-form ads is $1.89 (across our ad accounts, not sales); $1.33 in the regions and $2.18 in Tashkent.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. In our B2B and production projects the average cost per lead for lead-form ads is $1.89 (across our ad accounts, not sales); $1.33 in the regions and $2.18 in Tashkent.
 
 A rule for letters follows: a B2B lead is expensive, so you cannot afford to lose it. In our practice a call button often works better than a form in B2B, and the letter confirms the agreement after the call. We reply to a lead within 30 minutes, so the first letter has to be a ready template: that is what prompts 1, 5 and 20 are for. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call; letters and follow-ups sit inside the same routine.
 

@@ -71,7 +71,7 @@ CapCut’ning [eslatmasiga](https://www.capcut.com/help/renewal-notice) ko‘ra 
 
 ## Level Marketing tajribasi: obunaga emas, natijaga to‘lang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, ushlab qolish va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, ushlab qolish va lid narxini solishtirganmiz.
 
 Shundan maslahat: Pro’ni sotib olishdan oldin bir hafta bepul versiyada montaj qiling va qaysi funksiya haqiqatan to‘xtatayotganini yozib boring. Videoning natijasini ko‘proq birinchi jumla va uzunlik haqidagi qaror belgilaydi, pullik effekt emas. Jamoada bir necha kishi montaj qilsa, obunani shaxsiy emas, ish akkauntida oling va yangilanish sanasini umumiy taqvimga qo‘ying. Aks holda xodim ketgach, to‘lov davom etaverishi yoki loyihalar qolib ketishi mumkin.
 

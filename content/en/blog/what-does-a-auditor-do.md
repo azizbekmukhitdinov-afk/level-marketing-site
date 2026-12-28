@@ -50,7 +50,7 @@ An auditor who checks statements they prepared loses independence. For the wider
 
 ## From Level Marketing's experience: marketing needs audits too
 
-Level Marketing has worked in Tashkent for three years: more than 25 specialists, over 50 projects and more than 600,000 dollars of budget in Meta ad accounts. We begin with a free audit: first we look at the current position, point A, then compare plan with actual results.
+Level Marketing has worked in Tashkent for three years: more than 25 specialists, over 50 projects and more than 700,000 dollars of budget in Meta ad accounts. We begin with a free audit: first we look at the current position, point A, then compare plan with actual results.
 
 As in a financial audit, a marketing check needs evidence: ad spend, lead count, leads actually called and sales should sit in one table. Compare averages with your own niche: in our accounts a clinic lead averages 0.49 dollars and a furniture or interior lead 4.39, so there is no single good price. To go through your figures, ask for a [free audit](/en/request/); it is a marketing review, not a financial audit service.
 

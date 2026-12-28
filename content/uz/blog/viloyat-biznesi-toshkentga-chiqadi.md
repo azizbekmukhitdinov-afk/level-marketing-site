@@ -79,7 +79,7 @@ Ishlab chiqaruvchi uchun dilerlar bilan ishlash tartibi — [ishlab chiqaruvchi 
 
 ## Level Marketing tajribasi: Toshkentda arizaning boshqa narxi
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yil davomida 30 dan ortiq brend bilan ishladik, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni yuritdik.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yil davomida 30 dan ortiq brend bilan ishladik, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni yuritdik.
 
 Biz uchun Toshkent va «viloyatlar» o‘rtasidagi farq nishaga qarab turlicha. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, 2026-yil noyabrgacha):
 

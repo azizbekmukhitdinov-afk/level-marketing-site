@@ -56,7 +56,7 @@ Birinchi marta bu ish 60–90 daqiqa oladi. Ikkinchi marta, shablon bo‘lsa —
 
 ## Level Marketing tajribasi: harakat uchun qancha kuch sarflash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Quyida amaliyotchi qoidalari: reklama rolikida animatsiyaga qancha kuch sarflash kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti boshqarilgan. Quyida amaliyotchi qoidalari: reklama rolikida animatsiyaga qancha kuch sarflash kerak.
 
 Birinchi qoida: **animatsiya hook’ni almashtirmaydi.** Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; shundan chiqqan xulosa — odam birinchi soniyalarda nima aytilayotganini (taklif, natija) tushunsa qoladi. Chiroyli logo ochilishi ketma-ket 3 soniya olsa, tomosha ko‘pincha o‘sha yerda tugaydi. Shuning uchun logo sting’ni videoning **oxiriga**, taklif yozuvini esa boshiga qo‘ying.
 

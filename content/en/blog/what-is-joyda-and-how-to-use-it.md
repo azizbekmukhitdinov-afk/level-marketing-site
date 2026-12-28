@@ -55,7 +55,7 @@ Confirm that cards and balances display correctly, automatic payments and saved 
 
 ## From Level Marketing's experience: mobile payments and sales tracking
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. For electronics and tool stores the average lead-form lead across our ad accounts is about $0.39; campaigns with an instalment offer ranged from $0.16 to $0.47. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. For electronics and tool stores the average lead-form lead across our ad accounts is about $0.39; campaigns with an instalment offer ranged from $0.16 to $0.47. These are advertising figures, not sales.
 
 So state payment methods in your ad and on the page, give sellers a ready answer about which apps can pay, and record the source of every sale. If you do not know which advert brought a card payment, you split your budget blindly. An example of our work with an electronics shop: [iComfort advertising case](/en/blog/case-icomfort/). For a review of your numbers, ask for a [free audit](/en/request/).
 

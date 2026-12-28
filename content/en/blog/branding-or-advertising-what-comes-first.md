@@ -73,7 +73,7 @@ A café, a clinic and a salon live in the physical world. The name on the sign, 
 
 ## From Level Marketing's experience: how we decide where to start
 
-Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 in ad budgets. Branding and strategy, paid ads, SMM and video sit in one team, so we do not need to sell a client "branding first" or "ads first": we can start from either end and choose by the task.
+Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 in ad budgets. Branding and strategy, paid ads, SMM and video sit in one team, so we do not need to sell a client "branding first" or "ads first": we can start from either end and choose by the task.
 
 The choice is made at the first of the six steps of our process, the brief:
 

@@ -61,7 +61,7 @@ A taklif arzon lid beradi, B esa arzonroq sotuv beradi. Algoritm «lid narxi»ni
 
 ## Level Marketing tajribasi: avtomatika ichida nimani odam hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Jamoada 25 dan ortiq mutaxassis bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Jamoada 25 dan ortiq mutaxassis bor.
 
 Bizda avtomatika bilan ishlash tajribasi shunday: o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, ushlab turish va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Buni algoritm qilmaydi: u qaysi videoni ko‘rsatishni tanlaydi, lekin yaxshi video g‘oyasini odam topadi.
 

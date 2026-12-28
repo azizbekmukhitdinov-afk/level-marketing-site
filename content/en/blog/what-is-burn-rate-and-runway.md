@@ -49,7 +49,7 @@ The thresholds below are planning guidance, not a rule of law.
 
 ## From Level Marketing's experience: ad spend starts from cost per lead
 
-Advertising is one of the burn items you can change fastest. Level Marketing is an agency in Tashkent; over three years we have managed more than 600,000 dollars of budgets in Meta ad accounts. Planning shows how much niches differ:
+Advertising is one of the burn items you can change fastest. Level Marketing is an agency in Tashkent; over three years we have managed more than 700,000 dollars of budgets in Meta ad accounts. Planning shows how much niches differ:
 
 | Niche | Average lead in our accounts |
 |---|---|

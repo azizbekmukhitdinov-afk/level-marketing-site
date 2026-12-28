@@ -73,7 +73,7 @@ The biggest forecasting error sits on the income side. Label each expected payme
 
 ## From Level Marketing's experience: ad money leaves first
 
-Level Marketing is a three-year-old Tashkent agency that has managed more than $600,000 of ad budgets. Ad budget in Meta is spent every day, while customer payments arrive later.
+Level Marketing is a three-year-old Tashkent agency that has managed more than $700,000 of ad budgets. Ad budget in Meta is spent every day, while customer payments arrive later.
 
 So spread ad payments by week and add a line for the delay between enquiry and payment. In our accounts the average real estate and construction lead costs about $2.02, yet buying decisions there take long, so money goes out today and revenue comes much later. Replying to a lead within 30 minutes helps avoid stretching that gap.
 

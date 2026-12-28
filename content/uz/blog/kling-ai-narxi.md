@@ -73,7 +73,7 @@ Obuna krediti oyma-oy yig‘ilmaydi ([kredit siyosati](https://kling.ai/docs/poi
 
 ## Level Marketing tajribasi: arzon klip va reklama
 
-Level Marketing (Toshkent) Meta kabinetlarida 600 000 dollardan ortiq reklama budjetini boshqargan. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook, hold va lid narxini solishtirganmiz.
+Level Marketing (Toshkent) Meta kabinetlarida 700 000 dollardan ortiq reklama budjetini boshqargan. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook, hold va lid narxini solishtirganmiz.
 
 Amaliy xulosa: AI xarajatini reklama budjeti bilan birga hisoblang. Obuna yuz minglab so‘m turib, roliklar biror marta reklamaga chiqmasa, bu syomkadan tejash emas, ortiqcha xarajat.
 

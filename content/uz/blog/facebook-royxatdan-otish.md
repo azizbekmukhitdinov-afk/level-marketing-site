@@ -61,7 +61,7 @@ Kompaniya yoki do‘kon uchun ikkinchi shaxsiy profil ochmang: bunday profil o�
 
 ## Level Marketing tajribasi: sahifa egasi kim bo‘lishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Yangi biznes uchun Facebook ro‘yxatdan o‘tish bosqichidayoq bitta qarorni to‘g‘ri qabul qilishni maslahat beramiz: sahifani tadbirkorning o‘zi yoki doimiy mas’ul xodim o‘z profilidan ochsin.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Yangi biznes uchun Facebook ro‘yxatdan o‘tish bosqichidayoq bitta qarorni to‘g‘ri qabul qilishni maslahat beramiz: sahifani tadbirkorning o‘zi yoki doimiy mas’ul xodim o‘z profilidan ochsin.
 
 Frilanser yoki tanishingiz o‘z profilidan ochib bersa, keyin sahifani qaytarib olish qiyinlashadi. To‘g‘ri tartib:
 

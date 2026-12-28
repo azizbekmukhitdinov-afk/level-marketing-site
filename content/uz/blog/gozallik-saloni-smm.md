@@ -53,7 +53,7 @@ Portfolio — salon SMM’ining asosiy ishonch vositasi, lekin u noto‘g‘ri y
 
 ## Level Marketing tajribasi: personal brend va video
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Go‘zallik salonlari uchun alohida lid narxi raqamini keltirmaymiz: bu soha bo‘yicha ishonchli o‘rtacha qiymatimiz yo‘q. Lekin ustalar sahifasi mantig‘i shaxsiy brendga yaqin, bu yo‘nalishda 5 dan ortiq loyihamiz bor. [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida ekspert sahifasi ishonchni qanday qurishi ko‘rsatilgan; usta uchun ham tamoyil o‘xshash: yuz, ish jarayoni va aniq tushuntirish.
 

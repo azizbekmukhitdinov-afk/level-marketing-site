@@ -63,7 +63,7 @@ Rasmiy qadamlarda Google akkaunti bilan kirish ko‘rsatilmagan. «WhatsApp’ga
 
 ## Level Marketing tajribasi: raqam kimniki
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama arizani messenjerga olib kelganda, sotuvni ko‘pincha javob tezligi hal qiladi, shu sababli bizda arizaga 30 daqiqa ichida javob berish tartibi bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama arizani messenjerga olib kelganda, sotuvni ko‘pincha javob tezligi hal qiladi, shu sababli bizda arizaga 30 daqiqa ichida javob berish tartibi bor.
 
 Biznes uchun maslahatimiz: mijozlar yozadigan raqam xodimning shaxsiy SIM kartasi bo‘lmasin. Kompaniya nomidagi raqamni oching, ikki bosqichli tekshiruvni yoqing va pochtani kompaniya manziliga bog‘lang. Xodim ketganda ulangan qurilmalar ro‘yxatidan uning kompyuterini uzing. Aks holda mijoz bazasi odam bilan birga ketadi.
 

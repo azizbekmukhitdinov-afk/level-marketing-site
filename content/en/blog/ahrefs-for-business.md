@@ -59,7 +59,7 @@ In Ahrefs help, the list of Keywords Explorer locations includes "Uzbekistan —
 
 ## From Level Marketing's experience: from link and keyword to lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects, over $600,000 of ad budgets in Meta accounts. We present a monthly report to the client in person at their office and have made it a rule not to confuse an "indicator" with a "result".
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects, over $700,000 of ad budgets in Meta accounts. We present a monthly report to the client in person at their office and have made it a rule not to confuse an "indicator" with a "result".
 
 DR, traffic and link counts in Ahrefs are the tool's estimates, not client requests. So check what you can spend on an SEO page against ad numbers. Across our ad accounts the average lead cost (lead-form ads, all periods to November 2026) is: education $1.59, clinics $0.49, B2B and production $1.89, furniture and interior $4.39. These are ad numbers, not sales.
 

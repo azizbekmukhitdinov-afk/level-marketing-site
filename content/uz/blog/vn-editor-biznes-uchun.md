@@ -68,7 +68,7 @@ Aniq nomlar versiyaga qarab o‘zgaradi — muhimi, 9:16 va kuydirilgan subtitr.
 
 ## Level Marketing tajribasi: Reels montajida nimaga qarash kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ko‘p reklama byudjeti. Biz Reels’ni 48 soat ichida tayyorlaymiz, va shu ishdan chiqqan asosiy xulosa oddiy: dastur emas, ritm hal qiladi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ko‘p reklama byudjeti. Biz Reels’ni 48 soat ichida tayyorlaymiz, va shu ishdan chiqqan asosiy xulosa oddiy: dastur emas, ritm hal qiladi.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan amaliy xulosa, sizga ham tatbiq qilish mumkin: montaj dasturini tanlashdan oldin **birinchi 8 so‘zni** va **videoning uzunligini** hal qiling — ko‘pincha mahsulotni emas, aynan shu ikkitasini yaxshilash natijani o‘zgartiradi. Batafsil qoidalar maqolalarimizda yozilgan, masalan [Karaoke-subtitr: qachon ushlab turadi, qachon charchatadi](/blog/karaoke-subtitr/).
 

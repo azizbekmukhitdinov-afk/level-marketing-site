@@ -37,7 +37,7 @@ So a sign reading "prepayments are non-refundable" does not override the law. As
 
 ## From Level Marketing's experience: an enquiry is not an order
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of Meta ad budgets managed. Ad reports count enquiries, but money arrives later, and the gap between the two is where cancellations start. In our ad accounts a lead-form lead for furniture and interiors averaged $4.39, with interior design the most expensive part of that niche. A cancelled custom order also throws away the ad money behind it.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of Meta ad budgets managed. Ad reports count enquiries, but money arrives later, and the gap between the two is where cancellations start. In our ad accounts a lead-form lead for furniture and interiors averaged $4.39, with interior design the most expensive part of that niche. A cancelled custom order also throws away the ad money behind it.
 
 Our advice: reply within 30 minutes, send the item, deadline and cancellation terms in writing before taking any prepayment, and wait for confirmation. If you want to see where the path from ad to contract breaks, [request a free audit](/en/request/).
 

@@ -104,7 +104,7 @@ So the rule for ads and Reels is simple:
 - The same two fonts everywhere: site, ad creatives, presentation, report. When a Reel is produced within 48 hours there is no time to debate fonts: decide once and lock it into a template.
 - Keep the test result for Uzbek Latin and Russian Cyrillic in the brand's font list.
 
-A simple test: hold the ad creative on a phone screen at arm's length. If the heading does not read, the problem is usually not the font itself but weight and contrast. With more than 50 projects and over $600,000 of ad budgets in Meta accounts, the practical rule is this: a scattered look makes a brand harder to remember, while consistent fonts make even a plain creative familiar.
+A simple test: hold the ad creative on a phone screen at arm's length. If the heading does not read, the problem is usually not the font itself but weight and contrast. With more than 50 projects and over $700,000 of ad budgets in Meta accounts, the practical rule is this: a scattered look makes a brand harder to remember, while consistent fonts make even a plain creative familiar.
 
 | Where | What to check |
 |---|---|

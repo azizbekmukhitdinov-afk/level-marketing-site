@@ -56,7 +56,7 @@ The plan expected 6 million left; the month delivered 2.8 million, mainly becaus
 
 ## From Level Marketing's experience: build ad budgets from leads
 
-Level Marketing is a Tashkent agency that has managed more than $600,000 of ad budgets in Meta accounts. An ad budget makes sense when it is built from a goal, not from whatever is left over: the leads you need × the cost per lead.
+Level Marketing is a Tashkent agency that has managed more than $700,000 of ad budgets in Meta accounts. An ad budget makes sense when it is built from a goal, not from whatever is left over: the leads you need × the cost per lead.
 
 In our accounts the average lead-form cost varies widely by niche:
 

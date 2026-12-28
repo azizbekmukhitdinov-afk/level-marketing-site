@@ -76,7 +76,7 @@ A practical rule: for each language pair filter "Missing Return Links" and keep 
 
 ## From Level Marketing's experience: turning an audit table into work
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 25 specialists (targeting, SMM, video, analytics) have worked on 50+ projects and managed over $600,000 of ad budgets in Meta accounts. These numbers relate to advertising, not to site SEO results.
+Level Marketing is a marketing agency in Tashkent, three years old. More than 25 specialists (targeting, SMM, video, analytics) have worked on 50+ projects and managed over $700,000 of ad budgets in Meta accounts. These numbers relate to advertising, not to site SEO results.
 
 One rule from that practice: a crawl table does nothing by itself, it has to become a task list. We run advertising projects in 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. A technical audit follows the same logic: first record point A (how many pages, how many 404s, how many duplicate titles), and after the fixes take the same numbers again.
 

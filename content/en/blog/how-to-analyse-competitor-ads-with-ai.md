@@ -42,7 +42,7 @@ For video, turn the speech into text first; do not assume the tool will fully un
 
 Level Marketing is a marketing agency in Tashkent. We transcribed about 3,000 of our own ad videos and compared attention in the first seconds, completion and cost per lead. The advice that follows: break a competitor's video down not into "like or dislike" but into first line, promise, proof and call to action.
 
-One difference remains: your video has result figures, theirs does not. A competitor's long-running ad is not proof that it works, only a reason to test the idea. Even an agency that has managed over $600,000 of budgets in Meta accounts does not guess other people's results. We can compare your offers together in a [free audit](/en/request/).
+One difference remains: your video has result figures, theirs does not. A competitor's long-running ad is not proof that it works, only a reason to test the idea. Even an agency that has managed over $700,000 of budgets in Meta accounts does not guess other people's results. We can compare your offers together in a [free audit](/en/request/).
 
 ## How to read one ad
 

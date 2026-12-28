@@ -84,7 +84,7 @@ Birinchi xulosa: vaqt va narx birgalikda 57%. Lekin 62 ta javob 400 o‘quvchini
 
 ## Level Marketing tajribasi: so‘rovnomadan keyin nima qilinadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha va 600 000 dollardan ortiq boshqarilgan reklama byudjeti (Meta kabinetlari).
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti (Meta kabinetlari).
 
 Birinchi qoida: javobning tezligi. Biz mijozlarimizning reklamasidan kelgan arizaga 30 daqiqa ichida javob berishni standart qilganmiz. So‘rovnomada ham xuddi shunday: odam javob berib, uzoq vaqt sukutni ko‘rsa, keyingi safar javob bermaydi. Shu sababli o‘quvchi uchun qoida: har bir so‘rovnoma uchun javob beruvchiga qisqa minnatdorchilik va «natijani shu kuni aytamiz» muddati bo‘lsin.
 

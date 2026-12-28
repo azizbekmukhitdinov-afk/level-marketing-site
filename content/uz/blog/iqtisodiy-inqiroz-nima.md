@@ -44,7 +44,7 @@ Bular dalil emas, sabab izlash uchun signal. Bir hafta emas, kamida uch oylik ma
 
 ## Level Marketing tajribasi: tejashdan oldin o‘lchash
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, asoschimiz Aziz Mukhitdinov marketingda 6 yil. Meta reklama kabinetlarimizda 600 ming dollardan ortiq byudjet boshqarilgan. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi yo‘nalishga qarab keskin farq qiladi: tibbiyotda $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama ko‘rsatkichlari, sotuv emas.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz, asoschimiz Aziz Mukhitdinov marketingda 6 yil. Meta reklama kabinetlarimizda 700 ming dollardan ortiq byudjet boshqarilgan. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi yo‘nalishga qarab keskin farq qiladi: tibbiyotda $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Bundan amaliy xulosa: qiyin davrda reklamani «hammasini o‘chirish» o‘rniga, avval har bir kanalda bitta ariza va bitta sotuv qanchaga tushayotganini hisoblang. Sotuv bermaydigan kanalni qisqartiring, ishlayotganini saqlang. Kelgan murojaatni yo‘qotmang: biz 30 daqiqa ichida javob berishni maqsad qilamiz. Oyma-oy hisobotni reja va fakt ko‘rinishida ko‘ring. Raqamlarni reklama kabineti bilan sotuv daftaridan birga oling: ariza arzon bo‘lib, xaridga aylanmasa, tejash shu yerda boshlanishi kerak.
 

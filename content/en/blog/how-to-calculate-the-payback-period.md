@@ -50,7 +50,7 @@ More in [What is ROI: formula, calculation and example](/en/blog/what-is-roi/). 
 
 ## From Level Marketing's experience: how ad money pays back
 
-We are a marketing agency in Tashkent, working for 3 years, with more than $600,000 of ad budgets managed through our Meta accounts. When applying payback to ads, keep one thing separate: what we see is lead cost, not sales. In education our average lead cost is $1.59, and in B2B and production $1.89. These are averages from our accounts, not a promise for your business.
+We are a marketing agency in Tashkent, working for 3 years, with more than $700,000 of ad budgets managed through our Meta accounts. When applying payback to ads, keep one thing separate: what we see is lead cost, not sales. In education our average lead cost is $1.59, and in B2B and production $1.89. These are averages from our accounts, not a promise for your business.
 
 So add your own data: the share of leads that become clients, how often a client returns and how much net cash each sale leaves. Our second tip: do not judge an investment on one month, because of seasons and test periods. In reports we put plan next to fact. To check your lead cost and funnel, [request a free audit](/en/request/).
 

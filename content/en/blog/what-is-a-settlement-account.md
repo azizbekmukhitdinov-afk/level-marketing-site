@@ -62,7 +62,7 @@ An illustrative example: for a trading firm with 60 transfers a month, a differe
 
 ## From Level Marketing's experience: trace income back to its source
 
-Level Marketing is a marketing agency in Tashkent with three years of work and more than $600,000 of ad budgets managed. We advise business owners to read the bank statement next to the advertising report. The statement shows money, the ad account shows enquiries, and the record in a CRM links them.
+Level Marketing is a marketing agency in Tashkent with three years of work and more than $700,000 of ad budgets managed. We advise business owners to read the bank statement next to the advertising report. The statement shows money, the ad account shows enquiries, and the record in a CRM links them.
 
 If the payment purpose carries an order or contract number, you can later find where that customer came from. This matters especially in B2B and manufacturing: in our ad accounts a lead there costs $1.89 on average, while weeks may pass between the enquiry and payment. To check that chain together, you can [book a free audit](/en/request/). Start small: for one month note the source of every receipt and you will see which channel brings money.
 

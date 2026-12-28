@@ -86,7 +86,7 @@ The other side: an Uzbek producer or exporter listing goods. According to Alibab
 
 ## From Level Marketing's experience: a wholesale buyer is also a seller
 
-Level Marketing is a marketing agency in Tashkent, three years in the market, with 25+ specialists in targeting, SMM, video and analytics. We have run more than 50 projects and over $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years in the market, with 25+ specialists in targeting, SMM, video and analytics. We have run more than 50 projects and over $700,000 of ad budgets in Meta accounts.
 
 Every importer ends up on the other side of the same funnel: you buy a batch, then you must sell it. Across our ad accounts, electronics and tool stores pay on average $0.39 per lead-form lead; with instalments offered, $0.16 to $0.47. A Tashkent-only audience for a tools store costs about $0.68 against $0.45 country-wide. These are ad numbers, not sales, but they show a rule for importers: the cheaper lead is usually the one with a clear offer, such as instalments or a sample price.
 

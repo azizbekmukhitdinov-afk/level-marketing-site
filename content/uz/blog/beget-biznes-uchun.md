@@ -99,7 +99,7 @@ Hostinglarni reyting qilmaymiz; quyidagi jadval istalgan provayderni (shu jumlad
 
 ## Level Marketing tajribasi: sayt reklama pulini ushlab turishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisimiz bor, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bu raqamlar hosting haqida emas, reklama trafigi haqida: hosting tanlovi shu trafikning oxirgi qadami, ya’ni saytga tushgan odam qiladigan birinchi ish.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisimiz bor, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bu raqamlar hosting haqida emas, reklama trafigi haqida: hosting tanlovi shu trafikning oxirgi qadami, ya’ni saytga tushgan odam qiladigan birinchi ish.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadi: faqat Toshkent auditoriyasi ko‘pgina nishalarda butun mamlakat auditoriyasidan qimmatroq tushadi.
 

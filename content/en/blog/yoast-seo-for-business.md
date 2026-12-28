@@ -79,7 +79,7 @@ Rule: title up to 60 characters, description 120–160, a short slug. What the d
 
 ## From Level Marketing's experience: turning site traffic into enquiries
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years of experience, 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. Once the plugin is set up, one question remains: does the site turn a visitor into an enquiry?
+We are Level Marketing, a marketing agency in Tashkent: 3 years of experience, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. Once the plugin is set up, one question remains: does the site turn a visitor into an enquiry?
 
 Across our ad accounts, the average lead cost (Meta lead-form; an ad number, not sales) depends noticeably on the niche:
 

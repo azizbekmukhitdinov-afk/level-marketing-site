@@ -53,7 +53,7 @@ Pick Reels ideas from the [Instagram content plan](/en/blog/instagram-content-pl
 
 ## From Level Marketing's experience: reading "Tashkent numbers" for a regional shop
 
-We are a marketing agency from Tashkent: 3 years, 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We do not break our figures down by city; the numbers below are averages for the regions, not for Andijan.
+We are a marketing agency from Tashkent: 3 years, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We do not break our figures down by city; the numbers below are averages for the regions, not for Andijan.
 
 In our ad accounts (lead-form ads) the gap between the regions and Tashkent depends on the niche:
 

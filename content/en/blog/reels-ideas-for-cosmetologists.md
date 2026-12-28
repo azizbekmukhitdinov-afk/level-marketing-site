@@ -93,7 +93,7 @@ The "hook" column is the line in the first 3 seconds. Hook formulas: [10 Reels h
 
 ## From Level Marketing's experience: how Reels lead a cosmetologist to bookings
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (target, SMM, video, analytics), 30+ brands, and more than $600 000 of Meta ad budgets managed. We do not quote a separate lead cost for cosmetology, but in medicine we have 15+ projects, and across our ad accounts the average cost per lead is $0.49 (from $0.15 to $3 depending on the service). These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (target, SMM, video, analytics), 30+ brands, and more than $700 000 of Meta ad budgets managed. We do not quote a separate lead cost for cosmetology, but in medicine we have 15+ projects, and across our ad accounts the average cost per lead is $0.49 (from $0.15 to $3 depending on the service). These are ad numbers, not sales.
 
 The practical takeaway: a lead can be cheap, yet before booking a person opens your page and watches 5–10 videos. Reels answer the question "can I trust this specialist with my face" at exactly that moment.
 

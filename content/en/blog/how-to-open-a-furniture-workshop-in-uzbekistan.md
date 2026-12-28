@@ -67,7 +67,7 @@ The gross difference is 3,500,000, a 28% margin. With 30,000,000 of monthly fixe
 
 ## From Level Marketing's experience: furniture orders from ads
 
-Level Marketing is a three-year-old Tashkent agency with 25+ specialists and over $600,000 of ad budgets managed. In furniture and interiors, with more than 20 projects, the average Meta lead-form lead in our ad accounts costs $4.39. Interior design is the most expensive; ready furniture and mattresses run $0.2–3, and a Direct message about $1.2. These are lead prices, not sales.
+Level Marketing is a three-year-old Tashkent agency with 25+ specialists and over $700,000 of ad budgets managed. In furniture and interiors, with more than 20 projects, the average Meta lead-form lead in our ad accounts costs $4.39. Interior design is the most expensive; ready furniture and mattresses run $0.2–3, and a Direct message about $1.2. These are lead prices, not sales.
 
 In practice, have custom furniture ads invite people to book a measurement, since the contract comes after it. Ideas for the sector are in [furniture factory marketing](/en/blog/furniture-factory-marketing/). We can review your funnel in a [free audit](/en/request/).
 

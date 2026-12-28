@@ -91,7 +91,7 @@ Sonlarni asl fayldan qayta tekshiring. Mijozlar telefoni bor jadvalni yuklashdan
 
 ## Level Marketing tajribasi: AI matnini lid narxi bilan baholang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis, 50 dan ziyod loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis, 50 dan ziyod loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan.
 
 Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan kelib chiqqan maslahatimiz: Grok bergan «chiroyli» matnni o‘qib tanlamang, reklamada sinang. Uch variantga teng byudjet bering va har birining lid narxini alohida yozib boring.
 

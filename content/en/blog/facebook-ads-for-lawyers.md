@@ -65,7 +65,7 @@ Private clients prefer a form: it feels awkward to phone a stranger about your p
 
 ## From Level Marketing's experience: leads for lawyers and experts
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed in Meta accounts. We have worked on 5+ projects in legal, accounting and business services. We do not quote a lead cost for this niche: we have too little data to stand behind a number, and figures from other niches do not apply.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. We have worked on 5+ projects in legal, accounting and business services. We do not quote a lead cost for this niche: we have too little data to stand behind a number, and figures from other niches do not apply.
 
 Separately, we have run personal brands of experts, including lawyers; the public page is [personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). What we took from it:
 

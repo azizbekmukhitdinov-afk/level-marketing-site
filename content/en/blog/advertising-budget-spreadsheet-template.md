@@ -59,7 +59,7 @@ Cost per lead on ad spend is 12,900,000 ÷ 270, about 47,800 soums. Including vi
 
 ## From Level Marketing's experience: start from your niche
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of budgets managed in Meta accounts. Average lead-form cost across our ad accounts depends on the niche: about $0.39 in electronics stores, $1.89 in B2B and production and $4.39 in furniture and interiors.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of budgets managed in Meta accounts. Average lead-form cost across our ad accounts depends on the niche: about $0.39 in electronics stores, $1.89 in B2B and production and $4.39 in furniture and interiors.
 
 So do not copy one industry's plan to another. Our figures also show that a Tashkent-only audience costs more than a country-wide one in most niches, so we suggest adding a region column. These are advertising numbers, not sales.
 

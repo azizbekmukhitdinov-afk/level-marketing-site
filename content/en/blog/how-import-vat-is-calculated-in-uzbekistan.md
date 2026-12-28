@@ -46,7 +46,7 @@ A VAT payer may deduct import VAT from the tax due (article 266) if the goods ar
 
 ## From Level Marketing's experience: price with taxes included
 
-Level Marketing is a Tashkent marketing agency, three years old, with more than 600,000 dollars of Meta ad budgets managed and over 30 brands. In our ad accounts the average lead for electronics and tool stores cost 0.39 dollars, ranging from 0.16 to 0.47 with instalments.
+Level Marketing is a Tashkent marketing agency, three years old, with more than 700,000 dollars of Meta ad budgets managed and over 30 brands. In our ad accounts the average lead for electronics and tool stores cost 0.39 dollars, ranging from 0.16 to 0.47 with instalments.
 
 For sellers of imported goods, we suggest checking that duty and VAT are inside the price before announcing a promotion, otherwise you may collect many enquiries and keep no profit. Record cost with customs payments on each product card and take ad spend out of margin. Reply fast; we work to 30 minutes. We can run the sales numbers in a [free audit](/en/request/).
 

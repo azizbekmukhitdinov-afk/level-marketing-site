@@ -58,7 +58,7 @@ Do not expect everything from one person: an interior drawing and an app screen 
 
 ## From Level Marketing's experience: judge design together with advertising
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 600,000 US dollars of ad budgets managed in Meta accounts. Our work follows six steps: starting point, strategy, content, launch, optimisation and a closing report.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 700,000 US dollars of ad budgets managed in Meta accounts. Our work follows six steps: starting point, strategy, content, launch, optimisation and a closing report.
 
 So our advice on commissioning design is not to end the review with "I like it" or "I don’t". Give each layout a testable job: the price and address must be readable on a phone without zooming, and the enquiry button must be on the first screen. After launch, compare two versions on equal budgets and look at the cost per enquiry. When these criteria are agreed with the designer at the start, revisions stop being arguments about taste.
 

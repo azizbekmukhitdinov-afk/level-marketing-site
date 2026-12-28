@@ -62,7 +62,7 @@ An assistant can invent a "mock exam", but it is not the official format. The ri
 
 ## From Level Marketing's experience: what a language-school lead costs
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists and over $600 000 of ad budgets managed. Our portfolio has more than 25 education projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists and over $700 000 of ad budgets managed. Our portfolio has more than 25 education projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026) education received about $146 000 of spend and about 92 000 leads:
 

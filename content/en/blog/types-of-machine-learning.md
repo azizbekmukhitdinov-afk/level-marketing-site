@@ -43,7 +43,7 @@ The model learns patterns in text, images or audio and produces new material lik
 
 ## From Level Marketing's experience: conclusions need consistent data
 
-Level Marketing has worked in Tashkent for three years and managed more than $600,000 in Meta ad budgets. We studied about 3,000 of our own ad videos, transcribing them and comparing how well they held viewers and what an enquiry cost. Our rules about opening lines and video length came out of that work.
+Level Marketing has worked in Tashkent for three years and managed more than $700,000 in Meta ad budgets. We studied about 3,000 of our own ad videos, transcribing them and comparing how well they held viewers and what an enquiry cost. Our rules about opening lines and video length came out of that work.
 
 Our advice follows: before drawing conclusions, make sure the data was recorded the same way. If a video has no date, topic and result noted, you cannot tell what worked. That applies to a model and to manual review alike: a tidy table first, a complex tool later. Three columns in an ordinary spreadsheet, filled in on launch day, are a fair start.
 

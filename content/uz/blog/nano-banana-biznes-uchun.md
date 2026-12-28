@@ -86,7 +86,7 @@ Soatiga 40 000 so‘mlik xodim vaqti bilan (shartli) ikkinchi yo‘l 200 000 so�
 
 ## Level Marketing tajribasi: reklamada rasm va mahsulot ko‘rinishi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ko‘p reklama byudjeti Meta kabinetlarida boshqarilgan. Reklama kreativi bizning kundalik ishimiz, shuning uchun AI-rasmga amaliy nuqtai nazardan qaraymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ko‘p reklama byudjeti Meta kabinetlarida boshqarilgan. Reklama kreativi bizning kundalik ishimiz, shuning uchun AI-rasmga amaliy nuqtai nazardan qaraymiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi:
 

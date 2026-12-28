@@ -67,7 +67,7 @@ Put yearly events here too: contract expiry, tax reports, domain payment. These 
 
 ## From Level Marketing's experience: why a task system pays off
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of Meta ad budgets managed. One rule comes out of that: marketing results come not from tools but from keeping deadlines.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed. One rule comes out of that: marketing results come not from tools but from keeping deadlines.
 
 Our standards are concrete: a monthly report presented in person in the client's office, a reply to a lead within 30 minutes, Reels produced in 48 hours, and specialists' bonuses that depend on the client renewing. Standards like these hold only when they are written as tasks with a date and an owner. What follows for you as an owner:
 

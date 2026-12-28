@@ -51,7 +51,7 @@ At a price of 100,000 soum, each shirt leaves 46,500. If monthly fixed costs (re
 
 ## From Level Marketing's experience: selling apparel with ads
 
-Level Marketing is a Tashkent agency, three years old, that has managed more than $600,000 in ad budgets. We have over 5 projects in clothing, children's goods and jewellery. We do not publish an average lead cost for this niche, so measure yours in a small test of your own. Corporate orders sit closer to B2B: across our Meta accounts, a lead-form lead in B2B and production averages $1.89.
+Level Marketing is a Tashkent agency, three years old, that has managed more than $700,000 in ad budgets. We have over 5 projects in clothing, children's goods and jewellery. We do not publish an average lead cost for this niche, so measure yours in a small test of your own. Corporate orders sit closer to B2B: across our Meta accounts, a lead-form lead in B2B and production averages $1.89.
 
 In practice, run separate ads for individuals and companies. Show individuals a finished shirt on a moving person; offer companies something like "30 shirts for your team, with date and price". We have studied about 3,000 of our own ad videos, comparing hooks, watch time and lead cost, and we advise opening on a strong first shot; a print coming out from under the press can do that job well. You can send us your page for a [free audit](/en/request/).
 

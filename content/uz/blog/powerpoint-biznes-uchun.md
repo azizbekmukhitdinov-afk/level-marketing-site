@@ -155,7 +155,7 @@ Fayl katta bo‘lsa, rasmni tanlab **Picture Format → Compress Pictures** bila
 
 ## Level Marketing tajribasi: taqdimotdagi raqam nimani isbotlashi kerak
 
-Oylik hisobotni biz mijozning ofisida yuzma-yuz taqdim etamiz, shuning uchun slayd qaysi dasturda yig‘ilgani emas, unda nima turgani hal qiladi. Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $600 000 dan ortiq reklama byudjeti.
+Oylik hisobotni biz mijozning ofisida yuzma-yuz taqdim etamiz, shuning uchun slayd qaysi dasturda yig‘ilgani emas, unda nima turgani hal qiladi. Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
 
 Shu tajribadan uchta qoida chiqadi:
 

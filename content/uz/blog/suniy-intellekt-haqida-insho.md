@@ -75,7 +75,7 @@ Quyidagi matn namuna, ko‘chirish uchun emas. Uni o‘z tezisingiz, o‘z misol
 
 ## Level Marketing tajribasi: ta’lim sohasida «birinchi qadam» qoidasi
 
-Ta’lim loyihalari bilan ishlash tajribamiz katta: portfelimizda 25 dan ortiq maktab, o‘quv markaz, kurs va trener bor. Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda, 25 dan ortiq mutaxassis va 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Ta’lim loyihalari bilan ishlash tajribamiz katta: portfelimizda 25 dan ortiq maktab, o‘quv markaz, kurs va trener bor. Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda, 25 dan ortiq mutaxassis va 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari, 2026-yil noyabrgacha) ta’limda $1,59: Toshkentda $1,27, viloyatlarda $2,13, til maktablarida odatda $2–4. Yana bir kuzatuv: bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Bu inshoga ham tegishli saboq: o‘quvchi uchun ham, o‘quvchining ota-onasi uchun ham «birinchi qadam» past xavfli bo‘lsa, odam harakat qiladi.
 

@@ -71,7 +71,7 @@ Narxlar o‘zgaradi, to‘lov va Copilot’ning O‘zbekistondan mavjudligini ro
 
 ## Level Marketing tajribasi: sayt tuzatishlari va reklama tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Sayt tuzatishi reklamaga bevosita ta’sir qiladi: reklama sahifaga olib keladi, sahifadagi ishlamaydigan forma esa pulni yo‘qotadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Sayt tuzatishi reklamaga bevosita ta’sir qiladi: reklama sahifaga olib keladi, sahifadagi ishlamaydigan forma esa pulni yo‘qotadi.
 
 Shartli misol (hisob-kitob, o‘lchov emas): reklama kabinetlarimiz bo‘yicha ta’lim sohasida lid-forma lidi o‘rtacha 1,59 dollar turadi. Kuniga 30 dollar sarflasangiz, bu taxminan 19 ta lid. Agar sayt formasi bir kun ishlamay qolsa va reklama aynan saytga yo‘naltirilgan bo‘lsa, bir kunda shuncha murojaat yo‘qoladi. Shuning uchun:
 

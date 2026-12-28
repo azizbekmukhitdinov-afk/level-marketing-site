@@ -82,7 +82,7 @@ Avval: 240 × 100 000 = 24 000 000 so‘m. AI bilan: 194 × 100 000 = 19 400 000
 
 ## Level Marketing tajribasi: AI bilan ishlashda biz nimani kuzatdik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Biz dasturlash studiyasi emasmiz, shuning uchun kod bo‘yicha o‘z raqamlarimizni keltirmaymiz. AI bo‘yicha esa amaliy kuzatuvlarimiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Biz dasturlash studiyasi emasmiz, shuning uchun kod bo‘yicha o‘z raqamlarimizni keltirmaymiz. AI bo‘yicha esa amaliy kuzatuvlarimiz bor.
 
 Birinchisi: CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroq qilinmagan lidlarni eslatadigan AI yordamchi ishlaydi. U jamoaga tezlik va nazorat beradi, lekin qarorni odam qabul qiladi. Dasturlashda ham shunday: agent yozadi, odam tekshiradi.
 

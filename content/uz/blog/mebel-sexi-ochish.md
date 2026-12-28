@@ -67,7 +67,7 @@ Yalpi farq 3 500 000 so‘m, marja 28 foiz. Doimiy xarajat oyiga 30 000 000 so�
 
 ## Level Marketing tajribasi: mebel buyurtmasi reklamadan qanday keladi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 600 000 dollardan ortiq boshqarilgan reklama byudjeti. Mebel va interyer yo‘nalishida 20 dan ortiq loyihada Meta lid-formalarining o‘rtacha lid narxi reklama kabinetlarimiz bo‘yicha 4,39 dollar. Interyer dizayni eng qimmat; tayyor mebel va matraslar 0,2–3 dollar, Direct xabari esa taxminan 1,2 dollar. Bu lid narxi, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25 dan ortiq mutaxassis va 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Mebel va interyer yo‘nalishida 20 dan ortiq loyihada Meta lid-formalarining o‘rtacha lid narxi reklama kabinetlarimiz bo‘yicha 4,39 dollar. Interyer dizayni eng qimmat; tayyor mebel va matraslar 0,2–3 dollar, Direct xabari esa taxminan 1,2 dollar. Bu lid narxi, sotuv emas.
 
 Amaliy qoida: buyurtma mebelda reklama o‘lchovga yozilishni so‘rasin, chunki shartnoma o‘lchovdan keyin tuziladi. Sohadagi amaliy g‘oyalar [mebel fabrikasi marketingi](/blog/mebel-fabrikasi-marketing/)da. Buyurtma voronkangizni [bepul audit](/ariza/)da ko‘rib chiqamiz.
 

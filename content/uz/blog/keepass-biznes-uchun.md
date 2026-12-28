@@ -90,7 +90,7 @@ KeePassXC’ning rasmiy saytida TOTP bilan ishlash uchun Auto-Type o‘rinbosari
 
 ## Level Marketing tajribasi: reklama kabinetiga kirish — kompaniya mulki
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Parol menejeri bunday ishda qulaylik emas, ish tartibi bo‘lib qoladi: bir kabinetga bir necha odam kiradi va kirishlar kimda ekanini bilish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Parol menejeri bunday ishda qulaylik emas, ish tartibi bo‘lib qoladi: bir kabinetga bir necha odam kiradi va kirishlar kimda ekanini bilish kerak.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi: elektronika va asbob do‘konlarida $0.39, tibbiyotda $0.49, ta’limda $1.59, mebel va interyerda $4.39. Bu Meta lid-forma reklamasi raqamlari, sotuv emas. Kabinetga kirishni yo‘qotish — reklama tarixi, auditoriyalar va hisobotlardan ajralish demak. Amaliy qoida: kabinet egasi kompaniya bo‘lsin, xodim emas; parol menejerida egasi va zaxira shaxs ko‘rsatilsin.
 

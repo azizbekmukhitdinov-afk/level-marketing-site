@@ -70,7 +70,7 @@ Whether you need a website or a ready booking service is a separate question, co
 
 ## From Level Marketing's experience: what SMM measures in a service business
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not quote barbershop numbers: we have no averaged lead cost for this niche and we will not invent one. What we do have are rules from working with neighbouring service businesses.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not quote barbershop numbers: we have no averaged lead cost for this niche and we will not invent one. What we do have are rules from working with neighbouring service businesses.
 
 First: we transcribed and compared about 3,000 of our own ad videos, setting hook rate and hold rate against lead cost. The rule that grew out of it fits a barbershop too: the video shows the result in the first seconds and the process after. That is why the hook in the table above always starts from a result shot.
 

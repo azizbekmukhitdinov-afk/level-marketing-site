@@ -68,7 +68,7 @@ If your team has a developer, the API suits templated text: product descriptions
 
 ## From Level Marketing's experience: cheap AI and data safety
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Our view of cheap models like DeepSeek is practical.
 

@@ -52,7 +52,7 @@ The sum: website 8 + 12×0.5 = 14 million; app 60 + 12×4 + 1.511 = 109.5 millio
 
 ## From Level Marketing's experience: enquiries first
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. Over $600,000 of ad budgets has gone through our accounts. So before choosing a technology we advise checking that demand exists.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. Over $700,000 of ad budgets has gone through our accounts. So before choosing a technology we advise checking that demand exists.
 
 You can test demand without an app: a lead form or a single page is enough. In our ad accounts a Tashkent audience costs more than a country-wide one in many niches, for example $1.58 against $0.55 for training courses. Measure what your audience costs before chasing installs: if winning a customer is expensive, persuading that person to install an app costs more.
 

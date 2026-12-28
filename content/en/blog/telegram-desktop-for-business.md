@@ -56,7 +56,7 @@ Telegram Business covers opening hours, greetings, quick replies, connecting a c
 
 ## From Level Marketing's experience: answer where the customer wrote, and fast
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and more than $600,000 of Meta ad budgets managed. For many companies Telegram has become the main channel to talk to customers, so a manager's computer workstation directly affects sales.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 50 projects and more than $700,000 of Meta ad budgets managed. For many companies Telegram has become the main channel to talk to customers, so a manager's computer workstation directly affects sales.
 
 Practical rules:
 

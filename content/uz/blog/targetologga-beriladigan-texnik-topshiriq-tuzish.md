@@ -45,7 +45,7 @@ Agar o‘tish ulushi noma’lum bo‘lsa, topshiriqda shuni ochiq yozing va biri
 
 ## Level Marketing tajribasi: soha bo‘yicha mo‘ljalni topshiriqqa qo‘shing
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Lid-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha narxlar topshiriqdagi chegarani tekshirishga yordam beradi:
+Level Marketing Toshkentda 3 yildan beri ishlaydi va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Lid-forma reklamalari bo‘yicha kabinetlarimizdagi o‘rtacha narxlar topshiriqdagi chegarani tekshirishga yordam beradi:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

@@ -46,7 +46,7 @@ A seller gives 12 presentations a week, 25% become sales (3), the average ticket
 
 ## From Level Marketing's experience: conversation plus advertising
 
-Level Marketing is a marketing agency in Tashkent, three years old; our founder has six years in marketing and we have handled over 600,000 US dollars of ad budgets. In personal selling the costliest resource is the seller’s time, so we advise inviting people whose interest is already visible.
+Level Marketing is a marketing agency in Tashkent, three years old; our founder has six years in marketing and we have handled over 700,000 US dollars of ad budgets. In personal selling the costliest resource is the seller’s time, so we advise inviting people whose interest is already visible.
 
 Across our ad accounts, in education a free first step such as a trial lesson or master class made leads several times cheaper. The same logic works in direct selling: start with a free sample or short consultation, then make the offer. Answering an enquiry within 30 minutes helps fix the meeting before interest cools. We can plan that flow in a [free audit](/en/request/).
 

@@ -66,7 +66,7 @@ For permanent access, your Google account protection decides everything: a long 
 
 ## From Level Marketing's experience: remote work and control
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics); across our Meta ad accounts we have managed more than $600,000 of budgets. Remote access saves an owner's time but does not replace control: looking into a computer is only part of the process.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics); across our Meta ad accounts we have managed more than $700,000 of budgets. Remote access saves an owner's time but does not replace control: looking into a computer is only part of the process.
 
 What our facts mean for an owner:
 

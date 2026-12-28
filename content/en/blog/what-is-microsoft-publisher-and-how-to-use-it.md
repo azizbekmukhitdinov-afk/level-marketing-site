@@ -42,7 +42,7 @@ If no computer has Publisher, the layout must be rebuilt or ordered from a desig
 
 ## From Level Marketing's experience: test print material too
 
-Level Marketing is a marketing agency in Tashkent; in 3 years more than 30 brands have trusted us and we have managed over $600,000 of budgets in Meta ad accounts. A flyer is advertising as well and should lead a person to one clear action.
+Level Marketing is a marketing agency in Tashkent; in 3 years more than 30 brands have trusted us and we have managed over $700,000 of budgets in Meta ad accounts. A flyer is advertising as well and should lead a person to one clear action.
 
 We suggest one offer, one phone number and one QR code pointing to a separate link, so you can count visitors from the flyer itself. Across our ad accounts, in education a free first step such as a trial lesson made leads several times cheaper; on paper it may work too, but test it yourself. To review your offer together, [book a free audit](/en/request/). Before printing, show the flyer to a few people for 5 seconds and ask what is offered; if the answer is vague, simplify.
 

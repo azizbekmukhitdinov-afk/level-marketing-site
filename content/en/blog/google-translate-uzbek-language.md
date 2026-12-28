@@ -58,7 +58,7 @@ If you write to a Chinese, Turkish or European supplier, compare two routes: Uzb
 
 ## From Level Marketing's experience: ads in Uzbek and Russian
 
-We are a marketing agency in Tashkent: 3 years, 50+ projects, more than $600,000 of Meta ad budgets, 25+ specialists (targeting, SMM, video, analytics).
+We are a marketing agency in Tashkent: 3 years, 50+ projects, more than $700,000 of Meta ad budgets, 25+ specialists (targeting, SMM, video, analytics).
 
 Translation matters a lot in education: language centres, courses and schools advertise in two languages. Across our ad accounts (lead-form ads, all periods to November 2026; these are ad numbers, not sales):
 

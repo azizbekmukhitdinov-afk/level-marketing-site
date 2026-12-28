@@ -36,7 +36,7 @@ A spreadsheet holds an order row; a CRM links the order to a customer, with past
 
 ## From Level Marketing's experience: when an ad lead never reaches the CRM
 
-Level Marketing is a marketing agency in Tashkent; more than $600,000 of budget has gone through our ad accounts. We treat replying to a lead within 30 minutes as the standard, because a cold lead is expensive. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call.
+Level Marketing is a marketing agency in Tashkent; more than $700,000 of budget has gone through our ad accounts. We treat replying to a lead within 30 minutes as the standard, because a cold lead is expensive. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call.
 
 Before choosing a system, answer one question: where do leads come from and who sees them? In our accounts, electronics and tool stores averaged about $0.39 per lead-form lead. Cheap leads arrive in volume and get lost when replies are chaotic. For a retail example see the [iComfort case](/en/blog/case-icomfort/). To check your response speed, [request a free audit](/en/request/).
 

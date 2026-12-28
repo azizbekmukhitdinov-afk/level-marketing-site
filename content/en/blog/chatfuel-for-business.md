@@ -77,7 +77,7 @@ Qualification rule: all four answers given and a purchase within 7 days means "r
 
 ## From Level Marketing's experience: not losing the customer in Direct
 
-We are Level Marketing, an agency in Tashkent: three years in business, trusted by 30+ brands, more than 50 projects and over $600,000 of Meta ad budgets managed. Ads bring customers, but a person who wrote in Direct does not like waiting. So our rule is a reply within 30 minutes.
+We are Level Marketing, an agency in Tashkent: three years in business, trusted by 30+ brands, more than 50 projects and over $700,000 of Meta ad budgets managed. Ads bring customers, but a person who wrote in Direct does not like waiting. So our rule is a reply within 30 minutes.
 
 Averages across our ad accounts (Meta ads; these are ad numbers, not sales): in furniture and interiors a message to Direct costs about $1.2, and a lead-form lead is most expensive for interior design while ready furniture and mattresses run $0.2–3. In education a lead averages $1.59, in clinics $0.49 but anywhere from $0.15 to $3 depending on the service. The rule that follows: whatever the price of a message, the speed of the first reply decides whether it pays back or is lost.
 

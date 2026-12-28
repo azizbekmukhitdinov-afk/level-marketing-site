@@ -54,7 +54,7 @@ Then put the dates in your calendar: end of applications, bidding time, final pa
 
 ## From Level Marketing's experience: after winning, you need customers
 
-We are a three-year-old agency in Tashkent with more than 25 specialists, and over $600,000 of Meta ad budgets have gone through accounts we manage. A business owner who buys equipment or premises at auction then has to earn that money back, and this is where advertising maths begins.
+We are a three-year-old agency in Tashkent with more than 25 specialists, and over $700,000 of Meta ad budgets have gone through accounts we manage. A business owner who buys equipment or premises at auction then has to earn that money back, and this is where advertising maths begins.
 
 Across our accounts, a lead-form lead in real estate and construction costs $2.02 on average: $1.29 country-wide and $2.75 in the regions. For electronics and tool stores it is $0.39. The rule: budget by your own niche, not by an imagined market average. We advise making a 30-minute reply to every enquiry a standard, since a lead that cools off is hard to win back.
 

@@ -62,7 +62,7 @@ So‘mga o‘tkazish uchun [Markaziy bankning](https://cbu.uz) shu kungi kursini
 
 ## Level Marketing tajribasi: yangi kanalni qanday sinaymiz
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Bizning asosiy tajribamiz Meta reklama kabinetlarida: 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu sababli Microsoft Advertising bo‘yicha natija raqamlarini keltirmaymiz.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Bizning asosiy tajribamiz Meta reklama kabinetlarida: 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu sababli Microsoft Advertising bo‘yicha natija raqamlarini keltirmaymiz.
 
 Ammo yangi kanalga yondashuv bir xil: avval boshlang‘ich nuqtani yozamiz, keyin reja va haqiqiy natijani solishtirib boramiz. Jarayonimiz 6 bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Maslahatimiz — qidiruv tizimidagi qo‘shimcha kanalni asosiy kanalingiz barqaror ariza berayotgandan keyin sinang. Lidga 30 daqiqa ichida javob berish qoidasi bu yerda ham amal qiladi: kam, lekin qimmat so‘rovni yo‘qotish ayniqsa achinarli. Kanallaringizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

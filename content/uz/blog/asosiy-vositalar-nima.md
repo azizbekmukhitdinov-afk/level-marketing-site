@@ -40,7 +40,7 @@ Farqi xizmat muddati va vazifasida. Stanok yillar davomida ishlaydi va o‘z sha
 
 ## Level Marketing tajribasi: uskuna sotib olib, talabni unutmang
 
-Level Marketing — Toshkentdagi agentlik; Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz, portfelimizda 10 dan ortiq ishlab chiqarish va B2B loyiha bor. Kabinetlarimiz bo‘yicha B2B va ishlab chiqarish sohasida lid-forma lidining o‘rtacha narxi taxminan 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18. Bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi agentlik; Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz, portfelimizda 10 dan ortiq ishlab chiqarish va B2B loyiha bor. Kabinetlarimiz bo‘yicha B2B va ishlab chiqarish sohasida lid-forma lidining o‘rtacha narxi taxminan 1,89 dollar, viloyatlarda 1,33, Toshkentda 2,18. Bu reklama ko‘rsatkichi, sotuv emas.
 
 Sex yangi stanok olsa, uning quvvatini buyurtma bilan to‘ldirish kerak, aks holda uskuna har oy eskiradi, pul esa qaytmaydi. Maslahatimiz — xarid oldidan quvvat necha buyurtmaga yetishini va shu buyurtmalarni qaysi kanaldan olishingizni yozing. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Ulgurji asbob-uskuna misoli uchun [TEH keysini](/blog/keys-teh-elektr-asboblar/) o‘qing, o‘z loyihangizni muhokama qilish uchun [bepul auditga ariza qoldiring](/ariza/).
 

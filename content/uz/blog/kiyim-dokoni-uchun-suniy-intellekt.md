@@ -76,7 +76,7 @@ Shu jadvaldan «sotilish foizi 20% dan past modellar ro‘yxatini ol, ularga che
 
 ## Level Marketing tajribasi: kiyim savdosida AI va reklama bir-biriga bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 30 dan ortiq brend bilan ishlaydi, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik bo‘yicha ham 5 dan ortiq loyihamiz bor, lekin bu nisha bo‘yicha ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 30 dan ortiq brend bilan ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik bo‘yicha ham 5 dan ortiq loyihamiz bor, lekin bu nisha bo‘yicha ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas.
 
 Shu tajribadan uchta amaliy qoida:
 

@@ -87,7 +87,7 @@ Prompt: «From these numbers write an 8-sentence report for the owner: what grew
 
 ## From Level Marketing's experience: where we keep a human in automation
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, over $600,000 of ad budgets managed in Meta and 25+ specialists in targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects, over $700,000 of ad budgets managed in Meta and 25+ specialists in targeting, SMM, video and analytics.
 
 Our main observation: in automation, speed and control do not conflict, they belong in different places. Speed can and should rise: our rule is to reply to a lead within 30 minutes, because a waiting customer cools off. But the substance of the reply is written or approved by a person.
 

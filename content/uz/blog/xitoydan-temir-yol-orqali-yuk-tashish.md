@@ -68,7 +68,7 @@ Partiyada 400 dona bo‘lsa, bir donaga tashish 20 640 000 ÷ 400 = 51 600 so‘
 
 ## Level Marketing tajribasi: partiya kelgunicha talabni tekshiring
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 ming dollardan ortiq boshqarilgan byudjet. B2B va ishlab chiqarish yo‘nalishida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $1,89, viloyatlarda $1,33, Toshkentda $2,18.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 ming dollardan ortiq boshqarilgan byudjet. B2B va ishlab chiqarish yo‘nalishida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $1,89, viloyatlarda $1,33, Toshkentda $2,18.
 
 Temir yo‘lda yo‘l uzoqroq davom etadi, shu vaqtni bekor o‘tkazmaslikni maslahat beramiz. Tovar rasmi va spetsifikatsiyasi bilan ulgurji xaridorlarga taklif tayyorlang, aloqaga kim javob berishini belgilang. Bizda ariza 30 daqiqa ichida javobsiz qolmasligiga e’tibor beriladi. Elektr asboblari ulgurjichisining onlayn savdoga chiqishi [TEH keysida](/blog/keys-teh-elektr-asboblar/). Sotuv rejasini [bepul auditda](/ariza/) muhokama qilamiz.
 

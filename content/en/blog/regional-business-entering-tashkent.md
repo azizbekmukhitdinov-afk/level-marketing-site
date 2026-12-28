@@ -79,7 +79,7 @@ Working with dealers as a producer is covered in [marketing for manufacturers](/
 
 ## From Level Marketing's experience: a lead costs differently in Tashkent
 
-Level Marketing is a marketing agency in Tashkent. In 3 years we have worked with 30+ brands and managed more than $600,000 of Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent. In 3 years we have worked with 30+ brands and managed more than $700,000 of Meta ad budgets.
 
 The gap between Tashkent and the "regions" depends on the niche. Across our ad accounts (lead-form ads, all periods to November 2026):
 

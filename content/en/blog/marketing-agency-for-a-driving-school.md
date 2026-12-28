@@ -2,7 +2,7 @@
 title: Marketing agency for a driving school: full groups every month
 description: A marketing agency for a driving school: what sells the school, which videos to film with graduates, what the team does and what stays with the school.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: marketing-agency-for-a-driving-school
 type: article
 tags: driving school, marketing agency, Reels, student recruitment
@@ -80,7 +80,7 @@ An agency can bring a person as far as a lead. Turning a lead into a student is 
 - **Tracking enrolments.** At least a spreadsheet: where the person came from, whether they enrolled and in which group.
 - **The advertising budget.** It goes straight to the platform.
 
-For a sense of scale: in the [Express School case study](/en/blog/case-express-school-driving-school/) the number of students grew from 40 to 300+ a month. That figure reflects both the advertising and the school's own work with leads, so it cannot be transferred directly to another school.
+For a sense of scale: in the [Express School case study](/en/blog/case-express-school-driving-school/) the total reach of the ads and Reels was 5 million+. But reach alone does not enrol anyone. People become students at your school, so a quick reply and easy enrolment matter as much as the advertising.
 
 ## How to estimate advertising for group enrolment
 

@@ -88,7 +88,7 @@ In total 15–20 minutes. The cost of a mistake counts too: a wrong price or siz
 
 ## From Level Marketing's experience: translation is reply speed and trust
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands that trust us, and more than $600,000 of ad budgets managed in Meta ad accounts. We have also studied ad videos at scale: we transcribed about 3,000 of our own and compared hook rate, hold rate and lead cost.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands that trust us, and more than $700,000 of ad budgets managed in Meta ad accounts. We have also studied ad videos at scale: we transcribed about 3,000 of our own and compared hook rate, hold rate and lead cost.
 
 Two rules for translation follow:
 

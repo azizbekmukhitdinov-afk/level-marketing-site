@@ -88,7 +88,7 @@ AI’ga bergan har bir katalog, narx va telefon ma’lumoti uchinchi tomon xizma
 
 ## Level Marketing tajribasi: obunachini lidga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet. Biz SendPulse hamkori emasmiz va u bilan ishlaganimizni da’vo qilmaymiz; quyida bot va ariza yig‘ish bo‘yicha o‘z kuzatuvlarimiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Biz SendPulse hamkori emasmiz va u bilan ishlaganimizni da’vo qilmaymiz; quyida bot va ariza yig‘ish bo‘yicha o‘z kuzatuvlarimiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi, 2026-yil noyabrgacha):
 

@@ -55,7 +55,7 @@ Total: 308 leads and about 45 sales. This assumes the cost per lead stays the sa
 
 ## From Level Marketing's experience: what shapes a channel's share
 
-Level Marketing is a marketing agency in Tashkent that has managed over $600,000 of budgets in Meta ad accounts. One visible pattern is that audience geography changes lead cost a great deal. In tool stores, across our accounts, it is $0.68 for Tashkent and $0.45 nationwide; in courses it is $1.58 and $0.55. In clinics there is almost no difference. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent that has managed over $700,000 of budgets in Meta ad accounts. One visible pattern is that audience geography changes lead cost a great deal. In tool stores, across our accounts, it is $0.68 for Tashkent and $0.45 nationwide; in courses it is $1.58 and $0.55. In clinics there is almost no difference. These are advertising figures, not sales.
 
 The practical conclusion: give ChatGPT the budget split by region as well as by channel, or it will blend Tashkent and regional leads into one average. In our work the report compares plan with actual result, and we advise doing that comparison monthly. We can go through your budget together in a [free audit](/en/request/).
 

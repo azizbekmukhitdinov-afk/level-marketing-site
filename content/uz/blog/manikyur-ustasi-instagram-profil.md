@@ -81,7 +81,7 @@ Profilni e’lon qilishdan oldin quyidagilarni belgilab chiqing:
 
 ## Level Marketing tajribasi: profil nega «ariza»ga aylanishi kerak
 
-Biz Toshkentda 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha, 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Reklama va kontent bilan ishlashda bir narsa aniq: sahifa tartibsiz bo‘lsa, eng yaxshi video ham yozilishga aylanmaydi.
+Biz Toshkentda 3 yildan beri ishlaymiz: jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha, 700 000 dollardan ko‘p reklama byudjeti boshqarilgan. Reklama va kontent bilan ishlashda bir narsa aniq: sahifa tartibsiz bo‘lsa, eng yaxshi video ham yozilishga aylanmaydi.
 
 Shu sababli ishimiz oltita bosqichdan boshlanadi: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Usta uchun bu yo‘l kichraytirilgan ko‘rinishda ham ishlaydi: avval A nuqtani yozing (hozir haftada nechta bo‘sh vaqt bor, nechta yozilish keladi), keyin profilni tuzating, keyin kontent va yozilish yo‘lini o‘lchang. Bio, aktual va havola — aynan «ishga tushirish»dan oldingi tayyorlov.
 

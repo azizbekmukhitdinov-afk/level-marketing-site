@@ -61,7 +61,7 @@ Alternativ: qo‘lda montaj, telefon ilovasi [Instagram Edits](/blog/instagram-e
 
 ## Level Marketing tajribasi: uzun videodan qisqa klip
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Qisqa videoga oid qoidalarni biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate va hold rate bo‘yicha solishtirib chiqarganmiz. Shundan bitta xulosa AI klip kesuvchilarga ham tegishli: tomoshabin birinchi soniyalarda qoladimi yoki ketadimi — hal qiluvchi shu. Avtomatik kesilgan klipning hook’i ko‘pincha gapning o‘rtasidan boshlanadi, shuning uchun uni qo‘lda to‘g‘rilash kerak. Reels’larni 48 soatda tayyorlaymiz. Shu sababli klipni platformaga chiqarishdan oldin biz bitta odamga “faqat raqamlarni o‘qib chiq” vazifasini beramiz: narx, sana va telefon. Bu 3 daqiqa vaqt oladi, lekin reklamadagi noto‘g‘ri narxdan keyingi tushuntirishlardan arzon.
 

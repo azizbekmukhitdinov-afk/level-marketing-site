@@ -51,7 +51,7 @@ Promptga «har rol uchun 3 ta savol va ularga javob beradigan material» deb qo�
 
 ## Level Marketing tajribasi: auditoriyani raqam tekshiradi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Bizning ma’lumotlarda auditoriya hududi narxga kuchli ta’sir qiladi: asboblar do‘konida faqat Toshkent auditoriyasi $0,68, butun mamlakat $0,45; kurslarda mos ravishda $1,58 va $0,55. Tibbiyot esa istisno: farq deyarli yo‘q.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Bizning ma’lumotlarda auditoriya hududi narxga kuchli ta’sir qiladi: asboblar do‘konida faqat Toshkent auditoriyasi $0,68, butun mamlakat $0,45; kurslarda mos ravishda $1,58 va $0,55. Tibbiyot esa istisno: farq deyarli yo‘q.
 
 Raqamlar reklama kabinetidagi lidlarga tegishli, sotuvga emas. Saboq: AI portretini darrov tor sozlamaga aylantirmang. Avval keng hudud va bir nechta segmentga mos xabarlarni sinang, keyin ariza narxi va sifatiga qarab toraytiring. Bizning nisbatlar hamma biznesga o‘tmaydi — o‘z hisobingizni tekshiring va har sinovni sana, byudjet hamda natija bilan yozib boring. Qayerda pul behuda ketayotganini ko‘rish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 

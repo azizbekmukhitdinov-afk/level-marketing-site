@@ -50,7 +50,7 @@ Aniq javob bera olmaymiz: rasmiy sahifalarda O‘zbekiston eslatilmagan, integra
 
 ## Level Marketing tajribasi: chiroyli jurnaldan ko‘ra bemor manbasi muhimroq
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz, 25+ mutaxassis. Portfelimizda klinika va tibbiyotning 15 dan ortiq loyihasi bor. Reklama kabinetlarimiz bo‘yicha (lid-formali reklama, 2026-yil noyabrigacha barcha davrlar) tibbiyotga taxminan $65 000 sarflangan, taxminan 132 000 ariza olingan, arizaning o‘rtacha narxi $0,49.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz, 25+ mutaxassis. Portfelimizda klinika va tibbiyotning 15 dan ortiq loyihasi bor. Reklama kabinetlarimiz bo‘yicha (lid-formali reklama, 2026-yil noyabrigacha barcha davrlar) tibbiyotga taxminan $65 000 sarflangan, taxminan 132 000 ariza olingan, arizaning o‘rtacha narxi $0,49.
 
 | Tibbiyot bo‘yicha ko‘rsatkich | Qiymat (reklama kabinetlarimiz) |
 |---|---|

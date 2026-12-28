@@ -68,7 +68,7 @@ Matn tavsifi uchun Mubert interfeysi asosan inglizcha; musiqa so‘zsiz bo‘lga
 
 ## Level Marketing tajribasi: fon musiqasi Reels natijasiga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Reklama videolariga biz musiqani ham bir qoida bilan tanlaymiz: u gapni bosmasligi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Reklama videolariga biz musiqani ham bir qoida bilan tanlaymiz: u gapni bosmasligi kerak.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini, lid narxini solishtirganmiz. Shundan bir amaliy xulosa: videoning taqdiri birinchi soniyalardagi gap va tasvirda hal bo‘ladi, musiqa esa uni yopib qo‘ymasligi kerak. Shuning uchun sizga ham maslahatimiz: fon trekni ovozdan sezilarli pastroq qo‘ying va so‘zli musiqadan qoching — Mubert’dagi “no vocals” sozlamasi aynan shu uchun qulay.
 

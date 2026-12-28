@@ -61,7 +61,7 @@ Illustrative example: total cycle time 26 minutes, takt 5. 26 ÷ 5 = 5.2, so at 
 
 ## From Level Marketing's experience: enquiries arrive at a pace too
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 in ad budgets. We do not calculate factory takt, but launching ads raises the same question: can the managers take the enquiries?
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 in ad budgets. We do not calculate factory takt, but launching ads raises the same question: can the managers take the enquiries?
 
 Across our ad accounts a B2B or production lead averages $1.89: $1.33 in the regions and $2.18 in Tashkent. Dividing the budget by that figure gives an estimate of enquiry volume, so you can check whether someone can answer each within 30 minutes. These are ad metrics, not sales. A [free audit](/en/request/) can match your budget with your team's capacity.
 

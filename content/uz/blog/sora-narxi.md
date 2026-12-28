@@ -66,7 +66,7 @@ Natijada “qancha turadi” savoli o‘z mahsulotingiz bo‘yicha javob topadi.
 
 ## Level Marketing tajribasi: obunadan oldin hisob
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz va o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib tahlil qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz va o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib tahlil qilganmiz.
 
 Amaliy maslahat: tarifni oylik obuna emas, bitta yaroqli video narxi bilan baholang. Shartli misol: oyiga 239 880 so‘mlik tarifda 20 ta yaroqli klip chiqsa, bittasi 11 994 so‘m; 5 tasi chiqsa, 47 976 so‘m. Yaroqli kliplar ulushi oldindan noma’lum, shuning uchun birinchi oyni bir oylik tarif bilan sinang. Yil uchun oldindan to‘lamang: Sora yopilgani shuni ko‘rsatdi, xizmat yo‘qolishi mumkin. Ssenariy va asl fayllarni o‘zingizda saqlang. Reklama videolaringizni birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

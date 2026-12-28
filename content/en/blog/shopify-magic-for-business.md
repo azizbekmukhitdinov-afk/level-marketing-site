@@ -75,7 +75,7 @@ Do not trust the numbers blindly: check them against the analytics section. Gene
 
 ## From Level Marketing's experience: store AI does not replace traffic
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. With online stores we keep seeing the same thing: description quality is part of the sale, and the rest is who arrives at the store and how fast they get an answer.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. With online stores we keep seeing the same thing: description quality is part of the sale, and the rest is who arrives at the store and how fast they get an answer.
 
 Averages across our ad accounts (lead-form ads, to November 2026; these are ad numbers, not sales):
 

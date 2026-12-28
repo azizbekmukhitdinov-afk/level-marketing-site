@@ -82,7 +82,7 @@ For a bilingual audience, don't translate one text from the other; adapt it in e
 
 ## From Level Marketing's experience: why the description matters for electronics and tools stores
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands and more than 50 projects. We have managed over $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 30+ brands and more than 50 projects. We have managed over $700,000 of ad budgets in Meta accounts.
 
 Across our ad accounts, these are the averages for electronics and tools stores (lead-form ads, up to November 2026):
 

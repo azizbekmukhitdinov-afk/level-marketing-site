@@ -87,7 +87,7 @@ The 40 hours saved (illustratively) are best spent on quality: asking each appli
 
 ## From Level Marketing's experience: how a learning centre finds applicants
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $600,000 of ad budgets managed. In education we have 25+ projects: schools, learning centres, courses and trainers. Across our Meta ad accounts, lead-form ads in this niche spent about $146,000 and produced about 92,000 leads, an average cost per lead of $1.59.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. In education we have 25+ projects: schools, learning centres, courses and trainers. Across our Meta ad accounts, lead-form ads in this niche spent about $146,000 and produced about 92,000 leads, an average cost per lead of $1.59.
 
 | Measure (education, Meta lead-form ads) | Average cost per lead |
 |---|---|

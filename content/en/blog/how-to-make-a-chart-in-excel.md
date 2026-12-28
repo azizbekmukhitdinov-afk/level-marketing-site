@@ -57,7 +57,7 @@ For a tiny chart inside a cell, use Insert > Sparklines, which shows each branch
 
 ## From Level Marketing's experience: one chart, one question
 
-Level Marketing is a Tashkent marketing agency that has managed more than 600,000 dollars in Meta ad budgets. Our monthly report is presented in person at the client's office, so a chart that needs a long explanation does not survive the meeting.
+Level Marketing is a Tashkent marketing agency that has managed more than 700,000 dollars in Meta ad budgets. Our monthly report is presented in person at the client's office, so a chart that needs a long explanation does not survive the meeting.
 
 Take figures from our ad accounts: the average lead-form lead costs 0.49 dollars in medicine, 1.59 in education and 4.39 in furniture and interior. A sorted horizontal bar chart suits this, because long niche names stay readable and the order shows the gap at once. A pie would mislead, since lead prices are not parts of one total.
 

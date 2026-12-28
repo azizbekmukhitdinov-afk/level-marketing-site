@@ -46,7 +46,7 @@ Sinov 30 kunlik, shartlarini [sinov sahifasida](https://graphisoft.com/try-archi
 
 ## Level Marketing tajribasi: interyer va qurilish xizmatini reklama qilish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi; portfelimizda 30 dan ortiq brend va 600 ming dollardan ortiq reklama byudjeti bor. Loyiha studiyasi uchun muhim raqam shuki, mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha ariza o‘rtacha 4,39 dollar chiqqan, eng qimmati esa interyer dizayni.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi; portfelimizda 30 dan ortiq brend va 700 ming dollardan ortiq reklama byudjeti bor. Loyiha studiyasi uchun muhim raqam shuki, mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha ariza o‘rtacha 4,39 dollar chiqqan, eng qimmati esa interyer dizayni.
 
 Bundan chiqadigan qoida: arizaning arzonligiga emas, sifatiga qarang. Uy egasiga Archicad’dagi tayyor xona ko‘rinishini ko‘rsatib, «maydon va uslubni ayting, taxminiy reja yuboramiz» deb so‘rang — shunda faqat qiziqqanlar javob beradi. Qurilish va ko‘chmas mulk yo‘nalishida o‘rtacha ariza 2,02 dollar, butun mamlakat bo‘yicha 1,29 dollar. Qurilish mavzusidagi ochiq keysimiz: [Global Avenue keysi](/blog/keys-global-avenue/). Javoblarni bitta jadvalga yig‘ib boring.
 

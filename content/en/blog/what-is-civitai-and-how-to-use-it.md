@@ -52,7 +52,7 @@ On-site generation is paid with an internal unit called Buzz. According to the [
 
 ## From Level Marketing's experience: results over style
 
-We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 50 projects. SMM, targeting, video and analytics work in one team, and more than $600,000 of budgets have gone through Meta ad accounts we manage.
+We are a marketing agency in Tashkent with more than 25 specialists, over 30 brands that trust us and more than 50 projects. SMM, targeting, video and analytics work in one team, and more than $700,000 of budgets have gone through Meta ad accounts we manage.
 
 A pretty style is not yet a result. Test a new creative against a plain real photo with the same text and audience and compare lead cost. If model rights are unclear, keep it out of commercial work. Do not show an AI-drawn perfect copy instead of the product, because the customer receives the real one. To discuss a creative plan, [book a free audit](/en/request/).
 

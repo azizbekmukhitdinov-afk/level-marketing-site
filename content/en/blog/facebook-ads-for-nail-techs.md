@@ -106,7 +106,7 @@ Put a deadline on it ("until the end of the month"), otherwise the promotion tur
 
 ## From Level Marketing's experience: a small budget and a fast reply
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 25 specialists work on our projects, we have run more than 50 of them, and we have managed over $600,000 of Meta ad budgets. A nail tech's $3 a day is far from that scale, but the logic is the same: audience, place, offer and reply speed decide the result.
+Level Marketing is a marketing agency in Tashkent, three years old. More than 25 specialists work on our projects, we have run more than 50 of them, and we have managed over $700,000 of Meta ad budgets. A nail tech's $3 a day is far from that scale, but the logic is the same: audience, place, offer and reply speed decide the result.
 
 Across our ad accounts, in most niches a Tashkent-only audience costs more than the whole country: for courses a lead is $1.58 against $0.55, for electronics stores $0.68 against $0.45. A nail tech serves only her own district anyway, so the practical advice is to expect a higher cost per enquiry at a small radius, not treat it as a mistake, and judge the campaign by bookings rather than by the price of a message. In education we have seen that a free first step (a trial lesson, a master class) makes leads several times cheaper. In nails the same principle works as a gift with the first visit: an extra service.
 

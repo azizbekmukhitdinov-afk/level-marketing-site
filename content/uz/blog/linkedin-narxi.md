@@ -54,7 +54,7 @@ Core’da yillik to‘lov taxminan 25%, Advanced’da atigi 6% tejaydi (LinkedIn
 
 ## Level Marketing tajribasi: narxni lid narxi bilan solishtiring
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid-formadan kelgan bitta ariza ≈ 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B va ishlab chiqarishda lid-formadan kelgan bitta ariza ≈ 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18.
 
 Bundan amaliy savol chiqadi: oyiga 120 dollarlik obuna o‘sha pulga keladigan o‘nlab reklama arizasidan yaxshiroq suhbat beradimi? Bitta shartnomangiz katta va mijoz aniq lavozimdagi odam bo‘lsa, qidiruv vositasi o‘zini oqlashi mumkin. Mijoz ko‘p va chek kichik bo‘lsa, avval reklama yo‘lini sinang. Bu reklama raqamlari, sotuv emas, ikkala kanalni bir oy yonma-yon hisoblang.
 

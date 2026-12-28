@@ -69,7 +69,7 @@ Real: a first reply to a new lead within a minute, 3–4 qualifying questions, b
 
 ## From Level Marketing's experience: how a lead reaches the sales department
 
-We are a marketing agency in Tashkent: three years, 25+ specialists, 30+ brands and more than $600 000 of ad budgets in Meta accounts. We deliver leads with advertising, but what the sales department does with them decides the result.
+We are a marketing agency in Tashkent: three years, 25+ specialists, 30+ brands and more than $700 000 of ad budgets in Meta accounts. We deliver leads with advertising, but what the sales department does with them decides the result.
 
 That is why we have an internal rule: reply to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody called. We also transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; the same approach suits a sales department: record everything first, then compare.
 

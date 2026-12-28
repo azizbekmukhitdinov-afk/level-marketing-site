@@ -74,7 +74,7 @@ Ko‘rinib turibdiki, farq 10 barobardan ko‘p. Sohalar bo‘yicha to‘liq jad
 
 ## Level Marketing tajribasi: arizadan keyin nima bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi, ishlaganimizga 3 yil, jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Kiyim, bolalar tovarlari va zargarlik toifalarida 5 dan ortiq loyiha bilan ishlaganmiz, lekin bu toifaning lid narxi raqamini e’lon qilmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, ishlaganimizga 3 yil, jamoada 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Kiyim, bolalar tovarlari va zargarlik toifalarida 5 dan ortiq loyiha bilan ishlaganmiz, lekin bu toifaning lid narxi raqamini e’lon qilmaymiz.
 
 Amaliyotdan xulosalar:
 

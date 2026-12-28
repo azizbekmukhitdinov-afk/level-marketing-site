@@ -53,7 +53,7 @@ Hosting basics are in [domain and hosting](/en/blog/what-are-domain-and-hosting/
 
 ## From Level Marketing's experience: ads and trust
 
-Level Marketing is a Tashkent agency that has managed over $600,000 of ad budgets in Meta ad accounts. Someone arriving from an ad may glance at the address bar before typing a phone number, and a browser warning will stop them.
+Level Marketing is a Tashkent agency that has managed over $700,000 of ad budgets in Meta ad accounts. Someone arriving from an ad may glance at the address bar before typing a phone number, and a browser warning will stop them.
 
 Even when a lead form opens inside Meta, many people look up the company website afterwards. A browser warning at that moment may stop them answering your call. So we advise checking the main site as well as the ad landing page. Repeat the check on the morning the campaign starts and send the result to the person responsible.
 

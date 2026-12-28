@@ -77,7 +77,7 @@ Business is usually chosen not for price but when role-based sharing, SSO and re
 
 ## From Level Marketing's experience: ad-account access is money and a customer base
 
-Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, our team has more than 25 specialists (media buying, SMM, video, analytics), over 30 brands trust us, and we have managed more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, our team has more than 25 specialists (media buying, SMM, video, analytics), over 30 brands trust us, and we have managed more than $700,000 of ad budgets in Meta ad accounts.
 
 At that scale one thing is plain: an ad account is a card, a balance and an audience base in one place. Hence these practical rules:
 

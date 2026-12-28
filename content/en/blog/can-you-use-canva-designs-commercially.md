@@ -41,7 +41,7 @@ A logo assembled from Canva templates and elements cannot be registered as a tra
 
 Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. Ad materials change quickly: we produce Reels in 48 hours. At that pace it is hard to remember a month later where a picture came from, so we advise keeping a source log with the library, free or paid status, download date and campaign.
 
-More than $600,000 of ad budgets has been managed through our ad accounts. The practical lesson for an owner: in an ad you are paying to show, make your own shot of the product, shop floor or staff the main visual, and keep stock images for backgrounds. That leaves fewer licence questions and shows the buyer a real place. If your creative files need order, [request a free audit](/en/request/).
+More than $700,000 of ad budgets has been managed through our ad accounts. The practical lesson for an owner: in an ad you are paying to show, make your own shot of the product, shop floor or staff the main visual, and keep stock images for backgrounds. That leaves fewer licence questions and shows the buyer a real place. If your creative files need order, [request a free audit](/en/request/).
 
 ## Decision table for common situations
 

@@ -54,7 +54,7 @@ The risk is trust. A loyal customer who picks up a lighter pack starts asking ab
 
 ## From Level Marketing's experience: announcing the change in ads
 
-Level Marketing is a marketing agency in Tashkent. In 3 years we have worked on more than 50 projects and managed over 600,000 dollars of advertising budgets. When a client's pack or price changes, our advice is to change the ads the same day.
+Level Marketing is a marketing agency in Tashkent. In 3 years we have worked on more than 50 projects and managed over 700,000 dollars of advertising budgets. When a client's pack or price changes, our advice is to change the ads the same day.
 
 If an old creative still shows the previous weight, people arrive expecting one thing and find another, and the sales manager has to explain. Go through one list: live ads, catalogue photos, automatic replies and the price list. We present the monthly report in person at the client's office, and a meeting like that is a good moment to agree how the sales team will answer "why is it smaller now?". The answer should be short and true: what changed and why.
 

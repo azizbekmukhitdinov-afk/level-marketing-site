@@ -118,7 +118,7 @@ Do not trust the result blindly: AI sometimes adds a pointless step. Read the co
 
 ## From Level Marketing's experience: the chart must reach the lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, trusted by 30+ brands, and we have managed more than $600,000 of ad budgets in Meta ad accounts. A process chart matters even before ads: our own process has 6 steps — brief and point A, strategy, content, launch, optimisation, report and point B.
+Level Marketing is a marketing agency in Tashkent, 3 years old, trusted by 30+ brands, and we have managed more than $700,000 of ad budgets in Meta ad accounts. A process chart matters even before ads: our own process has 6 steps — brief and point A, strategy, content, launch, optimisation, report and point B.
 
 A rule for owners: when you draw a funnel, write two things on every box — who and how fast. Our rule for leads is a reply within 30 minutes; on a chart that becomes the diamond "replied within 30 minutes?". Deadlines such as "Reels in 48 hours" also belong inside the box.
 

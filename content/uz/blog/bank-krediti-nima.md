@@ -47,7 +47,7 @@ Differensial usul jami arzonroq, lekin boshida og‘irroq. Komissiya, sug‘urta
 
 ## Level Marketing tajribasi: kreditga reklama qilishdan oldin lid narxini biling
 
-Level Marketing — Toshkentdagi 3 yillik agentlik; reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Tadbirkorlar ko‘pincha kreditni reklama va tovarga birga sarflamoqchi bo‘ladi, lekin reklama qaytimi nishaga qarab keskin farq qiladi.
+Level Marketing — Toshkentdagi 3 yillik agentlik; reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Tadbirkorlar ko‘pincha kreditni reklama va tovarga birga sarflamoqchi bo‘ladi, lekin reklama qaytimi nishaga qarab keskin farq qiladi.
 
 | Nisha | Lid-forma bo‘yicha o‘rtacha lid narxi |
 |---|---|

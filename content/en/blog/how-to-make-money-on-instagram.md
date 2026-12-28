@@ -52,7 +52,7 @@ Result = sales − cost of goods − delivery − ads − taxes and fees. Count 
 
 ## From Level Marketing's experience: income is in replies, not likes
 
-We are a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed. Across our ad accounts the average lead cost is about $1.59 in education and $4.39 in furniture and interiors (lead-form ads, data to November 2026). These are advertising figures, not sales.
+We are a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. Across our ad accounts the average lead cost is about $1.59 in education and $4.39 in furniture and interiors (lead-form ads, data to November 2026). These are advertising figures, not sales.
 
 The practical conclusion: before advertising, work out how much profit one customer brings and what you can pay per enquiry. Reply to messages within 30 minutes, a rule we follow ourselves. If there is interest but no sales, request a [free audit](/en/request/).
 

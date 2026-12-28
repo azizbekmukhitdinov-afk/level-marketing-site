@@ -50,7 +50,7 @@ Pixel Active bo‘lsa ham ayrim hodisalari Warning bo‘lishi mumkin — har bir
 
 ## Level Marketing tajribasi: avval o‘lchash, keyin byudjet
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Lid narxi nisha bo‘yicha farq qiladi: kabinetlarimizda o‘rtacha tibbiyotda 0,49 dollar, B2B va ishlab chiqarishda 1,89 dollar (lid-formalar). Sayt orqali kelgan arizalar uchun esa Pixel to‘g‘ri sozlanmasa, bu kabi taqqoslash mumkin emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Lid narxi nisha bo‘yicha farq qiladi: kabinetlarimizda o‘rtacha tibbiyotda 0,49 dollar, B2B va ishlab chiqarishda 1,89 dollar (lid-formalar). Sayt orqali kelgan arizalar uchun esa Pixel to‘g‘ri sozlanmasa, bu kabi taqqoslash mumkin emas.
 
 Ishni 6 bosqichda olib boramiz: ishga tushirishdan oldin test ariza yuborib, hodisa yozilganini ko‘rish odatini tavsiya qilamiz. Kuzatuvni birga tekshirish uchun [bepul audit so‘rang](/ariza/).
 

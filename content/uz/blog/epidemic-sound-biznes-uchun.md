@@ -65,7 +65,7 @@ O‘zbek tili ovozlar ro‘yxatida bor-yo‘qligi rasmiy sahifada ko‘rsatilmag
 
 ## Level Marketing tajribasi: musiqa litsenziyasi reklama byudjetidan avval
 
-Reklama roliklarida musiqa tanlashni suratga olishdan oldin hal qiling, tahrirdan keyin emas. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan.
+Reklama roliklarida musiqa tanlashni suratga olishdan oldin hal qiling, tahrirdan keyin emas. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan.
 
 Reels’ni 48 soatda chiqarish sur’ati litsenziyani oxirgi daqiqaga qoldirishga yo‘l qo‘ymaydi: oldindan 10–15 ta tasdiqlangan trekdan iborat qisqa ro‘yxat tuzing, har biriga tarif va kanal belgisini qo‘ying. Oylik hisobotni mijozga uning ofisida taqdim etamiz; shu hisobotga “musiqa va litsenziya” qatorini qo‘shish mijoz oldida ishonchni oshiradi.
 

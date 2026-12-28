@@ -86,7 +86,7 @@ The same goes for furniture and products: a small flaw (a scratched edge, a stit
 
 ## From Level Marketing's experience: what a disappointed lead costs
 
-We are Level Marketing, an agency in Tashkent: three years in business, more than 50 projects and over $600,000 of ad budgets in Meta accounts. For property and interiors two numbers help decisions (averages across our ad accounts for lead-form ads; these are advertising figures, not sales).
+We are Level Marketing, an agency in Tashkent: three years in business, more than 50 projects and over $700,000 of ad budgets in Meta accounts. For property and interiors two numbers help decisions (averages across our ad accounts for lead-form ads; these are advertising figures, not sales).
 
 | Niche | Projects in our portfolio | Average CPL |
 |---|---|---|

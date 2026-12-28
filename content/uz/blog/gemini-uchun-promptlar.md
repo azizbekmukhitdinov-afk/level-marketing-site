@@ -82,7 +82,7 @@ Gems’ni sozlash: [Gemini Gems nima](/blog/gemini-gems-biznes-uchun/). Boshlang
 
 ## Level Marketing tajribasi: prompt va reklama materiali
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Prompt bilan olingan rasm yoki matn — xom ashyo, tayyor reklama emas, degan qoidaga amal qilish foydali.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Prompt bilan olingan rasm yoki matn — xom ashyo, tayyor reklama emas, degan qoidaga amal qilish foydali.
 
 Birinchi fakt: biz o‘zimizning 3000 ga yaqin reklama videomizni matnga aylantirdik va hook rate, hold rate hamda lid narxini solishtirdik. Bundan olingan amaliy xulosa: material yoqqani muhim emas, reklama raqami hal qiladi. Gemini’dan 5 ta sarlavha yoki 3 ta rasm variantini oling, lekin qaysi biri qolishini testdan keyin tanlang.
 

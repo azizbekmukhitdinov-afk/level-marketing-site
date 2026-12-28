@@ -93,7 +93,7 @@ The saving is about 1 hour 50 minutes a week, about 7 hours a month. These hours
 
 ## From Level Marketing's experience: the flow of applicants and the price of a lead
 
-We start with the price of attracting an applicant. Level Marketing is a marketing agency in Tashkent, 3 years old: 30+ brands trust us, we have delivered 50+ projects and managed more than $600,000 of ad budgets in Meta accounts. In education we have more than 25 projects: schools, learning centres, courses and trainers.
+We start with the price of attracting an applicant. Level Marketing is a marketing agency in Tashkent, 3 years old: 30+ brands trust us, we have delivered 50+ projects and managed more than $700,000 of ad budgets in Meta accounts. In education we have more than 25 projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts on average (lead-form ads, all periods to November 2026), a lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4. These are ad numbers, not sales.
 

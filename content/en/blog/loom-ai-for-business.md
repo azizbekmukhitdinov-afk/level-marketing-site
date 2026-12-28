@@ -74,7 +74,7 @@ Opening the layout and talking while pointing with the cursor is clearer than te
 
 ## From Level Marketing's experience: where video and reports work best
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Our experience with video: we produce Reels in 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on video length and openings come from that.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our experience with video: we produce Reels in 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on video length and openings come from that.
 
 The practical conclusion for Loom: in an internal video (instruction, feedback) length is not a problem, but a video that goes to a buyer must hold the viewer **from the first seconds**. Even in an internal video, say in the first 15 seconds what it is about and what you need from the viewer; do not count on being watched to the end.
 

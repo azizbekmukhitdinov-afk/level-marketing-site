@@ -55,7 +55,7 @@ Suhbat uchun tayyor savollar:
 
 ## Level Marketing tajribasi: og‘riqni reklamada sinash
 
-Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassis bilan ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Og‘riq nuqtasini sinashda ham shu tartib mos keladi: taxmin bilan bahslashmang, uni videoning birinchi jumlasiga qo‘ying.
+Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassis bilan ishlaymiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Og‘riq nuqtasini sinashda ham shu tartib mos keladi: taxmin bilan bahslashmang, uni videoning birinchi jumlasiga qo‘ying.
 
 Amaliy maslahatimiz: bitta taklif uchun uchta og‘riqni uchta alohida videoda bering, matnning qolgan qismi va byudjet bir xil bo‘lsin. Keyin lid narxini va menejer «sifatli» deb belgilagan arizalar ulushini yozib boring. Ta’lim nishasi uchun mo‘ljal sifatida: kabinetlarimizda o‘rtacha lid $1.59, Toshkentda $1.27, viloyatlarda $2.13 bo‘lgan. Bu reklama ko‘rsatkichi, sotuv emas. Qaysi og‘riqni birinchi sinashni [bepul auditda](/ariza/) birga aniqlaymiz.
 

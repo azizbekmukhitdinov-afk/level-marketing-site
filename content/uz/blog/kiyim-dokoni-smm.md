@@ -68,7 +68,7 @@ Shablonning mohiyati: salomlashish, javob, so‘nggi savol (bo‘y-vazn) va mavj
 
 ## Level Marketing tajribasi: kiyim do‘koni uchun nimani olamiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan. Kiyim, bolalar tovarlari va zargarlik bo‘yicha 5 dan ortiq loyiha bilan ishlaganmiz; bu nisha uchun ishonchli lid narxi raqamini keltirmaymiz: bu nisha bo‘yicha o‘z hisobotlarimizda yetarli ma’lumot yo‘q.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan. Kiyim, bolalar tovarlari va zargarlik bo‘yicha 5 dan ortiq loyiha bilan ishlaganmiz; bu nisha uchun ishonchli lid narxi raqamini keltirmaymiz: bu nisha bo‘yicha o‘z hisobotlarimizda yetarli ma’lumot yo‘q.
 
 Bizda boshqa narsa bor: o‘z reklama videolarimizdan taxminan 3 000 tasini yozib chiqib, hook rate, hold rate va lid narxini solishtirganmiz. Bundan kiyim do‘koni uchun amaliy qoida chiqadi: videoning birinchi soniyalarida mahsulotning o‘zi va foyda ko‘rinishi kerak, uzun kirish esa tomoshabinni yo‘qotadi. Shu sababli Reels’ni ishlab chiqarishda 48 soatlik muddat qo‘yamiz: yangi kolleksiya kelgan kuni suratga olinib, ikki kunda chiqadi.
 

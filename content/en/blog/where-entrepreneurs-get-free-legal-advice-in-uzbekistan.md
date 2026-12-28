@@ -50,7 +50,7 @@ Put the documents in one folder and note the date and number of your appeal. Dea
 
 ## From Level Marketing's experience: write the question first
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 600,000 US dollars of client ad budgets run through Meta accounts. We are not lawyers and give no legal advice. One tip, though: put each question in writing, like our brief, with the goal, the facts and the result you want.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 700,000 US dollars of client ad budgets run through Meta accounts. We are not lawyers and give no legal advice. One tip, though: put each question in writing, like our brief, with the goal, the facts and the result you want.
 
 Such preparation saves time for both a lawyer and the ombudsman. We can look at your advertising and sales process in a free audit: [send a request](/en/request/). Leave the legal part to a specialist. See also the [business ombudsman](/en/blog/business-ombudsman-uzbekistan/) and [opening a law firm](/en/blog/how-to-open-a-law-firm-in-uzbekistan/).
 

@@ -65,7 +65,7 @@ Mas’ul odamni belgilang. Menejer har bir yopilgan buyurtmadan keyin CRM da «s
 
 ## Level Marketing tajribasi: isbot reklamadan keyingi qadamda kerak
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yillik agentlik, 25 dan ortiq mutaxassis va 30 dan ortiq brend ishonchi. Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Amaliy qoida oddiy: reklama odamni sahifaga olib keladi, ariza qoldirish-qoldirmaslikni esa sahifadagi dalillar hal qiladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yillik agentlik, 25 dan ortiq mutaxassis va 30 dan ortiq brend ishonchi. Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Amaliy qoida oddiy: reklama odamni sahifaga olib keladi, ariza qoldirish-qoldirmaslikni esa sahifadagi dalillar hal qiladi.
 
 Amaliy tomoni shunday: reklama byudjetini oshirishdan oldin sahifada kamida uchta aniq sharh borligini tekshiring, aks holda har bir qo‘shimcha tashrif ham o‘sha shubha bilan to‘qnashadi.
 

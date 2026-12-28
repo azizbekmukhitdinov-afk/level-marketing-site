@@ -47,7 +47,7 @@ Markup is measured against cost, margin against the selling price. A product bou
 
 ## From Level Marketing's experience: does advertising fit the margin
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists, and we have managed over $600,000 of ad budgets in Meta accounts. Margin is our first planning question: what remains from a sale must exceed the cost of winning a buyer.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists, and we have managed over $700,000 of ad budgets in Meta accounts. Margin is our first planning question: what remains from a sale must exceed the cost of winning a buyer.
 
 In our accounts, a lead-form lead for electronics and tools stores averaged $0.39, while furniture and interiors averaged $4.39. That is an advertising cost, not a sale; several steps remain before purchase. Our advice is to divide cost per lead by the lead-to-sale rate, which gives ad spend per deal, and compare it with gross profit. At a 10 percent close rate, a one-dollar lead means ten dollars per sale. To check your own numbers, [request a free audit](/en/request/).
 

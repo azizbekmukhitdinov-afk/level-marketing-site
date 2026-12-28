@@ -46,7 +46,7 @@ Soha statistikasidan boshlab, hudud, segment va narx bo‘yicha foizlarni ketma-
 
 ## Level Marketing tajribasi: SOM uchun reklama narxi ham kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha ta’limdagi lead-forma e’lonlarida o‘rtacha lid narxi: Toshkentda $1.27, viloyatlarda $2.13; til maktablarida odatda $2–4.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha ta’limdagi lead-forma e’lonlarida o‘rtacha lid narxi: Toshkentda $1.27, viloyatlarda $2.13; til maktablarida odatda $2–4.
 
 SOM’da bu muhim: kurslarni to‘ldirish uchun necha ariza kerakligini va ular uchun qancha reklama byudjeti ketishini hisoblang. Shartli ravishda 144 o‘quvchi uchun har 10 arizadan bittasi to‘lasa, 1 440 ariza kerak bo‘ladi. Lid narxi o‘rtacha, kafolat emas; natija taklifga bog‘liq.
 

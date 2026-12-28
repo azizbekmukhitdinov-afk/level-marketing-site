@@ -79,7 +79,7 @@ Sana taxminiy: o‘z shahringizdagi ob-havoga qarang. Detailing uchun alohida ma
 
 ## Level Marketing tajribasi: birinchi javob 30 daqiqada
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Bu vaqtda 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqardik. Jamoada 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitik.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Bu vaqtda 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqardik. Jamoada 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitik.
 
 Shu tajribadan avtoservis uchun uchta amaliy xulosa:
 

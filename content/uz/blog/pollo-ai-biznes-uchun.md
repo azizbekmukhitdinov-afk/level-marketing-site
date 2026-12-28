@@ -100,7 +100,7 @@ Qoida: bitta modelni har kuni ishlatsangiz, to‘g‘ridan-to‘g‘ri obuna qul
 
 ## Level Marketing tajribasi: video modelini tanlashda nimaga qarash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Video modelini tanlayotganda narx va chiroyli demo emas, tomoshabinni nima ushlashi hal qiladi. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan chiqqan qoida: birinchi soniyalar eng muhim, shuning uchun AI klipni baholashda aynan 0–3 soniyaga qarang: mahsulot ko‘rinadimi, harakat darhol boshlanadimi.
 

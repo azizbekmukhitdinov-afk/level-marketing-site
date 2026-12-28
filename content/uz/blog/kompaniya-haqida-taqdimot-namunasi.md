@@ -62,7 +62,7 @@ Sotuv uchrashuvi uchun chuqurroq tuzilma [sotuv taqdimoti](/blog/sotuv-taqdimoti
 
 ## Level Marketing tajribasi: isbot slaydida faqat tekshirilgan raqam
 
-Level Marketing — Toshkentdagi marketing agentligi. O‘zimizni qisqa tanishtiradigan raqamlar: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 ming dollardan ortiq byudjet. Bu qatorning o‘zi taqdimot uchun namuna: har bir raqam nimani o‘lchashi aniq.
+Level Marketing — Toshkentdagi marketing agentligi. O‘zimizni qisqa tanishtiradigan raqamlar: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 ming dollardan ortiq byudjet. Bu qatorning o‘zi taqdimot uchun namuna: har bir raqam nimani o‘lchashi aniq.
 
 Shundan uchta maslahat. Birinchisi, reklama ko‘rsatkichini sotuv natijasi deb taqdim qilmang: ariza soni va ariza narxi bitta narsa, tushum boshqa narsa. Ikkinchisi, raqam yoniga davr va manbani yozing, masalan «reklama kabinetlarimiz bo‘yicha o‘rtacha». Uchinchisi, sohaga mos isbotni tanlang: klinikaga mebel loyihasi surati emas, klinikadagi ishingiz qiziq. Isbot hali kam bo‘lsa, jarayonni batafsil ko‘rsating — u ham ishonch beradi. Taqdimotdan oldin bu raqamlarni yana bir bor manbasi bilan solishtiring.
 

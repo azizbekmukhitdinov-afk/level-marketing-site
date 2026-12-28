@@ -63,7 +63,7 @@ A simple reorder point formula is average daily sales × supplier lead time in d
 
 ## From Level Marketing's experience: the matrix and advertising
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 600,000 dollars of ad budgets managed. Across our ad accounts, electronics and tool shops average 0.39 dollars per lead, and with instalment offers the cost falls to between 0.16 and 0.47. A worked example from wholesale tools is in the [TEH case study](/en/blog/case-teh-power-tools/).
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over 700,000 dollars of ad budgets managed. Across our ad accounts, electronics and tool shops average 0.39 dollars per lead, and with instalment offers the cost falls to between 0.16 and 0.47. A worked example from wholesale tools is in the [TEH case study](/en/blog/case-teh-power-tools/).
 
 Our advice is to advertise the core items in your matrix that are actually in stock, not sold-out or trial ones. Otherwise enquiries arrive with nothing to sell, and the budget is wasted. To discuss which products to start advertising with, [ask for a free audit](/en/request/). After launching ads, also check stock weekly, because a popular item can sell out quickly. Keep photos and current prices ready for every core item.
 

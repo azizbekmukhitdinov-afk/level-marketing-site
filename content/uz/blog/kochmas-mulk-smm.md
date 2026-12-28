@@ -66,7 +66,7 @@ Telefon yetarli, ammo gorizontal emas, vertikal; barqaror ushlash, kun yorug‘i
 
 ## Level Marketing tajribasi: ko‘chmas mulk loyihalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti.
 
 Ko‘chmas mulk va qurilish bo‘yicha portfelimizda 10 dan ortiq loyiha bor. Meta lid-forma reklamalarimiz bo‘yicha (kabinetlarimizdagi o‘rtacha, 2026-yil noyabrigacha) bu sohaning raqamlari:
 

@@ -122,7 +122,7 @@ Neyroset vaqtni tejaydi, lekin 25–30 ta maqolani o‘qish va tahlil qilish ish
 
 ## Level Marketing tajribasi: ta’lim yo‘nalishidagi raqamlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Ta’limga yaqin mavzu bo‘lgani uchun shu yo‘nalishdagi raqamlarni keltiramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Ta’limga yaqin mavzu bo‘lgani uchun shu yo‘nalishdagi raqamlarni keltiramiz.
 
 Ta’lim (maktab, o‘quv markazi, kurs, trener) bo‘yicha biz 25 dan ortiq loyiha bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, bu reklama raqamlari, sotuv emas):
 

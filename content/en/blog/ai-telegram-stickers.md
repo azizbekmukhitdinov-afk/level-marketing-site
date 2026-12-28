@@ -71,7 +71,7 @@ Writing "white background" in every request makes background removal easier. If 
 
 ## From Level Marketing's experience: Telegram, a character and measuring
 
-Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, and more than $600,000 of Meta ad budgets managed. Below are facts close to the sticker topic and the rules that follow from them.
+Level Marketing is a marketing agency in Tashkent. We have been working for 3 years, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, and more than $700,000 of Meta ad budgets managed. Below are facts close to the sticker topic and the rules that follow from them.
 
 - **We have experience growing an audience on Telegram from zero.** It is described publicly: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). Rule: a sticker does not bring new people, it reminds the people already in your channel and chats about the brand. Audience and a communication channel first, a sticker pack after.
 - **We studied about 3,000 of our own ad videos:** transcribed them and compared hook rate, hold rate and cost per lead. Rule: start any creative, a sticker included, with a measurement. Write the goal down in advance: for example, how many times the pack was added or how many times a sticker was sent in a customer chat.

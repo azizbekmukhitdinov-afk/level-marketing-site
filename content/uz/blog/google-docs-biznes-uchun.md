@@ -35,7 +35,7 @@ Google Docs offlayn ishlashi uchun rasmiy talablar: Chrome yoki Edge brauzeri, �
 
 ## Level Marketing tajribasi: brif — Docs’dagi eng foydali hujjat
 
-Level Marketing’ni Aziz Mukhitdinov asos solgan: u marketingda 6 yildan beri, agentlik esa 3 yoshda. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti boshqarilgan. Jarayonimiz olti qadam: brif (A nuqta) → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot (B nuqta).
+Level Marketing’ni Aziz Mukhitdinov asos solgan: u marketingda 6 yildan beri, agentlik esa 3 yoshda. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti boshqarilgan. Jarayonimiz olti qadam: brif (A nuqta) → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot (B nuqta).
 
 Docs uchun foydali xulosa: bu zanjirning boshi — **brif**. Brifni bitta hujjatda, izoh va versiyalar tarixi bilan yuritsangiz, “biz buni boshqacha kelishgan edik” degan tortishuv kamayadi. Biznes egasi uchun brif shabloni:
 

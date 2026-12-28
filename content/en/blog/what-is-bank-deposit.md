@@ -58,7 +58,7 @@ Check two things. If the supplier asks for a prepayment, the money may be needed
 
 ## From Level Marketing's experience: idle cash or advertising
 
-Level Marketing is a marketing agency in Tashkent. In three years the team has grown to more than 25 specialists, more than 30 brands trust us and over $600,000 of Meta ad budgets have been managed. Business owners often ask whether to keep money on deposit or spend it on advertising.
+Level Marketing is a marketing agency in Tashkent. In three years the team has grown to more than 25 specialists, more than 30 brands trust us and over $700,000 of Meta ad budgets have been managed. Business owners often ask whether to keep money on deposit or spend it on advertising.
 
 The answer is in the numbers. Across our ad accounts the average lead-form cost is $1.59 in education and $4.39 in furniture and interiors. That is the price of an enquiry, not of a sale. First find from your own records how many enquiries become one purchase, then compare the profit with the deposit income.
 

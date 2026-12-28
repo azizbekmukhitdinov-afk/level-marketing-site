@@ -46,7 +46,7 @@ Rasmiy ishga kirsangiz, masofadan ishlash [Mehnat kodeksida](https://lex.uz/docs
 
 ## Level Marketing tajribasi: javob tezligi ariza taqdiriga ta’sir qiladi
 
-Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti Meta kabinetlarimizda boshqarilgan. O‘zimizda arizaga 30 daqiqada javob berish qoidasi bor, CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi.
+Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti Meta kabinetlarimizda boshqarilgan. O‘zimizda arizaga 30 daqiqada javob berish qoidasi bor, CRM tizimimizdagi AI yordamchi esa qo‘ng‘iroqlar sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi.
 
 Operator uchun maslahat: javobsiz qolgan har bir suhbatni kun oxirida tekshiring va keyingi harakat sanasini yozing. Biznes egasiga esa: reklama yurishidan oldin operator, navbat va javob muddati tayyor bo‘lsin. Bu jarayonni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

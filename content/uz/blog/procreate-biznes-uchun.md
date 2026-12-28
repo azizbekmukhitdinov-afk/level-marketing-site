@@ -75,7 +75,7 @@ Amaliy qoidalar:
 - Rasm uslubini 5–7 ta namuna bilan belgilang va keyingi buyurtmalarda shu namunalarga qayting: shunda postlar bir brenddek ko‘rinadi.
 - Reklamadagi rasm ostida lid kelsa, unga 30 daqiqa ichida javob berish kerak: chiroyli rasm tez javobsiz natija bermaydi. Bizning jamoada shu qoida ishlaydi.
 
-Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Natijani har oy mijozning ofisida shaxsan taqdim etamiz, mutaxassislar bonusi esa mijoz hamkorlikni yangilashiga bog‘liq. Shu sababli illyustratsiya ham “chiroyli bo‘ldi” bilan emas, reja va fakt bilan baholanadi: rasm qaysi ariza yoki qo‘ng‘iroqqa olib keldi.
+Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Natijani har oy mijozning ofisida shaxsan taqdim etamiz, mutaxassislar bonusi esa mijoz hamkorlikni yangilashiga bog‘liq. Shu sababli illyustratsiya ham “chiroyli bo‘ldi” bilan emas, reja va fakt bilan baholanadi: rasm qaysi ariza yoki qo‘ng‘iroqqa olib keldi.
 
 Ikkita tekshiruv savoli: rasm ostidagi taklifni 3 soniyada o‘qish mumkinmi va birinchi ekranda nima ko‘rinadi. Agar ikkalasiga ham javob “ha” bo‘lmasa, uslubni emas, tartibni o‘zgartiring.
 

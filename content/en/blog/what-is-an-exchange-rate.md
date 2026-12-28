@@ -53,7 +53,7 @@ A rise of 700 soums cuts profit by more than a third while the selling price sta
 
 ## From Level Marketing's experience: dollar budget, soum income
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of ad budgets in three years. Meta advertising is often billed in dollars while sales happen in soums, so we advise keeping the budget in both currencies.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 of ad budgets in three years. Meta advertising is often billed in dollars while sales happen in soums, so we advise keeping the budget in both currencies.
 
 Average lead-form costs in our ad accounts are $1.59 in education, $0.49 in medicine and $4.39 in furniture and interiors. Illustrative example: a $300 budget at 12,106 is about 3.6 million soums. Convert your lead cost into soums and compare it with the profit on one sale to see whether advertising pays off. Payment methods are covered in [paying for Meta ads](/en/blog/meta-ads-payment-uzbekistan/). To work through your budget together, [book a free audit](/en/request/). In a week when the rate moves noticeably, recalculate your lead cost in soums. It takes ten minutes and helps you stop a loss-making ad in time.
 

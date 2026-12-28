@@ -43,7 +43,7 @@ Qidiruv bilim sanasi muammosini kamaytiradi, ammo yo‘q qilmaydi: topilgan sahi
 
 ## Level Marketing tajribasi: reklamada sana muhim
 
-Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va biz boshqargan reklama byudjeti 600 000 dollardan oshgan (Meta reklama kabinetlari). Reklama platformalarining tugma nomlari, formatlari va qoidalari o‘zgarib turadi, shuning uchun AI bergan yo‘riqnomani kabinetdagi haqiqiy ekran va rasmiy yordam sahifasi bilan solishtirishni maslahat beramiz.
+Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va biz boshqargan reklama byudjeti 700 000 dollardan oshgan (Meta reklama kabinetlari). Reklama platformalarining tugma nomlari, formatlari va qoidalari o‘zgarib turadi, shuning uchun AI bergan yo‘riqnomani kabinetdagi haqiqiy ekran va rasmiy yordam sahifasi bilan solishtirishni maslahat beramiz.
 
 Narx bo‘yicha ham shunday. Bizning kabinetlarimizda 2026-yil noyabrgacha bo‘lgan davr uchun klinika va tibbiyot sohasida forma lidining o‘rtacha narxi $0,49 — model bu kabi ichki raqamni bilmaydi va taxmin qilsa, u taxmin bo‘lib qoladi. Byudjetni o‘z kabinetingiz ma’lumotidan hisoblang yoki [bepul auditga yoziling](/ariza/).
 

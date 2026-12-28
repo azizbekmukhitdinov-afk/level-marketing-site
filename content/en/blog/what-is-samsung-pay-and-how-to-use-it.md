@@ -40,7 +40,7 @@ Features vary by country, carrier and firmware.
 
 ## From Level Marketing's experience: audience before new technology
 
-Level Marketing is a marketing agency in Tashkent; our ad accounts have handled more than $600,000 of budget. In our accounts a tools store paid more per lead for a Tashkent-only audience than country-wide: about $0.68 against $0.45. Who you speak to changes the price.
+Level Marketing is a marketing agency in Tashkent; our ad accounts have handled more than $700,000 of budget. In our accounts a tools store paid more per lead for a Tashkent-only audience than country-wide: about $0.68 against $0.45. Who you speak to changes the price.
 
 Apply the same logic to payment methods: before writing "we take Samsung Pay", ask which phones your customers use and what really goes through your terminal. For an electronics example see the [iTOPS case](/en/blog/case-itops/). To have your advertising checked for free, [send a request](/en/request/).
 

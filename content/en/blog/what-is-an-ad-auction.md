@@ -49,7 +49,7 @@ What drives the price of impressions is covered in [What is CPM](/en/blog/what-i
 
 ## From Level Marketing's experience: why cost varies by niche
 
-We are a marketing agency in Tashkent and have managed over $600,000 of budgets in Meta ad accounts. Average cost per lead-form lead differs a lot by niche in our accounts (all periods up to November 2026; an advertising figure, not sales):
+We are a marketing agency in Tashkent and have managed over $700,000 of budgets in Meta ad accounts. Average cost per lead-form lead differs a lot by niche in our accounts (all periods up to November 2026; an advertising figure, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

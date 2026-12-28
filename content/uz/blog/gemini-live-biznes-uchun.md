@@ -72,7 +72,7 @@ Qaysi model biznesingizga mosligi haqida umumiy taqqoslash: [ChatGPT yoki Gemini
 
 ## Level Marketing tajribasi: ovozli mashq va tez javob
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Mijozlarga beradigan eng amaliy qoidamiz — arizaga 30 daqiqa ichida javob berish. Reklama arizani olib keladi, lekin uni sotuvga aylantiradigan odamning ovozi va tezligi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Mijozlarga beradigan eng amaliy qoidamiz — arizaga 30 daqiqa ichida javob berish. Reklama arizani olib keladi, lekin uni sotuvga aylantiradigan odamning ovozi va tezligi.
 
 Shu sababli ovozli mashq reklama sozlamasidan kam foyda keltirmaydi. Bizning amaliyotdan kelib chiqadigan maslahat:
 

@@ -61,7 +61,7 @@ Dilerlar bilan ishlayotgan bo‘lsangiz, narxni kelishmasdan pasaytirmang: ular 
 
 ## Level Marketing tajribasi: D2C — bu reklama matematikasi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, 600 000 dollardan ortiq reklama budjetini boshqarganmiz va 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha mebel va uy tovarlarida lid-forma lidi o‘rtacha $4,39, elektron va asbob do‘konlarida $0,39 turgan — sohalar orasidagi farq o‘n baravardan oshadi. Bu lid narxi, sotuv narxi emas.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, 700 000 dollardan ortiq reklama budjetini boshqarganmiz va 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimiz bo‘yicha mebel va uy tovarlarida lid-forma lidi o‘rtacha $4,39, elektron va asbob do‘konlarida $0,39 turgan — sohalar orasidagi farq o‘n baravardan oshadi. Bu lid narxi, sotuv narxi emas.
 
 Shuning uchun D2C boshlayotgan ishlab chiqaruvchiga maslahatimiz: marjani hisoblashda boshqa birovning lid narxini emas, o‘z sinovingizni oling. Nechta lid bitta sotuvga aylanishini bilmasangiz, bir sotuvga reklama xarajati noma’lum qoladi. Tool do‘konlarida muddatli to‘lov bilan lid narxi $0,16–0,47 oralig‘ida bo‘lganini ko‘rganmiz, demak taklif shakli ham muhim. Sinov kampaniyasini [bepul auditda](/ariza/) rejalashtirib beramiz.
 

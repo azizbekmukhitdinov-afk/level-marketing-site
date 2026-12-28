@@ -67,7 +67,7 @@ The rule is simple: start with a scenario and add an agent only where something 
 
 ## From Level Marketing's experience: fast lead response and where an agent fits
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 30+ brands, more than 50 projects and more than $600,000 of ad budgets in Meta accounts. Our rule is to reply to a lead within 30 minutes: ad money is spent and an enquiry goes cold.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 30+ brands, more than 50 projects and more than $700,000 of ad budgets in Meta accounts. Our rule is to reply to a lead within 30 minutes: ad money is spent and an enquiry goes cold.
 
 That is why an agent with access to mail and calendar is most useful for speed. It can show which email has no reply, prepare a summary and next step after a meeting, and draft a reminder to a client. Those are drafts, not decisions: a human sends them. Our own CRM also has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Same logic: the machine reminds, the person talks.
 

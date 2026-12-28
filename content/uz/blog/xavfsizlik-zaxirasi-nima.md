@@ -65,7 +65,7 @@ Darajani 95% dan 99% ga ko‘tarish zaxirani sezilarli oshiradi: z 1,65 dan 2,33
 
 ## Level Marketing tajribasi: reklamadan oldin zaxirani tekshiring
 
-Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama ishlasa, talab odatdagi tebranishdan tez chiqib ketishi mumkin, shuning uchun aksiya davrida odatiy xavfsizlik zaxirasi yetmaydi.
+Biz Toshkentda 3 yildan beri ishlaydigan marketing agentlikmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama ishlasa, talab odatdagi tebranishdan tez chiqib ketishi mumkin, shuning uchun aksiya davrida odatiy xavfsizlik zaxirasi yetmaydi.
 
 Elektronika va asbob do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,39 — arizalar arzon va tez keladi. Bu ariza narxi, sotuv emas. Maslahatimiz: kampaniya boshlashdan oldin omborda necha kunlik sotuvga tovar borligini hisoblang, ta’minotchidan muddatni yozma oling va qoldiq tugasa reklamani to‘xtatadigan mas’ulni belgilang. Reklama rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

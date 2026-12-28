@@ -49,7 +49,7 @@ A Telegram channel, YouTube or Instagram needs an audience first. Money comes fr
 
 ## From Level Marketing's experience: advertising costs money
 
-Level Marketing is a marketing agency in Tashkent that has managed more than 600,000 dollars of ad budgets in Meta accounts. Across our ad accounts the average lead costs $1.59 in education and $4.39 in furniture and interiors. That is the price of an enquiry, not a sale.
+Level Marketing is a marketing agency in Tashkent that has managed more than 700,000 dollars of ad budgets in Meta accounts. Across our ad accounts the average lead costs $1.59 in education and $4.39 in furniture and interiors. That is the price of an enquiry, not a sale.
 
 Advice for anyone starting out online: customers do not appear for free. Unless the money left from one order is several times the cost of a lead, paid ads will lose money. Test with people you know and free channels first, then a small budget. If you already run a business, we can go through your numbers in a [free audit](/en/request/).
 

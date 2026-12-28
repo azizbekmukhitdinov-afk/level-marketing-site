@@ -74,7 +74,7 @@ Order citing the article; payslip explained; money transferred; work record book
 
 Level Marketing is a Tashkent agency, three years old with more than 25 specialists. The legal part above is sourced; this is practical advice.
 
-Information should be handed over along with money. In marketing that means the ad account, Instagram, the CRM and the customer list. We have handled Meta budgets above $600,000 and suggest this: the company owns the account, the person gets a role, the role is removed on the last day and the linked card is checked. Pass open leads to a new owner the same day, since an uncalled enquiry wastes the ad money spent to get it.
+Information should be handed over along with money. In marketing that means the ad account, Instagram, the CRM and the customer list. We have handled Meta budgets above $700,000 and suggest this: the company owns the account, the person gets a role, the role is removed on the last day and the linked card is checked. Pass open leads to a new owner the same day, since an uncalled enquiry wastes the ad money spent to get it.
 
 Do not leave the handover to the last day. Ask the leaver for a short note on each customer: what was promised, when the next step is and what is unresolved, then go through it once with the new owner.
 

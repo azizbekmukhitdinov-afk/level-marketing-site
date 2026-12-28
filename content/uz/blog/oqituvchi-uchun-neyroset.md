@@ -77,7 +77,7 @@ Neyroset bilan: reja 3 × 20 = 60 daqiqa (10 daqiqa yaratish, 10 daqiqa tahrirla
 
 ## Level Marketing tajribasi: ta’lim sohasida o‘quvchi qanday topiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) portfelimizda 25 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) portfelimizda 25 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumot (Meta lid-forma reklamasi, 2026-yil noyabrgacha): ta’lim sohasida taxminan 146 000 dollar sarflanib, taxminan 92 000 ta lid olingan, o‘rtacha lid narxi 1,59 dollar. Bu reklama raqami, sotuv emas.
 

@@ -46,7 +46,7 @@ QQS to‘lovchisi budjetga to‘laydigan soliqni hisoblaganda import QQSni ayiri
 
 ## Level Marketing tajribasi: narxni soliq bilan tuzing
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqargan, 30 dan ortiq brend bilan ishlaydi. Elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida bo‘lgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqargan, 30 dan ortiq brend bilan ishlaydi. Elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida bo‘lgan.
 
 Import tovari sotadiganlarga maslahatimiz: aksiyani e’lon qilishdan oldin narxning ichida boj va QQS borligini tekshiring, aks holda arizalar ko‘p kelib, foyda qolmasligi mumkin. Har bir tovar kartasida tannarxni bojxona to‘lovlari bilan yozing va reklama xarajatini marjadan chiqaring. Kelgan arizaga 30 daqiqada javob berish qoidasi bizda ishlaydi. Sotuv iqtisodiyotini [bepul auditda](/ariza/) birga hisoblaymiz.
 

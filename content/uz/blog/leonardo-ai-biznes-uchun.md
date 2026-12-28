@@ -87,7 +87,7 @@ Token sarfini kamaytirishning uch qoidasi: avval kichik o‘lchamda 4 ta variant
 
 ## Level Marketing tajribasi: chiroyli rasm emas, ariza hisobga olinadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Interyer, mebel va ko‘chmas mulk kabi vizualga bog‘liq nishalar bilan ham ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Interyer, mebel va ko‘chmas mulk kabi vizualga bog‘liq nishalar bilan ham ishlaganmiz.
 
 Shu tajribadan olgan qoidalarimiz:
 

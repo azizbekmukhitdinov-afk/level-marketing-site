@@ -37,7 +37,7 @@ Whoever names a figure first sets the anchor, but an unjustified high number can
 
 ## From Level Marketing's experience: another niche's number is not yours
 
-Level Marketing is a 3-year-old Tashkent agency trusted by more than 30 brands, with over $600,000 of Meta ad budgets managed. Average lead-form cost is $0.49 for clinics, $1.59 for education and $4.39 for furniture and interiors.
+Level Marketing is a 3-year-old Tashkent agency trusted by more than 30 brands, with over $700,000 of Meta ad budgets managed. Average lead-form cost is $0.49 for clinics, $1.59 for education and $4.39 for furniture and interiors.
 
 This is the anchoring trap: a friend's "my leads cost a dollar" creates wrong expectations for a furniture seller. We advise taking figures from your own niche and test and writing a range. Check your budget with us in a [free audit](/en/request/).
 

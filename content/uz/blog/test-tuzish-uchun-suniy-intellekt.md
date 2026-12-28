@@ -58,7 +58,7 @@ Ko‘rsatma yozish qoidalari uchun [prompt yozish qoidalari](/blog/prompt-yozish
 
 ## Level Marketing tajribasi: ta’lim sohasida «bepul birinchi qadam» sifatida test
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bilan ish tutganmiz. Ta’lim sohasida 25 dan ortiq loyihamiz bor, shu sababli test mavzusiga o‘quv markazi ko‘zi bilan qarab, amaliy xulosani aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet bilan ish tutganmiz. Ta’lim sohasida 25 dan ortiq loyihamiz bor, shu sababli test mavzusiga o‘quv markazi ko‘zi bilan qarab, amaliy xulosani aytamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’limda lid-forma reklamasidan ≈ $146 000 sarflangan va ≈ 92 000 ta ariza kelgan: o‘rtacha ariza narxi $1,59.
 

@@ -57,7 +57,7 @@ Akkauntni o‘chirish uchun hujjat support@you.com manziliga so‘rov yuborishni
 
 ## Level Marketing tajribasi: vosita yopilsa, ish to‘xtamasin
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. You.com misoli oddiy saboq beradi: kecha bepul ishlagan AI chat bugun yopilishi mumkin.
+Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. You.com misoli oddiy saboq beradi: kecha bepul ishlagan AI chat bugun yopilishi mumkin.
 
 Maslahatimiz: promptlar, manbalar va tayyor matnlarni xizmat ichida emas, o‘z papkangizda saqlang; har muhim vazifaga ikkinchi vositani oldindan sinab qo‘ying; yillik obunani faqat bir necha oy real ishlatgandan keyin oling. Bizda Reels 48 soatda tayyorlanadi, bunday muddatda bitta saytga bog‘lanib qolish xavfli. Xizmatga bog‘liq har qanday jarayon uchun oddiy sinov o‘tkazing: «ertaga bu sayt yopilsa, nimani yo‘qotamiz?» Javobda promptlar, mijoz yozishmalari yoki hisobot chiqsa, ularning nusxasini shu hafta oling. Marketing jarayoningizda qayerda shunday zaif nuqta borligini birga ko‘rish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 

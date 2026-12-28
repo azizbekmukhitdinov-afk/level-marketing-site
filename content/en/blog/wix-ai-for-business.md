@@ -63,7 +63,7 @@ The Harmony page says checkout, bookings and courses are wired in ready to go. F
 
 ## From Level Marketing's experience: what a site does to ad traffic
 
-Level Marketing is a marketing agency in Tashkent: three years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, and more than $600,000 of ad budgets managed in Meta accounts. Here is what matters for someone choosing a site builder.
+Level Marketing is a marketing agency in Tashkent: three years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, and more than $700,000 of ad budgets managed in Meta accounts. Here is what matters for someone choosing a site builder.
 
 Across our ad accounts, the average lead cost (lead-form ads) varies sharply by niche:
 

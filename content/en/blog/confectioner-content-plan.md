@@ -85,7 +85,7 @@ An illustrative capacity example: if you make 6 cakes a day, that is 30 cakes in
 
 ## From Level Marketing's experience: working with food businesses
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, have worked with more than 30 brands and managed more than $600,000 of ad budgets in Meta accounts. In restaurants, cafes and food we have worked with 10+ businesses. We do not have a stable cost-per-lead figure for this niche, so we give no invented numbers and talk only about how we work.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, have worked with more than 30 brands and managed more than $700,000 of ad budgets in Meta accounts. In restaurants, cafes and food we have worked with 10+ businesses. We do not have a stable cost-per-lead figure for this niche, so we give no invented numbers and talk only about how we work.
 
 What we apply to food and dessert content:
 

@@ -80,7 +80,7 @@ Javob matnini har uch oyda qayta ko‘ring: narx o‘zgargan bo‘lishi mumkin.
 
 ## Level Marketing tajribasi: sahifa reklama uchun asos
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassisimiz bor va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Meta reklamasi sahifa nomidan chiqadi, shuning uchun ishni har doim sahifaning kimga tegishli ekanini aniqlashdan boshlashni maslahat beramiz: sahifa va reklama kabineti biznes egasining portfelida tursin, pudratchi esa faqat ruxsat olsin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassisimiz bor va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Meta reklamasi sahifa nomidan chiqadi, shuning uchun ishni har doim sahifaning kimga tegishli ekanini aniqlashdan boshlashni maslahat beramiz: sahifa va reklama kabineti biznes egasining portfelida tursin, pudratchi esa faqat ruxsat olsin.
 
 Yana bir amaliy maslahat: sahifadan keladigan arizalarga tez javob bering. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor. Kabinetlarimizda lid formalari bo‘yicha o‘rtacha ariza narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar atrofida; bu reklama raqamlari, sotuv emas. Sahifa va reklama sozlamalaringizni [bepul auditda](/ariza/) ko‘rib beramiz.
 

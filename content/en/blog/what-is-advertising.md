@@ -53,7 +53,7 @@ More on the wider field in [what is marketing](/en/blog/what-is-marketing/).
 
 ## From Level Marketing's experience: judge ads by numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old, and we have managed over $600,000 of budgets in Meta ad accounts. Across our ad accounts, the average cost per lead-form lead differs sharply by niche:
+Level Marketing is a marketing agency in Tashkent, three years old, and we have managed over $700,000 of budgets in Meta ad accounts. Across our ad accounts, the average cost per lead-form lead differs sharply by niche:
 
 | Niche | Average cost per lead |
 |---|---|

@@ -56,7 +56,7 @@ Yaxshi so‘rov — yarmi natija. Kod uchun prompt shu to‘rt qismdan iborat bo
 
 ## Level Marketing tajribasi: lidga javob tezligi jadvalda ham, kodda ham
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik va Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama budjetini boshqardik. Bu raqamlardan kod yozishga tegishli xulosa bitta: reklama lid olib kelgach, pul javob tezligida yo‘qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qildik va Meta reklama kabinetlarida 700 000 dollardan ko‘p reklama budjetini boshqardik. Bu raqamlardan kod yozishga tegishli xulosa bitta: reklama lid olib kelgach, pul javob tezligida yo‘qoladi.
 
 Shu sababli mijozlarga 30 daqiqa ichida javob berishni qoida qilganmiz. Katta jamoada buni qo‘lda kuzatish qiyin, shuning uchun bizning o‘z CRM’imizda AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Sizga ham shunday mantiq yetarli: «lid keldi, qo‘ng‘iroq yo‘q, vaqt o‘tdi — belgi qo‘y». U shunchalik soddaki, uni oddiy jadvalda ham takrorlash mumkin.
 

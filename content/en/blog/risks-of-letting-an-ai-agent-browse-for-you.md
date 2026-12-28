@@ -68,7 +68,7 @@ Stop at once if the agent opens a site the task never named, asks for email, pas
 
 ## From Level Marketing's experience: a person presses the money button
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 600,000 dollars of ad budgets managed in Meta ad accounts. Across those accounts the average lead cost for electronics and tool stores is about 0.39 dollars. Bringing a buyer to a site is possible, but a confusing checkout defeats both a human and an agent.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 700,000 dollars of ad budgets managed in Meta ad accounts. Across those accounts the average lead cost for electronics and tool stores is about 0.39 dollars. Bringing a buyer to a site is possible, but a confusing checkout defeats both a human and an agent.
 
 Our advice to shop owners is to assume an agent may arrive instead of the customer. Show the full price, delivery and return terms before payment and remove pre-ticked extras. For your own purchasing, set a spending limit and name the person who approves payments in advance.
 

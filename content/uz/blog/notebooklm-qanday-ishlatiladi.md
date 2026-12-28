@@ -101,7 +101,7 @@ Hisobotni Google Docs’ga, jadvalni Sheets’ga eksport qilish mumkin. Eksport 
 
 ## Level Marketing tajribasi: hujjatdan reklamagacha bitta zanjir
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Reklama matni ko‘pincha mijoz bergan tarqoq fayllardan boshlanadi: narx, shart, savollar. Shuning uchun amaliy maslahatimiz: AI’dan avval matn emas, faktlar jadvalini so‘rang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Reklama matni ko‘pincha mijoz bergan tarqoq fayllardan boshlanadi: narx, shart, savollar. Shuning uchun amaliy maslahatimiz: AI’dan avval matn emas, faktlar jadvalini so‘rang.
 
 Masalan, ta’lim markazi uchun. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida lead-formadagi o‘rtacha ariza narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13. Bu reklama raqami, sotuv emas. Ammo bitta xulosa beradi: ariza arzon kelganda ham, unga eskirgan narx bilan javob berilsa, pul behuda ketadi.
 

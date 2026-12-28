@@ -50,7 +50,7 @@ A HEX color will not reproduce exactly on paper: printers work in CMYK or from i
 
 ## From Level Marketing's experience: test colors in ads as well
 
-Level Marketing is a Tashkent agency that has managed more than $600,000 of ad budgets in Meta accounts and delivered over 50 projects. In our process, optimisation follows launch: metrics decide, not guesses.
+Level Marketing is a Tashkent agency that has managed more than $700,000 of ad budgets in Meta accounts and delivered over 50 projects. In our process, optimisation follows launch: metrics decide, not guesses.
 
 Our advice: approve a palette in a real setting, not on a swatch sheet. Make four posts and two ad mockups in the chosen colors and view them side by side on a phone. A pleasing color does not guarantee a cheaper lead, because the offer and text matter more, so when you compare two color versions keep everything else unchanged. To review brand and ads together, [request a free audit](/en/request/).
 

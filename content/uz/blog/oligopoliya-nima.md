@@ -43,7 +43,7 @@ Farq sotuvchilar soni va narxga ta’sir kuchida. Monopoliyada bitta sotuvchi, m
 
 ## Level Marketing tajribasi: yiriklar bor bozorda reklama qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob do‘konlari kuchli raqobatli yo‘nalish, shunga qaramay reklama kabinetlarimiz bo‘yicha lid formasidagi o‘rtacha murojaat narxi $0,39, bo‘lib to‘lash taklifi bo‘lganda esa $0,16–0,47 oralig‘ida. Bundan amaliy qoida chiqadi: yirik raqib bilan narx urushiga kirishdan oldin taklifning shartini o‘zgartirib ko‘ring — bo‘lib to‘lash, yetkazib berish, o‘rnatish.
+Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob do‘konlari kuchli raqobatli yo‘nalish, shunga qaramay reklama kabinetlarimiz bo‘yicha lid formasidagi o‘rtacha murojaat narxi $0,39, bo‘lib to‘lash taklifi bo‘lganda esa $0,16–0,47 oralig‘ida. Bundan amaliy qoida chiqadi: yirik raqib bilan narx urushiga kirishdan oldin taklifning shartini o‘zgartirib ko‘ring — bo‘lib to‘lash, yetkazib berish, o‘rnatish.
 
 Ikkinchi kuzatuv hududga tegishli: ko‘p yo‘nalishlarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga nisbatan qimmatroq. Asboblar do‘konida bu $0,68 ga qarshi $0,45. Shuning uchun poytaxtda siqilib qolgan biznes viloyatlarni alohida sinab ko‘rishi mumkin. Mahalliy raqobatda ishlagan misol: [avtomaktab keysi](/blog/keys-express-school-avtomaktab/). O‘z bozoringiz bo‘yicha [bepul audit](/ariza/) buyurtma qiling.
 

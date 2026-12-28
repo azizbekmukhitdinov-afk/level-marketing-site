@@ -77,7 +77,7 @@ To give a sense of the budget sums involved, look at the published case of the p
 
 It is also worth knowing the timing in advance. The first leads usually arrive in the first days after launch, while a stable cost per lead comes after testing and optimisation, typically from the second or third month. Build this into your budget plan: the first month is time for tests.
 
-We do not publish the cost of our services: we calculate it after the brief, and the sum depends on the niche, city, goal, number of platforms and amount of filming. In total, more than $600,000 of ad budget has been under our management.
+We do not publish the cost of our services: we calculate it after the brief, and the sum depends on the niche, city, goal, number of platforms and amount of filming. In total, more than $700,000 of ad budget has been under our management.
 
 Want to see how much of your spending goes to the platform and how much to work? [Request a free audit](/en/request/): we reply within 30 minutes, review your ads, Instagram and sales funnel and suggest a one-month plan. No obligation.
 

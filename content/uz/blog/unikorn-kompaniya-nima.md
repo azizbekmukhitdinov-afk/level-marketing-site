@@ -39,7 +39,7 @@ Ha. Uzum — savdo, fintex va yetkazib berish xizmatlarini birlashtirgan ekotizi
 
 ## Level Marketing tajribasi: katta baholashsiz o‘sish intizomi
 
-Biz unikorn emasmiz va mijozlarimizga bunday va’da bermaymiz. Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan. Bu ish ko‘rsatadiki, o‘sish avval bitta mijoz narxini bilishdan boshlanadi. Kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid $1.89 (viloyatlarda $1.33, Toshkentda $2.18), ko‘chmas mulk va qurilishda $2.02 atrofida.
+Biz unikorn emasmiz va mijozlarimizga bunday va’da bermaymiz. Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan. Bu ish ko‘rsatadiki, o‘sish avval bitta mijoz narxini bilishdan boshlanadi. Kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lid $1.89 (viloyatlarda $1.33, Toshkentda $2.18), ko‘chmas mulk va qurilishda $2.02 atrofida.
 
 Amaliy maslahatimiz: baholash haqida orzu qilishdan oldin uch raqamni har oy yozing — lid narxi, sotuvga aylanish ulushi va mijozdan qoladigan marja. Investor ham aynan shu raqamlarni so‘raydi. B2B yo‘nalishida forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlashini ham ko‘rganmiz. Reklama raqamlaringizni tahlil qilish uchun [bepul audit](/ariza/) so‘rang: lid narxi va arizalar bilan ishlashni birga ko‘rib chiqamiz.
 

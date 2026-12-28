@@ -102,7 +102,7 @@ The saving is 2 hours a week, about 8 hours a month. The key point: checking tim
 
 ## From Level Marketing's experience: how we fit AI into the process
 
-Level Marketing is a marketing agency in Tashkent, three years in business. We have 25+ specialists (target, SMM, video, analytics), more than 50 projects, and have managed over $600,000 in ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years in business. We have 25+ specialists (target, SMM, video, analytics), more than 50 projects, and have managed over $700,000 in ad budgets in Meta ad accounts.
 
 Two practical AI facts. First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length grew out of that analysis. The advice that follows: take hook variants from AI, but let the numbers and a human eye make the choice. Second, the AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. In other words, we use AI less for "creativity" and more for control and speed.
 

@@ -61,7 +61,7 @@ The first caption line helps too: "Brow design in Chilanzar: price and booking".
 
 ## From Level Marketing's experience: tags help, leads are counted separately
 
-Level Marketing is a Tashkent marketing agency whose founder has worked in marketing for 6 years, with more than 25 specialists. Over 30 brands trust us and we have managed more than $600,000 of ad budgets. So we advise treating hashtags as a free extra channel and recording their enquiries separately from paid ones.
+Level Marketing is a Tashkent marketing agency whose founder has worked in marketing for 6 years, with more than 25 specialists. Over 30 brands trust us and we have managed more than $700,000 of ad budgets. So we advise treating hashtags as a free extra channel and recording their enquiries separately from paid ones.
 
 Geography matters in ads too: across our accounts, tool stores paid about $0.68 per lead with a Tashkent-only audience and $0.45 country-wide. To review your profile and ads together, [request a free audit](/en/request/).
 

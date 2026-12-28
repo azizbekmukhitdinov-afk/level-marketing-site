@@ -44,7 +44,7 @@ In patient texts, AI simplifies language: a leaflet on MRI preparation or post-s
 
 ## From Level Marketing's experience: what we see with clinics
 
-We are a marketing agency in Tashkent: three years old, 25+ specialists, 30+ brands, more than $600 000 of ad budgets managed in Meta accounts. We have worked with more than 15 clinic and medicine projects.
+We are a marketing agency in Tashkent: three years old, 25+ specialists, 30+ brands, more than $700 000 of ad budgets managed in Meta accounts. We have worked with more than 15 clinic and medicine projects.
 
 Across our ad accounts (lead-form ads; these are advertising numbers, not sales), medicine received about $65 000 of spend and about 132 000 leads, an average cost per lead of $0.49. Dentistry has thinner data, averaging $1.71.
 

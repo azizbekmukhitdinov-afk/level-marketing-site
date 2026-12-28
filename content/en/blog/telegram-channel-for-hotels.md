@@ -100,7 +100,7 @@ The real job of the channel is to bring a guest back without paying commission t
 
 ## From Level Marketing's experience: guest contact and reply speed
 
-Let's start with what we know about hotels: we have worked with 10+ restaurant, food and hotel businesses. Level Marketing is a Tashkent agency, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. Below are practical rules from that experience.
+Let's start with what we know about hotels: we have worked with 10+ restaurant, food and hotel businesses. Level Marketing is a Tashkent agency, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Below are practical rules from that experience.
 
 - We reply to a client enquiry within 30 minutes. For a guest asking before booking the bar is even higher: they message 3–4 hotels at once, and the one who answers first gets the booking.
 - In our CRM an AI assistant reminds the team about leads with no call. The same principle works in a hotel: an unanswered question must be seen by someone, so assign a person on duty for the chat.

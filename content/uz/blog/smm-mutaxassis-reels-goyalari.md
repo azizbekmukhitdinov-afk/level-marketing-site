@@ -85,7 +85,7 @@ SMM xizmati narxini mijoz uchun qanday ochiq tushuntirishni [SMM xizmati narxi](
 
 ## Level Marketing tajribasi: 3 000 ta videodan olingan saboqlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz, so‘rovga 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bilan 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Reels’ni 48 soat ichida tayyorlaymiz, so‘rovga 30 daqiqa ichida javob beramiz.
 
 Bu mavzu uchun eng foydali narsa — o‘zimizning taxminan 3 000 ta reklama videomizni yozib chiqib, hook ushlab turish (hook rate), oxirigacha ko‘rish (hold rate) va lid narxini solishtirganimiz. Shundan bitta amaliy xulosa: birinchi soniyalarda «men kimman» emas, tomoshabin muammosi turishi kerak. Shu sababli jadvaldagi hooklarning deyarli hammasi biznes egasining og‘rig‘idan boshlanadi («nega yozishmaydi», «nega sotmaydi»), sizning rezyumengizdan emas.
 

@@ -42,7 +42,7 @@ Do not let a promotion run forever: give start and end dates, otherwise the disc
 
 ## From Level Marketing's experience: lead costs in consumer markets
 
-Level Marketing, a Tashkent agency, has worked with more than 30 brands and managed over 600,000 dollars in ad budgets. In our accounts lead costs differ widely by niche: around 1.59 dollars in education, 0.49 in medicine and 2.02 in real estate.
+Level Marketing, a Tashkent agency, has worked with more than 30 brands and managed over 700,000 dollars in ad budgets. In our accounts lead costs differ widely by niche: around 1.59 dollars in education, 0.49 in medicine and 2.02 in real estate.
 
 These are advertising results rather than sales. In education a free first step, such as a trial lesson or master class, can make leads several times cheaper. We advise consumer businesses to create an inexpensive entry offer first and only then test selling the main product.
 

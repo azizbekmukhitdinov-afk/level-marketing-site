@@ -117,7 +117,7 @@ Ishonchli natija uchun bir kunlik o‘qish yetmaydi: tadqiqotni 2–3 marta, tur
 
 ## Level Marketing tajribasi: chet eldagi fikrni mahalliy bozorda tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Forumdagi fikr gipoteza bo‘lib qoladi, qaror emas: uni o‘z bozoringizda raqam bilan tekshirish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Forumdagi fikr gipoteza bo‘lib qoladi, qaror emas: uni o‘z bozoringizda raqam bilan tekshirish kerak.
 
 Tekshirish uchun qaysi raqamlarga tayanish mumkin? Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, 2026-yil noyabrgacha) B2B va ishlab chiqarish nishasida lid narxi 1,89 dollar. Viloyatlarda u 1,33, Toshkentda 2,18 dollar. Demak, Redditdan olingan «xaridor shuni xohlaydi» degan xulosa auditoriya geografiyasiga qarab turlicha narxga tushadi. B2B uchun forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi, shuning uchun test kampaniyada ikkalasini ham sinab ko‘ring.
 

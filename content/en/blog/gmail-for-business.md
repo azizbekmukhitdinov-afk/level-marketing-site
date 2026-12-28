@@ -75,7 +75,7 @@ Check: send a test message to your own second mailbox and, via "Show original", 
 
 ## From Level Marketing's experience: reply speed and the commercial offer
 
-Level Marketing is a marketing agency in Tashkent: 30+ brands trust us, we have run more than 50 projects and managed over $600,000 of ad budgets in Meta accounts. For email work the closest rule is replying to a lead within 30 minutes. In a team that works through mail it means one thing: every incoming message has one owner, otherwise it gets lost in a shared inbox.
+Level Marketing is a marketing agency in Tashkent: 30+ brands trust us, we have run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. For email work the closest rule is replying to a lead within 30 minutes. In a team that works through mail it means one thing: every incoming message has one owner, otherwise it gets lost in a shared inbox.
 
 Across our ad accounts the average lead cost in B2B and production is about $1.89 (lead-form ads; Tashkent $2.18, regions $1.33). Another observation: in B2B a call button often works better than a form. Practical takeaway: after a commercial offer sent by mail, the message alone is not enough, a call should follow. These are ad numbers, not sales.
 

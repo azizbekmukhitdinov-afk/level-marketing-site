@@ -62,7 +62,7 @@ For more on rebuilding a menu see [AI for menu design: dish copy, prices, photos
 
 ## From Level Marketing's experience: turning restaurant data into ad decisions
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $600,000 of ad budgets in Meta accounts, with 25+ specialists and more than 50 projects. We have worked with restaurants, food and hotel businesses in 10+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $700,000 of ad budgets in Meta accounts, with 25+ specialists and more than 50 projects. We have worked with restaurants, food and hotel businesses in 10+ projects.
 
 First rule: prepare data before ads. Take the ABC analysis of the last 60 days from iiko and choose 3–5 dishes from group A: build Reels and ads around them, because their margin and kitchen speed are proven. Do not advertise a dish with a high food cost: even with high demand every portion eats money.
 

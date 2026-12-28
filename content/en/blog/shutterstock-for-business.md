@@ -72,7 +72,7 @@ On how a brand looks, see [What a brand is and how it differs from a logo](/en/b
 
 ## From Level Marketing's experience: choosing between stock and real content
 
-Level Marketing is a Tashkent agency with 25+ specialists (target, SMM, video, analytics), 30+ brands that trust us and more than $600 000 of ad budgets managed in Meta ad accounts. Our rules about stock and real photos come from that work.
+Level Marketing is a Tashkent agency with 25+ specialists (target, SMM, video, analytics), 30+ brands that trust us and more than $700 000 of ad budgets managed in Meta ad accounts. Our rules about stock and real photos come from that work.
 
 First rule: when the ad's job is to get a lead, the picture must stop the scroll and show the product. Here is the average cost per lead across our ad accounts (lead-form ads, all periods up to November 2026; these are ad numbers, not sales):
 

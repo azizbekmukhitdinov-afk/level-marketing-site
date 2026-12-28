@@ -47,7 +47,7 @@ Bunday ritm shoshilinch xaridni kamaytiradi. Shoshilinch buyurtma deyarli har do
 
 ## Level Marketing tajribasi: reklama ham ta’minotga bog‘liq
 
-Level Marketing Toshkentda 3 yildan beri reklama yuritadi; 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Portfelimizda ulgurji elektr asboblari savdosi ham bor — [TEH keysi](/blog/keys-teh-elektr-asboblar/). B2B va ishlab chiqarishda reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda esa 2,18 dollar atrofida chiqqan.
+Level Marketing Toshkentda 3 yildan beri reklama yuritadi; 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Portfelimizda ulgurji elektr asboblari savdosi ham bor — [TEH keysi](/blog/keys-teh-elektr-asboblar/). B2B va ishlab chiqarishda reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar, viloyatlarda 1,33, Toshkentda esa 2,18 dollar atrofida chiqqan.
 
 Maslahatimiz: xarid menejeri marketing bilan bir jadvalda ishlasin. Reklama boshlanishidan oldin tovar zaxirasi va yetkazish muddati tekshirilsa, arizalar bo‘sh javonga kelmaydi. B2B’da lid-forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Kampaniyangizni ta’minot bilan bog‘lashda yordam kerak bo‘lsa, [bepul auditga yozing](/ariza/). Kampaniya oldidan xarid menejeri reklama e’lon qilinadigan tovar ro‘yxati va zaxira miqdorini marketologga yozma berib qo‘yishini maslahat beramiz.
 

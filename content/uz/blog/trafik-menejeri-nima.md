@@ -49,7 +49,7 @@ Lid Instagram’da ikki baravar arzon, lekin sotuv qidiruvda arzonroq. Yaxshi tr
 
 ## Level Marketing tajribasi: trafik bitta hudud va bitta kanalga bog‘lanmaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Kabinetlarimiz bo‘yicha ko‘p sohalarda faqat Toshkentga mo‘ljallangan auditoriya butun mamlakatga nisbatan qimmatroq: masalan, asbob-uskuna do‘konida $0,68 va $0,45, kurslarda $1,58 va $0,55. Tibbiyot esa istisno — farq deyarli yo‘q. Bular reklama lid narxlari, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Kabinetlarimiz bo‘yicha ko‘p sohalarda faqat Toshkentga mo‘ljallangan auditoriya butun mamlakatga nisbatan qimmatroq: masalan, asbob-uskuna do‘konida $0,68 va $0,45, kurslarda $1,58 va $0,55. Tibbiyot esa istisno — farq deyarli yo‘q. Bular reklama lid narxlari, sotuv emas.
 
 Bundan amaliy maslahat: hududni odat bo‘yicha toraytirmang, yetkazib berish yoki xizmat imkoni bo‘lsa, ikkalasini sinab solishtiring. Ikkinchi nuqta — javob tezligi: bizda lidga 30 daqiqa ichida javob qoidasi bor, chunki arzon trafik kech javobda behuda ketadi. O‘z CRM’imizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 

@@ -67,7 +67,7 @@ Sayt uchun yengil interaktiv kerak bo‘lsa Spline, fotorealistik rolik kerak bo
 
 ## Level Marketing tajribasi: chiroy va natija
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yillik tajribamiz va 50 dan ortiq loyihamiz bor. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yillik tajribamiz va 50 dan ortiq loyihamiz bor. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 3D bosh sahifa sotuvni oshiradi degan statistikamiz yo‘q. Shu bois maslahatimiz: avval aniq sarlavha, narx yoki shart, telefon va ariza tugmasini yaxshilang, keyin 3D’ni sinab ko‘ring. Reklamadan sahifaga kelgan odam 3D yuklanishini kutmaydi. Ikki variantni bir xil reklamada taqqoslab, arizalar narxiga qarang. Mijozlarimizda oylik hisobotni ofisda taqdim etamiz va rejani haqiqat bilan solishtiramiz — sahifadagi har yangilikni ham shunday o‘lchang. Saytingizni reklama bilan birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

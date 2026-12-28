@@ -52,7 +52,7 @@ Eng ko‘p xato: chat «Rahmat» tugmasi yoki cookie banneri ustiga chiqib qolad
 
 ## Level Marketing tajribasi: sayt chati kimga javob berishini oldindan hal qiling
 
-Biz reklama kabinetlarimiz bo‘yicha 50 dan ortiq loyihada $600 000 dan ortiq byudjetni boshqarganmiz, shuning uchun bir narsani aniq ko‘ramiz: arizaning narxi emas, unga qancha tez javob berilishi sotuvni belgilaydi. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor va u chatga ham tegishli: chat ochiq bo‘lib, hech kim javob bermasa, u reklamadagi bo‘sh sahifadan yomonroq.
+Biz reklama kabinetlarimiz bo‘yicha 50 dan ortiq loyihada $700 000 dan ortiq byudjetni boshqarganmiz, shuning uchun bir narsani aniq ko‘ramiz: arizaning narxi emas, unga qancha tez javob berilishi sotuvni belgilaydi. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor va u chatga ham tegishli: chat ochiq bo‘lib, hech kim javob bermasa, u reklamadagi bo‘sh sahifadan yomonroq.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi narxi (bu reklama raqami, sotuv emas):
 

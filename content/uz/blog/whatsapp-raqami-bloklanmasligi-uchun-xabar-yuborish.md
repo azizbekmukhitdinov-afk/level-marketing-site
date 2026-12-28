@@ -52,7 +52,7 @@ Matn qisqa, aniq va shaxsiy bo‘lsin. «Faqat bugun!», ko‘p emoji va shubhal
 
 ## Level Marketing tajribasi: tez javob, rozilik bilan
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan va lidga 30 daqiqa ichida javob berish qoidasiga tayanamiz.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil, 50 dan ortiq loyiha va 25 dan ortiq mutaxassis. Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan va lidga 30 daqiqa ichida javob berish qoidasiga tayanamiz.
 
 Yangi xodimga bazani topshirishdan oldin shu qoidani tushuntiring va birinchi xabarlarini tekshirib turing. Bu bir necha daqiqa ish raqamini saqlab qoladi.
 

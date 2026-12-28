@@ -52,7 +52,7 @@ With AI: cleaning may drop from 12 to 7 hours, formulas from 8 to 4, the report 
 
 ## From Level Marketing's experience: a number and its context
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (including analytics), more than 50 projects and over $600 000 of ad budgets managed. Every month we present the report in person at the client's office. Advice for an analyst: prepare the reason behind a number as well as the number, because that is what gets asked in the meeting.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (including analytics), more than 50 projects and over $700 000 of ad budgets managed. Every month we present the report in person at the client's office. Advice for an analyst: prepare the reason behind a number as well as the number, because that is what gets asked in the meeting.
 
 Average cost per lead across our ad accounts (lead-form campaigns) varies a lot by niche:
 

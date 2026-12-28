@@ -56,7 +56,7 @@ There is an official [troubleshooting page](https://help.instagram.com/120686419
 
 ## From Level Marketing's experience: one video, two audiences
 
-Our starting point: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics, and over 600,000 dollars of ad budgets managed in Meta accounts. We produce Reels in 48 hours.
+Our starting point: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics, and over 700,000 dollars of ad budgets managed in Meta accounts. We produce Reels in 48 hours.
 
 Our practical advice: switching sharing on is easy, but the video has to make sense on both platforms. Instagram-only calls such as «link in bio» confuse Facebook viewers, so write neutrally: «message us» or give a phone number. Read each platform’s figures separately and ask customers where they came from. Our habit of replying to leads within 30 minutes should apply to both channels, since Facebook messages are often forgotten.
 

@@ -79,7 +79,7 @@ AI will correctly notice that C and D took 43% of the budget (1 500 000 / 3 500 
 
 ## From Level Marketing's experience: AI, creatives and numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600 000 of ad budgets managed in Meta accounts. Three practical conclusions for media buyers come from that.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. Three practical conclusions for media buyers come from that.
 
 First: in video analysis, your own numbers decide, not AI. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from there. AI sped up the work, but the conclusion was confirmed by the real lead cost in the table.
 

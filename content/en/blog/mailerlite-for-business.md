@@ -90,7 +90,7 @@ One email a month: new prices, warehouse stock, order lead times. The value is i
 
 ## From Level Marketing's experience: email starts to work once leads flow
 
-We are a marketing agency in Tashkent: 3 years, 25+ specialists, 50+ projects and over $600,000 of ad budgets managed in Meta accounts. An email service does not bring customers by itself; it keeps the leads that ads or a website bring and returns to them. A lead-collection system has to come first.
+We are a marketing agency in Tashkent: 3 years, 25+ specialists, 50+ projects and over $700,000 of ad budgets managed in Meta accounts. An email service does not bring customers by itself; it keeps the leads that ads or a website bring and returns to them. A lead-collection system has to come first.
 
 Average cost per lead across our ad accounts (Meta lead-form ads, periods up to November 2026):
 

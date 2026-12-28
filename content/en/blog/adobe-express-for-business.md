@@ -54,7 +54,7 @@ Where it slips: hair, transparent containers, glass, thin chains. For a catalogu
 
 ## From Level Marketing's experience: content comes from a system, not an editor
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts.
 
 From that experience we have three rules about design tools.
 

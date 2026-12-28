@@ -94,7 +94,7 @@ Hook’lar haqida batafsil: [Reels uchun hooklar](/blog/reels-uchun-hooklar/). C
 
 ## Level Marketing tajribasi: kiyim Reels va xaridor savoli
 
-Reels, kontent va reklama bilan ishlaganimizda ko‘p narsa bitta savolga borib taqaladi: odam birinchi soniyada nima ko‘radi. Level Marketing — Toshkentdagi 3 yillik agentlik, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Bu loyihalar orasida kiyim, bolalar tovarlari va zargarlik sohasidan 5 tadan ortiq do‘kon bor.
+Reels, kontent va reklama bilan ishlaganimizda ko‘p narsa bitta savolga borib taqaladi: odam birinchi soniyada nima ko‘radi. Level Marketing — Toshkentdagi 3 yillik agentlik, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Bu loyihalar orasida kiyim, bolalar tovarlari va zargarlik sohasidan 5 tadan ortiq do‘kon bor.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz, Reels uchun hook va davomiylik qoidalarimiz shundan chiqqan: ular [Reels uchun hooklar](/blog/reels-uchun-hooklar/) va [Reels davomiyligi](/blog/reels-davomiyligi/) maqolalarida yozilgan. Kiyim uchun bundan amaliy xulosa: birinchi kadrda kiyimning o‘zi va aniq va’da bo‘lsin («168 sm, M o‘lcham»), «Assalomu alaykum, bugun sizlarga...» emas.
 

@@ -48,7 +48,7 @@ Connecting it online is covered in [instalments for online stores](/en/blog/inst
 
 ## From Level Marketing's experience: instalments and ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 600,000 dollars of ad budgets managed. Across our ad accounts, a lead-form lead for electronics and tool stores cost 0.39 dollars on average and 0.16 to 0.47 dollars with instalments. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 700,000 dollars of ad budgets managed. Across our ad accounts, a lead-form lead for electronics and tool stores cost 0.39 dollars on average and 0.16 to 0.47 dollars with instalments. These are advertising figures, not sales.
 
 Instalments can make leads cheaper, but more of them may not afford the payments. So the salesperson should state all terms on the first call and get in touch within 30 minutes. To review ads and sales together, [request a free audit](/en/request/).
 

@@ -58,7 +58,7 @@ Two main colours and one accent are enough. If the accent appears only on the of
 
 ## From Level Marketing's experience: a poster gets tested too
 
-Level Marketing is a marketing agency in Tashkent with over $600,000 of ad budgets managed in Meta ad accounts and more than 30 brands trusting us. In ad materials we pay close attention to the first seconds: we studied about 3,000 of our own video ads and drew our rules for openings from them.
+Level Marketing is a marketing agency in Tashkent with over $700,000 of ad budgets managed in Meta ad accounts and more than 30 brands trusting us. In ad materials we pay close attention to the first seconds: we studied about 3,000 of our own video ads and drew our rules for openings from them.
 
 For a poster our advice is this: do not stop at one layout. Make two versions that differ in the headline or the key photo, keep everything else the same and test both in digital ads. Send the winning idea to print, because a printed poster cannot be corrected. If you want to choose together what to test, [request a free audit](/en/request/).
 

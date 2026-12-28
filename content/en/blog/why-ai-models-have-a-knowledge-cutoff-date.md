@@ -43,7 +43,7 @@ Search reduces the cutoff problem but does not remove it: the page it finds may 
 
 ## From Level Marketing's experience: dates matter in advertising
 
-Level Marketing is a marketing agency in Tashkent. More than 30 brands trust us and we have managed over $600,000 of ad budgets in Meta ad accounts. Button names, formats and rules on ad platforms change, so we advise comparing any AI-written instructions with the real screen in your account and the official help centre.
+Level Marketing is a marketing agency in Tashkent. More than 30 brands trust us and we have managed over $700,000 of ad budgets in Meta ad accounts. Button names, formats and rules on ad platforms change, so we advise comparing any AI-written instructions with the real screen in your account and the official help centre.
 
 The same applies to costs. Across our ad accounts, for periods up to November 2026, the average cost of a lead-form lead for clinics and medicine is $0.49. A model does not know internal figures like this, and if it guesses, the result is still a guess. Calculate budgets from your own account data or [book a free audit](/en/request/).
 

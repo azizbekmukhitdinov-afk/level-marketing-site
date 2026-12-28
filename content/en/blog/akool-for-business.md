@@ -102,7 +102,7 @@ An illustrative consent text: "I, [full name], consent to [company] using my fac
 
 ## From Level Marketing's experience: synthetic faces and trust in ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate. The lesson matters for ads of experts and personal brands: viewer trust comes from a real face and a real voice.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate. The lesson matters for ads of experts and personal brands: viewer trust comes from a real face and a real voice.
 
 So in our projects we work like this:
 

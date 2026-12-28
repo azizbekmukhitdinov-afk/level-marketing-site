@@ -75,7 +75,7 @@ Two regional additions: it helps to mention the doctor's experience in the same 
 
 ## From Level Marketing's experience: medicine in Tashkent and the regions
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 We have worked on 15+ clinic and medical projects. Averages across our ad accounts (lead-form ads, all periods to November 2026):
 

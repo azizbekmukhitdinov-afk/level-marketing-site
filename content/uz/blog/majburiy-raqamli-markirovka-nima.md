@@ -47,7 +47,7 @@ Bu oddiy [shtrix-kod](/blog/shtrix-kod-nima/) emas: shtrix-kod mahsulot turini, 
 
 ## Level Marketing tajribasi: qoidali sohalarda reklama
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha va 600 000 dollardan oshiq reklama byudjetini boshqarganmiz. Markirovka ko‘p uchraydigan yo‘nalishlardan biri — tibbiyot va farmatsiya. Portfelimizda 15 dan ortiq klinika va tibbiyot loyihasi bor, Meta kabinetlarimiz bo‘yicha o‘rtacha lid 0,49 dollar, xizmat turiga qarab 0,15–3 dollar. Ochiq misol: [farmatsevtika keysi](/blog/keys-loxen-grippomiks-farmatsevtika/).
+Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha va 700 000 dollardan oshiq reklama byudjetini boshqarganmiz. Markirovka ko‘p uchraydigan yo‘nalishlardan biri — tibbiyot va farmatsiya. Portfelimizda 15 dan ortiq klinika va tibbiyot loyihasi bor, Meta kabinetlarimiz bo‘yicha o‘rtacha lid 0,49 dollar, xizmat turiga qarab 0,15–3 dollar. Ochiq misol: [farmatsevtika keysi](/blog/keys-loxen-grippomiks-farmatsevtika/).
 
 Markirovkalanadigan tovar sotsangiz, maslahatimiz: qadoqdagi kodni ishonch dalili sifatida ko‘rsating — xaridorga mahsulot haqiqiyligini qanday tekshirishni qisqa videoda tushuntiring. Ishimiz brief va boshlang‘ich nuqtadan strategiya, kontent, ishga tushirish va hisobotgacha olti bosqichda boradi. Sizning holatingizni [bepul auditda ko‘rib chiqamiz](/ariza/). Adashtiradigan savollarga javobni kontentga chiqaring: xaridor ishonchi shunday yig‘iladi. Reklama boshlashdan oldin omborda sotishga ruxsat etilgan, kodi o‘qiladigan qoldiq borligini tekshirib oling. Kodni tekshirish yo‘riqnomasini post va videoda bir xil tilda bering.
 

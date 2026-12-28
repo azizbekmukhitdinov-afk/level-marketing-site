@@ -42,7 +42,7 @@ Subtract checking time from the savings: if the assistant writes a text in 5 min
 
 ## From Level Marketing's experience: compare spending with results
 
-The Level Marketing team in Tashkent has put more than 600,000 dollars through Meta ad accounts. In advertising, every dollar spent has a result next to it, and an AI subscription deserves the same view.
+The Level Marketing team in Tashkent has put more than 700,000 dollars through Meta ad accounts. In advertising, every dollar spent has a result next to it, and an AI subscription deserves the same view.
 
 For scale: across our ad accounts an average lead-form lead for education businesses costs $1.59, so a $20 subscription equals the budget for about 12–13 leads. That is an ad number, not sales. It does make the question concrete: does the plan return that money in time or in better replies? If the answer is "we do not know", measure for two weeks first.
 

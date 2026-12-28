@@ -65,7 +65,7 @@ Reklamaga yozgan odamning savollari odatda bir xil. Ularga javobni reklamaning o
 
 ## Level Marketing tajribasi: matn rasmdan oldin o‘qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyihamiz va Meta kabinetlarida 600 000 dollardan ortiq byudjetimiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyihamiz va Meta kabinetlarida 700 000 dollardan ortiq byudjetimiz bor.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik; hook va video davomiyligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Fotograf uchun amaliy maslahat: odam reklamani avval ko‘radi, keyin o‘qiydi, shuning uchun birinchi soniyalarda aniq natija va aniq taklif ko‘rsating. Tanishuv va maqtovni matnning oxiriga qoldiring.
 

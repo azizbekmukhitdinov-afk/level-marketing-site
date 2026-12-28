@@ -75,7 +75,7 @@ Formula: interest + closeness to a sale − competition. "Course prices in Tashk
 
 ## From Level Marketing's experience: choosing a video topic by numbers and goal
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists across targeting, SMM, video and analytics, and we have managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists across targeting, SMM, video and analytics, and we have managed more than $700,000 of ad budgets in Meta accounts.
 
 The main video lesson: testing decides, not the idea. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that. The practical takeaway for you: once vidIQ helps you pick a topic, write and test the opening words of the video separately, because they decide whether people keep watching.
 

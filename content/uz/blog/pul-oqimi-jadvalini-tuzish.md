@@ -79,7 +79,7 @@ Haftalik jadvalga faqat «aniq» va ehtiyotkorlik bilan «ehtimol» pulni kiriti
 
 ## Level Marketing tajribasi: reklama puli vaqtida
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Reklama puli Meta kabinetida har kuni sarflanadi, sotuv puli esa keyinroq keladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Reklama puli Meta kabinetida har kuni sarflanadi, sotuv puli esa keyinroq keladi.
 
 Shundan maslahatimiz: pul oqimi jadvalida reklama to‘lovini haftalarga bo‘lib yozing va lidlar to‘lovga aylanguncha ketadigan muddatni alohida qator qiling. Misol uchun kabinetlarimizda ko‘chmas mulk va qurilish bo‘yicha o‘rtacha lid narxi taxminan 2,02 dollar, ammo bu sohada xarid qarori uzoq pishadi, ya’ni pul bugun ketib, tushum ancha keyin keladi. Arizaga 30 daqiqada javob berish kutish muddatini cho‘zmaslikka yordam beradi.
 

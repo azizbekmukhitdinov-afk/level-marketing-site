@@ -80,7 +80,7 @@ With AI the client spends 40 minutes at home, gets 6 options of their own room, 
 
 ## From Level Marketing's experience: what our numbers say about furniture and interiors
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 50+ projects and more than $600,000 of ad budgets managed in Meta accounts. The figures below come only from our own ad accounts (lead-form ads, cost per lead, not sales).
+Level Marketing is a marketing agency in Tashkent, three years old, with 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. The figures below come only from our own ad accounts (lead-form ads, cost per lead, not sales).
 
 | Segment | Average cost per lead across our ad accounts |
 |---|---|

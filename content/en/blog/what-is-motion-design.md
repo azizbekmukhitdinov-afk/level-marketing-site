@@ -56,7 +56,7 @@ In a bilingual video the line lengths differ: Russian text often needs more room
 
 ## From Level Marketing's experience: movement should serve meaning
 
-Level Marketing is a Tashkent agency with three years behind it and more than 25 specialists in targeting, SMM, video and analytics. Over 600,000 US dollars of advertising budget has passed through our ad accounts, so we judge creative by numbers rather than taste: how many viewers stayed past the first second, how many watched to the end, and what a lead cost.
+Level Marketing is a Tashkent agency with three years behind it and more than 25 specialists in targeting, SMM, video and analytics. Over 700,000 US dollars of advertising budget has passed through our ad accounts, so we judge creative by numbers rather than taste: how many viewers stayed past the first second, how many watched to the end, and what a lead cost.
 
 Our advice is to order motion work as a set of variants, not as one grand piece. Take one animation and three openings, for instance a question, a price and a before–after. Budget then moves to whichever version keeps attention. We can work out how to run that test for your business during a [free audit](/en/request/).
 

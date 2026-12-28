@@ -67,7 +67,7 @@ Qoidalar: ismni ishlating, oxirgi xizmatni tilga oling, bitta aniq havola bering
 
 ## Level Marketing tajribasi: yozilish havolasidan mijoz kelguncha
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet $600 000 dan ortiq. Bu raqamlar reklama bo‘yicha, sotuv bo‘yicha emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan byudjet $700 000 dan ortiq. Bu raqamlar reklama bo‘yicha, sotuv bo‘yicha emas.
 
 Yozilishga asoslangan biznes uchun bizning kuzatuvimiz: tibbiyot va klinikalar (15+ loyiha) bo‘yicha lid-forma reklamasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,49, Toshkent va viloyat o‘rtasida deyarli farq yo‘q; xizmatga qarab $0,15 dan $3 gacha. Demak, lid arzon, lekin u kalendarga tushmasa pul yo‘qoladi.
 

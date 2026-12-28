@@ -60,7 +60,7 @@ Kalendarga ijara muddati tugashidan bir oy oldin eslatma qo‘ying: hujjat tayyo
 
 ## Level Marketing tajribasi: manzil va reklama auditoriyasi boshqa narsa
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bilan ishlaymiz va $600 000 dan ortiq reklama byudjetini boshqarganmiz. Ofis Toshkentda ekani reklamani ham faqat Toshkentga yoqish uchun yetarli sabab emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 30 dan ortiq brend bilan ishlaymiz va $700 000 dan ortiq reklama byudjetini boshqarganmiz. Ofis Toshkentda ekani reklamani ham faqat Toshkentga yoqish uchun yetarli sabab emas.
 
 Reklama kabinetlarimizdagi o‘rtacha raqamlar shuni ko‘rsatadi: ko‘p yo‘nalishda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq. Masalan, asbob-uskuna do‘konida $0,68 va $0,45, kurslarda $1,58 va $0,55 bo‘lgan; tibbiyot esa istisno. Maslahatimiz: yuridik manzil bilan sotuv geografiyasini alohida qaror qiling, avval yetkazib bera oladigan hududlarni yozing, keyin sinov byudjetini taqsimlang. Bu reklama ko‘rsatkichlari, sotuv emas. Geografiyani birga ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

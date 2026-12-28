@@ -102,7 +102,7 @@ Natija: bir sotuvning reklama narxi foydaning 8 % ini oladi (20 000 ÷ 250 000),
 
 ## Level Marketing tajribasi: so‘rovni ushlab qolish qoidalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz. Quyida reklama kabinetlarimizdagi raqamlardan chiqadigan, e’lon bilan ishlaganda ham to‘g‘ri keladigan qoidalar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini boshqarganmiz. Quyida reklama kabinetlarimizdagi raqamlardan chiqadigan, e’lon bilan ishlaganda ham to‘g‘ri keladigan qoidalar.
 
 Birinchi qoida: so‘rovning narxi nishaga qarab keskin farq qiladi. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamasi, 2026-yil noyabrgacha bo‘lgan davr):
 

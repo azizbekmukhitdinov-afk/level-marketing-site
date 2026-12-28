@@ -73,7 +73,7 @@ Kutilmagan, lekin foydali usul: Looka’da 10 daqiqa o‘ynab, qaysi uslub yoqis
 
 ## Level Marketing tajribasi: logotip reklamada qanday ishlaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Brend bilan ishlaganimizda bir qoida aniq chiqdi: logotip o‘zi mijoz keltirmaydi, uning ostidagi taklif va ishonch keltiradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Brend bilan ishlaganimizda bir qoida aniq chiqdi: logotip o‘zi mijoz keltirmaydi, uning ostidagi taklif va ishonch keltiradi.
 
 Shaxsiy brend loyihalarida (yuristlar, shifokorlar, ekspertlar) mijoz logotipni emas, odamni, uning yuzini va ovozini eslaydi. Bunday holatlar haqida [shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida o‘qing. Yangi biznes uchun bu shuni anglatadi: Looka’dan olingan oddiy logotip va yaxshi tushunarli taklif, murakkab logotip va noaniq takliflardan afzal.
 

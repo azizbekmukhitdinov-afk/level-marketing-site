@@ -46,7 +46,7 @@ Shartli misol: do‘kon oy davomida 90 million so‘mlik tovar sotdi, tannarxi 6
 
 Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyihada qatnashganmiz; bu nishada ishonchli lid narxi raqamini bermaymiz, chunki ma’lumot yetarli emas. Buxgalteriya xizmati mijoz qidirsa, [buxgalteriya xizmati marketingi](/blog/buxgalteriya-xizmati-marketing/) yo‘riqnomasidan boshlang.
 
-O‘z ishimizda ham hisobot majburiy: har oy natijalar mijozning ofisida shaxsan taqdim etiladi va mutaxassis bonusi mijoz shartnomani uzaytirishiga bog‘liq. Reklama byudjetlari bo‘yicha biz 600 000 dollardan ortiq Meta kabinetlarini boshqarganmiz, shuning uchun bitta qoidaga amal qilamiz: reklama xarajati hisobda alohida satr bo‘lsin va arizalar soni bilan solishtirilsin. Shunda «reklama foydali bo‘ldimi» degan savolga javob bo‘ladi. Reklamangizni shu nuqtai nazardan ko‘rib chiqishimizni xohlasangiz, [bepul audit so‘rang](/ariza/).
+O‘z ishimizda ham hisobot majburiy: har oy natijalar mijozning ofisida shaxsan taqdim etiladi va mutaxassis bonusi mijoz shartnomani uzaytirishiga bog‘liq. Reklama byudjetlari bo‘yicha biz 700 000 dollardan ortiq Meta kabinetlarini boshqarganmiz, shuning uchun bitta qoidaga amal qilamiz: reklama xarajati hisobda alohida satr bo‘lsin va arizalar soni bilan solishtirilsin. Shunda «reklama foydali bo‘ldimi» degan savolga javob bo‘ladi. Reklamangizni shu nuqtai nazardan ko‘rib chiqishimizni xohlasangiz, [bepul audit so‘rang](/ariza/).
 
 ## Buxgalteriya va soliq hisobi farqi
 

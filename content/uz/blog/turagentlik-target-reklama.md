@@ -99,7 +99,7 @@ Lid narxi ikki baravar qimmat, lekin mijoz narxi arzonroq. Aynan shu sababli CPL
 
 ## Level Marketing tajribasi: turizmdagi target va qo‘ng‘iroq tezligi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti. Turizm sohasida 5 ta loyiha bilan ishlaganmiz; bu nisha bo‘yicha ishonchli o‘rtacha lid narxi keltirmaymiz, chunki bu sonlar faqat reklama natijasi, sotuv emas.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti. Turizm sohasida 5 ta loyiha bilan ishlaganmiz; bu nisha bo‘yicha ishonchli o‘rtacha lid narxi keltirmaymiz, chunki bu sonlar faqat reklama natijasi, sotuv emas.
 
 Umumiy ish tajribamizdan turizmga mos uch qoida:
 

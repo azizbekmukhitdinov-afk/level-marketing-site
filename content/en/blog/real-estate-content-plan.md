@@ -93,7 +93,7 @@ Agent content comes in three kinds: analysis ("what I check before buying"), pro
 
 ## From Level Marketing's experience: real estate content and ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 30 brands trust us, we have run 50+ projects and managed over $600,000 of Meta ad budgets. In real estate and construction we have 10+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 30 brands trust us, we have run 50+ projects and managed over $700,000 of Meta ad budgets. In real estate and construction we have 10+ projects.
 
 Numbers across our ad accounts (lead-form ads):
 

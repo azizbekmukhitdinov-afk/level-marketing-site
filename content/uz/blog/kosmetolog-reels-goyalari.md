@@ -93,7 +93,7 @@ Ustun «hook» — birinchi 3 soniyada aytiladigan yoki yoziladigan gap. Hook fo
 
 ## Level Marketing tajribasi: Reels kosmetologga yozilishni qanday olib keladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (target, SMM, video, analitika), 30+ brend bilan ishlaymiz va Meta reklama byudjetlarida 600 000 dollardan ko‘p mablag‘ni boshqarganmiz. Kosmetologiya bo‘yicha alohida lid narxini aytmaymiz, lekin tibbiyot yo‘nalishida 15+ loyiha bor va reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,49 (xizmatga qarab $0,15 dan $3 gacha). Bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (target, SMM, video, analitika), 30+ brend bilan ishlaymiz va Meta reklama byudjetlarida 700 000 dollardan ko‘p mablag‘ni boshqarganmiz. Kosmetologiya bo‘yicha alohida lid narxini aytmaymiz, lekin tibbiyot yo‘nalishida 15+ loyiha bor va reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $0,49 (xizmatga qarab $0,15 dan $3 gacha). Bu reklama ko‘rsatkichi, sotuv emas.
 
 Bundan amaliy xulosa: lid arzon bo‘lishi mumkin, lekin odam yozilishdan oldin sahifangizga kirib 5–10 ta videoni ko‘radi. Reels aynan shu daqiqada «bu mutaxassisga ishonsam bo‘ladimi» savoliga javob beradi.
 

@@ -80,7 +80,7 @@ AI-agent (brauzerni o‘zi bosadigan vosita) hali ishonchli emas: bir xil sahifa
 
 ## Level Marketing tajribasi: ariza yo‘lidagi nosozlik qancha turadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama byudjeti. Biz testirovshik emasmiz, lekin reklama olib keladigan har bir lid saytdagi formadan o‘tishini bilamiz: forma buzilsa, to‘lanayotgan reklama pulga aylanmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p reklama byudjeti. Biz testirovshik emasmiz, lekin reklama olib keladigan har bir lid saytdagi formadan o‘tishini bilamiz: forma buzilsa, to‘lanayotgan reklama pulga aylanmaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi:
 

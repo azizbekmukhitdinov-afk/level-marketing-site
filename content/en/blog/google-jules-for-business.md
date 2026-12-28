@@ -72,7 +72,7 @@ The last point is useful today too: a one-page rules file for any agent is the s
 
 ## From Level Marketing's experience: how a form bug eats your leads
 
-We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+We are a marketing agency in Tashkent: 3 years old, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Of all the bugs an agent fixes, the costliest is a bug in the lead form. Ads keep spending while leads vanish. A numeric illustration (illustrative example): at 10 leads a day and $1.50 per lead, ad spend is $15 a day. If the form is broken for 3 days, about 30 leads do not arrive and $45 of ad money is wasted, not counting lost sales. The ad specialist notices first: the lead count falls sharply.
 

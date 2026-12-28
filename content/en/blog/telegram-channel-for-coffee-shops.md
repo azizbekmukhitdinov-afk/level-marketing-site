@@ -97,7 +97,7 @@ Compare builders in [No-code Telegram bot builders vs a custom bot](/en/blog/no-
 
 ## From Level Marketing's experience: a coffee shop channel and its content
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses. For a coffee shop the main result is not an ad lead but a guest who returns.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses. For a coffee shop the main result is not an ad lead but a guest who returns.
 
 Practical takeaways from that work:
 

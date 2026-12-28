@@ -86,7 +86,7 @@ Hook haqida batafsil: [Reels uchun 10 ta hook: birinchi 3 soniyada e'tiborni ush
 
 ## Level Marketing tajribasi: matn va kreativ nega birga ishlaydi
 
-Biz — Toshkentdagi Level Marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Tatu salonlari bo‘yicha alohida lid narxi raqamimiz yo‘q, shuning uchun sizga qo‘shni sohadan olingan raqamni bermaymiz.
+Biz — Toshkentdagi Level Marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Tatu salonlari bo‘yicha alohida lid narxi raqamimiz yo‘q, shuning uchun sizga qo‘shni sohadan olingan raqamni bermaymiz.
 
 Matn yozishda bizga amaliy bo‘lgan narsalar:
 

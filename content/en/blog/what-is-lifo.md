@@ -42,7 +42,7 @@ A task usually gives several batches and one sale. List batches by arrival date.
 
 ## From Level Marketing's experience: know which method produced the number
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed. We do not offer accounting services. Advertising reports show a familiar pattern, though: the same money counted two ways gives two different conclusions.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. We do not offer accounting services. Advertising reports show a familiar pattern, though: the same money counted two ways gives two different conclusions.
 
 For instance, across our ad accounts an education lead averages $1.59: $1.27 in Tashkent and $2.13 in the regions. That is an ad metric, not profit; to see profit you have to add product cost and sales. Switching the costing method changes the margin in the report, not what the customer pays. We can look at your advertising and profit together in a [free audit](/en/request/).
 

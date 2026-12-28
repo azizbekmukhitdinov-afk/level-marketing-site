@@ -79,7 +79,7 @@ The calculation: search brought about 84,000 × 0.34 = 28,560 visits; social net
 
 ## From Level Marketing's experience: from competitor traffic to an ad decision
 
-Level Marketing is a marketing agency in Tashkent: three years old, more than 25 specialists, more than 30 brands and more than 50 projects, with over $600,000 of ad budgets managed in Meta ad accounts. A competitor's traffic is only a starting point for an ad decision; the real decision rests on numbers from your own ads.
+Level Marketing is a marketing agency in Tashkent: three years old, more than 25 specialists, more than 30 brands and more than 50 projects, with over $700,000 of ad budgets managed in Meta ad accounts. A competitor's traffic is only a starting point for an ad decision; the real decision rests on numbers from your own ads.
 
 Across our ad accounts (lead-form ads; these are ad numbers, not sales), the average cost per lead in B2B and production is $1.89: $1.33 in the regions and $2.18 in Tashkent. So if a competitor's audience in Similarweb sits in the regions rather than in Tashkent, take that difference into account when you split your budget. In B2B, a call button often works better than a form.
 

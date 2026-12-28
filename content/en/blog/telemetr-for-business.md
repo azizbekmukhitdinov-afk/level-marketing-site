@@ -69,7 +69,7 @@ A red label on a card means the service has marked the channel as inflated. That
 
 ## From Level Marketing's experience: from observation to decision
 
-We are a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands and more than $600,000 of ad budgets in Meta accounts. Our approach to analytics services grew out of studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. The conclusion is simple: compare not the number, but the behaviour behind it.
+We are a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands and more than $700,000 of ad budgets in Meta accounts. Our approach to analytics services grew out of studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and lead cost. The conclusion is simple: compare not the number, but the behaviour behind it.
 
 A Telegram channel works the same way: the subscriber count is one figure, while the decision comes from reach, ERR and the shape of the chart. A practical rule: begin a test with one post and judge it not by views but by incoming leads.
 

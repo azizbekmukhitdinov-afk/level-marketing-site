@@ -57,7 +57,7 @@ Oddiy savol uchun Chat yetadi. Work’ga pochta yoki hujjatlaringizni ulashdan o
 
 Biz Level Marketing’miz: uch yildan beri Toshkentda ishlaymiz va 50 dan ko‘p loyiha yuritganmiz. AI ilovasi nomini o‘zgartirganda, jamoada soxta nusxalar uchun qulay payt paydo bo‘ladi: xodim do‘konda eski nomni yozadi va birinchi chiqqanini o‘rnatadi.
 
-Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz va bilamiz: mijozga noto‘g‘ri narx yozilgan bitta javob arzon tushmaydi.
+Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz va bilamiz: mijozga noto‘g‘ri narx yozilgan bitta javob arzon tushmaydi.
 
 Maslahatimiz: jamoaga rasmiy havolani bitta xabarda yuboring, ishlab chiquvchi nomini yozing va ish hisobini shaxsiy hisobdan ajrating. Mijoz telefonlari, shartnoma va parollarni chatga kiritmang. Mijozga ketadigan matnni odam tekshirsin, ayniqsa narx va muddatni. Reklamadan kelgan arizalarga javob berish tartibini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

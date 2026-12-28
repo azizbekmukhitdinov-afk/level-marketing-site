@@ -65,7 +65,7 @@ Three things belong in the pin: who you are, who it is for, and the next step (a
 
 ## From Level Marketing's experience: a free first step in education
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $600,000 of Meta ad budgets managed. In education we have 25+ projects, so the problems of small teachers are familiar to us.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of Meta ad budgets managed. In education we have 25+ projects, so the problems of small teachers are familiar to us.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) the average cost per enquiry in education is about $1.59: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
 

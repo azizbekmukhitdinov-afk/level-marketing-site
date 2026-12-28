@@ -79,7 +79,7 @@ Final kadr: "15-dekabr, 10:00, Chilonzor. Ro‘yxatdan o‘tish: havola profilda
 
 ## Level Marketing tajribasi: viral emas, hook va taklif hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet.
 
 Viggle kabi "mem" formatlar bizga bitta narsani o‘rgatadi: kulgili video ko‘rish olishi mumkin, lekin ko‘rish sotuv degani emas. Biz o‘zimizning taxminan 3 000 ta reklama videomizni ssenariyga yozib chiqib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan xulosa: videoning birinchi soniyalaridagi gap va keyin aniq taklif hal qiladi; texnologik effekt o‘zi emas. Shuning uchun biz maskot yoki AI personajni faqat g‘oyani yetkazish uchun ishlatamiz va oxirida doim aniq harakat — forma yoki qo‘ng‘iroq — qo‘yamiz.
 

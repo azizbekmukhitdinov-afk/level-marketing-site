@@ -40,7 +40,7 @@ Your own warehouse gives full control but needs investment and fixed costs. A re
 
 ## From Level Marketing's experience: demand first, then stock
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $600,000 of ad budget through our accounts. If advertising raises the flow of leads, the warehouse must be ready: across our accounts the average lead for electronics and tool stores costs about $0.39, so leads can pile up quickly. Our advice: check stock of your most wanted items before launch and remove sold-out goods from the ad. Keep one weekly report for sales and stock. A wholesale tools example is the [TEH case](/en/blog/case-teh-power-tools/). We can check your ad plan in a [free audit](/en/request/).
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $700,000 of ad budget through our accounts. If advertising raises the flow of leads, the warehouse must be ready: across our accounts the average lead for electronics and tool stores costs about $0.39, so leads can pile up quickly. Our advice: check stock of your most wanted items before launch and remove sold-out goods from the ad. Keep one weekly report for sales and stock. A wholesale tools example is the [TEH case](/en/blog/case-teh-power-tools/). We can check your ad plan in a [free audit](/en/request/).
 
 A second tip: sales and the storekeeper should see the same stock list. If the customer is the first to learn an item is gone, trust is lost, so update changes the same day.
 

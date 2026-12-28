@@ -46,7 +46,7 @@ A good alternative is not only about price. Compare how soon it could actually s
 
 ## From Level Marketing's experience: do not be left without an alternative
 
-Level Marketing is a three-year-old agency in Tashkent with more than 50 projects and over 600,000 US dollars of ad budgets managed. A common business situation is that the whole flow of customers depends on one channel. Then your BATNA in talks with a platform or partner is weak.
+Level Marketing is a three-year-old agency in Tashkent with more than 50 projects and over 700,000 US dollars of ad budgets managed. A common business situation is that the whole flow of customers depends on one channel. Then your BATNA in talks with a platform or partner is weak.
 
 Our advice is to test a second channel before a crisis. Even a small budget shows the lead cost elsewhere and makes the decision sharper. In our ad accounts a Tashkent-only audience cost more than country-wide in many niches, which shows that having an alternative setting gives you a choice. We can review your channels in a [free audit](/en/request/).
 

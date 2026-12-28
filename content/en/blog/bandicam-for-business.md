@@ -70,7 +70,7 @@ This is an illustrative example. A training centre records 4 open webinars a mon
 
 ## From Level Marketing's experience: a recorded lesson as a free first step
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and $600,000+ of ad budgets managed. A recorded webinar is a natural fit for the education niche, where we work with 25+ projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and $700,000+ of ad budgets managed. A recorded webinar is a natural fit for the education niche, where we work with 25+ projects: schools, learning centres, courses and trainers.
 
 Across our own Meta ad accounts (lead-form ads, all periods up to November 2026) education has spent about $146,000 and received about 92,000 leads, an average of $1.59 per lead: Tashkent $1.27, regions $2.13, and language schools usually $2–4. These are ad numbers, not sales. A free first step, such as a trial lesson or a master class, makes leads several times cheaper.
 

@@ -59,7 +59,7 @@ Sozlamalar tavsifi [Microsoft sahifasida](https://support.microsoft.com/en-us/ex
 
 ## Level Marketing tajribasi: cheklov qayerda turibdi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Byudjetni yo‘nalishlar orasida taqsimlash ham optimallashtirish masalasi, lekin reklamada bog‘lanish chiziqli emas: sarf oshganda lid narxi o‘zgarishi mumkin.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Byudjetni yo‘nalishlar orasida taqsimlash ham optimallashtirish masalasi, lekin reklamada bog‘lanish chiziqli emas: sarf oshganda lid narxi o‘zgarishi mumkin.
 
 Masalan, kabinetlarimizda B2B va ishlab chiqarishda viloyatlarda o‘rtacha lid narxi 1,33 dollar, Toshkentda 2,18 dollar. Bu o‘rtacha reklama raqami, sotuv emas va kafolat ham emas. Solver’ga bunday o‘rtachani o‘zgarmas koeffitsiyent qilib qo‘yishdan oldin har yo‘nalishni kichik sinovda tekshirishni, va sotuv jamoasining qo‘ng‘iroq sig‘imini ham cheklov sifatida yozishni maslahat beramiz.
 

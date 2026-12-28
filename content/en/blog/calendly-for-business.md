@@ -76,7 +76,7 @@ Reminders go out 24 hours and 1 hour before the meeting. The rule that works bes
 
 ## From Level Marketing's experience: when a booking link loses the lead
 
-We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $600,000 of ad budgets managed (Meta ad accounts). The numbers below are average cost per lead across our ad accounts, not sales.
+We are a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700,000 of ad budgets managed (Meta ad accounts). The numbers below are average cost per lead across our ad accounts, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

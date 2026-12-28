@@ -87,7 +87,7 @@ Run all three together for 5 to 7 days: the winner is the one with the lower cos
 
 ## From Level Marketing's experience: what we watch in massage ads
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. Our team has 25+ specialists across targeting, SMM, video and analytics, and we have managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. Our team has 25+ specialists across targeting, SMM, video and analytics, and we have managed more than $700,000 of ad budgets in Meta accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work. A tip for massage ads: in the first frame show the room or the hands at work with a clear caption, "60 minutes, Chilanzar". If the first seconds do not name the service, the rest of the video is not watched.
 

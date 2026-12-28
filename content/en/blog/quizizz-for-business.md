@@ -97,7 +97,7 @@ We are a marketing agency in Tashkent, 3 years old, with more than 50 projects b
 
 The practitioner rule that follows: a free first step (a trial lesson, a master class) makes leads several times cheaper. A quiz at an open lesson is exactly such a step: a short test, then a request form at the end. But a lead alone means nothing; it needs a reply within 30 minutes, and that is the standard we hold ourselves to.
 
-One more rule: before raising the ad budget, make the first step of your offer lighter. Our team has 25+ specialists and we have managed more than $600,000 of ad budgets. A person who has played your quiz for five minutes is far more willing to leave a phone number.
+One more rule: before raising the ad budget, make the first step of your offer lighter. Our team has 25+ specialists and we have managed more than $700,000 of ad budgets. A person who has played your quiz for five minutes is far more willing to leave a phone number.
 
 | Niche | Average lead cost (Meta lead forms) |
 |---|---|

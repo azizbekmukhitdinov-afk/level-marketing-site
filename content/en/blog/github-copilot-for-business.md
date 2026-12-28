@@ -65,7 +65,7 @@ So about 5 hours saved a month pays for the subscription. What matters is measur
 
 ## From Level Marketing's experience: tying AI spend to results
 
-Level Marketing is a marketing agency in Tashkent: 3 years of experience, more than 50 projects, over $600,000 of ad budgets managed and 25+ specialists (targeting, SMM, video, analytics).
+Level Marketing is a marketing agency in Tashkent: 3 years of experience, more than 50 projects, over $700,000 of ad budgets managed and 25+ specialists (targeting, SMM, video, analytics).
 
 We judge every tool with one question: does it improve the result in a measurable way? Each step of our process (brief, strategy, content, launch, optimisation, report) is built on comparing plan with actual, and we apply the same approach to AI tools: not "it feels like we saved time" but numbers. That is why we recommend calculating the break-even formula above for every seat.
 

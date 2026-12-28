@@ -75,7 +75,7 @@ Most traffic comes from phones. The first screen should open in 3 seconds, photo
 
 ## From Level Marketing's experience: a site only works with a fast reply
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We do not publish a separate lead cost for veterinary care: carrying the lead cost of human clinics over to animal clinics would be wrong.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We do not publish a separate lead cost for veterinary care: carrying the lead cost of human clinics over to animal clinics would be wrong.
 
 General observations that apply to a website:
 

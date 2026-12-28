@@ -74,7 +74,7 @@ Formada faqat kerakli ma’lumotni so‘rang: ism, telefon va bitta savol. Maydo
 
 ## Level Marketing tajribasi: hisobot dizayndan boshlanmaydi
 
-Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan oshiq reklama byudjeti bilan ishlaganmiz. Jarayonimiz olti bosqichdan iborat bo‘lib, strategiyada reja, yakunda esa haqiqiy natija yonma-yon qo‘yiladi. Oylik hisobotni mijozning ofisiga borib o‘zimiz tushuntiramiz.
+Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan oshiq reklama byudjeti bilan ishlaganmiz. Jarayonimiz olti bosqichdan iborat bo‘lib, strategiyada reja, yakunda esa haqiqiy natija yonma-yon qo‘yiladi. Oylik hisobotni mijozning ofisiga borib o‘zimiz tushuntiramiz.
 
 Shundan kelib chiqib maslahatimiz: Visme’da sahifani bezashdan oldin uch savolga javob yozib oling — reja qancha edi, amalda nima bo‘ldi, keyingi oyda nimani o‘zgartiramiz. Chiroyli slayd bu javoblarning o‘rnini bosmaydi. Reklama raqamlaringiz qayerda yo‘qolayotganini ko‘rmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

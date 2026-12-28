@@ -66,7 +66,7 @@ Qaysi variantni tanlamang, boshida bitta vazifani oling va 2 hafta o‘lchang. H
 
 ## Level Marketing tajribasi: sug‘urtada lidni yo‘qotmaslik
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Sug‘urta kompaniyasi uchun ishlaganimizni da’vo qilmaymiz; quyida agentlik va agent uchun foydali bo‘lgan o‘z amaliyotimiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Sug‘urta kompaniyasi uchun ishlaganimizni da’vo qilmaymiz; quyida agentlik va agent uchun foydali bo‘lgan o‘z amaliyotimiz.
 
 Birinchi qoida: lidga tez javob. Biz lidga 30 daqiqa ichida javob berishni standart qilganmiz, chunki arizadan keyingi birinchi soatlarda mijoz bir nechta sug‘urtachiga yozgan bo‘ladi. Chatbot birinchi javobni bersa, agent keyingi qadamga tayyor keladi.
 

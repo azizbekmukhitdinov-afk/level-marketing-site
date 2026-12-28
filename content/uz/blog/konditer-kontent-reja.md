@@ -85,7 +85,7 @@ Shartli quvvat misoli: kuniga 6 ta tort bajara olsangiz, bayramdan oldingi 5 kun
 
 ## Level Marketing tajribasi: oziq-ovqat biznesi bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilganmiz, Meta kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Restoran, kafe va oziq-ovqat sohasida 10 dan ortiq biznes bilan ishlagan tajribamiz bor. Shu sohada barqaror lid narxi raqamimiz yo‘q, shuning uchun taxminiy raqam keltirmaymiz — faqat ish qoidalarimizni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bilan hamkorlik qilganmiz, Meta kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Restoran, kafe va oziq-ovqat sohasida 10 dan ortiq biznes bilan ishlagan tajribamiz bor. Shu sohada barqaror lid narxi raqamimiz yo‘q, shuning uchun taxminiy raqam keltirmaymiz — faqat ish qoidalarimizni aytamiz.
 
 Taom va desert kontentida bizning amaliy qoidalarimiz:
 

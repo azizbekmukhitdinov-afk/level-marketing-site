@@ -99,7 +99,7 @@ Ruxsat qoidasi oddiy: ob’ektni suratga olishdan oldin egasidan rozilik oling (
 
 ## Level Marketing tajribasi: ko‘chmas mulk uchun video nima beradi
 
-Ko‘chmas mulk va qurilish — portfelimizdagi 10 dan ortiq loyiha. Level Marketing 3 yillik Toshkent agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq byudjet boshqarilgan.
+Ko‘chmas mulk va qurilish — portfelimizdagi 10 dan ortiq loyiha. Level Marketing 3 yillik Toshkent agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, lead-forma reklamalari (savdo emas, reklama raqamlari):
 

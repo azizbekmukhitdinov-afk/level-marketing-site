@@ -48,7 +48,7 @@ Elasticity answers a common question: will buyers leave if the product costs mor
 
 ## From Level Marketing's experience: where price sensitivity shows
 
-Level Marketing is a Tashkent agency that has managed more than 600,000 US dollars of ad budgets in Meta accounts. Price sensitivity is visible in advertising too. In our accounts, electronics stores pay an average of $0.39 per lead-form lead, and $0.16–0.47 with an instalment offer: the way people pay changes interest noticeably. In furniture the average lead is $4.39, interior design is the most expensive, and ready furniture and mattresses fall between $0.2 and $3.
+Level Marketing is a Tashkent agency that has managed more than 700,000 US dollars of ad budgets in Meta accounts. Price sensitivity is visible in advertising too. In our accounts, electronics stores pay an average of $0.39 per lead-form lead, and $0.16–0.47 with an instalment offer: the way people pay changes interest noticeably. In furniture the average lead is $4.39, interior design is the most expensive, and ready furniture and mattresses fall between $0.2 and $3.
 
 So before cutting prices, test payment terms: instalments, buying without a down payment or staged payments. A cheap lead is not yet a sale, so check results against payments in your CRM. An electronics example is the [iComfort case](/en/blog/case-icomfort/). We can look at how your price and ads fit together in a [free audit](/en/request/).
 

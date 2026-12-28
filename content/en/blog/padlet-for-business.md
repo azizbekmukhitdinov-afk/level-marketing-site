@@ -77,7 +77,7 @@ For a shop or restaurant owner: a board with the question "What should we add?".
 
 ## From Level Marketing's experience: from an idea board to a result
 
-We are a marketing agency in Tashkent, 3 years old, and we have managed more than $600,000 of ad budgets. We studied about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from exactly that analysis.
+We are a marketing agency in Tashkent, 3 years old, and we have managed more than $700,000 of ad budgets. We studied about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from exactly that analysis.
 
 The practical conclusion for a team board. In a brainstorm the more ideas the better, but the next step is measurement. Add a "how we measure" column next to every idea: views, retention (hold rate) and cost per lead. An idea without a number is an opinion, not a plan. One more rule: we produce Reels in 48 hours, so an idea from the board should turn into a script within two days, or it goes cold.
 

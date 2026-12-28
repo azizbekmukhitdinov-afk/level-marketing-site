@@ -38,7 +38,7 @@ Qaror uchun sinov: oxirgi haftada nechta buyurtma «yo‘qolib» qolgani yoki ke
 
 ## Level Marketing tajribasi: reklama lidi CRM’ga tushmasa
 
-Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimizda $600 000 dan ortiq byudjet boshqarilgan. Biz lidlarga 30 daqiqa ichida javob berishni standart deb bilamiz, chunki sovigan lid qimmatga tushadi. O‘z CRM tizimimizda AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarilgan. Biz lidlarga 30 daqiqa ichida javob berishni standart deb bilamiz, chunki sovigan lid qimmatga tushadi. O‘z CRM tizimimizda AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Maslahat: tizim tanlashdan oldin bitta savolga javob bering — lid qayerdan tushadi va kim uni ko‘radi? Elektronika va asbob-uskuna do‘konlarida lid-forma lidining o‘rtacha narxi reklama kabinetlarimizda taxminan $0,39 bo‘lgan. Lid arzon bo‘lsa, soni ko‘p bo‘ladi va tartibsiz javob berish ularni yo‘qotadi. Elektronika do‘koni misolida [iComfort keysi](/blog/keys-icomfort/) bilan tanishing, javob tezligingizni tekshirish uchun esa [bepul auditga ariza qoldiring](/ariza/).
 

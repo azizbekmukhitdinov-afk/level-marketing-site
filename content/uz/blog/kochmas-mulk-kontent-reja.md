@@ -91,7 +91,7 @@ Agent kontenti uch xil bo‘ladi: tahlil («bu uyga qarashdan oldin nimani teksh
 
 ## Level Marketing tajribasi: ko‘chmas mulk kontenti va reklamasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ko‘chmas mulk va qurilish nishasida 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ko‘chmas mulk va qurilish nishasida 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi):
 

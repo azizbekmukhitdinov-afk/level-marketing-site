@@ -43,7 +43,7 @@ If an examination is ordered, goods may be released before the result when the d
 
 ## From Level Marketing's experience: ads while cargo waits
 
-Level Marketing is a three-year-old marketing agency in Tashkent with over $600,000 of Meta ad budgets managed. For an importer the hidden cost of a delay is unanswered enquiries. In our ad accounts a lead-form lead averaged $0.39 for electronics and tools stores and $4.39 for furniture and interiors.
+Level Marketing is a three-year-old marketing agency in Tashkent with over $700,000 of Meta ad budgets managed. For an importer the hidden cost of a delay is unanswered enquiries. In our ad accounts a lead-form lead averaged $0.39 for electronics and tools stores and $4.39 for furniture and interiors.
 
 Until goods are released, we advise pausing ads for that model or rewriting them as a pre-order, replying within 30 minutes and not quoting a date you cannot confirm. When cargo is out, write first to those who waited. A [free audit](/en/request/) can help with the plan.
 

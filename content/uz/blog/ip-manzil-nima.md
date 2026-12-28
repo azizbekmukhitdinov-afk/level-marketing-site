@@ -41,7 +41,7 @@ Ichki manzilni qurilmaning Wi-Fi sozlamalarida, Windows’da `ipconfig`, Mac va 
 
 ## Level Marketing tajribasi: geografiyani to‘g‘ri tanlash
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama platformalari joylashuvni bir nechta signaldan aniqlaydi, shu jumladan qurilma va tarmoq ma’lumotidan, va bu aniqlik mutlaq emas.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoada 25 dan ortiq mutaxassis bor va reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama platformalari joylashuvni bir nechta signaldan aniqlaydi, shu jumladan qurilma va tarmoq ma’lumotidan, va bu aniqlik mutlaq emas.
 
 Raqamlarimiz shuni ko‘rsatadi: asbob-uskuna do‘konida faqat Toshkent auditoriyasida lid 0,68 dollar, butun mamlakatda 0,45 dollar turdi; kurslarda 1,58 ga qarshi 0,55. Tibbiyotda esa farq deyarli yo‘q. Maslahat: geografiyani o‘z mijozingiz qayerdan kelishiga qarab sinang va natijani CRM’da solishtiring. [Bepul auditda](/ariza/) sozlamalarni birga ko‘rib chiqamiz.
 

@@ -44,7 +44,7 @@ Illustrative example: an online shop owner compiles the orders spreadsheet by ha
 
 ## From Level Marketing's experience: where code helps in marketing
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics. We have managed more than 600,000 dollars of ad budgets through Meta ad accounts, and at that volume working with numbers is a basic skill.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists in targeting, SMM, video and analytics. We have managed more than 700,000 dollars of ad budgets through Meta ad accounts, and at that volume working with numbers is a basic skill.
 
 Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. The lesson for you: learn to code not only to change profession but to remove repetitive work. Draw the process on paper, mark the step that repeats and only then pick code or a ready tool. To see where time is lost in handling leads and ad reporting, [request a free audit](/en/request/).
 

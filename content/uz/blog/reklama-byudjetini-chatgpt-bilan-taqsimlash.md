@@ -55,7 +55,7 @@ Jami: 308 lid va taxminan 45 sotuv. Hisob lid narxi o‘zgarmaydi degan farazga 
 
 ## Level Marketing tajribasi: kanal ulushini nima belgilaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shundan ko‘rinadigan raqam: auditoriya geografiyasi lid narxini kuchli o‘zgartiradi. Masalan, asbob-uskunalar do‘konida reklama kabinetlarimiz bo‘yicha Toshkentga 0,68 dollar, butun mamlakatga 0,45 dollar; o‘quv kurslarida 1,58 va 0,55 dollar. Klinikalarda esa farq deyarli yo‘q. Bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shundan ko‘rinadigan raqam: auditoriya geografiyasi lid narxini kuchli o‘zgartiradi. Masalan, asbob-uskunalar do‘konida reklama kabinetlarimiz bo‘yicha Toshkentga 0,68 dollar, butun mamlakatga 0,45 dollar; o‘quv kurslarida 1,58 va 0,55 dollar. Klinikalarda esa farq deyarli yo‘q. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Amaliy xulosa: ChatGPT’ga byudjetni faqat kanal bo‘yicha emas, hudud bo‘yicha ham ajratib bering, aks holda u Toshkent va viloyat lidini bitta o‘rtachaga qo‘shib yuboradi. Ishimizda hisobot rejani fakt bilan solishtiradi, shu taqqoslashni har oy o‘tkazishni maslahat beramiz. Yana bir qoida: arizaga 30 daqiqa ichida javob beramiz, shuning uchun byudjetni oshirishdan oldin menejerlar hozirgi oqimga ulgurayotganini tekshiring. Byudjetingizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

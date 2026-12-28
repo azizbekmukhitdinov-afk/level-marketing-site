@@ -49,7 +49,7 @@ Change one thing per test and write down the decision with its reason. If leads 
 
 ## From Level Marketing's experience: lead cost depends on the niche
 
-Level Marketing is a marketing agency in Tashkent with more than $600,000 of budgets managed in our Meta accounts and more than 50 projects. Across our ad accounts, an average lead-form lead costs $0.49 for clinics, $1.59 in education, $1.89 in B2B and production and $2.02 in real estate.
+Level Marketing is a marketing agency in Tashkent with more than $700,000 of budgets managed in our Meta accounts and more than 50 projects. Across our ad accounts, an average lead-form lead costs $0.49 for clinics, $1.59 in education, $1.89 in B2B and production and $2.02 in real estate.
 
 The lesson: never apply one "normal CPL" to every niche. In medicine Tashkent and regional prices barely differ; in education it is $1.27 versus $2.13. These are advertising figures, not sales. We can estimate a benchmark for your business in a [free audit](/en/request/).
 

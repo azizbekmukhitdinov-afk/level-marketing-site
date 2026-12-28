@@ -54,7 +54,7 @@ Elchi bilan uzoq hamkorlikni amalda qurish bo‘yicha [brend elchisi va bloger](
 
 ## Level Marketing tajribasi: ishonch raqam bilan o‘lchanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Elchi ham boshqa kanal kabi o‘lchanishi kerak: yoqimli sharh yetarli emas, ariza va sotuv ham sanalsin.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Elchi ham boshqa kanal kabi o‘lchanishi kerak: yoqimli sharh yetarli emas, ariza va sotuv ham sanalsin.
 
 Ekspert yoki shaxsiy brend bilan ishlaganimiz bor, bunga doir misollarni [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida ko‘rish mumkin. Ish jarayonimizda A nuqta yozib olinadi va oxirida B nuqta bilan solishtiriladi: elchi bilan ham boshlang‘ich qidiruvlar, arizalar va obunachilarni oldindan yozib qo‘ying.
 

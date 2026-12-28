@@ -43,7 +43,7 @@ A channel is a compact shop window: price, availability, reviews and an order bu
 
 ## From Level Marketing's experience: reply speed earns the money
 
-We are a marketing agency in Tashkent; more than 30 brands trust us and we have managed over $600,000 of ad budgets. There is a public case on building a Telegram audience for [online courses](/en/blog/case-online-courses-telegram-audience/).
+We are a marketing agency in Tashkent; more than 30 brands trust us and we have managed over $700,000 of ad budgets. There is a public case on building a Telegram audience for [online courses](/en/blog/case-online-courses-telegram-audience/).
 
 We advise writing in one sentence whom the channel serves before collecting subscribers. Answer buyers' questions within 30 minutes, a rule we follow. Before paid promotion, check what a newcomer understands from your first three posts. A [free audit](/en/request/) can review your channel.
 

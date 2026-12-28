@@ -47,7 +47,7 @@ Instagram and search cost the same per enquiry, yet search visitors convert far 
 
 ## From Level Marketing's experience: follow the number to the sale
 
-We are a marketing agency in Tashkent, three years old, with more than 600,000 dollars of Meta ad budgets managed. Across our ad accounts the lead-form cost per lead varies sharply by niche: about 1.59 dollars in education, 4.39 in furniture and interiors, and 0.39 in electronics stores. These are advertising figures, not sales.
+We are a marketing agency in Tashkent, three years old, with more than 700,000 dollars of Meta ad budgets managed. Across our ad accounts the lead-form cost per lead varies sharply by niche: about 1.59 dollars in education, 4.39 in furniture and interiors, and 0.39 in electronics stores. These are advertising figures, not sales.
 
 The practical rule: judge whether a lead is expensive against your own niche, not someone else's. A second one is to answer enquiries within 30 minutes, otherwise improving the site's conversion achieves little. To see where your site and ads leak money, [request a free audit](/en/request/).
 

@@ -61,7 +61,7 @@ A moving car is seen for seconds: three to five words, a large phone number or s
 
 ## From Level Marketing's experience: make the reminder measurable
 
-Level Marketing is a marketing agency in Tashkent; 30+ brands trust us and we have managed more than $600,000 of budgets in Meta accounts. In our digital data a Tashkent-only audience costs more than a country-wide one in most niches: a tools-store lead was $0.68 against $0.45, with medicine the exception. These are lead-form figures and not taxi results.
+Level Marketing is a marketing agency in Tashkent; 30+ brands trust us and we have managed more than $700,000 of budgets in Meta accounts. In our digital data a Tashkent-only audience costs more than a country-wide one in most niches: a tools-store lead was $0.68 against $0.45, with medicine the exception. These are lead-form figures and not taxi results.
 
 The point is that taxi advertising covers a city but its effect is hard to see. Give a separate code or number and compare it with digital ads running alongside. Start with 10–20 cars and extend on orders, not on how visible it feels. Require a photo report in the contract, since a car without a sticker still costs money.
 

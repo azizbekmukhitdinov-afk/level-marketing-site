@@ -54,7 +54,7 @@ A simple rule: the template design comes from Slidesgo, the text is yours. Desig
 
 ## From Level Marketing's experience: deck design and sales
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600,000 of Meta ad budgets managed. Once a month we present a report to each client in person in their office, so presentation material is a working tool for us.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of Meta ad budgets managed. Once a month we present a report to each client in person in their office, so presentation material is a working tool for us.
 
 Our rules:
 

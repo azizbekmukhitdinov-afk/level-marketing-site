@@ -92,7 +92,7 @@ We transcribed about 3,000 of our own ad videos and compared hook rate, hold rat
 | 3 | watch the finished Reel with the sound off: is the meaning clear from the captions |
 | 4 | export 2–3 hook variants and compare them |
 
-For organic video for an electronics brand, read [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). Our ad figures come from Meta accounts: more than 50 projects and more than $600,000 of ad budgets, which are ad numbers, not sales.
+For organic video for an electronics brand, read [iTOPS case: 6 million organic views in 3 months](/en/blog/case-itops/). Our ad figures come from Meta accounts: more than 50 projects and more than $700,000 of ad budgets, which are ad numbers, not sales.
 
 If you do not want to edit yourself, or you need an ad video, [request a free audit](/en/request/): we will look at your content and tell you what to do in-house and what to hand to a specialist.
 

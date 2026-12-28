@@ -71,7 +71,7 @@ If you have not chosen a company form yet, [How to register as a sole proprietor
 
 ## From Level Marketing's experience: tying paperwork to advertising
 
-Level Marketing is a 3-year-old marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, 50+ projects and more than $600,000 of ad budgets managed in Meta accounts. Advertising often stalls on exactly the documents issued through this portal.
+Level Marketing is a 3-year-old marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. Advertising often stalls on exactly the documents issued through this portal.
 
 Rule one: before launching ads, the paperwork side of the business must be ready. If you advertise a service that needs a licence (education, medicine) and the document is missing, you stop at the moment the first customer arrives. Across our ad accounts, on average (Meta lead-form ads, all periods to November 2026): education leads cost $1.59, clinics $0.49, real estate and construction $2.02. These are advertising numbers, not sales; a cheap lead does not turn into money in a business without documents.
 

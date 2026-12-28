@@ -110,7 +110,7 @@ Plaginsiz yo‘l: **Layer → Time → Enable Time Remapping** bilan tezlikni ka
 
 ## Level Marketing tajribasi: animatsiya qaysi joyda pul tejaydi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, jamoada 25 dan ortiq mutaxassis, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Reklama videolari bo‘yicha asosiy manbamiz — o‘zimizniki: taxminan 3 000 ta reklama rolikini matnga aylantirib, hook rate, ushlab turish darajasi va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, jamoada 25 dan ortiq mutaxassis, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Reklama videolari bo‘yicha asosiy manbamiz — o‘zimizniki: taxminan 3 000 ta reklama rolikini matnga aylantirib, hook rate, ushlab turish darajasi va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan.
 
 Amaliy xulosa After Effects o‘rganayotgan tadbirkor uchun shunday: chiroyli o‘tish emas, raqam hal qiladi. Bitta animatsiyani baholashda quyidagilarni yozib boring:
 

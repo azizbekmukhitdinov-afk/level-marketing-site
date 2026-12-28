@@ -54,7 +54,7 @@ You can run a list like this before every update.
 
 ## From Level Marketing's experience: test the path of an ad lead
 
-Level Marketing is a 3-year-old Tashkent agency that has managed more than $600,000 of ad budgets in Meta ad accounts. One broken step between an ad and your team wastes that spend, so we advise walking the whole path like a tester before a campaign goes live.
+Level Marketing is a 3-year-old Tashkent agency that has managed more than $700,000 of ad budgets in Meta ad accounts. One broken step between an ad and your team wastes that spend, so we advise walking the whole path like a tester before a campaign goes live.
 
 A practical list: open the ad on a phone, fill in the form, confirm the lead lands in the CRM or spreadsheet and that the person responsible is notified. We keep a rule of replying to a lead within 30 minutes, so a late notification counts as a fault too. The AI assistant in our own CRM reminds the team about leads with no call, but it does not replace a correctly built path.
 

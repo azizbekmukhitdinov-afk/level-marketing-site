@@ -54,7 +54,7 @@ At 4,000 soum each, roughly 80,000 soum of demand goes unmet in those two hours.
 
 ## From Level Marketing's experience: a plan-and-actual copy of advertising
 
-Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 50 projects and managed over $600,000 of Meta ad budgets. We do not build factory models, but the habit carries over to marketing: keep your strategy as a plan-versus-actual table and feed it real data.
+Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 50 projects and managed over $700,000 of Meta ad budgets. We do not build factory models, but the habit carries over to marketing: keep your strategy as a plan-versus-actual table and feed it real data.
 
 Across our ad accounts, the average lead-form cost in B2B and production is about $1.89: $1.33 in the regions and $2.18 in Tashkent. Treat that as a starting point only, enter it in your table and replace it with your own weekly figures. In B2B a call button often works better than a form, so test that and record it as well.
 

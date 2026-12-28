@@ -75,7 +75,7 @@ Sinovdan keyin natijani yozib qo‘ying: keyingi safar vosita o‘zgarganda (bu 
 
 ## Level Marketing tajribasi: mahsulot rasmi va reklama natijasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha va sotuv emas, reklama ko‘rsatkichlari.
 
 Mahsulot sotadigan sohalarda rasm sifati to‘g‘ridan-to‘g‘ri reklama narxiga ta’sir qiladi, shuning uchun bu mavzu bizga yaqin:
 

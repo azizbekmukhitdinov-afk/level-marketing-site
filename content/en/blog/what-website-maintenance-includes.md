@@ -61,7 +61,7 @@ We do not quote a market price without a source. It depends on hours, type of si
 
 ## From Level Marketing's experience: while ads run, the site must work
 
-Level Marketing has worked in Tashkent for three years and has managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing has worked in Tashkent for three years and has managed more than $700,000 of ad budgets in Meta accounts.
 
 If ads are live and the site or form is broken, paid clicks are wasted. So we advise adding an end-to-end enquiry test to the maintenance list: the form is filled in, the message reaches the CRM or Telegram and a manager calls back. We aim to answer a lead within 30 minutes, which a broken form makes impossible. We present monthly reports in person at the client's office; ask your technical contractor for a written one too.
 

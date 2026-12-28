@@ -67,7 +67,7 @@ Bunday mahsulotni birinchi marta ishga tushirsangiz, bitta kichik taklifdan bosh
 
 ## Level Marketing tajribasi: raqamli mahsulot sotuvi va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, bizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Onlayn kurslar va ekspertlar bilan ishlaganmiz, shu jumladan Telegram’da noldan auditoriya yig‘ish bo‘yicha ochiq keysimiz bor: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, bizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Onlayn kurslar va ekspertlar bilan ishlaganmiz, shu jumladan Telegram’da noldan auditoriya yig‘ish bo‘yicha ochiq keysimiz bor: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/).
 
 Ta’lim yo‘nalishida bizning reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar (25 dan ortiq loyiha, taxminan 146 000 dollar sarf, taxminan 92 000 lid). Bu — reklama raqami, sotuv emas. Ammo undan ikki qoida kelib chiqadi:
 

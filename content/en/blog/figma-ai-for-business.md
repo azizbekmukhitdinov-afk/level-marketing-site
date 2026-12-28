@@ -92,7 +92,7 @@ For a deeper check use the [Website design checklist: 30 points to tick before l
 
 ## From Level Marketing's experience: a layout is not enough, you need leads
 
-Our agency, Level Marketing, is based in Tashkent and is now in its third year. Today it brings together 25+ specialists in ads, SMM, video and analytics, and it has run 50+ projects and more than $600,000 of ad spend in Meta.
+Our agency, Level Marketing, is based in Tashkent and is now in its third year. Today it brings together 25+ specialists in ads, SMM, video and analytics, and it has run 50+ projects and more than $700,000 of ad spend in Meta.
 
 A prototype is the start of a process, not the end. We work in six steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. A landing prototype sits between "strategy" and "content" and is judged by one measure: does a person who came from an ad fill in the form.
 

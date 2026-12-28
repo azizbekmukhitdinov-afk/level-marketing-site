@@ -82,7 +82,7 @@ Ikki tilli mijoz auditoriyasi uchun matnni bir-biridan tarjima emas, har bir til
 
 ## Level Marketing tajribasi: elektronika va asboblar do‘konlarida tavsif nega muhim
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Elektronika va asboblar do‘konlari bo‘yicha reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (lead-forma reklamasi, 2026-yil noyabrgacha):
 

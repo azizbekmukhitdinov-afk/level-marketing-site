@@ -68,7 +68,7 @@ Korxona avans sifatida 12 000 000 so‘m to‘lagan, yillik hisobotda soliq 9 50
 
 ## Level Marketing tajribasi: pulni qayerda «yo‘qotamiz»
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Soliq hisobi buxgalterniki, ammo marketing pulida ham xuddi shunday «osilib qolgan» summalar uchraydi: foydalanilmagan reklama balansi, eski kartaga bog‘langan obunalar, tekshirilmagan hisob-fakturalar.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Soliq hisobi buxgalterniki, ammo marketing pulida ham xuddi shunday «osilib qolgan» summalar uchraydi: foydalanilmagan reklama balansi, eski kartaga bog‘langan obunalar, tekshirilmagan hisob-fakturalar.
 
 Maslahatimiz: har oy pul sarfini bitta jadvalda solishtiring — reja, sarflangan, qaytgan va qoldiq. Reklama kabineti kompaniya nomida bo‘lsin. Ariza narxini ham kuzating: kabinetlarimizda mebel yo‘nalishida o‘rtacha 4,39 dollar bo‘lgan, bu ariza, sotuv emas. Byudjet qayerda sizib ketayotganini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

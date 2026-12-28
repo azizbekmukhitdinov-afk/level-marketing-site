@@ -97,7 +97,7 @@ Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 50 dan ortiq 
 
 Bundan amaliy qoida kelib chiqadi: bepul birinchi qadam (sinov dars, master-klass) arizani bir necha baravar arzonlashtiradi. Quizizz-viktorina aynan shunday birinchi qadam bo‘lishi mumkin: ochiq darsda qisqa test, oxirida ariza formasi. Ammo arizaning o‘zi kam. Ariza tushgach, 30 daqiqa ichida javob berish kerak, biz o‘z mijozlar uchun shuni qoida qilganmiz.
 
-Yana bir qoida: reklama byudjetini oshirishdan oldin taklifning birinchi qadamini yengillashtiring. Biz 25 dan ortiq mutaxassis bilan ishlaymiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz; ta’limda bepul birinchi qadam arizani bir necha baravar arzonlashtirishini reklama kabinetlarimizda ko‘rganmiz. Viktorina ham shunday ishlaydi: odam kodni kiritib, besh daqiqa o‘ynab ko‘radi va shundan keyin telefon raqamini qoldirishga tayyor bo‘ladi.
+Yana bir qoida: reklama byudjetini oshirishdan oldin taklifning birinchi qadamini yengillashtiring. Biz 25 dan ortiq mutaxassis bilan ishlaymiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz; ta’limda bepul birinchi qadam arizani bir necha baravar arzonlashtirishini reklama kabinetlarimizda ko‘rganmiz. Viktorina ham shunday ishlaydi: odam kodni kiritib, besh daqiqa o‘ynab ko‘radi va shundan keyin telefon raqamini qoldirishga tayyor bo‘ladi.
 
 | Niche | O‘rtacha ariza narxi (Meta lead-forma) |
 |---|---|

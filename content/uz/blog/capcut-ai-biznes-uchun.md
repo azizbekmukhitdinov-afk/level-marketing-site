@@ -67,7 +67,7 @@ Rasmiy subtitr sahifasida qo‘llab-quvvatlanadigan tillar ro‘yxati yo‘q, fa
 
 ## Level Marketing tajribasi: AI va video bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Biz 30 dan ortiq brend bilan ishlaymiz, 50 dan ortiq loyihani bajarganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Biz 30 dan ortiq brend bilan ishlaymiz, 50 dan ortiq loyihani bajarganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Video bo‘yicha qoidalarimiz taxmin emas, o‘lchovdan chiqqan: biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girdik va hook rate, hold rate hamda lid narxini solishtirdik. Shu tahlildan biz AI vositalaridan qanday foydalanishni tushundik: AI montajni tezlashtiradi, lekin birinchi soniyalardagi fikrni odam topadi. Reels’larni 48 soat ichida tayyorlaymiz va odatda subtitrni ham qo‘lda tekshiramiz.
 

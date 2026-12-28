@@ -89,7 +89,7 @@ Chegirma kerak bo‘lmadi: mijoz narxni o‘z tajribasi bilan solishtirdi.
 
 ## Level Marketing tajribasi: reklamadan kelgan arizada SPIN
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reklamamizdan kelgan har bir ariza oxirida menejerning suhbatiga tushadi, shuning uchun savollar sifati reklama sifatidan kam ahamiyatli emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reklamamizdan kelgan har bir ariza oxirida menejerning suhbatiga tushadi, shuning uchun savollar sifati reklama sifatidan kam ahamiyatli emas.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamasi, 2026-yil noyabrgacha; bu reklama raqami, sotuv emas):
 

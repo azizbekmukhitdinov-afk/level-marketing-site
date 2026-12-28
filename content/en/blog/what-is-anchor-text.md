@@ -69,7 +69,7 @@ After the form, people should know what happens next and when someone will call.
 
 After rewriting, watch how clicks and enquiries change.
 
-We have managed over $600,000 of budget in Meta ad accounts. Our advice is the same for ads and sites: let people know what they will get before they click.
+We have managed over $700,000 of budget in Meta ad accounts. Our advice is the same for ads and sites: let people know what they will get before they click.
 
 ## Common mistakes
 

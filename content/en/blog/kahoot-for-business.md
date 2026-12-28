@@ -90,7 +90,7 @@ A 3-question warm-up at the start and a prize draw at the end. If you need polls
 
 ## From Level Marketing's experience: a free first step makes leads cheaper
 
-In education our experience is large: our portfolio has 25+ learning centres, schools, courses and trainers, and the total ad budget managed in Meta accounts is above $600,000.
+In education our experience is large: our portfolio has 25+ learning centres, schools, courses and trainers, and the total ad budget managed in Meta accounts is above $700,000.
 
 Across our ad accounts (lead-form ads, periods up to November 2026), about $146,000 was spent in education and about 92,000 leads were received, an average cost per lead of $1.59. It is $1.27 in Tashkent and $2.13 in the regions; language schools usually see $2–4. These are ad numbers, not sales.
 

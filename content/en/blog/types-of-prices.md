@@ -52,7 +52,7 @@ The wholesaler earns 2,000 soums a unit, the shop 3,000 at retail and 1,900 duri
 
 ## From Level Marketing's experience: naming a price in ads
 
-Level Marketing has worked in Tashkent for 3 years with more than 50 projects and over $600,000 of Meta ad budgets. Across our ad accounts, curtains and home textiles brought about 500 lead-form leads at an average of $1.17 ($0.81 in Tashkent), and furniture and home goods about 4,600 at $4.39. These are advertising figures, not sales.
+Level Marketing has worked in Tashkent for 3 years with more than 50 projects and over $700,000 of Meta ad budgets. Across our ad accounts, curtains and home textiles brought about 500 lead-form leads at an average of $1.17 ($0.81 in Tashkent), and furniture and home goods about 4,600 at $4.39. These are advertising figures, not sales.
 
 Practical advice: if an ad shows a "from" price, say what it includes, or the seller will defend the figure in every chat. State the promotion's end date and really end it. If retail and wholesale appear in one ad, separate the conditions clearly. We can review how price is presented and the path from lead to sale in a [free audit](/en/request/).
 

@@ -64,7 +64,7 @@ Faqat eski rasm va yozuvlar yoqmasa, ularni yakkama-yakka yoki faoliyat jurnali 
 
 ## Level Marketing tajribasi: shaxsiy profil bilan birga biznes ham ketmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Kichik biznesga maslahatimiz: sahifa va reklama kabinetiga hech qachon bitta odamning profili yagona kalit bo‘lmasin.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Kichik biznesga maslahatimiz: sahifa va reklama kabinetiga hech qachon bitta odamning profili yagona kalit bo‘lmasin.
 
 Akkauntni o‘chirishdan oldin qisqa ro‘yxat tuzing: qaysi sahifalar sizniki, yana kim to‘liq boshqara oladi, reklama to‘lovi qaysi kartadan, arizalar qayerga keladi. Lid-forma ishlayotgan bo‘lsa, o‘chirishdan oldin oxirgi arizalarni yuklab oling va jamoada javob beradigan odamni belgilang. Bizda arizaga javob me’yori 30 daqiqa, shuning uchun egasiz qolgan forma har kuni mijoz yo‘qotadi. Kabinet va sahifa tuzilishingizni tekshirib berishimizni istasangiz, [bepul auditga yoziling](/ariza/).
 

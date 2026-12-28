@@ -46,7 +46,7 @@ Sotuvchi haftada 12 ta taqdimot o‘tkazadi, 25% i sotuvga aylanadi (3 ta), o‘
 
 ## Level Marketing tajribasi: shaxsiy suhbat va reklama birga
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; asoschimiz marketingda 6 yillik tajribaga ega va 600 000 dollardan ortiq reklama budjeti bilan ishlaganmiz. Shaxsiy sotuvda eng qimmat resurs sotuvchi vaqti. Shuning uchun maslahatimiz — taqdimotga qiziqishi aniqlanganlarni chaqirish.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; asoschimiz marketingda 6 yillik tajribaga ega va 700 000 dollardan ortiq reklama budjeti bilan ishlaganmiz. Shaxsiy sotuvda eng qimmat resurs sotuvchi vaqti. Shuning uchun maslahatimiz — taqdimotga qiziqishi aniqlanganlarni chaqirish.
 
 Reklama kabinetlarimiz bo‘yicha ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidlarni bir necha baravar arzonlashtirgan. Shu mantiqni shaxsiy sotuvga ham qo‘llasa bo‘ladi: bepul namuna yoki qisqa maslahatdan boshlang, keyin taklif bering. Arizaga 30 daqiqa ichida javob berish qoidasi uchrashuvni “sovimasdan” belgilashga yordam beradi. Oqimni qanday tashkil qilishni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

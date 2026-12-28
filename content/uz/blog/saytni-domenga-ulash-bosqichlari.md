@@ -65,7 +65,7 @@ Toshkentdagi o‘quv markazi `markaz.uz` domenini sotib olgan, sahifa esa platfo
 
 ## Level Marketing tajribasi: domen reklamadan oldin tekshirilsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 30 dan ortiq brend bizga ishonadi. Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Shundan kelib chiqib maslahat: e’lon yoqishdan oldin havolani telefonda mobil internet orqali oching, www va www siz ikkala ko‘rinishini tekshiring va formaga sinov arizasi yuboring.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 30 dan ortiq brend bizga ishonadi. Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Shundan kelib chiqib maslahat: e’lon yoqishdan oldin havolani telefonda mobil internet orqali oching, www va www siz ikkala ko‘rinishini tekshiring va formaga sinov arizasi yuboring.
 
 Domen ulanayotgan kunda reklama boshlamang: yozuvlar tarqalguncha ayrim odamlar eski yoki ochilmaydigan sahifani ko‘rishi mumkin. Meta’da konversiya yig‘moqchi bo‘lsangiz, [domenni tasdiqlash](/blog/meta-domen-tasdiqlash/) ni ham rejaga qo‘shing. Biz arizaga 30 daqiqa ichida javob berishni maqsad qilamiz, shuning uchun sayt ishlagach xabarnoma kimga borishini ham belgilang.
 

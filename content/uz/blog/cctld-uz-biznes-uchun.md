@@ -69,7 +69,7 @@ cctld.uz bosh sahifasida uchta zona uchun «domenni tekshirish» vositasi bor. U
 
 ## Level Marketing tajribasi: domen reklama bosishining oxiri sifatida
 
-Biz ishga tushiradigan har bir reklama manzilda tugaydi: landing, sayt yoki forma. Biz Toshkentdagi agentlikmiz, 25+ mutaxassis, 30+ brend va boshqarilgan $600 000 dan ortiq reklama byudjeti bor, yo‘qolgan yoki uchinchi shaxs nazoratidagi domen bularning hammasi uchun xavf.
+Biz ishga tushiradigan har bir reklama manzilda tugaydi: landing, sayt yoki forma. Biz Toshkentdagi agentlikmiz, 25+ mutaxassis, 30+ brend va boshqarilgan $700 000 dan ortiq reklama byudjeti bor, yo‘qolgan yoki uchinchi shaxs nazoratidagi domen bularning hammasi uchun xavf.
 
 Reklama kabinetlarimizdan raqamlar (lid-forma reklamasi, o‘rtacha, sotuv emas): B2B va ishlab chiqarish loyihalari (10+) taxminan $37 000 ga taxminan 20 000 ta ariza oldi, o‘rtacha bir ariza $1,89; viloyatlarda $1,33, Toshkentda $2,18. B2B’da qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi, unga esa ishlaydigan sayt va xaridor kompaniyaniki deb taniydigan manzil kerak.
 

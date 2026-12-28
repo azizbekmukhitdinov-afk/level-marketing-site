@@ -73,7 +73,7 @@ Genius — Booking’ning sodiqlik dasturi; extranetdagi «Imkoniyatlar» orqali
 
 ## Level Marketing tajribasi: platforma mehmonini o‘z mijozingizga aylantirish
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, turizm bo‘yicha esa 5 ta loyihamiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, turizm bo‘yicha esa 5 ta loyihamiz bor.
 
 Shu tajribadan bitta qoida: bron platformasi — mijoz qidirish kanali, lekin mehmonning aloqa ma’lumoti platformada qoladi. Shuning uchun sayt va reklamaning vazifasi — mehmonni birinchi emas, **ikkinchi** safar to‘g‘ridan-to‘g‘ri olib kelish.
 

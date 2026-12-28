@@ -59,7 +59,7 @@ What a human checks: whether each library function exists in the current version
 
 ## From Level Marketing's experience: from the bot to the lead flow
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. For us a bot is one piece of the lead path, so the rules below rest on ad numbers, not on how neat the scenario looks.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. For us a bot is one piece of the lead path, so the rules below rest on ad numbers, not on how neat the scenario looks.
 
 Rule one: a bot must not lose leads. A lead should get a reply within 30 minutes, otherwise it cools down, and it was not cheap: across our ad accounts the average lead costs $1.59 in education, $0.49 in medicine and $4.39 in furniture and interior (ad numbers, not sales). If at night a bot leaves 3 of 10 requests unanswered at $1.59 per lead, you pay for the ad and the customer leaves. So the bot's first job is a fast confirmation and answers, its second is passing the request to a salesperson.
 

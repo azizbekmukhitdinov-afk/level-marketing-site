@@ -59,7 +59,7 @@ The official page describes Edge for Business as a secure enterprise browser: it
 
 ## From Level Marketing's experience: order in the browser and in accounts
 
-Level Marketing is a Tashkent agency, 3 years old: more than 25 specialists (target, SMM, video, analytics), over 30 brands and more than $600,000 of budgets in Meta ad accounts. When a specialist handles several clients, order in the browser saves time and cuts the risk of mistakes.
+Level Marketing is a Tashkent agency, 3 years old: more than 25 specialists (target, SMM, video, analytics), over 30 brands and more than $700,000 of budgets in Meta ad accounts. When a specialist handles several clients, order in the browser saves time and cuts the risk of mistakes.
 
 The first recommendation: give each project one set of links (a Workspace or an ordinary document): ad cabinet, report, content plan, approval chat. A new person should not have to ask for 15 links on day one. The second: response speed. Our rule is to reply to a lead within 30 minutes, so the browser window with your CRM and chat should always be open, otherwise speed is lost.
 

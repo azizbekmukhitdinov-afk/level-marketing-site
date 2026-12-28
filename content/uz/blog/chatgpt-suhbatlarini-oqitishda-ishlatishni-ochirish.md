@@ -49,7 +49,7 @@ Korporativ hisobda administrator qoidalari qo‘llanadi. Shaxsiy hisobdagi ish f
 
 ## Level Marketing tajribasi: mijoz ma’lumoti bilan ishlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Reklama va lidlar bilan ishlaganda jadvallarda odamlarning ism va telefoni bo‘ladi. Model sozlamasi o‘chirilgan bo‘lsa ham, bu ma’lumotni AI ga berish zarurati kamdan-kam bo‘ladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Reklama va lidlar bilan ishlaganda jadvallarda odamlarning ism va telefoni bo‘ladi. Model sozlamasi o‘chirilgan bo‘lsa ham, bu ma’lumotni AI ga berish zarurati kamdan-kam bo‘ladi.
 
 Bizning maslahatimiz: tahlil uchun ID, sana, kanal va holat yetarli. Ismlarni kod bilan almashtiring. O‘z CRM imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi, lekin har bir kompaniya o‘z vositasi uchun ma’lumot qayerga borishini oldindan aniqlashi kerak. Reklama va sotuv jarayonini birga ko‘rish uchun [bepul auditga yoziling](/ariza/). Yana bir oddiy odat: AI ga yuboriladigan faylni avval o‘zingiz ochib, ichida nima borligini bir qarab chiqing. Ko‘pincha ortiqcha ustun yoki izoh sezilmay qoladi va aynan o‘sha joyda shaxsiy ma’lumot turadi.
 

@@ -54,7 +54,7 @@ On the official page the "AI Assistant" is described as scoring a conversation, 
 
 ## From Level Marketing's experience: when a call button replaces the form
 
-The rule is simple: where the phone has become the main channel, you cannot optimise ads without knowing the source of each call. Level Marketing is a Tashkent agency, 3 years old, trusted by 30+ brands, with more than $600,000 of Meta ad budgets managed.
+The rule is simple: where the phone has become the main channel, you cannot optimise ads without knowing the source of each call. Level Marketing is a Tashkent agency, 3 years old, trusted by 30+ brands, with more than $700,000 of Meta ad budgets managed.
 
 Average lead-form cost across our ad accounts (ad numbers, not sales):
 

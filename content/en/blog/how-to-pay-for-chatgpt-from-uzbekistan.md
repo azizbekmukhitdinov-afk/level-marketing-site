@@ -40,7 +40,7 @@ In the app, the price and currency appear in your phone store's window and may d
 
 ## From Level Marketing's experience: keep foreign payments in order
 
-Having handled over 600,000 dollars of budgets inside Meta ad accounts, we at Level Marketing give one tip to anyone who pays foreign services every month: keep personal and work subscriptions off the same card.
+Having handled over 700,000 dollars of budgets inside Meta ad accounts, we at Level Marketing give one tip to anyone who pays foreign services every month: keep personal and work subscriptions off the same card.
 
 Keep one table with the service name, whose email, which card, the billing day and the person responsible. Work then does not stop when an employee leaves or a card expires. Ad payments need the same order: a declined card can stop ads, and it is better to learn this from the table than from missing enquiries. Mark charges that fall on weekends in advance.
 

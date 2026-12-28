@@ -75,7 +75,7 @@ The numbers are illustrative. Put in your own: this is a decision method, not a 
 
 ## From Level Marketing's experience: our number and neighbouring niches
 
-We are a marketing agency in Tashkent: 3 years in business, 30+ brands trust us, and we have managed more than $600,000 in Meta ad budgets. We do not publish a separate lead cost for renovation: we do not have enough reliable data for it. So we show neighbouring niches. These are average lead-form lead costs across our ad accounts, not sales.
+We are a marketing agency in Tashkent: 3 years in business, 30+ brands trust us, and we have managed more than $700,000 in Meta ad budgets. We do not publish a separate lead cost for renovation: we do not have enough reliable data for it. So we show neighbouring niches. These are average lead-form lead costs across our ad accounts, not sales.
 
 | Niche | Our projects | Average lead cost |
 |---|---|---|

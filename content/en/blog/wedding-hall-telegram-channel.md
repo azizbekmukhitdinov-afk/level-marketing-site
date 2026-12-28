@@ -94,7 +94,7 @@ More examples: [Telegram channel content plan](/en/blog/telegram-channel-content
 
 ## From Level Marketing's experience: the channel as a sales step
 
-We are a Tashkent marketing agency, three years old: 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. We have worked with 10+ businesses in the restaurant, food and hotel segment, and a wedding hall is close to that experience: the client books in advance, several people decide and guests judge the service.
+We are a Tashkent marketing agency, three years old: 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. We have worked with 10+ businesses in the restaurant, food and hotel segment, and a wedding hall is close to that experience: the client books in advance, several people decide and guests judge the service.
 
 We do not quote a cost per enquiry for wedding halls: we have no reliable average for this niche, so there will be no made-up numbers here. These are the rules that come from practice.
 

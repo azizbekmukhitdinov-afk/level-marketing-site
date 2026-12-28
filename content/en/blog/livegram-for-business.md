@@ -59,7 +59,7 @@ Rule: one owner and a personal conversation, Telegram Business. Several managers
 
 ## From Level Marketing's experience: reply speed matters more than the bot
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $600,000 in ad budgets managed. For us any Telegram entry point, whether a bot, a link or a button, boils down to one question: how fast does the lead get an answer?
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 in ad budgets managed. For us any Telegram entry point, whether a bot, a link or a button, boils down to one question: how fast does the lead get an answer?
 
 Our working rule with clients is to reply to a lead within 30 minutes. A bot does not do that by itself; it only delivers the message. The practical conclusion: assign a duty manager in the group, or in a chat of five people the "not my job" effect appears.
 

@@ -46,7 +46,7 @@ Instead of "we make quality products" (illustrative): "Hello, Mr Jasur. Your new
 
 ## From Level Marketing's experience: region changes B2B cost
 
-We are a marketing agency in Tashkent: more than $600,000 of Meta ad budgets have passed through accounts we manage, and our portfolio includes 10+ B2B and production projects. Across our ad accounts the average lead-form cost in B2B is about $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B a call button often works better than a form.
+We are a marketing agency in Tashkent: more than $700,000 of Meta ad budgets have passed through accounts we manage, and our portfolio includes 10+ B2B and production projects. Across our ad accounts the average lead-form cost in B2B is about $1.89: $1.33 in the regions and $2.18 in Tashkent. For B2B a call button often works better than a form.
 
 In ABM ads support rather than lead: the chosen sector sees you while a manager writes personally. Ad figures are not sales, so record meetings and contracts per account. See our [wholesale tools case](/en/blog/case-teh-power-tools/).
 

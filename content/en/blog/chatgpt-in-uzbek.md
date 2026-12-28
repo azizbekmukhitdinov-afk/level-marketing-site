@@ -56,7 +56,7 @@ Prompt 5 saves the most time because it works as a second read. It does not repl
 
 ## From Level Marketing's experience: Uzbek copy and advertising
 
-We are a marketing agency in Tashkent: three years on the market, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts. The rule for you: AI speeds up the draft, the final Uzbek read stays with a human.
+We are a marketing agency in Tashkent: three years on the market, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. The rule for you: AI speeds up the draft, the final Uzbek read stays with a human.
 
 Fact one: we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules about hooks came from that analysis. For you it means the first words of an ad carry the most weight, so read the headline and first phrase written by ChatGPT especially carefully.
 

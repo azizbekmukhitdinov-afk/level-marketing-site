@@ -52,7 +52,7 @@ Sentabrdan oktabrga birlik xarajati 857 so‘mga tushgan, keyingi oyda esa atigi
 
 ## Level Marketing tajribasi: reklamada hajm har doim arzonlashtirmaydi
 
-Level Marketing — Toshkentdagi agentlik, 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha va 600 000 dollardan ortiq boshqarilgan reklama byudjeti. Marketingda masshtab samarasi bitta joyda aniq ko‘rinadi: tayyor kreativ va sayt ko‘p filialga xizmat qilsa, ularning xarajati bo‘linadi. Lid narxi esa byudjetdan avtomatik tushmaydi, u ko‘proq auditoriya va taklifga bog‘liq.
+Level Marketing — Toshkentdagi agentlik, 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Marketingda masshtab samarasi bitta joyda aniq ko‘rinadi: tayyor kreativ va sayt ko‘p filialga xizmat qilsa, ularning xarajati bo‘linadi. Lid narxi esa byudjetdan avtomatik tushmaydi, u ko‘proq auditoriya va taklifga bog‘liq.
 
 Kabinetlarimizdagi o‘rtachalar buni ko‘rsatadi: B2B va ishlab chiqarishda lid-forma lidi hududlarda 1,33 dollar, Toshkentda 2,18 dollar. Ya’ni auditoriyani kengaytirish o‘z-o‘zidan tannarxni o‘zgartirishi mumkin, lekin yetkazib berish imkoniyati bunga tayyor bo‘lsagina foyda beradi. Byudjetni ko‘paytirishdan oldin kichik qadamda sinab, lid sifati va narxini alohida kuzatishni maslahat beramiz. Bu raqamlar reklama ko‘rsatkichlari, sotuv emas.
 

@@ -74,7 +74,7 @@ According to the official FAQ, prices are in dollars, and major debit and credit
 
 ## From Level Marketing's experience: voiced video and ad results
 
-We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $600,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to leads within 30 minutes.
+We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to leads within 30 minutes.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. For services like Fliki the practical conclusion is this: the structure of the text, meaning the first sentences and the pace, matters more than how nice the voice is. Fliki turns a script into video, but it will not make a weak text strong. So we write the script first and pick the tool second.
 

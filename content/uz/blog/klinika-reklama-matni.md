@@ -91,7 +91,7 @@ Kvadrat qavsdagi joylarni o‘z ma’lumotingiz bilan almashtiring. Narx va mudd
 
 ## Level Marketing tajribasi: klinika reklamasida nimani sanab ko‘rdik
 
-“Klinika va tibbiyot” yo‘nalishida Level Marketing 15 dan ortiq loyiha bilan ishlagan; umuman olganda 30 dan ortiq brend bizga ishonadi va biz Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha):
+“Klinika va tibbiyot” yo‘nalishida Level Marketing 15 dan ortiq loyiha bilan ishlagan; umuman olganda 30 dan ortiq brend bizga ishonadi va biz Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 
 | Ko‘rsatkich | Qiymat |
 |---|---|

@@ -141,7 +141,7 @@ Result: one background costs about 27,000 soums. This is an illustrative calcula
 
 ## From Level Marketing's experience: a pretty picture versus a working ad
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Three takeaways from our ad experience for anyone working with Midjourney.
 

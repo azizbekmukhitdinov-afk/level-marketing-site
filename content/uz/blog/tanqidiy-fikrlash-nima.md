@@ -57,7 +57,7 @@ Oxirgi savol eng muhim: javob «hech narsa» bo‘lsa, siz tekshirayotgan emas, 
 
 ## Level Marketing tajribasi: raqamni tekshirish odati
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, birinchi soniyalardagi e’tibor, ushlab qolish va lid narxini solishtirdik. Ya’ni «bu video zo‘r» degan fikr emas, o‘lchangan raqam asos bo‘ladi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, birinchi soniyalardagi e’tibor, ushlab qolish va lid narxini solishtirdik. Ya’ni «bu video zo‘r» degan fikr emas, o‘lchangan raqam asos bo‘ladi.
 
 Ishimiz 6 bosqichdan iborat bo‘lib, boshida A nuqta yoziladi va oxirida B nuqta bilan solishtiriladi. Boshlang‘ich holat yozilmasa, natijani isbotlab bo‘lmaydi.
 

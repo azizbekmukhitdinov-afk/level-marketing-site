@@ -80,7 +80,7 @@ Film a client's home and face only with their consent, in writing or by message.
 
 ## From Level Marketing's experience: what a furniture video turns into
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands and more than $600 000 in ad budgets managed in Meta accounts. We have 20+ furniture and interior projects, so we can quote numbers with confidence.
+We are Level Marketing, a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands and more than $700 000 in ad budgets managed in Meta accounts. We have 20+ furniture and interior projects, so we can quote numbers with confidence.
 
 | Metric (lead-form ads, average across our ad accounts) | Value |
 |---|---|

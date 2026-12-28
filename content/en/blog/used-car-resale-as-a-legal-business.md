@@ -81,7 +81,7 @@ Level Marketing is a three-year-old Tashkent marketing agency with more than 50 
 
 A tip: state year, mileage, condition, price and faults, add 5–8 clear photos and a short video, and reply within 30 minutes. A [free audit](/en/request/) reviews your sales path.
 
-We have managed more than $600,000 of ad budgets; for car trading we advise judging a listing not by messages but by people who came to view and bought. Record the source of each enquiry to see which listing works.
+We have managed more than $700,000 of ad budgets; for car trading we advise judging a listing not by messages but by people who came to view and bought. Record the source of each enquiry to see which listing works.
 
 ## Getting started step by step
 

@@ -55,7 +55,7 @@ Do not leave the app or let the screen sleep during upload. Do not send the same
 
 ## From Level Marketing's experience: uploading is not the result
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than $600,000 of Meta ad budgets managed. We produce Reels in 48 hours and have analysed about 3,000 of our own ad videos.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than $700,000 of Meta ad budgets managed. We produce Reels in 48 hours and have analysed about 3,000 of our own ad videos.
 
 Our advice: after publishing, open the clip from another phone too, to see how sound, text and cover look. If an ad video fails to go up, keep the original ready and upload it again quickly. Few views do not mean something is broken: check the first seconds. Decide in advance who on the team posts a video and who checks the result. A sheet with date, file name and status finds a missing clip in a minute and stops the same one being posted twice. To review your Page and videos, [book a free audit](/en/request/).
 

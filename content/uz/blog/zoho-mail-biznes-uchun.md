@@ -95,7 +95,7 @@ Reklama kabinetlari va xizmatlarga (Meta, Google) ro‘yxatdan o‘tishda ham is
 
 ## Level Marketing tajribasi: lidga javob va pochta manzili
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Bu tajribadan pochta uchun aniq xulosa: lid reklamadan kelgach, birinchi javob tezligi hal qiladi. Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Pochta ham shu mantiqqa bo‘ysunadi: murojaat info@ ga tushsa va uni hech kim ko‘rmasa, tezlik yo‘qoladi. Shuning uchun bitta qutini kamida ikki kishi kuzatsin, telefonda bildirishnoma yoqilgan bo‘lsin.
 

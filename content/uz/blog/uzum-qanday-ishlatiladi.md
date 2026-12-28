@@ -103,7 +103,7 @@ Bu misolda 12 oy oylik yukni uch baravar kamaytiradi, lekin tovarni 30 foiz qimm
 
 ## Level Marketing tajribasi: bo‘lib to‘lash taklifi reklamada qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Uzum’dan xaridor sifatida foydalanadigan tadbirkor uchun eng qiziq savol: bo‘lib to‘lash mijozning qaroriga qanchalik ta’sir qiladi?
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Uzum’dan xaridor sifatida foydalanadigan tadbirkor uchun eng qiziq savol: bo‘lib to‘lash mijozning qaroriga qanchalik ta’sir qiladi?
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar turadi. Muddatli to‘lov taklif qilingan reklamalarda u 0,16 dan 0,47 dollargacha bo‘lgan. Bu reklama ko‘rsatkichi, sotuv emas: arizalarning bir qismi skoringdan o‘tmaydi yoki narxni bilgach voz kechadi.
 

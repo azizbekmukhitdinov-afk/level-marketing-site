@@ -66,7 +66,7 @@ Qoida oddiy: jadvaldagi mavzuni o‘z holatingizga mos o‘zgartiring, lekin rub
 
 ## Level Marketing tajribasi: pardada kontent va ariza
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
 
 Parda va uy tekstili bo‘yicha reklama kabinetlarimizda ma’lumot kam: taxminan 500 ta lid-forma lidi, o‘rtacha narxi 1,17 dollar, Toshkentda 0,81 dollar. Bu kichik tanlov, shuning uchun uni qoida emas, yo‘nalish deb oling. Mebel va uy buyumlari bo‘yicha 20 dan ortiq loyihamiz bor, u yerda direktga xabarning narxi taxminan 1,2 dollar.
 

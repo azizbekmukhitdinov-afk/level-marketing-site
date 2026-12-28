@@ -45,7 +45,7 @@ A has 36,000 Tashkent followers and B 12,600, so 6,000,000 ÷ 36,000 ≈ 167 and
 
 ## From Level Marketing's experience: check numbers by hand too
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands trusting us and over 600,000 dollars of ad budgets. Across our ad accounts, average lead cost differs by niche: about 0.39 dollars for electronics and tool stores and 4.39 for furniture and interiors. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 30 brands trusting us and over 700,000 dollars of ad budgets. Across our ad accounts, average lead cost differs by niche: about 0.39 dollars for electronics and tool stores and 4.39 for furniture and interiors. These are ad figures, not sales.
 
 Measure a blogger like targeted ads: give each a separate link, promo code or keyword, count enquiries and place the cost per enquiry beside your ad account figure. A comparable number then replaces the impression that someone has many followers. To review your ad channels together, [request a free audit](/en/request/).
 

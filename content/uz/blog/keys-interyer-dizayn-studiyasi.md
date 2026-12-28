@@ -2,6 +2,7 @@
 title: Interyer dizayni studiyasi keysi: uch yilda $4 dan deyarli 11 000 ta murojaat
 description: Interyer dizayni va «kalit topshirish» ta’miri studiyasi reklamasi: taxminan $43 000 byudjet, deyarli 11 000 ta murojaat, 285 ta kreativ. Nega bu yerda 4 dollarlik murojaat — normal narx.
 date: 2026-12-24
+updated: 2026-12-28
 slug: keys-interyer-dizayn-studiyasi
 type: case
 tags: keys, target reklama, interyer dizayni
@@ -43,7 +44,7 @@ weight: 19
 
 ## Asosiy jihatlar
 
-- **4 dollarlik murojaat — muvaffaqiyatsizlik emas, normal narx.** Bizning kabinetlar bo‘yicha mebel va interyer nishasida ariza o‘rtacha 5 dollar atrofida, interyer dizaynida — 7 dollar atrofida turadi. Uni arzon mahsulotga kelgan ariza bilan solishtirib bo‘lmaydi.
+- **4 dollarlik murojaat — muvaffaqiyatsizlik emas, normal narx.** Bizning kabinetlar bo‘yicha mebel va interyer nishasida ariza o‘rtacha 4,4 dollar atrofida, interyer dizaynida — 7 dollar atrofida turadi. Uni arzon mahsulotga kelgan ariza bilan solishtirib bo‘lmaydi.
 - **Eng arzoni qo‘ng‘iroq bo‘ldi — taxminan 3 dollar.** Yozishma va forma 4 dollar atrofida turdi. Ta’mirga qaror qilgan odam darrov gaplashishni xohlaydi.
 - **Tayyor xonadon obzori.** Ta’mirlangan va buyurtma mebel qo‘yilgan uch xonali xonadon bo‘ylab bir daqiqalik rolik: taxminan 2 900 dollar reklama — $3,5 dan 817 ta murojaat.
 - **Tor vazifa uchun rolik.** Restoran uchun dizayn-konsepsiya haqidagi video: taxminan 1 000 dollar — $2,1 dan deyarli 500 ta murojaat, o‘rtachadan ikki barobar arzon.

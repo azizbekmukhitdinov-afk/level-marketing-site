@@ -52,7 +52,7 @@ Without these agreements, a hybrid turns into two teams explaining to each other
 
 ## From Level Marketing's experience: what working on the ground gives you
 
-We are a local team, and this section contains only what can be checked against facts. Level Marketing has worked in Tashkent for three years: 25+ specialists, 30+ brands, and more than $600,000 of ad budget under management.
+We are a local team, and this section contains only what can be checked against facts. Level Marketing has worked in Tashkent for three years: 25+ specialists, 30+ brands, and more than $700,000 of ad budget under management.
 
 What working on the ground brings to our way of working:
 

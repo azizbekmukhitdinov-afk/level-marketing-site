@@ -105,7 +105,7 @@ Ro‘yxat ZoodMall, Uzum, xorijiy va mahalliy maydonlar uchun ham mos. Joylashti
 
 ## Level Marketing tajribasi: muddatli to‘lov va ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yoshda, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari reklama kabinetlarimizda alohida ko‘rinadigan yo‘nalish.
+Level Marketing — Toshkentdagi marketing agentligi, uch yoshda, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari reklama kabinetlarimizda alohida ko‘rinadigan yo‘nalish.
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlari (5+ loyiha) lid-forma reklamasiga taxminan $12 000 sarflab, taxminan 30 000 ta ariza oldi, o‘rtacha bir ariza $0,39. Shu kabinetlarda reklamaga muddatli to‘lov taklifi qo‘shilganda ariza narxi $0,16–0,47 oralig‘igacha tushgan. Bu reklama raqamlari (murojaat narxi), sotuv emas.
 

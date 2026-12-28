@@ -65,7 +65,7 @@ Shartli misol: o‘quv markazi 2 ta kreativ sinadi. A — AI banner (ball yuqori
 
 ## Level Marketing tajribasi: kreativ narxi va lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. O‘z reklama videolarimizdan taxminan 3 000 tasini tahlil qilib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. O‘z reklama videolarimizdan taxminan 3 000 tasini tahlil qilib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-forma, 2026-yil noyabrgacha) sohaga qarab keskin farq qiladi:
 

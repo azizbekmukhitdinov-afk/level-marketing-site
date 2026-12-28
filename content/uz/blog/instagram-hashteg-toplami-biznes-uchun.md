@@ -61,7 +61,7 @@ Izohdagi birinchi qator ham qidiruvga yordam beradi: «Chilonzorda qosh dizayni 
 
 ## Level Marketing tajribasi: heshteg yordam beradi, lekin arizani reklama keltiradi
 
-Level Marketing — Toshkentdagi marketing agentlik: asoschimiz marketingda 6 yil, jamoada 25 dan ortiq mutaxassis. Biz 30 dan ortiq brend bilan ishlaymiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribaga tayanib maslahat beramiz: heshtegni bepul qo‘shimcha kanal deb biling, arizalarni esa alohida hisoblang.
+Level Marketing — Toshkentdagi marketing agentlik: asoschimiz marketingda 6 yil, jamoada 25 dan ortiq mutaxassis. Biz 30 dan ortiq brend bilan ishlaymiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribaga tayanib maslahat beramiz: heshtegni bepul qo‘shimcha kanal deb biling, arizalarni esa alohida hisoblang.
 
 Mahalliy auditoriya kerak bo‘lganda shahar va tuman belgilari foydali, lekin reklama boshqacha ishlaydi: kabinetlarimiz bo‘yicha asbob do‘konlarida Toshkent auditoriyasi lidga 0,68 dollar, butun mamlakat bo‘yicha 0,45 dollarga tushgan. Ya’ni hudud narxni o‘zgartiradi. Profil va reklamangizni birga ko‘rib chiqishimizni istasangiz, [bepul audit so‘rang](/ariza/).
 

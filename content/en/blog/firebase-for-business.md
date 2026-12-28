@@ -104,7 +104,7 @@ You can see the free plan is enough for a prototype and a small app, but when ad
 
 ## From Level Marketing's experience: connect ad numbers with app events
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists and 30+ brands, and more than $600,000 of Meta ad budgets managed. For Firebase to be useful to a business it has to be read alongside ad numbers.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists and 30+ brands, and more than $700,000 of Meta ad budgets managed. For Firebase to be useful to a business it has to be read alongside ad numbers.
 
 Across our ad accounts the average lead cost (lead-form ads) is $0.39 for electronics and tools stores, $1.59 in education and $4.39 in furniture and interior. These are ad numbers, not sales. When the lead cost and the `purchase` event in the app are viewed together, the picture is clear: ads brought inexpensive leads but there is no order in the app, which means the problem is in the app or at the sales stage.
 

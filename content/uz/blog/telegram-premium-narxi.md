@@ -61,7 +61,7 @@ Bekor qilgach, funksiyalar to‘langan muddat oxirigacha ishlaydi. Telegram’ni
 
 ## Level Marketing tajribasi: obunani emas, arizani hisoblang
 
-Biz Toshkentda 3 yildan beri ishlaymiz, Meta kabinetlarimiz orqali 600 ming dollardan ortiq byudjet o‘tgan. Har qanday pullik vositani bitta savol bilan baholashni maslahat beramiz: u mijozning xaridgacha bo‘lgan yo‘lida nimani o‘zgartiradi?
+Biz Toshkentda 3 yildan beri ishlaymiz, Meta kabinetlarimiz orqali 700 ming dollardan ortiq byudjet o‘tgan. Har qanday pullik vositani bitta savol bilan baholashni maslahat beramiz: u mijozning xaridgacha bo‘lgan yo‘lida nimani o‘zgartiradi?
 
 Biznes uchun Premium olishning asosiy sababi — Telegram Business: ish vaqti, salomlashuv va tezkor javoblar. Mijozlar har kuni shaxsiy chatga yozsa, bu arizaga 30 daqiqa ichida javob berishga yordam beradi, biz arizalar uchun aynan shu muddatga amal qilamiz. Haftada bir marta yozishsa, obuna hech narsani o‘zgartirmaydi, pulni byudjetda qoldirgan ma’qul.
 

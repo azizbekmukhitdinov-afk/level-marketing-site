@@ -45,7 +45,7 @@ As of December 2026 the base calculation amount is 440,000 soums ([lex.uz](https
 
 ## From Level Marketing's experience: payroll before advertising
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists, and more than $600,000 of budgets managed in Meta ad accounts. When planning ads we advise setting aside required payments first (salaries, taxes and rent) and only then fixing the advertising budget.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 25 specialists, and more than $700,000 of budgets managed in Meta ad accounts. When planning ads we advise setting aside required payments first (salaries, taxes and rent) and only then fixing the advertising budget.
 
 In the monthly report, look at ad spend and revenue side by side: if money arrives after payday, you see the problem early. We can review your ad spend and results in a free audit: [send a request](/en/request/). Ask a lawyer about law and an accountant about calculations. See also [the payroll fund](/en/blog/what-is-a-payroll-fund/) and [calculating salary](/en/blog/how-to-calculate-salary/).
 

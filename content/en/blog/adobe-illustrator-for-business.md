@@ -52,7 +52,7 @@ Do not expect a finished logo from AI. It gives ideas and variants; the final fi
 
 ## From Level Marketing's experience: brand files before the ads start
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, with 25+ specialists across targeting, SMM, video and analytics. 30+ brands trust us, we have run more than 50 projects and managed more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent. We are three years old, with 25+ specialists across targeting, SMM, video and analytics. 30+ brands trust us, we have run more than 50 projects and managed more than $700,000 of ad budgets in Meta ad accounts.
 
 Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. A practical rule from that process: check the logo package (vector file, colour codes, fonts) at the brief stage. Once the ad account is open, a banner, a Reels cover and a landing page are needed at the same time, and "we cannot find the vector logo" stops all of them.
 

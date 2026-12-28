@@ -48,7 +48,7 @@ State the dates, conditions and limits openly. Saying "today only" and repeating
 
 ## From Level Marketing's experience: the offer and lead cost
 
-Level Marketing is a marketing agency in Tashkent, three years old, and has managed more than 600,000 dollars of ad budgets. Across our ad accounts, a lead-form lead for electronics and tool stores cost 0.39 dollars on average, and 0.16 to 0.47 dollars with instalments. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, and has managed more than 700,000 dollars of ad budgets. Across our ad accounts, a lead-form lead for electronics and tool stores cost 0.39 dollars on average, and 0.16 to 0.47 dollars with instalments. These are advertising figures, not sales.
 
 The offer affects ad cost, but a cheap lead does not mean a profitable promotion. Count leads, sales and margin separately for each one, and reply within 30 minutes because the window is short. An electronics example is in our [iComfort case](/en/blog/case-icomfort/). Before your next launch, [book a free audit](/en/request/).
 

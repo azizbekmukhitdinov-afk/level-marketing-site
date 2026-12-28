@@ -41,7 +41,7 @@ A separate word on instalment plans. They are a powerful tool in this niche, but
 
 ## The Chorsu Gold Center case: an offer and a style instead of discounts
 
-You can see how these pieces fit together in our published case. For the Chorsu Gold Center jewellery store in Tashkent, we developed the brand identity and, together with the client, formulated a unique offer: an interest-free instalment plan over 5 years. We produced every creative in the brand style, and the campaign ran for 3 months. Over those 3 months the store made $600,000 in sales; the details are in [the Chorsu Gold Center case study](/en/blog/case-chorsu-gold-center/).
+You can see how these pieces fit together in our published case. For the Chorsu Gold Center jewellery store in Tashkent, we developed the brand identity and, together with the client, formulated a unique offer: an interest-free instalment plan over 5 years. We produced every creative in the brand style; the details are in [the Chorsu Gold Center case study](/en/blog/case-chorsu-gold-center/).
 
 What matters is exactly what worked. Not a discount and not a "deal of the week", but an offer that removes the buyer's main fear, which is handing over a large sum all at once. And a style that makes that offer recognisable in every creative.
 

@@ -71,7 +71,7 @@ The Tashkent audience is bilingual, so prepare separate ads in each language. Do
 
 ## From Level Marketing's experience: only testing picks a winner
 
-Level Marketing is a Tashkent marketing agency that more than 30 brands trust, having managed over $600,000 of ad budgets. We studied about 3,000 of our own ad videos and compared how openings held viewers with lead cost. So we advise testing the first line before anything else.
+Level Marketing is a Tashkent marketing agency that more than 30 brands trust, having managed over $700,000 of ad budgets. We studied about 3,000 of our own ad videos and compared how openings held viewers with lead cost. So we advise testing the first line before anything else.
 
 Mind the niche gap: across our accounts electronics and tool stores averaged about $0.39 per lead-form lead, real estate and construction about $2.02. Compare your copy with your own niche. To review your campaign, [request a free audit](/en/request/).
 

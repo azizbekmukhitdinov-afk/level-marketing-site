@@ -48,7 +48,7 @@ Before sending client data, contract numbers or prices to a public AI service, c
 
 ## From Level Marketing's experience: when the deck will not open in the client's office
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, and over $600,000 of ad budgets managed. We present the monthly report in person in the client's office. That teaches a rule you can use too: your presentation opens not on your own computer but on whatever laptop or projector is plugged in in the meeting room.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, and over $700,000 of ad budgets managed. We present the monthly report in person in the client's office. That teaches a rule you can use too: your presentation opens not on your own computer but on whatever laptop or projector is plugged in in the meeting room.
 
 The practice is simple: for an important meeting carry the file in three forms, the Keynote original, a PDF and, if needed, a .pptx. The PDF does not change fonts or layout, so it is the last fallback. Slides without complex animation take less risk: one large number, one idea, one table.
 

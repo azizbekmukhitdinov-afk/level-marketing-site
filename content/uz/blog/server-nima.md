@@ -53,7 +53,7 @@ Agar maqsad faqat sayt yoki CRM bo‘lsa, ko‘pincha [tayyor SaaS xizmat](/blog
 
 Level Marketing — Toshkentdagi agentlik. Biz 50 dan ortiq loyihada ishlaganmiz. Reklama arizani sayt yoki formaga olib keladi, shuning uchun sahifa sekin ochilsa yoki server ishlamasa, sarflangan pul foyda bermaydi. Ish jarayonimizda ishga tushirishdan keyin optimallashtirish bosqichi bor, unda reklama natijasi bilan birga ariza qabul qilish yo‘li ham tekshiriladi.
 
-Bizning hisobimiz bo‘yicha agentlik Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqargan, shuning uchun sahifa ishlashini reklama xarajatining bir qismi deb qaraymiz. Sayt ishlamay qolsa, reklamani to‘xtatadigan odamni oldindan belgilashni va unga kabinetga kirish huquqini berib qo‘yishni maslahat beramiz.
+Bizning hisobimiz bo‘yicha agentlik Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan, shuning uchun sahifa ishlashini reklama xarajatining bir qismi deb qaraymiz. Sayt ishlamay qolsa, reklamani to‘xtatadigan odamni oldindan belgilashni va unga kabinetga kirish huquqini berib qo‘yishni maslahat beramiz.
 
 Maslahatimiz: kampaniya yoqishdan oldin formani telefondan sinab, ariza qayerga tushishini o‘zingiz ko‘ring. Sayt o‘chib qolsa xabar beradigan monitoring o‘rnating. Sahifa va ariza yo‘lini [bepul auditda tekshirib beramiz](/ariza/).
 

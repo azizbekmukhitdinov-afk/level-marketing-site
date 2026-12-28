@@ -71,7 +71,7 @@ Illustrative example: the Standard plan is $30. Say you need 20 visuals a month 
 
 ## From Level Marketing's experience: how we use AI in ad work
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Three takeaways from our practice for an owner choosing an AI visual tool.
 

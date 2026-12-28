@@ -76,7 +76,7 @@ The model does not calculate here: you give it the numbers from your table and i
 
 ## From Level Marketing's experience: prompts speed you up, decisions stay yours
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 25 specialists, and more than $600,000 of ad budgets managed in Meta ad accounts. We use AI every working day, so we know where it helps and where it misleads.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 25 specialists, and more than $700,000 of ad budgets managed in Meta ad accounts. We use AI every working day, so we know where it helps and where it misleads.
 
 First example: we studied about 3,000 of our own ad videos, transcribing them and comparing hook rate, hold rate and lead cost. Models helped tidy the texts, but a person drew the rules about video length and the first seconds by reading the numbers. A prompt works the same way: AI gives the list and the draft, you draw the conclusion from the figures.
 

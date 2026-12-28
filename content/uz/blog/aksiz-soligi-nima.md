@@ -61,7 +61,7 @@ Yana bir kundalik misol: 40 litr AI-91 benzinda iste’molchiga sotish bosqichid
 
 ## Level Marketing tajribasi: aksiz narx va reklamaga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 ming dollardan ortiq byudjetni boshqarganmiz. Bizning jarayonimiz brif va boshlang‘ich nuqtadan boshlanadi, keyin strategiya reja va fakt bo‘yicha tuziladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz. Bizning jarayonimiz brif va boshlang‘ich nuqtadan boshlanadi, keyin strategiya reja va fakt bo‘yicha tuziladi.
 
 Soliq yuki yuqori mahsulot bilan ishlayotgan tadbirkorga maslahatimiz: reklama byudjetini tushumdan emas, barcha soliqlar va tannarxdan keyin qoladigan marjadan hisoblang. Bir dona mahsulotda reklama uchun qancha so‘m qolishini bilmasangiz, «arzon lid» ham zarar keltirishi mumkin. Alkogol va tamaki reklamasi qonun bilan cheklangan, shuning uchun bunday tovarlar uchun kampaniya rejasini boshlashdan oldin reklama to‘g‘risidagi amaldagi qoidalarni tekshirish shart. Chips yoki ichimlik kabi mahsulotda ham avval [narx belgilash](/blog/narx-belgilash/) hisobini yoping. Marja va mijoz narxi hisobingizni ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

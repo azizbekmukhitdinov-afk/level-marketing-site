@@ -73,7 +73,7 @@ Xulosa: katta kanal ≠ arzon reklama. Taxminiy 2% va 50% ni o‘z ma’lumoting
 
 ## Level Marketing tajribasi: kanal emas, o‘lchash hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyihada ishlagan va 600 000 dollardan ortiq reklama byudjetini boshqargan. Telegram’da joylashtirish sotib olish bo‘yicha amaliy qoida: har bir joylashtirishga alohida kuzatuv havolasi bering, aks holda qaysi kanal ishlaganini bilib bo‘lmaydi. Amaliyotda buning eng oddiy yo‘li: har bir kanal uchun alohida taklif havolasi ([Telegram taklif havolalari](/blog/telegram-taklif-havolalari/)).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyihada ishlagan va 700 000 dollardan ortiq reklama byudjetini boshqargan. Telegram’da joylashtirish sotib olish bo‘yicha amaliy qoida: har bir joylashtirishga alohida kuzatuv havolasi bering, aks holda qaysi kanal ishlaganini bilib bo‘lmaydi. Amaliyotda buning eng oddiy yo‘li: har bir kanal uchun alohida taklif havolasi ([Telegram taklif havolalari](/blog/telegram-taklif-havolalari/)).
 
 Ikkinchi qoida: reklama lidi shu zahoti javob olishi kerak. Mijozlarimiz bilan lidga 30 daqiqa ichida javob qoidasi bo‘yicha ishlaymiz, chunki obunachi olgan reklama hali sotuv emas.
 

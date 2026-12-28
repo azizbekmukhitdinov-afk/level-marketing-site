@@ -63,7 +63,7 @@ Agar generativ to‘ldirish chuqurroq kerak bo‘lsa, [Photoshop AI nima: Genera
 
 ## Level Marketing tajribasi: banner ichidagi raqam va uni almashtirish tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bilan hamkorlik qilamiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bu maqola uchun kerakli xulosalar shu tajribadan chiqadi: quyida reklama bannerlari bo‘yicha kuzatuvlar va amaliy qoidalar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bilan hamkorlik qilamiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bu maqola uchun kerakli xulosalar shu tajribadan chiqadi: quyida reklama bannerlari bo‘yicha kuzatuvlar va amaliy qoidalar.
 
 Elektronika va uskuna do‘konlari bo‘yicha kabinetlarimizda lid-forma reklamasining o‘rtacha narxi taxminan $0,39. Bunday sohada narx va bo‘lib to‘lash sharti banner markazida turadi, shuning uchun narx o‘zgarganda banner kechikishi to‘g‘ridan-to‘g‘ri reklama natijasiga tegadi. Amaliy qoida: har bir reklama banneri uchun PSD manba faylini saqlang va narx matnini alohida qatlamga ajrating, shunda uni 5 daqiqada almashtirasiz.
 

@@ -47,7 +47,7 @@ A higher percentage comes with higher risk and more involvement: a tool may stan
 
 ## From Level Marketing's experience: a course does not sell itself
 
-Level Marketing is a Tashkent agency that has managed more than $600,000 of Meta ad budgets. Many people picture passive income as an online course, so our education figures are worth knowing.
+Level Marketing is a Tashkent agency that has managed more than $700,000 of Meta ad budgets. Many people picture passive income as an online course, so our education figures are worth knowing.
 
 Across our ad accounts, a lead-form lead in education averages $1.59: $1.27 in Tashkent and $2.13 in the regions. A free first step, such as a trial lesson or a master class, makes leads several times cheaper. A lead is still not a buyer, though: someone has to reply, explain and sell.
 

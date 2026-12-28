@@ -48,7 +48,7 @@ Qaysi taklif ko‘proq sotilayotganini oyma-oy solishtirib boring va zaif varian
 
 ## Level Marketing tajribasi: iste’molchi bozorida lid narxi
 
-Toshkentdagi Level Marketing agentligi 30 dan ortiq brend bilan ishlagan va 600 ming dollardan ortiq reklama byudjetini boshqargan. Reklama kabinetlarimizda nisha bo‘yicha lid narxi keskin farq qiladi: ta’limda o‘rtacha 1,59, tibbiyotda 0,49, ko‘chmas mulkda 2,02 dollar.
+Toshkentdagi Level Marketing agentligi 30 dan ortiq brend bilan ishlagan va 700 ming dollardan ortiq reklama byudjetini boshqargan. Reklama kabinetlarimizda nisha bo‘yicha lid narxi keskin farq qiladi: ta’limda o‘rtacha 1,59, tibbiyotda 0,49, ko‘chmas mulkda 2,02 dollar.
 
 Bu raqamlar reklama natijasi, savdo emas. Ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtirishi mumkin. B2C biznesga maslahatimiz: avval bitta arzon «kirish» taklifini yarating, keyin qolgan sotuvni sinab ko‘ring.
 

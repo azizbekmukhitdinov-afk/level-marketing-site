@@ -89,7 +89,7 @@ Fiverr’ning AI vositalari tez o‘zgaradi; saytda aniq ko‘rmagan funksiyani 
 
 ## Level Marketing tajribasi: tashqi ijrochini video va ovoz bo‘yicha boshqarish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan xorijiy ijrochi bilan ishlaydigan egaga bir necha qoida kelib chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shu tajribadan xorijiy ijrochi bilan ishlaydigan egaga bir necha qoida kelib chiqadi.
 
 Birinchi qoida: video vazifani sekund bilan o‘lchang. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz; shundan chiqqan xulosa — birinchi soniyalarda aniq g‘oya bo‘lmasa, qolgan montajning ahamiyati kam. Shuning uchun montajchiga «birinchi 3 soniyada nima ko‘rinadi» deb yozing.
 

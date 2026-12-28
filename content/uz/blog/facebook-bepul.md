@@ -83,7 +83,7 @@ Bandlarning nomi ilova versiyasiga qarab farq qiladi.
 
 ## Level Marketing tajribasi: bepul sahifa, pullik e’tibor
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet o‘tgan. Biznesga maslahatimiz: sahifa ochish tekin, lekin unga kelgan savolga javob berish vaqt oladi. Javobsiz sahifa reklama pulini behuda qiladi, chunki odam yozadi va raqibga ketadi. Bizda arizaga 30 daqiqa ichida javob beriladi. Ikkinchi qoida: bepul postning natijasini ham o‘lchang. Postdan keyin necha kishi yozganini yozib boring, shunda pullik reklamada qaysi taklifni kuchaytirish kerakligi taxmin emas, raqam bo‘ladi. Reklama boshlashdan oldin kim javob berishini, qaysi vaqtda va qayerga yozib borishini belgilang. Reklama qancha turishi va sahifa nimadan boshlanishi sizning sohangizga qanday mos kelishini bilish uchun [bepul auditga ariza qoldiring](/ariza/).
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet o‘tgan. Biznesga maslahatimiz: sahifa ochish tekin, lekin unga kelgan savolga javob berish vaqt oladi. Javobsiz sahifa reklama pulini behuda qiladi, chunki odam yozadi va raqibga ketadi. Bizda arizaga 30 daqiqa ichida javob beriladi. Ikkinchi qoida: bepul postning natijasini ham o‘lchang. Postdan keyin necha kishi yozganini yozib boring, shunda pullik reklamada qaysi taklifni kuchaytirish kerakligi taxmin emas, raqam bo‘ladi. Reklama boshlashdan oldin kim javob berishini, qaysi vaqtda va qayerga yozib borishini belgilang. Reklama qancha turishi va sahifa nimadan boshlanishi sizning sohangizga qanday mos kelishini bilish uchun [bepul auditga ariza qoldiring](/ariza/).
 
 ## Akkauntni asrash
 

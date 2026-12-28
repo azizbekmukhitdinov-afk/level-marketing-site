@@ -86,7 +86,7 @@ How to build it is in [brand tone of voice](/en/blog/brand-tone-of-voice/). Give
 
 ## From Level Marketing's experience: how we check that a text works
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands as clients and more than $600,000 of ad budgets managed in Meta ad accounts. Advertising taught us one thing: a text is judged not by how nice it is but by whether it stops a person.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands as clients and more than $700,000 of ad budgets managed in Meta ad accounts. Advertising taught us one thing: a text is judged not by how nice it is but by whether it stops a person.
 
 That is why we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The takeaway for a copywriter: asking AI for 10 hooks costs almost nothing, but which one works only a test can tell. Our rules on hooks and video length came out of that analysis; they are written up in [10 hooks for Reels](/en/blog/reels-hooks/).
 

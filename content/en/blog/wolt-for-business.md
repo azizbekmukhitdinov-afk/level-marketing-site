@@ -57,7 +57,7 @@ Takeaway: when the commission rises by 10 points, profit per order halves. That 
 
 ## From Level Marketing's experience: a delivery channel next to advertising
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, and more than $600,000 of ad budgets managed in Meta ad accounts. In restaurants, food and hotels we have worked with 10+ businesses.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, and more than $700,000 of ad budgets managed in Meta ad accounts. In restaurants, food and hotels we have worked with 10+ businesses.
 
 A practical rule: a delivery platform brings the customer, but the brand stays "its own". In the app a person picks the nearest option, whereas your own Instagram gives repeat orders and direct contact. Split the roles: the platform for new customers, your own channels for loyal ones.
 

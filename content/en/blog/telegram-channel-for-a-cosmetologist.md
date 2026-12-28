@@ -101,7 +101,7 @@ In a procedure post, write not "what it gives" but "how it goes": this is a sequ
 
 ## From Level Marketing's experience: channel trust and booking speed
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business and over $600 000 of ad budgets managed in Meta accounts. Here are three rules that also fit a solo specialist's channel.
+Level Marketing is a marketing agency in Tashkent: 3 years in business and over $700 000 of ad budgets managed in Meta accounts. Here are three rules that also fit a solo specialist's channel.
 
 First: booking is decided by speed. Our rule is to answer a lead within 30 minutes. For a channel this means that a person who taps "Book" gets a quick reply from a human or a bot. If the cosmetologist is with a client, write in the channel "Reply times: 12:00 and 18:00": when the wait is clear, people are patient. In our own CRM an AI assistant reminds the team about leads with no call; a solo specialist needs only a simple notebook: request, date, "replied".
 

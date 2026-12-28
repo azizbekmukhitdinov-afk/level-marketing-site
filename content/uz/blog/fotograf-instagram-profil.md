@@ -84,7 +84,7 @@ Aktual — bu mijozning «savollarimga javob topdim» deydigan joyi. Muqovalar d
 
 ## Level Marketing tajribasi: fotograf profilida mijozga javob tezligi
 
-Level Marketing asoschisi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi; agentligimiz Toshkentda 3 yildan beri faoliyat yuritadi, jamoada 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Bu tajriba fotografga bir narsani aniq ko‘rsatadi: profil mijozni topadi, lekin buyurtmani javob tezligi hal qiladi.
+Level Marketing asoschisi Aziz Muxitdinov marketingda 6 yildan beri ishlaydi; agentligimiz Toshkentda 3 yildan beri faoliyat yuritadi, jamoada 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Bu tajriba fotografga bir narsani aniq ko‘rsatadi: profil mijozni topadi, lekin buyurtmani javob tezligi hal qiladi.
 
 Biz o‘zimiz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Fotograf uchun bu quyidagicha amaliy maslahatga aylanadi:
 

@@ -54,7 +54,7 @@ Do‘konda o‘rtacha chek 200 000 so‘m, oyiga 600 xaridor bor deylik. Qaytgan
 
 ## Level Marketing tajribasi: yangi ariza narxi qayta xaridni qimmatli qiladi
 
-Level Marketing — Toshkentdagi marketing agentlik; Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. O‘sha kabinetlardagi lid-forma reklamasida o‘rtacha lid narxi ta’limda 1,59 dollar, klinika va tibbiyotda 0,49 dollar, mebel va interyerda 4,39 dollar. Bu ariza narxi, sotuv emas: sotuvga aylangan har bir mijoz undan qimmatroqqa tushadi.
+Level Marketing — Toshkentdagi marketing agentlik; Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. O‘sha kabinetlardagi lid-forma reklamasida o‘rtacha lid narxi ta’limda 1,59 dollar, klinika va tibbiyotda 0,49 dollar, mebel va interyerda 4,39 dollar. Bu ariza narxi, sotuv emas: sotuvga aylangan har bir mijoz undan qimmatroqqa tushadi.
 
 Shu sababli tavsiyamiz: reklama byudjetini oshirishdan oldin mavjud xaridorlarning qanchasi qaytayotganini biling. CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadigan AI yordamchi bor; siz ham oddiy jadvalda «oxirgi aloqa sanasi» ustunini yuriting. Hisobingizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

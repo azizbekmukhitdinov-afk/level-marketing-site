@@ -98,7 +98,7 @@ Proksi holatlari: asosiy sayt va www — to‘q sariq; MX, SPF, DKIM, tasdiqlash
 
 ## Level Marketing tajribasi: sayt tezligi va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqargan (Meta reklama kabinetlari). Bu raqamlardan sayt egasi uchun bitta qoida chiqadi: reklama pulini sarflaganingizdan keyin odam sahifaga tushadi va u yerda kutsa, pul behuda ketadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqargan (Meta reklama kabinetlari). Bu raqamlardan sayt egasi uchun bitta qoida chiqadi: reklama pulini sarflaganingizdan keyin odam sahifaga tushadi va u yerda kutsa, pul behuda ketadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi:
 

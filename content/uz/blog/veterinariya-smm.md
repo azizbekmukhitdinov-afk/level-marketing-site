@@ -68,7 +68,7 @@ Reels uchun suratga olish qoidalari: [telefonda Reels suratga olish](/blog/telef
 
 ## Level Marketing tajribasi: SMM natijasi jarayonga bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Veterinariya uchun alohida lid narxini aytmaymiz: bu nishada bizda ishonchli o‘rtacha raqam yo‘q, shuning uchun inson klinikalari raqamini ko‘chirmaymiz. Lekin SMM jarayonlari bo‘yicha tajribamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Veterinariya uchun alohida lid narxini aytmaymiz: bu nishada bizda ishonchli o‘rtacha raqam yo‘q, shuning uchun inson klinikalari raqamini ko‘chirmaymiz. Lekin SMM jarayonlari bo‘yicha tajribamiz bor.
 
 Bizda ishlaydigan qoidalar:
 

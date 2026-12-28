@@ -94,7 +94,7 @@ More on openings in [10 Reels hooks](/en/blog/reels-hooks/). For the call to act
 
 ## From Level Marketing's experience: clothing Reels and the buyer's question
 
-In Reels, content and ads, a lot comes down to one question: what does a person see in the first second. Level Marketing is an agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600 000 of ad budgets in Meta accounts. Our projects include more than 5 stores in clothing, kids' goods and jewellery.
+In Reels, content and ads, a lot comes down to one question: what does a person see in the first second. Level Marketing is an agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700 000 of ad budgets in Meta accounts. Our projects include more than 5 stores in clothing, kids' goods and jewellery.
 
 We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules for hooks and Reels length came out of that: they are written up in [10 Reels hooks](/en/blog/reels-hooks/) and [Instagram Reels length](/en/blog/instagram-reels-length/). For clothing the practical conclusion is that the first frame should hold the item itself and a concrete promise ("168 cm, size M"), not "Hi everyone, today I will show you".
 

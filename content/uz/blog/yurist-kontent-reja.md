@@ -107,7 +107,7 @@ Yuridik kontentda bir nechta chegarani oldindan yozib qo‘ying.
 
 ## Level Marketing tajribasi: yuridik biznes bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor; 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilingan, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor; 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilingan, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Yuridik, buxgalteriya va biznes xizmatlari sohasida 5 dan ortiq loyihada ishlaganmiz. Bu nishada ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumotimiz yetarli emas, shuning uchun taxminiy raqam berish halol bo‘lmaydi. Shaxsiy brend yo‘nalishida yuristlar, shifokorlar va ekspertlar bilan qilingan loyihalar [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida.
 

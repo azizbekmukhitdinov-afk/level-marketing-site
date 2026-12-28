@@ -49,7 +49,7 @@ Quyidagi chegaralar qonun emas, rejalash uchun maslahat.
 
 ## Level Marketing tajribasi: reklama sarfini lid narxi bilan bog‘lash
 
-Burn rate ichida reklama eng tez o‘zgartiriladigan qismlardan biri. Level Marketing — Toshkentdagi agentlik; 3 yillik faoliyatimizda Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Byudjetni rejalashda nisha farqi juda katta ekanini ko‘ramiz:
+Burn rate ichida reklama eng tez o‘zgartiriladigan qismlardan biri. Level Marketing — Toshkentdagi agentlik; 3 yillik faoliyatimizda Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Byudjetni rejalashda nisha farqi juda katta ekanini ko‘ramiz:
 
 | Nisha | Kabinetlarimizda o‘rtacha lid |
 |---|---|

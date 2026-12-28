@@ -99,7 +99,7 @@ Rules: shoot before/after from the same angle and in the same light; cover the n
 
 ## From Level Marketing's experience: what we know in the auto field
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have run over 50 projects and managed more than $600,000 of ad budgets. We have no separate lead-cost table for auto services, so we don't quote one; we'll tell you what we know from practice.
+Level Marketing is a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have run over 50 projects and managed more than $700,000 of ad budgets. We have no separate lead-cost table for auto services, so we don't quote one; we'll tell you what we know from practice.
 
 Our public case in car detailing is the [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/). It shows organic growth on video. The takeaway for an auto service: a driver wants to see the mechanic, so real work video often beats a banner.
 

@@ -67,7 +67,7 @@ Rus tilidagi mijoz sharhini dublyaj orqali inglizcha yoki boshqa tilga o‘tkazi
 
 ## Level Marketing tajribasi: video ishlab chiqarishda vaqt qayerda ketadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Reels’ni 48 soat ichida chiqarishni o‘z standartimiz qilganmiz va 3 000 ga yaqin o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Reels’ni 48 soat ichida chiqarishni o‘z standartimiz qilganmiz va 3 000 ga yaqin o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Shu tajribadan amaliy xulosa: video loyihasida vaqt montajda emas, takroriy ishlarda ketadi — subtitr tuzatish, o‘lcham o‘zgartirish, eksport. Kapwing kabi vositalar aynan shu qismni qisqartiradi, lekin hook va birinchi 3 soniyani almashtirmaydi. Kapwing’ni qaysi vazifaga olayotganingizni oldindan yozing: agar vazifa “subtitr va o‘lcham” bo‘lsa, Pro yetadi; agar “har kuni 5 ta video” bo‘lsa, jamoa ish maydoni va Brand Kit muhim.
 

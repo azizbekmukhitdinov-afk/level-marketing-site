@@ -83,7 +83,7 @@ AI should never invent prices. Give it three options from the price list with wh
 
 ## From Level Marketing's experience: industry figures sharpen a proposal
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 600,000 dollars managed in Meta ad accounts. Across our accounts the average lead cost differs sharply by industry: about 0.49 dollars in medicine, 4.39 dollars in furniture and interiors and 1.59 dollars in education. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 700,000 dollars managed in Meta ad accounts. Across our accounts the average lead cost differs sharply by industry: about 0.49 dollars in medicine, 4.39 dollars in furniture and interiors and 1.59 dollars in education. These are ad figures, not sales.
 
 We present the monthly report in person at the client's office, and we suggest a proposal should also say when and how you will show results, so the buyer knows what they pay for.
 

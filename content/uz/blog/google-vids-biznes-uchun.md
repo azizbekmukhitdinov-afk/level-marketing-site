@@ -50,7 +50,7 @@ Amaliy yechim o‘zbekcha biznes uchun:
 
 ## Level Marketing tajribasi: video, o‘quv va mijoz hisoboti
 
-Level Marketing Toshkentda uch yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor; 50 dan ortiq loyihani yuritganmiz va Meta reklama kabinetlarida 600 000 $ dan ko‘p byudjetni boshqarganmiz. Eslatma: bu reklama ko‘rsatkichlari, sotuv natijasi emas.
+Level Marketing Toshkentda uch yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor; 50 dan ortiq loyihani yuritganmiz va Meta reklama kabinetlarida 700 000 $ dan ko‘p byudjetni boshqarganmiz. Eslatma: bu reklama ko‘rsatkichlari, sotuv natijasi emas.
 
 Bizning video tajribamizdan ikkita xulosa Vids uchun foydali. Birinchisi: taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate va hold rate’ni solishtirganmiz; xulosa shuki, tomoshabin dastlabki soniyalarda qaror qiladi, shuning uchun o‘quv yoki tushuntirish videosida ham eng muhim gap boshida aytilishi kerak ([Meta video reklama metrikalari](/blog/meta-video-metrikalari/)). Ikkinchisi: Reels’ni biz 48 soatda tayyorlaymiz, lekin buning sababi sodda reja: avval kadrlar ro‘yxati, keyin suratga olish. Vids’da storyboard xuddi shu rolni bajaradi.
 

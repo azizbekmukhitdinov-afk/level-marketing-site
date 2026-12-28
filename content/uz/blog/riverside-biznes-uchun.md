@@ -103,7 +103,7 @@ Montaj uchun [Descript](/blog/descript-biznes-uchun/) alohida maqolada tahlil qi
 
 ## Level Marketing tajribasi: intervyu-videoni sotuvga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Video bo‘yicha amaliy xulosamiz shunday: suhbat yozuvi o‘zi sotmaydi, uni kesib, bir maqsadga bog‘lash sotadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Video bo‘yicha amaliy xulosamiz shunday: suhbat yozuvi o‘zi sotmaydi, uni kesib, bir maqsadga bog‘lash sotadi.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Hook qoidalarimiz shu tahlildan chiqqan. Amaliy maslahat: kadrning birinchi soniyalarida natijani yoki savolni bering. Riverside’dan olingan 30 daqiqalik intervyuda aynan “eng kuchli jumla”ni topib, klipni shundan boshlash kerak.
 

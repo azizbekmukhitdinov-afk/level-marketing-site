@@ -51,7 +51,7 @@ Agent dastur fayllarni o‘zgartira oladi. Avval bo‘sh sinov papkasida ishlati
 
 ## Level Marketing tajribasi: mijoz ma’lumoti chegarasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, boshqarilgan reklama byudjeti 600 000 dollardan ortiq. Reklamadan kelgan har bir arizada ism va telefon bor, shuning uchun AI vositasini o‘rnatishdan oldin bitta ichki qoida yozib qo‘ying: chatga nimani kiritish mumkin, nimani mumkin emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, boshqarilgan reklama byudjeti 700 000 dollardan ortiq. Reklamadan kelgan har bir arizada ism va telefon bor, shuning uchun AI vositasini o‘rnatishdan oldin bitta ichki qoida yozib qo‘ying: chatga nimani kiritish mumkin, nimani mumkin emas.
 
 Amalda bu shunday: sharhlar va savollarni ism hamda raqamlarsiz nusxalang, shartnoma va parolni umuman yubormang. Tezlik esa AI’dan emas, tartibdan keladi: bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, CRM’dagi AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidni eslatadi. Qayerda arizalaringiz yo‘qolayotganini [bepul auditda](/ariza/) birga ko‘ramiz.
 

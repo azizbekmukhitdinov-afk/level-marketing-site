@@ -64,7 +64,7 @@ Qoida: ikkala xizmatda ham bir xil 5 ta buyum sinab ko‘ring va natijani tozala
 
 ## Level Marketing tajribasi: mebel va buyum reklamasida 3D
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Portfelimizda mebel va interyer bo‘yicha 20 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Portfelimizda mebel va interyer bo‘yicha 20 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lead (forma orqali ariza) narxi mebel va interyerda 4,39 dollar; bu bizning qaysi nishlarimizdan eng qimmatlaridan biri. Interyer dizayni eng qimmat, tayyor mebel va matraslar 0,2–3 dollar, Direct’ga xabar esa taxminan 1,2 dollar. Toshkent bo‘yicha lead narxi ham yuqoriroq: taxminan 2 dollarga qarshi regionlarda 0,4 dollar.
 

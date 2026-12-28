@@ -63,7 +63,7 @@ Xulosa ko‘rsatadi: kichik hajmda foyda sezilarli emas, katta hajm va jamoada k
 
 ## Level Marketing tajribasi: foyda — tahlilda, xavf — nazoratsizlikda
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi. Agentlik asoschisi marketingda 6 yildan beri ishlaydi; bugun jamoada 25 dan ortiq mutaxassis, bizga 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida esa 600 000 dollardan ortiq byudjet boshqarganmiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi. Agentlik asoschisi marketingda 6 yildan beri ishlaydi; bugun jamoada 25 dan ortiq mutaxassis, bizga 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida esa 700 000 dollardan ortiq byudjet boshqarganmiz.
 
 Sun’iy intellektning foydasini biz o‘z ishimizda ko‘rdik. Birinchisi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxi bilan solishtirdik. Mashina matnni tez berdi, xulosalarni esa mutaxassislar chiqardi. Shu tahlildan hook va video uzunligi bo‘yicha qoidalarimiz paydo bo‘ldi.
 

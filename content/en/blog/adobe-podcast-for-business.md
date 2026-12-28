@@ -62,7 +62,7 @@ The official page does not list Uzbek for Enhance Speech separately. The service
 
 ## From Level Marketing's experience: video and sound
 
-Level Marketing has worked in Tashkent for three years. Behind us are 50+ projects and over $600,000 of Meta ad budgets, and our 25+ people cover ads, SMM, video and analytics.
+Level Marketing has worked in Tashkent for three years. Behind us are 50+ projects and over $700,000 of Meta ad budgets, and our 25+ people cover ads, SMM, video and analytics.
 
 Our main rule for video: we produce Reels in 48 hours. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; that is where our rules on hooks and video length come from. That study gave us our rules on hooks and video length. For this article we add plain advice: poor sound makes a video hard to watch, so we advise fixing the voice before you fix the hook. We wrote about the first 3 seconds in [10 Reels hooks: how to hold attention in the first 3 seconds](/en/blog/reels-hooks/).
 

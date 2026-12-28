@@ -71,7 +71,7 @@ The search itself happens on [lex.uz](https://lex.uz), not in AI. AI helps you a
 
 ## From Level Marketing's experience: clients in legal and business services
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed over $600 000 of Meta ad budgets. In legal, accounting and other business services we have worked with more than 5 projects. We do not quote numbers for this niche, only experience.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed over $700 000 of Meta ad budgets. In legal, accounting and other business services we have worked with more than 5 projects. We do not quote numbers for this niche, only experience.
 
 Two rules follow. First: a client picks a lawyer on trust, so text written by AI must pass through your own voice. Second: in advertising the strongest thing is not a loud promise but a precise answer to the client's specific question.
 

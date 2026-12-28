@@ -69,7 +69,7 @@ Bir martalik kichik ish uchun formula tezroq. Har oy takrorlanadigan tozalash va
 
 ## Level Marketing tajribasi: hisobot va haqiqiy raqam
 
-Level Marketing — Toshkentdagi marketing agentlik, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarimizda 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ishimizdagi 6 bosqichli jarayonda strategiya bosqichida reja va fakt taqqoslanadi, oylik hisobotni esa mijoz ofisida shaxsan taqdim etamiz. Reklama videolarimizning 3 000 ga yaqinini o‘rganib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentlik, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarimizda 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ishimizdagi 6 bosqichli jarayonda strategiya bosqichida reja va fakt taqqoslanadi, oylik hisobotni esa mijoz ofisida shaxsan taqdim etamiz. Reklama videolarimizning 3 000 ga yaqinini o‘rganib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Ko‘pincha muammo ma’lumot yo‘qligida emas, uchta joyda uch xil yozilganida. Bir manba «insta», ikkinchisi «Instagram», uchinchisi «IG» deb yozsa, hisobot uni uch xil kanal deb o‘qiydi; Power Query’da «Replace Values» bilan bitta nomga keltirish kerak. Telefon raqamlarini ham bir formatga o‘tkazing.
 

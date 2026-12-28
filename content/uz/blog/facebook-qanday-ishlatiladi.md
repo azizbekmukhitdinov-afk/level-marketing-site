@@ -102,7 +102,7 @@ Bitta postda bitta taklif, aniq kim uchun, qayerda, qachon va keyingi qadam. Nar
 
 ## Level Marketing tajribasi: sahifa bor, ariza qayerdan keladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Facebook’da sahifa ochish o‘zi mijoz olib kelmaydi: oddiy post asosan allaqachon bilganlarga boradi, yangi odamlarga esa reklama yetib boradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Facebook’da sahifa ochish o‘zi mijoz olib kelmaydi: oddiy post asosan allaqachon bilganlarga boradi, yangi odamlarga esa reklama yetib boradi.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida o‘rtacha bitta ariza narxi:
 

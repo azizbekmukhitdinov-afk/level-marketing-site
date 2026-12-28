@@ -40,7 +40,7 @@ Illustrative example: a kitchen costs 14,000,000 so'm and the buyer has seen one
 
 ## From Level Marketing's experience: objections start in the ad
 
-We are a marketing agency in Tashkent. More than 30 brands trust us, and over $600,000 of ad budget has gone through our Meta accounts. A person who fills in a lead form is usually still choosing: they are checking both the price and you. That is why we aim to answer a lead within 30 minutes. The later the call, the more natural it is to hear "I don't remember" or "I found it elsewhere". Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Our advice: state a price range, lead time and warranty in the ad or on the page, so managers explain the same things less often. If you would like the link between ads and sales checked, [request a free audit](/en/request/).
+We are a marketing agency in Tashkent. More than 30 brands trust us, and over $700,000 of ad budget has gone through our Meta accounts. A person who fills in a lead form is usually still choosing: they are checking both the price and you. That is why we aim to answer a lead within 30 minutes. The later the call, the more natural it is to hear "I don't remember" or "I found it elsewhere". Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Our advice: state a price range, lead time and warranty in the ad or on the page, so managers explain the same things less often. If you would like the link between ads and sales checked, [request a free audit](/en/request/).
 
 ## A four-step way to answer
 

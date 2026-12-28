@@ -46,7 +46,7 @@ Format Cells orqali kasr xonalarini yashirsangiz, katakda qiymat o‘zgarmaydi. 
 
 ## Level Marketing tajribasi: hisobotdagi raqam qanchalik aniq bo‘lishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Reklama hisobotida yaxlitlash kichik narsa emas: bitta ariza narxi ko‘pincha bir dollardan past, va noto‘g‘ri yaxlitlash taqqoslashni buzadi.
+Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Reklama hisobotida yaxlitlash kichik narsa emas: bitta ariza narxi ko‘pincha bir dollardan past, va noto‘g‘ri yaxlitlash taqqoslashni buzadi.
 
 Misol: kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasidagi lid o‘rtacha 0,39 dollar, tibbiyotda 0,49 dollar. Butun dollarga yaxlitlansa, ikkalasi ham «0» bo‘lib qoladi. Shuning uchun lid narxini ikki kasr xonada, umumiy sarfni esa butun dollar yoki minglik so‘mda ko‘rsatishni maslahat beramiz.
 

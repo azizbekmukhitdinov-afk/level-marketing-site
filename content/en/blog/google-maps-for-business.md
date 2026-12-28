@@ -57,7 +57,7 @@ Saved lists suit internal work: a manager can build a "pickup points" list and s
 
 ## From Level Marketing's experience: the map as the first lead filter
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Across our ad accounts, the average cost of a lead-form enquiry differs sharply by niche: $0.49 in medicine, $1.59 in education, $4.39 in furniture and interior. That is the price of an ad lead, not of a sale.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts, the average cost of a lead-form enquiry differs sharply by niche: $0.49 in medicine, $1.59 in education, $4.39 in furniture and interior. That is the price of an ad lead, not of a sale.
 
 The practical rule for anyone paying for ads: **every enquiry costs money, and a map error cancels it**. If a furniture enquiry cost about $4 and the visitor cannot find the showroom and goes back to searching, that money is gone. So check the pin, opening hours and phone number once before spending on ads.
 

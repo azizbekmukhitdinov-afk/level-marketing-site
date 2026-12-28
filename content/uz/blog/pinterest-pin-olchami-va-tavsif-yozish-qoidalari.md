@@ -58,7 +58,7 @@ Yaxshiroq variantlarda mahsulot, vaziyat va kimga mosligi bor. Mahsulot nomini b
 
 ## Level Marketing tajribasi: avval o‘qiladi, keyin chiroyli
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, Meta kabinetlarida 600 ming dollardan ortiq byudjet boshqarilgan. Mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid $4,39: interyer dizayni eng qimmat, tayyor mebel va matras esa $0,2–3 oralig‘ida.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, Meta kabinetlarida 700 ming dollardan ortiq byudjet boshqarilgan. Mebel va interyer yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid $4,39: interyer dizayni eng qimmat, tayyor mebel va matras esa $0,2–3 oralig‘ida.
 
 Bu Meta reklamasi raqamlari, Pinterest emas. Ammo vizual sohada bir xil savol turadi: odam rasmga qarab nima olishini tushunadimi. Maslahatimiz: har bir pinda bitta mahsulot yoki bitta g‘oya bo‘lsin, sarlavhada uni odam qidiradigan so‘z bilan nomlang va bir nechta variantni solishtiring. Kreativlarni tez tekshirishda ko‘mak kerak bo‘lsa, Reels’ni 48 soatda tayyorlash tajribamiz bor.
 

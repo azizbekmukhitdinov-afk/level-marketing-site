@@ -57,7 +57,7 @@ One important point: when you use a cloud model, your request goes to Ollama's s
 
 ## From Level Marketing's experience: choose AI by the data, not by the name
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over 600,000 dollars of ad budgets managed. Our advice to clients is always the same: choose an AI tool by the task and the type of data, not by the name.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over 700,000 dollars of ad budgets managed. Our advice to clients is always the same: choose an AI tool by the task and the type of data, not by the name.
 
 Across our ad accounts the average cost of a lead is about 0.49 dollars in clinics and 1.59 dollars in education centres. When a lead is cheap, every one of them must be handled, and a client base is made of names and phone numbers. Dumping such a list into a cloud chat without a second thought is not a good idea.
 

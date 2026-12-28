@@ -107,7 +107,7 @@ The takeaway: AI frees you from typing; spend the freed time on checking.
 
 ## From Level Marketing's experience: working with content and PR
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We work with text and video for brands every day, so we know where a journalist's and a PR person's work meets ours.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We work with text and video for brands every day, so we know where a journalist's and a PR person's work meets ours.
 
 Our main lesson: in ads and content we look for a rule, not a number. We transcribed about 3,000 of our own ad videos and compared hooks, hold rate and lead cost. Transcription by hand takes very long, but once the material became text the analysis changed: which first sentence works, which length is better. A journalist can work the same way: look for topics and repeated ideas across dozens of interview recordings.
 

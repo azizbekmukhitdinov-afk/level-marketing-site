@@ -80,7 +80,7 @@ Prognoz va’da emas. Yordam sahifasining o‘zida haqiqiy natija stavka, byudje
 
 ## Level Marketing tajribasi: talab raqamlarini qanday o‘qiymiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti (Meta reklama kabinetlari) bizga bir narsani o‘rgatdi: geografiyasiz raqam chalg‘itadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti (Meta reklama kabinetlari) bizga bir narsani o‘rgatdi: geografiyasiz raqam chalg‘itadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq turadi: asbob-uskuna do‘konlari $0,68 va $0,45, kurslar $1,58 va $0,55, mebel Toshkentda taxminan $2, viloyatlarda taxminan $0,4. Istisno — klinikalar. Bu Meta lid-forma reklamasi raqamlari, qidiruv reklamasi va sotuv raqamlari emas.
 

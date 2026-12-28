@@ -77,7 +77,7 @@ Reklama yoki sotuv jadvalidan rasm olib, muhim raqamni ramka yoki strelka bilan 
 
 Hisobotni biz har oy mijozning ofisida shaxsan taqdim etamiz. Siz ham xuddi shunday qiling: hisobotdagi har bir raqamga bitta jumla va bitta strelka bering. Ekran rasmi shu uchun kerak: raqam yoniga «nima o‘zgardi» deb yozilgan belgi qo‘yilsa, suhbat raqamni izohlashdan «keyin nima qilamiz» savoliga o‘tadi.
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz; bu reklama ko‘rsatkichi, sotuv emas. Ekran rasmi bilan ishlaydigan xodim uchun uchta qoida:
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz; bu reklama ko‘rsatkichi, sotuv emas. Ekran rasmi bilan ishlaydigan xodim uchun uchta qoida:
 
 | Qoida | Qanday amal qilasiz |
 |---|---|

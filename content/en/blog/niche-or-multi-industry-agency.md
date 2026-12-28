@@ -44,7 +44,7 @@ The advantage of a generalist team is carrying techniques across. What counts as
 An example from our published cases is an instalment plan as the headline offer. It appears in three different niches:
 
 - **electronics and tools**: the shop [TEH](/en/blog/case-teh-power-tools/), with instalments and no down payment, and the card showing not the price in large type but the monthly payment, "72,000 soums × 12 months";
-- **a jewellery shop**: [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/), where together with the client we framed the offer "interest-free instalments over 5 years", and over the 3-month campaign sales reached $600,000;
+- **a jewellery shop**: [Chorsu Gold Center](/en/blog/case-chorsu-gold-center/), where together with the client we framed the offer "interest-free instalments over 5 years";
 - **real estate**: the Global Avenue residential complex, with the offer, developed together with the client, of "interest-free instalments over 3 years".
 
 A second example is the question-and-answer format. For the [Express School driving school](/en/blog/case-express-school-driving-school/) we shot video answers to the main questions: "how many days does it take to get a licence" and "how much does a licence cost in Tashkent". The number of students grew from 40 to 300+ a month. This format is not tied to driving schools: any business whose customers ask the same questions in Direct can answer them with videos.

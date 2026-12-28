@@ -70,7 +70,7 @@ A ready day-by-day table tied to months is in [the vet clinic content plan](/en/
 
 ## From Level Marketing's experience: reply speed and video for a vet clinic
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not quote a lead cost for veterinary: we have no reliable average for this niche, and borrowing the number of a neighbouring niche would be wrong.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not quote a lead cost for veterinary: we have no reliable average for this niche, and borrowing the number of a neighbouring niche would be wrong.
 
 Three general rules from our practice that fit a vet channel:
 

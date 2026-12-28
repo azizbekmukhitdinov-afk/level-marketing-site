@@ -67,7 +67,7 @@ Saying whom it does not suit can build trust, and unsuitable enquiries fall.
 
 ## From Level Marketing's experience: the reply closes the sale
 
-Level Marketing is a Tashkent agency with more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Once a post brings a lead, the next 30 minutes matter; we aim to reply within that window. In our own CRM the team is reminded about leads that have not been called.
+Level Marketing is a Tashkent agency with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Once a post brings a lead, the next 30 minutes matter; we aim to reply within that window. In our own CRM the team is reminded about leads that have not been called.
 
 When testing an offer, look at average lead cost: in our accounts furniture and interiors are about $4.39, electronics and tool stores about $0.39, so one template behaves differently by niche. See the [iComfort case](/en/blog/case-icomfort/). We can review your offer in a [free audit](/en/request/).
 

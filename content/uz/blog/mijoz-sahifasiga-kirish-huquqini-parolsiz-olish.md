@@ -44,7 +44,7 @@ Kanal yoki guruhda egasi sizni administrator qiladi va huquqlarni alohida tanlay
 
 ## Level Marketing tajribasi: kirish mijozda qolsin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Reklama akkauntlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor va 30 dan ortiq brend bizga ishonadi. Reklama akkauntlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Maslahatimiz mijoz uchun: akkaunt, sahifa va reklama kabineti egasi siz bo‘ling, ijrochiga faqat vazifasiga yetadigan rol bering. Ijrochi uchun: birinchi kuni qaysi aktivga qanday huquq kerakligini ro‘yxat qilib yuboring va ish tugagach huquqni olib tashlashni o‘zingiz taklif qiling. Reklama kabinetidagi to‘lov usuli ham mijoz nomida qolsin, ijrochi kartasi bilan to‘lanmasin. Oylik hisobot paytida rollar ro‘yxatini bir ko‘zdan kechiring: endi ishlamayotgan odam ro‘yxatda qolgan bo‘lsa, shu kuni olib tashlang. Bu besh daqiqalik tekshiruv keyin akkaunt tiklash bilan o‘tadigan haftalarni tejaydi. Ulanishda qiynalsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

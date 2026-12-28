@@ -61,7 +61,7 @@ Rule: you must have opened every source on your list at least once. If you did n
 
 ## From Level Marketing's experience: why a student pays and an education business gains
 
-We are a marketing agency in Tashkent: three years in the market, 25+ specialists, 50+ projects and more than $600,000 of Meta ad budgets managed. Education is one of our biggest areas: 25+ schools, learning centres and course businesses in our portfolio.
+We are a marketing agency in Tashkent: three years in the market, 25+ specialists, 50+ projects and more than $700,000 of Meta ad budgets managed. Education is one of our biggest areas: 25+ schools, learning centres and course businesses in our portfolio.
 
 Across our ad accounts, the average lead-form lead in education costs about $1.59 ($1.27 in Tashkent, $2.13 in the regions). These are advertising numbers, not sales. A practical rule for learning centres: do not enter with a generic "we will help with your diploma"; start with a free first step such as a trial lesson or a short master class. A free step makes leads several times cheaper. The honest format is mentoring: the student does the research, and the centre provides structure, method and defence practice.
 

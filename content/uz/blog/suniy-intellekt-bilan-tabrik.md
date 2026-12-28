@@ -101,7 +101,7 @@ Tejalgan vaqt — taxminan 8 soat. Lekin bu faqat 60 ta asosiy mijozni siz teksh
 
 ## Level Marketing tajribasi: AI va mijoz bilan aloqa
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi qoidalar mijoz bilan aloqa bo‘yicha o‘z ish tartibimizdan olingan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi qoidalar mijoz bilan aloqa bo‘yicha o‘z ish tartibimizdan olingan.
 
 Birinchi qoida: aloqa tabrikdan oldin boshlanadi. Bizda har bir so‘rovga 30 daqiqa ichida javob berish qoidasi bor; agar mijoz yil davomida javobsiz qolgan bo‘lsa, bayram tabrigi buni tuzatmaydi. Ikkinchi qoida: oylik hisobotni mijozning ofisida shaxsan taqdim etamiz. Bayram xabari ham shu mantiqda ishlaydi, ya’ni «ommaviy» emas, «shaxsan» bo‘lsa, javob qaytadi.
 

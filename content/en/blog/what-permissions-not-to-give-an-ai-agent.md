@@ -69,7 +69,7 @@ Keep a page per agent: task, what it reads, what it writes, what it cannot do, t
 
 ## From Level Marketing's experience: every access has an owner
 
-Level Marketing is a marketing agency in Tashkent, three years old, where more than 25 specialists serve over 30 brands. We have managed more than $600,000 of ad budgets.
+Level Marketing is a marketing agency in Tashkent, three years old, where more than 25 specialists serve over 30 brands. We have managed more than $700,000 of ad budgets.
 
 Where ad money is involved our advice is firm: the agent does not raise budgets or switch off campaigns itself. It flags the deviation and a specialist decides. In our accounts the average lead-form cost is $0.49 for clinics and $4.39 for furniture and interiors, so an agent applying one niche's norm to another would stop a good campaign.
 

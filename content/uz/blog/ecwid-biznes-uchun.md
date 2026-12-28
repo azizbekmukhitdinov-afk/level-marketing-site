@@ -93,7 +93,7 @@ Uchinchidan, tarif tovar soniga qarab sakraydi: 10 tadan 100 taga o‘tish narxn
 
 ## Level Marketing tajribasi: do‘kon savati va so‘rov formasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Elektron do‘kon quruvchisini tanlashdan oldin, reklama qaysi tugmaga olib kelishini hal qiling.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Elektron do‘kon quruvchisini tanlashdan oldin, reklama qaysi tugmaga olib kelishini hal qiling.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamalari, bular reklama raqamlari, sotuv emas):
 

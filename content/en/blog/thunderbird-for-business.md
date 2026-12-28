@@ -70,7 +70,7 @@ Do not send contract sums, passport or card details to an external AI.
 
 ## From Level Marketing's experience: how fast you answer an enquiry
 
-We are a marketing agency in Tashkent: three years in business, more than 50 projects, and over $600,000 of Meta ad budgets managed. Email software is not visible in ads directly, but it affects speed, and a customer who arrives from an ad does not like to wait. Our own rule is a reply to a lead within 30 minutes.
+We are a marketing agency in Tashkent: three years in business, more than 50 projects, and over $700,000 of Meta ad budgets managed. Email software is not visible in ads directly, but it affects speed, and a customer who arrives from an ad does not like to wait. Our own rule is a reply to a lead within 30 minutes.
 
 Across our ad accounts, the average cost of a lead depends on the niche:
 

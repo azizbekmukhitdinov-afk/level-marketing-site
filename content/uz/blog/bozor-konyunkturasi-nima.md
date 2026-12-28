@@ -56,7 +56,7 @@ Iyunda arizalar aprelga nisbatan 3 baravardan ko‘p, zaxira 20 kunga tushgan: t
 
 ## Level Marketing tajribasi: konyunkturani reklama raqamlaridan o‘qish
 
-Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Amaliy xulosa: reklama kabineti konyunkturaning tezkor datchigi bo‘la oladi, chunki ariza narxi va soni har kuni ko‘rinadi.
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Amaliy xulosa: reklama kabineti konyunkturaning tezkor datchigi bo‘la oladi, chunki ariza narxi va soni har kuni ko‘rinadi.
 
 Kabinetlarimiz bo‘yicha lead-forma reklamasida o‘rtacha ariza narxi sohadan sohaga keskin farq qiladi: tibbiyotda taxminan 0,49 dollar, ta’limda 1,59, qurilish va ko‘chmas mulkda 2,02, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas. Shuning uchun o‘z ko‘rsatkichingizni boshqa sohaniki bilan emas, o‘zingizning oldingi oylaringiz bilan taqqoslashni maslahat beramiz. Matn va auditoriya o‘zgarmagan holda ariza narxi bir necha hafta ketma-ket ko‘tarilsa, avval talab, mavsum va raqobatni tekshiring. Reklama raqamlaringizni birga ko‘rib chiqish kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

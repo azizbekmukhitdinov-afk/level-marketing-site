@@ -80,7 +80,7 @@ Quruvchi uchun batafsil xatolar [zastroyshik uchun target reklama](/blog/zastroy
 
 ## Level Marketing tajribasi: ko‘chmas mulkda reklama kabinetidan ko‘rganimiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Ko‘chmas mulk va qurilish nishasida 10 dan ortiq loyihamiz bo‘lgan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Ko‘chmas mulk va qurilish nishasida 10 dan ortiq loyihamiz bo‘lgan.
 
 Quyida reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma raqamlari (bu reklama raqamlari, sotuv emas):
 

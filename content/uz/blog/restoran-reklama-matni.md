@@ -115,7 +115,7 @@ Mehmon yuzi videoga tushsa, rozilik oling: [Suratga olishga rozilik: xodim va mi
 
 ## Level Marketing tajribasi: restoran va kafe reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Restoran, ovqat va mehmonxona bo‘yicha 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda ishonchli o‘rtacha lid narxi bermaymiz: undan oldin reklamaning maqsadini (band qilish, buyurtma yoki profilga tashrif) aniqlash kerak, shuning uchun bir raqam chalg‘itadi.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Restoran, ovqat va mehmonxona bo‘yicha 10 dan ortiq biznes bilan ishlaganmiz. Bu yo‘nalishda ishonchli o‘rtacha lid narxi bermaymiz: undan oldin reklamaning maqsadini (band qilish, buyurtma yoki profilga tashrif) aniqlash kerak, shuning uchun bir raqam chalg‘itadi.
 
 Amaliyotdan olingan qoidalar:
 

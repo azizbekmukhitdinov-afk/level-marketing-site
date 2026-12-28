@@ -52,7 +52,7 @@ Sayt ichida generatsiya «Buzz» ichki birligi bilan hisoblanadi. [A’zolik sah
 
 ## Level Marketing tajribasi: uslub emas, natija
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ko‘p brend bizga ishonadi, 50 dan ortiq loyiha. SMM, target, video va analitika bir jamoada ishlaydi. Reklama bo‘yicha Meta kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassis, 30 dan ko‘p brend bizga ishonadi, 50 dan ortiq loyiha. SMM, target, video va analitika bir jamoada ishlaydi. Reklama bo‘yicha Meta kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz.
 
 Maslahatimiz: chiroyli uslub topilgani natija topilgani emas. Yangi kreativni oddiy haqiqiy surat bilan bir xil matn va auditoriyada sinang va ariza narxini solishtiring. Model mualliflik huquqi noaniq bo‘lsa, tijoratda ishlatmang. Mahsulot o‘rniga AI chizgan «ideal» nusxani ko‘rsatmang: mijoz haqiqiysini oladi. Kreativ rejangizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

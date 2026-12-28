@@ -54,7 +54,7 @@ Rasmiy sahifada «AI yordamchi» tavsifi: suhbatni baholaydi, menejer ishi uchun
 
 ## Level Marketing tajribasi: qo‘ng‘iroq tugmasi forma o‘rnini bosganda
 
-Qoida bor: telefon asosiy kanalga aylangan joyda manbani aniqlamasdan reklamani optimallashtirib bo‘lmaydi. Level Marketing — Toshkentdagi 3 yillik agentlik; 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Qoida bor: telefon asosiy kanalga aylangan joyda manbani aniqlamasdan reklamani optimallashtirib bo‘lmaydi. Level Marketing — Toshkentdagi 3 yillik agentlik; 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi (reklama raqamlari, sotuv emas):
 

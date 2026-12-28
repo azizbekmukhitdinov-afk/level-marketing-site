@@ -67,7 +67,7 @@ Bu 30 ta g‘oyani 6 ustunga bo‘lib ko‘ring: texnika (1–5, 12), uy mashqla
 
 ## Level Marketing tajribasi: Reels’da birinchi soniyalar qanday hal qilinadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Trener uchun eng foydali narsa — biz o‘z reklama videolarimizdan chiqargan qoidalar. Taxminan 3 000 ta videoni matnga aylantirib, hook rate (birinchi soniyalarda ko‘rishni to‘xtatmaganlar ulushi), hold rate (oxirigacha ko‘rganlar) va lid narxini bir-biriga solishtirganmiz. Shu tahlildan ikkita amaliy xulosa chiqadi, ularni trener Reels’iga ham qo‘llash mumkin:
 

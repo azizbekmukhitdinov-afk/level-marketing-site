@@ -77,7 +77,7 @@ Before the test, put the channel in order:
 
 ## From Level Marketing's experience: judge a platform by enquiries, not views
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that.
 
 A practical conclusion follows: judge a video not by its view count but by the cost of an enquiry, and apply the same rule to a platform. If a RUTUBE video got 5,000 views and not one enquiry, it does not work as a channel. So give every repost its own link and tracking.
 

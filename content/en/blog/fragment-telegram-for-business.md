@@ -79,7 +79,7 @@ Decision rule: if the cost of living with the old username, plus the risk of los
 
 ## From Level Marketing's experience: a Telegram address as a brand asset
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (media buying, SMM, video, analytics), 50+ projects and 30+ brands, and we have managed more than $600,000 in Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (media buying, SMM, video, analytics), 50+ projects and 30+ brands, and we have managed more than $700,000 in Meta ad budgets.
 
 The practical takeaway on Telegram: a username helps memory, not channel growth. Growth rests on content, advertising and trust; a short name is only an add-on. To see how an audience was built on Telegram from zero, read [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
 

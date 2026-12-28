@@ -90,7 +90,7 @@ Boshqa xizmatlarni batafsil o‘qing: [Taplink nima: Instagram uchun havola sahi
 
 ## Level Marketing tajribasi: havola sahifasi arizani yo‘qotmasligi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yillik tajriba, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti bor. Portfelimizda ekspertlar va shaxsiy brendlar bo‘yicha 5 dan ortiq loyiha ham bor.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yillik tajriba, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti bor. Portfelimizda ekspertlar va shaxsiy brendlar bo‘yicha 5 dan ortiq loyiha ham bor.
 
 Kabinetlarimizda yo‘l bo‘yicha farq ko‘rinadi: mebel yo‘nalishida direktga xabar yozish taxminan 1,2 dollar turadi, B2B va ishlab chiqarishda esa ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi. Bu reklama raqamlari, sotuv emas.
 

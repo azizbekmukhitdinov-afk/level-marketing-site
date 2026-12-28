@@ -65,7 +65,7 @@ Maoshingiz yoki biznes hisobingiz boshqa bankda bo‘lsa, o‘sha bankning ilova
 
 ## Level Marketing tajribasi: mobil to‘lov va sotuv hisobi
 
-Level Marketing — Toshkentdagi marketing agentlik, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarimizda 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 0,39 dollar; bunday do‘konda bo‘lib to‘lash taklifi bo‘lsa, narx 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarimizda 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 0,39 dollar; bunday do‘konda bo‘lib to‘lash taklifi bo‘lsa, narx 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichi, sotuv emas.
 
 Shundan kelib chiqib maslahat: to‘lov usullarini reklama va sahifada oldindan yozing, sotuvchiga esa «qaysi ilovadan to‘lasam bo‘ladi?» degan savolga tayyor javob bering. Har bir sotuvni manbasi bilan jadvalga kiriting: kartadan tushgan pul qaysi e’londan kelganini bilmasangiz, byudjetni ko‘r-ko‘rona taqsimlaysiz. Elektronika do‘koni uchun ishimizdan namuna: [iComfort reklama keysi](/blog/keys-icomfort/). O‘z raqamlaringizni tahlil qilish uchun [bepul audit](/ariza/) so‘rang.
 

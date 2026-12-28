@@ -93,7 +93,7 @@ Turbo variantlari kam qadam va past cfg uchun mo‘ljallangan, shuning uchun odd
 
 ## Level Marketing tajribasi: reklama rasmini qanday tekshiramiz deb o‘ylang
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta reklama kabinetlarida 600 000 dollardan ortiq boshqarilgan byudjet. Qariyb 3 000 ta o‘z reklama rolikimizning matnini yozib chiqib, boshidagi ushlab qolish, oxirigacha ko‘rish va lid narxini yonma-yon qo‘yganmiz. Undan olgan saboq: kreativning chiroyliligi haqida bahslashish o‘rniga uni raqam bilan o‘lchash kerak.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta reklama kabinetlarida 700 000 dollardan ortiq boshqarilgan byudjet. Qariyb 3 000 ta o‘z reklama rolikimizning matnini yozib chiqib, boshidagi ushlab qolish, oxirigacha ko‘rish va lid narxini yonma-yon qo‘yganmiz. Undan olgan saboq: kreativning chiroyliligi haqida bahslashish o‘rniga uni raqam bilan o‘lchash kerak.
 
 Rasmga ham shunday qarang. Stable Diffusion o‘nlab variant beradi, ammo ularning hammasini reklamaga qo‘yish shart emas. Maslahatimiz:
 

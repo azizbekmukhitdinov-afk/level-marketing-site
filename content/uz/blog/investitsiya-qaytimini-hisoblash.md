@@ -50,7 +50,7 @@ ROI haqida batafsil [ROI nima: formulasi, hisoblash va so‘mda misol](/blog/roi
 
 ## Level Marketing tajribasi: reklama sarmoyasi qanday qaytadi
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, Meta reklama kabinetlarimizdan 600 000 dollardan ortiq byudjet o‘tgan. Qoplanishni reklamaga qo‘llaganda bitta narsani ajratish kerak: biz ko‘radigan raqam lid narxi, savdo emas. Masalan, ta’lim yo‘nalishida kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu o‘rtacha raqamlar, sizning natijangizga kafolat emas.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil ishlaymiz, Meta reklama kabinetlarimizdan 700 000 dollardan ortiq byudjet o‘tgan. Qoplanishni reklamaga qo‘llaganda bitta narsani ajratish kerak: biz ko‘radigan raqam lid narxi, savdo emas. Masalan, ta’lim yo‘nalishida kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu o‘rtacha raqamlar, sizning natijangizga kafolat emas.
 
 Shuning uchun hisobga o‘z ma’lumotingizni qo‘shing: lidning necha foizi mijozga aylanadi, mijoz necha marta qaytadi, har xariddan qancha sof pul qoladi. Ikkinchi qoidamiz: bir oylik natija bilan sarmoyani baholamang; mavsum va sinov davri bor. Hisobotda reja bilan haqiqatni yonma-yon qo‘yamiz. Lid narxini va voronkangizni tekshirtirish uchun [bepul audit so‘rang](/ariza/).
 

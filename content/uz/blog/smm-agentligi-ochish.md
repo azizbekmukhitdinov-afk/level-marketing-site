@@ -54,7 +54,7 @@ Formula: narx = tannarx ÷ (1 − marja). Reklama byudjeti alohida ko‘rsatilad
 
 ## Level Marketing tajribasi: agentlikni jarayon ushlab turadi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, asoschimiz Aziz Muxitdinov marketingda 6 yil. 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, boshqarilgan reklama byudjeti 600 000 dollardan oshgan.
+Level Marketing — Toshkentdagi 3 yillik agentlik, asoschimiz Aziz Muxitdinov marketingda 6 yil. 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, boshqarilgan reklama byudjeti 700 000 dollardan oshgan.
 
 Yangi agentlikka o‘z tizimimizdan maslahat: har mijozda 6 bosqich yuriting — boshlang‘ich holat, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, yakuniy nuqta hisoboti. Biz oylik hisobotni mijoz ofisida shaxsan taqdim etamiz va mutaxassis bonusi mijoz davom etishiga bog‘langan: bu jamoani qisqa natijaga emas, uzoq hamkorlikka yo‘naltiradi. Reels 48 soatda, lidga 30 daqiqada javob — o‘zimizga qo‘ygan me’yor. O‘z loyihangiz bo‘yicha [bepul auditga](/ariza/) yozilishingiz mumkin.
 

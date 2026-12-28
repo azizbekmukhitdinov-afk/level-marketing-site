@@ -86,7 +86,7 @@ Bunda mijoz ichki muhokamalarni ko‘rmasligi uchun ularni alohida loyihada yuri
 
 ## Level Marketing tajribasi: mijoz bilan ritm qanday ushlab turiladi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Dasturdan ko‘ra uning ichidagi qoidalar muhimroq: kim mas’ul, muddat qachon, tasdiq qayerda.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Dasturdan ko‘ra uning ichidagi qoidalar muhimroq: kim mas’ul, muddat qachon, tasdiq qayerda.
 
 Bizda mijoz bilan ish 6 qadamga bo‘lingan: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallash, hisobot va B nuqta. Har qaysi qadam uchun Basecamp’da alohida to-do ro‘yxati ochish mantiqli: ro‘yxat nomi — qadam nomi, shunda mijoz jarayon qaerda ekanini bir qarashda ko‘radi.
 

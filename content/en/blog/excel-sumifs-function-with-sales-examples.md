@@ -53,7 +53,7 @@ Note the dollar signs: `$F2` locks the column and `G$1` locks the row.
 
 ## From Level Marketing's experience: splitting ad spend
 
-We are a marketing agency in Tashkent; we have managed over $600,000 of Meta ad budgets and present the monthly report in person at the client's office. One grand total is not enough at such a meeting: spend and enquiries need to be split by channel, product and region.
+We are a marketing agency in Tashkent; we have managed over $700,000 of Meta ad budgets and present the monthly report in person at the client's office. One grand total is not enough at such a meeting: spend and enquiries need to be split by channel, product and region.
 
 The numbers show why the regional split matters. Across our ad accounts a lead-form lead in B2B and production averages $1.89: $1.33 in the regions and $2.18 in Tashkent. Divide one SUMIFS (spend) by another (leads) and you get the cost for each region. Do not average averages; add up the totals first and divide afterwards.
 

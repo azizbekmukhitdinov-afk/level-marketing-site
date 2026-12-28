@@ -51,7 +51,7 @@ Mijoz yuqori va quyi variantni ko‘rib, o‘rtasini tushunarli tanlov sifatida 
 
 ## Level Marketing tajribasi: ishonchni video va javob orqali qurish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta kabinetlarimizdan 600 000 dollardan ortiq reklama byudjeti o‘tgan. Qimmat xaridda qaror uzoq davom etadi. Ko‘chmas mulk bo‘yicha reklama kabinetlarimizda lid-forma arizasining o‘rtacha narxi taxminan $2,02 bo‘lgan; bu faqat ariza narxi, sotuv emas. Shu sohadagi ishimizni [Global Avenue keysida](/blog/keys-global-avenue/) o‘qish mumkin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta kabinetlarimizdan 700 000 dollardan ortiq reklama byudjeti o‘tgan. Qimmat xaridda qaror uzoq davom etadi. Ko‘chmas mulk bo‘yicha reklama kabinetlarimizda lid-forma arizasining o‘rtacha narxi taxminan $2,02 bo‘lgan; bu faqat ariza narxi, sotuv emas. Shu sohadagi ishimizni [Global Avenue keysida](/blog/keys-global-avenue/) o‘qish mumkin.
 
 Maslahatimiz: qimmat mahsulotda bitta reklama bilan sotishni kutmang. Mijozga bir necha bosqichda dalil bering — jarayon videosi, savolga javob, mutaxassis bilan suhbat. Arizaga 30 daqiqa ichida javob bering va kim qachon qayta bog‘lanishini yozib boring.
 

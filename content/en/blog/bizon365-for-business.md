@@ -94,7 +94,7 @@ If the course costs, say, $150, 4–5 sales bring about $600–750 in revenue ag
 
 ## From Level Marketing's experience: a free first step makes leads cheaper
 
-We are a marketing agency in Tashkent: 3 years in business, 50+ projects and more than $600,000 of Meta ad budgets managed. Education is the niche where we have the most work, with 25+ projects. Across our ad accounts, a lead-form lead in education costs on average $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4.
+We are a marketing agency in Tashkent: 3 years in business, 50+ projects and more than $700,000 of Meta ad budgets managed. Education is the niche where we have the most work, with 25+ projects. Across our ad accounts, a lead-form lead in education costs on average $1.59: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4.
 
 The most useful observation for a webinar funnel: a free first step (a trial lesson, a master class, a webinar) makes a lead several times cheaper. A webinar registration therefore costs less than a "ask for the price" form in an ad, but the contact is colder. The person wanted to watch a lesson, not to buy yet. Turning them into a sale is your job: reminders, the offer, a call.
 

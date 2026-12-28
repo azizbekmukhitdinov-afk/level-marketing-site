@@ -46,7 +46,7 @@ Umumiy «biz sifatli mahsulot ishlab chiqaramiz» o‘rniga (shartli misol): «A
 
 ## Level Marketing tajribasi: B2B da kanal hududga qarab farq qiladi
 
-Biz Toshkentdagi marketing agentlikmiz; Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz, portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor. Kabinetlarimiz bo‘yicha B2B lid-formasining o‘rtacha narxi taxminan 1,89 $: hududlarda 1,33 $, Toshkentda 2,18 $. B2B uchun ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz; Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz, portfelimizda 10 dan ortiq B2B va ishlab chiqarish loyihasi bor. Kabinetlarimiz bo‘yicha B2B lid-formasining o‘rtacha narxi taxminan 1,89 $: hududlarda 1,33 $, Toshkentda 2,18 $. B2B uchun ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
 
 ABM da reklama asosiy vosita emas, ko‘mak: tanlangan sohaga ko‘rinib turasiz, sotuvchi esa shaxsan yozadi. Reklama raqamlari sotuv emas, shuning uchun har kompaniya bo‘yicha uchrashuv va shartnomani alohida kuzating. Misol uchun [ulgurji asboblar keysi](/blog/keys-teh-elektr-asboblar/) bilan tanishing.
 

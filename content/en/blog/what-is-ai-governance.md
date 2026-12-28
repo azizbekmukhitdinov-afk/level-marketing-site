@@ -45,7 +45,7 @@ In high-risk rows AI never takes the decision on its own. A person reads the sou
 
 Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. The practical lesson we pass on: give AI the role of an attentive assistant, not a judge. A reminder from the system is a reason to look, while a conclusion about an employee's work should follow only after a person has heard the conversation.
 
-A second tip is to give every AI task one owner. We have managed more than $600,000 of ad budgets and we present the monthly report in person at the client's office. When a named person stands behind the numbers, questions get answered, and the same habit suits AI. If you want order in the way your enquiries are handled, [request a free audit](/en/request/).
+A second tip is to give every AI task one owner. We have managed more than $700,000 of ad budgets and we present the monthly report in person at the client's office. When a named person stands behind the numbers, questions get answered, and the same habit suits AI. If you want order in the way your enquiries are handled, [request a free audit](/en/request/).
 
 ## Law and official direction
 

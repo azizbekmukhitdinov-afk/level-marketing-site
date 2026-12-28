@@ -52,7 +52,7 @@ With at least ten enquiries and three paid orders in two weeks, continue. Many e
 
 ## From Level Marketing's experience: protecting a small ad budget
 
-We are a Tashkent marketing agency and have managed more than $600,000 of Meta ad budgets. With little capital even $150 of ads is significant, so plan by niche. Across our accounts an average lead cost $0.39 for electronics and tool stores, $4.39 in furniture and interiors, $1.89 in B2B and manufacturing, and $1.59 in education. These are lead-form figures, not sales: how many leads become customers depends on your speed and offer.
+We are a Tashkent marketing agency and have managed more than $700,000 of Meta ad budgets. With little capital even $150 of ads is significant, so plan by niche. Across our accounts an average lead cost $0.39 for electronics and tool stores, $4.39 in furniture and interiors, $1.89 in B2B and manufacturing, and $1.59 in education. These are lead-form figures, not sales: how many leads become customers depends on your speed and offer.
 
 We suggest a $20–30 test first, logging enquiries and replying within 30 minutes. If the lead price does not fit the calculation, stop and change the offer. To talk it through, leave a request for a [free audit](/en/request/).
 

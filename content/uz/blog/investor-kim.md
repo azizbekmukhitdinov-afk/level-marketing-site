@@ -46,7 +46,7 @@ Jamoa, haqiqiy muammo va mijoz, bozor, daromad modeli, birlik iqtisodiyoti, xavf
 
 ## Level Marketing tajribasi: raqamni dalil bilan ko‘rsating
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Shu tajribadan bitta maslahat: investorga “reklama ishlaydi” demang, o‘z kanalingizdagi dalilni ko‘rsating.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz. Shu tajribadan bitta maslahat: investorga “reklama ishlaydi” demang, o‘z kanalingizdagi dalilni ko‘rsating.
 
 Kichik sinov qiling: e’lon, ariza, qo‘ng‘iroq va sotuv zanjirini yozib boring. Lid narxi sohaga qarab farq qiladi: kabinetlarimizda elektronika do‘konlarida o‘rtacha 0,39 dollar, ko‘chmas mulkda 2,02 dollar. Lekin ariza sotuv emas; investor uchun mijozga sarflangan pul va undan keladigan foyda muhim. Reklama sinovini to‘g‘ri tuzishni [bepul auditda](/ariza/) ko‘rib chiqamiz. Unda qaysi raqamni investorga ko‘rsatish mumkinligi va qaysisi hali taxmin ekanini birga ajratamiz. Keyingi nimani o‘lchashni ham kelishamiz.
 

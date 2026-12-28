@@ -48,7 +48,7 @@ Qoida: har topshiriqda natija so‘z bilan emas, tekshirsa bo‘ladigan ko‘rin
 
 ## Level Marketing tajribasi: hisobot va mas’ullik
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Har oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislar mukofoti mijoz hamkorlikni davom ettirishiga bog‘langan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz. Har oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislar mukofoti mijoz hamkorlikni davom ettirishiga bog‘langan.
 
 Ijrochi direktorlarga maslahatimiz: marketing bo‘limi yoki pudratchi bilan ham shunday jadval yuriting. Topshiriqni “ko‘proq ariza” emas, “shu oyda 200 ta ariza, qo‘ng‘iroqsiz qolgani nol” ko‘rinishida yozing. Lid narxini sohangiz bo‘yicha solishtiring: B2B va ishlab chiqarishda kabinetlarimizda o‘rtacha 1,89 dollar, ta’limda 1,59 dollar. Bu reklama raqamlari, sotuv emas. Marketing nazoratini tartibga solish uchun [bepul audit](/ariza/) so‘rang. Unda har bosqichda kim nima uchun javob berishini va qaysi raqam qachon tekshirilishini birga belgilaymiz.
 

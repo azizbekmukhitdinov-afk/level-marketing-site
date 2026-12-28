@@ -62,7 +62,7 @@ Write down your stop rule before launch, for example: if a lead costs more than 
 
 ## From Level Marketing's experience: testing a new channel
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists. Our main experience is in Meta ad accounts, where we have managed over $600,000 in budgets. That is why we quote no result figures for Microsoft Advertising.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists. Our main experience is in Meta ad accounts, where we have managed over $700,000 in budgets. That is why we quote no result figures for Microsoft Advertising.
 
 Our approach to any new channel stays the same: record the starting point, write a strategy and compare plan with actual figures. The process has six steps: brief, strategy, content, launch, optimisation and report. Our advice is to try an extra search channel only after your main one delivers enquiries steadily. Then answer them quickly — we aim to reply to a lead within 30 minutes, and losing a rare, expensive enquiry hurts. We can review your channel mix in a [free audit](/en/request/).
 

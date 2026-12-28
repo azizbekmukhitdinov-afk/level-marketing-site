@@ -53,7 +53,7 @@ Bu yerda operatsion xarajat ulushi 54 ÷ 180 × 100 = 30%. Keyingi oy shu jadval
 
 ## Level Marketing tajribasi: reklama chiqimini nazoratda ushlash
 
-Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama — operatsion xarajatlar ichida eng tez o‘zgaradigan qatorlardan biri, shuning uchun uni bitta umumiy summa sifatida emas, natija bilan birga yozishni maslahat beramiz: sarf, lidlar soni, lid narxi.
+Level Marketing — Toshkentdagi agentlik, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama — operatsion xarajatlar ichida eng tez o‘zgaradigan qatorlardan biri, shuning uchun uni bitta umumiy summa sifatida emas, natija bilan birga yozishni maslahat beramiz: sarf, lidlar soni, lid narxi.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi tibbiyotda 0,49 dollar, ko‘chmas mulkda 2,02 dollar, ta’limda 1,59 dollar. Bular reklama raqamlari, sotuv emas, lekin o‘z chiqimingiz nishangiz uchun g‘ayritabiiymi yoki yo‘qmi degan savolga boshlang‘ich nuqta beradi.
 

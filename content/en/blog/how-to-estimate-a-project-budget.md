@@ -64,7 +64,7 @@ The forecast is 3,000,000 soums over plan. The reserve covers it, but record why
 
 ## From Level Marketing's experience: sizing the advertising line
 
-Advertising is often written in by guesswork. Level Marketing is a three-year-old agency that has managed more than $600,000 of Meta ad budgets. Across our ad accounts the average lead-form cost in education is $1.59: $1.27 in Tashkent, $2.13 in the regions, and usually $2–4 for language schools. These are advertising figures, not sales.
+Advertising is often written in by guesswork. Level Marketing is a three-year-old agency that has managed more than $700,000 of Meta ad budgets. Across our ad accounts the average lead-form cost in education is $1.59: $1.27 in Tashkent, $2.13 in the regions, and usually $2–4 for language schools. These are advertising figures, not sales.
 
 Calculate it this way: leads needed × cost per lead = test budget. Two hundred leads at $2 need $400, converted at the central bank rate. We advise offering a free first step such as a trial lesson, which makes leads several times cheaper.
 

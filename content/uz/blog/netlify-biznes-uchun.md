@@ -77,7 +77,7 @@ Sertifikat (HTTPS) domen ulanganidan keyin avtomatik beriladi. DNS o‘zgarishi 
 
 ## Level Marketing tajribasi: sahifa tayyor — endi arizani yo‘qotmaslik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan jamoamiz. Landing onlayn bo‘lgani — ishning yarmi, qolgan yarmi shu sahifaga kelgan arizani ushlab qolish.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan jamoamiz. Landing onlayn bo‘lgani — ishning yarmi, qolgan yarmi shu sahifaga kelgan arizani ushlab qolish.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’lim sohasida $1,59, klinikalarda $0,49, B2B va ishlab chiqarishda $1,89. Bu raqamlar lid-forma reklamasidan, ya’ni savdodan emas. Amaliy qoidalar:
 

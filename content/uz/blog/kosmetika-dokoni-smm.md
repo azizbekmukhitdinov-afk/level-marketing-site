@@ -77,7 +77,7 @@ Oddiy qoida: javob berish (Direct, qo‘ng‘iroq) do‘kon ichida qoladi, chunk
 
 ## Level Marketing tajribasi: SMM’ni sotuvga bog‘lash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Kosmetika bo‘yicha alohida narx raqamini keltirmaymiz: ishonchli statistika yo‘q, o‘ylab topilgan raqam esa sizga zarar qiladi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, tahlil) ishlaydi, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Kosmetika bo‘yicha alohida narx raqamini keltirmaymiz: ishonchli statistika yo‘q, o‘ylab topilgan raqam esa sizga zarar qiladi.
 
 Amaliyotimizdan uchta qoida:
 

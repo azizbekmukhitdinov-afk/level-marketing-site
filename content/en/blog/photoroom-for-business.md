@@ -57,7 +57,7 @@ Practical Instagram sizes: vertical post 4:5, Stories 9:16. Keep the product cen
 
 ## From Level Marketing's experience: product photos and the advertising side of sales
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of Meta ad budgets under management.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of Meta ad budgets under management.
 
 In shops we have seen the same thing many times: ads bring a lead, but if the product page and photo do not build trust, there is no sale. So catalogue photos should be ready before ads launch. Average lead cost across our ad accounts depends on the niche:
 

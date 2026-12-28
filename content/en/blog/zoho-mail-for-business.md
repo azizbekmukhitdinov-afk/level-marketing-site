@@ -95,7 +95,7 @@ When you register ad accounts and services, use the work address too: account ow
 
 ## From Level Marketing's experience: reply speed and the sender address
 
-Level Marketing is a marketing agency in Tashkent, three years in business, with more than 25 specialists and over 30 brands trusting us. We have managed more than 600,000 dollars of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years in business, with more than 25 specialists and over 30 brands trusting us. We have managed more than 700,000 dollars of ad budgets in Meta accounts.
 
 A practical conclusion for email follows: when a lead arrives from an ad, the speed of the first reply decides. Our rule is to answer a lead within 30 minutes. Mail follows the same logic: if an enquiry lands in info@ and nobody sees it, the speed is lost. So at least two people should watch one mailbox, with phone notifications on.
 

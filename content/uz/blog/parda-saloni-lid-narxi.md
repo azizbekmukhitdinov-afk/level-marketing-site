@@ -82,7 +82,7 @@ Demak, o‘tish 8% bo‘lsa, 72 000 so‘mgacha CPL bilan foydaning yarmi qoladi
 
 ## Level Marketing tajribasi: parda va uy tekstili bo‘yicha ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti. Asoschi Aziz Muxitdinov marketingda 6 yildan beri.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti. Asoschi Aziz Muxitdinov marketingda 6 yildan beri.
 
 Parda va uy tekstili bo‘yicha raqamlarimiz: Meta lid-forma reklamalarida taxminan 600 dollar sarf va taxminan 500 ta ariza; reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi 1,17 dollar, Toshkentda 0,81 dollar. Bu kichik tanlanma, shuning uchun uni salon uchun va’da yoki reja sifatida emas, tekshirish uchun boshlang‘ich nuqta sifatida oling. Mebel va uy buyumlari bo‘yicha 20 dan ortiq loyihamiz bor va xabar (DM) orqali kelgan murojaat o‘rtacha 1,2 dollar atrofida bo‘lgan.
 

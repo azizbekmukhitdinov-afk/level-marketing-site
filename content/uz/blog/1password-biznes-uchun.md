@@ -77,7 +77,7 @@ Business’ni tanlash sababi odatda narx emas: rollarga asoslangan ulashish, SSO
 
 ## Level Marketing tajribasi: kirish — bu pul va mijozlar bazasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Shu hajmda bir narsa aniq bo‘ladi: reklama kabineti — bu karta, balans va auditoriya bazasi bitta joyda. Shuning uchun amaliy qoidalar quyidagicha:
 

@@ -68,7 +68,7 @@ Exact names depend on the version; what matters is 9:16 and burned-in captions. 
 
 ## From Level Marketing's experience: what to watch in Reels editing
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours, but this article does not promote an editing app: rhythm decides, not the app.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours, but this article does not promote an editing app: rhythm decides, not the app.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical conclusion you can apply too: before choosing software, fix the **first 8 words** and the **length of the video** — those two settings change results more often than anything else. Our articles hold detailed rules, for example [Karaoke captions: when they hold viewers and when they tire](/en/blog/karaoke-captions/).
 

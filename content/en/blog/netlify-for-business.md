@@ -77,7 +77,7 @@ The HTTPS certificate is issued automatically once the domain is connected. DNS 
 
 ## From Level Marketing's experience: the page is live, now do not lose the lead
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 50 projects and more than $600,000 of ad budgets managed in Meta ad accounts. Putting a landing page online is half of the job; the other half is catching the lead that arrives on it.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. Putting a landing page online is half of the job; the other half is catching the lead that arrives on it.
 
 Across our ad accounts the average cost per lead is $1.59 in education, $0.49 in clinics and $1.89 in B2B and production. These are lead-form ad numbers, not sales. Practical rules:
 

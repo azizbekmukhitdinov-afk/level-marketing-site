@@ -87,7 +87,7 @@ The ad budget is identical; only the answer rate changed. Even if your own figur
 
 ## From Level Marketing's experience: calls decide the lead
 
-Level Marketing is a marketing agency in Tashkent. We are three years old, we have 25+ specialists, and we have managed more than $600 000 of ad budgets across 50+ projects. A lead is paid for before the phone rings, so what happens in the first minutes after the form is submitted decides whether that money works.
+Level Marketing is a marketing agency in Tashkent. We are three years old, we have 25+ specialists, and we have managed more than $700 000 of ad budgets across 50+ projects. A lead is paid for before the phone rings, so what happens in the first minutes after the form is submitted decides whether that money works.
 
 That is why our standard is to reply to a lead within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that have no call yet. If you build your own routine, copy the idea, not the tool: every lead gets a call attempt, every attempt is logged, and a lead without a call is flagged the same day.
 

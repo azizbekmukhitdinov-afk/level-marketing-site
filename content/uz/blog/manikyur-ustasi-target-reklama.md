@@ -106,7 +106,7 @@ Aksiyaga muddat qo‘ying («shu oyning oxirigacha»), aks holda u doimiy narxga
 
 ## Level Marketing tajribasi: kichik byudjet va tez javob
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida $600 000 dan ko‘p byudjetni boshqarganmiz. Manikyur ustasining kunlik $3 byudjeti bu hajmdan juda uzoq, lekin mantiq bir xil: kimga, qayerda, nima taklif bilan ko‘rsatilishi va kim qanchalik tez javob berishi hal qiladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Biz 25 dan ortiq mutaxassis bilan 50 dan ortiq loyihada ishlaganmiz va Meta reklama kabinetlarida $700 000 dan ko‘p byudjetni boshqarganmiz. Manikyur ustasining kunlik $3 byudjeti bu hajmdan juda uzoq, lekin mantiq bir xil: kimga, qayerda, nima taklif bilan ko‘rsatilishi va kim qanchalik tez javob berishi hal qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘pgina sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmat chiqadi: masalan, kurslarda lid $1,58 va $0,55, texnika do‘konlarida $0,68 va $0,45. Manikyur ustasi esa baribir faqat o‘z tumaniga ishlaydi, shuning uchun amalda: kichik radiusda lid narxi yuqoriroq bo‘lishini kutib turing va uni xato deb o‘ylamang, tahlilni xabar narxiga emas, yozilishga qarab qiling. Ta’lim sohasida esa bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtirganini ko‘rganmiz. Manikyurda xuddi shunday mantiq birinchi tashrifga qo‘shimcha xizmat sovg‘asi sifatida ishlaydi.
 

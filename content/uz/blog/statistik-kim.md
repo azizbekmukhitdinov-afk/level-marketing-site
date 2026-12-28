@@ -74,7 +74,7 @@ Aniq raqamni bu yerda keltirmaymiz: u soha, tajriba, til, texnik ko‘nikma va s
 
 ## Level Marketing tajribasi: raqamni qarorga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi; o‘z reklama kabinetlarimizda 600 000 dollardan ko‘proq byudjet boshqarganmiz. Ta’lim sohasida reklama formasi orqali kelgan lidning o‘rtacha narxi kabinetlarimiz bo‘yicha Toshkentda taxminan 1,27 dollar, viloyatlarda 2,13 dollar bo‘lgan; bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi; o‘z reklama kabinetlarimizda 700 000 dollardan ko‘proq byudjet boshqarganmiz. Ta’lim sohasida reklama formasi orqali kelgan lidning o‘rtacha narxi kabinetlarimiz bo‘yicha Toshkentda taxminan 1,27 dollar, viloyatlarda 2,13 dollar bo‘lgan; bu reklama ko‘rsatkichi, sotuv emas.
 
 Har oy natijani mijoz ofisida yuzma-yuz hisobot qilib ko‘rsatamiz, u yerda har bir raqam qayerdan olinganini tushuntirish kerak bo‘ladi. Bundan statistikaga oid amaliy saboq: bitta umumiy o‘rtacha ikki xil bozorni yashirishi mumkin. Maslahatimiz — natijani har doim hudud, taklif va davr bo‘yicha ajratib ko‘ring va kam arizali kesimga qarab katta xulosa chiqarmang. Hisobotda raqam yonida nechta kuzatuv asosida olinganini ham yozing. Shunda qaror tasodifiy tebranishga emas, takrorlanadigan farqqa tayanadi.
 

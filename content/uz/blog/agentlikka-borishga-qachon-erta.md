@@ -82,7 +82,7 @@ Mijoz tomonida brif (qaror qabul qiladigan odam bilan 1–2 soat), strategiyani 
 
 ## Level Marketing tajribasi: tayyorlikni qanday tekshiramiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Biznes agentlik bilan ishlashga tayyor yoki tayyor emasligini baholaganda nimalarga qarashimizni quyida sanab o‘tamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Biznes agentlik bilan ishlashga tayyor yoki tayyor emasligini baholaganda nimalarga qarashimizni quyida sanab o‘tamiz.
 
 - **Asoschining mo‘ljali.** Aziz Muxitdinov targetologlarga mijozni ikki savol bilan tekshirishni o‘rgatadi: biznes reklamaga oyiga $500 dan sarflashga tayyormi va mahsuloti $100 dan turadimi. Raqamlar shartli, mantiq aniq: kichik kafega ham, stomatologiyaga ham bir xil kuch ketadi, marja va chek esa ularda har xil.
 - **Bozor → taklif → vositalar.** Loyihaga shu tartibda qaraymiz. To‘g‘ri bozor va taklif zaif sozlamalarni kechiradi; ideal sozlamalar noto‘g‘ri bozorni qutqarmaydi.

@@ -53,7 +53,7 @@ The operating expense ratio here is 54 ÷ 180 × 100 = 30%. Fill in the same tab
 
 ## From Level Marketing's experience: keeping the ad line in check
 
-Level Marketing is a Tashkent agency, 3 years old, that has managed more than $600,000 of ad budgets in Meta ad accounts. Advertising is one of the fastest-moving operating lines, so we advise recording it with its result rather than as one sum: spend, number of leads and cost per lead.
+Level Marketing is a Tashkent agency, 3 years old, that has managed more than $700,000 of ad budgets in Meta ad accounts. Advertising is one of the fastest-moving operating lines, so we advise recording it with its result rather than as one sum: spend, number of leads and cost per lead.
 
 Across our accounts the average lead-form lead costs $0.49 in medicine, $2.02 in real estate and $1.59 in education. These are advertising figures, not sales, but they give a starting point for asking whether your spend is unusual for your niche.
 

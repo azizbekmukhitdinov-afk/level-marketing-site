@@ -61,7 +61,7 @@ Aniq bozor narxini manbasiz aytmaymiz. Narx asosan soatlar soniga, saytning turi
 
 ## Level Marketing tajribasi: reklama ishlab tursa, sayt ham ishlashi kerak
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet bilan ishlaganmiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet bilan ishlaganmiz.
 
 Reklama yoqilgan paytda sayt yoki forma ishlamasa, to‘langan bosishlar bekorga ketadi. Shuning uchun maslahatimiz: texnik xizmat ro‘yxatiga “arizani boshidan oxirigacha sinash” bandini albatta kiriting — forma to‘ldiriladi, xabar CRM yoki Telegramga keladi, menejer qo‘ng‘iroq qiladi. Biz lidga 30 daqiqada javob berishga amal qilamiz, buni buzilgan forma imkonsiz qiladi. Har oylik hisobotni mijozning ofisida shaxsan taqdim etamiz; texnik ijrochidan ham yozma hisobot so‘rang.
 

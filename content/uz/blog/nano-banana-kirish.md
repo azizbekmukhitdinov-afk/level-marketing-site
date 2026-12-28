@@ -76,7 +76,7 @@ Xatolar kodi bo‘yicha: [Gemini ishlamayapti](/blog/gemini-ishlamayapti/).
 
 ## Level Marketing tajribasi: rasm reklamaga chiqishidan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Neyroset rasmini reklamaga qo‘yishdan oldin uch narsani tekshirishni maslahat beramiz: mahsulot shakli va rangi haqiqiyga mosmi, rasmdagi yozuv to‘g‘rimi, narx va shart taklifingizga to‘g‘ri keladimi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Neyroset rasmini reklamaga qo‘yishdan oldin uch narsani tekshirishni maslahat beramiz: mahsulot shakli va rangi haqiqiyga mosmi, rasmdagi yozuv to‘g‘rimi, narx va shart taklifingizga to‘g‘ri keladimi.
 
 Reklama kabinetlarimizda lid narxi sohaga qarab keskin farq qiladi: masalan, mebel va interer bo‘yicha o‘rtacha $4,39, ta’limda $1,59 (lead-forma reklamalari, 2026-yil noyabrgacha; bu sotuv emas). Shuning uchun bitta chiroyli rasmga tayanmang: 2–3 variantni bir xil byudjetda sinab, lidni solishtiring. Reklamangizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

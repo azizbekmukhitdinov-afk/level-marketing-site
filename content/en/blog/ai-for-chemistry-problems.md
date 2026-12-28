@@ -105,7 +105,7 @@ Use AI only for theory and calculation tasks. At the experiment stage, the sourc
 
 ## From Level Marketing's experience: a plan from point A to point B
 
-In chemistry an equation is unreliable until it is balanced, and in advertising a budget "burns" without a clear goal. We are Level Marketing, a marketing agency in Tashkent: three years, more than 50 projects, 25+ specialists and over $600,000 of ad budgets managed in Meta accounts.
+In chemistry an equation is unreliable until it is balanced, and in advertising a budget "burns" without a clear goal. We are Level Marketing, a marketing agency in Tashkent: three years, more than 50 projects, 25+ specialists and over $700,000 of ad budgets managed in Meta accounts.
 
 An overall figure for education from our ad accounts (Meta lead-form ads; these are ad figures, not sales): about $146,000 spent and about 92,000 leads received. This is an average over a large sample, not a promise for a particular chemistry tutor or centre, so calculate your own campaign separately.
 

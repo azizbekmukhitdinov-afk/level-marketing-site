@@ -37,7 +37,7 @@ Demak, qaror: testni oldindan belgilangan hajmgacha davom ettirish, shartni o‘
 
 Level Marketing — Toshkentdagi marketing agentligi. Biz o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va lid narxini solishtirganmiz. Shundan amaliy maslahat: bitta ko‘rsatkichga (masalan ko‘rishga) emas, pul bilan bog‘liq natijaga qarang. Kreativ ko‘p ko‘rilgan, ammo arizasi qimmat bo‘lishi mumkin.
 
-Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, shuning uchun kichik testda «g‘olib»ga darhol byudjet ko‘chirmaslikni maslahat beramiz. Lid narxi sohaga bog‘liq: klinikalarda reklama kabinetlarimiz bo‘yicha o‘rtacha 0,49 dollar, ko‘chmas mulkda 2,02 dollar, demak kerakli test byudjeti ham turlicha. Bu reklama ko‘rsatkichlari, sotuv emas. Yana bir qoidamiz: arizaga 30 daqiqa ichida javob beramiz. Test davomida qo‘ng‘iroq tartibini variantlar orasida o‘zgartirmang, aks holda farq kreativdan emas, sotuvchidan chiqadi. Testlaringizni birga rejalashtirish uchun [bepul auditga yoziling](/ariza/).
+Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz, shuning uchun kichik testda «g‘olib»ga darhol byudjet ko‘chirmaslikni maslahat beramiz. Lid narxi sohaga bog‘liq: klinikalarda reklama kabinetlarimiz bo‘yicha o‘rtacha 0,49 dollar, ko‘chmas mulkda 2,02 dollar, demak kerakli test byudjeti ham turlicha. Bu reklama ko‘rsatkichlari, sotuv emas. Yana bir qoidamiz: arizaga 30 daqiqa ichida javob beramiz. Test davomida qo‘ng‘iroq tartibini variantlar orasida o‘zgartirmang, aks holda farq kreativdan emas, sotuvchidan chiqadi. Testlaringizni birga rejalashtirish uchun [bepul auditga yoziling](/ariza/).
 
 ## Sinovdan oldin ma’lumotni tozalash
 

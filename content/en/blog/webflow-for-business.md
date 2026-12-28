@@ -72,7 +72,7 @@ The platform fee is only about a quarter of the sum. The work around the site co
 
 ## From Level Marketing's experience: a site is where ad money is spent
 
-We are Level Marketing, a marketing agency in Tashkent. Over three years we have worked on more than 50 projects and managed more than $600,000 of ad budgets in Meta ad accounts. Here is what that means for your choice of website builder.
+We are Level Marketing, a marketing agency in Tashkent. Over three years we have worked on more than 50 projects and managed more than $700,000 of ad budgets in Meta ad accounts. Here is what that means for your choice of website builder.
 
 Across our ad accounts, a lead from a lead-form ad costs very different amounts by niche. These are ad numbers, not sales:
 

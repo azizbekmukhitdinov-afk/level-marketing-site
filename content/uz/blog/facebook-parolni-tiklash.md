@@ -76,7 +76,7 @@ Parol to‘g‘ri bo‘lib, faqat ikkinchi kod yetib kelmayotgan bo‘lsa, bu bo
 
 ## Level Marketing tajribasi: biznes sahifa bitta parolga osilib qolmasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Meta kabinetlari orqali $600 000 dan ortiq reklama byudjeti bilan ishlaganmiz, mijozlarimiz safida 30 dan ortiq brend bor. Shu sohada bitta oddiy narsa muhim: reklama akkaunti va sahifa bitta xodimning shaxsiy profiliga bog‘lanib qolsa, unutilgan parol butun arizalar oqimini to‘xtatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Meta kabinetlari orqali $700 000 dan ortiq reklama byudjeti bilan ishlaganmiz, mijozlarimiz safida 30 dan ortiq brend bor. Shu sohada bitta oddiy narsa muhim: reklama akkaunti va sahifa bitta xodimning shaxsiy profiliga bog‘lanib qolsa, unutilgan parol butun arizalar oqimini to‘xtatadi.
 
 Maslahatimiz: sahifa va reklama kabinetini kompaniyaning [Meta biznes portfeliga](/blog/meta-business-portfolio/) joylashtiring, to‘liq huquqni kamida ikki kishiga bering, pudratchiga parol emas, rol bering. Tiklash emaili va raqami biznes egasida tursin. Sozlamalaringizni reklama bilan birga ko‘rib chiqishimiz uchun [bepul auditga yoziling](/ariza/).
 

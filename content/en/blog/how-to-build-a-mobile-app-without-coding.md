@@ -48,7 +48,7 @@ So a thin wrapper around a website may fail. Rules change, so reread them before
 
 ## From Level Marketing's experience: an app does not bring customers
 
-Level Marketing is a marketing agency in Tashkent with more than 30 brands and over $600,000 of budgets managed in Meta ad accounts. An app does not find users by itself: people must hear about it and agree to install. Budget for promotion, not only for building.
+Level Marketing is a marketing agency in Tashkent with more than 30 brands and over $700,000 of budgets managed in Meta ad accounts. An app does not find users by itself: people must hear about it and agree to install. Budget for promotion, not only for building.
 
 Test demand first with a simple page or a lead form. For reference, in our accounts the average lead-form cost in education is $1.59 and in furniture and interior $4.39. These are advertising figures, not sales, and yours may differ. When demand is proven, an app makes more sense.
 

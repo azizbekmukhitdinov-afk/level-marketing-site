@@ -2,7 +2,7 @@
 title: O‘quv markazi uchun marketing agentligi: startlarga qarab qabul
 description: O‘quv markazi uchun marketing agentligi: guruh startlariga reklama kalendari, ota-ona va o‘quvchi uchun kontent, ta’limda ariza narxi va to‘lovgacha hisob.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: oquv-markazi-uchun-marketing-agentligi
 type: article
 tags: o‘quv markazi, marketing agentligi, target reklama, Toshkent
@@ -59,13 +59,15 @@ Agentlik o‘quv markazi uchun nima qiladi:
 
 Alohida masala — tillar va kanallar. Toshkentda bitta kursni ham o‘zbekcha, ham ruscha qidirishadi, shuning uchun ikki tildagi rolik va reklamalar alohida kampaniyalar bilan ishga tushiriladi: shunda hisobotda qaysi til faqat ariza emas, odamni sinov darsiga olib kelayotgani ko‘rinadi. Odamga yozish qayerda odat bo‘lsa, yozilish ham o‘sha yerda qulay — Instagram’dagi Direct’da yoki Telegram’da. Ota-ona ko‘pincha avval yozishmada savol beradi va shundan keyingina telefon raqamini qoldiradi, shuning uchun chatdagi tez javob ariza formasidan kam muhim emas.
 
-## Level Marketing tajribasi: ta’lim bo‘yicha raqamlar va qo‘shni loyihalardagi usullar
+## Level Marketing tajribasi: o‘quv markazi va til maktablari tarmog‘i
 
 Nishadagi raqamlarimizdan boshlaymiz. Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, taxminan uch yil davomida, 2026-yil noyabrigacha ta’limda o‘rtacha ariza narxi — taxminan $1,59. Farq katta: til maktablarida $3,4–3,8, birinchi qadami bepul kurslarda $0,4–1,0. Bu sotuv emas, reklama narxi; agentlik ishi va suratga olish unga kirmaydi. Markaz egasi uchun bundan oddiy xulosa chiqadi: bepul birinchi qadam, masalan sinov darsi, arizani arzonlashtiradi, lekin uni hali to‘lovgacha yetkazish kerak.
 
-Avtomaktab ham o‘quvchi qabul qiladigan ta’lim, va Toshkentdagi Express School loyihasi o‘quv markaziga o‘tkazsa bo‘ladigan ikki usulni ko‘rsatadi. Birinchisi — natijasini qo‘lida ushlab turgan haqiqiy bitiruvchilar bilan Reels, avtomaktab holatida bu guvohnoma. Ikkinchisi — yozilishdan oldingi asosiy savollarga video-javoblar: guvohnomani necha kunda olish mumkin va u qancha turadi. Bu roliklarni target orqali auditoriyaga yetkazdik, qamrov 5 mln dan oshdi.
+[O‘quv markazi keysida](/blog/keys-oquv-markazi/) narx rolikning birinchi jumlasida aytildi: «Besh fan 500 ming so‘mga». Reklama to‘g‘ridan-to‘g‘ri ota-onalarga murojaat qildi va ariza formasiga olib bordi. Natija — taxminan $17 500 reklama byudjeti bilan 17 000 ta ariza, har biri taxminan $1 dan. Hisobi tushunarli aksiya yanada arzonga tushdi: «Bir oyga to‘laysiz — olti oy o‘qiysiz» roligi $0,50 dan 770 ta ariza berdi.
 
-Ikki ekspertning onlayn kurslari uchun vazifa boshqacha edi — sotuv boshlanishidan oldin Telegram’da iliq auditoriya yig‘ish. Psixologiya kursi uchun 6 oydan ortiq vaqt ichida $6 000 reklama bilan kanal noldan 35 000 obunachiga o‘sdi. Diyetolog dasturi uchun 4 oyda xuddi shu $6 000 bilan — 25 000 obunachigacha, bizning hisobimizcha bir obunachi taxminan $0,24 ga tushdi. Kurs qimmat bo‘lsa va odamga qaror qilish uchun vaqt kerak bo‘lsa, bu yo‘l o‘quv markaziga ham mos keladi.
+[Til maktablari tarmog‘i keysida](/blog/keys-til-maktablari-tarmogi/) «yoziling» degan chaqiriqdan ko‘ra yangiliklar yaxshiroq ishladi. Filial ochilishi haqidagi rolikda bitta murojaat $0,90 ga, yangi o‘qituvchi haqidagi rolikda $0,72 ga tushdi; loyiha bo‘yicha o‘rtacha narx esa taxminan $3,3. Yozishma orqali murojaat $1,2, sayt orqali ariza $4,8 turdi.
+
+Ikki ekspertning onlayn kurslari uchun vazifa boshqacha edi — sotuv boshlanishidan oldin Telegram’da iliq auditoriya yig‘ish. Har bir kurs reklamasiga $6 000 dan sarflandi, kanallar noldan 35 000 va 25 000 obunachiga yetdi; batafsil — [onlayn kurslar keysida](/blog/keys-onlayn-kurs-telegram-auditoriya/). Kurs qimmat bo‘lsa va odamga qaror qilish uchun vaqt kerak bo‘lsa, bu yo‘l o‘quv markaziga ham mos keladi.
 
 Shaxsiy brend loyihalarimiz orasida IELTS o‘qituvchisi Barno Mukimova bor. Shaxsiy brendlarni shunday yuritamiz: pozitsiyalash, profilni qayta yig‘ish, kontent-reja, jamoa kuchi bilan suratga olish va montaj, kerak bo‘lsa target. Bu loyihalar sahifasida raqamlar yo‘q, lekin profillarning o‘zini [shaxsiy brend keyslarida](/blog/keys-shaxsiy-brend/) ko‘rish mumkin.
 
@@ -83,7 +85,7 @@ Shartli misol: markaz $1,59 dan 100 ta ariza oldi, ya’ni reklamaga $159 sarfla
 | Sinov darsiga keldi | 40 | $3,98 |
 | Kurs uchun to‘ladi | 15 | $10,6 |
 
-Agar markaz arizalarga ertasi kuni javob bersa, sinov darsiga kamroq odam yetib keladi va o‘sha reklama qimmatroq to‘lov beradi. Shuning uchun agentlik hisobotida faqat arizalar emas, sinov darslari va to‘lovlar ham bo‘lishi kerak — ular siz bilan birga hisoblanadi. Taqqoslash uchun avtomaktab keysida o‘sish arizalarda emas, o‘quvchilarda qanday ifodalanganini ko‘ring: [oyiga 40 tadan 300+ tagacha o‘quvchi](/blog/keys-express-school-avtomaktab/).
+Agar markaz arizalarga ertasi kuni javob bersa, sinov darsiga kamroq odam yetib keladi va o‘sha reklamaning o‘zida bitta to‘lov qimmatroqqa tushadi. Shuning uchun agentlik hisobotida faqat arizalar emas, sinov darslari va to‘lovlar ham bo‘lishi kerak — ular siz bilan birga hisoblanadi. [O‘quv markazi keysida](/blog/keys-oquv-markazi/) ham ish shunday bo‘lingan edi: reklama ariza olib keldi, ota-ona bilan esa markazning sotuv bo‘limi gaplashdi.
 
 Oylik hisobotda nimani tekshirish kerak:
 

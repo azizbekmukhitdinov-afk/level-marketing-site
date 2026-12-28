@@ -81,7 +81,7 @@ Mebel va interyer sohasi uchun umumiy imkoniyatlar: [mebel biznesida sun’iy in
 
 ## Level Marketing tajribasi: mebel va interyer sohasida 3D ko‘rinish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Mebel va interyer sohasida 20 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Mebel va interyer sohasida 20 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha):
 

@@ -48,7 +48,7 @@ In plain words it comes down to honesty, accountability, transparency and fairne
 
 ## From Level Marketing's experience: reporting and accountability in marketing
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists, and more than $600,000 of budget has gone through Meta ad accounts we manage. We do not provide corporate law services, but we know well what control should look like wherever money is spent.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists, and more than $700,000 of budget has gone through Meta ad accounts we manage. We do not provide corporate law services, but we know well what control should look like wherever money is spent.
 
 We present the monthly report in person at the client's office, and specialists' bonus depends on the client renewing. An AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call.
 

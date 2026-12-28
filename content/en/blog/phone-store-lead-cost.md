@@ -83,7 +83,7 @@ For the overall price picture see [Paid ads cost in Uzbekistan in 2026 and how t
 
 ## From Level Marketing's experience: enquiry cost in electronics stores
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than $600 000 of Meta ad budgets managed.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than $700 000 of Meta ad budgets managed.
 
 We have worked on more than 5 electronics and tools store projects. Averages across our ad accounts (lead-form ads, up to November 2026):
 

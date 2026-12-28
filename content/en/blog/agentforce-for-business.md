@@ -85,7 +85,7 @@ Staff questions: leave rules, price list, script. The pricing model differs here
 
 ## From Level Marketing's experience: reply speed before the agent
 
-We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $600,000 of Meta ad budgets managed. The numbers below are averages across our ad accounts (lead-form ads): they are ad results, not sales.
+We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $700,000 of Meta ad budgets managed. The numbers below are averages across our ad accounts (lead-form ads): they are ad results, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

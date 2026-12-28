@@ -86,7 +86,7 @@ For webinars and podcasts you do not write the full text: you need talking point
 
 ## From Level Marketing's experience: scripts and video text
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 50 projects and over $600,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that work.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 50 projects and over $700,000 of ad budgets managed. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that work.
 
 Three practical conclusions for a script writer follow. First, the hook is the most expensive part of a script, so ask for it separately in the prompt and compare three versions (prompt 2). Second, set video length by the topic, not by mood; that is what the word table is for. Third, end every script with one action, the lead form. We produce Reels in 48 hours, and at that pace we advise getting the script approved before filming, otherwise the fixes move into editing: [video script approval](/en/blog/video-script-approval/).
 

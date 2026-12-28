@@ -78,7 +78,7 @@ Put a way to book in every third post: the link in the bio, a Telegram bot or a 
 
 ## From Level Marketing's experience: what works in auto repair content
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. With car businesses we arrived at one rule: content must be verifiable, not just pretty.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. With car businesses we arrived at one rule: content must be verifiable, not just pretty.
 
 That is why the case, the mechanic's explanation and the price breakdown always come first in the plan. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost: a video is watched longer when the person on screen says in the first second what it is about. In a workshop that is a line such as "here is why this brake squeals".
 

@@ -69,7 +69,7 @@ For other subscriptions compared, see [What AI costs a small business: seats, AP
 
 ## From Level Marketing's experience: what we learned putting AI to work
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets managed in Meta ad accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 Our working rules with AI:
 

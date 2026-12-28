@@ -85,7 +85,7 @@ Uchrashuv dossesida shaxsiy ma’lumot yig‘ish bilan chegarani saqlang: faqat 
 
 ## Level Marketing tajribasi: tadqiqotni kim tekshiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha bilan ishlagan, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqargan. Tadqiqot bizning kundalik ishimiz, shuning uchun AI hisobotiga qanday qarashimizni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha bilan ishlagan, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan. Tadqiqot bizning kundalik ishimiz, shuning uchun AI hisobotiga qanday qarashimizni aytamiz.
 
 Birinchi qoida: AI to‘playdi, qaror odamda qoladi. Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook, ushlab turish ko‘rsatkichi va lid narxini solishtirganmiz. Bunday ishda mashina matn va jadvalni tez tayyorlaydi, lekin “qaysi hook ishlaydi” degan qoidani raqam bilan odam chiqaradi. Deep Research hisobotiga ham shunday yondashing: u gipoteza beradi, isbotni siz topasiz.
 

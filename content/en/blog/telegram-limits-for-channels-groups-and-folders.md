@@ -55,7 +55,7 @@ Splitting 130 chats into two folders (65 + 65) gives 5 folders, inside the limit
 
 We are a marketing agency in Tashkent, three years old, with over 25 specialists in targeting, SMM, video and analytics. For businesses on Telegram we advise separate folders for customers, partners and reference channels, so that a buyer's message does not sink among personal chats.
 
-Response speed matters more than any cap: our rule is to answer a lead within 30 minutes. Having managed more than $600,000 of ad budgets in Meta accounts, we know a system is needed so that requests are not forgotten; our own CRM has an AI assistant that reminds the team about leads with no call. Start small by naming a responsible person and setting reminders.
+Response speed matters more than any cap: our rule is to answer a lead within 30 minutes. Having managed more than $700,000 of ad budgets in Meta accounts, we know a system is needed so that requests are not forgotten; our own CRM has an AI assistant that reminds the team about leads with no call. Start small by naming a responsible person and setting reminders.
 
 If you want us to walk through your Telegram sales path together, [book a free audit](/en/request/).
 

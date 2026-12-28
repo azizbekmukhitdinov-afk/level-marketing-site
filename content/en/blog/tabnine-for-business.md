@@ -67,7 +67,7 @@ What the table shows: only Tabnine describes on-prem and air-gapped installation
 
 ## From Level Marketing's experience: what to measure before ordering development
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. This article is about a developer's tool, but as a client you can use one practical tip from the marketing side.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. This article is about a developer's tool, but as a client you can use one practical tip from the marketing side.
 
 Before you hand over a website or a bot, **write a measurement plan**: which button an enquiry comes from, how to see which ad it came from, how it reaches the CRM. A developer with an AI assistant writes fast, but the assistant will not answer "which number matters"; that is your job. We start any process from the brief and point A, meaning we record the starting figures, and at the end we compare them with point B; the same logic suits a technical specification.
 

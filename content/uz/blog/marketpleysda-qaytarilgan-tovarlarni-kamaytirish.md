@@ -38,7 +38,7 @@ Uzum qo‘llanmasi aniq o‘lcham jadvali qaytarishni kamaytirishini qayd etadi.
 
 ## Level Marketing tajribasi: va’da va tovar mos bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid formasidan bitta ariza o‘rtacha $0.39 turadi, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida o‘zgaradi. Bular marketpleys ko‘rsatkichi emas, reklama arizasi narxi.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid formasidan bitta ariza o‘rtacha $0.39 turadi, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida o‘zgaradi. Bular marketpleys ko‘rsatkichi emas, reklama arizasi narxi.
 
 Sotuvchi uchun amaliy xulosa: arzon ariza yoki ko‘p buyurtma faqat tovar va’daga mos bo‘lsa foyda beradi. E’londagi narx, komplekt va shartni kartochka bilan so‘zma-so‘z solishtiring. Elektronika do‘konining natijalari [iComfort keysi](/blog/keys-icomfort/)da keltirilgan. Reklama va’dalaringizni tekshirib ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

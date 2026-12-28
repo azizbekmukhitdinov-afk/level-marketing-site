@@ -106,7 +106,7 @@ More: [AI and data privacy](/en/blog/ai-data-privacy/) and [a company AI policy]
 
 ## From Level Marketing's experience: working with spoken text and calls
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, 30+ brands, more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, 30+ brands, more than $700,000 of ad budgets in Meta ad accounts.
 
 Speech-to-text matters to us in two places:
 

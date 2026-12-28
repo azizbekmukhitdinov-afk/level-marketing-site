@@ -67,7 +67,7 @@ Samples earn almost nothing; their job is to lead to a bottle. If 20 of 100 samp
 
 ## From Level Marketing's experience: one video, three questions
 
-We are a marketing agency in Tashkent with more than 25 specialists, the trust of over 30 brands and more than $600,000 of ad budgets managed in Meta accounts. We have no reliable lead cost of our own for perfume, so we quote none and advise against planning with another niche's figures.
+We are a marketing agency in Tashkent with more than 25 specialists, the trust of over 30 brands and more than $700,000 of ad budgets managed in Meta accounts. We have no reliable lead cost of our own for perfume, so we quote none and advise against planning with another niche's figures.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our advice for perfume: say in the first 3 seconds who the scent is for, then describe it, then offer the sample. Test three openings on the same budget. We can review your videos and ad account for free: [send a request](/en/request/).
 

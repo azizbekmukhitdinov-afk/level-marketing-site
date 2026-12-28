@@ -99,7 +99,7 @@ Look at other products against the same criteria: [What is Kaspersky: small offi
 
 ## From Level Marketing's experience: keeping ads and leads running on virus day
 
-Level Marketing is a marketing agency in Tashkent, now 3 years old, with more than 25 specialists (targeting, SMM, video, analytics). We have worked with more than 30 brands, delivered more than 50 projects and managed more than $600,000 in ad budgets across Meta ad accounts. Our founder, Aziz Mukhitdinov, has 6 years in marketing.
+Level Marketing is a marketing agency in Tashkent, now 3 years old, with more than 25 specialists (targeting, SMM, video, analytics). We have worked with more than 30 brands, delivered more than 50 projects and managed more than $700,000 in ad budgets across Meta ad accounts. Our founder, Aziz Mukhitdinov, has 6 years in marketing.
 
 The main cost of an infected computer is downtime. For a team that runs ads, we advise writing these rules down in advance:
 

@@ -51,7 +51,7 @@ Never clone someone's voice without their consent: it is an ethical and legal ri
 
 ## From Level Marketing's experience: when AI video is good enough for ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate (holding people in the first seconds), hold rate (watching to the end) and cost per lead. The working rule that came out of it: the first seconds decide a video, not how pretty the generation is. So when choosing an AI clip, do not ask "how realistic is it?" Ask "what does the viewer see in the first 2-3 seconds, and does it connect to the offer?"
 

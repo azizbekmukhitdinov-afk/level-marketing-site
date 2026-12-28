@@ -79,7 +79,7 @@ Qoida: ish ma’lumotlarini shaxsiy akkauntlarga tashlamang, faqat kompaniya cha
 
 ## Level Marketing tajribasi: ichki AI chat jarayonga qo‘shilsagina foyda beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yosh, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti. Ichki AI chat tanlayotgan rahbarga bu tajribadan bir nechta qoida.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yosh, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Ichki AI chat tanlayotgan rahbarga bu tajribadan bir nechta qoida.
 
 Birinchi qoida: “qaysi vosita” savolidan oldin “qaysi ish” savoli. Agentlikda ish 6 bosqichga bo‘lingan: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Har bosqichda takrorlanadigan matn va tekshiruv bor. Ichki chat ham xuddi shunday: avval qaysi bosqichda vaqt ketayotganini toping, so‘ng shu bosqich uchun tayyor yordamchi yarating, umumiy chat emas.
 

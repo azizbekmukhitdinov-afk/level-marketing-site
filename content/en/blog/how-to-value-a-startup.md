@@ -51,7 +51,7 @@ Allow for dilution: later rounds will shrink that 20% as new investors come in.
 
 ## From Level Marketing's experience: customer cost in forecasts
 
-Level Marketing is a 3-year-old marketing agency in Tashkent, and more than $600,000 of Meta ad budgets has been under our management. In investor forecasts the weakest line is often acquisition cost: "we will run ads" appears without a number.
+Level Marketing is a 3-year-old marketing agency in Tashkent, and more than $700,000 of Meta ad budgets has been under our management. In investor forecasts the weakest line is often acquisition cost: "we will run ads" appears without a number.
 
 Across our ad accounts the average lead costs $1.59 in education, $0.49 in clinics and medicine and $4.39 in furniture. These are costs per enquiry, not per sale, and the path to payment differs by niche. So our advice is not to copy a figure into your model: run a small test and measure your own lead cost and conversion to payment. Two weeks of real data persuade better than a smooth chart on a slide.
 

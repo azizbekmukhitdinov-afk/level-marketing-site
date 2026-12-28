@@ -93,7 +93,7 @@ Brend personaji qachon sotuvga yordam berishini [Brend maskoti: qachon personaj 
 
 ## Level Marketing tajribasi: yoshlar auditoriyasi uchun vizual
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Anime uslubi — bu avvalo yoshlar va maktab o‘quvchilari tili. Shu auditoriyaga eng yaqin sohamiz — ta’lim: reklama kabinetlarimiz bo‘yicha o‘rtacha, 25 dan ortiq ta’lim loyihasida lid-forma reklamasidan bitta ariza taxminan 1,59 dollar turgan. Toshkentda bu ko‘rsatkich 1,27 dollar, viloyatlarda 2,13 dollar. Muhim nuance: bepul birinchi qadam (sinov darsi, master-klass) arizani bir necha baravar arzonlashtiradi.
 

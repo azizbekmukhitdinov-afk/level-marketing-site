@@ -67,7 +67,7 @@ Aktualga eskirgan narx qo‘ymang: har chorakda yangilab turing.
 
 ## Level Marketing tajribasi: profil — reklamadan keyingi sahifa
 
-Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Fotostudiya uchun alohida lid narxi raqamini aytmaymiz, chunki ishonchli ma’lumot yo‘q; boshqa nishaning raqamini bu yerga ko‘chirmaymiz.
+Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Fotostudiya uchun alohida lid narxi raqamini aytmaymiz, chunki ishonchli ma’lumot yo‘q; boshqa nishaning raqamini bu yerga ko‘chirmaymiz.
 
 Profil haqida amaliy fikr: reklamani ko‘rgan odam ko‘pincha avval profilga o‘tadi, shuning uchun profil reklama bilan bir xil narsani va’da qilishi kerak. Reklamada «seshanba 10:00 dan 120 000 so‘m» deyilsa, pinlangan postda ham shu narx va band qilish yo‘li turishi kerak. Aks holda reklamaga sarflangan pul profilda to‘xtaydi.
 

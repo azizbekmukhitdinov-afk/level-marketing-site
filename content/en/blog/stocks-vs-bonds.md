@@ -56,7 +56,7 @@ For a company the question is whether to give up a share or to borrow. Shares do
 
 ## From Level Marketing's experience: measure before and after
 
-Level Marketing is an agency in Tashkent that has managed more than 600,000 dollars of Meta ad budgets across more than 50 projects. We do not give investment advice, but we know how to judge money that has been spent: record the starting point, set a plan and compare it with what actually happened.
+Level Marketing is an agency in Tashkent that has managed more than 700,000 dollars of Meta ad budgets across more than 50 projects. We do not give investment advice, but we know how to judge money that has been spent: record the starting point, set a plan and compare it with what actually happened.
 
 Our advice to an owner is to put your own figures in order before buying securities or inviting a partner into the company. Where customers come from, what one lead costs and what the monthly net cash flow is are questions a lender or a future co-owner will ask too. If your advertising spend is hard to read, [request a free audit](/en/request/) and we will go through it with you.
 

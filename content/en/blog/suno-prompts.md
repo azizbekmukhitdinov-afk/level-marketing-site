@@ -106,7 +106,7 @@ The main cost is not money but listening and choosing time. So turn the brief in
 
 ## From Level Marketing's experience: how music affects watch-through
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. Video is core work for us: we produce Reels in 48 hours, and we studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Video is core work for us: we produce Reels in 48 hours, and we studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost.
 
 Our view on music is simple and applies to Suno too: we judge music not by "I like it" but by how well the video holds viewers. We do not quote sales results for tracks made in Suno; this is a way of testing. The practical rules:
 

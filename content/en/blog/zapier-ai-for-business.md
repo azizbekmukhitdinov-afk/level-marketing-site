@@ -82,7 +82,7 @@ Which is cheaper depends on the number of steps in your flow: count your own cha
 
 ## From Level Marketing's experience: reply speed beats a pretty flow
 
-We are a marketing agency in Tashkent: three years in business, 30+ brands, and more than $600,000 of Meta ad budgets managed. People ask us about automation often, so here is a practical observation.
+We are a marketing agency in Tashkent: three years in business, 30+ brands, and more than $700,000 of Meta ad budgets managed. People ask us about automation often, so here is a practical observation.
 
 However neat the flow, a lead's value depends on who picks it up and when. That is why replying to a lead within 30 minutes is our rule, and the AI assistant in our own CRM checks call quality and reminds the team about leads with no call. Automation covers the delivery; the reply stays the team's job.
 

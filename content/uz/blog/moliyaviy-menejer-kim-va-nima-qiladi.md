@@ -60,7 +60,7 @@ Shartli misol. Do‘konning oylik tushumi 200 000 000 so‘m, o‘zgaruvchan xar
 
 ## Level Marketing tajribasi: marketing xarajatini raqam bilan asoslash
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ko‘p loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bor. Moliyaviy menejer odatda marketingga “bu pul nima beradi?” degan savolni qo‘yadi, biz esa javobni raqamdan boshlashni tavsiya qilamiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ko‘p loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bor. Moliyaviy menejer odatda marketingga “bu pul nima beradi?” degan savolni qo‘yadi, biz esa javobni raqamdan boshlashni tavsiya qilamiz.
 
 Reklama kabinetlarimiz bo‘yicha lid-forma reklamasida o‘rtacha lid narxi klinikalarda 0,49 dollar, ko‘chmas mulkda 2,02 dollar, elektronika do‘konlarida 0,39 dollar. Farq bir necha barobar, shuning uchun byudjet rejasiga “o‘rtacha bozor” raqamini emas, o‘z nishangizning raqamini qo‘ying, keyin lidning sotuvga aylanish ulushini o‘z CRM’ingizdan oling. Biz bermaydigan yagona narsa shu ulush: u har biznesda boshqacha, lid narxi esa sotuv emas.
 

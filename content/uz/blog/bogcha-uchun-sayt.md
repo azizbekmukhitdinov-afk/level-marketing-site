@@ -59,7 +59,7 @@ Xususiy bog‘chalar uchun talablar (litsenziya, sanitariya, yong‘in xavfsizli
 
 ## Level Marketing tajribasi: ta’lim sohasida ariza yo‘li
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Bog‘cha uchun alohida ko‘rsatkich yo‘q, shuning uchun yaqin soha — ta’lim (maktablar, o‘quv markazlari, kurslar) bo‘yicha reklama kabinetlarimizdagi o‘rtacha raqamlarni keltiramiz:
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Bog‘cha uchun alohida ko‘rsatkich yo‘q, shuning uchun yaqin soha — ta’lim (maktablar, o‘quv markazlari, kurslar) bo‘yicha reklama kabinetlarimizdagi o‘rtacha raqamlarni keltiramiz:
 
 | Ko‘rsatkich | Ta’lim (Meta lid-forma reklamasi) |
 |---|---|

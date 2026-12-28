@@ -60,7 +60,7 @@ Bosqich yakuni — 10–15 ta nomdan iborat uzun ro‘yxat, har birining qarshis
 
 ## Level Marketing tajribasi: to‘liq siklli agentlik qanday tuzilgan
 
-Biz — jadvaldagi beshinchi turmiz. Level Marketing — Toshkentdagi marketing agentligi: performance marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Uch yil ichida bizga 30+ brend ish ishonib topshirdi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan.
+Biz — jadvaldagi beshinchi turmiz. Level Marketing — Toshkentdagi marketing agentligi: performance marketing, SMM, shaxsiy brend va videoprodakshn 25+ mutaxassisdan iborat bitta jamoada. Uch yil ichida bizga 30+ brend ish ishonib topshirdi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan.
 
 To‘liq sikl biz uchun xizmatlar ro‘yxati emas, olti qadamdan iborat ish tartibi:
 

@@ -79,7 +79,7 @@ Exact sizes change by platform, so do not memorise numbers; check the current re
 
 ## From Level Marketing's experience: when the photo sets the price of advertising
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, 30+ brands, more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, 30+ brands, more than $700,000 of ad budgets in Meta ad accounts.
 
 For a conversation about photos, average figures across our ad accounts help (Meta lead-form ads, to November 2026):
 

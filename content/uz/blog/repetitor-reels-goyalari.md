@@ -120,7 +120,7 @@ Haftasiga 3 ta Reels yetarli: bittasi qamrov, bittasi ishonch, bittasi lid. Mavs
 
 ## Level Marketing tajribasi: ta’lim sohasida video va lidlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ta’lim sohasida (maktab, o‘quv markaz, kurs, trener) 25 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha ta’limda lid-forma orqali lidning o‘rtacha narxi taxminan 1,59 dollar: Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar. Bu reklama raqami, qabul qilingan o‘quvchi soni emas. Muhim kuzatuvimiz: bepul birinchi qadam (sinov dars, master-klass) lidni bir necha baravar arzonlashtiradi. Shuning uchun yuqoridagi uchta ssenariyning ikkitasi sinov darsga olib boradi.
 

@@ -81,7 +81,7 @@ These numbers do not guarantee a sale, but shorter waiting is a factor you contr
 
 ## From Level Marketing's experience: process, procedure and lead handling
 
-Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets in Meta accounts. For us a process is a chain of clear steps: brief and "point A" → strategy (plan against actual) → content → launch → optimisation → report and "point B".
+Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. For us a process is a chain of clear steps: brief and "point A" → strategy (plan against actual) → content → launch → optimisation → report and "point B".
 
 When handling client leads one rule matters: reply within 30 minutes. A cold lead rarely becomes a sale, so the "first contact" step in your diagram needs an exact deadline, not the word "quickly".
 

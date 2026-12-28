@@ -47,7 +47,7 @@ Karta komissiyasi va soliqlar qo‘shilishi mumkin. Kunlik sarf ba’zi kunlarda
 
 ## Level Marketing tajribasi: ariza narxi sohaga qarab
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarimizdan 600 000 dollardan ortiq reklama byudjeti o‘tgan. Kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi: ta’limda taxminan $1,59, tibbiyotda $0,49, mebel va interyerda $4,39, ko‘chmas mulkda $2,02.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarimizdan 700 000 dollardan ortiq reklama byudjeti o‘tgan. Kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi: ta’limda taxminan $1,59, tibbiyotda $0,49, mebel va interyerda $4,39, ko‘chmas mulkda $2,02.
 
 Bu reklama raqamlari, sotuv emas va va’da ham emas. Amaliy xulosa: byudjetni «qancha sarflay olaman» deb emas, «nechta mijoz kerak» savolidan hisoblang. Mijoz soni, arizadan sotuvga o‘tish ulushi va taxminiy ariza narxini yozib, kerakli summani toping. Ta’limda Toshkent auditoriyasi arizasi $1,27, hududlarda $2,13 atrofida bo‘lgan — ya’ni hudud ham natijani o‘zgartiradi, shuning uchun bitta raqamni hamma joyga qo‘llamang.
 

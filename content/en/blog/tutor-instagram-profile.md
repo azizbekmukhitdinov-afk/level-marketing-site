@@ -84,7 +84,7 @@ Mini-lessons build trust in the expert; post them as Reels too. On gaining follo
 
 ## From Level Marketing's experience: an education profile and the first step
 
-We are a marketing agency in Tashkent, three years old. Our 25+ specialists have handled 50+ projects and more than $600 000 in ad budgets in Meta accounts.
+We are a marketing agency in Tashkent, three years old. Our 25+ specialists have handled 50+ projects and more than $700 000 in ad budgets in Meta accounts.
 
 We have worked with education on 25+ projects (schools, learning centres, courses, trainers). The numbers below come from learning centres, not from individual tutors, so read them as a direction only:
 

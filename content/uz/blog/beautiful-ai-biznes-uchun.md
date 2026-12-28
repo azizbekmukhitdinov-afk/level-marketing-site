@@ -79,7 +79,7 @@ Muhim: AI taqdimotga raqam to‘qishi mumkin. Narx, muddat va natijani o‘zingi
 
 ## Level Marketing tajribasi: hisobot va taklif taqdimoti
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Taqdimot biz uchun bezak emas, ish quroli: har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Taqdimot biz uchun bezak emas, ish quroli: har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz.
 
 Tajribamizdan uch qoida. Birinchisi: taqdimot tuzilmasi jarayondan keladi. Biz 6 qadam bo‘yicha ishlaymiz, hisobot ham shuni takrorlaydi:
 

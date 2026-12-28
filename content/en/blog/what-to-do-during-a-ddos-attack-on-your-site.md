@@ -47,7 +47,7 @@ According to [Cloudflare's documentation](https://developers.cloudflare.com/fund
 
 ## From Level Marketing's experience: do not let ad money burn
 
-Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects and managed over $600,000 of Meta ad budgets. Where advertising is running, a site outage turns into lost money at once.
+Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects and managed over $700,000 of Meta ad budgets. Where advertising is running, a site outage turns into lost money at once.
 
 Our advice is to prepare a fallback in advance. A Meta lead form or a Telegram form does not depend on your website, so enquiry intake can move there while the site is down. Write on one page who may pause the ads and which number to call. Then a night or weekend incident will not leave people guessing.
 

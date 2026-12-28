@@ -75,7 +75,7 @@ The rule: no more than 2–3 seasonal drinks on the menu at once, or barista spe
 
 ## From Level Marketing's experience: working with coffee shops and food service
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, we have delivered more than 50 projects and managed more than $600 000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with 25+ specialists (target, SMM, video, analytics), 30+ brands trust us, we have delivered more than 50 projects and managed more than $700 000 of ad budgets in Meta accounts.
 
 We have worked with 10+ restaurant, food and hotel businesses. We do not have a reliable average lead cost for this sphere, so we do not quote one: for a coffee shop the main result is not a lead but a guest who comes and how often they return. That is why we build coffee shop SMM not on follower numbers but on regular neighbourhood guests and the average ticket.
 

@@ -112,7 +112,7 @@ Raqamlar shartli: o‘z foizlaringizni statistikadan oling. Muhimi — havola bi
 
 ## Level Marketing tajribasi: mehmonxona uchun video qoidalari
 
-Reels uchun qoidalarimiz o‘zimizning ~3 000 ta reklama videomizni transkripsiya qilib, hook, ushlab turish va lid narxini solishtirishdan chiqqan. Bu — Toshkentdagi 3 yillik Level Marketing agentligining tajribasi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona biznesidan 10 dan ortiq mijoz bilan ishlaganmiz.
+Reels uchun qoidalarimiz o‘zimizning ~3 000 ta reklama videomizni transkripsiya qilib, hook, ushlab turish va lid narxini solishtirishdan chiqqan. Bu — Toshkentdagi 3 yillik Level Marketing agentligining tajribasi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona biznesidan 10 dan ortiq mijoz bilan ishlaganmiz.
 
 Shu tajribadan mehmonxona egasi uchun uchta amaliy qoida:
 

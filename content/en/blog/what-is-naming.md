@@ -43,7 +43,7 @@ Trademark rights are a separate matter; the main law in Uzbekistan is [Law No. 2
 
 ## From Level Marketing's experience: test a name aloud and on video
 
-We are a marketing agency in Tashkent. We have managed more than $600,000 of ad budgets in Meta accounts and studied about 3,000 of our own ad videos, transcribing them and comparing how they held attention and what a lead cost.
+We are a marketing agency in Tashkent. We have managed more than $700,000 of ad budgets in Meta accounts and studied about 3,000 of our own ad videos, transcribing them and comparing how they held attention and what a lead cost.
 
 That work suggests a simple tip for naming: it is not enough for a name to look good in a mockup, it has to be understood by ear. Say two or three finalists in a ten-second clip and ask a listener to write down what they heard. If people misspell it, customers will fail to find you in search too. This is our recommendation rather than a fixed rule, and the check is far cheaper than redoing a sign and packaging.
 

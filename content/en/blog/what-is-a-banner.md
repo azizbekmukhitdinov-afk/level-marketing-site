@@ -59,7 +59,7 @@ A 3×2 m print for 300,000 so‘m, design for 250,000 and installation for 200,0
 
 ## From Level Marketing's experience: one glance, one idea
 
-Level Marketing is a marketing agency in Tashkent, three years old, and has managed more than 600,000 US dollars of ad budgets in Meta ad accounts. We have studied about 3,000 of our own ad videos, and our rules for hooks, the opening seconds, come from that work. We advise treating a banner the same way: the viewer gives it only a few seconds, so keep one idea.
+Level Marketing is a marketing agency in Tashkent, three years old, and has managed more than 700,000 US dollars of ad budgets in Meta ad accounts. We have studied about 3,000 of our own ad videos, and our rules for hooks, the opening seconds, come from that work. We advise treating a banner the same way: the viewer gives it only a few seconds, so keep one idea.
 
 Our advice: before approval, shrink the banner on a phone screen or view it from five metres. Can the main point be read? To review your ad creatives, [request a free audit](/en/request/). Try two headlines and note which brought more calls. Keeping a short note of each test makes the next layout decision rest on facts.
 

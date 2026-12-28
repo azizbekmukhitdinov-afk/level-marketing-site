@@ -91,7 +91,7 @@ Qadamma-qadam sozlash tartibi umumiy qo‘llanmada: [Instagram'da target reklama
 
 ## Level Marketing tajribasi: sinov mashg‘ulotidan oldin birinchi soniya
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Treneringiz reklamasi uchun to‘rt qoida, ularning ayrimlari bizning ish tartibimizga ham tayanadi.
 

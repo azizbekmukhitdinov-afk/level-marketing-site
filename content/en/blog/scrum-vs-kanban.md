@@ -62,7 +62,7 @@ Scrum lets the team work two weeks without distraction, but a small request wait
 
 ## From Level Marketing's experience: what deadlines and limits change
 
-Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed. Marketing deadlines are short: we reply to a lead within 30 minutes and produce Reels in 48 hours. Such work cannot wait in line for a two-week sprint, so Kanban logic suits urgent requests. Monthly strategy and reporting follow a rhythm: every month we present the report in person at the client's office.
+Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. Marketing deadlines are short: we reply to a lead within 30 minutes and produce Reels in 48 hours. Such work cannot wait in line for a two-week sprint, so Kanban logic suits urgent requests. Monthly strategy and reporting follow a rhythm: every month we present the report in person at the client's office.
 
 Our advice: do not force all work into one method; separate urgent from planned. A small team usually finds it easier to start with a Kanban board, since no roles need changing.
 

@@ -49,7 +49,7 @@ Jurnalni yangilash atigi bir necha daqiqa oladi, ammo keyingi muzokarada kuchli 
 
 ## Level Marketing tajribasi: kichik importda talabni sinash
 
-Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Yig‘ma yuk kichik partiya bilan yangi mahsulotni sinashga imkon beradi, reklama esa talabni tez tekshirishga yordam beradi.
+Level Marketing agentligida 25 dan ortiq mutaxassis ishlaydi va 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Yig‘ma yuk kichik partiya bilan yangi mahsulotni sinashga imkon beradi, reklama esa talabni tez tekshirishga yordam beradi.
 
 Kabinetlarimizda ta’limdan tashqari tovar nishalarida ham lid narxi keskin farq qiladi: asbob va elektronika do‘konlarida o‘rtacha 0,39, mebelda 4,39 dollar. Shuning uchun katta partiya olishdan oldin kichik byudjet bilan so‘rov yig‘ing va lid narxini hisoblang. Bu reklama raqami, sotuv kafolati emas. Ulgurji asboblar bo‘yicha [TEH keysi](/blog/keys-teh-elektr-asboblar/) ham bor.
 

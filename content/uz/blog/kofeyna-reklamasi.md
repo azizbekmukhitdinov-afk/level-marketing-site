@@ -117,7 +117,7 @@ Bunday nuqtalar uchun yaxshi reklama — nuqta turgan bino ichidagi odamlarga ko
 
 ## Level Marketing tajribasi: kichik radiusli reklama va ovqat-ichimlik sohasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan $600 000 dan ortiq reklama byudjeti. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz; bu sohada ishonchli o‘rtacha lid narxi bo‘lmagani uchun raqam keltirmaymiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz; bu sohada ishonchli o‘rtacha lid narxi bo‘lmagani uchun raqam keltirmaymiz.
 
 Kofeynaga tegishli bo‘lgan umumiy kuzatuvlarimiz:
 

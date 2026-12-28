@@ -49,7 +49,7 @@ Do not address personal traits of the viewer ("you have problem skin"): that bre
 
 ## From Level Marketing's experience: advertising a low-ticket repeat-purchase product
 
-We are a marketing agency in Tashkent, three years old. Our 25+ specialists have handled 50+ projects and more than $600 000 in ad budgets in Meta accounts.
+We are a marketing agency in Tashkent, three years old. Our 25+ specialists have handled 50+ projects and more than $700 000 in ad budgets in Meta accounts.
 
 We do not quote a cost per lead for cosmetics: we do not have enough reliable data for this niche, and borrowing a neighbouring niche's number would be wrong. We do have three working rules from our general experience.
 

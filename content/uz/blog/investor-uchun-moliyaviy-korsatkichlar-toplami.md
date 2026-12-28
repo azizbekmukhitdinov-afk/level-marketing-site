@@ -55,7 +55,7 @@ Pul oqimi hisoboti [Pul oqimi hisoboti: foyda nega hisobdagi pul emas](/blog/pul
 
 ## Level Marketing tajribasi: CACning reklama qismi
 
-Marketing xarajati ko‘pincha CACning eng o‘zgaruvchan qismi. Level Marketing — Toshkentdagi agentlik; qo‘limizdan 600 000 dollardan ortiq reklama byudjeti o‘tgan. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, B2B va ishlab chiqarishda $1,89. Lid — mijoz emas, shuning uchun CACni hisoblashda lidlardan sotuvga aylanish ulushini va sotuv bo‘limi xarajatini ham qo‘shing.
+Marketing xarajati ko‘pincha CACning eng o‘zgaruvchan qismi. Level Marketing — Toshkentdagi agentlik; qo‘limizdan 700 000 dollardan ortiq reklama byudjeti o‘tgan. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, B2B va ishlab chiqarishda $1,89. Lid — mijoz emas, shuning uchun CACni hisoblashda lidlardan sotuvga aylanish ulushini va sotuv bo‘limi xarajatini ham qo‘shing.
 
 Investorga ko‘rsatishdan oldin reklama kabineti, CRM va kassa raqamlarini solishtiring; farq bo‘lsa, sababini yozing. Reklama samaradorligini tekshirishda [bepul auditga yoziling](/ariza/).
 

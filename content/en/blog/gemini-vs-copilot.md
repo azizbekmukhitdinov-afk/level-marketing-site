@@ -46,7 +46,7 @@ Practical tasks for each are in [How to use Gemini for business: 10 practical ta
 
 ## From Level Marketing's experience: the spreadsheet first
 
-We are a three-year-old marketing agency in Tashkent with more than 600,000 dollars of ad budgets managed. The practical rule is that no assistant fixes wrong data. Ad spend, leads and sales belong in one table with consistent column names.
+We are a three-year-old marketing agency in Tashkent with more than 700,000 dollars of ad budgets managed. The practical rule is that no assistant fixes wrong data. Ad spend, leads and sales belong in one table with consistent column names.
 
 Across our ad accounts a lead-form lead costs about 1.59 dollars in education and 1.89 in B2B and production. If a lead waits more than 30 minutes, a polished AI reply arrives too late. To review your ads and sheets together, [request a free audit](/en/request/).
 

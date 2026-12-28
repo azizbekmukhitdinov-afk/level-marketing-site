@@ -78,7 +78,7 @@ Note the last line: the call to action is a link or lead form, not "write a code
 
 ## From Level Marketing's experience: storyboards and ad video
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists (target ads, SMM, video, analytics) and more than 50 projects behind us. We have managed over $600,000 in ad budgets across Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with more than 25 specialists (target ads, SMM, video, analytics) and more than 50 projects behind us. We have managed over $700,000 in ad budgets across Meta ad accounts.
 
 Our video rules come from analysis: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. The practical lesson for you is that a storyboard does not need to look pretty; it needs the first seconds and the call to action written down firmly. A tool like LTX Studio helps you see that skeleton quickly, but the quality of the hook is your decision, not the machine's.
 

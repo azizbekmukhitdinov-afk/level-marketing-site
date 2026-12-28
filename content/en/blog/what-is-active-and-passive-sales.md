@@ -61,7 +61,7 @@ Put in your own numbers and add revenue, since a B2B customer won by active sell
 
 ## From Level Marketing's experience: passive flow depends on response speed
 
-Level Marketing is a three-year-old marketing agency in Tashkent; we have taken part in more than 50 projects and managed over 600,000 US dollars of ad budgets. Advertising makes people come to you, but an enquiry does not turn into a sale by itself. Our internal rule is to answer a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
+Level Marketing is a three-year-old marketing agency in Tashkent; we have taken part in more than 50 projects and managed over 700,000 US dollars of ad budgets. Advertising makes people come to you, but an enquiry does not turn into a sale by itself. Our internal rule is to answer a lead within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call.
 
 Our advice: a passive flow needs the same discipline as active selling. Every enquiry should have an owner, a reply deadline and a date for the second call. Schedule prospecting into set hours rather than leftover time. If you want to know which flow costs you less, [book a free audit](/en/request/).
 

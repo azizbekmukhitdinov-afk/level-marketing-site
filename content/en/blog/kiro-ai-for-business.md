@@ -73,7 +73,7 @@ All three suit Kiro's strengths: the result is clear, checkable and small. Compl
 
 ## From Level Marketing's experience: a good brief saves more than a good agent
 
-We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+We are a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Kiro's idea of "task first, work second" mirrors the first step of our process. Our 6 steps start with a brief and point A, then strategy (plan versus actual), content, launch, optimisation, and a report with point B. That is about advertising, not code, but the logic is identical: neither an agency nor an AI agent can deliver on a vague goal.
 

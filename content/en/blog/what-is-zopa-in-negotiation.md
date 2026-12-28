@@ -53,7 +53,7 @@ Study market prices, their season, urgency and alternatives. Ask: “Which terms
 
 ## From Level Marketing's experience: know your limit in numbers
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 in ad budgets. Across our ad accounts, a lead-form lead in B2B and production averaged $1.89 and in real estate and construction $2.02 (all periods to November 2026; cost of an enquiry, not a sale).
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 in ad budgets. Across our ad accounts, a lead-form lead in B2B and production averaged $1.89 and in real estate and construction $2.02 (all periods to November 2026; cost of an enquiry, not a sale).
 
 The lesson for negotiation: set your own limit by calculation, not by feel, and include customer acquisition cost in your costs. The dearer the enquiry, the less room for a discount. To review advertising costs in your field, [request a free audit](/en/request/).
 

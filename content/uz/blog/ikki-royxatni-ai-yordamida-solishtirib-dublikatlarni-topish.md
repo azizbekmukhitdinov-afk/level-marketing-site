@@ -61,7 +61,7 @@ Hisob: 320 + 210 − 150 − 12 = 368. Shartli misolda 530 qatorli ikki ro‘yxa
 
 ## Level Marketing tajribasi: takror lid ham pul
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi: ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu lidlar soni, noyob odamlar soni emas, shuning uchun bazada takrorni tozalamasangiz, haqiqiy xaridor narxi kutilganidan boshqacha chiqadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi: ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu lidlar soni, noyob odamlar soni emas, shuning uchun bazada takrorni tozalamasangiz, haqiqiy xaridor narxi kutilganidan boshqacha chiqadi.
 
 Maslahat: lid narxini hisoblashda ikki sonni yonma-yon ko‘ring — ariza soni va noyob telefon soni. Farq katta bo‘lsa, reklama auditoriyasi takrorlanayotgan yoki forma ikki marta yuborilayotgan bo‘lishi mumkin. Buni kampaniyalar kesimida ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Yana bir odat: yangi ariza kelganda menejer avval telefon bo‘yicha qidirib, eski yozuv bo‘lsa o‘shani davom ettirsin. Bu besh soniya ishlaydi va oy oxiridagi katta tozalashni ancha yengillashtiradi.
 

@@ -87,7 +87,7 @@ Prompt: «Quyidagi raqamlar asosida egaga 8 jumlalik hisobot yoz: nima o‘sdi, 
 
 ## Level Marketing tajribasi: avtomatlashtirishda odamni qayerda qoldiramiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet, jamoada 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet, jamoada 25 dan ortiq mutaxassis: targetolog, SMM, video va analitika.
 
 Bizning asosiy kuzatuvimiz: avtomatlashtirishda tezlik va nazorat bir-biriga zid emas, ular turli joylarga tegishli. Tezlikni oshirish mumkin va kerak: lidga 30 daqiqa ichida javob berish qoidamiz bor, chunki kutgan mijoz sovib ketadi. Ammo javob mazmunini odam yozadi yoki tasdiqlaydi.
 

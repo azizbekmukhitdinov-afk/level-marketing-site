@@ -74,7 +74,7 @@ On CRM: if the bot does not pass the lead to the CRM, the data is lost (check th
 
 ## From Level Marketing's experience: the funnel starts with the ad
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $600,000 in ad budgets and 25+ specialists. Whichever builder you pick, the bot only processes the lead that the ad brought. So check two numbers first: what a lead costs and how fast it gets an answer.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 in ad budgets and 25+ specialists. Whichever builder you pick, the bot only processes the lead that the ad brought. So check two numbers first: what a lead costs and how fast it gets an answer.
 
 Averages across our ad accounts (lead-form ads, up to November 2026):
 

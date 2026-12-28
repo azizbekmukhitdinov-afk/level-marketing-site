@@ -48,7 +48,7 @@ Rule: describe each result so that it can be checked. Once a week spend 30 minut
 
 ## From Level Marketing's experience: reporting and ownership
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 25 specialists. We have managed more than 600,000 dollars in Meta ad accounts. We present the monthly report in person at the client’s office, and specialists’ bonuses depend on the client renewing.
+Level Marketing is a marketing agency in Tashkent, three years old, with over 25 specialists. We have managed more than 700,000 dollars in Meta ad accounts. We present the monthly report in person at the client’s office, and specialists’ bonuses depend on the client renewing.
 
 Our advice to executive directors is to keep the same table with the marketing team or contractor. Write not “more leads” but “200 leads this month, none left without a call”. Compare lead cost with your own niche: in our accounts it averages 1.89 dollars in B2B and production and 1.59 in education. These are advertising figures, not sales. To set up control of your marketing, ask for a [free audit](/en/request/). We will agree who answers for each step and which figure is checked when.
 

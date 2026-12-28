@@ -57,7 +57,7 @@ The decision depends on capacity and supply, not on demand alone.
 
 ## From Level Marketing's experience: geography is part of the environment
 
-Level Marketing is a marketing agency in Tashkent, three years old, which has managed over $600,000 of Meta ad budgets. Across our ad accounts, in most niches a Tashkent-only audience costs more than a nationwide one: $0.68 versus $0.45 for tool shops, $1.58 versus $0.55 for courses, and about $2 versus $0.4 in the regions for furniture. Medicine is the exception, with almost no difference.
+Level Marketing is a marketing agency in Tashkent, three years old, which has managed over $700,000 of Meta ad budgets. Across our ad accounts, in most niches a Tashkent-only audience costs more than a nationwide one: $0.68 versus $0.45 for tool shops, $1.58 versus $0.55 for courses, and about $2 versus $0.4 in the regions for furniture. Medicine is the exception, with almost no difference.
 
 We advise giving geography its own line in the analysis and testing a regional audience on a small budget, after checking that you can deliver and answer calls there. These are advertising enquiry figures, not sales. To go through your market together, [request a free audit](/en/request/).
 

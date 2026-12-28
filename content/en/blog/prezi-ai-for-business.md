@@ -65,7 +65,7 @@ The reason is simple: zoom looks good on screen, but the structure is lost in a 
 
 ## From Level Marketing's experience: how a presentation affects sales
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600,000 of Meta ad budgets managed. We present a report to each client in person in their office once a month, so how to build a presentation is a daily question for us.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of Meta ad budgets managed. We present a report to each client in person in their office once a month, so how to build a presentation is a daily question for us.
 
 Rules we follow:
 

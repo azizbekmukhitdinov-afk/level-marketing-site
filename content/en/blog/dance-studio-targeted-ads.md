@@ -61,7 +61,7 @@ A person does not buy a six-month pass from one view. The first step must be sma
 
 ## From Level Marketing's experience: what a free first step does
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, have worked on more than 50 projects and managed more than $600 000 of Meta ad budgets. We do not publish separate statistics for dance studios: there is no reliable average for this niche. The closest neighbouring niche is education, so the numbers below are a **benchmark from a neighbouring niche**, not a dance studio figure.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, have worked on more than 50 projects and managed more than $700 000 of Meta ad budgets. We do not publish separate statistics for dance studios: there is no reliable average for this niche. The closest neighbouring niche is education, so the numbers below are a **benchmark from a neighbouring niche**, not a dance studio figure.
 
 | Metric (education, average across our ad accounts) | Value |
 |---|---|

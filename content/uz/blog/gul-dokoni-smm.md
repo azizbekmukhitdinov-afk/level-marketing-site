@@ -79,7 +79,7 @@ Bunday kadrlar “kuryer kechikadimi?” savolini oldindan olib tashlaydi. Yetka
 
 ## Level Marketing tajribasi: gul do‘koni SMM’ida nimani o‘lchashimiz
 
-Biz Toshkentdagi agentlikmiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) 30 dan ortiq brend bilan ishlaydi; 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Gul do‘konlari bo‘yicha alohida raqamlarimiz yo‘q, shuning uchun bu yerda reklama narxi keltirmaymiz — faqat tajribamizdan ishlaydigan usulni aytamiz.
+Biz Toshkentdagi agentlikmiz, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) 30 dan ortiq brend bilan ishlaydi; 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Gul do‘konlari bo‘yicha alohida raqamlarimiz yo‘q, shuning uchun bu yerda reklama narxi keltirmaymiz — faqat tajribamizdan ishlaydigan usulni aytamiz.
 
 Birinchisi — javob tezligi. Biz lidga 30 daqiqa ichida javob beramiz va buni o‘z qoidamiz qilganmiz. Gul savdosida bu 30 daqiqa ko‘pincha ko‘p, shuning uchun Direct’ga javobni kimdir navbatchilik bilan ushlashi kerak.
 

@@ -60,7 +60,7 @@ Bu e’lon qilingan yuqori stavkalar bo‘yicha taxmin. Aniq summani ilova buyur
 
 ## Level Marketing tajribasi: mayda obunalar ham byudjet
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz, shuning uchun har bir xarajatni hisobga yozishni maslahat beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz, shuning uchun har bir xarajatni hisobga yozishni maslahat beramiz.
 
 Tadbirkor uchun Yandex xarajatlarini uch qatorga ajrating: obuna, xodimlar safari va mijozga yetkazish. Yetkazish narxini mahsulot tannarxiga qo‘shing, aks holda «bepul dostavka» aksiyasi foydani yeb qo‘yadi. Xodimlar safari uchun shaxsiy chek yig‘ish o‘rniga [Yandex Go biznes uchun](/blog/yandex-go-biznes-uchun/) kabinetini ko‘rib chiqing.
 

@@ -51,7 +51,7 @@ Formula: oylik doimiy xarajat ÷ bir a’zodan tushum. Bu yerda 75 000 000 ÷ 45
 
 ## Level Marketing tajribasi: abonement reklamasida geografiya
 
-Toshkentdagi agentligimiz 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi, reklama byudjetidan $600 000 dan ortiq mablag‘ boshqarilgan. Kabinetlarimiz bo‘yicha ko‘p yo‘nalishda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq tushadi: masalan, kurslar uchun $1,58 va $0,55. Fitnes uchun alohida raqam bermaymiz, chunki ishonchli ma’lumotimiz yo‘q.
+Toshkentdagi agentligimiz 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi, reklama byudjetidan $700 000 dan ortiq mablag‘ boshqarilgan. Kabinetlarimiz bo‘yicha ko‘p yo‘nalishda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq tushadi: masalan, kurslar uchun $1,58 va $0,55. Fitnes uchun alohida raqam bermaymiz, chunki ishonchli ma’lumotimiz yo‘q.
 
 Lekin klub uchun xulosa aniq: a’zo zalga haftada bir necha marta keladi, shuning uchun arzon lid emas, yaqin yashaydigan lid muhim. Reklamani klub atrofidagi radiusga cheklang va arizaning yaqinligini tekshiring. Ariza tushganda 30 daqiqa ichida qo‘ng‘iroq qilib, bepul sinov mashg‘ulotiga aniq vaqt belgilang. Ta’lim sohasidagi tajribamizda bepul birinchi qadam arizani bir necha barobar arzonlashtiradi; zalda ham sinov darsini shunday sinab ko‘ring. Ochilish rejangizni tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

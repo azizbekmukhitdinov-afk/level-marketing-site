@@ -64,7 +64,7 @@ Har uch holatda ham ayb va tekshiruv isboti talab qilinadi.
 
 Level Marketing — Toshkentdagi agentlik, 3 yil va 25 dan ortiq mutaxassis. Biz huquq firmasi emasmiz, shuning uchun bu maslahat.
 
-Do‘kon va ofisda «kim topshirdi, kim oldi» degan savolning javobi har doim yozma bo‘lsin. Marketingda ham pul va kirish huquqlari bor: reklama budjeti bilan biz 600 000 dollardan ortiq Meta hisoblarida ishlaganmiz, va shunday joyda har bir amalning egasi ko‘rinib turishi muhim. Maslahat: reklama kabineti, to‘lov kartasi va ijtimoiy sahifalar kompaniyaga tegishli bo‘lsin, xodimga shaxsiy login emas, rol bering, ketganda shu kuni o‘chiring. Bunday tartib moddiy javobgarlik haqidagi bahsni kamaytiradi. Xodim turlari va ularning vazifalarini [bu maqolada](/blog/xodim-turlari/) solishtirish mumkin.
+Do‘kon va ofisda «kim topshirdi, kim oldi» degan savolning javobi har doim yozma bo‘lsin. Marketingda ham pul va kirish huquqlari bor: reklama budjeti bilan biz 700 000 dollardan ortiq Meta hisoblarida ishlaganmiz, va shunday joyda har bir amalning egasi ko‘rinib turishi muhim. Maslahat: reklama kabineti, to‘lov kartasi va ijtimoiy sahifalar kompaniyaga tegishli bo‘lsin, xodimga shaxsiy login emas, rol bering, ketganda shu kuni o‘chiring. Bunday tartib moddiy javobgarlik haqidagi bahsni kamaytiradi. Xodim turlari va ularning vazifalarini [bu maqolada](/blog/xodim-turlari/) solishtirish mumkin.
 
 Reklama sarfi ustidan nazoratni tekshirishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 

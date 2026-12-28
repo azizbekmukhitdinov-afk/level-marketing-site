@@ -54,7 +54,7 @@ Cheklangan xabarni tejash uchun bitta so‘rovga hamma ma’lumotni yozing: kim 
 
 ## Level Marketing tajribasi: bepul sinov qanday o‘lchanadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. AI vositasini reklama kreativi kabi baholashni maslahat beramiz: bir xil vazifa, oldindan yozilgan mezon, keyin qaror.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. AI vositasini reklama kreativi kabi baholashni maslahat beramiz: bir xil vazifa, oldindan yozilgan mezon, keyin qaror.
 
 Amaliy sinov: o‘zbek va rus tilidagi 5 ta haqiqiy mijoz savolini oling, Mistral’ga bering va javoblarni 1 dan 5 gacha baholang. Narx, muddat va manzilni to‘qib chiqargan javobga birdaniga past baho qo‘ying. Mijozga javobni bot emas, odam tasdiqlasin. Bizning CRM’da AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi, lekin qarorni odam qiladi. Reklama va ariza jarayoniga AI qo‘shishni rejalashtirsangiz, [bepul auditga yoziling](/ariza/).
 

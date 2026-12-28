@@ -51,7 +51,7 @@ Planning and finance departments, banks, retail chains, government bodies, resea
 
 ## From Level Marketing's experience: lead cost is economics too
 
-Level Marketing is a marketing agency in Tashkent, three years old, which has worked with more than 30 brands and managed over 600,000 dollars in Meta ad accounts. Our averages make a useful example: a lead in electronics and tools stores averages 0.39 dollars, in real estate 2.02 and in furniture and interiors 4.39.
+Level Marketing is a marketing agency in Tashkent, three years old, which has worked with more than 30 brands and managed over 700,000 dollars in Meta ad accounts. Our averages make a useful example: a lead in electronics and tools stores averages 0.39 dollars, in real estate 2.02 and in furniture and interiors 4.39.
 
 Look at lead cost together with profit per customer rather than on its own. Add the share of leads that become sales and the margin per sale; then you can calculate when advertising pays for itself. If you want to build a calculation like the break-even table above for your own ads, ask for a [free audit](/en/request/). These figures are past averages, not a promise.
 

@@ -58,7 +58,7 @@ Batafsil: [WhatsApp Business: O‘zbekistondagi kompaniya uchun qachon kerak](/b
 
 ## Level Marketing tajribasi: tezlik yozishmadagi eng qimmat o‘zgaruvchi
 
-Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. WhatsApp Web’ni sotuv jamoasi uchun sozlashda reklama beruvchi egasi uchun asosiy qoida shu: reklama lidni olib keladi, ammo uni sotuvga aylantiradigan narsa — javob tezligi.
+Level Marketing — Toshkentdagi marketing agentligi: bozorda 3 yil, 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. WhatsApp Web’ni sotuv jamoasi uchun sozlashda reklama beruvchi egasi uchun asosiy qoida shu: reklama lidni olib keladi, ammo uni sotuvga aylantiradigan narsa — javob tezligi.
 
 Bizda arizaga 30 daqiqa ichida javob berish tartibi qabul qilingan. Bu tartibni brauzer oynasi ochiq turgan menejer bajarishi osonroq: bildirishnoma kompyuterda ham chiqadi. Qoida sifatida o‘zingiz uchun ham yozib qo‘ying: soat 9–19 oralig‘ida kim birinchi javob beradi, kim uni almashtiradi, kechqurun nima bo‘ladi.
 

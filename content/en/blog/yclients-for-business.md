@@ -67,7 +67,7 @@ Rules: use the name, mention the last service, give one clear link, do not repea
 
 ## From Level Marketing's experience: from the booking link to a client who shows up
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, more than $600,000 of ad budgets managed in Meta ad accounts. These are advertising numbers, not sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, more than $700,000 of ad budgets managed in Meta ad accounts. These are advertising numbers, not sales.
 
 For a business that runs on appointments, here is what we see. Across our ad accounts, lead-form ads for clinics and medicine (15+ projects) average $0.49 per lead, with almost no difference between Tashkent and the regions; depending on the service it ranges from $0.15 to $3. So the lead is cheap, but if it does not become a calendar booking, the money is lost.
 

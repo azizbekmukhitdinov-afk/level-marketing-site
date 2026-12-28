@@ -64,7 +64,7 @@ For an expert's personal brand the rhythm is gentler: in our projects it is 2–
 
 ## From Level Marketing's experience: how many videos our projects had
 
-Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 in ad budgets. Script, filming, editing and paid ads sit in one team, and we hand over finished Reels within 48 hours. Here are the figures from the projects we have written about.
+Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 in ad budgets. Script, filming, editing and paid ads sit in one team, and we hand over finished Reels within 48 hours. Here are the figures from the projects we have written about.
 
 | Project | How many videos | What is known about the result |
 |---|---|---|

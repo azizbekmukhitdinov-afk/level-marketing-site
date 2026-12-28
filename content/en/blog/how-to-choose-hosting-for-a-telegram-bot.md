@@ -55,7 +55,7 @@ If the bot collects names and phone numbers, personal data law applies. Since th
 
 ## From Level Marketing's experience: the server is the last link of an ad
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists. Managing ad budgets (over $600,000 in Meta accounts), we know the most frustrating case is an ad that runs while nobody answers the customer. So we advise starting from the risk of downtime, not from the hosting price.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists. Managing ad budgets (over $700,000 in Meta accounts), we know the most frustrating case is an ad that runs while nobody answers the customer. So we advise starting from the risk of downtime, not from the hosting price.
 
 In electronics and tool stores leads are cheap (on average $0.39 across our accounts), so the flow is large; such a business needs a bot that stays up and passes orders to an operator quickly. Even with a small budget, name one person to check the server daily.
 

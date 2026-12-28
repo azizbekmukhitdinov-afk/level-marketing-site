@@ -44,7 +44,7 @@ When a new employee gets a computer, create a work profile, avoid extra extensio
 
 ## From Level Marketing's experience: your site must work in many browsers
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over $600,000 of ad budgets managed. A person arriving from an ad often opens the link in the built-in browser of a social app on a phone, so checking on the office computer is not enough.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over $700,000 of ad budgets managed. A person arriving from an ad often opens the link in the built-in browser of a social app on a phone, so checking on the office computer is not enough.
 
 Our tip: open the landing page at least in Chrome on Android, Safari on iPhone and from inside Instagram, then fill in the form. Confirm that the enquiry reached your CRM and reply within 30 minutes. We can test your ad link and form together in a [free audit](/en/request/). A slow page loses customers; our guide to [website speed](/en/blog/website-speed/) shows how to check it.
 

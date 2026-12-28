@@ -92,7 +92,7 @@ The rule: every branch has one owner and one deadline. An ownerless branch stays
 
 ## From Level Marketing's experience: a plan on one page, results in the report
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Our practical takeaway: a plan must live under control, not on paper.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our practical takeaway: a plan must live under control, not on paper.
 
 Advice from working with clients:
 

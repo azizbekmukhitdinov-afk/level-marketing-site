@@ -59,7 +59,7 @@ The options are described on [Microsoft's page](https://support.microsoft.com/en
 
 ## From Level Marketing's experience: finding the real limit
 
-Level Marketing is a 3-year-old marketing agency in Tashkent with more than $600,000 of Meta ad budgets under its management. Splitting a budget across directions is an optimisation problem too, but advertising is not linear: lead cost can change as spend grows.
+Level Marketing is a 3-year-old marketing agency in Tashkent with more than $700,000 of Meta ad budgets under its management. Splitting a budget across directions is an optimisation problem too, but advertising is not linear: lead cost can change as spend grows.
 
 In our accounts the average B2B and production lead costs $1.33 in the regions and $2.18 in Tashkent. These are average advertising figures, not sales or a guarantee. Before entering such an average as a fixed coefficient, we advise testing each direction on a small budget and adding the number of calls the sales team can handle as a constraint.
 

@@ -71,7 +71,7 @@ Brauzerda eski manzilni ochib, yakuniy sahifa to‘g‘riligini ko‘ring. Brauz
 
 ## Level Marketing tajribasi: reklama havolasi ham sahifa
 
-Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyihada qatnashganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Bunday reklamada bosilgan havola ochilmasa yoki boshqa sahifaga sakrab ketsa, pul behuda ketadi, shuning uchun sayt manzillari o‘zgarganda reklama havolalarini ham birga tekshirish kerak.
+Biz Toshkentdagi marketing agentlikmiz: 50 dan ortiq loyihada qatnashganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Bunday reklamada bosilgan havola ochilmasa yoki boshqa sahifaga sakrab ketsa, pul behuda ketadi, shuning uchun sayt manzillari o‘zgarganda reklama havolalarini ham birga tekshirish kerak.
 
 Amaliy maslahatimiz: kampaniyani yoqishdan oldin havolani telefondan bosib ko‘ring; redirekt UTM-belgilarni yo‘qotmayotganini tekshiring (manzil oxiridagi parametrlar yangi manzilda ham qolsin). Lid formasi ishlatsangiz, sayt muammosi ariza yig‘ishga ta’sir qilmaydi, lekin “batafsil” havolalari baribir ishlashi kerak. Saytingiz va reklama yo‘lini [bepul audit](/ariza/)da tekshirib beramiz.
 

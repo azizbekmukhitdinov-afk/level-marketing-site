@@ -100,7 +100,7 @@ With prompts: plans 4 × 18 = 72 minutes, test 30, tasks 20, feedback drafts 25 
 
 ## From Level Marketing's experience: what a lead costs in education
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. In education (schools, learning centres, courses, trainers) our portfolio holds more than 25 projects.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. In education (schools, learning centres, courses, trainers) our portfolio holds more than 25 projects.
 
 Across our ad accounts, lead-form ads in education have spent about $146,000 and brought about 92,000 leads; on average one lead costs $1.59. These are ad numbers, not sales.
 

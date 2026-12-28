@@ -48,7 +48,7 @@ An income question is unnecessary and unwelcome. Instead of asking what people c
 
 ## From Level Marketing's experience: niches differ
 
-Level Marketing is a marketing agency in Tashkent that has managed over $600,000 of budgets in Meta ad accounts. For lead-form ads the average lead cost is $1.59 in education and $0.49 in clinics. These are advertising figures, not sales. In education a free first step, such as a trial lesson, makes leads several times cheaper. So when you make a form harder, also check how easy the offer itself is to accept.
+Level Marketing is a marketing agency in Tashkent that has managed over $700,000 of budgets in Meta ad accounts. For lead-form ads the average lead cost is $1.59 in education and $0.49 in clinics. These are advertising figures, not sales. In education a free first step, such as a trial lesson, makes leads several times cheaper. So when you make a form harder, also check how easy the offer itself is to accept.
 
 In B2B and production, in our accounts, a call button often works better than a form. Before asking an assistant to write questions, ask yourself whether you need a form at all. We also reply to a lead within 30 minutes, because a good question cannot save a late call. We can look through your form together in a [free audit](/en/request/).
 

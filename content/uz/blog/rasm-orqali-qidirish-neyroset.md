@@ -83,7 +83,7 @@ Muhim: chat yordamchi rasm ostidagi manbani «bilmaydi». U tavsif beradi, vizua
 
 ## Level Marketing tajribasi: kreativ va mahsulot rasmi qidiruvda
 
-Biz har kuni reklama kreativlari bilan ishlaymiz: Level Marketing — Toshkentdagi agentlik, 30 dan ortiq brend bizga ishonadi, 50+ loyiha va 600 000 dollardan oshiq reklama byudjeti boshqarilgan. Rasm bo‘yicha qidiruvning biznes uchun foydali yo‘nalishlaridan biri — o‘z kreativingiz ustidan nazorat.
+Biz har kuni reklama kreativlari bilan ishlaymiz: Level Marketing — Toshkentdagi agentlik, 30 dan ortiq brend bizga ishonadi, 50+ loyiha va 700 000 dollardan oshiq reklama byudjeti boshqarilgan. Rasm bo‘yicha qidiruvning biznes uchun foydali yo‘nalishlaridan biri — o‘z kreativingiz ustidan nazorat.
 
 Birinchi maslahat: reklama chiqarishdan oldin rasmni vizual qidiruvga o‘zingiz yuklab ko‘ring. Agar bir xil kadr stok-saytlarda yoki boshqa do‘konlarda topilsa, kreativ sizni ajratmaydi; mijoz ikki do‘konda bir xil rasmni ko‘rsa, ishonch pasayadi.
 

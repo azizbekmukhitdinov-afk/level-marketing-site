@@ -54,7 +54,7 @@ Hisob: A da 120 000 × 30% = 36 000, B da 18 000 × 70% = 12 600 toshkentlik. 6 
 
 ## Level Marketing tajribasi: raqamni qo‘lda ham tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend ishonchi va 600 000 dollardan ortiq reklama byudjeti. O‘z reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab farq qiladi, masalan elektronika va asbob do‘konlarida 0,39 dollar, mebel va interyerda 4,39 dollar. Bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 30 dan ortiq brend ishonchi va 700 000 dollardan ortiq reklama byudjeti. O‘z reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab farq qiladi, masalan elektronika va asbob do‘konlarida 0,39 dollar, mebel va interyerda 4,39 dollar. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Maslahat: blogerdan kelgan natijani ham xuddi target reklamadek o‘lchang. Har bir blogerga alohida havola, promokod yoki so‘rov so‘zi bering, kelgan murojaatlarni sanang va bitta murojaat narxini reklama kabinetingizdagi raqam bilan yonma-yon qo‘ying. Shunda «obunachisi ko‘p» degan taassurot o‘rniga solishtiriladigan son paydo bo‘ladi. Reklama kanallaringizni birga ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

@@ -75,7 +75,7 @@ Rule: a solo psychologist is fine with a builder. There is a separate article on
 
 ## From Level Marketing's experience: what a site does for an expert
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We have worked with experts and personal brands on more than 5 projects. We have no separate lead-cost table for psychologists, so we give no numbers here.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with experts and personal brands on more than 5 projects. We have no separate lead-cost table for psychologists, so we give no numbers here.
 
 Three takeaways for a site:
 

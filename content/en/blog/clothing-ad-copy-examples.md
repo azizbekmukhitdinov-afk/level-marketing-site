@@ -68,7 +68,7 @@ Video hooks: [10 Reels hooks](/en/blog/reels-hooks/). Clothing scripts: [Clothin
 
 ## From Level Marketing's experience: clothing ads and copy testing
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), and we have managed more than $600 000 of budgets in Meta ad accounts. We have worked with more than 5 clothing, kids' goods and jewellery businesses. We do not quote a lead cost for these niches: in clothing the purchase decides, not the lead, and the spread between shops is too wide.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), and we have managed more than $700 000 of budgets in Meta ad accounts. We have worked with more than 5 clothing, kids' goods and jewellery businesses. We do not quote a lead cost for these niches: in clothing the purchase decides, not the lead, and the spread between shops is too wide.
 
 We transcribed about 3 000 of our own ad videos and compared hook, hold rate and lead cost. The conclusion that carries over to clothing copy is simple: if the first line has neither "who it is for" nor "what you get", nobody reads the rest. That is why we recommend giving one ad 3 different hooks and leaving the rest of the text unchanged, so you can see which hook worked.
 

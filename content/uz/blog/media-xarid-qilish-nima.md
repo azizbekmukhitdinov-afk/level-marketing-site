@@ -67,7 +67,7 @@ Reklama talablari [Reklama to‘g‘risidagi qonun 2026: taqiqlar va jarimalar](
 
 ## Level Marketing tajribasi: arzon joy har doim arzon ariza emas
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lead-forma lidi $1.89, viloyatlarda $1.33, Toshkentda $2.18. B2B uchun ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda o‘rtacha lead-forma lidi $1.89, viloyatlarda $1.33, Toshkentda $2.18. B2B uchun ko‘pincha formadan ko‘ra qo‘ng‘iroq tugmasi yaxshiroq ishlaydi.
 
 Demak, bir xil byudjet hudud va harakat turiga qarab boshqa natija beradi. Maslahatimiz: avval kichik summa bilan ikki joy yoki ikki usulni parallel sinab, keyin katta xaridni bron qiling. Bu raqamlar reklama arizalariniki, sotuv emas. Byudjetingizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Katta shartnomadan oldin sinov natijasini yozma saqlang va keyingi muzokarada shu raqamlarga tayaning. Sinovda har ikki joyga bir xil taklif va muddat bering, aks holda farq joydanmi yoki matndanmi ekanini ajrata olmaysiz.
 

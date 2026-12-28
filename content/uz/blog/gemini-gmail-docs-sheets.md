@@ -66,7 +66,7 @@ Shartli misol: 3 ta menejer kuniga 25 ta xat bilan ishlaydi, har birida o‘rtac
 
 ## Level Marketing tajribasi: AI yordamchi va mijozga javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjetni boshqarganmiz. Bu raqamlar reklama bo‘yicha, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 $ dan ortiq byudjetni boshqarganmiz. Bu raqamlar reklama bo‘yicha, sotuv emas.
 
 Bizning amaliy qoidamiz oddiy: lidga 30 daqiqa ichida javob berish. Reklama pulini sarflab, arizani soatlab kutdirsangiz, narx behuda ketadi. Pochta va yozishmalarda AI aynan shu tezlik uchun foydali: yon panel javob qoralamasini 1 daqiqada beradi, inson esa narx va muddatni tekshirib yuboradi. Biz xatning o‘zini AIga ishonib yubormaslikni tavsiya qilamiz.
 

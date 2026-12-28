@@ -67,7 +67,7 @@ Ask ChatGPT to check the code against this list, then look in the browser yourse
 
 ## From Level Marketing's experience: ads expose site errors fast
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 30 brands trusting us and over $600,000 of ad budgets managed. When advertising brings traffic, every flaw on the site turns into money: if the form fails, the budget burns for nothing.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 30 brands trusting us and over $700,000 of ad budgets managed. When advertising brings traffic, every flaw on the site turns into money: if the form fails, the budget burns for nothing.
 
 A practical tip: before turning ads on, walk the path as a customer, from advert to page, page to form, form to manager. In real estate and construction our ad accounts show an average lead cost of $2.02, and every lost one is money too. Plan to reply within 30 minutes and say so on the page. We can check the whole chain with you in a [free audit](/en/request/). These are advertising figures from our accounts, not sales results.
 

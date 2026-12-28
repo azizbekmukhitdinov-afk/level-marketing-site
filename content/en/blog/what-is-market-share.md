@@ -55,7 +55,7 @@ Compare two methods and state the result as a range, such as 10–14%. Market si
 
 ## From Level Marketing's experience: read your own numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old, and we have managed over $600,000 of Meta ad budgets. Across our accounts, a Tashkent audience costs more than country-wide in most niches on lead forms: for courses, for example, about $1.58 against $0.55 per lead.
+Level Marketing is a marketing agency in Tashkent, three years old, and we have managed over $700,000 of Meta ad budgets. Across our accounts, a Tashkent audience costs more than country-wide in most niches on lead forms: for courses, for example, about $1.58 against $0.55 per lead.
 
 The lesson for share: fighting for it in one city can cost more, so count regions separately. These are advertising numbers, not sales.
 

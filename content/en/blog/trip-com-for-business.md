@@ -76,7 +76,7 @@ Logic: of the 45 Trip.com nights, about 20 would have been booked on another pla
 
 ## From Level Marketing's experience: build your direct enquiry flow before adding a channel
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We have worked with more than 10 restaurant, food and hotel businesses and with 5 tourism projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We have worked with more than 10 restaurant, food and hotel businesses and with 5 tourism projects.
 
 Our advice to a hotel owner is simple: an outside channel is rented audience, and its price is the commission. An enquiry from your own page or Instagram arrives without commission, so before each new platform make sure your own enquiry flow is in order. Rules we hold ourselves to:
 

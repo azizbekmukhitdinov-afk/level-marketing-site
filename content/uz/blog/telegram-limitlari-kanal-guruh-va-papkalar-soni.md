@@ -57,7 +57,7 @@ Hisob: 130 ta chat ikki papkaga (65 + 65) bo‘linsa, jami 5 papka chiqadi va 10
 
 Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor: target, SMM, video, analitika. Telegram bilan ishlaydigan biznesga maslahatimiz: mijozlar, hamkorlar va manba kanallarini papkaga ajrating, mijoz xabari shaxsiy chatlar orasida yo‘qolib qolmasin.
 
-Javob tezligi limitdan muhimroq: biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Reklama budjetini boshqarishda (Meta kabinetlarida 600 000 dollardan ortiq) ko‘rganimiz — sotuv uchun lidni ko‘rish va qayta aloqa qilish tizimi kerak, CRM’imizda esa qo‘ng‘iroq qilinmagan lidlar haqida eslatadigan AI yordamchi bor. Sizga ham eng avval eslatma va mas’ul odam kerak.
+Javob tezligi limitdan muhimroq: biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Reklama budjetini boshqarishda (Meta kabinetlarida 700 000 dollardan ortiq) ko‘rganimiz — sotuv uchun lidni ko‘rish va qayta aloqa qilish tizimi kerak, CRM’imizda esa qo‘ng‘iroq qilinmagan lidlar haqida eslatadigan AI yordamchi bor. Sizga ham eng avval eslatma va mas’ul odam kerak.
 
 Ko‘p bizneslarda muammo limit emas, balki bir akkauntda ham shaxsiy, ham ish chatlarining aralashib ketishi. Ish uchun alohida akkaunt ochish limitni ham, tartibni ham yaxshilaydi.
 

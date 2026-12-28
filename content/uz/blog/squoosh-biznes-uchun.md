@@ -67,7 +67,7 @@ Mobil trafik ko‘p bo‘lgan O‘zbekistonda og‘ir rasm yana bir narsani angl
 
 ## Level Marketing tajribasi: sahifa tezligi va reklama byudjeti
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitik), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Bu raqamlar reklama byudjetiga tegishli, sotuvga emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitik), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Bu raqamlar reklama byudjetiga tegishli, sotuvga emas.
 
 Landing rasmlariga qiziqish bejiz emas: reklama pulini to‘laganingizdan keyin lid narxi sahifadan boshlab shakllanadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’lim sohasida lid formali reklamada bitta lid taxminan 1,59 dollar turadi. Shartli misol: 100 ta lid uchun 159 dollar ketadi; agar og‘ir sahifa tufayli tashrifchilarning bir qismi formaga yetib bormasa, har bir yo‘qotilgan lid shu pulni behuda sarflaydi. Shuning uchun nashrdan oldin sahifani telefondan, mobil internetda oching.
 

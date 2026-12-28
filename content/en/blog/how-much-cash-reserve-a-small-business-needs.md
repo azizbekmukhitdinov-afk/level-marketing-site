@@ -44,7 +44,7 @@ Put essential payments in B1:B5, B6 =SUM(B1:B5), months in B7 (say 4), target B8
 
 ## From Level Marketing's experience: a separate line for minimum ads
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists that has managed over $600,000 of ad budgets. When sizing a reserve we advise not planning to switch advertising off completely: give "minimum ads" its own line, because if spend hits zero in a weak month, leads may fall the next. Derive the figure from lead cost in your own account.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists that has managed over $700,000 of ad budgets. When sizing a reserve we advise not planning to switch advertising off completely: give "minimum ads" its own line, because if spend hits zero in a weak month, leads may fall the next. Derive the figure from lead cost in your own account.
 
 For example, across our accounts a lead averages $0.49 in clinics and medicine and $2.02 in real estate, and yours may differ. We can go through it in a [free audit](/en/request/).
 

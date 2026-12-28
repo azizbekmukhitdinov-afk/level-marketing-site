@@ -58,7 +58,7 @@ The figures are illustrative and only show how to compare. If you maintain the s
 
 ## From Level Marketing's experience: customer path first, platform second
 
-Level Marketing is a marketing agency that has worked in Tashkent for three years, with over 50 projects and more than $600,000 of Meta ad budgets. With lead forms, one lead in real estate and construction has averaged $2.02, and in legal and accounting services we have experience with more than five projects.
+Level Marketing is a marketing agency that has worked in Tashkent for three years, with over 50 projects and more than $700,000 of Meta ad budgets. With lead forms, one lead in real estate and construction has averaged $2.02, and in legal and accounting services we have experience with more than five projects.
 
 Our advice: before arguing about platforms, write one sentence on what a visitor should do: call, enquire or buy. Then check how many taps each system needs for it. Often the outcome is decided less by the platform than by the offer on the page and how fast you reply.
 

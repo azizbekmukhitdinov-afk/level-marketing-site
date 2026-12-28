@@ -73,7 +73,7 @@ A new employee needs a photo for a badge. Prepare a phone photo with no backgrou
 
 ## From Level Marketing's experience: why a face on your site affects cost per lead
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists (paid social, SMM, video, analytics); 30+ brands trust us, and across 50+ projects we have managed more than $600,000 of Meta ad budgets. Our work follows six steps: brief and point A, strategy, content, launch, optimisation, report and point B. At the content stage, the photo of a product or a team is usually the cheapest and fastest thing to change.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists (paid social, SMM, video, analytics); 30+ brands trust us, and across 50+ projects we have managed more than $700,000 of Meta ad budgets. Our work follows six steps: brief and point A, strategy, content, launch, optimisation, report and point B. At the content stage, the photo of a product or a team is usually the cheapest and fastest thing to change.
 
 Averages across our ad accounts (these are ad metrics, not sales):
 

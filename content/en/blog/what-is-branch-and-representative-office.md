@@ -46,7 +46,7 @@ The regulation works as a mini charter for the unit. Copy this outline and adapt
 
 ## From Level Marketing's experience: choosing an audience in a new city
 
-We are a Tashkent agency, three years old, and have managed more than $600,000 of Meta ad budgets. One observation is useful if you are about to open a branch: in most niches a Tashkent-only audience costs more than a country-wide one. In tool stores a lead cost $0.68 against $0.45, and in courses $1.58 against $0.55. Medicine is the exception, with almost no difference. These are average lead-form lead costs across our ad accounts, not sales.
+We are a Tashkent agency, three years old, and have managed more than $700,000 of Meta ad budgets. One observation is useful if you are about to open a branch: in most niches a Tashkent-only audience costs more than a country-wide one. In tool stores a lead cost $0.68 against $0.45, and in courses $1.58 against $0.55. Medicine is the exception, with almost no difference. These are average lead-form lead costs across our ad accounts, not sales.
 
 Our advice is to run a small test campaign in the target region before renting anything and see whether enquiries arrive. If demand shows up, spending on premises and people is safer. Once you have two locations, write down in advance which enquiry goes where; [marketing a second branch](/en/blog/marketing-a-second-branch/) covers this in more detail. To have your case checked, [request a free audit](/en/request/).
 

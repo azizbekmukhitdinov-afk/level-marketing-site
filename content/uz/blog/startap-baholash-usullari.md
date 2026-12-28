@@ -51,7 +51,7 @@ Keyingi raundlarda ulush suyulishini ham hisobga olish kerak: yangi investor kir
 
 ## Level Marketing tajribasi: prognozdagi mijoz narxi
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Investorga beriladigan prognozda eng zaif joy ko‘pincha mijoz olish narxi bo‘ladi: «reklama qilamiz» degan qator raqamsiz qoladi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Investorga beriladigan prognozda eng zaif joy ko‘pincha mijoz olish narxi bo‘ladi: «reklama qilamiz» degan qator raqamsiz qoladi.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, klinika va tibbiyotda 0,49 dollar, mebelda 4,39 dollar. Bular ariza narxi, sotuv emas: har bir nishda arizadan to‘lovgacha yo‘l boshqacha. Shuning uchun maslahatimiz — modelga tayyor raqam yozmang, kichik test reklamasi bilan o‘z lid narxingizni va sotuvga aylanishni o‘lchang. Ikki hafta ichidagi haqiqiy ma’lumot taqdimotdagi chiroyli grafikdan kuchliroq dalil bo‘ladi.
 

@@ -72,7 +72,7 @@ Prices matter most: some people who don't see a price immediately don't wait for
 
 ## From Level Marketing's experience: what we check on a food business profile
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this niche, so we give no numbers.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses. We have no reliable average lead cost for this niche, so we give no numbers.
 
 The rule that follows for a confectioner: a person from an ad or a Reel opens your profile first, and messages when the profile looks ready. That is why step one of our 6-step process is the brief and "point A": the profile, reply speed, the path to an order. Checking this before ads is the cheapest step.
 

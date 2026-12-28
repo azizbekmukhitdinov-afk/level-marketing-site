@@ -76,7 +76,7 @@ Now the check: "speak fluently" would be too big a promise for 8 weeks; "start s
 
 ## From Level Marketing's experience: headline and the first seconds
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed. Three conclusions about headlines.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. Three conclusions about headlines.
 
 First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our current rules on hooks and video length come from that study. The lesson for you: a headline is not just words but attention retention, so judge it by "seen/clicked" metrics, not by taste.
 

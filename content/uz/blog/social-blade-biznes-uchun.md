@@ -55,7 +55,7 @@ Social Blade’da bepul ko‘rinish va pullik a’zolik mavjudligi haqida ma’l
 
 ## Level Marketing tajribasi: bloger narxini lid narxi bilan solishtiring
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti boshqarilgan va 25 dan ortiq mutaxassis jamoamizda.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti boshqarilgan va 25 dan ortiq mutaxassis jamoamizda.
 
 Bloger reklamasining asosiy xatosi — raqamni "obunachi soni" bilan baholash. Biz Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxini bilamiz: ta’lim — $1,59, mebel va interyer — $4,39, elektronika va asbob do‘konlari — $0,39 (bu reklama raqamlari, sotuv emas). Shu raqamlar bloger bilan solishtirish uchun asos beradi.
 

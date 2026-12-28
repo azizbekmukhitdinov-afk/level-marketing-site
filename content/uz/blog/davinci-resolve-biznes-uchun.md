@@ -91,7 +91,7 @@ Subtitr yaratib, matnni tuzatib, videoga yoki alohida fayl sifatida chiqarish mu
 
 ## Level Marketing tajribasi: murakkab dastur kerakmi yoki ritm
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ko‘p reklama byudjeti. Jamoamizda video va SMM bo‘yicha mutaxassislar bor, jami 25 dan ortiq odam.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ko‘p reklama byudjeti. Jamoamizda video va SMM bo‘yicha mutaxassislar bor, jami 25 dan ortiq odam.
 
 O‘zimizning taxminan 3 000 ta reklama videosini matnga o‘girib, hook rate, hold rate va lead narxini solishtirganmiz. Shundan chiqqan xulosa: tomoshabin dasturning nomini emas, birinchi soniyalarni va ritmni ko‘radi. Shuning uchun Resolve kabi kuchli dasturga o‘tish video natijasini o‘zi oshirmaydi.
 

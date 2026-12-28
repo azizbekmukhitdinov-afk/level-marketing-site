@@ -74,7 +74,7 @@ Qavsdagi so‘zlarni o‘zingiznikiga almashtiring. Har bir prompt oxirida inson
 
 ## Level Marketing tajribasi: video reklamada nima ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz, arizaga 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz, arizaga 30 daqiqa ichida javob beramiz.
 
 Video bo‘yicha bizning asosiy amaliy fikrimiz o‘lchovga tayanadi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va ariza narxini solishtirganmiz, birinchi soniya va uzunlik qoidalarimiz shundan chiqqan. Bundan chiqadigan maslahat: Veo’dan chiqqan klipga «tayyor reklama» emas, **xomashyo** deb qarang: hook, taklif va chaqiriqni inson yozadi, model esa kadr beradi. Klipni reklamaga qo‘yishdan oldin kichik byudjetda sinab ko‘rish va qarorni raqamga qarab qabul qilish — oddiy qoida.
 

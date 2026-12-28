@@ -89,7 +89,7 @@ Investor «bu pul bilan qaysi nuqtaga yetasiz?» deb so‘raydi: muddat va ko‘
 
 ## Level Marketing tajribasi: marketing slaydini raqam bilan asoslash
 
-Biz Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimizda o‘rtacha lid narxi nishaga qarab juda farqlanadi: ta’limda $1.59, tibbiyotda $0.49, ko‘chmas mulkda $2.02. Bu reklama ko‘rsatkichlari, sotuv emas, va sizning loyihangizga aniq bashorat bermaydi.
+Biz Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimizda o‘rtacha lid narxi nishaga qarab juda farqlanadi: ta’limda $1.59, tibbiyotda $0.49, ko‘chmas mulkda $2.02. Bu reklama ko‘rsatkichlari, sotuv emas, va sizning loyihangizga aniq bashorat bermaydi.
 
 Maslahatimiz: deck’da «reklama beramiz» deb yozish o‘rniga kichik sinov o‘tkazing va o‘z lid narxingiz, arizadan xaridga o‘tish ulushingizni ko‘rsating. Investorga bitta real sinov o‘nta taxmindan ishonchliroq. Sinov oldidan nima o‘lchanishini yozib qo‘ying: bitta lid narxi, menejer bilan gaplashgan odamlar soni va haqiqiy xarid. Shu uch raqam slaydda taxmin o‘rnini bosadi. Qaysi kanal ariza berganini ham slaydga qo‘shing, shunda reja asosli ko‘rinadi. Sinovni [bepul auditda](/ariza/) rejalashtiramiz.
 

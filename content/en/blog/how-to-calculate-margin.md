@@ -59,7 +59,7 @@ Format the cells as percentages. For costing, read [how to calculate cost price]
 
 ## From Level Marketing's experience: ads must fit in the margin
 
-Level Marketing is a Tashkent marketing agency with more than 25 specialists and has managed over $600,000 of Meta ad budgets. Across our ad accounts an average lead in electronics stores costs $0.39 and in furniture and interiors $4.39. That is the price of a lead, and the share that buys differs by business.
+Level Marketing is a Tashkent marketing agency with more than 25 specialists and has managed over $700,000 of Meta ad budgets. Across our ad accounts an average lead in electronics stores costs $0.39 and in furniture and interiors $4.39. That is the price of a lead, and the share that buys differs by business.
 
 Advice: find out what share of leads become sales, work out the ad cost of one sale and compare it with order margin. Illustrative example: a lead costs 20,000 soum and one in five buys, so a sale costs 100,000. With a margin of 68,000 the campaign loses money. We can run your numbers in a [free audit](/en/request/).
 

@@ -60,7 +60,7 @@ Akkauntga kirib bo‘lmayotgan bo‘lsa, bu boshqa masala: [Wix kirish](/blog/wi
 
 ## Level Marketing tajribasi: sayt yotganda reklama puli ketmasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, $600 000 dan ortiq reklama byudjetini Meta kabinetlari orqali boshqarganmiz. Saytga trafik haydayotgan biznes uchun nosozlikning narxi oddiy hisoblanadi: shartli misol, kuniga $30 reklama ketsa va sayt 8 soat yotsa, taxminan $10 bekorga sarflanadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, $700 000 dan ortiq reklama byudjetini Meta kabinetlari orqali boshqarganmiz. Saytga trafik haydayotgan biznes uchun nosozlikning narxi oddiy hisoblanadi: shartli misol, kuniga $30 reklama ketsa va sayt 8 soat yotsa, taxminan $10 bekorga sarflanadi.
 
 Maslahatimiz: reklama yoqilgan kunlarda ertalab saytni telefondan ochib, formadan sinov arizasi yuboring. Sayt ochilmasa, shu sahifaga olib boradigan e’lonni to‘xtatib turing. B2B yo‘nalishida reklama kabinetlarimizdagi tajribaga ko‘ra qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi, shuning uchun saytdan mustaqil zaxira yo‘l ham bo‘lsin. Sayt va reklamani birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/).
 

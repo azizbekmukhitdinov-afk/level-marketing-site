@@ -51,7 +51,7 @@ Internet provayderi yoki davlat darajasida cheklov bo‘lsa, uni chetlab o‘tis
 
 ## Level Marketing tajribasi: Instagram to‘xtasa, sotuv to‘xtamasin
 
-Level Marketing Toshkentdagi 3 yoshli marketing agentligi: 30 dan ortiq brend bizga ishongan, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Amaliy maslahatimiz: biznes faqat bitta ilovaga bog‘lanib qolmasin. Profil bio’sida telefon raqami tursin, Telegram kanali yoki sayt bo‘lsin, arizalar esa CRM yoki jadvalga yozilsin, faqat Direct’da qolmasin. Liddan 30 daqiqa ichida xabar olish bizning ish qoidamiz, shuning uchun ariza kelgan joyni har kuni bir necha marta tekshirib turing. Reklama ishlayotgan paytda ilova nosozligi bo‘lsa, byudjetni ko‘r-ko‘rona o‘zgartirmang: avval arizalar kelishini tekshiring. Reklama va arizalar yo‘lini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
+Level Marketing Toshkentdagi 3 yoshli marketing agentligi: 30 dan ortiq brend bizga ishongan, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Amaliy maslahatimiz: biznes faqat bitta ilovaga bog‘lanib qolmasin. Profil bio’sida telefon raqami tursin, Telegram kanali yoki sayt bo‘lsin, arizalar esa CRM yoki jadvalga yozilsin, faqat Direct’da qolmasin. Liddan 30 daqiqa ichida xabar olish bizning ish qoidamiz, shuning uchun ariza kelgan joyni har kuni bir necha marta tekshirib turing. Reklama ishlayotgan paytda ilova nosozligi bo‘lsa, byudjetni ko‘r-ko‘rona o‘zgartirmang: avval arizalar kelishini tekshiring. Reklama va arizalar yo‘lini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 
 ## Xato haqida qanday xabar berish
 

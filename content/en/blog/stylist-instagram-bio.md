@@ -69,7 +69,7 @@ For covers and order, see [Instagram Highlights design](/en/blog/instagram-highl
 
 ## From Level Marketing's experience: an expert profile and the first seconds of a Reel
 
-We have worked on more than 5 projects with experts and personal brands. Level Marketing is an agency in Tashkent, 3 years old, with 25+ specialists (target ads, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta accounts. Public cases about lawyers, doctors and experts are collected in [Personal brand cases](/en/blog/case-personal-brand/).
+We have worked on more than 5 projects with experts and personal brands. Level Marketing is an agency in Tashkent, 3 years old, with 25+ specialists (target ads, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. Public cases about lawyers, doctors and experts are collected in [Personal brand cases](/en/blog/case-personal-brand/).
 
 A stylist is also an expert: people buy trust, not taste. What follows in practice:
 

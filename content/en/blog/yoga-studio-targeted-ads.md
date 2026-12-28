@@ -66,7 +66,7 @@ The teacher's face is the strongest element: people come to a person, not to a s
 
 ## From Level Marketing's experience: building ads around the trial class
 
-We are a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600 000 of ad budgets managed in Meta ad accounts. We do not quote an average lead cost for yoga: we have no reliable number for this niche, and presenting another niche's number as a yoga figure would be wrong.
+We are a marketing agency in Tashkent with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700 000 of ad budgets managed in Meta ad accounts. We do not quote an average lead cost for yoga: we have no reliable number for this niche, and presenting another niche's number as a yoga figure would be wrong.
 
 What works for us in general:
 

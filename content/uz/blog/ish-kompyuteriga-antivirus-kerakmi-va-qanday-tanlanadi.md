@@ -53,7 +53,7 @@ Microsoft kompaniyasi [Defender for Business sahifasida](https://www.microsoft.c
 
 ## Level Marketing tajribasi: eng qimmati — akkauntlar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada ishlaganmiz. Marketing kompyuterida reklama kabineti, sahifalar va mijoz arizalari ochiladi, Meta kabinetlarida esa biz 600 000 dollardan ortiq budjet boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada ishlaganmiz. Marketing kompyuterida reklama kabineti, sahifalar va mijoz arizalari ochiladi, Meta kabinetlarida esa biz 700 000 dollardan ortiq budjet boshqarganmiz.
 
 Shu sababli maslahatimiz: antivirus sotib olish bilan cheklanmang. Ish kompyuteriga singan dastur o‘rnatmang, reklama kabinetiga ikkinchi omilni yoqing, ketgan xodim ruxsatini o‘sha kuni oling. Antivirus bularning o‘rnini bosmaydi.
 

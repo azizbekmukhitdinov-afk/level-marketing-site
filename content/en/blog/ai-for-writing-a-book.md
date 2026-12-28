@@ -77,7 +77,7 @@ For comparison, writing from scratch often takes 3–6 months because starting i
 
 ## From Level Marketing's experience: how a book strengthens an expert's brand
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $600,000 of ad budgets managed in Meta accounts. Our portfolio includes 5+ experts and personal brands, so we advise experts from the marketing side.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $700,000 of ad budgets managed in Meta accounts. Our portfolio includes 5+ experts and personal brands, so we advise experts from the marketing side.
 
 Rule one: a book is not a stand-alone product, it is an instrument of trust. When a client chooses a lawyer, a doctor or a psychologist, they look at experience, a system and proof. Each chapter should answer one client objection, otherwise the book is handsome but does nothing for sales. Personal-brand examples: [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

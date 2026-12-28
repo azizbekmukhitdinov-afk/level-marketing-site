@@ -85,7 +85,7 @@ Bu pul tejash emas, vaqtni qaytarish: shifokor qo‘shimcha bemor qabul qilishi 
 
 ## Level Marketing tajribasi: tibbiyot va klinika reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ish ko‘rganmiz. Klinika va tibbiyot sohasida 15 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassisimiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ish ko‘rganmiz. Klinika va tibbiyot sohasida 15 dan ortiq loyihamiz bor.
 
 Meta lid-forma reklamalari bo‘yicha o‘z reklama kabinetlarimizda tibbiyot nishasi uchun quyidagi raqamlar chiqqan (bu reklama raqamlari, sotuv emas):
 

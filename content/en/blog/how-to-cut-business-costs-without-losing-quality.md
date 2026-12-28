@@ -46,7 +46,7 @@ The saving is 5,600,000 soums a month or 67,200,000 a year. That is 6% on materi
 
 ## From Level Marketing's experience: where ad money leaks
 
-Level Marketing is a 3-year-old marketing agency in Tashkent, with more than $600,000 of Meta ad budgets under its management. Before cutting advertising, check it: the audience choice changes the price a lot.
+Level Marketing is a 3-year-old marketing agency in Tashkent, with more than $700,000 of Meta ad budgets under its management. Before cutting advertising, check it: the audience choice changes the price a lot.
 
 In our accounts a Tashkent-only audience costs more than a country-wide one in most niches: a course lead is $1.58 against $0.55 and a tools store lead $0.68 against $0.45. Medicine is the exception. If your service reaches the regions too, we advise testing a wider audience on a small budget before cutting; if you only need city customers, a cheap lead may be worthless.
 

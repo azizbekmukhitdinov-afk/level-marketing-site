@@ -48,7 +48,7 @@ Onlayn do‘konga ulash [onlayn do‘konda muddatli to‘lov](/blog/onlayn-dokon
 
 ## Level Marketing tajribasi: muddatli to‘lov va reklama
 
-Biz — Level Marketing, Toshkentdagi agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ko‘proq byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasidagi ariza o‘rtacha 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Biz — Level Marketing, Toshkentdagi agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ko‘proq byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasidagi ariza o‘rtacha 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Muddatli to‘lov ariza narxini tushirishi mumkin, ammo to‘lovga layoqatsiz arizalar ham ko‘payadi. Shuning uchun menejer birinchi qo‘ng‘iroqda shartni to‘liq aytsin va 30 daqiqada bog‘lansin. Reklama va sotuvni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

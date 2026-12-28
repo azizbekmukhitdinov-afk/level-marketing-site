@@ -61,7 +61,7 @@ Bu shartli jadval: o‘z raqamlaringizni qo‘yib hisoblang va daromadni ham qo�
 
 ## Level Marketing tajribasi: passiv oqim tez javobga bog‘liq
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada qatnashganmiz va 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama odamni “o‘zi keladigan” qiladi, lekin kelgan ariza o‘z-o‘zidan sotuvga aylanmaydi. Ichki qoidamiz — lidga 30 daqiqa ichida javob berish, o‘z CRM imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatib turadi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada qatnashganmiz va 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama odamni “o‘zi keladigan” qiladi, lekin kelgan ariza o‘z-o‘zidan sotuvga aylanmaydi. Ichki qoidamiz — lidga 30 daqiqa ichida javob berish, o‘z CRM imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatib turadi.
 
 Maslahatimiz: passiv oqimga ham xuddi faol sotuvdagidek tartib kerak. Har ariza uchun mas’ul, javob muddati va ikkinchi qo‘ng‘iroq sanasi bo‘lsin. Faol qidiruvni esa sotuvchining bo‘sh vaqtiga emas, alohida soatlarga qo‘ying. Qaysi oqim sizga arzonroq tushishini bilmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

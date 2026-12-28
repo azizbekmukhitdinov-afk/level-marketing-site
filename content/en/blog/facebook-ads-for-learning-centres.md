@@ -65,7 +65,7 @@ Working rule: call within 30 minutes. The aim of the call is not to discuss pric
 
 ## From Level Marketing's experience: education ads in numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets in Meta accounts. In education our portfolio has more than 25 projects: schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. In education our portfolio has more than 25 projects: schools, learning centres, courses and trainers.
 
 Across our ad accounts on average (lead-form ads, up to November 2026): about $146,000 spent, about 92,000 leads, an average lead cost of $1.59.
 

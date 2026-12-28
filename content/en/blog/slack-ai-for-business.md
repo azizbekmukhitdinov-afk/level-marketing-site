@@ -85,7 +85,7 @@ Put only the minimum in the message (name, phone, source) and add only the sales
 
 ## From Level Marketing's experience: how fast a lead should reach a manager
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. The numbers below are averages across our own ad accounts (lead-form ads): the cost of an enquiry, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The numbers below are averages across our own ad accounts (lead-form ads): the cost of an enquiry, not sales.
 
 The practical rule: in niches with cheap leads a lot of enquiries arrive, nobody can track them by hand, so the notification must be automatic and tied to a named person at once.
 

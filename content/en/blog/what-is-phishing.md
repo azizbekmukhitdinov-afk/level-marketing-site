@@ -47,7 +47,7 @@ Fraudsters exploit circumstances rather than ignorance. Someone tired, rushed or
 
 ## From Level Marketing's experience: tidy access rights
 
-Level Marketing is a Tashkent agency that has managed over $600,000 of ad budgets in Meta ad accounts. When working with ad accounts it matters a great deal who has which rights. We advise giving contractors access through Business Manager rather than sharing passwords, so you can close it in one step when the work ends.
+Level Marketing is a Tashkent agency that has managed over $700,000 of ad budgets in Meta ad accounts. When working with ad accounts it matters a great deal who has which rights. We advise giving contractors access through Business Manager rather than sharing passwords, so you can close it in one step when the work ends.
 
 We also recommend that the company owns the accounts and pages, keeps two administrators and switches on two-step protection for everyone. Check any notice about a policy violation inside the official account, not through a link in a message. We can review your assets in a [free audit](/en/request/).
 

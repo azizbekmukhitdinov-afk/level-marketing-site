@@ -82,7 +82,7 @@ Yil 1 TB’ga faqat taklif amal qilguncha sig‘adi; kamayadigan bepul joy 634 G
 
 ## Level Marketing tajribasi: reklama uchun fayl va videolar
 
-Level Marketing — Toshkentdagi uch yoshli marketing agentligi: 25+ mutaxassis, 30+ brend va 50+ loyihada 600 000 dollardan ortiq reklama byudjeti. Bizda Reels 48 soatda tayyorlanadi. Shunga yaqin tezlik xohlasangiz, xom material, brif va tayyor videolarni fayl qidirmasdan topish mumkin bo‘lishiga ishonch hosil qiling. Sizga xulosa oddiy: hech kim topa olmaydigan fayl hech kim yaratmagan fayl kabi qimmatga tushadi.
+Level Marketing — Toshkentdagi uch yoshli marketing agentligi: 25+ mutaxassis, 30+ brend va 50+ loyihada 700 000 dollardan ortiq reklama byudjeti. Bizda Reels 48 soatda tayyorlanadi. Shunga yaqin tezlik xohlasangiz, xom material, brif va tayyor videolarni fayl qidirmasdan topish mumkin bo‘lishiga ishonch hosil qiling. Sizga xulosa oddiy: hech kim topa olmaydigan fayl hech kim yaratmagan fayl kabi qimmatga tushadi.
 
 Kichik kompaniya uchun maslahatimiz:
 

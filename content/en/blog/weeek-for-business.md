@@ -82,7 +82,7 @@ The gap between Plus and Profi is 19,200 RUB: it pays for private projects and u
 
 ## From Level Marketing's experience: in a small team it is leads that get lost, not tasks
 
-We are a marketing agency in Tashkent: 3 years old, trusted by 30+ brands, with more than $600,000 of ad budgets managed. Before choosing a system like WEEEK, remember one thing: a tool does not change people, and a board without rules stays a nice-looking list.
+We are a marketing agency in Tashkent: 3 years old, trusted by 30+ brands, with more than $700,000 of ad budgets managed. Before choosing a system like WEEEK, remember one thing: a tool does not change people, and a board without rules stays a nice-looking list.
 
 A practical rule for leads: reply to an enquiry from advertising within 30 minutes. Set a time limit for the "New request" stage and look through cards older than 30 minutes every morning. You pay for a lead with ad budget, and every delay is lost money.
 

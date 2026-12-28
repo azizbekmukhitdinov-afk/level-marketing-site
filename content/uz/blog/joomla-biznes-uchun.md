@@ -68,7 +68,7 @@ Oxirgi qatorni ko‘pchilik unutadi: sarlavhada o‘zbek lotin harflari buzilib 
 
 ## Level Marketing tajribasi: sayt reklama trafigi tushadigan joy
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti bor.
 
 Bu raqamlardan sayt egasi uchun bitta qoida chiqadi: reklama byudjeti oxir-oqibat sahifaga tushadi. Biz ish jarayonini 6 bosqichga bo‘lamiz: brif va A nuqtasi, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Brif bosqichida sayt ham “A nuqtasi”ning bir qismi: sahifa ochiladimi, ariza formasi ishlaydimi, lid bizga yetib keladimi. Eski Joomla sayt shu yerda sinab ko‘riladi: forma xato bersa yoki sahifa telefonda sekin ochilsa, reklama puli bekor ketadi.
 

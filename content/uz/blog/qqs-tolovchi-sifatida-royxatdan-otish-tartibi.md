@@ -66,7 +66,7 @@ Bu soddalashtirilgan misol: hisobga olish shartlari hujjat va qonunga bog‘liq.
 
 ## Level Marketing tajribasi: rejim va reklama byudjeti
 
-Level Marketing — Toshkentdagi marketing agentlik; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz va 30 dan ortiq brend bizga ishonadi. QQSga o‘tayotgan kompaniyaga marketing tomonidan shuni maslahat beramiz: narxni yangi soliq bilan qayta hisoblang va reklama xarajatlarini rejaga kiriting.
+Level Marketing — Toshkentdagi marketing agentlik; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz va 30 dan ortiq brend bizga ishonadi. QQSga o‘tayotgan kompaniyaga marketing tomonidan shuni maslahat beramiz: narxni yangi soliq bilan qayta hisoblang va reklama xarajatlarini rejaga kiriting.
 
 Ariza narxini rejalashtirishda bizning kabinetlardagi o‘rtacha ko‘rsatkichlar mo‘ljal bo‘ladi: B2B va ishlab chiqarishda bitta ariza taxminan 1,89 dollar, mebelda 4,39 dollar. Bu ariza narxi, sotuv emas. Agar QQS tufayli marja kamaysa, har bir arizaning sotuvga aylanishi muhimroq bo‘ladi: javobni tez bering — biz 30 daqiqada javob beramiz — va arizalarni yozib boring. Rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

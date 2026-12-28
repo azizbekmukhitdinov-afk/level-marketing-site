@@ -84,7 +84,7 @@ There is no single "best": A or C for text, B for call transcripts. The numbers 
 
 ## From Level Marketing's experience: Uzbek speech and text in practice
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in ad accounts. Our clients speak both Uzbek and Russian, so language is an everyday question for us.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in ad accounts. Our clients speak both Uzbek and Russian, so language is an everyday question for us.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That gives us a practical rule: transcription quality in Uzbek can differ from tool to tool, so before a big job take 1–2 minutes of your own recordings and check the result by hand. That is why "speech to text" is its own row in the test above.
 

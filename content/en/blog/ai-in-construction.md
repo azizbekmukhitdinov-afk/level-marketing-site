@@ -85,7 +85,7 @@ Many people search for "AI agents", but for a small or mid-size contractor the r
 
 ## From Level Marketing's experience: ad numbers in construction and real estate
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed over $600,000 of ad budgets in Meta accounts. Below are average ad numbers across our own ad accounts (ad figures, not sales).
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. Below are average ad numbers across our own ad accounts (ad figures, not sales).
 
 | Direction | Lead-form ad spend | Leads | Average cost per lead |
 |---|---|---|---|

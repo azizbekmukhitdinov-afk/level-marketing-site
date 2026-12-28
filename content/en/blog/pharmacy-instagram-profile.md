@@ -90,7 +90,7 @@ Rhythm: 3–4 posts a week, 1–2 Stories a day. A detailed plan: [Instagram con
 
 ## From Level Marketing's experience: trust in a pharmacy profile
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not give separate figures for pharmacies and do not carry other niches' numbers over to them.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not give separate figures for pharmacies and do not carry other niches' numbers over to them.
 
 Our rules for a profile are simple. First, ads and content work together: a person sees an ad and opens the profile, so the bio and highlights must confirm the ad's promise. Second, we studied about 3,000 of our own ad videos: hold rate is better when the first seconds carry a concrete benefit. The profile works the same way: "open 24 hours", "delivery" and "address" belong in the first line.
 

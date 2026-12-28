@@ -93,7 +93,7 @@ The saving is about 1 hour 15 minutes. The bigger win is confidence that no numb
 
 ## From Level Marketing's experience: one mistake in an ad costs trust
 
-Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us, we have more than 25 specialists (targeting, SMM, video, analytics), and we have managed more than $600 000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent; more than 30 brands trust us, we have more than 25 specialists (targeting, SMM, video, analytics), and we have managed more than $700 000 of ad budgets in Meta ad accounts.
 
 Our Reels are produced in 48 hours. At that speed a review step is easy to lose, so it must be a firm step of the process. The rules that follow for you:
 

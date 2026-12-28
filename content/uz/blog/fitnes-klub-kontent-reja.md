@@ -74,7 +74,7 @@ Shartli misol (haqiqiy natija emas): zalda 400 a’zo, Instagram’da 3 000 obun
 
 ## Level Marketing tajribasi: kontent-reja zalda qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Kontent-reja bo‘yicha amaliyotimizdan uch qoida:
 

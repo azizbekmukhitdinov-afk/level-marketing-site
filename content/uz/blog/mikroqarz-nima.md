@@ -63,7 +63,7 @@ B taklifda stavka pastroq va oylik to‘lov yengil, ammo jami summa 1,3 million 
 
 ## Level Marketing tajribasi: moliyaviy reklamada aniq gapiring
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis, 600 000 dollardan ortiq reklama budjeti bilan tajriba. Kredit yoki qarz xizmatini reklama qiladigan kompaniyalarga maslahatimiz: «bir daqiqada pul» kabi va’da emas, haqiqiy shartni yozing — summa, muddat, taxminiy oylik to‘lov va rad etilishi mumkinligi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik faoliyat, 25 dan ortiq mutaxassis, 700 000 dollardan ortiq reklama budjeti bilan tajriba. Kredit yoki qarz xizmatini reklama qiladigan kompaniyalarga maslahatimiz: «bir daqiqada pul» kabi va’da emas, haqiqiy shartni yozing — summa, muddat, taxminiy oylik to‘lov va rad etilishi mumkinligi.
 
 Aniq matn bekorga keladigan arizalarni kamaytiradi va menejer vaqtini tejaydi. Arizaga 30 daqiqa ichida javob berishga harakat qiling. Reklamada ogohlantirish talablarini [shu maqolada](/blog/kredit-reklamasida-ogohlantirish/) ko‘ring. Matn va sahifangizni tekshirtirish uchun [bepul audit](/ariza/) so‘rang. Raqamlarimiz reklama arizalariga tegishli, kredit natijasiga emas. Matnni e’lon qilishdan oldin uni mijoz ko‘zi bilan o‘qib chiqing: eng muhim shart birinchi ekranda ko‘rinadimi? Shunda ariza sifati ham yaxshilanadi.
 

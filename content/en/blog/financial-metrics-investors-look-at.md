@@ -55,7 +55,7 @@ See [Cash flow statement: why profit is not money in the bank](/en/blog/cash-flo
 
 ## From Level Marketing's experience: the advertising part of CAC
 
-Marketing spend is often the most variable part of CAC. Our Tashkent agency has handled more than $600,000 of clients' advertising money. Across our ad accounts the average lead cost is $1.59 in education and $1.89 in B2B and manufacturing. A lead is not a customer, so include conversion to sale and sales team cost when calculating CAC.
+Marketing spend is often the most variable part of CAC. Our Tashkent agency has handled more than $700,000 of clients' advertising money. Across our ad accounts the average lead cost is $1.59 in education and $1.89 in B2B and manufacturing. A lead is not a customer, so include conversion to sale and sales team cost when calculating CAC.
 
 Before showing numbers to an investor, reconcile the ad account, CRM and cash, and explain any gaps. A [free audit](/en/request/) can help check your advertising.
 

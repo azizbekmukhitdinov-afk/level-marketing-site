@@ -2,7 +2,7 @@
 title: Marketing agency for a clinic: what to hand over, what to keep
 description: A marketing agency for a clinic: what to hand to the team, what to keep in-house, who approves content, what a lead costs and which questions to ask an agency.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: marketing-agency-for-a-clinic
 type: article
 tags: clinic, medical marketing, doctor personal brand, marketing agency
@@ -59,9 +59,11 @@ What a clinic should prepare before ads go live:
 
 Without these five points the ads will still run, but some leads will be lost before the call, and you will not know where.
 
-## From Level Marketing's experience: doctors' personal brands
+## From Level Marketing's experience: a clinic, a doctor and personal brands
 
-Our published experience in medicine is about people rather than buildings. Our personal brand clients include doctors: the chiropractor Afzal Gafurov and the gastroenterologist and nutritionist Shakhnoza Sharipova. The case page carries no figures, so here is how the work is organised.
+In medicine we have published cases for both a clinic and a doctor. In the [clinic case](/en/blog/case-clinic-one-problem-per-ad/) every ad spoke about one problem: a child's adenoids, the thyroid, an allergy. The result was more than 66,000 leads at $0.41 on an ad budget of about $27,000. The best video is 20 seconds long and brought leads at $0.30. In the [doctor's personal brand case](/en/blog/case-doctor-personal-brand/) chat became the main entry point: the topic is sensitive, and it is easier to write than to call. The result was 95,000 enquiries at $0.17.
+
+Our personal brand clients also include doctors we name openly: the chiropractor Afzal Gafurov and the gastroenterologist and nutritionist Shakhnoza Sharipova. The page for those projects carries no figures, so here is how the work is organised.
 
 How we build a doctor's personal brand:
 

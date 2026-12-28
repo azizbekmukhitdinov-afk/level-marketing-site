@@ -51,7 +51,7 @@ Bloger tanlashda obunachi soni emas, auditoriyaning sizga mosligi va izohlardagi
 
 ## Level Marketing tajribasi: lid narxi sohaga bog‘liq
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, reklama byudjeti $600 000 dan ortiq (Meta kabinetlari). Internet reklamada eng katta xato — boshqa sohaning narxiga qarab reja tuzish.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, reklama byudjeti $700 000 dan ortiq (Meta kabinetlari). Internet reklamada eng katta xato — boshqa sohaning narxiga qarab reja tuzish.
 
 Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi elektronika va asbob do‘konlarida $0,39, tibbiyotda $0,49, ta’limda $1,59, B2B da $1,89, mebel va interyerda $4,39. Bu sotuv emas, reklama ko‘rsatkichi. O‘qituvchi va o‘quv markazlarda bepul birinchi qadam (sinov dars) lidni bir necha barobar arzonlashtirishi kuzatilgan. Misol sifatida [iComfort keysi](/blog/keys-icomfort/) ga qarang. Raqam o‘zingizda bo‘lmaguncha, biz yuqoridagilarni faqat mo‘ljal sifatida ishlatishni va birinchi natijadan keyin rejani yangilashni maslahat beramiz. Sohangiz uchun boshlang‘ich rejani [bepul auditda](/ariza/) ko‘rib chiqamiz. Bu tartib rejani taxmindan hisobga o‘tkazadi.
 

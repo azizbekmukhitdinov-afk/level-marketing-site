@@ -74,7 +74,7 @@ The gap is more than tenfold. The full table: [cost per lead by industry](/en/bl
 
 ## From Level Marketing's experience: what happens after the request
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists, trusted by more than 30 brands, and we have managed more than $600,000 of ad budgets in Meta accounts. In the clothing, kids goods and jewellery category we have worked on more than 5 projects, but we do not publish a CPL figure for this niche.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists, trusted by more than 30 brands, and we have managed more than $700,000 of ad budgets in Meta accounts. In the clothing, kids goods and jewellery category we have worked on more than 5 projects, but we do not publish a CPL figure for this niche.
 
 Takeaways from practice:
 

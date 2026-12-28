@@ -53,7 +53,7 @@ Mana AI bu yerda nima qiladi: sizga 3 ta sabab faraz variantini yozadi (trafik k
 
 ## Level Marketing tajribasi: reklama raqamlariga iqtisodchi nigohi
 
-Iqtisodchi nuqtai nazaridan reklama ham oddiy birlik iqtisodiyoti: xarajat, lid, sotuv, foyda. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, 25 dan ortiq mutaxassis ishlaydi, 600 000 dollardan ortiq reklama byudjeti boshqarilgan (Meta reklama kabinetlari).
+Iqtisodchi nuqtai nazaridan reklama ham oddiy birlik iqtisodiyoti: xarajat, lid, sotuv, foyda. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, 25 dan ortiq mutaxassis ishlaydi, 700 000 dollardan ortiq reklama byudjeti boshqarilgan (Meta reklama kabinetlari).
 
 Bu tajribadan bitta qoida chiqadi: prognoz va reja-fakt tahlilini bitta o‘rtacha raqamga tayanib qurmang, soha bo‘yicha oling. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari, 2026-yil noyabrgacha) sohalarda ancha farq qiladi:
 

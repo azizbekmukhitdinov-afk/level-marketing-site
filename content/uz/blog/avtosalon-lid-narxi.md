@@ -75,7 +75,7 @@ Bu va’da emas, hisob usuli: o‘z raqamlaringizni qo‘ying. Lid-sotuv konvers
 
 ## Level Marketing tajribasi: nega lid narxiga emas, jarayonga qarash kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Avtosalon nishasi bo‘yicha o‘rtacha CPL’ni e’lon qilmaymiz: ishonchli umumlashtirilgan raqam yo‘q, shuning uchun uni o‘ylab topmaymiz. Quyida boshqa nishalar solishtirish uchun alohida berilgan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Avtosalon nishasi bo‘yicha o‘rtacha CPL’ni e’lon qilmaymiz: ishonchli umumlashtirilgan raqam yo‘q, shuning uchun uni o‘ylab topmaymiz. Quyida boshqa nishalar solishtirish uchun alohida berilgan.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirdik va qarashni ushlab qolish bilan lid narxini solishtirdik. Amaliy xulosa: lid narxi ko‘pincha kreativning birinchi soniyalaridan boshlanadi, shuning uchun salonda reklama uchun surat olish ham byudjetning bir qismi sifatida qaralishi kerak.
 

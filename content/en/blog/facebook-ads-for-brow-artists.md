@@ -76,7 +76,7 @@ Meta's ad standards contain requirements on personal attributes, health and appe
 
 ## From Level Marketing's experience: booked services and reply speed
 
-Level Marketing is a Tashkent agency, 3 years in business. 30+ brands trust us, we have 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a Tashkent agency, 3 years in business. 30+ brands trust us, we have 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 A brow artist's service depends on the calendar, so plan ads by the week. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. For a brow artist point A is the free hours in a week and point B is how many of them got booked.
 

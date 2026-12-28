@@ -52,7 +52,7 @@ The owner can invite up to 16 admins at a time from their contacts, and an unans
 
 ## From Level Marketing's experience: people follow a benefit
 
-We are a marketing agency in Tashkent with 3 years in business, more than 30 brands who trust us and over $600,000 of ad budgets managed in Meta accounts. Winning followers works like advertising: people respond to a concrete gain, not to "please subscribe".
+We are a marketing agency in Tashkent with 3 years in business, more than 30 brands who trust us and over $700,000 of ad budgets managed in Meta accounts. Winning followers works like advertising: people respond to a concrete gain, not to "please subscribe".
 
 Across our education ad accounts the average lead costs $1.59, and a free first step such as a trial lesson or master class makes leads several times cheaper. Those are Meta lead-form numbers, not the price of a WhatsApp follower. The takeaway still applies: we advise promising one clear thing for the follow, such as a price list, a checklist or a members-only discount.
 

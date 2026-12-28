@@ -81,7 +81,7 @@ Total: about 3.5 hours instead of 6, and the saving grows with the number of stu
 
 ## From Level Marketing's experience: what a student lead really costs
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. In education we have worked on 25+ projects: schools, learning centres, courses, trainers.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In education we have worked on 25+ projects: schools, learning centres, courses, trainers.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) education looks like this:
 

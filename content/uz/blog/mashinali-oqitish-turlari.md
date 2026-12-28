@@ -43,7 +43,7 @@ Model mavjud matn, rasm yoki audiodagi qonuniyatlarni o‘rganib, o‘xshash yan
 
 ## Level Marketing tajribasi: reklama ham signaldan o‘rganadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ortiq budjet boshqargan. Biz o‘z reklama videolarimizning 3 000 ga yaqinini o‘rgandik: matnga o‘girib, ilk soniyada ushlab qolish, ko‘rishda davom etish va ariza narxini solishtirdik. Video uzunligi va birinchi gaplar haqidagi qoidalarimiz shundan chiqqan.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq budjet boshqargan. Biz o‘z reklama videolarimizning 3 000 ga yaqinini o‘rgandik: matnga o‘girib, ilk soniyada ushlab qolish, ko‘rishda davom etish va ariza narxini solishtirdik. Video uzunligi va birinchi gaplar haqidagi qoidalarimiz shundan chiqqan.
 
 Bundan maslahatimiz: ma’lumotdan xulosa chiqarishdan oldin u bir xil tartibda yig‘ilganiga ishonch hosil qiling. Har bir videoga sana, mavzu va natija yozilmasa, qaysi usul ishlagani noma’lum qoladi. Xuddi shu narsa model uchun ham, qo‘lda tahlil uchun ham o‘rinli: avval tartibli jadval, keyin murakkab vosita.
 

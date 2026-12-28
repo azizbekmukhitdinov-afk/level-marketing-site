@@ -55,7 +55,7 @@ Credits are spent only on active GPU time; building workflows is free. According
 
 ## From Level Marketing's experience: what we measure when producing visuals
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. When we choose a tool for visuals we ask one question: will this image perform in an ad?
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. When we choose a tool for visuals we ask one question: will this image perform in an ad?
 
 That is why we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The conclusion is simple: a beautiful image is not enough; the idea in the first seconds and a concrete offer decide. ComfyUI speeds up production, but it will not invent the idea for you.
 

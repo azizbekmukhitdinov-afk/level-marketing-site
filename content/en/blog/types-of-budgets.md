@@ -49,7 +49,7 @@ The building method also differs. A fixed budget sets amounts in advance: easy t
 
 ## From Level Marketing's experience: tying ad budget to plan and actual
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, that has managed more than $600,000 of ad budgets in Meta accounts. Our process has 6 steps: brief and starting point, strategy with plan versus actual, content, launch, optimisation and report.
+Level Marketing is a marketing agency in Tashkent, 3 years old, that has managed more than $700,000 of ad budgets in Meta accounts. Our process has 6 steps: brief and starting point, strategy with plan versus actual, content, launch, optimisation and report.
 
 When you add the advertising line, we suggest splitting money by goal rather than by ad: which part collects enquiries and which builds awareness. At month end you see what worked separately and can make a grounded decision.
 

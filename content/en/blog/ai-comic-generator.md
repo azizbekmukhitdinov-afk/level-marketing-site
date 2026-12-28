@@ -104,7 +104,7 @@ Time (illustrative): script 15 minutes, 6 panels at 8 minutes each, bubbles and 
 
 ## From Level Marketing's experience: a comic as content
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects, more than $600,000 of ad budgets managed in Meta accounts. A comic works both as a carousel format and as an ad creative, and the rule is simple: pick a format, measure it, repeat it.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects, more than $700,000 of ad budgets managed in Meta accounts. A comic works both as a carousel format and as an ad creative, and the rule is simple: pick a format, measure it, repeat it.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A practical rule carries over to comics: the first panel plays the part of the hook, so open with a real question or situation, not an introduction of the hero.
 

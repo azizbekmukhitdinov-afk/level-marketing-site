@@ -63,7 +63,7 @@ Lightroom's terms (a free part and a paid subscription) change, so check the pla
 
 ## From Level Marketing's experience: photo rules for a shop, cafe and clinic
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands that trust us and more than $600,000 of Meta ad budgets managed. Below are conclusions from agency experience that may help the reader.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands that trust us and more than $700,000 of Meta ad budgets managed. Below are conclusions from agency experience that may help the reader.
 
 For medicine and clinics, a lead-form lead across our ad accounts has cost $0.49 on average, with almost no difference between Tashkent and the regions; by service it ranges from $0.15 to $3. In that niche a photo's job is trust: a clean room, a real doctor, no heavy retouching. An over-smoothed photo of a person lowers trust, so in Snapseed do not smooth skin or faces; correct only light and white balance.
 

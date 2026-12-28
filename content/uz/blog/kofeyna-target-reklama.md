@@ -80,7 +80,7 @@ Yorug‘lik: deraza yonida, kunduzi. Telefon yetarli. Video g‘oyalari uchun [k
 
 ## Level Marketing tajribasi: restoran biznesi va 3 000 video saboqlari
 
-Biz Level Marketing’da restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Agentlik Toshkentda 3 yildan beri faoliyat yuritadi, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan.
+Biz Level Marketing’da restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Agentlik Toshkentda 3 yildan beri faoliyat yuritadi, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bizdan o‘tgan.
 
 Kofeyna kabi kichik cheklik biznes uchun amaliy xulosalarimiz:
 

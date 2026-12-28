@@ -54,7 +54,7 @@ After a tour, ask clients three things: what they liked, what got in the way, wh
 
 ## From Level Marketing's experience: tourism and AI
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, with 25+ specialists (targeting, SMM, video, analytics). Across more than 50 projects we have managed over $600,000 of ad budgets in Meta ad accounts. We have run 5 tourism projects, so we do not quote a reliable average lead cost for this niche; we share experience only.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, with 25+ specialists (targeting, SMM, video, analytics). Across more than 50 projects we have managed over $700,000 of ad budgets in Meta ad accounts. We have run 5 tourism projects, so we do not quote a reliable average lead cost for this niche; we share experience only.
 
 The main rule we see in tourism: a client writes to several agencies at once and talks to the one that gives the first useful answer. That is why we reply to a lead within 30 minutes. AI shortens the time by preparing a draft, but before sending, a human checks the price and dates.
 

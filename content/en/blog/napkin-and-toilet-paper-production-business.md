@@ -46,7 +46,7 @@ Per kilogram of finished goods, including waste: paper 15,000, core and bag 1,50
 
 ## From Level Marketing's experience: finding business buyers
 
-Level Marketing is a marketing agency in Tashkent, three years old, which has managed more than 600,000 dollars of ad budgets in Meta accounts. In our production and B2B projects, more than 10 of them, a lead averages 1.89 dollars across our ad accounts: 1.33 in the regions and 2.18 in Tashkent. We have no separate average for paper goods.
+Level Marketing is a marketing agency in Tashkent, three years old, which has managed more than 700,000 dollars of ad budgets in Meta accounts. In our production and B2B projects, more than 10 of them, a lead averages 1.89 dollars across our ad accounts: 1.33 in the regions and 2.18 in Tashkent. We have no separate average for paper goods.
 
 We advise aiming at the buyer for a shop, café or hotel rather than the household shopper, with the word wholesale and the minimum order in the first line. Compare a lead form with a call button, since business buyers often prefer to talk. Keep a list of outlets with the next visit date, because repeat orders go to the supplier who reminds them. We can discuss where to start at a [free audit](/en/request/).
 

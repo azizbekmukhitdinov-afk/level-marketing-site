@@ -60,7 +60,7 @@ The builder rarely sees their own mistakes. Invite one or two people who have no
 
 ## From Level Marketing's experience: walk the path before ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent that has managed more than $600,000 of budgets in Meta ad accounts. Sending paid traffic to a broken form wastes money, so before switching on ads, go from the ad to the enquiry yourself and check who receives it. We aim to reply to a lead within 30 minutes, which is impossible if the notification goes nowhere.
+Level Marketing is a three-year-old marketing agency in Tashkent that has managed more than $700,000 of budgets in Meta ad accounts. Sending paid traffic to a broken form wastes money, so before switching on ads, go from the ad to the enquiry yourself and check who receives it. We aim to reply to a lead within 30 minutes, which is impossible if the notification goes nowhere.
 
 For a price reference, across our accounts the average lead-form cost in education is $1.59. That is an advertising figure, and your site will differ, so compare your own form with a lead form on a small budget.
 

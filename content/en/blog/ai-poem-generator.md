@@ -58,7 +58,7 @@ Many assistants have a free plan, but limits and terms change. Check the current
 
 ## From Level Marketing's experience: verse and greetings in advertising
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 30+ brands trust us, more than 50 projects delivered and more than $600,000 of ad budgets managed. Two facts matter for verse and greetings.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists, 30+ brands trust us, more than 50 projects delivered and more than $700,000 of ad budgets managed. Two facts matter for verse and greetings.
 
 **First, we studied our own ad videos.** We transcribed about 3,000 of them and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that work. The practical rule for you: if a poem or jingle goes into a video, put the strongest line first and prefer the short version to the long one. We wrote about holding attention in the first seconds in [10 Reels hooks](/en/blog/reels-hooks/).
 

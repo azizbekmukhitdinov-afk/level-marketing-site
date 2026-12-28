@@ -48,7 +48,7 @@ Replace generic words such as fashion, style and shop with one clear image and y
 
 ## From Level Marketing's experience: name and content in clothing sales
 
-Level Marketing is a Tashkent agency with more than 50 projects, and we have managed over $600,000 of Meta ad budgets. We have worked with more than five businesses in clothing, children's goods and jewellery; we do not quote a separate lead cost for that group. The advice we give most is to plan the name together with content: the profile name, the voice-over and the print on the bag should match. In our six-step process strategy comes before content, so the name has to answer a planning question too: who will buy, and why from you. If you want help with the profile and first ads, [send a free audit request](/en/request/).
+Level Marketing is a Tashkent agency with more than 50 projects, and we have managed over $700,000 of Meta ad budgets. We have worked with more than five businesses in clothing, children's goods and jewellery; we do not quote a separate lead cost for that group. The advice we give most is to plan the name together with content: the profile name, the voice-over and the print on the bag should match. In our six-step process strategy comes before content, so the name has to answer a planning question too: who will buy, and why from you. If you want help with the profile and first ads, [send a free audit request](/en/request/).
 
 ## Checks before registration
 

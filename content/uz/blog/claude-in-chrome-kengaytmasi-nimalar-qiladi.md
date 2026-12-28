@@ -58,7 +58,7 @@ Vazifani yomon beradigan misol: «reklamani yaxshila». Yaxshisi: «shu sahifada
 
 ## Level Marketing tajribasi: brauzer agentiga reklama ishini topshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan va 30 dan ortiq brend bilan ishlaganmiz. Reklama kabineti — pul sarflanadigan joy, shuning uchun brauzer agentiga u yerda erkinlik berishga shoshilmang. Maslahatimiz: agentga avval faqat o‘qish vazifasini bering — masalan, ko‘rsatkichlarni jadvalga ko‘chirish, byudjet va e’lonni esa odam o‘zgartirsin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan va 30 dan ortiq brend bilan ishlaganmiz. Reklama kabineti — pul sarflanadigan joy, shuning uchun brauzer agentiga u yerda erkinlik berishga shoshilmang. Maslahatimiz: agentga avval faqat o‘qish vazifasini bering — masalan, ko‘rsatkichlarni jadvalga ko‘chirish, byudjet va e’lonni esa odam o‘zgartirsin.
 
 O‘qilgan raqamlarni ham tekshiring: davr, valyuta va filtr to‘g‘ri tanlanganini kabinetning o‘zida solishtiring. Ma’lumot uchun, hisoblarimiz bo‘yicha Meta lid formasining o‘rtacha narxi ta’limda $1,59, klinikalarda $0,49; bu reklama ko‘rsatkichi, sotuv emas.
 

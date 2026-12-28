@@ -101,7 +101,7 @@ Yangi yil davri uchun alohida reja [Yangi yil uchun kontent-reja: noyabrdan yanv
 
 ## Level Marketing tajribasi: kiyim va bolalar tovarlari kontenti
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. Kiyim, bolalar tovarlari va zargarlik sohasidan 5 dan ortiq biznes bilan ishlaganmiz, shuning uchun kiyim do‘konining odatiy muammosini yaxshi bilamiz: tovar chiroyli, lekin kontent bir xil.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. Kiyim, bolalar tovarlari va zargarlik sohasidan 5 dan ortiq biznes bilan ishlaganmiz, shuning uchun kiyim do‘konining odatiy muammosini yaxshi bilamiz: tovar chiroyli, lekin kontent bir xil.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Bundan kontent rejaga tegishli oddiy qoida chiqadi: videoning birinchi soniyalarida kiyim emas, xaridor muammosi turishi kerak («o‘lcham to‘g‘ri kelmadimi?», «bu ko‘ylak nima bilan?»), aks holda tomosha oxirigacha yetmaydi. Shu sababli yuqoridagi jadvalda deyarli har bir Reels savol yoki muammodan boshlanadi.
 

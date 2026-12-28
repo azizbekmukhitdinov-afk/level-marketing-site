@@ -49,7 +49,7 @@ With “On select” an extension reaches the current page only when you click i
 
 ## From Level Marketing's experience: the browser with your ad account
 
-Level Marketing is a marketing agency with three years behind it and over $600,000 of budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency with three years behind it and over $700,000 of budgets managed in Meta ad accounts.
 
 A browser where an ad account is open is tied to money. We suggest a separate work profile containing only work extensions, leaving personal helpers in another. Let one responsible person approve any new extension. We describe profiles in [Google Chrome for business](/en/blog/google-chrome-for-business/).
 

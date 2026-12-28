@@ -62,7 +62,7 @@ Umumiy yo‘riqnoma uchun [AI va maxfiy ma’lumotlar: nimani kiritmaslik va qay
 
 ## Level Marketing tajribasi: AI vositalarni biz qanday sinaymiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 50 dan ortiq loyiha. Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Shu sababli har qanday yangi vositaga bitta savol beramiz: u vaqtni yoki pulni o‘lchanadigan darajada tejaydimi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, tahlil), 30 dan ortiq brend va 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Shu sababli har qanday yangi vositaga bitta savol beramiz: u vaqtni yoki pulni o‘lchanadigan darajada tejaydimi.
 
 Reklamada taxminga emas, raqamga tayanamiz: lid narxi, javob tezligi, ariza va sotuv orasidagi yo‘qotish. Brauzer yordamchisiga ham shu mantiqni qo‘llashni tavsiya qilamiz. Sizga maslahat:
 

@@ -51,7 +51,7 @@ To‘liq o‘chmagan sayt ham mijoz yo‘qotadi. Uch holatni alohida tekshiring.
 
 ## Level Marketing tajribasi: sayt to‘xtaganda reklama to‘xtamaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Sayt ochilmay qolganda eng ko‘zga ko‘rinmaydigan zarar — reklama davom etib, odamlar bo‘sh sahifaga borishi. Shuning uchun maslahatimiz: nosozlikni aniqlashingiz bilan saytga olib boradigan e’lonlarni vaqtincha to‘xtating yoki arizani reklama platformasining o‘z formasida qabul qiling.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis bor va biz Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Sayt ochilmay qolganda eng ko‘zga ko‘rinmaydigan zarar — reklama davom etib, odamlar bo‘sh sahifaga borishi. Shuning uchun maslahatimiz: nosozlikni aniqlashingiz bilan saytga olib boradigan e’lonlarni vaqtincha to‘xtating yoki arizani reklama platformasining o‘z formasida qabul qiling.
 
 Ikkinchi maslahat — zaxira aloqa yo‘li. Instagram va Telegram profillarida telefon raqami ko‘rinib tursin, menejerlar esa sayt ishlamayotganidan xabardor bo‘lsin. Arizaga 30 daqiqa ichida javob berish qoidasiga o‘zimiz amal qilamiz; sayt formasi jim bo‘lib qolsa, bunday qoida ham yordam bermaydi, shuning uchun formani haftada bir sinab turing. Reklamadan arizagacha bo‘lgan yo‘lni tekshirtirmoqchi bo‘lsangiz, [bepul audit so‘rang](/ariza/).
 

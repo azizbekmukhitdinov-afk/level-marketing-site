@@ -117,7 +117,7 @@ From one video: **Reels** (the main one), **carousel** (video frames plus 5 take
 
 ## From Level Marketing's experience: how a plan holds up
 
-We are a marketing agency in Tashkent: over 3 years we have run more than 50 projects and managed over $600,000 of ad budgets, with a team of more than 25 specialists. We do not quote a lead cost for car dealerships: there is no reliable data for this niche, and substituting a neighbouring niche's number would be wrong.
+We are a marketing agency in Tashkent: over 3 years we have run more than 50 projects and managed over $700,000 of ad budgets, with a team of more than 25 specialists. We do not quote a lead cost for car dealerships: there is no reliable data for this niche, and substituting a neighbouring niche's number would be wrong.
 
 Three rules work for us in a content plan:
 

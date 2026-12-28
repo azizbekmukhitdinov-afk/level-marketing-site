@@ -55,7 +55,7 @@ Bot mijoz ismi va telefonini yig‘sa, shaxsga doir ma’lumotlar qonuni qo‘ll
 
 ## Level Marketing tajribasi: server — reklamaning oxirgi halqasi
 
-Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. Reklama budjetlarini boshqarishda (Meta kabinetlarida 600 000 dollardan ortiq) amalga oshirilmaydigan eng qimmat xato — reklama ishlayotganda mijoz javobsiz qolishi. Shuning uchun maslahatimiz: hosting narxidan emas, to‘xtab qolish xavfidan boshlang.
+Biz Toshkentda 3 yildan beri ishlayotgan marketing agentlikmiz, 25 dan ortiq mutaxassisimiz bor. Reklama budjetlarini boshqarishda (Meta kabinetlarida 700 000 dollardan ortiq) amalga oshirilmaydigan eng qimmat xato — reklama ishlayotganda mijoz javobsiz qolishi. Shuning uchun maslahatimiz: hosting narxidan emas, to‘xtab qolish xavfidan boshlang.
 
 Elektronika va asbob do‘konlarida lid arzon (kabinetlarimiz bo‘yicha o‘rtacha $0.39), demak oqim katta bo‘ladi; bunday biznesga bot barqaror ishlashi va buyurtmani operatorga tez yetkazishi muhim. Kichik budjetda ham server holatini har kuni tekshirishga mas’ul odam tayinlang.
 

@@ -77,7 +77,7 @@ A snapshot of an ad or sales table with a frame around the key figure, sent to a
 
 We present our report in person in the client's office every month. Do the same: give each number in a report one sentence and one arrow. That is what the screenshot is for: when a mark saying "what changed" stands next to a figure, the talk moves from explaining the number to the question "what do we do next".
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and 30+ brands. We have managed more than $600,000 of ad budgets in Meta accounts; that is an ad figure, not sales. Three rules for a staff member working with screenshots:
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists and 30+ brands. We have managed more than $700,000 of ad budgets in Meta accounts; that is an ad figure, not sales. Three rules for a staff member working with screenshots:
 
 | Rule | How to follow it |
 |---|---|

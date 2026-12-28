@@ -67,7 +67,7 @@ Real ish tartibi: Pomelli’da 5–10 ta qoralama oling, eng yaxshisini Canva’
 
 ## Level Marketing tajribasi: AI qoralama va haqiqiy kontent o‘rtasidagi farq
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama byudjetlarida 600 000 dollardan ko‘p mablag‘ni boshqarganmiz. Jamoamizda 25+ mutaxassis bor (target, SMM, video, analitika).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama byudjetlarida 700 000 dollardan ko‘p mablag‘ni boshqarganmiz. Jamoamizda 25+ mutaxassis bor (target, SMM, video, analitika).
 
 Kontent bo‘yicha asosiy xulosamiz shunday: tayyor kreativning dizayni muammo emas, birinchi sekundlardagi ilmoq va aniq taklif hal qiladi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz; ilmoq va video uzunligi bo‘yicha qoidalarimiz shu tahlildan chiqqan. Shu sababli Pomelli kabi vositalar bergan chiroyli qoralamani biz tayyor deb hisoblamaymiz: u ilmoq va taklifni almashtirmaydi.
 

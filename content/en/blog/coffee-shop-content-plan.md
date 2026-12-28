@@ -87,7 +87,7 @@ A guest photo persuades better than an ad, but post it only with permission. The
 
 ## From Level Marketing's experience: what to measure in coffee shop content
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 30 brands trust us, we have run 50+ projects and managed over $600,000 of Meta ad budgets. We have worked with more than 10 restaurant, food and hotel businesses, but we will not quote a lead cost for this niche: a coffee shop's main result is usually not a lead but a visit from the map.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 30 brands trust us, we have run 50+ projects and managed over $700,000 of Meta ad budgets. We have worked with more than 10 restaurant, food and hotel businesses, but we will not quote a lead cost for this niche: a coffee shop's main result is usually not a lead but a visit from the map.
 
 So our rules for a content plan are these:
 

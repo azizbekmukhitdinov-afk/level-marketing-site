@@ -72,7 +72,7 @@ Qo‘ng‘iroqni yozib olish va AI’ga berish mijoz roziligini talab qilishi mu
 
 ## Level Marketing tajribasi: qo‘ng‘iroq tahlili tezlik va aniq javobgarlikka tayanadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Bitrix24 CoPilot kabi vositalar to‘g‘risida biz amaliyotchi sifatida gapiramiz: reklamadan kelgan lid qo‘ng‘iroqqa aylanguncha qanday yo‘qolishini ko‘p ko‘rganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Bitrix24 CoPilot kabi vositalar to‘g‘risida biz amaliyotchi sifatida gapiramiz: reklamadan kelgan lid qo‘ng‘iroqqa aylanguncha qanday yo‘qolishini ko‘p ko‘rganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha; bular reklama raqamlari, sotuv emas):
 

@@ -106,7 +106,7 @@ Ishonch ko‘rsatadigan postlar: qutini ochish jarayoni, IMEI’ni qutida va tel
 
 ## Level Marketing tajribasi: elektronika do‘konlari bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Elektronika va asboblar do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Elektronika va asboblar do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi bu sohada taxminan 0,39 dollar; nasiya taklif qilingan reklamalarda lid narxi 0,16–0,47 dollar atrofida. Bu reklama raqamlari, sotuv emas. Amaliy xulosa: nasiya — asosiy taklif, shuning uchun u profilning birinchi ekranida va birinchi aktualda turishi kerak. Reklama odamni profilga olib keladi, profil esa «yozish» yoki «ariza qoldirish» tugmasigacha olib borishi shart.
 

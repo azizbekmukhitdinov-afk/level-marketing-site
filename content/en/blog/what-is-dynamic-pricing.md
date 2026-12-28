@@ -47,7 +47,7 @@ Cut the daytime price to 90,000 soum and assume occupancy rises from 35% to 55%:
 
 ## From Level Marketing's experience: when price moves, ads move
 
-Level Marketing has worked in Tashkent for 3 years, with over $600,000 of Meta ad budget managed in the accounts we run. In real estate and construction our average lead was $2.02, $1.29 nationwide and $2.75 in the regions. Even within one niche, audiences cost different amounts, so ad timing and geography should be matched to your price rules.
+Level Marketing has worked in Tashkent for 3 years, with over $700,000 of Meta ad budget managed in the accounts we run. In real estate and construction our average lead was $2.02, $1.29 nationwide and $2.75 in the regions. Even within one niche, audiences cost different amounts, so ad timing and geography should be matched to your price rules.
 
 We advise advertising quiet hours as a separate offer with the condition written out. Do not change the price daily while an old ad stays live, because people arrive expecting the old sum and lose trust. Managers need one source of the current price when they reply to a lead. We can look at this during a [free audit](/en/request/).
 

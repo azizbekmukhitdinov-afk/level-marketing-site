@@ -53,7 +53,7 @@ Shkaflar tushumning 40 foizini beradi, ammo marjinal foydaning atigi beshdan bir
 
 ## Level Marketing tajribasi: reklama xarajatini yo‘nalishga bog‘lash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Boshqaruv hisobida reklama ko‘pincha bitta qatorga yoziladi, holbuki ariza narxi nishaga qarab keskin farq qiladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, ta’limda 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Boshqaruv hisobida reklama ko‘pincha bitta qatorga yoziladi, holbuki ariza narxi nishaga qarab keskin farq qiladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi mebel va interyerda 4,39 dollar, ta’limda 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu sotuv emas, reklama ko‘rsatkichlari.
 
 Mebel ichida ham farq bor: interyer dizayni eng qimmat yo‘nalish, tayyor mebel va matraslar esa 0,2–3 dollar oralig‘ida. Shuning uchun maslahatimiz: har bir mahsulot yo‘nalishi uchun alohida kampaniya va alohida xarajat qatori oching, keyin uni o‘sha yo‘nalish tushumi bilan solishtiring. Ishimizda strategiya «reja va fakt» ko‘rinishida tuziladi, oylik hisobot mijozning ofisida shaxsan taqdim etiladi.
 

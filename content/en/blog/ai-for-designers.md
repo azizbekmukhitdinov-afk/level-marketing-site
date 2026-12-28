@@ -78,7 +78,7 @@ Set a floor: the minimum project price must always cover client communication, c
 
 ## From Level Marketing's experience: creative is tested by numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed. The main lesson for designers came from those budgets: whether a creative is good or bad is decided not by taste but by numbers.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. The main lesson for designers came from those budgets: whether a creative is good or bad is decided not by taste but by numbers.
 
 We transcribed about 3,000 of our own ad videos and compared how well the first second holds viewers (hook rate), how many watch on (hold rate) and the cost per lead; our rules for hooks and video length grew out of that work. The practical conclusion for a designer: build ad design not as one "perfect" version but as **several versions for testing**. This is where AI helps: variants appear faster, and the ad account shows the winner. Test method: [A/B testing ad creatives](/en/blog/ab-testing-ad-creatives/); production process: [how ad creatives are produced](/en/blog/how-ad-creatives-are-produced/).
 

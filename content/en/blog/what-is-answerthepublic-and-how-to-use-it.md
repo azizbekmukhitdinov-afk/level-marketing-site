@@ -44,7 +44,7 @@ Illustrative example for an English course: "how long to speak from zero" is lea
 
 ## From Level Marketing's experience: customer wording affects leads
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 600,000 dollars of ad budgets. Across our ad accounts, an education lead averages 1.59 dollars: 1.27 in Tashkent and 2.13 in the regions. A practical rule: a free first step, such as a trial lesson or master class, makes leads several times cheaper.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 700,000 dollars of ad budgets. Across our ad accounts, an education lead averages 1.59 dollars: 1.27 in Tashkent and 2.13 in the regions. A practical rule: a free first step, such as a trial lesson or master class, makes leads several times cheaper.
 
 So pull out questions such as "can I try first" and "what happens in the first lesson", and answer them openly in ads and on the page. A headline that answers a question is worth testing against a general slogan. To check whether your ads answer customer questions, [request a free audit](/en/request/).
 

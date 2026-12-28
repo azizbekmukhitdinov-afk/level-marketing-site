@@ -54,7 +54,7 @@ Tekshiruv jadvali:
 
 ## Level Marketing tajribasi: musiqani brif bosqichida hal qiling
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet tajribamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet tajribamiz bor.
 
 Agentlik amaliyotidan kelib chiqadigan qoida: musiqa montajning oxirgi qadami bo‘lmasligi kerak. Reels’ni 48 soat ichida chiqarish tezligida ishlaganda, tovush masalasi kech hal qilinsa, tayyor video qayta montaj qilinadi yoki platforma tomonidan o‘chiriladi. Jarayonimiz oltita qadamdan iborat va brifdan boshlanadi; o‘z brifingizga ham kontent tayyorlanmasdan oldin "tovush manbasi" bandini qo‘shing: kutubxona, litsenziyali sayt yoki o‘zingiz yozgan ovoz.
 

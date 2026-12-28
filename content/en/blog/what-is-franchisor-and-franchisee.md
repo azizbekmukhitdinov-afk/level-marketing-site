@@ -42,7 +42,7 @@ Read the draft with a lawyer and mark: term and renewal, payment dates and penal
 
 ## From Level Marketing's experience: who owns marketing in a network
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over 600,000 dollars of managed ad budgets. In franchising the biggest confusion surrounds advertising: who promotes the shared brand and who handles local enquiries.
+Level Marketing is a Tashkent agency with more than 25 specialists and over 700,000 dollars of managed ad budgets. In franchising the biggest confusion surrounds advertising: who promotes the shared brand and who handles local enquiries.
 
 We advise one table in the contract: channel, who pays, who sets up, who owns the lead. Lead cost differs between Tashkent and regions in our accounts, for instance 2.18 and 1.33 dollars in B2B, so an equal budget per unit is unwise. These are ad figures, not sales. Make a 30-minute reply to leads part of the standard.
 

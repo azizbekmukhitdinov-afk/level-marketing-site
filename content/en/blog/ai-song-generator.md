@@ -79,7 +79,7 @@ More on licences in [AI music in ads: licences, copyright and safe choices](/en/
 
 ## From Level Marketing's experience: music and sound in ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical rule for music that follows: a video must hold attention from the first seconds, and music must not compete with the voice and the on-screen text. Keep the background quiet, and do not start a song with lyrics at the very beginning; it makes more sense to bring it in after the hook.
 

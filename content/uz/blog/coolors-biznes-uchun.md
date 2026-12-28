@@ -86,7 +86,7 @@ Xulosa: chiroyli ko‘ringan oq yozuvli karamel tugma telefonda, quyoshda o‘qi
 
 ## Level Marketing tajribasi: palitra reklamada qanday tekshiriladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Palitra kafe uchun ham, klinika uchun ham bir xil sinovdan o‘tishi kerak: u telefonda, kichik reklama formatida o‘qiladimi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Palitra kafe uchun ham, klinika uchun ham bir xil sinovdan o‘tishi kerak: u telefonda, kichik reklama formatida o‘qiladimi.
 
 Palitrani ham biz ishlaydigan oltita qadam mantig‘ida ko‘ring: brif va A nuqta, reja bilan fakt, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Avval “rang nima uchun kerak” degan maqsadni yozing (masalan, kafe menyusi tanilsin), keyin palitrani tanlang, so‘ng bir oy ishlatib, natijani maqsad bilan solishtiring. Mutaxassislarimizning mukofoti mijoz shartnomani yangilashiga bog‘liq, shuning uchun “chiroyli” emas, “ishlaydi” mezoni muhim.
 

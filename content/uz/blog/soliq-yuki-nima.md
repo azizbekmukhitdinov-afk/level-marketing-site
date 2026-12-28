@@ -38,7 +38,7 @@ Pastlikning qonuniy sabablari ham bo‘ladi: yangi investitsiya, imtiyoz, past m
 
 ## Level Marketing tajribasi: xarajatlarni ko‘rsatkichlar bilan boshqarish
 
-Biz uch yildan beri Toshkentda marketing agentligi sifatida ishlaymiz va Meta kabinetlarida 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Bizning soha soliq emas, lekin tamoyil bir xil: nisbatni muntazam yozib bormasangiz, og‘ishni kech sezasiz.
+Biz uch yildan beri Toshkentda marketing agentligi sifatida ishlaymiz va Meta kabinetlarida 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Bizning soha soliq emas, lekin tamoyil bir xil: nisbatni muntazam yozib bormasangiz, og‘ishni kech sezasiz.
 
 Kabinetlarimiz bo‘yicha qurilish va ko‘chmas mulkda lead-forma arizasi o‘rtacha 2,02 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu reklama raqamlari, sotuv emas. Maslahatimiz: har oy reklama xarajatini tushumga bo‘lib yozing, xuddi soliq yukini hisoblagandek, va ko‘tarilsa sababini qidiring. Shunday jadvalni birga tuzish uchun [bepul auditga ariza qoldiring](/ariza/). Hisobni har chorakda bir xil usulda takrorlang va natijani rahbar ham ko‘rsin. Mas’ul shaxsni ham aniq belgilang. Bu buxgalterning ham, rahbarning ham vaqtini tejaydi.
 

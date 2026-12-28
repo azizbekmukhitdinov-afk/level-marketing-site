@@ -60,7 +60,7 @@ Jadvaldagi muddatlar taxminiy: auditoriya kichik bo‘lsa, javob yig‘ish uzoqr
 
 ## Level Marketing tajribasi: lid va esda qolish alohida narsa
 
-Level Marketing — Toshkentdagi marketing agentlik; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimizdagi o‘rtacha raqamlar lid-forma reklamalariga tegishli: masalan, klinikalarda o‘rtacha lid $0,49. Bu ko‘rsatkich brend esda qolganini o‘lchamaydi, shuning uchun brend maqsadida lid narxi bilan xulosa qilmaslikni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentlik; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimizdagi o‘rtacha raqamlar lid-forma reklamalariga tegishli: masalan, klinikalarda o‘rtacha lid $0,49. Bu ko‘rsatkich brend esda qolganini o‘lchamaydi, shuning uchun brend maqsadida lid narxi bilan xulosa qilmaslikni maslahat beramiz.
 
 Videoni baholashda esa o‘z reklama videolarimizdan 3 000 ga yaqinini transkripsiya qilib, birinchi soniyalarni ushlab qolish va oxirigacha ko‘rishni lid narxi bilan solishtirganmiz. Brend kampaniyasida ham hook va uzunlikni alohida kuzating. Qaysi ko‘rsatkich sizga kerakligini [bepul auditda](/ariza/) aniqlaymiz.
 

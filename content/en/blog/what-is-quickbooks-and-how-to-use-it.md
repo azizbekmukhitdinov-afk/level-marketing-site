@@ -50,7 +50,7 @@ The software does not replace Uzbek tax reporting, electronic invoicing systems 
 
 ## From Level Marketing's experience: ads without accounting are blind
 
-Level Marketing is a marketing agency in Tashkent; in 3 years we have worked on more than 50 projects with over $600,000 of budgets in Meta accounts. To know whether ad money comes back, costs and income must be visible together.
+Level Marketing is a marketing agency in Tashkent; in 3 years we have worked on more than 50 projects with over $700,000 of budgets in Meta accounts. To know whether ad money comes back, costs and income must be visible together.
 
 We suggest a separate “advertising” category with a label for each channel such as Meta, Google or bloggers. Across our ad accounts a furniture and interior lead averages $4.39, and raising the budget on expensive leads without a profit calculation is risky. At month end compare ad cost with sales from that channel. To review ad economics together, [book a free audit](/en/request/). Review these categories monthly with the owner and decide from the figures which channel to scale or stop.
 

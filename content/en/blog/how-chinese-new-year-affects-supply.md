@@ -44,7 +44,7 @@ You must cover the gap between the last arrival and the next one, here 14 Februa
 
 ## From Level Marketing's experience: no stock, no point in ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with over 600,000 dollars of ad budgets managed. Across our ad accounts the average lead costs 0.39 dollars for electronics and tool shops and 4.39 dollars in furniture and interiors. That is the price of an enquiry: without stock a paid enquiry will not become a sale.
+Level Marketing is a marketing agency in Tashkent, three years old, with over 700,000 dollars of ad budgets managed. Across our ad accounts the average lead costs 0.39 dollars for electronics and tool shops and 4.39 dollars in furniture and interiors. That is the price of an enquiry: without stock a paid enquiry will not become a sale.
 
 Keep the advertising plan and the delivery calendar in one sheet. If stock for the gap is thin, promote the highest-margin model and take pre-orders for the rest. Our six-step process compares plan with actual results, so raise any stock limit at the strategy stage. To build a seasonal plan together, [request a free audit](/en/request/).
 

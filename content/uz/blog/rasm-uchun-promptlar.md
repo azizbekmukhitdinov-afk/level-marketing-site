@@ -153,7 +153,7 @@ Farq ≈ 1 mln so‘m, lekin shart: mahsulot suratini siz o‘zingiz telefonda o
 
 ## Level Marketing tajribasi: kontent uchun foto va uning natijasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti.
 
 Foto va AI’ni reklamada ishlatish bo‘yicha to‘rt maslahat.
 

@@ -82,7 +82,7 @@ Qator ichiga uslub haqida ham so‘z qo‘shish mumkin: «tabiiy tirnoq», «qis
 
 ## Level Marketing tajribasi: manikyur reklamasi nimaga qaraydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reklama matni bilan ishlashda quyidagi amaliy qoidalarga tayanamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reklama matni bilan ishlashda quyidagi amaliy qoidalarga tayanamiz.
 
 Biz taxminan 3 000 ta o‘z reklama videomizni matnga o‘tkazib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirganmiz; hook va video uzunligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Matn uchun maslahat: birinchi qatorda mijoz o‘zini ko‘rsin, ya’ni tuman va narx bo‘lsin, chiroyli shior emas.
 

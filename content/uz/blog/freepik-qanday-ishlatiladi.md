@@ -69,7 +69,7 @@ Bu ishga bepul limit yetadi, lekin post reklama bo‘lsa, yuqoridagi litsenziya 
 
 ## Level Marketing tajribasi: stok rasm reklamada qanday tekshiriladi
 
-Level Marketing Toshkentdagi 3 yoshli marketing agentligi: 30 dan ortiq brend bizga ishongan, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyada ushlab qolish (hook rate), ko‘rishda davom etish (hold rate) va lid narxini solishtirganmiz. Video uzunligi va boshlanishi bo‘yicha qoidalarimiz o‘sha tahlildan chiqqan.
+Level Marketing Toshkentdagi 3 yoshli marketing agentligi: 30 dan ortiq brend bizga ishongan, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, birinchi soniyada ushlab qolish (hook rate), ko‘rishda davom etish (hold rate) va lid narxini solishtirganmiz. Video uzunligi va boshlanishi bo‘yicha qoidalarimiz o‘sha tahlildan chiqqan.
 
 Shu odatni stok materialga ham ko‘chirishni maslahat beramiz: rasm chiroyli bo‘lishi yetmaydi, u ariza keltiradimi, shuni o‘lchang. Amaliy tartib:
 

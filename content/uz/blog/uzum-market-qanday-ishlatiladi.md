@@ -95,7 +95,7 @@ Kodni rasmiylashtirish bosqichida kiriting. Amal qilish muddatini kodning o‘zi
 
 ## Level Marketing tajribasi: xaridor narxni qayerda solishtiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Marketpleysda xaridor bitta ekranda bir nechta taklifni ko‘radi, shuning uchun sotuvchi uchun ham, o‘z do‘koni bor tadbirkor uchun ham qaror narxdan tashqaridagi aniqlikka bog‘liq bo‘lib qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Marketpleysda xaridor bitta ekranda bir nechta taklifni ko‘radi, shuning uchun sotuvchi uchun ham, o‘z do‘koni bor tadbirkor uchun ham qaror narxdan tashqaridagi aniqlikka bog‘liq bo‘lib qoladi.
 
 Reklama kabinetlarimiz bo‘yicha (Meta, lid-forma) elektronika va asbob do‘konlarida ariza o‘rtacha 0,39 dollar turadi, muddatli to‘lov taklifi bilan 0,16–0,47 dollar oralig‘ida bo‘lgan. Asbob-uskuna do‘konida faqat Toshkentga ko‘rsatilgan reklama butun mamlakatga ko‘rsatilganidan qimmat chiqqan: 0,68 ga qarshi 0,45 dollar. Bular ariza narxi, sotuv emas.
 

@@ -89,7 +89,7 @@ General slogan principles are in [How to create a slogan for your business: a me
 
 ## From Level Marketing's experience: a name starts with the brief
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years, with 25+ specialists and more than 50 projects, and more than $600,000 of ad budgets managed in Meta accounts. In restaurants, food and hotels we have worked with 10+ businesses, and a wedding hall is close to them in logic. We give no numbers for this niche.
+Level Marketing is a marketing agency in Tashkent, working for 3 years, with 25+ specialists and more than 50 projects, and more than $700,000 of ad budgets managed in Meta accounts. In restaurants, food and hotels we have worked with 10+ businesses, and a wedding hall is close to them in logic. We give no numbers for this niche.
 
 Our work starts with a brief and defining "point A": where the business is today, who it sells to, what makes it different. The name and slogan should answer those questions, because the name works in ads, in the profile and on a card, and changing it later is expensive. Three practical tips:
 

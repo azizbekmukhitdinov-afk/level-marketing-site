@@ -82,7 +82,7 @@ For payment problems rely on the [OpenAI help centre](https://help.openai.com), 
 
 ## From Level Marketing's experience: treat AI spend like ad spend
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, and we have managed more than $600,000 in Meta ad budgets. We judge AI subscriptions the way we judge ads: how many dollars a month went out and how many hours or leads came back.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, and we have managed more than $700,000 in Meta ad budgets. We judge AI subscriptions the way we judge ads: how many dollars a month went out and how many hours or leads came back.
 
 Three rules from our practice:
 

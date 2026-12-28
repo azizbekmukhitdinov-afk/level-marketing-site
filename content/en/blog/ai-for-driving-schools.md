@@ -59,7 +59,7 @@ Prompt 3 (FAQ): "Here are 15 student questions: [list]. Group them into 5 groups
 
 ## From Level Marketing's experience: education and driving-school numbers
 
-The Level Marketing agency has worked in Tashkent for 3 years: more than 50 projects, 30+ brands and over $600 000 of ad budgets in Meta ad accounts. A driving school is part of the education niche for us, so the numbers below come from that niche.
+The Level Marketing agency has worked in Tashkent for 3 years: more than 50 projects, 30+ brands and over $700 000 of ad budgets in Meta ad accounts. A driving school is part of the education niche for us, so the numbers below come from that niche.
 
 In education (schools, learning centres, courses) our portfolio has 25+ projects. Across our ad accounts the average cost per lead is $1.59 (Meta lead-form ads, all periods to November 2026); $1.27 in Tashkent and $2.13 in the regions. A free first step (a trial lesson, an open lesson) makes leads several times cheaper.
 

@@ -67,7 +67,7 @@ Shablondan qolgan inglizcha matnlarni ham o‘chiring: telefon ko‘rinishida ul
 
 ## Level Marketing tajribasi: reklama uchun manzil muhim
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklamaga pul sarflashdan oldin maslahatimiz: odam qayerga tushishini o‘z telefoningizda ko‘ring.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklamaga pul sarflashdan oldin maslahatimiz: odam qayerga tushishini o‘z telefoningizda ko‘ring.
 
 Begona reklama bannerli va uzun manzilli sahifada mijoz diqqati bo‘linadi. Sinov uchun bepul sayt yaxshi, lekin reklama boshlanganda o‘z domeni, tez ochiladigan sahifa va ishlaydigan forma kerak. Arizaga 30 daqiqa ichida javob berishni me’yor qilganmiz, shuning uchun forma xabari kimga borishini oldindan belgilang. Forma ishlamasa, dizaynning foydasi yo‘q. Sinov arizasini o‘zingiz yuborib ko‘ring. Sayt va reklamangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -59,7 +59,7 @@ Level Marketing is a Tashkent agency with 25+ specialists in targeting, SMM, vid
 
 We produce Reels within 48 hours and present the monthly report in person at the client’s office. Before you decide, answer three questions: how many videos a month you need, who will shoot and edit them, and who checks the result. If the answers are unclear, try the monthly-fee format first and buy equipment later.
 
-The ad budget remains a running cost in either case and should be tracked together with its result. We have managed more than $600,000 of budgets in Meta ad accounts. We can discuss which format suits you in a [free audit](/en/request/).
+The ad budget remains a running cost in either case and should be tracked together with its result. We have managed more than $700,000 of budgets in Meta ad accounts. We can discuss which format suits you in a [free audit](/en/request/).
 
 ## Which one to choose
 

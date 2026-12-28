@@ -50,7 +50,7 @@ Mavjud qurilmangiz eski bo‘lsa, avval tizim talabini solishtiring: aks holda d
 
 ## Level Marketing tajribasi: mahsulot surati qayerda muhim
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor, biz 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Do‘kon reklamasida suratning sifati ahamiyatli, ammo narx va shart ham muhim: elektronika va asbob do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza 0,39 dollar, bo‘lib to‘lash sharti bilan 0,16–0,47 dollar oralig‘ida bo‘lgan.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor, biz 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Do‘kon reklamasida suratning sifati ahamiyatli, ammo narx va shart ham muhim: elektronika va asbob do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza 0,39 dollar, bo‘lib to‘lash sharti bilan 0,16–0,47 dollar oralig‘ida bo‘lgan.
 
 Amaliy qoida: bannerda bitta mahsulot, aniq narx va shart, o‘qiladigan matn bo‘lsin. Uch xil fonni tayyorlab sinab ko‘ring va eng arzon arizani emas, sotuvga aylanganini belgilang. Bu yo‘nalishdagi ochiq keysimiz: [iComfort keysi](/blog/keys-icomfort/).
 

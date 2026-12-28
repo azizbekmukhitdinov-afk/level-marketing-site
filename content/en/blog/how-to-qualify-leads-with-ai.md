@@ -50,7 +50,7 @@ AI can draft a message for each group, but take prices and deadlines from your r
 
 ## From Level Marketing's experience: speed and control first
 
-Lead handling is daily work for Level Marketing, a three-year-old Tashkent agency that has managed over $600,000 of Meta ad budgets. Average lead-form lead cost depends heavily on the niche: $1.59 in education, $0.49 in clinics and $4.39 in furniture and interiors. The cheaper and more numerous the leads, the more sorting matters, because a salesperson's time is limited.
+Lead handling is daily work for Level Marketing, a three-year-old Tashkent agency that has managed over $700,000 of Meta ad budgets. Average lead-form lead cost depends heavily on the niche: $1.59 in education, $0.49 in clinics and $4.39 in furniture and interiors. The cheaper and more numerous the leads, the more sorting matters, because a salesperson's time is limited.
 
 Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. We aim to answer new enquiries within 30 minutes. Our advice: before scoring, give every enquiry an owner and a deadline so even a weak lead does not vanish. To see where your enquiries are lost, [request a free audit](/en/request/).
 

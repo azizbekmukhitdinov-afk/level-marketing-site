@@ -78,7 +78,7 @@ A practical start for a small gym: prices and a "Book a trial" form on the site,
 
 ## From Level Marketing's experience: when ads meet the website
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, 50+ projects and more than $600 000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts.
 
 We look at a website through the eyes of advertising: where traffic lands and where an enquiry gets lost. Takeaways for gym owners:
 

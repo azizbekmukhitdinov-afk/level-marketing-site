@@ -89,7 +89,7 @@ Shartli soatbay stavka 150 000 so‘m bo‘lsa, 38 soat = 5 700 000 so‘m, 31 s
 
 ## Level Marketing tajribasi: AI, tezlik va nazorat
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Biz dasturchi agentlik emasmiz, shuning uchun kod sifati haqida emas, buyurtmachi tomonidan ko‘rinadigan narsa haqida gapiramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Biz dasturchi agentlik emasmiz, shuning uchun kod sifati haqida emas, buyurtmachi tomonidan ko‘rinadigan narsa haqida gapiramiz.
 
 Birinchi tajriba: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlarining sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlar haqida jamoani eslatadi. Bu AI’ning eng foydali ishlatilishi: odam e’tibordan chetda qoldiradigan takroriy nazorat. Ikkinchi tajriba: o‘zimizning taxminan 3 000 reklama videomizni transkripsiya qilib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirdik. Bu ishni qo‘lda qilish imkonsiz edi, AI yordamida esa bir tizimga keltirildi; lekin xulosalarni raqamga qarab odam chiqardi.
 

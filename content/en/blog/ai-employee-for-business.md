@@ -99,7 +99,7 @@ On such a calculation the AI employee covers 1,000,000 soums of monthly cost. Bu
 
 ## From Level Marketing's experience: why a fast reply to a lead decides
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets managed in Meta. More than 30 brands trust us.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta. More than 30 brands trust us.
 
 Average cost per lead across our ad accounts depends on the niche:
 

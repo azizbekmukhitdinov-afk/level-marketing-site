@@ -73,7 +73,7 @@ Sample prompt: "In Plan mode: in `index.html` change the homepage headline to 'D
 
 ## From Level Marketing's experience: what to measure before an AI tool
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed. The numbers below are averages across our Meta ad accounts and describe lead-form ads, not sales.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed. The numbers below are averages across our Meta ad accounts and describe lead-form ads, not sales.
 
 Owners often start automating by trying a coding agent, but measurement comes first. A script an agent writes only speeds up a number you already know. In our practice the order is always the same: brief and point A, strategy, content, launch, optimisation, report. Automation is one link in that chain.
 

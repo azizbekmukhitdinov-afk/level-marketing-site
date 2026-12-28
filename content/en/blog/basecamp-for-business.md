@@ -86,7 +86,7 @@ To keep internal discussion away from the client, run it in a separate project o
 
 ## From Level Marketing's experience: keeping a rhythm with the client
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. The software matters less than the rules inside it: who owns a task, when it is due, where approval happens.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The software matters less than the rules inside it: who owns a task, when it is due, where approval happens.
 
 Our client work is split into 6 steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. In Basecamp that maps neatly to one to-do list per step, so the client can see where the project stands.
 

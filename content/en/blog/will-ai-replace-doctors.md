@@ -85,7 +85,7 @@ This is not saved money but returned time: the doctor can see more patients or b
 
 ## From Level Marketing's experience: clinics and medicine in our ads
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. We have worked with more than 15 clinics and medical businesses.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We have worked with more than 15 clinics and medical businesses.
 
 Here is what our Meta ad accounts show (lead-form ads; these are advertising numbers, not sales):
 

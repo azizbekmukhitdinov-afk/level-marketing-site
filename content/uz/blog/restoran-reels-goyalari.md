@@ -76,7 +76,7 @@ Bu guruhda har bir videoda bitta aniq taklif va bitta havola bo‘lsin: profilda
 
 ## Level Marketing tajribasi: restoran uchun Reels’da nimaga e’tibor
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Restoran, oziq-ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz.
 
 Videoga kelsak, biz o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook va tomosha ushlab turish ko‘rsatkichlarini lid narxi bilan solishtirganmiz. Hook va davomiylik qoidalarimiz shu tahlildan chiqqan, shuning uchun restoran videosini ham shu mantiq bilan qurish mumkin: birinchi soniyalarda taom yoki savol, so‘ng bitta aniq fikr, oxirida bitta harakat.
 

@@ -51,7 +51,7 @@ Add to the prompt: “three questions for each role and material that answers th
 
 ## From Level Marketing's experience: numbers check the audience
 
-Level Marketing has worked in Tashkent for three years, and more than $600,000 of ad budgets have gone through our Meta accounts. Our data shows geography strongly affects cost: in a tools store a Tashkent-only audience gave leads at $0.68 and the whole country at $0.45; in courses the figures were $1.58 and $0.55. Medicine is the exception, with almost no difference.
+Level Marketing has worked in Tashkent for three years, and more than $700,000 of ad budgets have gone through our Meta accounts. Our data shows geography strongly affects cost: in a tools store a Tashkent-only audience gave leads at $0.68 and the whole country at $0.45; in courses the figures were $1.58 and $0.55. Medicine is the exception, with almost no difference.
 
 These figures concern leads from ads, not sales. The lesson: do not turn an AI persona into narrow settings straight away. First test a broad geography and messages for several segments, then narrow by cost and quality of enquiries. Our ratios do not transfer to every business, so calculate your own. To see where your budget is wasted, [request a free audit](/en/request/).
 

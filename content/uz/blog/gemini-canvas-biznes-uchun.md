@@ -74,7 +74,7 @@ Claude haqida batafsil: [Claude Artifacts nima: Projects bilan kalkulyator va yo
 
 ## Level Marketing tajribasi: kalkulyator va landing ariza olib kelishi uchun
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Biz ko‘rgan eng keng tarqalgan xato: sayt yoki landing chiroyli, lekin reklamadan kelgan odam nima qilishini bilmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Biz ko‘rgan eng keng tarqalgan xato: sayt yoki landing chiroyli, lekin reklamadan kelgan odam nima qilishini bilmaydi.
 
 Canvas bilan landing yoki kalkulyator yasasangiz, quyidagilarni tekshiring:
 

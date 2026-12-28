@@ -69,7 +69,7 @@ Tadbirkor uchun foydasi: kompyuterda id.egov.uz’ga kiring, bo‘limni oching v
 
 ## Level Marketing tajribasi: kirish huquqi shaxsga bog‘lanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Reklama kabinetlarida ham, davlat portallarida ham bir xil muammo uchraydi: kirish bitta odamning telefoni yoki bitta "umumiy parol"ga bog‘lanib qoladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Reklama kabinetlarida ham, davlat portallarida ham bir xil muammo uchraydi: kirish bitta odamning telefoni yoki bitta "umumiy parol"ga bog‘lanib qoladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lead-forma reklamalari, 2026-yil noyabrgacha) niche’ga qarab keskin farq qiladi:
 

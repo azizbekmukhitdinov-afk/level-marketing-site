@@ -99,7 +99,7 @@ Write a few limits down for yourself in advance.
 
 ## From Level Marketing's experience: working with legal businesses
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists (targeting, SMM, video, analytics), 30+ brands trust us, we have run more than 50 projects and managed over $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists (targeting, SMM, video, analytics), 30+ brands trust us, we have run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts.
 
 We have worked with legal, accounting and business-service companies on more than five projects. For this niche we do not have a reliable average lead cost, so we do not quote one: an invented figure would be dishonest. Projects with lawyers, doctors and experts are collected in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

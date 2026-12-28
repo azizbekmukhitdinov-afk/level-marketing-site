@@ -67,7 +67,7 @@ Per square metre of window: profile and reinforcement 230,000, hardware 70,000, 
 
 ## From Level Marketing's experience: winning window orders
 
-Level Marketing is a Tashkent marketing agency with three years of work and more than 600,000 dollars of ad budgets managed in Meta accounts. We have over 10 construction and real estate projects, where a lead across our ad accounts averages 2.02 dollars, and 1.29 with a countrywide audience. In production and B2B the average is 1.89. We have no separate figure for windows.
+Level Marketing is a Tashkent marketing agency with three years of work and more than 700,000 dollars of ad budgets managed in Meta accounts. We have over 10 construction and real estate projects, where a lead across our ad accounts averages 2.02 dollars, and 1.29 with a countrywide audience. In production and B2B the average is 1.89. We have no separate figure for windows.
 
 We advise separate ads for people building a house and people renovating, before-and-after installation videos and a price for a typical size instead of a vague starting price. Renovation decisions take time, so log each enquiry with a date and call back a week later, noting what the client is still comparing. You can review the advertising plan in a [free audit](/en/request/).
 

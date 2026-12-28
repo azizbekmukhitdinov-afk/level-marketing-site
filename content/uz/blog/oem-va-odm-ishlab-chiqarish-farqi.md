@@ -51,7 +51,7 @@ Tenglashish nuqtasi: (40 000 000 − 3 000 000) / (36 000 − 30 000) ≈ 6 167 
 
 ## Level Marketing tajribasi: mahsulotdan oldin talabni tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq budjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ishlab chiqarish va B2B yo‘nalishida 1,89 dollar, elektronika va asbob do‘konlarida 0,39 dollar. Bu sotuv narxi emas, ariza narxi, lekin u bir narsani ko‘rsatadi: talabni katta qolip buyurtmasidan oldin nisbatan kichik summaga sinash mumkin.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq budjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ishlab chiqarish va B2B yo‘nalishida 1,89 dollar, elektronika va asbob do‘konlarida 0,39 dollar. Bu sotuv narxi emas, ariza narxi, lekin u bir narsani ko‘rsatadi: talabni katta qolip buyurtmasidan oldin nisbatan kichik summaga sinash mumkin.
 
 Maslahatimiz: ODM namunasini bir nechta dona oling, qisqa video tayyorlang, narxini ochiq yozing va so‘rovlarni sanang. Qiziqish bo‘lsa, OEMga o‘tishni hisoblang. Biz Reels videolarini 48 soatda tayyorlaymiz, arizaga esa 30 daqiqa ichida javob berishni qoida qilganmiz — sinov paytida javob tezligi ayniqsa muhim. Sinov rejasini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

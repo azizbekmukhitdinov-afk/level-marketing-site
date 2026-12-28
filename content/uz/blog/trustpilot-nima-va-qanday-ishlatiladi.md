@@ -54,7 +54,7 @@ Javobda mijozning shaxsiy ma’lumotini yozmang va bahslashmang.
 
 ## Level Marketing tajribasi: sharh ishonchi reklamaga yordam beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Zargarlik kabi sohada xaridor sotuvchiga ishonishi kerak: bu yo‘nalishda ochiq keysimiz bor — [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/).
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Zargarlik kabi sohada xaridor sotuvchiga ishonishi kerak: bu yo‘nalishda ochiq keysimiz bor — [Chorsu Gold Center keysi](/blog/keys-chorsu-gold-center/).
 
 Bizdan maslahat: sharh yig‘ishni sotuvdan keyingi odatga aylantiring. Har bir lidga 30 daqiqada javob berish bizning standartimiz, xuddi shunday salbiy sharh ham uzoq kutmasin. Reklama sahifasidagi ishonch belgilarini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

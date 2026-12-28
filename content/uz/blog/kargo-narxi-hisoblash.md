@@ -58,7 +58,7 @@ Tijorat tovari shaxsiy jo‘natmadan boshqacha rasmiylashtiriladi. Qoidalarni [b
 
 ## Level Marketing tajribasi: tannarx reklamadan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarganmiz. Mebel va interyer sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi $4,39, elektronika va asbob do‘konlarida $0,39. Bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarganmiz. Mebel va interyer sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi $4,39, elektronika va asbob do‘konlarida $0,39. Bu ariza narxi, sotuv emas.
 
 Importchiga maslahat: reklama byudjetini rejalashtirishdan oldin bir dona tovarning to‘liq tannarxini, shu jumladan kargoni hisoblang. Aks holda arzon arizalar ham zarar bilan yopilishi mumkin. Narx va reklama rejasini [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

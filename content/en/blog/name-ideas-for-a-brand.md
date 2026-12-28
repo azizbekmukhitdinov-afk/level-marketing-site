@@ -59,7 +59,7 @@ Leave the list for a day and read it again. Half of yesterday's favourites will 
 
 ## From Level Marketing's experience: the market tests the name
 
-Level Marketing is a Tashkent agency: three years old, 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 of ad budgets in Meta accounts. What that practice shows is simple: a name alone does not bring customers; the offer, photos and video explain it.
+Level Marketing is a Tashkent agency: three years old, 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 of ad budgets in Meta accounts. What that practice shows is simple: a name alone does not bring customers; the offer, photos and video explain it.
 
 Niches differ a great deal in lead cost. Across our ad accounts the average lead-form lead costs $4.39 in furniture and interiors and $1.59 in education, so do not borrow another niche's numbers. Run a small test instead: show the same advert with two names and ask which one people remember. Experts building a personal brand may also find our [personal brand cases](/en/blog/case-personal-brand/) useful.
 

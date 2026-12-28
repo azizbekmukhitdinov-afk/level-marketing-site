@@ -71,7 +71,7 @@ Qoida: 20 tadan 2 tadan ortiq «noto‘g‘ri» bo‘lsa, ishga tushirmang, baza
 
 ## Level Marketing tajribasi: bot ariza oldidagi birinchi qadam, oxirgisi emas
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 O‘quv markazlari uchun raqamlarimiz: reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari) ta’limda bitta ariza 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar. Bepul birinchi qadam (sinov dars, master-klass) arizani bir necha baravar arzonlashtiradi. Bundan bot uchun ikki qoida chiqadi:
 

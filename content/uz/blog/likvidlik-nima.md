@@ -56,7 +56,7 @@ Ikki xato ko‘p uchraydi. Birinchisi — qaytishiga umid yo‘q qarzni aktiv si
 
 ## Level Marketing tajribasi: reklama puli qayerda qotib qoladi
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Likvidlik nuqtai nazaridan reklama ham pulning tovar orqali aylanishi: avval sarflaysiz, pul sotuvdan keyin qaytadi.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Likvidlik nuqtai nazaridan reklama ham pulning tovar orqali aylanishi: avval sarflaysiz, pul sotuvdan keyin qaytadi.
 
 Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida ariza narxi o‘rtacha 0,39 dollar, bo‘lib to‘lash taklif qilinganda esa 0,16–0,47 dollar oralig‘ida bo‘ladi. Bu arizalar soni uchun yaxshi, ammo bo‘lib to‘lash pulni debitor qarzga aylantiradi. Shuning uchun maslahatimiz: aksiyani ishga tushirishdan oldin kassangiz necha oy kutishga chidashini hisoblang. Bizning ish tartibimizda strategiya «reja va fakt» ko‘rinishida tuziladi, va reja ichida pul qachon qaytishi ham yozilishi foydali.
 

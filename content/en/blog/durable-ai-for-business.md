@@ -91,7 +91,7 @@ The gap of 30 enquiries is far larger than the price of the site. So checking th
 
 ## From Level Marketing's experience: the site must not lose the ad lead
 
-A site can keep an ad lead or lose it. We are a marketing agency in Tashkent: three years in business, more than 25 specialists and over $600,000 of ad budgets in Meta accounts. Below is the average cost per lead across our ad accounts (lead-form ads); these are ad metrics, not sales.
+A site can keep an ad lead or lose it. We are a marketing agency in Tashkent: three years in business, more than 25 specialists and over $700,000 of ad budgets in Meta accounts. Below is the average cost per lead across our ad accounts (lead-form ads); these are ad metrics, not sales.
 
 | Niche | Average cost per lead |
 |---|---|

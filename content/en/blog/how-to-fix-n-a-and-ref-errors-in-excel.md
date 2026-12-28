@@ -53,7 +53,7 @@ D2: `=IF(C2=0,"no leads",B2/C2)`. This beats IFERROR because it states the reaso
 
 ## From Level Marketing's experience: a hidden error costs money
 
-We are a marketing agency in Tashkent and have worked with more than $600,000 of ad budgets. If the cost-per-lead formula in a report breaks and is covered by an empty cell, a campaign with no leads keeps spending.
+We are a marketing agency in Tashkent and have worked with more than $700,000 of ad budgets. If the cost-per-lead formula in a report breaks and is covered by an empty cell, a campaign with no leads keeps spending.
 
 Across our ad accounts a lead-form lead averages $0.39 for electronics and tool stores and $0.49 for clinics and medicine. At such low prices one wrong cell visibly shifts the average. We suggest a control line above the report that counts errors: `=SUMPRODUCT(--ISERROR(D2:D500))`. If it is above zero, do not send the figures to anyone.
 

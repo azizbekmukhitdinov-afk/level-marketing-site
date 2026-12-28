@@ -56,7 +56,7 @@ Once a month one email: 3 news items, 1 useful tip, 1 offer. Rule: one main butt
 
 ## From Level Marketing's experience: a lead costs money, do not lose it
 
-Every address in your mailing list was once a lead from an ad or a referral. At Level Marketing we have run advertising for 3 years: 25+ specialists, 50+ projects and over $600,000 of Meta ad budgets. The cost of a lead depends strongly on the niche; here are averages across our own ad accounts for Meta lead-form ads (these are ad numbers, not sales):
+Every address in your mailing list was once a lead from an ad or a referral. At Level Marketing we have run advertising for 3 years: 25+ specialists, 50+ projects and over $700,000 of Meta ad budgets. The cost of a lead depends strongly on the niche; here are averages across our own ad accounts for Meta lead-form ads (these are ad numbers, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

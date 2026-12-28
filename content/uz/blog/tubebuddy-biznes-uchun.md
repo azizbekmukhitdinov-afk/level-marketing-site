@@ -82,7 +82,7 @@ B g‘olib: CTR 1,5 punktga yoki 33 % ga ko‘p. Lekin bitta test bilan xulosa q
 
 ## Level Marketing tajribasi: sinov natijasi qachon ishonchli bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Sinov bo‘yicha amaliy qoida oddiy: bitta o‘zgarish — bitta test. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Xulosa shu: birinchi soniyalarda odam qolsa, qolgan ko‘rsatkichlar shunga bog‘liq. Preview va sarlavha ham YouTube’dagi «birinchi soniya»: ular bosishni belgilaydi, video esa ushlab qolishni. CTR’ni alohida, ko‘rish davomiyligini alohida baholang.
 

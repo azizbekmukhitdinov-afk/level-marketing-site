@@ -56,7 +56,7 @@ Avval qaysi qarorni qabul qilmoqchisiz, ma’lumot qayerdan keladi, kim yangilay
 
 ## Level Marketing tajribasi: reklama raqamlarini solishtirish
 
-Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimizda $600 000 dan ortiq byudjet boshqarilgan va 3 000 ga yaqin reklama videosini tahlil qilganmiz: hook rate, hold rate va lid narxini solishtirdik. Bunday tahlilda har bir videoni bir xil ustunlarda yozish shart.
+Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarilgan va 3 000 ga yaqin reklama videosini tahlil qilganmiz: hook rate, hold rate va lid narxini solishtirdik. Bunday tahlilda har bir videoni bir xil ustunlarda yozish shart.
 
 Maslahat: BigQuery’ga o‘tishdan oldin bitta jadvalni tartibga keltiring: sana, kabinet, kampaniya, xarajat, lid, sotuv holati. Reklama kabinetlarimizda Toshkent va butun mamlakat auditoriyasi narxi farq qilgan: kurslarda $1,58 va $0,55. Bunday farqni ko‘rish uchun hudud ustuni kerak. Ta’lim bo‘yicha 25 dan ortiq loyiha tajribamiz bor. Ma’lumotlaringiz qaror uchun yetarlimi — [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

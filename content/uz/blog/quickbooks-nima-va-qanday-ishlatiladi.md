@@ -50,7 +50,7 @@ Dastur O‘zbekiston soliq hisoboti, elektron hisob-faktura tizimlari va mahalli
 
 ## Level Marketing tajribasi: hisobsiz reklama ko‘r
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatda 50 dan ortiq loyiha va Meta kabinetlarida 600 ming dollardan ortiq byudjet bilan ishlaganmiz. Reklama puli qaytayotganini bilish uchun xarajat va tushum bir joyda ko‘rinishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yillik faoliyatda 50 dan ortiq loyiha va Meta kabinetlarida 700 ming dollardan ortiq byudjet bilan ishlaganmiz. Reklama puli qaytayotganini bilish uchun xarajat va tushum bir joyda ko‘rinishi kerak.
 
 Maslahatimiz: hisob dasturida «reklama» uchun alohida toifa ochib, har kanalni (Meta, Google, bloger) belgilang. Kabinetlarimiz bo‘yicha mebel va interyerda o‘rtacha lid 4,39 dollar — qimmat lidda foyda hisobisiz byudjetni oshirish xavfli. Oy yakunida reklama xarajatini shu kanaldan kelgan sotuv bilan solishtiring. Reklama iqtisodini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/). Shu toifalar bo‘yicha oylik hisobot olib, qaysi kanal o‘zini oqlayotganini rahbar bilan birga ko‘rib chiqing va qarorni raqamga tayanib qabul qiling. Raqam bo‘lmasa, qaror ham bo‘lmaydi.
 

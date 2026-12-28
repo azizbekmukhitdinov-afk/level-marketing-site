@@ -99,7 +99,7 @@ The detailed yearly plan: [Exam season: a yearly ad plan for education centres](
 
 ## From Level Marketing's experience: from education content to a lead
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 30 brands trust us, we have run 50+ projects and managed over $600,000 of Meta ad budgets. In education (schools, learning centres, courses, trainers) we have 25+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 30 brands trust us, we have run 50+ projects and managed over $700,000 of Meta ad budgets. In education (schools, learning centres, courses, trainers) we have 25+ projects.
 
 Numbers across our ad accounts (lead-form ads):
 

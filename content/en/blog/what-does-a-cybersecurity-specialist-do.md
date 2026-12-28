@@ -45,7 +45,7 @@ In the morning the specialist reviews overnight alerts: someone tried to sign in
 
 ## From Level Marketing's experience: ad accounts and leads need protection too
 
-We are a marketing agency in Tashkent, three years old, with more than 25 specialists and 30+ brands that trust us. We have managed over 600,000 dollars of budget in Meta ad accounts. At that volume security is not theory: the ad account, the business page and the contacts from lead forms are tied directly to a client’s income.
+We are a marketing agency in Tashkent, three years old, with more than 25 specialists and 30+ brands that trust us. We have managed over 700,000 dollars of budget in Meta ad accounts. At that volume security is not theory: the ad account, the business page and the contacts from lead forms are tied directly to a client’s income.
 
 Our advice is practical. Give every person their own access to the ad account instead of one shared password, and remove it on the day they leave. Turn on two-factor sign-in. Do not let phone numbers from lead forms spread across personal spreadsheets; keep them in one CRM. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads nobody has called, and in any such system it pays to decide early who can see what. If you want to see where leads and access leak, ask for a [free audit](/en/request/).
 

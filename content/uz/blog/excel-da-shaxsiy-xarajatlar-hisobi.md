@@ -48,7 +48,7 @@ Toifa va Sarf ustunlarini belgilab, gorizontal ustunli diagramma qo‘ying — [
 
 ## Level Marketing tajribasi: kichik summalar ham hisobda bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjetni boshqarganmiz. Reklama hisobidan olingan eng muhim saboq shaxsiy pulga ham taalluqli: kichik summalar qo‘shilib katta bo‘ladi va faqat toifaga ajratilganda ko‘rinadi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz. Reklama hisobidan olingan eng muhim saboq shaxsiy pulga ham taalluqli: kichik summalar qo‘shilib katta bo‘ladi va faqat toifaga ajratilganda ko‘rinadi.
 
 Masalan, kabinetlarimiz bo‘yicha asbob va elektronika do‘konlarida lid formasidagi bitta lid o‘rtacha 0,39 dollar — arzimasday. Lekin minglab lid sezilarli sarfga aylanadi. Shuning uchun hisobotda bitta birlik narxini ham, jami summani ham ko‘rsatishni maslahat beramiz. Kundalik kofe yoki taksida ham shunday.
 

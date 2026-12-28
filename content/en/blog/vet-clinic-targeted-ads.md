@@ -95,7 +95,7 @@ In the first month revenue is about 1.8 times the ad spend; margin is counted se
 
 ## From Level Marketing's experience: which of our rules fit a vet clinic
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta. We do not have a separate cost-per-lead table for veterinary clinics, and the figures of a human clinic cannot be carried over: demand and price are different. So here are the rules from our general experience that fit a vet clinic, not numbers.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta. We do not have a separate cost-per-lead table for veterinary clinics, and the figures of a human clinic cannot be carried over: demand and price are different. So here are the rules from our general experience that fit a vet clinic, not numbers.
 
 Rule one: reply to a lead within 30 minutes. A lead from an ad cools fast, especially for pets: the owner writes to three clinics at once. So before launch, settle in the clinic who calls back and when.
 

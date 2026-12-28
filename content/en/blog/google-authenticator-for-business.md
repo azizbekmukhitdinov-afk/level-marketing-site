@@ -112,7 +112,7 @@ Conclusion: for one user the app is enough; for ad accounts several people work 
 
 ## From Level Marketing's experience: who should hold the ad account key
 
-We are a marketing agency in Tashkent, 3 years old, trusted by 30+ brands, and we have managed more than $600,000 of ad budgets in Meta ad accounts. At that volume one thing is clear: access directly affects advertising results.
+We are a marketing agency in Tashkent, 3 years old, trusted by 30+ brands, and we have managed more than $700,000 of ad budgets in Meta ad accounts. At that volume one thing is clear: access directly affects advertising results.
 
 On the day you cannot sign in to the account, both ads and leads stop. Across our ad accounts the average lead cost (lead-form ads) is $1.59 in education, $0.49 in clinics and medicine, and $1.89 in B2B and production. These are ad numbers, not sales. Illustrative math: with a $30 daily budget, one day of downtime means roughly this many lost leads.
 

@@ -51,7 +51,7 @@ A half-working site loses customers too. Check three cases separately. The page 
 
 ## From Level Marketing's experience: the site is down but ads keep running
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 600,000 dollars of Meta ad budgets managed. The least visible damage from a broken site is that ads keep running and send people to an empty page. So our advice is to pause ads that lead to the site as soon as you find the fault, or to collect enquiries through the ad platform's own form for a while.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 700,000 dollars of Meta ad budgets managed. The least visible damage from a broken site is that ads keep running and send people to an empty page. So our advice is to pause ads that lead to the site as soon as you find the fault, or to collect enquiries through the ad platform's own form for a while.
 
 The second tip is a backup contact route. Keep a phone number visible on Instagram and Telegram, and tell your managers the site is down. We reply to a lead within 30 minutes, but no rule helps if a form silently stops sending, so test it once a week. To check the whole path from ad to manager, [request a free audit](/en/request/).
 

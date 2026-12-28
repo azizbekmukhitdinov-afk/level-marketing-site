@@ -104,7 +104,7 @@ Shu sababli reklama va Reels uchun shrift qoidasi oddiy:
 - Bir xil ikki shrift hamma joyda: sayt, reklama kreativi, taqdimot, hisobot. Reels 48 soatda chiqarilganda shrift tanlashga vaqt qolmaydi: bir marta qaror qiling va shablonga qo‘ying.
 - Brendning shrift ro‘yxatida o‘zbek lotin va rus kirillining test natijasi yozib qo‘yilgan bo‘lsin.
 
-Oddiy sinov: reklama kreativini telefon ekranida, qo‘lingiz uzunligida ushlab ko‘ring. Sarlavha o‘qilmasa, muammo odatda shriftning o‘zida emas, vazn va kontrastda. Loyihalar soni 50 dan ortiq, boshqarilgan reklama byudjeti $600 000 dan ortiq bo‘lgan agentlik sifatida amaliy qoidani aytamiz: ko‘rinish tarqoq bo‘lsa, brendni eslab qolish qiyinlashadi, bir xil shriftlar esa oddiy kreativni ham tanish qiladi.
+Oddiy sinov: reklama kreativini telefon ekranida, qo‘lingiz uzunligida ushlab ko‘ring. Sarlavha o‘qilmasa, muammo odatda shriftning o‘zida emas, vazn va kontrastda. Loyihalar soni 50 dan ortiq, boshqarilgan reklama byudjeti $700 000 dan ortiq bo‘lgan agentlik sifatida amaliy qoidani aytamiz: ko‘rinish tarqoq bo‘lsa, brendni eslab qolish qiyinlashadi, bir xil shriftlar esa oddiy kreativni ham tanish qiladi.
 
 | Qayerda | Tekshiruv |
 |---|---|

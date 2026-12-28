@@ -61,7 +61,7 @@ Tashqi reklama (bannerlar, peshlavha) uchun narxlarni biz bu yerda keltirmaymiz:
 
 ## Level Marketing tajribasi: mebel, asbob va kurslar raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq byudjet. Termizda ofis ham, mijoz ham yo‘q; quyidagilar viloyat o‘rtachalari, shahar bo‘yicha emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet. Termizda ofis ham, mijoz ham yo‘q; quyidagilar viloyat o‘rtachalari, shahar bo‘yicha emas.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxida Toshkent va butun mamlakat o‘rtasida katta farq bor. Asbob-uskuna do‘konlarida faqat Toshkent bo‘yicha reklama $0,68, butun mamlakat bo‘yicha $0,45; kurslarda $1,58 va $0,55; mebelda Toshkent bo‘yicha taxminan $2, viloyatlarda taxminan $0,4.
 

@@ -53,7 +53,7 @@ B1 ga D, B2 ga S, B3 ga H yozing va natija katagiga `=SQRT(2*B1*B2/B3)` kiriting
 
 ## Level Marketing tajribasi: talab bashorati reklamadan ta’sirlanadi
 
-Level Marketing Toshkentda 3 yildan beri reklama bilan shug‘ullanadi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 600 000 dollardan ortiq boshqarilgan byudjet. EOQ barqaror talabni nazarda tutadi, reklama kampaniyasi esa uni bir necha hafta ichida o‘zgartirishi mumkin. Shuning uchun aksiya rejasini xaridchiga oldindan bering va D ni kampaniya oylari uchun alohida hisoblang.
+Level Marketing Toshkentda 3 yildan beri reklama bilan shug‘ullanadi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha, 700 000 dollardan ortiq boshqarilgan byudjet. EOQ barqaror talabni nazarda tutadi, reklama kampaniyasi esa uni bir necha hafta ichida o‘zgartirishi mumkin. Shuning uchun aksiya rejasini xaridchiga oldindan bering va D ni kampaniya oylari uchun alohida hisoblang.
 
 Elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha lid-forma lidi o‘rtacha 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida. Arzon lidlar oqimi katta bo‘lsa, buyurtma nuqtasini vaqtincha ko‘tarish kerak. Lid soni sotuv emas: qancha qismi xaridga aylanishini o‘z hisobingizdan oling.
 

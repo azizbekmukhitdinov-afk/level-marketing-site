@@ -48,7 +48,7 @@ Muhim farq: Telegram va WhatsApp Voiceflow hujjatlaridagi tayyor kanallar ro‘y
 
 ## Level Marketing tajribasi: ariza kelgandan keyin nima bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. Bot yoki AI-agentni biz reklamadan keyingi qadam sifatida ko‘ramiz: ariza kelsa, javob tezligi hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. Bot yoki AI-agentni biz reklamadan keyingi qadam sifatida ko‘ramiz: ariza kelsa, javob tezligi hal qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi: o‘quv markazlarida taxminan 1,59 dollar (Toshkentda 1,27, viloyatlarda 2,13), klinikalarda 0,49 dollar. Bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha baravar arzonlashtiradi. Lid arzon bo‘lgani uchun uni yo‘qotish eng qimmat xato: 5 soatdan keyin javob olgan odam boshqa joyga yozib qo‘ygan bo‘ladi.
 

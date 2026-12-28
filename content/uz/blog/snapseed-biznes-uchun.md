@@ -63,7 +63,7 @@ Lightroom shartlari (bepul qism va pullik obuna) o‘zgarib turadi, shuning uchu
 
 ## Level Marketing tajribasi: do‘kon, kafe va klinika uchun foto qoidalari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyida agentlik tajribasidan kelib chiqqan, o‘quvchi uchun amaliy fikrlar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyida agentlik tajribasidan kelib chiqqan, o‘quvchi uchun amaliy fikrlar.
 
 Tibbiyot va klinikalar bo‘yicha reklama kabinetlarimizda lid-forma o‘rtacha $0,49 ga tushgan, Toshkent va viloyatlar o‘rtasida deyarli farq yo‘q; xizmat turiga qarab $0,15 dan $3 gacha. Bunday sohada fotoning vazifasi — ishonch: toza xona, haqiqiy shifokor, ortiqcha retushsiz. Haddan tashqari silliqlangan odam fotosi ishonchni pasaytiradi, shuning uchun Snapseed’da teri va yuzga «silliqlash» emas, faqat yorug‘lik va oq balansni to‘g‘rilang.
 

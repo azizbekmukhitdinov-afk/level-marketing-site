@@ -41,7 +41,7 @@ A lovely colour is useless if text cannot be read. Check the design on a phone i
 
 ## From Level Marketing's experience: check colour with numbers
 
-Level Marketing has worked in Tashkent for three years and managed over $600,000 of ad budgets in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We produce Reels within 48 hours.
+Level Marketing has worked in Tashkent for three years and managed over $700,000 of ad budgets in Meta accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We produce Reels within 48 hours.
 
 Advice: instead of arguing about colour, run an A/B test. Publish one creative with two accent colours, change nothing else and watch lead quality and cost. Do not conclude from small numbers. To plan a creative test together, [request a free audit](/en/request/).
 

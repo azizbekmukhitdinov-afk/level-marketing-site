@@ -65,7 +65,7 @@ Rasmiy narx sahifasi va hujjatlarda hamma uchun ochiq promo kod topmadik. “v0 
 
 Level Marketing — Toshkent agentligi: 3 yillik tajriba, 50 dan ortiq loyiha. O‘zimizning 3 000 ga yaqin reklama videomizni tahlil qilib, birinchi soniyalar va lid narxini solishtirganmiz.
 
-Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz, shuning uchun sahifaga “chiroyli” emas, “ariza keltiradimi” deb qaraymiz.
+Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz, shuning uchun sahifaga “chiroyli” emas, “ariza keltiradimi” deb qaraymiz.
 
 Sayt uchun ham maslahatimiz shunga o‘xshash: bepul kreditni bezakka emas, birinchi ekranga sarflang. Unda nima taklif qilinayotgani, kimga va qanday ariza qoldirish darhol ko‘rinsin. Nashrdan oldin formaga sinov raqamini yozib, ariza kimga borishini tekshiring: chiroyli sahifa arizani yo‘qotsa, reklama puli bekor ketadi. Sahifa va reklamani birga ko‘rib chiqishni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

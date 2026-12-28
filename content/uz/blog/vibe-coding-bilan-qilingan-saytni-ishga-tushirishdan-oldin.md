@@ -62,7 +62,7 @@ Topilgan har bir xatoni jadvalga yozing: nima qildim, nima kutdim, nima bo‘ldi
 
 ## Level Marketing tajribasi: reklamadan oldin yo‘lni o‘tib chiqing
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan, shuning uchun bitta narsani aniq aytamiz: buzuq formaga reklama puli yo‘naltirish — pulni havoga sochish. Reklama yoqishdan oldin e’londan arizagacha bo‘lgan yo‘lni o‘zingiz bir marta bosib o‘ting va ariza kimga borishini tekshiring. Biz arizaga 30 daqiqa ichida javob berishni maqsad qilamiz; agar xabarnoma hech kimga bormasa, bu maqsad bajarilmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan, shuning uchun bitta narsani aniq aytamiz: buzuq formaga reklama puli yo‘naltirish — pulni havoga sochish. Reklama yoqishdan oldin e’londan arizagacha bo‘lgan yo‘lni o‘zingiz bir marta bosib o‘ting va ariza kimga borishini tekshiring. Biz arizaga 30 daqiqa ichida javob berishni maqsad qilamiz; agar xabarnoma hech kimga bormasa, bu maqsad bajarilmaydi.
 
 Narx uchun mo‘ljal: hisoblarimizda ta’lim nishasida lid formasining o‘rtacha narxi $1,59 — reklama ko‘rsatkichi, sizning saytingizda boshqacha bo‘ladi. Sayt formasi bilan lid formasini kichik byudjetda solishtirib ko‘ring.
 

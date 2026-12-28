@@ -61,7 +61,7 @@ Xatolar davom etsa, [Flow ishlamayapti](/blog/google-flow-ishlamayapti/) maqolas
 
 ## Level Marketing tajribasi: kirishdan oldin reja
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. AI video bilan bizning qarashimiz sodda: vosita ochilishidan oldin nima uchun klip kerakligi yozilgan bo‘lsin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. AI video bilan bizning qarashimiz sodda: vosita ochilishidan oldin nima uchun klip kerakligi yozilgan bo‘lsin.
 
 Kompaniya uchun tartib taklifi: alohida ish akkaunti oching, unga ikki bosqichli himoya qo‘ying, kim generatsiya qilishini belgilang. Yaratilgan har bir klipni darhol diskka yuklab, yoniga so‘rov matnini yozing. O‘z reklama videolarimizdan 3 000 ga yaqinini o‘rganib shunga ishonch hosil qildik: qaysi video ishlaganini faqat saqlangan raqam va fayllar ko‘rsatadi, xotira emas. Reklama videongiz nega ariza bermayotganini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

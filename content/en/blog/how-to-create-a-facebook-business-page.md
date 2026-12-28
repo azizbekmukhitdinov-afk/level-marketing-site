@@ -80,7 +80,7 @@ Reread them quarterly, since prices change.
 
 ## From Level Marketing's experience: the page is the base for ads
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, and we have managed over $600,000 of ad budgets in Meta accounts. Meta ads run in the name of a page, so we advise settling ownership first: the page and the ad account should sit in the business owner's portfolio, with any contractor receiving access only.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, and we have managed over $700,000 of ad budgets in Meta accounts. Meta ads run in the name of a page, so we advise settling ownership first: the page and the ad account should sit in the business owner's portfolio, with any contractor receiving access only.
 
 Another practical tip is to answer enquiries from the page quickly; our own rule is to reply to a lead within 30 minutes. Across our ad accounts the average lead-form cost is about $1.59 in education and $4.39 in furniture and interiors. These are advertising figures, not sales. We can review your page and ad settings in a [free audit](/en/request/).
 

@@ -94,7 +94,7 @@ Yuborish tugmasini bosishdan oldin shuni ishlating.
 
 Level Marketing — Toshkentdagi marketing agentligi: target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis, 50 dan ortiq loyiha. Oylik hisobotimiz mijozning ofisida shaxsan taqdim etiladi, topshirishda ham shu andozaga intilish kerak: mijoz nima qilingani va nima olganini bilib chiqishi lozim.
 
-Biz 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Mutaxassislarimizning bonusi mijoz shartnomani yangilashiga bog‘liq, shuning uchun topshirishning sifati bizga ham, sizga ham muhim: mijoz natijani oson topib, tushunib, ochib ko‘ra olsa, hamkorlik davom etadi.
+Biz 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Mutaxassislarimizning bonusi mijoz shartnomani yangilashiga bog‘liq, shuning uchun topshirishning sifati bizga ham, sizga ham muhim: mijoz natijani oson topib, tushunib, ochib ko‘ra olsa, hamkorlik davom etadi.
 
 Ishimizdagi uch fakt fayl topshirish uchun qoidaga aylanadi.
 

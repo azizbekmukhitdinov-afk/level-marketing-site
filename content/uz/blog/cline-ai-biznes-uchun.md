@@ -73,7 +73,7 @@ Prompt namunasi: «Plan rejimida: `index.html` ichidagi bosh sahifa sarlavhasini
 
 ## Level Marketing tajribasi: AI vositadan oldin nimani o‘lchash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha, ular sotuv emas, lid-forma reklamasi ko‘rsatkichi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Quyidagi raqamlar Meta reklama kabinetlarimiz bo‘yicha o‘rtacha, ular sotuv emas, lid-forma reklamasi ko‘rsatkichi.
 
 Egalar ko‘pincha «avtomatlashtiraman» deb kod agentini sinashdan boshlaydi, lekin avval o‘lchash kerak. Chunki agent yaratgan skript faqat o‘zingiz bilgan raqamni tezlashtiradi. Bizning amaliyotda tartib doim bir xil: brif va nuqta A, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. Avtomatlashtirish ham shu zanjirning bir qadami.
 

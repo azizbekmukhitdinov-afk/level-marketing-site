@@ -74,7 +74,7 @@ Release one offer with 3 avatars and two lengths (15 and 30 seconds): 6 variants
 
 ## From Level Marketing's experience: how to measure AI video ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; that is where our rules on hooks and video length come from.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; that is where our rules on hooks and video length come from.
 
 The reader's rule: judge an AI video not by how it looks but by three numbers: hook rate (share who watched the first 3 seconds), hold rate (share who kept watching) and cost per lead. Lead cost depends strongly on the niche: across our ad accounts on average (Meta lead-form ads, not sales) $0.39 for electronics and tools stores, $0.49 for medicine, $1.59 for education, $2.02 for real estate, $4.39 for furniture and interior. So in a niche with a $0.4 lead it makes sense to test 100 variants, while in a $4 niche each test is expensive.
 

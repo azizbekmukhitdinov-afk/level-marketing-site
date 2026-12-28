@@ -79,7 +79,7 @@ Ichki qoidalar (ta’til, kiyim, mijoz bilan muloqot skripti) bir papkada bo‘l
 
 ## Level Marketing tajribasi: B2B va ichki hujjatlar bilan AI qayerda foyda beradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. O‘z CRM’imizda ham sotuv qo‘ng‘iroqlari sifatini tekshiradigan va lidga qo‘ng‘iroq qilinmaganini eslatadigan AI yordamchi bor. Quyida amaliyotchi maslahati: yopiq AI sotuv bo‘limiga qayerda yordam beradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. O‘z CRM’imizda ham sotuv qo‘ng‘iroqlari sifatini tekshiradigan va lidga qo‘ng‘iroq qilinmaganini eslatadigan AI yordamchi bor. Quyida amaliyotchi maslahati: yopiq AI sotuv bo‘limiga qayerda yordam beradi.
 
 B2B va ishlab chiqarish nishasida reklama kabinetlarimiz bo‘yicha o‘rtacha (bu reklama ko‘rsatkichi, sotuv emas):
 

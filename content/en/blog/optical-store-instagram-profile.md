@@ -105,7 +105,7 @@ Take topics and dates from the [Instagram content plan](/en/blog/instagram-conte
 
 ## From Level Marketing's experience: preparing a profile before ads
 
-We are Level Marketing, an agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. For optical stores we do not quote a separate lead cost: there is no reliable average for this niche, and a figure from another niche would be wrong to use.
+We are Level Marketing, an agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. For optical stores we do not quote a separate lead cost: there is no reliable average for this niche, and a figure from another niche would be wrong to use.
 
 The practical conclusion on profiles: ads bring a person to the profile, and the profile turns them into an enquiry. So the profile should be checked before ads launch. In our work it is a step before launch: brief and point A, strategy, content, and only then launch.
 

@@ -74,7 +74,7 @@ Ariza ikki joyga tushsin: CRM yoki jadvalga (hisob uchun) va Telegram guruhga (t
 
 ## Level Marketing tajribasi: sayt reklamadan keyin qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Kosmetika do‘konlari uchun alohida lid narxini e’lon qilmaymiz: bu nisha bo‘yicha ishonchli o‘rtacha raqamimiz yo‘q, va boshqa nishaning raqamini bu yerga qo‘yib bermaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Kosmetika do‘konlari uchun alohida lid narxini e’lon qilmaymiz: bu nisha bo‘yicha ishonchli o‘rtacha raqamimiz yo‘q, va boshqa nishaning raqamini bu yerga qo‘yib bermaymiz.
 
 Umumiy tajribadan chiqadigan qoidalar:
 

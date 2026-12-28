@@ -77,7 +77,7 @@ That is about 120 words, roughly one minute at a calm pace. The rest of the time
 
 ## From Level Marketing's experience: what we know about building presentations
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, more than 50 projects behind us and over $600,000 of ad budgets in Meta accounts. Every month we present the report to the client in person, in the client's office.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists, more than 50 projects behind us and over $700,000 of ad budgets in Meta accounts. Every month we present the report to the client in person, in the client's office.
 
 Two facts that bear on presentations. First: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. In a video, hook rate measures exactly the first seconds. The rule for you: open slide 2 with a question or a number, not with «Hello, my topic is...». Second: our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. The rule that follows: if you used AI, write on the slide what exactly it checked and what a person decided.
 

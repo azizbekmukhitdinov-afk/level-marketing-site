@@ -55,7 +55,7 @@ Suppose a 5 kW system sells for 50,000,000 soums. Equipment costs 36,000,000, pi
 
 ## From Level Marketing's experience: getting installation enquiries
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 600,000 US dollars of ad budgets managed in Meta accounts. We do not have our own average lead cost for solar panels, so we will not invent one. The closest group is B2B and production: across our ad accounts a lead averages 1.89 dollars, 2.18 in Tashkent and 1.33 in the regions. For B2B, a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over 700,000 US dollars of ad budgets managed in Meta accounts. We do not have our own average lead cost for solar panels, so we will not invent one. The closest group is B2B and production: across our ad accounts a lead averages 1.89 dollars, 2.18 in Tashkent and 1.33 in the regions. For B2B, a call button often works better than a form.
 
 Our advice is to write separate ads for homeowners and businesses. Talk about outages to the first and about the power bill to the second. Film a real roof and a real distribution board instead of catalogue pictures, and answer enquiries within 30 minutes, which is the standard we keep ourselves. Before spending on ads you can [request a free audit](/en/request/).
 

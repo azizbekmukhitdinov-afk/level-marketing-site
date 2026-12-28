@@ -66,7 +66,7 @@ Agar ilova bir necha qadamdan ma’lumot yig‘gan bo‘lsa, natijani qo‘lda t
 
 ## Level Marketing tajribasi: kichik AI vazifa — qoida va tekshiruv bilan
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50+ loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Opal kabi vositalar yopilishi bizga tanish saboq beradi: jarayonni bitta tajriba mahsulotiga bog‘lab qo‘ymaslik kerak.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50+ loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Opal kabi vositalar yopilishi bizga tanish saboq beradi: jarayonni bitta tajriba mahsulotiga bog‘lab qo‘ymaslik kerak.
 
 Tajribamizdan uch fikr:
 

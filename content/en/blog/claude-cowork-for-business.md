@@ -93,7 +93,7 @@ The saving looks large, but with a condition: if the spot check finds an error, 
 
 ## From Level Marketing's experience: rules for handing office work to AI
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. Office reporting repeats every month for us too: we present the monthly report to the client in person at their office, so checking numbers became a habit.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. Office reporting repeats every month for us too: we present the monthly report to the client in person at their office, so checking numbers became a habit.
 
 Three rules came out of that, and they fit Cowork as well:
 

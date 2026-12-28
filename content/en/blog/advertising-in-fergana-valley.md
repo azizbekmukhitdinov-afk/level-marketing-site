@@ -68,7 +68,7 @@ Fill in the numbers from your own logistics. The cost of refusals with payment o
 
 ## From Level Marketing's experience: the regions and Tashkent's price
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists, and we have managed more than $600,000 of budgets in Meta ad accounts. We do not break our figures down by city, so below are general averages for the "regions", not for cities.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists, and we have managed more than $700,000 of budgets in Meta ad accounts. We do not break our figures down by city, so below are general averages for the "regions", not for cities.
 
 Across our ad accounts, on average (lead forms, cost per lead, not sales):
 

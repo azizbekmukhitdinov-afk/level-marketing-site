@@ -57,7 +57,7 @@ Muloyim, aniq va raqamli yozing. Bahsni shaxsiy ohangga o‘tkazmang.
 
 ## Level Marketing tajribasi: MOQ ni talabga qarab tanlash
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet o‘tgan. Katta MOQ ko‘pincha bitta savolga taqaladi: bu hajm sizning mijozlaringizda sotiladimi? Mebel va interyer yo‘nalishida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $4,39, elektronika va asbob do‘konlarida $0,39 bo‘lgan.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet o‘tgan. Katta MOQ ko‘pincha bitta savolga taqaladi: bu hajm sizning mijozlaringizda sotiladimi? Mebel va interyer yo‘nalishida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $4,39, elektronika va asbob do‘konlarida $0,39 bo‘lgan.
 
 Maslahatimiz: MOQ ga rozi bo‘lishdan oldin namunani reklama bilan sinang va qiziqish qancha pulga kelayotganini o‘lchang. Bu murojaat narxi, sotuv emas, ammo tasdiqlangan qiziqish kichik partiyaning eng yaxshi asosi. B2B sohasidagi misolni [TEH keysi](/blog/keys-teh-elektr-asboblar/)da ko‘ring. Sinov davomida uch narsani yozib boring: nechta odam yozdi, qaysi narxni so‘radi va oldindan buyurtma uchun aloqa qoldirishga kim tayyor. Shu raqamlar bilan yetkazib beruvchi bilan minimal hajm haqida ancha aniq gaplashasiz. Tekshiruv rejasi kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

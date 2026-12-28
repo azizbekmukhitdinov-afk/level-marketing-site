@@ -55,7 +55,7 @@ Agar qo‘shimcha xaridor kelmasa yoki kelsa ham faqat shakar olsa, natija minus
 
 ## Level Marketing tajribasi: arzon birinchi qadam reklamada
 
-Biz Level Marketing — Toshkentdagi agentlik, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz va 25 dan ortiq mutaxassisimiz bor. Ta’lim nishasida ko‘rganimiz: bepul birinchi qadam (sinov darsi yoki master-klass) lidni bir necha barobar arzonlashtiradi, kabinetlarimizda o‘rtacha lid $1.59 bo‘lgan. Bu reklama raqami, sotuv emas, lekin lokomotiv mantiqiga yaqin: avval kirish oson bo‘lsin.
+Biz Level Marketing — Toshkentdagi agentlik, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz va 25 dan ortiq mutaxassisimiz bor. Ta’lim nishasida ko‘rganimiz: bepul birinchi qadam (sinov darsi yoki master-klass) lidni bir necha barobar arzonlashtiradi, kabinetlarimizda o‘rtacha lid $1.59 bo‘lgan. Bu reklama raqami, sotuv emas, lekin lokomotiv mantiqiga yaqin: avval kirish oson bo‘lsin.
 
 Maslahatimiz: lokomotiv narxini reklamada ko‘rsating, lekin lid narxi bilan birga, nechta odam kelib qo‘shimcha narsa olganini ham yozib boring. Aks holda reklama faqat arzon tovarni sotib ketadi. Kampaniyani [bepul auditda](/ariza/) birga hisoblaymiz.
 

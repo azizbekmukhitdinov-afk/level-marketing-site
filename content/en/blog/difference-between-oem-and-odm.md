@@ -51,7 +51,7 @@ Break-even volume: (40,000,000 − 3,000,000) / (36,000 − 30,000) ≈ 6,167 un
 
 ## From Level Marketing's experience: test demand before paying for a mould
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 600,000 dollars of Meta ad budgets managed. Across our ad accounts the average lead costs 1.89 dollars in B2B and manufacturing and 0.39 dollars for electronics and tool shops. That is the price of an enquiry, not of a sale, yet it shows that interest can be checked for a modest sum before a large tooling order.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 700,000 dollars of Meta ad budgets managed. Across our ad accounts the average lead costs 1.89 dollars in B2B and manufacturing and 0.39 dollars for electronics and tool shops. That is the price of an enquiry, not of a sale, yet it shows that interest can be checked for a modest sum before a large tooling order.
 
 Our advice: buy a few ODM samples, shoot a short video, show the price openly and count the enquiries. If people ask, start calculating OEM. We produce Reels within 48 hours and aim to answer a lead within 30 minutes, and speed matters most during a test. To go through such a plan together, [request a free audit](/en/request/).
 

@@ -87,7 +87,7 @@ Reklama byudjeti bir xil, faqat javob berish ulushi o‘zgardi. Sizning raqamlar
 
 ## Level Marketing tajribasi: lid qo‘ng‘iroqda hal bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz uch yoshdamiz, 25+ mutaxassis bilan ishlaymiz, 50+ loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Lid telefon jiringlashidan oldin to‘langan bo‘ladi, shuning uchun forma yuborilgandan keyingi birinchi daqiqalarda nima bo‘lishi pulning ishlashini hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi. Biz uch yoshdamiz, 25+ mutaxassis bilan ishlaymiz, 50+ loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Lid telefon jiringlashidan oldin to‘langan bo‘ladi, shuning uchun forma yuborilgandan keyingi birinchi daqiqalarda nima bo‘lishi pulning ishlashini hal qiladi.
 
 Shu sababli bizning standartimiz — lidga 30 daqiqa ichida javob berish. O‘z CRM’imizda AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va hali qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. O‘z tartibingizni qursangiz, vositani emas, g‘oyani oling: har bir lidga qo‘ng‘iroq urinishi bo‘lsin, har bir urinish yozilsin, qo‘ng‘iroqsiz lid o‘sha kuniyoq belgilansin.
 

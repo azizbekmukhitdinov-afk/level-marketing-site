@@ -84,7 +84,7 @@ Often the problem is the schedule, not the technology: an evening enquiry waits 
 
 ## From Level Marketing's experience: a connected channel does not keep a lead, a reply rule does
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $600,000 of Meta ad budgets and have more than 50 projects. A lead from an ad can be lost in a messenger or a form; connecting the messenger to the CRM makes that loss visible.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $700,000 of Meta ad budgets and have more than 50 projects. A lead from an ad can be lost in a messenger or a form; connecting the messenger to the CRM makes that loss visible.
 
 We reply to a lead within 30 minutes. A connection like this lets you police the rule: the CRM shows the first-reply time. State it sharply: "a reply later than 30 minutes shows red in the report".
 

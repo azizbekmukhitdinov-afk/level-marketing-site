@@ -48,7 +48,7 @@ More on standing instructions: [What is a system prompt: meaning, example and te
 
 ## From Level Marketing's experience: check with numbers
 
-Level Marketing is a three-year-old marketing agency in Tashkent, trusted by over 30 brands, with more than $600,000 of Meta ad budgets managed. We present a monthly report in the client's office, plan against actual in figures. We suggest the same habit with a chatbot: "great idea" is not evidence. Ask "which number shows this?" for every compliment and test what has no answer. We can review your ad plan with the numbers [in a free audit](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent, trusted by over 30 brands, with more than $700,000 of Meta ad budgets managed. We present a monthly report in the client's office, plan against actual in figures. We suggest the same habit with a chatbot: "great idea" is not evidence. Ask "which number shows this?" for every compliment and test what has no answer. We can review your ad plan with the numbers [in a free audit](/en/request/).
 
 Ad copy is the same: it is easy to hear 'great text' from a model, but customer reaction appears only after launch. Show two versions to one audience and compare lead cost before concluding.
 

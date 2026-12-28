@@ -75,7 +75,7 @@ Ariza formasidan keyin odam nima bo‘lishini bilishi kerak: qachon qo‘ng‘ir
 
 Matnni o‘zgartirgach, bosishlar va arizalar qanday o‘zgarganini kuzating.
 
-Meta kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Reklamada ham, saytda ham maslahatimiz bitta: odam bosishdan oldin nima olishini bilsin.
+Meta kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz. Reklamada ham, saytda ham maslahatimiz bitta: odam bosishdan oldin nima olishini bilsin.
 
 ## Ko‘p uchraydigan xatolar
 

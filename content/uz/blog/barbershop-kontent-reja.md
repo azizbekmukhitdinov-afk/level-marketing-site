@@ -80,7 +80,7 @@ Hook yozish usullari — [Reels uchun hooklar](/blog/reels-uchun-hooklar/) maqol
 
 ## Level Marketing tajribasi: Reels’ni oyiga bir marta emas, ketma-ket yaratish
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Barbershop uchun alohida CPL raqami keltirmaymiz: bu nishada ma’lumot yetarli emas.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Barbershop uchun alohida CPL raqami keltirmaymiz: bu nishada ma’lumot yetarli emas.
 
 Kontent-reja bo‘yicha o‘z tajribamizdan uchta qoida:
 

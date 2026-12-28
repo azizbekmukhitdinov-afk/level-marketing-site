@@ -46,7 +46,7 @@ Yaxshi muqobil faqat narx bilan o‘lchanmaydi. Variant qachon ishga tushishi, o
 
 ## Level Marketing tajribasi: muqobilsiz qaram bo‘lmang
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada qatnashganmiz va 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Biznesda ko‘p uchraydigan holat — butun mijoz oqimi bitta kanalga bog‘langan bo‘lishi. Bunda platforma yoki hamkor bilan muzokarada sizning BATNA zaif.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada qatnashganmiz va 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Biznesda ko‘p uchraydigan holat — butun mijoz oqimi bitta kanalga bog‘langan bo‘lishi. Bunda platforma yoki hamkor bilan muzokarada sizning BATNA zaif.
 
 Maslahatimiz: ikkinchi kanalni krizis kelishidan oldin sinang. Hatto kichik budjet bilan boshqa kanaldagi lid narxini bilib qo‘ysangiz, qaror aniqroq bo‘ladi. Reklama kabinetlarimiz bo‘yicha toza shahar auditoriyasi ko‘p sohalarda butun mamlakatdan qimmatroq tushgani ham shuni ko‘rsatadi: muqobil sozlama bo‘lsa, tanlov bor. Kanallaringizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

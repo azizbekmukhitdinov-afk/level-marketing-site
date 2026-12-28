@@ -56,7 +56,7 @@ Yetkazib beruvchi 600 dona va undan ortiqqa 3 % chegirma bersa, umumiy yillik xa
 
 ## Level Marketing tajribasi: talab raqamini qayerdan olish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida. Bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida. Bu ariza narxi, sotuv emas.
 
 EOQdagi D o‘tgan yil sotuvidan olinadi, lekin reklama boshlasangiz talab o‘zgaradi. Maslahatimiz: aksiya yoki yangi kampaniyadan oldin formulani eski D bilan emas, rejalangan sotuv bilan qayta hisoblang va birinchi partiyani ehtiyotkor oling. Bizning 6 bosqichli jarayonimizda reja va fakt solishtiriladi — xuddi shu odat ombor hisobiga ham foydali. Keys sifatida [iComfort keysi](/blog/keys-icomfort/) bilan tanishing. Reklama va zaxira rejasini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

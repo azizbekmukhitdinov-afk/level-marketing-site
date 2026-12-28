@@ -66,7 +66,7 @@ Check every number and promise in the result by hand before it goes into a block
 
 ## From Level Marketing's experience: when a beautiful site does not collect enquiries
 
-We are a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. For choosing a site, one lesson follows from those numbers: once ads bring an enquiry, the site's job is not to lose it.
+We are a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. For choosing a site, one lesson follows from those numbers: once ads bring an enquiry, the site's job is not to lose it.
 
 Average cost per lead across our ad accounts (lead-form ads, to November 2026): education $1.59, B2B and production $1.89, clinics $0.49. The niches differ about 3–4 times, but the rule is the same: an enquiry costs you $1–2, and if the site opens slowly or the form is long, that money burns.
 

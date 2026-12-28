@@ -48,7 +48,7 @@ Add a drop-down list to the category column so “Advertising” and “advertis
 
 ## From Level Marketing's experience: tie ad spend to results
 
-Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists and more than 600,000 US dollars of managed ad budgets. In an expense sheet advertising usually stays a line saying how much was spent. We suggest two extra columns: number of leads and cost per lead. Then you can see where money works. In our accounts, for example, the average cost of a lead is about 0.39 dollars for electronics and tool shops, 0.49 for clinics and 1.59 for courses. These are advertising figures, not sales. We can estimate your niche with you in a [free audit](/en/request/).
+Level Marketing is a marketing agency in Tashkent with three years of work, 25+ specialists and more than 700,000 US dollars of managed ad budgets. In an expense sheet advertising usually stays a line saying how much was spent. We suggest two extra columns: number of leads and cost per lead. Then you can see where money works. In our accounts, for example, the average cost of a lead is about 0.39 dollars for electronics and tool shops, 0.49 for clinics and 1.59 for courses. These are advertising figures, not sales. We can estimate your niche with you in a [free audit](/en/request/).
 
 In the monthly review, split advertising by channel: Instagram, Telegram, search. A single “advertising” line hides which one works.
 

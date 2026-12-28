@@ -52,7 +52,7 @@ Kanal egasi kontaktlaridan bir vaqtda 16 tagacha adminni taklif qilishi mumkin; 
 
 ## Level Marketing tajribasi: obunachi kanaldan oldin taklifni ko‘radi
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarilgan. Kanalga odam yig‘ishda ham reklama qoidasi ishlaydi: odam «obuna bo‘ling» so‘ziga emas, aniq foydaga keladi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarilgan. Kanalga odam yig‘ishda ham reklama qoidasi ishlaydi: odam «obuna bo‘ling» so‘ziga emas, aniq foydaga keladi.
 
 Ta’lim yo‘nalishidagi reklama kabinetlarimiz bo‘yicha bitta lid o‘rtacha $1,59 turadi, bepul birinchi qadam (sinov darsi, master-klass) esa lidni bir necha barobar arzonlashtiradi. Bu Meta lid-formalari raqami, WhatsApp kanali obunachisi narxi emas. Lekin xulosa kanalga ham to‘g‘ri keladi: maslahatimiz — obuna evaziga bitta aniq narsa bering, masalan narxlar ro‘yxati yoki darslik.
 

@@ -1,7 +1,8 @@
 ---
 title: Telefon va texnika do‘koni uchun marketing agentligi
-description: Telefon va texnika do‘koni uchun marketing agentligi: jamoa nima qiladi, do‘kon nimani tayyorlaydi, ariza narxini qanday o‘qish va raqamli ikki keys.
+description: Telefon va texnika do‘koni uchun marketing agentligi: jamoa nima qiladi, do‘kon nimani tayyorlaydi, ariza narxini qanday o‘qish va raqamlar bilan keyslar.
 date: 2026-12-20
+updated: 2026-12-28
 slug: telefon-va-texnika-dokoni-uchun-agentlik
 type: article
 tags: telefon do‘koni, texnika do‘koni, marketing agentligi, muddatli to‘lov
@@ -11,7 +12,7 @@ rubric: biznes
 
 Agar siz Toshkentda telefon va texnika do‘koni uchun marketing agentligi qidirayotgan bo‘lsangiz, bitta fikrdan boshlang: bir xil smartfonni o‘nlab do‘kon sotadi, xaridor esa modelni emas, sotuvchini tanlaydi. Agentlikning vazifasi — Instagram va Telegram’da aynan sizni tanlashlariga erishish: kim sotayotganini, qanday shartlarda sotayotganini va nega sizga ishonsa bo‘lishini ko‘rsatish.
 
-Quyida jamoa bunday do‘kon uchun aynan nima qilishi, do‘konning o‘zi nimani tayyorlashi kerakligi, ariza narxini qanday o‘qish va bu nishadagi ikkita e’lon qilingan keysimiz nimani ko‘rsatgani haqida gaplashamiz.
+Quyida jamoa bunday do‘kon uchun aynan nima qilishi, do‘konning o‘zi nimani tayyorlashi kerakligi, ariza narxini qanday o‘qish va bu nishada e’lon qilingan uchta keysimiz nimani ko‘rsatgani haqida gaplashamiz.
 
 ## Tovar bir xil, sotuvchi har xil: xaridor aslida nimani solishtiradi
 
@@ -51,13 +52,15 @@ Shartnomani imzolashdan oldin pudratchiga bir nechta savol bering — javoblar u
 
 Oltinchi bandga e’tibor bering. Agar pudratchi faqat obunachilar va ko‘rishlar bilan hisobot bersa, reklama o‘zini oqlayaptimi-yo‘qmi, bilmay qolasiz. Birinchi uchrashuvdayoq sotuvlar qanday hisoblanishini va do‘kon tomonidan bu ma’lumotlarni kim berishini so‘rang.
 
-## Level Marketing tajribasi: ikkita Apple do‘koni, ikki xil vazifa
+## Level Marketing tajribasi: uchta texnika do‘koni, uch xil vazifa
 
-Bu nishada bizda ikkita e’lon qilingan keys bor va ular «texnika do‘koni uchun agentlik» bitta xizmat emasligini yaxshi ko‘rsatadi.
+Bu nishada e’lon qilingan uchta keysimiz bor va ular «texnika do‘koni uchun agentlik» bitta xizmat emasligini yaxshi ko‘rsatadi.
+
+**Maishiy texnika va telefon do‘koni** boshlang‘ich to‘lovsiz va foizsiz muddatli to‘lovga sotadi. Vazifa — reklamadan murojaat olish. Eng yaxshi e’lonlar texnikadan emas, muddatli to‘lovdan boshlangan, narx esa kunlik to‘lov bilan ko‘rsatilgan: «kuniga 18 804 so‘mdan». Natija — taxminan $11 000 reklama byudjeti bilan deyarli 50 000 ta murojaat, har biri $0,22 dan. Batafsil — [maishiy texnika do‘koni keysida](/blog/keys-maishiy-texnika-dokoni/).
 
 **iComfort** — Apple va boshqa texnika do‘koni, muddatli to‘lovga sotadi. A nuqtada do‘konning strategiyasi yo‘q edi, sahifa esa ishonch uyg‘otmasdi. Biz strategiyani noldan tuzdik va Instagram’ni qayta yig‘dik: ekspert videolar, obzorlar, narx va muddatli to‘lov haqida tushunarli kontent. Keyin Reels va target orqali qamrovni oshirdik. Qamrov — oyiga 2 mln+, marketing byudjeti oyiga $3 000. Bu loyihadan biz uchun asosiy xulosa oddiy: reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi.
 
-**iTOPS** — Apple gadjetlari do‘koni, ulgurji savdo yetakchilaridan biri. Bu yerda vazifa boshqa edi: kontent qurish. 3 oy ichida biz kontent-strategiya va Reels formatlarini ishlab chiqdik, kadrda yuz bo‘lgan jonli videolarga tayandik. Natija — noldan 1 000 obunachi, eng yaxshi Reels esa 6 mln va 4 mln organik ko‘rish to‘pladi. Batafsil — [iTOPS keysida](/blog/keys-itops/).
+**iTOPS** — Apple gadjetlari do‘koni, ulgurji savdo yetakchilaridan biri. Bu yerda vazifa boshqa edi: kontent qurish. Biz kontent-strategiya va Reels formatlarini ishlab chiqdik, kadrda yuz bo‘lgan jonli videolarga tayandik. Natija — noldan 1 000 obunachi, eng yaxshi Reels esa 6 mln va 4 mln organik ko‘rish to‘pladi. Batafsil — [iTOPS keysida](/blog/keys-itops/).
 
 Bizning ish tartibimiz quyidagicha. Avval brif va A nuqta: hozirgi sotuvlar, auditoriya, maqsadlar. Keyin oylik rejali strategiya, jamoamiz kuchi bilan kontent, ariza narxini har kuni nazorat qilgan holda ishga tushirish va testlar natijasiga qarab optimallashtirish. Har oy mutaxassis mijoz ofisiga borib hisobotni ko‘rsatadi: qamrov, arizalar, ariza narxi va sotuvlar, shuningdek keyingi oy rejasi. Sotuvlarni mijoz bilan birga hisoblaymiz, chunki ular uning tomonida — Direct’da va do‘konda bo‘ladi.
 

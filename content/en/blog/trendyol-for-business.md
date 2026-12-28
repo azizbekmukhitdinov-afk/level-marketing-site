@@ -64,7 +64,7 @@ Customs rules change: take current limits and rates only from official sources: 
 
 ## From Level Marketing's experience: ads for clothing and jewellery
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed. In clothing, kids' goods and jewellery we have more than 5 projects.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed. In clothing, kids' goods and jewellery we have more than 5 projects.
 
 A landed-cost sheet gives you a price, but ads and reply speed decide the sale. First tip: before buying a batch, test 3–5 models in ads and order the one that draws the most enquiries. Second: put a size table into both the ad and the reply template, because size is the most common question in clothing. Third: reply to a lead within 30 minutes, otherwise the customer goes to another shop. Fourth: compare plan and actual for your ads once a month; our monthly report is presented in person at the client’s office, and your own review should be at least as regular. It feeds back into the landed-cost sheet: real enquiries for a tested model confirm or reject your table.
 

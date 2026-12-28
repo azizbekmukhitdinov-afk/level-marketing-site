@@ -48,7 +48,7 @@ If the sheet shows 2,200,000 and you count 2,150,000, do not close the day until
 
 ## From Level Marketing's experience: give ad spend its own line
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $600,000 of ad budgets managed. We advise giving advertising its own category in the cash or bank sheet so it does not blend with rent and materials. You can then place it next to the number of enquiries and work out what each one costs.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $700,000 of ad budgets managed. We advise giving advertising its own category in the cash or bank sheet so it does not blend with rent and materials. You can then place it next to the number of enquiries and work out what each one costs.
 
 For scale, across our accounts a lead-form enquiry averages $1.59 in education and $4.39 in furniture. These are ad figures, not sales, so record enquiries and sales separately. To review your budget together, request a [free audit](/en/request/).
 

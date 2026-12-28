@@ -39,7 +39,7 @@ Three signals often come together: pressure to hurry, a request for secrecy and 
 
 ## From Level Marketing's experience: ad accounts and leads
 
-Level Marketing is a Tashkent marketing agency, 3 years old, and we have managed more than $600,000 of ad budgets in Meta ad accounts. An ad account and business page are places where money sits, so treat any request for access like a request for your bank card.
+Level Marketing is a Tashkent marketing agency, 3 years old, and we have managed more than $700,000 of ad budgets in Meta ad accounts. An ad account and business page are places where money sits, so treat any request for access like a request for your bank card.
 
 Our advice: never hand a contractor your password, give a role in the account instead; remove access the same day the cooperation ends; do not forward leads because a stranger asks. We present monthly reports in person at the client's office, and we recommend you also confirm important decisions outside chat. If you would like your ad process reviewed, [request a free audit](/en/request/).
 

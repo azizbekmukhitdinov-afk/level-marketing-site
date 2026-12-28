@@ -74,7 +74,7 @@ Ma’lumot kam bo‘lsa, quyidagi tartibdan boshlang: bitta mahsulot va bitta au
 
 ## Level Marketing tajribasi: soha bo‘yicha boshlang‘ich raqam
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Hisobni boshlashda lid formasi bo‘yicha kabinetlarimizdagi o‘rtacha ariza narxlari yo‘l ko‘rsatadi (bu reklama raqami, sotuv emas):
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Hisobni boshlashda lid formasi bo‘yicha kabinetlarimizdagi o‘rtacha ariza narxlari yo‘l ko‘rsatadi (bu reklama raqami, sotuv emas):
 
 | Soha | O‘rtacha ariza narxi |
 |---|---|

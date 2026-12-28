@@ -51,7 +51,7 @@ In month one fixed costs are 5 + 9 + 3 + 2 = 19 million, and ingredients take 40
 
 ## From Level Marketing's experience: where the advertising line comes from
 
-Level Marketing is a three-year-old marketing agency in Tashkent; we have managed more than 600,000 US dollars of Meta ad budgets across 50+ projects. We suggest sizing the advertising line from the number of leads you need, not from what is left over. Across our ad accounts, the average cost of a lead-form lead depends heavily on the niche: about 1.59 dollars in education, 1.89 in B2B and production, 4.39 in furniture and interior. These are advertising figures, not sales, and your result may differ. So plan a small test budget and measure your own cost per lead. If you want to check the numbers together, [request a free audit](/en/request/).
+Level Marketing is a three-year-old marketing agency in Tashkent; we have managed more than 700,000 US dollars of Meta ad budgets across 50+ projects. We suggest sizing the advertising line from the number of leads you need, not from what is left over. Across our ad accounts, the average cost of a lead-form lead depends heavily on the niche: about 1.59 dollars in education, 1.89 in B2B and production, 4.39 in furniture and interior. These are advertising figures, not sales, and your result may differ. So plan a small test budget and measure your own cost per lead. If you want to check the numbers together, [request a free audit](/en/request/).
 
 When estimating revenue from ads, measure not only the cost per lead but also the share your salesperson turns into sales; otherwise the calculation is only half done.
 

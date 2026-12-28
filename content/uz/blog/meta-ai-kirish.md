@@ -43,7 +43,7 @@ Meta 2026-yil aprelidan Accounts Center o‘rnida yagona [Meta Account](https://
 
 ## Level Marketing tajribasi: bitta login ortida nima turadi
 
-Biz Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Shu sababli Meta AI’ga kirishni oddiy chatga kirishdek ko‘rmaymiz: o‘sha login ko‘pincha sahifa, Instagram va reklama kabinetiga ham yo‘l ochadi.
+Biz Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan agentlikmiz, jamoada 25 dan ortiq mutaxassis bor. Shu sababli Meta AI’ga kirishni oddiy chatga kirishdek ko‘rmaymiz: o‘sha login ko‘pincha sahifa, Instagram va reklama kabinetiga ham yo‘l ochadi.
 
 Maslahatimiz amaliy. Xodimga parol bermang, unga biznes portfeli orqali rol bering. Har bir odam o‘z profili bilan kirsin. Ishdan ketgan xodimning ruxsatini o‘sha kuni o‘chiring. Tasdiqlash kodini so‘ragan «Meta yordam xizmati» xabarlariga javob bermang. Qanday tuzilishi [Meta biznes portfeli](/blog/meta-business-portfolio/) maqolasida.
 

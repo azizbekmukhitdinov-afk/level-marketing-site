@@ -93,7 +93,7 @@ Tekshiruv: yakuniy ballni siz qo‘yasiz; qaydlarda nomzodning ismi, yoshi, oila
 
 ## Level Marketing tajribasi: mezon va yozuv avval, AI keyin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz.
 
 Jamoa bilan ishlashda bir narsani o‘rgandik: baholash varag‘i qanchalik aniq bo‘lsa, AI shunchalik foydali bo‘ladi. Mutaxassislarimiz bonusi mijoz hamkorlikni yangilashiga bog‘liq, hisobotni esa har oy mijozning ofisida shaxsan taqdim etamiz. Shuning uchun lavozim «nima uchun javobgar» degan savolga tayyor javobga ega. Bunday aniq mezon bo‘lmasa, 7-promptdagi varaq ham bo‘sh chiqadi: AI siz bermagan mezonni o‘ylab topadi. Xodimlar KPI’sini qanday qurish kerakligi — [xodimlar uchun KPI tizimi](/blog/xodimlar-kpi-tizimi/).
 

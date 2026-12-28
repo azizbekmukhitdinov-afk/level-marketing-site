@@ -66,7 +66,7 @@ Reels formatlari ro‘yxati va ularning uzunligi kerak bo‘lsa, [Reels formatla
 
 ## Level Marketing tajribasi: kontent-reja va tizim
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va $600 000 dan ortiq boshqarilgan reklama byudjeti bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlaymiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va $700 000 dan ortiq boshqarilgan reklama byudjeti bor.
 
 Kosmetika do‘konlari uchun alohida lid narxi raqamini bermaymiz: bu nisha bo‘yicha tasdiqlangan ma’lumotimiz yo‘q va o‘ylab topilgan raqam yozmaymiz. Bizda boshqa dalil bor: o‘zimizning taxminan 3 000 ta reklama videomizni yozib chiqdik, birinchi soniyalar va ushlab turish ko‘rsatkichlarini solishtirdik. Shundan kontent-rejaga ikki qoida chiqdi: birinchi satr alohida vazifa, har bir video bitta fikr.
 

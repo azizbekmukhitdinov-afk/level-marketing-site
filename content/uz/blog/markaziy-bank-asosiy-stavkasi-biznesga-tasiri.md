@@ -46,7 +46,7 @@ Formula: o‘rtacha qoldiq × yillik stavka. 4 bandlik farq bu misolda taxminan 
 
 ## Level Marketing tajribasi: qimmat pul davrida reklama
 
-Kredit qimmat bo‘lganda har so‘m reklamaning qaytishi muhimroq. Level Marketing — Toshkentdagi 3 yillik agentlik, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarganmiz. Ko‘chmas mulk va qurilish yo‘nalishida reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha 2,02 dollar, butun mamlakat bo‘yicha 1,29, viloyatlarda 2,75. Xarid bo‘lib to‘lashga bog‘liq sohalarda stavka o‘zgarishi mijoz qaroriga ta’sir qiladi.
+Kredit qimmat bo‘lganda har so‘m reklamaning qaytishi muhimroq. Level Marketing — Toshkentdagi 3 yillik agentlik, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarganmiz. Ko‘chmas mulk va qurilish yo‘nalishida reklama kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha 2,02 dollar, butun mamlakat bo‘yicha 1,29, viloyatlarda 2,75. Xarid bo‘lib to‘lashga bog‘liq sohalarda stavka o‘zgarishi mijoz qaroriga ta’sir qiladi.
 
 Muddatli to‘lov taklif qilayotgan bo‘lsangiz, uni reklamada shartlari bilan aniq yozing, shunda operatorga takroriy savollar kamayadi.
 

@@ -63,7 +63,7 @@ Pro oyiga $20 (soliqsiz), 23-dekabrdagi [Markaziy bank kursi](https://cbu.uz/uz/
 
 ## Level Marketing tajribasi: kichik sinovdan boshlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan. Yangi vositaga ham reklamadagidek yondashishni maslahat beramiz: avval kichik, o‘lchab bo‘ladigan sinov, keyin pul.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan. Yangi vositaga ham reklamadagidek yondashishni maslahat beramiz: avval kichik, o‘lchab bo‘ladigan sinov, keyin pul.
 
 Bizning maslahat: bepul 50 kreditni «hamma narsani sinab ko‘rish»ga emas, bitta haqiqiy ishga sarflang, masalan saytdagi ariza formasiga. Tugagach uchta narsani yozing: nechta kredit ketdi, necha marta qayta so‘radingiz, natijani dasturchi qabul qildimi. Shu uch raqam Pro kerakmi degan savolga javob beradi. Forma ishlagandan keyin asosiy narsa tezlik: agentligimizda lidga 30 daqiqa ichida javob berishga intilamiz, shuning uchun ariza qayerga tushishini oldindan o‘ylang. Sayt va reklama bo‘yicha bepul tahlil uchun [ariza qoldiring](/ariza/).
 

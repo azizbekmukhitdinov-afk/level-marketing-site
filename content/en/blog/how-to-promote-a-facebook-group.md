@@ -44,7 +44,7 @@ Ads are built in the name of a Page, so first [create a Facebook business page](
 
 ## From Level Marketing's experience: a free first step
 
-Level Marketing is a marketing agency in Tashkent that has managed over 600,000 dollars of budgets in Meta accounts and presents monthly reports at the client's office. In education, across our ad accounts, a free first step such as a trial lesson or master class makes leads several times cheaper. That is not a price per group member and does not transfer directly to other niches, but the logic helps: instead of "join our group", offer something specific such as a checklist, an open question day or a short lesson. Then count separately how many joined and how many are active two weeks later. To have your Page and ads reviewed, book a [free audit](/en/request/). Before inviting, make sure the group already holds material matching the promise, or newcomers leave on day one.
+Level Marketing is a marketing agency in Tashkent that has managed over 700,000 dollars of budgets in Meta accounts and presents monthly reports at the client's office. In education, across our ad accounts, a free first step such as a trial lesson or master class makes leads several times cheaper. That is not a price per group member and does not transfer directly to other niches, but the logic helps: instead of "join our group", offer something specific such as a checklist, an open question day or a short lesson. Then count separately how many joined and how many are active two weeks later. To have your Page and ads reviewed, book a [free audit](/en/request/). Before inviting, make sure the group already holds material matching the promise, or newcomers leave on day one.
 
 ## Invitation copy
 

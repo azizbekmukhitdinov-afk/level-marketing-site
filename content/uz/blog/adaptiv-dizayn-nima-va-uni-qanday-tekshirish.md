@@ -53,7 +53,7 @@ Sayt egasi sifatida ulangan bo‘lsangiz, [URL Inspection vositasi](https://supp
 
 ## Level Marketing tajribasi: reklama telefonda ko‘riladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; bizga 30 dan ortiq brend ishonadi va Meta reklama kabinetlarida 600 000 dollardan ortiq budjet boshqarganmiz. Lid formali reklama bo‘yicha mebel va interyer yo‘nalishida bitta lid o‘rtacha 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar tushgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; bizga 30 dan ortiq brend ishonadi va Meta reklama kabinetlarida 700 000 dollardan ortiq budjet boshqarganmiz. Lid formali reklama bo‘yicha mebel va interyer yo‘nalishida bitta lid o‘rtacha 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar tushgan.
 
 Reklama arizasi shunchalik turganida, saytga olib kelingan odamni siqiq tugma sabab yo‘qotish qimmat. Maslahatimiz: har yangi reklamani ishga tushirishdan oldin o‘sha reklamaning havolasini telefondan bosing va formani to‘liq yuboring. Ariza qayerga tushganini ham tekshiring. Bu besh daqiqa oladi.
 

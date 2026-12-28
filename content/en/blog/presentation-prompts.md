@@ -88,7 +88,7 @@ The best order: first the plan and text in a chat assistant, then the finished t
 
 ## From Level Marketing's experience: presentations in sales
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, more than $600 000 of ad budgets managed. Presenting to a client is everyday work for us.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, more than $700 000 of ad budgets managed. Presenting to a client is everyday work for us.
 
 The main practice: we present the monthly report to the client in person in their office. So a report slide must answer not "what we did" but "what changed and what we do next month". Prompt 20 above is written on exactly this logic.
 

@@ -76,7 +76,7 @@ Instead of a discount, offer a service add-on (free measurement, free steaming);
 
 ## From Level Marketing's experience: where to start advertising clothing
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists and more than 50 projects, and more than $600,000 of ad budgets managed in Meta ad accounts. We have worked with more than 5 projects in clothing, kids goods and jewellery. We do not give a separate figure for tailoring ateliers because there is no reliable statistic for them.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists and more than 50 projects, and more than $700,000 of ad budgets managed in Meta ad accounts. We have worked with more than 5 projects in clothing, kids goods and jewellery. We do not give a separate figure for tailoring ateliers because there is no reliable statistic for them.
 
 What follows for an advertiser:
 

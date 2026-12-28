@@ -39,7 +39,7 @@ Nima qilish kerak: [tillar sahifasi](https://www.synthesia.io/features/languages
 
 ## Level Marketing tajribasi: o‘qitish videosi — hold rate savoli
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Kabinetlarimiz bo‘yicha ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq tushadi; tibbiyot bundan mustasno, u yerda farq deyarli yo‘q.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Kabinetlarimiz bo‘yicha ko‘pchilik nishalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq tushadi; tibbiyot bundan mustasno, u yerda farq deyarli yo‘q.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Xulosa: ko‘rish davomiyligi videoning uzunligiga emas, har 5–8 soniyada nima yangilik berilishiga bog‘liq. O‘quv video uchun bu oddiy qoida: bitta darsga bitta fikr, ekranda matn yoki misol almashinib tursin. Avatar «bosh» 3 daqiqa gapirib tursa, hech qanday tarif buni qutqarmaydi.
 

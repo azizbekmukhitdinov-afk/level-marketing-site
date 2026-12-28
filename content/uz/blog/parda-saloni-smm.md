@@ -80,7 +80,7 @@ Qaror qoidasi oddiy: agar oyiga 15 dan ortiq o‘lchov so‘rovi kelsa va javob 
 
 ## Level Marketing tajribasi: pardada SMM va so‘rov narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; 25+ mutaxassis (target, SMM, video, analitika) va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil; 25+ mutaxassis (target, SMM, video, analitika) va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Parda va uy to‘qimachiligi bo‘yicha ma’lumotimiz kichik. Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasidan taxminan 500 ta so‘rov va narxi o‘rtacha 1,17 dollar, Toshkentda 0,81 dollar. Bu kichik tanlov, uni qat’iy qonun deb qabul qilmang: yo‘nalishni ko‘rsatadi, xolos. Mebel va uy buyumlari bo‘yicha esa 20 dan ortiq loyihamiz bor; u yerda DM ga kelgan xabar narxi o‘rtacha taxminan 1,2 dollar.
 

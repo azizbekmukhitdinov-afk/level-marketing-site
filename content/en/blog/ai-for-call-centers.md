@@ -81,7 +81,7 @@ Collecting leads via Telegram: [Telegram bot for leads](/en/blog/telegram-bot-fo
 
 ## From Level Marketing's experience: the call is half of an ad's result
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists, 30+ brands, more than 50 projects, and more than $600,000 of ad budgets managed in Meta ad accounts. Ads bring the enquiry, but the sale is decided on the phone, so we watch call quality too.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists, 30+ brands, more than 50 projects, and more than $700,000 of ad budgets managed in Meta ad accounts. Ads bring the enquiry, but the sale is decided on the phone, so we watch call quality too.
 
 Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads that were not called. The logic is simple: a lead with no call is also a lost lead. That is why we have a rule to reply to an enquiry within 30 minutes. Start the same way in your call center: first find leads without a call, then score quality.
 

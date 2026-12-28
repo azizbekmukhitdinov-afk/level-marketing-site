@@ -74,7 +74,7 @@ Birinchi 3 soniya muhim: qo‘l bilan matoni ushlab ko‘rsating yoki «o‘lcha
 
 ## Level Marketing tajribasi: kiyim va do‘kon reklamasidan nimani olib ketdik
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik buyumlari bilan 5 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik buyumlari bilan 5 dan ortiq loyihada ishlaganmiz.
 
 Kiyim nishasi uchun ishonchli o‘rtacha lid narxini keltirmaymiz: ma’lumot yetarli emas. Lekin boshqa do‘kon nishalaridan olgan qoidalarimiz ishlaydi:
 

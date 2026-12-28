@@ -99,7 +99,7 @@ Meta lets you choose an audience by language and country, but catching a travell
 
 ## From Level Marketing's experience: where hotel ads lose bookings
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurants, food businesses and hotels. We do not publish an average lead cost for this sector: booking value, season and room class differ too much for someone else's numbers to fit.
+We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurants, food businesses and hotels. We do not publish an average lead cost for this sector: booking value, season and room class differ too much for someone else's numbers to fit.
 
 Practical rules from our work:
 

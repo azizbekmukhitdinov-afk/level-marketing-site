@@ -62,7 +62,7 @@ Takeaway: a clip is not cheap if one attempt in three is usable. To cut attempts
 
 ## From Level Marketing's experience: store ads and AI clips
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists (target, SMM, video, analytics), 30+ brands, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists (target, SMM, video, analytics), 30+ brands, over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
 
 Our video-ad rules come from our own analysis: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Three conclusions for an AI clip for a store. First: a clip is material, not an ad; the offer and the hook of the first seconds stay with you. Second: test the clip on one product and a small budget and watch where viewers leave. Third: judge the ad not by lead cost but by how the sales team handles the enquiries: a lead is not yet a deal.
 

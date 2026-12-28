@@ -67,7 +67,7 @@ Do not leave outdated prices in highlights: refresh them every quarter.
 
 ## From Level Marketing's experience: the profile as the page after the ad
 
-Level Marketing is an agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets in Meta accounts. We do not name a cost per lead for photo studios: there is no reliable data for this niche, and a neighbouring niche's number cannot be carried over.
+Level Marketing is an agency in Tashkent: 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets in Meta accounts. We do not name a cost per lead for photo studios: there is no reliable data for this niche, and a neighbouring niche's number cannot be carried over.
 
 A practical note on profiles: someone who has seen an ad often goes to the profile first, so the profile has to promise the same thing as the ad. If the ad says "Tuesday from 10:00 for 120 000 soums", the pinned post must show the same price and the same way to book. Otherwise the ad money gets stuck on the profile.
 

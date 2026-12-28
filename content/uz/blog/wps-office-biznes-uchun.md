@@ -78,7 +78,7 @@ Kompaniya uchun amaliy qoida: AI funksiyalar va bulutli sinxronlash faqat maxfiy
 
 ## Level Marketing tajribasi: qaysi fayllarni ulashish mumkin
 
-Level Marketing — Toshkentdagi marketing agentligi, bizga 30 dan ortiq brend ishonadi va 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Sizning kompaniyangiz uchun qaysi hujjat qayerga ketishi haqidagi savol ofis paketini tanlashdan muhimroq.
+Level Marketing — Toshkentdagi marketing agentligi, bizga 30 dan ortiq brend ishonadi va 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Sizning kompaniyangiz uchun qaysi hujjat qayerga ketishi haqidagi savol ofis paketini tanlashdan muhimroq.
 
 Saralash jadvalini jamoa uchun bir sahifali qoidaga aylantiring: uch rang, qizil — shartnoma, ish haqi va telefon ro‘yxatlari; sariq — ichki qoralamalar; yashil — ommaviy matnlar. Faqat yashil fayllar istalgan AI funksiyaga va ko‘rib chiqilmagan istalgan bulutga boradi. Bunday qoida bir oqshomda yoziladi va "buni yordamchiga qo‘ysam bo‘ladimi" degan har bir bahsni tejaydi.
 

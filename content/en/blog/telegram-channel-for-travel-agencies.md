@@ -111,7 +111,7 @@ In Umrah posts, do not give religious guidance: write only organisational inform
 
 ## From Level Marketing's experience: tourism and a Telegram audience
 
-We have worked on 5 tourism projects. Level Marketing is a Tashkent agency, 3 years old: 25+ specialists, more than 50 projects, over $600,000 of Meta ad budgets managed. Practical rules for tourism:
+We have worked on 5 tourism projects. Level Marketing is a Tashkent agency, 3 years old: 25+ specialists, more than 50 projects, over $700,000 of Meta ad budgets managed. Practical rules for tourism:
 
 - We split our work into 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. For a travel channel that means: decide who will come, set the rubrics, write the posts, launch the links, and review the result once a month.
 - A Telegram audience can be built from zero, as shown in practice: [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). A travel agency sells tours, not courses, but the logic of subscription sources and steady rubrics is similar.

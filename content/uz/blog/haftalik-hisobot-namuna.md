@@ -61,7 +61,7 @@ Sotuv bo‘limi uchun alohida kunlik va oylik shakllarni [sotuv hisobotlari](/bl
 
 ## Level Marketing tajribasi: hisobot qaror uchun
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor, reklama byudjetlaridan 600 ming dollardan ortig‘ini boshqarganmiz. Ishimiz 6 bosqichdan iborat bo‘lib, strategiya reja va fakt solishtiruvi bilan yuritiladi. Oylik hisobotni mijoz ofisiga borib, shaxsan taqdim etamiz: raqamni jo‘natib qo‘yish bilan uni birga muhokama qilish boshqa-boshqa narsa. Haftalik hisobotda ham shu qoidani tavsiya qilamiz: har bir raqam yonida «nima qilamiz» degan gap turishi kerak. Ariza narxi o‘zgarsa, sababini va keyingi qadamni yozing. Reklama hisobotingizni mustaqil ko‘rib chiqishimizni istasangiz, [bepul audit](/ariza/) buyurtma qiling.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha bor, reklama byudjetlaridan 700 ming dollardan ortig‘ini boshqarganmiz. Ishimiz 6 bosqichdan iborat bo‘lib, strategiya reja va fakt solishtiruvi bilan yuritiladi. Oylik hisobotni mijoz ofisiga borib, shaxsan taqdim etamiz: raqamni jo‘natib qo‘yish bilan uni birga muhokama qilish boshqa-boshqa narsa. Haftalik hisobotda ham shu qoidani tavsiya qilamiz: har bir raqam yonida «nima qilamiz» degan gap turishi kerak. Ariza narxi o‘zgarsa, sababini va keyingi qadamni yozing. Reklama hisobotingizni mustaqil ko‘rib chiqishimizni istasangiz, [bepul audit](/ariza/) buyurtma qiling.
 
 Raqam manbasini ham bir marta yozib qo‘ying: sarf kabinetdan, ariza CRM’dan, tushum kassadan olinsin. Shunda har hafta «qaysi son to‘g‘ri» degan bahs takrorlanmaydi.
 

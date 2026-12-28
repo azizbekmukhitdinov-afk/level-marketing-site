@@ -46,7 +46,7 @@ Do‘kon terminali tasdiqlanmayapti deb xato bersa, ketma-ket tekshiring: NFC yo
 
 ## Level Marketing tajribasi: to‘lov qulayligi lidni sotuvga aylantirishga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Biz reklama kabinetlarimizda $600 000 dan ortiq byudjet boshqarganmiz. Elektronika va asbob-uskuna do‘konlarida lid-formalar bo‘yicha o‘rtacha lid narxi taxminan $0,39 bo‘lgan, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘ida bo‘lgan. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ko‘p loyiha. Biz reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarganmiz. Elektronika va asbob-uskuna do‘konlarida lid-formalar bo‘yicha o‘rtacha lid narxi taxminan $0,39 bo‘lgan, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘ida bo‘lgan. Bu reklama raqamlari, sotuv emas.
 
 Bizning raqamlarda bo‘lib to‘lash taklifi lidni arzonlashtirgan. Shu sababli maslahatimiz: reklamada va katalogda qabul qilinadigan to‘lov turlarini aniq yozing: karta, kontaktsiz, bo‘lib to‘lash. Ammo «Google Pay qabul qilamiz» deb faqat terminalingiz sinovdan o‘tgach e’lon qiling. Elektronika do‘koni misolida [iComfort keysi](/blog/keys-icomfort/) bilan tanishing. Sizning reklamangiz qayerda pul yo‘qotayotganini ko‘rmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

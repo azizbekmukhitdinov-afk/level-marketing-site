@@ -68,7 +68,7 @@ Eslatma: ko‘pchilik bunday ishlarni eslab yurishga urinadi va muddatni o‘tka
 
 ## Level Marketing tajribasi: vazifa tizimi nega natija beradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet bilan ishlaganmiz. Shu tajribadan bir qoida: marketing natijasi vositadan emas, muddatlarga rioya qilishdan chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 $ dan ortiq byudjet bilan ishlaganmiz. Shu tajribadan bir qoida: marketing natijasi vositadan emas, muddatlarga rioya qilishdan chiqadi.
 
 Bizda tartib shunday: mijozga har oy hisobot o‘z ofisida taqdim etiladi, lidga 30 daqiqa ichida javob beriladi, Reels 48 soatda tayyor bo‘ladi, mutaxassislar mukofoti esa mijoz shartnomani yangilashiga bog‘liq. Bu qoidalar faqat vazifa sifatida aniq yozilgan, muddati va mas’uli bor bo‘lganda bajariladi. Egasi uchun xulosa:
 

@@ -104,7 +104,7 @@ With an average tour of $700 and an agency margin of 8%, that is 6 × $56 = $336
 
 ## From Level Marketing's experience: what we tested on travel content
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (ads, SMM, video, analytics) and 30+ brands; across our Meta ad accounts we have managed more than $600,000 of budgets. In tourism we have worked on 5 projects, so we do not quote an average lead cost for this niche: the data is too thin for an honest number, but the practice is real.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (ads, SMM, video, analytics) and 30+ brands; across our Meta ad accounts we have managed more than $700,000 of budgets. In tourism we have worked on 5 projects, so we do not quote an average lead cost for this niche: the data is too thin for an honest number, but the practice is real.
 
 Three rules from our work:
 

@@ -53,7 +53,7 @@ Tekshiruv: tasvirda real odam yuzi, brend logotipi yoki sizga tegishli bo‘lmag
 
 ## Level Marketing tajribasi: nima ushlab turadi, nima yo‘q
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Blogerlik bilan to‘g‘ridan-to‘g‘ri shug‘ullanmaymiz, lekin video kontentni har kuni ko‘ramiz va o‘lchaymiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Blogerlik bilan to‘g‘ridan-to‘g‘ri shug‘ullanmaymiz, lekin video kontentni har kuni ko‘ramiz va o‘lchaymiz.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Blogerga foydali xulosa shu: ishlaydigan video ko‘pincha “chiroyli” emas, birinchi soniyalarda aniq va’da beradigan video. Shuning uchun neyrosetga hook yozdirsangiz ham, ular orasidan tanlashni o‘zingiz qiling va 3 soniyali sinov bilan solishtiring.
 

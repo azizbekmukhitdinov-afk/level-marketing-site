@@ -64,7 +64,7 @@ Hisob: yalpi marja 400 / 1 000 = 40% edi, 455 / 1 300 = 35% bo‘ldi. Tushum 30%
 
 ## Level Marketing tajribasi: raqamni manbadan olish
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Moliyaviy tahlil bizning xizmatimiz emas, lekin bitta amaliy qoida reklamada ham o‘rinli: raqamni avval manba bilan solishtiring, keyin xulosa qiling.
+Biz Toshkentdagi marketing agentlikmiz: 3 yil, 25 dan ortiq mutaxassis, 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Moliyaviy tahlil bizning xizmatimiz emas, lekin bitta amaliy qoida reklamada ham o‘rinli: raqamni avval manba bilan solishtiring, keyin xulosa qiling.
 
 Mijozlarimizga hisobotni ofisida yuzma-yuz taqdim etamiz va jarayonimiz A nuqtasidan B nuqtasiga qurilgan. Moliyaviy tahlilda ham shunday qiling: avval boshlang‘ich davr, keyin o‘zgarish va uning sababi. Reklama xarajatingiz foydaga qanday ta’sir qilayotganini birga ko‘rmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 

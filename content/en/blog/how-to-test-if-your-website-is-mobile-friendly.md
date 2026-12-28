@@ -53,7 +53,7 @@ If you have verified the site, check the page with the [URL Inspection tool](htt
 
 ## From Level Marketing's experience: ads are seen on phones
 
-Level Marketing is a three-year-old marketing agency in Tashkent; over 30 brands trust us and we have managed more than $600,000 in Meta ad accounts. With lead forms, one lead in furniture and interiors has averaged $4.39, and in B2B and manufacturing $1.89.
+Level Marketing is a three-year-old marketing agency in Tashkent; over 30 brands trust us and we have managed more than $700,000 in Meta ad accounts. With lead forms, one lead in furniture and interiors has averaged $4.39, and in B2B and manufacturing $1.89.
 
 At that price it hurts to lose a visitor to a cramped button. Our advice: before launching each new ad, tap its link on a phone and send the form all the way, then confirm the enquiry arrived where it should. It takes five minutes and protects the budget.
 

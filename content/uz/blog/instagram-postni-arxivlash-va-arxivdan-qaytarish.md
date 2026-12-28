@@ -45,7 +45,7 @@ Shubha bo‘lsa, arxivlang. O‘chirib yuborgan bo‘lsangiz, [o‘chirilgan pos
 
 ## Level Marketing tajribasi: profil reklamadan oldin
 
-Level Marketing — 3 yillik Toshkent marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ish jarayonimiz olti bosqichdan iborat: boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Profilni tartibga keltirish kontent bosqichiga to‘g‘ri keladi.
+Level Marketing — 3 yillik Toshkent marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ish jarayonimiz olti bosqichdan iborat: boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Profilni tartibga keltirish kontent bosqichiga to‘g‘ri keladi.
 
 Reklama bosgan odam ko‘pincha profilga ham kiradi, shuning uchun byudjet sarflashdan oldin tugagan aksiyalar va eski narxli postlarni arxivlashni maslahat beramiz. Hisob-kitob oddiy: bizning kabinetlarimizda ta’lim yo‘nalishidagi lid o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar turadi (lid-forma reklamasi bo‘yicha). Har bir arizaga pul to‘lanar ekan, chalg‘ituvchi eski post bilan uni yo‘qotish achinarli. Profilingizni reklamadan oldin birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/). Audit bepul. Parol kerak emas.
 

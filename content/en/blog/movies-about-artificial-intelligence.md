@@ -59,7 +59,7 @@ Cinema simplifies AI for drama. If you know these mistakes, you can judge your t
 
 ## From Level Marketing's experience: film fears versus AI on a work desk
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. We talk in numbers, so we answer the cinematic "the machine decides everything" with practice.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We talk in numbers, so we answer the cinematic "the machine decides everything" with practice.
 
 Fact one: we transcribed about 3,000 of our own ad videos and compared attention (hook rate, hold rate) with lead cost. Our rules on the first sentence and on video length come from that comparison. The rule for you: AI reads large volumes, but the decision about what to do with the result stays with you.
 

@@ -95,7 +95,7 @@ Tejalgan vaqt haftasiga taxminan 3 soat. Ammo agent xato qilgan qatorlar ulushi 
 
 ## Level Marketing tajribasi: avtomatlashtirishda odam qayerda qoladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Avtomatlashtirishni biz kundalik ish sifatida qo‘llaymiz, lekin chegarani qat’iy saqlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Avtomatlashtirishni biz kundalik ish sifatida qo‘llaymiz, lekin chegarani qat’iy saqlaymiz.
 
 Misol: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Qaror va mijoz bilan muloqot menejerda qoladi. Reklama lidiga 30 daqiqa ichida javob berish qoidamiz bor: mashina eslatadi, odam gaplashadi. Agentga ham shu mantiq to‘g‘ri keladi.
 

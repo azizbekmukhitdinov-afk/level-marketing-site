@@ -54,7 +54,7 @@ Krea enhancer rasmni 1x, 2x, 4x yoki 8x kattalashtiradi, ayrim modellarda 22K ga
 
 ## Level Marketing tajribasi: tasvir arizaga xizmat qilsin
 
-Level Marketing Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid-forma arizasi o‘rtacha 4,39 dollar, elektronika va asbob do‘konlarida 0,39 dollar. Bular reklama raqamlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha mebel va interyer yo‘nalishida lid-forma arizasi o‘rtacha 4,39 dollar, elektronika va asbob do‘konlarida 0,39 dollar. Bular reklama raqamlari, sotuv emas.
 
 Maslahat: bitta mahsulotga Krea’dan ikkita fon varianti qiling, asl fotoni uchinchi variant sifatida qoldiring va uchalasini bir xil taklif bilan sinang. Ariza qimmat yo‘nalishda har bir tasdiqlanmagan detal ishonchga zarar. Bepul sinov natijasini reklamaga chiqarmang, litsenziya uchun pullik rejani oling.
 

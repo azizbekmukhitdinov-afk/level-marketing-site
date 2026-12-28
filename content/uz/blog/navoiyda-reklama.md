@@ -61,7 +61,7 @@ Bu jadval namuna: o‘z biznesingizdagi real so‘rov kunlariga qarab o‘zgarti
 
 ## Level Marketing tajribasi: viloyat auditoriyasida lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti bilan ishlaganmiz. Shaharlar kesimida alohida raqam ajratmaymiz — quyidagi raqamlar viloyatlar bo‘yicha o‘rtacha, Navoiyning o‘ziga tegishli emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti bilan ishlaganmiz. Shaharlar kesimida alohida raqam ajratmaymiz — quyidagi raqamlar viloyatlar bo‘yicha o‘rtacha, Navoiyning o‘ziga tegishli emas.
 
 Reklama kabinetlarimiz bo‘yicha (Meta lid-forma reklamalari, 2026-yil noyabrigacha) ta’lim yo‘nalishida o‘rtacha lid narxi Toshkentda $1,27, viloyatlarda $2,13. Ya’ni viloyatda lid taxminan 1,7 baravar qimmat. Til maktablari odatda $2–4 oralig‘ida, bepul birinchi qadam (sinov darsi, master-klass) esa lidni bir necha baravar arzonlashtiradi. Navoiy kabi maoshli, lekin kichik auditoriyada bu qoida o‘quv markazi uchun asosiy: lid narxini «arzonlashtirish» o‘rniga taklifni o‘zgartiring.
 

@@ -49,7 +49,7 @@ A good message has one goal, one button and an exact time. Use names only if you
 
 ## From Level Marketing's experience: the list continues the ad
 
-We are a three-year-old Tashkent agency and have managed more than $600,000 of ad budgets in Meta accounts. An ad brings a person once; a list gives you the next contact. So we think building your own channel pays: the [online course cases](/en/blog/case-online-courses-telegram-audience/) page shows how a Telegram audience was built.
+We are a three-year-old Tashkent agency and have managed more than $700,000 of ad budgets in Meta accounts. An ad brings a person once; a list gives you the next contact. So we think building your own channel pays: the [online course cases](/en/blog/case-online-courses-telegram-audience/) page shows how a Telegram audience was built.
 
 Our advice: do not send everyone the same text. Split the list into at least three groups — new enquiries, buyers and silent contacts — and write for each. Send yourself a test first. In a [free audit](/en/request/) we can show how to move contacts from ads into your list. A list does not sell by itself, so decide in advance who handles replies and how quickly.
 

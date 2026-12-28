@@ -40,7 +40,7 @@ Manbalarni tartibga solish uchun oddiy inventarizatsiya qiling: har bir manba uc
 
 ## Level Marketing tajribasi: katta raqamdan kichik qoidaga
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz 30 dan ortiq brend bilan ishlaganmiz va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Bu «big data» emas, lekin bir narsani o‘rgatdi: ko‘p ma’lumot faqat solishtirilganda foyda beradi. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, dastlabki soniyalarda ushlab qolish, tomosha davomiyligi va lid narxini yonma-yon qo‘ydik. Video uzunligi va ilgak bo‘yicha ichki qoidalarimiz shu ishdan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 30 dan ortiq brend bilan ishlaganmiz va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Bu «big data» emas, lekin bir narsani o‘rgatdi: ko‘p ma’lumot faqat solishtirilganda foyda beradi. O‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, dastlabki soniyalarda ushlab qolish, tomosha davomiyligi va lid narxini yonma-yon qo‘ydik. Video uzunligi va ilgak bo‘yicha ichki qoidalarimiz shu ishdan chiqqan.
 
 Maslahatimiz: katta tizim sotib olishdan oldin mavjud uch manbani bitta jadvalga keltiring: reklama kabineti, ariza ro‘yxati va sotuv. Shu uchligida javobsiz savollar ko‘payib ketsa, keyingi bosqich haqida o‘ylash mumkin. Ma’lumotlaringiz qay holatda ekanini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

@@ -79,7 +79,7 @@ You rely on the recording instead of handwritten notes. Candidate consent is req
 
 ## From Level Marketing's experience: when call recording really improves sales
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Ads bring leads, but the sale is decided on the call, so call quality gets separate attention from us.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Ads bring leads, but the sale is decided on the call, so call quality gets separate attention from us.
 
 Practical rules from our work:
 

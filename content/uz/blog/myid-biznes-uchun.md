@@ -89,7 +89,7 @@ Bu ro‘yxat xarajatsiz va bir kunda bajariladi, ammo bankning tekshiruv qoidala
 
 ## Level Marketing tajribasi: reklamadan tasdiqlangan mijozgacha
 
-Level Marketing — Toshkentdagi, uch yildan beri ishlayotgan marketing agentligi. Asoschimizning marketingda 6 yillik tajribasi bor, 30+ brend bizga ishonadi, biz 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Savdo identifikatsiya kabi uchinchi tomon bosqichiga bog‘liq bo‘lsa, “reklama, lid, qo‘ng‘iroq, tashrif, tekshiruv, xarid” zanjiri eng zaif halqasi darajasida mustahkam bo‘ladi.
+Level Marketing — Toshkentdagi, uch yildan beri ishlayotgan marketing agentligi. Asoschimizning marketingda 6 yillik tajribasi bor, 30+ brend bizga ishonadi, biz 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Savdo identifikatsiya kabi uchinchi tomon bosqichiga bog‘liq bo‘lsa, “reklama, lid, qo‘ng‘iroq, tashrif, tekshiruv, xarid” zanjiri eng zaif halqasi darajasida mustahkam bo‘ladi.
 
 Sizga bu zanjirni bosqichlar bo‘yicha o‘lchash kerakligini bildiradi. Lidlar, javob berilgan qo‘ng‘iroqlar, tashriflar, boshlangan tekshiruvlar va tugagan xaridlar sonini jadvalda yuriting. Bizning o‘z qoidamiz — har bir lidga 30 daqiqa ichida javob berish: kutgan lid identifikatsiya bosqichiga yetmasdan sovib ketadi.
 

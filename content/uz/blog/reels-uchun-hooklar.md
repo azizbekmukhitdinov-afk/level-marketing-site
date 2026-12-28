@@ -1,5 +1,5 @@
 ---
-title: Reels uchun 10 ta hook: birinchi 3 soniyada e'tiborni ushlash
+title: Reels uchun 10 ta hook: birinchi 3 soniyada e’tiborni ushlash
 description: Reels va TikTok videolarining birinchi soniyalarida tomoshabinni ushlab qoladigan 10 ta hook turi, biznes uchun misollar va eng ko‘p uchraydigan xatolar.
 date: 2026-10-22
 updated: 2026-10-23

@@ -59,7 +59,7 @@ Shifokor uchun uch qoida: bir kunda bitta savol (uzun ma’ruza emas), oddiy til
 
 ## Level Marketing tajribasi: klinikalar va tibbiyot reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Klinikalar va tibbiyot bo‘yicha portfelimizda 15 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Klinikalar va tibbiyot bo‘yicha portfelimizda 15 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) ko‘rsatkichlar:
 

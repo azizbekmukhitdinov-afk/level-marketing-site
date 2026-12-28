@@ -75,7 +75,7 @@ The cure is the same for all: personal access, a written list and a quarterly ch
 
 ## From Level Marketing's experience: protect everyone in the account
 
-Level Marketing is a Tashkent agency that has worked with more than 30 brands and managed over $600,000 of ad budgets in Meta ad accounts. Several people usually enter an ad account: the owner, a targeting specialist, sometimes a contractor. The chain is only as strong as its weakest login, so we advise enabling protection for everyone, not just the owner.
+Level Marketing is a Tashkent agency that has worked with more than 30 brands and managed over $700,000 of ad budgets in Meta ad accounts. Several people usually enter an ad account: the owner, a targeting specialist, sometimes a contractor. The chain is only as strong as its weakest login, so we advise enabling protection for everyone, not just the owner.
 
 We also recommend a second administrator and keeping backup codes in the company. A lost phone then does not stop the work. We can look at your access setup in a [free audit](/en/request/).
 

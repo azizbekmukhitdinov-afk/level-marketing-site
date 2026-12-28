@@ -56,7 +56,7 @@ Many services restrict using their model’s answers to train competing models. 
 
 ## From Level Marketing's experience: measure cost first
 
-We are a marketing agency in Tashkent, three years old, with more than 600 000 dollars of ad budget managed. The habit of counting every soum in advertising helps with AI too: first record monthly requests, the cost of each and the result.
+We are a marketing agency in Tashkent, three years old, with more than 700 000 dollars of ad budget managed. The habit of counting every soum in advertising helps with AI too: first record monthly requests, the cost of each and the result.
 
 Most small businesses have modest volume, so a good prompt and a document base are enough rather than distillation. For frequent questions, tools like [Dify AI](/en/blog/dify-ai-for-business/) let you start without code. A [free audit](/en/request/) can review repetitive marketing tasks.
 

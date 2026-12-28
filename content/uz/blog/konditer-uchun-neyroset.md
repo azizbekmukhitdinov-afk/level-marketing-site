@@ -98,7 +98,7 @@ Jadvalni AI tuzdi, ammo yig‘indini siz qo‘lda tekshirasiz: AI ba’zan gaz-e
 
 ## Level Marketing tajribasi: ovqat va buyurtma biznesi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyihamiz bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet yuritganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis va 50 dan ortiq loyihamiz bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet yuritganmiz.
 
 Restoran, ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ularda ishonchli o‘rtacha lid narxini aytmaymiz, chunki bu yerda ish reklama formasidan emas, Direct va qo‘ng‘iroqdan boshlanadi. Lekin qoida bir xil: mijoz birinchi javobga qarab qaror qiladi. Shuning uchun bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, konditer uchun esa bu «Direct’ga birinchi 30 daqiqada javob» degani. AI shu yerda yordam beradi: javob shabloni tayyor bo‘lsa, buyurtma kelganda siz xamir orasida ham javob berasiz.
 

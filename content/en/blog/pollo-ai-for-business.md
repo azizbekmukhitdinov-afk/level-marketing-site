@@ -100,7 +100,7 @@ Rule: if you use one model every day, a direct subscription is simpler; if you n
 
 ## From Level Marketing's experience: what to look at when choosing a video model
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists (target, SMM, video, analytics), 30+ brands and 50+ projects, more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists (target, SMM, video, analytics), 30+ brands and 50+ projects, more than $700,000 of ad budgets managed in Meta accounts.
 
 When choosing a video model, neither price nor a pretty demo decides, but what holds the viewer. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The rule that follows: the first seconds matter most, so when you judge an AI clip look at seconds 0–3: is the product visible, does the motion start right away.
 

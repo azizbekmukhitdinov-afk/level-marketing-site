@@ -48,7 +48,7 @@ Shaxsiy ma’lumot, shartnoma raqamlari va narxlarni ommaviy AI xizmatiga yubori
 
 ## Level Marketing tajribasi: taqdimot mijoz ofisida ochilmasa
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va $600 000 dan ziyod reklama byudjetini boshqarganmiz. Har oy hisobotni mijozning ofisida shaxsan taqdim etamiz. Ana shu odat sizga ham foydali tartibni beradi: taqdimot siz xohlagan kompyuterda emas, mijoz ulagan proyektor yoki noutbukda ochiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va $700 000 dan ziyod reklama byudjetini boshqarganmiz. Har oy hisobotni mijozning ofisida shaxsan taqdim etamiz. Ana shu odat sizga ham foydali tartibni beradi: taqdimot siz xohlagan kompyuterda emas, mijoz ulagan proyektor yoki noutbukda ochiladi.
 
 Shuning uchun amaliy qoida: har qanday muhim slayd faylini uch formatda olib boring — asl fayl (Keynote), PDF va kerak bo‘lsa .pptx. PDF shrift va tartibni o‘zgartirmaydi, shuning uchun u «oxirgi chora» bo‘ladi. Animatsiyasiz oddiy slaydlar kamroq xavf tug‘diradi: yirik raqam, bitta fikr, bitta jadval.
 

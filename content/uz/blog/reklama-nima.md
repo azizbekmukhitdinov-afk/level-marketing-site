@@ -53,7 +53,7 @@ Marketing nima ekani haqida [marketing nima](/blog/marketing-nima/) maqolasini o
 
 ## Level Marketing tajribasi: reklama raqam bilan baholanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha lead-forma e’lonlarida o‘rtacha lid narxi sohaga qarab juda farq qiladi:
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha lead-forma e’lonlarida o‘rtacha lid narxi sohaga qarab juda farq qiladi:
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

@@ -42,7 +42,7 @@ The simplest fix is a phone hotspot: the network name and password are yours. Ch
 
 ## From Level Marketing's experience: care with client data
 
-Level Marketing has worked in Tashkent for three years with more than 25 specialists. Over $600,000 of ad budgets have gone through accounts we managed, and we present monthly reports in person at the client's office.
+Level Marketing has worked in Tashkent for three years with more than 25 specialists. Over $700,000 of ad budgets have gone through accounts we managed, and we present monthly reports in person at the client's office.
 
 Marketing people often work on the move or at a client's desk, with ad accounts, lead lists and reports on phones and laptops. Our advice is simple: do not open anything touching client money or data on an unfamiliar network, give each employee their own login and keep shared passwords out of chats. A company should have a written answer to which network a travelling employee uses.
 

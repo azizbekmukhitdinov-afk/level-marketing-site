@@ -49,7 +49,7 @@ Ofis mebeli tushum beradi, lekin marjasi atigi 10 %. Bu ko‘rinish narx, reklam
 
 ## Level Marketing tajribasi: reklama raqamlarini alohida kesimda ko‘rish
 
-Marketingda ham xuddi shunday ikki qatlam bor. To‘lov hujjatlari reklamaga qancha pul ketganini ko‘rsatadi, lekin qaysi yo‘nalish arizani arzon keltirganini aytmaydi. Biz Toshkentdagi marketing agentlikmiz: 600 000 dollardan ortiq reklama byudjeti va 50 dan ortiq loyiha. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Bu reklama ko‘rsatkichlari, sotuv emas.
+Marketingda ham xuddi shunday ikki qatlam bor. To‘lov hujjatlari reklamaga qancha pul ketganini ko‘rsatadi, lekin qaysi yo‘nalish arizani arzon keltirganini aytmaydi. Biz Toshkentdagi marketing agentlikmiz: 700 000 dollardan ortiq reklama byudjeti va 50 dan ortiq loyiha. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda $1,59, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Shu sababli marketing xarajatini boshqaruv jadvalida kanal va mahsulot bo‘yicha alohida qatorlarga yozishni maslahat beramiz, buxgalteriyadagi «reklama» moddasi esa umumiy summani tekshirish uchun qoladi. Reklama raqamlaringizni birga ko‘rib chiqish kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

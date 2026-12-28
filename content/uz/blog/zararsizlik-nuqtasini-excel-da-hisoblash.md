@@ -42,7 +42,7 @@ Savol teskari bo‘lsin: 1 500 stakan sotsak, narx qancha bo‘lishi kerak? Foyd
 
 ## Level Marketing tajribasi: reklamani xarajat sifatida qo‘shing
 
-Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi; Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Reklama byudjetini zararsizlik jadvalida alohida ko‘rsatishni maslahat beramiz: doimiy qismi bo‘lsa B3 ga, sotuvga qarab o‘ssa B2 ga qo‘shiladi.
+Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi; Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Reklama byudjetini zararsizlik jadvalida alohida ko‘rsatishni maslahat beramiz: doimiy qismi bo‘lsa B3 ga, sotuvga qarab o‘ssa B2 ga qo‘shiladi.
 
 Masalan, ariza narxini bilsangiz, bitta sotuvga to‘g‘ri keladigan reklama xarajatini = ariza narxi ÷ arizadan sotuvga o‘tish ulushi deb hisoblang. Kabinetlarimizda o‘rtacha ariza narxi ta’limda $1,59, asbob-uskuna va elektronika do‘konlarida $0,39. O‘tish ulushi esa sizning o‘z ma’lumotingiz. Hisobni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

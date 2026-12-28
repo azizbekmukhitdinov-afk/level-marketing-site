@@ -101,7 +101,7 @@ For quick video messages see the article on [Loom AI](/en/blog/loom-ai-for-busin
 
 ## From Level Marketing's experience: tying training and demo video to sales
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $600,000 of ad budgets in Meta accounts. Video more often starts with a script than with a program.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta accounts. Video more often starts with a script than with a program.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead; our rules on hooks and video length come from that work. A practical takeaway for screen recording: in a demo clip show the result in the first 3 seconds, not a tour of the interface.
 

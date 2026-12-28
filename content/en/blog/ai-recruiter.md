@@ -67,7 +67,7 @@ Three points. Strip names and contacts from the text (replace with a number). As
 
 ## From Level Marketing's experience: volume, speed and checking
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed. Three facts from our work with ad leads suggest three pieces of advice for hiring.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed. Three facts from our work with ad leads suggest three pieces of advice for hiring.
 
 First, speed. We reply to an ad lead within 30 minutes, because a cold lead is a lost lead. Candidates behave the same way: someone who applied writes to several companies, and the first reply wins. So the most useful part of an AI recruiter is often not screening but "nobody is left without an answer": an automatic receipt and a clear deadline.
 

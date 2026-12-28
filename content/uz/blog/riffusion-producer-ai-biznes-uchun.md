@@ -80,7 +80,7 @@ Shartli misol: kafe uchun 3 ta 30 soniyalik Reels, har biriga 6 ta urinish. Hamm
 
 ## Level Marketing tajribasi: reklama videosiga musiqa tanlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bu yerda musiqa haqida amaliy qoidalarimizni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Bu yerda musiqa haqida amaliy qoidalarimizni aytamiz.
 
 Reels bizda 48 soat ichida tayyor bo‘ladi, shuning uchun musiqa tanlash kechikishga sabab bo‘lmasligi kerak. Biz 3 000 ga yaqin o‘z reklama videolarimizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Musiqa bo‘yicha maslahatimiz: reklamada birinchi soniyalar hal qiladi, shuning uchun musiqa gap va kadrni qo‘llab-quvvatlashi kerak, o‘zi diqqatni tortmasligi kerak. Shuning uchun so‘zsiz, jim ritmli fon odatda xavfsiz tanlov.
 

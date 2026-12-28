@@ -54,7 +54,7 @@ Sotuv 4 000 so‘mdan bo‘lsa, shu ikki soatda taxminan 80 000 so‘mlik talab 
 
 ## Level Marketing tajribasi: reklamada reja va fakt nusxasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyihada ishladik va 600 000 dollardan ortiq Meta reklama byudjetini boshqardik. Biz zavod modeli qurmaymiz, lekin marketingda o‘xshash fikr juda foydali: strategiyani «reja va fakt» jadvali qilib yuriting va uni real ma’lumot bilan yangilang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ichida 50 dan ortiq loyihada ishladik va 700 000 dollardan ortiq Meta reklama byudjetini boshqardik. Biz zavod modeli qurmaymiz, lekin marketingda o‘xshash fikr juda foydali: strategiyani «reja va fakt» jadvali qilib yuriting va uni real ma’lumot bilan yangilang.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish yo‘nalishida lid-forma orqali o‘rtacha ariza narxi taxminan 1,89 dollar; viloyatlarda 1,33, Toshkentda 2,18 dollar. Bunday o‘rtacha raqam faqat boshlang‘ich nuqta: o‘z jadvalingizga kiriting va haftalik faktingiz bilan almashtirib boring. B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi — buni ham sinab, jadvalda belgilang.
 

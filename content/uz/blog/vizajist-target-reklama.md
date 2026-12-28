@@ -72,7 +72,7 @@ Qisqa tezkor mavsumlar boshqacha ishlaydi: bitiruv, 8-mart, Yangi yil. Ularda qa
 
 ## Level Marketing tajribasi: go‘zallik xizmatlarida reklama va tez javob
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
 
 Vizajist xizmati kalendarga bog‘liq, shuning uchun reklamani haftalar bo‘yicha rejalang. Bu bizning jarayonimizga mos: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Vizajist uchun A nuqta — bo‘sh kunlar soni, B nuqta — band qilingan kunlar soni.
 

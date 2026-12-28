@@ -81,7 +81,7 @@ For a business this cuts both ways: data is better protected, but if you lose th
 
 ## From Level Marketing's experience: the phone and the account are the foundation of advertising
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, our team has 25+ specialists, and we have managed more than $600,000 of ad budgets in Meta accounts. One conclusion from that work: access to the ad account, Instagram and email often runs through one person's phone.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, our team has 25+ specialists, and we have managed more than $700,000 of ad budgets in Meta accounts. One conclusion from that work: access to the ad account, Instagram and email often runs through one person's phone.
 
 Across our ad accounts, the average cost of a lead-form lead is about $1.59 in education, $0.49 in medicine and $1.89 in B2B and production. These are ad numbers, not sales. But when ads bring hundreds of leads and the owner's phone is lost and the sign-in code never arrives, everything stops; remember that recovering an Apple Account can take days.
 

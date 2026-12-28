@@ -97,7 +97,7 @@ For an unapproved client ad or a documentary video, a tool that runs on your own
 
 ## From Level Marketing's experience: video size and results
 
-Level Marketing is a marketing agency in Tashkent, three years in business. Our team has 25+ specialists (targeting, SMM, video, analytics), and we have managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years in business. Our team has 25+ specialists (targeting, SMM, video, analytics), and we have managed more than $700,000 of ad budgets in Meta accounts.
 
 Two facts matter to us when we work with video. First, we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on how a video starts and how long it should run come from that. The practical takeaway: compression controls file size, not the effect of a video. A beautiful clip that says nothing in its first 8 seconds will not sell, even after HandBrake.
 

@@ -58,7 +58,7 @@ To‘lov usullaringizni aniq yozing. Xodimlaringizga ham bir xil javob matnini b
 
 ## Level Marketing tajribasi: rasmiy manzil bitta va aniq bo‘lsin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bizga ishongan. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; jamoada 25 dan ortiq mutaxassis ishlaydi, 30 dan ortiq brend bizga ishongan. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz.
 
 Maslahatimiz: mijoz haqiqiy sahifani bir qarashda topsin. Bio, sayt, Telegram kanal, vizitka va qadoqda bir xil username yozing. Sayt yoki Google profilida rasmiy havolani ko‘rsating. Jamoada Direct’ni kim kuzatishini va shubhali xabar kelsa nima qilinishini yozib qo‘ying: arizalarga 30 daqiqa ichida javob berish odati aldovchi sahifadan ko‘ra sizga yozishni osonlashtiradi. Reklama ishlatsangiz, profil havolasi aniq ekanini tekshiring.
 

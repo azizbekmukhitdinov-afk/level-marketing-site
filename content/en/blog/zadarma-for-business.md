@@ -55,7 +55,7 @@ Details on each: [OnlinePBX: pricing in soums, call recording and CRM links](/en
 
 ## From Level Marketing's experience: the call after the ad
 
-We have managed more than $600,000 of ad budgets, so we see closely what happens to calls. The weakest spot where money is lost after a lead appears is the phone.
+We have managed more than $700,000 of ad budgets, so we see closely what happens to calls. The weakest spot where money is lost after a lead appears is the phone.
 
 The average cost per lead in lead-form ads across our ad accounts:
 

@@ -68,7 +68,7 @@ Uzbekistan also has its own rules for advertising medical services. We collected
 
 ## From Level Marketing's experience: clinic ads in numbers
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), and more than $600,000 of ad budgets managed in Meta accounts. Those are general numbers; now the niche.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), and more than $700,000 of ad budgets managed in Meta accounts. Those are general numbers; now the niche.
 
 We have more than 15 medical and clinic projects in our portfolio. Across our ad accounts, lead-form ads in this niche spent about $65,000 and brought about 132,000 leads, an average lead cost of $0.49. What follows from it:
 

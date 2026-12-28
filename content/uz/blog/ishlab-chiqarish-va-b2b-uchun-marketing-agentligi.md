@@ -2,6 +2,7 @@
 title: Ishlab chiqarish va B2B uchun agentlik: kompaniyalardan arizalar
 description: Ishlab chiqarish va B2B uchun marketing agentligi: kompaniyalardan qanday ariza olish, ariza narxi, nimani kutmaslik va natijani shartnomagacha hisoblash.
 date: 2026-12-20
+updated: 2026-12-28
 slug: ishlab-chiqarish-va-b2b-uchun-marketing-agentligi
 type: article
 tags: B2B, ishlab chiqarish, target reklama, marketing agentligi
@@ -37,7 +38,7 @@ Korporativ mijozlarni jalb qilishning umumiy tamoyillari [B2B marketing](/blog/b
 3. **Saralash bilan arizaga reklama.** Ariza formasida tasodifiy odamlarni ajratib tashlaydigan savollar bo‘ladi: kompaniya, hajm, hudud, mahsulot nima uchun kerak. Arizalar kamayadi, lekin sotuv bo‘limi vaqtini sotib olishi mumkin bo‘lganlarga sarflaydi.
 4. **Shartnomagacha analitika.** Har bir ariza manba oladi, keyin esa holat: gaplashildi, taklif yuborildi, uchrashuv, shartnoma. Busiz uch oydan keyin qaysi kampaniya kontrakt olib kelganini hech kim ayta olmaydi.
 
-Brefda yaxshi agentlik sizdan shu to‘rt ish uchun kerak bo‘lgan narsalarni so‘raydi: odatiy xaridoringiz kim, bitim qancha davom etadi, minimal buyurtma qancha, kompaniyada arizalarni kim yuritadi va ularning tarixi qayerda saqlanadi. Agar sotuv haqida savol bo‘lmasa-yu, darhol roliklar dizayni muhokama qilinsa — bu ehtiyot bo‘lish uchun sabab.
+Brifda yaxshi agentlik sizdan shu to‘rt ish uchun kerak bo‘lgan narsalarni so‘raydi: odatiy xaridoringiz kim, bitim qancha davom etadi, minimal buyurtma qancha, kompaniyada arizalarni kim yuritadi va ularning tarixi qayerda saqlanadi. Agar sotuv haqida savol bo‘lmasa-yu, darhol roliklar dizayni muhokama qilinsa — bu ehtiyot bo‘lish uchun sabab.
 
 Ariza qancha turadi. Mijozlarimizning reklama kabinetlari ma’lumotlariga ko‘ra, B2B va ishlab chiqarishda o‘rtacha ariza narxi taxminan $1,89, farq — $1,05–4,5. Bu Meta lid-formalari va reklama narxi, agentlik ishi va suratga olish kirmaydi. B2B’da ariza chakana savdodagidan qimmatroq va bu normal holat: partiyalab xarid qiladigan odamlar shunchaki kamroq.
 
@@ -49,13 +50,15 @@ Bunday kampaniyalarni qanday sozlash — auditoriyalar, formalar, lid narxini hi
 
 Bu sohadagi tajribamiz — faqat oxirgi xaridorga sotmaydigan kompaniyalar haqida.
 
+Eng yaqin misol — **Beki Kitchen**: restoran, kafe va novvoyxonalar uchun jihozlar. Bu yerda xaridor — tadbirkor, shuning uchun narx va shartlarni rolikning o‘zida aytdik, byudjetning katta qismini esa qo‘ng‘iroq kampaniyalariga yo‘naltirdik. Natija — $12 538 reklama byudjeti bilan 9 666 ta murojaat, har biri $1,30 dan; shundan 6 038 tasi «Qo‘ng‘iroq qilish» tugmasi orqali. Batafsil — [Beki Kitchen keysida](/blog/keys-beki-kitchen-restoran-jihozlari/).
+
 Ulgurji kompaniya TEH (elektr asboblar va qurilish texnikasi) biz bilan ishlashdan oldin faqat ulgurji sotar edi — va onlayn tarzda oxirgi xaridorga chiqdi; batafsil [TEH keysida](/blog/keys-teh-elektr-asboblar/).
 
 Loxen va Grippomiks farmatsevtik mahsulotlari uchun biz aydentika va videodan tashqari tibbiy vakillar uchun aksiyalar va taqdimotlar tayyorladik hamda yirik dorixona tarmoqlariga tijoriy takliflar yubordik. Ishlab chiqaruvchi marketingining B2B qismi aynan shu: xaridorni emas, mahsulot javonda turishi kerakmi yo‘qligini hal qiladigan odamni ishontirish. Keys sahifasida raqamlar yo‘q; ishlar tarkibi — [Loxen va Grippomiks keysida](/blog/keys-loxen-grippomiks-farmatsevtika/).
 
 B2B loyihalarida ish tartibi sifatida nima qilamiz:
 
-- **bref va A nuqta** — sizdan kim sotib olishi, bitim qanday tuzilgani va unda nechta qadam borligini tahlil qilamiz;
+- **brif va A nuqta** — sizdan kim sotib olishi, bitim qanday tuzilgani va unda nechta qadam borligini tahlil qilamiz;
 - **strategiya** — platformalar, taklif, byudjet va bir oylik reja;
 - **kontent** — operator va videograflarimiz ishlab chiqarishni sizning joyingizda suratga oladi: vaqt, joy va mahsulot kerak;
 - **ishga tushirish** — ariza narxini har kuni nazorat qilamiz;

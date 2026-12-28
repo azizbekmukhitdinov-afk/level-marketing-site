@@ -46,7 +46,7 @@ Banners are the most common, at the top of a page, at the side or between paragr
 
 ## From Level Marketing's experience: find the enquiry channel before buying reach
 
-Level Marketing is a three-year-old Tashkent agency, and we have managed more than $600,000 of budgets in Meta ad accounts. Our figures describe Meta lead forms rather than programmatic, but they give a reference point: the average lead costs $1.89 in B2B and production and $2.02 in real estate and construction.
+Level Marketing is a three-year-old Tashkent agency, and we have managed more than $700,000 of budgets in Meta ad accounts. Our figures describe Meta lead forms rather than programmatic, but they give a reference point: the average lead costs $1.89 in B2B and production and $2.02 in real estate and construction.
 
 The practical advice is to write down the lead cost of the channel that already brings enquiries before you test a new display channel. Then compare programmatic against that mark and against the extra reach. Otherwise cheap impressions produce a handsome report and a quiet phone. Our work with a wholesale tools business is described in [this public case](/en/blog/case-teh-power-tools/).
 

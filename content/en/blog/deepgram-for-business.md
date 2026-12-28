@@ -82,7 +82,7 @@ Note that AI analysis of the text (ChatGPT or Claude API) is billed separately. 
 
 ## From Level Marketing's experience: what text gives you that audio does not
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600,000 of ad budgets managed. We have seen the value of transcription in our own data: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that comparison.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed. We have seen the value of transcription in our own data: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that comparison.
 
 The takeaway for a sales team: once you have text, you can compare instead of guessing. Put phrases in a table and count which ones keep the client on the line.
 

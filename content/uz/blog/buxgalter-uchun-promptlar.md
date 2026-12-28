@@ -50,7 +50,7 @@ Bu yerda AI faqat berilgan matnni soddalashtiradi. Qoida va stavkani u emas, ras
 
 ## Level Marketing tajribasi: buxgalteriya va biznes-xizmatlar bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Yuridik, buxgalteriya va biznes-xizmatlar sohasida 5 dan ortiq loyiha bilan ishlaganmiz; bu nisha bo‘yicha raqam keltirmaymiz, faqat tajribani bildiramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Yuridik, buxgalteriya va biznes-xizmatlar sohasida 5 dan ortiq loyiha bilan ishlaganmiz; bu nisha bo‘yicha raqam keltirmaymiz, faqat tajribani bildiramiz.
 
 Bu tajribadan olingan qoida: buxgalteriya xizmatini xizmat sifatida emas, tinchlik sifatida sotish kerak, ya’ni mijoz hisobotdagi xatodan qo‘rqmasligini bilishi kerak. Shuning uchun ichki jarayoningiz tartibli ekanini ko‘rsatish ham marketing: oy yopish chek-listi bor firma ishonchli ko‘rinadi.
 

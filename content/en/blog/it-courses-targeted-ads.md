@@ -76,7 +76,7 @@ More wording ideas are in [10 Reels hooks](/en/blog/reels-hooks/); they adapt ea
 
 ## From Level Marketing's experience: lead cost in education and the free first step
 
-We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) our portfolio has 25+ projects.
+We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) our portfolio has 25+ projects.
 
 Across our ad accounts, the average cost of a Meta lead-form lead in education is about $1.59 (period up to November 2026). That is an ad number, not sales. What follows in practice:
 

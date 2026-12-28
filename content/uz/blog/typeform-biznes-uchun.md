@@ -83,7 +83,7 @@ Reklamadan keladigan lid uchun formani Typeform’da emas, kerak bo‘lsa Meta�
 
 ## Level Marketing tajribasi: forma qancha lid beradi
 
-Level Marketing — Toshkent agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkent agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti.
 
 Ta’lim nishasida (maktablar, o‘quv markazlari, kurslar, trenerlar; 25 dan ortiq loyiha) reklama kabinetlarimiz bo‘yicha o‘rtacha bitta lid-forma lidi $1,59 turgan: Toshkentda $1,27, viloyatlarda $2,13; til maktablarida odatda $2–4. Bu reklama raqamlari, sotuv emas. Amaliy xulosa: quiz lid narxini yashirincha oshiradi. Agar reklama bitta tashrifchi-lidga $2 tushirsa, lekin quizni faqat 40% odam tugatsa, tugatgan odamga taxminan $5 to‘g‘ri keladi. Shuning uchun quizni qisqa qiling.
 

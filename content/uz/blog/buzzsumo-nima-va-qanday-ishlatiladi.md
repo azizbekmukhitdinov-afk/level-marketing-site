@@ -54,7 +54,7 @@ Muhim: ulashilishlar soni sotuvni bildirmaydi. Mavzuni mijoz savoliga va taklifi
 
 ## Level Marketing tajribasi: mashhurlik va ariza farqi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, ilgak, ushlab qolish va lid narxini yonma-yon solishtirganmiz. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. O‘zimizning 3 000 ga yaqin reklama videomizni o‘rganib, ilgak, ushlab qolish va lid narxini yonma-yon solishtirganmiz. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Maslahatimiz: boshqalar ulashgan mavzuni kontent rejasiga olishdan oldin o‘zingizga savol bering — u sizning mijozingiz qaroriga qanday ta’sir qiladi? Ko‘p tomosha yig‘gan, lekin taklifga aloqasi yo‘q material ariza olib kelmaydi. Har bir g‘oyani kichik sinov bilan tekshirib, ko‘rish emas, so‘rov sonini hisoblang. Kontentingiz va reklamangiz bir maqsadga ishlayaptimi, bilish uchun [bepul auditga yoziling](/ariza/).
 

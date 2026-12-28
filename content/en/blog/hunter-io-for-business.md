@@ -114,7 +114,7 @@ Cold email rules are also in [Apollo io: B2B database, pricing and cold email ru
 
 ## From Level Marketing's experience: where B2B enquiries come from
 
-One question keeps coming back in B2B: how to reach whom. Level Marketing is an agency in Tashkent, 3 years old, with more than 50 projects and over $600,000 of ad budgets managed in Meta accounts; B2B and production make up more than 10 projects in our portfolio.
+One question keeps coming back in B2B: how to reach whom. Level Marketing is an agency in Tashkent, 3 years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts; B2B and production make up more than 10 projects in our portfolio.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026), B2B and production took about $37,000 of spend and about 20,000 leads, an average cost per lead of $1.89. These are ad numbers, not sales.
 

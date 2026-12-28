@@ -72,7 +72,7 @@ Since Russian is an everyday business language in Uzbekistan, Samsung wins this 
 
 ## From Level Marketing's experience: foreign partners and wholesale
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. Our portfolio includes more than 10 B2B and production projects; such businesses often talk to foreign suppliers, so translation tools are not an abstract topic for them.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. Our portfolio includes more than 10 B2B and production projects; such businesses often talk to foreign suppliers, so translation tools are not an abstract topic for them.
 
 Across our ad accounts, a lead for B2B and production costs about $1.89 on average: $1.33 in the regions and $2.18 in Tashkent. That is the price of a lead-form enquiry, not of a sale. In B2B a call button often works better than a form. Practical rule: if the customer calls you, reply speed is critical, while a translator in your phone helps in talks with a foreign partner.
 

@@ -55,7 +55,7 @@ Ulardan bittasi ham ko‘rinsa, to‘xtang va mustaqil tekshiring. Masofadan bos
 
 ## Level Marketing tajribasi: o‘lchash va intizom
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Biz treyding xizmati ko‘rsatmaymiz va tavsiya bermaymiz. Lekin raqam bilan ishlashda umumiy bir odatimiz bor: o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Biz treyding xizmati ko‘rsatmaymiz va tavsiya bermaymiz. Lekin raqam bilan ishlashda umumiy bir odatimiz bor: o‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz.
 
 Shu intizomni har qanday sohada maslahat qilamiz: qarorni oldin yozing, natijani keyin solishtiring, bitta omadli holatni qoida deb hisoblamang. Moliyaviy kurs yoki xizmat sotuvchilarga esa: reklamada daromad va’da qilmang. Qonuniy xizmatingizni halol tanishtirish bo‘yicha [bepul audit](/ariza/) orqali marketing masalalarini ko‘rib chiqamiz. Unda va’dalar, auditoriya va arizaga javob berish tartibi tekshiriladi, moliyaviy tavsiya berilmaydi. Shunda reklama halol va qonuniy chegarada qoladi.
 

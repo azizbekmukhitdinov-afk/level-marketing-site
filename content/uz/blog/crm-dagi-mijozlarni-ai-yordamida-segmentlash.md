@@ -79,7 +79,7 @@ Xabar yuborishga rozilik bermagan yoki «yozmang» degan mijozlarni har qanday s
 
 ## Level Marketing tajribasi: segment reklamadan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 CRM dagi segment sifati lid qayerdan va qanday kelganiga bog‘liq. Reklama kabinetlarimiz bo‘yicha o‘rtacha ta’limda lid $1,59 turadi, Toshkentda $1,27, viloyatlarda $2,13. Shuning uchun maslahat: CRM ga «shahar» va «e’lon nomi» ustunlarini darhol qo‘shing, aks holda AI ikki xil auditoriyani bitta guruhga aralashtiradi.
 

@@ -45,7 +45,7 @@ Illustrative case: a course site has a form. Set correctly, the event fires afte
 
 ## From Level Marketing's experience: when the pixel matters
 
-Our Tashkent agency has managed over $600,000 of Meta ad budgets. A reminder: not every project sends people to a website. For many, the enquiry stays in a Meta lead form, so the platform sees the result itself.
+Our Tashkent agency has managed over $700,000 of Meta ad budgets. A reminder: not every project sends people to a website. For many, the enquiry stays in a Meta lead form, so the platform sees the result itself.
 
 In our accounts the average lead-form cost is $0.49 for clinics, $1.59 in education and $1.89 in B2B and production. If you do use a site, we advise testing events before launch: submit the form and confirm the event arrives, or the budget will optimise on a wrong signal. We can review your site tracking in a [free audit](/en/request/).
 

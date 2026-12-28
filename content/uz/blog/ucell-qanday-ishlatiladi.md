@@ -91,7 +91,7 @@ Kabinet va ilovaga kirish qadamlari: [Ucell kirish](/blog/ucell-kirish/), o‘rn
 
 ## Level Marketing tajribasi: aloqa nazorati — reklama nazoratining bir qismi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan. Lidga 30 daqiqa ichida javob berish bizning ish tartibimiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan. Lidga 30 daqiqa ichida javob berish bizning ish tartibimiz, CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi.
 
 Nega bu USSD kodlari bilan bog‘liq? Reklama puli lid keltiradi, lid esa ko‘pincha telefonda yopiladi. Sotuvchining raqami balanssiz qolsa, o‘sha pul yo‘qoladi. Reklama kabinetlarimiz bo‘yicha lid-forma arizasining o‘rtacha narxi:
 

@@ -64,7 +64,7 @@ Bojxona qoidalari o‘zgarib turadi: joriy limit va stavkani faqat rasmiy manbal
 
 ## Level Marketing tajribasi: kiyim va zargarlik savdosida reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50+ loyiha va $600 000 dan ortiq reklama byudjetlari. Kiyim, bolalar tovarlari va zargarlik buyumlari sohasida 5 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50+ loyiha va $700 000 dan ortiq reklama byudjetlari. Kiyim, bolalar tovarlari va zargarlik buyumlari sohasida 5 dan ortiq loyiha bilan ishlaganmiz.
 
 Tannarx hisobi sizga narxni beradi, lekin sotuvni reklama va javob tezligi hal qiladi. Birinchi maslahat: partiyaga olishdan oldin 3–5 modelning rasm va narxini reklamada sinab ko‘ring, qaysi biriga so‘rov ko‘p ekanini ko‘rganingizdan keyin buyurtma bering. Ikkinchi maslahat: o‘lcham jadvalini reklamaga ham, javob shabloniga ham qo‘shing, chunki kiyimda eng ko‘p savol o‘lcham haqida. Uchinchi: arizaga 30 daqiqa ichida javob bering, aks holda mijoz boshqa do‘konga o‘tadi. To‘rtinchi: reklama natijasini oyiga bir marta reja va fakt bo‘yicha solishtiring: bizda oylik hisobot mijoz ofisida shaxsan taqdim etiladi, sizda ham tekshiruv shu darajada muntazam bo‘lsin. Bu tannarx hisobiga qaytadi: sinalgan modelga kelgan haqiqiy murojaatlar jadvalingizni tasdiqlaydi yoki rad etadi.
 

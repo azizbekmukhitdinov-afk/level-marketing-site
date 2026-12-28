@@ -46,7 +46,7 @@ The formula: start-up cost ÷ (price − variable cost) = jobs needed to break e
 
 ## From Level Marketing's experience: what a customer costs on a small budget
 
-We are a marketing agency in Tashkent, three years old, and have managed more than $600,000 of Meta ad budgets. One observation helps tiny businesses: in most niches a Tashkent-only audience costs more than a country-wide one. For tool stores a lead averaged $0.68 in the capital against $0.45 nationwide; for courses it was $1.58 against $0.55. These are lead-form averages across our ad accounts, not sales figures.
+We are a marketing agency in Tashkent, three years old, and have managed more than $700,000 of Meta ad budgets. One observation helps tiny businesses: in most niches a Tashkent-only audience costs more than a country-wide one. For tool stores a lead averaged $0.68 in the capital against $0.45 nationwide; for courses it was $1.58 against $0.55. These are lead-form averages across our ad accounts, not sales figures.
 
 Our advice: if your service is delivered on site, do not widen the map just to get cheaper leads; budget for the capital's price instead. If you sell remotely, test the regions in a separate ad set. Reply to each enquiry within 30 minutes, otherwise the ad money is wasted. Before you launch, you can ask for a [free audit](/en/request/) and check the numbers together.
 

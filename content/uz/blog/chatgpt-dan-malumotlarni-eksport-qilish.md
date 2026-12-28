@@ -48,7 +48,7 @@ Ko‘rish oynasidan tashqari, suhbatlar JSON formatida, boshqa ma’lumotlar CSV
 
 ## Level Marketing tajribasi: nusxani qayerda saqlash kerak
 
-Toshkentdagi agentligimizda 25 dan ortiq mutaxassis target, SMM, video va analitika bilan shug‘ullanadi; reklama kabinetlarida boshqarilgan byudjet 600 ming dollardan oshgan. Bunday ishda yozishma arxivi — shunchaki matn emas, ichida mijozning rejalari bo‘lishi mumkin.
+Toshkentdagi agentligimizda 25 dan ortiq mutaxassis target, SMM, video va analitika bilan shug‘ullanadi; reklama kabinetlarida boshqarilgan byudjet 700 ming dollardan oshgan. Bunday ishda yozishma arxivi — shunchaki matn emas, ichida mijozning rejalari bo‘lishi mumkin.
 
 Shu sababli eksport qilgan har bir kishiga uch qoidani maslahat beramiz. Arxivni umumiy guruhga tashlamang va ochiq havolali bulutga qo‘ymang. Kerakli qismini (yaxshi chiqqan promptlar, tasdiqlangan matnlar) alohida ish hujjatiga ko‘chiring, chunki katta JSON faylidan bir gapni qidirish noqulay. ZIP ning o‘zini parol bilan himoyalangan joyda saqlang va kerak bo‘lmaganda o‘chiring.
 

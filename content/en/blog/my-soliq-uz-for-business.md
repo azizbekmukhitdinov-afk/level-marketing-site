@@ -62,7 +62,7 @@ Even with an accountant, the owner should "see" the tax picture. This is not tax
 
 ## From Level Marketing's experience: ad numbers and tax numbers are different things
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands and more than $600,000 of ad budgets managed in Meta accounts. When an owner looks at numbers, they come from two worlds: the ad report and the books.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 30+ brands and more than $700,000 of ad budgets managed in Meta accounts. When an owner looks at numbers, they come from two worlds: the ad report and the books.
 
 Across our ad accounts (lead-form ads, periods to November 2026) the average cost per lead is $1.59 in education, $1.89 in B2B and production and $4.39 in furniture and interior. These are ad numbers: they are not sales and certainly not a tax base. We never state a client's sales or how long we worked with them in public; in ads we show only spend and leads.
 

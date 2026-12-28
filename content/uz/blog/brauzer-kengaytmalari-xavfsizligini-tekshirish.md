@@ -49,7 +49,7 @@ Chrome’da [Enhanced protection](https://support.google.com/chrome_webstore/ans
 
 ## Level Marketing tajribasi: reklama kabineti ochiladigan brauzer
 
-Level Marketing — 3 yillik marketing agentligi, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet bilan ishlaganmiz.
+Level Marketing — 3 yillik marketing agentligi, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet bilan ishlaganmiz.
 
 Reklama kabineti ochiladigan brauzer pul bilan bog‘liq joy. Maslahatimiz: ish uchun alohida brauzer profili yarating va unda faqat ish kengaytmalari tursin, shaxsiy “foydali” qo‘shimchalar boshqa profilda qolsin. Yangi kengaytma o‘rnatishdan oldin jamoada bir kishi tasdiqlasin. [Chrome biznes uchun](/blog/google-chrome-biznes-uchun/) maqolasida profillar haqida yozganmiz.
 

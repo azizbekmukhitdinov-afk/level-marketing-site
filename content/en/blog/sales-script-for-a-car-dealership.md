@@ -49,7 +49,7 @@ Give loan and lease terms only from the partner bank's current documents, and ne
 
 ## From Level Marketing's experience: the lead and the first call
 
-Level Marketing is a Tashkent marketing agency. Our founder Aziz Mukhitdinov has six years in marketing, and we have managed more than $600,000 in Meta ad budgets. We work in six steps: brief, strategy, content, launch, optimisation and report. A dealership can use the same order: write down in advance which sales stage an ad enquiry moves into, and report visits and test drives, not only leads. Our working rule is to reply to a lead within 30 minutes, since a car shopper writes to several dealers at once. To check your dealership's ads and follow-up, [ask for a free audit](/en/request/).
+Level Marketing is a Tashkent marketing agency. Our founder Aziz Mukhitdinov has six years in marketing, and we have managed more than $700,000 in Meta ad budgets. We work in six steps: brief, strategy, content, launch, optimisation and report. A dealership can use the same order: write down in advance which sales stage an ad enquiry moves into, and report visits and test drives, not only leads. Our working rule is to reply to a lead within 30 minutes, since a car shopper writes to several dealers at once. To check your dealership's ads and follow-up, [ask for a free audit](/en/request/).
 
 Another tip: review ad copy with your managers beforehand. When the model, trim and terms in the advert match what is said on the phone, buyers are not confused and trust holds.
 

@@ -81,7 +81,7 @@ Bu biznes uchun ikki tomonlama: ma’lumotlar xavfsizroq, lekin parolni va tikla
 
 ## Level Marketing tajribasi: telefon va akkaunt — reklamaning poydevori
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bu tajribaning bitta xulosasi: reklama kabinetiga, Instagram’ga va pochtaga kirish ko‘pincha bitta kishining telefoni orqali o‘tadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Bu tajribaning bitta xulosasi: reklama kabinetiga, Instagram’ga va pochtaga kirish ko‘pincha bitta kishining telefoni orqali o‘tadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, lead-form reklamasida lid narxi ta’limda taxminan 1,59 dollar, tibbiyotda 0,49 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bular reklama raqamlari, sotuv emas. Lekin reklama kuniga yuzlab lid keltirayotgan paytda egasining telefoni yo‘qolib, kirish kodi kelmay qolsa, hamma to‘xtaydi; Apple akkaunt tiklash kunlar olishi mumkinligini unutmang.
 

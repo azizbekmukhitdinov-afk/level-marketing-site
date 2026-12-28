@@ -70,7 +70,7 @@ The order matters. Resizing gives most of the gain, and compression removes the 
 
 ## From Level Marketing's experience: why a light landing page pays back in leads
 
-Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 50 projects and managed more than $600 000 of ad budgets in Meta ad accounts. Across those accounts, lead-form ads in education cost about $1.59 per lead on average, and in electronics and tools stores about $0.39 per lead. Those are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent. In three years we have worked on more than 50 projects and managed more than $700 000 of ad budgets in Meta ad accounts. Across those accounts, lead-form ads in education cost about $1.59 per lead on average, and in electronics and tools stores about $0.39 per lead. Those are ad numbers, not sales.
 
 At prices like $0.39 or $1.59, a lead is cheap and the click that produces it is cheaper still. That is exactly why a heavy landing page hurts: you pay for every click, and the page decides how many of them reach the form. When the ad is the cheapest part of the chain, the page is where money leaks.
 

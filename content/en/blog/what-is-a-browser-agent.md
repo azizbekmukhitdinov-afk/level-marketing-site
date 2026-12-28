@@ -72,7 +72,7 @@ A ten-minute job done once a month will not repay the setup. If the service has 
 
 ## From Level Marketing's experience: manual first, agent second
 
-We are a three-year-old Tashkent marketing agency with more than 25 specialists, and over 600,000 dollars of ad budgets have passed through our Meta accounts. Our advice: let a person press any button that spends money or publishes. We advise against letting an agent change budgets, prices or ad copy unchecked, because one wrong click has a cost.
+We are a three-year-old Tashkent marketing agency with more than 25 specialists, and over 700,000 dollars of ad budgets have passed through our Meta accounts. Our advice: let a person press any button that spends money or publishes. We advise against letting an agent change budgets, prices or ad copy unchecked, because one wrong click has a cost.
 
 Our process has six steps: brief, strategy, content, launch, optimisation and report. The safest place to experiment with an agent is collecting and checking information. Do the task by hand twice and write the steps down, then give those notes to the agent as its task. To see where your enquiries get lost, book a [free audit](/en/request/).
 

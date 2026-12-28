@@ -81,7 +81,7 @@ Tovar, qoldiq, kunlik sotuv ustunlaridan «necha kunga yetadi» ni chiqarish: qo
 
 ## Level Marketing tajribasi: raqamni ishonchli qiladigan narsa
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $600 000 dan ortiq reklama byudjeti bor. Shuning uchun biz sonlar bilan har kuni ishlaymiz va bir qoidani doim takrorlaymiz: tahlil vositasi tez bo‘lishi mumkin, lekin raqam uchun javobgar odam.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti bor. Shuning uchun biz sonlar bilan har kuni ishlaymiz va bir qoidani doim takrorlaymiz: tahlil vositasi tez bo‘lishi mumkin, lekin raqam uchun javobgar odam.
 
 Bizda taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini yonma-yon qo‘ygan tahlil bor. Undan bitta narsa o‘rgandik: eng muhim ish — formulani yozish emas, qaysi ustun nimani bildirishini aniq belgilash. Julius kabi vositaga ham aynan shu kerak: «CPL = sarf / lidlar» deb o‘zingiz yozasiz.
 

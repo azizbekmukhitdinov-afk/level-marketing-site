@@ -69,7 +69,7 @@ For large orders state where and under which rules disputes are resolved. The IC
 
 ## From Level Marketing's experience: stop the loss and keep sales
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 30 brands, over 50 projects. More than 600,000 dollars of budget has run through our Meta accounts, and we know that money disappears fast when the warehouse empties while ads keep running. Geography matters too: in our accounts an enquiry for tool shops costs $0.68 on average for Tashkent only and $0.45 nationwide.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 30 brands, over 50 projects. More than 700,000 dollars of budget has run through our Meta accounts, and we know that money disappears fast when the warehouse empties while ads keep running. Geography matters too: in our accounts an enquiry for tool shops costs $0.68 on average for Tashkent only and $0.45 nationwide.
 
 When a supplier lets you down or cheats, stop advertising that item first, give customers with enquiries an honest new date or refund them. The AI assistant in our CRM reminds us about leads that were not called; keep a similar list. Prepare a backup supplier. An online wholesale example is the [TEH case](/en/blog/case-teh-power-tools/). We can review your plan in a [free audit](/en/request/).
 

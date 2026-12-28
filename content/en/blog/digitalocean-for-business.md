@@ -67,7 +67,7 @@ Say a shop built a Telegram bot to take orders. The developer asks for a 1 GiB /
 
 ## From Level Marketing's experience: how an owner controls a technical order
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects, over $600,000 of ad budgets managed. A rule worth keeping with any contractor: even when a specialist acts in your name, the account owner is you.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects, over $700,000 of ad budgets managed. A rule worth keeping with any contractor: even when a specialist acts in your name, the account owner is you.
 
 Handle servers the same way. Open the account on a company email, add the developer to the team and give only the rights needed. When a developer changes, you revoke access instead of changing passwords.
 

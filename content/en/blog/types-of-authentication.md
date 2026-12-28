@@ -55,7 +55,7 @@ Government services often use the [OneID](https://id.egov.uz/) single sign-on an
 
 ## From Level Marketing's experience: access lists matter
 
-Level Marketing is a Tashkent marketing agency with more than 25 specialists; we have worked on over 50 projects and managed more than $600,000 of Meta ad budgets. That is why we advise owners to treat access as part of marketing, not only an IT concern.
+Level Marketing is a Tashkent marketing agency with more than 25 specialists; we have worked on over 50 projects and managed more than $700,000 of Meta ad budgets. That is why we advise owners to treat access as part of marketing, not only an IT concern.
 
 Practical advice: everyone should reach the ad account, page and CRM through their own login, with no shared credentials. Turn on a second factor and keep recovery codes where the manager can get them. When an employee or contractor finishes, remove access that day. Give a newcomer only the rights the task needs: a copywriter has no use for payment settings.
 

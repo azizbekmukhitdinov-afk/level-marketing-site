@@ -52,7 +52,7 @@ No answer, or only one flattering number, is worth noting too.
 
 ## From Level Marketing's experience: let numbers decide
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 30 brands that trust us. More than $600,000 of ad budgets has been managed through our ad accounts, so we are used to checking figures before spending.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 30 brands that trust us. More than $700,000 of ad budgets has been managed through our ad accounts, so we are used to checking figures before spending.
 
 Our advice for creators is the same: an audience outside your city will not buy, even if real. Run a small test post with its own promo code or link and measure the result. Then place the outcome next to your targeted-ad lead cost, without merging the two into one figure, since the channels have different costs and paths. Let statistics decide, not follower count. If you need targeting alongside influencers, [request a free audit](/en/request/). The article [Vanity metrics: what to track instead of followers and likes](/en/blog/vanity-metrics/) is useful here.
 

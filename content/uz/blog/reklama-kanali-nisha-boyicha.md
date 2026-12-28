@@ -111,7 +111,7 @@ Bu ham alohida kanal, ayniqsa Telegram auditoriyasi kuchli nishalarda. Uni test 
 
 ## Xulosa
 
-Kanalni nisha belgilaydi: talab nishalarida qidiruv asosiy, impuls nishalarida — Meta, aralash nishalarda ikkalasi birga. Jadvaldagi ulushlardan boshlang, bir oydan keyin CRM bo‘yicha mijoz narxini solishtiring va keyingi so‘mni eng foydali kanalga yo‘naltiring. Level Marketing $600k+ reklama byudjetini boshqargan va lidlarga 30 daqiqa ichida javob berishni standart deb biladi. Sizning nishangiz uchun kanallar taqsimotini ko‘rib chiqish uchun bepul auditga yoziling.
+Kanalni nisha belgilaydi: talab nishalarida qidiruv asosiy, impuls nishalarida — Meta, aralash nishalarda ikkalasi birga. Jadvaldagi ulushlardan boshlang, bir oydan keyin CRM bo‘yicha mijoz narxini solishtiring va keyingi so‘mni eng foydali kanalga yo‘naltiring. Level Marketing $700k+ reklama byudjetini boshqargan va lidlarga 30 daqiqa ichida javob berishni standart deb biladi. Sizning nishangiz uchun kanallar taqsimotini ko‘rib chiqish uchun bepul auditga yoziling.
 
 ## Shu mavzuda yana
 

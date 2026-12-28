@@ -61,7 +61,7 @@ Cloning a person's voice requires that person's written consent: see [AI and the
 
 ## From Level Marketing's experience: voice-over and video ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, 50+ projects and more than $600,000 of ad budgets in Meta accounts. We ship Reels in 48 hours, so the voice-over step has to be quick.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, 50+ projects and more than $700,000 of ad budgets in Meta accounts. We ship Reels in 48 hours, so the voice-over step has to be quick.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate. The conclusion: in an ad the voice itself does not decide; the words in the first seconds do. Even a good narrator will not save a weak hook, and the viewer leaves. So before choosing an AI narrator read the text aloud yourself in a live voice: if it sounds unnatural, the problem is the text, not the voice.
 

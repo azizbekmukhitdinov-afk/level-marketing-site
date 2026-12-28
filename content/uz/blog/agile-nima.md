@@ -57,7 +57,7 @@ Kichik marketing jamoasi uchun to‘rt ustun yetadi. Shartli misol:
 
 ## Level Marketing tajribasi: kichik qadamlar va tekshiruv
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yilda 50 dan ortiq loyiha va Meta reklama hisoblarida 600 000 dollardan ortiq byudjet boshqarganmiz. Ish jarayonimiz 6 qadamdan iborat: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Bu o‘zini Agile deb atash emas; asosiy saboq boshqa: rejani faktga solishtirib turmasangiz, qisqa sikl ham foyda bermaydi.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yilda 50 dan ortiq loyiha va Meta reklama hisoblarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ish jarayonimiz 6 qadamdan iborat: brif va boshlang‘ich nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot. Bu o‘zini Agile deb atash emas; asosiy saboq boshqa: rejani faktga solishtirib turmasangiz, qisqa sikl ham foyda bermaydi.
 
 Reklamada kreativlarni bo‘lib sinab, natijaga qarab almashtirish Agile mantiqiga yaqin. 3 000 ga yaqin video rolikimizni matnga aylantirib, hook rate, hold rate va lid narxi bo‘yicha taqqosladik — qoidalarimiz shundan kelib chiqadi. Marketingingizda tekshiruv sikli yo‘q bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 

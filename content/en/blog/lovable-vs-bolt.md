@@ -37,7 +37,7 @@ Credits are easier to predict, while tokens are spent faster as a project grows.
 
 ## From Level Marketing's experience: you need a lead, not a page
 
-Level Marketing is a marketing agency in Tashkent; our founder Aziz Mukhitdinov has six years in marketing. More than $600,000 of ad budgets has passed through our accounts. Seen from there, the choice of builder is secondary: what matters is whether a visitor leaves an enquiry and whether it reaches a manager.
+Level Marketing is a marketing agency in Tashkent; our founder Aziz Mukhitdinov has six years in marketing. More than $700,000 of ad budgets has passed through our accounts. Seen from there, the choice of builder is secondary: what matters is whether a visitor leaves an enquiry and whether it reaches a manager.
 
 Across our ad accounts the average lead cost in furniture and interiors is $4.39. Illustrative example: if a broken form loses just ten enquiries, that is about $44, more than a month of a Pro plan. So before sending ads to a page built in Lovable or Bolt, submit a test enquiry from a phone three times and check where it lands.
 

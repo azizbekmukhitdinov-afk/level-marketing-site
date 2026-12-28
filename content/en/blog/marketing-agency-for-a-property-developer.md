@@ -2,6 +2,7 @@
 title: Marketing agency for a property developer: brand and sales
 description: A marketing agency for a property developer: what to order at launch, during construction and at handover, how to count leads to bookings, and Global Avenue.
 date: 2026-12-20
+updated: 2026-12-28
 slug: marketing-agency-for-a-property-developer
 type: article
 tags: property developer, real estate, marketing agency, residential complex
@@ -51,9 +52,9 @@ At the first meeting, ask the contractor which of these five blocks they would f
 
 ## From Level Marketing's experience: brand and instalments as one offer
 
-In real estate we have a published case for the **Global Avenue** residential complex. For the project we created Moroccan-style branding with its own heraldry. Together with the client we worded the financial offer: an interest-free instalment plan over 3 years. The campaign ran for 6 months.
+In real estate we have a published case for the **Global Avenue** residential complex. For the project we created Moroccan-style branding with its own heraldry. Together with the client we worded the financial offer: an interest-free instalment plan over 3 years.
 
-We have used a similar approach, a brand plus a clear financial offer, in another niche where the purchase is expensive. For the jewellery shop **Chorsu Gold Center** we created the visual identity, arrived together with the client at the offer "interest-free instalments over 5 years", and kept every creative of the three-month campaign in the brand style. In both cases we build the offer and the brand together rather than one after the other, because the ads show them at the same time.
+We have used a similar approach, a brand plus a clear financial offer, in another niche where the purchase is expensive. For the jewellery shop **Chorsu Gold Center** we created the visual identity, arrived together with the client at the offer "interest-free instalments over 5 years", and kept every creative of the campaign in the brand style. In both cases we build the offer and the brand together rather than one after the other, because the ads show them at the same time.
 
 In general, we start with the brief and point A: we look at current sales, audience and goals. Then comes the strategy: platforms, offer, budget and a monthly plan. Our videographers and designers prepare the content, we launch campaigns with daily control of cost per lead, and based on test results we move budget to where it works better. Every month a specialist presents the results in the client's office, covering reach, leads, cost per lead and sales, together with the plan for the next month. We count sales together with the client: bookings and contracts happen in the sales team, and without that data the report is incomplete.
 
@@ -78,7 +79,7 @@ Illustrative example (the figures are invented to show the calculation):
 
 If a funnel like this has a gap between the lead and the call, cheaper advertising will not help: the money goes on people nobody managed to reach.
 
-As a reference point for results, in the [Global Avenue case study](/en/blog/case-global-avenue/) 100 flats were sold over the 6 months of the campaign. That figure is the result of the brand, the offer, the advertising and the developer's sales team working together.
+How the brand and the offer were brought together is shown in the [Global Avenue case study](/en/blog/case-global-avenue/). In real estate the result is always shared: the brand, the offer, the advertising and the developer's sales team produce it together.
 
 ## What stays on the developer's side
 

@@ -94,7 +94,7 @@ The difference is in the profile, not in advertising: the audience is the same, 
 
 ## From Level Marketing's experience: turning a legal profile into enquiries
 
-We have worked on 5+ legal, accounting and business-services projects. Overall Level Marketing is a Tashkent agency, 3 years old: 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts.
+We have worked on 5+ legal, accounting and business-services projects. Overall Level Marketing is a Tashkent agency, 3 years old: 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts.
 
 Three rules for practitioners from that experience:
 

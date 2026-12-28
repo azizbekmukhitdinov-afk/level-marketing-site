@@ -53,7 +53,7 @@ Check: make sure the image contains no real person's face, logo or product that 
 
 ## From Level Marketing's experience: what holds a viewer and what does not
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 50+ projects and more than $600 000 of ad budgets managed in Meta accounts. We do not run personal blogs ourselves, but we watch and measure video every day.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts. We do not run personal blogs ourselves, but we watch and measure video every day.
 
 We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The takeaway for a blogger: the video that works is not the prettiest one but the one that makes a clear promise in the first seconds. So even if an AI writes the hooks, you should choose among them and check them with a three-second test.
 

@@ -63,7 +63,7 @@ Wix Harmony sahifasida to‘lov, bron va kurslar kabi biznes funksiyalari “tay
 
 ## Level Marketing tajribasi: sayt reklama bilan qanday ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend bilan. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyida — sayt konstruktori tanlayotganlarga foydali xulosa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 30 dan ortiq brend bilan. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyida — sayt konstruktori tanlayotganlarga foydali xulosa.
 
 Bizning reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-formali reklama) sohaga qarab keskin farq qiladi:
 

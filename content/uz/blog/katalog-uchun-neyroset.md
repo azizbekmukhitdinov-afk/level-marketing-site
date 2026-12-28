@@ -109,7 +109,7 @@ Tejalgan vaqt taxminan yarmini tashkil qiladi, lekin yo‘qolmaydigan qism bor: 
 
 ## Level Marketing tajribasi: katalog va reklama raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz. Katalog bilan ishlaydigan biznesda biz elektronika va asbob-uskuna do‘konlarini ko‘p ko‘rganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz. Katalog bilan ishlaydigan biznesda biz elektronika va asbob-uskuna do‘konlarini ko‘p ko‘rganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: elektronika va asbob do‘konlarida lid-forma orqali bitta lid narxi taxminan 0,39 dollar (30 000 ga yaqin lid, 12 000 dollar atrofida sarf). Bo‘lib to‘lash (rassrochka) taklif qilingan reklamalarda bu raqam 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama raqami, sotuv emas.
 

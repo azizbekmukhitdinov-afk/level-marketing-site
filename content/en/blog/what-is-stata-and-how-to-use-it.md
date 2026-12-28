@@ -82,7 +82,7 @@ Split it into load, clean, analyse and output blocks, comment each, keep file pa
 
 ## From Level Marketing's experience: data and decisions
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. In furniture and interior our average lead-form lead costs about $4.39 and a direct message about $1.2, with interior design the most expensive. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. In furniture and interior our average lead-form lead costs about $4.39 and a direct message about $1.2, with interior design the most expensive. These are ad figures, not sales.
 
 Leads from Telegram, Instagram and the site may cost differently, so record the source in its own column.
 

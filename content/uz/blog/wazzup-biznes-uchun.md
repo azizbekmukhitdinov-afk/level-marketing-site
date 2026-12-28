@@ -84,7 +84,7 @@ Ko‘pincha muammo texnikada emas, jadvalda chiqadi: kechqurun kelgan murojaat e
 
 ## Level Marketing tajribasi: kanal ulash lidni saqlamaydi, javob qoidasi saqlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz, 50 dan ortiq loyihamiz bor. Reklamadan kelgan lid messenjerda yoki formada yo‘qolishi mumkin; messenjerni CRM’ga ulash esa bu yo‘qotishni ko‘rinadigan qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz, 50 dan ortiq loyihamiz bor. Reklamadan kelgan lid messenjerda yoki formada yo‘qolishi mumkin; messenjerni CRM’ga ulash esa bu yo‘qotishni ko‘rinadigan qiladi.
 
 Biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz. Wazzup kabi ulanish bu qoidani nazorat qilish imkonini beradi: CRM’da birinchi javob vaqtini ko‘rasiz. Qoida aniq bo‘lsin: «30 daqiqadan kech javob — hisobotda qizil».
 

@@ -60,7 +60,7 @@ To put a real person (a customer, an employee, a public figure) into an AI video
 
 ## From Level Marketing's experience: the video decision depends on metrics, not on the tool
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $600,000 in ad budgets managed in Meta accounts. We produce Reels in 48 hours.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 in ad budgets managed in Meta accounts. We produce Reels in 48 hours.
 
 We transcribed about 3,000 of our own ad videos and compared each one's hook rate, hold rate and lead cost. Our rules on hooks and video length come from that work. So whatever a video was made with (Sora, Kling, Gemini or a phone), we advise asking it the same question: did the person stop in the first seconds, and did they leave a request?
 

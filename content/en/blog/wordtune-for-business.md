@@ -73,7 +73,7 @@ You condense an English technical article with the Read function and use it as t
 
 ## From Level Marketing's experience: what decides the reply to an English email
 
-A polished text does not settle a sale: whether the buyer replies depends on what the email offers. We are a marketing agency in Tashkent: three years, more than 25 specialists and over $600,000 of ad budgets in Meta accounts. We also transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost: both written text and video rest on measurement, not on smoothness.
+A polished text does not settle a sale: whether the buyer replies depends on what the email offers. We are a marketing agency in Tashkent: three years, more than 25 specialists and over $700,000 of ad budgets in Meta accounts. We also transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost: both written text and video rest on measurement, not on smoothness.
 
 For B2B, the average cost per lead across our ad accounts (lead-form ads; an ad metric, not sales):
 

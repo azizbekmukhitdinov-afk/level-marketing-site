@@ -45,7 +45,7 @@ A network fits a business that can accept many orders, delivers to the regions a
 
 ## From Level Marketing's experience: check your cost per result
 
-Our Tashkent agency has more than 25 specialists, and we have managed over $600,000 of Meta ad budgets. Before you set a payout, we advise measuring the lead cost in your own ads, otherwise there is nothing to compare with.
+Our Tashkent agency has more than 25 specialists, and we have managed over $700,000 of Meta ad budgets. Before you set a payout, we advise measuring the lead cost in your own ads, otherwise there is nothing to compare with.
 
 In our accounts it varies strongly by niche: the average lead-form lead is $0.49 in medicine, $1.59 in education and $4.39 in furniture. Geography matters too: education averages $1.27 in Tashkent and $2.13 in the regions. These are costs of ad enquiries, not sales, so track each source's conversion to purchase separately in your CRM. If you need help pricing an offer, [request a free audit](/en/request/).
 

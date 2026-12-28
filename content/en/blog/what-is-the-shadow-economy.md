@@ -49,7 +49,7 @@ For an owner it is more useful to know their own invisible share. Record every s
 
 ## From Level Marketing's experience: unrecorded sales cannot be measured
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years; we have managed more than $600,000 of ad budgets. For marketing, hidden accounting does simple harm: if revenue is not written down, you cannot see which advertising brought money. Knowing the cost of a lead is not enough, what happens next must be recorded too.
+Level Marketing is a marketing agency in Tashkent, working for 3 years; we have managed more than $700,000 of ad budgets. For marketing, hidden accounting does simple harm: if revenue is not written down, you cannot see which advertising brought money. Knowing the cost of a lead is not enough, what happens next must be recorded too.
 
 So we advise writing every enquiry in one place, marking the sales status and tying payment to a receipt. Our CRM has an AI assistant that reminds the team about leads with no call. To start, a spreadsheet is enough: date, source, name, status, amount. Comparing channel spend with revenue makes the budget decision clearer. In a [free audit](/en/request/) we can look at the gaps in your records.
 

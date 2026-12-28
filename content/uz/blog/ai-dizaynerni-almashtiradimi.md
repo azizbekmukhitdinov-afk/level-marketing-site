@@ -82,7 +82,7 @@ Eski usul: 12 × 60 000 = 720 000 so‘m. AI bilan: 8 × 60 000 = 480 000 so‘m
 
 ## Level Marketing tajribasi: dizayn va AI ishda qanday birga yuradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Bizning kuzatuvlarimiz reklama kreativlariga ko‘proq tegishli.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Bizning kuzatuvlarimiz reklama kreativlariga ko‘proq tegishli.
 
 Birinchi qoida: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Xulosa dizaynga ham tegadi: reklamaning birinchi soniyasi va birinchi ekrani qarorni belgilaydi, shuning uchun u yerga eng ko‘p vaqt ketadi. AI 50 variant bersa ham, ularni shu mezon bilan saralash ishi odamda qoladi.
 

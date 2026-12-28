@@ -41,7 +41,7 @@ Rang chiroyli bo‘lsa ham, matn o‘qilmasa, reklama ishlamaydi. Telefonni quyo
 
 ## Level Marketing tajribasi: rangni raqam bilan tekshirish
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Reels 48 soat ichida tayyorlanadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Reels 48 soat ichida tayyorlanadi.
 
 Maslahat: rang haqida bahs o‘rniga A/B test qiling. Bitta kreativni ikki xil urg‘u rangida chiqaring, qolgan hamma narsani o‘zgartirmang va lid sifati hamda narxiga qarang. Natijani kichik sondan xulosa qilmang. Kreativ sinovini birga rejalash uchun [bepul auditga ariza](/ariza/) qoldiring.
 

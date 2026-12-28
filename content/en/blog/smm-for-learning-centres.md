@@ -70,7 +70,7 @@ Instagram finds a new person, and Telegram warms them up until the intake window
 
 ## From Level Marketing's experience: education
 
-Level Marketing is a marketing agency in Tashkent, three years in business, with more than 25 specialists across targeting, SMM, video and analytics; over more than 50 projects we have managed more than $600,000 of ad budgets. In education (schools, learning centres, courses, trainers) our portfolio has over 25 projects.
+Level Marketing is a marketing agency in Tashkent, three years in business, with more than 25 specialists across targeting, SMM, video and analytics; over more than 50 projects we have managed more than $700,000 of ad budgets. In education (schools, learning centres, courses, trainers) our portfolio has over 25 projects.
 
 Across our ad accounts, on average:
 

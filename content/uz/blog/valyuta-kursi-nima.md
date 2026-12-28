@@ -59,7 +59,7 @@ Kurs 700 so‘mga oshganda foyda uchdan birdan ko‘proqqa kamayadi, sotuv narxi
 
 ## Level Marketing tajribasi: reklama budjeti dollarda, tushum so‘mda
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Meta reklamasi ko‘pincha dollarda hisoblanadi, sotuv esa so‘mda bo‘ladi, shuning uchun budjetni ikki valyutada yuritishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ichida 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Meta reklamasi ko‘pincha dollarda hisoblanadi, sotuv esa so‘mda bo‘ladi, shuning uchun budjetni ikki valyutada yuritishni maslahat beramiz.
 
 Kabinetlarimiz bo‘yicha o‘rtacha ariza narxi ta’limda $1,59, tibbiyotda $0,49, mebel va interyerda $4,39. Shartli misol: $300 budjet 12 106 so‘m kursida taxminan 3,6 million so‘m. Ariza narxini so‘mga o‘girib, bir sotuvdan keladigan foyda bilan solishtiring — shunda reklama o‘zini oqlayaptimi, ko‘rinadi. To‘lov tartibi haqida [Meta reklama to‘lovi](/blog/meta-reklama-tolovi/) maqolasida yozganmiz. Budjetingizni birga hisoblash uchun [bepul auditga yoziling](/ariza/). Kurs sezilarli o‘zgargan haftada ariza narxini so‘mda qayta hisoblab chiqing. Bunday qayta hisob o‘n daqiqa oladi, lekin zarar keltirayotgan e’lonni vaqtida to‘xtatishga yordam beradi.
 

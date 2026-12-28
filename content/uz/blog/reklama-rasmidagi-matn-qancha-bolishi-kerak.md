@@ -53,7 +53,7 @@ Telefon raqami, manzillar ro‘yxati, beshta afzallik va uzun shartlar e’lon m
 
 ## Level Marketing tajribasi: rasm va taklifni birga sinang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Rasmdagi yozuvni uzunligi bilan emas, natijasi bilan baholashni maslahat beramiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Rasmdagi yozuvni uzunligi bilan emas, natijasi bilan baholashni maslahat beramiz.
 
 Amaliy yo‘l: bitta suratning ikki variantini tayyorlang — biri yozuvsiz, biri qisqa taklif bilan — va bir xil auditoriyaga ko‘rsating. Reklama kabinetlarimiz bo‘yicha mebel va interyerda o‘rtacha lid 4,39 dollar, parda va uy tekstilida 1,17 dollar; bunday farq sharoitida boshqa sohaning «eng yaxshi dizayni»ni ko‘chirish xavfli. O‘zingizning lid narxingiz va sifatingizni yozib boring. Sinov natijasini bir sahifalik jadvalga yozing: qaysi variant, qancha sarf, nechta ariza va sotuv bo‘limi nechtasini qabul qildi. Shunday jadval keyingi dizayn haqidagi bahsni did emas, raqam hal qilishiga yordam beradi.
 

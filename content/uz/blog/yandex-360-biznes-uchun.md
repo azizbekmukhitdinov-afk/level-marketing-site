@@ -60,7 +60,7 @@ Yandex 360 mail’ni oddiy Yandex pochtasidan ajratadigan narsa — administrato
 
 ## Level Marketing tajribasi: pochta qutisi — lid yo‘qoladigan joy
 
-Yandex 360 yoki boshqa korporativ pochta tanlayotgan kompaniyaga bitta amaliy eslatma foydali: pul to‘langan lid faqat reklamada emas, uni qabul qiladigan qutida ham yo‘qolishi mumkin. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bilan hamkorlik qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Yandex 360 yoki boshqa korporativ pochta tanlayotgan kompaniyaga bitta amaliy eslatma foydali: pul to‘langan lid faqat reklamada emas, uni qabul qiladigan qutida ham yo‘qolishi mumkin. Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bilan hamkorlik qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha lead-form narxi bu sohada $1,89: viloyatlarda $1,33, Toshkentda $2,18 (bu reklama raqamlari, sotuv emas). B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Demak, har bir lid taxminan bir-ikki dollar turadi, va uni bir kunlik jimlik bilan yo‘qotish arzimaydi.
 

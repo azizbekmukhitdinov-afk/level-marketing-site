@@ -89,7 +89,7 @@ At the end of day five answer one question: how many hours a week does it save, 
 
 ## From Level Marketing's experience: the number comes from the account, not from AI
 
-Level Marketing is a marketing agency in Tashkent, three years old; we have managed more than $600,000 in Meta ad budgets, with 25+ specialists (targeting, SMM, video, analytics).
+Level Marketing is a marketing agency in Tashkent, three years old; we have managed more than $700,000 in Meta ad budgets, with 25+ specialists (targeting, SMM, video, analytics).
 
 When AI appeared inside Meta's ad account, our main question was: does it explain a number or change it? Our rule: AI explains the account's data, while budget and pause decisions are taken by a specialist. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, so to "which phrase worked" we answer with our own data, not a guess.
 

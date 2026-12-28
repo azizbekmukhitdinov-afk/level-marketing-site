@@ -69,7 +69,7 @@ Albato jurnali (tarifga qarab 7 dan 60 kungacha saqlanadi) nima xato ketganini k
 
 ## Level Marketing tajribasi: lid ulanishidan oldin tezlik va narx
 
-Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha lid narxi (sotuv emas, reklama raqami):
+Biz — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend va 50 dan ortiq loyiha bilan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha lid-forma reklamasining o‘rtacha lid narxi (sotuv emas, reklama raqami):
 
 | Soha | O‘rtacha lid narxi |
 |---|---|

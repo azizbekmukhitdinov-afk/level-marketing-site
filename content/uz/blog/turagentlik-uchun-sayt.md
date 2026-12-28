@@ -92,7 +92,7 @@ Bunday sahifa odamga ham, qidiruv tizimiga ham tushunarli bo‘ladi. Matn faqat 
 
 ## Level Marketing tajribasi: turizm uchun sayt va reklama kombinatsiyasi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 600 000 dollardan ortiq byudjet. Turizm sohasidagi 5 ta loyiha bilan ishlaganmiz, shuning uchun bu nish bo‘yicha lid narxining o‘rtacha raqamini ko‘rsatmaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Turizm sohasidagi 5 ta loyiha bilan ishlaganmiz, shuning uchun bu nish bo‘yicha lid narxining o‘rtacha raqamini ko‘rsatmaymiz.
 
 Saytga oid kuzatuvlarimiz umumiy marketing tajribamizdan:
 

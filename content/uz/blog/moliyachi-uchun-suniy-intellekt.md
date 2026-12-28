@@ -98,7 +98,7 @@ Tejam taxminan 1,8 soat, lekin tekshiruv vaqti ko‘paydi — moliyada u kamayma
 
 ## Level Marketing tajribasi: raqam bilan ishlash va AI
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Mijozlar hisobotini har oy ofisida taqdim etamiz, shuning uchun biz uchun raqam va uning izohi kundalik ish.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Mijozlar hisobotini har oy ofisida taqdim etamiz, shuning uchun biz uchun raqam va uning izohi kundalik ish.
 
 Moliyachi uchun foydali ikki tajriba. Birinchisi: o‘z CRM’imizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi — ya’ni AI nazoratda ishlaydi, hisobni almashtirmaydi. Ikkinchisi: o‘zimizning taxminan 3 000 reklama videomizni transkripsiya qilib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirdik. Raqamlarni yig‘ish tizimga solindi, qaror esa raqamlarni o‘qiydigan odamda qoldi.
 

@@ -65,7 +65,7 @@ What it gives: for group A the reorder point and safety stock are calculated str
 
 ## From Level Marketing's experience: when ads raise demand, is the warehouse ready?
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not run warehouses, but advertising creates demand and demand runs into stock, so purchasing and warehouse are tied directly to advertising.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not run warehouses, but advertising creates demand and demand runs into stock, so purchasing and warehouse are tied directly to advertising.
 
 Average lead cost across our ad accounts (Meta lead-form ads, periods up to November 2026): about $0.39 for electronics and tool stores, $1.89 for B2B and production. These are ad numbers, not sales. The takeaway: a cheap lead means many enquiries; when there are many enquiries, the warehouse must confirm availability fast.
 

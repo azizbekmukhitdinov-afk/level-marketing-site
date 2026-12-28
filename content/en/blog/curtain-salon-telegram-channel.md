@@ -102,7 +102,7 @@ How to format posts (bold, links, buttons): [Telegram post formatting: bold, spo
 
 ## From Level Marketing's experience: Telegram and home textiles
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Data on curtains and home textiles is thin: across our ad accounts about 500 lead-form leads at an average of $1.17 per lead, $0.81 in Tashkent. That is a small sample, so use it as direction, not as a rule. In furniture and home goods we have 20+ projects, where a message to DM costs about $1.2.
 

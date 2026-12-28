@@ -74,7 +74,7 @@ For preparation AI helps like this: it builds practice questions from your own w
 
 ## From Level Marketing's experience: a language centre, AI and ads
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with more than 25 specialists, more than 50 projects and over $600,000 of ad budgets. In education we have more than 25 projects (schools, learning centres, courses, trainers).
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with more than 25 specialists, more than 50 projects and over $700,000 of ad budgets. In education we have more than 25 projects (schools, learning centres, courses, trainers).
 
 Conclusions for language schools:
 

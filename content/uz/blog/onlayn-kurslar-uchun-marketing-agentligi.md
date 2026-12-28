@@ -2,6 +2,7 @@
 title: Onlayn kurslar uchun marketing agentligi: auditoriya va reklama
 description: Onlayn kurslar uchun marketing agentligi: jamoaga nima beriladi, ekspertda nima qoladi, auditoriya, qizdirish va sotuv oynasi qanday hisoblanadi. Keys bilan.
 date: 2026-12-20
+updated: 2026-12-28
 slug: onlayn-kurslar-uchun-marketing-agentligi
 type: article
 tags: onlayn kurslar, onlayn maktab, Telegram, marketing agentligi
@@ -55,9 +56,9 @@ Yana bir tafsilot: qizdirish ikki tilda boradi. Agar kurs o‘zbek tilida o‘ti
 
 Bu nishadagi e’lon qilingan keysimiz — ikki ekspert bilan ish: psixologiya bo‘yicha kurs va dietologning mualliflik dasturi. Ikkala holatda ham vazifa bitta edi: sotuv boshlanishidan oldin Telegram’da iliq auditoriya yig‘ish.
 
-**Psixologiya bo‘yicha kurs.** Hamkorlik 6 oydan ortiq davom etdi. Reklamaga $6 000 sarflandi, Telegram kanalda noldan 35 000 obunachi yig‘ildi.
+**Psixologiya bo‘yicha kurs.** Reklamaga $6 000 sarflandi, Telegram kanalda noldan 35 000 obunachi yig‘ildi.
 
-**Dietolog dasturi.** 4 oylik ish, reklamaga $6 000, target orqali noldan 25 000 obunachi. Bizning qayta hisobimizga ko‘ra, bu bitta obunachi uchun taxminan $0,24. Ikkala loyiha bo‘yicha qolgan ma’lumotlar mijozning iltimosiga ko‘ra maxfiy — nimani ko‘rsatish mumkinligi haqida batafsil [onlayn kurslar keysida](/blog/keys-onlayn-kurs-telegram-auditoriya/).
+**Dietolog dasturi.** Reklamaga $6 000 sarflandi, target orqali noldan 25 000 obunachi yig‘ildi. Bizning hisobimizcha, bitta obunachi taxminan $0,24 ga tushdi. Ikkala loyiha bo‘yicha qolgan ma’lumotlar mijozning iltimosiga ko‘ra maxfiy — nimani ko‘rsatish mumkinligi haqida batafsil [onlayn kurslar keysida](/blog/keys-onlayn-kurs-telegram-auditoriya/).
 
 Biz yuristlar, shifokorlar, ekspertlar va rahbarlar bilan ishlaymiz va ular bilan ish tartibimiz bitta. Brif — 1–2 soatlik suhbat: mahsulot, auditoriya va ekspert boshqalardan nimasi bilan farq qilishi haqida. Bitta suratga olish kuni haftasiga 2–3 ta videoni yopadi. Ekspertdan haftasiga bir necha soat kerak; ssenariylar, montaj va e’lon qilishni jamoamiz o‘z zimmasiga oladi. Reklamani kontent tayyor bo‘lganda ulaymiz: odamlarni bo‘sh kanalga olib borish — ketib qoladigan obunachilar uchun pul to‘lash demak.
 

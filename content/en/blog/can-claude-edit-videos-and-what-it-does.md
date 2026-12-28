@@ -46,7 +46,7 @@ Sample output (illustrative example):
 
 ## From Level Marketing's experience: software cuts, you set the criteria
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. We transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for openings and video length come from that work. Reels are produced in 48 hours.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. We transcribed around 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for openings and video length come from that work. Reels are produced in 48 hours.
 
 The practical advice: do not ask an assistant to "find the interesting parts". Write down one goal for the clip, such as leads, reach or trust, and one audience. After publishing, note which openings worked for you and paste that list into the next request, so the suggestions rest on your numbers rather than on general ideas. If nobody in your team reviews ad videos, [request a free audit](/en/request/).
 

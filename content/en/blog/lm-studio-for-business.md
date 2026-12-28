@@ -65,7 +65,7 @@ Is Bionic free? As of December 2026 that page does not say, and the docs have se
 
 ## From Level Marketing's experience: offline AI and client data
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and over 600,000 dollars of ad budgets managed. Our advice is to pick AI by the task: write copy in a strong cloud model and process confidential documents locally.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and over 700,000 dollars of ad budgets managed. Our advice is to pick AI by the task: write copy in a strong cloud model and process confidential documents locally.
 
 Across our ad accounts the average lead costs about 1.89 dollars in B2B and production and 0.39 dollars in electronics and tool shops. In B2B there are few leads but each is expensive, so uploading a price list, a contract and client correspondence to an outside service is a real risk.
 

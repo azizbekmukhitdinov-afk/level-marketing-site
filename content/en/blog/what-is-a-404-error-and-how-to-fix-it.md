@@ -54,7 +54,7 @@ The table is an illustrative example. On the day of the move, open the addresses
 
 ## From Level Marketing's experience: one letter in an ad link
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 600,000 dollars of Meta ad budgets managed. In our process optimisation follows launch, and our advice sits exactly there: before you switch an ad on, tap its link on a phone yourself, then do it once more after it goes live.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 700,000 dollars of Meta ad budgets managed. In our process optimisation follows launch, and our advice sits exactly there: before you switch an ad on, tap its link on a phone yourself, then do it once more after it goes live.
 
 If an ad link returns 404, a paid visit turns into nothing. When a report shows clicks but no enquiries, check the address before changing the budget or audience. Another useful habit: a developer who changes a page address tells the marketer, because the old link lives on in ads, Telegram posts and business cards. Keep a link list in one sheet: address, where it is used, who owns it. To review your ads and landing pages together, [request a free audit](/en/request/).
 

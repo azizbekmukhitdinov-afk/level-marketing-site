@@ -67,7 +67,7 @@ The list does not replace official sanitary requirements, which you must check s
 
 ## From Level Marketing's experience: advertising to fill the rooms
 
-Level Marketing has worked in Tashkent for three years, more than 30 brands trust us, and we have managed over $600,000 of Meta ad budgets. We have no reliable average for massage salons on their own. The closest niche is medicine, where a lead-form enquiry averages $0.49 and ranges from $0.15 to $3. Treat that as a sign of how much services differ, not as a forecast for your salon.
+Level Marketing has worked in Tashkent for three years, more than 30 brands trust us, and we have managed over $700,000 of Meta ad budgets. We have no reliable average for massage salons on their own. The closest niche is medicine, where a lead-form enquiry averages $0.49 and ranges from $0.15 to $3. Treat that as a sign of how much services differ, not as a forecast for your salon.
 
 Our practical advice is to run ads according to your empty hours. If mornings are quiet, create a separate advert with a package for that slot and test it. Answer within 30 minutes, or the person will message the salon next door. Begin with a brief and a written starting point, then compare each month's results with it rather than with impressions. To go through this for your salon, [request a free audit](/en/request/).
 

@@ -85,7 +85,7 @@ Your numbers will differ. The useful part is the formula: list × open rate × r
 
 ## From Level Marketing's experience: turning a list into clients
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years in business, more than 50 projects, more than $600,000 of ad budgets managed, and 30+ brands that trust us.
+We are Level Marketing, a marketing agency in Tashkent: 3 years in business, more than 50 projects, more than $700,000 of ad budgets managed, and 30+ brands that trust us.
 
 We have worked on more than five expert and personal-brand projects. The practical rule: what counts is not the number of subscribers but their next step. Give the reader one concrete action in the letter, a request form. That is why the end of a letter should carry a form link, not a request to write in the comments: requests are then easy to count and quick to answer.
 

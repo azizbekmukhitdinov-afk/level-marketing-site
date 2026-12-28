@@ -36,7 +36,7 @@ Choose the legal form and tax regime before registering; our guide to [tax regim
 
 ## From Level Marketing's experience: advertising short print runs
 
-Level Marketing is an agency in Tashkent that has managed more than $600,000 of advertising budgets in Meta ad accounts. In production and B2B we have over ten projects, with an average lead-form enquiry costing $1.89.
+Level Marketing is an agency in Tashkent that has managed more than $700,000 of advertising budgets in Meta ad accounts. In production and B2B we have over ten projects, with an average lead-form enquiry costing $1.89.
 
 Our advice to a packaging maker: skip "high-quality packaging" and state the sizes, the minimum run and the production time, which filters out random enquiries. In video, show a box being folded from the very first second. We have studied about 3,000 of our own ad videos, comparing hold rates and lead cost, so we always suggest testing several openings. Include the regions too: in our accounts a B2B lead cost $1.33 there and $2.18 in Tashkent. The [TEH case](/en/blog/case-teh-power-tools/) shows how a wholesale business collects enquiries online. We can review your plan in a [free audit](/en/request/).
 

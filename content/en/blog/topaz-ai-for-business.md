@@ -73,7 +73,7 @@ Conclusion: for a one-off job the annual plan (149 or 199 dollars) does not pay 
 
 ## From Level Marketing's experience: a good frame comes first
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 600 000 dollars of Meta ad budgets managed. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical conclusion: before a video is beautiful, it has to hold a person in the first seconds. Lifting a weak frame with Topaz hides that problem rather than solving it.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 700 000 dollars of Meta ad budgets managed. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical conclusion: before a video is beautiful, it has to hold a person in the first seconds. Lifting a weak frame with Topaz hides that problem rather than solving it.
 
 The second rule is process. We produce Reels in 48 hours. Our advice: write the shot list first and shoot in good light. Treat an upscaler as insurance: yes for an irreplaceable archive recording, no for new content. One more piece of advice: never alter the real product in the frame.
 

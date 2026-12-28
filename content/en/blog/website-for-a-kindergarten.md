@@ -59,7 +59,7 @@ Requirements for private kindergartens (licence, sanitary and fire-safety rules)
 
 ## From Level Marketing's experience: the enquiry path in education
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects, and more than $600,000 of ad budgets managed in Meta ad accounts. We have no separate figure for kindergartens, so here are the average numbers for a neighbouring field, education (schools, learning centres, courses), across our ad accounts:
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects, and more than $700,000 of ad budgets managed in Meta ad accounts. We have no separate figure for kindergartens, so here are the average numbers for a neighbouring field, education (schools, learning centres, courses), across our ad accounts:
 
 | Metric | Education (Meta lead-form ads) |
 |---|---|

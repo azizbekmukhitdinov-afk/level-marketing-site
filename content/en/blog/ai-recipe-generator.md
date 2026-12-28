@@ -79,7 +79,7 @@ AI sometimes slips on arithmetic, so confirm the total with a spreadsheet formul
 
 ## From Level Marketing's experience: from the kitchen to the guest at the table
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses. We do not have a reliable average lead cost for that niche, so we do not quote one.
+We are Level Marketing, a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses. We do not have a reliable average lead cost for that niche, so we do not quote one.
 
 What a cafe owner can take from that practice:
 

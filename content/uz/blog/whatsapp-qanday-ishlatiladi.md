@@ -118,7 +118,7 @@ Qadamlardan oldin ikkala telefonni zaryadlang va ilovani yangilang. Uchinchi tom
 
 ## Level Marketing tajribasi: yozishma savdoga qanday aylanadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama odamni yozishmaga olib kelganda, eng katta yo‘qotish kechikkan javobda bo‘ladi. Shu sababli bizda arizaga 30 daqiqa ichida javob berish tartibi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 30 dan ortiq brend ishonadi, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Reklama odamni yozishmaga olib kelganda, eng katta yo‘qotish kechikkan javobda bo‘ladi. Shu sababli bizda arizaga 30 daqiqa ichida javob berish tartibi bor, CRM’imizdagi AI yordamchi esa qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid formali reklama, 2026-yil noyabrgacha) yozishmaning qiymatini ko‘rsatadi:
 

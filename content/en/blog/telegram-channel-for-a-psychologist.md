@@ -100,7 +100,7 @@ Rules: do not ask for a name or phone in the form; remove personal details (city
 
 ## From Level Marketing's experience: an expert channel and trust
 
-Level Marketing is a marketing agency in Tashkent, 3 years in business: 30+ brands trust us, we have 25+ specialists and more than 50 projects, and we have managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years in business: 30+ brands trust us, we have 25+ specialists and more than 50 projects, and we have managed more than $700,000 of ad budgets in Meta accounts.
 
 Three rules for a psychologist's channel.
 

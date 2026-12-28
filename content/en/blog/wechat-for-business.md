@@ -73,7 +73,7 @@ Now the sales side: at a retail price of 6 USD, gross profit is 3 USD per piece 
 
 ## From Level Marketing's experience: after you buy, you still have to sell
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (media buying, SMM, video, analytics), have worked on 50+ projects for 30+ brands and have managed more than $600,000 in Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (media buying, SMM, video, analytics), have worked on 50+ projects for 30+ brands and have managed more than $700,000 in Meta ad budgets.
 
 For an importer the takeaway is this: finding goods in China is half the task; selling them in Tashkent is the other half. Averages across our ad accounts (ad numbers, not sales): electronics and tools stores cost about $0.39 per lead-form lead, furniture and interior $4.39, B2B and production $1.89. Equal landed cost at purchase does not mean equal cost of selling; it differs by an order of magnitude between niches.
 

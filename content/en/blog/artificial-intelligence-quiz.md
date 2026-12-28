@@ -95,7 +95,7 @@ Sources to verify the dates: Turing's paper, [doi.org/10.1093/mind/LIX.236.433](
 
 ## From Level Marketing's experience: education and a free first step
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) our portfolio has 25+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) our portfolio has 25+ projects.
 
 Across our ad accounts (Meta lead-form ads, period up to November 2026):
 

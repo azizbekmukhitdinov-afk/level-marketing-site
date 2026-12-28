@@ -60,7 +60,7 @@ Yana bir narsa: murojaatlarni sotuv raqamigacha yetkazish kerak. 2025-yil fevral
 
 ## Level Marketing tajribasi: ko‘rishlarni sotuv bilan qanday bog‘laymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Ssenariy, suratga olish, montaj va target reklama bizda bitta jamoada. Ko‘rishlar mavzusi uchun bu oddiy sababga ko‘ra muhim: videoni suratga oladigan odam ham, arizalarga javobgar odam ham bitta jadvalga qaraydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Ssenariy, suratga olish, montaj va target reklama bizda bitta jamoada. Ko‘rishlar mavzusi uchun bu oddiy sababga ko‘ra muhim: videoni suratga oladigan odam ham, arizalarga javobgar odam ham bitta jadvalga qaraydi.
 
 Qadamlar bo‘yicha bu shunday ko‘rinadi:
 

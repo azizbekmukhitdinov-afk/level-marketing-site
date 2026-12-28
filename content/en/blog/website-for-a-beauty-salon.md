@@ -91,7 +91,7 @@ When choosing a specific service, check three things: whether it works in Uzbeki
 
 ## From Level Marketing's experience: sending ads to a salon site
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We have no reliable cost-per-lead statistics for beauty salons specifically, so we will not invent a number for salons. Our general findings do apply to the site, though.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have no reliable cost-per-lead statistics for beauty salons specifically, so we will not invent a number for salons. Our general findings do apply to the site, though.
 
 Our approach is simple: the page an ad leads to must repeat the promise made in the ad. If the ad says "gift on your first visit", the first screen of the site must carry the same offer. The second rule is to reply to a lead within 30 minutes. So before launching the site, decide who replies, and in which channel, after the booking form.
 

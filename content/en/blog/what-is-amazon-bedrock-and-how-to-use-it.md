@@ -52,7 +52,7 @@ An illustrative estimate: 1,000 requests with 1,500 input and 500 output tokens 
 
 ## From Level Marketing's experience: price the result
 
-Level Marketing is a marketing agency in Tashkent. We have managed more than $600,000 of ad budgets and explain the numbers to clients in person every month. We do not offer Bedrock services, but we advise controlling AI spend like ad spend.
+Level Marketing is a marketing agency in Tashkent. We have managed more than $700,000 of ad budgets and explain the numbers to clients in person every month. We do not offer Bedrock services, but we advise controlling AI spend like ad spend.
 
 In advertising we ask what one enquiry costs: across our ad accounts the average Meta lead-form cost is $0.39 for electronics stores and $1.89 in B2B and production. These are ad figures, not sales. Do the same with AI: work out the cost of one useful answer or processed request. If a cheaper model is good enough, do not use the expensive one. To discuss which process to automate, [request a free audit](/en/request/). Update that calculation every month, and keep the previous figure beside it so the trend is visible.
 

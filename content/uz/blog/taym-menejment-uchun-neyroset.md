@@ -70,7 +70,7 @@ Neyroset ko‘pincha “shoshilinch, lekin muhim emas” guruhini kam ko‘rsata
 
 ## Level Marketing tajribasi: rejada “reja” va “haqiqat” ustunlari bo‘lishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Vaqt va vazifalar bilan ishlashda bizga shu mashq beradi: rejani doim ikki ustunda yuritish.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Vaqt va vazifalar bilan ishlashda bizga shu mashq beradi: rejani doim ikki ustunda yuritish.
 
 Ish jarayonimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Strategiya bosqichida “reja va fakt” bir jadvalda turadi, chunki fakt rejadan farq qilgan joyda qaror qabul qilinadi. Shu qoida sizning haftangizga ham mos: haftalik reja ustuni va “nima bo‘ldi” ustuni.
 

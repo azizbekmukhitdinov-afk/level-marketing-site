@@ -41,7 +41,7 @@ For rates see [Marketing freelancer rates: SMM, design, ads and video](/en/blog/
 
 ## From Level Marketing's experience: test first, budget later
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed. Lead-form cost depends heavily on the niche: clinics average $0.49, furniture and interior $4.39.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. Lead-form cost depends heavily on the niche: clinics average $0.49, furniture and interior $4.39.
 
 If you look for clients for side work, do not borrow another niche's price. Test with a small budget, measure your own lead cost and scale only when clients really pay. Before advertising your services, [request a free audit](/en/request/).
 

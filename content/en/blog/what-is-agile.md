@@ -57,7 +57,7 @@ The limit on the Doing column makes people finish what they started before takin
 
 ## From Level Marketing's experience: short steps and checks
 
-Level Marketing is a marketing agency in Tashkent: more than 50 projects in 3 years and over $600,000 of Meta ad budgets managed. Our process has six steps: brief and point A, strategy (plan against actual), content, launch, optimisation and report. We do not call it Agile; the lesson is a different one: short cycles give nothing unless you compare the plan with what happened.
+Level Marketing is a marketing agency in Tashkent: more than 50 projects in 3 years and over $700,000 of Meta ad budgets managed. Our process has six steps: brief and point A, strategy (plan against actual), content, launch, optimisation and report. We do not call it Agile; the lesson is a different one: short cycles give nothing unless you compare the plan with what happened.
 
 Testing creatives in batches and replacing them by the numbers follows a similar logic. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that. If your marketing has no review loop, [request a free audit](/en/request/).
 

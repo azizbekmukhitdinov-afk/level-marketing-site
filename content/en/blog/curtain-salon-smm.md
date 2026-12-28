@@ -80,7 +80,7 @@ The decision rule is simple: if more than 15 measuring requests arrive a month a
 
 ## From Level Marketing's experience: SMM for curtains and the cost of an enquiry
 
-Level Marketing is a marketing agency in Tashkent, three years on the market, with 25+ specialists (targeting, SMM, video, analytics) and more than $600 000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent, three years on the market, with 25+ specialists (targeting, SMM, video, analytics) and more than $700 000 of ad budgets managed.
 
 On curtains and home textiles our data is small. Across our ad accounts, lead-form ads brought about 500 leads at an average of $1.17 per lead, and $0.81 in Tashkent. Treat that as a direction, not a law. For furniture and home goods we have 20+ projects, and a message into DMs costs about $1.2 on average there.
 

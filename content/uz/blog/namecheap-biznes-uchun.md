@@ -101,7 +101,7 @@ Namecheap’ning domen va DNS xizmatlari bilan bog‘liq tasdiqlangan sun’iy i
 
 ## Level Marketing tajribasi: domen hisobi va ariza yo‘li
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq boshqarilgan reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq boshqarilgan reklama byudjeti.
 
 Reklama bilan ishlaganda sayt manzili butun zanjirning boshi: ariza sahifasi, pixel, hisobotlar shu domenga bog‘lanadi. Amaliy qoida: domen hisobi mijoz kompaniyasi nomida bo‘lsin, pudratchiga esa faqat kerakli huquqlar berilsin. Shunda reklama to‘xtamaydi, pudratchi almashsa ham sayt va ma’lumotlar joyida qoladi.
 

@@ -48,7 +48,7 @@ Masalan, jadvalda 2 200 000, sanalgani 2 150 000 bo‘lsa, 50 000 so‘m farqnin
 
 ## Level Marketing tajribasi: reklama puli ham kassadan ko‘rinsin
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Reklama xarajatini kassa yoki bank jadvalida alohida toifa qiling: shunda u ijara yoki material bilan aralashmaydi. Shunday ustun bo‘lsa, arizalar soni bilan yonma-yon qo‘yib, bir ariza qanchaga tushganini hisoblash mumkin.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Reklama xarajatini kassa yoki bank jadvalida alohida toifa qiling: shunda u ijara yoki material bilan aralashmaydi. Shunday ustun bo‘lsa, arizalar soni bilan yonma-yon qo‘yib, bir ariza qanchaga tushganini hisoblash mumkin.
 
 Solishtirish uchun: kabinetlarimizda lid-forma arizasi ta’limda o‘rtacha $1,59, mebelda $4,39. Bu reklama raqamlari, sotuv emas, shuning uchun o‘z hisobingizda ariza va sotuvni alohida yozing. Byudjetingizni birga ko‘rib chiqish uchun [bepul audit](/ariza/) so‘rang.
 

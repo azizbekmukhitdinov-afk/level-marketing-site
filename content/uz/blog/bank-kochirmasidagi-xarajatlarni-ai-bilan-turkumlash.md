@@ -62,7 +62,7 @@ Jamlanmani AI dan emas, Exceldan oling: `=SUMIF(C:C;"Reklama";D:D)` yoki pivot. 
 
 ## Level Marketing tajribasi: reklama moddasini alohida yuriting
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta kabinetlarida 600 000 dollardan ortiq boshqarilgan reklama byudjeti. Reklama xarajati boshqa to‘lovlar ichida yo‘qolmasligi kerak: kabinet bo‘yicha sarflangan summa va bankdan chiqqan pul har xil sanada ko‘rinishi mumkin. Shu sababli ikkalasini solishtirish uchun “kampaniya” yoki “kanal” ustunini saqlang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta kabinetlarida 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Reklama xarajati boshqa to‘lovlar ichida yo‘qolmasligi kerak: kabinet bo‘yicha sarflangan summa va bankdan chiqqan pul har xil sanada ko‘rinishi mumkin. Shu sababli ikkalasini solishtirish uchun “kampaniya” yoki “kanal” ustunini saqlang.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi — masalan, klinika va tibbiyotda 0,49 dollar, B2B va ishlab chiqarishda 1,89 dollar. Sizda reklama moddasi alohida bo‘lsagina, o‘z lid narxingizni hisoblay olasiz: xarajatni arizalar soniga bo‘lasiz. Raqamlaringizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/). Kichik amaliy tavsiya: reklama to‘lovlarini imkon qadar bitta karta yoki hisobdan qiling, shunda ko‘chirmada ular darhol ko‘rinadi va shaxsiy xaridlar bilan aralashib ketmaydi.
 

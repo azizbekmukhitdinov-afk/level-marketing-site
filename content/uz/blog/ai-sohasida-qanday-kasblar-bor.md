@@ -56,7 +56,7 @@ Maosh haqida ishonchli raqam uchun vakansiya saytlaridagi dolzarb e’lonlarni k
 
 ## Level Marketing tajribasi: marketingda AI ko‘nikmasi qayerda kerak
 
-Biz — Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor: target, SMM, video va analitika. 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Bunday ishda AI yordamchi CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi.
+Biz — Toshkentdagi marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor: target, SMM, video va analitika. 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Bunday ishda AI yordamchi CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz lidlarni eslatadi.
 
 Maslahatimiz: marketingda ish izlayotgan bo‘lsangiz, «AI bilaman» demang — bitta natija ko‘rsating: masalan, 20 ta reklama matni varianti va ulardan qaysi biri yaxshi ishlaganini taqqoslash. Raqam bilan gapira oladigan nomzod ajralib turadi.
 

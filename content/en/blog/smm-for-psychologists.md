@@ -53,7 +53,7 @@ The price and booking post comes after day ten of the channel, not on day one. H
 
 ## From Level Marketing's experience: working with psychologists and experts
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, 25+ specialists in target ads, SMM, video and analytics. We have managed more than $600,000 of ad budgets through our ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects, 25+ specialists in target ads, SMM, video and analytics. We have managed more than $700,000 of ad budgets through our ad accounts.
 
 We have worked on 5+ projects with experts and personal brands, including psychologists. We have no reliable lead-cost number for this niche, so we don't quote one. What practice does show: for an expert, the deciding factor is not advertising but consistent content and a face on camera. We described our work on a psychologist's Telegram channel step by step in [How I got a psychologist 30,000 subscribers in 15 days](/en/blog/30000-subscribers-for-a-psychologist-in-15-days/), and general cases are collected in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/) and [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/).
 

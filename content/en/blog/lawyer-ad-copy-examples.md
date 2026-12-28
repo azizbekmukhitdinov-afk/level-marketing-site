@@ -97,7 +97,7 @@ Replace anything in square brackets with your own details. Deadlines and prices 
 
 ## From Level Marketing's experience: advertising legal services
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have worked with legal, accounting and business-service companies on 5+ projects. We do not quote a lead cost for this niche because we have no reliable figure.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with legal, accounting and business-service companies on 5+ projects. We do not quote a lead cost for this niche because we have no reliable figure.
 
 We also worked with lawyers in the personal-brand direction and there is a public case on the site: [personal brand cases](/en/blog/case-personal-brand/). Three rules from practice:
 

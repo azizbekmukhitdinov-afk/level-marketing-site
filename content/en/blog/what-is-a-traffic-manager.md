@@ -49,7 +49,7 @@ Instagram leads are half the price, yet search brings cheaper sales. A good spec
 
 ## From Level Marketing's experience: don't tie traffic to one city
 
-Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than $600,000 of Meta ad budgets managed. Across our accounts, a Tashkent-only audience costs more than country-wide targeting in most niches: $0.68 against $0.45 for a tools store, and $1.58 against $0.55 for courses. Medicine is the exception, with almost no difference. These are ad lead costs, not sales.
+Level Marketing is a three-year-old Tashkent agency with 25+ specialists and more than $700,000 of Meta ad budgets managed. Across our accounts, a Tashkent-only audience costs more than country-wide targeting in most niches: $0.68 against $0.45 for a tools store, and $1.58 against $0.55 for courses. Medicine is the exception, with almost no difference. These are ad lead costs, not sales.
 
 Our advice: do not narrow geography out of habit. If you can deliver or serve customers in the regions, test both and compare. Speed matters as well: our rule is to answer a lead within 30 minutes, or cheap traffic is wasted. Our CRM has an AI assistant that reminds the team about leads nobody has called.
 

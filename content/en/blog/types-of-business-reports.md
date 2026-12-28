@@ -48,7 +48,7 @@ A sales report shows the chain of lead, call, meeting and payment. A marketing r
 
 ## From Level Marketing's experience: how we deliver reports
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 600,000 dollars of managed ad budgets. For us a report is part of the work, not a final paper: we present the monthly report in person at the client's office and compare plan with actual.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 700,000 dollars of managed ad budgets. For us a report is part of the work, not a final paper: we present the monthly report in person at the client's office and compare plan with actual.
 
 Our process has six steps: brief or point A, strategy, content, launch, optimisation and a point B report. That gives a simple rule: without recording the starting point you cannot show what changed. Add cost per lead to your report. Across our ad accounts the average Meta lead-form cost is $1.59 in education and $4.39 in furniture and interiors; these are ad figures, not sales. We can look at the gap between leads and sales in a [free audit](/en/request/). The [TEH case](/en/blog/case-teh-power-tools/) shows a wholesale example.
 

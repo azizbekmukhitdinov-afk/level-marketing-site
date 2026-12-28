@@ -56,7 +56,7 @@ By "google one ai" people usually mean the Google AI Pro plan. According to the 
 
 ## From Level Marketing's experience: ownership, not the subscription
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than $600,000 of ad budgets managed in Meta accounts. That volume suggests a simple rule for dividing accounts: **the owner of a file, an ad account and a report should be the company, not an individual**.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands and more than $700,000 of ad budgets managed in Meta accounts. That volume suggests a simple rule for dividing accounts: **the owner of a file, an ad account and a report should be the company, not an individual**.
 
 The subscription price barely affects this. Lite or Basic cost ten to twenty thousand soums a month, whereas across our ad accounts a lead-form enquiry costs on average $0.49 in medicine, $0.39 in electronics and tools stores, $1.89 in B2B and production and $2.02 in real estate. That is the price of an ad lead, not of a sale, but it is enough for comparison: a few lost enquiries cost more than a year of the subscription. So before choosing storage, ask whose account holds the creatives, contract copies and reports.
 

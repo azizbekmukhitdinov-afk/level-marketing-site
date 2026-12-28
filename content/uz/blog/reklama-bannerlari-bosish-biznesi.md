@@ -45,7 +45,7 @@ Buyurtmachining reklamasi qonunga mos bo‘lishi kerak, shuning uchun maketni bo
 
 ## Level Marketing tajribasi: bannerdan arizagacha
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentlik, hisobimizda 600 000 dollardan ortiq reklama byudjeti Meta kabinetlari orqali o‘tgan. Onlayn reklamada biz har bir kanal natijasini ariza va narx bo‘yicha alohida o‘lchaymiz. Bannerda ham shu yondashuvni maslahat beramiz: maketda alohida telefon raqami yoki QR-kod bo‘lsin, shunda qaysi joydagi banner qo‘ng‘iroq olib kelgani bilinadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentlik, hisobimizda 700 000 dollardan ortiq reklama byudjeti Meta kabinetlari orqali o‘tgan. Onlayn reklamada biz har bir kanal natijasini ariza va narx bo‘yicha alohida o‘lchaymiz. Bannerda ham shu yondashuvni maslahat beramiz: maketda alohida telefon raqami yoki QR-kod bo‘lsin, shunda qaysi joydagi banner qo‘ng‘iroq olib kelgani bilinadi.
 
 Ikkinchi tavsiya: bannerga bitta taklif qo‘ying. Biz uch mingga yaqin o‘z video reklamamizni tahlil qilib, kirish qismi qancha aniq bo‘lsa, e’tibor shuncha muhimligini o‘rgandik; bosma reklama uchun ham sodda qoida: yurib ketayotgan odam bir qarashda bitta fikrni o‘qiydi. Buyurtmachiga maketni shu nuqtai nazardan tekshirib bering — bu sizni boshqa bosuvchilardan ajratadi. Onlayn reklama va bannerni birga rejalash uchun [bepul auditga yoziling](/ariza/).
 

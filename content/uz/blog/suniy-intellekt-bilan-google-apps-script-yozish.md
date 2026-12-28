@@ -50,7 +50,7 @@ Shartli misol: menejer 5-qatordagi holatni “Qo‘ng‘iroq qilindi” ga o‘z
 
 ## Level Marketing tajribasi: eslatma ham jarayonning bir qismi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Biz lidga 30 daqiqa ichida javob berish tamoyiliga amal qilamiz, o‘z CRM imizda esa qo‘ng‘iroqsiz qolgan lidlarni eslatadigan va sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Biz lidga 30 daqiqa ichida javob berish tamoyiliga amal qilamiz, o‘z CRM imizda esa qo‘ng‘iroqsiz qolgan lidlarni eslatadigan va sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor.
 
 Kichik biznes uchun xulosa: CRM hali bo‘lmasa, yuqoridagi vaqt belgisi va kunlik eslatma skripti birinchi qadam bo‘la oladi. Lekin eslatma kimga borishi va u nima qilishi kerakligi yozma kelishilmagan bo‘lsa, xat shunchaki pochtada yig‘iladi. Bitta mas’ul, bitta muddat va bitta harakatni belgilang. Arizalar oqimi va reklama natijasini birga ko‘rib chiqish uchun [bepul auditga yozilishingiz mumkin](/ariza/). Shu uchtasi jadvalning alohida varag‘ida yozib qo‘yilsa, yangi xodim ham tartibni tez tushunadi.
 

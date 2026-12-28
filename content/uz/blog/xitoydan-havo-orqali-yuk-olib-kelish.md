@@ -52,7 +52,7 @@ Agar bo‘luvchi 5 000 bo‘lsa, bir quti 12 kg, jami 240 kg va 1 200 dollar bo�
 
 ## Level Marketing tajribasi: kichik partiya bilan talabni sinash
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, Meta kabinetlarida 600 ming dollardan ortiq boshqarilgan byudjet. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $0,39; mebel va uy buyumlarida $4,39.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend ishonchi, Meta kabinetlarida 700 ming dollardan ortiq boshqarilgan byudjet. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $0,39; mebel va uy buyumlarida $4,39.
 
 Havo yo‘li birinchi kichik partiya uchun qulay: tovar tez yetadi, talabni ko‘rib keyin katta buyurtmani dengiz yoki temir yo‘lga o‘tkazish mumkin. Maslahatimiz: sinov paytida ariza narxini emas, sotilgan donani va sof marjani o‘lchang. Reklama uchun qisqa videoni oldindan rejalang, bizda Reels 48 soatda tayyorlanadi. Reklama byudjetini ham partiya bilan birga rejalang: tovar qancha kunga yetishini hisoblang, aks holda arizalar kelib turgan paytda ombor bo‘shab qoladi va keyingi partiyani kutishga to‘g‘ri keladi.
 

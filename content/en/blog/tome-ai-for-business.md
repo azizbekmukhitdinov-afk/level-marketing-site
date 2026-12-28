@@ -74,7 +74,7 @@ The third route is often the most robust: the design lives in your template and 
 
 ## From Level Marketing's experience: what to expect from AI in decks and reports
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta. Presenting is ordinary work for us: every month we present the report to the client in person in their office.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta. Presenting is ordinary work for us: every month we present the report to the client in person in their office.
 
 That gives us a practical view of what to expect from AI. First, do not let AI write ad numbers: copy them from the spreadsheet yourself, because an error in a report destroys trust. Second, AI is good at structure and text options, but every slide should end with a "decision", meaning what exactly the client agrees to. Third, keep the design in your own template, not inside a service.
 

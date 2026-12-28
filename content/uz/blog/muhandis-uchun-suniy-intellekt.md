@@ -96,7 +96,7 @@ Ko‘rinib turibdiki, tanga emas, vaqt muhim: bo‘shagan 12 soat obyektga chiqi
 
 ## Level Marketing tajribasi: B2B va ishlab chiqarishga reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi, boshqargan reklama byudjeti $600 000 dan oshgan. Ishlab chiqarish, qurilish va uskuna kompaniyalari uchun ham reklama olib boramiz, shu sohalar bo‘yicha raqamlarimiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi, boshqargan reklama byudjeti $700 000 dan oshgan. Ishlab chiqarish, qurilish va uskuna kompaniyalari uchun ham reklama olib boramiz, shu sohalar bo‘yicha raqamlarimiz bor.
 
 Meta lid-forma reklamalari bo‘yicha o‘rtacha ko‘rsatkichlar (reklama kabinetlarimiz, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 

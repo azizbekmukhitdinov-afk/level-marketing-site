@@ -43,7 +43,7 @@ So a 4-hour banner set priced below 240,000 soums does not move you toward the t
 
 ## From Level Marketing's experience: the job design does in advertising
 
-Level Marketing is a three-year-old Tashkent agency with more than 25 specialists, which has managed over 600,000 US dollars of ad budgets in Meta accounts. Our process has six steps: brief, strategy, content, launch, optimisation and report. Visuals are one link in that chain, not separate decoration.
+Level Marketing is a three-year-old Tashkent agency with more than 25 specialists, which has managed over 700,000 US dollars of ad budgets in Meta accounts. Our process has six steps: brief, strategy, content, launch, optimisation and report. Visuals are one link in that chain, not separate decoration.
 
 Our advice to designers: show the task, not only an attractive layout. Answer four questions: who it is for, what is being sold, where it appears and which variants can be tested. Employers, write down the number of layouts per month and who approves them before discussing pay. For a fresh look at your ad visuals, [book a free audit](/en/request/).
 

@@ -69,7 +69,7 @@ Neyroset xatni 30 soniyada yozadi, lekin u shablonga o‘xshab chiqadi. Shuning 
 
 ## Level Marketing tajribasi: nomzod ham «lid»: javob tezligi va aniq natija
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasi bor, 50 dan ortiq loyiha qilingan va 600 000 dollardan ko‘p reklama budjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasi bor, 50 dan ortiq loyiha qilingan va 700 000 dollardan ko‘p reklama budjeti boshqarilgan.
 
 Mijozlar uchun biz lidga 30 daqiqa ichida javob berishni qoida qilganmiz va oy sayin natijani mijoz ofisida raqamlar bilan ko‘rsatamiz. Bu mantiq ish qidiruvchiga ham tegishli. Ish beruvchi ko‘p otklik oladi; ularni tez ko‘zdan kechiradi. Demak, sizning xatingiz ham «lid» kabi ishlaydi: tezkor, aniq va natijaga yo‘naltirilgan bo‘lishi kerak. Rezyume va xatda «mas’uliyatli, tez o‘rganuvchi» o‘rniga raqam yozing: nechta mijoz, qancha foiz, qaysi muddat.
 

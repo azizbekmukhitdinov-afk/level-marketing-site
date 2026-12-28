@@ -85,7 +85,7 @@ Meta ham sog‘liq mahsulotlari va «oldin–keyin» uchun cheklov qo‘yadi ([M
 
 ## Level Marketing tajribasi: salomatlik sohasida ishonch va ariza
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjeti, 25 dan ortiq mutaxassis. Shifokorlar, yuristlar va ekspertlar bilan shaxsiy brend yo‘nalishida 5 dan ortiq loyiha qilganmiz, klinika va tibbiyot bo‘yicha esa 15 dan ortiq loyiha portfelimizda.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjeti, 25 dan ortiq mutaxassis. Shifokorlar, yuristlar va ekspertlar bilan shaxsiy brend yo‘nalishida 5 dan ortiq loyiha qilganmiz, klinika va tibbiyot bo‘yicha esa 15 dan ortiq loyiha portfelimizda.
 
 Reklama kabinetlarimiz bo‘yicha tibbiyotda lid-forma narxi o‘rtacha 0,49 dollar; xizmatga qarab 0,15 dan 3 dollargacha farq qiladi, Toshkent va viloyat o‘rtasida deyarli farq yo‘q. Ta’lim sohasida (kurs, trener) o‘rtacha 1,59 dollar, bepul birinchi qadam — sinov dars yoki master-klass — lidni bir necha baravar arzonlashtiradi.
 

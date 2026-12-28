@@ -56,7 +56,7 @@ Kamchilikni yashirmang: keyingi savol va tortishuv kamayadi.
 
 ## Level Marketing tajribasi: tovar uchun reklama kanali
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik faoliyat va 600 000 dollardan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida 0,39 dollar, bo‘lib to‘lash bilan 0,16–0,47 dollar; tayyor mebel va matraslarda 0,2–3 dollar. Bular lid-forma reklamasi raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik faoliyat va 700 000 dollardan ortiq reklama byudjeti. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida 0,39 dollar, bo‘lib to‘lash bilan 0,16–0,47 dollar; tayyor mebel va matraslarda 0,2–3 dollar. Bular lid-forma reklamasi raqamlari, sotuv emas.
 
 Amaliy maslahat: tovar sotayotganda bitta platformaga bog‘lanib qolmang. E’lonlar bilan bir qatorda o‘z Instagram yoki Telegram kanalingizda narx va bo‘lib to‘lash shartini ochiq yozing va har murojaat qayerdan kelganini qayd eting. Qaysi kanalda sotuv arzonroq tushayotganini ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

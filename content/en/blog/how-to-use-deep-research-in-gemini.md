@@ -44,7 +44,7 @@ The number of reports per day and in parallel is limited, and Gemini warns you w
 
 ## From Level Marketing's experience: a report starts the work
 
-We are a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed in the accounts we ran. When studying a market, we advise putting outside sources next to your own numbers.
+We are a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in the accounts we ran. When studying a market, we advise putting outside sources next to your own numbers.
 
 A working routine: pull three hypotheses from the report, make a separate ad for each and test them for a week. Whichever brings cheaper enquiries shifts your view of the market. The research then turns from a document into a decision.
 

@@ -60,7 +60,7 @@ Menyu tili o‘zgarsa ham, begona tildagi post va izohlar tarjimasi alohida bosh
 
 ## Level Marketing tajribasi: sahifa tili va auditoriya tili
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Shundan amaliy eslatma: o‘zingizning interfeys tilingizni almashtirish mijozlar ko‘radigan post va reklama matnini tarjima qilmaydi. E’lon qaysi tilda yozilsa, o‘sha tilda ko‘rinadi.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Shundan amaliy eslatma: o‘zingizning interfeys tilingizni almashtirish mijozlar ko‘radigan post va reklama matnini tarjima qilmaydi. E’lon qaysi tilda yozilsa, o‘sha tilda ko‘rinadi.
 
 Shuning uchun reklama tayyorlashda auditoriyangiz qaysi tilda o‘qishini alohida o‘ylang va matn hamda lid-formani shu tilda yozing. Menejer ham arizaga shu tilda javob bersin. Jamoada ko‘rsatma yozayotganda hammaning menyusi bir tilda bo‘lsa, «shu tugmani bos» degan tushuntirish osonroq bo‘ladi. Reklama matni va arizalar yo‘lini birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -94,7 +94,7 @@ Narx va sanalarni o‘zingizniki bilan almashtiring. CTA hamma joyda forma yoki 
 
 ## Level Marketing tajribasi: oziq-ovqat biznesi reklamasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. Bizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Shu tajribadan kelib chiqib, konditerga ikkita narsani aytamiz. Birinchisi: oziq-ovqat reklamasida odam rasmga qarab hal qiladi, shuning uchun reklamadagi birinchi kadr tayyor mahsulot yoki kesim bo‘lishi kerak, logotip yoki matn emas.
 

@@ -85,7 +85,7 @@ The line "rely only on the text" lowers the risk of [AI hallucinations](/en/blog
 
 ## From Level Marketing's experience: after transcribing 3,000 videos
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics), over 50 projects and more than $600,000 of ad budgets managed.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists (targeting, SMM, video, analytics), over 50 projects and more than $700,000 of ad budgets managed.
 
 Transcription is a working tool for us. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The takeaway: once the texts are in front of you, you can lay the opening lines of hundreds of videos side by side, which is impossible by ear. Our rules on hooks and video length grew out of that work.
 

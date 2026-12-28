@@ -54,7 +54,7 @@ The first time this takes 60â€“90 minutes. The second time, with a template, 10â
 
 ## From Level Marketing's experience: how much effort motion deserves
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets run through Meta accounts. Below are a practitioner's rules on how much effort animation deserves in an ad.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets run through Meta accounts. Below are a practitioner's rules on how much effort animation deserves in an ad.
 
 Rule one: **animation does not replace the hook.** We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; the takeaway is that viewers stay when they understand in the first seconds what is on offer. If a pretty logo reveal eats the first 3 seconds, the view often ends right there. So put the logo sting at the **end** of the clip and the offer text at the start.
 

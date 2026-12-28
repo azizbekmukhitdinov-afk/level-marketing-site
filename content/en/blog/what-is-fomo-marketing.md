@@ -44,7 +44,7 @@ Each has a reason, an exact number or date and an action. The numbers are illust
 
 ## From Level Marketing's experience: the offer first
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets in Meta accounts. In education, across our ad accounts a lead averages $1.59, and a free first step such as a trial lesson or master class makes leads several times cheaper.
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets in Meta accounts. In education, across our ad accounts a lead averages $1.59, and a free first step such as a trial lesson or master class makes leads several times cheaper.
 
 That is about the offer rather than FOMO, but the lesson matters: do not rush people first, give them an easy first step. If places at a class are truly limited, say so plainly; that is honest urgency. If there is no limit, do not invent one, and give a useful reason linked to a date instead. We can look at your offer and ad texts in a [free audit](/en/request/).
 

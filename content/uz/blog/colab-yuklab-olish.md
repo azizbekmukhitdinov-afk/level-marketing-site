@@ -74,7 +74,7 @@ Colab’ning o‘zini o‘rnatib bo‘lmaydi, ammo sayt interfeysini saqlab, kod
 
 ## Level Marketing tajribasi: hisobot uchun kichik jadval
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Colab’da sinab ko‘rish uchun qulay vazifa — lid narxini hisoblash: xarajatni lidlar soniga bo‘lasiz.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Colab’da sinab ko‘rish uchun qulay vazifa — lid narxini hisoblash: xarajatni lidlar soniga bo‘lasiz.
 
 Bizning kabinetlar bo‘yicha o‘rtacha lid narxi (lead-form reklama, sotuv emas):
 

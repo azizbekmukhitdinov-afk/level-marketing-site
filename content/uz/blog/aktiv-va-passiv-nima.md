@@ -47,7 +47,7 @@ Sexda 340 millionlik mulk bor, lekin uning 155 millioni (kredit, ta’minotchi, 
 
 ## Level Marketing tajribasi: reklama ham balansga tegadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishongan va Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Reklama xarajati balansda aktiv bo‘lib turmaydi — u sarflanadi va natijasi sotuvda ko‘rinishi kerak. Shuning uchun byudjetni «sarmoya» deb atashdan oldin uni o‘lchashni yo‘lga qo‘ying.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishongan va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Reklama xarajati balansda aktiv bo‘lib turmaydi — u sarflanadi va natijasi sotuvda ko‘rinishi kerak. Shuning uchun byudjetni «sarmoya» deb atashdan oldin uni o‘lchashni yo‘lga qo‘ying.
 
 Ishimiz olti bosqichda boradi va birinchisi — «A nuqta»ni, ya’ni boshlang‘ich holatni yozib olish. Balans ham aslida biznesning A nuqtasi: pul qancha, tovar qancha, qarz qancha. Shu raqamlarsiz reklamani kengaytirish xavfli, chunki ko‘payib ketgan buyurtmaga xomashyo sotib olishga pul yetmasligi mumkin. Maslahatimiz: reklama byudjetini oshirishdan oldin yuqoridagi kabi bir sahifalik balans tuzib ko‘ring. Sotuv tomonini tekshirib olmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

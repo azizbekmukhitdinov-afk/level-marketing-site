@@ -93,7 +93,7 @@ Check: you set the final score; the notes contain no name, age or family details
 
 ## From Level Marketing's experience: criteria and records first, AI second
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have managed more than $700,000 of ad budgets in Meta accounts.
 
 Working with a team taught us one thing: the clearer the scorecard, the more useful AI is. Our specialists' bonus depends on whether the client renews, and every month we present the report in person at the client's office. So each role has a ready answer to "what are you responsible for?". Without such a criterion, the scorecard from prompt 7 comes out empty: AI invents a criterion you never gave it. How to build KPIs for staff: [KPIs for employees: admin, social media, warehouse and service](/en/blog/kpis-for-employees/).
 

@@ -62,7 +62,7 @@ The official help pages do not describe a guest mode. The free-plan page describ
 
 ## From Level Marketing's experience: accounts and order in a team
 
-We are a marketing agency in Tashkent: three years on the market, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets managed. Order with accounts and access rights is a matter of process, not technology.
+We are a marketing agency in Tashkent: three years on the market, more than 25 specialists (target, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed. Order with accounts and access rights is a matter of process, not technology.
 
 Fact one: we reply to a customer's lead within 30 minutes. For working with AI it follows that if one employee cannot enter the account, the process stops. So open the account on the company's work email rather than an employee's personal one, and give the account one responsible owner.
 

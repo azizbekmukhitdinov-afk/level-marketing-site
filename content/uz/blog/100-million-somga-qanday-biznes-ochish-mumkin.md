@@ -49,7 +49,7 @@ Shartli misol: qahva nuqtasining oylik doimiy xarajati — ijara 6 000 000, maos
 
 ## Level Marketing tajribasi: ochilish reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Meta reklama kabinetlarimizda o‘rtacha lid narxi nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida $0,39, klinikalarda $0,49, ta’limda $1,59, ishlab chiqarish va B2B’da $1,89, mebelda $4,39.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Meta reklama kabinetlarimizda o‘rtacha lid narxi nishaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida $0,39, klinikalarda $0,49, ta’limda $1,59, ishlab chiqarish va B2B’da $1,89, mebelda $4,39.
 
 100 million so‘mlik loyihada ochilish reklamasini «hammaga ko‘rsatish» emas, aniq tuman va aniq taklifga qarating. Avval kichik summani sinang, qaysi e’londan mijoz kelganini yozing. Arizaga 30 daqiqada javob bering. O‘quv xonasi bo‘lsa, bepul sinov darsi murojaatni ancha arzonlashtiradi. Ochilgandan keyin birinchi oyda har kuni chek soni, o‘rtacha chek va mijoz qayerdan bilganini yozib boring. Rejangizni tekshirtirish uchun [bepul auditga yoziling](/ariza/).
 

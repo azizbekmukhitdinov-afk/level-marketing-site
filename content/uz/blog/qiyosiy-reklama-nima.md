@@ -53,7 +53,7 @@ Jadvalga qo‘shishdan oldin har bir raqamni kim, qachon va qayerdan olganini yo
 
 ## Level Marketing tajribasi: solishtirishni o‘z ma’lumotingizdan boshlang
 
-Reklamada kuchli dalil ko‘pincha raqobatchida emas, o‘z kabinetingizda yotadi. Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Kabinetlarimiz bo‘yicha lid formasidagi o‘rtacha ariza narxi nishaga qarab keskin farq qiladi: ta’limda 1,59 dollar, klinikalarda 0,49 dollar, mebel va interyerda 4,39 dollar (o‘tgan davrlar o‘rtachasi, 2026-yil noyabrgacha). Bular reklama ko‘rsatkichlari, sotuv emas.
+Reklamada kuchli dalil ko‘pincha raqobatchida emas, o‘z kabinetingizda yotadi. Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Kabinetlarimiz bo‘yicha lid formasidagi o‘rtacha ariza narxi nishaga qarab keskin farq qiladi: ta’limda 1,59 dollar, klinikalarda 0,49 dollar, mebel va interyerda 4,39 dollar (o‘tgan davrlar o‘rtachasi, 2026-yil noyabrgacha). Bular reklama ko‘rsatkichlari, sotuv emas.
 
 Saboq oddiy: boshqa sohaning «arzon ariza»si sizga mezon bo‘la olmaydi. Solishtirish kerak bo‘lsa, o‘z kampaniyalaringizni bir xil davr, bir xil auditoriya va bir xil hisob usulida taqqoslang. Ikki taklifdan qaysi biri ishlashini [A/B test](/blog/a-b-test-nima/) ko‘rsatadi. Reklama dalillaringiz va raqamlaringizni [bepul audit](/ariza/)da birga tekshirib chiqamiz.
 

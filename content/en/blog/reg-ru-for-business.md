@@ -93,7 +93,7 @@ The official materials list no confirmed AI features for domain registration. So
 
 ## From Level Marketing's experience: domain ownership and the ad-to-lead path
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 In advertising the site address starts the whole chain: the request page, the pixel and the reports are tied to the domain. Practical rule: register the domain account in the client company's name and give a contractor only the permissions needed. Then ads do not stop, and if the contractor changes, the site and data stay in place.
 

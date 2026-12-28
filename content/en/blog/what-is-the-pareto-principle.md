@@ -42,7 +42,7 @@ Two groups bring 78% of revenue. Before acting, check profit too, because a big 
 
 ## From Level Marketing's experience: uneven ad results
 
-Level Marketing is an agency in Tashkent that has managed more than 600,000 dollars of budgets in Meta ad accounts. Across our ad accounts the average lead cost varies sharply by niche: about $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. These are lead-form advertising figures, not sales.
+Level Marketing is an agency in Tashkent that has managed more than 700,000 dollars of budgets in Meta ad accounts. Across our ad accounts the average lead cost varies sharply by niche: about $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. These are lead-form advertising figures, not sales.
 
 The practical rule is not to trust one overall average, and to read results separately by audience, region and ad. In education, for instance, the average is $1.27 in Tashkent and $2.13 in the regions. We compared about 3,000 of our own ad videos by hook rate, hold rate and lead cost, so we also advise measuring creatives one by one.
 

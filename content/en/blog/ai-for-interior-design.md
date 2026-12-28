@@ -70,7 +70,7 @@ The saving is 6 hours. If a designer's hour is worth $15 for illustration, that 
 
 ## From Level Marketing's experience: advertising interiors and furniture
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed. In furniture and interior we have 20+ projects (home goods included).
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed. In furniture and interior we have 20+ projects (home goods included).
 
 Averages across our ad accounts (lead-form ads, up to November 2026): in furniture and interior about $20,000 was spent and roughly 4,600 leads came in, an average of $4.39 per lead. Interior design is the most expensive direction: for ready furniture and mattresses a lead costs $0.2–3, while a message to Direct costs about $1.2.
 

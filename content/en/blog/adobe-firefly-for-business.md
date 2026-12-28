@@ -62,7 +62,7 @@ On privacy, do not upload customer databases, contracts or document screenshots.
 
 ## From Level Marketing's experience: tying an AI tool to an ad task
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $600,000 of ad budgets in Meta accounts. In ads, the result comes from the hook and the offer, not from the picture or video itself — a rule we took from our own analysis.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $700,000 of ad budgets in Meta accounts. In ads, the result comes from the hook and the offer, not from the picture or video itself — a rule we took from our own analysis.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. It applies to Firefly too: before drawing 10 images, decide which 3–4 you will actually test. Across our ad accounts, the average cost of a lead-form lead is:
 

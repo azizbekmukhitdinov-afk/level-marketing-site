@@ -158,7 +158,7 @@ Tekshiruv: depozit foizi va soliq qoidalari tez o‘zgaradi; bank yoki soliq.uz 
 
 ## Level Marketing tajribasi: raqamlar bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bilan ishlaganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Moliya mavzusida amaliy qoidamiz oddiy: raqam yo‘q joyda qaror ham yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha bilan ishlaganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Moliya mavzusida amaliy qoidamiz oddiy: raqam yo‘q joyda qaror ham yo‘q.
 
 Biz har oy hisobotni mijozga uning ofisida yuzma-yuz taqdim etamiz, ishimiz 6 qadamdan iborat: brif va «A nuqta», strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va «B nuqta». Reklamada lid narxini o‘lchaymiz, lekin bu raqam yolg‘iz yetarli emas: uni sotuv narxi va marja bilan birga ko‘rish kerak. Marja past bo‘lsa, arzon lid ham foyda bermaydi. Shu uch raqamni bitta jadvalda yonma-yon yuriting.
 

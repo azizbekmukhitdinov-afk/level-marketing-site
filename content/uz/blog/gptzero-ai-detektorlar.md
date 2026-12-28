@@ -43,7 +43,7 @@ Rasmiy narx sahifasi ([gptzero.me/pricing](https://gptzero.me/pricing)) bizga to
 
 ## Level Marketing tajribasi: matn sifatini detektorsiz baholash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq boshqarilgan reklama byudjeti. Matn va skriptlar bizda har kuni yoziladi, shuning uchun “kim yozgan” emas, “ishlaydimi” deb baholaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq boshqarilgan reklama byudjeti. Matn va skriptlar bizda har kuni yoziladi, shuning uchun “kim yozgan” emas, “ishlaydimi” deb baholaymiz.
 
 Reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bu tahlil bizga bir narsani o‘rgatdi: o‘quvchini ushlab turadigan narsa matnning “inson yozgani” emas, aniq g‘oya, konkret taklif va og‘zaki til. AI yozgan skript ham, noshud odam yozgan skript ham bir xil muvaffaqiyatsiz bo‘lishi mumkin.
 

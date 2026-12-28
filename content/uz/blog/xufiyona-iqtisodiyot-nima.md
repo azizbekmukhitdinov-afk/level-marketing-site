@@ -51,7 +51,7 @@ Tadbirkor uchun esa o‘z «ko‘rinmas ulushini» bilish foydaliroq. Bir hafta 
 
 Bu mavzu bizga hisob va o‘lchov tomondan yaqin: reklama natijasi faqat yozib borilgan savdo bilan tekshiriladi, qolgani taxmin bo‘lib qoladi.
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; reklama byudjetlarida $600 000 dan ortiq mablag‘ boshqarilgan. Marketing tomondan yashirin hisobning oddiy zarari bor: tushum yozilmasa, qaysi reklama foyda bergani ham ko‘rinmaydi. Lid narxini bilish yetarli emas, undan keyingi savdoni ham qayd etish kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; reklama byudjetlarida $700 000 dan ortiq mablag‘ boshqarilgan. Marketing tomondan yashirin hisobning oddiy zarari bor: tushum yozilmasa, qaysi reklama foyda bergani ham ko‘rinmaydi. Lid narxini bilish yetarli emas, undan keyingi savdoni ham qayd etish kerak.
 
 Shuning uchun maslahatimiz: har bir murojaatni bitta joyga yozing, sotuv holatini belgilang va to‘lovni chek bilan bog‘lang. Bizning CRM tizimimizda qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor. Sizga ham kamida jadval kerak: sana, manba, ism, holat, summa. Kanal bo‘yicha xarajatni tushum bilan solishtirsangiz, byudjet qarori aniqlashadi. [Bepul auditda](/ariza/) hisobingizdagi bo‘shliqlarni birga ko‘rib chiqamiz.
 

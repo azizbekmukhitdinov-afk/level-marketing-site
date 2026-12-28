@@ -54,7 +54,7 @@ Building that partnership in practice, with contract and measurement, is covered
 
 ## From Level Marketing's experience: trust is measured
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, and we have managed over $600,000 of budgets in Meta ad accounts. An ambassador should be measured like any channel: pleasant comments are not enough, count enquiries and sales.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, and we have managed over $700,000 of budgets in Meta ad accounts. An ambassador should be measured like any channel: pleasant comments are not enough, count enquiries and sales.
 
 We have worked with experts' personal brands too; examples are on the [personal brand cases](/en/blog/case-personal-brand/) page. Our process records point A and compares it with point B at the end, so with an ambassador also note brand searches, enquiries and followers before you start.
 

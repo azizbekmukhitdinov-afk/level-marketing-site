@@ -92,7 +92,7 @@ Qoida: har shoxda bitta egasi va bitta muddat bo‘lsin. Egasiz shox xaritada qo
 
 ## Level Marketing tajribasi: reja bir sahifada, natija hisobotda
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Amaliy xulosamiz: reja qog‘ozda emas, nazoratda yashashi kerak.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Amaliy xulosamiz: reja qog‘ozda emas, nazoratda yashashi kerak.
 
 Mijozlar bilan ishlashdan amaliy maslahat:
 

@@ -42,7 +42,7 @@ Eng oddiy yechim — telefoningizdan internet tarqatish: tarmoq nomi va paroli s
 
 ## Level Marketing tajribasi: mijoz ma’lumoti bilan ishlashda ehtiyot
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor. Biz 600 ming dollardan ortiq reklama byudjetini boshqarganmiz va har oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoada 25 dan ortiq mutaxassis bor. Biz 700 ming dollardan ortiq reklama byudjetini boshqarganmiz va har oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
 
 Marketing jamoasi ko‘pincha yo‘lda yoki mijoz ofisida ishlaydi: reklama kabineti, lidlar ro‘yxati, hisobot — barchasi telefon va noutbukda. Shu sababli biz tayanadigan maslahat oddiy: mijoz pul va ma’lumotiga tegadigan kirishlarni notanish tarmoqda ochmang, har bir xodim o‘z akkaunti bilan ishlasin, umumiy parol chatda yurmasin. Kompaniyada “safardagi xodim qaysi tarmoqdan foydalanadi” degan savolga yozma javob bo‘lishi kerak.
 

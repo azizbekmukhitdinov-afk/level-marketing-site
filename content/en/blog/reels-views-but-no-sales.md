@@ -60,7 +60,7 @@ One more thing: enquiries have to be traced through to a sales figure. In Februa
 
 ## From Level Marketing's experience: how we connect views to sales
 
-Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 in ad budgets. Scripts, filming, editing and paid ads sit in one team. This matters for views: whoever films the video and whoever answers for leads look at the same table.
+Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 in ad budgets. Scripts, filming, editing and paid ads sit in one team. This matters for views: whoever films the video and whoever answers for leads look at the same table.
 
 Step by step:
 

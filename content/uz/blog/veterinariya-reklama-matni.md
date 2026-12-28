@@ -66,7 +66,7 @@ Har bir matnga bitta xizmat yozing: «emlash, sterilizatsiya va grooming bir joy
 
 ## Level Marketing tajribasi: matn va tezlik
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Veterinariya uchun alohida lid narxi raqamini keltirmaymiz: odam klinikalari raqamini hayvonlar klinikasiga ko‘chirish noto‘g‘ri bo‘lardi.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Veterinariya uchun alohida lid narxi raqamini keltirmaymiz: odam klinikalari raqamini hayvonlar klinikasiga ko‘chirish noto‘g‘ri bo‘lardi.
 
 Umumiy tajribamizdan matn uchun ikkita xulosa. Birinchisi: reklama matni arizani olib keladi, ammo uni yo‘qotadigan ko‘pincha javob tezligi. Shuning uchun bizda qoida bor: lidga 30 daqiqa ichida javob beramiz. Vetklinikada bu yanada muhim, chunki shoshilinch egasi bir vaqtda uchta klinikaga qo‘ng‘iroq qiladi.
 

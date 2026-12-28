@@ -68,7 +68,7 @@ O‘quvchilar ishini baholashni neyrosetga topshirmang: baho — o‘qituvchi ja
 
 ## Level Marketing tajribasi: til bilan sotadigan biznes
 
-Ta’lim — bizning asosiy yo‘nalishlarimizdan biri: portfelimizda maktab, o‘quv markaz, kurs va murabbiylar bo‘yicha 25 dan ortiq loyiha bor. Level Marketing 3 yildan beri Toshkentda ishlaydi, jamoada 25 dan ortiq mutaxassis, Meta kabinetlarida $600 000 dan ortiq byudjet boshqarilgan.
+Ta’lim — bizning asosiy yo‘nalishlarimizdan biri: portfelimizda maktab, o‘quv markaz, kurs va murabbiylar bo‘yicha 25 dan ortiq loyiha bor. Level Marketing 3 yildan beri Toshkentda ishlaydi, jamoada 25 dan ortiq mutaxassis, Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lead-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 

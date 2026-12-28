@@ -48,7 +48,7 @@ Boshlashdan oldin [konversiya kuzatuvi](/blog/google-ads-konversiya-sozlash/) so
 
 ## Level Marketing tajribasi: video birinchi soniyada ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik — video uzunligi va ochilish qoidalarimiz shundan kelib chiqadi. Reels tayyorlashda muddatimiz 48 soat.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik — video uzunligi va ochilish qoidalarimiz shundan kelib chiqadi. Reels tayyorlashda muddatimiz 48 soat.
 
 Demand Gen ham video va rasmga tayanadi, shuning uchun bitta g‘oyani 2–3 xil ochilish bilan sinang. Meta lid-formalari bo‘yicha kabinetlarimizda o‘rtacha lid narxi mebelda 4,39 dollar, ta’limda 1,59; bu Google raqamlari emas. Sinov rejasini birga tuzish uchun [bepul audit so‘rang](/ariza/).
 

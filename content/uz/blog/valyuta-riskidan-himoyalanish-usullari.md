@@ -53,7 +53,7 @@ Kurs 5 % oshsa, foyda 20 % kamayadi. Bu kurs prognozi emas, faqat ta’sirni ko�
 
 ## Level Marketing tajribasi: reklama ham dollarda hisoblanadi
 
-Meta reklama kabinetlarida xarajat ko‘pincha dollarda yuritiladi, mijoz esa so‘mda hisoblaydi. Biz Toshkentdagi marketing agentlikmiz; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika do‘konlarida $0,39, mebel va interyerda $4,39 — bu reklama ko‘rsatkichlari, sotuv emas.
+Meta reklama kabinetlarida xarajat ko‘pincha dollarda yuritiladi, mijoz esa so‘mda hisoblaydi. Biz Toshkentdagi marketing agentlikmiz; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika do‘konlarida $0,39, mebel va interyerda $4,39 — bu reklama ko‘rsatkichlari, sotuv emas.
 
 Maslahat: lid narxini dollarda, sotuv hisobini esa so‘mda yuritsangiz, har oy qaysi kurs olinganini yozib qo‘ying va reklama byudjetiga kurs buferi qo‘shing. Byudjetingizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/). To‘lov bilan bog‘liq xatolar [Meta reklamasi uchun to‘lov: O‘zbekistondan karta va xatolar](/blog/meta-reklama-tolovi/) maqolasida.
 

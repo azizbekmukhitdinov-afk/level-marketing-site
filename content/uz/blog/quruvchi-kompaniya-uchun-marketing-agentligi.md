@@ -2,6 +2,7 @@
 title: Quruvchi kompaniya uchun marketing agentligi: brend va sotuv
 description: Quruvchi kompaniya uchun marketing agentligi: TJM startida, qurilish paytida va topshirishda nima buyuriladi, bron va shartnomagacha hisob, Global Avenue keysi.
 date: 2026-12-20
+updated: 2026-12-28
 slug: quruvchi-kompaniya-uchun-marketing-agentligi
 type: article
 tags: quruvchi kompaniya, ko‘chmas mulk, marketing agentligi, turar-joy majmuasi
@@ -51,9 +52,9 @@ Birinchi uchrashuvda pudratchidan byudjet cheklangan bo‘lsa, shu besh ishdan q
 
 ## Level Marketing tajribasi: brend va muddatli to‘lov bitta taklif sifatida
 
-Ko‘chmas mulk sohasida bizda **Global Avenue** turar-joy majmuasining e’lon qilingan keysi bor. Loyiha uchun biz o‘ziga xos geraldikaga ega Marokash uslubidagi brending qildik. Mijoz bilan birga moliyaviy taklifni ifodaladik: 3 yilga foizsiz muddatli to‘lov. Kampaniya 6 oy davom etdi.
+Ko‘chmas mulk sohasida bizda **Global Avenue** turar-joy majmuasining e’lon qilingan keysi bor. Loyiha uchun biz o‘ziga xos geraldikaga ega Marokash uslubidagi brending qildik. Mijoz bilan birga moliyaviy taklifni ifodaladik: 3 yilga foizsiz muddatli to‘lov.
 
-Shunga o‘xshash yondashuvni — brend va tushunarli moliyaviy taklifni — qimmat xaridli boshqa nishada ham qo‘llaganmiz. **Chorsu Gold Center** zargarlik do‘koni uchun aydentika qildik, mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifiga keldik, uch oylik kampaniyaning barcha kreativlari esa firma uslubida bo‘ldi. Bu loyihalarning umumiy jihati bitta: taklif va brendni navbatma-navbat emas, birga qilamiz, chunki reklama ularni bir vaqtda ko‘rsatadi.
+Shunga o‘xshash yondashuvni — brend va tushunarli moliyaviy taklifni — qimmat xaridli boshqa nishada ham qo‘llaganmiz. **Chorsu Gold Center** zargarlik do‘koni uchun aydentika qildik, mijoz bilan birga «5 yilga foizsiz muddatli to‘lov» taklifiga keldik, kampaniyaning barcha kreativlari esa firma uslubida bo‘ldi. Bu loyihalarning umumiy jihati bitta: taklif va brendni navbatma-navbat emas, birga qilamiz, chunki reklama ularni bir vaqtda ko‘rsatadi.
 
 Ish umuman qanday tuzilgan. Biz brif va A nuqtadan boshlaymiz: hozirgi sotuvlar, auditoriya va maqsadlarni tahlil qilamiz. Keyin strategiya: platformalar, taklif, byudjet va oylik reja. Kontentni videograf va dizaynerlarimiz tayyorlaydi, kampaniyalarni ariza narxini har kuni nazorat qilgan holda ishga tushiramiz, testlar natijasiga qarab esa byudjetni yaxshiroq ishlayotgan joyga o‘tkazamiz. Har oy mutaxassis natijalarni mijoz ofisida ko‘rsatadi — qamrov, arizalar, ariza narxi va sotuvlar — hamda keyingi oy rejasini taqdim etadi. Sotuvlarni mijoz bilan birga hisoblaymiz: bron va shartnoma sotuv bo‘limida bo‘ladi, bu ma’lumotlarsiz hisobot to‘liq bo‘lmaydi.
 
@@ -78,7 +79,7 @@ Shartli misol (raqamlar hisob-kitobni ko‘rsatish uchun o‘ylab topilgan):
 
 Agar bunday voronkada ariza va qo‘ng‘iroq orasida uzilish bo‘lsa, arzon reklama yordam bermaydi: pul hech kim qo‘ng‘iroq qilmagan odamlarga ketadi.
 
-Natija bo‘yicha mo‘ljal uchun — [Global Avenue keysida](/blog/keys-global-avenue/) kampaniyaning 6 oyi davomida 100 ta xonadon sotilgan. Bu raqam brend, taklif, reklama va quruvchining sotuv bo‘limi birgalikdagi ishining natijasi.
+Brend va taklif qanday qilib bir butunga aylanganini [Global Avenue keysida](/blog/keys-global-avenue/) ko‘rish mumkin. Ko‘chmas mulkda natija doim umumiy: uni brend, taklif, reklama va quruvchining sotuv bo‘limi birga beradi.
 
 ## Quruvchi tomonida nima qoladi
 

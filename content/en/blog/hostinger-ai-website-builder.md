@@ -55,7 +55,7 @@ Language: the page has no list of languages and only notes that "website localiz
 
 ## From Level Marketing's experience: what a site must do for ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We do not see a site as "design" but as a mechanism for taking enquiries: a person arrives from an ad and must not get lost.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We do not see a site as "design" but as a mechanism for taking enquiries: a person arrives from an ad and must not get lost.
 
 That is why the first of our six process steps is the brief and point A: the goal is set before the site is built. Across our ad accounts the average lead cost (lead-form ads, periods up to November 2026) runs from $0.39 to $4.39 depending on the niche: electronics stores $0.39, clinics $0.49, education $1.59, B2B $1.89, furniture and interiors $4.39. These are ad numbers, not sales. The takeaway: in expensive niches (interiors, real estate) site quality and the enquiry form matter more than in cheap ones, because every lost visit costs more.
 

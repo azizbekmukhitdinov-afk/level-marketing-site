@@ -58,7 +58,7 @@ The [list of self-employed activities](https://lex.uz/en/docs/-4849607) includes
 
 ## From Level Marketing's experience: demand for a seasonal service
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 600,000 US dollars of ad budgets managed in Meta accounts. We have no separate cost per lead figure for air conditioner service, so we quote none.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 700,000 US dollars of ad budgets managed in Meta accounts. We have no separate cost per lead figure for air conditioner service, so we quote none.
 
 Our advice: test ads before the season to learn which service and district bring more enquiries. Reply without delay; our practice is within 30 minutes, and on a hot day customers pick whoever answers first. Want your seasonal ad plan checked? [Book a free audit](/en/request/).
 

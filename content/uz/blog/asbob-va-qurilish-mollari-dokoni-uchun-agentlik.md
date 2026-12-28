@@ -2,6 +2,7 @@
 title: Asbob va qurilish mollari do‘koni uchun marketing agentligi
 description: Asbob va qurilish mollari do‘koni uchun marketing agentligi: qaysi tovarni reklama qilish, to‘lovli taklif, «tovar ishda» videolari va TEH keysi.
 date: 2026-12-20
+updated: 2026-12-28
 slug: asbob-va-qurilish-mollari-dokoni-uchun-agentlik
 type: article
 tags: asboblar do‘koni, qurilish mollari, marketing agentligi, muddatli to‘lov
@@ -11,7 +12,7 @@ rubric: biznes
 
 Agar siz asbob va qurilish mollari do‘koni uchun marketing agentligi qidirayotgan bo‘lsangiz, sizga «chiroyli kontent»ni emas, usta va uy egasi drel, arra yoki perforatorni qanday tanlashini tushunadigan jamoa kerak. Texnik tovar foyda, taklif va do‘konga ishonch orqali sotiladi: odam asbobni ishda ko‘rishi, oyiga qancha to‘lashini tushunishi va biror narsa buzilsa nima qilishini bilishi kerak.
 
-Quyida bunday do‘kondan kim xarid qilishi, agentlik nima qilishi (yuzlab pozitsiyadan tovar tanlashdan tortib sotuvlar tahlilgacha), do‘konning o‘zi nimani tayyorlashi va bizning TEH keysimiz — Toshkentdagi ikkita elektr asboblar do‘koni va 15 oylik reklama nimani ko‘rsatgani haqida gaplashamiz.
+Quyida bunday do‘kondan kim xarid qilishi, agentlik nima qilishi (yuzlab pozitsiyadan tovar tanlashdan tortib sotuvlar tahliligacha), do‘konning o‘zi nimani tayyorlashi va TEH keysimiz (Toshkentdagi ikkita elektr asboblar do‘koni) nimani ko‘rsatgani haqida gaplashamiz.
 
 ## Usta va uy egasi: ikki xaridor, ikki xil savollar to‘plami
 
@@ -53,19 +54,19 @@ Til va platformalarni alohida muhokama qiling. Toshkentdagi ustalar va uy egalar
 
 Pudratchidan tovarlarni qanday tanlashini va bu tanlovni qanchalik tez-tez qayta ko‘rib chiqishini so‘rang. Yaxshi javob faqat «chiroyli ko‘rinadigan» narsaga emas, sizning sotuvlaringiz va mavjud tovarlarga tayanadi.
 
-## Level Marketing tajribasi: TEH — ikkita do‘kon va 15 oylik reklama
+## Level Marketing tajribasi: TEH — ikkita elektr asboblar do‘koni
 
-Bu nishadagi keysimiz — **TEH**: elektr asboblar va qurilish texnikasi, Toshkentda ikkita do‘kon va O‘zbekiston bo‘ylab yetkazib berish. Hamkorlik 15 oy, 2024-yil avgustidan 2025-yil oktabrigacha davom etdi.
+Bu nishadagi keysimiz — **TEH**: elektr asboblar va qurilish texnikasi, Toshkentda ikkita do‘kon va O‘zbekiston bo‘ylab yetkazib berish.
 
 Biz nima qildik: strategiya va taklif, lenta uslubi, Reels’ni suratga olish va montaj qilish, kreativlar va Instagram hamda Facebook’da target. Taklif: boshlang‘ich to‘lovsiz muddatli to‘lov, tovar kartochkasida yirik qilib narx emas, oylik to‘lov — «72 000 so‘m × 12 oy», 6 oy kafolat, o‘z servis markazi, Toshkent bo‘ylab bepul yetkazib berish va «avval sinab ko‘r, keyin sotib ol» tamoyili.
 
-15 oy davomidagi reklama natijasi:
+Reklama natijasi:
 
-- reklama byudjeti — $9 473, o‘rtacha oyiga taxminan $630;
+- reklama byudjeti — $9 473;
 - 18 661 ta murojaat: forma orqali 13 734 ta ariza va Direct’da 4 927 ta yozishma;
 - murojaat narxi — $0,51;
 - 17,7 mln ko‘rsatish;
-- 217 ta Reels — oyiga 14 tacha — va Reels’ning 13,7 mln ko‘rishi.
+- 217 ta Reels, ularda 13,7 mln ko‘rish.
 
 Kartochkalar va videolar yaqin murojaat narxini berdi — $0,43 va $0,36, — natijaning qariyb yarmini esa kartochkalar olib keldi. Byudjetning 87 % i erkaklar auditoriyasiga, asosan 25–44 yoshlilarga ketdi.
 
@@ -90,7 +91,7 @@ O‘rtacha raqam asosiy narsani yashiradi: turli kreativlar juda turlicha turadi
 
 Do‘kon egasi uchun bundan nima kelib chiqadi: birinchi iborada yoki kartochkada to‘lov va taklif bo‘lsa, murojaat taklifsiz obzorga qaraganda bir necha baravar arzon bo‘ldi. Bu jadvaldagi eng arzon arizani esa qo‘y qirqish mashinkasi haqidagi, qo‘rada — ya’ni bu tovardan foydalaniladigan joyda olingan rolik berdi.
 
-Murojaatlar hali sotuv emas. [TEH keysida](/blog/keys-teh-elektr-asboblar/) bu qadam ham bor: 2025-yil fevralida 1 063 ta arizadan 97 tasi o‘rtacha cheki taxminan 1 mln so‘m bo‘lgan xaridga aylandi va reklama bir oyda 10 barobar o‘zini oqladi. Bu bitta mijozning bir oylik ma’lumoti, uni boshqa biznesga to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi — lekin aynan shunday tahlil har oy kerak.
+Murojaatlar hali sotuv emas. Shuning uchun TEH loyihasida sotuvni mijoz bilan birga hisobladik va murojaatlar qanday qayta ishlanayotganini uning sotuv bo‘limi bilan tahlil qildik; ish qanday borgani [TEH keysida](/blog/keys-teh-elektr-asboblar/) yozilgan. Bunday tahlil har oy kerak: usiz faqat murojaat narxi ko‘rinadi, qaysi tovarni haqiqatan sotib olishayotgani esa ko‘rinmaydi.
 
 ## Do‘kon nimani tayyorlaydi
 
@@ -121,7 +122,7 @@ TEH keysida kartochkalar va videolar yaqin murojaat narxini berdi — $0,43 va $
 
 ### Asboblar do‘koniga oyiga nechta Reels kerak?
 
-Organika uchun mo‘ljal — oyiga 12 tacha Reels. TEH keysida 15 oyda 217 ta Reels chiqdi, oyiga 14 tacha. Ssenariylar tayyor va joy bitta bo‘lsa, bir suratga olish kunida 10–15 ta oddiy rolik olish mumkin.
+Organika uchun mo‘ljal — oyiga 12 tacha Reels. TEH keysida oyiga 14 tacha chiqdi. Ssenariylar tayyor va joy bitta bo‘lsa, bir suratga olish kunida 10–15 ta oddiy rolik olish mumkin.
 
 ### Asosan asbob sotilsa, qurilish mollarini reklama qilish kerakmi?
 

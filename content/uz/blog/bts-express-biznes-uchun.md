@@ -66,7 +66,7 @@ Bu jadval mijozga javob berish vaqtini qisqartiradi. Mijoz «Nukusga qancha?» d
 
 ## Level Marketing tajribasi: viloyat auditoriyasi va yetkazish
 
-Viloyatga yetkazib berish imkoniyati sizga yangi bozor ochadi, chunki reklama kabinetlarimizda butun mamlakat auditoriyasi ko‘p sohalarda faqat Toshkentga nisbatan arzonroq lid beradi. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend bilan ishlaymiz va Meta kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Viloyatga yetkazib berish imkoniyati sizga yangi bozor ochadi, chunki reklama kabinetlarimizda butun mamlakat auditoriyasi ko‘p sohalarda faqat Toshkentga nisbatan arzonroq lid beradi. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 25+ mutaxassis (target, SMM, video, analitika), 30+ brend bilan ishlaymiz va Meta kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Raqamlar (Meta lid-forma reklamasi, kabinetlarimiz bo‘yicha o‘rtacha): asbob-uskuna do‘konlarida butun mamlakat bo‘yicha lid $0,45, faqat Toshkentda $0,68; kurslarda $0,55 va $1,58; mebelda viloyatlarda taxminan $0,4, Toshkentda taxminan $2. Istisno — tibbiyot: unda farq deyarli yo‘q. Mamlakat bo‘yicha o‘rtacha lid narxi elektronika va asboblar do‘konlarida $0,39.
 

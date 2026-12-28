@@ -83,7 +83,7 @@ The difference is about 10–12 hours a month. But saved time does not cancel th
 
 ## From Level Marketing's experience: voice in video ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Our rules for voice in advertising rest on a study of our own videos: we transcribed about 3,000 ad videos and compared hook rate, hold rate and lead cost. The practical rule for you: the first seconds decide whether a person stays, so spend more time on the hook text and on the quality of the voice that reads it than on the rest. If the voice is hard to understand, the viewer leaves before the lead form.
 

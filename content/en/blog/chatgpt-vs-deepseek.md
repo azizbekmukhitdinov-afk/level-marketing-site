@@ -49,7 +49,7 @@ A practical step: replace names with "Customer 1" and delete the phone column be
 
 ## From Level Marketing's experience: not cheap but effective
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work and more than 600,000 dollars of ad budgets managed. A rule from advertising: a low price does not always pay. In our accounts a Tashkent lead often costs more than a country-wide one, for a tools store 0.68 against 0.45 dollars, yet the decision rests on lead quality.
+Level Marketing is a marketing agency in Tashkent with 3 years of work and more than 700,000 dollars of ad budgets managed. A rule from advertising: a low price does not always pay. In our accounts a Tashkent lead often costs more than a country-wide one, for a tools store 0.68 against 0.45 dollars, yet the decision rests on lead quality.
 
 AI is the same: count the cost of a correct answer rather than of a token. If you have to rewrite twice, the cheap model is expensive. Count staff time too: ten minutes of fixing often costs more than the tokens saved.
 

@@ -48,7 +48,7 @@ Amaliy tilda uni to‘rt so‘zga keltirish mumkin: halollik, hisobdorlik, oshko
 
 ## Level Marketing tajribasi: hisobot va javobgarlik marketingda ham
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri faoliyat yuritadi; jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlari orqali 600 ming dollardan ortiq byudjet boshqarilgan. Biz korporativ huquq bo‘yicha xizmat ko‘rsatmaymiz, ammo pul sarflanadigan joyda nazorat qanday bo‘lishi kerakligini yaxshi bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri faoliyat yuritadi; jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlari orqali 700 ming dollardan ortiq byudjet boshqarilgan. Biz korporativ huquq bo‘yicha xizmat ko‘rsatmaymiz, ammo pul sarflanadigan joyda nazorat qanday bo‘lishi kerakligini yaxshi bilamiz.
 
 Bizda oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislarning mukofoti mijoz hamkorlikni davom ettirishiga bog‘liq. CRM tizimimizdagi AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 

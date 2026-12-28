@@ -54,7 +54,7 @@ If you also need the other large wallet, see [Click and Payme payments](/en/blog
 
 ## From Level Marketing's experience: payment is where the ad funnel ends
 
-Level Marketing is a marketing agency in Tashkent. In 3 years we have worked on more than 50 projects and managed over $600,000 of Meta ad budgets. An ad brings a person to a message, but the sale closes with a payment. Our advice: let the salesperson send a payment link without leaving the conversation.
+Level Marketing is a marketing agency in Tashkent. In 3 years we have worked on more than 50 projects and managed over $700,000 of Meta ad budgets. An ad brings a person to a message, but the sale closes with a payment. Our advice: let the salesperson send a payment link without leaving the conversation.
 
 Across our ad accounts, electronics and tools stores average about $0.39 per lead, and offers with installments ranged within $0.16–0.47. These are advertising figures, not sales, yet they show that payment terms affect whether people enquire. We also follow a rule of replying to a lead within 30 minutes, because a fast answer and a ready link work together. To check the path from your ad to the payment, [book a free audit](/en/request/).
 

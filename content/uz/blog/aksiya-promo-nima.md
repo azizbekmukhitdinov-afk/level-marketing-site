@@ -52,7 +52,7 @@ E’londa muddat, shart va cheklov ochiq yozilsin. «Atigi bugun» deb yozib, er
 
 ## Level Marketing tajribasi: taklif va ariza narxi
 
-Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha texnika va asbob-uskuna do‘konlarida lid formasidagi ariza o‘rtacha 0,39 dollarga tushgan, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Level Marketing Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha texnika va asbob-uskuna do‘konlarida lid formasidagi ariza o‘rtacha 0,39 dollarga tushgan, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Xulosa: taklifning o‘zi reklama narxiga ta’sir qiladi, lekin arzon ariza foydali aksiya degani emas. Har bir aksiya uchun arizalar, sotuv va marjani alohida sanang. Arizaga 30 daqiqa ichida javob bering, chunki aksiya muddati qisqa. Elektronika do‘koni misoli [iComfort keysimizda](/blog/keys-icomfort/). Keyingi aksiyangizni reklamaga chiqarishdan oldin [bepul auditga yoziling](/ariza/).
 

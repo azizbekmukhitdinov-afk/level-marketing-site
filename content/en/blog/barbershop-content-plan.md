@@ -80,7 +80,7 @@ Ways to write hooks are in [10 Reels hooks](/en/blog/reels-hooks/). On-screen te
 
 ## From Level Marketing's experience: making Reels regular, not monthly
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets in Meta accounts. We don't quote a barbershop cost per lead: there isn't enough data in the niche.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts. We don't quote a barbershop cost per lead: there isn't enough data in the niche.
 
 Three content-plan rules from our practice:
 

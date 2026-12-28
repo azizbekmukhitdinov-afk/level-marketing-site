@@ -89,7 +89,7 @@ Platforma narxi bu hisobning atigi taxminan 18 foizini (35,99 ÷ 194,99) tashkil
 
 ## Level Marketing tajribasi: vebinar va master-klass uchun tomoshabin jalb qilish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq Meta reklama byudjeti tajribamiz bor. Ta’lim sohasida (maktab, o‘quv markazi, kurs, murabbiy) 25 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq Meta reklama byudjeti tajribamiz bor. Ta’lim sohasida (maktab, o‘quv markazi, kurs, murabbiy) 25 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha ta’lim sohasida lid-formadan bir lidning o‘rtacha narxi $1,59: Toshkentda $1,27, viloyatlarda $2,13. Til maktablarida odatda $2–4 oralig‘ida bo‘ladi. Shu raqamlardan amaliy xulosa: bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Jonli vebinar aynan shunday birinchi qadam bo‘la oladi — lekin faqat u yagona va aniq taklifga olib borsa.
 

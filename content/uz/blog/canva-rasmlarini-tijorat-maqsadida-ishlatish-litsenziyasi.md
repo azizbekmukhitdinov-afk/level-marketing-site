@@ -41,7 +41,7 @@ Canva shabloni va elementlaridan yasalgan logotipni tovar belgisi sifatida ro‘
 
 Toshkentdagi Level Marketing agentligi 3 yildan beri ishlaydi va jamoasida 25 dan ortiq mutaxassis bor. Reklama kreativlari tez yangilanadi: Reels bizda 48 soatda tayyorlanadi. Shunday tezlikda rasm va musiqaning qayerdan olinganini keyin eslash qiyin, shuning uchun har bir materialga manba ustunini qo‘shishni maslahat beramiz: kutubxona nomi, bepul yoki pullik ekani, yuklab olingan sana. 
 
-Reklama akkauntlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Bundan kelib chiqqan amaliy maslahat: pul sarflanadigan e’londa mijozning o‘z mahsuloti, do‘koni va xodimlari suratga olingan kadrni asosiy qiling, stok rasmni esa fon va bezak uchun qoldiring. Bunday kadrda litsenziya savoli kamayadi, xaridor ham haqiqiy joyni ko‘radi. Brend ko‘rinishini tartibga solish kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
+Reklama akkauntlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Bundan kelib chiqqan amaliy maslahat: pul sarflanadigan e’londa mijozning o‘z mahsuloti, do‘koni va xodimlari suratga olingan kadrni asosiy qiling, stok rasmni esa fon va bezak uchun qoldiring. Bunday kadrda litsenziya savoli kamayadi, xaridor ham haqiqiy joyni ko‘radi. Brend ko‘rinishini tartibga solish kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/).
 
 ## Qaysi holatda nima qilish kerak: tekshiruv jadvali
 

@@ -44,7 +44,7 @@ Cheklov: bularning o‘zbek tilida ishlashini tasdiqlay olmadik, qo‘ng‘iroql
 
 ## Level Marketing tajribasi: reklama raqamlari va sotuv o‘rtasidagi masofa
 
-Reklama kabinetidagi raqam bilan kassadagi pul orasida masofa bor va u har sohada har xil. Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Reklama kabinetidagi raqam bilan kassadagi pul orasida masofa bor va u har sohada har xil. Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi (bu reklama raqamlari, sotuv emas):
 

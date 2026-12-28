@@ -64,7 +64,7 @@ Developers often ask "how should it work?". The best brief is a mock-up plus a l
 
 ## From Level Marketing's experience: a page that brings enquiries beats a pretty mock-up
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 50+ projects and more than $600,000 of ad budgets managed in Meta accounts. On mock-ups and landing pages we speak from what happens to a page after the ads go live.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. On mock-ups and landing pages we speak from what happens to a page after the ads go live.
 
 Three rules from our practice:
 

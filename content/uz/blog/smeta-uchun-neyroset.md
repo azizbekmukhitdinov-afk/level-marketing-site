@@ -72,7 +72,7 @@ Eslatma: bo‘yash uchun ba’zi ustalar eshik-deraza qiyaliklarini alohida hiso
 
 ## Level Marketing tajribasi: ta’mirlash va qurilish lidlari narxi
 
-Smeta mijoz so‘rovidan keyin boshlanadi, mijozni esa avval topish kerak. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Ta’mirlash, qurilish va mebel egalari uchun eng foydali raqamlar shu sohalardan.
+Smeta mijoz so‘rovidan keyin boshlanadi, mijozni esa avval topish kerak. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Ta’mirlash, qurilish va mebel egalari uchun eng foydali raqamlar shu sohalardan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha):
 

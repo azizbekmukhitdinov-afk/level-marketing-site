@@ -82,7 +82,7 @@ Confirm the file format and colour mode with the print shop in writing, so you d
 
 ## From Level Marketing's experience: a vector file is the base of a brand
 
-Our work follows a 6-step process: brief and point A, then strategy (plan versus actual), content, launch, optimisation, report and point B. Prepare your vector logo before the content step. The agency has worked in Tashkent for 3 years, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. Specialists' bonuses depend on the client renewing.
+Our work follows a 6-step process: brief and point A, then strategy (plan versus actual), content, launch, optimisation, report and point B. Prepare your vector logo before the content step. The agency has worked in Tashkent for 3 years, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. Specialists' bonuses depend on the client renewing.
 
 Averages across our ad accounts for production and B2B (lead-form ads, through November 2026): 10+ projects, ≈ $37,000 of spend, ≈ 20,000 leads, average lead cost $1.89. In the regions it is $1.33, in Tashkent $2.18. For B2B a call button often works better than a form. These are ad numbers, not sales.
 

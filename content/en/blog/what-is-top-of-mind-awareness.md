@@ -61,7 +61,7 @@ Do not collect names or phone numbers; the study does not need them.
 
 ## From Level Marketing's experience: people must watch before they remember
 
-Level Marketing is a marketing agency in Tashkent. We have managed more than $600,000 of Meta ad budgets and are trusted by over 30 brands. We studied about 3,000 of our own ad videos, transcribing them and comparing hook rate, hold rate and lead cost; our rules on openings and video length come from that work.
+Level Marketing is a marketing agency in Tashkent. We have managed more than $700,000 of Meta ad budgets and are trusted by over 30 brands. We studied about 3,000 of our own ad videos, transcribing them and comparing hook rate, hold rate and lead cost; our rules on openings and video length come from that work.
 
 The practical point for top of mind: someone who does not stop in the first seconds is unlikely to remember your name. We advise not leaving the brand name for the final frame only; show or say it early and repeat one visual identity. To discuss how to test this in your own ads, [request a free audit](/en/request/). Check the effect with a survey and brand searches.
 

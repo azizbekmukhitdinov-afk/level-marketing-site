@@ -77,7 +77,7 @@ Aksiya hamma buyurtmaga tegsa, kuniga foyda 20 × 32 000 = 640 000 so‘mdan (20
 
 ## Level Marketing tajribasi: aksiya o‘rniga tez javob va yaxshi video
 
-Chegirma eng oson, lekin eng qimmat vosita. Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz.
+Chegirma eng oson, lekin eng qimmat vosita. Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz.
 
 Amaliy tavsiyalar:
 

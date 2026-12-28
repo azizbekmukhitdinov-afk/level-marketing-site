@@ -74,7 +74,7 @@ Total about 12.5 hours. At 100,000 soums an hour, that frees 1.25 million soums 
 
 ## From Level Marketing's experience: content and personal brands
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have run more than 50 projects, managed over $600,000 of ad budgets and work with a team of 25+ specialists (ads, SMM, video, analytics). We produce Reels in 48 hours.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have run more than 50 projects, managed over $700,000 of ad budgets and work with a team of 25+ specialists (ads, SMM, video, analytics). We produce Reels in 48 hours.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson for a photographer: photo and video win where the decision is made in the first seconds. Choose the first three frames of your portfolio as you would a hook: that is where a client most often stops or scrolls on.
 

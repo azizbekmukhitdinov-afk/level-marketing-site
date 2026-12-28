@@ -60,7 +60,7 @@ Ulashni yakunlagach, [Reels’ni Facebook’ga ulashish](/blog/reelsni-facebookg
 
 ## Level Marketing tajribasi: kirish huquqi mijozda qolsin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Jamoada 25 dan ortiq mutaxassis ishlaydi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama ishga tushishidan oldin sahifa va akkaunt ulanishi birinchi tekshiriladigan narsa: ulanmagan bo‘lsa, reklama va xabarlar tartibsiz bo‘lib qoladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Jamoada 25 dan ortiq mutaxassis ishlaydi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama ishga tushishidan oldin sahifa va akkaunt ulanishi birinchi tekshiriladigan narsa: ulanmagan bo‘lsa, reklama va xabarlar tartibsiz bo‘lib qoladi.
 
 Maslahatimiz: aktivlar biznes egasi nomida bo‘lsin, pudratchi va xodimlarga esa kerakli darajada ruxsat bering. Ulanishni bajargan odam, sana va ishlatilgan portfelni qayd qiling — xodim almashganda ikki soat vaqt tejaladi. Xabarlar bir joyga tushgach, javob berish muddatini belgilang: biz arizaga 30 daqiqa ichida javob berishga intilamiz. Ulangan sahifadan keladigan yozishmalarni ham shu qoidaga kiriting.
 

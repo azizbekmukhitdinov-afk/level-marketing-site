@@ -104,7 +104,7 @@ Agar o‘rtacha tur 700 dollar bo‘lib, agentlikning foydasi 8 % bo‘lsa, bu 6
 
 ## Level Marketing tajribasi: sayohat kontentida nimani sinab ko‘rdik
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) 30 dan ortiq brend bilan ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqargan. Turizm sohasida 5 ta loyiha bilan ishlaganmiz, shu sababli bu soha uchun lid narxi bo‘yicha o‘rtacha raqam keltirmaymiz: ma’lumot yetarli emas, tajribamiz esa amaliy.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) 30 dan ortiq brend bilan ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan. Turizm sohasida 5 ta loyiha bilan ishlaganmiz, shu sababli bu soha uchun lid narxi bo‘yicha o‘rtacha raqam keltirmaymiz: ma’lumot yetarli emas, tajribamiz esa amaliy.
 
 Tajribamizdan uchta qoida:
 

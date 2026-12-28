@@ -1,5 +1,5 @@
 ---
-title: Beki Kitchen keysi: Instagram'da B2B — $1,3 dan deyarli 10 000 ta murojaat
+title: Beki Kitchen keysi: Instagram’da B2B — $1,3 dan deyarli 10 000 ta murojaat
 description: Restoran va novvoyxonalar uchun jihoz sotadigan yangi B2B-biznes 22 oyda $12 500 byudjet bilan reklamadan 9 666 ta murojaat oldi. Murojaatlarning yarmidan ko‘pi — qo‘ng‘iroqlar.
 date: 2026-12-24
 slug: keys-beki-kitchen-restoran-jihozlari

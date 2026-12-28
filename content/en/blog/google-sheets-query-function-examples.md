@@ -51,7 +51,7 @@ Text filters use single quotes: where C = 'Curtains'. For partial matches use co
 
 ## From Level Marketing's experience: write the question first
 
-Level Marketing is a three-year-old marketing agency in Tashkent that has managed more than $600,000 of Meta ad budgets. At that volume a table that answers no question is just a list. We advise writing the question as one sentence before the formula: "which source brings the cheapest lead?" or "which manager has leads with no reply?".
+Level Marketing is a three-year-old marketing agency in Tashkent that has managed more than $700,000 of Meta ad budgets. At that volume a table that answers no question is just a list. We advise writing the question as one sentence before the formula: "which source brings the cheapest lead?" or "which manager has leads with no reply?".
 
 One difference worth looking for: across our ad accounts, a Tashkent-only audience costs more than a country-wide one in most niches, for example $0.68 against $0.45 for a tools store. Add a region column and group by it. To review your report with us, ask for a [free audit](/en/request/).
 

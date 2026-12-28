@@ -63,7 +63,7 @@ We found no official list on working from Uzbekistan or card acceptance, so we p
 
 ## From Level Marketing's experience: what a visual gives production and construction
 
-We are a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets in Meta accounts. Averages across our ad accounts (lead forms; ad metrics, not sales):
+We are a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets in Meta accounts. Averages across our ad accounts (lead forms; ad metrics, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

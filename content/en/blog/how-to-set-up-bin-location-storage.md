@@ -56,7 +56,7 @@ Code design is in [What is SKU and how to create product codes](/en/blog/what-is
 
 ## From Level Marketing's experience: picking speed reaches the customer
 
-Level Marketing is a three-year-old marketing agency in Tashkent with over 600,000 dollars of ad budgets managed. Across our ad accounts the average lead for electronics and tool shops costs 0.39 dollars, and with instalments it ranges from 0.16 to 0.47 dollars. When cheap enquiries multiply, the time to find goods matters too.
+Level Marketing is a three-year-old marketing agency in Tashkent with over 700,000 dollars of ad budgets managed. Across our ad accounts the average lead for electronics and tool shops costs 0.39 dollars, and with instalments it ranges from 0.16 to 0.47 dollars. When cheap enquiries multiply, the time to find goods matters too.
 
 Before launching ads, check the address and balance of the most requested models, and have staff look at the sheet before saying yes. We keep a 30-minute reply rule for leads, but a fast reply is useless if the item cannot be found. See an open wholesale case: [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). To review ads and order handling together, [request a free audit](/en/request/).
 

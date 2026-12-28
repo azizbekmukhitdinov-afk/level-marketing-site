@@ -44,7 +44,7 @@ Har bir matnda sabab, aniq son yoki sana va harakat bor. Sonlar shartli misol.
 
 ## Level Marketing tajribasi: taklif birinchi jumlada
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti (Meta kabinetlari) bilan ishlagan. Ta’lim nishasida reklama kabinetlarimiz bo‘yicha lid o‘rtacha $1,59 turadi va sinov darsi yoki master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti (Meta kabinetlari) bilan ishlagan. Ta’lim nishasida reklama kabinetlarimiz bo‘yicha lid o‘rtacha $1,59 turadi va sinov darsi yoki master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi.
 
 Bu FOMO haqida emas, taklif haqida, lekin xulosa muhim: odamni avval shoshiltirmang, kirish oson bo‘lgan qadam taklif qiling. Master-klassda o‘rin chindan cheklangan bo‘lsa, shuni ochiq yozing — bu halol shoshilinchlik. Cheklov yo‘q bo‘lsa, uni o‘ylab topmang va o‘rniga sana bilan bog‘liq foydali sababni ayting. Taklifingiz va reklama matnini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

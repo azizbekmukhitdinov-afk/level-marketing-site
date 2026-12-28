@@ -56,7 +56,7 @@ Offer B has a lower rate and an easier payment, yet costs over 1.3 million soums
 
 ## From Level Marketing's experience: be specific in financial advertising
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and experience of over $600,000 in ad budgets. We advise companies advertising loans to write real terms instead of "money in a minute": amount, period, an approximate monthly payment and the fact that refusal is possible.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and experience of over $700,000 in ad budgets. We advise companies advertising loans to write real terms instead of "money in a minute": amount, period, an approximate monthly payment and the fact that refusal is possible.
 
 An exact text reduces empty enquiries and saves a manager's time. Try to reply within 30 minutes. Warning requirements for loan advertising are covered in [this article](/en/blog/loan-advertising-risk-warning-uzbekistan/). To have your text and page checked, [request a free audit](/en/request/). Our figures relate to ad enquiries, not loan approvals. Before publishing, read the ad as a customer would: is the key term visible on the first screen?
 

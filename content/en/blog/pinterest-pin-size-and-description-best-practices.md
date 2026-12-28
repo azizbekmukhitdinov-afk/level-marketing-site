@@ -58,7 +58,7 @@ The better ones carry product, situation and audience. Fit the product name into
 
 ## From Level Marketing's experience: readable first, pretty second
 
-We are a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. Across our furniture and interior ad accounts the average lead costs $4.39: interior design is the most expensive, ready furniture and mattresses run $0.2–3.
+We are a marketing agency in Tashkent with 3 years of work, more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. Across our furniture and interior ad accounts the average lead costs $4.39: interior design is the most expensive, ready furniture and mattresses run $0.2–3.
 
 These are Meta advertising numbers, not Pinterest. Still, in a visual niche the question is the same: does the picture tell people what they get? We advise one product or idea per pin, naming it in the title the way people search, and comparing several versions. When you need quick video variants, we turn reels around in 48 hours.
 

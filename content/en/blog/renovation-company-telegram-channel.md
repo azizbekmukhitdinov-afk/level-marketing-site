@@ -58,7 +58,7 @@ Once a week one post calls straight for an enquiry; the rest give value. Video i
 
 ## From Level Marketing's experience: what an enquiry costs in construction and interiors
 
-We are a marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $600 000 of ad budgets managed in Meta accounts. We have worked on 10+ real-estate and construction projects. The figures below are average lead-form costs across our ad accounts; they are advertising numbers, not sales, and they belong to **neighbouring niches**, not to renovation alone.
+We are a marketing agency in Tashkent: 25+ specialists, more than 50 projects, over $700 000 of ad budgets managed in Meta accounts. We have worked on 10+ real-estate and construction projects. The figures below are average lead-form costs across our ad accounts; they are advertising numbers, not sales, and they belong to **neighbouring niches**, not to renovation alone.
 
 | Direction | Average cost per lead |
 |---|---|

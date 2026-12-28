@@ -2,7 +2,7 @@
 title: Klinika uchun agentlik: nimani berish, nimani o‘zda qoldirish
 description: Klinika uchun marketing agentligi: jamoaga nima berish, nimani o‘zingizda qoldirish, kontentni kim tasdiqlashi, ariza narxi va agentlikka beriladigan savollar.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: klinika-uchun-marketing-agentligi
 type: article
 tags: klinika, tibbiy marketing, shifokor shaxsiy brendi, marketing agentligi
@@ -59,13 +59,15 @@ Reklamani ishga tushirishdan oldin klinika nimani tayyorlashi kerak:
 
 Bu besh bandsiz reklama ishga tushadi, lekin arizalarning bir qismi qo‘ng‘iroqqacha yo‘qoladi va aynan qayerda yo‘qolganini bilmay qolasiz.
 
-## Level Marketing tajribasi: shifokorlarning shaxsiy brendi
+## Level Marketing tajribasi: klinika, shifokor va shaxsiy brendlar
 
-Tibbiyotdagi e’lon qilingan tajribamiz — binolar emas, odamlar. Shaxsiy brendlarimiz orasida shifokorlar bor: xiropraktor Afzal G‘afurov va gastroenterolog hamda nutritsiolog Shaxnoza Sharipova. Bu keyslar sahifasida raqamlar yo‘q, shuning uchun ish qanday tuzilganini ko‘rsatamiz.
+Tibbiyotda klinika va shifokor keyslarimiz e’lon qilingan. [Klinika keysida](/blog/keys-klinika-bitta-muammo/) har bir e’lon bitta muammo haqida edi: boladagi adenoid, qalqonsimon bez, allergiya. Natija — taxminan $27 000 reklama byudjeti bilan 66 000 dan ortiq ariza, har biri $0,41 dan. Eng yaxshi rolik 20 soniyalik, undan kelgan ariza $0,30 ga tushdi. [Shifokorning shaxsiy brendi keysida](/blog/keys-shifokor-shaxsiy-brendi/) asosiy yo‘l qilib yozishmani tanladik: mavzu nozik, odamga qo‘ng‘iroq qilishdan ko‘ra yozish osonroq. Natija — 95 000 ta murojaat, har biri $0,17 dan.
+
+Shaxsiy brend loyihalarimiz orasida ismi ochiq aytilgan shifokorlar ham bor: xiropraktor Afzal G‘afurov va gastroenterolog hamda nutritsiolog Shaxnoza Sharipova. Bu loyihalar sahifasida raqamlar yo‘q, shuning uchun ish qanday tuzilganini ko‘rsatamiz.
 
 Shifokorning shaxsiy brendini qanday quramiz:
 
-- **bref** — bir-ikki soatlik suhbat: shifokor nimada kuchli, unga qanday savollar bilan kelishadi, nima haqida ochiq gapirishga tayyor;
+- **brif** — bir-ikki soatlik suhbat: shifokor nimada kuchli, unga qanday savollar bilan kelishadi, nima haqida ochiq gapirishga tayyor;
 - **pozitsiyalash** — shifokor haqida bemor eslab qoladigan bitta tushunarli fikr;
 - **profilni qayta yig‘ish** — sarlavha, qadab qo‘yilgan Stories, birinchi postlar;
 - **kontent-reja, suratga olish va montaj** — jamoamiz kuchi bilan;

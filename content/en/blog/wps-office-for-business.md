@@ -78,7 +78,7 @@ Practical rule for a company: AI features and cloud sync receive only non-confid
 
 ## From Level Marketing's experience: which files you can afford to share
 
-Level Marketing is a marketing agency in Tashkent with 30+ brands that trust us and more than $600 000 of ad budgets managed. For your company, the question of which document goes where matters more than the choice of suite.
+Level Marketing is a marketing agency in Tashkent with 30+ brands that trust us and more than $700 000 of ad budgets managed. For your company, the question of which document goes where matters more than the choice of suite.
 
 Turn the sorting table into a one-page rule for your team: three colours, red for contracts, payroll and phone lists, yellow for internal drafts, green for public texts. Only green files go into any AI feature or any cloud you have not reviewed. A rule like this takes one evening to write and saves an argument every time someone asks "can I paste this into the assistant".
 

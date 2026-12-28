@@ -72,7 +72,7 @@ Billboardni tanlashdan oldin: haydovchi ko‘rish masofasi (o‘lchov bilan), yo
 
 ## Level Marketing tajribasi: joyni tanlash va reklama raqamlari
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Joy tanlash savoli ko‘pincha ko‘chmas mulk va chakana savdo mijozlarida chiqadi, shuning uchun shu sohalar bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha raqamlarni keltiramiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Joy tanlash savoli ko‘pincha ko‘chmas mulk va chakana savdo mijozlarida chiqadi, shuning uchun shu sohalar bo‘yicha o‘z reklama kabinetlarimizdagi o‘rtacha raqamlarni keltiramiz.
 
 Kabinetlarimiz bo‘yicha ko‘chmas mulk va qurilishda lid formali reklamada o‘rtacha lid narxi $2,02 (butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75). Elektronika va asbob-uskuna do‘konlarida — $0,39. Bu reklama raqamlari, sotuv emas. Ulardan amaliy qoida: reklama odamlarni joyga olib keladi, lekin noto‘g‘ri tanlangan joyni tuzatmaydi. Shuning uchun avval joyni tekshiring, keyin reklamaga pul sarflang. Maslahat: joyni tanlashdan oldin kun davomida u yerdagi odam oqimini bir necha marta o‘zingiz sanab chiqing, qo‘shni biznesning mijozlari bilan gaplashing va faqat shundan keyin reklama byudjetini rejalashtiring.
 

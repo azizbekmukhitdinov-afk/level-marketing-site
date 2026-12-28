@@ -38,7 +38,7 @@ The last sentence matters: you see what the model assumed and can replace it wit
 
 ## From Level Marketing's experience: count link by link
 
-We are a marketing agency in Tashkent, and more than 600 000 dollars of ad budget has gone through our Meta ad accounts. We advise calculating a budget link by link rather than roughly: lead cost, then attendance at the free step, then the sale. Each link has its own number.
+We are a marketing agency in Tashkent, and more than 700 000 dollars of ad budget has gone through our Meta ad accounts. We advise calculating a budget link by link rather than roughly: lead cost, then attendance at the free step, then the sale. Each link has its own number.
 
 For instance, in education our accounts show an average lead cost of 1.59 dollars: 1.27 in Tashkent and 2.13 in the regions, while a free trial lesson makes leads several times cheaper. These are advertising figures, not sales, so measure the trial-to-payment step yourself. We can go through your calculation in a [free audit](/en/request/).
 

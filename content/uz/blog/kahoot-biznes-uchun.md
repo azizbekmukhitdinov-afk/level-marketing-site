@@ -90,7 +90,7 @@ Tadbir boshida 3 savollik «muzni sindirish» viktorinasi, oxirida esa sovg‘a 
 
 ## Level Marketing tajribasi: bepul birinchi qadam lidni arzonlashtiradi
 
-Ta’lim sohasida bizning tajribamiz katta: portfelimizda 25 dan ortiq o‘quv markaz, maktab, kurs va trener bor, Meta reklama kabinetlarida boshqarilgan umumiy byudjet esa 600 000 dollardan oshgan.
+Ta’lim sohasida bizning tajribamiz katta: portfelimizda 25 dan ortiq o‘quv markaz, maktab, kurs va trener bor, Meta reklama kabinetlarida boshqarilgan umumiy byudjet esa 700 000 dollardan oshgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) ta’limda taxminan 146 000 dollar sarflangan va taxminan 92 000 ta lid olingan, o‘rtacha narx — 1,59 dollar. Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar; til maktablarida odatda 2–4 dollar. Bular reklama raqamlari, sotuv emas.
 

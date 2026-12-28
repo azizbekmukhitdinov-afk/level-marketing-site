@@ -52,7 +52,7 @@ A common mistake: the widget covers a "Submit" button or the cookie banner. Move
 
 ## From Level Marketing's experience: decide who answers the chat before you switch it on
 
-We are a Tashkent agency that has managed more than $600 000 of ad budgets across 50+ projects, and one lesson repeats: what drives sales is not the price of a lead but how fast someone answers it. Our rule is to reply to a lead within 30 minutes, and it applies to chat as much as to forms. An open chat nobody answers is worse than no chat.
+We are a Tashkent agency that has managed more than $700 000 of ad budgets across 50+ projects, and one lesson repeats: what drives sales is not the price of a lead but how fast someone answers it. Our rule is to reply to a lead within 30 minutes, and it applies to chat as much as to forms. An open chat nobody answers is worse than no chat.
 
 Average cost per lead-form lead across our ad accounts (ad numbers, not sales):
 

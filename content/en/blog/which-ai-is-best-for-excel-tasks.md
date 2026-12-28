@@ -35,7 +35,7 @@ A feature list does not prove which one is more accurate on your file. Only a te
 
 ## From Level Marketing's experience: check every number
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. We have managed over $600,000 of advertising budgets in Meta ad accounts, so the cost of one wrong formula is a practical matter for us.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. We have managed over $700,000 of advertising budgets in Meta ad accounts, so the cost of one wrong formula is a practical matter for us.
 
 Our process ends with a report that compares the plan with the actual result, and the monthly report is presented in person at the client's office. That suggests a simple test for any sheet an assistant has built: could you explain out loud where each number comes from? If not, walk through the formulas cell by cell before your manager sees the file.
 

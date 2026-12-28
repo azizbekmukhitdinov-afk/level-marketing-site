@@ -58,7 +58,7 @@ What a copywriter is, what they cost and how to write a brief are in [what does 
 
 ## From Level Marketing's experience: how a text is tested in video and ads
 
-We are Level Marketing, a marketing agency in Tashkent. We have worked for 3 years on more than 50 projects, with 25+ specialists (target, SMM, video, analytics) and more than $600,000 of ad budgets managed in Meta accounts.
+We are Level Marketing, a marketing agency in Tashkent. We have worked for 3 years on more than 50 projects, with 25+ specialists (target, SMM, video, analytics) and more than $700,000 of ad budgets managed in Meta accounts.
 
 At our agency text quality is measured by numbers, not taste. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length came out of that work. The conclusion for a copywriter: the first sentence and the rhythm are tested by views and leads, not by the author's taste.
 

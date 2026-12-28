@@ -58,7 +58,7 @@ Jami 16/20. Jamoa oldindan shunday qoida qo‘ysin: 15 va undan yuqori — kichi
 
 ## Level Marketing tajribasi: taxmin emas, sinov
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjeti boshqaruvi (Meta kabinetlari). Ishimiz 6 bosqichda boradi: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjeti boshqaruvi (Meta kabinetlari). Ishimiz 6 bosqichda boradi: brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
 
 Trend signaliga ham shu mantiqni qo‘llashni maslahat beramiz: avval boshlang‘ich holatni yozing (hozir haftasiga nechta so‘rov bor), keyin kichik kontent yoki e’lon bilan sinang va oxirida reja bilan faktni solishtiring. Shunda «hamma gapiryapti» degan taassurot emas, o‘z auditoriyangiz javobi qaror beradi. Sinovga qancha vaqt va byudjet ajratishni oldindan kelishib oling. Trend g‘oyangizni tekshirish rejasini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

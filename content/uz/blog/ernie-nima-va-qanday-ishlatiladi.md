@@ -51,7 +51,7 @@ Sinov prompti:
 
 ## Level Marketing tajribasi: vositani vazifada sinash
 
-Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassisimiz bor, 30 dan ko‘p brend bizga ishonadi. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi mavjud. Reklama sohasida Meta kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz: 25 dan ortiq mutaxassisimiz bor, 30 dan ko‘p brend bizga ishonadi. O‘z CRM tizimimizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi mavjud. Reklama sohasida Meta kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz.
 
 Bundan kelib chiqadigan maslahat: AI modelini e’lon yoki reytingga qarab emas, o‘zingizning takrorlanadigan vazifangizga qarab tanlang. Bir xil 10 ta real (shaxsiy ma’lumoti olib tashlangan) topshiriq tayyorlang, ikki-uchta modelga bering va xatolarni sanang. Javob sifati, vaqti va narxini bitta jadvalga yozing. Natijani har chorakda qayta tekshiring, chunki modellar tez yangilanadi. Biznes jarayoningizda AI qayerda foyda berishini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

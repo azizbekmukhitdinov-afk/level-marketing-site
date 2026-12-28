@@ -82,7 +82,7 @@ Agar kerakli domen band bo‘lsa, ba’zi registrarlar uni egasidan sotib olish 
 
 ## Level Marketing tajribasi: domen egasi va reklama uzluksizligi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan agentlik, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti boshqarilgan, 30 dan ortiq brend ishonadi.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan agentlik, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti boshqarilgan, 30 dan ortiq brend ishonadi.
 
 Reklama kabinetlari bilan ishlaganimizdan olingan qoida: reklama saytga olib boradi, shuning uchun domen to‘xtasa, reklama puli behuda ketadi. Shu sababli domen va hostingni mijoz kompaniyasi hisobida ushlang, pudratchiga esa faqat kerakli huquqlarni bering. Pudratchi almashsa ham sayt joyida qoladi.
 

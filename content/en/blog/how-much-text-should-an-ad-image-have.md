@@ -36,7 +36,7 @@ One image, one message: the offer in 3 to 6 words, one concrete fact such as pri
 
 ## From Level Marketing's experience: test the image with the offer
 
-Level Marketing is a 3-year-old Tashkent marketing agency that has managed more than 600,000 dollars of budgets in Meta ad accounts. We advise judging lettering by results, not length.
+Level Marketing is a 3-year-old Tashkent marketing agency that has managed more than 700,000 dollars of budgets in Meta ad accounts. We advise judging lettering by results, not length.
 
 A practical route is two versions of one photo, one clean and one with a short offer, shown to the same audience. Across our accounts the average lead costs 4.39 dollars in furniture and interiors and 1.17 dollars in curtains and home textiles. With such gaps, copying another niche's "best design" is risky, so track your own cost and lead quality. Record variant, spend, enquiries and accepted enquiries so numbers, not taste, settle the next layout. If you want help planning a first test, [request a free audit](/en/request/).
 

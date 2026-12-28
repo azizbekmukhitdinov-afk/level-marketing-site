@@ -85,7 +85,7 @@ For script structure see [Reels scripts: 5 ready-made templates](/en/blog/reels-
 
 ## From Level Marketing's experience: video and trust for a big-ticket purchase
 
-We are a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600 000 in ad budgets in Meta accounts.
+We are a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700 000 in ad budgets in Meta accounts.
 
 We do not quote a cost per lead for the automotive niche: we lack reliable statistics for it. What we do have is video experience: we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. One rule came out of it, and it fits a dealership too: put the hook in the first seconds and make it concrete. The hook should be a specific question ("credit calculation", "price of your old car"), not a model name.
 

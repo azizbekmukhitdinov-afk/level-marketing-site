@@ -68,7 +68,7 @@ The interface and track descriptions are mainly in English. The music has no lyr
 
 ## From Level Marketing's experience: background music and Reels results
 
-Level Marketing is a marketing agency in Tashkent, three years in business, with more than 50 projects and over $600,000 of ad budgets run in Meta accounts. We make ad and organic videos all the time, so we look at music as practitioners.
+Level Marketing is a marketing agency in Tashkent, three years in business, with more than 50 projects and over $700,000 of ad budgets run in Meta accounts. We make ad and organic videos all the time, so we look at music as practitioners.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical lesson: a video is decided by the words and picture in the first seconds, and music must not cover them. So our advice is to set the background well below the voice and avoid tracks with lyrics. The "no vocals" setting in Mubert fits that.
 

@@ -52,7 +52,7 @@ Bu kelishuvlarsiz gibrid nima uchun chiqmaganini bir-biriga tushuntiradigan ikki
 
 ## Level Marketing tajribasi: joyida ishlash nima beradi
 
-Biz mahalliy jamoamiz va bu blokda faqat faktlar bilan tekshirish mumkin bo‘lgan narsalar bor. Level Marketing Toshkentda uch yildan beri ishlaydi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, boshqaruvimizda $600 000 dan ortiq reklama byudjeti.
+Biz mahalliy jamoamiz va bu blokda faqat faktlar bilan tekshirish mumkin bo‘lgan narsalar bor. Level Marketing Toshkentda uch yildan beri ishlaydi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, boshqaruvimizda $700 000 dan ortiq reklama byudjeti.
 
 Ish tartibimizda joyida ishlash nima beradi:
 

@@ -69,7 +69,7 @@ How to cut 8–10 ads from one shoot day: [10 ad creatives from one video shoot:
 
 ## From Level Marketing's experience: what we check in restaurant ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses. We do not publish an average lead cost for this niche: visits and receipts are invisible in an ad account, so a ready-made «number» would be misleading.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses. We do not publish an average lead cost for this niche: visits and receipts are invisible in an ad account, so a ready-made «number» would be misleading.
 
 In practice we hold to the following:
 

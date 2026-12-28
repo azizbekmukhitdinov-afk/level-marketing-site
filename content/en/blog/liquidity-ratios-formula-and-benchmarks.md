@@ -44,7 +44,7 @@ The current ratio looks fine, but the quick ratio is 0.65, so much of the debt i
 
 ## From Level Marketing's experience: ads should not eat liquidity
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed. Before raising a budget, check the cash ratio: ad money leaves today and revenue arrives later. Across our ad accounts the average lead costs $1.89 in B2B and production and $2.02 in real estate and construction, where long sales cycles make the delay visible.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed. Before raising a budget, check the cash ratio: ad money leaves today and revenue arrives later. Across our ad accounts the average lead costs $1.89 in B2B and production and $2.02 in real estate and construction, where long sales cycles make the delay visible.
 
 We advise planning budget through the chain lead, sale, money in the account, rather than raising it for lead volume alone. A [free audit](/en/request/) can check the advertising part.
 

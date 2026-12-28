@@ -73,7 +73,7 @@ Do not move to a cheap model without checking quality: a wrong answer can wipe o
 
 ## From Level Marketing's experience: every request has a price
 
-We are a three-year-old Tashkent marketing agency trusted by more than 30 brands, and over 600,000 dollars of ad budgets have passed through our Meta accounts. In advertising we count the cost of each lead and we carry that habit to AI spend. For example, across our ad accounts an education lead cost 1.59 dollars on average (lead-form ads, up to November 2026). With such a figure you can see how small the share of an AI reply is in a lead’s cost.
+We are a three-year-old Tashkent marketing agency trusted by more than 30 brands, and over 700,000 dollars of ad budgets have passed through our Meta accounts. In advertising we count the cost of each lead and we carry that habit to AI spend. For example, across our ad accounts an education lead cost 1.59 dollars on average (lead-form ads, up to November 2026). With such a figure you can see how small the share of an AI reply is in a lead’s cost.
 
 Our advice: first count how many questions arrive a day and how many repeat. Then put your own tariff into the formula above, and also estimate the price of a bot’s mistake. We can find where ads and sales lose money in a [free audit](/en/request/).
 

@@ -55,7 +55,7 @@ If no new shoppers arrive, or they buy only sugar, the result is minus 200,000 s
 
 ## From Level Marketing's experience: a cheap first step in ads
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over $600,000 of Meta ad budget managed. In education we have seen that a free first step, such as a trial lesson or master class, makes leads several times cheaper, with an average lead of $1.59 across our accounts. That is an ad figure, not sales, but the logic is close to a loss leader: entry should be easy.
+Level Marketing is a Tashkent agency with more than 25 specialists and over $700,000 of Meta ad budget managed. In education we have seen that a free first step, such as a trial lesson or master class, makes leads several times cheaper, with an average lead of $1.59 across our accounts. That is an ad figure, not sales, but the logic is close to a loss leader: entry should be easy.
 
 We advise showing the leader price in the ad while also recording, next to lead cost, how many people came and bought something else. Otherwise the ad only sells the cheap item. We can work out a campaign at a [free audit](/en/request/).
 

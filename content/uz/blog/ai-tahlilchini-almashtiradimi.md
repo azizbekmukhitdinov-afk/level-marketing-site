@@ -52,7 +52,7 @@ AI bilan: tozalash 12 dan 7 soatgacha, formula 8 dan 4 soatgacha, hisobot 8 dan 
 
 ## Level Marketing tajribasi: tahlilchi ishida raqam va kontekst
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (ular orasida analitika bo‘yicha ham), 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz. Tahlilchiga maslahat: faqat raqamni emas, uning ortidagi sababni ham tayyorlang, chunki uchrashuvda aynan shuni so‘rashadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (ular orasida analitika bo‘yicha ham), 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti. Har oy hisobotni mijoz ofisida shaxsan taqdim etamiz. Tahlilchiga maslahat: faqat raqamni emas, uning ortidagi sababni ham tayyorlang, chunki uchrashuvda aynan shuni so‘rashadi.
 
 Reklama kabinetlarimizdagi lid-forma kampaniyalari bo‘yicha o‘rtacha lid narxi sohaga qarab farq qiladi:
 

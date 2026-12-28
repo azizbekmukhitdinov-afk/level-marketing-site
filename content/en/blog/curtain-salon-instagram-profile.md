@@ -129,7 +129,7 @@ In season update only two things: the third bio line (for example «Navruz sewin
 
 ## From Level Marketing's experience: a curtain salon profile
 
-We are Level Marketing, a Tashkent agency that has been working for 3 years. Our team has 25+ specialists, 30+ brands trust us, we have run 50+ projects, and the ad budgets we manage in Meta have passed $600 000. We have 20+ projects in furniture and home goods; curtains and home textiles are a small slice of that.
+We are Level Marketing, a Tashkent agency that has been working for 3 years. Our team has 25+ specialists, 30+ brands trust us, we have run 50+ projects, and the ad budgets we manage in Meta have passed $700 000. We have 20+ projects in furniture and home goods; curtains and home textiles are a small slice of that.
 
 In our ad accounts a single lead-form lead for curtains and home textiles averaged roughly $1.17, and roughly $0.81 within Tashkent. The sample is small (around 500 leads), so use it only as a benchmark. In furniture, one Direct message cost about $1.2.
 

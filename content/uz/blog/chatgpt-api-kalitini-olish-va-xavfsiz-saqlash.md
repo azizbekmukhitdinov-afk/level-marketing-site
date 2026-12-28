@@ -63,7 +63,7 @@ Kim kalit yarata olishi, qaysi loyiha uchun ekanligi va qachon bekor qilinishi y
 
 ## Level Marketing tajribasi: kalit ham pul, ham mijoz ma’lumoti
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz va pul bilan bog‘liq kirishlarda bitta qoidani foydali deb bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz va pul bilan bog‘liq kirishlarda bitta qoidani foydali deb bilamiz.
 
 Maslahatimiz: har bir kirishning egasi, limiti va o‘chirish sanasi yozilgan bitta ro‘yxat yuriting. Frilanser yoki xodim ketganda ro‘yxatdagi kalitlarni o‘sha kuni bekor qiling. Kalit ulangan botga mijoz telefoni tushsa, endi bu faqat hisob emas, shaxsiy ma’lumot ham.
 

@@ -61,7 +61,7 @@ Matndagi muddatni bajara olmasangiz, uzoqroq, lekin rost muddat yozing.
 
 ## Level Marketing tajribasi: birinchi javobdan keyin nima bo‘ladi
 
-Level Marketing — 3 yillik Toshkent marketing agentligi; 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti tajribamiz bor. Arizaga 30 daqiqada javob berish — biz tutadigan standart. Avtomatik salomlashuv bu muddatni boshlab beradi, lekin yakunlamaydi: undan keyin tirik odam kelishi shart.
+Level Marketing — 3 yillik Toshkent marketing agentligi; 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti tajribamiz bor. Arizaga 30 daqiqada javob berish — biz tutadigan standart. Avtomatik salomlashuv bu muddatni boshlab beradi, lekin yakunlamaydi: undan keyin tirik odam kelishi shart.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi ta’limda 1,59 dollar, ko‘chmas mulk va qurilishda 2,02 dollar. Mijoz avtomatik xabarni olib, savoliga javob kutib qolsa, bu pul bekor sarflanadi. Shuning uchun kim va necha daqiqada davom ettirishini yozib qo‘yishni maslahat beramiz. Smena tugaganda javobsiz suhbatlar kimga o‘tishini ham belgilang, aks holda kechqurun kelgan savol ertasiga ham ochilmay qoladi. Xabardan arizagacha bo‘lgan yo‘lni birga tekshirish uchun [bepul auditga ariza qoldiring](/ariza/). Audit bepul, tayyor matningiz bo‘lsa, olib keling.
 

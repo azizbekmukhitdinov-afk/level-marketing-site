@@ -48,7 +48,7 @@ O‘rtadagi tarif to‘liqdan atigi 100 000 so‘m arzon, lekin to‘rt dars va 
 
 ## Level Marketing tajribasi: narxni sinovdan o‘tkazing, taxmin qilmang
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet tajribasi bor. Reklama ko‘rsatkichlarida sohalar bir-biridan keskin farq qiladi: lid-forma bo‘yicha o‘rtacha narx klinikalarda $0,49, ta’limda $1,59, mebelda $4,39.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet tajribasi bor. Reklama ko‘rsatkichlarida sohalar bir-biridan keskin farq qiladi: lid-forma bo‘yicha o‘rtacha narx klinikalarda $0,49, ta’limda $1,59, mebelda $4,39.
 
 Narx taklifi ham shunday: boshqa sohada ishlagan hiyla sizda ishlashi shart emas. Shuning uchun uchta tarifni qisqa muddatli sinovda solishtirishni maslahat beramiz va sotuvni ariza soni bilan birga hisoblang. Tariflar va takliflaringizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

@@ -44,7 +44,7 @@ Without answers it is only an advertising line for now.
 
 ## From Level Marketing's experience: check with numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old, and we have managed more than $600,000 of budgets in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared attention in the first seconds, retention and cost per lead. In other words, the basis is a measured number, not the opinion "that video is great".
+Level Marketing is a marketing agency in Tashkent, three years old, and we have managed more than $700,000 of budgets in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared attention in the first seconds, retention and cost per lead. In other words, the basis is a measured number, not the opinion "that video is great".
 
 Our work follows six steps: point A is recorded at the start and compared with point B at the end. Without a written starting point there is nothing to prove a result against.
 

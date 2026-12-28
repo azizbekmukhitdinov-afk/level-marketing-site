@@ -62,7 +62,7 @@ Take totals from Excel, not from the model: use `=SUMIF(C:C,"Advertising",D:D)` 
 
 ## From Level Marketing's experience: keep advertising as its own line
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. Ad spend should not get lost among other payments: the date in the ad account and the date of the bank charge can differ, so keep a campaign or channel column for reconciliation.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. Ad spend should not get lost among other payments: the date in the ad account and the date of the bank charge can differ, so keep a campaign or channel column for reconciliation.
 
 Across our ad accounts average lead cost depends strongly on niche: $0.49 in clinics and medicine and $1.89 in B2B and production. You can only calculate your own once advertising is separated, by dividing spend by the number of enquiries. To go through your figures together, [request a free audit](/en/request/). A practical tip: where possible pay for advertising from one card or account, so those charges stand out in the statement and do not mix with personal purchases.
 

@@ -47,7 +47,7 @@ The differentiated schedule costs less in total but is heavier at the start. Add
 
 ## From Level Marketing's experience: know your lead cost before borrowing for ads
 
-Level Marketing is a three-year-old agency in Tashkent that has managed more than $600,000 of ad budgets. Owners often want to spend a loan on stock and ads together, yet the cost of an enquiry differs several times between niches.
+Level Marketing is a three-year-old agency in Tashkent that has managed more than $700,000 of ad budgets. Owners often want to spend a loan on stock and ads together, yet the cost of an enquiry differs several times between niches.
 
 | Niche | Average lead-form cost per lead |
 |---|---|

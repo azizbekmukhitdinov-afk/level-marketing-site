@@ -96,7 +96,7 @@ Matnni AI rasm ichiga yozdirmang: harflar buzilishi mumkin, o‘zbekcha «o‘»
 
 ## Level Marketing tajribasi: rasm tayyor bo‘lgach, raqam hal qiladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Picsart’da chiroyli rasm yasash ishning faqat yarmi, qolganini kim ko‘rgani va ariza qoldirgani ko‘rsatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Picsart’da chiroyli rasm yasash ishning faqat yarmi, qolganini kim ko‘rgani va ariza qoldirgani ko‘rsatadi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi narxi (bu reklama raqamlari, sotuv emas):
 

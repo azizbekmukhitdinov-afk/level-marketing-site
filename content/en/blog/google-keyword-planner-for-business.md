@@ -80,7 +80,7 @@ The forecast is not a promise. The help page itself says real results depend on 
 
 ## From Level Marketing's experience: how we read demand numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 50 projects and more than $600 000 of managed ad budgets (Meta ad accounts) have taught us one thing about demand data: a number without geography misleads.
+Level Marketing is a marketing agency in Tashkent, three years old. More than 50 projects and more than $700 000 of managed ad budgets (Meta ad accounts) have taught us one thing about demand data: a number without geography misleads.
 
 Across our ad accounts, a Tashkent-only audience costs more per lead than a country-wide one in most niches: tools stores $0.68 against $0.45, courses $1.58 against $0.55, furniture about $2 in Tashkent against about $0.4 in the regions. Clinics are the exception. These are Meta lead-form ad numbers, not search-ad numbers and not sales.
 

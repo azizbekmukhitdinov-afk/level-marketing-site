@@ -78,7 +78,7 @@ Uchinchi yo‘l o‘rtacha: arzon model bilan g‘oyani topasiz, yakuniy kadrni 
 
 ## Level Marketing tajribasi: vizual faqat reklama natijasi bilan o‘lchanadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. AI vositalarini biz ham ishlatamiz, lekin biz uchun rasmning chiroyi emas, ariza narxi muhim.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. AI vositalarini biz ham ishlatamiz, lekin biz uchun rasmning chiroyi emas, ariza narxi muhim.
 
 Shu sababli Flux kabi modelga biz mana bu qoidalar bilan yondashamiz:
 

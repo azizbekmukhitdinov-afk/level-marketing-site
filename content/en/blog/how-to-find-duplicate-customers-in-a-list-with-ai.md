@@ -61,7 +61,7 @@ Calculation: 320 + 210 − 150 − 12 = 368. In this illustrative case 530 rows 
 
 ## From Level Marketing's experience: a repeated enquiry costs money too
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. Across our ad accounts average lead cost varies sharply by niche: $1.59 in education and $4.39 in furniture and interiors. That is the cost of an enquiry, not of a unique person, so without cleaning the database the real cost of a buyer will differ from what you expect.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. Across our ad accounts average lead cost varies sharply by niche: $1.59 in education and $4.39 in furniture and interiors. That is the cost of an enquiry, not of a unique person, so without cleaning the database the real cost of a buyer will differ from what you expect.
 
 We advise looking at two numbers side by side: enquiries and unique phone numbers. A large gap may mean the ads keep reaching the same audience or a form is being sent twice. To examine this campaign by campaign, [request a free audit](/en/request/). One more habit helps: when a new enquiry arrives, the manager searches the number first and continues the existing record. It takes five seconds and makes the month-end cleanup far lighter.
 

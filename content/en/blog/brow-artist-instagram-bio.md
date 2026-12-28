@@ -99,7 +99,7 @@ Three pinned posts:
 
 ## From Level Marketing's experience: when the profile is ready but bookings are few
 
-Level Marketing is a Tashkent agency, three years old; founder Aziz Mukhitdinov has six years in marketing. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, more than 50 projects and over $600,000 in ad budgets managed in Meta accounts.
+Level Marketing is a Tashkent agency, three years old; founder Aziz Mukhitdinov has six years in marketing. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us, more than 50 projects and over $700,000 in ad budgets managed in Meta accounts.
 
 Three practical rules for a brow artist follow from that.
 

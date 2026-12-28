@@ -71,7 +71,7 @@ Admins can see visitor and post metrics in the page analytics. Once a month note
 
 ## From Level Marketing's experience: in B2B the contact route matters
 
-We are a marketing agency in Tashkent with 3 years of work, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Across our B2B and manufacturing ad accounts the average lead costs $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
+We are a marketing agency in Tashkent with 3 years of work, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Across our B2B and manufacturing ad accounts the average lead costs $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
 
 These are Meta advertising numbers, not LinkedIn's. The advice still helps: show the shortest way to contact you on the page, whether phone, website or message. An example of a wholesaler moving online is the [TEH case: a power tools wholesaler goes online](/en/blog/case-teh-power-tools/).
 

@@ -83,7 +83,7 @@ One note on Uzbek: the quality of text and speech tools in Uzbek is not guarante
 
 ## From Level Marketing's experience: choose the task, not the AI type
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $600 000 of ad budgets managed in Meta accounts. The first rule from that practice: the number in your task decides, not the technology type.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. The first rule from that practice: the number in your task decides, not the technology type.
 
 Recommendation and forecasting algorithms already run inside ad platforms, and we can neither switch them off nor replace them. But the niche and the offer decide the result. Average cost per lead across our ad accounts (lead-form ads, up to November 2026):
 

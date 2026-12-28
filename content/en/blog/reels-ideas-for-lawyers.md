@@ -76,7 +76,7 @@ In the square brackets put an answer you have checked yourself and can date; do 
 
 ## From Level Marketing's experience: video and enquiries for legal services
 
-We have worked with 5+ legal, accounting and business-services projects. Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists and 50+ projects, and more than $600,000 of Meta ad budgets managed.
+We have worked with 5+ legal, accounting and business-services projects. Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists and 50+ projects, and more than $700,000 of Meta ad budgets managed.
 
 Practical conclusions for a lawyer's video:
 

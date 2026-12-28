@@ -60,7 +60,7 @@ Chegara: Generative Remove mahsulotning o‘ziga tegmasligi kerak. Dog‘, chizi
 
 ## Level Marketing tajribasi: vizual kontent va reklama natijasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagilar reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (sotuv emas, lid-forma reklamasi raqamlari).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyidagilar reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (sotuv emas, lid-forma reklamasi raqamlari).
 
 | Soha | Lid narxi (o‘rtacha) |
 |---|---|

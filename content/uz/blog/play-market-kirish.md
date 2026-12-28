@@ -57,7 +57,7 @@ Play Market’da profil belgisini bosing, «Sozlamalar», keyin «Ilova haqida»
 
 ## Level Marketing tajribasi: ish akkaunti xodimga bog‘lanib qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Umumiy xulosa oddiy: biznes akkauntlarida eng katta xavf texnik nosozlik emas, «bu kimniki?» degan javobsiz savol.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Umumiy xulosa oddiy: biznes akkauntlarida eng katta xavf texnik nosozlik emas, «bu kimniki?» degan javobsiz savol.
 
 Google akkaunt Play Market’dan tashqari pochta, fayllar va reklama xizmatlariga ham ochiladigan eshik bo‘lishi mumkin. Shuning uchun amaliy qoida: kompaniya telefonida ishlatiladigan akkauntni xodimning shaxsiy pochtasida emas, kompaniya nazoratidagi manzilda oching, ikki bosqichli himoyani yoqing va tiklash raqamini egasi nomida qoldiring. Xodim ketganda ilovalar va fayllar u bilan birga «ketib qolmaydi».
 

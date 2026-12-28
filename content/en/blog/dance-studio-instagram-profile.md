@@ -97,7 +97,7 @@ A plan for the following months: [Instagram content plan](/en/blog/instagram-con
 
 ## From Level Marketing's experience: the profile is the first page after the ad
 
-Level Marketing is a marketing agency in Tashkent: 50+ projects in 3 years and more than $600 000 of Meta budgets. We have no average for dance studios, so we give no numbers for this niche. The nearest neighbouring niche is education: 25+ projects, and the average cost per lead in lead-form ads across our ad accounts is $1.59 (Tashkent $1.27, regions $2.13). This is a **neighbouring-niche benchmark**, not a dance school result.
+Level Marketing is a marketing agency in Tashkent: 50+ projects in 3 years and more than $700 000 of Meta budgets. We have no average for dance studios, so we give no numbers for this niche. The nearest neighbouring niche is education: 25+ projects, and the average cost per lead in lead-form ads across our ad accounts is $1.59 (Tashkent $1.27, regions $2.13). This is a **neighbouring-niche benchmark**, not a dance school result.
 
 The conclusion for a profile: in education a free first step makes leads several times cheaper, so the phrase "First class free" should repeat in the bio, the pinned post and the highlights. Ad numbers are not sales: a person from an ad who finds no answer in the profile will not leave a request. And a request should be answered within 30 minutes: that is how we answer leads and what we advise clients.
 

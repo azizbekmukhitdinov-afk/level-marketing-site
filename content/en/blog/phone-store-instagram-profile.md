@@ -106,7 +106,7 @@ Posts that show trust: unboxing, matching the IMEI on the box with the one in ph
 
 ## From Level Marketing's experience: working with electronics stores
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 50 projects and more than $600,000 of Meta ad budgets managed. We have worked with electronics and tools stores on 5+ projects.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 30+ brands, more than 50 projects and more than $700,000 of Meta ad budgets managed. We have worked with electronics and tools stores on 5+ projects.
 
 Across our ad accounts, the average lead-form cost in this niche is about $0.39; in ads with an installment offer a lead costs $0.16–0.47. These are ad numbers, not sales. The practical conclusion: installments are the main offer, so they belong on the first screen of the profile and in the first highlight. Ads bring a person to the profile, and the profile has to carry them to the "message" or "request" button.
 

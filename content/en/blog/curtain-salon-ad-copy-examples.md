@@ -106,7 +106,7 @@ It has five parts: offer, price rule, timing, proof (finished work), action. If 
 
 ## From Level Marketing's experience: ads for curtains and home textiles
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, 50+ projects and more than $600 000 of ad budgets managed in Meta accounts. In furniture and home goods we have 20+ projects; curtains and home textiles are a small part of it.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, 30+ brands, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts. In furniture and home goods we have 20+ projects; curtains and home textiles are a small part of it.
 
 Across our ad accounts, the average cost of a lead-form lead for curtains and home textiles was about $1.17, and about $0.81 in Tashkent. It is a small sample, about 500 leads, so treat the numbers as a guide, not a norm. In furniture, a message to Direct cost around $1.2.
 

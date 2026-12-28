@@ -61,7 +61,7 @@ For the week, CTR is 1.46%, a qualified lead costs UZS 39,844 and a sale costs U
 
 ## From Level Marketing's experience: read numbers against a plan
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta ad accounts. Our process has six steps, strategy is set out as plan versus actual, and the monthly report is presented in person at the client's office.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta ad accounts. Our process has six steps, strategy is set out as plan versus actual, and the monthly report is presented in person at the client's office.
 
 The practical advice that follows: add a plan column to the daily sheet. Average cost per lead across our ad accounts differs a lot between niches:
 

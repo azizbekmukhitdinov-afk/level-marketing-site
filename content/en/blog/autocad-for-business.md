@@ -59,7 +59,7 @@ The practical conclusion: AI does not draw for you and does not take responsibil
 
 ## From Level Marketing's experience: finding clients for builders and manufacturers
 
-Level Marketing is a marketing agency in Tashkent, three years old; the team has 25+ specialists (target, SMM, video, analytics), and across more than 50 projects we have managed over $600,000 of ad budgets. A business that works with drawings (builders, furniture workshops, production) finds clients through advertising, so here are the averages across our ad accounts (Meta lead-form ads, through November 2026).
+Level Marketing is a marketing agency in Tashkent, three years old; the team has 25+ specialists (target, SMM, video, analytics), and across more than 50 projects we have managed over $700,000 of ad budgets. A business that works with drawings (builders, furniture workshops, production) finds clients through advertising, so here are the averages across our ad accounts (Meta lead-form ads, through November 2026).
 
 | Direction | Ad spend | Leads | Average lead cost |
 |---|---|---|---|

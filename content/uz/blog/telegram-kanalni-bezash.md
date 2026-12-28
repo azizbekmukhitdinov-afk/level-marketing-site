@@ -55,7 +55,7 @@ Bir xil qolip kanalni tartibli ko‘rsatadi: birinchi qator — sarlavha, keyin 
 
 ## Level Marketing tajribasi: chiroy emas, tushunarlilik
 
-Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Onlayn kurs uchun Telegram auditoriyasi bo‘yicha [ochiq ish namunamiz](/blog/keys-onlayn-kurs-telegram-auditoriya/) bor.
+Biz Toshkentdagi 3 yillik marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Onlayn kurs uchun Telegram auditoriyasi bo‘yicha [ochiq ish namunamiz](/blog/keys-onlayn-kurs-telegram-auditoriya/) bor.
 
 Maslahatimiz: reklama yoqishdan oldin kanalni begona odam ko‘zi bilan ko‘ring. 10 soniyada narx, yo‘nalish va aloqa topilmasa, pul behuda ketishi mumkin. Javobni 30 daqiqa ichida bering — bezak undan kuchli emas. Kanalingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

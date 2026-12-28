@@ -45,7 +45,7 @@ Rate: [cbu.uz](https://cbu.uz/en/), 26 December 2026. Quality differs, so compar
 
 ## From Level Marketing's experience: cheap is only one criterion
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, having managed more than $600,000 of ad budgets. In advertising a low figure is not always a good result: lead cost depends on niche and region, for instance in our accounts a tool shop paid $0.68 in Tashkent and $0.45 country-wide.
+Level Marketing is a marketing agency in Tashkent, 3 years old, having managed more than $700,000 of ad budgets. In advertising a low figure is not always a good result: lead cost depends on niche and region, for instance in our accounts a tool shop paid $0.68 in Tashkent and $0.45 country-wide.
 
 The same logic applies to AI: count not the token price but the price of a usable answer and add the employee's editing time. Run 30 of your own tasks in both and grade without knowing the author. To review your ad and lead process, [request a free audit](/en/request/).
 

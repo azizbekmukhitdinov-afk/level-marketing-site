@@ -55,7 +55,7 @@ Amaliy qoida: Kimi’ga yuklaydigan hamma narsani «ommaga ochiq bo‘lishi mumk
 
 ## Level Marketing tajribasi: taqdimot va tijorat taklifi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz.
 
 Shu tajribadan uch qoida. Birinchi: AI slaydlarni tayyorlaydi, ammo raqamni sizning hisobotingizdan qo‘lda olasiz — taqdimotdagi bitta noto‘g‘ri raqam ishonchni buzadi. Ikkinchi: slaydda bitta fikr — bitta slayd; AI ko‘pincha bir slaydga besh gap sig‘diradi. Uchinchi: mijoz uchun taqdimotning oxirida har doim aniq keyingi qadam bo‘lsin: so‘rov, ariza yoki uchrashuv.
 

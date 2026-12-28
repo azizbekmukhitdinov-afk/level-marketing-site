@@ -85,7 +85,7 @@ Meta also restricts health products and "before and after" ([Meta ad standards](
 
 ## From Level Marketing's experience: trust and leads in health
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $600,000 of ad budgets in Meta accounts, 25+ specialists. We have more than 5 projects with doctors, lawyers and experts in the personal-brand line, and more than 15 clinic and medicine projects in our portfolio.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 of ad budgets in Meta accounts, 25+ specialists. We have more than 5 projects with doctors, lawyers and experts in the personal-brand line, and more than 15 clinic and medicine projects in our portfolio.
 
 Across our ad accounts, lead-form cost in medicine averages $0.49; by service it ranges from $0.15 to $3, and there is almost no difference between Tashkent and the regions. In education (courses, trainers) the average is $1.59, and a free first step, such as a trial lesson or master class, makes a lead several times cheaper.
 

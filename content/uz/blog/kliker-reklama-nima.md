@@ -61,7 +61,7 @@ Shartli misol: 2 000 000 so‘m byudjet, bir bosish 500 so‘m — 4 000 ta bosi
 
 ## Level Marketing tajribasi: arzon bosishga emas, arizaga qarang
 
-Biz Toshkentdagi marketing agentlikmiz; reklama byudjetlarini asosan Meta kabinetlarida boshqaramiz, 600 000 dollardan ortiq. Kliker tarmoqlari bilan tajribamiz haqida da’vo qilmaymiz, lekin bitta umumiy qoida har qanday manbaga tegishli: kampaniyani bosish soniga qarab emas, ariza va keyingi qadamga qarab baholang. Kabinetlarimizda lid formasi bo‘yicha o‘rtacha ariza narxi ta’limda 1,59 dollar, klinikalarda 0,49 dollar (2026-yil noyabrgacha o‘rtacha, reklama ko‘rsatkichi).
+Biz Toshkentdagi marketing agentlikmiz; reklama byudjetlarini asosan Meta kabinetlarida boshqaramiz, 700 000 dollardan ortiq. Kliker tarmoqlari bilan tajribamiz haqida da’vo qilmaymiz, lekin bitta umumiy qoida har qanday manbaga tegishli: kampaniyani bosish soniga qarab emas, ariza va keyingi qadamga qarab baholang. Kabinetlarimizda lid formasi bo‘yicha o‘rtacha ariza narxi ta’limda 1,59 dollar, klinikalarda 0,49 dollar (2026-yil noyabrgacha o‘rtacha, reklama ko‘rsatkichi).
 
 Bu raqamlar boshqa manbaga kafolat emas, faqat solishtirish nuqtasi sifatida foydali: yangi manba qimmatroq ariza bersa, sifatini tekshiring. Sotuv jamoasi arizalarni belgilab borsa, manbalarning haqiqiy farqi ko‘rinadi. O‘z trafik manbalaringizni [bepul audit](/ariza/)da birga solishtiramiz.
 

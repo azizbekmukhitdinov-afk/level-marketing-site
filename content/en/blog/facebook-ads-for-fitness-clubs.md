@@ -74,7 +74,7 @@ The goal answer helps the front desk on the call: «You wanted to lose weight; w
 
 ## From Level Marketing's experience: video, speed and counting
 
-We are a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, we have done more than 50 projects and managed over $600,000 of ad budgets in Meta accounts. How to count fitness-club ads is shown below with a formula; here are three things that decide a lot in practice.
+We are a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, we have done more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. How to count fitness-club ads is shown below with a formula; here are three things that decide a lot in practice.
 
 First, the start of the video. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length come from that analysis. For fitness the practical conclusion is this: the first second should show a workout or a trainer, not a wide shot and a logo.
 

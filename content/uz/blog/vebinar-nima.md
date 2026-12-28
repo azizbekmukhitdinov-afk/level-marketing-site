@@ -58,7 +58,7 @@ Foyda bormi, buni tushumdan o‘qituvchi vaqti, platforma va boshqa xarajatlarni
 
 ## Level Marketing tajribasi: ro‘yxatdan o‘tganlar bilan tez ishlash
 
-Level Marketing — 3 yildan beri ishlayotgan Toshkent agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim yo‘nalishida (maktablar, o‘quv markazlari, kurslar, trenerlar) portfelimizda 25 dan ortiq loyiha bor va lead-forma arizasining o‘rtacha narxi kabinetlarimiz bo‘yicha $1,59: Toshkentda $1,27, viloyatlarda $2,13. Sinov darsi yoki master-klass kabi bepul birinchi qadam arizani bir necha barobar arzonlashtiradi — vebinar aynan shunday qadam bo‘la oladi.
+Level Marketing — 3 yildan beri ishlayotgan Toshkent agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim yo‘nalishida (maktablar, o‘quv markazlari, kurslar, trenerlar) portfelimizda 25 dan ortiq loyiha bor va lead-forma arizasining o‘rtacha narxi kabinetlarimiz bo‘yicha $1,59: Toshkentda $1,27, viloyatlarda $2,13. Sinov darsi yoki master-klass kabi bepul birinchi qadam arizani bir necha barobar arzonlashtiradi — vebinar aynan shunday qadam bo‘la oladi.
 
 Amaliy maslahatimiz: arizaga 30 daqiqa ichida javob bering, chunki vebinarga yozilgan odam hali issiq. Ro‘yxatdagilarga Telegram’da eslatma yuboring, kelmaganlarga yozuvni taklif qiling. Ekspertning tanilishi ustida qanday ishlaganimizni [shaxsiy brend keysida](/blog/keys-shaxsiy-brend/) ko‘ring, voronkangizni esa [bepul auditda](/ariza/) birga tahlil qilamiz. Har bir efirdan keyin qaysi manbadan kelgan odam ko‘proq qatnashganini ham yozib boring: keyingi reklama byudjetini shunga qarab taqsimlash osonroq bo‘ladi.
 

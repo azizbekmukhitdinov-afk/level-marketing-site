@@ -93,7 +93,7 @@ For structure see [Reels script templates](/en/blog/reels-script-templates/) and
 
 ## From Level Marketing's experience: real estate and interior numbers
 
-We are a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We have no separate figure for renovation companies; we have data on neighbouring niches, and these must not be read as renovation prices.
+We are a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have no separate figure for renovation companies; we have data on neighbouring niches, and these must not be read as renovation prices.
 
 Real estate and construction (10+ projects): across our ad accounts the average cost of a lead-form request is $2.02; $1.29 for the whole country and $2.75 in the regions. Furniture and interior (20+ projects): $4.39 on average, with interior design the most expensive lead. Two takeaways: in big-ticket services a request costs more than in small-ticket goods, and trust built in advance by video raises request quality.
 

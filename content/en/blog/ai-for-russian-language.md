@@ -68,7 +68,7 @@ Do not hand grading to the AI: the grade is the teacher's responsibility. Let it
 
 ## From Level Marketing's experience: businesses that sell with language
 
-Education is one of our main niches, with 25+ projects in our portfolio (schools, learning centres, courses, trainers). Level Marketing has worked in Tashkent for 3 years, with 25+ specialists and more than $600 000 of Meta ad budgets managed.
+Education is one of our main niches, with 25+ projects in our portfolio (schools, learning centres, courses, trainers). Level Marketing has worked in Tashkent for 3 years, with 25+ specialists and more than $700 000 of Meta ad budgets managed.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026; these are ad numbers, not sales):
 

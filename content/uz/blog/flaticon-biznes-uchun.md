@@ -99,7 +99,7 @@ Amaliy qoida: ikonkaga raqam va davr qo‘shing, o‘z faktlaringizdan foydalani
 | Hisobot | Shaffoflik | Oylik hisobot mijoz ofisida yuzma-yuz |
 | Video | Sifatli kontent | Reels 48 soatda |
 
-Yana bir qoida: ikonka uslubi reklama kreativiga ham o‘tishi kerak. Bir xil chiziq qalinligi, bir xil ranglar va bir xil burchaklar saytdagi, taqdimotdagi va reklamadagi belgilarni bir tizim qiladi. $600 000 dan ortiq reklama byudjetini boshqargan tajribadan amaliy xulosa: bu mayda tafsilot sotuvni emas, tanilishni ta’minlaydi, shuning uchun uni bir marta hal qilib, brend qoidasiga yozib qo‘yish kifoya.
+Yana bir qoida: ikonka uslubi reklama kreativiga ham o‘tishi kerak. Bir xil chiziq qalinligi, bir xil ranglar va bir xil burchaklar saytdagi, taqdimotdagi va reklamadagi belgilarni bir tizim qiladi. $700 000 dan ortiq reklama byudjetini boshqargan tajribadan amaliy xulosa: bu mayda tafsilot sotuvni emas, tanilishni ta’minlaydi, shuning uchun uni bir marta hal qilib, brend qoidasiga yozib qo‘yish kifoya.
 
 Ikkita qo‘shimcha qoida reklama sahifalari uchun. Birinchisi: ikonka tugmadan yorqinroq bo‘lmasin, chunki sahifaning vazifasi arizaga olib borish, ikonkani ko‘rsatish emas. Ikkinchisi: afzalliklar blokida to‘rttadan oltitagacha ikonka qoldiring; ro‘yxat uzaygan sari har bir band kuchsizlanadi. Lid shaklidagi reklama bilan ishlaganda shu ikki tafsilot ariza tugmasiga e’tiborni saqlab turadi.
 

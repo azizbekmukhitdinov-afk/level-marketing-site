@@ -48,7 +48,7 @@ Kalendar 5 va 10-fevralda pul yetmasligini ko‘rsatdi, vaholanki ikki hafta yak
 
 ## Level Marketing tajribasi: reklama to‘lovini kalendarga kiriting
 
-Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi; 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Reklama xarajati ko‘pincha kalendardan tushib qoladi, chunki u har kuni kartadan yechiladi. Maslahatimiz: haftalik reklama summasini bitta qatorda oldindan yozing va fakt bilan solishtiring. Shunday qilinsa, pul kam bo‘lgan haftada byudjetni ataylab kamaytirish mumkin, to‘lov rad etilib kampaniya to‘satdan to‘xtamaydi.
+Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi; 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Reklama xarajati ko‘pincha kalendardan tushib qoladi, chunki u har kuni kartadan yechiladi. Maslahatimiz: haftalik reklama summasini bitta qatorda oldindan yozing va fakt bilan solishtiring. Shunday qilinsa, pul kam bo‘lgan haftada byudjetni ataylab kamaytirish mumkin, to‘lov rad etilib kampaniya to‘satdan to‘xtamaydi.
 
 Sarf va natijani solishtirishda ariza narxidan foydalaning: kabinetlarimizda u B2B va ishlab chiqarishda o‘rtacha $1,89, ta’limda $1,59. Ariza sotuv emas, pul kirimini kalendarga faqat tasdiqlangan to‘lov sifatida yozing. Reja tuzishda yordam uchun [bepul audit](/ariza/) oling.
 

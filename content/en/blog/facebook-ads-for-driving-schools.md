@@ -93,7 +93,7 @@ Replace dates, prices and branches with yours. The call to action is always a fo
 
 ## From Level Marketing's experience: a driving school and education ads
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Our experience with a driving school is public: [Express School driving school case: from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/). How the result was reached is written on the case page.
 

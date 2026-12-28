@@ -59,7 +59,7 @@ Illustrative numbers: budget 2,000,000 UZS at 500 UZS per click gives 4,000 clic
 
 ## From Level Marketing's experience: judge leads, not clicks
 
-We are a marketing agency in Tashkent and mostly manage budgets in Meta ad accounts, more than $600,000. We do not claim experience with teaser networks, but one rule applies to any source: judge a campaign by enquiries and the next step, not by clicks. In our accounts the average cost of a lead-form lead is $1.59 in education and $0.49 in clinics (all periods up to November 2026; advertising figures only).
+We are a marketing agency in Tashkent and mostly manage budgets in Meta ad accounts, more than $700,000. We do not claim experience with teaser networks, but one rule applies to any source: judge a campaign by enquiries and the next step, not by clicks. In our accounts the average cost of a lead-form lead is $1.59 in education and $0.49 in clinics (all periods up to November 2026; advertising figures only).
 
 These are no guarantee for another source, only a comparison point: if a new source is dearer, check the quality. When the sales team marks every enquiry, the real difference between sources appears. We can compare your traffic sources in a [free audit](/en/request/).
 

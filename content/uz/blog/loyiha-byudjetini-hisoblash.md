@@ -66,7 +66,7 @@ Misolda prognoz rejadan 3 000 000 so‘mga oshgan. Bu zaxiradan qoplanadi, lekin
 
 ## Level Marketing tajribasi: reklama moddasini qanday baholash
 
-Byudjetda «reklama» ko‘pincha taxminiy raqam bilan yoziladi. Level Marketing — 3 yillik agentlik, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ta’lim yo‘nalishida lid-forma orqali bitta ariza narxi 1,59 dollar: Toshkentda 1,27, viloyatlarda 2,13; til maktablarida odatda 2–4 dollar. Bu reklama ko‘rsatkichi, sotuv emas.
+Byudjetda «reklama» ko‘pincha taxminiy raqam bilan yoziladi. Level Marketing — 3 yillik agentlik, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ta’lim yo‘nalishida lid-forma orqali bitta ariza narxi 1,59 dollar: Toshkentda 1,27, viloyatlarda 2,13; til maktablarida odatda 2–4 dollar. Bu reklama ko‘rsatkichi, sotuv emas.
 
 Shunday hisoblang: kerakli arizalar soni × lid narxi = test byudjeti. 200 ta arizaga 2 dollardan 400 dollar kerak bo‘ladi; so‘mga Markaziy bank kursi bo‘yicha o‘tkazing. Maslahatimiz: bepul sinov darsi kabi birinchi qadam taklif qiling, u bilan lid bir necha baravar arzonlashadi.
 

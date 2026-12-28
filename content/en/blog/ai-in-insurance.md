@@ -66,7 +66,7 @@ Whichever you choose, take one task and measure it for 2 weeks. Starting everyth
 
 ## From Level Marketing's experience: not losing the lead in insurance
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not claim to have worked for an insurer; below is our own practice that helps an agency or agent.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not claim to have worked for an insurer; below is our own practice that helps an agency or agent.
 
 Rule one: reply to a lead fast. Our standard is a reply within 30 minutes, because in the first hours after an enquiry the customer has often written to several insurers. If a bot gives the first reply, the agent arrives at the next step prepared.
 

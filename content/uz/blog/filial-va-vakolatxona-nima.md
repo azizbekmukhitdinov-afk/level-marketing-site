@@ -46,7 +46,7 @@ Nizom — bo‘linmaning “kichik ustavi”. Quyidagi bandlarni nusxa olib, o�
 
 ## Level Marketing tajribasi: yangi shaharda auditoriyani qanday tanlash
 
-Biz Toshkentdagi 3 yillik agentlikmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Yangi filial ochayotganlarga kerakli kuzatuvimiz bor: aksariyat nishalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqadi. Masalan, asbob-uskuna do‘konida ariza $0,68 va $0,45, kurslarda $1,58 va $0,55 bo‘lgan. Tibbiyotda esa farq deyarli sezilmaydi. Bular lid-forma arizalarining o‘rtacha narxi, sotuv emas.
+Biz Toshkentdagi 3 yillik agentlikmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Yangi filial ochayotganlarga kerakli kuzatuvimiz bor: aksariyat nishalarda faqat Toshkent auditoriyasi butun mamlakatga nisbatan qimmatroq chiqadi. Masalan, asbob-uskuna do‘konida ariza $0,68 va $0,45, kurslarda $1,58 va $0,55 bo‘lgan. Tibbiyotda esa farq deyarli sezilmaydi. Bular lid-forma arizalarining o‘rtacha narxi, sotuv emas.
 
 Maslahatimiz: filial ochishdan oldin o‘sha viloyatga kichik sinov reklamasi bering va arizalar kelishini ko‘ring. Talab tasdiqlansa, ijara va xodimga xarajat qilish xavfsizroq. Ikkinchi nuqtani ochgach, arizalarni qaysi filialga borishi bo‘yicha qoidani oldindan yozib qo‘ying. Buni [ikkinchi filial marketingi](/blog/ikkinchi-filial-marketing/) maqolasida batafsil ko‘ring. Tekshiruv uchun [bepul auditga ariza qoldiring](/ariza/).
 

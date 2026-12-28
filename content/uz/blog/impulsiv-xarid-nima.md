@@ -51,7 +51,7 @@ Internet do‘kon va Telegram savdosida usullar boshqacha: savatda «birga olina
 
 ## Level Marketing tajribasi: tez qaror va tez javob
 
-Biz Level Marketing — Toshkentdagi agentlik, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz va 30 dan ortiq brend bizga ishonadi. Impulsiv niyat qisqa yashaydi, shu uchun biz arizaga 30 daqiqada javob berishni qoida qilganmiz. Arzon va tushunarli tovarlarda ariza narxi ham past bo‘lishi mumkin: elektronika va asboblar do‘konlari bo‘yicha kabinetlarimizda o‘rtacha lid $0.39 bo‘lgan. Bu reklama raqami, sotuv emas.
+Biz Level Marketing — Toshkentdagi agentlik, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz va 30 dan ortiq brend bizga ishonadi. Impulsiv niyat qisqa yashaydi, shu uchun biz arizaga 30 daqiqada javob berishni qoida qilganmiz. Arzon va tushunarli tovarlarda ariza narxi ham past bo‘lishi mumkin: elektronika va asboblar do‘konlari bo‘yicha kabinetlarimizda o‘rtacha lid $0.39 bo‘lgan. Bu reklama raqami, sotuv emas.
 
 Maslahatimiz: rasm yoki videoda bitta tovar, narx va bitta harakat tugmasi bo‘lsin. Uzun tushuntirish bunday xaridda ortiqcha. Qaysi tovarni reklamaga chiqarishni [bepul auditda](/ariza/) tanlab beramiz.
 

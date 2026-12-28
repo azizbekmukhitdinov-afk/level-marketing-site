@@ -72,7 +72,7 @@ Make 4 trial stickers first and see which ones customers send most, then draw th
 
 ## From Level Marketing's experience: how picture style affects advertising
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 An illustration in an ad has the same job as the first seconds of a video. We transcribed and compared about 3,000 of our own ad videos by hook rate, hold rate and lead cost, and our rules for hooks and video length come from that work. What follows for you: a drawn mascot or sticker also has to catch the eye in the first second, meaning large, high-contrast and carrying one emotion.
 

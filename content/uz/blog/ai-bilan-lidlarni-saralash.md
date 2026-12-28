@@ -50,7 +50,7 @@ AI har toifaga xabar qoralamasini ham yozib berishi mumkin, lekin narx va muddat
 
 ## Level Marketing tajribasi: saralashdan oldin tezlik va nazorat
 
-Lid bilan ishlash Level Marketing uchun kundalik ish: Toshkentdagi 3 yillik agentligimiz Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqargan. Lid-forma reklamasi bo‘yicha o‘rtacha narx nishaga qarab juda farq qiladi: ta’limda $1,59, klinikalarda $0,49, mebel va interyerda $4,39. Arzon lid ko‘p kelsa, saralash ayniqsa kerak bo‘ladi, chunki menejer vaqti cheklangan. Bu raqamlar reklama ko‘rsatkichi, sotuv emas, shuning uchun sifatni alohida kuzating.
+Lid bilan ishlash Level Marketing uchun kundalik ish: Toshkentdagi 3 yillik agentligimiz Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan. Lid-forma reklamasi bo‘yicha o‘rtacha narx nishaga qarab juda farq qiladi: ta’limda $1,59, klinikalarda $0,49, mebel va interyerda $4,39. Arzon lid ko‘p kelsa, saralash ayniqsa kerak bo‘ladi, chunki menejer vaqti cheklangan. Bu raqamlar reklama ko‘rsatkichi, sotuv emas, shuning uchun sifatni alohida kuzating.
 
 Bizning CRM’da AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Lidlarga 30 daqiqa ichida javob berishga intilamiz. Sizga maslahat: ball qo‘yishdan oldin har bir ariza uchun mas’ul odam va javob muddati yozilsin — past ball ham e’tiborsiz qolmasin. Arizalar qayerda yo‘qolayotganini bilish uchun [bepul audit uchun ariza qoldiring](/ariza/).
 

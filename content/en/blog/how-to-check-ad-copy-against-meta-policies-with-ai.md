@@ -80,7 +80,7 @@ The table is not a verdict; it shows where to start. Finance, real estate and jo
 
 ## From Level Marketing's experience: copy in sensitive niches
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 600,000 dollars of budget managed in Meta ad accounts. Across our accounts the average lead cost is about 0.49 dollars in medicine and clinics and 1.59 dollars in education. Copy in these niches often drifts towards promises about health or success, so it pays to think about review early.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 700,000 dollars of budget managed in Meta ad accounts. Across our accounts the average lead cost is about 0.49 dollars in medicine and clinics and 1.59 dollars in education. Copy in these niches often drifts towards promises about health or success, so it pays to think about review early.
 
 We advise preparing several versions of one offer and keeping a list of words that led to rejections. We can look at account issues and lead cost in a free audit: [send a request](/en/request/).
 

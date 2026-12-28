@@ -87,7 +87,7 @@ Illustrative example: 1,000 visits. At 2% conversion on a general page that is 2
 
 ## From Level Marketing's experience: from website to enquiry
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, 30+ brands, more than $600,000 of ad budgets managed in Meta accounts. In education we have 25+ projects.
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, 30+ brands, more than $700,000 of ad budgets managed in Meta accounts. In education we have 25+ projects.
 
 Across our ad accounts the average lead-form cost in education is about $1.59 ($1.27 in Tashkent, $2.13 in the regions). These are ad numbers, not sales. For the website we apply the following:
 

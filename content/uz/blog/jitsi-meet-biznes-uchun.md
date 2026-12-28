@@ -86,7 +86,7 @@ Ehtiyot: mijozning shaxsiy va tijorat ma’lumotini tashqi AI’ga yuborishdan o
 
 ## Level Marketing tajribasi: onlayn uchrashuv va mijoz bilan aloqa tartibi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan. 50 dan ortiq loyiha doirasida reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis va 30 dan ortiq brend bilan. 50 dan ortiq loyiha doirasida reklama byudjetlarida 700 000 dollardan ortiq mablag‘ni boshqarganmiz.
 
 Video uchrashuv vositasi tanlashda bizning tajribamizdagi bitta raqam foydali: lidga 30 daqiqa ichida javob berish qoidasi. Mijoz so‘rov qoldirgach birinchi javob tezligi muloqotning yo‘nalishini belgilaydi, shuning uchun uchrashuv havolasi tayyor turishi kerak: taklif yuborilgach mijoz bir bosishda kira olsin. Havola, parol va vaqt bitta xabarda bo‘lsin.
 

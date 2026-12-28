@@ -89,7 +89,7 @@ Qaror qoidasi: reytingda yuqori 3–4 model nomzod bo‘ladi; ular orasidan sizn
 
 ## Level Marketing tajribasi: AI vositasini tanlash qoidalari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet.
 
 Biz o‘z reklama videolarimizning 3 000 ga yaqinini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Undan bitta saboq: reyting yoki chiroyli demo emas, o‘z ma’lumotingizdagi natija hal qiladi. Shuning uchun AI modelni ham o‘z so‘rovlaringizda sinashni tavsiya qilamiz.
 

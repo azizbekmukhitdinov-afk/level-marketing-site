@@ -82,7 +82,7 @@ Quyidagi jadval — boshlang‘ich nuqta. Meta interfeysi tez o‘zgaradi, tugma
 
 ## Level Marketing tajribasi: kichik byudjet va tez javob
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
 
 Kichik byudjetda eng katta yo‘qotish reklamada emas, javobda bo‘ladi: odam yozadi, usta mijoz bilan band va bir necha soat jim turadi, odam esa boshqa ustaga ketadi. Biz lidga 30 daqiqa ichida javob beramiz. Yakka usta uchun shunday sxema ishlaydi: salomlashuv xabari va «ishdaman, 1 soat ichida javob beraman» degan avtomatik javob.
 

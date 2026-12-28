@@ -41,7 +41,7 @@ Linux is the usual operating system, with Windows Server for some corporate soft
 
 Level Marketing is a marketing agency in Tashkent with more than 50 projects behind it. Ads send people to a website or a form, so a slow page or an unreachable server means the budget is spent for nothing. In our process launch is followed by optimisation, and we look at the path of the enquiry as well as ad metrics.
 
-We have managed more than $600,000 of ad budgets in Meta accounts, so we treat a working page as part of the advertising cost. We advise naming in advance the person who pauses the ads if the site stops loading, and giving them access to the ad account.
+We have managed more than $700,000 of ad budgets in Meta accounts, so we treat a working page as part of the advertising cost. We advise naming in advance the person who pauses the ads if the site stops loading, and giving them access to the ad account.
 
 Our advice: before a campaign starts, send a test request from your phone and see where it lands. Set up monitoring that alerts you if the site goes down. We can check your page and lead capture in a [free audit](/en/request/).
 

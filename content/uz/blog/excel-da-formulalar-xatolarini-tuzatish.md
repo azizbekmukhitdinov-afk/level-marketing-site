@@ -53,7 +53,7 @@ D2: `=IF(C2=0;"ariza yo'q";B2/C2)`. Bu IFERROR dan yaxshiroq, chunki sababni ani
 
 ## Level Marketing tajribasi: yashirilgan xato qimmatga tushadi
 
-Biz Toshkentdagi marketing agentlikmiz va $600 000 dan ortiq reklama byudjetlari bilan ishlaganmiz. Hisobotda ariza narxi formulasi buzilsa va bo‘sh katak bilan yashirilsa, ariza kelmagan kampaniya pul sarflashda davom etadi.
+Biz Toshkentdagi marketing agentlikmiz va $700 000 dan ortiq reklama byudjetlari bilan ishlaganmiz. Hisobotda ariza narxi formulasi buzilsa va bo‘sh katak bilan yashirilsa, ariza kelmagan kampaniya pul sarflashda davom etadi.
 
 Kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-forma arizasi o‘rtacha $0.39, klinika va tibbiyotda $0.49. Narx bunchalik past bo‘lgan joyda bitta noto‘g‘ri katak o‘rtachani sezilarli o‘zgartiradi. Maslahatimiz: hisobot yuqorisida xatoli kataklar sonini ko‘rsatuvchi nazorat qatori qo‘ying: `=SUMPRODUCT(--ISERROR(D2:D500))`. Natija noldan katta bo‘lsa, raqamlarni hech kimga yubormang.
 

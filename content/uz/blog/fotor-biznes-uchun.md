@@ -82,7 +82,7 @@ Do‘kon tarixidan qolgan past sifatli rasm bor deylik. Photo Restoration yoki I
 
 ## Level Marketing tajribasi: bir xil rasm uslubi nima beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik tajriba, 30 dan ortiq brend va 25 dan ortiq mutaxassis bilan. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari), bular sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik tajriba, 30 dan ortiq brend va 25 dan ortiq mutaxassis bilan. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari), bular sotuv emas, reklama ko‘rsatkichlari.
 
 | Soha | Lead-forma bo‘yicha o‘rtacha CPL |
 |---|---|

@@ -73,7 +73,7 @@ Yirik buyurtmada nizoni qayerda va qaysi qoida bilan hal qilishni yozing. ICC ta
 
 ## Level Marketing tajribasi: zararni to‘xtatish va sotuvni saqlash
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend, 50 dan ortiq loyiha. Meta kabinetlarimizda 600 ming dollardan ortiq byudjet boshqarilgan va biz bilamizki, reklama yurayotganda ombor bo‘shasa, pul tez yo‘qoladi. Geografiya ham muhim: kabinetlarimiz bo‘yicha asbob do‘konlarida Toshkentga yo‘naltirilgan reklama arizasi o‘rtacha $0,68, butun mamlakatga $0,45.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil, 30 dan ortiq brend, 50 dan ortiq loyiha. Meta kabinetlarimizda 700 ming dollardan ortiq byudjet boshqarilgan va biz bilamizki, reklama yurayotganda ombor bo‘shasa, pul tez yo‘qoladi. Geografiya ham muhim: kabinetlarimiz bo‘yicha asbob do‘konlarida Toshkentga yo‘naltirilgan reklama arizasi o‘rtacha $0,68, butun mamlakatga $0,45.
 
 Yetkazib beruvchi aldagan yoki kechiktirgan holatda birinchi ish — shu tovar reklamasini to‘xtatish, ariza qoldirgan mijozlarga halol sana aytish yoki pulini qaytarish. CRM’imizdagi AI yordamchi qo‘ng‘iroq qilinmagan arizalarni eslatadi, sizda ham bunday ro‘yxat bo‘lsin. Zaxira yetkazib beruvchini oldindan tayyorlang. Ulgurji sotuv misoli [TEH keysida](/blog/keys-teh-elektr-asboblar/). Rejangizni [bepul auditda](/ariza/) ko‘ramiz.
 

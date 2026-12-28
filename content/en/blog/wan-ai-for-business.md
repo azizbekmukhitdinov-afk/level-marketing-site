@@ -79,7 +79,7 @@ Prompt language: Wan works best with descriptions in English and Chinese. Uzbek 
 
 ## From Level Marketing's experience: AI clips versus ad results
 
-We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $600,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours.
+We are a marketing agency in Tashkent: three years in business, more than 25 specialists (targeting, SMM, video, analytics) and over $700,000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. For AI clips this gives one practical rule: check whether the first seconds hold the viewer; a beautiful frame proves nothing. That is why we suggest using an AI clip mostly as b-roll, an insert between shots of a speaking person or a real product. A clip that replaces a real building, product or person can lower trust. We covered this in [what is B-roll](/en/blog/what-is-b-roll/).
 

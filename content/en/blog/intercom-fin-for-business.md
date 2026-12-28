@@ -64,7 +64,7 @@ The rule: first remove outdated prices and deadlines. Start with the 30 most fre
 
 ## From Level Marketing's experience: service quality and reply speed
 
-We are Level Marketing, an agency in Tashkent: three years in business, more than 50 projects and over $600,000 of Meta ad budgets managed. Replying to an ad lead within 30 minutes is our standard, because a lead costs money: across our ad accounts the average lead costs $1.59 in education, $0.49 in clinics and $1.89 in B2B and production (ad numbers, not sales).
+We are Level Marketing, an agency in Tashkent: three years in business, more than 50 projects and over $700,000 of Meta ad budgets managed. Replying to an ad lead within 30 minutes is our standard, because a lead costs money: across our ad accounts the average lead costs $1.59 in education, $0.49 in clinics and $1.89 in B2B and production (ad numbers, not sales).
 
 We see another thing in our accounts: in education a free first step (a trial lesson, a master class) makes a lead several times cheaper, so the customer's first questions will also revolve around that step. Put exactly those into the base first: price, time, address, how to enrol. A sensible rule: one recurring question, one ready answer, and once a month clean the base of outdated prices.
 

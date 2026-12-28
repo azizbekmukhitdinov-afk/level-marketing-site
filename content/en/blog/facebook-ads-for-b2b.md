@@ -73,7 +73,7 @@ Illustrative example of text: "Wholesale power tools: orders from 20 items, deli
 
 ## From Level Marketing's experience: B2B numbers and rules
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, 50+ projects and more than $600,000 of ad budgets in Meta accounts. In B2B and production we have 10+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists, 50+ projects and more than $700,000 of ad budgets in Meta accounts. In B2B and production we have 10+ projects.
 
 Across our ad accounts (lead-form ads, up to November 2026):
 

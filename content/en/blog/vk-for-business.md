@@ -82,7 +82,7 @@ Illustrative example: 6 enquiries and 1 sale in 14 days, so about 12 enquiries a
 
 ## From Level Marketing's experience: choosing a channel by audience and lead cost
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists, 50+ projects and more than $600,000 of ad budgets under management. Before opening a new channel, compare lead cost by region.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists, 50+ projects and more than $700,000 of ad budgets under management. Before opening a new channel, compare lead cost by region.
 
 Across our ad accounts, on average (Meta, lead-form ads; these are ad numbers, not sales), the difference looks like this:
 

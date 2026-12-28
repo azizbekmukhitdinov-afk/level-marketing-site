@@ -54,7 +54,7 @@ Never reveal personal details or argue in a reply.
 
 ## From Level Marketing's experience: trust from reviews helps ads
 
-Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us and we have managed over $600,000 in ad budgets. In niches such as jewellery a buyer must trust the seller; our public case in that field is [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/).
+Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us and we have managed over $700,000 in ad budgets. In niches such as jewellery a buyer must trust the seller; our public case in that field is [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/).
 
 Our advice: make review collection a habit after each sale. Answering a lead within 30 minutes is our standard, and a negative review should not wait long either. We can look at which trust signals your ad landing page shows in a [free audit](/en/request/).
 

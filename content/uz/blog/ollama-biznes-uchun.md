@@ -57,7 +57,7 @@ Muhim nuqta: bulut modeldan foydalansangiz, so‘rovingiz Ollama serveriga ketad
 
 ## Level Marketing tajribasi: AI’ni nomiga emas, ma’lumotga qarab tanlang
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Mijozlarga maslahatimiz bir xil: AI’ni modelning nomidan emas, vazifadan va ma’lumot turidan boshlab tanlang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Mijozlarga maslahatimiz bir xil: AI’ni modelning nomidan emas, vazifadan va ma’lumot turidan boshlab tanlang.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar shuni ko‘rsatadi: klinikalarda lid narxi taxminan 0,49 dollar, o‘quv markazlarida 1,59 dollar. Lid arzon bo‘lgani uchun mijozning har bir arizasi ishlanishi kerak, ariza bazasi esa ism va telefon raqamlaridan iborat. Aynan shunday ro‘yxatni bulutdagi chatga yuklashdan oldin ikki marta o‘ylash kerak.
 

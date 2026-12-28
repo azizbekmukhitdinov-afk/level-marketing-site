@@ -86,7 +86,7 @@ Time (illustrative example): a storyboard with hand-drawn sketches takes about 2
 
 ## From Level Marketing's experience: the hook is decided before the shoot
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 50 projects and managed more than $600,000 in Meta ad budgets, with 25+ specialists in the team (targeting, SMM, video, analytics).
+Level Marketing is a marketing agency in Tashkent, three years old. We have worked on more than 50 projects and managed more than $700,000 in Meta ad budgets, with 25+ specialists in the team (targeting, SMM, video, analytics).
 
 Our video rules grew out of studying our own ad videos: we transcribed about 3,000 of them and compared hook rate, hold rate and cost per lead. A practical conclusion for storyboards: the first frame is the most important one. That is where an ad wins or loses, so give frame 1 the most time in your storyboard and sketch 2–3 variants of it.
 

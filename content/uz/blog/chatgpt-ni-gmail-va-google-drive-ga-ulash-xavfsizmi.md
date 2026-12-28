@@ -48,7 +48,7 @@ Menyu nomlari versiyaga qarab farq qilishi mumkin.
 
 ## Level Marketing tajribasi: kirishni minimal saqlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Mijoz aktivlariga kirish masalasida maslahatimiz oddiy: har bir vosita va xodimga faqat ishi uchun kerakli ruxsatni bering, ulangan ilovalar ro‘yxatini yozib boring va har chorakda tekshiring. Kim nimaga kirishini bilmasangiz, muammo chiqqanda sababini topib bo‘lmaydi. Reklama va ma’lumot oqimingizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Mijoz aktivlariga kirish masalasida maslahatimiz oddiy: har bir vosita va xodimga faqat ishi uchun kerakli ruxsatni bering, ulangan ilovalar ro‘yxatini yozib boring va har chorakda tekshiring. Kim nimaga kirishini bilmasangiz, muammo chiqqanda sababini topib bo‘lmaydi. Reklama va ma’lumot oqimingizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 
 Agentlik yoki frilanser bilan ishlaganda ham shu qoida: reklama kabineti, sahifa va fayllarga kirishni o‘z nomingizda saqlang, ularga rol bering, hamkorlik tugaganda rolni olib tashlang. Parolni xabar orqali yubormang. Sun’iy intellekt vositasiga ham xuddi yangi xodimga qaragandek qarang: avval tor ruxsat, keyin zarur bo‘lsa kengaytirish.
 

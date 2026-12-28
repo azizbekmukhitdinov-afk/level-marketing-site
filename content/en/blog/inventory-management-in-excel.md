@@ -50,7 +50,7 @@ At an assumed purchase price of 55,000 soums a bag, the stock value mid-month is
 
 ## From Level Marketing's experience: plan ads from the stock sheet
 
-Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed. We advise shop owners to open the stock sheet before switching ads on. Advertising an item that has run out means paying for a lead and then telling the customer it is unavailable.
+Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. We advise shop owners to open the stock sheet before switching ads on. Advertising an item that has run out means paying for a lead and then telling the customer it is unavailable.
 
 Averages from our ad accounts help you anticipate demand: a lead-form lead costs $0.39 for electronics and tool stores and $4.39 in furniture and home goods. Cheap leads arrive fast, so stock drains quickly; in furniture, where leads are dearer, production lead time is the thing to check. These are advertising figures, not sales volumes.
 

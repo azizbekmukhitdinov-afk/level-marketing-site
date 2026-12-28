@@ -1,5 +1,5 @@
 ---
-title: Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi
+title: Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi
 description: Psixolog Dilrabo Isroilova va dietolog Barno Suleymanova kurslari uchun target: har birida $6 000 reklama va Telegram'da noldan katta auditoriya.
 date: 2026-10-22
 updated: 2026-10-23

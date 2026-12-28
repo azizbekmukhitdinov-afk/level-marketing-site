@@ -78,7 +78,7 @@ Taklifning to‘liq shabloni uchun [AI bilan tijorat taklifi va follow-up xatlar
 
 ## Level Marketing tajribasi: hujjat tezligi va to‘g‘riligi
 
-Hujjatning eng qimmat kechikishi mijozga birinchi javobda bo‘ladi. Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha bilan; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Hujjatning eng qimmat kechikishi mijozga birinchi javobda bo‘ladi. Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha bilan; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Agentlik amaliyotidan uchta qoida hujjat uchun ham mos keladi.
 

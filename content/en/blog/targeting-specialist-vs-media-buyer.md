@@ -54,7 +54,7 @@ Before hiring, give a [test task](/en/blog/media-buyer-test-task/).
 
 ## From Level Marketing's experience: read figures in context
 
-Our Tashkent agency is three years old and has managed more than $600,000 of ad budgets. In Meta lead-form ads for education (more than 25 projects, about $146,000 spend and 92,000 leads) a lead costs $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4, and a free trial lesson makes leads several times cheaper. That is the price of an enquiry, not of a sale, so judge it together with sales results.
+Our Tashkent agency is three years old and has managed more than $700,000 of ad budgets. In Meta lead-form ads for education (more than 25 projects, about $146,000 spend and 92,000 leads) a lead costs $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. Language schools usually pay $2–4, and a free trial lesson makes leads several times cheaper. That is the price of an enquiry, not of a sale, so judge it together with sales results.
 
 Our advice: ask the specialist to calculate cost per customer, not only per lead. For education or another niche, [request a free audit](/en/request/).
 

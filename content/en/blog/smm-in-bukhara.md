@@ -59,7 +59,7 @@ Collect questions in Stories and keep the answers in a highlight called «Freque
 
 ## From Level Marketing's experience: a regional market and hospitality
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists (paid ads, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed. We do not break our figures down by city, so we give no figures for the city itself.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. We do not break our figures down by city, so we give no figures for the city itself.
 
 What from our general experience helps a business owner in Bukhara:
 

@@ -92,7 +92,7 @@ For services the word "from" matters: with no price range, a customer who later 
 
 ## From Level Marketing's experience: ads, leads and real-estate numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 25 specialists, more than 50 projects and more than $700,000 of ad budgets in Meta ad accounts.
 
 Across our ad accounts, in real estate and construction one lead-form lead costs about $2.02 on average. Country-wide it is about $1.29, in the regions about $2.75. These are ad numbers, not sales.
 

@@ -47,7 +47,7 @@ Differensial jadval arzonroq, lekin boshida og‘irroq. Kassangiz boshida kuchsi
 
 ## Level Marketing tajribasi: kredit pulini reklamaga sarflashdan oldin
 
-Level Marketing Toshkentdagi marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Reklama arizasi sotuv emas: biznes turiga qarab o‘rtacha lid narxi kabinetlarimizda keskin farq qiladi, masalan klinikalarda taxminan 0,49 dollar, mebel va interyerda 4,39 dollar. Shu sabab qarz pulini reklamaga sarflaydigan bo‘lsangiz, avval kichik byudjet bilan arizaning sotuvga aylanishini tekshiring. Kafolatlangan daromad va’da qilmaymiz va hech kimga qarz olishni maslahat bermaymiz — bu moliyaviy qaror. Sotuv voronkasidagi zaif joyni [bepul auditga ariza berib](/ariza/) aniqlashingiz mumkin.
+Level Marketing Toshkentdagi marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Reklama arizasi sotuv emas: biznes turiga qarab o‘rtacha lid narxi kabinetlarimizda keskin farq qiladi, masalan klinikalarda taxminan 0,49 dollar, mebel va interyerda 4,39 dollar. Shu sabab qarz pulini reklamaga sarflaydigan bo‘lsangiz, avval kichik byudjet bilan arizaning sotuvga aylanishini tekshiring. Kafolatlangan daromad va’da qilmaymiz va hech kimga qarz olishni maslahat bermaymiz — bu moliyaviy qaror. Sotuv voronkasidagi zaif joyni [bepul auditga ariza berib](/ariza/) aniqlashingiz mumkin.
 
 Kichik sinovda ariza narxini, qo‘ng‘iroqqa javob tezligini va necha foizi xaridga aylanganini yozib boring. Ular ma’lum bo‘lmaguncha qarz bilan reklamani kengaytirish taxminga asoslanadi.
 

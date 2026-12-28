@@ -95,7 +95,7 @@ The check takes 20 minutes and removes most "we have a link but no requests" cas
 
 ## From Level Marketing's experience: from the bio link to a steady flow of leads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $600,000 of Meta ad budgets and delivered more than 50 projects. A link page does not bring customers by itself: it only stops you losing the ones who already came. That is why we look at it together with ads and content.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $700,000 of Meta ad budgets and delivered more than 50 projects. A link page does not bring customers by itself: it only stops you losing the ones who already came. That is why we look at it together with ads and content.
 
 Averages across our ad accounts (ad numbers, not sales): in education a lead-form lead costs $1.59 on average, $1.27 in Tashkent and $2.13 in the regions. Language schools are usually $2–4, and a free first step (a trial lesson) makes leads several times cheaper. The practical rule: for a learning centre the main bio-page button should lead straight to that free step.
 

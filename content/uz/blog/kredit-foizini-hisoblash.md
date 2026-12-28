@@ -51,7 +51,7 @@ Nominal stavka yetarli emas: komissiya va sug‘urta ham pul. Jismoniy shaxslar 
 
 ## Level Marketing tajribasi: kreditni reklamaga solishdan oldin
 
-Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligi, biz 600 000 dollardan ortiq Meta reklama byudjetini boshqarganmiz. Ba’zi tadbirkor qarz pulini reklamaga tikishni o‘ylaydi. Maslahatimiz: avval kichik sinov byudjeti bilan ariza narxi va sotuvga o‘tish ulushini o‘lchang, keyingina kengaytiring.
+Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli marketing agentligi, biz 700 000 dollardan ortiq Meta reklama byudjetini boshqarganmiz. Ba’zi tadbirkor qarz pulini reklamaga tikishni o‘ylaydi. Maslahatimiz: avval kichik sinov byudjeti bilan ariza narxi va sotuvga o‘tish ulushini o‘lchang, keyingina kengaytiring.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89; bu sotuv narxi emas. Kreditning oylik to‘lovi sof marjadan kichik bo‘lishi kerak. Voronkangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

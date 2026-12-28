@@ -71,7 +71,7 @@ Builder features and prices change, so check the current plan on the official si
 
 ## From Level Marketing's experience: traffic to a property site
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed in Meta accounts. We have worked on 10+ real estate and construction projects. Three practical conclusions from that.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. We have worked on 10+ real estate and construction projects. Three practical conclusions from that.
 
 First, the site and the ads are linked. Across our ad accounts, the average lead-form lead in this niche costs about $2.02 (whole country $1.29, regions $2.75). That is an ad number, not sales. A lead can be cheap, but if the site is slow or the form is awkward, requests are lost.
 

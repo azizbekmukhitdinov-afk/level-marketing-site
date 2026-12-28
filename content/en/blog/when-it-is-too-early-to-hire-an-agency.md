@@ -82,7 +82,7 @@ The client's side keeps the brief (1–2 hours with the decision-maker), approva
 
 ## From Level Marketing's experience: how we check readiness
 
-Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 of ad budget. Here is what we look at when we assess whether a business is ready.
+Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 of ad budget. Here is what we look at when we assess whether a business is ready.
 
 - **The founder's rule of thumb.** Aziz Mukhitdinov teaches paid ads specialists to check a client with two questions: is the business ready to spend $500 or more a month on advertising, and does its product cost $100 or more? The figures are illustrative, the logic is exact: a small cafe and a dental clinic take the same effort, but their margins and order values differ.
 - **Market → offer → tools.** That is the order in which we look at a project. The right market and offer forgive weak settings; perfect settings will not save the wrong market.

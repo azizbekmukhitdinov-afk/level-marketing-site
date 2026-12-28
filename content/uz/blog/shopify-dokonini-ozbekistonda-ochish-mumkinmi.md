@@ -56,7 +56,7 @@ Faqat mahalliy bozorda sotsangiz, [Tilda yoki WordPress](/blog/tilda-yoki-wordpr
 
 ## Level Marketing tajribasi: trafik do‘kondan keyin
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasi arizasi o‘rtacha $0.39, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida. Bu Meta lid formasi raqami, sayt sotuvi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasi arizasi o‘rtacha $0.39, bo‘lib to‘lash taklifi bilan $0.16–0.47 oralig‘ida. Bu Meta lid formasi raqami, sayt sotuvi emas.
 
 To‘lovi ishlamayotgan mahsulotni reklama qilsangiz, pul behuda ketadi.
 

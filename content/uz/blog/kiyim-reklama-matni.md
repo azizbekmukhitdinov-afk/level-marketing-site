@@ -68,7 +68,7 @@ Video hooklar bo‘yicha: [Reels uchun 10 ta hook](/blog/reels-uchun-hooklar/). 
 
 ## Level Marketing tajribasi: kiyim reklamasi va matn testi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitik) bor, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz; bu nishalar uchun ishonchli lid narxi raqamini keltirmaymiz — sababi, kiyimda lid emas, xarid hal qiluvchi, shu sababli narx do‘kondan do‘konga juda farq qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (targetolog, SMM, video, analitik) bor, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Kiyim, bolalar tovarlari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz; bu nishalar uchun ishonchli lid narxi raqamini keltirmaymiz — sababi, kiyimda lid emas, xarid hal qiluvchi, shu sababli narx do‘kondan do‘konga juda farq qiladi.
 
 Biz 3 000 ga yaqin o‘z reklama videolarimizni matnga aylantirib, hook va ushlab turish ko‘rsatkichini lid narxi bilan solishtirdik. Kiyim matniga ko‘chiradigan xulosamiz oddiy: birinchi qatordagi «kim uchun» va «nima bo‘ladi» ikkalasi ham bo‘lmasa, qolgan matnni o‘qishmaydi. Shuning uchun bir reklamaga 3 ta turli hook berib, matnning qolgan qismini o‘zgartirmaslikni tavsiya qilamiz — shunda qaysi hook ishlaganini aniq ko‘rasiz.
 

@@ -56,7 +56,7 @@ Reklamani sozlash tafsilotlari [IT kurslari reklamasi: Instagram target, byudjet
 
 ## Level Marketing tajribasi: ta’lim sohasida lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq byudjet. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha):
 

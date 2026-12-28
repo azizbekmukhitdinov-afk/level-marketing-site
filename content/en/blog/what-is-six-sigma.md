@@ -51,7 +51,7 @@ A small business does not need to chase 6σ. Moving from 3σ to 4σ already cuts
 
 ## From Level Marketing's experience: enquiry errors are defects too
 
-We are a marketing agency in Tashkent with more than 25 specialists, and we have managed over $600,000 in Meta ad budgets. We do not claim Six Sigma certificates or projects. The logic, however, fits marketing well: count the errors first, then look for the cause.
+We are a marketing agency in Tashkent with more than 25 specialists, and we have managed over $700,000 in Meta ad budgets. We do not claim Six Sigma certificates or projects. The logic, however, fits marketing well: count the errors first, then look for the cause.
 
 A defect on the path of an enquiry can be a wrong phone number, a message nobody answered, a reply later than 30 minutes or an enquiry that never reached the CRM. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call. Our tip: count these four errors by hand for a week. The reserve is often found there, before any budget increase. To screen weak enquiries, see [qualified leads](/en/blog/qualified-lead/).
 

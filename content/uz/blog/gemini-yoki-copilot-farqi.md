@@ -46,7 +46,7 @@ Har bir vositaning amaliy ishlari [Gemini’dan foydalanish: biznes uchun 10 ta 
 
 ## Level Marketing tajribasi: avval jadval, keyin AI
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Amaliy qoida: qaysi yordamchini olmang, u xato ma’lumotni to‘g‘rilab bermaydi. Reklama xarajati, ariza va sotuv bitta jadvalda, bir xil ustun nomlari bilan yozilsin.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz va 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Amaliy qoida: qaysi yordamchini olmang, u xato ma’lumotni to‘g‘rilab bermaydi. Reklama xarajati, ariza va sotuv bitta jadvalda, bir xil ustun nomlari bilan yozilsin.
 
 Kabinetlarimiz bo‘yicha lid-forma arizasi ta’limda o‘rtacha 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar turadi. Arizaga 30 daqiqa ichida javob bermasangiz, AI yozgan chiroyli xat ham kech bo‘ladi. Reklama va jadvallaringizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -47,7 +47,7 @@ Kunduzgi narxni 90 000 so‘mga tushirib, bandlik 35% dan 55% ga chiqdi deb fara
 
 ## Level Marketing tajribasi: narx o‘zgarsa, reklama ham o‘zgaradi
 
-Biz Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ko‘chmas mulk va qurilishda kabinetlarimiz bo‘yicha o‘rtacha lid $2.02, butun respublika bo‘yicha $1.29, viloyatlarda $2.75 bo‘lgan. Bundan ko‘rinadiki, bir xil nishada ham auditoriya narxi farq qiladi, demak reklama vaqti va hududini narx qoidalariga moslash kerak.
+Biz Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ko‘chmas mulk va qurilishda kabinetlarimiz bo‘yicha o‘rtacha lid $2.02, butun respublika bo‘yicha $1.29, viloyatlarda $2.75 bo‘lgan. Bundan ko‘rinadiki, bir xil nishada ham auditoriya narxi farq qiladi, demak reklama vaqti va hududini narx qoidalariga moslash kerak.
 
 Maslahatimiz: past bandlik vaqtini alohida taklif sifatida reklama qiling va aniq shartini yozing. Narxni har kuni o‘zgartirib, eski e’lonni qoldirib ketmang: odam eski narxni ko‘rib keladi va ishonch yo‘qoladi. Arizaga javob berishda ham bugungi narxni aytadigan bitta manba bo‘lsin. Buni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

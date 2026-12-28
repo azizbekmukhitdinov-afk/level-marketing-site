@@ -91,7 +91,7 @@ The logic is explained in [City landing pages: local SEO without doorway pages](
 
 ## From Level Marketing's experience: the site and the ads are linked
 
-Level Marketing is a marketing agency in Tashkent: we have worked for three years, with more than 25 specialists (paid ads, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts. Ads only bring a person to a page; the page itself earns the enquiry, so the site is the last link in the chain of your ad money.
+Level Marketing is a marketing agency in Tashkent: we have worked for three years, with more than 25 specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. Ads only bring a person to a page; the page itself earns the enquiry, so the site is the last link in the chain of your ad money.
 
 Practical advice for a repair shop:
 

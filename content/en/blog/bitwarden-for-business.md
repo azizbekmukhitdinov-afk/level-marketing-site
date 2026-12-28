@@ -74,7 +74,7 @@ So if one person leaves, access to 4 of the 18 accounts must be rebuilt, and fiv
 
 ## From Level Marketing's experience: account access is money and a customer base
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 25 specialists (media buying, SMM, video, analytics), 30+ brands trust us, and we have managed more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 25 specialists (media buying, SMM, video, analytics), 30+ brands trust us, and we have managed more than $700,000 of ad budgets in Meta ad accounts.
 
 With budgets of that size one rule becomes obvious: an ad account is a card, a balance and an audience base in one place. Access to an ad account or Instagram should be given to a role, not a person, and the password should sit where the team can see how it is used. This holds for an agency and for an owner who hands advertising to a contractor.
 

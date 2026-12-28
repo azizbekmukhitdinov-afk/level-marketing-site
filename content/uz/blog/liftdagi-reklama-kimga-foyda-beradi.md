@@ -71,7 +71,7 @@ Liftdagi odam bir necha o‘n soniya turadi, shuning uchun maket oddiy bo‘lsin
 
 ## Level Marketing tajribasi: hudud tanlash xarajatni o‘zgartiradi
 
-Level Marketing Toshkentdagi marketing agentligi; Meta reklama kabinetlarida boshqargan byudjetimiz 600 000 dollardan oshgan. Kabinetlarimizdan bir kuzatuv: ko‘pchilik sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq chiqadi (masalan, asboblar do‘konida lid $0,68 va $0,45), tibbiyot esa istisno. Bu raqamlar lidforma reklamalariga tegishli o‘rtacha ko‘rsatkich, liftga emas.
+Level Marketing Toshkentdagi marketing agentligi; Meta reklama kabinetlarida boshqargan byudjetimiz 700 000 dollardan oshgan. Kabinetlarimizdan bir kuzatuv: ko‘pchilik sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq chiqadi (masalan, asboblar do‘konida lid $0,68 va $0,45), tibbiyot esa istisno. Bu raqamlar lidforma reklamalariga tegishli o‘rtacha ko‘rsatkich, liftga emas.
 
 Bundan qanday foydalanish mumkin: lift — auditoriyani juda toraytiradigan kanal, demak uni keng raqamli reklama o‘rniga emas, yoniga qo‘yib sinang. Bitta mahallada liftga e’lon osing, qo‘shnisida osmang va ikki hududdan keladigan murojaatlarni solishtiring. Aloqa uchun alohida raqam yoki promokod ajratsangiz, «qayerdan bildingiz» degan savolga aniq javob chiqadi. Sinov natijasini ko‘rgan odamlar soni bo‘yicha emas, shu hududdan tushgan buyurtmalar bo‘yicha baholang va keyingi muddatni shunga qarab hal qiling.
 

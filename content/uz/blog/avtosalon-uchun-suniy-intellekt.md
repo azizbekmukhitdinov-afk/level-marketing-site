@@ -90,7 +90,7 @@ Salonga oyiga 300 ta murojaat keladi. Menejer har biriga birinchi javobni qo‘l
 
 ## Level Marketing tajribasi: avtomobil mijozi uchun lid va tezlik
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi, boshqargan reklama byudjeti $600 000 dan oshgan. Avtosalonlar uchun lid narxi bo‘yicha ishonchli o‘rtacha raqamimiz yo‘q, shuning uchun uni bermaymiz. Aniq faktlarimiz boshqa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi, boshqargan reklama byudjeti $700 000 dan oshgan. Avtosalonlar uchun lid narxi bo‘yicha ishonchli o‘rtacha raqamimiz yo‘q, shuning uchun uni bermaymiz. Aniq faktlarimiz boshqa.
 
 Birinchisi — tezlik. Biz lidga 30 daqiqa ichida javob beramiz, chunki qimmat xaridda mijoz bir nechta joyga yozadi. Bu AI qoralamalari uchun eng yaxshi joy: birinchi javob qoralamasi daqiqalarda tayyor bo‘ladi, menejer esa faqat raqamni tekshiradi.
 

@@ -57,7 +57,7 @@ Javob sifatida kafolat, tez yetkazish, to‘plam yoki servisni kuchaytirish mumk
 
 ## Level Marketing tajribasi: narx urushida reklama nima qiladi
 
-Biz Level Marketing — Toshkentdagi agentlik, 30 dan ortiq brend bizga ishonadi, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Elektronika va asboblar nishasida kabinetlarimizdagi o‘rtacha lid $0.39 bo‘lgan, mebel va interyerda esa $4.39. Bu reklama ko‘rsatkichlari, sotuv emas, lekin ko‘rsatadiki, turli nishada bitta mijozni jalb qilish qiymati juda farqli.
+Biz Level Marketing — Toshkentdagi agentlik, 30 dan ortiq brend bizga ishonadi, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Elektronika va asboblar nishasida kabinetlarimizdagi o‘rtacha lid $0.39 bo‘lgan, mebel va interyerda esa $4.39. Bu reklama ko‘rsatkichlari, sotuv emas, lekin ko‘rsatadiki, turli nishada bitta mijozni jalb qilish qiymati juda farqli.
 
 Maslahatimiz: raqobatchidan arzonroq deb yozishdan oldin, lid narxi va marjangizni solishtiring. Arzon narx bilan kelgan ariza qimmat va foydasiz bo‘lib chiqishi mumkin. Reklamada narxdan tashqari ustunlikni ko‘rsating: kafolat, o‘rnatish, tez yetkazish. Qaysi ustunlikni sinashni [bepul auditda](/ariza/) birga tanlaymiz. Asbob-uskuna savdosidagi [TEH keysi](/blog/keys-teh-elektr-asboblar/) ham qiziqarli bo‘lishi mumkin.
 

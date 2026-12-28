@@ -35,7 +35,7 @@ The official conditions for offline work: Chrome or Edge, the "Google Docs Offli
 
 ## From Level Marketing's experience: the brief is the most useful document you will keep in Docs
 
-Level Marketing was founded by Aziz Mukhitdinov, who has 6 years in marketing; the agency is 3 years old. We have 25+ specialists (target ads, SMM, video, analytics), more than 50 projects, and over $600,000 of ad budgets managed. Our process has six steps: brief (point A) → strategy (plan vs actual) → content → launch → optimisation → report (point B).
+Level Marketing was founded by Aziz Mukhitdinov, who has 6 years in marketing; the agency is 3 years old. We have 25+ specialists (target ads, SMM, video, analytics), more than 50 projects, and over $700,000 of ad budgets managed. Our process has six steps: brief (point A) → strategy (plan vs actual) → content → launch → optimisation → report (point B).
 
 The lesson for Docs: the chain starts with the **brief**. Keep it in one document, with comments and version history, and the argument "that is not what we agreed" happens less often. A brief template for a business owner:
 

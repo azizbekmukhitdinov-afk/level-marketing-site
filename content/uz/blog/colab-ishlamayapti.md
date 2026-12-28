@@ -55,7 +55,7 @@ Colab natijalarni alohida manzildagi ramkada ko‘rsatadi va brauzer third-party
 
 ## Level Marketing tajribasi: hisobot to‘xtab qolmasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz, 25 dan ortiq mutaxassis ishlaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz, 25 dan ortiq mutaxassis ishlaydi.
 
 Biznes uchun Colab’da hisobot qilsangiz, maslahatimiz bunday: muhim muddat oldidan yagona vosita bo‘lib qolmasin. Reklama eksportini (CSV) Drive’da saqlang, natijani jadvalga ham yozing, shunda sessiya uzilsa, ish yo‘qolmaydi. Bunday hisobga GPU kerak emas. Mijoz ismi va telefoni bor ustunlarni yuklashdan oldin o‘chiring: notebook ulashilganda natija kataklari ham ko‘rinadi. Bitta kampaniyada ariza narxini qo‘lda qayta hisoblab, kod bilan solishtiring. Raqamlaringizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

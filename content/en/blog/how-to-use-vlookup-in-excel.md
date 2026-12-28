@@ -48,7 +48,7 @@ The separator between arguments follows your computer's regional settings. Engli
 
 ## From Level Marketing's experience: why we join ad data by a key
 
-We are a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. Advertising reports need the same kind of lookup: spend by campaign name attached to the enquiry list, margin by product code attached to sales.
+We are a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. Advertising reports need the same kind of lookup: spend by campaign name attached to the enquiry list, margin by product code attached to sales.
 
 Without it an average misleads. Across our ad accounts a lead-form lead costs about $0.39 for electronics and tool stores and $4.39 for furniture and interiors. A single blended figure hides that gap. Our advice is to keep a niche or product code on every row and pull price and margin with a lookup instead of retyping them, because a typed number goes stale the first time the price list changes.
 

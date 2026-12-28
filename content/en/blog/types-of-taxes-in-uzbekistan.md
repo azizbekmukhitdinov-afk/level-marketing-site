@@ -53,7 +53,7 @@ Social tax and income tax are often confused: the first is the employer's cost, 
 
 ## From Level Marketing's experience: put tax into the ad calculation
 
-Level Marketing is a marketing agency in Tashkent, three years old, which has managed more than 600,000 dollars of ad budgets. We are not tax advisers, but owners planning ads should ask one simple question: how much is left from a sale after tax?
+Level Marketing is a marketing agency in Tashkent, three years old, which has managed more than 700,000 dollars of ad budgets. We are not tax advisers, but owners planning ads should ask one simple question: how much is left from a sale after tax?
 
 We advise comparing lead cost with net margin, not revenue. Across our ad accounts, the average Meta lead-form cost is $4.39 for furniture and interiors and $1.59 for education. These are ad figures, not sales. If margin is thin after tax and cost of goods, even a cheap lead can lose money. Our monthly report compares plan with actual; add a tax column to your version of that table. We can walk through your funnel in a [free audit](/en/request/).
 

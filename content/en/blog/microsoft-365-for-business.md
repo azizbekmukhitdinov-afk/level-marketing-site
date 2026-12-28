@@ -54,7 +54,7 @@ The arithmetic for a business is simple: a customer database and contracts on on
 
 ## From Level Marketing's experience: one file for the report and the lead table
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 30 brands, and more than $600,000 of ad budgets managed in Meta ad accounts. We present the monthly report to the client in person at their office, so the numbers in it have to come from one source.
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 30 brands, and more than $700,000 of ad budgets managed in Meta ad accounts. We present the monthly report to the client in person at their office, so the numbers in it have to come from one source.
 
 That experience gives a rule that also suits anyone choosing Microsoft 365: money is lost not on the price of office software but on **file discipline**. Our standard is to reply to a lead within 30 minutes, and that requires the lead table to sit in one place, be open to the whole team and have one owner. Put the Excel file in OneDrive, give edit rights through "Share", and copies like "_final_2" stop multiplying.
 

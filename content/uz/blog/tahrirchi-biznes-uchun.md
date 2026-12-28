@@ -87,7 +87,7 @@ Birinchi va uchinchi xatoni dastur topadi, ikkinchisini faqat siz topasiz. Rekla
 
 ## Level Marketing tajribasi: reklama matni va ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ziyod byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar bu: ta’lim niche’sida lid-forma orqali bitta lid o‘rtacha $1,59 turadi (Toshkent $1,27, viloyatlar $2,13), til maktablarida odatda $2–4.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ziyod byudjet bilan ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar bu: ta’lim niche’sida lid-forma orqali bitta lid o‘rtacha $1,59 turadi (Toshkent $1,27, viloyatlar $2,13), til maktablarida odatda $2–4.
 
 Bundan amaliy qoida kelib chiqadi. Shartli hisob: lid narxi $2 bo‘lsa, 100 lid uchun $200 ketadi; matndagi xato yoki noto‘g‘ri narx sabab har o‘ninchi odam ishonchini yo‘qotsa, bu har 100 lidda taxminan $20 yo‘qotish. Shu sababli biz nashrdan oldin uch narsani tekshirishni tavsiya qilamiz: raqamlar, havola va birinchi jumla. Reklama matnini hamisha ovoz chiqarib o‘qing va ikki odamga ko‘rsating.
 

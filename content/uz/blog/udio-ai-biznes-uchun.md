@@ -67,7 +67,7 @@ Mijozga ko‘rsatiladigan g‘oya (pitch) videosi va ichki taqdimotlar uchun nam
 
 ## Level Marketing tajribasi: reklama musiqasi va huquqiy xavf
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Reklama video qilsangiz, musiqani oxirgi daqiqada emas, ssenariy bilan birga tanlang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Reklama video qilsangiz, musiqani oxirgi daqiqada emas, ssenariy bilan birga tanlang.
 
 O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate va hold rate’ni solishtirganmiz. Bizning xulosamiz: reklamani birinchi soniyalardagi gap va ko‘rinish ushlaydi, musiqa esa kayfiyat beradi, ammo reklamaning yaxshi yoki yomon ishlashini hal qilmaydi. Shu sababli musiqada xavf olish ma’nosiz: trek haqidagi da’vo yuzaga kelsa, reklama to‘xtatiladi va byudjet yo‘qoladi, yutuq esa kichik.
 

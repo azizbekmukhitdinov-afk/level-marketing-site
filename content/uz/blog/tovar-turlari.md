@@ -59,7 +59,7 @@ Turlar assortimentni rejalashtirishda ishlatiladi. Kundalik tovar trafik beradi,
 
 ## Level Marketing tajribasi: tovar turi reklama narxini o‘zgartiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi elektronika va asbob do‘konlarida $0,39, parda va uy tekstilida $1,17, mebel va interyerda $4,39. Tayyor mebel va matraslarda u $0,2–3 oralig‘ida. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi elektronika va asbob do‘konlarida $0,39, parda va uy tekstilida $1,17, mebel va interyerda $4,39. Tayyor mebel va matraslarda u $0,2–3 oralig‘ida. Bular reklama raqamlari, sotuv emas.
 
 Xulosamiz: qimmat va uzoq o‘ylab olinadigan tovarda lid qimmatroq bo‘lishi mumkin, ammo bitta sotuv ham kattaroq. Shuning uchun lid narxini o‘rtacha chek va marjaga bog‘lab baholang. Misol sifatida [iComfort keysi](/blog/keys-icomfort/) va [TEH keysi](/blog/keys-teh-elektr-asboblar/) bor. Tovaringiz uchun kanalni [bepul auditda](/ariza/) ko‘rib chiqamiz va arizaga 30 daqiqada javob berishni maslahat beramiz.
 

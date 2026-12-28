@@ -58,7 +58,7 @@ Endi ikkita shartni tekshiring. Birinchisi: yetkazib beruvchi oldindan to‘lov 
 
 ## Level Marketing tajribasi: bo‘sh pul va reklama byudjeti
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarish tajribasi. Biznes egalari bilan ko‘p uchraydigan savol: pulni depozitda saqlash kerakmi yoki reklamaga sarflash kerakmi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarish tajribasi. Biznes egalari bilan ko‘p uchraydigan savol: pulni depozitda saqlash kerakmi yoki reklamaga sarflash kerakmi.
 
 Javob shoshilinch emas, hisobda. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu ariza narxi, sotuv emas. Byudjetni rejalashtirishda avval necha arizadan bittasi xaridga aylanishini o‘z ma’lumotingizdan oling, keyin foyda bilan depozit daromadini solishtiring.
 

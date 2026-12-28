@@ -50,7 +50,7 @@ DDoS — ko‘p qurilmadan bir vaqtda so‘rov yuborib, sayt yoki xizmatni ishda
 
 ## Level Marketing tajribasi: reklama akkaunti ham nishon
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 600 000 dollardan ortiq reklama budjetini Meta kabinetlarida boshqarganmiz. 50 dan ortiq loyiha tajribasidan kelib chiqib, biznes egalariga shuni maslahat beramiz: himoya ro‘yxatiga faqat kompyuter va sayt emas, reklama kabineti, sahifa va lid formalari ham kirsin. U yerda to‘lov kartasi ulangan va mijozlarning telefon raqamlari turadi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz va 700 000 dollardan ortiq reklama budjetini Meta kabinetlarida boshqarganmiz. 50 dan ortiq loyiha tajribasidan kelib chiqib, biznes egalariga shuni maslahat beramiz: himoya ro‘yxatiga faqat kompyuter va sayt emas, reklama kabineti, sahifa va lid formalari ham kirsin. U yerda to‘lov kartasi ulangan va mijozlarning telefon raqamlari turadi.
 
 Amaliy qoida sodda. Kabinet va sahifaning egasi biznesning o‘zi bo‘lsin, pudratchiga alohida ruxsat bering, umumiy parol ulashmang, loyiha tugagach ruxsatni o‘sha kuni olib tashlang. Kirish kodini hech kimga, «agentlik xodimi»man degan odamga ham aytmang.
 

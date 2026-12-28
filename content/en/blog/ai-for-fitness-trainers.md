@@ -76,7 +76,7 @@ Check: refresh prices and free slots every time; "how many kilos will I lose" mu
 
 ## From Level Marketing's experience: experts and personal brands
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta.
 
 We have worked with more than 5 experts and personal brands (doctors, lawyers, trainers). The shared pattern: people buy from the trainer, so the content needs the trainer's face, voice and real client experience. AI only speeds things up here: it gives ideas and drafts, but the line "this is how I work" must come from you. A post produced entirely by AI with no personality weakens a personal brand.
 

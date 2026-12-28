@@ -72,7 +72,7 @@ Target odamni sahifaga olib keladi, SMM esa sizga ishonsa bo‘lishini ko‘rsat
 
 ## Level Marketing tajribasi: nisha bo‘yicha ariza narxi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Targetni boshlayotgan tadbirkorning birinchi savoli «bitta ariza qancha turadi» bo‘ladi. Kabinetlarimiz bo‘yicha lid-forma arizalarining o‘rtacha narxi (2026-yil noyabrigacha):
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Targetni boshlayotgan tadbirkorning birinchi savoli «bitta ariza qancha turadi» bo‘ladi. Kabinetlarimiz bo‘yicha lid-forma arizalarining o‘rtacha narxi (2026-yil noyabrigacha):
 
 | Nisha | O‘rtacha CPL | Amaliy izoh |
 |---|---|---|

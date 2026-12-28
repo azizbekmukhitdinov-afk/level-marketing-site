@@ -51,7 +51,7 @@ Natijaga qog‘oz ham ta’sir qiladi. Yaltiroq qog‘ozda rang to‘yingan, g�
 
 ## Level Marketing tajribasi: rang reklamada va qog‘ozda
 
-Level Marketing — Toshkentdagi marketing agentligi: reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz va jamoamizda 25 dan ortiq mutaxassis ishlaydi. Raqamli reklama ekranda ko‘rinadi, shuning uchun u RGB muhitida yashaydi. Lekin mijoz reklamadan keyin do‘konga kelib, qadoq yoki peshlavhada boshqacha rangni ko‘rsa, brend ikki xil bo‘lib tuyuladi.
+Level Marketing — Toshkentdagi marketing agentligi: reklama byudjetlarida 700 000 dollardan ortiq mablag‘ni boshqarganmiz va jamoamizda 25 dan ortiq mutaxassis ishlaydi. Raqamli reklama ekranda ko‘rinadi, shuning uchun u RGB muhitida yashaydi. Lekin mijoz reklamadan keyin do‘konga kelib, qadoq yoki peshlavhada boshqacha rangni ko‘rsa, brend ikki xil bo‘lib tuyuladi.
 
 Maslahatimiz: rang pasportini bir marta tuzib, SMM, dizayner va bosmaxonaga bir xil faylni bering. Reklama kreativini esa turli telefonlarda, yorug‘lik past va baland holatda ko‘rib chiqing, chunki har bir ekran rangni biroz boshqacha ko‘rsatadi. Ranglarni did bo‘yicha emas, o‘qiladigan kontrast bo‘yicha tanlang: taklif va narx fondan ajralib tursin.
 

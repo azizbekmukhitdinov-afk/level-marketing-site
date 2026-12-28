@@ -97,7 +97,7 @@ Prices and terms in the text must match reality: what the ad promises must not c
 
 We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that review and are written up in [Reels hooks](/en/blog/reels-hooks/). The same logic carries over to text ads: the first line or frame must answer the guest's question, not praise the brand.
 
-We are a Tashkent agency, 3 years old, with 25+ specialists and more than 50 projects, over 10 of them restaurants, food and hotels. More than $600 000 of ad budgets have run through our Meta ad accounts, and one practical rule comes out of that: write each ad for one type of guest. A text "for everyone" catches neither the business traveller nor the family.
+We are a Tashkent agency, 3 years old, with 25+ specialists and more than 50 projects, over 10 of them restaurants, food and hotels. More than $700 000 of ad budgets have run through our Meta ad accounts, and one practical rule comes out of that: write each ad for one type of guest. A text "for everyone" catches neither the business traveller nor the family.
 
 The second rule: the text and the page must match. If the ad says family room, the link leads to the family room. The third: reply to enquiries fast; our own standard for answering a lead is 30 minutes.
 

@@ -73,7 +73,7 @@ Muhim qoidalar: «no text» deb yozing (harflarni keyin o‘zingiz qo‘shasiz),
 
 ## Level Marketing tajribasi: AI vositalarini brend uchun qanday sinaymiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Vizual vositalarga biz «yoqdi–yoqmadi» bilan emas, raqam bilan qaraymiz: o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli har bir yangi generatorni bir savol bilan baholaymiz: bu reklama yoki kontent natijasini o‘zgartiradimi, yoki shunchaki chiroyli chiqadimi?
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Vizual vositalarga biz «yoqdi–yoqmadi» bilan emas, raqam bilan qaraymiz: o‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Shu sababli har bir yangi generatorni bir savol bilan baholaymiz: bu reklama yoki kontent natijasini o‘zgartiradimi, yoki shunchaki chiroyli chiqadimi?
 
 Bizning tajribamizdan uchta qoida.
 

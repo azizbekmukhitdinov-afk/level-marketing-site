@@ -99,7 +99,7 @@ Qoidalar: bitta burchak va yorug‘likdan oldin/keyin surat oling; mashina raqam
 
 ## Level Marketing tajribasi: avto yo‘nalishida nimani bilamiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Avtoservislar uchun lid narxi bo‘yicha alohida raqamimiz yo‘q, shuning uchun uni yozmaymiz; faqat tajribamizdan nimani bilishimizni aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Avtoservislar uchun lid narxi bo‘yicha alohida raqamimiz yo‘q, shuning uchun uni yozmaymiz; faqat tajribamizdan nimani bilishimizni aytamiz.
 
 Ochiq keysimiz — avtomobil detaylingi yo‘nalishi: [AutoRobot keysi: targetsiz 11 ming obunachi](/blog/keys-autorobot/). U videolar orqali organik o‘sishni ko‘rsatadi. Avtoservis uchun xulosa: haydovchi ustani ko‘rishni xohlaydi, shuning uchun real ish videosi bannerdan yaxshi ishlaydi.
 

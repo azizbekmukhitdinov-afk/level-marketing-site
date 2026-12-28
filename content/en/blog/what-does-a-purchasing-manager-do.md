@@ -47,7 +47,7 @@ That rhythm cuts rush buying, which is nearly always costlier and leaves no time
 
 ## From Level Marketing's experience: advertising depends on supply
 
-Level Marketing has run advertising from Tashkent for three years and managed more than $600,000 in budgets. Our projects include a power-tool wholesaler, the [TEH case](/en/blog/case-teh-power-tools/). Across our ad accounts the average lead in B2B and production costs about $1.89: about $1.33 in the regions and $2.18 in Tashkent.
+Level Marketing has run advertising from Tashkent for three years and managed more than $700,000 in budgets. Our projects include a power-tool wholesaler, the [TEH case](/en/blog/case-teh-power-tools/). Across our ad accounts the average lead in B2B and production costs about $1.89: about $1.33 in the regions and $2.18 in Tashkent.
 
 We advise the buyer and the marketer to share one sheet. Check stock and delivery times before launch so enquiries do not arrive at an empty shelf. In B2B a call button often works better than a lead form. If you want help linking campaigns with supply, ask for a [free audit](/en/request/). Before a campaign we advise the buyer to hand the marketer a written list of advertised items and their stock.
 

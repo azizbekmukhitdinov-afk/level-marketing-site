@@ -53,7 +53,7 @@ Illustrative example: a shop wants 9:16 versions of 20 product banners. With 3 v
 
 ## From Level Marketing's experience: what we change in a creative and what we do not
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 600 000 dollars of Meta ad budgets managed; the team has 25+ specialists (targeting, SMM, video, analytics). Our advice for creative production: the format, background, empty space and text area may change, while the product, the price and the logo stay as they are.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over 700 000 dollars of Meta ad budgets managed; the team has 25+ specialists (targeting, SMM, video, analytics). Our advice for creative production: the format, background, empty space and text area may change, while the product, the price and the logo stay as they are.
 
 Why? In advertising people buy what they saw. A gap between the picture and the real product does not raise the number of enquiries, it raises objections and distrust. The second reason is speed: our Reels take 48 hours, so one shoot has to be cut into several formats quickly. Generative Expand can help here: a square frame can be fitted to vertical without a reshoot.
 

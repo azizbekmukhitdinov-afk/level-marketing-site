@@ -47,7 +47,7 @@ Illustrative example: an education centre offers advertising to a client. Text: 
 
 ## From Level Marketing's experience: presentations and proposals
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $600,000 of ad budgets in Meta accounts. Every month we present the report in person at the client's office, so a clear presentation matters to us.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, 50+ projects and more than $700,000 of ad budgets in Meta accounts. Every month we present the report in person at the client's office, so a clear presentation matters to us.
 
 A practical observation: the strength of a presentation lies in structure and numbers, not design. We follow six steps: brief and "point A" → strategy (plan versus actual) → content → launch → optimisation → report and "point B". A presentation is built the same way: current position first, then the plan, then the result. AI speeds up assembly, but we take the numbers ourselves from the ad account.
 

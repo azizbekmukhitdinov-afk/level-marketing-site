@@ -77,7 +77,7 @@ The difference is 75 minutes a day, roughly 25 hours a month on working days. In
 
 ## From Level Marketing's experience: reminders and control
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed. So the "secretary" task is not theory for us: the team is large, leads are many and nothing can be forgotten.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. So the "secretary" task is not theory for us: the team is large, leads are many and nothing can be forgotten.
 
 Two of our experiences fit the topic. First: our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. So the most useful work of a "secretary" is not inventing something new but **reminding about what gets forgotten**. Second: the rule of replying to a lead within 30 minutes is a standing rule for us, because a late reply loses the lead. So build the reminder system first for leads and payments, then for mail.
 

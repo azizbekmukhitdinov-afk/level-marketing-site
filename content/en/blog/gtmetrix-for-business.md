@@ -76,7 +76,7 @@ GTmetrix has 126 test servers in 33 locations, but the list has no Central Asian
 
 ## From Level Marketing's experience: after the ad, the page has to be fast
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets in Meta accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets in Meta accounts.
 
 In advertising every lead costs money. Across our ad accounts the average lead cost (lead-form ads) is $1.59 in education, $0.39 in electronics and tool stores and $1.89 in B2B and production. If an ad sends people to a website, a slow page loses that money directly: the person clicked, the charge went through, and the form never opened.
 

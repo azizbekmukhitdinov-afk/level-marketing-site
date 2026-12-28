@@ -90,7 +90,7 @@ Tejam ≈ 10 soat. Agar xodimning soati 25 000 so‘m deb olinsa, ≈ 250 000 so
 
 ## Level Marketing tajribasi: zargarlik va ishonch
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi, boshqargan reklama byudjeti $600 000 dan oshgan. Kiyim, bolalar mollari va zargarlik kabi iste’mol sohalaridagi 5 dan ortiq biznes bilan ishlaganmiz, shuning uchun zargarlik uchun ishonchli lid narxini bermaymiz: bu sohada ishonchli o‘rtacha raqamimiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha, 30 dan ortiq brend ishonadi, boshqargan reklama byudjeti $700 000 dan oshgan. Kiyim, bolalar mollari va zargarlik kabi iste’mol sohalaridagi 5 dan ortiq biznes bilan ishlaganmiz, shuning uchun zargarlik uchun ishonchli lid narxini bermaymiz: bu sohada ishonchli o‘rtacha raqamimiz yo‘q.
 
 Amaliy xulosalarimiz:
 

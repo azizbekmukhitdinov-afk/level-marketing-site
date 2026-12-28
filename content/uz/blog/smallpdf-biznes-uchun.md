@@ -75,7 +75,7 @@ Eslatma: bu yerda gap faqat fayllarni ulash haqida. Hujjatning yuridik kuchi imz
 
 ## Level Marketing tajribasi: taklif PDF’idan keyin so‘rovni yo‘qotmaslik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha va Meta reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha va Meta reklama byudjetlarida 700 000 dollardan ortiq mablag‘ni boshqarganmiz. B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, B2B va ishlab chiqarishda lead-forma orqali kelgan bitta so‘rov narxi 1,89 dollar (jami taxminan 37 000 dollar reklama xarajati va taxminan 20 000 so‘rov). Viloyatlarda bu 1,33 dollar, Toshkentda 2,18 dollar. Bular reklama raqamlari, sotuv emas.
 

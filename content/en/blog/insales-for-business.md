@@ -75,7 +75,7 @@ Check numbers and sizes yourself before publishing: AI readily "improves" facts.
 
 ## From Level Marketing's experience: the order path decides, not the platform
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have worked with 30+ brands and 50+ projects and managed more than $600,000 of ad budgets in Meta accounts. Electronics and tool stores are 5+ projects in our portfolio.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have worked with 30+ brands and 50+ projects and managed more than $700,000 of ad budgets in Meta accounts. Electronics and tool stores are 5+ projects in our portfolio.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026):
 

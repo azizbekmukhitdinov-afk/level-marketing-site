@@ -57,7 +57,7 @@ Bazani faqat ism va raqam bo‘yicha saqlash kam foyda beradi. Uch oddiy belgi q
 
 ## Level Marketing tajribasi: lid yozib qo‘yilmasa, yo‘qoladi
 
-Level Marketing Toshkentdagi 3 yillik marketing agentligi; o‘z CRM imiz bor, undagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Reklama kabinetlarimiz bo‘yicha budjet 600 000 dollardan oshgan: har bir lid uchun pul to‘langan.
+Level Marketing Toshkentdagi 3 yillik marketing agentligi; o‘z CRM imiz bor, undagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi. Reklama kabinetlarimiz bo‘yicha budjet 700 000 dollardan oshgan: har bir lid uchun pul to‘langan.
 
 Maslahatimiz: reklamadan kelgan har bir kontakt darhol bazaga tushsin va mas’ul hamda javob muddati bo‘lsin. Aks holda to‘langan lidning bir qismi direktda yoki daftarda qolib ketadi. Lid o‘rtacha narxi sohaga qarab keskin farq qiladi, masalan mebelda $4,39 va klinikalarda $0,49 (bizning kabinetlarimiz o‘rtachasi). Jarayoningizni [bepul auditda](/ariza/) tekshirib beramiz.
 

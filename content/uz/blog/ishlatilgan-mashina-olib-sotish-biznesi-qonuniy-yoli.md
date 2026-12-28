@@ -83,7 +83,7 @@ Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50
 
 Amaliy maslahat: e’londa yil, probeg, holat, narx va nuqsonni ochiq yozing, 5–8 ta aniq foto va qisqa video qo‘ying. Arizaga 30 daqiqa ichida javob bering. Sotuv yo‘lingizni [bepul audit](/ariza/)da ko‘rib chiqamiz.
 
-Reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz; avtosavdoga tegishli tavsiyamiz — e’lon samarasini ariza soni bo‘yicha emas, ko‘rikka kelgan va sotuvga aylangan arizalar bo‘yicha baholash. Har so‘rovga kimligi va manbasi yozilsa, qaysi e’lon foydaliligi ko‘rinadi.
+Reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz; avtosavdoga tegishli tavsiyamiz — e’lon samarasini ariza soni bo‘yicha emas, ko‘rikka kelgan va sotuvga aylangan arizalar bo‘yicha baholash. Har so‘rovga kimligi va manbasi yozilsa, qaysi e’lon foydaliligi ko‘rinadi.
 
 ## Boshlash tartibi: qadamlar
 

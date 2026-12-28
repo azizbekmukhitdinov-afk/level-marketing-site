@@ -70,7 +70,7 @@ Bu shartli misol. O‘quv markazi oyiga 50 daqiqalik 4 ta ochiq vebinar yozadi v
 
 ## Level Marketing tajribasi: yozilgan dars bepul birinchi qadam sifatida
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va boshqarilgan $600 000+ reklama byudjeti. Yozilgan vebinar ta’lim nishasiga yaxshi mos keladi, bu nishada bizda 25+ loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va boshqarilgan $700 000+ reklama byudjeti. Yozilgan vebinar ta’lim nishasiga yaxshi mos keladi, bu nishada bizda 25+ loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Meta reklama kabinetlarimiz bo‘yicha (lid-formali reklama, 2026-yil noyabrgacha barcha davrlar) ta’lim taxminan $146 000 sarflab, taxminan 92 000 ta lid oldi, o‘rtacha bir lid $1,59: Toshkent $1,27, viloyatlar $2,13, til maktablari odatda $2–4. Bu reklama raqamlari, sotuv emas. Bepul birinchi qadam — sinov darsi yoki master-klass — lidlarni bir necha barobar arzonlashtiradi.
 

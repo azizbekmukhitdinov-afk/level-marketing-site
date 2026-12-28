@@ -89,7 +89,7 @@ Layout time barely changes and checking grows. The saving is about 40 %, not "do
 
 ## From Level Marketing's experience: carousels, ads and speed
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, our team has more than 25 specialists (targeting, SMM, video, analytics), and we have managed more than $600,000 of ad budgets in Meta ad accounts across more than 50 projects.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, our team has more than 25 specialists (targeting, SMM, video, analytics), and we have managed more than $700,000 of ad budgets in Meta ad accounts across more than 50 projects.
 
 Practical rules for carousels follow from those facts.
 
@@ -102,7 +102,7 @@ Practical rules for carousels follow from those facts.
 | Agency age | 3 years |
 | Specialists | 25+ |
 | Projects | 50+ |
-| Ad budgets managed | $600,000+ |
+| Ad budgets managed | $700,000+ |
 
 Carousels are especially useful for personal brands: see [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). For a free audit of your carousels and ads, [leave a request](/en/request/).
 

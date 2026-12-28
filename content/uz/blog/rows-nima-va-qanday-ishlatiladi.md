@@ -58,7 +58,7 @@ Eksport qilib ulgurmagan bo‘lsangiz, qo‘llab-quvvatlashga yozing; ma’lumot
 
 ## Level Marketing tajribasi: hisobot vositaga bog‘lanib qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi; $600 000 dan ortiq reklama byudjetini boshqarganmiz va har oy hisobotni mijoz ofisida shaxsan taqdim qilamiz. Rows’dan foydalanganimizni aytmaymiz — bu maslahat umumiy tajribadan.
+Level Marketing — Toshkentdagi marketing agentligi; $700 000 dan ortiq reklama byudjetini boshqarganmiz va har oy hisobotni mijoz ofisida shaxsan taqdim qilamiz. Rows’dan foydalanganimizni aytmaymiz — bu maslahat umumiy tajribadan.
 
 Xizmat yopilganda ko‘pincha raqam emas, uning hisoblanish tartibi yo‘qoladi. Shuning uchun hisobotingizning har ko‘rsatkichi yonida formulani va manbani yozib qo‘ying: lid narxi = xarajat ÷ lid soni, manba = reklama kabineti eksporti. Reklama raqami (lid, klik) va sotuvni alohida ustunda saqlang. Bunday «lug‘at» bo‘lsa, har qanday jadvalga bir kunda ko‘chish mumkin. Hisobot tuzilmangizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

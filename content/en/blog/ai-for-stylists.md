@@ -70,7 +70,7 @@ For store ideas see [clothing store content plan](/en/blog/clothing-store-conten
 
 ## From Level Marketing's experience: ads for a stylist and a personal brand
 
-We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta ad accounts. In clothing, kids goods and jewellery we have 5+ projects, and with experts and personal brands another 5+.
+We are a marketing agency in Tashkent: 3 years of work, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. In clothing, kids goods and jewellery we have 5+ projects, and with experts and personal brands another 5+.
 
 Three rules for a stylist follow from that experience:
 

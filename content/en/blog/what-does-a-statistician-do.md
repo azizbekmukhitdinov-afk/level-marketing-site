@@ -74,7 +74,7 @@ We give no figure here: it depends on industry, experience, languages, technical
 
 ## From Level Marketing's experience: turning numbers into decisions
 
-Level Marketing is a marketing agency in Tashkent with more than 600,000 US dollars of ad budgets handled in our ad accounts. Across those accounts the average lead-form cost in education was about 1.27 dollars in Tashkent and 2.13 in the regions; this is an ad metric, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 700,000 US dollars of ad budgets handled in our ad accounts. Across those accounts the average lead-form cost in education was about 1.27 dollars in Tashkent and 2.13 in the regions; this is an ad metric, not sales.
 
 The statistics lesson is that one overall average can hide two different markets. We advise splitting results by region, offer and period, and not drawing big conclusions from a slice with few enquiries. In reports, write how many observations each number rests on. Decisions then depend on a repeatable difference rather than a random spike.
 

@@ -80,7 +80,7 @@ Bu sozlamalar hisobingiz Settings bo‘limida joylashgan; interfeys nomlari o‘
 
 ## Level Marketing tajribasi: uchrashuv sotuvni emas, keyingi qadamni yaratadi
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, 50 dan ortiq loyihada 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Shu amaliyotdan onlayn uchrashuvlar bo‘yicha uchta qoida kelib chiqadi; ular Zoom’ga ham, boshqa vositaga ham tegishli.
+Level Marketing — Toshkentdagi marketing agentligi: jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, 50 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Shu amaliyotdan onlayn uchrashuvlar bo‘yicha uchta qoida kelib chiqadi; ular Zoom’ga ham, boshqa vositaga ham tegishli.
 
 **1. Tez javob uchrashuvdan oldin keladi.** Biz lidga 30 daqiqa ichida javob berishni me’yor qilganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab katta farq qiladi: masalan, ta’lim markazlarida taxminan $1,59, tibbiyotda $0,49, mebel va interyerda $4,39. Lid qimmatroq bo‘lgan sohada uni sekin javob bilan yo‘qotish ayniqsa qimmatga tushadi. Amaliy xulosa: so‘rov kelganda mijozga "bugun 20 daqiqa ekran orqali ko‘rsatamiz" deb tayyor Zoom havolasi bilan javob bering, kutish uzayib ketmasin. Bu raqamlar sotuv emas, reklama (lid shakli) ko‘rsatkichlari.
 

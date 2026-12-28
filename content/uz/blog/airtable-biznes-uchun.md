@@ -48,7 +48,7 @@ Team rejada to‘lov kredit karta orqali. O‘zbekiston kartasi o‘tishini kafo
 
 ## Level Marketing tajribasi: lidni jadvalda emas, javobda yo‘qotamiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Kunlik amaliyotimizdan bir qoida: yaxshi jadval lidni saqlaydi, lekin sotuvni tezlik yopadi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Kunlik amaliyotimizdan bir qoida: yaxshi jadval lidni saqlaydi, lekin sotuvni tezlik yopadi.
 
 - Lidga 30 daqiqa ichida javob beramiz. Jadval qancha chiroyli bo‘lmasin, agar yangi ariza ustida "javob berilmagan" holati yo‘q bo‘lsa, ariza yo‘qoladi. Shuning uchun har qanday bazada birinchi maydonlardan biri "birinchi qo‘ng‘iroq vaqti" bo‘lishi kerak.
 - Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi: ta’lim $1,59, tibbiyot $0,49, B2B $1,89. Agar oyiga 300 ta lid olsangiz, bu bir bazada 1000 yozuv chegarasini bir necha oyda to‘ldiradi: Free rejani faqat sinov uchun ishlating.

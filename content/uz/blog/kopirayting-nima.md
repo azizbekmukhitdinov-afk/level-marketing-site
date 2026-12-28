@@ -123,7 +123,7 @@ Hisob: 600 000 ÷ 20 = 30 000, 600 000 ÷ 30 = 20 000. Arizaga qarasangiz, B yut
 
 ## Level Marketing tajribasi: matnni raqam hukm qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Video kreativlar uchun matn ssenariydan boshlanadi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va davomiylik bo‘yicha qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda: 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Video kreativlar uchun matn ssenariydan boshlanadi: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va davomiylik bo‘yicha qoidalarimiz shundan chiqqan.
 
 Matn yozayotganda nishani hisobga oling. Kabinetlarimiz bo‘yicha o‘rtacha lid narxlari (Meta lid-forma reklamalari, 2026-yil noyabrgacha):
 

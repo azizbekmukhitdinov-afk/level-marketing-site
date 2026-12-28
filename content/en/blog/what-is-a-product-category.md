@@ -58,7 +58,7 @@ Turnover here is sales at cost divided by average stock. Cleaning products have 
 
 ## From Level Marketing's experience: advertising by category
 
-Level Marketing is an agency in Tashkent with more than 25 specialists, more than 50 projects behind it and over $600,000 of Meta ad budget managed. For furniture and home goods, lead cost in our accounts is higher, averaging $4.39, while ready furniture and mattresses range from $0.2 to $3. Electronics and tool stores averaged $0.39. These are ad figures, not sales, but the lesson is clear: different categories of one shop can cost very different amounts to advertise.
+Level Marketing is an agency in Tashkent with more than 25 specialists, more than 50 projects behind it and over $700,000 of Meta ad budget managed. For furniture and home goods, lead cost in our accounts is higher, averaging $4.39, while ready furniture and mattresses range from $0.2 to $3. Electronics and tool stores averaged $0.39. These are ad figures, not sales, but the lesson is clear: different categories of one shop can cost very different amounts to advertise.
 
 We therefore advise a separate ad and separate records for each main category instead of squeezing everything into one post. We can decide which section to promote first at a [free audit](/en/request/).
 

@@ -72,7 +72,7 @@ Recording calls and passing them to AI may require customer consent; we covered 
 
 ## From Level Marketing's experience: call analysis rests on speed and accountability
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, over $600,000 of ad budgets in Meta accounts. We talk about tools like Bitrix24 CoPilot as practitioners: we have too often seen an ad lead get lost before the call.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects, over $700,000 of ad budgets in Meta accounts. We talk about tools like Bitrix24 CoPilot as practitioners: we have too often seen an ad lead get lost before the call.
 
 Averages across our ad accounts (lead-form ads, to November 2026; these are ad numbers, not sales):
 

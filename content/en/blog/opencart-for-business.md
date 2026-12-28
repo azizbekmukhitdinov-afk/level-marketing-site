@@ -81,7 +81,7 @@ Always check the result: sizes, warranty and price can come out wrong. For a lar
 
 ## From Level Marketing's experience: where traffic comes from once the shop is live
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects, and more than $600 000 of Meta ad budgets managed. Choosing an engine is step one; after launch there is one question: where do enquiries come from.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects, and more than $700 000 of Meta ad budgets managed. Choosing an engine is step one; after launch there is one question: where do enquiries come from.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026; these are ad numbers, not sales):
 

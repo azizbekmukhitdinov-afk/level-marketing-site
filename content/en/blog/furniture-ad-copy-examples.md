@@ -119,7 +119,7 @@ Add "which room?" and "budget range" to the form, and the master won't drive out
 
 ## From Level Marketing's experience: furniture advertising
 
-Level Marketing is a marketing agency in Tashkent: 30+ brands, 50+ projects and more than $600 000 of ad budgets in Meta accounts. In furniture and interior we have 20+ projects (home goods included). The figures below are averages across our ad accounts for lead-form ads; they are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 30+ brands, 50+ projects and more than $700 000 of ad budgets in Meta accounts. In furniture and interior we have 20+ projects (home goods included). The figures below are averages across our ad accounts for lead-form ads; they are ad numbers, not sales.
 
 | Segment | Spend | Leads | Average cost per lead |
 |---|---|---|---|

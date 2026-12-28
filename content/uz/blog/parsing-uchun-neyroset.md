@@ -87,7 +87,7 @@ Eslatma: promptni aniq yozish qoidalari [Prompt yozish qoidalari: rol, kontekst,
 
 ## Level Marketing tajribasi: raqobatchi narxini kuzatish va B2B lidlar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Parsing mavzusiga eng yaqin bo‘lgan raqamlarimiz va ulardan kelib chiqadigan qoidalar quyida.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Parsing mavzusiga eng yaqin bo‘lgan raqamlarimiz va ulardan kelib chiqadigan qoidalar quyida.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lead-form reklamalari, barcha davrlar, 2026-yil noyabrgacha) B2B va ishlab chiqarish nishasida $1,89, Toshkentda $2,18, viloyatlarda $1,33. Shundan ikki qoida kelib chiqadi:
 

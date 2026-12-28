@@ -98,7 +98,7 @@ Stories’dagi havola stikerini sozlash — [Stories’da havola stikeri: joylas
 
 ## Level Marketing tajribasi: matn va video birgalikda
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Yoga bo‘yicha alohida lid narxini aytmaymiz, bu soha uchun ishonchli raqamimiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Yoga bo‘yicha alohida lid narxini aytmaymiz, bu soha uchun ishonchli raqamimiz yo‘q.
 
 Matn haqida umumiy tajribamiz:
 

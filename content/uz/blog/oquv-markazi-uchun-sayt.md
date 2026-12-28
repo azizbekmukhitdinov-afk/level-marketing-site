@@ -77,7 +77,7 @@ Forma yuborilgach, ariza uchta joyga tushishi kerak: administratorning Telegram�
 
 ## Level Marketing tajribasi: kurs uchun alohida sahifa va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet. Ta’lim bizning eng katta yo‘nalishlarimizdan biri: portfeldagi 25+ loyiha, lid-forma reklamasiga taxminan $146 000 sarflangan va taxminan 92 000 ta lid olingan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25+ mutaxassis, 30+ brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet. Ta’lim bizning eng katta yo‘nalishlarimizdan biri: portfeldagi 25+ loyiha, lid-forma reklamasiga taxminan $146 000 sarflangan va taxminan 92 000 ta lid olingan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1.59. Toshkentda $1.27, viloyatlarda $2.13; til maktablarida odatda $2–4. Bu reklama raqamlari, sotuv emas. Ulardan amaliy qoida kelib chiqadi: bepul birinchi qadam (sinov dars, ochiq dars) lidni bir necha barobar arzonlashtiradi, shuning uchun reklama formaga emas, sinov darsiga chaqirishi kerak.
 

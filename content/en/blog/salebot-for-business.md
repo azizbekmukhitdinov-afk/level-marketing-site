@@ -83,7 +83,7 @@ Illustrative example: the base holds 400 old leads who started the bot. 12 % rep
 
 ## From Level Marketing's experience: a bot plus a speed rule decide reply time
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $600,000 of Meta ad budgets and have more than 50 projects. The bot's job is to not lose the person after the request. But the answer still passes to a manager, so you need a speed rule.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than $700,000 of Meta ad budgets and have more than 50 projects. The bot's job is to not lose the person after the request. But the answer still passes to a manager, so you need a speed rule.
 
 We reply to a lead within 30 minutes and hold ourselves to that rule in our own work. Write your bot scenario around it: the bot collects the data and a human makes contact within 30 minutes.
 

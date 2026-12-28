@@ -42,7 +42,7 @@ Tekshirishga ketgan vaqtni tejalgan vaqtdan ayiring: AI matnni 5 daqiqada yozib,
 
 ## Level Marketing tajribasi: xarajatni natija bilan o‘lchash
 
-Toshkentlik Level Marketing jamoasi sifatida Meta kabinetlarida 600 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklamada sarflangan har bir dollar yonida natija turadi. AI obunasiga ham xuddi shunday qarashni maslahat beramiz.
+Toshkentlik Level Marketing jamoasi sifatida Meta kabinetlarida 700 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklamada sarflangan har bir dollar yonida natija turadi. AI obunasiga ham xuddi shunday qarashni maslahat beramiz.
 
 Bir o‘lchov sifatida: reklama kabinetlarimiz bo‘yicha o‘quv markazlarida bitta lid-forma lidi o‘rtacha $1,59 turadi, ya’ni $20 lik obuna taxminan 12–13 lid byudjetiga teng. Bu sotuv emas, faqat reklama raqami. Lekin u savolni aniq qiladi: obuna o‘sha pulni ish vaqtida yoki javob sifatida qaytaradimi? Javob «bilmaymiz» bo‘lsa, avval ikki hafta o‘lchang.
 

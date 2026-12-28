@@ -72,7 +72,7 @@ For a general model comparison see [ChatGPT or Gemini: which AI should your busi
 
 ## From Level Marketing's experience: voice rehearsal and fast replies
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. The most practical rule we give clients is to reply to a lead within 30 minutes. Ads bring the lead; the voice and speed of the person who answers turn it into a sale.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. The most practical rule we give clients is to reply to a lead within 30 minutes. Ads bring the lead; the voice and speed of the person who answers turn it into a sale.
 
 That is why voice practice matters as much as ad settings. Advice from our practice:
 

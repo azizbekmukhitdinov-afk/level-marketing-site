@@ -76,7 +76,7 @@ Check current requirements on lex.uz and on Meta's advertising policy page; more
 
 ## From Level Marketing's experience: working with clinics
 
-We have worked on more than 15 clinic and medical projects, and in total we have run 50+ projects and over $600,000 of ad budgets. Averages across our ad accounts (Meta lead-form ads, up to November 2026; these are ad numbers, not sales):
+We have worked on more than 15 clinic and medical projects, and in total we have run 50+ projects and over $700,000 of ad budgets. Averages across our ad accounts (Meta lead-form ads, up to November 2026; these are ad numbers, not sales):
 
 | Metric | Clinics and medicine |
 |---|---|

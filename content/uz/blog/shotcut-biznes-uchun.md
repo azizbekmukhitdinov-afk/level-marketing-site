@@ -80,7 +80,7 @@ Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook 
 | 3 | tayyor Reels’ni ovozsiz ko‘ring: subtitrdan ma’no tushunarlimi |
 | 4 | 2–3 ta hook variantini alohida eksport qiling va solishtiring |
 
-Elektronika brendi bilan organik video ishi haqida [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) sahifasida o‘qing. Reklamaga oid raqamlarimiz Meta kabinetlarimiz bo‘yicha: 50 dan ortiq loyihada $600 000 dan ortiq reklama byudjeti boshqarilgan; bular reklama ko‘rsatkichi, sotuv emas.
+Elektronika brendi bilan organik video ishi haqida [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) sahifasida o‘qing. Reklamaga oid raqamlarimiz Meta kabinetlarimiz bo‘yicha: 50 dan ortiq loyihada $700 000 dan ortiq reklama byudjeti boshqarilgan; bular reklama ko‘rsatkichi, sotuv emas.
 
 Videoni o‘zingiz montaj qilmoqchi bo‘lmasangiz yoki reklama roligi kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/): kontentingizni ko‘rib, nimani o‘zingiz qilish, nimani mutaxassisga berish kerakligini aytamiz.
 

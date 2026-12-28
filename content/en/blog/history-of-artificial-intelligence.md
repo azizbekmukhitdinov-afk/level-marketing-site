@@ -80,7 +80,7 @@ What did not change: models can still invent facts ([AI hallucinations](/en/blog
 
 ## From Level Marketing's experience: every wave keeps the same rules
 
-We are a marketing agency in Tashkent, 3 years old; founder Aziz Mukhitdinov has 6 years in marketing. In that time AI tools changed more than once, while the basic economics of advertising stayed the same. We have done more than 50 projects and managed more than $600 000 of ad budgets in Meta accounts.
+We are a marketing agency in Tashkent, 3 years old; founder Aziz Mukhitdinov has 6 years in marketing. In that time AI tools changed more than once, while the basic economics of advertising stayed the same. We have done more than 50 projects and managed more than $700 000 of ad budgets in Meta accounts.
 
 History gives business one rule: rely on your own number, not on a new technology. Across our ad accounts the average cost per lead (lead-form ads, up to November 2026) is about $1.59 in education, $4.39 in furniture and interior and $0.49 in clinics. These are ad figures, not sales, but the gap between niches is larger than the effect of any new tool. In education we have also seen that a free first step (a trial lesson, a master class) makes leads several times cheaper, and that rule held before AI and after it.
 

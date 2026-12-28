@@ -52,7 +52,7 @@ Hisob: sayt 8 + 12×0,5 = 14 mln; ilova 60 + 12×4 + 1,511 = 109,5 mln. O‘z ra
 
 ## Level Marketing tajribasi: avval ariza kelsin
 
-Level Marketing — Toshkentdagi marketing agentlik, uch yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Shuning uchun texnologiya tanlashda avval talab borligini tekshirishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentlik, uch yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Shuning uchun texnologiya tanlashda avval talab borligini tekshirishni maslahat beramiz.
 
 Talabni ilovasiz ham sinash mumkin: lid formasi yoki sahifa yetarli. Kabinetlarimizda Toshkent auditoriyasi ko‘p nishada butun mamlakatdan qimmatroq, masalan o‘quv kurslarida 1,58 dollarga qarshi 0,55 dollar. Demak, ilovani o‘rnattirishga kirishishdan oldin auditoriya narxini ham o‘lchash kerak: agar mijozni jalb qilish qimmat bo‘lsa, ilovani o‘rnattirish undan ham qimmatroq bo‘ladi.
 

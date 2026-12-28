@@ -84,7 +84,7 @@ Dori nomlari bilan chegirma e’lon qilmang: bu ham reklama qoidalariga zid keli
 
 ## Level Marketing tajribasi: dorixona va tibbiy mavzulardagi ehtiyotkorlik
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet bor. Dorixona uchun alohida lid narxini keltirmaymiz: klinikalar yoki boshqa sohalar raqamini dorixonaga ko‘chirish noto‘g‘ri bo‘lardi. Shuning uchun quyida faqat umumiy qoidalar.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet bor. Dorixona uchun alohida lid narxini keltirmaymiz: klinikalar yoki boshqa sohalar raqamini dorixonaga ko‘chirish noto‘g‘ri bo‘lardi. Shuning uchun quyida faqat umumiy qoidalar.
 
 Bizning ish tartibimiz 6 qadamdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Dorixona uchun eng muhimi birinchi qadamda ma’lum bo‘ladi: nimani reklama qilishimiz mumkin. Biz yaqin mavzudagi — farmatsevtika ishlab chiqaruvchilari bilan ishlash tajribasini [Farmatsevtika keyslari: Loxen va Grippomiks](/blog/keys-loxen-grippomiks-farmatsevtika/) sahifasida ochiq ko‘rsatganmiz; bu dorixona emas, ishlab chiqaruvchi keysi.
 

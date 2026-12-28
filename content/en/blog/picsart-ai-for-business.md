@@ -86,7 +86,7 @@ Add the text as a separate layer rather than asking the AI to write it inside th
 
 ## From Level Marketing's experience: the tool gives speed, the process gives results
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have managed more than $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have managed more than $700,000 of ad budgets in Meta ad accounts.
 
 Our advice about such tools is simple: the tool speeds you up, the process produces results. Our Reels are produced in 48 hours. We suggest you do not expect speed from a single app, but agree a template, a content plan and shared brand rules in advance. A banner can be built in 5 minutes, yet if it is unclear what is offered and where to click, it still will not sell.
 

@@ -76,7 +76,7 @@ Each video in this group carries one concrete offer and one link: the booking pa
 
 ## From Level Marketing's experience: what to watch in restaurant Reels
 
-Level Marketing is a marketing agency in Tashkent that has been working for 3 years; we have 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 in ad budgets managed in Meta ad accounts. We have worked with more than 10 restaurant, food and hotel businesses.
+Level Marketing is a marketing agency in Tashkent that has been working for 3 years; we have 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 in ad budgets managed in Meta ad accounts. We have worked with more than 10 restaurant, food and hotel businesses.
 
 On video: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and length come from that analysis, so a restaurant video can follow the same logic: a dish or a question in the first seconds, then one idea, then one action at the end.
 

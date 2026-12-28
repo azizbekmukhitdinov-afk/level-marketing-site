@@ -62,7 +62,7 @@ For a meeting where you need to close a deal, see the structure of a [sales pres
 
 ## From Level Marketing's experience: only checked figures on the proof slide
 
-Level Marketing is a marketing agency in Tashkent. Our own short introduction in numbers reads like this: three years, more than 25 specialists, over 30 brands trusting us, more than 50 projects and over $600,000 of advertising budgets managed in Meta ad accounts. That line is an example in itself, because each figure says what it measures.
+Level Marketing is a marketing agency in Tashkent. Our own short introduction in numbers reads like this: three years, more than 25 specialists, over 30 brands trusting us, more than 50 projects and over $700,000 of advertising budgets managed in Meta ad accounts. That line is an example in itself, because each figure says what it measures.
 
 Three tips follow from it. Do not present an advertising metric as sales: the number and cost of leads are one thing, revenue is another. Put the period and source beside a figure, for instance "average across our ad accounts". Choose proof that matches the listener's sector, since a clinic cares about your work for clinics. If you have few examples yet, show the process in detail; that builds confidence too.
 

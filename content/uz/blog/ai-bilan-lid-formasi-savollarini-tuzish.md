@@ -48,7 +48,7 @@ Quyidagi natija shartli misol.
 
 ## Level Marketing tajribasi: ta’lim va klinikada farq
 
-Level Marketing — Toshkentdagi marketing agentligi: Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Lid formali reklamalar bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, klinikalarda 0,49 dollar. Bu reklama ko‘rsatkichi, sotuv emas. Ta’limda bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi. Demak, forma savollari qiyinlashtirilsa ham, taklif qanchalik osonligi ko‘rib chiqilishi kerak.
+Level Marketing — Toshkentdagi marketing agentligi: Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Lid formali reklamalar bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, klinikalarda 0,49 dollar. Bu reklama ko‘rsatkichi, sotuv emas. Ta’limda bepul birinchi qadam, masalan sinov darsi, lidni bir necha barobar arzonlashtiradi. Demak, forma savollari qiyinlashtirilsa ham, taklif qanchalik osonligi ko‘rib chiqilishi kerak.
 
 B2B va ishlab chiqarishda esa bizning kuzatuvimizcha qo‘ng‘iroq tugmasi ko‘pincha formadan yaxshiroq ishlaydi. Shuning uchun AI dan savol yozdirishdan oldin o‘zingizdan so‘rang: aynan forma kerakmi? Yana bir qoida: arizaga 30 daqiqa ichida javob beramiz, chunki yaxshi savol ham kechikkan qo‘ng‘iroqni qutqarmaydi. Formangizni birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

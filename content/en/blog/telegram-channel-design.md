@@ -55,7 +55,7 @@ One template makes a channel tidy: a heading line, short paragraphs, a list and 
 
 ## From Level Marketing's experience: clarity beats beauty
 
-Our Tashkent marketing agency is three years old, more than 30 brands trust us and we have managed over $600,000 in ad budgets. There is a [public case](/en/blog/case-online-courses-telegram-audience/) on a Telegram audience for an online course.
+Our Tashkent marketing agency is three years old, more than 30 brands trust us and we have managed over $700,000 in ad budgets. There is a [public case](/en/blog/case-online-courses-telegram-audience/) on a Telegram audience for an online course.
 
 Before running ads, look at the channel as a stranger: if price, field and contact cannot be found in 10 seconds, money may be wasted. Reply within 30 minutes, since design cannot replace an answer. We can check your channel together in a [free audit](/en/request/).
 

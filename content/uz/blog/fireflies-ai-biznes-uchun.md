@@ -68,7 +68,7 @@ Bizning tavsiyamiz: boshida «faqat men taklif qilganda» rejimini qoldiring. Av
 
 ## Level Marketing tajribasi: qo‘ng‘iroq va uchrashuvni nazorat qilish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Bizda reklama arizaga aylanadi, ariza esa qo‘ng‘iroqqa; aynan shu joyda sotuv ko‘pincha yo‘qoladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Bizda reklama arizaga aylanadi, ariza esa qo‘ng‘iroqqa; aynan shu joyda sotuv ko‘pincha yo‘qoladi.
 
 Shuning uchun lidga 30 daqiqa ichida javob berishni qoida qilganmiz, o‘z CRM’imizda esa AI yordamchi sotuv qo‘ng‘iroqlarining sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Xulosamiz: yozuv vositasi o‘zi sotuvni yaxshilamaydi — uni kim va qachon tinglashi belgilangandagina ishlaydi. Matn bo‘lsa-yu, hech kim ochmasa, u arxivdagi yana bir fayl.
 

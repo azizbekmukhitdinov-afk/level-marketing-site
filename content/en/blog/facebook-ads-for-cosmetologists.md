@@ -81,7 +81,7 @@ Advertising of medical services and licence requirements in Uzbekistan are gover
 
 ## From Level Marketing's experience: medicine in general
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $600 000 of ad budgets managed in Meta accounts. We do not count cosmetology as a separate niche, so the numbers below are for medicine in general.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. We do not count cosmetology as a separate niche, so the numbers below are for medicine in general.
 
 Across our ad accounts (lead-form ads): on 15+ clinic and medical projects we spent about $65 000 and received roughly 132 000 leads, an average of $0.49 per lead. Depending on the service it ranges from $0.15 to $3, with almost no gap between Tashkent and the regions. These are ad numbers, not sales.
 

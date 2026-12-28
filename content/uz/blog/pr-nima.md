@@ -101,7 +101,7 @@ Har bir sabab uchun bitta savolga javob bering: «Buni o‘qigan odam nimani bil
 
 ## Level Marketing tajribasi: PR reklama ortidagi ikkinchi qavat
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet. PR agentligi emasmiz, lekin reklama va obro‘ga birga qarashni maslahat beramiz: e’lonni ko‘rgan odam ariza qoldirishdan oldin kompaniya nomini qidirib ko‘rishi mumkin. U yerda hech narsa topilmasa yoki faqat eski shikoyat chiqsa, reklama puli qiyinroq ishlaydi.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet. PR agentligi emasmiz, lekin reklama va obro‘ga birga qarashni maslahat beramiz: e’lonni ko‘rgan odam ariza qoldirishdan oldin kompaniya nomini qidirib ko‘rishi mumkin. U yerda hech narsa topilmasa yoki faqat eski shikoyat chiqsa, reklama puli qiyinroq ishlaydi.
 
 Shundan uchta amaliy maslahat:
 

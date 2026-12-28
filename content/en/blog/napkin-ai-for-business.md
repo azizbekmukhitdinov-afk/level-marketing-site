@@ -65,7 +65,7 @@ So that AI does not invent figures (percentages, sums, deadlines), write them in
 
 ## From Level Marketing's experience: visual reports and training sheets
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects. We have managed over $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects. We have managed over $700,000 of ad budgets in Meta accounts.
 
 We present a report to each client in person in their office every month, so we always need visuals that explain a hard number at a glance. Napkin and similar tools suit diagrams and processes; the numbers in the report we take from the ad account.
 

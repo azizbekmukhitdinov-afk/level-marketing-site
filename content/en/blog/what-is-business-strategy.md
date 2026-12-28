@@ -42,7 +42,7 @@ In Uzbekistan add local factors: demand and ad costs differ between Tashkent and
 
 ## From Level Marketing's experience: testing a strategy with numbers
 
-Level Marketing is an agency in Tashkent. More than 30 brands trust us, and we have managed over $600,000 of ad budgets in Meta accounts. Strategy work starts from point A, then we compare plan with actual, and we present the monthly report in person at the client's office.
+Level Marketing is an agency in Tashkent. More than 30 brands trust us, and we have managed over $700,000 of ad budgets in Meta accounts. Strategy work starts from point A, then we compare plan with actual, and we present the monthly report in person at the client's office.
 
 Average lead cost across our accounts varies sharply by niche: about $0.49 in medicine, $2.02 in real estate and $4.39 in furniture and interiors. The same budget therefore buys very different volume in different businesses. Our advice is to compare the sales goal in your strategy with the expected cost per lead and share of closed deals, otherwise the plan stays on paper. These are costs of lead-form leads, not sales. When drafting the plan, write next to each goal how many leads it needs, so you can see early whether the budget and sales capacity are enough. We can run the numbers together during a [free audit](/en/request/).
 

@@ -55,7 +55,7 @@ A practical rule: do not enter your customer base, contracts or financial data i
 
 ## From Level Marketing's experience: how to count AI subscriptions like an ad budget
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects, over $600,000 of ad budgets in Meta accounts. In advertising we are used to comparing every soum with a result, and we suggest the same approach for AI subscriptions.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects, over $700,000 of ad budgets in Meta accounts. In advertising we are used to comparing every soum with a result, and we suggest the same approach for AI subscriptions.
 
 When choosing an aggregator, our advice comes down to three rules:
 

@@ -72,7 +72,7 @@ Brend va uning qanday ko‘rinishi haqida [brend nima](/blog/brend-nima/) maqola
 
 ## Level Marketing tajribasi: stok-rasm va haqiqiy kontent o‘rtasida qaror
 
-Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, o‘z Meta kabinetlarimizda $600 000 dan ortiq reklama byudjeti boshqarilgan. Reklama yaratishda stok yoki haqiqiy fotoni tanlash qoidalari shundan kelib chiqadi.
+Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, o‘z Meta kabinetlarimizda $700 000 dan ortiq reklama byudjeti boshqarilgan. Reklama yaratishda stok yoki haqiqiy fotoni tanlash qoidalari shundan kelib chiqadi.
 
 Birinchi qoida: reklamaning vazifasi lid olish bo‘lsa, rasm odamni to‘xtatishi va mahsulotni ko‘rsatishi kerak. Nishalar bo‘yicha o‘rtacha lid narxlarimiz (reklama kabinetlarimiz bo‘yicha, lid-forma reklamalari, 2026-yil noyabrgacha; bu reklama raqamlari, sotuv emas):
 

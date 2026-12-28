@@ -52,7 +52,7 @@ That note answers “what is happening?” before it is asked. Keep it short and
 
 ## From Level Marketing's experience: reporting in person
 
-Level Marketing has worked in Tashkent for three years; across more than 50 projects we have managed over $600,000 in ad budgets. Our monthly report is presented in person at the client’s office, and specialists’ bonus depends on the client renewing. That sets a clear purpose for account work: a continuing partnership rather than a polished slide.
+Level Marketing has worked in Tashkent for three years; across more than 50 projects we have managed over $700,000 in ad budgets. Our monthly report is presented in person at the client’s office, and specialists’ bonus depends on the client renewing. That sets a clear purpose for account work: a continuing partnership rather than a polished slide.
 
 We advise building reports as “what changed and what we do next” instead of “what we did”, with the plan figure next to each result. Our process from brief to report has six steps, each with an owner. To assess your client service, book a [free audit](/en/request/). When a client is at risk, involve a director early; a face-to-face meeting closes disagreements faster than messages.
 

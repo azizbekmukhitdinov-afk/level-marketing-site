@@ -53,7 +53,7 @@ Ikki menejer bo‘lsa, har biriga kuniga 3–4 suhbat to‘g‘ri keladi, lekin 
 
 ## Level Marketing tajribasi: javob vaqti rejaga kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti. O‘z ishimizda arizaga 30 daqiqa ichida javob berish qoidasiga amal qilamiz, CRMimizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yilda 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti. O‘z ishimizda arizaga 30 daqiqa ichida javob berish qoidasiga amal qilamiz, CRMimizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda taxminan 20 000 ta lid-forma arizasi o‘rtacha 1,89 dollardan tushgan (hududlarda 1,33, Toshkentda 2,18). Bu reklama ko‘rsatkichi, sotuv emas. Shundan amaliy xulosa: reja faqat «qo‘ng‘iroq qil» demasin, kelgan arizaning javob muddati alohida ko‘rsatkich bo‘lsin. Maslahatimiz: tushlik va dam olish soatiga navbatchi qo‘ying, B2Bda arizaga forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlashini sinab ko‘ring. Arizadan sotuvgacha qayerda uzilish borligini [bepul audit](/ariza/)da ko‘ramiz.
 

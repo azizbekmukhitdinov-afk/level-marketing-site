@@ -82,7 +82,7 @@ Do not announce discounts that name medicines: that can also breach advertising 
 
 ## From Level Marketing's experience: advertising next to medicine
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We do not have a pharmacy lead-cost figure to publish, so we do not carry clinic or other-niche numbers over to pharmacies: that would be misleading.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We do not have a pharmacy lead-cost figure to publish, so we do not carry clinic or other-niche numbers over to pharmacies: that would be misleading.
 
 We work in six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. For a pharmacy the key decision comes in the first step: what exactly may be shown. On the neighbouring topic we have a public write-up for manufacturers: [Pharmaceutical cases: Loxen and Grippomiks](/en/blog/case-loxen-grippomiks-pharma/). It is a manufacturer case, not a pharmacy.
 

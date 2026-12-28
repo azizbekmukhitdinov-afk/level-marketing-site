@@ -66,7 +66,7 @@ Growth is not always right. If the market is calm and the business profitable, a
 
 ## From Level Marketing's experience: where marketing strategy starts
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 600,000 dollars of managed ad budgets. Our process has six steps: brief or point A, strategy with plan against actual, content, launch, optimisation and a point B report.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over 700,000 dollars of managed ad budgets. Our process has six steps: brief or point A, strategy with plan against actual, content, launch, optimisation and a point B report.
 
 Across our ad accounts, in most niches a Tashkent-only audience costs more than a country-wide one: in courses $1.58 against $0.55, in a tool shop $0.68 against $0.45; medicine is the exception. These are lead-form ad figures, not sales. The strategic lesson: widen geography only if you can serve those customers; without nationwide delivery a cheap lead does not help. We can discuss your strategy in a [free audit](/en/request/).
 

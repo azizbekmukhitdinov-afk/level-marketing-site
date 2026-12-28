@@ -121,7 +121,7 @@ These numbers are arbitrary: calculate your own funnel, from request to measurin
 
 ## From Level Marketing's experience: furniture and interiors
 
-We are Level Marketing, a Tashkent agency founded three years ago: a team of 25+ people across targeting, SMM, video and analytics, 50+ projects behind us, and more than $600 000 of client ad spend run through Meta ad accounts.
+We are Level Marketing, a Tashkent agency founded three years ago: a team of 25+ people across targeting, SMM, video and analytics, 50+ projects behind us, and more than $700 000 of client ad spend run through Meta ad accounts.
 
 In furniture and interiors our portfolio has more than 20 projects (including home goods). Averages across our ad accounts for Meta lead-form ads:
 

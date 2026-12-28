@@ -55,7 +55,7 @@ On the pricing page Enterprise lists "AI insights" and the Deep Linking Suite li
 
 ## From Level Marketing's experience: write down point B before the ads
 
-We are a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. 25+ specialists, 50+ projects and over $600 000 of ad budgets in Meta accounts. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. From that order comes direct advice for an app owner.
+We are a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. 25+ specialists, 50+ projects and over $700 000 of ad budgets in Meta accounts. Our process has six steps: brief and point A, strategy (plan versus actual), content, launch, optimisation, report and point B. From that order comes direct advice for an app owner.
 
 First: before switching on ads, write point B as one event, "first payment" or "first order". If the event is not defined, both the attribution service and the report will show only the number of installs, which is not the number a business needs. Do not start with a big budget until the developer has added the event; run a small test first.
 

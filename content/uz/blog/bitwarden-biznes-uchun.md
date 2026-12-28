@@ -74,7 +74,7 @@ Ya’ni 18 tadan 4 tasini bitta kishi ketsa, qayta tiklash kerak bo‘ladi, 5 ta
 
 ## Level Marketing tajribasi: akkauntga kirish — bu pul va mijoz bazasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Shu hajmdagi byudjet bilan ishlaganda bitta qoida aniq bo‘ladi: reklama kabineti — bu karta, hisob va auditoriya bazasi bir joyda. Kabinet yoki Instagram’ga kirish huquqi shaxsga emas, rolga berilishi kerak, parol esa jamoa ichida kuzatiladigan joyda turishi lozim. Bu agentlik uchun ham, o‘z reklamangizni agentlikka topshirgan egasi uchun ham amal qiladi.
 

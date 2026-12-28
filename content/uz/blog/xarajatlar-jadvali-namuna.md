@@ -48,7 +48,7 @@ Qulaylik uchun «Toifa» ustuniga ochiladigan ro‘yxat qo‘ying, shunda «Rekl
 
 ## Level Marketing tajribasi: reklama xarajatini natijaga bog‘lang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Xarajatlar jadvalida reklama qatori odatda «qancha sarfladik» bo‘lib qoladi. Biz maslahat beramiz: yoniga ikki ustun qo‘shing — arizalar soni va bitta ariza narxi. Shunda pulning qayerda ishlayotgani ko‘rinadi. Bizning kabinetlarimizda masalan, o‘rtacha ariza narxi elektronika va asbob do‘konlarida 0,39 dollar, klinikalarda 0,49 dollar, kurslarda esa 1,59 dollar atrofida — bular reklama ko‘rsatkichlari, sotuv emas. Sizning sohangizda nima chiqishini [bepul auditda](/ariza/) birga hisoblaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Xarajatlar jadvalida reklama qatori odatda «qancha sarfladik» bo‘lib qoladi. Biz maslahat beramiz: yoniga ikki ustun qo‘shing — arizalar soni va bitta ariza narxi. Shunda pulning qayerda ishlayotgani ko‘rinadi. Bizning kabinetlarimizda masalan, o‘rtacha ariza narxi elektronika va asbob do‘konlarida 0,39 dollar, klinikalarda 0,49 dollar, kurslarda esa 1,59 dollar atrofida — bular reklama ko‘rsatkichlari, sotuv emas. Sizning sohangizda nima chiqishini [bepul auditda](/ariza/) birga hisoblaymiz.
 
 Oylik ko‘rib chiqishda reklama kanallarini alohida qatorlarga ajrating: Instagram, Telegram, qidiruv. Umumiy «reklama» yig‘indisi qaysi biri ishlayotganini yashiradi.
 

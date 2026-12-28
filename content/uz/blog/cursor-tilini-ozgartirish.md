@@ -59,7 +59,7 @@ Butun jamoa uchun loyiha ildiziga `AGENTS.md` fayl qo‘yib, shu qoidani yozish 
 
 ## Level Marketing tajribasi: til qoidasi jamoada bir xil bo‘lsin
 
-Level Marketing — Toshkentdagi marketing agentligi, o‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor. Meta reklama kabinetlarimizda 600 000 dollardan oshiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, o‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan AI yordamchi bor. Meta reklama kabinetlarimizda 700 000 dollardan oshiq byudjet boshqarilgan.
 
 Tadbirkorlar uchun maslahat: AI’ga berilgan har qanday topshiriqda javob tilini va shaklini yozib qo‘ying — masalan, «mijozga ketadigan matn o‘zbek lotinida, qisqa, narx va sanalar tekshirilsin». Shunda xodim almashganda ham natija bir xil ko‘rinadi. Ilova menyusini tushunmaslik esa xatoga olib kelsa, avval inglizcha nomlar lug‘atini yarim varaqqa yozib oling.
 

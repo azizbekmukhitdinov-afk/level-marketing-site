@@ -66,7 +66,7 @@ Illustrative example: 3 roots a week × 6 words = 18 new words, and 180 words in
 
 ## From Level Marketing's experience: an online tutor's lead cost and reply speed
 
-Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us, we have run more than 50 projects, and we have managed over $600 000 of ad budgets in Meta accounts. We have more than 25 education projects, so for a learning centre or an online tutor there are real numbers.
+Level Marketing is a marketing agency in Tashkent: more than 30 brands trust us, we have run more than 50 projects, and we have managed over $700 000 of ad budgets in Meta accounts. We have more than 25 education projects, so for a learning centre or an online tutor there are real numbers.
 
 Across our ad accounts (lead-form ads, all periods to November 2026), education received about $146 000 of spend and about 92 000 leads: an average lead cost of $1.59. Tashkent is $1.27 and the regions $2.13. For courses, a Tashkent-only audience ($1.58) costs more than a country-wide one ($0.55). These are ad metrics, not sales.
 

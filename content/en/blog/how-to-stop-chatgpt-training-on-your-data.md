@@ -49,7 +49,7 @@ In a company account the administrator's rules apply. Work files in a personal a
 
 ## From Level Marketing's experience: handling client data
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. Advertising and enquiry sheets contain people's names and phone numbers. Even with the setting off, there is rarely a need to give those to a model.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. Advertising and enquiry sheets contain people's names and phone numbers. Even with the setting off, there is rarely a need to give those to a model.
 
 Our advice: ID, date, channel and status are enough for analysis; replace names with codes. Our own CRM has an AI assistant that checks the quality of sales calls, yet every company should learn in advance where data goes in the tool it chooses. To review advertising and sales together, [request a free audit](/en/request/). One more simple habit: open a file yourself before sending it to any service. An extra column or comment often goes unnoticed, and that is where personal data sits.
 

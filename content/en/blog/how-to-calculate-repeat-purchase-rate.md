@@ -54,7 +54,7 @@ Say the average receipt is 200,000 soums and there are 600 buyers a month. If th
 
 ## From Level Marketing's experience: a new enquiry has a price
 
-Level Marketing is a marketing agency in Tashkent; more than $600,000 of advertising budget has gone through our Meta ad accounts. In that lead-form advertising the average lead cost is $1.59 in education, $0.49 in clinics and medicine and $4.39 in furniture and interiors. These are lead costs, not sales: an actual buyer costs more.
+Level Marketing is a marketing agency in Tashkent; more than $700,000 of advertising budget has gone through our Meta ad accounts. In that lead-form advertising the average lead cost is $1.59 in education, $0.49 in clinics and medicine and $4.39 in furniture and interiors. These are lead costs, not sales: an actual buyer costs more.
 
 So before raising the ad budget, find out how many of your buyers come back. Our CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call; to begin with, a "last contact date" column in an ordinary sheet will do. We can go through your figures in a [free audit](/en/request/).
 

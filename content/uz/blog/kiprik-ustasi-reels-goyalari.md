@@ -78,7 +78,7 @@ Bu guruh hook’ni ko‘pincha so‘z bilan emas, kayfiyat bilan beradi. Mijoz y
 
 ## Level Marketing tajribasi: videoni kiprik bo‘yicha emas, ko‘rsatkich bo‘yicha baholang
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet.
 
 Video bo‘yicha bizning asosiy ishimiz — o‘z reklama videolarimizni tahlil qilish: taxminan 3 000 ta videoni matnga aylantirib, hook rate, hold rate va lid narxini yonma-yon qo‘yib chiqqanmiz. Shundan kiprik ustasiga amaliy maslahat: videoni «chiroyli chiqdi» degan his bilan emas, uchta ko‘rsatkich bilan baholang.
 

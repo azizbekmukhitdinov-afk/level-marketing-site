@@ -78,7 +78,7 @@ Add other languages (for example Chinese or French) only after looking at who yo
 
 ## From Level Marketing's experience: seasonal tourism and ad numbers
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists, and we have managed more than $600,000 of budgets in our Meta ad accounts. In tourism we have 5 projects, and in hotels, restaurants and food more than 10. But we do not break our figures down by city, so we write about principles, not about the city.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists, and we have managed more than $700,000 of budgets in our Meta ad accounts. In tourism we have 5 projects, and in hotels, restaurants and food more than 10. But we do not break our figures down by city, so we write about principles, not about the city.
 
 We give no reliable lead cost for these niches: in tourism the season, the ticket and the service differ so much that an average misleads. There is a general rule, though. Across our ad accounts, when the regions are counted separately, lead cost in many niches differs from Tashkent. In education the average is $1.27 for Tashkent and $2.13 for the regions, while in B2B it is the other way round: Tashkent $2.18, regions $1.33. These are averages for the "regions" as a whole, not for one city. You will learn the price for your city only from your own 2–3 week test.
 

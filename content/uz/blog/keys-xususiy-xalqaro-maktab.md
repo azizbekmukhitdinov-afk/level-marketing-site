@@ -2,6 +2,7 @@
 title: Xususiy xalqaro maktab keysi: ota-onalardan $2 dan 13 000 ta murojaat
 description: Xususiy xalqaro maktab reklamasi: yetti oyda taxminan $27 000 byudjet va ota-onalardan 13 000 ta murojaat. Reportaj-rolik murojaatni 46 sentdan berdi, banner — olti barobar qimmat.
 date: 2026-12-24
+updated: 2026-12-28
 slug: keys-xususiy-xalqaro-maktab
 type: case
 tags: keys, target reklama, ta’lim
@@ -71,7 +72,7 @@ Kerak, lekin aniq taklif bilan. Bu loyihada taklifsiz banner-tizer murojaatni 2,
 
 ### Ta’limda murojaat qancha turadi?
 
-Bizning kabinetlar bo‘yicha — o‘rtacha 1,9 dollar atrofida. Xususiy maktab uchun 2 dollarlik murojaat — normal narx: qaror qimmat va uzoq.
+Bizning kabinetlar bo‘yicha — o‘rtacha 1,6 dollar atrofida. Xususiy maktab uchun 2 dollarlik murojaat — normal narx: qaror qimmat va uzoq.
 
 ## Xulosa
 

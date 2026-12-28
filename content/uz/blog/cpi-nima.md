@@ -75,7 +75,7 @@ Faqat CPI’ga qarasangiz, B manba 40% arzonroq ko‘rinadi va byudjetni unga o�
 
 ## Level Marketing tajribasi: arzon raqam hali natija emas
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Ilova o‘rnatilishi bo‘yicha o‘z o‘rtacha raqamimiz yo‘q, shuning uchun uni bu yerda o‘ylab topmaymiz. Quyidagilar lid formali reklamaga tegishli, lekin mantiq ilovaga ham mos keladi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 50 dan ortiq loyiha qilganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ilova o‘rnatilishi bo‘yicha o‘z o‘rtacha raqamimiz yo‘q, shuning uchun uni bu yerda o‘ylab topmaymiz. Quyidagilar lid formali reklamaga tegishli, lekin mantiq ilovaga ham mos keladi.
 
 Kabinetlarimizda Toshkent bo‘yicha auditoriya ko‘p nishalarda butun mamlakatga qaraganda qimmat chiqadi. Masalan, ta’lim sohasida o‘rtacha lid Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar, ya’ni bu yerda teskari manzara; kurslar uchun esa butun mamlakat 0,55, faqat Toshkent 1,58 dollar. Xulosa: geografiyani taxmin qilmang, alohida guruhlarda sinab ko‘ring. Ilova faqat ayrim shaharlarda ishlasa, o‘sha shahardagi o‘rnatishlar narxini alohida hisoblang, mamlakat bo‘yicha arzon CPI sizga foyda bermaydi.
 

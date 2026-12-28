@@ -62,7 +62,7 @@ Rasmiy sahifada Enhance Speech uchun o‘zbek tili alohida ko‘rsatilmagan. Xiz
 
 ## Level Marketing tajribasi: video va ovoz
 
-Level Marketing Toshkentda uch yildan beri faoliyat yuritadi. Orqamizda 50 dan ortiq loyiha va Meta’da 600 000 dollardan ko‘p reklama byudjeti bor, 25 dan ortiq mutaxassisimiz esa target, SMM, video va analitikani yopadi.
+Level Marketing Toshkentda uch yildan beri faoliyat yuritadi. Orqamizda 50 dan ortiq loyiha va Meta’da 700 000 dollardan ko‘p reklama byudjeti bor, 25 dan ortiq mutaxassisimiz esa target, SMM, video va analitikani yopadi.
 
 Video bo‘yicha asosiy ishimiz: Reels’ni 48 soat ichida tayyorlaymiz. O‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini taqqosladik; shu yerdan hook va video uzunligi qoidalarimiz kelib chiqqan. Bu tahlil bizga hook va video uzunligi qoidalarini berdi. Maqola mavzusi bo‘yicha oddiy maslahat: yomon ovoz videoni tomosha qilishga xalaqit beradi, shuning uchun hook’dan oldin ovozni tuzatishni maslahat beramiz. [Reels uchun hooklar](/blog/reels-uchun-hooklar/) maqolasida birinchi 3 soniya haqida yozganmiz.
 

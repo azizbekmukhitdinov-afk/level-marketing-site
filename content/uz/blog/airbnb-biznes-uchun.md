@@ -67,7 +67,7 @@ Endi ikkita savol. Birinchi: oyiga 3 000 000 so‘m ijara yoki kredit to‘lovin
 
 ## Level Marketing tajribasi: o‘z mijozingizni platformadan tashqarida ham to‘plang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan, turizm yo‘nalishida 5 ta loyiha bilan ishlagan tajribamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan, turizm yo‘nalishida 5 ta loyiha bilan ishlagan tajribamiz bor.
 
 Platforma komissiyasi — doimiy xarajat: 15,5% har bir bronga ketadi. Shuning uchun uy egasi uchun foydali g‘oya oddiy: takroriy mehmon va tanishlar to‘g‘ridan-to‘g‘ri bron qilishi uchun o‘z kanalingiz bo‘lsin. Instagram sahifasi, ariza formasi va tezkor javob shu kanalning asosi. Biz mijozlarga lidga 30 daqiqa ichida javob berishni tavsiya qilamiz: sayohatchi bir necha joyni solishtiradi va birinchi javob bergan egaga yozadi. Reels’ni 48 soatda tayyorlaymiz, chunki xonalar videosi suratdan ko‘ra ishonchliroq.
 

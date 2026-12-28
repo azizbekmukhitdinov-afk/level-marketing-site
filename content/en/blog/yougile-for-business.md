@@ -88,7 +88,7 @@ If the team does not open the board, the cause is usually not the software: ther
 
 ## From Level Marketing's experience: a board shows responsibility, not process
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), more than 50 projects and more than $600,000 of Meta ad budgets managed. It helps to build a team board on rules taken from our practice.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), more than 50 projects and more than $700,000 of Meta ad budgets managed. It helps to build a team board on rules taken from our practice.
 
 Our process has 6 steps: brief and point A → strategy (plan vs actual) → content → launch → optimisation → report and point B. Every step ends with a result. The takeaway: name board columns by result, not by activity ("Approved by the client", "Checked against the plan"), otherwise an "In progress" column swallows everything.
 

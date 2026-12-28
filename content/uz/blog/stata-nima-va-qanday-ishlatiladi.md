@@ -84,7 +84,7 @@ Do-faylni bo‘limlarga ajrating: ma’lumotni yuklash, tozalash, tahlil, jadval
 
 ## Level Marketing tajribasi: ma’lumot va qaror
 
-Level Marketing — Toshkentdagi marketing agentlik, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarimizda 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Mebel va interyer yo‘nalishida kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 4,39 dollar, DM xabari esa taxminan 1,2 dollar turadi; interyer dizayni eng qimmati. Bu reklama ko‘rsatkichi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarimizda 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Mebel va interyer yo‘nalishida kabinetlarimizda lid-forma so‘rovining o‘rtacha narxi taxminan 4,39 dollar, DM xabari esa taxminan 1,2 dollar turadi; interyer dizayni eng qimmati. Bu reklama ko‘rsatkichi, sotuv emas.
 
 Telegram, Instagram va sayt so‘rovlari narxi bir-biridan farq qilishi mumkin, shuning uchun manbani alohida ustunda yozing va har biri bo‘yicha alohida hisoblang.
 

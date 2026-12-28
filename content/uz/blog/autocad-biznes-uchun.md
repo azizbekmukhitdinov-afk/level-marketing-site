@@ -59,7 +59,7 @@ Amaliy xulosa: AI chizmani sizning o‘rningizga chizmaydi va hisoblash javobgar
 
 ## Level Marketing tajribasi: qurilish va ishlab chiqarishda mijoz topish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasimiz bor va 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Chizma bilan ishlaydigan biznes — quruvchi, mebel sexi, ishlab chiqarish — o‘z mijozini reklamadan topadi, shuning uchun reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlarni keltiramiz (Meta lid-forma reklamalari, 2026-yil noyabrgacha).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasimiz bor va 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Chizma bilan ishlaydigan biznes — quruvchi, mebel sexi, ishlab chiqarish — o‘z mijozini reklamadan topadi, shuning uchun reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlarni keltiramiz (Meta lid-forma reklamalari, 2026-yil noyabrgacha).
 
 | Yo‘nalish | Reklama xarajati | Lidlar | O‘rtacha lid narxi |
 |---|---|---|---|

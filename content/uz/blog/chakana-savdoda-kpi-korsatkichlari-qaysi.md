@@ -59,7 +59,7 @@ Tushum va chek kassa dasturidan olinadi. Tashrif sonini eshikdagi hisoblagich yo
 
 ## Level Marketing tajribasi: reklama KPI bilan bog‘lansin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, Meta’da 600 000 dollardan ortiq reklama byudjeti. Elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimizda o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar bo‘lgan. Lid narxi sotuv narxi emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, Meta’da 700 000 dollardan ortiq reklama byudjeti. Elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimizda o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar bo‘lgan. Lid narxi sotuv narxi emas.
 
 Maslahatimiz: do‘kon KPI jadvaliga reklamadan kelgan arizalar sonini, shu arizalardan do‘konga kelganlar va xarid qilganlar ulushini qo‘shing. Arizani eslab qolish o‘rniga CRM’ga yozing: biz qo‘ng‘iroqsiz qolgan lidni eslatib turuvchi AI yordamchidan foydalanamiz. Arizaga 30 daqiqada javob berish qoidasini kiriting va uni ham o‘lchang. Toshkent va viloyat auditoriyasini alohida sinang, chunki ko‘p nishalarda Toshkent qimmatroq chiqadi. Hisoblashni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

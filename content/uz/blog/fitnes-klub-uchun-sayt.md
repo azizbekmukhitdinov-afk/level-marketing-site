@@ -78,7 +78,7 @@ Kichik zal uchun amaliy boshlanish: saytda narx va «Sinovga yozilish» formasi,
 
 ## Level Marketing tajribasi: reklama sayt bilan uchrashganda
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Saytni biz reklama nuqtai nazaridan ko‘ramiz: trafik qayerga tushadi va ariza qayerda yo‘qoladi. Zal egalariga amaliy xulosalarimiz:
 

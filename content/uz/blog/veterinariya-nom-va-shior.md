@@ -54,7 +54,7 @@ Quyidagilar maqola uchun o‘ylab topilgan g‘oyalar. Ular bo‘sh yoki ro‘yx
 
 ## Level Marketing tajribasi: nom reklamada eshitiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq byudjet. Veterinariya bo‘yicha alohida lid narxi raqamini e’lon qilmaymiz va insonlar klinikasi raqamini hayvonlar klinikasiga ko‘chirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet. Veterinariya bo‘yicha alohida lid narxi raqamini e’lon qilmaymiz va insonlar klinikasi raqamini hayvonlar klinikasiga ko‘chirmaymiz.
 
 Nom tanlashga taalluqli kuzatuvlarimiz:
 

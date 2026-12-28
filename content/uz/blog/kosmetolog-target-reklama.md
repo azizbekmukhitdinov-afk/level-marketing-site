@@ -81,7 +81,7 @@ O‘zbekistonda tibbiy xizmat reklamasi va litsenziya talablari alohida qonun bi
 
 ## Level Marketing tajribasi: tibbiyot nishasi bo‘yicha raqamlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Kosmetologiyani alohida nisha sifatida hisoblamaymiz, shuning uchun quyida faqat umuman tibbiyot raqamlari.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Kosmetologiyani alohida nisha sifatida hisoblamaymiz, shuning uchun quyida faqat umuman tibbiyot raqamlari.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari): 15 dan ortiq klinika va tibbiyot loyihasida taxminan 65 000 dollar sarflanib, 132 000 ga yaqin lid olingan, o‘rtacha lid narxi 0,49 dollar. Xizmatga qarab 0,15 dan 3 dollargacha o‘zgaradi, Toshkent va viloyat o‘rtasidagi farq deyarli yo‘q. Bu — reklama raqamlari, sotuv emas.
 

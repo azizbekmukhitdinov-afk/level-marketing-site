@@ -46,7 +46,7 @@ The website never sees the trial lesson or a cash payment. Sending them back fro
 
 ## From Level Marketing's experience: from lead to payment
 
-We are a marketing agency in Tashkent, three years old, and have managed more than $600,000 of ad budgets in Meta ad accounts. Across our ad accounts, a lead-form lead in education costs $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
+We are a marketing agency in Tashkent, three years old, and have managed more than $700,000 of ad budgets in Meta ad accounts. Across our ad accounts, a lead-form lead in education costs $1.59 on average: $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales.
 
 That gap is exactly why the Conversions API matters. An ad account cannot tell on its own whether the ad with the cheapest leads also brings people who pay. Our advice is to tidy the CRM stages first, store phone numbers in one format, and only then send "qualified lead" and "payment" events back to Meta. Our own CRM has an AI assistant that reminds the team about leads with no call, because no integration turns an uncalled lead into a sale. If you would like a second pair of eyes on your tracking, [request a free audit](/en/request/).
 

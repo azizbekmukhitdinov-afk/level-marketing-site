@@ -58,7 +58,7 @@ Modelni o‘z kompyuteringizga yuklab olgach, u internet talab qilmaydi, ya’ni
 
 ## Level Marketing tajribasi: o‘z qurilmangizda AI qachon o‘zini oqlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bu ish bizga raqamsiz «chiroyli» kreativga ishonmaslikni o‘rgatdi. Lokal model «kuniga yuzlab rasm» kerak bo‘lgan jamoaga mantiqli, lekin ko‘pchilik kichik biznesda to‘siq rasm soni emas, tekshiruv va qaror vaqti.
 

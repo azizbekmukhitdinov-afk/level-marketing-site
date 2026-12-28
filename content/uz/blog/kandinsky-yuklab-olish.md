@@ -55,7 +55,7 @@ Sber GigaChat rasm chiza oladi. Uning [yordam maqolasida](https://giga.chat/help
 
 ## Level Marketing tajribasi: vosita emas, natija
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Kichik biznesga amaliy maslahatimiz: rasm generatorini o‘rnatishga kun sarflamang. Ish uchun shartlari tijoratga ruxsat beradigan vositani tanlang va bitta real vazifani sinang: chegirma posti foni yoki Stories uchun kayfiyat rasmi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Kichik biznesga amaliy maslahatimiz: rasm generatorini o‘rnatishga kun sarflamang. Ish uchun shartlari tijoratga ruxsat beradigan vositani tanlang va bitta real vazifani sinang: chegirma posti foni yoki Stories uchun kayfiyat rasmi.
 
 Mahsulotning o‘zini AI chizdirmang: shakl, rang va yozuv buzilishi mumkin, mijoz esa keltirilgan tovarni rasm bilan solishtiradi. Biz o‘z reklama videolarimizning taxminan 3 000 tasini tahlil qilganmiz va birinchi soniyada aniq narsa ko‘rsatish qoidasi shundan chiqqan. Litsenziya, versiyalar va biznes promptlari [Kandinsky AI nima](/blog/kandinsky-biznes-uchun/) maqolasida. Reklama vizuallaringizni ko‘rib chiqishni xohlasangiz, [bepul auditga yoziling](/ariza/).
 

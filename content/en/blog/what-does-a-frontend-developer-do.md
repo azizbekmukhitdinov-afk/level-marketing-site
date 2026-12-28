@@ -64,7 +64,7 @@ An illustrative case: a learning centre orders a lead form for its site. The bri
 With a table like this the developer does not guess, and you check the result line by line. Test the phone field in particular: a number that is too short or too long should be rejected.
 
 ## From Level Marketing's experience: the form and first screen affect leads
-Level Marketing has worked in Tashkent for three years with more than 25 specialists and over $600,000 through Meta accounts. A visitor from an ad is usually on a phone, so we advise front-end developers to keep the form short, show a clear confirmation after sending and keep a call button. In our B2B projects a call often worked better than a form. Answering a lead within 30 minutes is our rule too, so the page should send enquiries straight to where they are seen. To see whether your site loses people from ads, [book a free audit](/en/request/).
+Level Marketing has worked in Tashkent for three years with more than 25 specialists and over $700,000 through Meta accounts. A visitor from an ad is usually on a phone, so we advise front-end developers to keep the form short, show a clear confirmation after sending and keep a call button. In our B2B projects a call often worked better than a form. Answering a lead within 30 minutes is our rule too, so the page should send enquiries straight to where they are seen. To see whether your site loses people from ads, [book a free audit](/en/request/).
 
 Before launch, send a test lead yourself and see where it ends up.
 

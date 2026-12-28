@@ -45,7 +45,7 @@ Before writing, decide the format and platform, since they set the length and to
 
 ## From Level Marketing's experience: where to start the text
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of advertising budget in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared how many viewers stopped at the start, how many kept watching and what each lead cost. Our rules for video copy are built on that comparison.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 of advertising budget in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared how many viewers stopped at the start, how many kept watching and what each lead cost. Our rules for video copy are built on that comparison.
 
 Our advice to an owner writing their own script is to open with the viewer's situation rather than the company name. Write the way people talk: if you stumble while reading it aloud, the person on camera will stumble too. Prepare three different openings for one product and test in your ads which brings a cheaper lead. For a bilingual audience, avoid word-for-word translation and write the Uzbek and Russian versions as two separate texts. To have your videos and campaigns reviewed, [request a free audit](/en/request/).
 

@@ -45,7 +45,7 @@ Ssenariyni boshlashdan oldin qaysi formatda va qayerda chiqishini hal qiling: sh
 
 ## Level Marketing tajribasi: matnni nimadan boshlash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, boshida to‘xtab qolish (hook rate), tomosha qilishda davom etish (hold rate) va lid narxini solishtirganmiz. Video matni bo‘yicha qoidalarimiz shu taqqoslashga tayanadi.
+Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, boshida to‘xtab qolish (hook rate), tomosha qilishda davom etish (hold rate) va lid narxini solishtirganmiz. Video matni bo‘yicha qoidalarimiz shu taqqoslashga tayanadi.
 
 Ssenariy yozayotgan tadbirkorga maslahatimiz: birinchi jumlani tomoshabinning vaziyatidan boshlang, kompaniya nomidan emas. Kitobiy iboralar o‘rniga og‘zaki tilda yozing — matnni ovoz chiqarib o‘qiganda qoqilsangiz, aktyor ham qoqiladi. Bitta mahsulot uchun uchta har xil boshlanish tayyorlang va reklamada qaysi biri arzonroq lid berishini tekshiring. Matnlaringiz va kampaniyalaringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

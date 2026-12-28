@@ -65,7 +65,7 @@ For a one-off job a formula is faster; for monthly cleaning across files Power Q
 
 ## From Level Marketing's experience: reports and real numbers
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. In our six-step process the strategy stage compares plan with actual, and we present the monthly report at the client's office. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. In our six-step process the strategy stage compares plan with actual, and we present the monthly report at the client's office. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost.
 
 Often the problem is inconsistent spelling: one source says "insta", another "Instagram", a third "IG", and the report counts three channels. Replace values with one name and use one phone format.
 

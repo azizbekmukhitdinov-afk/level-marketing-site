@@ -37,7 +37,7 @@ Birinchi raqamni aytgan tomon yakor qo‘yadi. Lekin asossiz yuqori raqam suhbat
 
 ## Level Marketing tajribasi: bir soha raqami boshqasiga yakor bo‘lmasin
 
-Level Marketing — Toshkentdagi 3 yoshli agentlik, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Lid-forma bo‘yicha o‘rtacha narx klinikalarda $0,49, ta’limda $1,59, mebel va interyerda $4,39.
+Level Marketing — Toshkentdagi 3 yoshli agentlik, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Lid-forma bo‘yicha o‘rtacha narx klinikalarda $0,49, ta’limda $1,59, mebel va interyerda $4,39.
 
 Bu aynan yakor xavfi: tanishingizning «lidim 1 dollar» degani mebel sotuvchisi uchun noto‘g‘ri kutishni yaratadi. Reklama rejasida raqamni o‘z sohangiz va o‘z sinovingizdan olishni maslahat beramiz, bir nuqta emas, oraliq yozing. Byudjetingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

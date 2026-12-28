@@ -68,7 +68,7 @@ Oddiy qoida: ichki hujjat — ERI, chet el bilan shartnoma — avval ikki tomon 
 
 ## Level Marketing tajribasi: imzolangan shartnoma — ishning boshlanishi, tugashi emas
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Imzo vositasi qanday bo‘lishidan qat’i nazar, shartnoma qiymati uning ichidagi natijalar va hisobot tartibida: imzo faqat kelishuvni rasmiylashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yil, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Imzo vositasi qanday bo‘lishidan qat’i nazar, shartnoma qiymati uning ichidagi natijalar va hisobot tartibida: imzo faqat kelishuvni rasmiylashtiradi.
 
 Shuning uchun elektron imzo tanlayotgan egasiga amaliy maslahatimiz:
 

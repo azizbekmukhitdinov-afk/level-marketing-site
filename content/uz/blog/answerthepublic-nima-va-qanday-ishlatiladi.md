@@ -53,7 +53,7 @@ Har bir qatorga mas’ul va sana qo‘ying. Qidiruv hajmini vositaning o‘zidan
 
 ## Level Marketing tajribasi: mijoz tili lidga ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti tajribasi bor. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida o‘rtacha lid narxi 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13. Kuzatuvga asoslangan qoida: bepul birinchi qadam, masalan sinov darsi yoki master-klass, lidni bir necha barobar arzonlashtiradi.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti tajribasi bor. Reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida o‘rtacha lid narxi 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13. Kuzatuvga asoslangan qoida: bepul birinchi qadam, masalan sinov darsi yoki master-klass, lidni bir necha barobar arzonlashtiradi.
 
 Bundan maslahat: savollar ro‘yxatidan «sinab ko‘rsa bo‘ladimi», «birinchi dars qanday o‘tadi» kabilarini ajratib, ularga reklama va sahifada ochiq javob bering. Savolga javob bergan sarlavha umumiy shiordan ko‘ra tekshirishga arziydi. Reklama matningiz mijoz savoliga javob berayotganini ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

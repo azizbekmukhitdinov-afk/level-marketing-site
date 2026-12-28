@@ -77,7 +77,7 @@ Byudjetning qanday summalari haqida gap ketayotgani tushunarli bo‘lishi uchun 
 
 Muddatlarni ham oldindan bilgan ma’qul. Birinchi arizalar odatda ishga tushirilgandan keyingi dastlabki kunlarda keladi, barqaror ariza narxi esa testlar va optimallashtirishdan keyin, odatda 2–3-oydan boshlab. Buni byudjet rejasiga kiriting: birinchi oy — testlar vaqti.
 
-Xizmatlarimiz narxini e’lon qilmaymiz: brifdan keyin hisoblaymiz, summa nisha, shahar, maqsad, platformalar soni va suratga olish hajmiga bog‘liq. Jami boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan.
+Xizmatlarimiz narxini e’lon qilmaymiz: brifdan keyin hisoblaymiz, summa nisha, shahar, maqsad, platformalar soni va suratga olish hajmiga bog‘liq. Jami boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan.
 
 Xarajatlaringizning qanchasi platformaga, qanchasi ishga ketayotganini aniqlamoqchimisiz? [Bepul auditga ariza qoldiring](/ariza/): 30 daqiqa ichida javob beramiz, reklamangiz, Instagram sahifangiz va sotuv voronkangizni ko‘rib chiqamiz va bir oylik reja taklif qilamiz. Hech qanday majburiyatsiz.
 

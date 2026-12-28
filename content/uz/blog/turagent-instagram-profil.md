@@ -65,7 +65,7 @@ Hujjat bo‘lmagan joyda ishonchni boshqa narsalar beradi: ofis manzili, shartno
 
 ## Level Marketing tajribasi: turagent profili va birinchi javob
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Shu loyihalarning 5 tasi turizm sohasida, shuning uchun turagentning odatiy muammosi bizga tanish: odam profilga kiradi, narx so‘raydi, javob kech keladi va u boshqa agentga ketadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Shu loyihalarning 5 tasi turizm sohasida, shuning uchun turagentning odatiy muammosi bizga tanish: odam profilga kiradi, narx so‘raydi, javob kech keladi va u boshqa agentga ketadi.
 
 Bundan amaliy qoida kelib chiqadi: profil — reklama emas, javobga olib boradigan yo‘l. Profilni sozlagan bo‘lsangiz-u, Direct yoki Telegram’da javob 2–3 soatda kelsa, chiroyli bio foyda bermaydi. Biz o‘zimizda lidga 30 daqiqa ichida javob berishni qoida qilganmiz, turagent uchun ham shu me’yor mantiqli: sayohat tanlayotgan odam bir vaqtda 3–4 agentdan so‘raydi va birinchi aniq taklifga ko‘proq ishonadi.
 

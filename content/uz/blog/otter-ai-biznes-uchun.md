@@ -89,7 +89,7 @@ Rozilik va protokol shakli batafsil yozilgan: [AI bilan uchrashuv qaydlari: prot
 
 ## Level Marketing tajribasi: uchrashuv va hisobot intizomi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda; 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va 600 000 dollardan ko‘p boshqarilgan reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda; 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha va 700 000 dollardan ko‘p boshqarilgan reklama byudjeti.
 
 Uchrashuvlar bizning ishimizda markaziy: har oy mijoz ofisida hisobotni yuzma-yuz taqdim etamiz, ishimiz esa 6 bosqichdan iborat: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Ana shu oqimda uchrashuv qaydining asosiy vazifasi — kelishilganlarni aniq muddat va mas’ul bilan yozib qo‘yish.
 

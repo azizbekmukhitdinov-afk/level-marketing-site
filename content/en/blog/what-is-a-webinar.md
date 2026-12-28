@@ -58,7 +58,7 @@ Profit appears only after you subtract the teacher's time, the platform and othe
 
 ## From Level Marketing's experience: follow up while interest is warm
 
-Level Marketing is a three-year-old agency in Tashkent that has managed more than $600,000 of ad budgets in Meta accounts. In education, covering schools, learning centres, courses and trainers, we have more than 25 projects, and the average lead-form enquiry across our ad accounts costs $1.59: $1.27 in Tashkent and $2.13 in the regions. A free first step such as a trial lesson or master class makes enquiries several times cheaper, and a webinar can be that step.
+Level Marketing is a three-year-old agency in Tashkent that has managed more than $700,000 of ad budgets in Meta accounts. In education, covering schools, learning centres, courses and trainers, we have more than 25 projects, and the average lead-form enquiry across our ad accounts costs $1.59: $1.27 in Tashkent and $2.13 in the regions. A free first step such as a trial lesson or master class makes enquiries several times cheaper, and a webinar can be that step.
 
 Our advice is to reply to each enquiry within 30 minutes, remind registrants in Telegram and offer the recording to those who missed it. You can read how we worked on an expert's presence in the [personal brand case](/en/blog/case-personal-brand/), or have your funnel reviewed in a [free audit](/en/request/). Note which source brought the most active participants, so the next budget is easier to split.
 

@@ -88,7 +88,7 @@ For testing hooks and variants on the ad side, see [Ad copy with AI: variants, q
 
 ## From Level Marketing's experience: copy is rarely the bottleneck
 
-We are a marketing agency in Tashkent, three years in the market, with 25+ specialists in targeting, SMM, video and analytics, more than 50 projects and more than $600,000 of ad budgets managed in our Meta accounts. We see copy from the inside: we judge ad copy by lead cost, not by how nice it sounds.
+We are a marketing agency in Tashkent, three years in the market, with 25+ specialists in targeting, SMM, video and analytics, more than 50 projects and more than $700,000 of ad budgets managed in our Meta accounts. We see copy from the inside: we judge ad copy by lead cost, not by how nice it sounds.
 
 Across our ad accounts the average lead-form cost depends far more on the niche than on a single phrase:
 

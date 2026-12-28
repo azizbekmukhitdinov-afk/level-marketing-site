@@ -60,7 +60,7 @@ Rasmiy [nosozliklarni tuzatish sahifasi](https://help.instagram.com/120686419363
 
 ## Level Marketing tajribasi: bir video — ikki auditoriya
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi. Jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reels’larni 48 soatda ishlab chiqaramiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi. Jamoada target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reels’larni 48 soatda ishlab chiqaramiz.
 
 Amaliy maslahatimiz: ulashishni yoqish oson, lekin videoni ikki platforma uchun yaroqli qiling. Izohda faqat Instagram’ga xos ko‘rsatmalar («bio’dagi havola») Facebook tomoshabinini chalg‘itadi — neytral chaqiriq yozing: «Xabar yozing» yoki telefon raqami. Har platformaning statistikasini alohida kuzating va arizalar qaysi biridan kelayotganini so‘rab boring. Murojaatlarga 30 daqiqada javob berish qoidamizni ikkala kanalga ham qo‘llang: Facebook xabarlari ko‘pincha e’tibordan chetda qoladi.
 

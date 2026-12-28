@@ -77,7 +77,7 @@ That is roughly 1.5–2 hours of your own time. AI speeds up the concept and the
 
 ## From Level Marketing's experience: where a pattern works in ads
 
-We are a marketing agency in Tashkent: three years in business, more than 30 brands working with us, and more than $600,000 of budgets managed in Meta ad accounts. In ads a pattern is usually a background, and a background has one job: to make the offer stand out. Two rules follow.
+We are a marketing agency in Tashkent: three years in business, more than 30 brands working with us, and more than $700,000 of budgets managed in Meta ad accounts. In ads a pattern is usually a background, and a background has one job: to make the offer stand out. Two rules follow.
 
 First, a pattern must never fight the text. In an ad creative the offer and the button matter most, and the ornament sits behind them at low contrast. Second, one or two patterns are enough for a brand; changing the pattern every week makes the brand harder to recognise (on consistent visuals: [Instagram Highlights design: covers, order and what goes inside](/en/blog/instagram-highlights-design/)).
 

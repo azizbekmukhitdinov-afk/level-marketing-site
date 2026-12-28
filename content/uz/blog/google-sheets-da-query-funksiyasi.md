@@ -51,7 +51,7 @@ Matn bo‘yicha filtrda bir tirnoq ishlatiladi: where C = 'Parda'. Qisman moslik
 
 ## Level Marketing tajribasi: avval savolni yozing, keyin formulani
 
-Level Marketing — 3 yildan beri ishlayotgan Toshkent marketing agentligi; Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Bunday hajmda jadval savolga javob bermasa, u shunchaki ro‘yxat bo‘lib qoladi. Shuning uchun so‘rovni yozishdan oldin savolni bir gapda yozishni maslahat beramiz: «qaysi manbadan eng arzon ariza keldi?» yoki «qaysi menejer javobsiz qolgan arizaga ega?».
+Level Marketing — 3 yildan beri ishlayotgan Toshkent marketing agentligi; Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Bunday hajmda jadval savolga javob bermasa, u shunchaki ro‘yxat bo‘lib qoladi. Shuning uchun so‘rovni yozishdan oldin savolni bir gapda yozishni maslahat beramiz: «qaysi manbadan eng arzon ariza keldi?» yoki «qaysi menejer javobsiz qolgan arizaga ega?».
 
 Misol uchun, kabinetlarimizda ariza narxi Toshkentda ko‘p sohada butun mamlakat auditoriyasidan qimmat: asbob-uskuna do‘koni uchun $0,68 va $0,45. Shu kabi farqni ko‘rish uchun jadvalda hudud ustuni bo‘lsin va QUERY ni group by hudud bilan yozing. Hisobotingizni birga tahlil qilish uchun [bepul audit so‘rang](/ariza/).
 

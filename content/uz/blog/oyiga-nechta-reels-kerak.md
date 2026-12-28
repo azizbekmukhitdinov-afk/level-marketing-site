@@ -64,7 +64,7 @@ Ekspertning shaxsiy brendi uchun ritm yumshoqroq: loyihalarimizda bu haftasiga 2
 
 ## Level Marketing tajribasi: loyihalarimizda nechta video bo‘lgan
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Ssenariy, suratga olish, montaj va target reklama bizda bitta jamoada, tayyor Reels’ni 48 soatda topshiramiz. Mana biz yozgan loyihalarning raqamlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Ssenariy, suratga olish, montaj va target reklama bizda bitta jamoada, tayyor Reels’ni 48 soatda topshiramiz. Mana biz yozgan loyihalarning raqamlari.
 
 | Loyiha | Nechta video | Natija haqida nima ma’lum |
 |---|---|---|

@@ -52,7 +52,7 @@ The total is 100.5 points and the bonus is 2,000,000 × 1.005 = 2,010,000 soums.
 
 ## From Level Marketing's experience: targets start with the niche
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of budgets in Meta ad accounts. Average lead-form cost across our accounts varies a great deal by niche: about $0.49 in medicine, $1.59 in education, $1.89 in B2B and production and $4.39 in furniture.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 of budgets in Meta ad accounts. Average lead-form cost across our accounts varies a great deal by niche: about $0.49 in medicine, $1.59 in education, $1.89 in B2B and production and $4.39 in furniture.
 
 The practical rule is that one cost target for every project is unfair. Take the starting target from your own industry and previous months. These are advertising figures rather than sales, so we also advise checking lead quality next to the price before judging anyone by it.
 

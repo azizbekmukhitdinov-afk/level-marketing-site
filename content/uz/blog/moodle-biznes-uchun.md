@@ -142,7 +142,7 @@ Dars markazda o‘tadi, topshiriq va materiallar Moodle’da. O‘quvchi javob y
 
 ## Level Marketing tajribasi: o‘quv loyihalarida onlayn platforma emas, birinchi qadam hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. Portfelimizda ta’lim sohasidan 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha yuritganmiz va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. Portfelimizda ta’lim sohasidan 25 dan ortiq loyiha bor: maktablar, o‘quv markazlari, kurslar va trenerlar.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha: ta’limda lid-forma orqali bitta lid taxminan 1,59 dollar turadi (taxminan 146 000 dollar sarf, 92 000 ga yaqin lid). Toshkent bo‘yicha o‘rtacha 1,27 dollar, viloyatlarda 2,13 dollar; til maktablarida odatda 2–4 dollar. Bular reklama raqamlari, sotuv emas.
 

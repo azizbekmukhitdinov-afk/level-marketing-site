@@ -69,7 +69,7 @@ Once a month, three blocks: news of the month, one useful number, one offer. In 
 
 ## From Level Marketing's experience: where a mailing list comes from
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. For this topic the key question is where the list comes from.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. For this topic the key question is where the list comes from.
 
 Across our ad accounts (lead-form ads; these are ad numbers, not sales), the average cost of a lead in B2B and production was $1.89: $1.33 in the regions and $2.18 in Tashkent. So a list of 500 contacts built through ads cost roughly $900–1,000. The practical rule that follows: never treat such a list as a one-off blast. Warm it up with an email sequence over 3–6 months.
 

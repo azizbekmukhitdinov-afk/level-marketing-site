@@ -69,7 +69,7 @@ For an owner: open id.egov.uz on a computer, go to the section and see which org
 
 ## From Level Marketing's experience: access discipline behind ad accounts
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. One rule follows from that work: access belongs to a person, not to a shared password. The same goes for government services.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. One rule follows from that work: access belongs to a person, not to a shared password. The same goes for government services.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026) show how much niches differ:
 

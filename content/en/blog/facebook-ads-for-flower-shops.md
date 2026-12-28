@@ -74,7 +74,7 @@ Reply speed decides half of the orders. The 30-minute rule from [Lead response t
 
 ## From Level Marketing's experience: seasonal peaks and reply speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed in Meta accounts. We have no separate lead-cost table for flower shops, so we give no numbers for them; below is what we carry over from general practice.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts. We have no separate lead-cost table for flower shops, so we give no numbers for them; below is what we carry over from general practice.
 
 - **A reply within 30 minutes.** As an agency we answer every lead within 30 minutes. For flowers the window is shorter: before a holiday a customer writes to 3–4 shops at once, and whoever replies first sells.
 - **We studied about 3,000 of our own ad videos.** We transcribed them and compared hold rate and lead cost. Our rules for hooks and video length come from that. For flowers we apply them like this: a ready bouquet and the price in the first 2 seconds.

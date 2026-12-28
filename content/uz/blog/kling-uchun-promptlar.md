@@ -103,7 +103,7 @@ Motion control — Kling’ning rasmiy hujjatiga ko‘ra, matn bilan birga rasm 
 
 ## Level Marketing tajribasi: AI klip — material, reklama emas
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Kling kabi generatorlar ishlab chiqarishni tezlashtiradi, lekin reklamani klipning o‘zi emas, uning birinchi soniyasi va taklifi sotadi. Buni biz o‘lchov bilan bilamiz: o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shu tahlil hook va video uzunligi qoidalarimizning asosi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Kling kabi generatorlar ishlab chiqarishni tezlashtiradi, lekin reklamani klipning o‘zi emas, uning birinchi soniyasi va taklifi sotadi. Buni biz o‘lchov bilan bilamiz: o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shu tahlil hook va video uzunligi qoidalarimizning asosi.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lead-form reklamalari, 2026-yil noyabrgacha) video ko‘p ishlatiladigan nishalarda quyidagicha:
 

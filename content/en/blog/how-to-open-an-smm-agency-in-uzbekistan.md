@@ -54,7 +54,7 @@ Formula: price = cost ÷ (1 − margin). Show the ad budget separately. Check wh
 
 ## From Level Marketing's experience: an agency runs on process
 
-Level Marketing is a three-year-old agency in Tashkent; founder Aziz Mukhitdinov has six years in marketing. We have more than 25 specialists, over 30 brands, more than 50 projects and over $600,000 of ad budgets managed.
+Level Marketing is a three-year-old agency in Tashkent; founder Aziz Mukhitdinov has six years in marketing. We have more than 25 specialists, over 30 brands, more than 50 projects and over $700,000 of ad budgets managed.
 
 Advice from our own system: take every client through six steps: starting point, strategy (plan versus actual), content, launch, optimisation and a final point-B report. We present the monthly report in person at the client’s office, and a specialist’s bonus depends on the client renewing, which points the team at long cooperation rather than a one-off effect. Our targets are Reels within 48 hours and a lead reply within 30 minutes. For your own project you can book a [free audit](/en/request/).
 

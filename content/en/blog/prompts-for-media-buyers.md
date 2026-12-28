@@ -76,7 +76,7 @@ By CPL, B wins. By qualified lead, A is almost 1.5 times cheaper. So add a CRM c
 
 ## From Level Marketing's experience: where the numbers behind a prompt come from
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $600,000 of ad budgets managed in Meta. Average numbers from those accounts (lead-form ads, not sales) give a prompt the right context.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta. Average numbers from those accounts (lead-form ads, not sales) give a prompt the right context.
 
 Across our ad accounts the average lead cost depends heavily on the niche:
 

@@ -1,5 +1,5 @@
 ---
-title: Instagram'da target reklama qanday sozlanadi: bosqichma-bosqich qo‘llanma
+title: Instagram’da target reklama qanday sozlanadi: bosqichma-bosqich qo‘llanma
 description: Meta Ads Manager orqali Instagram'da target reklamani noldan sozlash: maqsad tanlash, auditoriya, byudjet, kreativlar va birinchi haftadagi xatolar.
 date: 2026-10-22
 updated: 2026-10-23

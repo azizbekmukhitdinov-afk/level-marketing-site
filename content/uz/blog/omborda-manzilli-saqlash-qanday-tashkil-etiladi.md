@@ -56,7 +56,7 @@ Kodlar qanday tuzilishi [SKU nima va artikul qanday tuziladi: tayyor sxema](/blo
 
 ## Level Marketing tajribasi: yig‘ish tezligi mijozga ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida. Arzon ariza ko‘paysa, omborda tovarni topish vaqti ham muhim bo‘lib qoladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan 0,16–0,47 dollar oralig‘ida. Arzon ariza ko‘paysa, omborda tovarni topish vaqti ham muhim bo‘lib qoladi.
 
 Maslahatimiz: reklama boshlashdan oldin eng ko‘p so‘raladigan modellarning manzili va qoldig‘ini tekshiring, sotuvchi esa mijozga «bor» deyishdan oldin jadvalga qarasin. Biz arizaga 30 daqiqa ichida javob berishni qoida qilganmiz; javob tez bo‘lsa-yu, tovar topilmasa, foydasi yo‘q. Ulgurji savdoga oid ochiq keys: [TEH keysi: elektr asboblari ulgurjichisi onlayn savdoga chiqdi — $0,51 dan 18 661 ta murojaat](/blog/keys-teh-elektr-asboblar/). Reklama va buyurtma jarayonini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

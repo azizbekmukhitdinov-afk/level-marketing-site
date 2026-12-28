@@ -73,7 +73,7 @@ In Uzbekistan a phone has to be registered by its IMEI, and not every buyer know
 
 ## From Level Marketing's experience: ads for electronics stores
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old and have run more than 50 projects and over $600,000 of ad budgets. We have worked with electronics and tools stores on 5+ projects. These are averages across our ad accounts for lead-form ads (ad numbers, not sales):
+Level Marketing is a marketing agency in Tashkent: we are 3 years old and have run more than 50 projects and over $700,000 of ad budgets. We have worked with electronics and tools stores on 5+ projects. These are averages across our ad accounts for lead-form ads (ad numbers, not sales):
 
 | Metric | Value |
 |---|---|

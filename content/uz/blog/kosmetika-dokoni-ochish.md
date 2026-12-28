@@ -40,7 +40,7 @@ Har SKU bo‘yicha kirim sanasi va yaroqlilik muddatini yozing. Javonda muddati 
 
 ## Level Marketing tajribasi: maslahat orqali sotish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaydi, 30 dan ortiq brend va 25 dan ortiq mutaxassis. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Kosmetika do‘koni uchun alohida o‘rtacha lid narximiz yo‘q, shu sababli raqam va’da qilmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaydi, 30 dan ortiq brend va 25 dan ortiq mutaxassis. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Kosmetika do‘koni uchun alohida o‘rtacha lid narximiz yo‘q, shu sababli raqam va’da qilmaymiz.
 
 Maslahatimiz: mahsulotni emas, muammo va yechimni ko‘rsating — «quruq teriga nima tanlash kerak» kabi qisqa video savol beradigan mijozni olib keladi. Biz Reelsni 48 soat ichida tayyorlashga o‘rganganmiz. Direktdagi savolga 30 daqiqada javob bering va javobda narx hamda mavjudligini yozing. Teri kasalligi bo‘yicha davolash va’dasi bermang: bu reklama va ishonch nuqtai nazaridan xavfli; jiddiy holatda dermatologga yo‘naltiring. Natijani yozishmalar va sotuvlar soni bilan baholang.
 

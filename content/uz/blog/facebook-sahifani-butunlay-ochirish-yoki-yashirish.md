@@ -54,7 +54,7 @@ Mijoz sharhlari sahifa bilan birga yo‘qolishi mumkinligini hisobga oling. Onla
 
 ## Level Marketing tajribasi: sahifa o‘chishidan oldin aktivlarni tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish, 25 dan ortiq mutaxassis va 600 000 dollardan ortiq boshqarilgan Meta reklama byudjeti. Shu sababli sahifa biznesning muhim aktivi ekanini bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yillik ish, 25 dan ortiq mutaxassis va 700 000 dollardan ortiq boshqarilgan Meta reklama byudjeti. Shu sababli sahifa biznesning muhim aktivi ekanini bilamiz.
 
 Maslahatimiz: o‘chirishdan oldin sahifaga nima bog‘langanini yozib chiqing: reklama hisobi, Instagram, lid formalar, Messenger, sharhlar. Lidlarni yuklab oling, eski materiallarni saqlang va ruxsati bor odamlarni ogohlantiring. Sahifa hali faol reklamaga ulangan bo‘lsa, avval reklamani to‘xtating. Aktivlar ro‘yxatida har birining egasini ham yozing: reklama hisobi qaysi biznes portfelga tegishli, to‘lov kartasi kimniki, sahifaga kim kira oladi. Shunda sahifa o‘chgandan keyin kutilmagan hisob yoki yo‘qolgan kirish chiqmaydi. Sahifalar va kabinetlarni tartibga solishda yordam kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/). Yordamni o‘chirishdan keyin emas, oldin so‘rash foydaliroq, chunki 14 kundan keyin tiklash imkoni bo‘lmaydi.
 

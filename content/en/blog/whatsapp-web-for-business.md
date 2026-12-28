@@ -58,7 +58,7 @@ More: [WhatsApp Business: when a company in Uzbekistan needs it](/en/blog/whatsa
 
 ## From Level Marketing's experience: speed is the most expensive variable in a chat
 
-Level Marketing is a marketing agency in Tashkent: three years old, trusted by more than 30 brands, with more than $600,000 of Meta ad budgets managed. For an owner who runs ads and takes leads in WhatsApp, the main rule is this: ads bring in the lead, and speed of reply turns it into a sale.
+Level Marketing is a marketing agency in Tashkent: three years old, trusted by more than 30 brands, with more than $700,000 of Meta ad budgets managed. For an owner who runs ads and takes leads in WhatsApp, the main rule is this: ads bring in the lead, and speed of reply turns it into a sale.
 
 Our own routine is to answer a lead within 30 minutes. It is easier to keep for a manager whose browser stays open all working hours, because notifications arrive on the computer too. Write the rule down for yourself as well: from 9 to 19, who answers first, who covers for them and what happens in the evening.
 

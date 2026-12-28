@@ -83,7 +83,7 @@ A model may write "average cost per lead" as (40,000 + 50,000) / 2 = 45,000 soum
 
 ## From Level Marketing's experience: check the number before you believe it
 
-Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 25 specialists (analysts among them), and more than $600,000 of ad budgets managed in Meta ad accounts. We present the report to the client in person at their office every month, so a number cannot stay "roughly".
+Level Marketing is a marketing agency in Tashkent, three years old: more than 50 projects, more than 25 specialists (analysts among them), and more than $700,000 of ad budgets managed in Meta ad accounts. We present the report to the client in person at their office every month, so a number cannot stay "roughly".
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. AI helped organise the texts, but which indicator drives a decision was settled by the table and a person. The takeaway for an analyst: a model speeds the work up but does not remove the chain of checks.
 

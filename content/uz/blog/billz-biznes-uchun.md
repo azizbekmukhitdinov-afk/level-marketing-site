@@ -93,7 +93,7 @@ Shartli misol: 1 200 ta chek, o‘rtacha chek 180 000 so‘m, savdo 216 000 000 
 
 ## Level Marketing tajribasi: do‘kon dasturi va reklama bir raqamda
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha:
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha:
 
 | Ko‘rsatkich | Qiymat |
 |---|---|

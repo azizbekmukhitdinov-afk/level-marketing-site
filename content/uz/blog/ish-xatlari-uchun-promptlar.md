@@ -106,7 +106,7 @@ Tejam xatni tekshirishga ketadigan vaqtni ham hisobga oladi (4 daqiqaga kiritilg
 
 ## Level Marketing tajribasi: B2B xat va tezkor javob
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. B2B va ishlab chiqarish loyihalarimizda lid-forma reklamasi bo‘yicha o‘rtacha lid narxi $1,89 (kabinetlarimiz bo‘yicha o‘rtacha, sotuv emas); viloyatlarda $1,33, Toshkentda $2,18.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. B2B va ishlab chiqarish loyihalarimizda lid-forma reklamasi bo‘yicha o‘rtacha lid narxi $1,89 (kabinetlarimiz bo‘yicha o‘rtacha, sotuv emas); viloyatlarda $1,33, Toshkentda $2,18.
 
 Bundan xat bo‘yicha qoida chiqadi: B2B lid qimmat, shuning uchun uni yo‘qotmaslik muhim. Bizning ish tajribamiz: B2B’da ko‘pincha «qo‘ng‘iroq» tugmasi formadan yaxshi ishlaydi, xat esa qo‘ng‘iroqdan keyin kelishuvni mustahkamlaydi. Lidga 30 daqiqa ichida javob beramiz, shuning uchun birinchi xat tayyor shablon bo‘lishi kerak: 1-, 5- va 20-promptlar shu uchun. O‘z CRM’imizda AI yordamchi qo‘ng‘iroq sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi; xat va follow-up ham shu tartibga bog‘lanadi.
 

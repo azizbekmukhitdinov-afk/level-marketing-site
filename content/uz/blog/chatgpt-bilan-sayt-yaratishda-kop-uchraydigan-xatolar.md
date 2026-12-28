@@ -67,7 +67,7 @@ ChatGPT’dan shu ro‘yxat bo‘yicha kodni tekshirishni so‘rang, keyin brauz
 
 ## Level Marketing tajribasi: reklama saytdagi xatoni tez ko‘rsatadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bor, 30 dan ziyod brend bizga ishonadi va 600 ming dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklama tirbandlik olib kelganida saytdagi har bir nuqson pulga aylanadi: forma ishlamasa, reklama sarfi yonadi.
+Level Marketing — Toshkentdagi marketing agentligi, 25 dan ortiq mutaxassis bor, 30 dan ziyod brend bizga ishonadi va 700 ming dollardan ko‘proq reklama byudjetini boshqarganmiz. Reklama tirbandlik olib kelganida saytdagi har bir nuqson pulga aylanadi: forma ishlamasa, reklama sarfi yonadi.
 
 Shuni ham ayting: reklama ko‘rsatkichlari yaxshi, ammo ariza kam bo‘lsa, aybdor doim reklama emas, sahifa ham bo‘lishi mumkin. Ikkalasini alohida tekshiring.
 

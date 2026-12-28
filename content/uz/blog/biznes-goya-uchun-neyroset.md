@@ -95,7 +95,7 @@ Prompt namunasi: «Mana 10 ta suhbat javoblari. Takrorlanadigan 3 ta og‘riq nu
 
 ## Level Marketing tajribasi: g‘oya va talab o‘rtasidagi masofa
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Ko‘p yillik reklama ishidan bitta xulosa: g‘oyani chat emas, bozordagi raqam tasdiqlaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Ko‘p yillik reklama ishidan bitta xulosa: g‘oyani chat emas, bozordagi raqam tasdiqlaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha) bitta lid narxi nishga qarab keskin farq qiladi: elektronika va asbob do‘konlarida taxminan 0,39 dollar, ta’lim markazlarida 1,59 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas. Xulosa amaliy: o‘z g‘oyangiz uchun lid narxini oldindan taxmin qilmang, 2 haftalik kichik reklama yoki sinov sahifasi bilan o‘lchang.
 

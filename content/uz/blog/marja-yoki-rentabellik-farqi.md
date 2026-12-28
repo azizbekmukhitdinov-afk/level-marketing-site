@@ -47,7 +47,7 @@ Ustama tannarxga nisbatan, marja sotuv narxiga nisbatan hisoblanadi. 60 000 so�
 
 ## Level Marketing tajribasi: reklama marjaga sig‘adimi
 
-Level Marketing — Toshkentdagi agentlik, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Reklama rejasini tuzishda marja birinchi savol: bitta sotuvdan qoladigan pul bitta mijozni olib kelish narxidan katta bo‘lishi shart.
+Level Marketing — Toshkentdagi agentlik, Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Reklama rejasini tuzishda marja birinchi savol: bitta sotuvdan qoladigan pul bitta mijozni olib kelish narxidan katta bo‘lishi shart.
 
 Misol uchun, kabinetlarimizda elektronika va asbob do‘konlarida lid-formadagi ariza o‘rtacha 0,39 dollar, mebel va interyerda 4,39 dollar chiqqan. Bu reklama narxi, sotuv emas: ariza mijozga aylanguncha yana bir necha qadam bor. Shuning uchun maslahatimiz — ariza narxini sotuvga o‘tish foiziga bo‘lib, bitta sotuvga ketadigan reklama summasini toping va uni yalpi foyda bilan solishtiring. Sotuvga o‘tish 10 foiz bo‘lsa, 1 dollarlik ariza bitta sotuvga 10 dollar demakdir. Hisobingizni tekshirishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

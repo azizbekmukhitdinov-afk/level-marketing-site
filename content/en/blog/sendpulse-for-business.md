@@ -88,7 +88,7 @@ Everything you give the AI (catalogue, prices, phone numbers) goes to a third-pa
 
 ## From Level Marketing's experience: subscriber to enquiry
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of budgets in Meta ad accounts. We are not a SendPulse partner and do not claim to have worked with it; below are our observations about bots and collecting enquiries.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of budgets in Meta ad accounts. We are not a SendPulse partner and do not claim to have worked with it; below are our observations about bots and collecting enquiries.
 
 Average cost per lead across our ad accounts (lead-form ads, up to November 2026):
 

@@ -94,7 +94,7 @@ For ad numbers there is a separate article: [Analysing ad reports with AI: anoma
 
 ## From Level Marketing's experience: a report is a presentation, not a file
 
-We are a marketing agency in Tashkent: 3 years of work, more than 25 specialists, 30+ brands and more than $600,000 of ad budgets managed. Reports are our daily work, so we know that a report works not when it is sent, but when it is read and a decision follows.
+We are a marketing agency in Tashkent: 3 years of work, more than 25 specialists, 30+ brands and more than $700,000 of ad budgets managed. Reports are our daily work, so we know that a report works not when it is sent, but when it is read and a decision follows.
 
 That is why we present the monthly report to the client in person, in their office. Our process has six steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. The report comes last but returns to the number from step one: if point A was never written down, you cannot calculate how close you got to point B. Whether you add AI to reporting or not, the rule stays the same: fix the starting number first.
 

@@ -77,7 +77,7 @@ Taxminan 120 so‘z — sekin o‘qilganda 1 daqiqa. Qolgan vaqt har slaydda 20�
 
 ## Level Marketing tajribasi: slayd yig‘ishda biz nimani bilamiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet tajribasi bor. Har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet tajribasi bor. Har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz.
 
 Taqdimotga tegishli ikkita faktimiz: o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook ko‘rsatkichi, ushlab turish darajasi va lid narxini solishtirganmiz. Videoda hook ko‘rsatkichi aynan birinchi soniyalarni o‘lchaydi. Sizga qoida: 2-slayd savol yoki raqam bilan boshlansin, «Assalomu alaykum, mening mavzum...» bilan emas. Ikkinchi fakt: o‘z CRM tizimimizda AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Bundan qoida: AI ishlatilgan joyni slaydda aniq yozing — nimani tekshirdi, nimani odam hal qildi.
 

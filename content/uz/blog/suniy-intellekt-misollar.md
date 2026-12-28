@@ -60,7 +60,7 @@ Do‘kon egasi uchun amaliy yo‘nalish: [Do‘kon uchun AI: tavsiflar, sotuv ta
 
 ## Level Marketing tajribasi: algoritmga qanday ma’lumot berish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. 12–14-misollar (reklama algoritmi) bo‘yicha amaliy qoida shundan chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. 12–14-misollar (reklama algoritmi) bo‘yicha amaliy qoida shundan chiqadi.
 
 Algoritm o‘zi o‘rganadi, lekin o‘rganish uchun material kerak: mazmunli reklama va to‘g‘ri lid signali. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar auditoriya kengligi narxga ta’sir qilishini ko‘rsatadi: faqat Toshkent bo‘lgan auditoriya ko‘p sohada butun mamlakatdan qimmatroq. Masalan, kurslarda lid 1,58 dollarga (Toshkent) va 0,55 dollarga (butun mamlakat) to‘g‘ri kelgan, elektronika va asbob do‘konida 0,68 va 0,45 dollar. Tibbiyot bundan istisno. Qoida: AI’ga kerakli auditoriyani torroq cheklashdan oldin ikkala variantni sinab, lid narxini solishtiring.
 

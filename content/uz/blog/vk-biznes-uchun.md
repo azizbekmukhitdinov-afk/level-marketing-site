@@ -82,7 +82,7 @@ Shartli misol: 14 kunda 6 murojaat, 1 sotuv. Bir oyda 12 murojaat va 2 sotuv tax
 
 ## Level Marketing tajribasi: kanalni auditoriya va lid narxi bo‘yicha tanlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p boshqarilgan reklama byudjeti bor. Yangi kanalni ochishdan oldin biz lid narxini hududlar kesimida taqqoslashni tavsiya qilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ko‘p boshqarilgan reklama byudjeti bor. Yangi kanalni ochishdan oldin biz lid narxini hududlar kesimida taqqoslashni tavsiya qilamiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta, lid-forma reklamasi; bu reklama raqamlari, sotuv emas) quyidagicha farq ko‘rinadi:
 

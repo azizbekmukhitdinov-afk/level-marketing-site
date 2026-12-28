@@ -75,7 +75,7 @@ Practical rules:
 - Fix the style with 5–7 examples and return to them in later orders, so posts look like one brand.
 - When a picture in an ad brings a lead, answer within 30 minutes: a pretty picture without a fast reply does not deliver. That is the rule in our team.
 
-We have 25+ specialists (target ads, SMM, video, analytics) and have managed more than $600,000 of ad budgets in Meta accounts. We present results to the client in person at their office every month, and our specialists' bonus depends on the client renewing. So an illustration is judged not by "looks nice" but by plan versus actual: which leads and calls the picture brought.
+We have 25+ specialists (target ads, SMM, video, analytics) and have managed more than $700,000 of ad budgets in Meta accounts. We present results to the client in person at their office every month, and our specialists' bonus depends on the client renewing. So an illustration is judged not by "looks nice" but by plan versus actual: which leads and calls the picture brought.
 
 Two checks: can the offer under the picture be read in 3 seconds, and what is visible on the first screen. If either answer is no, change the order of elements, not the style.
 

@@ -43,7 +43,7 @@ Buyurtma qabul qilishda qo‘shimcha tovar taklif qilish uchun [upsell va cross-
 
 ## Level Marketing tajribasi: kutish ro‘yxatini reklama bilan to‘ldirish
 
-Biz Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Oldindan buyurtma reklamasida maslahatimiz — so‘rovni qiyin qilmaslik: bitta rasm yoki qisqa video, aniq muddat, narx va formada faqat ism bilan telefon. Ta’lim nishasida ko‘rganimizdek, bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtirgan, o‘rtacha lid $1.59 bo‘lgan. Bu boshqa nishadagi natija, lekin pulsiz ro‘yxatdan boshlash mantiqiga ko‘rsatma beradi.
+Biz Level Marketing — Toshkentdagi agentlik, 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Oldindan buyurtma reklamasida maslahatimiz — so‘rovni qiyin qilmaslik: bitta rasm yoki qisqa video, aniq muddat, narx va formada faqat ism bilan telefon. Ta’lim nishasida ko‘rganimizdek, bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtirgan, o‘rtacha lid $1.59 bo‘lgan. Bu boshqa nishadagi natija, lekin pulsiz ro‘yxatdan boshlash mantiqiga ko‘rsatma beradi.
 
 Arizaga 30 daqiqada javob berish qoidasini qo‘ying: kutayotgan odam tez soviydi. Buyurtma kampaniyasini [bepul auditda](/ariza/) birga rejalashtiramiz.
 

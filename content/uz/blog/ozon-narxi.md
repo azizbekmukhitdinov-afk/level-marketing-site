@@ -64,7 +64,7 @@ Shartli misol: oy davomida xorijdan 260 dollarlik tovar, umumiy og‘irligi 2 kg
 
 ## Level Marketing tajribasi: narx bilan reklama puli birga hisoblanadi
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha va 600 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Marketpleysda sotuvchi ko‘pincha faqat komissiyaga qaraydi, reklama xarajati esa keyin hisobga tushadi.
+Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha va 700 000 dollardan ko‘proq reklama byudjetini boshqarganmiz. Marketpleysda sotuvchi ko‘pincha faqat komissiyaga qaraydi, reklama xarajati esa keyin hisobga tushadi.
 
 Reklama kabinetlarimizda bitta lid narxi sohaga qarab keskin farq qiladi: elektronika va asbob do‘konlarida o‘rtacha $0,39, mebel va interyerda $4,39. Bu lead-forma raqamlari, sotuv emas va Ozon ichidagi reklama emas. Xulosa: tashqi reklamadan xaridor olib kelmoqchi bo‘lsangiz, o‘z sohangizda kichik sinov byudjeti bilan haqiqiy narxni o‘lchang. Hisobingizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

@@ -85,7 +85,7 @@ Ustama foyda 30% (72 000 so‘m) bo‘lsa, oylik foyda logistikadan keyin 12,3 m
 
 ## Level Marketing tajribasi: reklama arizasi logistikadan oldin turadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Yetkaziladigan har buyurtma avval ariza bo‘lib keladi, shuning uchun reklama va logistikani bitta hisobda ko‘rish kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonchi va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Yetkaziladigan har buyurtma avval ariza bo‘lib keladi, shuning uchun reklama va logistikani bitta hisobda ko‘rish kerak.
 
 Reklama kabinetlarimiz bo‘yicha lead-forma reklamasining o‘rtacha raqamlari:
 

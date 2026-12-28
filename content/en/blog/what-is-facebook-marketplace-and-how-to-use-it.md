@@ -52,7 +52,7 @@ Showing defects cuts questions and disputes. The same structure works on other p
 
 ## From Level Marketing's experience: channels for selling goods
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work and over 600,000 dollars of ad budgets. Across our ad accounts, average lead cost is 0.39 dollars for electronics and tool stores, 0.16–0.47 with instalments, and 0.2–3 dollars for ready furniture and mattresses. These are lead-form ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent with 3 years of work and over 700,000 dollars of ad budgets. Across our ad accounts, average lead cost is 0.39 dollars for electronics and tool stores, 0.16–0.47 with instalments, and 0.2–3 dollars for ready furniture and mattresses. These are lead-form ad figures, not sales.
 
 Do not depend on one platform. State price and instalment terms openly in your own Instagram or Telegram too, and record where each enquiry came from. To see where a sale costs less, [request a free audit](/en/request/).
 

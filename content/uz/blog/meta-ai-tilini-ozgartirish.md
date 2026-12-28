@@ -53,7 +53,7 @@ Bu sozlamalar javob tilini majburlamaydi: chatga qaysi tilda yozsangiz, ko‘pin
 
 ## Level Marketing tajribasi: qaysi tilda javob so‘rash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet o‘tgan. Shuning uchun tilni biz qulaylik emas, ish sifati masalasi deb bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet o‘tgan. Shuning uchun tilni biz qulaylik emas, ish sifati masalasi deb bilamiz.
 
 Amaliy maslahat: mijozga boradigan matnni AI yozganidan keyin, o‘sha tilda gaplashadigan odam o‘qib chiqsin. Narx, manzil, sana va va’dalarni alohida tekshiring. Kichik jamoa uchun uchta tayyor namuna yozib qo‘ying: «javobni o‘zbek tilida, qisqa, «siz» bilan yoz», shunga o‘xshash ruscha va inglizcha variant. Shunda har xodim bir xil ohangda ishlaydi. Yomon chiqqan iboralarni umumiy faylga yozib boring: bir oydan keyin o‘zingizning tekshiruv ro‘yxatingiz paydo bo‘ladi. Reklama matnlari va murojaat yo‘lingizni [bepul auditda](/ariza/) ko‘rib chiqishimiz mumkin.
 

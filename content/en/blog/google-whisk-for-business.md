@@ -88,7 +88,7 @@ Illustrative example (not a real calculation): you have 12 products and need to 
 
 ## From Level Marketing's experience: a visual idea versus an ad result
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. Those are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. Those are ad numbers, not sales.
 
 Tools like Whisk make pictures cheaper, but they do not guarantee results. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our conclusion: an ad is sold not by a pretty frame but by a clear promise and an understandable offer in the first seconds. So even at the moodboard stage the question is not "is it beautiful?" but "what does the customer understand in the first frame?".
 

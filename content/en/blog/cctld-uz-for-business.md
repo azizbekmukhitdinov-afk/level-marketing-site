@@ -69,7 +69,7 @@ The home page of cctld.uz has a "check domain" tool for the three zones. Use it 
 
 ## From Level Marketing's experience: a domain as the end of an ad click
 
-Every ad we launch ends at an address: a landing page, a site or a form. We are a Tashkent agency with 25+ specialists, 30+ brands and more than $600,000 in managed ad budgets, and a domain that is lost or controlled by a third party is a risk to all of it.
+Every ad we launch ends at an address: a landing page, a site or a form. We are a Tashkent agency with 25+ specialists, 30+ brands and more than $700,000 in managed ad budgets, and a domain that is lost or controlled by a third party is a risk to all of it.
 
 Some numbers from our ad accounts (lead-form ads, averages, not sales): B2B and production projects (10+) got about 20,000 leads for about $37,000, an average of $1.89 per lead; regions cost $1.33 and Tashkent $2.18. For B2B a call button often works better than a form, and it needs a working site and an address that buyers recognise as the company's.
 

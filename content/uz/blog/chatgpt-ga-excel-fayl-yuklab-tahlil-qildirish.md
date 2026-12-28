@@ -53,7 +53,7 @@ Bunday jadvalni olgach, ChatGPT dan “Tekstil pasayishi soni kamayganidanmi yok
 
 ## Level Marketing tajribasi: raqam manbadan boshlanadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq boshqarilgan reklama byudjeti. Reklama raqamlarida o‘rtacha ko‘rsatkich nimalar qo‘shilganiga bog‘liq. Masalan, reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida bitta lid o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar. Bu ikki sohani bitta jadvalda qo‘shib o‘rtacha chiqarsangiz, hech kimga yaramaydigan son hosil bo‘ladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq boshqarilgan reklama byudjeti. Reklama raqamlarida o‘rtacha ko‘rsatkich nimalar qo‘shilganiga bog‘liq. Masalan, reklama kabinetlarimiz bo‘yicha ta’lim yo‘nalishida bitta lid o‘rtacha 1,59 dollar, mebel va interyerda 4,39 dollar. Bu ikki sohani bitta jadvalda qo‘shib o‘rtacha chiqarsangiz, hech kimga yaramaydigan son hosil bo‘ladi.
 
 Shuning uchun maslahatimiz: ChatGPT ga faylni berishdan oldin “qaysi qatorlarni birga qo‘shish mumkin” degan savolga o‘zingiz javob bering. Kanal, shahar, filial va oyni alohida ustunlarda saqlang, keyin so‘rovda shu ustunlar bo‘yicha guruhlashni talab qiling. Reklama xarajati va lidlar jadvalini to‘g‘ri tuzishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

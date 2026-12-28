@@ -38,7 +38,7 @@ A low figure can have lawful reasons: investment, reliefs, low-margin activity, 
 
 ## From Level Marketing's experience: managing costs through ratios
 
-We have worked as a marketing agency in Tashkent for three years and have managed more than $600,000 of Meta ad budgets. Tax is not our field, but the principle is the same: if you do not record a ratio regularly, you notice the drift late.
+We have worked as a marketing agency in Tashkent for three years and have managed more than $700,000 of Meta ad budgets. Tax is not our field, but the principle is the same: if you do not record a ratio regularly, you notice the drift late.
 
 In our ad accounts, a lead-form lead in real estate and construction averages $2.02 and in B2B and production $1.89. These are advertising figures, not sales. Our advice: divide ad spend by revenue every month, as you would for tax burden, and look for the cause when the share rises. To build such a table together, [request a free audit](/en/request/). Repeat the calculation every quarter by the same method and show it to the manager.
 

@@ -69,7 +69,7 @@ Bu shartli misol. Model tez xulosa beradi, lekin sabab aytmaydi, faqat farazlar 
 
 ## Level Marketing tajribasi: raqam AI’dan emas, kabinetdan
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, jamoada 25+ mutaxassis (target, SMM, video, analitika).
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz, jamoada 25+ mutaxassis (target, SMM, video, analitika).
 
 Meta’ning o‘z reklama kabinetida AI paydo bo‘lganda biz uchun asosiy savol shu bo‘ldi: u raqamni tushuntiradimi yoki o‘zgartiradimi? Bizning qoida: AI kabinet ma’lumotini tushuntiradi, lekin byudjet va to‘xtatish qarorini mutaxassis qabul qiladi. Reklama videolarimizdan taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; shuning uchun “qaysi gap yaxshi ishladi” degan savolga taxmin emas, o‘z ma’lumotimiz bilan javob beramiz.
 

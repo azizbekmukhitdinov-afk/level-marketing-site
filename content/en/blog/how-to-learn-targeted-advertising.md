@@ -75,7 +75,7 @@ Describe each test on one page: business type, goal, budget and period, audience
 
 ## From Level Marketing's experience: lead cost depends on niche
 
-Level Marketing is a Tashkent agency with more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts. What helps a learner most is knowing what price to expect in a given niche. Average lead-form figures in our accounts:
+Level Marketing is a Tashkent agency with more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts. What helps a learner most is knowing what price to expect in a given niche. Average lead-form figures in our accounts:
 
 | Niche | Average cost per lead |
 |---|---|

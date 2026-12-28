@@ -107,7 +107,7 @@ About 8 hours saved. But this holds only if you check the 60 key texts yourself.
 
 ## From Level Marketing's experience: AI and client communication
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $600 000 of ad budgets managed. The rules below come from how we keep in touch with our own clients.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700 000 of ad budgets managed. The rules below come from how we keep in touch with our own clients.
 
 First rule: contact starts before the greeting. We have a rule to reply to a lead within 30 minutes, and if a client was left without an answer all year, a holiday message will not fix it. Second: we present the monthly report in person in the client's office. A greeting follows the same logic: if it is personal rather than mass, people answer.
 

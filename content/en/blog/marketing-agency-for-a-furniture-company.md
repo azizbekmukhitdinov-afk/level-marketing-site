@@ -2,7 +2,7 @@
 title: Marketing agency for a furniture company: leads and measuring
 description: A marketing agency for a furniture company: why furniture leads cost more, how to take them to a measurement and a contract, and what a sale costs.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: marketing-agency-for-a-furniture-company
 type: article
 tags: furniture, paid social ads, marketing agency, measurement
@@ -45,13 +45,13 @@ At the brief, a good agency will ask you: what is the average order value, how m
 
 Another question worth discussing early is seasonality and workshop capacity. If production is already running at its limit, ads for new orders will create a queue, and a queue in furniture means cancellations and bad reviews. Sometimes it is wiser to advertise ready-made items from stock or to state the production lead time in the form so that the customer knows straight away when they will receive their order.
 
-## From Level Marketing's experience: figures for furniture and costly purchases
+## From Level Marketing's experience: an interior studio and a mattress brand
 
 According to our clients' ad accounts over roughly the last three years, the average cost per lead in furniture and interiors is about $4.39. The spread within the niche is wide: about $7.2 in interior design and $1-3 in ready-made furniture. These are Meta lead forms and the cost of advertising, excluding the agency's work and filming. For comparison, the average cost per lead for clinics is about $0.49, and for B2B and manufacturing about $1.89: furniture is the most expensive in this group.
 
-That is why the offer matters more than usual in furniture. An example from our work with another costly purchase is the jewellery shop Chorsu Gold Center. There we created the brand identity, worked with the client to formulate a unique offer of "an interest-free instalment plan over 5 years", and produced all the creatives in the brand's style; the campaign ran for 3 months.
+The closest match to made-to-order furniture is the [interior design studio case](/en/blog/case-interior-design-studio/): the studio does design projects, renovation and custom furniture. An ad budget of about $43,000 brought nearly 11,000 enquiries (chats, form leads and calls) at about $4 each. The best videos were walk-throughs of a finished apartment: one of them brought 817 enquiries at $3.50. A video about one narrow task, restaurant design, brought enquiries at $2.10, half the average cost.
 
-How we present instalment plans can also be seen in the case of the tool shop TEH: the product card showed in large type not the full price but the monthly payment, "72,000 soums x 12 months". The card "electric saw, no down payment, 72,000 soums a month" brought in 895 enquiries at $0.24 each, while an ordinary review with no offer brought enquiries at $3.03. For furniture the lesson is simple: in your ads and your profile, show the monthly payment as well as the full price.
+Ready-made products sell differently, as the [mattress brand case](/en/blog/case-mattress-brand/) shows. Mattresses look the same in photos, so the ads showed one model in detail: height, firmness, what is inside, what fabric the cover is made of. The result was 26,500 enquiries at $0.56 on an ad budget of about $15,000. Chats cost half as much as form leads: before buying, people want to check size and price. For ready-made furniture the lesson is simple: show one model in detail and answer chats quickly.
 
 How the work is organised overall. At the brief we look at point A: current sales, the average order value and the path to a contract. Then comes a strategy with a monthly plan, filming finished projects on your premises (we need time, space and the product), the launch and daily monitoring of the cost per lead. Based on test results, we move the budget to where it works best. Every month we present the report at your office: reach, leads, cost per lead and sales, which we count together.
 
@@ -74,7 +74,7 @@ What follows from this:
 - then find out your current conversion rate: how many of last month's leads became contracts;
 - if conversion is low, the first money is better spent on reply speed and on the measurement stage than on a bigger budget.
 
-It helps when the offer lowers the barrier to a costly purchase. At Chorsu Gold Center that offer was an interest-free instalment plan over 5 years, and sales over the 3 months of the campaign came to $600,000; the details are in the [Chorsu Gold Center case study](/en/blog/case-chorsu-gold-center/). For your furniture this is not a promise but an example of how purchase terms can be stronger than a discount.
+It helps when the offer lowers the barrier to a costly purchase. In the [TEH tool shop case](/en/blog/case-teh-power-tools/) the product card showed in large type not the full price but the monthly payment. That card brought in 895 enquiries at $0.24 each, while an ordinary review with no offer brought enquiries at $3.03. For your furniture this is not a promise but an example of how purchase terms can be stronger than a discount.
 
 For comparison, lead costs in other niches are collected in our [cost per lead table by industry](/en/blog/cost-per-lead-by-industry-uzbekistan/).
 

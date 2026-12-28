@@ -59,7 +59,7 @@ Aksiya shartlari ochiq bo‘lsin: muddat, qaysi tovarlarga, qoldiq soni va bonus
 
 ## Level Marketing tajribasi: taklif reklamada qanday ishlaydi
 
-Biz Toshkentdagi marketing agentlikmiz; 600 000 dollardan ortiq Meta byudjetini boshqarganmiz va 25 dan ortiq ta’lim loyihasi bilan ishlaganmiz. Ta’limda o‘rtacha lid narxi bizning kabinetlarimizda taxminan 1,59 dollar, bepul birinchi qadam (sinov darsi yoki master-klass) esa arizani bir necha baravar arzonlashtirishi mumkin. Bu reklama raqami, sotuv kafolati emas.
+Biz Toshkentdagi marketing agentlikmiz; 700 000 dollardan ortiq Meta byudjetini boshqarganmiz va 25 dan ortiq ta’lim loyihasi bilan ishlaganmiz. Ta’limda o‘rtacha lid narxi bizning kabinetlarimizda taxminan 1,59 dollar, bepul birinchi qadam (sinov darsi yoki master-klass) esa arizani bir necha baravar arzonlashtirishi mumkin. Bu reklama raqami, sotuv kafolati emas.
 
 Yana bir odatimiz: oylik hisobotda reja va haqiqiy natijani yonma-yon ko‘rsatamiz. Aksiyani ham shunday yuriting: oldindan kutilgan ariza va savdo sonini yozing, tugagach haqiqiysi bilan solishtiring va keyingi taklifni shu farqqa qarab tuzing.
 

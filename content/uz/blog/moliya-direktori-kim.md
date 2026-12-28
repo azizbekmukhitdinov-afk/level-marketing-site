@@ -52,7 +52,7 @@ Avval savdo rejasi, keyin tannarx, doimiy xarajat va investitsiya. Har bir qator
 
 ## Level Marketing tajribasi: reklama xarajati moliya rejasida
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Shuning uchun CFOlarga aniq maslahat bera olamiz: reklamani “xarajat” qatorida bitta summa bilan qoldirmang.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Shuning uchun CFOlarga aniq maslahat bera olamiz: reklamani “xarajat” qatorida bitta summa bilan qoldirmang.
 
 Byudjetni kanal va oy bo‘yicha yozing, yonida ariza soni, sotuv va to‘lov muddatini kuzating. Lid narxi soha bo‘yicha juda farqli: bizning kabinetlarda o‘rtacha ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar, klinikalarda 0,49 dollar. Shuning uchun boshqa sohaning raqami bilan reja tuzib bo‘lmaydi. Pul qaytish muddati reklama kuni emas, mijoz to‘lagan kuni bilan hisoblanadi. Hisobotlarni mijoz ofisida oyma-oy taqdim etamiz; marketing qismingizni ko‘rib chiqish uchun [bepul auditga](/ariza/) yoziling. Unda xarajat, ariza va sotuvni bitta jadvalga keltirishdan boshlaymiz.
 

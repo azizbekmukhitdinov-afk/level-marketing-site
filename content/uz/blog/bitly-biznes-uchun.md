@@ -81,7 +81,7 @@ Bu yerdan xulosa: eng ko‘p skan emas, eng arzon **ariza** muhim. A banneri ska
 
 ## Level Marketing tajribasi: reklama raqami va offline raqamni aralashtirmaslik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 30 dan ortiq brend bilan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bu yerda reklama sohasidagi raqamlarimiz: ular lid-forma reklamasi bo‘yicha, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 30 dan ortiq brend bilan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Bu yerda reklama sohasidagi raqamlarimiz: ular lid-forma reklamasi bo‘yicha, sotuv emas.
 
 Ko‘chmas mulk va qurilish segmentida reklama kabinetlarimiz bo‘yicha lid-formadan bitta lidning o‘rtacha narxi taxminan $2,02; butun mamlakat bo‘yicha $1,29, viloyatlarda $2,75. Bu raqamlar sizga nima beradi? Banner yoki QR natijasini o‘lchaganda taqqoslash uchun chegara: agar bannerdan kelgan ariza narxi onlayn lid narxidan keskin yuqori bo‘lsa, banner brend uchun ishlayotgan bo‘lishi mumkin, lekin lid manbai sifatida qimmat. Bunday banner uchun “qancha ariza” emas, “qancha ko‘rinish” deb alohida maqsad qo‘yish kerak.
 

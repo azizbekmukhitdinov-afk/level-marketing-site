@@ -64,7 +64,7 @@ Nomning kirill yoki o‘zbekcha harflari (o‘, g‘, sh, ch) username va domend
 
 ## Level Marketing tajribasi: nom reklamada va arizada qanday ishlaydi
 
-Level Marketing agentligi Toshkentda 3 yildan beri faoliyat yuritadi, Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. IT va boshqa kurslarga yaqin ta’lim yo‘nalishida 25 dan ortiq loyihamiz bor.
+Level Marketing agentligi Toshkentda 3 yildan beri faoliyat yuritadi, Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. IT va boshqa kurslarga yaqin ta’lim yo‘nalishida 25 dan ortiq loyihamiz bor.
 
 Quyidagi o‘rtacha ko‘rsatkichlar lid-forma reklamalaridan, reklama kabinetlarimiz bo‘yicha va 2026-yil noyabrgacha olingan:
 

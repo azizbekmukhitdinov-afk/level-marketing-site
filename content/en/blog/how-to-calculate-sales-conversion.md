@@ -44,7 +44,7 @@ With slow-deciding customers, some December leads pay in January. Dividing this 
 
 ## From Level Marketing's experience: lead price and conversion
 
-Level Marketing has worked in Tashkent for 3 years and managed over $600,000 of Meta ad budgets. Across our ad accounts, education brought about 92,000 lead-form leads at an average of $1.59: $1.27 in Tashkent, $2.13 in the regions. That is an advertising figure, not a sales conversion.
+Level Marketing has worked in Tashkent for 3 years and managed over $700,000 of Meta ad budgets. Across our ad accounts, education brought about 92,000 lead-form leads at an average of $1.59: $1.27 in Tashkent, $2.13 in the regions. That is an advertising figure, not a sales conversion.
 
 The practical point: a cheap lead and high conversion are different things, so read both numbers together. We advise recording each lead's source in the CRM, watching uncalled leads separately and, if you offer a free first step such as a trial lesson, measuring attendance too. Our CRM's AI assistant reminds us of leads with no call. We can check the path from ad to payment in a [free audit](/en/request/).
 

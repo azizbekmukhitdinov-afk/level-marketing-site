@@ -68,7 +68,7 @@ Bepul rejada videoga suv belgisi qo‘yiladi, shuning uchun reklama uchun u yara
 
 ## Level Marketing tajribasi: kredit emas, ariza narxini sanang
 
-Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Video bizda jarayonning bir qismi, Reels’ni 48 soatda ishlab chiqaramiz.
+Level Marketing Toshkentdagi marketing agentligi: jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Video bizda jarayonning bir qismi, Reels’ni 48 soatda ishlab chiqaramiz.
 
 AI klipga pul to‘lashdan oldin solishtirishni maslahat beramiz: bitta foydali klip qanchaga tushadi va u reklamada nimani o‘zgartiradi. Kabinetlarimiz bo‘yicha o‘rtacha, B2B sohasida lid-forma arizasi $1,89, elektronika do‘konlarida $0,39. Bu reklama raqami, sotuv emas. Arzon sohada bir necha variant sinash tez o‘zini oqlashi mumkin, lekin klip hook o‘rnini bosmaydi: birinchi soniyalarni o‘zingiz yozing. Videolaringizni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/).
 

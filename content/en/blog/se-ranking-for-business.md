@@ -71,7 +71,7 @@ At 50 queries you use 2.5% of the Core daily limit of 2k. If one site is all you
 
 ## From Level Marketing's experience: compare SEO with a lead price
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600 000 of ad budgets managed. SEO tools show positions, but a business needs leads, so convert positions to money.
+We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700 000 of ad budgets managed. SEO tools show positions, but a business needs leads, so convert positions to money.
 
 Take the monthly cost of the tool plus content, divide by the number of leads that came from search, and compare with a paid-ad lead in your niche. Across our Meta ad accounts (lead-form ads, all periods to November 2026) the average lead costs:
 

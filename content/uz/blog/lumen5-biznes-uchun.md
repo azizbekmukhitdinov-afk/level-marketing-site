@@ -66,7 +66,7 @@ Mijozlar tez-tez so‘raydigan 5 savolni (yetkazib berish, kafolat, to‘lov, qa
 
 ## Level Marketing tajribasi: matndan video qachon lid beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; shu asosda hook va video uzunligi bo‘yicha qoidalarimiz chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; shu asosda hook va video uzunligi bo‘yicha qoidalarimiz chiqqan.
 
 Biz ishni 6 bosqichda yuritamiz: brief va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Video uchun bu shuni anglatadi: avval maqsad (nima uchun video), keyin format. Hisobotni mijoz ofisida shaxsan taqdim etamiz va mutaxassislar bonusi mijozning shartnomani yangilashiga bog‘liq, shuning uchun “chiroyli video” emas, natija muhim.
 

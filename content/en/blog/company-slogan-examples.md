@@ -51,7 +51,7 @@ The method is detailed in [how to create a slogan](/en/blog/how-to-create-a-slog
 
 ## From Level Marketing's experience: test slogans in ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We have managed over $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We have managed over $700,000 of ad budgets in Meta accounts.
 
 Advice: do not argue about a slogan for weeks; test it in ads. Put two or three slogans on the same creative and see which brings more questions. To review slogan, offer and ads together, [request a free audit](/en/request/).
 

@@ -87,7 +87,7 @@ Shartli misol: 1 000 ta tashrif, umumiy sahifada konversiya 2% bo‘lsa — 20 t
 
 ## Level Marketing tajribasi: saytdan arizagacha
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 30 dan ortiq brend bilan hamkorlik qilgan, Meta kabinetlarida $600 000 dan ortiq byudjetni boshqargan. Ta’lim sohasida 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri bozorda, 30 dan ortiq brend bilan hamkorlik qilgan, Meta kabinetlarida $700 000 dan ortiq byudjetni boshqargan. Ta’lim sohasida 25 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha ta’limda lid-forma reklamasidan o‘rtacha lid narxi taxminan $1,59 (Toshkentda $1,27, viloyatda $2,13), lekin bu faqat reklama raqami, sotuv emas. Saytga nisbatan biz quyidagilarni ishlatamiz:
 

@@ -67,7 +67,7 @@ Now two questions. First: how many nights must be booked to cover 3,000,000 soum
 
 ## From Level Marketing's experience: your own booking channel next to a platform
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses and with 5 tourism projects.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed. We have worked with 10+ restaurant, food and hotel businesses and with 5 tourism projects.
 
 A platform fee is a permanent cost: 15.5% leaves with every booking. So a useful idea for a host is simple: have your own channel for repeat guests and referrals. The base of such a channel is an Instagram page, a request form and a fast reply. We advise clients to reply to a lead within 30 minutes: a traveller compares several options and writes to whoever answered first. We make Reels in 48 hours, because a video of the rooms convinces more than photos.
 

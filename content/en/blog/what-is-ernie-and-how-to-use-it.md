@@ -49,7 +49,7 @@ A test prompt:
 
 ## From Level Marketing's experience: test on your task
 
-We are a marketing agency in Tashkent with more than 25 specialists, and over 30 brands trust us. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. We have managed more than $600,000 of budgets in Meta ad accounts.
+We are a marketing agency in Tashkent with more than 25 specialists, and over 30 brands trust us. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads nobody has called. We have managed more than $700,000 of budgets in Meta ad accounts.
 
 The advice is to choose a model by your repeating task, not by an announcement or a ranking. Prepare ten identical real tasks with personal data removed, give them to two or three models and count the errors. Put quality, time and price per answer in one table and repeat every quarter, as models change fast. To see together where AI helps your processes, [book a free audit](/en/request/).
 

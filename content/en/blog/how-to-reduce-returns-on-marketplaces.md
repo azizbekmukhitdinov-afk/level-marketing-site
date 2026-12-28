@@ -38,7 +38,7 @@ The Uzum manual notes that an accurate size chart reduces returns. For clothes a
 
 ## From Level Marketing's experience: the promise must match the item
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $600,000 of ad budgets managed. Across our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, ranging from $0.16 to $0.47 with an instalment offer. This is the price of an advertising enquiry, not a marketplace figure.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $700,000 of ad budgets managed. Across our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, ranging from $0.16 to $0.47 with an instalment offer. This is the price of an advertising enquiry, not a marketplace figure.
 
 The practical point for sellers: cheap enquiries and many orders help only if the item matches what was promised. Compare price, contents and terms in the advert with the listing word for word. An electronics store's results are described in the [iComfort case](/en/blog/case-icomfort/). To check your ad promises, [book a free audit](/en/request/).
 

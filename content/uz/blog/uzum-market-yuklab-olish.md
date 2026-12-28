@@ -71,7 +71,7 @@ Fikringizdan qaytsangiz: rasmiylashtirgandan keyin 5 daqiqa ichida @Uzum_Support
 
 ## Level Marketing tajribasi: xaridor ilovasi va sotuvchi kabineti ikki xil narsa
 
-Level Marketing agentligiga (Toshkent) 30 dan ortiq brend ishonch bildirgan, Meta reklamasida boshqargan byudjetimiz esa 600 ming dollardan ortiq. Do‘kon egalariga maslahatimiz: xaridor sifatida buyurtma berib ko‘ring, lekin sotish uchun boshqa yo‘l kerak. Ilovada o‘z toifangizni mijoz ko‘zi bilan ko‘ring: narx, rasm sifati, sharhlar va yetkazish muddati.
+Level Marketing agentligiga (Toshkent) 30 dan ortiq brend ishonch bildirgan, Meta reklamasida boshqargan byudjetimiz esa 700 ming dollardan ortiq. Do‘kon egalariga maslahatimiz: xaridor sifatida buyurtma berib ko‘ring, lekin sotish uchun boshqa yo‘l kerak. Ilovada o‘z toifangizni mijoz ko‘zi bilan ko‘ring: narx, rasm sifati, sharhlar va yetkazish muddati.
 
 Uzum’ga tovar chiqarishdan oldin bitta sotuvdan qoladigan pulni komissiya, logistika va reklamadan keyin hisoblang. Reklama bilan tashqaridan olib kelingan trafik ham arizaning narxiga ega, uni marja bilan solishtiring. Bu hisobni birga qilish uchun [bepul auditga yoziling](/ariza/).
 

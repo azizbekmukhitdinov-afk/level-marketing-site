@@ -85,7 +85,7 @@ One more risk: the agent can write code that looks convincing but is wrong. Alwa
 
 ## From Level Marketing's experience: what to measure before automating
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta. The numbers below are averages across our ad accounts and describe ads, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta. The numbers below are averages across our ad accounts and describe ads, not sales.
 
 A typical situation: an owner says "I need a program that handles leads automatically", but does not know how many leads arrive or what they cost. That is why our process starts with step one: brief and point A, then strategy, content, launch, optimisation and report. Automation is best built in the same order: measure first, build second.
 

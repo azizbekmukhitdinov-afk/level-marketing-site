@@ -140,7 +140,7 @@ Demak, sayt kodi buzilsa, xosting emas, dasturchi kerak. Shoshilinch holat uchun
 
 ## Level Marketing tajribasi: xosting va reklama byudjeti
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 25 dan ortiq mutaxassis ishlaydi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama saytga olib kelsa, xosting reklama pulining bir qismiga aylanadi: sayt ishlamasa, to‘lov qilingan har bir bosish behuda.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil bozorda; 25 dan ortiq mutaxassis ishlaydi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama saytga olib kelsa, xosting reklama pulining bir qismiga aylanadi: sayt ishlamasa, to‘lov qilingan har bir bosish behuda.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma reklamalari):
 

@@ -49,7 +49,7 @@ Telegram kanal, YouTube yoki Instagram auditoriya to‘plashni talab qiladi. Dar
 
 ## Level Marketing tajribasi: reklama ham xarajat
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha bitta ariza o‘rtacha $1,59, mebel va interyerda $4,39. Bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha bitta ariza o‘rtacha $1,59, mebel va interyerda $4,39. Bu ariza narxi, sotuv emas.
 
 Internetda pul ishlashni boshlayotgan odam uchun maslahat: mijoz topish bepul emasligini hisobga oling. Agar siz sotadigan narsaning bir buyurtmadan qoladigan puli ariza narxidan bir necha marta katta bo‘lmasa, pullik reklama zarar keltiradi. Avval tanishlar va organik kanallarda sinang, keyin kichik byudjet bilan. Allaqachon biznesingiz bo‘lsa, raqamlaringizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

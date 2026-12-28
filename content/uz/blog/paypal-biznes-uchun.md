@@ -126,7 +126,7 @@ Yana bir qoida: oldindan to‘lov (avans) foizini invoysga yozing. Yangi mijoz b
 
 ## Level Marketing tajribasi: to‘lov — sotuvning bir qismi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda uch yildan beri ishlaymiz. 50 dan ortiq loyiha, 30+ brend ishonchi va Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda uch yildan beri ishlaymiz. 50 dan ortiq loyiha, 30+ brend ishonchi va Meta reklama kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 To‘lov masalalari ichki ish kabi ko‘rinadi, lekin reklama arizasi pulga aylanishini aynan shular hal qiladi. Qoidalar reklama kabinetlarimiz va arizaga 30 daqiqa ichida javob beradigan savdo amaliyotimizdan kelib chiqadi. Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarish lid-forma arizasi uchun o‘rtacha 1,89 dollar to‘laydi: viloyatlarda taxminan 1,33, Toshkentda taxminan 2,18 dollar. Bu reklama raqamlari, sotuv emas. Chet eldan kelgan ariza «qanday to‘layman» deb so‘rasa-yu javob ikki kunda kelsa, arzon ariza behuda ketadi.
 

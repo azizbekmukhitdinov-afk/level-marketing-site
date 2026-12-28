@@ -81,7 +81,7 @@ Domen ro‘yxatdan o‘tkazuvchisi, akkaunt emaili va oxirgi o‘zgarish sanasin
 
 ## Level Marketing tajribasi: reklama yoqilgan sayt nazoratsiz qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Saytga reklama yurayotgan bo‘lsa, maslahatimiz: har ertalab saytni telefonda oching va haftada bir marta sinov arizasi yuboring. Nosozlikni mijozdan emas, o‘zingiz birinchi bilganingiz ma’qul.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Saytga reklama yurayotgan bo‘lsa, maslahatimiz: har ertalab saytni telefonda oching va haftada bir marta sinov arizasi yuboring. Nosozlikni mijozdan emas, o‘zingiz birinchi bilganingiz ma’qul.
 
 Sinov arizasida “test” deb yozing va u sotuvchining telefoniga necha daqiqada yetganini belgilang.
 

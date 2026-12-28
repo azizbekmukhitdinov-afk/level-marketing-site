@@ -53,7 +53,7 @@ Subbrend yangi mijoz eski nom bilan sizga kelmaydigan yoki eski mijoz yangi takl
 
 ## Level Marketing tajribasi: yangi yo‘nalish reklamada nimani o‘zgartiradi
 
-Biz Toshkentdagi marketing agentligida ishlaymiz, reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Subbrendni muhokama qilayotgan tadbirkor uchun eng foydali kuzatuvimiz shu: ariza narxi soha va taklifga qarab keskin o‘zgaradi. Meta lid-forma reklamalarimizda mebel va interyer bo‘yicha o‘rtacha CPL 4,39 dollar, ichida interyer dizayni eng qimmati, tayyor mebel va matraslar esa 0,2–3 dollar oralig‘ida. Ya’ni bir do‘kon ichidagi ikki yo‘nalish ham butunlay boshqa iqtisodiyotga ega bo‘lishi mumkin.
+Biz Toshkentdagi marketing agentligida ishlaymiz, reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Subbrendni muhokama qilayotgan tadbirkor uchun eng foydali kuzatuvimiz shu: ariza narxi soha va taklifga qarab keskin o‘zgaradi. Meta lid-forma reklamalarimizda mebel va interyer bo‘yicha o‘rtacha CPL 4,39 dollar, ichida interyer dizayni eng qimmati, tayyor mebel va matraslar esa 0,2–3 dollar oralig‘ida. Ya’ni bir do‘kon ichidagi ikki yo‘nalish ham butunlay boshqa iqtisodiyotga ega bo‘lishi mumkin.
 
 Shuning uchun maslahatimiz: nom va logotipga pul tikishdan oldin yangi yo‘nalishni alohida reklama kampaniyasi qilib sinang va uning ariza narxini asosiy yo‘nalishdan ajratib hisoblang. Ikkalasini bitta kampaniyaga aralashtirsangiz, qaysi biri o‘zini oqlayotganini ko‘rmaysiz. Bu natijalar reklama ko‘rsatkichi, savdo emas, shuning uchun sotuvni alohida kuzating. Yangi yo‘nalishingizni ko‘rib chiqishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

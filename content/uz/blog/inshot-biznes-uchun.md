@@ -87,7 +87,7 @@ CapCut’ning AI imkoniyatlari haqida — [CapCut AI nima: biznes uchun subtitr 
 
 ## Level Marketing tajribasi: Reels montajida nimaga e’tibor beramiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyida telefonda tayyorlangan video uchun agentlik tajribasidan chiqqan umumiy qoidalar bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyida telefonda tayyorlangan video uchun agentlik tajribasidan chiqqan umumiy qoidalar bor.
 
 Taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook ko‘rsatkichi, ushlab turish va lid narxini solishtirganmiz. Bundan amaliy xulosa: montajdagi eng muhim joy birinchi soniyalar, dastur emas. InShot yoki boshqa ilova bo‘lsin, birinchi kadrda aniq taklif yoki savol turishi kerak, pauzalar kesilishi lozim.
 

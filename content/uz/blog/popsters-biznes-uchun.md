@@ -103,7 +103,7 @@ Oxirgi ustun eng muhimi: unda nusxa emas, o‘z g‘oyangiz bo‘ladi. Har oy 10
 
 ## Level Marketing tajribasi: raqobatchi postida nimaga qarash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, $600 000 dan ortiq reklama byudjeti. Taxminan 3 000 ta o‘z reklama videomizni matnga o‘tkazib, ularning hook rate (boshida ushlab qolish), hold rate (oxirigacha ko‘rish) va lid narxini solishtirganmiz. Shu ishdan raqobatchi postlarini o‘qish uchun amaliy xulosa: faollik soniga emas, postning birinchi soniyalari va qancha vaqt ushlab turishiga qarang.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, $700 000 dan ortiq reklama byudjeti. Taxminan 3 000 ta o‘z reklama videomizni matnga o‘tkazib, ularning hook rate (boshida ushlab qolish), hold rate (oxirigacha ko‘rish) va lid narxini solishtirganmiz. Shu ishdan raqobatchi postlarini o‘qish uchun amaliy xulosa: faollik soniga emas, postning birinchi soniyalari va qancha vaqt ushlab turishiga qarang.
 
 Shuning uchun Popsters’dan olgan ro‘yxatdagi har bir videoga uch savol bering: birinchi 3 soniyada nima bor, qaysi joyda burilish bor, oxirida nima so‘raladi. Faqat «ko‘p layk olgan» deb nusxa ko‘chirmang: layk soni ko‘pincha mavzuning o‘ziga bog‘liq, sizning mijozingiz esa boshqa narsa so‘rashi mumkin.
 

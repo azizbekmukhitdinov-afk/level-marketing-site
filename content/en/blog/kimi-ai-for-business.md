@@ -55,7 +55,7 @@ Practical rule: treat everything you upload to Kimi as "possibly visible to outs
 
 ## From Level Marketing's experience: presentations and proposals
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, 30+ brands, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. We present the monthly report to the client in person at their office.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, 30+ brands, over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. We present the monthly report to the client in person at their office.
 
 Three rules come out of that practice. First: AI builds the slides, but you take every number from your own report by hand; one wrong figure destroys trust. Second: one idea per slide, while AI often squeezes five sentences into one. Third: a client presentation always ends with a concrete next step: a request, an application or a meeting.
 

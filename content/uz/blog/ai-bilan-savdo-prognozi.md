@@ -72,7 +72,7 @@ Noyabrdagi katta xato sababini izlang: aksiya kechikkanmi, tovar yetmaganmi yoki
 
 ## Level Marketing tajribasi: reklama raqami sotuv emas
 
-Biz — Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu sotuv emas, reklama ko‘rsatkichi.
+Biz — Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu sotuv emas, reklama ko‘rsatkichi.
 
 Prognoz uchun amaliy xulosa: lid sonini sotuvga aylantirishda o‘z konversiyangizdan foydalaning, begona nishaning raqamini ko‘chirmang. Lidlar, uchrashuvlar va to‘lovlar alohida ustunlarda yozilsa, AI voronkaning qaysi bosqichi oqsayotganini ko‘rsata oladi. CRM’da javobsiz qolgan lidlarni ham belgilang: bizning CRM’imiz qo‘ng‘iroqsiz lidlarni jamoaga eslatadi.
 

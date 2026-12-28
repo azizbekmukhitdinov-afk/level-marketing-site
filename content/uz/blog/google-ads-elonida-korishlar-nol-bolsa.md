@@ -67,7 +67,7 @@ Kampaniya tili va e’lon tili mijoz qidiradigan tilga mos kelmasa, qamrov sezil
 
 ## Level Marketing tajribasi: sababni taxmin bilan emas, ro‘yxat bilan qidirish
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor. Biz boshqargan 600 000 dollardan ortiq reklama byudjeti Meta kabinetlariga tegishli, shuning uchun Google auksioniga oid raqam bermaymiz. Ammo ish tartibimiz platformaga bog‘liq emas: brif va boshlang‘ich nuqta, strategiyada reja va fakt, kontent, ishga tushirish, optimizatsiya va yakuniy hisobot.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaydi; jamoada 25 dan ortiq mutaxassis bor. Biz boshqargan 700 000 dollardan ortiq reklama byudjeti Meta kabinetlariga tegishli, shuning uchun Google auksioniga oid raqam bermaymiz. Ammo ish tartibimiz platformaga bog‘liq emas: brif va boshlang‘ich nuqta, strategiyada reja va fakt, kontent, ishga tushirish, optimizatsiya va yakuniy hisobot.
 
 Nol ko‘rish holatida shu tartibdan bitta amaliy maslahat chiqadi: ishga tushirish kunini alohida tekshiruv kuni qiling. To‘lov, e’lon statusi, hudud, til va konversiya kodi yozma ro‘yxat bo‘yicha belgilanadi, ikkinchi tekshiruv esa bir sutkadan keyin o‘tkaziladi. Bir vaqtda uchta sozlamani o‘zgartirmang: qaysi biri yordam berganini bilolmaysiz. Kabinetingizni kim tekshirishini bilmasangiz, [bepul audit uchun ariza](/ariza/) qoldiring.
 

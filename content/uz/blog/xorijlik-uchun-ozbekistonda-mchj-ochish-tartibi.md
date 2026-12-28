@@ -57,7 +57,7 @@ Ta’sischi bo‘lish bilan O‘zbekistonda ishlash huquqi bir narsa emas. Chet 
 
 ## Level Marketing tajribasi: yangi bozorga kirishda reklama hisobi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentlik, bizda 25 dan ortiq mutaxassis bor va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Yangi kompaniyaga bozorga chiqishda biz boshlang‘ich holatni yozib olishni, keyin reja bilan haqiqatni taqqoslashni maslahat beramiz.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentlik, bizda 25 dan ortiq mutaxassis bor va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Yangi kompaniyaga bozorga chiqishda biz boshlang‘ich holatni yozib olishni, keyin reja bilan haqiqatni taqqoslashni maslahat beramiz.
 
 Kabinetlarimizdagi o‘rtacha ko‘rsatkichlar boshlang‘ich mo‘ljal bo‘la oladi: B2B va ishlab chiqarishda bitta ariza o‘rtacha 1,89 dollar, qurilish va ko‘chmas mulkda 2,02 dollar. Bu reklama arizasi narxi, sotuv emas. Hududga qarab ham farq bor: B2Bda viloyatlar 1,33, Toshkent 2,18 dollar bo‘lgan. Byudjetni rus va o‘zbek tilidagi auditoriyani alohida sinab rejalashtiring. Bozorga kirish rejasini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

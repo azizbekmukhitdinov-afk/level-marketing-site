@@ -79,7 +79,7 @@ Rejani bir martada bir oyga oldindan tayyorlash qulay: bir kunlik suratga olish,
 
 Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib chiqdik va ularni hook rate, hold rate hamda lid narxi bo‘yicha solishtirdik. Hook va video davomiyligi bo‘yicha qoidalarimiz shu tahlildan chiqqan: ularni [Reels uchun 10 ta hook](/blog/reels-uchun-hooklar/) va [Reels davomiyligi](/blog/reels-davomiyligi/) maqolalarida yozganmiz. Lazer epilyatsiya kabi “sezgir” mavzuda bu qoidalar ayniqsa kerak: birinchi soniyada tananing o‘zini emas, savolni ko‘rsating (“Birinchi seansdan oldin nimani so‘rash kerak?”).
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; asoschi Aziz Muxitdinov marketingda 6 yildan beri. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; asoschi Aziz Muxitdinov marketingda 6 yildan beri. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bizdan o‘tgan.
 
 Amaliy xulosalar, jarayon bo‘yicha:
 

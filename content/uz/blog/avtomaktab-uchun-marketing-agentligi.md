@@ -2,7 +2,7 @@
 title: Avtomaktab uchun marketing agentligi: har oy guruh yig‘ish
 description: Avtomaktab uchun marketing agentligi: maktabni nima sotadi, bitiruvchilar bilan qanday roliklar olinadi, jamoa nima qiladi, maktabda nima qoladi. Raqamli keys.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: avtomaktab-uchun-marketing-agentligi
 type: article
 tags: avtomaktab, marketing agentligi, Reels, o‘quvchi yig‘ish
@@ -59,7 +59,7 @@ Agar pudratchi guruhlar jadvali va arizalarga kim javob berishi haqida so‘rama
 
 Avtomaktablar nishasida bizda **Express School** — Toshkentdagi avtomaktabning e’lon qilingan keysi bor. Ish maqola boshidagi uchta narsaga qurilgan edi.
 
-Birinchisi — **haqiqiy bitiruvchilar bilan Reels**: qo‘lida guvohnoma, sahnalashtirishsiz, tirik odamlar. Ikkinchisi — bo‘lajak o‘quvchilar beradigan **asosiy savollarga video-javoblar**: «necha kunda guvohnoma olsa bo‘ladi» va «Toshkentda guvohnoma qancha turadi». Uchinchisi — **target**: bu Reels’ni reklama orqali auditoriyaga yetkazdik. Umumiy qamrov — 5 mln+. A nuqtadagi byudjet — $2 000. Hozir maktabning Toshkentning gavjum joylarida 4 ta filiali bor.
+Birinchisi — **haqiqiy bitiruvchilar bilan Reels**: qo‘lida guvohnoma, sahnalashtirishsiz, tirik odamlar. Ikkinchisi — bo‘lajak o‘quvchilar beradigan **asosiy savollarga video-javoblar**: «necha kunda guvohnoma olsa bo‘ladi» va «Toshkentda guvohnoma qancha turadi». Uchinchisi — **target**: bu Reels’ni reklama orqali auditoriyaga yetkazdik. Umumiy qamrov — 5 mln+. A nuqtadagi byudjet — $2 000. Hozir maktabning 4 ta filiali bor, hammasi Toshkentning gavjum joylarida.
 
 Bizning umumiy ish tartibimiz shunday. Brif va A nuqtadan boshlaymiz: hozirgi qabul, auditoriya, maqsadlar. Keyin strategiya — platformalar, taklif, byudjet va oylik reja. Jamoamizning videograf va dizaynerlari roliklar va kreativlarni tayyorlaydi, kampaniyalarni ariza narxini har kuni nazorat qilgan holda ishga tushiramiz, testlar natijasiga qarab esa byudjetni yaxshiroq ishlayotgan narsaga o‘tkazamiz. Har oy mutaxassis mijozga borib natijalarni shaxsan ko‘rsatadi va keyingi oy rejasini taqdim etadi.
 
@@ -80,7 +80,7 @@ Agentlik odamni arizagacha olib kela oladi. Arizani o‘quvchiga aylantirish —
 - **Yozilganlarni hisobga olish.** Hech bo‘lmaganda jadval: odam qayerdan keldi, yozildimi va qaysi guruhga.
 - **Reklama byudjeti.** U to‘g‘ridan-to‘g‘ri platformaga to‘lanadi.
 
-Ko‘lamni tushunish uchun: [Express School keysida](/blog/keys-express-school-avtomaktab/) o‘quvchilar soni oyiga 40 tadan 300+ taga o‘sdi. Bu raqam reklamaning ham, maktabning arizalar bilan ishining ham natijasi, shuning uchun uni boshqa maktabga to‘g‘ridan-to‘g‘ri ko‘chirib bo‘lmaydi.
+Ko‘lamni tushunish uchun: [Express School keysida](/blog/keys-express-school-avtomaktab/) reklama va Reels’ning umumiy qamrovi — 5 mln+. Lekin qamrovning o‘zi odamni guruhga yozib qo‘ymaydi. U sizning maktabingizda o‘quvchiga aylanadi, shuning uchun tez javob berish va guruhga yozib qo‘yish ham reklama kabi muhim.
 
 ## Guruhlar qabuli uchun reklamani qanday chamalash mumkin
 

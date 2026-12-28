@@ -82,7 +82,7 @@ You can add a style word to the line: "natural nail", "short shape", "minimal de
 
 ## From Level Marketing's experience: what manicure ads depend on
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. For ad copy we lean on a few practical rules.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. For ad copy we lean on a few practical rules.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work. Advice for copy: in the first line the client should see themselves, meaning the district and the price, not a pretty slogan.
 

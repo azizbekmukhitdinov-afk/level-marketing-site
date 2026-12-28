@@ -60,7 +60,7 @@ Quora's rules and account limits change, so read the current terms before postin
 
 ## From Level Marketing's experience: what a page for a foreign customer must do
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. A Quora answer may bring a reader to your site, but if the next step does not work, the traffic is wasted. This is where our experience helps.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. A Quora answer may bring a reader to your site, but if the next step does not work, the traffic is wasted. This is where our experience helps.
 
 We have more than 10 B2B and production projects. Average cost per lead across our ad accounts (Meta lead-form ads):
 

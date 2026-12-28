@@ -55,7 +55,7 @@ Builder yillik to‘lovda $624, ikki do‘kon akkaunti $124, jami $748, ya’ni 
 
 ## Level Marketing tajribasi: ilovadan oldin auditoriya
 
-Level Marketing — Toshkentdagi marketing agentlik; asoschisi Aziz Muxitdinov marketingda 6 yildan beri, jamoada 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Tajribamizdan chiqadigan qoida oddiy: ilova o‘zi mijoz olib kelmaydi, unga trafik kerak.
+Level Marketing — Toshkentdagi marketing agentlik; asoschisi Aziz Muxitdinov marketingda 6 yildan beri, jamoada 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Tajribamizdan chiqadigan qoida oddiy: ilova o‘zi mijoz olib kelmaydi, unga trafik kerak.
 
 Kabinetlarimizda ta’lim yo‘nalishida o‘rtacha lid narxi 1,59 dollar, Toshkentda 1,27, viloyatlarda 2,13 dollar. Bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Ilova qilmoqchi bo‘lsangiz, avval shu yo‘l bilan talabni sinang: necha kishi yoziladi va qaytadi.
 

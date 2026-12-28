@@ -82,7 +82,7 @@ Sinov muddati taklif qilinsa, unda Claude modellari bo‘lmasligi va limit pastr
 
 ## Level Marketing tajribasi: obunani vazifaga qarab oling
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Meta kabinetlarimizda $600 000 dan ortiq reklama byudjetini boshqarganmiz va shundan bilamiz: har qanday xarajatni avval natija birligiga bo‘lib ko‘rish kerak — reklamada lid narxi, AI obunasida esa tayyor vazifa narxi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda. Meta kabinetlarimizda $700 000 dan ortiq reklama byudjetini boshqarganmiz va shundan bilamiz: har qanday xarajatni avval natija birligiga bo‘lib ko‘rish kerak — reklamada lid narxi, AI obunasida esa tayyor vazifa narxi.
 
 Amaliy maslahat: ikki hafta bepul tarifda ishlang, har bir vazifani, ketgan vaqtni va limit tugagan kunlarni yozing. Limit haftasiga bir martadan ko‘p to‘xtatsa, Pro ma’noga ega. Jamoada hammaga emas, eng ko‘p ishlatadigan bitta odamga oling. Oy oxirida yozuvlarni qayta ko‘rib, obunani uzaytirish yoki to‘xtatishni hal qiling. Reklama arizalarini hisoblashda ham shu yondashuv kerak bo‘lsa, [bepul auditga yoziling](/ariza/).
 

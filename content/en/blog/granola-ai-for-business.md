@@ -66,7 +66,7 @@ For Uzbek rules see [AI and the law: rules every business owner should know](/en
 
 ## From Level Marketing's experience: briefs, calls and reply speed
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets run in Meta accounts. Our work starts with a brief, so meeting notes are not an abstract topic for us.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets run in Meta accounts. Our work starts with a brief, so meeting notes are not an abstract topic for us.
 
 The first of our six steps is the brief and point A: we pin down where the client stands today. Next comes a strategy with plan versus actual. If the brief is recorded badly, every price and result after it rests on the wrong base. So notes after a meeting should hold three things: numbers, a decision and an owner.
 

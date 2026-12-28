@@ -139,7 +139,7 @@ Check: this is only a list of questions. The conclusion belongs to a lawyer.
 
 ## From Level Marketing's experience: advertising and selling property
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600,000 of ad budgets managed. We have worked with more than 10 real estate and construction projects.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed. We have worked with more than 10 real estate and construction projects.
 
 Across our ad accounts (Meta lead-form ads, all periods to November 2026), real estate and construction took about $9,000 of spend, produced roughly 4,600 leads, and averaged $2.02 per lead.
 

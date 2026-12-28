@@ -141,7 +141,7 @@ Natija: bitta fon taxminan 27 000 so‘m. Dizayner bilan solishtirganda arzon, l
 
 ## Level Marketing tajribasi: chiroyli vizual va ishlaydigan reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan.
 
 Reklama tajribamizdan Midjourney bilan ishlaydiganlar uchun uchta xulosa.
 

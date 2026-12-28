@@ -69,7 +69,7 @@ Models mangle lettering, so text is always added in an editor:
 
 ## From Level Marketing's experience: the cover as a video's first hook
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets in Meta accounts. A cover is a video's first hook, so our video experience is relevant here.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (ads, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets in Meta accounts. A cover is a video's first hook, so our video experience is relevant here.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on hooks and video length grew from that work. What follows for you:
 

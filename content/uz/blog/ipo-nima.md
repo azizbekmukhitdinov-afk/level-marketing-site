@@ -60,7 +60,7 @@ Xizmat haqlari va soliqlar bu hisobga kirmagan.
 
 ## Level Marketing tajribasi: investor raqamga ishonadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqargan. Biz marketingda ko‘ramizki, raqamlar tartibsiz bo‘lsa, ishonch yo‘qoladi. IPO’ni rejalashtirmasangiz ham, investor yoki bankka ko‘rsatiladigan hisobni hoziroq yig‘ish foydali.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqargan. Biz marketingda ko‘ramizki, raqamlar tartibsiz bo‘lsa, ishonch yo‘qoladi. IPO’ni rejalashtirmasangiz ham, investor yoki bankka ko‘rsatiladigan hisobni hoziroq yig‘ish foydali.
 
 Jarayonimiz oddiy: boshlang‘ich holat, reja va fakt bilan strategiya, so‘ng natija hisoboti; oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Maslahatimiz — har oy bitta jadval yuriting: reklama xarajati, arizalar, sotuv va foyda. Bir nechta davr to‘plansa, o‘sish gapda emas, raqamda ko‘rinadi. Ariza narxi sotuv emasligini ham unutmang: ikkalasini alohida ustunda yozing. Marketing raqamlaringizni [bepul auditda](/ariza/) tekshirib berishimiz mumkin. Investor savol bersa, javob tayyor turadi. Uchrashuvga oxirgi uch oyning reklama xarajati va arizalar sonini olib keling.
 

@@ -61,7 +61,7 @@ If you work with dealers, do not undercut them without agreement, or you may los
 
 ## From Level Marketing's experience: D2C is advertising arithmetic
 
-Level Marketing is a three-year-old agency in Tashkent; we have managed over 600,000 US dollars of ad budgets and more than 30 brands trust us. Across our ad accounts a lead-form lead in furniture and home goods cost $4.39 on average, against $0.39 in electronics and tool shops, a gap of more than ten times. That is the cost of a lead, not of a sale.
+Level Marketing is a three-year-old agency in Tashkent; we have managed over 700,000 US dollars of ad budgets and more than 30 brands trust us. Across our ad accounts a lead-form lead in furniture and home goods cost $4.39 on average, against $0.39 in electronics and tool shops, a gap of more than ten times. That is the cost of a lead, not of a sale.
 
 So we advise a manufacturer starting D2C to calculate from its own test, not from someone else’s lead price. Until you know how many leads become one sale, the advertising line in your margin is a guess. In tool shops offering instalments we have seen lead cost fall to $0.16–0.47, so the shape of the offer matters too. We can plan a test campaign in a [free audit](/en/request/).
 

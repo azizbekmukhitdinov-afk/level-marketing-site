@@ -75,7 +75,7 @@ If you add a QR code to a printed invitation, a guest opens the map with one tap
 
 ## From Level Marketing's experience: events, invitations and speed
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects, 25+ specialists and over $600,000 of ad budgets managed in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses. Our work runs in six steps: brief, strategy, content, launch, optimisation and report. An invitation follows the same order: the goal of the event and the guest list first, then the text and design, and at the end sending and counting the replies.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects, 25+ specialists and over $700,000 of ad budgets managed in Meta accounts. We have worked with more than 10 restaurant, food and hotel businesses. Our work runs in six steps: brief, strategy, content, launch, optimisation and report. An invitation follows the same order: the goal of the event and the guest list first, then the text and design, and at the end sending and counting the replies.
 
 Facts that touch the invitation topic, and the rules that follow:
 

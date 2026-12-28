@@ -66,7 +66,7 @@ Bu soliq va bank konvertatsiyasisiz. Natija sohaga, kalit so‘zlarga va raqobat
 
 ## Level Marketing tajribasi: avval o‘lchov, keyin byudjet
 
-Level Marketing Toshkentda reklama kabinetlari bilan har kuni ishlaydi, 600 000 dollardan ortiq byudjet boshqarganmiz. Kichik biznes egasiga maslahatimiz: promo kredit izlashdan avval ariza qayerga tushishini hal qiling. Kredit tugaydi, o‘lchov va javob tartibi qoladi.
+Level Marketing Toshkentda reklama kabinetlari bilan har kuni ishlaydi, 700 000 dollardan ortiq byudjet boshqarganmiz. Kichik biznes egasiga maslahatimiz: promo kredit izlashdan avval ariza qayerga tushishini hal qiling. Kredit tugaydi, o‘lchov va javob tartibi qoladi.
 
 Uchta tekshiruv: konversiya kuzatuvi yoqilganmi, ariza yoki qo‘ng‘iroqni kim ko‘radi, javob qancha vaqtda beriladi. Bizning mo‘ljalimiz — so‘rovga yarim soat ichida javob. Javob sekin bo‘lsa, bepul kredit bilan kelgan so‘rov ham yo‘qoladi. Birinchi oyda kichik byudjetni bitta yo‘nalishga bering va qaysi kalit so‘z ariza keltirganini yozib boring. Akkaunt va reklama tarixi biznesingiz nomida qolsin.
 

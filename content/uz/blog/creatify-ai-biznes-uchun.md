@@ -74,7 +74,7 @@ Bir xil taklifni 3 ta avatar va 2 ta davomiylik (15 va 30 soniya) bilan chiqarin
 
 ## Level Marketing tajribasi: AI video reklamani qanday o‘lchash kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. 3 000 ga yaqin o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; shu orqali hook va davomiylik qoidalarimiz paydo bo‘lgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. 3 000 ga yaqin o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; shu orqali hook va davomiylik qoidalarimiz paydo bo‘lgan.
 
 Shu tajribadan o‘quvchi uchun qoida: AI video reklamani “chiroyli” emas, uchta son bilan baholang — hook rate (birinchi 3 soniyani ko‘rganlar ulushi), hold rate (ko‘rishni davom ettirganlar) va lid narxi. Lid narxi nishaga qarab farq qiladi: reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamalari, sotuv emas) elektronika va asboblar do‘konlarida $0,39, tibbiyotda $0,49, ta’limda $1,59, ko‘chmas mulkda $2,02, mebel va intererda $4,39. Demak, bir xil AI video turli nishada turlicha natija beradi: $0,4 lidli nishada 100 ta variant sinash mantiqli, $4 lidli nishada esa har sinov qimmat.
 

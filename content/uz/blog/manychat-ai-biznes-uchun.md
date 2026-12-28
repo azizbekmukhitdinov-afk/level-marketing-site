@@ -65,7 +65,7 @@ Ko‘rsatmaning to‘rt qismi: kim bo‘lasan, nimani bilasan, nimani qilma, qac
 
 ## Level Marketing tajribasi: Direct, javob tezligi va bot
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Bot sozlashdan oldin bizning amaliyotdan uchta narsa.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Bot sozlashdan oldin bizning amaliyotdan uchta narsa.
 
 Birinchi: tezlik. Bizning standartimiz — arizaga 30 daqiqa ichida javob. Bot buni soniyalarga tushirishi mumkin, lekin faqat birinchi javobni; qolganini odam yopishi kerak. Bizning CRM’imizdagi AI-yordamchi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi: bot bilan ham shu tamoyil: “javobsiz suhbat” ro‘yxati bo‘lsin. Haftalik audit tartibi: [Direct’dagi javobsiz suhbatlar: haftalik audit va javob standarti](/blog/direct-javobsiz-suhbatlar-audit/).
 

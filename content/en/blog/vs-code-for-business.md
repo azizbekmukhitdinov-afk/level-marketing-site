@@ -71,7 +71,7 @@ Prices change, and payment and Copilot availability from Uzbekistan should be ch
 
 ## From Level Marketing's experience: site fixes and ad speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; 30+ brands trust us and we have managed more than $600,000 in ad budgets. A site fix directly affects advertising: ads bring people to the page, and a broken form burns the budget.
+Level Marketing is a marketing agency in Tashkent, 3 years old; 30+ brands trust us and we have managed more than $700,000 in ad budgets. A site fix directly affects advertising: ads bring people to the page, and a broken form burns the budget.
 
 Illustrative example (a calculation, not a measurement): across our ad accounts a lead-form lead in education costs $1.59 on average. At $30 a day that is about 19 leads. If the site form breaks for a day and the ads send people to the site, that many enquiries are lost in a day. So:
 

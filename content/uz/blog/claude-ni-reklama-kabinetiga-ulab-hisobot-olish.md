@@ -45,7 +45,7 @@ Claude konnektorida yozadigan vositalarni o‘chirib qo‘yish va har chaqiruvni
 
 ## Level Marketing tajribasi: raqam manbai muhim
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ishimizda hisobot «reja va fakt» taqqoslashiga tayanadi va oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Shuning uchun AI bergan jadvalni yakuniy hisobot deb qabul qilmaslikni maslahat beramiz: u faqat kabinetni ko‘radi, sotuvni ko‘rmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ishimizda hisobot «reja va fakt» taqqoslashiga tayanadi va oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Shuning uchun AI bergan jadvalni yakuniy hisobot deb qabul qilmaslikni maslahat beramiz: u faqat kabinetni ko‘radi, sotuvni ko‘rmaydi.
 
 Kabinetdagi lid narxi sohaga qarab juda farq qiladi: reklama kabinetlarimiz bo‘yicha klinikalarda o‘rtacha 0,49 dollar, ko‘chmas mulkda 2,02 dollar. Bu reklama ko‘rsatkichlari, sotuv emas. CRM tizimimizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadi; sizda ham reklama hisobotini CRM bilan yonma-yon qo‘yishni tavsiya qilamiz. Yana bir qoidamiz: arizaga 30 daqiqa ichida javob beramiz. AI hisobotida lid soni yaxshi ko‘rinsa ham, ular o‘z vaqtida qayta qo‘ng‘iroq qilinganini alohida tekshirishni maslahat beramiz. Hisobotingizni birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

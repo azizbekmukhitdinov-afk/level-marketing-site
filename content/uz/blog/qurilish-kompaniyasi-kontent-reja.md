@@ -75,7 +75,7 @@ Har bir yakshanba — navbatdagi haftaning obyekt jadvalini ko‘rib chiqish vaq
 
 ## Level Marketing tajribasi: uzoq sotuv sikli uchun kontent va ariza
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) 30 dan ortiq brend bilan ishlagan, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bizdan o‘tgan (Meta reklama kabinetlari).
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) 30 dan ortiq brend bilan ishlagan, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bizdan o‘tgan (Meta reklama kabinetlari).
 
 Ko‘chmas mulk va qurilish yo‘nalishidagi 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha bu sohada lid-forma orqali bitta ariza narxi taxminan 2,02 dollar: butun mamlakat bo‘yicha 1,29 dollar, viloyatlarda 2,75 dollar. Bu reklama raqamlari, sotuv emas. Amaliy xulosa: qurilishda ariza arzon bo‘lishi mumkin, ammo uni mijozga aylantirish kontentga bog‘liq. Odam arizani qoldirgach, sizning sahifangizga kirib, haftalik obyekt yangiliklarini ko‘rsa, qo‘ng‘iroqqa javob berish ehtimoli oshadi. Shuning uchun reja bilan reklama bir-birini to‘ldiradi.
 

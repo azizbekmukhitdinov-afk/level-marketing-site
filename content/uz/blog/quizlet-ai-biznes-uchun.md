@@ -83,7 +83,7 @@ Natijani rahbar yoki tajribali sotuvchi o‘qib chiqadi: AI ko‘pincha chegirma
 
 ## Level Marketing tajribasi: sotuvchi tez javob bersa, lid qimmatga tushmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti. Biz lid-forma reklamasi bo‘yicha o‘rtacha ko‘rsatkichlarni kuzatamiz (bular reklama raqamlari, sotuv emas): ta’limda o‘rtacha lid narxi $1,59, mebel va interyerda $4,39, b2b va ishlab chiqarishda $1,89.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti. Biz lid-forma reklamasi bo‘yicha o‘rtacha ko‘rsatkichlarni kuzatamiz (bular reklama raqamlari, sotuv emas): ta’limda o‘rtacha lid narxi $1,59, mebel va interyerda $4,39, b2b va ishlab chiqarishda $1,89.
 
 Bu raqamlardan sotuvchini o‘rgatish uchun amaliy xulosa chiqadi. Lid qimmat bo‘lgan sohada (masalan mebel va interyer) har bir arizani sotuvchi bo‘shatib yubormasligi kerak. Shuning uchun biz o‘z jarayonimizda arizaga 30 daqiqa ichida javob berishni qoida qilganmiz. Sizning jamoangiz uchun ham shunday: kartochkaning birinchi to‘plami "birinchi javob" bo‘lsin, ya’ni arizaga yozilgan birinchi xabar, mijozning eng ko‘p beriladigan 5 ta savoli va ularga javob.
 

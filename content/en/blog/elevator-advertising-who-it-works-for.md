@@ -69,7 +69,7 @@ People are in the lift only briefly.
 
 ## From Level Marketing's experience: geography changes the cost of an enquiry
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of ad budgets in Meta accounts. In our accounts a Tashkent-only audience costs more than a country-wide one in most niches: for a tools store a lead was $0.68 against $0.45. Medicine is the exception. These are lead-form averages and not lift figures.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 of ad budgets in Meta accounts. In our accounts a Tashkent-only audience costs more than a country-wide one in most niches: for a tools store a lead was $0.68 against $0.45. Medicine is the exception. These are lead-form averages and not lift figures.
 
 The practical point is that a lift narrows your audience sharply, so test it alongside digital ads and not instead of them. Put notices in one block, leave the neighbouring one unchanged and compare enquiries. A separate phone number or code gives a clear answer to "where did you hear about us?".
 

@@ -43,7 +43,7 @@ Obunachi yoki layk soni keskin o‘zgarsa, sabab soxta faollik bo‘lishi mumkin
 
 ## Level Marketing tajribasi: obuna emas, ariza
 
-Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti tajribamiz bor. O‘sish uchun ommaviy obuna qilishni emas, ariza olib keladigan reklama va kontentni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi; 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti tajribamiz bor. O‘sish uchun ommaviy obuna qilishni emas, ariza olib keladigan reklama va kontentni maslahat beramiz.
 
 Taqqoslash uchun kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi: elektronika va asbob do‘konlarida 0,39 dollar, ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bu yo‘lda natijani o‘lchash mumkin, qo‘lda obuna bo‘lish esa vaqt oladi va akkauntni cheklovga olib kelishi mumkin. Shu sababli o‘sish rejasiga kunlik obuna sonini emas, haftalik arizalar sonini yozing va natijani shu ko‘rsatkich bilan baholang: u biznes uchun haqiqiy ma’noga ega, obuna soni esa yo‘q. Reklamangiz va profilingiz tayyormi, birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

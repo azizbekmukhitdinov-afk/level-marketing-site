@@ -103,7 +103,7 @@ Text-based editing is covered in the [Descript review](/en/blog/descript-for-bus
 
 ## From Level Marketing's experience: turning an interview into leads
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old and have managed more than $600,000 of ad budgets in Meta accounts. Our practical view on video is that a recorded conversation sells nothing by itself; a cut tied to one goal does.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old and have managed more than $700,000 of ad budgets in Meta accounts. Our practical view on video is that a recorded conversation sells nothing by itself; a cut tied to one goal does.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead; our rules on hooks and video length come from that work. A practical tip for a 30-minute Riverside interview: find the single strongest sentence and open the clip with it rather than a greeting.
 

@@ -97,7 +97,7 @@ Amaliy qoida: ommaviy chatga ism, telefon, rasm va tashxis kiritmang. Qoidalar: 
 
 ## Level Marketing tajribasi: stomatologiya va klinika reklamasi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Klinikalar bilan 15 dan ortiq loyihada ishlaganmiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Klinikalar bilan 15 dan ortiq loyihada ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamasi, 2026-yil noyabrgacha):
 

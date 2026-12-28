@@ -72,7 +72,7 @@ Before choosing a billboard, measure the driver's sight distance, look at the tu
 
 ## From Level Marketing's experience: location choice and ad numbers
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and more than $600,000 in Meta ad budgets managed. Location questions come up most with real estate and retail, so here are the average numbers for those niches across our ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, more than 50 projects and more than $700,000 in Meta ad budgets managed. Location questions come up most with real estate and retail, so here are the average numbers for those niches across our ad accounts.
 
 Across our ad accounts, lead-form ads in real estate and construction average $2.02 per lead (whole country $1.29, regions $2.75). For electronics and tool stores the average is $0.39. These are ad numbers, not sales. The practical rule: ads bring people to a place but do not repair a badly chosen one. So check the location first, then invest in ads. A tip: before choosing a spot, count the foot traffic there yourself at several times of day, talk to the customers of neighbouring businesses, and only then plan the ad budget.
 

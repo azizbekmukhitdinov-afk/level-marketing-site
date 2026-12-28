@@ -47,7 +47,7 @@ When a partner sends an electronic document, verify the signature: a picture of 
 
 ## From Level Marketing's experience: signing speed is part of service
 
-Level Marketing is a 3-year-old Tashkent agency with 25+ specialists and more than $600,000 of managed ad budgets. Speed is a rule for us: we answer a lead within 30 minutes, produce Reels in 48 hours, and the AI assistant in our CRM reminds the team about leads with no call.
+Level Marketing is a 3-year-old Tashkent agency with 25+ specialists and more than $700,000 of managed ad budgets. Speed is a rule for us: we answer a lead within 30 minutes, produce Reels in 48 hours, and the AI assistant in our CRM reminds the team about leads with no call.
 
 Contracts deserve the same attention. We advise against letting paperwork drag for days after a customer says yes. Prepare a contract template in advance and make sure the salesperson knows who signs and how, by ERI or on paper. Put the certificate's expiry date in a calendar, or a deal may stall at the last step. To find gaps in your sales process, [request a free audit](/en/request/).
 

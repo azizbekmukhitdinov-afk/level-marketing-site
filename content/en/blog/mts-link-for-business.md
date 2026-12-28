@@ -67,7 +67,7 @@ A prompt you can copy (with the recording's text): "Below is the meeting text. W
 
 ## From Level Marketing's experience: how a webinar becomes an enquiry
 
-Level Marketing is a marketing agency in Tashkent: a team of 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, and we have managed over $600,000 of ad budgets in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: a team of 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, and we have managed over $700,000 of ad budgets in Meta ad accounts.
 
 Our rules for filling a webinar come from that practice.
 

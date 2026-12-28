@@ -99,7 +99,7 @@ On top: a domain, a Lovable or Bolt subscription, developer time. Without a test
 
 ## From Level Marketing's experience: a lost lead is lost ad budget
 
-Owners often think the app is ready while the database is not set up. Our job sits somewhere else: bringing leads from advertising. Level Marketing is a Tashkent agency that in 3 years has run 50+ projects and managed more than $600,000 of ad budgets.
+Owners often think the app is ready while the database is not set up. Our job sits somewhere else: bringing leads from advertising. Level Marketing is a Tashkent agency that in 3 years has run 50+ projects and managed more than $700,000 of ad budgets.
 
 A database like Supabase on your landing page is the warehouse for leads, so ad numbers are worth knowing. Across our ad accounts the average lead cost (lead-form ads) is $1.89 in B2B and production, $2.02 in real estate and construction and $1.59 in education. These are ad numbers, not sales. Illustrative arithmetic: 50 leads that never reached the database at $1.89 are about $95 of ad budget.
 

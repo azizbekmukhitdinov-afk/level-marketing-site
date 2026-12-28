@@ -98,7 +98,7 @@ Proxy settings: site and www — orange; MX, SPF, DKIM, verifications — DNS on
 
 ## From Level Marketing's experience: site speed and ads
 
-Level Marketing is a marketing agency in Tashkent, three years in business, with more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. For a site owner one simple thing follows from those numbers: a person arrives from an ad, the page loads slowly or the form does not work, and the money is wasted.
+Level Marketing is a marketing agency in Tashkent, three years in business, with more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. For a site owner one simple thing follows from those numbers: a person arrives from an ad, the page loads slowly or the form does not work, and the money is wasted.
 
 Average lead cost across our ad accounts differs sharply by niche:
 

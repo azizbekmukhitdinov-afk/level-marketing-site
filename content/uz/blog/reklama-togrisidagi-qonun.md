@@ -111,7 +111,7 @@ Birinchi ikki band oddiy do‘kon yoki klinikaga deyarli tegmaydi. Uchinchisi mu
 
 ## Level Marketing tajribasi: kreativ qonun bilan qayerda to‘qnashadi
 
-Level Marketing — Toshkentdagi marketing agentligi. Uch yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ishimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Kreativni qonun bo‘yicha ko‘rib chiqish joyi — kontent va ishga tushirish orasida, reklama kabinetga yuklanishidan oldin. Keyin tuzatish qimmatroq: ishlab turgan reklamani to‘xtatishga va qayta chizishga to‘g‘ri keladi.
+Level Marketing — Toshkentdagi marketing agentligi. Uch yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Ishimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimizatsiya va hisobot. Kreativni qonun bo‘yicha ko‘rib chiqish joyi — kontent va ishga tushirish orasida, reklama kabinetga yuklanishidan oldin. Keyin tuzatish qimmatroq: ishlab turgan reklamani to‘xtatishga va qayta chizishga to‘g‘ri keladi.
 
 Tajribamizda qonun talablari eng ko‘p uchta nishada uchraydi. Quyidagi raqamlar — reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (Meta lid-formalari). Bu reklama ko‘rsatkichi, sotuv emas.
 

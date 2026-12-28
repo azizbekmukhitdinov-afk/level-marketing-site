@@ -101,7 +101,7 @@ Bekor qilish o‘tgan to‘lovni qaytarmaydi. [Qaytarish qoidasiga](https://help
 
 ## Level Marketing tajribasi: obunani reklama xarajati kabi hisoblang
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada har bir dollardan nima qaytganini so‘raymiz. AI obunasiga ham shu savolni berishni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada har bir dollardan nima qaytganini so‘raymiz. AI obunasiga ham shu savolni berishni maslahat beramiz.
 
 Solishtirish uchun bir o‘lchov. Meta lid-forma reklamalarimizda o‘quv markazlari uchun bitta lidning o‘rtacha narxi $1,59 chiqqan. Demak, bitta Plus obunasi ($20) taxminan 12–13 ta liddan iborat byudjetga teng. Bu savdo emas, faqat reklama raqami, lekin savolni aniq qiladi: obuna shu pulni ish vaqtida qoplaydimi?
 

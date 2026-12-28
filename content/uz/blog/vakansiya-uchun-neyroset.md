@@ -84,7 +84,7 @@ Maosh halolligi uchta qoidadan iborat. Birinchi: diapazon yozing va qanday hisob
 
 ## Level Marketing tajribasi: vakansiya ham reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Vakansiya e’loni ham reklama kabi ishlaydi: kimdir uni ko‘radi, birinchi qatorlarda qaror qiladi va ariza qoldiradi yoki qoldirmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Vakansiya e’loni ham reklama kabi ishlaydi: kimdir uni ko‘radi, birinchi qatorlarda qaror qiladi va ariza qoldiradi yoki qoldirmaydi.
 
 Bizning amaliy qoidalarimiz:
 

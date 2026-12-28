@@ -98,7 +98,7 @@ Webex ichida xabarlar va jamoalar bor, ammo agar jamoangiz allaqachon Telegramâ€
 
 ## Level Marketing tajribasi: chet el hamkori bilan uchrashuvga tayyorgarlik
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Uchrashuv vositasi (Webex ham, boshqasi ham) uchrashuvning natijasini hal qilmaydi, uni tayyorgarlik hal qiladi. Biz ish jarayonini 6 bosqichga boâ€˜lamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Chet ellik hamkor yoki tender uchun ham xuddi shu tartib ishlaydi: uchrashuvdan oldin A nuqtangizni raqamlarda yozing, nima olishni xohlayotganingizni belgilang (B nuqta), uchrashuvdan keyin kelishilganlarni yozma yuboring.
 

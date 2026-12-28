@@ -1,7 +1,8 @@
 ---
 title: Marketing agency for a phone and electronics store
-description: A marketing agency for a phone and electronics store: what the team does, what the shop prepares, how to read cost per lead, and two cases with numbers.
+description: A marketing agency for a phone and electronics store: what the team does, what the shop prepares, how to read cost per lead, and cases with numbers.
 date: 2026-12-20
+updated: 2026-12-28
 slug: marketing-agency-for-a-phone-and-electronics-store
 type: article
 tags: phone store, electronics store, marketing agency, instalment plan
@@ -11,7 +12,7 @@ rubric: biznes
 
 If you are looking for a marketing agency for a phone and electronics store in Tashkent, start with one idea: dozens of shops sell exactly the same smartphone, and the buyer is choosing a seller, not a model. The agency's job is to make people on Instagram and Telegram choose you, by showing who is selling, on what terms and why you can be trusted.
 
-Below we cover what a team actually does for a store like this, what the store has to prepare itself, how to read cost per lead, and what our two published cases in this niche showed.
+Below we cover what a team actually does for a store like this, what the store has to prepare itself, how to read cost per lead, and what our three published cases in this niche showed.
 
 ## Same product, different sellers: what the buyer really compares
 
@@ -51,13 +52,15 @@ Before you sign a contract, ask the contractor a few questions. The answers will
 
 Pay attention to point six. If a contractor reports only followers and views, you will never know whether the advertising pays for itself. At the first meeting, ask how sales will be counted and who on the shop's side will pass on that data.
 
-## From Level Marketing's experience: two Apple shops, two different tasks
+## From Level Marketing's experience: three electronics shops, three different tasks
 
-We have two published cases in this niche, and they show clearly that "an agency for an electronics store" is not a single service.
+We have three published cases in this niche, and they show clearly that "an agency for an electronics store" is not a single service.
+
+**A home appliance and phone store** sells on instalments with no down payment and no interest. The task was enquiries from ads. The best ads opened with the instalment plan rather than the product, and the price was shown as a daily payment: "from 18,804 soums a day". The result was nearly 50,000 enquiries at $0.22 on an ad budget of about $11,000. The details are in the [home appliance store case](/en/blog/case-home-appliance-store/).
 
 **iComfort** is a shop selling Apple and other electronics on instalment plans. At point A the shop had no strategy and its page did not inspire trust. We built a strategy from scratch and rebuilt the Instagram profile: expert videos, reviews, and clear content about prices and instalments. Then we grew reach through Reels and targeted ads. Reach was 2 million+ a month on a marketing budget of $3,000 a month. The main lesson of this project for us is simple: advertising brings a person to the profile, and the decision is made there.
 
-**iTOPS** is an Apple gadget shop and one of the leaders in wholesale. The task here was different: to build content. Over 3 months we created a content strategy and Reels formats and relied on live videos with a face in the frame. The result was 1,000 followers from zero, and the best Reels gained 6 million and 4 million organic views. The details are in the [iTOPS case study](/en/blog/case-itops/).
+**iTOPS** is an Apple gadget shop and one of the leaders in wholesale. The task here was different: to build content. We created a content strategy and Reels formats and relied on live videos with a face in the frame. The result was 1,000 followers from zero, and the best Reels gained 6 million and 4 million organic views. The details are in the [iTOPS case study](/en/blog/case-itops/).
 
 Our working process looks like this. First comes the brief and point A: current sales, audience and goals. Then a strategy with a monthly plan, content made by our own team, a launch with daily control of cost per lead, and optimisation based on test results. Every month a specialist visits the client's office and presents the report: reach, leads, cost per lead and sales, plus the plan for the next month. We count sales together with the client, because they happen on the client's side, in Direct and in the shop.
 

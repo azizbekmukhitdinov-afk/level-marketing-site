@@ -61,7 +61,7 @@ Har bir guruhda 3–4 ta kreativ, bir hafta davomida tegmay turing. Kabinet tuzi
 
 ## Level Marketing tajribasi: kichik byudjetda xizmat reklamasini tartibga solish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) va 50 dan ortiq loyiha. Meta kabinetlarida jami 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Kimyoviy tozalash uchun alohida raqam keltirmaymiz — bu nisha bo‘yicha o‘rtacha ko‘rsatkichimiz yo‘q, shuning uchun boshqa soha raqamini bu yerga ko‘chirmaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) va 50 dan ortiq loyiha. Meta kabinetlarida jami 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Kimyoviy tozalash uchun alohida raqam keltirmaymiz — bu nisha bo‘yicha o‘rtacha ko‘rsatkichimiz yo‘q, shuning uchun boshqa soha raqamini bu yerga ko‘chirmaymiz.
 
 Bizda bu nishaga ham tegishli bo‘lgan ikkita tajriba bor. Birinchisi: o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook va ushlab turish ko‘rsatkichi bilan lid narxini solishtirdik. Undan chiqqan amaliy xulosa shu: tomoshabin birinchi soniyalarda nima ko‘rishini tushunmasa, qolgani ahamiyatsiz. Divan yoki gilamda bu — natija kadrning o‘zi: kir joy va toza joy yonma-yon.
 

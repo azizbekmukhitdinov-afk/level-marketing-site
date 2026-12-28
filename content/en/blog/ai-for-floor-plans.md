@@ -106,7 +106,7 @@ On showing catalogues and layouts on a site see [Website for a real estate agenc
 
 ## From Level Marketing's experience: furniture and property ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $600,000 of ad budgets in Meta accounts. Our portfolio has more than 20 furniture and interior projects and more than 10 in real estate and construction.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700,000 of ad budgets in Meta accounts. Our portfolio has more than 20 furniture and interior projects and more than 10 in real estate and construction.
 
 Average lead cost across our ad accounts (lead forms): furniture and interior about $4.39 (about $20,000 of spend, roughly 4,600 leads); real estate and construction about $2.02 (about $9,000 of spend). Within furniture, interior design is the most expensive lead; ready furniture and mattresses run $0.2–3, and a message to Direct averages $1.2. In real estate, $1.29 country-wide and $2.75 in the regions. These are ad numbers, not sales.
 

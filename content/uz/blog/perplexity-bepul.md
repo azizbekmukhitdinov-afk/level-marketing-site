@@ -46,7 +46,7 @@ API esa chatdan alohida xizmat: [rasmiy narx hujjati](https://docs.perplexity.ai
 
 ## Level Marketing tajribasi: bepul javobni ham tekshiring
 
-Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi narxi ta’limda taxminan $1,59, mebel va interyerda $4,39 — nishalar orasida farq katta.
+Toshkentdagi Level Marketing agentligida 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi narxi ta’limda taxminan $1,59, mebel va interyerda $4,39 — nishalar orasida farq katta.
 
 Maslahat: AI «o‘rtacha lid narxi» deb bitta son bersa, uning mamlakati, nishasi va sanasini manbadan tekshiring. Bepul tarifdagi cheklangan so‘rovlarni umumiy savolga emas, aniq qaroringizga kerak bo‘lgan savolga sarflang va natijani o‘z test reklamangiz bilan solishtiring. Yana bir amaliy odat: javobni havolalari bilan qisqa jadvalga yozib boring — savol, manba, sana va sizning xulosangiz. Bir haftadan keyin qaysi savollar takrorlanganini ko‘rasiz va pullik tarif chindan kerakmi, taxminga emas, faktga qarab hal qilasiz. Byudjetingiz uchun boshlang‘ich hisobni [bepul auditda ko‘ramiz](/ariza/).
 

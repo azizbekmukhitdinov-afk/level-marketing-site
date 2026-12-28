@@ -112,7 +112,7 @@ If the monthly fee is 600,000 soums, the first month alone pays back the ads. Th
 
 ## From Level Marketing's experience: copy and lead cost in education
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, and we have managed more than $600,000 of Meta ad budgets. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, and we have managed more than $700,000 of Meta ad budgets. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
 
 Averages across our ad accounts (lead-form ads, all periods up to November 2026):
 

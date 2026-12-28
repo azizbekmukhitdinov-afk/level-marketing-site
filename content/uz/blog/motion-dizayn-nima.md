@@ -56,7 +56,7 @@ Ikki tilli rolikda matn uzunligi farq qilishini unutmang: ruscha yozuv ko‘pinc
 
 ## Level Marketing tajribasi: harakat ma’noga xizmat qilsin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizdagi budjet boshqaruvi 600 000 dollardan oshgan, shuning uchun kreativni “yoqdi-yoqmadi” bilan emas, ko‘rsatkich bilan baholashga o‘rganganmiz: necha kishi birinchi soniyada qoldi, qanchasi oxirigacha ko‘rdi, lid qanchaga tushdi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda target, SMM, video va analitika bo‘yicha 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizdagi budjet boshqaruvi 700 000 dollardan oshgan, shuning uchun kreativni “yoqdi-yoqmadi” bilan emas, ko‘rsatkich bilan baholashga o‘rganganmiz: necha kishi birinchi soniyada qoldi, qanchasi oxirigacha ko‘rdi, lid qanchaga tushdi.
 
 Maslahatimiz: motion-rolikni bitta katta asar sifatida emas, bir nechta variant sifatida buyurtma qiling. Masalan, bir xil animatsiyaga uch xil ochilish: savol, narx va “oldin–keyin”. Qaysi biri e’tiborni ushlab qolsa, budjet o‘shanga o‘tadi. Bunday sinovni qanday tashkil qilishni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

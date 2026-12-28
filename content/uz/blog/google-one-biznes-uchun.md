@@ -76,7 +76,7 @@ Texnik shartlar ([oila ulashuvi yordami](https://support.google.com/googleone/an
 
 ## Level Marketing tajribasi: obuna emas, egalik tartibi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Bunday hajm bizga hisoblarni qanday bo‘lish haqida aniq qoida beradi: **fayl, reklama kabineti va hisobotning egasi kompaniya bo‘lishi kerak, alohida odam emas**.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Bunday hajm bizga hisoblarni qanday bo‘lish haqida aniq qoida beradi: **fayl, reklama kabineti va hisobotning egasi kompaniya bo‘lishi kerak, alohida odam emas**.
 
 Obuna narxi bunga kam ta’sir qiladi. Lite yoki Basic oyiga o‘n-yigirma ming so‘m turadi, reklamadagi bitta ariza esa reklama kabinetlarimiz bo‘yicha o‘rtacha tibbiyotda $0,49, elektronika va asboblar do‘konida $0,39, B2B va ishlab chiqarishda $1,89, ko‘chmas mulkda $2,02. Bu reklama narxi, sotuv emas, lekin taqqoslash uchun yetarli: bir necha yo‘qolgan ariza bir yillik obunadan qimmat. Shuning uchun hajm tanlashdan oldin savol shu: kreativlar, shartnoma nusxalari va hisobotlar kimning hisobida turibdi?
 

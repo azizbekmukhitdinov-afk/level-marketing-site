@@ -87,7 +87,7 @@ Three rules for spending fewer tokens: make 4 variants at small size first and e
 
 ## From Level Marketing's experience: leads count, not pretty pictures
 
-Level Marketing is a marketing agency in Tashkent: 3 years of experience, 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We have also worked in niches where visuals decide: interiors, furniture, real estate.
+Level Marketing is a marketing agency in Tashkent: 3 years of experience, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We have also worked in niches where visuals decide: interiors, furniture, real estate.
 
 The rules we took from that:
 

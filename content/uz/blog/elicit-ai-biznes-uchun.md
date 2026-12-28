@@ -73,7 +73,7 @@ Natijani olgach, uchta nazorat savolini bering: tanlanma yetarlimi (o‘nlab ema
 
 ## Level Marketing tajribasi: dalilga asoslangan kontent va ta’lim, tibbiyot reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarimizda boshqargan byudjet 600 000 dollardan oshgan. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas:
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha. Meta reklama kabinetlarimizda boshqargan byudjet 700 000 dollardan oshgan. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas:
 
 | Soha | Lid-forma reklamamizda o‘rtacha lid narxi |
 |---|---|

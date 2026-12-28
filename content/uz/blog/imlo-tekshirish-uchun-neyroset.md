@@ -93,7 +93,7 @@ Tejalgan vaqt taxminan 1 soat 15 daqiqa. Lekin eng muhim yutuq — raqamlar hech
 
 ## Level Marketing tajribasi: reklamada bitta xato — ishonch narxi
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Bizda Reels 48 soatda chiqariladi. Shunday tezlikda tekshiruv bosqichi yo‘qolib ketishi oson, shuning uchun u jarayonning qat’iy qadami bo‘lishi kerak. Bundan siz uchun shunday qoidalar kelib chiqadi:
 

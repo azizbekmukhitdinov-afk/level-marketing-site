@@ -47,7 +47,7 @@ The rule: do not assume it "works". Open the web chat, register with your own nu
 
 ## From Level Marketing's experience: tying AI to advertising
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Our team has 25+ specialists in targeting, SMM, video and analytics. We use AI in real work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules on hooks and video length come from.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our team has 25+ specialists in targeting, SMM, video and analytics. We use AI in real work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, which is where our rules on hooks and video length come from.
 
 Our own CRM also has an AI assistant: it checks the quality of sales calls and reminds the team about leads with no call. That gave us the main lesson for choosing a tool: name the specific failure in your process first, then look for a tool.
 

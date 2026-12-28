@@ -54,7 +54,7 @@ Kurs 5 foiz o‘ssa (12 000 → 12 600), tannarx ham 5 foiz oshadi. Narxni oshir
 
 ## Level Marketing tajribasi: kurs va reklama byudjeti
 
-Meta reklamasi ko‘pincha dollarda to‘lanadi, savdo esa so‘mda yuradi. Level Marketing — Toshkentdagi 3 yillik agentlik; Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, asbob do‘konida Toshkent auditoriyasi 0,68, butun mamlakat 0,45 dollar.
+Meta reklamasi ko‘pincha dollarda to‘lanadi, savdo esa so‘mda yuradi. Level Marketing — Toshkentdagi 3 yillik agentlik; Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, asbob do‘konida Toshkent auditoriyasi 0,68, butun mamlakat 0,45 dollar.
 
 Kurs keskin o‘zgargan haftada e’londagi narxlarni tekshiring: eskirgan narx bilan kelgan ariza operatorga ortiqcha tushuntirish yuklaydi va ishonchni pasaytiradi.
 

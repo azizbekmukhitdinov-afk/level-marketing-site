@@ -87,7 +87,7 @@ Take four options from each pattern and 30 variants are assembled quickly. For a
 
 ## From Level Marketing's experience: a username has to work in ads too
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old and have worked on more than 50 projects with over $600,000 of ad budgets. Choosing a username is the cheapest decision before ads go live and the most expensive one to change later, so decide it together with the brand and the advertising.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old and have worked on more than 50 projects with over $700,000 of ad budgets. Choosing a username is the cheapest decision before ads go live and the most expensive one to change later, so decide it together with the brand and the advertising.
 
 Rules that follow for you:
 

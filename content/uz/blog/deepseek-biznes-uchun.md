@@ -69,7 +69,7 @@ Agar jamoangizda dasturchi bo‘lsa, API’ni tayyor shablonlar uchun ishlatish 
 
 ## Level Marketing tajribasi: arzon AI va ma’lumot xavfsizligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti.
 
 DeepSeek kabi arzon modellar haqida bizning fikrimiz amaliy.
 

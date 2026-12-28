@@ -81,7 +81,7 @@ Biz detektorlarni aldash yo‘llarini o‘rgatmaymiz; maqsad — AI’dan o‘qi
 
 ## Level Marketing tajribasi: uzun materialni taqqoslanadigan maydonlarga bo‘lish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Annotatsiya bilan eng yaqin tajribamiz — o‘z reklama videolarimizni o‘rganish. Biz taxminan 3 000 ta videoni matnga aylantirdik (transkript) va har birini bir xil maydonlar bo‘yicha taqqosladik: hook rate, hold rate va lid narxi. Bu ish bizga ikki narsani o‘rgatdi, ular annotatsiyaga ham to‘g‘ri keladi:
 

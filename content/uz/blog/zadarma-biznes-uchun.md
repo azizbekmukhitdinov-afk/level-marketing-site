@@ -93,7 +93,7 @@ Har bir variant bo‘yicha batafsil: [OnlinePBX nima: narxi, yozuv, CRM bilan ul
 
 ## Level Marketing tajribasi: reklamadan keyingi qo‘ng‘iroq
 
-Level Marketing — Toshkentdagi marketing agentligi. 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Lid kelgandan keyin pul yo‘qolishi mumkin bo‘lgan joylardan biri — telefon.
+Level Marketing — Toshkentdagi marketing agentligi. 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Lid kelgandan keyin pul yo‘qolishi mumkin bo‘lgan joylardan biri — telefon.
 
 Lid-forma reklamasi bo‘yicha reklama kabinetlarimizda o‘rtacha lid narxi:
 

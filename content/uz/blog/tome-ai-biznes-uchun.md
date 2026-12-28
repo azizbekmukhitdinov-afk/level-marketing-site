@@ -74,7 +74,7 @@ Uchinchi yo‘l ko‘pincha eng ishonchli: slayd dizayni sizning shablonda turad
 
 ## Level Marketing tajribasi: taqdimot va hisobot AI’dan nimani olishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan. Taqdimot biz uchun kundalik ish: har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan. Taqdimot biz uchun kundalik ish: har oy mijozga hisobotni uning ofisida shaxsan taqdim etamiz.
 
 Shu bois taqdimotga AI’dan nimani kutish kerakligi bo‘yicha amaliy fikrimiz bor. Birinchisi: reklama raqamlarini AI’ga yozdirmang, jadvaldan o‘zingiz ko‘chiring, chunki hisobotdagi xato ishonchni buzadi. Ikkinchisi: AI tuzilma va matn variantlari uchun yaxshi, lekin har slaydning oxirida «qaror» turishi kerak, ya’ni mijoz nimaga rozilik berishi. Uchinchisi: dizaynni xizmatda emas, o‘z shabloningizda saqlang.
 

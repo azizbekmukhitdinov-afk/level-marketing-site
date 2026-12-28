@@ -60,7 +60,7 @@ Bojsiz limit savdo uchun emas. Sotishga mo‘ljallangan tovar tijorat importi si
 
 ## Level Marketing tajribasi: shaxsiy limit biznes rejasi emas
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 50 dan ortiq loyihada qatnashganmiz, Meta kabinetlarimizda 600 ming dollardan ortiq byudjet boshqarilgan. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $0,39.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil ishlaymiz, 50 dan ortiq loyihada qatnashganmiz, Meta kabinetlarimizda 700 ming dollardan ortiq byudjet boshqarilgan. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha o‘rtacha lid-forma arizasi $0,39.
 
 Onlayn do‘kon boshlayotganlarga maslahatimiz: tovar tannarxini shaxsiy jo‘natma qoidasiga qarab hisoblamang. Rasmiy import to‘lovlari, tashish va reklama kirgan to‘liq tannarxni yozing, keyin narx qo‘ying. Arzon ariza foyda degani emas: marja yetmasa, sotuv ko‘paysa ham zarar qoladi. Elektronika do‘koni uchun [iComfort keysini](/blog/keys-icomfort/) ko‘ring, o‘z rejangizni esa [bepul auditda](/ariza/) muhokama qiling.
 

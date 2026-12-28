@@ -90,7 +90,7 @@ Xulosa: bitta nusxa Creator’ning 50 GB’iga sig‘adi, lekin ikkinchi yangi v
 
 ## Level Marketing tajribasi: video nimani hal qiladi va nimani hal qilmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va $600 000 dan ortiq reklama byudjeti tajribasi bilan. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan bir amaliy qoida: hosting videoni ko‘rsatadi, lekin tomosha qilinishini birinchi soniyalar hal qiladi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va $700 000 dan ortiq reklama byudjeti tajribasi bilan. O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan bir amaliy qoida: hosting videoni ko‘rsatadi, lekin tomosha qilinishini birinchi soniyalar hal qiladi.
 
 Shuning uchun Vimeo’da joylashtirishdan oldin videoning boshiga qarang: sarlavha, birinchi jumla, birinchi kadr. Kursning sotuv sahifasidagi tanishtiruv video ham xuddi shunday: tomoshabin birinchi soniyalarda qolmasa, eng yaxshi pleyer ham yordam bermaydi. Hook va davomiylik bo‘yicha qoidalarimiz [Reels uchun 10 ta hook: birinchi 3 soniyada e'tiborni ushlash](/blog/reels-uchun-hooklar/) maqolasida yozilgan.
 

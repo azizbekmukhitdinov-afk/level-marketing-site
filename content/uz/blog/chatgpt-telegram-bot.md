@@ -85,7 +85,7 @@ Shartli misol (taxminiy hisob, o‘z raqamlaringiz bilan almashtiring): kuniga 4
 
 ## Level Marketing tajribasi: arizaga javob botdan oldin keladi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, 30 dan ortiq brend va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, 30 dan ortiq brend va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti.
 
 Bot haqida bir fakt: reklama bergan mijoz uchun arizaga javob tezligi sifat belgisi. Bizda qoida — lidga 30 daqiqa ichida javob berish. Chat-bot buni tezlashtiradi, lekin sotuvni o‘rnini bosmaydi: bot salomlashadi, savol beradi, ma’lumotni yig‘adi, so‘ng odam qo‘ng‘iroq qiladi. Qoida: botga har bir ariza uchun «odamga o‘tkazish» tugmasini va javobgar xodimni belgilang.
 

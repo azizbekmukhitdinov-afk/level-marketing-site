@@ -79,7 +79,7 @@ Rule: if your office has a Windows PC and you need quick, simple Reels, Clipcham
 
 ## From Level Marketing's experience: video editing for small business
 
-We are Level Marketing, a marketing agency from Tashkent. In three years 30+ brands have trusted us; the team has 25+ specialists in targeting, SMM, video and analytics. We have managed more than $600 000 of ad budgets in Meta accounts (an ad number, not sales).
+We are Level Marketing, a marketing agency from Tashkent. In three years 30+ brands have trusted us; the team has 25+ specialists in targeting, SMM, video and analytics. We have managed more than $700 000 of ad budgets in Meta accounts (an ad number, not sales).
 
 We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical conclusion: the result is decided not by the editing program but by the first seconds and a clear offer. That is why even free Clipchamp gives a good video if the script is right.
 

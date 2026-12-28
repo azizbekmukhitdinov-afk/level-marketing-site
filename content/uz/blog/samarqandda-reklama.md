@@ -84,7 +84,7 @@ Kichik shaharda auditoriya tez tugaydi. Bir odam sizning bir xil reklamangizni b
 
 ## Level Marketing tajribasi: viloyatda reklama raqamlari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25+ mutaxassis, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet boshqarganmiz, 50 dan ortiq loyiha bilan ishlaganmiz. Turizm sohasida 5 ta loyiha tajribamiz bor; bu yerda turizm bo‘yicha raqam bermaymiz, chunki ishonchli o‘rtacha yo‘q. Hisobotni har oy mijozning ofisida shaxsan taqdim etamiz, mutaxassislarimiz bonusi esa mijoz hamkorlikni uzaytirishiga bog‘liq.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25+ mutaxassis, Meta reklama kabinetlarida 700 000 $ dan ortiq byudjet boshqarganmiz, 50 dan ortiq loyiha bilan ishlaganmiz. Turizm sohasida 5 ta loyiha tajribamiz bor; bu yerda turizm bo‘yicha raqam bermaymiz, chunki ishonchli o‘rtacha yo‘q. Hisobotni har oy mijozning ofisida shaxsan taqdim etamiz, mutaxassislarimiz bonusi esa mijoz hamkorlikni uzaytirishiga bog‘liq.
 
 Samarqand uchun alohida raqamimiz yo‘q. Lekin «Toshkent va viloyatlar» farqi bo‘yicha o‘z kabinetlarimizdan o‘rtacha raqamlar bor (Meta lid-forma reklamasi, 2026-yil noyabrgacha). Bu raqamlar «viloyatlar»ning umumiy o‘rtachasi, Samarqandniki emas:
 

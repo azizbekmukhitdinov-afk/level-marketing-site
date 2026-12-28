@@ -76,7 +76,7 @@ Raqamli hisobot uchun misol (shartli misol): oy davomida reklamaga 12 mln so‘m
 
 ## Level Marketing tajribasi: infografika va raqamlar bilan ishlash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Hisobotni oyiga bir marta mijozning ofisida yuzma-yuz taqdim etamiz. Bundan chiqadigan maslahat: slayddagi raqam oddiy va tekshiriladigan bo‘lsin, chunki uni joyida qayta so‘rashlari mumkin.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Hisobotni oyiga bir marta mijozning ofisida yuzma-yuz taqdim etamiz. Bundan chiqadigan maslahat: slayddagi raqam oddiy va tekshiriladigan bo‘lsin, chunki uni joyida qayta so‘rashlari mumkin.
 
 Bundan infografika va AI uchun nima foydali:
 

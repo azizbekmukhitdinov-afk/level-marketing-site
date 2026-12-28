@@ -108,7 +108,7 @@ Time is saved, but the last row — the print file — does not change: AI does 
 
 ## From Level Marketing's experience: production and B2B numbers
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $600,000 of ad budgets in Meta accounts. More than 10 projects in our portfolio are B2B and production businesses.
+Level Marketing is a marketing agency in Tashkent: 3 years old, more than 50 projects and more than $700,000 of ad budgets in Meta accounts. More than 10 projects in our portfolio are B2B and production businesses.
 
 Across our ad accounts, on average: in B2B and production a lead-form lead costs about $1.89 (roughly $37,000 of spend, around 20,000 leads). In the regions it is $1.33, in Tashkent $2.18. These are ad numbers, not sales.
 

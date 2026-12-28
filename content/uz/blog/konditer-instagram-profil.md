@@ -72,7 +72,7 @@ Bio qisqa, aktual esa to‘liq javob beradi. Muqova dizayni haqida [aktual Stori
 
 ## Level Marketing tajribasi: oziq-ovqat biznesi profilida nimani tekshiramiz
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ishonchli o‘rtacha lid narxi bo‘lmagani uchun bu yerda raqam keltirmaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Ishonchli o‘rtacha lid narxi bo‘lmagani uchun bu yerda raqam keltirmaymiz.
 
 Bu tajribadan konditerga tegishli qoida: reklama yoki Reels’dan kelgan odam birinchi profilga kiradi, buyurtmaga esa profil «tayyor» bo‘lsa yoziladi. Shuning uchun ishni 6 bosqichli jarayonimizning birinchi qadamidan — brif va «A nuqta»dan — boshlaymiz: profil, javob tezligi, buyurtma yo‘li. Reklamaga pul sarflashdan oldin bu qadam eng arzon.
 

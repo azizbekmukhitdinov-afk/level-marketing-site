@@ -78,7 +78,7 @@ The third route is the middle path: find the idea on the cheap model, make the f
 
 ## From Level Marketing's experience: a visual is judged only by ad results
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We use AI tools too, but what matters to us is not how pretty an image is but what a lead costs.
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We use AI tools too, but what matters to us is not how pretty an image is but what a lead costs.
 
 So we treat Flux and similar models by these rules:
 

@@ -60,7 +60,7 @@ Yaxshi e’lon nomzodga o‘zini sinab ko‘rishga yordam beradi. Tuzilishi:
 
 ## Level Marketing tajribasi: vakansiya ham reklama kampaniyasi
 
-Level Marketing — Toshkentdagi agentlik, 3 yildan beri reklama yuritamiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan bir oddiy saboq: odam e’longa bitta aniq taklif ko‘rsa, tezroq javob beradi. Vakansiyada ham lavozim nomi o‘rniga kunlik ish, jadval va o‘sish shartini yozishni maslahat beramiz.
+Level Marketing — Toshkentdagi agentlik, 3 yildan beri reklama yuritamiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan bir oddiy saboq: odam e’longa bitta aniq taklif ko‘rsa, tezroq javob beradi. Vakansiyada ham lavozim nomi o‘rniga kunlik ish, jadval va o‘sish shartini yozishni maslahat beramiz.
 
 Ikkinchi maslahat — tezlik. Biz reklama arizasiga 30 daqiqa ichida javob berishga amal qilamiz; nomzodga ham o‘sha kuni javob yozsangiz, u boshqa taklifni qabul qilib ketmaydi. Video bilan ishlasangiz, biz Reels’ni 48 soatda tayyorlaymiz va jamoa ichidan olingan qisqa rolik vakansiyani jonlantiradi. Reklama kanallaringizni ko‘rib chiqish uchun [bepul audit](/ariza/) buyurtma qiling. Yana bir amaliy taklif: reklamada ham, vakansiyada ham bir haftalik natijani jadvalga yozib, ariza qaysi kanaldan kelganini solishtiring; shunda keyingi safar pul va vaqtni eng yaxshi manbaga sarflaysiz.
 

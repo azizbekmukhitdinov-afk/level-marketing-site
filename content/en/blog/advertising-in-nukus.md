@@ -51,7 +51,7 @@ Rule: change only the language and keep everything else identical, or you will n
 
 ## From Level Marketing's experience: regional numbers
 
-We are a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $600,000 of Meta ad budgets managed. We do not break our figures down by city, so the figures below are averages for "regions" as a whole, not for this city.
+We are a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and more than $700,000 of Meta ad budgets managed. We do not break our figures down by city, so the figures below are averages for "regions" as a whole, not for this city.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) the average cost per lead in education is $1.27 in Tashkent and $2.13 in the regions. These are ad numbers, not sales. A practitioner's conclusion: in a region a lead is often more expensive, so start with a small budget and test the offer first.
 

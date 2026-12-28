@@ -71,7 +71,7 @@ Qaror — sizniki, AI esa faqat jadvalni tartiblaydi va savol beradi: «Iyulda n
 
 ## Level Marketing tajribasi: mehmonxona va mehmon xizmati uchun AI
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasida. 50 dan ortiq loyihada Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, lekin bu nishada ishonchli CPL raqamini keltirmaymiz: ma’lumotimiz bir xil emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) jamoasida. 50 dan ortiq loyihada Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz, lekin bu nishada ishonchli CPL raqamini keltirmaymiz: ma’lumotimiz bir xil emas.
 
 Amalda ko‘rganimiz shu: mehmonxonada reklama arizani olib keladi, mijozni esa tezlik ushlab qoladi. Shuning uchun bizda qoida bor — arizaga 30 daqiqa ichida javob. AI bu qoidani bajarishga yordam beradi: qoralamani tayyorlaydi, odam yuboradi. Kechasi kelgan savolga ertalab javob berilsa, mehmon boshqa joyga bron qilib bo‘ladi.
 

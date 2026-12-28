@@ -99,7 +99,7 @@ Important: the client is told that these images are a **sketch**, and real dimen
 
 ## From Level Marketing's experience: where a designer's clients come from
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 For interiors and furniture we have concrete numbers. Across our ad accounts, the furniture and interior niche (more than 20 projects in our portfolio) spent about $20,000 on lead-form ads and got about 4,600 leads: an average of $4.39 per lead. It is the most expensive segment: leads for ready-made furniture and mattresses cost $0.2–3, and interior design costs more. A message to DM costs about $1.2. These are ad numbers, not sales.
 

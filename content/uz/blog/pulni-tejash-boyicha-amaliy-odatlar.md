@@ -45,7 +45,7 @@ Daromadi notekis bo‘lganlar (frilanser, sotuvchi, mavsumiy ish) zaxirani katta
 
 ## Level Marketing tajribasi: rejani haqiqat bilan solishtirish
 
-Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. Shaxsiy moliya bizning yo‘nalishimiz emas, lekin reklama byudjetlari bilan ishlash bir narsani yaqqol ko‘rsatadi: byudjet faqat reja va haqiqat yonma-yon turganda boshqariladi. Jarayonimizdagi strategiya bosqichi aynan «reja va fakt» shaklida tuziladi, oy yakunida esa hisobot mijozning ofisida shaxsan taqdim etiladi. Umumiy hisobda 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Biz Toshkentdagi marketing agentlikmiz, 3 yildan beri ishlaymiz. Shaxsiy moliya bizning yo‘nalishimiz emas, lekin reklama byudjetlari bilan ishlash bir narsani yaqqol ko‘rsatadi: byudjet faqat reja va haqiqat yonma-yon turganda boshqariladi. Jarayonimizdagi strategiya bosqichi aynan «reja va fakt» shaklida tuziladi, oy yakunida esa hisobot mijozning ofisida shaxsan taqdim etiladi. Umumiy hisobda 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Shaxsiy byudjet uchun maslahat: jadvalda ikkita ustun yarating — «reja» va «haqiqat». Oyda bir marta 20 daqiqa ajratib, farq qayerdan kelganini yozing va keyingi oy rejasini shunga qarab o‘zgartiring. Biznesingiz bo‘lsa va reklama xarajati qayerga ketayotganini bilmoqchi bo‘lsangiz, [bepul auditga yoziling](/ariza/).
 

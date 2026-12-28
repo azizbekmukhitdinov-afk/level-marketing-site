@@ -64,7 +64,7 @@ In the morning the owner writes: "Sales fell last week." The analyst first settl
 The owner gets one sentence: the fall is in one branch because the best seller was out of stock. Then a proposal: set a minimum stock level and a weekly alert.
 
 ## From Level Marketing's experience: comparing numbers from lead to customer
-Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over $600,000 of budget through Meta accounts. Our advice to data analysts is not to trust a single average, which hides a lot. In our accounts a tools store lead cost $0.68 for Tashkent and $0.45 country-wide, while in education Tashkent was $1.27 and the regions $2.13, so the regional effect depends on the niche. These are lead costs, not sales. Check region, product and source cuts in your own data. To go through marketing numbers together, [book a free audit](/en/request/).
+Level Marketing is a three-year-old Tashkent marketing agency with more than 25 specialists and over $700,000 of budget through Meta accounts. Our advice to data analysts is not to trust a single average, which hides a lot. In our accounts a tools store lead cost $0.68 for Tashkent and $0.45 country-wide, while in education Tashkent was $1.27 and the regions $2.13, so the regional effect depends on the niche. These are lead costs, not sales. Check region, product and source cuts in your own data. To go through marketing numbers together, [book a free audit](/en/request/).
 
 One more rule: label every conclusion with its source and period, so the same question never gets two different answers.
 

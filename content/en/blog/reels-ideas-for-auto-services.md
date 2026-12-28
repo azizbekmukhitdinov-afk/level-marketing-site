@@ -82,7 +82,7 @@ Do not criticise other services by name: show only your own work. Film a client'
 
 In the auto field we have seen organic content work without ads: [AutoRobot case: 11,000 followers without paid ads](/en/blog/case-autorobot/) is about organic videos for a car detailing studio. Detailing is a service too, close to auto repair, and the principle is the same: a video where a specialist shows and explains builds trust.
 
-We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands, more than 50 projects and more than $600 000 in ad budgets in Meta accounts. Practical rules for a service owner:
+We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands, more than 50 projects and more than $700 000 in ad budgets in Meta accounts. Practical rules for a service owner:
 
 - One video, one question. We transcribed about 3 000 of our own ad videos and compared hook and hold rate with lead cost. Our advice: tie each idea to one driver's question and give the first seconds to that question.
 - Season demands speed. We produce Reels in 48 hours; a battery idea works if it goes out before winter and an AC idea in spring, and late it does not.

@@ -52,7 +52,7 @@ Bitta domen uchun SPF yozuvi bitta bo‘lishi kerak: ikkinchi xizmat qo‘shilsa
 
 ## Level Marketing tajribasi: domenni tasdiqlash reklamada ham kerak
 
-Level Marketing — 3 yildan beri Toshkentda ishlaydigan marketing agentligi; 50 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq budjet boshqarganmiz. DNS faqat dasturchining ishi emas: reklama platformasida domenni tasdiqlash ham ko‘pincha TXT yozuvi orqali qilinadi.
+Level Marketing — 3 yildan beri Toshkentda ishlaydigan marketing agentligi; 50 dan ortiq loyihada qatnashganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq budjet boshqarganmiz. DNS faqat dasturchining ishi emas: reklama platformasida domenni tasdiqlash ham ko‘pincha TXT yozuvi orqali qilinadi.
 
 Maslahatimiz: domen va DNS kirishlari biznesning o‘z nomida tursin, pudratchining shaxsiy akkauntida emas. Kirish, to‘lov sanasi va yozuvlar ro‘yxatini bitta hujjatda saqlang. Pudratchi almashganda bu hujjat bir necha kunlik qidiruvdan qutqaradi. Tasdiqlash yo‘llari [Meta’da domenni tasdiqlash](/blog/meta-domen-tasdiqlash/) maqolasida.
 

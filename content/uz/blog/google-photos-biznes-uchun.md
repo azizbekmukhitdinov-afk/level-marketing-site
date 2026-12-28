@@ -59,7 +59,7 @@ Qoida: mijozga **xom** material emas, tanlanganlarini yuboring. Ulashishdan oldi
 
 ## Level Marketing tajribasi: video material zanjiri va 48 soat
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Reels’ni 48 soat ichida tayyorlaymiz. Shunday qisqa muddatni o‘z jamoangizda ham ushlamoqchi bo‘lsangiz, montajdan oldin bitta narsani tartibga soling: **material montajchiga qanchalik tez va tartibli yetib keladi**.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Reels’ni 48 soat ichida tayyorlaymiz. Shunday qisqa muddatni o‘z jamoangizda ham ushlamoqchi bo‘lsangiz, montajdan oldin bitta narsani tartibga soling: **material montajchiga qanchalik tez va tartibli yetib keladi**.
 
 Shundan uch qoida chiqadi. Birinchisi: suratga olingan kunning o‘zida material bir joyga tushishi kerak; telefonda «keyin yuklayman» deb qolgan fayl muddatni buzadi. Ikkinchisi: har bir klip nomi va albom sanasi bo‘yicha topilishi kerak, aks holda montajchi vaqtini qidirishga sarflaydi. Uchinchisi: mijoz bilan kelishuv bitta havolada, bitta tilda borsin.
 

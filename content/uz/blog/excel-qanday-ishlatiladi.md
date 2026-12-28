@@ -75,7 +75,7 @@ XLOOKUP [Excel 2016 va 2019’da yo‘q](https://support.microsoft.com/en-us/exc
 
 ## Level Marketing tajribasi: hisobot jadvali nima uchun kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Jarayonimiz olti bosqichdan iborat: A nuqta (hozirgi holat), strategiyada reja va fakt, kontent, ishga tushirish, optimallashtirish va B nuqtadagi hisobot. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Jarayonimiz olti bosqichdan iborat: A nuqta (hozirgi holat), strategiyada reja va fakt, kontent, ishga tushirish, optimallashtirish va B nuqtadagi hisobot. Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz.
 
 Bundan amaliy qoida chiqadi: jadvalda faqat «jami savdo» bo‘lmasin, manba ustuni bo‘lsin. Yuqoridagi misoldagi **Manba** ustuni Instagram, do‘kon va Telegram’ni ajratadi. Reklama puli qayerda qaytayotganini shu ustun ko‘rsatadi. Reja ustunini ham qo‘shing: reja yonida fakt turmasa, raqam «yaxshi» yoki «yomon» ekanini bilmaysiz.
 

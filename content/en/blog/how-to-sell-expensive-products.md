@@ -51,7 +51,7 @@ Seeing the top and bottom options, buyers read the middle one as a sensible choi
 
 ## From Level Marketing's experience: trust through video and fast replies
 
-Level Marketing is a three-year-old marketing agency in Tashkent; more than 600,000 dollars of ad budgets have passed through our Meta accounts. A costly purchase takes long to decide. In our accounts the average lead-form cost in real estate was about $2.02, which is the price of a lead and not of a sale. Our work there is described in the [Global Avenue case](/en/blog/case-global-avenue/).
+Level Marketing is a three-year-old marketing agency in Tashkent; more than 700,000 dollars of ad budgets have passed through our Meta accounts. A costly purchase takes long to decide. In our accounts the average lead-form cost in real estate was about $2.02, which is the price of a lead and not of a sale. Our work there is described in the [Global Avenue case](/en/blog/case-global-avenue/).
 
 Our advice: do not expect one ad to sell an expensive product. Give proof in several steps, with process video, answers and a talk with a specialist. Reply to a lead within 30 minutes and record who follows up and when.
 

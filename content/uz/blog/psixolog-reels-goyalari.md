@@ -98,7 +98,7 @@ Odam o‘z kadriga ko‘nikmasa, 2–3 dubl yetarli: birinchi dubl odatda qotib 
 
 ## Level Marketing tajribasi: ekspert va shaxsiy brend videolari
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Bu yo‘nalish uchun alohida lid narxi raqamini aytmaymiz: ishonchli statistikamiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Ekspertlar va shaxsiy brendlar bilan 5 dan ortiq loyihada ishlaganmiz. Bu yo‘nalish uchun alohida lid narxi raqamini aytmaymiz: ishonchli statistikamiz yo‘q.
 
 Video qoidalarimiz o‘zimizning taxminan 3 000 ta reklama videomizni tahlildan keladi: matnga o‘girdik, hook rate, hold rate va lid narxini solishtirdik. Psixolog uchun amaliy xulosa: birinchi soniyada tomoshabin o‘zini taniy olsa va keyingi soniyalarda aniq foyda ko‘rsa, videoni oxirigacha ko‘radi; uzun salomlashish va «bugun men sizga aytmoqchiman» kabi kirish uni yo‘qotadi. Shuning uchun jadvaldagi hooklar «men»dan emas, tomoshabinning holatidan boshlanadi.
 

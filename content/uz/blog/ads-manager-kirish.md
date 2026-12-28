@@ -55,7 +55,7 @@ Tugma va Ads Manager farqi: [alohida maqola](/blog/instagram-boost-yoki-ads-mana
 
 ## Level Marketing tajribasi: kabinet egasi siz bo‘ling
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Shuning uchun tadbirkorga bitta maslahatimiz bor: kabinet va sahifa sizning biznesingizga tegishli bo‘lsin, parolingizni esa hech kimga bermang.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Shuning uchun tadbirkorga bitta maslahatimiz bor: kabinet va sahifa sizning biznesingizga tegishli bo‘lsin, parolingizni esa hech kimga bermang.
 
 Targetolog yoki agentlik bilan ishlasangiz, ularga portfel orqali kerakli darajadagi ruxsat oching. Hamkorlik tugaganda ruxsatni olib tashlang. Kim to‘lov kartasini boshqarishini ham yozib qo‘ying. Batafsil: [agentlikka kabinetga ruxsat](/blog/agentlikka-kabinetga-kirish/). Kabinetingizda pul qayerga ketayotganini ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

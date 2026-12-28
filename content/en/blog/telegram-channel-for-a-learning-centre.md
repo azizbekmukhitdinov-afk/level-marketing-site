@@ -72,7 +72,7 @@ Pin the lead magnet in the channel and, following [Telegram channel navigation](
 
 ## From Level Marketing's experience: from subscriber to enquiry in education
 
-We are a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), and we have managed more than $600,000 of ad budgets in Meta accounts. In education our portfolio holds more than 25 projects.
+We are a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), and we have managed more than $700,000 of ad budgets in Meta accounts. In education our portfolio holds more than 25 projects.
 
 Across our ad accounts, education received about $146,000 of lead-form spend and about 92,000 leads, an average of $1.59 per lead. That is the price of a lead-form enquiry, not of a sale.
 

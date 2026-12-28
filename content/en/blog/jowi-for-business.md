@@ -99,7 +99,7 @@ Question 8 matters most to a marketer: without export you cannot match ads again
 
 ## From Level Marketing's experience: till data and advertising
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. In the restaurant, food and hotel direction we have worked with 10+ businesses. We give no reliable average cost per lead for this sector because we have no reliable data.
+Level Marketing is a marketing agency in Tashkent, 3 years old; 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. In the restaurant, food and hotel direction we have worked with 10+ businesses. We give no reliable average cost per lead for this sector because we have no reliable data.
 
 Practical advice: judge ads not by the number of enquiries but by the result at the till. Keep a weekly table side by side: ad days, number of receipts, average check. If receipts did not grow on the days the ads ran, the problem is the creative or the offer.
 

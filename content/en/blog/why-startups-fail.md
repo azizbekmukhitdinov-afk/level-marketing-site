@@ -57,7 +57,7 @@ Write answers down word for word and mark repeated phrases; they also make good 
 
 ## From Level Marketing's experience: ads show demand but do not guarantee it
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 in ad budgets. Our message to founders: a lead form is one of the cheaper demand tests, but a lead is not a sale.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 in ad budgets. Our message to founders: a lead form is one of the cheaper demand tests, but a lead is not a sale.
 
 Across our ad accounts the average lead was $1.59 in education and $2.02 in real estate and construction. In education a free first step, such as a trial lesson or master class, makes leads several times cheaper.
 

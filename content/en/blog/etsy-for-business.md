@@ -71,7 +71,7 @@ One more rule for the description: open with the answers to a buyer's questions.
 
 ## From Level Marketing's experience: preparing a craft product for sale
 
-Level Marketing is a marketing agency in Tashkent, three years old; across more than 50 projects we have managed over $600,000 of ad budgets. Here is what carries over to a craftsperson.
+Level Marketing is a marketing agency in Tashkent, three years old; across more than 50 projects we have managed over $700,000 of ad budgets. Here is what carries over to a craftsperson.
 
 First, before choosing a channel, walk through the six steps: brief and "point A" (how many orders now, average check, which item sells best), strategy (plan versus actual), content, launch, optimisation, report and "point B". Etsy fits the same chain: a target number first, then the listing.
 

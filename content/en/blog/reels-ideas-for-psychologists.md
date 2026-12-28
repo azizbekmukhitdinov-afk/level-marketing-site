@@ -98,7 +98,7 @@ Once you are used to the camera, 2–3 takes are enough: the first is usually st
 
 ## From Level Marketing's experience: video for experts and personal brands
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (targeting, SMM, video, analytics); 30+ brands trust us, we have run more than 50 projects and managed over $600,000 of ad budgets in Meta accounts. We have worked on more than 5 projects with experts and personal brands. We name no separate lead-cost figure for this direction: we have no reliable statistics.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 25 specialists (targeting, SMM, video, analytics); 30+ brands trust us, we have run more than 50 projects and managed over $700,000 of ad budgets in Meta accounts. We have worked on more than 5 projects with experts and personal brands. We name no separate lead-cost figure for this direction: we have no reliable statistics.
 
 Our video rules come from studying about 3,000 of our own ad videos: we transcribed them and compared hook rate, hold rate and lead cost. The practical conclusion for a psychologist: if a viewer recognises themselves in the first second and soon sees a concrete benefit, they watch to the end, while a long greeting and "today I want to tell you" lose them. That is why the hooks in the table start with the viewer's situation, not with "I".
 

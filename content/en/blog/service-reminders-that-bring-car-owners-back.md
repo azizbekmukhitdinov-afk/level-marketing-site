@@ -48,7 +48,7 @@ The third message sells nothing but builds trust and reveals problems before the
 
 ## From Level Marketing's experience: keep the client you paid for
 
-Our agency has worked in Tashkent for 3 years, has more than 50 projects in its portfolio and has managed over $600,000 of Meta ad budgets. We do not publish a separate lead cost for car services, so we promise no figure.
+Our agency has worked in Tashkent for 3 years, has more than 50 projects in its portfolio and has managed over $700,000 of Meta ad budgets. We do not publish a separate lead cost for car services, so we promise no figure.
 
 We do advise one thing: record the car’s details from every new client who came through advertising. Otherwise you pay for that person once and then again. We start from where the client is now, build a plan and show the result in a monthly report presented in person at your office. To review the path from ad to repeat visit, [request a free audit](/en/request/).
 

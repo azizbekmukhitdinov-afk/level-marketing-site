@@ -82,7 +82,7 @@ Shuni unutmang: bu tejash faqat natijani o‘qib chiqsangizgina haqiqiy. O‘qim
 
 ## Level Marketing tajribasi: shifokor va klinika bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jamoamizda 25 dan ortiq mutaxassis bor: targetolog, SMM, video va analitika.
 
 Klinika va tibbiyot yo‘nalishida 15 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamalari, 2026-yil noyabrgacha):
 

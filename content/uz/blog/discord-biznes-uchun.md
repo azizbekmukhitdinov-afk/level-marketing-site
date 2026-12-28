@@ -57,7 +57,7 @@ Kerak emas: do‘kon, klinika, restoran, ko‘chmas mulk, avtomaktab kabi oddiy 
 
 ## Level Marketing tajribasi: hamjamiyat bor, lekin mijoz qayerdan keladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlaridan 600 000 dollardan ortig‘ini boshqarganmiz. Platforma tanlashdan oldin bitta savol beramiz: o‘quvchi serverga **kirgunga qadar** qayerdan keladi?
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlaridan 700 000 dollardan ortig‘ini boshqarganmiz. Platforma tanlashdan oldin bitta savol beramiz: o‘quvchi serverga **kirgunga qadar** qayerdan keladi?
 
 Ta’lim loyihalarimiz (25+ ta: maktab, o‘quv markazi, kurs, trener) bo‘yicha lid-forma reklamasida taxminan 146 000 dollar sarflanib, 92 000 ga yaqin ariza olingan, reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar. Toshkentda 1,27, viloyatlarda 2,13 dollar. Bu reklama raqamlari, sotuv emas.
 

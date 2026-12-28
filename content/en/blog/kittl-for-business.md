@@ -64,7 +64,7 @@ Decision rule: if most of your work is social creatives, Canva is enough; if you
 
 ## From Level Marketing's experience: how design connects to brand and ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. A design tool (Kittl, Canva or a designer) does not produce results by itself: a label is one link in a chain that has to work on the shelf and in ads.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. A design tool (Kittl, Canva or a designer) does not produce results by itself: a label is one link in a chain that has to work on the shelf and in ads.
 
 Our process has 6 steps: brief (point A), strategy (plan vs actual), content, launch, optimisation, report (point B). We suggest the same order to an owner ordering a label or merch: first settle who buys and where they will see it, and only then open the editor. Test the finished design in ads too: we transcribed about 3,000 of our own ad videos and compared hook rate and hold rate with lead cost. A practical tip for a label: the main word of the product must read in the first seconds, on the label and in the frame.
 

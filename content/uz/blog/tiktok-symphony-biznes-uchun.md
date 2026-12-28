@@ -58,7 +58,7 @@ Quyidagi ish tartiblari TikTok’da ham, boshqa AI vositasida ham qo‘llanadi. 
 
 ## Level Marketing tajribasi: AI video va oddiy video o‘rtasidagi haqiqiy farq
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ortiq Meta reklama byudjeti bilan ishlagan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq Meta reklama byudjeti bilan ishlagan.
 
 Video bo‘yicha asosiy bilimimiz o‘zimizning taxminan 3 000 ta reklama videomizdan keldi: biz ularni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shu tahlildan kelib chiqib hook va video uzunligi bo‘yicha qoidalarimiz tuzildi. Bundan sizga uch amaliy xulosa:
 

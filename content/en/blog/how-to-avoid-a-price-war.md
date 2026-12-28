@@ -47,7 +47,7 @@ Ask what matters to the customer: speed, reliability, advice, payment convenienc
 
 ## From Level Marketing's experience: audience affects price too
 
-In advertising the cheapest audience is not always the best. We are a marketing agency in Tashkent with more than $600,000 of ad budgets managed. Across our ad accounts a Tashkent-only audience costs more than country-wide in most niches: a tools store pays $0.68 per lead versus $0.45, and courses $1.58 versus $0.55. Medicine is the exception.
+In advertising the cheapest audience is not always the best. We are a marketing agency in Tashkent with more than $700,000 of ad budgets managed. Across our ad accounts a Tashkent-only audience costs more than country-wide in most niches: a tools store pays $0.68 per lead versus $0.45, and courses $1.58 versus $0.55. Medicine is the exception.
 
 Our advice: before cutting your price, test the audience and the offer. A cheap lead is not a cheap sale, so measure the path to purchase. A [free audit](/en/request/) can help review your ad spend.
 

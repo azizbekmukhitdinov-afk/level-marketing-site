@@ -53,7 +53,7 @@ Excelda shu qatorlarni formula bilan takrorlang: `=A2*(1-B2)*C2`. Model javobi b
 
 ## Level Marketing tajribasi: reklama hisobida bitta raqam yetmaydi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reklama hisobida xato o‘rtachalarni qo‘shishda ham chiqishi mumkin. Masalan, kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar. Bu ikkisining oddiy o‘rtachasi umumiy ko‘rsatkichga teng bo‘lishi shart emas, chunki har guruhdagi lidlar soni har xil.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reklama hisobida xato o‘rtachalarni qo‘shishda ham chiqishi mumkin. Masalan, kabinetlarimiz bo‘yicha ta’limda o‘rtacha lid narxi Toshkentda 1,27 dollar, viloyatlarda 2,13 dollar. Bu ikkisining oddiy o‘rtachasi umumiy ko‘rsatkichga teng bo‘lishi shart emas, chunki har guruhdagi lidlar soni har xil.
 
 Qoida: umumiy lid narxini o‘rtachalardan emas, umumiy xarajatni umumiy lidga bo‘lib hisoblang. AI dan hisob so‘raganda shu formulani o‘zingiz yozib bering. Hisobotingizdagi sonlarni birga ko‘rib chiqishni istasangiz, [bepul auditga yozilishingiz mumkin](/ariza/). Kichik biznesda bu ayniqsa muhim: bitta noto‘g‘ri o‘rtacha raqam reklama byudjetini noto‘g‘ri yo‘nalishga burib yuborishi mumkin, shuning uchun manba jadvalni doim saqlab qo‘ying.
 

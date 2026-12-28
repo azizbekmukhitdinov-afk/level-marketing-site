@@ -80,7 +80,7 @@ A sample structure is in [what an ad report should include](/en/blog/what-an-ad-
 
 ## From Level Marketing's experience: how our "turnkey" is built
 
-Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 of ad budget. Strategy, video, SMM, paid ads and analytics sit in one team, so the client does not have to run between freelancers. The process has six steps, and each one leaves something you can check.
+Level Marketing is a marketing agency in Tashkent: we have been working for 3 years, the team has 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 of ad budget. Strategy, video, SMM, paid ads and analytics sit in one team, so the client does not have to run between freelancers. The process has six steps, and each one leaves something you can check.
 
 | Step | What we do | What you can check |
 |---|---|---|

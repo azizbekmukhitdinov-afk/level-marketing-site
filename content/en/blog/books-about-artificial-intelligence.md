@@ -82,7 +82,7 @@ This way the book is not «read» but «used». Most reading lists lack this: a 
 
 ## From Level Marketing's experience: test book ideas on your own numbers
 
-Books on AI are full of big promises, while in practice numbers decide. We are a marketing agency in Tashkent with 25+ specialists, 30+ brands and more than $600,000 of ad budgets managed in Meta accounts. Two rules follow from that.
+Books on AI are full of big promises, while in practice numbers decide. We are a marketing agency in Tashkent with 25+ specialists, 30+ brands and more than $700,000 of ad budgets managed in Meta accounts. Two rules follow from that.
 
 First, test a general idea on your own data. We transcribed about 3,000 of our own ad videos and compared first-seconds hold, watch-through and cost per lead. Our rules for hooks and video length came out of that analysis, not from a general claim in some book. You can do the same: take an idea from a book, test it on one campaign or one customer group, and write the result in a table.
 

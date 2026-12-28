@@ -45,7 +45,7 @@ An embedding does not write answers; it only finds what is close.
 
 ## From Level Marketing's experience: customers say the same thing ten ways
 
-Level Marketing is a marketing agency in Tashkent. We work with more than 30 brands and have managed over $600,000 of ad budgets in Meta accounts. People can write the same need in many ways, so our advice is to count objections by meaning rather than exact words. "Too expensive", "I will think about it" and "later" each call for a different reply.
+Level Marketing is a marketing agency in Tashkent. We work with more than 30 brands and have managed over $700,000 of ad budgets in Meta accounts. People can write the same need in many ways, so our advice is to count objections by meaning rather than exact words. "Too expensive", "I will think about it" and "later" each call for a different reply.
 
 Money matters too. Across our accounts the average lead costs $0.39 for electronics and tool shops and $2.02 in real estate. When leads are cheap there are many of them and manual sorting gets hard, which is where grouping helps. First, though, have an operator label 100 enquiries by hand and compare the machine against that.
 

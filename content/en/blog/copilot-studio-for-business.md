@@ -90,7 +90,7 @@ For candidates: working hours, conditions, answers to questions, collecting an a
 
 ## From Level Marketing's experience: a bot is good, but speed on a lead matters more
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 50+ projects and over $600,000 of Meta ad budgets. When we advise clients on an agent or a bot, we ask about the process first and the tool second.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, 50+ projects and over $700,000 of Meta ad budgets. When we advise clients on an agent or a bot, we ask about the process first and the tool second.
 
 Our practical rules:
 

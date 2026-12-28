@@ -49,7 +49,7 @@ The second source is objects that survive from the period: clothes, medal ribbon
 
 ## From Level Marketing's experience: colour gets tested too
 
-Level Marketing has worked in Tashkent for three years, with a team of more than 25 specialists in targeting, SMM, video and analytics. With visuals we follow one plain rule: “it looks nicer” is not evidence, numbers decide. More than $600,000 of ad budgets have gone through our Meta accounts, so we judge visual changes by cost per enquiry.
+Level Marketing has worked in Tashkent for three years, with a team of more than 25 specialists in targeting, SMM, video and analytics. With visuals we follow one plain rule: “it looks nicer” is not evidence, numbers decide. More than $700,000 of ad budgets have gone through our Meta accounts, so we judge visual changes by cost per enquiry.
 
 A colourised archive picture can carry a brand story, such as the first years of a bakery or a family workshop. If you use it in an ad, put the black-and-white original into the test as well, because it sometimes looks more authentic. Run both with the same text and compare. If you are unsure which metric to watch, [request a free audit](/en/request/).
 

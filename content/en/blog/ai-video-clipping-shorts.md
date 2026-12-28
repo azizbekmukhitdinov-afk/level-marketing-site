@@ -142,7 +142,7 @@ We transcribed about 3,000 of our own ad videos and compared them by hook rate, 
 - If the first-seconds metric is weak, change the opening rather than the substance: the same segment can be released again with a different hook.
 - If hold drops in the middle, shorten the segment.
 
-We have worked on more than 50 projects and managed over $600,000 of ad budgets. Our process has 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. We have experience with personal brands, lawyers, doctors and experts; the public case is [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). Our specialists' bonus depends on whether the client renews, so the result genuinely matters to us. We can go through a Reels plan from your interview in the free audit: [leave a request](/en/request/).
+We have worked on more than 50 projects and managed over $700,000 of ad budgets. Our process has 6 steps: brief and point A, strategy, content, launch, optimisation, report and point B. We have experience with personal brands, lawyers, doctors and experts; the public case is [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). Our specialists' bonus depends on whether the client renews, so the result genuinely matters to us. We can go through a Reels plan from your interview in the free audit: [leave a request](/en/request/).
 
 ## Can you clip a YouTube video
 

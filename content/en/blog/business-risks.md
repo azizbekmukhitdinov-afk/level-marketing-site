@@ -53,7 +53,7 @@ Before granting deferred payment, run a [counterparty check](/en/blog/counterpar
 
 ## From Level Marketing's experience: one channel is a risk
 
-Level Marketing is a Tashkent agency with more than 25 specialists and has managed over $600,000 of Meta ad budgets. Many firms get every enquiry from one source; if it stops, sales stop. Give that its own row in your table.
+Level Marketing is a Tashkent agency with more than 25 specialists and has managed over $700,000 of Meta ad budgets. Many firms get every enquiry from one source; if it stops, sales stop. Give that its own row in your table.
 
 Keep the lead database in your own hands, keep a website or Telegram channel as a second path and note the lead cost weekly. Across our ad accounts the average lead costs $0.39 for electronics stores and $2.02 in real estate, so each niche has its own threshold. We can review your channel mix in a [free audit](/en/request/).
 

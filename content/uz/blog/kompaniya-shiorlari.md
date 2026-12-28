@@ -51,7 +51,7 @@ Batafsil usul [slogan yaratish](/blog/slogan-yaratish/) maqolasida, AI yordami [
 
 ## Level Marketing tajribasi: shior reklamada sinaladi
 
-Level Marketing Toshkentdagi marketing agentligi bo‘lib, 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing Toshkentdagi marketing agentligi bo‘lib, 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonadi. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Maslahat: shiorni uzoq bahslashib tanlamang, uni reklamada sinang. Bir xil kreativga ikki-uch shior qo‘yib, qaysi biri ko‘proq savol olib kelganini ko‘ring. Shior, taklif va reklamani birga ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

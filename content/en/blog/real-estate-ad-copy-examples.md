@@ -80,7 +80,7 @@ Developer mistakes are covered in [real estate developer ads: 7 mistakes](/en/bl
 
 ## From Level Marketing's experience: what we see in real estate ad accounts
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. In real estate and construction we have 10+ projects.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. In real estate and construction we have 10+ projects.
 
 Averages across our ad accounts for lead-form ads (these are ad numbers, not sales):
 

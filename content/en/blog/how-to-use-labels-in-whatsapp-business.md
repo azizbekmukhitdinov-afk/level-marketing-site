@@ -44,7 +44,7 @@ You can send a business broadcast to a label, but only contacts who saved your n
 
 ## From Level Marketing's experience: sorting so leads are not lost
 
-Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than $600,000 of Meta ad budgets managed. In our own CRM an AI assistant reminds the team about leads that have had no call.
+Level Marketing is a marketing agency in Tashkent: three years, over 25 specialists and more than $700,000 of Meta ad budgets managed. In our own CRM an AI assistant reminds the team about leads that have had no call.
 
 So our advice: a label should be a reminder, not decoration. Each evening look through Price sent and Later and write to those who have not answered. With more than two sellers, decide who owns each customer. As numbers grow you will need a CRM. If you mark chats that came from ads separately, you will see which advert brings real buyers. Do not raise the budget on message counts alone; count the chats that reach a sale. To find where enquiries get lost, [book a free audit](/en/request/).
 

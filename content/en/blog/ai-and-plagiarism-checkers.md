@@ -97,7 +97,7 @@ Illustrative example: you order 10 articles and each check takes 15 minutes, 2.5
 
 ## From Level Marketing's experience: originality starts with a number
 
-We are a marketing agency in Tashkent: three years on the market, 25+ specialists, 30+ brands trust us, and more than $600,000 of Meta ad budgets managed. When it comes to text we hold one rule: an original text is one written on your own data.
+We are a marketing agency in Tashkent: three years on the market, 25+ specialists, 30+ brands trust us, and more than $700,000 of Meta ad budgets managed. When it comes to text we hold one rule: an original text is one written on your own data.
 
 An example from advertising: we transcribed about 3,000 of our own ad videos and compared hold rate and lead cost. The practical conclusion is that data, not feelings, answers whether a text is good. Judge a copywriter's text the same way: it should contain numbers, comparisons and measurements. "Beautiful but generic" will pass a plagiarism check and will not bring a customer.
 

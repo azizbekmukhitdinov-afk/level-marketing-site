@@ -80,7 +80,7 @@ To understand where enquiries come from, read [A landing page that converts](/en
 
 ## From Level Marketing's experience: a site and trust for lawyers
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, we have delivered over 50 projects and managed more than $600,000 of ad budgets in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 30 brands trust us, we have delivered over 50 projects and managed more than $700,000 of ad budgets in Meta accounts.
 
 We have worked with legal, accounting and business-service companies on more than five projects. Personal-brand projects with lawyers, doctors and experts are collected in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/). We do not have a reliable average lead cost for this niche, so we quote no numbers.
 

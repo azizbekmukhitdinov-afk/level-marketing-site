@@ -113,7 +113,7 @@ Measure the result not with one "conversion" number but stage by stage: first re
 
 ## From Level Marketing's experience: a lead costs money, an unanswered lead is a loss
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands that trust us, and more than $600,000 of ad budgets managed in Meta ad accounts. Our standard is to reply to a lead within 30 minutes. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, 30+ brands that trust us, and more than $700,000 of ad budgets managed in Meta ad accounts. Our standard is to reply to a lead within 30 minutes. The AI assistant in our CRM checks the quality of sales calls and reminds the team about leads with no call.
 
 The rule that follows: **AI speeds up the first message, a human makes the call anyway, and a reminder ties the two together.**
 

@@ -56,7 +56,7 @@ Two mistakes are common. One is counting a debt that will never be repaid as an 
 
 ## From Level Marketing's experience: where ad money gets stuck
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 of Meta ad budgets. From a liquidity point of view, advertising is one link in the cash cycle: you spend today and collect later.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 of Meta ad budgets. From a liquidity point of view, advertising is one link in the cash cycle: you spend today and collect later.
 
 Across our ad accounts, a lead for electronics and tool stores costs $0.39 on average, and when instalment payments are offered it is $0.16–0.47. That brings more enquiries, but instalments turn part of your sales into receivables. Our advice is to work out how many months your cash can wait before launching such an offer. We build strategy as plan versus actual, and it makes sense to write into the plan when the money returns, not only how many leads arrive.
 

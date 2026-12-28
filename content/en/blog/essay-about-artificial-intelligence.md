@@ -75,7 +75,7 @@ The text below is a sample, not for copying. Rewrite it with your own thesis, yo
 
 ## From Level Marketing's experience: the "first step" rule in education
 
-We have wide experience with education projects: our portfolio holds more than 25 schools, learning centres, courses and trainers. Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over $600,000 of ad budgets managed.
+We have wide experience with education projects: our portfolio holds more than 25 schools, learning centres, courses and trainers. Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists and over $700,000 of ad budgets managed.
 
 Across our ad accounts the average cost per lead (lead-form ads, all periods to November 2026) in education is $1.59: $1.27 in Tashkent, $2.13 in the regions, and language schools usually $2–4. Another observation: a free first step (a trial lesson or a master class) makes a lead several times cheaper. The lesson fits an essay too: when the "first step" is low-risk for a student and parents, people act.
 

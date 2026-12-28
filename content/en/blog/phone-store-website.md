@@ -77,7 +77,7 @@ The enquiry should land in two places at once: a CRM or Google Sheets, and the m
 
 ## From Level Marketing's experience: electronics stores and installments
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists and more than $600 000 of ad budgets managed in Meta.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists and more than $700 000 of ad budgets managed in Meta.
 
 We have worked on more than 5 electronics and tools store projects. Across our ad accounts (lead-form ads), the average cost of an enquiry was $0.39, and with an installment offer roughly $0.16–0.47. These are ad numbers, not sales: between an enquiry and a sale stands the seller's work.
 

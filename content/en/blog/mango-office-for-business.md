@@ -53,7 +53,7 @@ Uzbek language support is not confirmed. If you need speech analytics, test it f
 
 ## From Level Marketing's experience: the first 30 minutes after an ad
 
-What happens in the first 30 minutes after an enquiry matters more than which telephony you pick. Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta. Replying to a lead within 30 minutes is our rule, and the AI assistant in our own CRM checks call quality and reminds the team about leads with no call.
+What happens in the first 30 minutes after an enquiry matters more than which telephony you pick. Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta. Replying to a lead within 30 minutes is our rule, and the AI assistant in our own CRM checks call quality and reminds the team about leads with no call.
 
 Average lead-form cost across our ad accounts (ad numbers, not sales):
 

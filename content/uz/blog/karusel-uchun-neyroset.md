@@ -89,7 +89,7 @@ Maket vaqti deyarli o‘zgarmaydi, tekshiruv esa ko‘payadi. Tejam — taxminan
 
 ## Level Marketing tajribasi: karusel, reklama va tezlik
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjetni boshqarganmiz. 50 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjetni boshqarganmiz. 50 dan ortiq loyiha bilan ishlaganmiz.
 
 Bu raqamlardan karusel uchun amaliy qoidalar kelib chiqadi.
 
@@ -102,7 +102,7 @@ Bu raqamlardan karusel uchun amaliy qoidalar kelib chiqadi.
 | Agentlik yoshi | 3 yil |
 | Mutaxassislar | 25+ |
 | Loyihalar | 50+ |
-| Boshqarilgan reklama byudjeti | $600 000+ |
+| Boshqarilgan reklama byudjeti | $700 000+ |
 
 Karuselni to‘g‘ri ishlatilishi shaxsiy brend uchun ayniqsa muhim: bu haqda [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida yozganmiz. Karusel va reklamangiz uchun bepul audit kerak bo‘lsa, [ariza qoldiring](/ariza/).
 

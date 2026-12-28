@@ -73,7 +73,7 @@ Telefon O‘zbekistonda ishlashi uchun IMEI ro‘yxatdan o‘tishi kerakligini k
 
 ## Level Marketing tajribasi: elektronika do‘konlari reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini yuritganmiz. Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasidan olingan o‘rtacha ko‘rsatkichlar quyidagicha (bu reklama raqamlari, sotuv emas):
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini yuritganmiz. Elektronika va asbob-uskuna do‘konlari bilan 5 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha lid-forma reklamasidan olingan o‘rtacha ko‘rsatkichlar quyidagicha (bu reklama raqamlari, sotuv emas):
 
 | Ko‘rsatkich | Qiymat |
 |---|---|

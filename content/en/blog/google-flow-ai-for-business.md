@@ -51,7 +51,7 @@ Illustrative example: a 5-scene ad with 3 attempts per scene is 15 generations. 
 
 ## From Level Marketing's experience: AI clips and real footage
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad numbers, not sales.
 
 Our main video experience: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and length come from that, and they are described in [Meta video ad metrics](/en/blog/meta-video-ad-metrics/). The conclusion holds for Flow too: an AI clip can look great, but an ad is judged by how it holds attention in the first seconds and by later views, not by the generation itself.
 

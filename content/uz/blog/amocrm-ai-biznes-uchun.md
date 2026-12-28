@@ -67,7 +67,7 @@ Bilim manbalari faqat matn qabul qiladi va faqat Admin yoki Egasi qo‘sha oladi
 
 ## Level Marketing tajribasi: AI va CRM bir-biriga qanday bog‘lanadi
 
-Biz — Toshkentdagi Level Marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Reklama lid olib keladi, lekin lid CRM’da yo‘qolishi mumkin: javob kech bo‘ladi, status yangilanmaydi, qo‘ng‘iroq qilinmaydi. Shuning uchun bizning qoidamiz: avval javob tezligi, keyin AI.
+Biz — Toshkentdagi Level Marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Reklama lid olib keladi, lekin lid CRM’da yo‘qolishi mumkin: javob kech bo‘ladi, status yangilanmaydi, qo‘ng‘iroq qilinmaydi. Shuning uchun bizning qoidamiz: avval javob tezligi, keyin AI.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid shakli reklamalari, bu reklama raqamlari, sotuv emas): ta’lim — lid narxi $1,59, klinikalar — $0,49, B2B va ishlab chiqarish — $1,89. Lid shuncha turadi, demak har bir javobsiz qolgan lid to‘g‘ridan-to‘g‘ri yo‘qotilgan pul. Mijozga 30 daqiqa ichida javob berishni o‘z standartimiz qilganmiz.
 

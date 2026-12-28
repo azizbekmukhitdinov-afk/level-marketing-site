@@ -66,7 +66,7 @@ Doimiy kirish uchun esa Google hisobingiz himoyasi hal qiluvchi: uzun noyob paro
 
 ## Level Marketing tajribasi: masofadan ishlash va nazorat
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25+ mutaxassis (targetolog, SMM, video, analitika) bor va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Masofaviy kirish tadbirkorga vaqt beradi, lekin nazoratni almashtirmaydi: kompyuterga kirib ko‘rish — jarayonning faqat bir qismi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz; jamoamizda 25+ mutaxassis (targetolog, SMM, video, analitika) bor va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Masofaviy kirish tadbirkorga vaqt beradi, lekin nazoratni almashtirmaydi: kompyuterga kirib ko‘rish — jarayonning faqat bir qismi.
 
 Bizning amaliyotimizdan olingan faktlar tadbirkor uchun shunday xulosa beradi:
 

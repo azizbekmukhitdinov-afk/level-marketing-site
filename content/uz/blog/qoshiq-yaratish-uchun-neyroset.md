@@ -79,7 +79,7 @@ Reklama musiqasi litsenziyasi haqida ko‘proq [AI musiqa reklamada: litsenziya,
 
 ## Level Marketing tajribasi: musiqa va ovoz reklamada
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
 
 O‘zimizning taxminan 3 000 ta reklama videosini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan reklama musiqasi uchun amaliy qoida chiqadi: video birinchi soniyalarda e’tiborni ushlashi kerak, musiqa esa ovoz va matnga halaqit bermasligi lozim. Shuning uchun fon trekini past ovozda qo‘ying, qo‘shiq so‘zlari esa so‘zlovchi ovozi bilan to‘qnashmasin. Qo‘shiq so‘zli bo‘lsa, uni videoning boshida emas, hook tugagandan keyin ishga tushirish mantiqiyroq.
 

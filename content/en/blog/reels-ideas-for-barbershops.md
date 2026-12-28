@@ -84,7 +84,7 @@ Put a 3–5 word caption in the first frame. The interface covers the top and bo
 
 ## From Level Marketing's experience: which numbers judge a barbershop video
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Our work with video rests on analysis: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical advice for a barbershop owner that follows: do not judge a video by the feeling "it turned out nice"; use three numbers.
 

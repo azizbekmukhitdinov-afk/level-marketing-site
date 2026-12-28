@@ -55,7 +55,7 @@ If any appears, stop and check independently. Refuse to install remote access so
 
 ## From Level Marketing's experience: measurement and discipline
 
-Level Marketing is a Tashkent marketing agency, three years old, which has managed over 600,000 dollars in Meta ad accounts. We offer no trading service and give no trading advice. We do share a habit of working with numbers: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
+Level Marketing is a Tashkent marketing agency, three years old, which has managed over 700,000 dollars in Meta ad accounts. We offer no trading service and give no trading advice. We do share a habit of working with numbers: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
 
 We recommend that discipline in any field: write the decision in advance, compare the result afterwards and do not treat one lucky case as a rule. To those selling financial courses or services: do not promise income in ads. We can discuss how to present a lawful service honestly in a [free audit](/en/request/), from a marketing point of view. We check the promises in your ads, the audience and lead handling; no financial advice is given there.
 

@@ -43,7 +43,7 @@ Kundalik misollar: onlayn do‘kon savatchani eslab qoladi, bank kabineti sizni 
 
 ## Level Marketing tajribasi: o‘lchov va haqiqiy lid
 
-Level Marketing — Toshkentdagi agentlik. Biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinet ko‘rsatgan konversiya va sotuv bo‘limidagi arizalar soni bir xil bo‘lmasligi mumkin, chunki brauzer cheklovlari, ikki qurilma va qo‘ng‘iroq orqali kelgan mijozlar o‘lchovni buzadi.
+Level Marketing — Toshkentdagi agentlik. Biz Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinet ko‘rsatgan konversiya va sotuv bo‘limidagi arizalar soni bir xil bo‘lmasligi mumkin, chunki brauzer cheklovlari, ikki qurilma va qo‘ng‘iroq orqali kelgan mijozlar o‘lchovni buzadi.
 
 Cheklovlar sababli ba’zi konversiyalar kabinetda ko‘rinmay qolishi mumkin, shu bois bitta raqamga qarab reklamani o‘chirmang. Lid formasi ishlatilsa, ariza cookie’ga bog‘liq bo‘lmagan holda Meta ichida yoziladi: bunday kampaniyani sayt kampaniyasi bilan taqqoslashda shu farqni hisobga oling. Oylik hisobotda ikkala manbani alohida qatorda ko‘rsating.
 

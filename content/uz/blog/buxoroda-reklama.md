@@ -75,7 +75,7 @@ Tashqi reklama uchun 3 savol:
 
 ## Level Marketing tajribasi: mebel, tibbiyot va viloyat farqi
 
-Level Marketing — Toshkent agentligi, 3 yil ishlaymiz, 25+ mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 600 000 $ dan ortiq byudjet. Shaharlar kesimida alohida raqam ajratmaymiz; quyidagi raqamlar «viloyatlar» o‘rtachasi, Buxoroniki emas.
+Level Marketing — Toshkent agentligi, 3 yil ishlaymiz, 25+ mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 700 000 $ dan ortiq byudjet. Shaharlar kesimida alohida raqam ajratmaymiz; quyidagi raqamlar «viloyatlar» o‘rtachasi, Buxoroniki emas.
 
 Reklama kabinetlarimiz bo‘yicha (Meta lid-forma, 2026-yil noyabrgacha) uchta kuzatuv:
 

@@ -2,7 +2,7 @@
 title: Marketing agency for an education centre: enrol by start date
 description: Marketing agency for an education centre: an ad calendar for group starts, content for parents and students, education lead costs and counting to payment.
 date: 2026-12-20
-updated: 2026-12-24
+updated: 2026-12-28
 slug: marketing-agency-for-an-education-centre
 type: article
 tags: education centre, marketing agency, paid social ads, Tashkent
@@ -59,13 +59,15 @@ What an agency does for an education centre:
 
 Languages and channels are a separate question. In Tashkent the same course is searched for in both Uzbek and Russian, so videos and ads in the two languages run as separate campaigns. That way the report shows which language brings people to a trial lesson, not just which one produces leads. Sign-up should happen where people are used to writing — in Instagram Direct or on Telegram. Parents often ask a question in chat first and only leave a phone number afterwards, so a quick reply in chat matters as much as the lead form.
 
-## From Level Marketing's experience: education figures and lessons from neighbouring projects
+## From Level Marketing's experience: a learning centre and a chain of language schools
 
 Let us start with the figures we have for this niche. According to our clients' ad account data for roughly three years up to November 2026, the average cost per lead in education is about $1.59. The range is wide: $3.4–3.8 for language schools and $0.4–1.0 for courses with a free first step. This is the cost of advertising, not of sales; agency work and filming are not included. For a centre owner the conclusion is simple: a free first step, such as a trial lesson, makes the lead cheaper, but it still has to be taken all the way to payment.
 
-A driving school is also education with student enrolment, and the Express School project in Tashkent shows two techniques that carry over to an education centre. The first is Reels with real graduates holding their result in their hands — for a driving school, the licence. The second is video answers to the main questions people ask before signing up: how many days it takes to get a licence and how much it costs. We pushed these videos to the audience with paid ads, and reach exceeded 5 million.
+In the [learning centre case](/en/blog/case-learning-centre/) the price came in the first phrase of the video: "Five subjects for 500,000 soums". The ads spoke directly to parents and sent them to a lead form. The result was 17,000 leads at about $1 on an ad budget of about $17,500. A promotion with simple arithmetic, "pay for one month, study for six", worked out cheaper still: 770 leads at $0.50.
 
-For the online courses of two experts, the task was different: to build a warm audience on Telegram before sales opened. For the psychology course, over more than 6 months and $6,000 of advertising, the channel grew from zero to 35,000 subscribers. For the nutritionist's programme, in 4 months on the same $6,000 it reached 25,000 subscribers, which by our calculation is about $0.24 per subscriber. This route suits an education centre when the course is expensive and people need time to make up their minds.
+In the [language school chain case](/en/blog/case-language-school-chain/) news worked better than "enrol now". A video about a branch opening brought enquiries at $0.90 and a video about a new teacher at $0.72, while the project average was about $3.30. An enquiry in chat cost $1.20, a lead through the website $4.80.
+
+For the online courses of two experts, the task was different: to build a warm audience on Telegram before sales opened. Each course had $6,000 of advertising, and the channels grew from zero to 35,000 and 25,000 subscribers; the details are in the [online courses case](/en/blog/case-online-courses-telegram-audience/). This route suits an education centre when the course is expensive and people need time to make up their minds.
 
 Among our personal brand projects is IELTS teacher Barno Mukimova. This is how we run personal brands: positioning, rebuilding the profile, a content plan, filming and editing by our own team, and paid ads where needed. There are no figures on the page for these projects, but you can see the profiles themselves in our [personal brand case studies](/en/blog/case-personal-brand/).
 
@@ -83,7 +85,7 @@ An illustrative example: a centre received 100 leads at $1.59 each, so it spent 
 | Came to a trial lesson | 40 | $3.98 |
 | Paid for the course | 15 | $10.6 |
 
-If the centre replies the next day, fewer people reach a trial lesson and the same ads produce a pricier payment. That is why an agency's report should include not only leads but also trial lessons and payments, counted together with you. For comparison, look at how growth in the driving school case was expressed not in leads but in students: [from 40 to 300+ students a month](/en/blog/case-express-school-driving-school/).
+If the centre replies the next day, fewer people reach a trial lesson and the same ads produce a pricier payment. That is why an agency's report should include not only leads but also trial lessons and payments, counted together with you. The work was split the same way in the [learning centre case](/en/blog/case-learning-centre/): the ads brought the leads, and the centre's sales team spoke to the parents from there.
 
 What to check in the monthly report:
 

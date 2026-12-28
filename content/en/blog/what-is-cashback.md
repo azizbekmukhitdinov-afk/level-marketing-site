@@ -48,7 +48,7 @@ It is a 1% reward paid to a buyer who registers a fiscal receipt in the Soliq ap
 
 ## From Level Marketing's experience: turning cashback into an ad offer
 
-We are a marketing agency in Tashkent, three years old, and we have managed more than $600,000 of ad budgets in Meta accounts. The practical lesson for cashback is that people respond to a clear benefit, not to the word "program".
+We are a marketing agency in Tashkent, three years old, and we have managed more than $700,000 of ad budgets in Meta accounts. The practical lesson for cashback is that people respond to a clear benefit, not to the word "program".
 
 Across our ad accounts, electronics and tool stores pay about $0.39 per lead-form lead on average, and with an installment offer the figure ranged from $0.16 to $0.47. These are not cashback numbers, but they show that a term which makes paying easier affects advertising results. Our advice is to show an amount instead of announcing a scheme, for instance "15,000 soum toward your next visit on a 300,000 soum receipt" (an illustrative example), and compare that ad with a plain one. Do not stop at lead cost: count how many buyers come back a second time.
 

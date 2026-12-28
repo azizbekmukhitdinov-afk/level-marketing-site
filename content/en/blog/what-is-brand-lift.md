@@ -58,7 +58,7 @@ Keep them short and neutral; "Do you know our wonderful brand?" skews answers. M
 
 ## From Level Marketing's experience: leads and recall differ
 
-Level Marketing is a marketing agency in Tashkent that has managed more than $600,000 in ad budgets. Our account averages refer to lead-form ads: a clinic lead, for example, averages $0.49. That figure does not measure brand recall, so we advise against judging a brand campaign by lead cost.
+Level Marketing is a marketing agency in Tashkent that has managed more than $700,000 in ad budgets. Our account averages refer to lead-form ads: a clinic lead, for example, averages $0.49. That figure does not measure brand recall, so we advise against judging a brand campaign by lead cost.
 
 To assess video we transcribed about 3,000 of our own ads and compared early retention and watch-through with lead cost. In a brand campaign too, watch the opening and the length separately. We can work out which metric you need in a [free audit](/en/request/).
 

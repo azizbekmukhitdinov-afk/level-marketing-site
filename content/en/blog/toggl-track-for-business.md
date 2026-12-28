@@ -81,7 +81,7 @@ The report shows that 12 hours went on revisions, so the contract should gain a 
 
 ## From Level Marketing's experience: plan and actual in one table
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. These are ad budgets, not sales.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad budgets, not sales.
 
 One rule of our process relates directly to time tracking: in the strategy step we put plan and actual side by side. The work runs in 6 steps (brief and point A, strategy, content, launch, optimisation, report and point B), and each step asks "what was planned and what happened". Your time tracking works the same way: planned hours and actual hours sit in one table.
 

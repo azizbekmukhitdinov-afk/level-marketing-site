@@ -1,5 +1,5 @@
 ---
-title: Qayta sotuvchidan brendga: Uzum Market'da o‘z brendingizni qurish
+title: Qayta sotuvchidan brendga: Uzum Market’da o‘z brendingizni qurish
 description: Nega marketplace'da brend narx raqobatidan himoya qiladi, kartochka, sharhlar va tashqi trafik bilan ishlash.
 date: 2026-10-22
 updated: 2026-10-23

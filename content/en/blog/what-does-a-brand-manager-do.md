@@ -47,7 +47,7 @@ In a small company one [marketer](/en/blog/what-does-a-marketer-do/) covers most
 Longer-term measures: searches for the brand name, share of repeat purchases and customers who come by referral.
 
 ## From Level Marketing's experience: linking the brand promise to sales
-Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and over $600,000 of advertising budget has passed through our Meta accounts. We advise brand managers to lead from a beautiful campaign to enquiries and returning customers, and to set a measurable step in every campaign. We have also worked with experts' personal brands, described in our case [Personal brand: how lawyers, doctors and coaches got noticed](/en/blog/case-personal-brand/). To see where customers cool off, check reply speed: our rule is to answer a lead within 30 minutes, because a late reply eats the effect of even good advertising. To check whether your brand and ads speak with one voice, [book a free audit](/en/request/).
+Level Marketing has worked in Tashkent for three years, more than 30 brands trust us and over $700,000 of advertising budget has passed through our Meta accounts. We advise brand managers to lead from a beautiful campaign to enquiries and returning customers, and to set a measurable step in every campaign. We have also worked with experts' personal brands, described in our case [Personal brand: how lawyers, doctors and coaches got noticed](/en/blog/case-personal-brand/). To see where customers cool off, check reply speed: our rule is to answer a lead within 30 minutes, because a late reply eats the effect of even good advertising. To check whether your brand and ads speak with one voice, [book a free audit](/en/request/).
 
 ## Skills needed
 

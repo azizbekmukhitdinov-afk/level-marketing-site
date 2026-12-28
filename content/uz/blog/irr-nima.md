@@ -43,7 +43,7 @@ Oqimlar notekis sanalarda bo‘lsa, XIRR funksiyasidan foydalaning: u har bir su
 
 ## Level Marketing tajribasi: reklamaga kiritilgan pulni qanday o‘lchash
 
-IRR uzoq muddatli loyiha uchun qulay, reklama esa odatda haftalar ichida qaytishi kutiladi. Shu sababli reklamani foizli stavka bilan emas, zanjir bilan tekshirish foydali: xarajat → lid → sotuv → marja. Level Marketing — 25 dan ortiq mutaxassisi bor Toshkent agentligi; biz Meta’da 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+IRR uzoq muddatli loyiha uchun qulay, reklama esa odatda haftalar ichida qaytishi kutiladi. Shu sababli reklamani foizli stavka bilan emas, zanjir bilan tekshirish foydali: xarajat → lid → sotuv → marja. Level Marketing — 25 dan ortiq mutaxassisi bor Toshkent agentligi; biz Meta’da 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda 1,59 dollar, ko‘chmas mulk va qurilishda 2,02 dollar atrofida. Bu lid narxi, sotuv narxi emas. Yangi filial yoki yo‘nalish IRR’ini hisoblayotganda lid narxini shunday taxmin sifatida olib, konversiyani o‘zingizning sotuv bo‘limingiz ma’lumotidan qo‘ying. Bizning ish tartibimizda strategiya reja va haqiqatni solishtirish bilan boshlanadi — IRR jadvalida ham har oy reja yoniga fakt ustuni qo‘shishni maslahat beramiz. Raqamlaringizni birga ko‘rish uchun [bepul audit](/ariza/) bor.
 

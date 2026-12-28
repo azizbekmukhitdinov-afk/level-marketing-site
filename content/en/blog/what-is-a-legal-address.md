@@ -47,7 +47,7 @@ Many companies register at rented premises. Settle a few points in the lease in 
 
 ## From Level Marketing's experience: address and ad geography
 
-Level Marketing is a Tashkent agency with 3 years of work, more than 30 brands and over $600,000 of ad budgets managed. Having an office in Tashkent is not reason enough to limit advertising to Tashkent.
+Level Marketing is a Tashkent agency with 3 years of work, more than 30 brands and over $700,000 of ad budgets managed. Having an office in Tashkent is not reason enough to limit advertising to Tashkent.
 
 In our ad accounts a Tashkent-only audience costs more than country-wide in most niches. A tools store saw $0.68 against $0.45 and courses $1.58 against $0.55, with medicine as the exception. We advise deciding the legal address separately from where you sell: list the regions you can really deliver to, then split a test budget. These are advertising figures, not sales. To go through your geography together, [request a free audit](/en/request/).
 

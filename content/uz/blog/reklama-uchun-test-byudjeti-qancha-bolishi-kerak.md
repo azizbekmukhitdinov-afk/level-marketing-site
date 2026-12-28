@@ -44,7 +44,7 @@ Google Ads’da kunlik byudjet o‘rtacha qiymat: bir kunda sarf [ikki baravarga
 
 ## Level Marketing tajribasi: soha bo‘yicha boshlang‘ich mo‘ljal
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Quyidagi raqamlar kabinetlarimiz bo‘yicha lid formalarning o‘rtacha narxi (2026-yil noyabrgacha); bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi; Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Quyidagi raqamlar kabinetlarimiz bo‘yicha lid formalarning o‘rtacha narxi (2026-yil noyabrgacha); bu ariza narxi, sotuv emas.
 
 | Soha | O‘rtacha lid | 50 lid uchun |
 |---|---|---|

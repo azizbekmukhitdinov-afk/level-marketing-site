@@ -54,7 +54,7 @@ Many vacancies ask for Power BI, with learning material on [Microsoft Learn](htt
 
 ## From Level Marketing's experience: when numbers become decisions
 
-Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 600,000 US dollars of ad budgets managed in Meta accounts. We studied about 3,000 of our own ad videos: transcribed them and compared hook rate, hold rate and lead cost.
+Level Marketing is a three-year-old Tashkent agency with more than 25 specialists and over 700,000 US dollars of ad budgets managed in Meta accounts. We studied about 3,000 of our own ad videos: transcribed them and compared hook rate, hold rate and lead cost.
 
 It is a good model exercise for a beginner: raw data (videos) to text, to measurement, to comparison, to a rule. Show the same chain in your project: ask a question, clean the data, define the metric, compare and state the limits. When two values move together, do not call one the cause. Need help reading your ad and sales numbers? [Book a free audit](/en/request/).
 

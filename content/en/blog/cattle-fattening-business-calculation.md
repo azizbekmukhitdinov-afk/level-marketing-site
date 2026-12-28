@@ -52,7 +52,7 @@ The [Law on Veterinary Medicine](https://lex.uz/uz/docs/-112306) provides for st
 
 ## From Level Marketing's experience: finding a meat buyer
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects and over 600,000 dollars of ad budgets managed in Meta accounts. We have no average lead cost for livestock. In production and B2B projects, a lead across our ad accounts averages 1.89 dollars and 1.33 in the regions. That is the cost of an enquiry, not of a sold animal. In practice, record how many head, what weight and what date each caller wants; that list helps you choose the selling day.
+Level Marketing is a Tashkent marketing agency with more than 50 projects and over 700,000 dollars of ad budgets managed in Meta accounts. We have no average lead cost for livestock. In production and B2B projects, a lead across our ad accounts averages 1.89 dollars and 1.33 in the regions. That is the cost of an enquiry, not of a sold animal. In practice, record how many head, what weight and what date each caller wants; that list helps you choose the selling day.
 
 Fattened cattle usually go to dealers, butchers and people preparing celebrations. We advise listing buyers a month before fattening ends, weighing the animals and sending an offer with video, without depending on one buyer. We can discuss the sales channel at a [free audit](/en/request/).
 

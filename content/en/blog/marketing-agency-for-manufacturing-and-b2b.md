@@ -2,6 +2,7 @@
 title: Marketing agency for manufacturing and B2B: leads from companies
 description: A marketing agency for manufacturing and B2B: how to get leads from companies, what a lead costs, what not to expect and how to track results to the contract.
 date: 2026-12-20
+updated: 2026-12-28
 slug: marketing-agency-for-manufacturing-and-b2b
 type: article
 tags: B2B, manufacturing, paid social ads, marketing agency
@@ -48,6 +49,8 @@ How to set up such campaigns (audiences, forms, calculating the cost per lead) i
 ## From Level Marketing's experience: manufacturing, wholesale and chains
 
 Our experience in this niche is with companies that do not sell only to the end buyer.
+
+The closest example is **Beki Kitchen**, equipment for restaurants, cafés and bakeries. The buyer here is a business owner, so the price and terms were stated in the video itself, and most of the budget went into call campaigns. The result was 9,666 enquiries at $1.30 on an ad budget of $12,538, including 6,038 through the call button. The details are in the [Beki Kitchen case study](/en/blog/case-beki-kitchen-restaurant-equipment/).
 
 The wholesale company TEH (power tools and construction equipment) sold only wholesale before working with us, and went online to reach the end buyer; the details are in the [TEH case study](/en/blog/case-teh-power-tools/).
 

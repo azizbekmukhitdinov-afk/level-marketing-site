@@ -62,7 +62,7 @@ Quyida [kvadrat qavs] ichini o‘zingiznikiga almashtiring. Promptni qurish qoid
 
 ## Level Marketing tajribasi: vizual va ariza orasidagi yo‘l
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Landshaft va qurilishga yaqin sohalar bo‘yicha raqamlarimiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Landshaft va qurilishga yaqin sohalar bo‘yicha raqamlarimiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lid-forma reklamasi, 2026-yil noyabrgacha davr):
 

@@ -48,7 +48,7 @@ A data analyst draws conclusions from numbers; a business analyst changes the pr
 
 ## From Level Marketing's experience: deciding by the numbers
 
-We are Level Marketing, a Tashkent agency: three years of work, 30+ brands and more than 600,000 dollars of budget in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on video length and opening lines came from that study.
+We are Level Marketing, a Tashkent agency: three years of work, 30+ brands and more than 700,000 dollars of budget in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules on video length and opening lines came from that study.
 
 Our advice to analysts is the same: argue with measurements rather than opinions. Lead cost varies widely by niche (on average in our accounts 1.89 dollars in B2B and production and 0.49 dollars in clinics), so do not call a lead expensive without comparing it with your own industry, and count the steps to a sale, not just cost per lead. We can review your reporting in a [free audit](/en/request/).
 

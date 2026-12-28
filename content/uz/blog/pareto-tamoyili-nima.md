@@ -42,7 +42,7 @@ Ikkita guruh tushumning 78 foizini bermoqda. Ammo qaror qabul qilishdan oldin fo
 
 ## Level Marketing tajribasi: reklama byudjetida notekislik
 
-Level Marketing Toshkentdagi agentlik bo‘lib, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqargan. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu lid-forma reklamasi raqamlari, sotuv emas.
+Level Marketing Toshkentdagi agentlik bo‘lib, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab keskin farq qiladi: tibbiyotda taxminan $0,49, ta’limda $1,59, mebel va interyerda $4,39. Bu lid-forma reklamasi raqamlari, sotuv emas.
 
 Shundan amaliy qoida chiqadi: «o‘rtacha» raqamga ishonmang, natijani auditoriya, hudud va e’lon bo‘yicha alohida ko‘ring. Masalan, ta’limda Toshkent bo‘yicha o‘rtacha $1,27, hududlar bo‘yicha $2,13. O‘zimizning taxminan 3 000 ta reklama videomizni hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz, shuning uchun kreativlarni ham alohida o‘lchashni maslahat beramiz.
 

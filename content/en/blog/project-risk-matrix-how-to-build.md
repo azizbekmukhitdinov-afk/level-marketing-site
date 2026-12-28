@@ -64,7 +64,7 @@ Write risk numbers in the cells; those in the top right are handled first. After
 
 ## From Level Marketing's experience: seeing ad risks in numbers
 
-Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed. The most ordinary risk in an ad project is a lead costing more than expected. Averages in our accounts differ a lot by niche: $0.49 for clinics, $2.02 in real estate and $4.39 in furniture. So add a bad scenario for your own niche to the budget risks.
+Level Marketing is a 3-year-old agency in Tashkent with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed. The most ordinary risk in an ad project is a lead costing more than expected. Averages in our accounts differ a lot by niche: $0.49 for clinics, $2.02 in real estate and $4.39 in furniture. So add a bad scenario for your own niche to the budget risks.
 
 The second risk is an unanswered lead. We reply within 30 minutes, and the AI assistant in our CRM reminds the team about leads with no call. Add a row for "an enquiry goes unanswered" with an owner and a way of checking. These are advertising figures, not sales.
 

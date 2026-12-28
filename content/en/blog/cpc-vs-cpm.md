@@ -59,7 +59,7 @@ If CPM jumps, check for a narrow audience, seasonal competition and repeated sho
 
 ## From Level Marketing's experience: lead cost, not cheap clicks
 
-Level Marketing is a marketing agency in Tashkent that has managed more than 600,000 dollars of Meta budgets. In our accounts a Tashkent audience costs more than country-wide in most niches: for a tools store 0.68 against 0.45 dollars, for courses 1.58 against 0.55. Medicine is the exception. These are lead costs, not click costs.
+Level Marketing is a marketing agency in Tashkent that has managed more than 700,000 dollars of Meta budgets. In our accounts a Tashkent audience costs more than country-wide in most niches: for a tools store 0.68 against 0.45 dollars, for courses 1.58 against 0.55. Medicine is the exception. These are lead costs, not click costs.
 
 Our team of more than 25 specialists includes paid ads and analytics, and we present the monthly report at the client's office. A report should answer one question: how many leads did the money bring, and is that better than last month.
 

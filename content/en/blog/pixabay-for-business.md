@@ -76,7 +76,7 @@ Pixabay itself is a library, not an AI product with its own assistant; if you ne
 
 ## From Level Marketing's experience: a free track still needs a test
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600 000 of ad budgets managed in Meta ad accounts. We transcribed and compared about 3 000 of our own ad videos by hook rate, hold rate and lead cost, and that comparison is where our rules for opening seconds and video length come from. For a stock-music decision it gives one rule: the sound serves the first three seconds and the voice, not the other way round.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700 000 of ad budgets managed in Meta ad accounts. We transcribed and compared about 3 000 of our own ad videos by hook rate, hold rate and lead cost, and that comparison is where our rules for opening seconds and video length come from. For a stock-music decision it gives one rule: the sound serves the first three seconds and the voice, not the other way round.
 
 Why this matters when you pick a free track. A video that gets paid reach is judged on the hook and on how long people stay. A loud track that hides the first spoken sentence costs hold rate, and a lead then costs more. Across our ad accounts the average lead-form lead costs about $1.59 in education, $0.49 in medicine and $4.39 in furniture and interior, so on a $300 test the same muted video can mean dozens of leads in one niche and a handful in another.
 

@@ -75,7 +75,7 @@ For a company's fifth anniversary you can animate an old team photo for 5 second
 
 ## From Level Marketing's experience: where AI video belongs in ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics) and more than $600,000 of ad budgets managed in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The main lesson: what makes a video work is the first seconds and the idea, not the tool that generated the footage.
+Level Marketing is a marketing agency in Tashkent: 3 years in the market, 25+ specialists (targeting, SMM, video, analytics) and more than $700,000 of ad budgets managed in Meta ad accounts. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The main lesson: what makes a video work is the first seconds and the idea, not the tool that generated the footage.
 
 So we treat an AI clip as a production accelerator, not a substitute for the script. Practical conclusions:
 

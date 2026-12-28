@@ -39,7 +39,7 @@ Yes. Uzum, an ecosystem combining a marketplace, fintech and delivery, was annou
 
 ## From Level Marketing's experience: growth without headline valuations
 
-We are not a unicorn and we do not promise clients they will be one. Level Marketing is an agency in Tashkent with more than 25 specialists and over 600,000 dollars of ad budgets managed in Meta ad accounts. That work shows that growth starts with knowing what one customer costs. Across our accounts the average lead in B2B and production costs $1.89 (regions $1.33, Tashkent $2.18), and in real estate and construction about $2.02.
+We are not a unicorn and we do not promise clients they will be one. Level Marketing is an agency in Tashkent with more than 25 specialists and over 700,000 dollars of ad budgets managed in Meta ad accounts. That work shows that growth starts with knowing what one customer costs. Across our accounts the average lead in B2B and production costs $1.89 (regions $1.33, Tashkent $2.18), and in real estate and construction about $2.02.
 
 Our practical advice: before dreaming about a valuation, write down three numbers every month: cost per lead, the share of leads that become sales and the margin per customer. An investor will ask for exactly these. We have also seen that in B2B a call button often works better than a form. To go through your ad figures, [request a free audit](/en/request/).
 

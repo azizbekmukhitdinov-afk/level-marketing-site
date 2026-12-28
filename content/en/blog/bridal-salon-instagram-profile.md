@@ -118,7 +118,7 @@ A bride plans a trip to the salon, so the profile should show: city and district
 
 ## From Level Marketing's experience: a profile ready before the ads
 
-We are Level Marketing, a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. In clothing, kids' goods and jewellery we have 5+ projects. We do not quote a lead cost for bridal salons: there is no reliable data.
+We are Level Marketing, a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. In clothing, kids' goods and jewellery we have 5+ projects. We do not quote a lead cost for bridal salons: there is no reliable data.
 
 Our rules about profiles:
 

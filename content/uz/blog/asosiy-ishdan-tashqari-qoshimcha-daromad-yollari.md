@@ -41,7 +41,7 @@ Narx belgilash uchun [Frilanser xizmatlari narxi: SMM, dizayn, target va video](
 
 ## Level Marketing tajribasi: avval sinov, keyin byudjet
 
-Level Marketing Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va reklama kabinetlarida 600 000 dollardan ortiq byudjet tajribasiga ega. Meta lid shakli orqali ariza narxi sohaga juda bog‘liq: masalan, klinikalarda o‘rtacha 0,49 dollar, mebel va interyerda 4,39 dollar.
+Level Marketing Toshkentdagi marketing agentligi, 50 dan ortiq loyiha va reklama kabinetlarida 700 000 dollardan ortiq byudjet tajribasiga ega. Meta lid shakli orqali ariza narxi sohaga juda bog‘liq: masalan, klinikalarda o‘rtacha 0,49 dollar, mebel va interyerda 4,39 dollar.
 
 Qo‘shimcha ishga mijoz qidirsangiz, xulosa shunday: boshqa sohaning narxiga tayanmang, avval kichik byudjet bilan sinab, ariza narxini o‘zingizda o‘lchang va faqat mijoz haqiqatan to‘lasa oshiring. O‘z xizmatingiz uchun reklama boshlashdan oldin [bepul auditga yoziling](/ariza/).
 

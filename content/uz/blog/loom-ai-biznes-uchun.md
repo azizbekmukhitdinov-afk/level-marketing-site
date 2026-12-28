@@ -74,7 +74,7 @@ Maketni ekranda ochib, kursor bilan ko‘rsatib gapirish «bu yerda shriftni kat
 
 ## Level Marketing tajribasi: video va hisobot qayerda yaxshi ishlaydi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Video bilan ishlash tajribamiz: Reels’ni 48 soat ichida tayyorlaymiz va o‘z reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz — video uzunligi va ochilish bo‘yicha qoidalarimiz shundan kelib chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Video bilan ishlash tajribamiz: Reels’ni 48 soat ichida tayyorlaymiz va o‘z reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz — video uzunligi va ochilish bo‘yicha qoidalarimiz shundan kelib chiqqan.
 
 Shu tajribadan Loom bo‘yicha amaliy xulosa: ichki video (ko‘rsatma, fikr) uchun uzunlik muammo emas, lekin xaridorga ketadigan video tomoshabinni **boshidan** ushlab turishi kerak. Ichki videoda ham birinchi 15 soniyada «nima haqida va sizdan nima kerak» deyilsin — ko‘rishni oxirigacha kutish yo‘q.
 

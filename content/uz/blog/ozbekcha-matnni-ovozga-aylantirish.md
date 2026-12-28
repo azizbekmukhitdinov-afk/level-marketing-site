@@ -72,7 +72,7 @@ Jadvalni o‘zingiz to‘ldiring: biz «eng yaxshi»ni hukm qilmaymiz, chunki ov
 
 ## Level Marketing tajribasi: o‘zbekcha ovozni reklamaga qo‘yishdan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, ularni hook rate, hold rate va lid narxi bo‘yicha solishtirganmiz. Ovoz bo‘yicha maslahatimiz: reklamada eng qimmat narsa birinchi soniyalardagi gap, shuning uchun hook’ni tabiiy, jonli ovoz bilan ham yozib ko‘ring, sintez qilingan ovozni esa dalil va tushuntirish qismlaridan boshlash xavfsizroq. Hook’ni odam (diktor yoki mutaxassisning o‘zi) aytganda, sintez ovoz bilan solishtirib sinab ko‘ring.
 

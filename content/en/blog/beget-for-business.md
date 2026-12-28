@@ -84,7 +84,7 @@ Hosting per lead is barely noticeable. The real risk is elsewhere: if the site i
 
 ## From Level Marketing's experience: a website must protect the ad budget
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, have 25+ specialists, 30+ brands trust us, and we have managed more than $600,000 of ad budgets in Meta ad accounts. These numbers describe ad traffic, not hosting: your hosting choice is the last step of that traffic, the first thing a visitor meets on arrival.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, have 25+ specialists, 30+ brands trust us, and we have managed more than $700,000 of ad budgets in Meta ad accounts. These numbers describe ad traffic, not hosting: your hosting choice is the last step of that traffic, the first thing a visitor meets on arrival.
 
 Across our ad accounts, a Tashkent-only audience costs more than a country-wide one in many niches:
 

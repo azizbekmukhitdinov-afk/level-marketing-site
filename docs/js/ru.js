@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var D = document, U = {"gads": "AW-300446964", "lead": "AW-300446964/h2TSCL_Im7YdEPTpoY8B", "modal": "<div class=\"lm-modal\" id=\"lead-modal\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Записаться на бесплатный аудит\">\n  <form class=\"lead-form lm-box\" action=\"https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi\" method=\"post\" data-lang=\"ru\" data-phone-bad=\"Введите номер телефона полностью\" data-need-label=\"Что вам нужно?\">\n    <button class=\"lm-x\" type=\"button\" aria-label=\"×\">×</button>\n    <div class=\"lf-fields\">\n      <h2>Записаться на бесплатный аудит</h2>\n      <p class=\"muted\">Перезвоним в течение 30 минут</p>\n      <label>Ваше имя<input name=\"name\" required maxlength=\"80\" autocomplete=\"name\"></label>\n      <label>Телефон<input name=\"phone\" type=\"tel\" required maxlength=\"25\" autocomplete=\"tel\" value=\"+998 \" inputmode=\"tel\"></label>\n      <label>Ваш бизнес и задача<input name=\"niche\" required maxlength=\"200\" placeholder=\"Например: ресторан, нужно больше заявок из Instagram\"></label>\n      <fieldset class=\"need\"><legend>Что вам нужно?</legend><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Таргетированная реклама\" required><span>Таргетированная реклама</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"SMM и контент\"><span>SMM и контент</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Reels / видео\"><span>Reels / видео</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Всё вместе\"><span>Всё вместе</span></label></fieldset>\n      <input class=\"hp\" name=\"hp\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <button class=\"btn\" type=\"submit\">Отправить заявку</button>\n      <p class=\"consent\">Нажимая кнопку, вы соглашаетесь с <a href=\"/ru/konfidencialnost/\">политикой конфиденциальности</a>.</p>\n      <p class=\"lf-err\" role=\"alert\">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href=\"tel:+998874259090\">+998 87 425 90 90</a> · <a href=\"https://t.me/levelhr\" target=\"_blank\" rel=\"noopener\">@levelhr</a></p>\n    </div>\n    <div class=\"lf-ok\"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>\n  </form>\n</div>"};
+  var D = document, U = {"gads": "AW-300446964", "lead": "AW-300446964/h2TSCL_Im7YdEPTpoY8B", "modal": "<div class=\"lm-modal\" id=\"lead-modal\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Записаться на бесплатный аудит\">\n  <form class=\"lead-form lm-box\" action=\"https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi\" method=\"post\" data-lang=\"ru\" data-phone-bad=\"Введите номер телефона полностью\" data-need-label=\"Что вам нужно?\">\n    <button class=\"lm-x\" type=\"button\" aria-label=\"×\">×</button>\n    <div class=\"lf-fields\">\n      <h2>Записаться на бесплатный аудит</h2>\n      <p class=\"muted\">Свяжемся в течение 30 минут в рабочее время</p>\n      <label>Ваше имя<input name=\"name\" required maxlength=\"80\" autocomplete=\"name\"></label>\n      <label>Телефон<input name=\"phone\" type=\"tel\" required maxlength=\"25\" autocomplete=\"tel\" value=\"+998 \" inputmode=\"tel\"></label>\n      <label>Ваш бизнес и задача<input name=\"niche\" required maxlength=\"200\" placeholder=\"Например: ресторан, нужно больше заявок из Instagram\"></label>\n      <fieldset class=\"need\"><legend>Что вам нужно?</legend><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Таргетированная реклама\" required><span>Таргетированная реклама</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"SMM и контент\"><span>SMM и контент</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Reels / видео\"><span>Reels / видео</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Всё вместе\"><span>Всё вместе</span></label></fieldset>\n      <input class=\"hp\" name=\"hp\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <button class=\"btn\" type=\"submit\">Отправить заявку</button>\n      <p class=\"consent\">Нажимая кнопку, вы соглашаетесь с <a href=\"/ru/konfidencialnost/\">политикой конфиденциальности</a>.</p>\n      <p class=\"lf-err\" role=\"alert\">Не получилось отправить. Позвоните или напишите нам в Telegram: <a href=\"tel:+998874259090\">+998 87 425 90 90</a> · <a href=\"https://t.me/levelhr\" target=\"_blank\" rel=\"noopener\">@levelhr</a></p>\n    </div>\n    <div class=\"lf-ok\"><h2>Спасибо, заявка принята!</h2><p>Маркетолог свяжется с вами в течение 30 минут в рабочее время.</p></div>\n  </form>\n</div>", "bar": "<nav class=\"mbar\" aria-label=\"Связаться с нами\"><a href=\"tel:+998874259090\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3.5h4l1.6 4.6-2.3 1.7a13 13 0 0 0 5.9 5.9l1.7-2.3 4.6 1.6v4a1.8 1.8 0 0 1-2 1.8A17 17 0 0 1 3.200 5.500a1.8 1.8 0 0 1 1.8-2Z\"/></svg>Позвонить</a><a href=\"https://t.me/levelhr\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M21 4 3 11.200l6 2.100L11.300 20l3.200-4 4.500 3.300L21 4ZM9 13.300 16.500 8\"/></svg>Telegram</a><a class=\"btn\" href=\"/ru/zayavka/\" data-lead>Бесплатный аудит</a></nav>"};
   /* Google tag: conversions work at once, the heavy script itself waits until the reader does something */
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
@@ -16,7 +16,15 @@
     var later = function () { setTimeout(loadTag, 5000); };
     if (D.readyState === 'complete') later(); else addEventListener('load', later);
   }
-  D.body.insertAdjacentHTML('beforeend', U.modal);
+  D.body.insertAdjacentHTML('beforeend', U.modal + U.bar);
+  /* the bar with three ways to reach us: on a phone, after the first screen, and only while no other button or form is in sight */
+  var bar = D.querySelector('.mbar'), near = new Set(), tick = false;
+  if (bar && window.IntersectionObserver) {
+    var place = function () { tick = false; bar.classList.toggle('on', scrollY > innerHeight * .8 && !near.size); };
+    var io = new IntersectionObserver(function (list) { list.forEach(function (e) { near[e.isIntersecting ? 'add' : 'delete'](e.target); }); place(); });
+    D.querySelectorAll('.lead-hero, .final, .foot, .post-cta, .c-out, #contact, .nbox, main .btn').forEach(function (e) { io.observe(e); });
+    addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(place); } }, {passive: true});
+  }
 })();
 (function () {
   var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
@@ -47,6 +55,11 @@
       var need = f.querySelector('[name=need]:checked');
       if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
       d.delete('need');
+      f.querySelectorAll('[data-add]').forEach(function (x) {
+        var c = x.tagName === 'SELECT' ? x : x.querySelector(':checked');
+        if (c && c.value) d.set('niche', (d.get('niche') || '') + ' | ' + x.dataset.add + ': ' + c.value);
+      });
+      d.delete('how'); d.delete('budget');
       d.set('source', keep.source || 'Sayt levelm.uz');
       d.set('utm_source', keep.utm_source || '');
       d.set('utm_campaign', keep.utm_campaign || '');
@@ -88,7 +101,7 @@
 })();
 (function () {
   'use strict';
-  var D = document, U = {"index": "/search/ru.json", "blog": "/ru/blog/", "none": "Ничего не нашлось. Попробуйте другое слово или выберите тему.", "topics": ["Таргет", "Instagram", "Видео и Reels", "Заявки", "SMM", "Telegram", "Google и SEO", "Ниши", "Выбор агентства", "Бренд", "Продажи", "CRM и KPI", "Нейросети", "Открыть дело", "Финансы", "Налоги и документы", "Торговля и импорт", "Команда", "Профессии", "Приложения", "Безопасность", "Кейс"], "panel": "<div class=\"s-panel\" id=\"s-panel\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Поиск\"><div class=\"s-box\"><button class=\"s-x\" type=\"button\" aria-label=\"Закрыть\">×</button><form class=\"search\" id=\"s-form\" role=\"search\" action=\"/ru/blog/\" method=\"get\"><label><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.2 16.2 21 21\"/></svg><input type=\"search\" name=\"q\" placeholder=\"Например: цена таргета\" aria-label=\"Поиск\" autocomplete=\"off\" enterkeyhint=\"search\"></label><div class=\"s-out\" hidden></div></form><div class=\"chips wraps\"><a class=\"chip\" href=\"/ru/tema/targetirovannaya-reklama/\">Таргет</a><a class=\"chip\" href=\"/ru/tema/instagram/\">Instagram</a><a class=\"chip\" href=\"/ru/tema/video-i-reels/\">Видео и Reels</a><a class=\"chip\" href=\"/ru/tema/zayavki-i-lidy/\">Заявки</a><a class=\"chip\" href=\"/ru/tema/smm-i-kontent/\">SMM</a><a class=\"chip\" href=\"/ru/tema/telegram/\">Telegram</a><a class=\"chip\" href=\"/ru/tema/google-i-seo/\">Google и SEO</a><a class=\"chip\" href=\"/ru/tema/marketing-po-nisham/\">Ниши</a><a class=\"chip\" href=\"/ru/tema/marketingovoe-agentstvo/\">Выбор агентства</a><a class=\"chip\" href=\"/ru/tema/brend-i-dizajn/\">Бренд</a><a class=\"chip\" href=\"/ru/tema/prodazhi/\">Продажи</a><a class=\"chip\" href=\"/ru/tema/crm-i-analitika/\">CRM и KPI</a></div></div></div>"};
+  var D = document, U = {"index": "/search/ru.json", "blog": "/ru/blog/", "none": "Ничего не нашлось. Попробуйте другое слово или выберите тему.", "close": "Закрыть", "topics": ["Таргет", "Instagram", "Видео и Reels", "Заявки", "SMM", "Telegram", "Google и SEO", "Ниши", "Выбор агентства", "Бренд", "Продажи", "CRM и KPI", "Нейросети", "Открыть дело", "Финансы", "Налоги и документы", "Торговля и импорт", "Команда", "Профессии", "Приложения", "Безопасность", "Кейс"], "panel": "<div class=\"s-panel\" id=\"s-panel\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Поиск\"><div class=\"s-box\"><button class=\"s-x\" type=\"button\" aria-label=\"Закрыть\">×</button><form class=\"search\" id=\"s-form\" role=\"search\" action=\"/ru/blog/\" method=\"get\"><label><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.2 16.2 21 21\"/></svg><input type=\"search\" name=\"q\" placeholder=\"Например: цена таргета\" aria-label=\"Поиск\" autocomplete=\"off\" enterkeyhint=\"search\"></label><div class=\"s-out\" hidden></div></form><div class=\"chips wraps\"><a class=\"chip\" href=\"/ru/tema/targetirovannaya-reklama/\">Таргет</a><a class=\"chip\" href=\"/ru/tema/instagram/\">Instagram</a><a class=\"chip\" href=\"/ru/tema/video-i-reels/\">Видео и Reels</a><a class=\"chip\" href=\"/ru/tema/zayavki-i-lidy/\">Заявки</a><a class=\"chip\" href=\"/ru/tema/smm-i-kontent/\">SMM</a><a class=\"chip\" href=\"/ru/tema/telegram/\">Telegram</a><a class=\"chip\" href=\"/ru/tema/google-i-seo/\">Google и SEO</a><a class=\"chip\" href=\"/ru/tema/marketing-po-nisham/\">Ниши</a><a class=\"chip\" href=\"/ru/tema/marketingovoe-agentstvo/\">Выбор агентства</a><a class=\"chip\" href=\"/ru/tema/brend-i-dizajn/\">Бренд</a><a class=\"chip\" href=\"/ru/tema/prodazhi/\">Продажи</a><a class=\"chip\" href=\"/ru/tema/crm-i-analitika/\">CRM и KPI</a></div></div></div>"};
   /* menu */
   var burger = D.querySelector('.burger');
   function shut() { D.body.classList.remove('menu-open'); if (burger) burger.setAttribute('aria-expanded', false); }
@@ -100,7 +113,7 @@
   /* pages open faster: the browser fetches a page when the reader is about to open it */
   if (window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
     var r = D.createElement('script'); r.type = 'speculationrules';
-    r.textContent = JSON.stringify({prefetch: [{where: {and: [{href_matches: '/*'}, {not: {href_matches: '/*.(jpg|xml|json)'}}]}, eagerness: 'moderate'}]});
+    r.textContent = JSON.stringify({prefetch: [{where: {and: [{href_matches: '/*'}, {not: {href_matches: '/*.(jpg|xml|json|mp4)'}}]}, eagerness: 'moderate'}]});
     D.head.appendChild(r);
   }
   /* search: the list of titles is loaded only when somebody searches */
@@ -180,6 +193,19 @@
         D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) closePanel(); });
       }
       last = b; panel.hidden = false; D.body.classList.add('s-open'); hold(true); ps.input.focus();
+    });
+  });
+  /* client videos open in a window */
+  D.querySelectorAll('[data-video]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (!window.HTMLDialogElement) return;
+      e.preventDefault();
+      var d = D.createElement('dialog'); d.className = 'vd'; d.setAttribute('aria-label', a.getAttribute('aria-label'));
+      d.innerHTML = '<button type="button" aria-label="' + U.close + '">×</button><video controls autoplay playsinline poster="' + a.querySelector('img').getAttribute('src') + '"><source src="' + a.getAttribute('href') + '" type="video/mp4">'
+        + JSON.parse(a.dataset.video).map(function (s) { return '<track kind="subtitles" srclang="' + s[0] + '" label="' + s[1] + '" src="' + s[2] + '"' + (s[3] ? ' default' : '') + '>'; }).join('') + '</video>';
+      D.body.appendChild(d); d.showModal();
+      d.addEventListener('close', function () { d.remove(); a.focus(); });
+      d.addEventListener('click', function (x) { if (x.target === d || x.target.tagName === 'BUTTON') d.close(); });
     });
   });
   /* the chip of the open topic is in view */

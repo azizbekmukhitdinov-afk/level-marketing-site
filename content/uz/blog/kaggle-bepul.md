@@ -58,7 +58,7 @@ Shartli misol. Bitta o‘qitish 1,5 soat GPU oladi. 30 soatlik haftalik kvota 30
 
 ## Level Marketing tajribasi: avval jadval, keyin model
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, $600 000 dan ortiq reklama byudjeti boshqarilgan. O‘z videolarimizdan 3 000 tasini transkripsiya qilib, ushlab qolish ko‘rsatkichlari va ariza narxini solishtirganmiz. Shu ishdan kelib chiqadigan maslahat: tahlilning asosiy qiyinligi kuchli videokarta emas, toza va bir xil jadval.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, $700 000 dan ortiq reklama byudjeti boshqarilgan. O‘z videolarimizdan 3 000 tasini transkripsiya qilib, ushlab qolish ko‘rsatkichlari va ariza narxini solishtirganmiz. Shu ishdan kelib chiqadigan maslahat: tahlilning asosiy qiyinligi kuchli videokarta emas, toza va bir xil jadval.
 
 Biznes egasi Kaggle’ni o‘rganmoqchi bo‘lsa, reklama hisobotidan boshlasin: sana, kampaniya, xarajat, ariza, sotuv. Ikki ustunni bog‘lash va grafik chizishga bepul CPU bemalol yetadi. Jamoada bir kishi oyiga bir marta shu jadvalni yangilasa, qaysi kampaniya arzon ariza bergani ko‘rinadi.
 

@@ -61,7 +61,7 @@ Keep 3–4 creatives in each ad set and leave them alone for a week. How the acc
 
 ## From Level Marketing's experience: running a service business on a small ad budget
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics) and more than 50 projects. In total we have managed over $600 000 of ad budgets in Meta accounts. For dry cleaning we do not have a niche average, so we do not carry numbers over from other niches.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists (targeting, SMM, video, analytics) and more than 50 projects. In total we have managed over $700 000 of ad budgets in Meta accounts. For dry cleaning we do not have a niche average, so we do not carry numbers over from other niches.
 
 Two things from our practice do apply here. First, we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical lesson: if the viewer does not understand what they see in the first seconds, nothing after that matters. For a sofa or carpet, the frame itself is the answer: dirty and clean side by side.
 

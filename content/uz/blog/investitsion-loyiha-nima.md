@@ -74,7 +74,7 @@ Yomon stsenariyda ham loyihani ko‘tara olsangizgina, qaror xavfsizroq bo‘lad
 
 ## Level Marketing tajribasi: talabni pul tikishdan oldin tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida boshqargan byudjetimiz 600 000 dollardan oshgan. Sarmoyadan oldin talabni reklama bilan sinash mumkin. Kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid formalari, 2026-yil noyabrgacha): B2B va ishlab chiqarishda bir ariza taxminan 1,89 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas, va sizning natijangizni kafolatlamaydi.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida boshqargan byudjetimiz 700 000 dollardan oshgan. Sarmoyadan oldin talabni reklama bilan sinash mumkin. Kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (Meta lid formalari, 2026-yil noyabrgacha): B2B va ishlab chiqarishda bir ariza taxminan 1,89 dollar, mebel va interyerda 4,39 dollar. Bu reklama raqamlari, sotuv emas, va sizning natijangizni kafolatlamaydi.
 
 Maslahat: loyihaga sarmoya tikishdan oldin kichik byudjetli sinov reklama qo‘ying va ariza narxi hamda sotuvga aylanishini o‘lchang. Ko‘rsatkichlar biznes rejangizga kiradigan haqiqiy taxminga aylanadi. Sinovni rejalashtirishda [bepul auditga ariza qoldiring](/ariza/). Sinov kichik bo‘lsa ham, u taxminni haqiqiy odamlarning javobiga almashtiradi va investor bilan suhbatda ishonchliroq dalil bo‘ladi.
 

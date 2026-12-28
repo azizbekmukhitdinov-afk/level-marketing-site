@@ -53,7 +53,7 @@ Ko‘p chalkashlik ijtimoiy soliq va daromad solig‘ida bo‘ladi: birinchisi i
 
 ## Level Marketing tajribasi: soliqni reklama hisobiga kiritish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Biz soliq maslahatchisi emasmiz, lekin reklama rejasini tuzayotgan egaga bitta savol berishni maslahat beramiz: bir sotuvdan soliqdan keyin qancha qoladi?
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Biz soliq maslahatchisi emasmiz, lekin reklama rejasini tuzayotgan egaga bitta savol berishni maslahat beramiz: bir sotuvdan soliqdan keyin qancha qoladi?
 
 Maslahatimiz shunday: lid narxini sof marja bilan solishtiring, tushum bilan emas. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi mebel va interyerda $4,39, ta’limda $1,59. Bu sotuv emas, reklama raqamlari. Agar soliq va tannarx chegirilgach marja kichik bo‘lsa, arzon lid ham zarar keltirishi mumkin. Oylik hisobotda biz rejani faktga solishtiramiz; shu jadvalga soliq ustunini qo‘shishni maslahat beramiz. Soliqni hisobga olmagan reklama rejasi qog‘ozda foydali, hayotda esa zararli bo‘lib chiqishi mumkin. Voronkangizni [bepul auditda](/ariza/) ko‘rib chiqishimiz mumkin.
 

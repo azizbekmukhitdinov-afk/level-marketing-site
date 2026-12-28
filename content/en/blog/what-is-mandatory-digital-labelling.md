@@ -47,7 +47,7 @@ Under [Article 227¹ of the Tax Code](https://lex.uz/docs/-4674902), a manufactu
 
 ## From Level Marketing's experience: advertising in regulated niches
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed. One field where product marking is routine is medicine and pharma. Our portfolio includes more than 15 clinic and medical projects; across our Meta accounts a lead averages $0.49 and ranges from $0.15 to $3 by service. A public example is our [pharmaceutical case](/en/blog/case-loxen-grippomiks-pharma/).
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. One field where product marking is routine is medicine and pharma. Our portfolio includes more than 15 clinic and medical projects; across our Meta accounts a lead averages $0.49 and ranges from $0.15 to $3 by service. A public example is our [pharmaceutical case](/en/blog/case-loxen-grippomiks-pharma/).
 
 If you sell labelled goods, we suggest turning the code into a trust argument: show in a short video how a buyer checks that the product is genuine. We work in six steps, from the brief and strategy through launch and optimisation to the report. We can look at your case in a [free audit](/en/request/).
 

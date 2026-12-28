@@ -76,7 +76,7 @@ The first nine posts act as an exhibition: 3 brides, 2 evening looks, 2 natural 
 
 ## From Level Marketing's experience: your profile is the first ad space
 
-Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of Meta ad budgets managed. One thing follows from that work: a person who arrives from an ad or a Reel opens your profile first, so the profile is the cheapest advertising space you own.
+Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of Meta ad budgets managed. One thing follows from that work: a person who arrives from an ad or a Reel opens your profile first, so the profile is the cheapest advertising space you own.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. For services sold on trust, such as makeup, the practical conclusion is simple: in the first seconds a person must understand who is in front of them and what that person does for them. In a Reel that is the hook; in a profile it is the bio. If the two say different things, attention is lost.
 

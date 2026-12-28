@@ -56,7 +56,7 @@ Juda yuqori koeffitsient ham savol tug‘diradi: pul ishlamay yotibdi yoki ortiq
 
 ## Level Marketing tajribasi: reklama to‘lovi likvidlikni yeb qo‘ymasin
 
-Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi, 600 ming dollardan ortiq reklama byudjetlarini boshqarganmiz. Byudjetni oshirishdan oldin mutlaq likvidlikni ko‘rish foydali: reklama puli bugun ketadi, sotuvdan tushum esa kechikadi. Kabinetlarimizda arizaning o‘rtacha narxi B2B va ishlab chiqarishda $1,89, ko‘chmas mulk va qurilishda $2,02; uzun sotuv sikli bor sohalarda bu kechikish ayniqsa sezilarli.
+Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi, 700 ming dollardan ortiq reklama byudjetlarini boshqarganmiz. Byudjetni oshirishdan oldin mutlaq likvidlikni ko‘rish foydali: reklama puli bugun ketadi, sotuvdan tushum esa kechikadi. Kabinetlarimizda arizaning o‘rtacha narxi B2B va ishlab chiqarishda $1,89, ko‘chmas mulk va qurilishda $2,02; uzun sotuv sikli bor sohalarda bu kechikish ayniqsa sezilarli.
 
 Maslahat: byudjet rejasini ariza–sotuv–pul kirimi zanjiri bilan tuzing va faqat ariza soniga qarab oshirmang. [Bepul auditda](/ariza/) reklama qismini tekshiramiz.
 

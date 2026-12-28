@@ -47,7 +47,7 @@ Copying words is not a strategy: many will not fit you.
 
 ## From Level Marketing's experience: do not overtrust outside data
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. In our ad accounts, the average lead cost is $0.39 for electronics and tool stores and $4.39 for furniture. These are Meta lead-form ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. In our ad accounts, the average lead cost is $0.39 for electronics and tool stores and $4.39 for furniture. These are Meta lead-form ad figures, not sales.
 
 The spread shows why you should not transfer another niche’s or country’s numbers to yourself. Treat SpyFu’s competitor budget as a hypothesis and replace it with the click cost from your own test. To look at demand and competition in Tashkent together, [request a free audit](/en/request/).
 

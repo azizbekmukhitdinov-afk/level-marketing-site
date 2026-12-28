@@ -50,7 +50,7 @@ Illustrative example: a Tashkent furniture shop uploads ad spend and CRM leads a
 
 ## From Level Marketing's experience: comparing ad numbers
 
-Level Marketing is a marketing agency in Tashkent; our ad accounts have handled more than $600,000, and we studied about 3,000 of our own ad videos by hook rate, hold rate and lead cost. Such analysis needs every video described in the same columns.
+Level Marketing is a marketing agency in Tashkent; our ad accounts have handled more than $700,000, and we studied about 3,000 of our own ad videos by hook rate, hold rate and lead cost. Such analysis needs every video described in the same columns.
 
 Before moving to BigQuery, tidy one table: date, account, campaign, spend, leads, sales status. In our accounts a Tashkent-only and a country-wide audience priced differently: courses $1.58 against $0.55. You need a region column to see it. We have more than 25 education projects. To check whether your data supports decisions, [ask for a free audit](/en/request/).
 

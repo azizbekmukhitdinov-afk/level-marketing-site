@@ -45,7 +45,7 @@ Xavfi yuqori qatorlarda AI hech qachon yakka o‘zi qaror qilmaydi.
 
 Biz Toshkentdagi 3 yillik marketing agentlikmiz, jamoamizda 25 dan ortiq mutaxassis bor. O‘z CRM tizimimizda AI yordamchi ishlaydi: sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlar haqida jamoaga eslatadi. Bundan chiqadigan amaliy maslahatimiz: AI’ga “nazoratchi yordamchi” rolini bering, hukm chiqaruvchi rolini emas. Uning eslatmasi ish boshlash uchun signal, xodimga baho esa suhbatni eshitib beriladi.
 
-Ikkinchi maslahat: har bir AI vazifasi uchun bitta egasi bo‘lsin. Reklama kabinetlarida biz 600 000 dollardan ortiq byudjetni boshqarganmiz va oylik hisobotni mijoz ofisida shaxsan topshiramiz — raqam ortida aniq odam turganda savolga javob topiladi. AI bilan ham xuddi shunday tartib qulay. Mijoz oqimini tartibga solmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
+Ikkinchi maslahat: har bir AI vazifasi uchun bitta egasi bo‘lsin. Reklama kabinetlarida biz 700 000 dollardan ortiq byudjetni boshqarganmiz va oylik hisobotni mijoz ofisida shaxsan topshiramiz — raqam ortida aniq odam turganda savolga javob topiladi. AI bilan ham xuddi shunday tartib qulay. Mijoz oqimini tartibga solmoqchi bo‘lsangiz, [bepul audit uchun ariza qoldiring](/ariza/).
 
 Amalda buni shunday boshlash mumkin: bir hafta davomida AI bergan javoblarni alohida jurnalga yozib boring va qaysi biri tuzatilganini belgilang. Shu jurnal qoidani taxmin bilan emas, o‘z misollaringiz asosida yozishga yordam beradi.
 

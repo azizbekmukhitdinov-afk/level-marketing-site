@@ -47,7 +47,7 @@ Card fees and taxes may be added. Spend can be above budget on some days and bel
 
 ## From Level Marketing's experience: lead cost varies by niche
 
-Level Marketing is a marketing agency in Tashkent; more than 600,000 dollars of ad budgets have passed through our Meta accounts. Across them the average lead-form lead cost is about $1.59 in education, $0.49 in medicine, $4.39 in furniture and interiors and $2.02 in real estate.
+Level Marketing is a marketing agency in Tashkent; more than 700,000 dollars of ad budgets have passed through our Meta accounts. Across them the average lead-form lead cost is about $1.59 in education, $0.49 in medicine, $4.39 in furniture and interiors and $2.02 in real estate.
 
 These are advertising figures, not sales and not a promise. The practical conclusion is to count the budget from "how many customers do I need" rather than "how much can I spend". Write down the customers you need, the share of leads that buy and the expected lead cost. In education, a Tashkent lead cost about $1.27 and a regional one $2.13, so location changes results too.
 

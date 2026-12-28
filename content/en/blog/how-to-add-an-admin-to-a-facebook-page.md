@@ -57,7 +57,7 @@ An illustrative split for a learning centre: director and deputy have full contr
 
 ## From Level Marketing's experience: assets stay with the client
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 50 projects and over $600,000 in Meta ad budgets managed. We present monthly reports in person at the client's office.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 50 projects and over $700,000 in Meta ad budgets managed. We present monthly reports in person at the client's office.
 
 Our advice: before starting with any outside team, write down who gets which rights and what closes when the contract ends. Keep the Page and ad account in your own portfolio and connect the team as a partner, so changing contractors does not cost you the Page or its ad history. Decide who answers messages if the Page collects leads.
 

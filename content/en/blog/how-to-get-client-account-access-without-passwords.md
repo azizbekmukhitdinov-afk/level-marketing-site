@@ -44,7 +44,7 @@ In a channel or group the owner makes you an administrator and picks rights one 
 
 ## From Level Marketing's experience: the client keeps the assets
 
-Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 30 brands that trust us. More than $600,000 of ad budgets has been managed through our ad accounts.
+Level Marketing has worked in Tashkent for three years, with more than 25 specialists and over 30 brands that trust us. More than $700,000 of ad budgets has been managed through our ad accounts.
 
 Advice for clients: own the account, Page and ad account yourself and give a contractor only the role the task needs. Advice for contractors: on day one send a list of which rights you need on which asset, and offer to have them removed when the project ends. Keep the ad account's payment method in the client's name too, not on a contractor's card. Once a month, with the report, review the role list and remove anyone who no longer works on the account. If setup is difficult, [request a free audit](/en/request/).
 

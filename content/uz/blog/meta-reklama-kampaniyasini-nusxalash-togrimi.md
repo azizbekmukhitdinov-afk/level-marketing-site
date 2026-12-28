@@ -52,7 +52,7 @@ Nusxani taqqoslash uchun yaratayotgan bo‘lsangiz, qo‘lda nusxalab ikkalasini
 
 ## Level Marketing tajribasi: avval nima o‘zgarayotganini yozing
 
-Level Marketing 3 yillik marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Nusxa bosishdan oldin bitta savolga yozma javob berishni maslahat beramiz: «Bu nusxadan nimani bilib olmoqchiman?»
+Level Marketing 3 yillik marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Nusxa bosishdan oldin bitta savolga yozma javob berishni maslahat beramiz: «Bu nusxadan nimani bilib olmoqchiman?»
 
 Javob bo‘lmasa, nusxa kerak emas. Bizning 6 bosqichli jarayonimizda ishga tushirishdan keyin alohida optimizatsiya bosqichi bor, va unda o‘zgarishlarni reja bilan solishtirib borish mantiqiy. Jurnalga sana, nima o‘zgargani va kutilgan natijani yozing. Lid narxi niyatingizni tekshirishda foydali: ta’lim yo‘nalishida reklama kabinetlarimiz bo‘yicha o‘rtacha lid 1,59 dollar, mebel va interyerda 4,39 dollar. Bu sotuv emas, ariza narxi, shuning uchun nusxa arzon lid bersa ham, uning sifatini sotuv bo‘limidan so‘rang.
 

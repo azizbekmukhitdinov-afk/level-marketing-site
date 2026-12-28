@@ -59,7 +59,7 @@ Keyingi qadam, hujjat va do‘kon ochish haqida: [Uzum Market’da sotishni bosh
 
 ## Level Marketing tajribasi: kabinetga kim qanday kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet boshqarganmiz. Reklama yoki savdo kabineti bilan ishlaydigan har bir jamoada bitta savol turadi: parol kimda bo‘lishi kerak? Maslahatimiz oddiy: parolni umuman ulashmang.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 $ dan ortiq byudjet boshqarganmiz. Reklama yoki savdo kabineti bilan ishlaydigan har bir jamoada bitta savol turadi: parol kimda bo‘lishi kerak? Maslahatimiz oddiy: parolni umuman ulashmang.
 
 Uzum sotuvchi kabinetida buning uchun tayyor vosita bor. **Xodimlar** bo‘limida **Xodimni qo‘shish** orqali odamga o‘z raqami va vazifasi beriladi: menejer pul yechishdan tashqari hamma narsani boshqaradi, marketolog aksiya va promokod bilan ishlaydi, kontent menejer tovar yaratadi. Xodim ketganda uni ro‘yxatdan o‘chirasiz, raqam va parol o‘zgarmaydi. Har kimga ishiga yetadigan eng kichik huquqni bering. Do‘kon reklamasi va arizalarini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

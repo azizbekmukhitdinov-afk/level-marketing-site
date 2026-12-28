@@ -70,7 +70,7 @@ Ariza viloyatda deyarli ikki baravar arzon, lekin bitta sotuvdan foyda to‘rt b
 
 ## Level Marketing tajribasi: viloyat arizasi va uning narxi
 
-Level Marketing — Toshkentdagi agentlik, 3 yilda 50 dan ortiq loyiha va 600 000 dollardan ortiq Meta byudjeti bilan ishlagan. Biz ham Toshkentdan butun mamlakatga reklama beramiz va hududlarni alohida o‘lchaymiz.
+Level Marketing — Toshkentdagi agentlik, 3 yilda 50 dan ortiq loyiha va 700 000 dollardan ortiq Meta byudjeti bilan ishlagan. Biz ham Toshkentdan butun mamlakatga reklama beramiz va hududlarni alohida o‘lchaymiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi, 2026-yil noyabrgacha) Toshkent va «viloyatlar» umumiy ko‘rsatkichi turli nishada turlicha chiqdi:
 

@@ -75,7 +75,7 @@ Chet el bozori, raqobatchilarning ochiq sahifalari yoki texnik hujjatni qisqarti
 
 ## Level Marketing tajribasi: AI’ni vazifaga qarab tanlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, jamoada 25 dan ortiq mutaxassis bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz, jamoada 25 dan ortiq mutaxassis bor.
 
 AI bilan ishlashdan bizning qoidamiz oddiy: modelni yaxshi-yomonga emas, vazifaga qarab tanlaymiz. O‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik; shu tahlil video uzunligi va birinchi soniyalar bo‘yicha qoidalarimizga asos bo‘ldi. Bunday ishda model xato qilsa, xato raqamga o‘tib ketadi, shuning uchun har bir xulosani kabinetdagi asl raqam bilan tekshiramiz.
 

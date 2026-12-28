@@ -48,7 +48,7 @@ Team is paid by bank card. We cannot guarantee that a card from an Uzbek bank wi
 
 ## From Level Marketing's experience: leads are lost in the reply, not in the table
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. One rule from daily practice: a good table stores a lead, but speed closes the sale.
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. One rule from daily practice: a good table stores a lead, but speed closes the sale.
 
 - We reply to a lead within 30 minutes. However nice the table is, a fresh lead without a "not answered" status gets lost. That is why one of the first fields in any base should be "time of first call".
 - Across our ad accounts the average lead cost is $1.59 in education, $0.49 in medicine and $1.89 in B2B. If you get 300 leads a month, the 1,000-record cap fills in a few months: use Free for testing only.

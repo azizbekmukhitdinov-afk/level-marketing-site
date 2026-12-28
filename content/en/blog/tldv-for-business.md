@@ -84,7 +84,7 @@ Move the result into the CRM card by hand or through an integration. For scripts
 
 ## From Level Marketing's experience: call versus form in B2B
 
-We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists, 50+ projects and over $600,000 of Meta ad budgets managed. In B2B and production we have more than 10 projects.
+We are Level Marketing, an agency in Tashkent: 3 years, 25+ specialists, 50+ projects and over $700,000 of Meta ad budgets managed. In B2B and production we have more than 10 projects.
 
 Across our ad accounts the average cost of a lead-form lead in B2B and production is $1.89: $2.18 in Tashkent, $1.33 in the regions. What we see in practice: in B2B a call button often beats a form, because the buyer immediately asks about price and stock. So the conversation with the client is the main part of the sale, and that is where recording and reviewing it pays off.
 

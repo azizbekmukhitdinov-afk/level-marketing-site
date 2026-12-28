@@ -70,7 +70,7 @@ Shior nomning ostidagi qisqa jumla: bitta va’da, 3–7 so‘z. Avtosalon uchun
 
 ## Level Marketing tajribasi: nom reklamada qanday ishlaydi
 
-Level Marketing Toshkentda uch yildan beri ishlaydi, Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Avtosalon nishasi uchun ishonchli umumiy lid narxi yo‘q, shuning uchun bu maqolada raqam keltirmaymiz.
+Level Marketing Toshkentda uch yildan beri ishlaydi, Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Avtosalon nishasi uchun ishonchli umumiy lid narxi yo‘q, shuning uchun bu maqolada raqam keltirmaymiz.
 
 Nomga oid bizning umumiy kuzatuvlarimiz — reklama jarayonidan. Birinchidan, biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, qarashni ushlab qolish va lid narxi bo‘yicha solishtirdik; shundan kelib chiqib, reklamaning birinchi so‘zlarida nima sotilayotgani aniq bo‘lishi kerak degan qoidaga keldik. Salon nomi ham shunday ishlaydi: nomi ko‘rinib turgan joyda (avatar, signboard, birinchi kadr) u «bu avtosalon» deb aytishi lozim, aks holda reklama pulining bir qismi tushuntirishga ketadi.
 

@@ -102,7 +102,7 @@ Pul muddatida berilmasa, 333-moddaga ko‘ra ish beruvchi har bir kechiktirilgan
 
 Level Marketing — Toshkentdagi agentlik, 3 yil, 25 dan ortiq mutaxassis. Huquqiy qismi yuqorida manbada, quyida amaliy maslahat.
 
-Pul bilan birga ma’lumot ham topshirilishi kerak. Marketingda bu reklama kabineti, Instagram, CRM va mijozlar ro‘yxati. Biz Meta’da 600 000 dollardan ortiq budjet bilan ishlaganmiz va maslahatimiz shunday: kabinet kompaniyaniki bo‘lsin, xodimga rol berilsin, oxirgi kuni rol olinadi, kartaga bog‘lanish tekshiriladi. Ochiq lidlarni ham shu kuni yangi mas’ulga o‘tkazing — qo‘ng‘iroqsiz qolgan ariza puli ketgan reklamani bekor qiladi.
+Pul bilan birga ma’lumot ham topshirilishi kerak. Marketingda bu reklama kabineti, Instagram, CRM va mijozlar ro‘yxati. Biz Meta’da 700 000 dollardan ortiq budjet bilan ishlaganmiz va maslahatimiz shunday: kabinet kompaniyaniki bo‘lsin, xodimga rol berilsin, oxirgi kuni rol olinadi, kartaga bog‘lanish tekshiriladi. Ochiq lidlarni ham shu kuni yangi mas’ulga o‘tkazing — qo‘ng‘iroqsiz qolgan ariza puli ketgan reklamani bekor qiladi.
 
 Topshirishni oxirgi kunga qoldirmang. Ketayotgan xodimdan har bir mijoz bo‘yicha qisqa yozuv so‘rang: nima va’da qilingan, keyingi qadam qachon, qaysi narsa hali hal bo‘lmagan. Yozuvni yangi mas’ul bilan birga bir marta ko‘rib chiqing.
 

@@ -79,7 +79,7 @@ For a sales team: "Here are 10 common objections. For each write two replies: a 
 
 ## From Level Marketing's experience: choosing AI by task
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have managed more than $600,000 in Meta ad budgets, and the team has 25+ specialists.
+Level Marketing is a marketing agency in Tashkent, three years old. We have managed more than $700,000 in Meta ad budgets, and the team has 25+ specialists.
 
 Our rule on AI is simple: pick the model for the task, not from a ranking. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; that analysis is where our rules on video length and the first seconds come from. When a model makes a mistake, the mistake turns into a number, so we check every conclusion against the raw data in the ad account.
 

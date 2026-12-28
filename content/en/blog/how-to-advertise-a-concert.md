@@ -71,7 +71,7 @@ If the first week shows a real cost of 30,000 so‘m per ticket, 300 tickets nee
 
 ## From Level Marketing's experience: tickets need numbers too
 
-We are a marketing agency in Tashkent with over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. In many niches our accounts show that a Tashkent-only audience costs more than a country-wide one. A concert-goer, however, has to travel to the hall, so do not widen the geography just to make clicks cheaper: a cheap response from far away may never become a ticket. [Lead form questions: using the form to filter out junk leads](/en/blog/lead-form-questions/) shows how to filter casual enquiries.
+We are a marketing agency in Tashkent with over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. In many niches our accounts show that a Tashkent-only audience costs more than a country-wide one. A concert-goer, however, has to travel to the hall, so do not widen the geography just to make clicks cheaper: a cheap response from far away may never become a ticket. [Lead form questions: using the form to filter out junk leads](/en/blog/lead-form-questions/) shows how to filter casual enquiries.
 
 We advise separating the concert city and nearby districts into their own ad set and calculating cost per ticket for each. Test 3–4 video openings, since the date is close and long experiments are not possible. We aim to answer a lead within 30 minutes; treat ticket questions the same way. For a free audit, [send a request](/en/request/).
 

@@ -92,7 +92,7 @@ Birinchi mijozlar odatda reklamadan emas, to‘g‘ridan-to‘g‘ri xabardan ke
 
 ## Level Marketing tajribasi: g‘oya va birinchi mijoz o‘rtasida
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ko‘p reklama byudjeti boshqarilgan. Startap bilan to‘g‘ridan-to‘g‘ri ish deyarli har safar bir xil joyga keladi: g‘oya bor, lekin talab raqamda ko‘rinmaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ko‘p reklama byudjeti boshqarilgan. Startap bilan to‘g‘ridan-to‘g‘ri ish deyarli har safar bir xil joyga keladi: g‘oya bor, lekin talab raqamda ko‘rinmaydi.
 
 Bizning amaliy xulosalarimiz:
 

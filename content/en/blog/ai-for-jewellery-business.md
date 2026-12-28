@@ -90,7 +90,7 @@ The saving is about 10 hours. At 25,000 soums an hour that is ≈ 250,000 soums.
 
 ## From Level Marketing's experience: jewellery and trust
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, 30+ brands trusting us and more than $600,000 in ad budgets managed. We have worked with 5+ businesses in consumer niches such as clothing, kids' goods and jewellery, so for jewellery we do not quote a cost per lead: we have no reliable average for this niche.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, 30+ brands trusting us and more than $700,000 in ad budgets managed. We have worked with 5+ businesses in consumer niches such as clothing, kids' goods and jewellery, so for jewellery we do not quote a cost per lead: we have no reliable average for this niche.
 
 Practical takeaways:
 

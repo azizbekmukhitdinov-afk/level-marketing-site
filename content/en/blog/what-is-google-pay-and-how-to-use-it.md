@@ -46,7 +46,7 @@ If a terminal declines the tap, check in order that NFC is on, Google Wallet is 
 
 ## From Level Marketing's experience: easy payment and lead cost
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects, and we have managed more than $600,000 of ad budgets. Across our ad accounts, electronics and tool stores averaged about $0.39 per lead-form lead, and instalment offers ranged within $0.16–0.47. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over 50 projects, and we have managed more than $700,000 of ad budgets. Across our ad accounts, electronics and tool stores averaged about $0.39 per lead-form lead, and instalment offers ranged within $0.16–0.47. These are advertising figures, not sales.
 
 In those figures an instalment offer made leads cheaper, so we advise saying clearly how people can pay: list card, contactless and instalments in your ad and catalogue, and only write "we accept Google Pay" after you have tested your terminal. For an electronics store example, see the [iComfort case](/en/blog/case-icomfort/). To find where your ads lose money, [request a free audit](/en/request/). Start with one till and a week of notes.
 

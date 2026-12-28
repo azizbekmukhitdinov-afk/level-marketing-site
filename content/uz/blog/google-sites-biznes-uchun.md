@@ -112,7 +112,7 @@ O‘tish signallari: (1) reklama berasiz va sahifani tezkor o‘zgartirib sinash
 
 ## Level Marketing tajribasi: ariza kelish yo‘li sayt turidan muhimroq
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Sayt tanlashda bizning asosiy kuzatuvimiz: sayt qurish vositasi emas, mijoz bilan bog‘lanish yo‘li belgilaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. Sayt tanlashda bizning asosiy kuzatuvimiz: sayt qurish vositasi emas, mijoz bilan bog‘lanish yo‘li belgilaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lead-forma reklamalari, 2026-yil noyabrgacha) B2B va ishlab chiqarish yo‘nalishida 10 dan ortiq loyihamiz bor, bir lid o‘rtacha 1,89 dollar: viloyatlarda 1,33, Toshkentda 2,18 dollar. Bular reklama raqamlari, sotuv emas. B2B’da ko‘pincha forma o‘rniga qo‘ng‘iroq tugmasi yaxshiroq ishlaydi: xaridor ulgurji narxni so‘rab, darhol gaplashmoqchi bo‘ladi.
 

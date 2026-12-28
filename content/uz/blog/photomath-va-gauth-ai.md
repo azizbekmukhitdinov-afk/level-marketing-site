@@ -93,7 +93,7 @@ Masalaning rasmi bilan birga daftardagi ism, sinf yoki boshqa shaxsiy yozuv ham 
 
 ## Level Marketing tajribasi: o‘quv markazi ota-onaga nimani ko‘rsatishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) portfelimizda 25 dan ortiq loyiha bor. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi) va ular sotuv emas, reklama ko‘rsatkichi:
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Ta’lim sohasida (maktab, o‘quv markazi, kurs, trener) portfelimizda 25 dan ortiq loyiha bor. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi) va ular sotuv emas, reklama ko‘rsatkichi:
 
 | Hudud | Ta’limda o‘rtacha lid narxi |
 |---|---|

@@ -61,7 +61,7 @@ Qoida: akkaunt egasi bitta bo‘lsa va suhbat «shaxsiy» bo‘lsa — Telegram 
 
 ## Level Marketing tajribasi: javob tezligi bot tanlashdan muhimroq
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan. Telegram’dagi har bir kirish nuqtasi (bot, havola, tugma) bizning kuzatuvimizda bitta savolga keladi: lid qancha vaqtda javob oladi?
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan. Telegram’dagi har bir kirish nuqtasi (bot, havola, tugma) bizning kuzatuvimizda bitta savolga keladi: lid qancha vaqtda javob oladi?
 
 Biz mijozlarimiz bilan lidga 30 daqiqa ichida javob berish qoidasi bo‘yicha ishlaymiz. Bot buni avtomatik qilmaydi — u faqat xabarni to‘g‘ri joyga yetkazadi. Shuning uchun amaliy maslahat: guruhda javob beruvchi navbatchi tayinlang, aks holda 5 menejer bor guruhda «meni ishim emas» effekti paydo bo‘ladi.
 

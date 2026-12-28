@@ -98,7 +98,7 @@ In electronics and tools stores (more than 5 projects) an average lead costs $0.
 | B2B and production | $1.89 |
 | Furniture and interior | $4.39 |
 
-A practical rule: the chat script and the ad should match. If the ad promises instalments, make instalments the first button in the chat. Level Marketing is a Tashkent agency: 3 years in business, more than 50 projects and over $600,000 of ad budgets. A public case from an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To check how fast your own business answers enquiries, [request a free audit](/en/request/).
+A practical rule: the chat script and the ad should match. If the ad promises instalments, make instalments the first button in the chat. Level Marketing is a Tashkent agency: 3 years in business, more than 50 projects and over $700,000 of ad budgets. A public case from an electronics store: [iComfort case: Instagram and paid ads for an electronics store](/en/blog/case-icomfort/). To check how fast your own business answers enquiries, [request a free audit](/en/request/).
 
 ## Crisp, Jivo, tawk.to, Chatwoot and Intercom by criteria
 

@@ -80,7 +80,7 @@ Steps (overview): rent a VPS → install Docker Engine following the official gu
 
 ## From Level Marketing's experience: why an owner should not trust "one command"
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $600,000 of ad budgets in Meta accounts. An owner needs to dig less into technical detail, but one rule holds: a technical solution must not break the sales chain.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 of ad budgets in Meta accounts. An owner needs to dig less into technical detail, but one rule holds: a technical solution must not break the sales chain.
 
 When a lead from an ad lands in an automation, its speed matters: for the rule of replying to a lead within 30 minutes to work, the server must not "go down". So before moving automation to your own server ask yourself: if the server stops, where do leads go and who notices?
 

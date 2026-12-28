@@ -50,7 +50,7 @@ Byudjet misoli (shartli): alohida brend uchun nom, dizayn va birinchi tanishtiru
 
 ## Level Marketing tajribasi: har yo‘nalishning lid narxi boshqa
 
-Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Bitta nom ostida turli yo‘nalish yurganda reklama ko‘rsatkichlarini aralashtirmaslik kerak: kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi nishaga qarab keskin farq qiladi.
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Bitta nom ostida turli yo‘nalish yurganda reklama ko‘rsatkichlarini aralashtirmaslik kerak: kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi nishaga qarab keskin farq qiladi.
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

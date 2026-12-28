@@ -53,7 +53,7 @@ See [wholesale vs retail](/en/blog/wholesale-vs-retail/) for trade models. A mod
 
 ## From Level Marketing's experience: consigned goods still need advertising
 
-Level Marketing is a 3-year-old Tashkent agency that has managed over $600,000 of advertising budgets in Meta ad accounts. When you sell on consignment, our advice is to settle early who pays for promotion. Our portfolio holds more than 5 projects in clothing, kids' goods and jewellery and over 20 in furniture and home goods. Across our accounts a lead-form lead for furniture and interiors averaged $4.39, while a direct message cost about $1.2. These are advertising figures, not sales. The practical rule: with a low-priced item, the cost of enquiries can swallow the whole fee, so write an advertising clause into the contract. For a jewellery example see the [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/), and bring your own numbers to a [free audit](/en/request/).
+Level Marketing is a 3-year-old Tashkent agency that has managed over $700,000 of advertising budgets in Meta ad accounts. When you sell on consignment, our advice is to settle early who pays for promotion. Our portfolio holds more than 5 projects in clothing, kids' goods and jewellery and over 20 in furniture and home goods. Across our accounts a lead-form lead for furniture and interiors averaged $4.39, while a direct message cost about $1.2. These are advertising figures, not sales. The practical rule: with a low-priced item, the cost of enquiries can swallow the whole fee, so write an advertising clause into the contract. For a jewellery example see the [Chorsu Gold Center case](/en/blog/case-chorsu-gold-center/), and bring your own numbers to a [free audit](/en/request/).
 
 ## A worked example in so‘m
 

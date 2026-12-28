@@ -56,7 +56,7 @@ In June there are more than three times as many leads as in April and stock is d
 
 ## From Level Marketing's experience: reading conditions from ad figures
 
-We are a marketing agency in Tashkent and have managed more than $600,000 of Meta ad budgets. One practical lesson: an ad account can act as a fast sensor of market conditions, because the number of leads and their cost are visible every day.
+We are a marketing agency in Tashkent and have managed more than $700,000 of Meta ad budgets. One practical lesson: an ad account can act as a fast sensor of market conditions, because the number of leads and their cost are visible every day.
 
 Across our ad accounts, the average lead-form cost differs widely by niche: about $0.49 in medicine, $1.59 in education, $2.02 in real estate and construction, and $4.39 in furniture and interiors. These are advertising figures, not sales. So we advise comparing yourself with your own previous months rather than with another niche. If the same ads shown to the same audience get more expensive for several weeks in a row, check demand, season and competitors first. If you would like to go through your numbers together, [request a free audit](/en/request/).
 

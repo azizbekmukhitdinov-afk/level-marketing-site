@@ -35,7 +35,7 @@ Test cheaply before investing. First, talk: ask regular customers where they buy
 
 ## From Level Marketing's experience: a new category has a new lead cost
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, and it has managed over $600,000 of ad budgets in Meta accounts. Niches differ widely: our average lead-form cost is $0.49 for clinics, $1.59 for education and $4.39 for furniture and interiors.
+Level Marketing is a Tashkent agency trusted by more than 30 brands, and it has managed over $700,000 of ad budgets in Meta accounts. Niches differ widely: our average lead-form cost is $0.49 for clinics, $1.59 for education and $4.39 for furniture and interiors.
 
 The lesson for extension is simple: the lead cost of your old product is no guide for the new category. A known name may help win attention, but do not assume it in your plan. We advise a separate test budget and report for the new line, or the main product will hide its losses. Discuss your plan in a [free audit](/en/request/).
 

@@ -66,7 +66,7 @@ Open the old address and confirm the final page is correct. The Network tab in b
 
 ## From Level Marketing's experience: an ad link is a page too
 
-We are a marketing agency in Tashkent; we have taken part in more than 50 projects and worked with over $600,000 of budgets in Meta ad accounts. In that kind of advertising, a link that will not open or jumps somewhere unrelated wastes money, so when site addresses change, ad links need checking as well.
+We are a marketing agency in Tashkent; we have taken part in more than 50 projects and worked with over $700,000 of budgets in Meta ad accounts. In that kind of advertising, a link that will not open or jumps somewhere unrelated wastes money, so when site addresses change, ad links need checking as well.
 
 A practical tip: before launch, tap the link on a phone and make sure the redirect keeps your UTM tags, the parameters at the end of the address, on the new URL. With a lead form, site problems do not stop enquiries being collected, but "Learn more" links still have to work. We can check your site and ad path in a [free audit](/en/request/).
 

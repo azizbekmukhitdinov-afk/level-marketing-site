@@ -92,7 +92,7 @@ Qoidalar: faqat `SELECT` so‘rovlarini ishga tushiring; natijani o‘zingiz bil
 
 ## Level Marketing tajribasi: lid sifatini baza hal qiladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25+ mutaxassis. 50 dan ortiq loyihada 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz va hammasi bir xil tugaydi: reklamadan kelgan lid jadvalga tushadi, o‘sha satr bilan nima bo‘lishi byudjet o‘zini oqlaganini hal qiladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25+ mutaxassis. 50 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz va hammasi bir xil tugaydi: reklamadan kelgan lid jadvalga tushadi, o‘sha satr bilan nima bo‘lishi byudjet o‘zini oqlaganini hal qiladi.
 
 Shu sababli lidga 30 daqiqa ichida javob berish kerak, o‘z CRM’imizda esa sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni eslatadigan AI yordamchi bor. Bunday eslatma har bir lid statusli toza satr bo‘lgandagina mumkin. Siz uchun amaliy xulosalar:
 

@@ -83,7 +83,7 @@ Menejerning kuni: ertalab muddati o‘tgan vazifalar, keyin yangi arizalar, so�
 
 ## Level Marketing tajribasi: reklama arizasi CRM’da yo‘qolmasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ishimizda lidga 30 daqiqa ichida javob berishga intilamiz, shuning uchun yuqoridagi shablonda birinchi vazifa muddati aynan shunday.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ishimizda lidga 30 daqiqa ichida javob berishga intilamiz, shuning uchun yuqoridagi shablonda birinchi vazifa muddati aynan shunday.
 
 O‘z CRM’imizda sotuv qo‘ng‘iroqlari sifatini tekshiradigan va qo‘ng‘iroqsiz qolgan lidlarni jamoaga eslatadigan AI yordamchi bor. amoCRM’da ishlayotgan biznes ham shu mantiqni oddiy vositalar bilan qura oladi: «vazifasi yo‘q» va «muddati o‘tgan» filtrlarini saqlab qo‘ying va rahbar ularni har kuni ikki marta ochsin.
 

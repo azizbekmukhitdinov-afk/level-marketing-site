@@ -39,7 +39,7 @@ We do not quote rates here because they depend on the type of income and change 
 
 ## From Level Marketing's experience: paying foreign platforms
 
-Level Marketing is a marketing agency in Tashkent. We have worked for three years, have more than 25 specialists and have managed over 600,000 US dollars of Meta ad budgets. Ad platforms, design tools and AI services are often run by foreign companies, so business owners deal with non-residents all the time.
+Level Marketing is a marketing agency in Tashkent. We have worked for three years, have more than 25 specialists and have managed over 700,000 US dollars of Meta ad budgets. Ad platforms, design tools and AI services are often run by foreign companies, so business owners deal with non-residents all the time.
 
 Our practical advice: record advertising as a separate expense line and hand the supporting documents to your accountant every month. Your marketing report will then match your books. It also helps to compare spend with cost per lead. Across our ad accounts the average lead costs about 1.59 dollars in education and 1.89 dollars in B2B and manufacturing. These are advertising figures, not sales.
 

@@ -44,7 +44,7 @@ Do not look only at price. Ask whether there is a location near your customers, 
 
 ## From Level Marketing's experience: slow pages eat ad money
 
-Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over $600,000 of ad budgets managed. In real estate and construction our average lead costs $2.02, $1.29 across the whole country and $2.75 in the regions. With a wide audience, a page must open quickly on a phone in a remote district too.
+Level Marketing is a Tashkent marketing agency with three years of work, more than 25 specialists and over $700,000 of ad budgets managed. In real estate and construction our average lead costs $2.02, $1.29 across the whole country and $2.75 in the regions. With a wide audience, a page must open quickly on a phone in a remote district too.
 
 Our tip is to test the page on mobile internet before launching ads, compress images and only then consider a CDN. Set up replying to enquiries within 30 minutes as well. We can check your landing page and ad path in a [free audit](/en/request/).
 

@@ -45,7 +45,7 @@ Ikkinchi bosqich — kichik partiya yoki vaqtinchalik xizmat. Narxni to‘liq qo
 
 ## Level Marketing tajribasi: yangi yo‘nalishda lid narxi boshqacha bo‘ladi
 
-Level Marketing — Toshkentdagi agentlik; bizga 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama ko‘rsatkichlarimiz sohadan sohaga katta farq qiladi: lid-forma bo‘yicha o‘rtacha narx klinikalarda $0,49, ta’limda $1,59, mebel va interyerda $4,39.
+Level Marketing — Toshkentdagi agentlik; bizga 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama ko‘rsatkichlarimiz sohadan sohaga katta farq qiladi: lid-forma bo‘yicha o‘rtacha narx klinikalarda $0,49, ta’limda $1,59, mebel va interyerda $4,39.
 
 Bundan kengaytirish uchun oddiy xulosa chiqadi: yangi toifada eski mahsulotingizning ariza narxi mo‘ljal bo‘lolmaydi. Tanish nom e’tiborni olishga yordam berishi mumkin, lekin buni hisobga oldindan qo‘shmang. Yangi yo‘nalishga alohida sinov byudjeti va alohida hisobot ajratishni maslahat beramiz, aks holda asosiy mahsulot natijasi yangisining zararini yashiradi. Rejangizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

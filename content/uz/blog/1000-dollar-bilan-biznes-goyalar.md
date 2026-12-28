@@ -52,7 +52,7 @@ Ikki haftada kamida o‘nta so‘rov va uchta to‘langan buyurtma bo‘lsa, dav
 
 ## Level Marketing tajribasi: kichik reklama budjetini ehtiyot qilish
 
-Biz — Toshkentdagi marketing agentligi, 600 ming dollardan ortiq Meta reklama budjetini boshqarganmiz. Kichik sarmoyada $150 reklama puli ham qimmat, shuning uchun sohani bilib sarflang. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida $0,39, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Ta’limda $1,59. Bu lid-forma ko‘rsatkichlari, sotuv emas: liddan qanchasi mijozga aylanishi sizning javob tezligingiz va taklifingizga bog‘liq.
+Biz — Toshkentdagi marketing agentligi, 700 ming dollardan ortiq Meta reklama budjetini boshqarganmiz. Kichik sarmoyada $150 reklama puli ham qimmat, shuning uchun sohani bilib sarflang. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida $0,39, mebel va interyerda $4,39, B2B va ishlab chiqarishda $1,89. Ta’limda $1,59. Bu lid-forma ko‘rsatkichlari, sotuv emas: liddan qanchasi mijozga aylanishi sizning javob tezligingiz va taklifingizga bog‘liq.
 
 Maslahatimiz: avval $20–30 lik sinov o‘tkazing, murojaatlarni daftarga yozing va 30 daqiqada javob bering. Lid narxi hisobingizga sig‘masa, reklamani to‘xtatib, taklifni o‘zgartiring. Qanday boshlashni muhokama qilmoqchi bo‘lsangiz, [bepul audit](/ariza/) uchun ariza qoldiring.
 

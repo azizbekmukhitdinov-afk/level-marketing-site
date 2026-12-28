@@ -42,7 +42,7 @@ Masalada odatda bir necha partiya va bitta sotuv beriladi. Avval partiyalarni ke
 
 ## Level Marketing tajribasi: raqam qaysi usulda hisoblanganini biling
 
-Level Marketing Toshkentda ishlaydigan marketing agentlik; 50 dan ortiq loyihada va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Buxgalteriya bo‘yicha xizmat ko‘rsatmaymiz. Ammo reklama hisobotida ham xuddi shu muammo bor: bir xil pul ikki xil usulda sanalsa, xulosa ham ikki xil chiqadi.
+Level Marketing Toshkentda ishlaydigan marketing agentlik; 50 dan ortiq loyihada va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Buxgalteriya bo‘yicha xizmat ko‘rsatmaymiz. Ammo reklama hisobotida ham xuddi shu muammo bor: bir xil pul ikki xil usulda sanalsa, xulosa ham ikki xil chiqadi.
 
 Masalan, kabinetlarimizda ta’lim yo‘nalishida o‘rtacha lid narxi $1,59, Toshkentda $1,27, viloyatlarda $2,13. Bu reklama raqami, foyda emas: foydani ko‘rish uchun tannarx va sotuvni qo‘shish kerak. Tannarx usulini almashtirish marjani ko‘rinishda o‘zgartiradi, ammo mijoz narxiga ta’sir qilmaydi. Reklama va foydani birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

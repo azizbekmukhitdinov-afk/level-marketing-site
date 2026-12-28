@@ -50,7 +50,7 @@ Nano Banana 3 [Google blogida e’lon qilingan](https://blog.google/innovation-a
 
 ## Level Marketing tajribasi: AI rasm mahsulotni o‘zgartirib yubormasin
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama rasmi chiroyli bo‘lishi yetmaydi: u sotilayotgan tovarga mos kelishi kerak. AI yorliqdagi yozuvni, rangni yoki mahsulot shaklini sezdirmasdan o‘zgartirishi mumkin, xaridor esa boshqa narsa olganini darrov payqaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama rasmi chiroyli bo‘lishi yetmaydi: u sotilayotgan tovarga mos kelishi kerak. AI yorliqdagi yozuvni, rangni yoki mahsulot shaklini sezdirmasdan o‘zgartirishi mumkin, xaridor esa boshqa narsa olganini darrov payqaydi.
 
 Shuning uchun chiqarishdan oldin uch narsani asl foto bilan yonma-yon solishtiring: yozuv va logotip, rang, qismlar soni. Narx va chegirma matnini odam tekshirsin. Mebel kabi sohada reklamalarimizda bitta lid-formadan ariza o‘rtacha $4,39 turadi, ya’ni noto‘g‘ri rasmga kelgan har bir so‘rov bekor ketgan pul. Kreativlaringizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

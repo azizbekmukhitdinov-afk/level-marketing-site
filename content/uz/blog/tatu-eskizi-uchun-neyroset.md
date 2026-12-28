@@ -84,7 +84,7 @@ Ko‘p rasm generatorlarida cheklangan bepul tarif bor, lekin shartlar tez o‘z
 
 ## Level Marketing tajribasi: tatu studiya va usta brendi uchun
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (targetolog, SMM, video, tahlil), 30+ brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (targetolog, SMM, video, tahlil), 30+ brend ishonadi, 50 dan ortiq loyiha va Meta kabinetlarida boshqarilgan $700 000 dan ortiq reklama byudjeti.
 
 Tatu studiya uchun xizmat sohasidagi ekspertlar bilan ishlash tajribasi mos: bizda 5+ shaxsiy brend va ekspert loyihasi bor. Ularning umumiy xulosasi sizga tatu uchun ham to‘g‘ri keladi: mijoz ustani eskiz bilan emas, ishonch bilan tanlaydi. Shuning uchun AI yordamida tayyorlangan g‘oya ko‘rinishi ishchi jarayonda qoladi, ommaga esa ustaning haqiqiy ishlari, uslub va jarayon ko‘rsatiladi. Ekspert brendi qanday qurilishini [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida ko‘ring.
 

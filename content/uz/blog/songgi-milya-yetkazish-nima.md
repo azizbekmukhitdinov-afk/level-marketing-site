@@ -47,7 +47,7 @@ Bayram oldidan buyurtma keskin ko‘payadi. Oldindan qo‘shimcha kuryer yoki ta
 
 ## Level Marketing tajribasi: reklama va yetkazish va’dasi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va 600 ming dollardan ortiq reklama byudjetini boshqargan. Reklamada “bir kunda yetkazamiz” deb yozilsa, bu va’da ombor va kuryer imkoniyatiga mos bo‘lishi shart, aks holda shikoyat va qaytarish ko‘payadi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va 700 ming dollardan ortiq reklama byudjetini boshqargan. Reklamada “bir kunda yetkazamiz” deb yozilsa, bu va’da ombor va kuryer imkoniyatiga mos bo‘lishi shart, aks holda shikoyat va qaytarish ko‘payadi.
 
 Reklama kabinetlarimizda ko‘p nishada Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqqan: asboblar do‘konida 0,68 ga qarshi 0,45 dollar. Demak viloyatga yetkaza olsangiz, reklama auditoriyasini ham kengaytirish mumkin, lekin yetkazish narxini oldindan hisoblang. Bu reklama raqamlari, sotuv emas. Lidga 30 daqiqada javob bering va yetkazish shartini birinchi suhbatda ayting.
 

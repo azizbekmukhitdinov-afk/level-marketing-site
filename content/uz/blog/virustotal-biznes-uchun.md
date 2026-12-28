@@ -90,7 +90,7 @@ Agar sizning o‘z faylingiz yolg‘on aniqlansa, rasmiy hujjat quyidagicha yo�
 
 ## Level Marketing tajribasi: reklama kabinetlari xavfsizligi tekshiruvdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz, shuning uchun bir narsani aniq bilamiz: reklama hisobiga kirish — bu pul bilan bog‘liq kalit.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis bor. Meta reklama kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz, shuning uchun bir narsani aniq bilamiz: reklama hisobiga kirish — bu pul bilan bog‘liq kalit.
 
 Shundan amaliy qoidalar:
 

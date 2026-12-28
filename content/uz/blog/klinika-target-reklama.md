@@ -68,7 +68,7 @@ O‘zbekistonda tibbiy xizmatlar reklamasining o‘z qoidalari ham bor. Ularni [
 
 ## Level Marketing tajribasi: klinika reklamasi raqamlarda
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika) jamoamiz bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bu raqamlar umumiy, niche’ga o‘tamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25+ mutaxassis (target, SMM, video, analitika) jamoamiz bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Bu raqamlar umumiy, niche’ga o‘tamiz.
 
 Tibbiyot va klinika sohasida portfelimizda 15 dan ortiq loyiha bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha: lid-forma reklamasiga taxminan 65 000 dollar sarflangan, taxminan 132 000 ta lid olingan, o‘rtacha lid narxi — 0,49 dollar. Muhim nuanslar:
 

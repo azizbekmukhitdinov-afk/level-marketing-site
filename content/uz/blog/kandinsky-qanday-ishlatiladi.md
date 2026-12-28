@@ -76,7 +76,7 @@ Har safar bitta qismni o‘zgartiring. Hammasini birdan qayta yozsangiz, natijan
 
 ## Level Marketing tajribasi: foydali kadrni chiroylisidan ajratish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet o‘tgan. Biz o‘zimizning 3 000 ga yaqin reklama videomizni o‘rgandik: matnini yozib chiqib, hook rate (boshida qancha odam to‘xtagani), hold rate (qanchasi davomini ko‘rgani) va lid narxini solishtirdik. Birinchi soniyalar va video uzunligi haqidagi qoidalarimiz shu ishdan chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet o‘tgan. Biz o‘zimizning 3 000 ga yaqin reklama videomizni o‘rgandik: matnini yozib chiqib, hook rate (boshida qancha odam to‘xtagani), hold rate (qanchasi davomini ko‘rgani) va lid narxini solishtirdik. Birinchi soniyalar va video uzunligi haqidagi qoidalarimiz shu ishdan chiqqan.
 
 Neyrotarmoq kadriga butun reklama emas, oraliq lavha sifatida qarashni maslahat beramiz. Besh soniyalik kayfiyatli video rolikni chiroyli ochadi, lekin nima sotayotganingiz, narxi va buyurtma usulini tushuntirmaydi. Shuning uchun avval taklifni bitta gapda yozing, keyin unga yaratilgan kadr kerakmi, hal qiling.
 

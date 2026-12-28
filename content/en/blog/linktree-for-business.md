@@ -90,7 +90,7 @@ More on the other services: [What is Taplink: a link-in-bio page for Instagram a
 
 ## From Level Marketing's experience: a link page must not lose the lead
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, trusted by 30+ brands, have run 50+ projects and have managed over $600,000 of Meta ad budgets. Our portfolio also includes more than 5 projects for experts and personal brands.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, trusted by 30+ brands, have run 50+ projects and have managed over $700,000 of Meta ad budgets. Our portfolio also includes more than 5 projects for experts and personal brands.
 
 Our accounts show a difference by customer path: in furniture a message to the DM costs about $1.2, while in B2B and production a call button often works better than a form. These are ad numbers, not sales.
 

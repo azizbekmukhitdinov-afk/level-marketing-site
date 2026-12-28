@@ -86,7 +86,7 @@ The post then becomes "in one small study some indicators improved", or is remov
 
 ## From Level Marketing's experience: advertising with "evidence" in medicine and education
 
-A few words about us: Level Marketing has worked in Tashkent for 3 years and has more than 50 projects and more than $600,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics.
+A few words about us: Level Marketing has worked in Tashkent for 3 years and has more than 50 projects and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics.
 
 We have many projects in clinics and education: more than 15 in medicine and more than 25 in education. Averages across our ad accounts (Meta lead-form ads, all periods to November 2026; these are ad numbers, not sales):
 

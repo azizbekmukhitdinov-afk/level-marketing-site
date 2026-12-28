@@ -84,7 +84,7 @@ More: [Suno AI for business: ad music, licence by plan and risks](/en/blog/suno-
 
 ## From Level Marketing's experience: how to choose and test music
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets in Meta ad accounts. We produce Reels in 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (target, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets in Meta ad accounts. We produce Reels in 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
 
 From that practice come these rules for music:
 

@@ -78,7 +78,7 @@ Shu olti savolga «ha» deyilsa, post chiqarishga tayyor.
 
 ## Level Marketing tajribasi: sotuvni post emas, javob yopadi
 
-Level Marketing — Toshkentdagi agentlik; 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Post ariza keltirsa, keyingi 30 daqiqa hal qiladi: bizda arizaga shu muddatda javob berish qoidasi bor. O‘z CRM tizimimizda esa qo‘ng‘iroq qilinmagan arizalar jamoaga eslatiladi.
+Level Marketing — Toshkentdagi agentlik; 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Post ariza keltirsa, keyingi 30 daqiqa hal qiladi: bizda arizaga shu muddatda javob berish qoidasi bor. O‘z CRM tizimimizda esa qo‘ng‘iroq qilinmagan arizalar jamoaga eslatiladi.
 
 Taklifni sinashda arizaning o‘rtacha narxiga qarang: kabinetlarimizda mebel va interyerda u 4,39 dollar, elektron va asbob do‘konlarida 0,39 dollar atrofida — bir xil shablon turli sohada turlicha ishlaydi. Elektron do‘kon bo‘yicha [iComfort keysi](/blog/keys-icomfort/) bilan tanishing. Taklifingizni [bepul auditda](/ariza/) ko‘rib beramiz.
 

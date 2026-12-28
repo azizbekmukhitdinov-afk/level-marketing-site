@@ -61,7 +61,7 @@ Umumiy nosozlik belgilari: boshqalarda ham ochilmaydi, sayt va ilova birga ishla
 
 ## Level Marketing tajribasi: do‘koningiz reklamasi shu kuni nima bo‘ladi
 
-Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklamangiz Uzum Market kartochkasiga olib borsa, nosozlik kuni har bir bosish bo‘sh sahifaga ketadi.
+Level Marketing — Toshkentdagi marketing agentligi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklamangiz Uzum Market kartochkasiga olib borsa, nosozlik kuni har bir bosish bo‘sh sahifaga ketadi.
 
 Maslahatimiz uch qadam. Birinchi: kartochkaga olib boradigan e’lonni to‘xtating, lekin kampaniyani o‘chirib tashlamang. Ikkinchi: o‘z Telegram yoki Instagram sahifangizda qisqa xabar bering va buyurtma uchun aloqa qoldiring. Uchinchi: tiklangach, avval bitta sinov buyurtmasi yo‘lini o‘zingiz bosib o‘tib, keyin reklamani yoqing.
 

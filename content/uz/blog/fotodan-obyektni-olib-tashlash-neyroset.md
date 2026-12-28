@@ -86,7 +86,7 @@ Mebel va tovar rasmida ham xuddi shunday: kichik nuqson (chizilgan chekka, tikuv
 
 ## Level Marketing tajribasi: rasm va’da qilgan narsani mijoz ko‘rishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ko‘p byudjet boshqarganmiz. Ko‘chmas mulk va interyer rasmlari bo‘yicha ikki raqam qaror qabul qilishga yordam beradi (lid-forma reklamalari bo‘yicha o‘rtacha, reklama kabinetlarimiz ma’lumoti; bu savdo emas, reklama raqamlari).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ko‘p byudjet boshqarganmiz. Ko‘chmas mulk va interyer rasmlari bo‘yicha ikki raqam qaror qabul qilishga yordam beradi (lid-forma reklamalari bo‘yicha o‘rtacha, reklama kabinetlarimiz ma’lumoti; bu savdo emas, reklama raqamlari).
 
 | Soha | Portfeldagi loyiha | O‘rtacha CPL |
 |---|---|---|

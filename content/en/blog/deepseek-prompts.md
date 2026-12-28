@@ -106,7 +106,7 @@ Three steps are enough for a good result: a first draft, a precise correction ("
 
 ## From Level Marketing's experience: a prompt rule from video
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by 30+ brands, with more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts. Our 25+ specialists cover targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent: 3 years old, trusted by 30+ brands, with more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. Our 25+ specialists cover targeting, SMM, video and analytics.
 
 The fact closest to text prompts comes from video: we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and cost per lead. Two rules follow for you. First, if you ask a model for a hook, read it aloud, because a phrase that looks good on paper may not sound natural. Second, judge each AI draft by a number, such as the hold rate and cost per lead in the ad account, not by whether you like it.
 

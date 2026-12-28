@@ -59,7 +59,7 @@ Oxirgi xato O‘zbekistonda ko‘p uchraydi: reklama hisobi dollarda, savdo so�
 
 ## Level Marketing tajribasi: tushumni reklama bilan bog‘lash
 
-Toshkentdagi agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Lid-formali reklamada kabinet ariza narxini aniq ko‘rsatadi, lekin tushumni ko‘rsatmaydi. Shuning uchun DRR faqat arizalar CRM’da manba bilan yozilsa va to‘lovlar bilan bog‘lansa chiqadi.
+Toshkentdagi agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Lid-formali reklamada kabinet ariza narxini aniq ko‘rsatadi, lekin tushumni ko‘rsatmaydi. Shuning uchun DRR faqat arizalar CRM’da manba bilan yozilsa va to‘lovlar bilan bog‘lansa chiqadi.
 
 Kabinetlarimizda ariza narxi sohaga qarab juda farq qiladi: elektronika va asbob do‘konlarida o‘rtacha $0,39, ko‘chmas mulk va qurilishda $2,02. Arzon ariza past DRR degani emas: agar arizadan sotuvga aylanish past bo‘lsa, ulush baland chiqadi. Har oy kabinet sarfi va CRM tushumini yonma-yon qo‘yishni maslahat beramiz. Zanjiringizni tekshirib berishimizni istasangiz, [bepul auditga yoziling](/ariza/).
 

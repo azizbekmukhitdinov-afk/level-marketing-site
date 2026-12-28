@@ -88,7 +88,7 @@ Savdo g‘oyasi: bayramdan oldin («Bobongiz yoki buvingizning surati — sovg�
 
 ## Level Marketing tajribasi: bepul namuna va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti bilan ishlaganmiz. Surat tiklash xizmati uchun bizning ma’lumotlardan olinadigan amaliy qoidalar quyidagicha.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti bilan ishlaganmiz. Surat tiklash xizmati uchun bizning ma’lumotlardan olinadigan amaliy qoidalar quyidagicha.
 
 Birinchisi — **bepul birinchi qadam**. Ta’lim sohasidagi kabinetlarimizda sinov darsi yoki master-klass kabi bepul kirish lidni bir necha baravar arzonlashtiradi. Surat tiklashda ham xuddi shu mantiq ishlaydi: mijozga bitta suratning «oldin/keyin» namunasini bepul ko‘rsatish. «Oldin/keyin» ko‘rsatilgan namuna narx yozilgan e’londan ko‘ra ko‘proq ishonch uyg‘otadi.
 

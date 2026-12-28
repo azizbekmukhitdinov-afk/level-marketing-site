@@ -72,7 +72,7 @@ Real amounts depend on the district; for ranges see [paid ads cost in Uzbekistan
 
 ## From Level Marketing's experience: the result in the first second
 
-Level Marketing is a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have done more than 50 projects and managed over $600,000 of Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, three years old. More than 30 brands trust us, we have done more than 50 projects and managed over $700,000 of Meta ad budgets.
 
 For a visual business such as a barbershop we follow these rules:
 

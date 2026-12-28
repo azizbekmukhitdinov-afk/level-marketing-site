@@ -85,7 +85,7 @@ The before/after carousel structure is in [before–after carousel](/en/blog/bef
 
 ## From Level Marketing's experience: the text is written together with the video
 
-Level Marketing is a marketing agency in Tashkent. We have worked for three years, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets in Meta accounts. We do not have an average lead cost for dry cleaning specifically, so we do not attach numbers from other niches to this topic.
+Level Marketing is a marketing agency in Tashkent. We have worked for three years, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets in Meta accounts. We do not have an average lead cost for dry cleaning specifically, so we do not attach numbers from other niches to this topic.
 
 One observation affects copy directly: we transcribed about 3 000 of our own ad videos and compared how each one opens with its lead cost. The rule that follows is simple: the first sentence and the first frame should say the same thing. For dry cleaning that is "the stain was there, now it is gone". So the text does not repeat the video; it answers it. If the screen shows before/after, the text gives the price and the next step.
 

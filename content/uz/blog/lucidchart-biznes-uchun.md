@@ -100,7 +100,7 @@ Shu jarayonni sun’iy intellekt yordamida matndan sxemaga aylantirish tartibi: 
 
 ## Level Marketing tajribasi: ariza yo‘lini chizish
 
-Level Marketing — Toshkentdagi marketing agentligi. 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz va 25 dan ortiq mutaxassisimiz bor, Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Reklamadan keyingi yo‘l — ariza qayerda yo‘qolishi — diagramma chizish uchun eng foydali mavzu.
+Level Marketing — Toshkentdagi marketing agentligi. 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz va 25 dan ortiq mutaxassisimiz bor, Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Reklamadan keyingi yo‘l — ariza qayerda yo‘qolishi — diagramma chizish uchun eng foydali mavzu.
 
 Bizning qoidalarimiz: lidga 30 daqiqa ichida javob beramiz, o‘z CRM’imizda esa AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Bu xususiyatlar sxemada alohida blok bo‘lishi kerak: “muddat o‘tdi, eslatma yuborildi”.
 

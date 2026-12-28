@@ -80,7 +80,7 @@ This is general practice; every print shop has its own requirements, so ask for 
 
 ## From Level Marketing's experience: catalogues and print start with a goal
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands work with us, and we have handled more than 50 projects and over $600,000 of ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old; our founder has 6 years in marketing. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands work with us, and we have handled more than 50 projects and over $700,000 of ad budgets.
 
 A printed catalogue is one link in the marketing chain, so prepare it with practitioner rules:
 

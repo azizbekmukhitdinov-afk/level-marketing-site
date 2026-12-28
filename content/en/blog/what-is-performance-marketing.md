@@ -79,7 +79,7 @@ The first leads come fast, but a stable system takes 2–3 months to form — [w
 
 ## Conclusion
 
-Performance marketing means measuring every soum through to leads, sales and profit: the right channels, a measurement system and close work with the sales team. Level Marketing has managed more than $600,000 in ad budgets — in a free audit, we'll analyse your advertising results.
+Performance marketing means measuring every soum through to leads, sales and profit: the right channels, a measurement system and close work with the sales team. Level Marketing has managed more than $700,000 in ad budgets — in a free audit, we'll analyse your advertising results.
 
 ## More on this topic
 

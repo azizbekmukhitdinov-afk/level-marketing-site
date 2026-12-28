@@ -51,7 +51,7 @@ Illustrative example: income of 8,000,000 soum a month.
 The shares are not a rule: rent, family and debts change them. What matters is setting savings aside on payday rather than from what is left. Business owners should keep personal and business money separate.
 
 ## From Level Marketing's experience: what is not recorded is not managed
-Level Marketing has worked in Tashkent for three years and managed more than $600,000 of ad budgets. Working with budgets teaches one thing: money that is not written down and compared "disappears". So every month we show the client plan and actual in person. Personal finance is similar: a plan at the start of the month and the facts at the end. An ad budget run this way reveals excess spending sooner. This is a note about record keeping, not financial advice. To review your business ad spending, [request a free audit](/en/request/). This discipline shows which spending works and sharpens next month's plan. Small, steady steps keep you calm when a surprise expense comes.
+Level Marketing has worked in Tashkent for three years and managed more than $700,000 of ad budgets. Working with budgets teaches one thing: money that is not written down and compared "disappears". So every month we show the client plan and actual in person. Personal finance is similar: a plan at the start of the month and the facts at the end. An ad budget run this way reveals excess spending sooner. This is a note about record keeping, not financial advice. To review your business ad spending, [request a free audit](/en/request/). This discipline shows which spending works and sharpens next month's plan. Small, steady steps keep you calm when a surprise expense comes.
 
 ## A 30-day exercise
 - **Days 1–7:** record every expense.

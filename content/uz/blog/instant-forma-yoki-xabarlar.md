@@ -1,5 +1,5 @@
 ---
-title: Instant forma yoki Direct'ga xabar: qaysi biri ko‘proq sotuv olib keladi
+title: Instant forma yoki Direct’ga xabar: qaysi biri ko‘proq sotuv olib keladi
 description: Lid-forma va xabarlar maqsadining farqi, qaysi biznesga qaysi biri mos va arizalar sifatini qanday oshirish.
 date: 2026-10-22
 updated: 2026-10-23

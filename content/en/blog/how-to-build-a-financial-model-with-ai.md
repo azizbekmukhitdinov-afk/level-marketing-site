@@ -52,7 +52,7 @@ Fixed costs are rent 15 million, pay 20 million, utilities and other 5 million a
 
 ## From Level Marketing's experience: filling in the marketing line
 
-We are a marketing agency in Tashkent, three years old, and have managed more than $600,000 in ad budgets in Meta accounts. In financial models, marketing is often one round number such as "3 million a month". We advise breaking it into a chain: number of enquiries, cost per enquiry, and the share that turns into purchases.
+We are a marketing agency in Tashkent, three years old, and have managed more than $700,000 in ad budgets in Meta accounts. In financial models, marketing is often one round number such as "3 million a month". We advise breaking it into a chain: number of enquiries, cost per enquiry, and the share that turns into purchases.
 
 As a reference for lead-form enquiry cost, these are averages from our own ad accounts: education $1.59, furniture and interiors $4.39, B2B and production $1.89. We have worked with restaurants and cafes, but we have no reliable average for them, so in that kind of business measure your own cost with a small test budget first and put that figure in the model. To look at your numbers together, [request a free audit](/en/request/).
 

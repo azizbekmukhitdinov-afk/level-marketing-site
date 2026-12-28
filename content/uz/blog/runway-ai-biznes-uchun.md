@@ -55,7 +55,7 @@ Amaliy ehtiyot: videoga odam yuzi va real brend logotipini AI yaratdirmang; rekl
 
 ## Level Marketing tajribasi: AI-klip va reklama videosi o‘rtasidagi farq
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Videoda bizda aniq tajriba bor: taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz — hook va davomiylik qoidalarimiz shundan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Videoda bizda aniq tajriba bor: taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz — hook va davomiylik qoidalarimiz shundan.
 
 Runway kabi vosita faqat kadr beradi, hook va tuzilmani esa odam quradi. Shuning uchun biz Runway klipini rolikning asosi emas, qo‘shimcha kadr (b-roll) sifatida qo‘yishni tavsiya qilamiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalarida lid narxi:
 

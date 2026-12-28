@@ -97,7 +97,7 @@ A sample reply: "Thank you for writing, this matters. We will talk to the teache
 
 ## From Level Marketing's experience: the parent's decision and reply speed
 
-We have worked in Tashkent for three years; the agency has more than 25 specialists (paid ads, SMM, video, analytics), more than 50 projects and over $600 000 of ad budgets managed in Meta ad accounts. A kindergarten belongs to education, so here are the general numbers for that niche (averages across our ad accounts; ad numbers, not sales):
+We have worked in Tashkent for three years; the agency has more than 25 specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700 000 of ad budgets managed in Meta ad accounts. A kindergarten belongs to education, so here are the general numbers for that niche (averages across our ad accounts; ad numbers, not sales):
 
 | Metric | Education, average |
 |---|---|

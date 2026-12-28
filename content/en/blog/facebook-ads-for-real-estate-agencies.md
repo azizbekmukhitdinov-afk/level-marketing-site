@@ -92,7 +92,7 @@ Step by step: [How to set up Instagram ads: a step-by-step guide](/en/blog/how-t
 
 ## From Level Marketing's experience: leads and speed in real estate
 
-Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have more than 10 projects in real estate and construction. Averages across our ad accounts (lead-form ads):
+Level Marketing is a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have more than 10 projects in real estate and construction. Averages across our ad accounts (lead-form ads):
 
 | Metric | Value |
 |---|---|

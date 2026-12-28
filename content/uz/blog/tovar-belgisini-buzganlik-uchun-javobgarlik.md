@@ -43,7 +43,7 @@ Ro‘yxatdan o‘tmagan o‘xshash nom masalasida [brend nomini tekshirish](/blo
 
 ## Level Marketing tajribasi: brendni reklamadan oldin himoyalash
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, asoschimiz Aziz Muxitdinovning marketingda 6 yillik tajribasi bor, bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama brend nomiga e’tibor tortadi, shuning uchun nomni keng reklama qilishdan oldin tekshirish va ro‘yxatga topshirishni maslahat beramiz: nom taniqli bo‘lgach uni o‘zgartirish ancha qimmat tushadi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, asoschimiz Aziz Muxitdinovning marketingda 6 yillik tajribasi bor, bizga 30 dan ortiq brend ishonadi va 50 dan ortiq loyiha qilganmiz. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama brend nomiga e’tibor tortadi, shuning uchun nomni keng reklama qilishdan oldin tekshirish va ro‘yxatga topshirishni maslahat beramiz: nom taniqli bo‘lgach uni o‘zgartirish ancha qimmat tushadi.
 
 Amaliy odat: reklama yozuvlari, logotip va sahifalaringizni bir papkada saqlang, sanasi bilan. Bu keyin nizoda ham asqotadi. Brend va reklama ishlaringizni bepul auditda ko‘rib chiqishimiz mumkin, [ariza qoldiring](/ariza/). Huquqiy strategiyani patent vakili yoki yurist bilan tuzing.
 

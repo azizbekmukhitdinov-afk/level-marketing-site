@@ -76,7 +76,7 @@ Amaliy qoida: har til juftligida jadvalni "Missing Return Links" bo‘yicha filt
 
 ## Level Marketing tajribasi: audit jadvalini ishga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 50 dan ortiq loyihada ishlagan va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqargan. Bu raqamlar reklama bo‘yicha, sayt SEO natijalari emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) 50 dan ortiq loyihada ishlagan va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqargan. Bu raqamlar reklama bo‘yicha, sayt SEO natijalari emas.
 
 Shu tajribadan bitta qoida: crawl jadvali o‘z-o‘zidan natija bermaydi, uni topshiriq ro‘yxatiga aylantirish kerak. Reklama yo‘nalishida biz 6 qadamli jarayonga amal qilamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Texnik audit uchun ham shu mantiq ishlaydi: avval A nuqtani yozib qo‘ying (nechta sahifa, nechta 404, nechta takroriy sarlavha), tuzatgandan keyin xuddi shu raqamlarni qayta oling.
 

@@ -71,7 +71,7 @@ Har rasmda «oq fon» yozish keyingi bosqichda fonni olib tashlashni osonlashtir
 
 ## Level Marketing tajribasi: Telegram, personaj va o‘lchov
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Stiker mavzusiga yaqin faktlarimiz quyidagilar, va ulardan kelib chiqadigan qoidalar ham shu yerda.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Stiker mavzusiga yaqin faktlarimiz quyidagilar, va ulardan kelib chiqadigan qoidalar ham shu yerda.
 
 - **Telegramda auditoriyani noldan o‘stirish tajribamiz bor.** [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasida ochiq yozilgan. Qoida: stiker yangi odamlarni olib kelmaydi, u allaqachon kanal va chatdagi odamlarga brendni eslatib turadi. Shuning uchun avval auditoriya va aloqa kanali, keyin stikerlar to‘plami.
 - **O‘z reklama videolarimizdan taxminan 3 000 tasini** yozib chiqib, hook ko‘rsatkichi, ushlab turish ko‘rsatkichi va lid narxini solishtirganmiz. Qoida: har qanday kreativni, shu jumladan stikerni, avval o‘lchov bilan boshlang. Maqsadni oldindan yozing: masalan, stikerlar to‘plami necha marta qo‘shildi yoki mijoz chatida necha marta yuborildi.

@@ -50,7 +50,7 @@ Keep notes short but clear three months later, such as "gift for mum" or "tap re
 
 ## From Level Marketing's experience: small sums add up
 
-Level Marketing is a Tashkent marketing agency, three years old, that has managed more than 600,000 dollars of Meta ad budgets. The main lesson of ad reporting applies to personal money too: small amounts grow large, and only categories reveal it.
+Level Marketing is a Tashkent marketing agency, three years old, that has managed more than 700,000 dollars of Meta ad budgets. The main lesson of ad reporting applies to personal money too: small amounts grow large, and only categories reveal it.
 
 For instance, in our ad accounts a lead-form lead for tool and electronics stores averages 0.39 dollars, which sounds trivial. Thousands of leads make a real expense. So a report should show both the unit price and the total. Daily coffee or taxi rides behave the same way.
 

@@ -95,7 +95,7 @@ The first video takes about 40–60 minutes; later ones are faster.
 
 ## From Level Marketing's experience: text-to-video and short clips
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600 000 of ad budgets managed in Meta accounts. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. These are ad numbers, not sales.
 
 We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The main conclusion: the first seconds and a clear offer decide the result, not the video length. Tools like Pictory edit fast, but you must write the hook and the offer yourself.
 

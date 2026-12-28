@@ -94,7 +94,7 @@ Darslarni [AI bilan qoralang](/blog/onlayn-kurs-yaratish-uchun-suniy-intellekt/)
 
 ## Level Marketing tajribasi: onlayn kurs uchun lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta reklama byudjetlaridan 600 000 dollardan ko‘pini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis va 50 dan ortiq loyiha, Meta reklama byudjetlaridan 700 000 dollardan ko‘pini boshqarganmiz.
 
 Ta’lim sohasida 25 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid shakli reklamalari, 2026-yil noyabrgacha): taxminan 146 000 dollar sarf, taxminan 92 000 lid, o‘rtacha lid narxi 1,59 dollar. Bu reklama raqamlari, sotuv emas.
 

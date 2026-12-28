@@ -53,7 +53,7 @@ Before a number goes into the artwork, note who obtained it, when and from where
 
 ## From Level Marketing's experience: start with your own data
 
-A strong argument is often in your own ad account rather than at a competitor's. We are a marketing agency in Tashkent and have worked with more than $600,000 in Meta ad budgets. Across our accounts, the average cost of a lead-form lead varies widely by niche: $1.59 in education, $0.49 in clinics, $4.39 in furniture and interiors (all periods up to November 2026). These are advertising figures, not sales.
+A strong argument is often in your own ad account rather than at a competitor's. We are a marketing agency in Tashkent and have worked with more than $700,000 in Meta ad budgets. Across our accounts, the average cost of a lead-form lead varies widely by niche: $1.59 in education, $0.49 in clinics, $4.39 in furniture and interiors (all periods up to November 2026). These are advertising figures, not sales.
 
 The practical lesson: a "cheap lead" from another niche is no benchmark for you. Compare your own campaigns over one period, with one audience and one counting method. An [A/B test](/en/blog/what-is-an-a-b-test/) shows which of two offers works better. We can check the evidence and numbers behind your ads together in a [free audit](/en/request/).
 

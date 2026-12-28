@@ -49,7 +49,7 @@ On "chad ai promo code": codes circulate on third-party sites, and some are outd
 
 ## From Level Marketing's experience: choosing AI tools and counting the cost
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta. Those are ad numbers, not client sales.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (target ads, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta. Those are ad numbers, not client sales.
 
 With AI we suggest one rule: a tool passes a trial first, then enters your process. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and cost per lead. That job needed not one model but a whole workflow: transcribe, put into a table, compare. The lesson applies to aggregators too: choose the task, not the model.
 

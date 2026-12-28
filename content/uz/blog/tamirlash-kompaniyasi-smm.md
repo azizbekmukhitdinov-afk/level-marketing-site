@@ -59,7 +59,7 @@ Suratga olishni brigadir telefonida, 5 daqiqa ichida qilish mumkin; texnika uchu
 
 ## Level Marketing tajribasi: qurilish va interer yo‘nalishidagi lid narxi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha va lid-forma reklamasiga tegishli, ya’ni bu sotuv emas, ariza narxi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet. Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha va lid-forma reklamasiga tegishli, ya’ni bu sotuv emas, ariza narxi.
 
 Ta’mirlashning o‘zi uchun alohida raqamimiz yo‘q, shuning uchun qo‘shni yo‘nalishlarni ko‘rsatamiz:
 

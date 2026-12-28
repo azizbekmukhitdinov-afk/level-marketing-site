@@ -88,7 +88,7 @@ Shartli misol (haqiqiy hisob-kitob emas): sizda 12 xil mahsulot bor va suratga o
 
 ## Level Marketing tajribasi: vizual g‘oya va reklama natijasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 $ dan ortiq byudjet boshqarilgan. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 $ dan ortiq byudjet boshqarilgan. Bu reklama raqamlari, sotuv emas.
 
 Whisk kabi vositalar rasm yasashni arzonlashtiradi, lekin bu natijani kafolatlamaydi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Xulosamiz: reklamani chiroyli kadr emas, birinchi soniyalardagi aniq va’da va tushunarli taklif sotadi. Shu sababli moodboard bosqichida ham savol “qanday chiroyli?” emas, “birinchi kadrda mijoz nimani tushunadi?” bo‘lishi kerak.
 

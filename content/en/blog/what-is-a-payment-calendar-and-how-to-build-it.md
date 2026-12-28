@@ -48,7 +48,7 @@ The calendar shows shortfalls on 5 and 10 February although the two weeks end po
 
 ## From Level Marketing's experience: put advertising in the calendar
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $600,000 of ad budgets managed. Ad spend often drops out of the calendar because it is charged to a card in small daily amounts. We advise entering the weekly sum on its own line in advance and comparing it with actuals. In a lean week you can then lower the budget deliberately instead of having a payment fail and a campaign stop.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists and over $700,000 of ad budgets managed. Ad spend often drops out of the calendar because it is charged to a card in small daily amounts. We advise entering the weekly sum on its own line in advance and comparing it with actuals. In a lean week you can then lower the budget deliberately instead of having a payment fail and a campaign stop.
 
 To judge spend against results, look at lead cost: across our accounts it averages $1.89 in B2B and production and $1.59 in education. A lead is not a sale, so enter only confirmed money as receipts. For help with the plan, request a [free audit](/en/request/).
 

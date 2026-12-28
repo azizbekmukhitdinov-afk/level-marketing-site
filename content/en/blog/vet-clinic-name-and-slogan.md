@@ -54,7 +54,7 @@ These are ideas invented for the article. They do not mean a name is free or unr
 
 ## From Level Marketing's experience: the name is spoken in ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We do not publish a separate lead cost for veterinary care and do not carry over the numbers of clinics for people to animal clinics.
+Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We do not publish a separate lead cost for veterinary care and do not carry over the numbers of clinics for people to animal clinics.
 
 Observations that bear on naming:
 

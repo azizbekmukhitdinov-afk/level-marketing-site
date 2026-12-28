@@ -59,7 +59,7 @@ Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassisimiz target, S
 
 Bizning mijozlarimiz uchun Reels 48 soat ichida tayyorlanadi, hisobot esa har oy ofisda shaxsan taqdim etiladi. Qaror qabul qilishdan oldin o‘zingizga uch savol bering: oyiga nechta video kerak, kim suratga oladi va montaj qiladi, natijani kim tekshiradi. Javob noaniq bo‘lsa, avval oylik to‘lovli variant bilan sinab ko‘ring, keyin texnikaga pul tiking.
 
-Reklama byudjeti esa har doim joriy xarajat bo‘lib, natija bilan birga kuzatilishi kerak. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz. Qaysi variant sizga mos kelishini [bepul auditda](/ariza/) muhokama qilamiz.
+Reklama byudjeti esa har doim joriy xarajat bo‘lib, natija bilan birga kuzatilishi kerak. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz. Qaysi variant sizga mos kelishini [bepul auditda](/ariza/) muhokama qilamiz.
 
 ## Qaysi birini tanlash kerak
 

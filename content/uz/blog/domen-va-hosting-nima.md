@@ -97,7 +97,7 @@ Qaytarib olish narxini registratordan so‘rang. Uchinchi bosqichga yetib borish
 
 ## Level Marketing tajribasi: sayt kutilayotganda ham ariza yig‘iladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Domen va hosting haqida gap ketganda bitta savol chiqadi: sayt tayyor bo‘lmaguncha reklamani to‘xtatib turish kerakmi? Bizning raqamlar lid-forma reklamasidan, unga sayt umuman kerak emas. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi (bu reklama raqami, savdo emas):
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Domen va hosting haqida gap ketganda bitta savol chiqadi: sayt tayyor bo‘lmaguncha reklamani to‘xtatib turish kerakmi? Bizning raqamlar lid-forma reklamasidan, unga sayt umuman kerak emas. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi (bu reklama raqami, savdo emas):
 
 | Nisha | Lid narxi | Amaliy izoh |
 |---|---|---|

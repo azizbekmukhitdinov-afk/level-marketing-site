@@ -51,7 +51,7 @@ The formula is monthly fixed costs divided by revenue per member: 75,000,000 ÷ 
 
 ## From Level Marketing's experience: geography of membership ads
 
-Our Tashkent agency is three years old, more than 30 brands trust us and we have managed over $600,000 in ad budgets. Our accounts show that in most niches a Tashkent-only audience costs more than country-wide targeting; for courses it is $1.58 against $0.55. We quote no separate figure for fitness because we lack reliable data.
+Our Tashkent agency is three years old, more than 30 brands trust us and we have managed over $700,000 in ad budgets. Our accounts show that in most niches a Tashkent-only audience costs more than country-wide targeting; for courses it is $1.58 against $0.55. We quote no separate figure for fitness because we lack reliable data.
 
 The lesson for a club is still clear. A member visits several times a week, so you need an enquiry from someone who lives nearby rather than the cheapest one. Limit ads to a radius around the gym and check where messages come from. Call back within 30 minutes and book a free trial session at a specific time. In education our data show that a free first step makes enquiries several times cheaper, so test the same idea in your gym. For a look at your launch plan, [request a free audit](/en/request/).
 

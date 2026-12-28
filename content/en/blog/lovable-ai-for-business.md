@@ -90,7 +90,7 @@ Before spending on ads you need a measurement: how many visitors left how many e
 
 ## From Level Marketing's experience: what decides things once the page is live
 
-We are a marketing agency in Tashkent: three years in business, more than 50 projects and over $600,000 of ad budgets managed in Meta. Whether you build a landing page with Lovable or with a developer, after the ads start the numbers decide.
+We are a marketing agency in Tashkent: three years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta. Whether you build a landing page with Lovable or with a developer, after the ads start the numbers decide.
 
 Across our ad accounts (lead-form ads, all periods to November 2026), a lead in education costs about $1.59 on average: $1.27 in Tashkent and $2.13 in the regions; language schools usually pay $2–4. A free first step (a trial lesson or master class) makes leads several times cheaper. In B2B a call button often works better than a form. These are ad numbers, not sales.
 

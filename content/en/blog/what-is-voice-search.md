@@ -57,7 +57,7 @@ Someone asking by voice expects an answer now, just like a sales lead. We are a 
 
 We can check whether your site and listing are ready for spoken queries in a [free audit](/en/request/).
 
-We have managed over $600,000 of budget in Meta ad accounts, and a practical habit is to write down the questions that come with enquiries: customers' own words are clearer than a seller's. Move those questions into page headings.
+We have managed over $700,000 of budget in Meta ad accounts, and a practical habit is to write down the questions that come with enquiries: customers' own words are clearer than a seller's. Move those questions into page headings.
 
 ## How to measure it
 

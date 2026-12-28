@@ -55,7 +55,7 @@ Biz sahifada yozilmagan narsani va‘da qilmaymiz: agentning o‘zbek tilida qan
 
 ## Level Marketing tajribasi: lid CRM’ga tushishi bilan ish tugamaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqargan. Biz lidga 30 daqiqa ichida javob beramiz, chunki reklamadan keladigan lid eng tez sovuydigan narsa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini boshqargan. Biz lidga 30 daqiqa ichida javob beramiz, chunki reklamadan keladigan lid eng tez sovuydigan narsa.
 
 Bundan CRM tanlovi uchun amaliy qoida kelib chiqadi: sizga «chiroyli CRM» emas, javob tezligini o‘lchaydigan va menejerni qo‘lga oladigan tizim kerak. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi narxi: elektronika va asbob-uskuna do‘konlarida $0,39, B2B va ishlab chiqarishda $1,89, ta’limda $1,59. Bu reklama raqamlari, sotuv emas. Lid arzon bo‘lsa, oqim katta bo‘ladi: oyiga ming suhbatni uch menejer messenjerda qo‘lda ushlay olmaydi. Shuning uchun katta oqimda Base emas, Salesbot va ommaviy javob qoidalari bor Advanced’ni ko‘rish mantiqli; kichik oqimda esa avval javob qoidasini yozing, keyin tarif tanlang.
 

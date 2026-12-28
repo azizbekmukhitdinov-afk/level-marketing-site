@@ -85,7 +85,7 @@ For how to explain pricing to owners openly, see [SMM service pricing: what you 
 
 ## From Level Marketing's experience: what 3 000 videos taught us
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists across targeting, SMM, video and analytics, more than 50 projects and over $600 000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists across targeting, SMM, video and analytics, more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. We produce Reels in 48 hours and reply to a lead within 30 minutes.
 
 The most useful input for this topic is the study we ran: we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical conclusion for you is that the opening seconds should carry the viewer's problem, not «I am so-and-so». That is why almost every hook in the table starts from the owner's pain («why don't they write», «why doesn't it sell») rather than from your CV.
 

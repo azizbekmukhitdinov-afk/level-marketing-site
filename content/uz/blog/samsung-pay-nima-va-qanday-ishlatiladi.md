@@ -40,7 +40,7 @@ Mamlakat, operator va proshivkaga qarab imkoniyatlar farqlanadi.
 
 ## Level Marketing tajribasi: texnologiya yangiligidan oldin auditoriyani tekshiring
 
-Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimizda $600 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimizda asbob-uskuna do‘konida faqat Toshkentga sozlangan auditoriya lidi butun mamlakatnikidan qimmatroq chiqqan: taxminan $0,68 va $0,45. Ya’ni kimga gapirayotganingiz narxni o‘zgartiradi.
+Level Marketing — Toshkentdagi marketing agentligi; reklama kabinetlarimizda $700 000 dan ortiq byudjet boshqarilgan. Reklama kabinetlarimizda asbob-uskuna do‘konida faqat Toshkentga sozlangan auditoriya lidi butun mamlakatnikidan qimmatroq chiqqan: taxminan $0,68 va $0,45. Ya’ni kimga gapirayotganingiz narxni o‘zgartiradi.
 
 Xuddi shu mantiqni to‘lov usuliga qo‘llang: «Samsung Pay bor» degan yozuv qo‘yishdan oldin mijozlaringiz qaysi telefondan foydalanishini va qaysi usul ishlayotganini so‘rang. Elektronika do‘koni bilan ishlash bo‘yicha [iTOPS keysi](/blog/keys-itops/) bilan ham tanishing. Reklamangizni bepul tekshirtirmoqchi bo‘lsangiz, [ariza qoldiring](/ariza/).
 

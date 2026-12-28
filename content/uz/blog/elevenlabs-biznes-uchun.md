@@ -55,7 +55,7 @@ Shartli misol (hisob): oyiga 12 ta Reels, har birida 40 soniyalik ovoz = 8 daqiq
 
 ## Level Marketing tajribasi: AI ovoz va video ishlab chiqarish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bilan 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqargan. Videoda ovoz masalasi bizga kundalik: Reels’ni 48 soat ichida tayyorlaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis (target, SMM, video, tahlil) bilan 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqargan. Videoda ovoz masalasi bizga kundalik: Reels’ni 48 soat ichida tayyorlaymiz.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan bir xulosa ovozga ham tegishli: tomoshabin birinchi soniyalarda nima eshitayotganiga qarab qoladi yoki o‘tib ketadi, shuning uchun ovozning ohangi va birinchi gap matn mazmunidan kam ahamiyatga ega emas. Amaliy qoidamiz: AI ovoz variantlarini 2–3 ta tayyorlab, boshlanishini odamga eshittiring va faqat keyin reklamaga qo‘ying.
 

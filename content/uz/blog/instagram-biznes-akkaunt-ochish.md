@@ -84,7 +84,7 @@ Havolalarga [UTM belgilar](/blog/utm-belgilar/) qo‘shsangiz, qaysi ariza profi
 
 ## Level Marketing tajribasi: akkaunt ochildi, endi ariza kelsin
 
-Level Marketing 3 yil ichida 25 dan ortiq mutaxassisli jamoa yig‘di. Meta reklama kabinetlarimiz bo‘yicha 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing 3 yil ichida 25 dan ortiq mutaxassisli jamoa yig‘di. Meta reklama kabinetlarimiz bo‘yicha 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Akkaunt turini almashtirish o‘zi mijoz keltirmaydi. Bizning kabinetlarimizdagi lid-forma reklamalarida bitta ariza narxi nishaga qarab juda farq qiladi (bu reklama ko‘rsatkichlari, sotuv emas):
 

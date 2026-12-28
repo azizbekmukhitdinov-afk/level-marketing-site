@@ -56,7 +56,7 @@ Campaign setup is covered in [IT courses targeted ads: Instagram setup, budget a
 
 ## From Level Marketing's experience: lead cost in education
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) we have 25+ projects.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. In education (schools, learning centres, courses, trainers) we have 25+ projects.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026):
 

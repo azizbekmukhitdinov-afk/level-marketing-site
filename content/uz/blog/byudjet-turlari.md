@@ -49,7 +49,7 @@ Byudjet tuzish usuli ham turlicha. Qat’iy byudjetda summalar oldindan belgilan
 
 ## Level Marketing tajribasi: reklama byudjetini reja va faktga bog‘lash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 600 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Ish jarayonimiz 6 bosqichli: brif va boshlang‘ich nuqta, reja va fakt bo‘yicha strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 700 000 dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Ish jarayonimiz 6 bosqichli: brif va boshlang‘ich nuqta, reja va fakt bo‘yicha strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Byudjetga reklama qatorini qo‘shganda, pulni e’lon bo‘yicha emas, maqsad bo‘yicha ajratishni maslahat beramiz: qaysi summa murojaat yig‘adi, qaysi biri tanilish uchun. Shunda oy oxirida nima ishlaganini alohida ko‘rasiz va keyingi oyga asosli qaror qilasiz.
 

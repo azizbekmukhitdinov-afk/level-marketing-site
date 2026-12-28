@@ -56,7 +56,7 @@ After Instagram, a tourist goes to the map. The Google Maps rating, photos and y
 
 ## From Level Marketing's experience: hospitality and service businesses
 
-We are a marketing agency in Tashkent: three years in business, more than 25 specialists across targeting, SMM, video and analytics. More than 30 brands trust us, we have run over 50 projects and managed more than $600,000 of ad budgets in Meta accounts. In restaurants, food and hotels we have worked with more than 10 businesses.
+We are a marketing agency in Tashkent: three years in business, more than 25 specialists across targeting, SMM, video and analytics. More than 30 brands trust us, we have run over 50 projects and managed more than $700,000 of ad budgets in Meta accounts. In restaurants, food and hotels we have worked with more than 10 businesses.
 
 Three practical rules come from that experience.
 

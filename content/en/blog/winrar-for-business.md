@@ -89,7 +89,7 @@ Photos, PDFs and video are already compressed, so an archive barely shrinks them
 
 ## From Level Marketing's experience: files, order and lead reply speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed more than $600,000 in ad budgets. Sending files is a small thing, but it affects sales speed: our rule is to reply to a lead within 30 minutes. If the price list and portfolio have to be hunted down when the enquiry arrives, those 30 minutes are wasted.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have run more than 50 projects and managed more than $700,000 in ad budgets. Sending files is a small thing, but it affects sales speed: our rule is to reply to a lead within 30 minutes. If the price list and portfolio have to be hunted down when the enquiry arrives, those 30 minutes are wasted.
 
 Practical advice:
 

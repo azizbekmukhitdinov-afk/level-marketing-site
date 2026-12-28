@@ -71,7 +71,7 @@ The arithmetic: 2 essays a week × 40 minutes of writing + 15 minutes of review 
 
 ## From Level Marketing's experience: numbers for a learning centre
 
-We are a marketing agency in Tashkent: three years old, more than 50 projects, and more than $600,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects, so we can speak with numbers about attracting students to an IELTS centre.
+We are a marketing agency in Tashkent: three years old, more than 50 projects, and more than $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects, so we can speak with numbers about attracting students to an IELTS centre.
 
 Across our ad accounts, the average cost of a lead-form lead in education is $1.59. In Tashkent it is $1.27, in the regions $2.13. Language schools usually sit at $2–4. These are ad numbers, not sales: a lead is not a student yet.
 

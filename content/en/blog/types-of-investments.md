@@ -38,7 +38,7 @@ Brand, staff training, software and a customer base are investments too, but the
 
 ## From Level Marketing's experience: advertising measured like an investment
 
-Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $600,000 of ad budget through our accounts. If you call advertising an investment, measure the return: across our accounts the average lead costs about $1.59 in education, $0.49 in clinics and $4.39 in furniture and interiors. That is the cost of a lead, not of a sale or profit. Our advice: test with a small budget, record what share of leads buys, and only then scale. We do not promise guaranteed income. You can find the weak point of your funnel with a [free audit](/en/request/).
+Level Marketing is a Tashkent agency trusted by more than 30 brands, with over $700,000 of ad budget through our accounts. If you call advertising an investment, measure the return: across our accounts the average lead costs about $1.59 in education, $0.49 in clinics and $4.39 in furniture and interiors. That is the cost of a lead, not of a sale or profit. Our advice: test with a small budget, record what share of leads buys, and only then scale. We do not promise guaranteed income. You can find the weak point of your funnel with a [free audit](/en/request/).
 
 A second tip: record the test results — date, spend, leads and purchases. With two or three months of notes you decide from your own figures, and set the test length and stop limit in advance.
 

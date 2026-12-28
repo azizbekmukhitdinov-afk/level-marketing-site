@@ -63,7 +63,7 @@ Sotuvchi uchun muhimi karta turi emas, to‘lovni qabul qilish usuli va uning na
 
 ## Level Marketing tajribasi: bo‘lib to‘lash va ariza narxi
 
-Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Bank mahsulotlarini sotmaymiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida o‘rtacha lid narxi taxminan 0,39 dollar, bo‘lib to‘lash taklifi bilan esa 0,16–0,47 dollar. Bu reklama raqamlari, sotuv kafolati emas. Ular lid-formali Meta reklamasiga tegishli bo‘lib, sizning do‘koningizda boshqacha chiqishi mumkin.
+Biz Toshkentdagi marketing agentlikmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Bank mahsulotlarini sotmaymiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob-uskuna do‘konlarida o‘rtacha lid narxi taxminan 0,39 dollar, bo‘lib to‘lash taklifi bilan esa 0,16–0,47 dollar. Bu reklama raqamlari, sotuv kafolati emas. Ular lid-formali Meta reklamasiga tegishli bo‘lib, sizning do‘koningizda boshqacha chiqishi mumkin.
 
 Xulosa: do‘koningizda bo‘lib to‘lash yoki boshqa qulay to‘lov bo‘lsa, uni e’londa aniq yozing: muddat, oylik summa va shartlar. Shart yashirilsa, ariza ko‘payadi, ammo ishonch kamayadi. Elektronika do‘koni misolini [iComfort reklama keysi](/blog/keys-icomfort/) sahifasida ko‘ring. Reklama taklifingizni tekshirib berishimizni istasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

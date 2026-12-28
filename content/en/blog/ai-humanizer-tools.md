@@ -62,7 +62,7 @@ The conclusion is simple: Google does not ask "did AI write it" but "is it usefu
 
 ## From Level Marketing's experience: what makes a text feel human
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $600,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $700,000 of Meta ad budgets managed. The team has 25+ specialists across targeting, SMM, video and analytics.
 
 A working rule from our practice: a reader does not judge a text as "AI or human" but as "is this about me". We transcribed about 3,000 of our own ad videos and compared hook rate and hold rate with lead cost. That work shaped our view that attention is held by a concrete situation and a concrete number, not by a general phrase. The same applies to text: a humanizer shuffles sentences but cannot add a concrete situation.
 

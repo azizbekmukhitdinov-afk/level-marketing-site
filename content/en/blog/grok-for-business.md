@@ -71,7 +71,7 @@ How to check ad copy: [ad copy with AI](/en/blog/ai-ad-copy/).
 
 ## From Level Marketing's experience: AI in market research and ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, over $700,000 of ad budgets managed in Meta accounts.
 
 Our practical rules for using AI in market research.
 

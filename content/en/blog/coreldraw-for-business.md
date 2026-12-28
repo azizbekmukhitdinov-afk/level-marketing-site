@@ -94,7 +94,7 @@ If your designer has the original vector, ask for it instead: it will be cleaner
 
 ## From Level Marketing's experience: the layout is done, what will the client ask
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects, over $600,000 of ad budgets in Meta accounts. We have 25+ specialists (targeting, social media, video, analytics) and 30+ brands trust us.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects, over $700,000 of ad budgets in Meta accounts. We have 25+ specialists (targeting, social media, video, analytics) and 30+ brands trust us.
 
 Here we are talking about process rather than CorelDRAW. Our process has 6 steps: brief and point A, strategy (plan vs actual), content, launch, optimisation, report and point B. Brand materials follow the same order: brief first, layout second.
 

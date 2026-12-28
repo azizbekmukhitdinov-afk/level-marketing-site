@@ -68,7 +68,7 @@ Kvadrat qavs ichini o‘zingiznikiga almashtiring. Chegirma va muddatni faqat ha
 
 ## Level Marketing tajribasi: tez javob
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis ishlaydi. Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz va arizaga 30 daqiqa ichida javob berishni qoida qilganmiz. Stories’dagi savol va Direct xabarlari ham arizadir: kech javob berilsa, issiq qiziqish soviydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, jamoada 25 dan ortiq mutaxassis ishlaydi. Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz va arizaga 30 daqiqa ichida javob berishni qoida qilganmiz. Stories’dagi savol va Direct xabarlari ham arizadir: kech javob berilsa, issiq qiziqish soviydi.
 
 Mebel va interyer sohasidagi kabinetlarimizda Direct’ga xabar narxi taxminan $1,2, lid-formalar orqali ariza esa o‘rtacha $4,39 turadi — format tanlashda buni hisobga olish foydali. Bular reklama raqamlari, sotuv emas, va sizning sohangizda boshqacha bo‘lishi mumkin.
 

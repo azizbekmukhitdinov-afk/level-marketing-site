@@ -52,7 +52,7 @@ Shartli hisob: invoys 200 000 000 so‘m bo‘lsa va xaridor mamlakatida imtiyoz
 
 ## Level Marketing tajribasi: hujjat tayyor, xaridor qani
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi va reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Eksport hujjatlari bizning ishimiz emas, biroq sertifikatli tovarning ham xaridori topilishi kerak.
+Level Marketing Toshkentda 3 yildan beri ishlaydi va reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Eksport hujjatlari bizning ishimiz emas, biroq sertifikatli tovarning ham xaridori topilishi kerak.
 
 Meta reklama kabinetlarimizda ishlab chiqarish va B2B bo‘yicha o‘rtacha lid narxi 1,89 dollar: hududlarda 1,33, Toshkentda 2,18. Bu ichki reklama ma’lumoti, eksport natijasi emas. Ulgurji taklifda maslahatimiz: e’londa minimal buyurtma, hujjatlar ro‘yxati va yetkazish sharti darhol ko‘rsatilsin — shunda bo‘sh so‘rovlar kamayadi. B2B’da forma bilan birga qo‘ng‘iroq tugmasini ham sinab ko‘ring.
 

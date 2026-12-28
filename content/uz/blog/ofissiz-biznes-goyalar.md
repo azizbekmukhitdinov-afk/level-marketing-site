@@ -63,7 +63,7 @@ Ofis ijarasi yo‘qligi jadvalni yengillashtiradi, ammo qurilma ta’miri va ele
 
 ## Level Marketing tajribasi: ofissiz biznesda mijozga tez javob
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti tajribasi bor. Ofissiz ishlayotgan tadbirkorga eng kerakli qoida oddiy: biz murojaatga 30 daqiqada javob berishni qoida qilganmiz. Ofisi yo‘q kishi uchun javob tezligi eng ko‘rinadigan ishonch belgisi.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan agentlik, jamoada 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti tajribasi bor. Ofissiz ishlayotgan tadbirkorga eng kerakli qoida oddiy: biz murojaatga 30 daqiqada javob berishni qoida qilganmiz. Ofisi yo‘q kishi uchun javob tezligi eng ko‘rinadigan ishonch belgisi.
 
 Yana bir tajriba: reklama kabinetlarimizda yurist, buxgalteriya va biznes xizmatlari bo‘yicha 5 dan ortiq loyiha bo‘lgan, lekin ishonchli ariza narxini e’lon qilmaymiz. Shu sababli kichik byudjetda o‘z raqamingizni o‘lchang. Maqsadni, mas’ulni va tekshiruv kunini bir varaqqa yozing. Boshlash rejangizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

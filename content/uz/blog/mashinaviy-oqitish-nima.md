@@ -48,7 +48,7 @@ Chakana savdoda talab bashorati, bankda firibgarlikni aniqlash, onlayn do‘kond
 
 ## Level Marketing tajribasi: reklama algoritmiga to‘g‘ri signal bering
 
-Level Marketing Toshkentda ishlaydigan agentlik bo‘lib, 50 dan ortiq loyiha qilgan va Meta kabinetlarida 600 ming dollardan ortiq byudjet boshqargan. Reklama platformasidagi modellar biz bergan signaldan o‘rganadi: kim forma to‘ldirdi, qaysi video oxirigacha ko‘rildi. Shu sabab maslahatimiz — modelga sifatsiz maqsad bermang, lidni sotuv bo‘limi baholab borsin.
+Level Marketing Toshkentda ishlaydigan agentlik bo‘lib, 50 dan ortiq loyiha qilgan va Meta kabinetlarida 700 ming dollardan ortiq byudjet boshqargan. Reklama platformasidagi modellar biz bergan signaldan o‘rganadi: kim forma to‘ldirdi, qaysi video oxirigacha ko‘rildi. Shu sabab maslahatimiz — modelga sifatsiz maqsad bermang, lidni sotuv bo‘limi baholab borsin.
 
 Raqamlar nima uchun muhimligini ko‘rsatadi: kabinetlarimiz bo‘yicha ta’limda Toshkentga yo‘naltirilgan lid $1,27, viloyatlarda $2,13. Algoritm arzon lidni topadi, ammo u sizga mos mijozmi — buni faqat o‘z ma’lumotingiz aytadi. O‘zimiz ham 3 000 ga yaqin reklama videomizni taqqoslab, qiziqishni ushlab qolish va lid narxini tahlil qilganmiz.
 

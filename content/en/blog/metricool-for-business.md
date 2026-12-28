@@ -76,7 +76,7 @@ For terms see [Instagram Insights metrics](/en/blog/instagram-insights-metrics-g
 
 ## From Level Marketing's experience: a number in a report must lead to a decision
 
-Level Marketing has worked in Tashkent for 3 years: a team of 25+ specialists in targeting, SMM, video and analytics, 30+ brands, and over $600,000 of ad budgets managed across more than 50 projects.
+Level Marketing has worked in Tashkent for 3 years: a team of 25+ specialists in targeting, SMM, video and analytics, 30+ brands, and over $700,000 of ad budgets managed across more than 50 projects.
 
 Practical rules about reports:
 

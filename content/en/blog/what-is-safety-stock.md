@@ -65,7 +65,7 @@ Moving from 95% to 99% raises stock noticeably: z goes from 1.65 to 2.33, roughl
 
 ## From Level Marketing's experience: check stock before advertising
 
-We are a marketing agency in Tashkent, 3 years old, and have managed more than $600,000 of Meta ad budgets. When ads work, demand can jump beyond its normal swings, so usual safety stock is not enough during a promotion.
+We are a marketing agency in Tashkent, 3 years old, and have managed more than $700,000 of Meta ad budgets. When ads work, demand can jump beyond its normal swings, so usual safety stock is not enough during a promotion.
 
 In electronics and tools stores our accounts show an average cost per lead of $0.39, so enquiries are cheap and quick. That is the cost of an enquiry, not a sale. Before launching, calculate how many days of sales your stock covers, get the delivery time from the supplier in writing and name someone who pauses ads when stock runs out. We can review your ad plan in a [free audit](/en/request/).
 

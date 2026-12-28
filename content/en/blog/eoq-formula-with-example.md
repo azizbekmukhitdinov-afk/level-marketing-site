@@ -56,7 +56,7 @@ Suppose the supplier gives 3% off from 600 units. Annual purchases are 2,400 × 
 
 ## From Level Marketing's experience: where the demand figure comes from
 
-Level Marketing is a three-year-old marketing agency in Tashkent with over 600,000 dollars of ad budgets managed. Across our ad accounts the average lead for electronics and tool shops costs 0.39 dollars, ranging from 0.16 to 0.47 with instalments. That is the price of an enquiry, not of a sale.
+Level Marketing is a three-year-old marketing agency in Tashkent with over 700,000 dollars of ad budgets managed. Across our ad accounts the average lead for electronics and tool shops costs 0.39 dollars, ranging from 0.16 to 0.47 with instalments. That is the price of an enquiry, not of a sale.
 
 D usually comes from last year's sales, but advertising changes demand. Before a promotion or new campaign, recalculate with planned sales and keep the first batch modest. Our six-step process compares plan with actual results, a habit that helps stock too. See the [iComfort case](/en/blog/case-icomfort/). To review ad and stock plans together, [request a free audit](/en/request/).
 

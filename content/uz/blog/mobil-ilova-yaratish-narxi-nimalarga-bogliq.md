@@ -63,7 +63,7 @@ Muddatga ta’sir qiladigan yana bir qoida bor: 2023-yil 13-noyabrdan keyin ochi
 
 ## Level Marketing tajribasi: ilovadan oldin talabni o‘lchang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Reklamadan kelib chiqadigan maslahat oddiy: katta xarajatdan oldin odamlar qaysi taklifga javob berishini tekshiring va rejani fakt bilan solishtiring.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, biz Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Reklamadan kelib chiqadigan maslahat oddiy: katta xarajatdan oldin odamlar qaysi taklifga javob berishini tekshiring va rejani fakt bilan solishtiring.
 
 Ilova buyurtma qilayotgan biznesga ham shuni maslahat beramiz. Avval eng muhim bitta amalni tanlang: buyurtma, yozilish yoki to‘lov. Uni sayt formasi yoki Telegram bot orqali ishga tushiring va bir-ikki oy davomida necha kishi foydalanganini yozib boring. Odamlar shu amalni takrorlayotgan bo‘lsa, ilova byudjeti asosli bo‘ladi; bo‘lmasa, muammo ilovaning yo‘qligida emas, taklifda bo‘lishi mumkin. Har bir raqam yonida sanasi ham tursin. Telefon va ariza oqimingizni birga ko‘rib chiqish uchun [bepul audit so‘rang](/ariza/). Auditda mavjud mijoz yo‘lini va uning qaysi bosqichi ilovasiz ham yaxshilanishini muhokama qilamiz.
 

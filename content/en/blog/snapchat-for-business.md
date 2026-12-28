@@ -60,7 +60,7 @@ More on TikTok: [TikTok for business: a business account and organic growth](/en
 
 ## From Level Marketing's experience: choosing a channel and a young audience
 
-We are a marketing agency in Tashkent: three years, 25+ specialists, more than 50 projects. We have managed more than $600,000 of Meta ad budgets and studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. Advice on channel choice: first put in order the channel where sales already happen, and only then add a new one.
+We are a marketing agency in Tashkent: three years, 25+ specialists, more than 50 projects. We have managed more than $700,000 of Meta ad budgets and studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. Advice on channel choice: first put in order the channel where sales already happen, and only then add a new one.
 
 Across our ad accounts, the average cost per lead-form lead is $1.59 in education, $0.49 for clinics and $0.39 for electronics stores. These are Meta ad numbers, not sales. The practical conclusion: if your Instagram and Facebook lead handling is not yet in place (a reply within 30 minutes, a CRM, a call), a new channel only multiplies the mess. Replying to a lead within 30 minutes is our rule.
 

@@ -55,7 +55,7 @@ Bularning hammasi generativ kreditlarga bog‘liq; kredit miqdori rejaga qarab f
 
 ## Level Marketing tajribasi: reklama bannerida nima muhimroq
 
-Level Marketing — Toshkentdagi marketing agentligi. Jamoamizda target, SMM, video va analitika bo‘yicha 25+ mutaxassis ishlaydi, bizda 3 yillik tajriba, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz, 30+ brend va 50 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi. Jamoamizda target, SMM, video va analitika bo‘yicha 25+ mutaxassis ishlaydi, bizda 3 yillik tajriba, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz, 30+ brend va 50 dan ortiq loyiha bilan ishlaganmiz.
 
 Amaliyotchi qoidasi: banner retushiga ko‘p vaqt sarflashdan oldin taklifni tekshiring. Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma, Meta) lid narxi nishaga qarab farq qiladi:
 

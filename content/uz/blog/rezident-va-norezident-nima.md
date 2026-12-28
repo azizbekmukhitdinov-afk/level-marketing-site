@@ -43,7 +43,7 @@ Maqom noto‘g‘ri aniqlansa, soliq kam yoki ortiqcha hisoblanishi mumkin. Shu 
 
 ## Level Marketing tajribasi: chet elga xizmat va reklama to‘lovlari
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Reklama platformalari, dizayn va AI xizmatlari ko‘pincha chet el kompaniyalariga to‘lanadi, ya’ni tadbirkor norezident bilan hisob-kitobga kirishadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Reklama platformalari, dizayn va AI xizmatlari ko‘pincha chet el kompaniyalariga to‘lanadi, ya’ni tadbirkor norezident bilan hisob-kitobga kirishadi.
 
 Maslahatimiz oddiy: reklama xarajatini alohida yuriting va har oy buxgalterga to‘lov hujjatlarini bering. Shunda marketing hisoboti bilan moliyaviy hisob bir-biriga zid chiqmaydi. Reklama xarajatini lid narxi bilan birga ko‘rish ham foydali: bizning kabinetlarimizda ta’lim nishasida lid o‘rtacha 1,59 dollar, B2B va ishlab chiqarishda 1,89 dollar. Bu reklama raqamlari, sotuv emas.
 

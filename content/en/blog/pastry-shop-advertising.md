@@ -106,7 +106,7 @@ For local search see also [Instagram location tags and map](/en/blog/instagram-l
 
 ## From Level Marketing's experience: what is lost in dessert ads
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600,000 of ad budgets managed. We have worked with 10+ restaurants, food businesses and hotels. For confectioners and food we do not publish an average lead cost: the price of a cake, the season and the district differ greatly.
+We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of ad budgets managed. We have worked with 10+ restaurants, food businesses and hotels. For confectioners and food we do not publish an average lead cost: the price of a cake, the season and the district differ greatly.
 
 Rules from our practice:
 

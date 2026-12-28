@@ -67,7 +67,7 @@ Bron platformalari mehmon oqimini berishda yaxshi, lekin o‘z saytingiz va havo
 
 ## Level Marketing tajribasi: mehmon profilga nimani qidirib kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona biznesidagi 10 dan ortiq loyiha bilan ishlaganmiz. Mehmonxonada «lid» ko‘pincha bron so‘rovi yoki WhatsApp va Telegram’dagi savol bo‘ladi, shuning uchun natija ko‘p jihatdan javob tezligiga bog‘liq.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Restoran, oziq-ovqat va mehmonxona biznesidagi 10 dan ortiq loyiha bilan ishlaganmiz. Mehmonxonada «lid» ko‘pincha bron so‘rovi yoki WhatsApp va Telegram’dagi savol bo‘ladi, shuning uchun natija ko‘p jihatdan javob tezligiga bog‘liq.
 
 Shu tajribadan mehmonxona profili uchun uchta amaliy qoida chiqadi. Birinchisi — javob tezligi. Biz ariza kelgach 30 daqiqa ichida javob beramiz; mehmon odatda bir nechta mehmonxonadan narx so‘raydi va tez javob bergan joy afzallikka ega bo‘ladi. Shuning uchun bio’ga «Javob: 30 daqiqada» yozish va buni bajarish — mehmonga xona rasmidan ham kuchli signal.
 

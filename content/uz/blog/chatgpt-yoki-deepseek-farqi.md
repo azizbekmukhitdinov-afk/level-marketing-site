@@ -49,7 +49,7 @@ Amaliy chora: yuklashdan oldin ismlarni «Mijoz 1» kabi almashtiring, telefon u
 
 ## Level Marketing tajribasi: arzon emas, natija beradigani
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada o‘rgangan qoidamiz: arzon narx doim ham foyda bermaydi. Kabinetlarimiz bo‘yicha lid narxi Toshkentda ko‘pincha butun mamlakat bo‘yicha auditoriyadan qimmatroq — masalan, asboblar do‘konida 0,68 ga qarshi 0,45 dollar, lekin qaror lid sifatiga qarab qabul qilinadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada o‘rgangan qoidamiz: arzon narx doim ham foyda bermaydi. Kabinetlarimiz bo‘yicha lid narxi Toshkentda ko‘pincha butun mamlakat bo‘yicha auditoriyadan qimmatroq — masalan, asboblar do‘konida 0,68 ga qarshi 0,45 dollar, lekin qaror lid sifatiga qarab qabul qilinadi.
 
 AI tanlashda ham shunday: token narxini emas, to‘g‘ri javob narxini sanang. Javobni ikki marta tahrirlash kerak bo‘lsa, arzon model qimmatga tushadi. Xodim vaqtini ham narxga qo‘shing: 10 daqiqalik tuzatish ko‘pincha token tejamidan qimmatroq turadi.
 

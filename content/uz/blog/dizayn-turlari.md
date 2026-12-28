@@ -60,7 +60,7 @@ Ko‘p vaqt aynan eskiz bosqichi tashlab ketilganda yo‘qoladi: tayyor maketda 
 
 ## Level Marketing tajribasi: dizayn reklama bilan birga baholanadi
 
-Level Marketing — Toshkentdagi marketing agentligi; bizga 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 600 000 dollardan ko‘proq byudjet boshqarilgan. Jarayonimiz olti qadamdan iborat: boshlang‘ich holat, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot.
+Level Marketing — Toshkentdagi marketing agentligi; bizga 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida 700 000 dollardan ko‘proq byudjet boshqarilgan. Jarayonimiz olti qadamdan iborat: boshlang‘ich holat, strategiya, kontent, ishga tushirish, optimallashtirish va yakuniy hisobot.
 
 Har oy natijani mijoz ofisida yuzma-yuz hisobot qilib tushuntiramiz, shuning uchun har bir maket nima uchun qilinganini aytib berish kerak bo‘ladi. Shundan kelib chiqib, dizayn buyurtmasi bo‘yicha maslahatimiz: maketni «yoqdi yoki yoqmadi» bilan tugatmang. Unga tekshiriladigan vazifa bering — masalan, e’londa narx va manzil telefonda kattalashtirmasdan o‘qilsin, ariza tugmasi birinchi ekranda tursin. Reklama ishga tushgach, ikki variantni bir xil byudjetda solishtiring va ariza narxiga qarang. Dizayner bilan shunday mezonlarni ish boshlanishida kelishib olsangiz, tuzatishlar did ustidagi bahsga aylanmaydi.
 

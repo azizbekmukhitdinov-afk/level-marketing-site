@@ -79,7 +79,7 @@ The plan does not reduce AI video work, it makes it manageable: even if a servic
 
 ## From Level Marketing's experience: where AI video helps
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours, reply to leads within 30 minutes and present the monthly report in person at the client's office. Our specialists' bonus depends on the client renewing, so a pretty clip matters less to us than ads that work.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours, reply to leads within 30 minutes and present the monthly report in person at the client's office. Our specialists' bonus depends on the client renewing, so a pretty clip matters less to us than ads that work.
 
 Sora's story matches how we work: we tie video decisions to metrics, not to a tool. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost, and our rules came from that. This analysis does not depend on the service: whether Sora, Kling or a plain phone made the clip, the first seconds and the offer are measured the same way. So we do not build client work on an AI tool: an AI clip is material, and the report is about ad metrics.
 

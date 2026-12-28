@@ -99,7 +99,7 @@ Muhim: mijozga bu rasmlar **eskiz** ekani aytiladi, haqiqiy o‘lcham va materia
 
 ## Level Marketing tajribasi: dizayn va reklama uchun mijoz qayerdan keladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Interyer va mebel yo‘nalishi bo‘yicha bizda aniq raqamlar bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha, mebel va interyer sohasi (portfelimizda 20 dan ortiq loyiha) lid-forma reklamasiga taxminan 20 000 dollar sarflagan va taxminan 4 600 ariza olgan: o‘rtacha ariza narxi 4,39 dollar. Bu eng qimmat segment: tayyor mebel va matras arizalari 0,2–3 dollar, interyer dizayni esa undan yuqori. Direktga xabar bo‘yicha esa taxminan 1,2 dollar. Bu reklama raqamlari, sotuv emas.
 

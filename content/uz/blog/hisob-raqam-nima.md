@@ -62,7 +62,7 @@ Shartli misol: oyiga 60 ta o‘tkazma qiladigan savdo korxonasi uchun har o‘tk
 
 ## Level Marketing tajribasi: tushum manbasini hisobda ko‘rish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz va 600 000 dollardan ortiq reklama budjetini boshqarganmiz. Biznes egalariga beradigan maslahatimiz: bank ko‘chirmasi va reklama hisobotini yonma-yon o‘qing. Ko‘chirma pul kelganini, reklama kabineti esa arizani ko‘rsatadi, ularni bog‘laydigan narsa CRMdagi yozuv.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz va 700 000 dollardan ortiq reklama budjetini boshqarganmiz. Biznes egalariga beradigan maslahatimiz: bank ko‘chirmasi va reklama hisobotini yonma-yon o‘qing. Ko‘chirma pul kelganini, reklama kabineti esa arizani ko‘rsatadi, ularni bog‘laydigan narsa CRMdagi yozuv.
 
 To‘lov maqsadida buyurtma yoki shartnoma raqami yozilsa, qaysi mijoz qayerdan kelganini keyin topish oson bo‘ladi. B2B va ishlab chiqarishda bu ayniqsa muhim: kabinetlarimizda bu yo‘nalishda bir ariza o‘rtacha $1,89 turadi, lekin arizadan to‘lovgacha haftalar o‘tishi mumkin. Hisob-kitob zanjirini birga tekshirish uchun [bepul auditga yozilishingiz](/ariza/) mumkin. Kichik boshlang: bir oy davomida har bir tushum yoniga manbasini yozing, shunda qaysi kanal pul keltirayotgani ko‘rinadi.
 

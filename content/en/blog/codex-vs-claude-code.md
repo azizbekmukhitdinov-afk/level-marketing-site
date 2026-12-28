@@ -42,7 +42,7 @@ With either one, keep passwords and customer databases out of the project folder
 
 ## From Level Marketing's experience: pick the tool for the job
 
-Level Marketing is a marketing agency in Tashkent that has operated for three years, with over 25 specialists and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent that has operated for three years, with over 25 specialists and more than $700,000 of ad budgets managed in Meta accounts.
 
 In advertising we judge a tool by results, not popularity: plan is compared with actual and then optimised. Do the same with agents. Give both three identical tasks and note the time, the number of mistakes and how much rework followed. The AI assistant in our own CRM checks sales call quality, and the lesson carries over: a model's verdict supports human judgement without replacing it.
 

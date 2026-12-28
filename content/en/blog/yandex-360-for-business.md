@@ -60,7 +60,7 @@ What separates Yandex 360 mail from an ordinary Yandex mailbox is the admin pane
 
 ## From Level Marketing's experience: the mailbox is where leads get lost
 
-If you are choosing Yandex 360 or any other company mail, one practical point may help: a paid lead can be lost not only in the ad but also in the mailbox that receives it. Level Marketing is a marketing agency in Tashkent, 3 years old; our team has 25+ specialists (targeting, SMM, video, analytics), we work with 30+ brands and have managed more than $600,000 in Meta ad budgets.
+If you are choosing Yandex 360 or any other company mail, one practical point may help: a paid lead can be lost not only in the ad but also in the mailbox that receives it. Level Marketing is a marketing agency in Tashkent, 3 years old; our team has 25+ specialists (targeting, SMM, video, analytics), we work with 30+ brands and have managed more than $700,000 in Meta ad budgets.
 
 We have 10+ projects in B2B and production. Across our ad accounts the average lead-form cost in this niche is $1.89: $1.33 in the regions and $2.18 in Tashkent (these are ad numbers, not sales). In B2B a call button often works better than a form. The takeaway: each lead costs roughly one to two dollars, and losing it to a day of silence is too expensive.
 

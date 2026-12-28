@@ -108,7 +108,7 @@ Nashrdan oldin qisqa nazorat: mahsulot aslidagidekmi, rasmda tasodifiy harflar q
 
 ## Level Marketing tajribasi: AI kadri reklamada sinovdan o‘tsin
 
-Level Marketing — Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, uch yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis bor va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz.
 
 Krea kabi vosita variant yasashni arzonlashtiradi, lekin qaysi variant ishlashini u bilmaydi. Buni faqat sinov ko‘rsatadi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, birinchi soniyada to‘xtatish (hook rate), ushlab turish va ariza narxini solishtirganmiz. Shundan maslahatimiz: bitta taklif uchun uch xil birinchi kadr tayyorlang, matn va narxni bir xil qoldiring, shunda natija farqi kadrdan ekanini bilasiz.
 

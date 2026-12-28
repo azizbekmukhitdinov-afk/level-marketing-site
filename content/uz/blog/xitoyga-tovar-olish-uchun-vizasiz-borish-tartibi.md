@@ -68,7 +68,7 @@ Katta summani naqd olib yurish xavfli. Bankdan xalqaro to‘lov va karta shartla
 
 ## Level Marketing tajribasi: tovar olib kelishdan oldin talabni tekshirish
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet o‘tgan. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $0,39, mebel va interyerda esa $4,39 turgan.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi: 25 dan ortiq mutaxassis, reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet o‘tgan. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $0,39, mebel va interyerda esa $4,39 turgan.
 
 Maslahatimiz: katta partiya buyurtma qilishdan oldin namunani kichik reklama byudjeti bilan sinab ko‘ring va kim, qaysi narxda qiziqayotganini yozib boring. Bu sotuv emas, qiziqish o‘lchovi. Ulgurji asboblar bo‘yicha misolni [TEH keysi](/blog/keys-teh-elektr-asboblar/)da ko‘rishingiz mumkin. Yangi tovar uchun talab tekshiruvi kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

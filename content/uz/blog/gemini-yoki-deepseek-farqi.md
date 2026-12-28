@@ -49,7 +49,7 @@ Demak, ikkalasiga ham mijoz ismi, telefon, pasport va shartnomani kiritmang. O�
 
 ## Level Marketing tajribasi: arzonlik bitta mezon
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada arzon ko‘rsatkich har doim ham yaxshi natija emas: lid narxi nisha va hududga bog‘liq, masalan kabinetlarimiz bo‘yicha asboblar do‘konida Toshkentda 0,68 $, butun mamlakatda 0,45 $.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamada arzon ko‘rsatkich har doim ham yaxshi natija emas: lid narxi nisha va hududga bog‘liq, masalan kabinetlarimiz bo‘yicha asboblar do‘konida Toshkentda 0,68 $, butun mamlakatda 0,45 $.
 
 AI tanlashda ham o‘sha mantiq: token narxini emas, ishlatsa bo‘ladigan javob narxini hisoblang va xodimning tahrir vaqtini qo‘shing. O‘z vazifalaringizdan 30 tasini ikkalasida sinang va muallifni yashirib baholang. Reklama va ariza jarayoningizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

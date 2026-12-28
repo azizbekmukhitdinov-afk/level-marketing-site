@@ -45,7 +45,7 @@ Tarmoq ko‘p buyurtma qabul qila oladigan, mahsuloti viloyatlarga yetkaziladiga
 
 ## Level Marketing tajribasi: natija narxini tekshirish
 
-Toshkentlik agentligimizda 25 dan ortiq mutaxassis ishlaydi va biz Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. CPA taklifini qo‘yishdan oldin o‘z reklamangizdagi lid narxini o‘lchashni maslahat beramiz, aks holda tarmoqqa to‘lanadigan summani solishtiradigan narsa bo‘lmaydi.
+Toshkentlik agentligimizda 25 dan ortiq mutaxassis ishlaydi va biz Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. CPA taklifini qo‘yishdan oldin o‘z reklamangizdagi lid narxini o‘lchashni maslahat beramiz, aks holda tarmoqqa to‘lanadigan summani solishtiradigan narsa bo‘lmaydi.
 
 Kabinetlarimizda bu narx sohaga qarab keskin farq qiladi: tibbiyotda lid-forma orqali o‘rtacha $0,49, ta’limda $1,59, mebelda $4,39. Hudud ham ta’sir qiladi: ta’limda Toshkentda o‘rtacha $1,27, viloyatlarda $2,13. Bu reklama arizalari narxi, sotuv emas. Shuning uchun har bir manbadagi arizaning sotuvga aylanishini CRM’da alohida yuriting. Taklifingizni hisoblashda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

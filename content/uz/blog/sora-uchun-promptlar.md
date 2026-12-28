@@ -60,7 +60,7 @@ Haqiqiy odamni (mijoz, xodim, taniqli shaxs) AI videoga solish uchun yozma rozil
 
 ## Level Marketing tajribasi: video qarori vositaga emas, ko‘rsatkichga bog‘liq
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis (targetolog, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis (targetolog, SMM, video, analitika), 30+ brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reels’ni 48 soatda tayyorlaymiz.
 
 Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, har birining hook rate, hold rate va lid narxini solishtirganmiz. Hook va video uzunligi bo‘yicha qoidalarimiz shundan chiqqan. Shu sababli video nimada yasalgan bo‘lmasin (Sora, Kling, Gemini yoki telefon), unga bir xil savol berishni maslahat beramiz: birinchi soniyalarda odam to‘xtadimi va ariza qoldirdimi.
 

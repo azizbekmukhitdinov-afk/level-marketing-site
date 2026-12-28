@@ -61,7 +61,7 @@ If you cannot keep the promised time, write a longer but honest one.
 
 ## From Level Marketing's experience: after the greeting
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed. Answering a lead within 30 minutes is the standard we hold. An auto reply starts that clock but does not stop it: a real person has to follow.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed. Answering a lead within 30 minutes is the standard we hold. An auto reply starts that clock but does not stop it: a real person has to follow.
 
 Across our ad accounts the average lead-form lead costs $1.59 in education and $2.02 in real estate and construction. If a customer gets the automatic message and never receives a real answer, that money is wasted. We therefore advise writing down who continues the chat and within how many minutes. Also decide who takes over unanswered chats at the end of a shift, or an evening question stays unopened the next day. To check the path from message to enquiry together, [request a free audit](/en/request/).
 

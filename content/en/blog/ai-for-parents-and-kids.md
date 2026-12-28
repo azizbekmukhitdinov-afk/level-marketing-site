@@ -62,7 +62,7 @@ Do not rely on AI for health, medicines or food allergies: that needs a doctor. 
 
 ## From Level Marketing's experience: a learning centre or kids' brand for parents
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta ad accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta ad accounts. In education (schools, learning centres, courses, trainers) we have more than 25 projects.
 
 Averages across our ad accounts (Meta lead-form ads, up to November 2026):
 

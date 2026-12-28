@@ -44,7 +44,7 @@ Limits: we could not confirm that any of this works in Uzbek, and call analytics
 
 ## From Level Marketing's experience: the gap between ad numbers and cash
 
-There is a gap between the number in the ad account and the money in the till, and it differs in every niche. Level Marketing is an agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta.
+There is a gap between the number in the ad account and the money in the till, and it differs in every niche. Level Marketing is an agency in Tashkent: 3 years old, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta.
 
 Average lead-form cost across our ad accounts (ad numbers, not sales):
 

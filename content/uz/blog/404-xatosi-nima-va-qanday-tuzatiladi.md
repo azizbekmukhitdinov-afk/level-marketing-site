@@ -56,7 +56,7 @@ Jadval shartli misol. Ko‘chirish kuni ro‘yxatdagi manzillarni birma-bir ochi
 
 ## Level Marketing tajribasi: reklamadagi bitta harf
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet bilan ishlaganmiz. Ish jarayonimizning ishga tushirish bosqichidan keyin optimallashtirish keladi, va maslahatimiz aynan shu chegaraga tegishli: e’lonni yoqishdan oldin undagi havolani telefonda o‘zingiz bosib ko‘ring, yoqqandan keyin yana bir marta.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 50 dan ortiq loyihada ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet bilan ishlaganmiz. Ish jarayonimizning ishga tushirish bosqichidan keyin optimallashtirish keladi, va maslahatimiz aynan shu chegaraga tegishli: e’lonni yoqishdan oldin undagi havolani telefonda o‘zingiz bosib ko‘ring, yoqqandan keyin yana bir marta.
 
 Reklama havolasi 404 bersa, pul to‘langan tashrif hech narsaga aylanmaydi. Hisobotda bosishlar bor, ariza yo‘q holatini ko‘rsangiz, byudjet yoki auditoriyani o‘zgartirishdan oldin manzilni tekshiring. Yana bir odat: sahifa manzilini o‘zgartirgan dasturchi marketologga xabar bersin, chunki eski havola e’lon, Telegram post va vizitkalarda yashab qoladi. Havolalar ro‘yxatini bitta jadvalda saqlang: manzil, qayerda ishlatilgan, kim mas’ul. E’lonlaringiz va sahifalaringizni birga ko‘rib chiqishimizni istasangiz, [bepul audit so‘rang](/ariza/).
 

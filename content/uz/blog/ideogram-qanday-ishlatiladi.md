@@ -86,7 +86,7 @@ Referens rasm qo‘llaydigan modellarda «Add reference images» orqali 9 tagach
 
 ## Level Marketing tajribasi: rasmni emas, taklifni sinaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Rasm generatoriga ham shu ko‘z bilan qarashni maslahat beramiz: chiroyli variant emas, arizani olib keladigan variant kerak.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. O‘z reklama videolarimizdan 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Rasm generatoriga ham shu ko‘z bilan qarashni maslahat beramiz: chiroyli variant emas, arizani olib keladigan variant kerak.
 
 Amaliy tartib shunday. Avval bitta taklifni yozing: kimga, nima, qancha va qachongacha. Keyin shu taklif uchun ikki-uch xil kompozitsiya yasang: mahsulot yaqin planda, odam bilan, faqat yozuv bilan. Narx va chaqiruvni rasm ichiga generatorga yozdirmang, uni muharrirda qo‘ying: ertaga narx o‘zgarsa, fon qayta yasalmaydi.
 

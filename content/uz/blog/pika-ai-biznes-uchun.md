@@ -73,7 +73,7 @@ Rasmiy sahifada O‘zbekiston bo‘yicha cheklov yoki kafolat haqida ma’lumot 
 
 ## Level Marketing tajribasi: AI videoni reklamaga qo‘yishdan oldin nimani o‘lchaymiz
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Videoni biz har kuni yasaymiz: Reels 48 soatda tayyor bo‘ladi, shuning uchun vaqt tejash bizga yangilik emas.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Videoni biz har kuni yasaymiz: Reels 48 soatda tayyor bo‘ladi, shuning uchun vaqt tejash bizga yangilik emas.
 
 AI klip haqida baho berishda uchta narsaga qaraymiz.
 

@@ -40,7 +40,7 @@ WEBSERVICE returns nothing on a Mac ([Microsoft help](https://support.microsoft.
 
 ## From Level Marketing's experience: dollar spend, soum revenue
 
-Level Marketing is a Tashkent marketing agency that has managed more than 600,000 dollars of Meta ad budgets. Spend there is in dollars while a client's revenue is in soums, so without one stated rate a report confuses readers.
+Level Marketing is a Tashkent marketing agency that has managed more than 700,000 dollars of Meta ad budgets. Spend there is in dollars while a client's revenue is in soums, so without one stated rate a report confuses readers.
 
 An example: in our ad accounts a lead-form lead in real estate and construction averages 2.02 dollars. In soums that is =2.02*$B$1, roughly 24,600 at the rate above. It is the price of an advertising lead, not of a sale. To know what one deal costs, divide spend in soums by the number of deals.
 

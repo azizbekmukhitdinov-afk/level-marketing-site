@@ -106,7 +106,7 @@ Mukammal natija uchun 3 qadam yetadi: birinchi qoralama, aniq tuzatish («qisqar
 
 ## Level Marketing tajribasi: prompt va video bo‘yicha qoida
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 30 dan ortiq brend ishonadi, 50 dan ortiq loyiha qilganmiz va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaymiz.
 
 Matn promptlari uchun bizning faktlarimiz bevosita video bilan bog‘liq: o‘z reklama videolarimizning taxminan 3 000 tasini transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz. Bundan o‘quvchi uchun ikki qoida kelib chiqadi. Birinchisi: modelga hook so‘rasangiz, uni ovoz chiqarib o‘qing, chunki yozma chiroyli ibora og‘zaki tabiiy bo‘lmasligi mumkin. Ikkinchisi: har bir AI qoralamasini raqam bilan baholang, ya’ni reklama kabinetidagi hold rate va lid narxi bilan, ‘yoqdi/yoqmadi’ his bilan emas.
 

@@ -83,7 +83,7 @@ Model ‘o‘rtacha lid narxi’ deb (40 000 + 50 000) / 2 = 45 000 so‘m deyis
 
 ## Level Marketing tajribasi: raqamga ishonishdan oldin tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, 25 dan ortiq mutaxassis (ular orasida analitiklar ham bor), Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Mijozga hisobotni har oy ofisida shaxsan taqdim etamiz, shuning uchun raqam bizda ‘taxminan’ bo‘lib qolmaydi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi: 50 dan ortiq loyiha, 25 dan ortiq mutaxassis (ular orasida analitiklar ham bor), Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Mijozga hisobotni har oy ofisida shaxsan taqdim etamiz, shuning uchun raqam bizda ‘taxminan’ bo‘lib qolmaydi.
 
 Taxminan 3 000 reklama videomizni matnga o‘tkazib, hook rate, hold rate va lid narxini solishtirganmiz. Bu ishda AI matnni tartibga soldi, lekin qaysi ko‘rsatkich qarorga ta’sir qilishini jadval va odam hal qildi. Analitik uchun xulosa shu: model ishni tezlashtiradi, tekshiruv zanjirini olib tashlamaydi.
 

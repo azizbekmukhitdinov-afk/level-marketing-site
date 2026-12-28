@@ -76,7 +76,7 @@ A pre-visit message template you can copy:
 
 ## From Level Marketing's experience: from ad to a verified customer
 
-Level Marketing is a marketing agency in Tashkent that has existed for three years. Our founder has six years in marketing, 30+ brands trust us, and we have managed more than $600 000 of ad budgets. When a sale depends on a third-party step such as identification, the chain "ad, lead, call, visit, check, purchase" is only as strong as its weakest link.
+Level Marketing is a marketing agency in Tashkent that has existed for three years. Our founder has six years in marketing, 30+ brands trust us, and we have managed more than $700 000 of ad budgets. When a sale depends on a third-party step such as identification, the chain "ad, lead, call, visit, check, purchase" is only as strong as its weakest link.
 
 For you this means measuring the chain by steps. Keep a table with the number of leads, answered calls, visits, started checks and completed purchases. Our own rule is a reply to every lead within 30 minutes, because a lead that waits cools down before it ever reaches the identification step.
 

@@ -80,7 +80,7 @@ Yana bir nozik joy — buxgalteriya. Hisob dollarda, kompaniya hisobi so‘mda b
 
 ## Level Marketing tajribasi: raqamlarni solishtirish uchun yagona o‘lchov
 
-Biz — Toshkentdagi Level Marketing agentligi: uch yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq boshqarilgan byudjet. Shuncha kabinetni yonma-yon qo‘yganda bitta narsa aniq ko‘rinadi: raqamlarni faqat bir xil o‘lchovda turgan hisoblar orasida solishtirish mumkin.
+Biz — Toshkentdagi Level Marketing agentligi: uch yildan beri ishlaymiz, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq boshqarilgan byudjet. Shuncha kabinetni yonma-yon qo‘yganda bitta narsa aniq ko‘rinadi: raqamlarni faqat bir xil o‘lchovda turgan hisoblar orasida solishtirish mumkin.
 
 Quyidagi jadval — reklama kabinetlarimiz bo‘yicha lid-forma reklamasidagi o‘rtacha ariza narxi. Bular reklama raqamlari, sotuv emas.
 

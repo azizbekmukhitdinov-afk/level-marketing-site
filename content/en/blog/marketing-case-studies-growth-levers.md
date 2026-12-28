@@ -88,7 +88,7 @@ Advertising here amplifies what is already made. At Express School, paid ads pus
 
 ## From Level Marketing's experience: where we start a project
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ people on the team, trusted by 30+ brands, with more than $600,000 in ad budgets managed. Our process has six steps, in the same order as in the cases above:
+Level Marketing is a marketing agency in Tashkent: 3 years old, 25+ people on the team, trusted by 30+ brands, with more than $700,000 in ad budgets managed. Our process has six steps, in the same order as in the cases above:
 
 1. **Brief and point A.** We map the business, current sales, audience and goals.
 2. **Strategy.** Channels, offer, budget and a monthly plan (actual vs plan).

@@ -49,7 +49,7 @@ Every device and material can show only a certain set of colours, called its gam
 
 ## From Level Marketing's experience: colour in ads and on paper
 
-Level Marketing is a marketing agency in Tashkent. We have managed more than 600,000 dollars in ad budgets and have over 25 specialists. Digital advertising lives on screens, which means RGB. But if a customer clicks, visits the shop and sees a different shade on the box or sign, the brand feels like two brands.
+Level Marketing is a marketing agency in Tashkent. We have managed more than 700,000 dollars in ad budgets and have over 25 specialists. Digital advertising lives on screens, which means RGB. But if a customer clicks, visits the shop and sees a different shade on the box or sign, the brand feels like two brands.
 
 Our suggestion is to write the colour passport once and give the same file to your social media person, designer and printer. Check ad creatives on several phones, in dim and bright light, because each screen shows colour a little differently. Choose shades for contrast as well as taste, so the offer and price do not sink into the background.
 

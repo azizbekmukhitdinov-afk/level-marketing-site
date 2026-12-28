@@ -2,6 +2,7 @@
 title: Marketing agency for a tools and building supplies store
 description: A marketing agency for a tools and building supplies store: which products to advertise, an offer built on payments, product-in-action videos and the TEH case.
 date: 2026-12-20
+updated: 2026-12-28
 slug: marketing-agency-for-a-tools-and-building-supplies-store
 type: article
 tags: tools store, building supplies, marketing agency, instalment plan
@@ -11,7 +12,7 @@ rubric: biznes
 
 If you are looking for a marketing agency for a tools and building supplies store, you need a team that understands not "beautiful content" but how a tradesperson or a homeowner chooses a drill, a saw or a hammer drill. Technical products sell through usefulness, the offer and trust in the shop: people need to see the tool at work, understand how much they will pay a month, and know what to do if something breaks.
 
-Below we cover who buys in a shop like this, what an agency does (from choosing products out of hundreds of items to analysing sales), what the shop prepares itself, and what our TEH case showed: two power tool shops in Tashkent and 15 months of advertising.
+Below we cover who buys in a shop like this, what an agency does (from choosing products out of hundreds of items to analysing sales), what the shop prepares itself, and what our TEH case (two power tool shops in Tashkent) showed.
 
 ## Tradespeople and homeowners: two buyers, two sets of questions
 
@@ -53,19 +54,19 @@ Discuss language and platforms separately. Tradespeople and homeowners in Tashke
 
 Ask the contractor how they will choose products and how often they will review that choice. A good answer relies on your sales and stock, not only on what "looks nice".
 
-## From Level Marketing's experience: TEH, two shops and 15 months of advertising
+## From Level Marketing's experience: TEH, two power tool shops
 
-Our case in this niche is **TEH**: power tools and construction equipment, two shops in Tashkent and delivery across Uzbekistan. The collaboration lasted 15 months, from August 2024 to October 2025.
+Our case in this niche is **TEH**: power tools and construction equipment, two shops in Tashkent and delivery across Uzbekistan.
 
 What we did: the strategy and offer, the feed style, filming and editing Reels, creatives and targeted ads on Instagram and Facebook. The offer: an instalment plan with no deposit; on the product card, not the price but the monthly payment in large type, "72,000 soums × 12 months"; a 6-month warranty; the shop's own service centre; free delivery across Tashkent; and the principle "try it first, then buy".
 
-Advertising results over 15 months:
+Advertising results:
 
-- advertising budget: $9,473, about $630 a month on average;
+- advertising budget: $9,473;
 - 18,661 enquiries: 13,734 leads through the form and 4,927 conversations in Direct;
 - cost per enquiry: $0.51;
 - 17.7 million impressions;
-- 217 Reels, about 14 a month, and 13.7 million Reels views.
+- 217 Reels and 13.7 million Reels views.
 
 Cards and videos gave a similar cost per enquiry, $0.43 and $0.36, and cards brought in almost half of the result. 87% of the budget went on a male audience, mostly aged 25–44.
 
@@ -90,7 +91,7 @@ An average figure hides the main point: different creatives cost very different 
 
 What this means for a shop owner: with the payment and the offer in the first line or on the card, an enquiry cost several times less than with a review that had no offer. And the cheapest lead in this table came from the video about sheep shears filmed in a sheep pen, that is, where the product is actually used.
 
-Enquiries are not yet sales. The [TEH case study](/en/blog/case-teh-power-tools/) covers that step too: in February 2025, out of 1,063 leads, 97 became purchases with an average order of about 1 million soums, and the advertising paid for itself 10 times over that month. That is one month of data from one client and cannot be transferred directly to another business, but exactly this kind of analysis is needed every month.
+Enquiries are not yet sales. That is why in the TEH project we counted sales together with the client and reviewed with its sales team how enquiries were handled; the work is described in the [TEH case study](/en/blog/case-teh-power-tools/). This kind of analysis is needed every month: without it you see the cost per enquiry but not which products people actually buy.
 
 ## What the shop prepares
 
@@ -121,7 +122,7 @@ In the TEH case, cards and videos gave a similar cost per enquiry: $0.43 and $0.
 
 ### How many Reels a month does a tools shop need?
 
-For organic content the benchmark is about 12 Reels a month. In the TEH case, 217 Reels came out over 15 months, about 14 a month. With scripts ready and one location, 10–15 simple videos can be filmed in a single shoot day.
+For organic content the benchmark is about 12 Reels a month. In the TEH case, about 14 came out each month. With scripts ready and one location, 10–15 simple videos can be filmed in a single shoot day.
 
 ### Should we advertise building materials if we mostly sell tools?
 

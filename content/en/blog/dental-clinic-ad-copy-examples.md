@@ -128,7 +128,7 @@ A big "-50%" discount looks suspicious in medicine. A package or a free extra is
 
 ## From Level Marketing's experience: ads for dentists and clinics
 
-Level Marketing is a marketing agency in Tashkent: 30+ brands, 50+ projects and more than $600 000 of ad budgets in Meta accounts. We have worked with clinics on 15+ projects, so the figures below are averages across our ad accounts (lead-form ads; these are ad numbers, not sales).
+Level Marketing is a marketing agency in Tashkent: 30+ brands, 50+ projects and more than $700 000 of ad budgets in Meta accounts. We have worked with clinics on 15+ projects, so the figures below are averages across our ad accounts (lead-form ads; these are ad numbers, not sales).
 
 | Segment | Lead-form spend | Leads | Average cost per lead |
 |---|---|---|---|

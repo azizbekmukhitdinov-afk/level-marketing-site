@@ -87,7 +87,7 @@ Xaridor hisob-fakturani 10 kalendar kun ichida tasdiqlashi yoki sababini yozib r
 
 ## Level Marketing tajribasi: hujjat tezligi B2B savdosining bir qismi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. B2B va ishlab chiqarishda 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. B2B va ishlab chiqarishda 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha B2B va ishlab chiqarishda lid-forma orqali kelgan bitta lidning o‘rtacha narxi $1,89: Toshkentda $2,18, viloyatlarda $1,33. Bular reklama raqamlari, sotuv emas. Amaliy xulosa: B2B’da lid nisbatan arzon, uni shartnomaga aylantirish esa jarayon tezligiga bog‘liq.
 

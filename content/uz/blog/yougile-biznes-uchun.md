@@ -88,7 +88,7 @@ Agar jamoa doskaga kirmasa, muammo odatda dasturda emas: doskada bo‘lmagan vaz
 
 ## Level Marketing tajribasi: doska jarayonni emas, mas’uliyatni ko‘rsatadi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Jamoa doskasini quyidagi ish tajribamizdan olingan qoidalar bo‘yicha qurish foydali.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Jamoa doskasini quyidagi ish tajribamizdan olingan qoidalar bo‘yicha qurish foydali.
 
 Bizning jarayonimiz 6 bosqichdan iborat: brif va A nuqta → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va B nuqta. Har bir bosqich natija bilan tugaydi. Xulosa: doska ustunlarini faoliyat bo‘yicha emas, natija bo‘yicha nomlang («Mijoz tasdiqlagan», «Reja bilan solishtirilgan»), aks holda «Jarayonda» ustuni hammasini yutib yuboradi.
 

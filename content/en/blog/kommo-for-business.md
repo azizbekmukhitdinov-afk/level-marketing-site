@@ -55,7 +55,7 @@ What the page does not show: how well the agent answers in Uzbek. We do not prom
 
 ## From Level Marketing's experience: a lead in the CRM is not yet a sale
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than 50 projects and more than $600,000 in ad budgets. We reply to a lead within 30 minutes, because a lead from an ad cools faster than anything else.
+Level Marketing is a marketing agency in Tashkent, 3 years old; we have managed more than 50 projects and more than $700,000 in ad budgets. We reply to a lead within 30 minutes, because a lead from an ad cools faster than anything else.
 
 That gives a practical rule for choosing a CRM: you do not need a beautiful system, you need one that measures reply speed and keeps managers accountable. Across our ad accounts the average lead-form lead costs $0.39 for electronics and tool shops, $1.89 in B2B and production, and $1.59 in education. These are ad numbers, not sales. A cheap lead means a large flow: three managers cannot hold a thousand chats a month by hand. So with a large flow it makes sense to look at Advanced with Salesbot and broadcast rules; with a small flow, write the reply rule first and pick the plan afterwards.
 

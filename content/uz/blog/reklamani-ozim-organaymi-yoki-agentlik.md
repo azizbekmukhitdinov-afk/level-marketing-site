@@ -68,7 +68,7 @@ Va oltinchi qatorga. Agar reklama avval bo‘lgan va ishlamagan bo‘lsa, o‘zi
 
 ## Level Marketing tajribasi: reklamada pul qayerda yo‘qoladi
 
-Biz Meta, Google, TikTok, Telegram va YouTube’da reklama yuritamiz. Uch yillik ish davomida boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Bu tajribadan o‘zi sozlayotganlarga maslahat: tekshiruvni kabinet tugmalaridan emas, taklif va kreativdan boshlang.
+Biz Meta, Google, TikTok, Telegram va YouTube’da reklama yuritamiz. Uch yillik ish davomida boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Bu tajribadan o‘zi sozlayotganlarga maslahat: tekshiruvni kabinet tugmalaridan emas, taklif va kreativdan boshlang.
 
 Buni [TEH elektr asboblar do‘koni keysida](/blog/keys-teh-elektr-asboblar/) yaxshi ko‘rish mumkin. 15 oy davomida $9 473 byudjet bilan reklama $0,51 dan 18 661 ta murojaat olib keldi. Lekin bu raqamlar ichida kreativlar o‘rtasidagi farq juda katta:
 

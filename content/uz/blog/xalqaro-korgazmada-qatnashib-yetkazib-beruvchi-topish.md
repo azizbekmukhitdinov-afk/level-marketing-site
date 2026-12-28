@@ -69,7 +69,7 @@ Bu xarajat bir necha partiya bo‘yicha tejashdan qoplanishi kerak: masalan, don
 
 ## Level Marketing tajribasi: topilgan tovarni sinov sotuvi bilan tekshirish
 
-Level Marketing — Toshkentdagi marketing agentlik; 25 dan ortiq mutaxassis va 600 000 dollardan ortiq boshqarilgan reklama byudjeti tajribamiz bor. B2B va ishlab chiqarish yo‘nalishida kabinetlarimizda o‘rtacha lid narxi 1,89 dollar (viloyatlarda 1,33). Bu reklama ko‘rsatkichi, xarid yoki sotuv kafolati emas.
+Level Marketing — Toshkentdagi marketing agentlik; 25 dan ortiq mutaxassis va 700 000 dollardan ortiq boshqarilgan reklama byudjeti tajribamiz bor. B2B va ishlab chiqarish yo‘nalishida kabinetlarimizda o‘rtacha lid narxi 1,89 dollar (viloyatlarda 1,33). Bu reklama ko‘rsatkichi, xarid yoki sotuv kafolati emas.
 
 Ko‘rgazmadan olib kelgan namunani katta partiya buyurtma qilishdan oldin sinang: surat oling, «oldindan buyurtma» deb kichik reklama qo‘ying va qaysi narxda so‘rov kelayotganini yozib boring. Qo‘ng‘iroq tugmasi B2B’da ko‘pincha yaxshiroq ishlaydi. Sinov rejasini [bepul auditda](/ariza/) tuzib beramiz.
 

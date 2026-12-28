@@ -59,7 +59,7 @@ Ro‘yxatni bir kun chetga qo‘ying va ertasiga qayta o‘qing. Kecha yoqqan so
 
 ## Level Marketing tajribasi: nom sotuvdan oldin sinovdan o‘tsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik agentlik, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. Shu tajribada ko‘rdikki, nom o‘zi mijoz olib kelmaydi: uni taklif, rasm va video tushuntiradi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik agentlik, 25 dan ortiq mutaxassis, 30 dan ortiq brend bizga ishonadi. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. Shu tajribada ko‘rdikki, nom o‘zi mijoz olib kelmaydi: uni taklif, rasm va video tushuntiradi.
 
 Mebel va interyer sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $4,39, ta’limda $1,59 — sohalar orasidagi farq katta. Shuning uchun brend nomini sinashda boshqa sohadagi raqamlarga tayanmang, o‘z bozoringizda kichik sinov qiling: ikki nomli bir xil e’lonni ko‘rsatib, odamlar qaysisini eslab qolishini so‘rang. Shaxsiy brend yurituvchi ekspertlar uchun [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) ham foydali.
 

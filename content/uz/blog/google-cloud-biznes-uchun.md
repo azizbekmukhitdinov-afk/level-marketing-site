@@ -85,7 +85,7 @@ Cloud Billing hujjatida ochiq aytilgan: faqat ogohlantiradigan byudjet foydalani
 
 ## Level Marketing tajribasi: ma’lumot reklamani lid bilan bog‘lasagina foydali
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, 25+ mutaxassis. 50+ loyihada Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz, egasi javob olishi kerak bo‘lgan savol esa bitta zanjirga keladi: reklama, lid, qo‘ng‘iroq, sotuv. BigQuery kabi ombor faqat shu zanjirni yopishga yordam bersagina qurishga arziydi.
+Level Marketing — Toshkentdagi 3 yillik agentlik, 25+ mutaxassis. 50+ loyihada Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz, egasi javob olishi kerak bo‘lgan savol esa bitta zanjirga keladi: reklama, lid, qo‘ng‘iroq, sotuv. BigQuery kabi ombor faqat shu zanjirni yopishga yordam bersagina qurishga arziydi.
 
 - Avval savolni, keyin vositani tanlang. «Qaysi manba to‘lovchi mijoz olib keladi» reklama xarajati, lid manbasi va sotuv statusini talab qiladi; «nechta lid» ancha kamini talab qiladi va jadvalga sig‘adi.
 - Manba teglarini birinchi kundan izchil yuriting, shunda ma’lumotlarni keyin birlashtirish mumkin.

@@ -58,7 +58,7 @@ Usually explanations, comparisons and questions with several conditions: "what i
 
 ## From Level Marketing's experience: do not rely on one search
 
-We are a marketing agency in Tashkent, three years old, with more than 30 brands and over 600 000 dollars of budget through our accounts. Search changes quickly, so we advise not tying traffic to one source: run search, social and ads together and watch the lead cost of each.
+We are a marketing agency in Tashkent, three years old, with more than 30 brands and over 700 000 dollars of budget through our accounts. Search changes quickly, so we advise not tying traffic to one source: run search, social and ads together and watch the lead cost of each.
 
 In education our accounts average 1.59 dollars per lead. Tag enquiries from organic and AI answers separately and compare how many reach a sale. We can review channels in a [free audit](/en/request/).
 

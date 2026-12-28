@@ -52,7 +52,7 @@ Shartli misol: kuryerning oylik xarajati 4 500 000 so‘m, oyda 330 buyurtma yet
 
 ## Level Marketing tajribasi: reklama va eshik oldi bir zanjir
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz va 600 000 dollardan ortiq Meta reklama byudjetini boshqarganmiz. Reklama arizasi narxini hisoblaymiz, lekin yetkazib berishda yo‘qolgan buyurtma ham aynan shu byudjetdan ketadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq Meta reklama byudjetini boshqarganmiz. Reklama arizasi narxini hisoblaymiz, lekin yetkazib berishda yo‘qolgan buyurtma ham aynan shu byudjetdan ketadi.
 
 Maslahatimiz: kuryer qaytargan har bir buyurtmaga sabab yozilsin — narx, kechikish, adashgan manzil yoki fikr o‘zgarishi. Sabablar reklama matniga va sotuvchi skriptiga qaytsin: agar mijozlar yetkazish narxini eshikda bilsa, uni e’londa oldindan yozing. Arizaga 30 daqiqa ichida javob berish qoidasini ham buyurtmani tasdiqlashga tatbiq etishni maslahat beramiz. Sotuv yo‘lingizni birga ko‘rish uchun [bepul audit so‘rang](/ariza/).
 

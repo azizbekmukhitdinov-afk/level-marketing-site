@@ -90,7 +90,7 @@ A dealership gets 300 enquiries a month. A manager writes each first reply by ha
 
 ## From Level Marketing's experience: car leads and reply speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, 30+ brands trusting us and more than $600,000 in ad budgets managed. We have no reliable average cost per lead for car dealerships, so we do not quote one. We do have other facts.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, 30+ brands trusting us and more than $700,000 in ad budgets managed. We have no reliable average cost per lead for car dealerships, so we do not quote one. We do have other facts.
 
 First, speed. We reply to a lead within 30 minutes, because with an expensive purchase a client writes to several places. That is the best spot for AI drafts: the first reply is ready in minutes and the manager only checks the figures.
 

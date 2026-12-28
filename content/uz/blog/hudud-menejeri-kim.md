@@ -65,7 +65,7 @@ Raqamlar bilan ishlash, odam yetishtirish, muzokara, vaqt rejalash va tez-tez sa
 
 ## Level Marketing tajribasi: hududlar reklamada turlicha
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 600 000 dollardan ortiq Meta reklama byudjetini boshqardik. Reklama kabinetlarimiz bo‘yicha ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq: masalan, asbob do‘konida 0,68 dollarga qarshi 0,45, kurslarda 1,58 ga qarshi 0,55. Tibbiyot — istisno.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yil ichida 700 000 dollardan ortiq Meta reklama byudjetini boshqardik. Reklama kabinetlarimiz bo‘yicha ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq: masalan, asbob do‘konida 0,68 dollarga qarshi 0,45, kurslarda 1,58 ga qarshi 0,55. Tibbiyot — istisno.
 
 Hudud menejeriga maslahatimiz: reklama arizalarini hududlar bo‘yicha alohida hisoblang va har bir filialga qaysi arizalar tushganini kuzating. Bitta umumiy byudjet bir shaharni ortiqcha, boshqasini kam ta’minlashi mumkin. Filiallar reklamasini birga tahlil qilish uchun [bepul audit so‘rang](/ariza/).
 

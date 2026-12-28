@@ -54,7 +54,7 @@ Customer reviews may disappear with the Page. For reputation, see [Online reputa
 
 ## From Level Marketing's experience: check the assets first
 
-Level Marketing is a marketing agency in Tashkent with three years of work, over 25 specialists and more than $600,000 of Meta ad budgets managed. So we know a Page is an important business asset.
+Level Marketing is a marketing agency in Tashkent with three years of work, over 25 specialists and more than $700,000 of Meta ad budgets managed. So we know a Page is an important business asset.
 
 Our advice: before deleting, list what is connected to it: ad account, Instagram, lead forms, Messenger, reviews. Download leads, save old materials and warn people with access. If the Page runs live ads, stop the campaigns first. Note an owner for each asset too: which business portfolio holds the ad account, whose card pays and who can log in. Then no surprise bill or lost access appears after deletion. If you need help tidying Pages and accounts, [request a free audit](/en/request/). It is better to discuss it before deleting, because after 14 days there is no way back.
 

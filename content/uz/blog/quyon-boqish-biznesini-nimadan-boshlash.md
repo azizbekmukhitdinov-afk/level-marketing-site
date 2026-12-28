@@ -55,7 +55,7 @@ Quyon kasalliklari podani qisqa vaqtda qirib yuborishi mumkin, shuning uchun kar
 
 ## Level Marketing tajribasi: quyon go‘shti uchun xaridor
 
-Level Marketing Toshkentdagi marketing agentligi, 30 dan ortiq brend ishonadi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqargan. Ferma mahsulotlari bo‘yicha o‘rtacha lid narximiz yo‘q; yaqin yo‘nalish bo‘lgan ishlab chiqarish va B2B loyihalarida reklama kabinetlarimiz bo‘yicha lid 1,89 dollar, Toshkentda 2,18 dollar. Bu reklama murojaati narxi, sotuv emas: kim qo‘ng‘iroq qilgani, nechta tana so‘ragani va qachonga kerakligini yozib boring, shunda juftlash rejasi ham aniqroq bo‘ladi.
+Level Marketing Toshkentdagi marketing agentligi, 30 dan ortiq brend ishonadi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqargan. Ferma mahsulotlari bo‘yicha o‘rtacha lid narximiz yo‘q; yaqin yo‘nalish bo‘lgan ishlab chiqarish va B2B loyihalarida reklama kabinetlarimiz bo‘yicha lid 1,89 dollar, Toshkentda 2,18 dollar. Bu reklama murojaati narxi, sotuv emas: kim qo‘ng‘iroq qilgani, nechta tana so‘ragani va qachonga kerakligini yozib boring, shunda juftlash rejasi ham aniqroq bo‘ladi.
 
 Quyon go‘shti ko‘pchilik uchun yangi mahsulot, shuning uchun birinchi savdo tushuntirishdan boshlanadi. Maslahatimiz: retsept va tayyorlash videolarini joylang, narxni bir tana uchun aniq ayting, buyurtmani kunlarga bog‘lang (masalan, ikki kun oldindan). Restoranlarga namuna va yetkazish jadvali bilan boring. Qaysi auditoriya bilan boshlashni [bepul auditda](/ariza/) hal qilamiz.
 

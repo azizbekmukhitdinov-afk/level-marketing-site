@@ -97,7 +97,7 @@ Ramazon va hayitlar sanasi har yili o‘zgaradi, shuning uchun ularni joriy yil 
 
 ## Level Marketing tajribasi: kontent va reklamani bitta rejaga yig‘ish
 
-Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Qurilish va ko‘chmas mulk yo‘nalishida 10 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi: qurilish va ko‘chmas mulk — $2,02 (butun mamlakat $1,29, hududlar $2,75); mebel va interer — $4,39, shu ichida interer dizayni eng qimmati. Bular **yaqin sohalar** raqamlari, faqat ta’mirlash uchun emas va sotuv emas, reklama ko‘rsatkichidir.
+Level Marketing — Toshkentdagi agentlik: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Qurilish va ko‘chmas mulk yo‘nalishida 10 dan ortiq loyihada ishlaganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi: qurilish va ko‘chmas mulk — $2,02 (butun mamlakat $1,29, hududlar $2,75); mebel va interer — $4,39, shu ichida interer dizayni eng qimmati. Bular **yaqin sohalar** raqamlari, faqat ta’mirlash uchun emas va sotuv emas, reklama ko‘rsatkichidir.
 
 Kontent-rejaga bu nima beradi? Ariza qimmat bo‘lgani uchun reklamadan kelgan har bir odam sahifangizda ishonch topishi kerak. Shuning uchun biz reja tuzganda avval «reja – haqiqat» jadvalini ochamiz: oyga nechta post, nechta ariza maqsad, keyin oy oxirida solishtiramiz. Ta’mirlash uchun foydali qoidalar:
 

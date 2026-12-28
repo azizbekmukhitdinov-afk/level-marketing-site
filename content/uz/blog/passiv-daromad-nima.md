@@ -47,7 +47,7 @@ Yuqori foiz yuqori xavf va ko‘proq mehnat bilan keladi: uskuna bo‘sh turishi
 
 ## Level Marketing tajribasi: kursdan daromad «o‘zi» kelmaydi
 
-Level Marketing — Toshkentdagi agentlik, boshqaruvimizdagi Meta reklama byudjetlari $600 000 dan oshgan. Ko‘pchilik passiv daromadni onlayn kurs deb tasavvur qiladi, shuning uchun ta’lim yo‘nalishidagi raqamlarimiz foydali bo‘ladi.
+Level Marketing — Toshkentdagi agentlik, boshqaruvimizdagi Meta reklama byudjetlari $700 000 dan oshgan. Ko‘pchilik passiv daromadni onlayn kurs deb tasavvur qiladi, shuning uchun ta’lim yo‘nalishidagi raqamlarimiz foydali bo‘ladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’limda bitta lid $1.59 turadi: Toshkentda $1.27, viloyatlarda $2.13. Sinov darsi yoki master-klass kabi bepul birinchi qadam lidni bir necha barobar arzonlashtiradi. Lid esa hali xaridor emas: unga javob berish, tushuntirish va sotish kerak.
 

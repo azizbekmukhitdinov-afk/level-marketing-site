@@ -107,7 +107,7 @@ Maqola tayyor bo‘lgach, xulosa: AI vaqtni yozishdan ozod qiladi, vaqtni esa te
 
 ## Level Marketing tajribasi: kontent va PR bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bor, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz. Kompaniya brendi uchun matn va video bilan har kuni ishlaymiz, shuning uchun jurnalist va PR ishining tegib turadigan joyini bilamiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha bor, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz. Kompaniya brendi uchun matn va video bilan har kuni ishlaymiz, shuning uchun jurnalist va PR ishining tegib turadigan joyini bilamiz.
 
 Eng muhim tajribamiz: reklama va kontentda raqamni emas, qoidani qidiramiz. Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib chiqdik va hook, ushlab turish ko‘rsatkichlari hamda lid narxini solishtirdik. Transkripsiya qo‘lda uzoq davom etadigan ish, lekin ma’lumot matn ko‘rinishiga kelgach, tahlil boshqacha: qaysi birinchi gap ishlaydi, qaysi uzunlik yaxshi. Jurnalist ham shunday ishlay oladi: o‘nlab intervyu yozuvidan mavzular va takrorlanadigan fikrlarni topish.
 

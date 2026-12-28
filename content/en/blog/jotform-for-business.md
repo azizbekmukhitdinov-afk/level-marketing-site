@@ -85,7 +85,7 @@ The conclusion: the plan is a small cost compared with the traffic you pay for, 
 
 ## From Level Marketing's experience: a form is part of the sale
 
-We are Level Marketing, a marketing agency in Tashkent, with 3 years of work, more than 50 projects and more than $600,000 of ad budgets managed in Meta ad accounts. Here are practitioner rules for your forms.
+We are Level Marketing, a marketing agency in Tashkent, with 3 years of work, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. Here are practitioner rules for your forms.
 
 Across our ad accounts the average cost of a lead-form lead is $0.49 in clinics and medicine, $1.59 in education and $1.89 in B2B and production (ad numbers, not sales). For comparison, in furniture and interior it is $4.39. The pattern: the more expensive the lead, the more each submission is worth a human reply, so the form should feed a person fast. The rules that follow:
 

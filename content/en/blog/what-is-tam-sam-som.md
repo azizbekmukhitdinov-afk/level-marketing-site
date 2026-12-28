@@ -46,7 +46,7 @@ Start from industry statistics and cut out shares by territory, segment and pric
 
 ## From Level Marketing's experience: SOM needs the price of advertising
 
-Level Marketing is a marketing agency in Tashkent, three years old, and we have managed over $600,000 of budgets in Meta ad accounts. Across our ad accounts, the average lead-form lead cost in education is $1.27 in Tashkent and $2.13 in the regions; language schools are usually $2–4.
+Level Marketing is a marketing agency in Tashkent, three years old, and we have managed over $700,000 of budgets in Meta ad accounts. Across our ad accounts, the average lead-form lead cost in education is $1.27 in Tashkent and $2.13 in the regions; language schools are usually $2–4.
 
 That matters for SOM: work out how many leads you need to fill the courses and what they cost in advertising. Illustratively, for 144 students with one in ten leads paying, you need 1,440 leads. The lead cost is an average, not a guarantee; results depend on the offer.
 

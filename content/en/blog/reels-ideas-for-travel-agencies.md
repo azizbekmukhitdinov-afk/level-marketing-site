@@ -90,7 +90,7 @@ Before using a client's material, follow the procedure in "Using clients' footag
 
 ## From Level Marketing's experience: video and fast replies in tourism
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. We have more than 25 specialists (target, SMM, video, analytics), have run more than 50 projects and managed more than $600 000 of Meta ad budgets. In tourism we have had 5 projects, and the practical conclusions below come from that work.
+Level Marketing is a marketing agency in Tashkent, 3 years old. We have more than 25 specialists (target, SMM, video, analytics), have run more than 50 projects and managed more than $700 000 of Meta ad budgets. In tourism we have had 5 projects, and the practical conclusions below come from that work.
 
 Rule one: what decides a video is the viewer's question, not a nice round length. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost; the rules about hooks and length in our articles come from that review. For a travel agency the practical outcome is this: the first sentence is a destination or a concrete question, and introductions and logos come later.
 

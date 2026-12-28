@@ -57,7 +57,7 @@ Instagram uchun amaliy o‘lchamlar: vertikal post 4:5, Stories 9:16. Mahsulot m
 
 ## Level Marketing tajribasi: mahsulot rasmi va savdoning reklama tomoni
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq boshqarilgan byudjet bizning tajribamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq boshqarilgan byudjet bizning tajribamiz.
 
 Tovar sotadigan do‘konlarda biz bir narsani qayta-qayta ko‘rganmiz: reklama lid olib keladi, lekin mahsulot sahifasi va surati ishonch bermasa, sotuv bo‘lmaydi. Shuning uchun katalog surati reklamadan oldin tayyor turishi kerak. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi nishaga qarab farq qiladi:
 

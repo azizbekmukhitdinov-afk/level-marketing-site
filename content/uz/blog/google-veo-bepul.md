@@ -62,7 +62,7 @@ Ko‘p yo‘riqnomalar «yangi Cloud akkauntiga $300 beriladi, Veo’ni tekin si
 
 ## Level Marketing tajribasi: model nomidan muhimrog‘i
 
-Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. O‘z reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. O‘z reklama videolarimizning 3 000 ga yaqinini matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz.
 
 Shundan maslahat: Veo yoki Omni tanlashga kun sarflamang. Bitta mahsulot uchun ikki xil birinchi kadr yasang, bir xil taklif bilan kichik byudjetda sinang va ariza narxiga qarang. Klipda mahsulot haqiqiysidan farq qilsa, uni reklamaga qo‘ymang. Versiya nomini esa har sinov yoniga yozib qo‘ying: bir oydan keyin model almashsa, natija nega o‘zgarganini shu yozuvdan bilasiz. Matn, narx va o‘zbekcha yozuvni videoga yozdirmang, montajda qo‘shing. Kreativingizni [bepul auditda](/ariza/) birga ko‘ramiz.
 

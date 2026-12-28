@@ -89,7 +89,7 @@ Choose with a table, not with "like or dislike". Score each option from 1 to 5.
 
 ## From Level Marketing's experience: judging slogans by numbers
 
-Averages from our ad accounts show which slogan comparison is fair. Level Marketing is a marketing agency in Tashkent, three years old, with 30+ brands, 50+ projects and more than $600,000 of Meta ad budgets managed.
+Averages from our ad accounts show which slogan comparison is fair. Level Marketing is a marketing agency in Tashkent, three years old, with 30+ brands, 50+ projects and more than $700,000 of Meta ad budgets managed.
 
 Lead cost from Meta lead-form ads depends heavily on the niche:
 

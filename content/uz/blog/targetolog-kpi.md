@@ -52,7 +52,7 @@ Jami 100,5 ball, bonus: 2 000 000 × 1,005 = 2 010 000 so‘m. Oldindan quyi che
 
 ## Level Marketing tajribasi: rejani sohadan boshlash
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha lid formalaridagi o‘rtacha ariza narxi sohaga qarab juda farq qiladi: tibbiyotda taxminan 0,49 dollar, ta’limda 1,59, B2B va ishlab chiqarishda 1,89, mebelda 4,39 dollar.
+Level Marketing — Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha lid formalaridagi o‘rtacha ariza narxi sohaga qarab juda farq qiladi: tibbiyotda taxminan 0,49 dollar, ta’limda 1,59, B2B va ishlab chiqarishda 1,89, mebelda 4,39 dollar.
 
 Shundan amaliy xulosa: barcha loyihalarga bitta «ariza narxi» rejasini qo‘yish adolatsiz. Boshlang‘ich reja o‘z sohangiz va o‘tgan oylaringizdan olinsin. Yana bir eslatma: bu reklama raqamlari, sotuv emas, shuning uchun narx yonida ariza sifatini ham tekshirishni maslahat beramiz.
 

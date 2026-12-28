@@ -87,7 +87,7 @@ In low season an empty room is a lost day: tomorrow that night cannot be sold. S
 
 ## From Level Marketing's experience: judge a new channel by plan and actual
 
-We judge any sales channel by a calculation, not by its percentage. Level Marketing is an agency in Tashkent, 3 years old, trusted by 30+ brands, with more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses and have 5 tourism projects.
+We judge any sales channel by a calculation, not by its percentage. Level Marketing is an agency in Tashkent, 3 years old, trusted by 30+ brands, with more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with 10+ restaurant, food and hotel businesses and have 5 tourism projects.
 
 Our six steps (brief and point A, strategy, content, launch, optimisation, report and point B) fit a channel decision too:
 

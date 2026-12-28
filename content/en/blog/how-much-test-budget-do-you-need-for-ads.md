@@ -40,7 +40,7 @@ A technical minimum lets you switch ads on, not reach a conclusion. Meta's devel
 
 ## From Level Marketing's experience: starting benchmarks by niche
 
-Level Marketing is a marketing agency in Tashkent that has managed more than 600,000 dollars of budgets in Meta ad accounts. The figures below are average lead form costs across our accounts, up to November 2026. They describe enquiries, not sales.
+Level Marketing is a marketing agency in Tashkent that has managed more than 700,000 dollars of budgets in Meta ad accounts. The figures below are average lead form costs across our accounts, up to November 2026. They describe enquiries, not sales.
 
 | Niche | Average lead | 50 leads |
 |---|---|---|

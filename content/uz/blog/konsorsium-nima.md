@@ -53,7 +53,7 @@ Qonunga ko‘ra, shartnomada boshqacha bo‘lmasa, foyda va zarar qo‘shilgan h
 
 ## Level Marketing tajribasi: birgalikdagi loyihada marketing kimniki
 
-Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassisimiz bor, Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz va 6 bosqichli ish jarayonidan foydalanamiz: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Ko‘chmas mulk va qurilishda kabinetlarimizda o‘rtacha lid $2.02, B2B va ishlab chiqarishda $1.89 bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
+Biz Level Marketing — Toshkentdagi agentlik, 25 dan ortiq mutaxassisimiz bor, Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz va 6 bosqichli ish jarayonidan foydalanamiz: brief, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Ko‘chmas mulk va qurilishda kabinetlarimizda o‘rtacha lid $2.02, B2B va ishlab chiqarishda $1.89 bo‘lgan. Bu reklama ko‘rsatkichlari, sotuv emas.
 
 Konsorsium loyihasida maslahatimiz: arizalar kimga tushishi, reklama byudjetini kim to‘lashi va brend nomi qanday ko‘rinishini shartnomaga yozib qo‘ying. Aks holda lid ikki sherik orasida yo‘qoladi. Bitta javobgar va bitta CRM belgilang. Har bir so‘rovning manbasini ham yozing. Kampaniya rejasini [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

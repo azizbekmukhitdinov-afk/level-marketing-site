@@ -60,7 +60,7 @@ The outcome of this stage is a long list of 10–15 names with the type noted ne
 
 ## From Level Marketing's experience: how a full-service agency is built
 
-We are the fifth type in the table. Level Marketing is a marketing agency in Tashkent: performance marketing, SMM, personal branding and video production in one team of 25+ specialists. Over three years, 30+ brands have trusted us with their work, and we have managed more than $600,000 in ad budgets.
+We are the fifth type in the table. Level Marketing is a marketing agency in Tashkent: performance marketing, SMM, personal branding and video production in one team of 25+ specialists. Over three years, 30+ brands have trusted us with their work, and we have managed more than $700,000 in ad budgets.
 
 For us, full service is not a list of services but a six-step order of work:
 

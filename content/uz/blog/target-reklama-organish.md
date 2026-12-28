@@ -75,7 +75,7 @@ Har sinovni bir sahifada yozing: biznes turi, maqsad, byudjet va davr, auditoriy
 
 ## Level Marketing tajribasi: ariza narxi sohaga bog‘liq
 
-Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis ishlaydi va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. O‘rganayotgan targetolog uchun eng foydali narsa — sohaga qarab kutiladigan narxni bilish. Lid formasi bo‘yicha kabinetlarimizdagi o‘rtacha:
+Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis ishlaydi va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. O‘rganayotgan targetolog uchun eng foydali narsa — sohaga qarab kutiladigan narxni bilish. Lid formasi bo‘yicha kabinetlarimizdagi o‘rtacha:
 
 | Soha | O‘rtacha ariza narxi |
 |---|---|

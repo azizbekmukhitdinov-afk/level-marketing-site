@@ -52,7 +52,7 @@ HeyGen takrorlanadigan, o‘zgarmas ma’lumotni tushuntiradigan videolarda ishl
 
 ## Level Marketing tajribasi: avatar va dublyajni qaysi savol bilan tanlaymiz
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $600 000 dan ortiq byudjet.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan $700 000 dan ortiq byudjet.
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Bundan amaliy qoida chiqdi: tomoshabin birinchi soniyalarda «bu menga tegishli» deb hal qiladi. Shuning uchun avatar tanlashda birinchi savol «qaysi tarif?» emas, balki «birinchi 3 soniyada kim va nima deydi?» bo‘lishi kerak. Sun’iy boshlovchi mijozning muammosini aniq aytsa ham, yuzi «jonsiz» tuyulsa, hold rate pasayadi — buni har bir yangi formatda sinov bilan tekshirish zarur.
 

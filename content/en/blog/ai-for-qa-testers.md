@@ -80,7 +80,7 @@ An AI agent (a tool that clicks through the browser itself) is not reliable yet:
 
 ## From Level Marketing's experience: what a broken lead path costs
 
-Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $600,000 of ad budgets in Meta accounts. We are not testers, but we know that every lead from an ad passes through a form on a site, and if the form is broken, paid advertising does not turn into money.
+Level Marketing is a marketing agency in Tashkent: 3 years, more than 50 projects, over $700,000 of ad budgets in Meta accounts. We are not testers, but we know that every lead from an ad passes through a form on a site, and if the form is broken, paid advertising does not turn into money.
 
 Average lead cost across our ad accounts (lead-form ads):
 

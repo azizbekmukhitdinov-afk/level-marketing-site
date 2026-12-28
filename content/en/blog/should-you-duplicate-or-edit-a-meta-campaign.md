@@ -52,7 +52,7 @@ When the copy is meant for comparison, do not switch two versions on side by sid
 
 ## From Level Marketing's experience: write down the question first
 
-Level Marketing is a 3-year-old agency in Tashkent, and more than 600,000 dollars of budget has gone through our Meta ad accounts. Before pressing Duplicate, we advise answering one question in writing: "What will this copy teach me?"
+Level Marketing is a 3-year-old agency in Tashkent, and more than 700,000 dollars of budget has gone through our Meta ad accounts. Before pressing Duplicate, we advise answering one question in writing: "What will this copy teach me?"
 
 With no answer, there is no reason for a copy. Our 6-step process has a separate optimisation stage after launch, which is a natural place to compare changes with the plan: date, what changed and what you expect. Lead cost helps to set expectations. Across our accounts the average lead costs 1.59 dollars in education and 4.39 dollars in furniture and interiors. That is the price of a form submission, not of a sale, so even if a copy brings cheaper leads, ask the sales team about their quality.
 

@@ -79,7 +79,7 @@ Give the agent: «The market for [product] in Uzbekistan: 10 sources, a price ta
 
 ## From Level Marketing's experience: which AI tool for which task
 
-We are a marketing agency in Tashkent: over 3 years, 50+ projects, 30+ brands and more than $600,000 of ad budgets in Meta accounts. Our team has 25+ specialists — targeting, SMM, video, analytics — so the tool-choice question is familiar: one tool for everybody, or one per role?
+We are a marketing agency in Tashkent: over 3 years, 50+ projects, 30+ brands and more than $700,000 of ad budgets in Meta accounts. Our team has 25+ specialists — targeting, SMM, video, analytics — so the tool-choice question is familiar: one tool for everybody, or one per role?
 
 Rules from our practice:
 

@@ -72,7 +72,7 @@ Investigate the big November miss: did a promotion slip, stock run short or a co
 
 ## From Level Marketing's experience: ad numbers are not sales
 
-We are a marketing agency in Tashkent and have managed more than $600,000 of ad budgets in Meta accounts. Average lead cost across our ad accounts varies sharply by niche: about $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. These are advertising figures, not sales.
+We are a marketing agency in Tashkent and have managed more than $700,000 of ad budgets in Meta accounts. Average lead cost across our ad accounts varies sharply by niche: about $0.49 in medicine, $1.59 in education and $4.39 in furniture and interior. These are advertising figures, not sales.
 
 For forecasting, convert leads into revenue only with your own conversion rate and never borrow another niche's number. If leads, meetings and payments sit in separate columns, the AI can show which funnel stage is the bottleneck. Mark unanswered enquiries too: our CRM reminds the team about leads nobody has called.
 

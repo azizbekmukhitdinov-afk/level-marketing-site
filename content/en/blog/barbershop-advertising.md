@@ -56,7 +56,7 @@ Pull hooks from [10 Reels hooks](/en/blog/reels-hooks/), and make sure the profi
 
 ## From Level Marketing's experience: what we measure in service ads
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We don't quote a barbershop cost per lead: we don't have enough data in this niche, and an invented number helps nobody.
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We don't quote a barbershop cost per lead: we don't have enough data in this niche, and an invented number helps nobody.
 
 We do have general rules for service businesses, and this is how they apply to a barbershop:
 

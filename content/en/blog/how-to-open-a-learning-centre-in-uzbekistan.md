@@ -57,7 +57,7 @@ If groups are only 70% full, revenue drops to 37,800,000 soum, teacher pay to 13
 
 ## From Level Marketing's experience: the arithmetic of education ads
 
-Level Marketing has worked in Tashkent for three years and has managed over $600,000 in Meta ad budgets. In education, roughly $146,000 of lead-form spend brought about 92,000 enquiries, an average of $1.59. It is $1.27 in Tashkent and $2.13 in the regions, and language schools usually pay $2 to $4.
+Level Marketing has worked in Tashkent for three years and has managed over $700,000 in Meta ad budgets. In education, roughly $146,000 of lead-form spend brought about 92,000 enquiries, an average of $1.59. It is $1.27 in Tashkent and $2.13 in the regions, and language schools usually pay $2 to $4.
 
 The practical rule: a free first step such as a trial lesson or master class makes enquiries several times cheaper. An enquiry is not yet a student, though, so count who visited and who paid, and call within 30 minutes. Our [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/) shows audience building for online courses. To review your plan for filling groups, [book a free audit](/en/request/).
 

@@ -93,7 +93,7 @@ Third, the price jumps with the product count: going from 10 to 100 products rai
 
 ## From Level Marketing's experience: cart or enquiry form
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. Before picking a store builder, decide which button the ad will bring a person to.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Before picking a store builder, decide which button the ad will bring a person to.
 
 Averages across our ad accounts (lead-form ads; these are ad numbers, not sales):
 

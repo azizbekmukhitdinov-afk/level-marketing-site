@@ -76,7 +76,7 @@ Videos 15–30 seconds with the window visible in the first 3 seconds. [Reels sc
 
 ## From Level Marketing's experience: home textiles and furniture in numbers
 
-We are a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Our data on curtains and home textiles is small: across our ad accounts about 500 lead-form leads, average cost $1.17, and $0.81 in Tashkent. It is a small sample, so do not treat it as «the market price»; use it as a starting point for your own test.
+We are a marketing agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Our data on curtains and home textiles is small: across our ad accounts about 500 lead-form leads, average cost $1.17, and $0.81 in Tashkent. It is a small sample, so do not treat it as «the market price»; use it as a starting point for your own test.
 
 A neighbouring niche is furniture and interior (20+ projects). There a message to Direct cost about $1.2, and interior design turned out to be one of the most expensive leads. The takeaway for curtains: in home-related ads a request can be cheap, but the real price is the cost of a person who reached the measuring visit and ordered. So watch the path from request to visit to order, not the lead price.
 

@@ -73,7 +73,7 @@ Xulosa: bir martalik ish uchun yillik obuna (149 yoki 199 dollar) foydasiz; oyli
 
 ## Level Marketing tajribasi: sifatli kadr birinchi navbatda
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqargan. Biz 3 000 ga yaqin o‘z reklama videolarimizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Undan chiqqan amaliy qoida: video qanchalik chiroyli bo‘lishidan oldin, ilk soniyalarda odamni ushlab turishi kerak. Past o‘lchamli kadrni Topaz bilan ko‘tarish bu muammoni hal qilmaydi, faqat uni yashiradi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqargan. Biz 3 000 ga yaqin o‘z reklama videolarimizni matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik. Undan chiqqan amaliy qoida: video qanchalik chiroyli bo‘lishidan oldin, ilk soniyalarda odamni ushlab turishi kerak. Past o‘lchamli kadrni Topaz bilan ko‘tarish bu muammoni hal qilmaydi, faqat uni yashiradi.
 
 Ikkinchi qoida — jarayon. Reels’larni biz 48 soatda tayyorlaymiz. Maslahatimiz: avval suratga olish rejasini (shot list) yozing va kadrni yaxshi yorug‘likda oling. Upscaler’ni “ehtiyot chorasi” deb biling: arxivdagi qayta olib bo‘lmaydigan yozuv uchun ha, yangi kontent uchun yo‘q. Yana bir maslahat: kadrdagi asl mahsulotni hech qachon o‘zgartirmang.
 

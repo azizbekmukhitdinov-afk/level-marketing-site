@@ -61,7 +61,7 @@ Misol (shartli): jami sikl vaqti 26 daqiqa, takt 5 daqiqa. 26 ÷ 5 = 5,2, demak 
 
 ## Level Marketing tajribasi: lidlar ham sur’at bilan keladi
 
-Level Marketing — Toshkentdagi marketing agentlik; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Zavod taktini hisoblash bizning xizmat emas, lekin reklama boshlanganda xuddi shu savol tug‘iladi: menejerlar lidlarni qabul qilishga ulguradimi?
+Level Marketing — Toshkentdagi marketing agentlik; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Zavod taktini hisoblash bizning xizmat emas, lekin reklama boshlanganda xuddi shu savol tug‘iladi: menejerlar lidlarni qabul qilishga ulguradimi?
 
 Reklama kabinetlarimizda B2B va ishlab chiqarishda o‘rtacha lid $1,89: viloyatlarda $1,33, Toshkentda $2,18. Byudjetni bu raqamga bo‘lib, kutilayotgan lid sonini taxmin qilish va har biriga 30 daqiqa ichida javob berishga kim bor-yo‘qligini tekshirish kerak. Bu reklama raqami, sotuv emas. Byudjet va javob quvvatini moslashni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

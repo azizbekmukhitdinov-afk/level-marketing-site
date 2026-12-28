@@ -68,7 +68,7 @@ The first cartoon takes longest because setting up the character sheet takes tim
 
 ## From Level Marketing's experience: what to measure when the ad is a cartoon
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, and more than $600,000 of ad budgets managed in Meta ad accounts. We have studied ad videos at scale: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, and more than $700,000 of ad budgets managed in Meta ad accounts. We have studied ad videos at scale: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
 
 Two rules follow for anyone making a cartoon:
 

@@ -103,7 +103,7 @@ For a competitor-focused tool see also [Popsters: pricing, competitor analysis a
 
 ## From Level Marketing's experience: what a monthly report must contain
 
-We present the report in person, in the client's office, every month. Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists (target, SMM, video, analytics), 30+ brands and more than $600,000 of ad budgets managed.
+We present the report in person, in the client's office, every month. Level Marketing is a marketing agency in Tashkent: three years on the market, 25+ specialists (target, SMM, video, analytics), 30+ brands and more than $700,000 of ad budgets managed.
 
 From that practice, three rules for a report.
 

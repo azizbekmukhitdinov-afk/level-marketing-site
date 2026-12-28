@@ -72,7 +72,7 @@ Rules: write “no text” (you add the letters yourself), limit to two colours 
 
 ## From Level Marketing's experience: how we test AI tools for a brand
 
-Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We judge visual tools by numbers, not taste: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. So for every new generator we ask one question: does it change the result of an ad or content, or does it only look nice?
+Level Marketing is a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We judge visual tools by numbers, not taste: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. So for every new generator we ask one question: does it change the result of an ad or content, or does it only look nice?
 
 Three rules from our practice.
 

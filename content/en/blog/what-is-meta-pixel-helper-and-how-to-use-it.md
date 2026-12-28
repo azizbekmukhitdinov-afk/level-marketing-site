@@ -50,7 +50,7 @@ A pixel can be Active while individual events show warnings, so open each.
 
 ## From Level Marketing's experience: measure first, budget second
 
-Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. Lead cost differs by niche: in our accounts the average is $0.49 in medicine and $1.89 in B2B and production (lead forms). For website enquiries such comparison is impossible while the pixel is set up wrongly.
+Level Marketing is a Tashkent agency: 3 years, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Lead cost differs by niche: in our accounts the average is $0.49 in medicine and $1.89 in B2B and production (lead forms). For website enquiries such comparison is impossible while the pixel is set up wrongly.
 
 We work in 6 steps and suggest sending a test enquiry and confirming the event before launch. To check tracking together, [request a free audit](/en/request/).
 

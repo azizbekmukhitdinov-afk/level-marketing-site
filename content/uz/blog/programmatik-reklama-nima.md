@@ -46,7 +46,7 @@ Eng ko‘p uchraydigani — banner: sahifaning yuqorisi, yon tomoni yoki matn or
 
 ## Level Marketing tajribasi: avval natija keladigan kanal, keyin keng qamrov
 
-Level Marketing Toshkentdagi marketing agentligi bo‘lib, 3 yildan beri ishlaydi; Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Bizning raqamlarimiz programmatik emas, Meta lid-formalariga tegishli, lekin ular taqqoslash uchun nuqta beradi: B2B va ishlab chiqarishda o‘rtacha lid narxi 1,89 dollar, ko‘chmas mulk va qurilishda 2,02 dollar.
+Level Marketing Toshkentdagi marketing agentligi bo‘lib, 3 yildan beri ishlaydi; Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Bizning raqamlarimiz programmatik emas, Meta lid-formalariga tegishli, lekin ular taqqoslash uchun nuqta beradi: B2B va ishlab chiqarishda o‘rtacha lid narxi 1,89 dollar, ko‘chmas mulk va qurilishda 2,02 dollar.
 
 Maslahatimiz shunday: yangi banner kanalini sinashdan oldin ariza olib kelayotgan kanalingizning lid narxini yozib qo‘ying. Programmatikni keyin shu ko‘rsatkich va qamrovdagi o‘sish bilan solishtirasiz. Aks holda arzon ko‘rsatishlar chiroyli hisobot beradi, lekin telefon jiringlamaydi. Ulgurji asbob savdosida qanday ishlaganimizni [ochiq keysda](/blog/keys-teh-elektr-asboblar/) o‘qishingiz mumkin.
 

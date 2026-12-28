@@ -77,7 +77,7 @@ Qiyoslash: noldan yozish ko‘pincha 3–6 oy, chunki boshlash eng qiyin. Ovoz v
 
 ## Level Marketing tajribasi: kitob ekspert brendini qanday kuchaytiradi
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Portfelimizda 5 dan ortiq ekspert va shaxsiy brend bor, shuning uchun bu yerda ekspertlarga marketing nuqtai nazaridan maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Portfelimizda 5 dan ortiq ekspert va shaxsiy brend bor, shuning uchun bu yerda ekspertlarga marketing nuqtai nazaridan maslahat beramiz.
 
 Birinchi qoida: kitob mustaqil mahsulot emas, ishonch vositasi. Ekspertning mijozi yurist, shifokor yoki psixologni tanlaganda ko‘rgan narsasi: tajriba, tizim va dalil. Kitobdagi har bob mijozning bitta e’tirozini yopishi kerak, aks holda u chiroyli, lekin sotuvga ta’sir qilmaydi. Shaxsiy brend yo‘nalishidagi namunalar [Shaxsiy brend keyslari: yuristlar, shifokorlar va ekspertlar](/blog/keys-shaxsiy-brend/) sahifasida.
 

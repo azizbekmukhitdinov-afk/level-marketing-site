@@ -56,7 +56,7 @@ For reliable pay figures, read current vacancies on job sites: pay depends on le
 
 ## From Level Marketing's experience: where marketing needs AI skills
 
-We are a marketing agency in Tashkent with more than 25 specialists across ads, SMM, video and analytics. Over 30 brands trust us and we have managed more than $600,000 of ad budgets in Meta accounts. In that work an AI assistant in our own CRM checks call quality and reminds us about leads nobody has called.
+We are a marketing agency in Tashkent with more than 25 specialists across ads, SMM, video and analytics. Over 30 brands trust us and we have managed more than $700,000 of ad budgets in Meta accounts. In that work an AI assistant in our own CRM checks call quality and reminds us about leads nobody has called.
 
 Our advice: if you seek a marketing job, do not say "I know AI"; show one result, such as 20 ad copy variants and a comparison of which performed better. A candidate who talks in numbers stands out.
 

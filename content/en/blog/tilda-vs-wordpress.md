@@ -36,7 +36,7 @@ Both let you set the page title, description and URL. Google rankings depend on 
 
 ## From Level Marketing's experience: a site has to collect enquiries
 
-Our Tashkent agency is three years old: more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. Our main rule for lead-collecting sites is fast response, and we reply to a lead within 30 minutes ourselves.
+Our Tashkent agency is three years old: more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Our main rule for lead-collecting sites is fast response, and we reply to a lead within 30 minutes ourselves.
 
 Across our ad accounts the average lead-form lead costs $1.89 in B2B and production ($2.18 in Tashkent, $1.33 in the regions) and $4.39 in furniture and interiors. Those are advertising figures, not sales. In an expensive niche every weakness on the site costs money, so check the offer, price and form fields before arguing about platforms. If you would like us to look at your site and ads, [request a free audit](/en/request/).
 

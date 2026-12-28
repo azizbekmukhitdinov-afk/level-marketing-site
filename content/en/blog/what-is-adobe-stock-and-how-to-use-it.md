@@ -58,7 +58,7 @@ You may not distribute the file by itself or sell goods whose value lies in the 
 
 ## From Level Marketing's experience: stock versus real shots
 
-Level Marketing is a marketing agency in Tashkent: more than 30 brands have trusted us and we have completed over 50 projects. More than $600,000 of budgets has run through our Meta ad accounts. We give no separate figures on whether stock beats live photography.
+Level Marketing is a marketing agency in Tashkent: more than 30 brands have trusted us and we have completed over 50 projects. More than $700,000 of budgets has run through our Meta ad accounts. We give no separate figures on whether stock beats live photography.
 
 Our advice: let stock assist, and show the main offer with your own product, team and premises. Test both on the same audience and budget and compare cost per enquiry. Studying about 3,000 of our own videos taught us to watch the first seconds closely: a familiar setting and a clear offer belong in the first frame. We can assess your creatives in a [free audit](/en/request/).
 

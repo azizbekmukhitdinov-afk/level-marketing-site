@@ -118,7 +118,7 @@ Natijani darrov ishonib bo‘lmaydi: AI ba’zan keraksiz bosqich qo‘shadi. Ta
 
 ## Level Marketing tajribasi: sxema reklamadan oldin qoladimi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Sxema chizish bu ishning boshlanishi: biz 6 bosqichli jarayondan foydalanamiz — brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 30 dan ortiq brend ishonadi va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Sxema chizish bu ishning boshlanishi: biz 6 bosqichli jarayondan foydalanamiz — brif va A nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta.
 
 Biznes egasiga foydali qoida: voronkani chizganda har qutiga ikki narsa yozing — kim va qancha vaqtda. Bizning qoidamiz mijozga lead kelgach 30 daqiqa ichida javob berish; sxemada bu rombga aylanadi: "30 daqiqada javob berildimi?". Reels’ni 48 soatda tayyorlash ham shunday oddiy muddat sifatida sxemaga yoziladi.
 

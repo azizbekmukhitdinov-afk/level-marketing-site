@@ -61,7 +61,7 @@ The cancel link matters: a cancelled slot can be filled by someone else, while a
 
 ## From Level Marketing's experience: the first 30 minutes after an ad
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $600,000 of ad budgets managed in Meta ad accounts. A booking page matters where a lead request is the start of a journey, not the meeting itself.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and more than $700,000 of ad budgets managed in Meta ad accounts. A booking page matters where a lead request is the start of a journey, not the meeting itself.
 
 Across our ad accounts, a lead-form lead costs about $0.49 on average in medicine (roughly 132,000 leads) and $1.59 in education. Those are ad numbers, not sales. The practical lesson: a cheap lead answered half a day later is wasted money. Our rule is to reply to a lead within 30 minutes, and a calendar link can be part of that reply: "Pick a time that suits you at this link."
 

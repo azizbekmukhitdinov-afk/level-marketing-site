@@ -91,7 +91,7 @@ If half of that time goes into 10 extra follow-ups a day and 3% of them become a
 
 ## From Level Marketing's experience: where a lead is lost after the ad
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600 000 of ad budgets. Setting up ads is half of our work; the other half is what happens to an enquiry after it reaches the seller.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700 000 of ad budgets. Setting up ads is half of our work; the other half is what happens to an enquiry after it reaches the seller.
 
 That is why our own CRM has an AI assistant for the sales team: it checks the quality of sales calls and reminds us about leads with no call. The logic is simple: ads bring the lead, but turning it into a sale is the manager's job. We reply to an enquiry within 30 minutes ourselves.
 

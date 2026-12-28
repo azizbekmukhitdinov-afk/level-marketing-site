@@ -43,7 +43,7 @@ Ekspertiza tayinlangan bo‘lsa, deklaratsiyada hisoblangan to‘lovlar to‘lan
 
 ## Level Marketing tajribasi: ushlanish paytida reklama
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, bizda 25 dan ortiq mutaxassis bor va reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet o‘tgan. Import qiluvchi do‘kon uchun yuk ushlanishining yashirin xarajati — javobsiz qolgan murojaatlar. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $0,39, mebel va interyerda $4,39.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi, bizda 25 dan ortiq mutaxassis bor va reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet o‘tgan. Import qiluvchi do‘kon uchun yuk ushlanishining yashirin xarajati — javobsiz qolgan murojaatlar. Elektronika va asbob do‘konlarida kabinetlarimiz bo‘yicha Meta lid-forma murojaati o‘rtacha $0,39, mebel va interyerda $4,39.
 
 Maslahatimiz: yuk bojxonadan chiqmaguncha aniq model reklamasini to‘xtating yoki matnni «oldindan buyurtma» qilib o‘zgartiring, so‘ralganlarga 30 daqiqa ichida javob bering va sana aytmang, agar uni tasdiqlay olmasangiz. Rejani tuzishda yordam kerak bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

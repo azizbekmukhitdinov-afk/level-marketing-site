@@ -73,7 +73,7 @@ Shartli misol (matn): «Ulgurji elektr asboblar: 20 ta pozitsiyadan buyurtma, To
 
 ## Level Marketing tajribasi: B2B’dan olgan raqam va qoidalar
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq byudjet. B2B va ishlab chiqarish nishasida 10 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi. 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq byudjet. B2B va ishlab chiqarish nishasida 10 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha):
 

@@ -96,7 +96,7 @@ Say an in-house editor makes 24 Reels a month. Each takes 90 minutes with manual
 
 ## From Level Marketing's experience: an in-house video maker and results
 
-Level Marketing has worked in Tashkent for 3 years, with 25+ specialists, 50+ projects and more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing has worked in Tashkent for 3 years, with 25+ specialists, 50+ projects and more than $700,000 of ad budgets managed in Meta accounts.
 
 For an in-house video maker these facts turn into practical rules. First: report on video the way you report on ads. At our agency the monthly report is presented in person in the client's office, and specialists' bonuses depend on the client renewing. Build the same table for your editor: how many videos came out in a month and how many of them brought leads.
 

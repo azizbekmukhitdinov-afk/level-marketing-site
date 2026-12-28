@@ -55,7 +55,7 @@ A furniture showroom in Tashkent, for instance, could let a cheap model draft ca
 
 ## From Level Marketing's experience: count results, not tokens
 
-Level Marketing is a marketing agency in Tashkent. We have worked for three years, run more than 50 projects and managed over $600,000 in advertising budgets, so we advise judging every tool by one question: what did a lead or a sale cost?
+Level Marketing is a marketing agency in Tashkent. We have worked for three years, run more than 50 projects and managed over $700,000 in advertising budgets, so we advise judging every tool by one question: what did a lead or a sale cost?
 
 The same applies to AI. In education, the average lead cost across our ad accounts is $1.59. The most expensive option in the illustrative calculation is $9 a month, less than six such leads. If a bot loses a few customers through a wrong answer, the saving on the model is gone. Our advice is to check answer quality first and compare price lists second.
 

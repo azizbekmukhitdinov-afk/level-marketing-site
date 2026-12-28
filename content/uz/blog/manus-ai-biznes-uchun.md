@@ -68,7 +68,7 @@ Shartli misol: agent 8 klinika bo‘yicha 40 ta narx berdi. Tekshiruv uchun 8 ta
 
 ## Level Marketing tajribasi: tadqiqot va tahlilda AI
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. AI agentlar haqida fikrimiz o‘zimizning tahlil tajribamizga tayanadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. AI agentlar haqida fikrimiz o‘zimizning tahlil tajribamizga tayanadi.
 
 Biz o‘zimizning 3 000 ga yaqin reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Bu ishning asosiy saboqi: AI hajmni tez yeydi, lekin xulosani to‘g‘ri qiladigan narsa — o‘lchovlar va tekshiruv. Agent 100 ta sahifani o‘qishi mumkin, ammo qaysi raqam ahamiyatli ekanini siz belgilaysiz. Shuning uchun biz avval savol va o‘lchovni yozamiz (masalan «lid narxi, hook rate»), keyin ma’lumot beramiz — teskarisini emas.
 

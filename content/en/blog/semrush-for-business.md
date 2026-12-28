@@ -55,7 +55,7 @@ Note that AI prompt tracking is capped by prompts per day on each plan. Test how
 
 ## From Level Marketing's experience: from keyword to lead cost
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We present a monthly report to clients in person at their office, so we know the difference between "traffic" and "leads".
+Level Marketing is a marketing agency in Tashkent, 3 years old: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We present a monthly report to clients in person at their office, so we know the difference between "traffic" and "leads".
 
 Volume from an SEO tool measures interest, not money. So set every keyword against ad numbers. Across our ad accounts the average lead cost (lead-form ads, all periods to November 2026) is: education $1.59, clinics $0.49, B2B and production $1.89, furniture and interior $4.39. These are ad numbers, not sales.
 

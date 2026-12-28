@@ -85,7 +85,7 @@ A program catches the first and third; only you catch the second. In advertising
 
 ## From Level Marketing's experience: ad copy and trust
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Average figures across our ad accounts: in education a lead-form lead costs about $1.59 (Tashkent $1.27, regions $2.13), and language schools usually see $2-4.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Average figures across our ad accounts: in education a lead-form lead costs about $1.59 (Tashkent $1.27, regions $2.13), and language schools usually see $2-4.
 
 A practical rule follows. Illustrative arithmetic: at $2 per lead, 100 leads cost $200; if an error or a wrong price in the copy makes every tenth person lose trust, that is roughly $20 lost per 100 leads. So before publishing we advise checking three things: the numbers, the link and the first sentence. Read ad copy aloud and show it to two people.
 

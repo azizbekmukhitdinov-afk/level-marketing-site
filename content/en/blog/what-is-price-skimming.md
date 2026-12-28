@@ -63,7 +63,7 @@ Had all 700 units sold at 1,200,000, profit would be 210,000,000. The comparison
 
 ## From Level Marketing's experience: speaking to early buyers
 
-Level Marketing is a Tashkent agency whose founder has worked in marketing for 6 years, with more than $600,000 of Meta ad budget managed in our accounts. In electronics and tool stores our average lead cost $0.39, and with instalments $0.16 to $0.47. That is an ad figure, not sales, but it gives a reason to show instalment terms even for an expensive new item, which may make requesting easier.
+Level Marketing is a Tashkent agency whose founder has worked in marketing for 6 years, with more than $700,000 of Meta ad budget managed in our accounts. In electronics and tool stores our average lead cost $0.39, and with instalments $0.16 to $0.47. That is an ad figure, not sales, but it gives a reason to show instalment terms even for an expensive new item, which may make requesting easier.
 
 We advise starting with a short video showing what is new and stating the full price openly. If it drops later, give first buyers a separate bonus so they do not feel cheated. We can review the plan at a [free audit](/en/request/). The [iComfort case](/en/blog/case-icomfort/) is useful for electronics.
 

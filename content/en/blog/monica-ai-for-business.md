@@ -62,7 +62,7 @@ For a general checklist read [AI and data privacy: what never to paste and which
 
 ## From Level Marketing's experience: how we test AI tools
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects. We have managed over $600,000 of ad budgets in Meta ad accounts. So for any new tool we ask one question: does it save time or money by a measurable amount?
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands and more than 50 projects. We have managed over $700,000 of ad budgets in Meta ad accounts. So for any new tool we ask one question: does it save time or money by a measurable amount?
 
 In advertising we rely on numbers, not feelings: cost per lead, reply speed, losses between an enquiry and a sale. We suggest you apply the same logic to a browser assistant. Our advice:
 

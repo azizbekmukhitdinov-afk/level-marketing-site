@@ -74,7 +74,7 @@ Neyroset TOPIK tayyorgarligida shunday yordam beradi: o‘z so‘zlaringiz bo‘
 
 ## Level Marketing tajribasi: til maktabi uchun neyroset va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Ta’lim sohasida 25 dan ortiq loyihamiz bor (maktablar, o‘quv markazlari, kurslar, trenerlar).
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti bilan ishlaganmiz. Ta’lim sohasida 25 dan ortiq loyihamiz bor (maktablar, o‘quv markazlari, kurslar, trenerlar).
 
 Til maktablari uchun amaliy xulosalarimiz:
 

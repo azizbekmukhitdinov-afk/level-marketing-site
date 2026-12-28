@@ -47,7 +47,7 @@ The workshop controls 340 million, yet 155 million of it belongs to the bank, th
 
 ## From Level Marketing's experience: where advertising fits
 
-Level Marketing is a marketing agency in Tashkent. Over 3 years we have run more than 50 projects, and we have managed more than $600,000 of advertising budget in Meta ad accounts. Ad spend does not sit on your balance sheet as an asset: it is used up, and the result has to show in sales. Call it an investment only once you can measure it.
+Level Marketing is a marketing agency in Tashkent. Over 3 years we have run more than 50 projects, and we have managed more than $700,000 of advertising budget in Meta ad accounts. Ad spend does not sit on your balance sheet as an asset: it is used up, and the result has to show in sales. Call it an investment only once you can measure it.
 
 Our process has six steps, and the first is writing down point A, the starting position. A balance sheet is point A for the whole business: how much cash, how much stock, how much debt. Scaling ads without those numbers is risky, because more orders arrive while the money for materials is missing. Our advice is to draft a one-page balance like the one above before raising the budget. If you want a second pair of eyes on the sales side, [request a free audit](/en/request/).
 

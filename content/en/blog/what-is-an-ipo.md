@@ -60,7 +60,7 @@ Fees and taxes are left out.
 
 ## From Level Marketing's experience: investors trust numbers
 
-Level Marketing has worked in Tashkent for three years and has managed more than $600,000 of ad budgets in Meta accounts. Marketing shows quickly that when numbers are scattered, trust fades. Even without any IPO plan, it pays to start records that a bank or an investor could read.
+Level Marketing has worked in Tashkent for three years and has managed more than $700,000 of ad budgets in Meta accounts. Marketing shows quickly that when numbers are scattered, trust fades. Even without any IPO plan, it pays to start records that a bank or an investor could read.
 
 Our routine is simple: a starting point, a strategy with plan versus actual, then a report on where you arrived, and we present the monthly report in person at the client's office. We suggest one table per month: ad spend, leads, sales and profit. After a few periods growth is visible in figures, not in words. A lead cost is not a sale, so keep them in separate columns. We can check your marketing numbers in a [free audit](/en/request/).
 

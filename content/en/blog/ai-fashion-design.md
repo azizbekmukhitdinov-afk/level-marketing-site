@@ -82,7 +82,7 @@ A good moodboard request has five things: season, colour (2–4), silhouette, fa
 
 ## From Level Marketing's experience: what a clothing brand should watch when selling
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands trust us, and more than $600,000 of ad budgets have been managed in Meta accounts. We have worked with more than 5 businesses in clothing, kids' goods and jewellery.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (paid ads, SMM, video, analytics), 30+ brands trust us, and more than $700,000 of ad budgets have been managed in Meta accounts. We have worked with more than 5 businesses in clothing, kids' goods and jewellery.
 
 We do not have a reliable average lead cost for clothing, so we do not quote a number and do not guess. We can give practical rules instead.
 

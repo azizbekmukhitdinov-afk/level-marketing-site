@@ -52,7 +52,7 @@ Ilovada obuna qilsangiz, narx va valyuta telefoningizdagi do‘kon oynasida ko�
 
 ## Level Marketing tajribasi: xalqaro to‘lovlarni tartibga solish
 
-Meta reklama kabinetlarida 600 000 dollardan oshiq byudjet bilan ishlagan Level Marketing sifatida xorijiy xizmatlarga muntazam pul to‘laydigan bizneslarga bitta maslahat beramiz: shaxsiy va ish obunalarini bir kartaga aralashtirmang.
+Meta reklama kabinetlarida 700 000 dollardan oshiq byudjet bilan ishlagan Level Marketing sifatida xorijiy xizmatlarga muntazam pul to‘laydigan bizneslarga bitta maslahat beramiz: shaxsiy va ish obunalarini bir kartaga aralashtirmang.
 
 Bitta jadval yuriting: xizmat nomi, kimning emaili, qaysi karta, yechilish kuni, kim javobgar. Xodim ketganda yoki karta muddati tugaganda ish to‘xtab qolmaydi. Reklama to‘lovlarida ham xuddi shu tartib kerak: karta rad etilsa, e’lon to‘xtashi mumkin va buni mijoz arizalari kamayganidan emas, jadvaldan bilgan afzal. Dam olish kuniga to‘g‘ri kelgan yechimlarni oldindan belgilab qo‘ying.
 

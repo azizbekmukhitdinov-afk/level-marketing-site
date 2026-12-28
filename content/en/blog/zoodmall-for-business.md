@@ -79,7 +79,7 @@ The same list works for ZoodMall, for Uzum, for foreign sites and for local ones
 
 ## From Level Marketing's experience: instalment and the cost of a lead
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600,000 of managed ad budgets in Meta accounts. Electronics and tools stores are one of the niches we know best from advertising numbers.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of managed ad budgets in Meta accounts. Electronics and tools stores are one of the niches we know best from advertising numbers.
 
 Across our ad accounts, electronics and tools stores (5+ projects) spent about $12,000 on lead-form ads and received about 30,000 leads, an average of $0.39 per lead. In the same accounts, once an instalment offer was added to the advertisement, the lead cost was $0.16–0.47. These are ad numbers (the price of an enquiry), not sales.
 

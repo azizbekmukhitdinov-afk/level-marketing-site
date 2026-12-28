@@ -65,7 +65,7 @@ The formula is **cost per meeting = monthly cost ÷ number of meetings**. Here 6
 
 ## From Level Marketing's experience: inbound leads next to calling
 
-We are a marketing agency in Tashkent with more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. For B2B and production businesses, across our ad accounts, lead-form ads spent about $37,000 and brought about 20,000 leads, an average of $1.89 per lead. The figure was $1.33 in the regions and $2.18 in Tashkent. We also see that a call button often works better than a form for B2B. These are advertising lead costs, not sales results.
+We are a marketing agency in Tashkent with more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. For B2B and production businesses, across our ad accounts, lead-form ads spent about $37,000 and brought about 20,000 leads, an average of $1.89 per lead. The figure was $1.33 in the regions and $2.18 in Tashkent. We also see that a call button often works better than a form for B2B. These are advertising lead costs, not sales results.
 
 Our advice is not to choose between calling and ads by instinct. Work out the cost per meeting for both. We also suggest answering an incoming enquiry within 30 minutes. Our own CRM has an AI assistant that checks the quality of sales calls and reminds the team about leads with no call. Wholesale businesses may also find the [TEH power tools case](/en/blog/case-teh-power-tools/) useful. Send us your funnel for a [free audit](/en/request/).
 

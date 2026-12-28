@@ -75,7 +75,7 @@ Telefonda:
 
 ## Level Marketing tajribasi: obunani lid narxi bilan o‘lchang
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Obuna narxini baholashning qulay yo‘li — uni o‘z sohangizdagi ariza narxiga solishtirish.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Obuna narxini baholashning qulay yo‘li — uni o‘z sohangizdagi ariza narxiga solishtirish.
 
 Reklama kabinetlarimizda lid-forma arizasi klinikalarda o‘rtacha 0,49 dollar, ta’limda 1,59, mebel va interyerda 4,39 dollar (bu reklama raqamlari, sotuv emas). Ya’ni oyiga 6,71 dollar klinika uchun taxminan 14 ta, mebel uchun 1–2 ta ariza narxi. Shartli xulosa: yangi mahsulot rasmlari har hafta reklamaga chiqsa, bu xarajat kichik; oyiga ikki-uch rasm kerak bo‘lsa, bepul versiyadan boshlang.
 

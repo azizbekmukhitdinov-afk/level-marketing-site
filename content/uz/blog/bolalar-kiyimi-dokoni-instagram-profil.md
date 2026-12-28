@@ -74,7 +74,7 @@ Muqova dizayni va tartib haqida batafsil — [aktual Stories dizayni](/blog/aktu
 
 ## Level Marketing tajribasi: bolalar tovarlari profili va birinchi soniyalar
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Kiyim, bolalar tovarlari va zargarlik buyumlari yo‘nalishida 5 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Kiyim, bolalar tovarlari va zargarlik buyumlari yo‘nalishida 5 dan ortiq loyihamiz bor.
 
 Shu tajribadan va 3 000 ga yaqin o‘z reklama videolarimizni tahlil qilishdan (transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik) amaliy xulosalar:
 

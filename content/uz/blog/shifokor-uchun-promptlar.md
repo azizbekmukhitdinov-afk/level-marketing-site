@@ -131,7 +131,7 @@ Tekshiruv: javobda bemorning davolanishi haqida hech qanday ma’lumot bo‘lmas
 
 ## Level Marketing tajribasi: tibbiyot va shifokor brendi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Klinikalar va tibbiyot bo‘yicha 15 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Klinikalar va tibbiyot bo‘yicha 15 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (Meta lead-forma reklamalari, 2026-yil noyabrgacha): tibbiyotda taxminan 65 000 dollar sarflanib, 132 000 ga yaqin lid olingan, o‘rtacha lid narxi 0,49 dollar.
 

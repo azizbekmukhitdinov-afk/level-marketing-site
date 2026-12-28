@@ -54,7 +54,7 @@ This is our suggestion rather than a required order; adjust it to your task.
 Without a task, ideas fade quickly.
 
 ## From Level Marketing's experience: check theory with figures
-Level Marketing is a Tashkent agency: more than 30 brands have trusted us and over $600,000 in ad budgets has gone through our accounts. Books advise earning attention from the first seconds; we tested this ourselves by transcribing about 3,000 of our own ad videos and comparing hook rate, hold rate and lead cost, which shaped our rules on openings and video length. Niches also differ widely: electronics stores averaged $0.39 per lead and furniture $4.39 (advertising metrics, not sales). So check general book advice against your niche. To review your marketing together, [request a free audit](/en/request/). Once you pick an idea, test it in one advert or post and compare enquiries with the old text for two weeks.
+Level Marketing is a Tashkent agency: more than 30 brands have trusted us and over $700,000 in ad budgets has gone through our accounts. Books advise earning attention from the first seconds; we tested this ourselves by transcribing about 3,000 of our own ad videos and comparing hook rate, hold rate and lead cost, which shaped our rules on openings and video length. Niches also differ widely: electronics stores averaged $0.39 per lead and furniture $4.39 (advertising metrics, not sales). So check general book advice against your niche. To review your marketing together, [request a free audit](/en/request/). Once you pick an idea, test it in one advert or post and compare enquiries with the old text for two weeks.
 
 ## A six-week reading plan
 - **Week 1:** Positioning, with a competitor list and your sentence.

@@ -59,7 +59,7 @@ Parolni ulashmang. [Yandex qo‘llanmasiga](https://b2b.yandex.ru/adv/edu/materi
 
 ## Level Marketing tajribasi: kabinet kimning nomida
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Qoidamiz kabinet turidan qat’i nazar bir xil maslahatga olib keladi: reklama akkaunti biznes egasining nomida bo‘lsin, bajaruvchiga faqat ruxsat bering.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Qoidamiz kabinet turidan qat’i nazar bir xil maslahatga olib keladi: reklama akkaunti biznes egasining nomida bo‘lsin, bajaruvchiga faqat ruxsat bering.
 
 Sababi oddiy. Kampaniya tarixi, statistika va to‘lov o‘sha loginda qoladi. Uni freelancer shaxsiy pochtasida ochsa, hamkorlik tugaganda hammasi u bilan ketadi, Direct’da esa e’lonlarni boshqa loginga ko‘chirish oson emas. Shuning uchun kabinet ochishdan oldin uch narsani yozib qo‘ying: login egasi kim, zaxira telefon kimniki, to‘lov kim nomidan. Reklama va arizalar hisobini tartibga solishni xohlasangiz, [bepul audit](/ariza/)ga yoziling.
 

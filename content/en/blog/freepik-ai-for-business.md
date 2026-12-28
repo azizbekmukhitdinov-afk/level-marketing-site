@@ -60,7 +60,7 @@ I found no official information on Magnific/Freepik availability in Uzbekistan. 
 
 ## From Level Marketing's experience: judge AI visuals by ad results
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets in Meta accounts. On video we have concrete experience: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets in Meta accounts. On video we have concrete experience: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules on hooks and video length come from that.
 
 What that means for Freepik AI: a 5-second AI clip is not an ad, it is raw material. An ad is hook, offer and call to action together. Across our ad accounts, the average cost of a lead-form lead is:
 

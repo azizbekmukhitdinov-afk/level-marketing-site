@@ -74,7 +74,7 @@ For covers and order see [Instagram Highlights design](/en/blog/instagram-highli
 
 ## From Level Marketing's experience: kids' goods profiles and the first seconds
 
-Level Marketing is a 3-year-old marketing agency in Tashkent: 25+ specialists (paid ads, SMM, video, analytics), more than 50 projects and over $600,000 of Meta ad budgets managed. In clothing, kids' goods and jewellery we have worked on more than 5 projects.
+Level Marketing is a 3-year-old marketing agency in Tashkent: 25+ specialists (paid ads, SMM, video, analytics), more than 50 projects and over $700,000 of Meta ad budgets managed. In clothing, kids' goods and jewellery we have worked on more than 5 projects.
 
 From that work, and from studying about 3,000 of our own ad videos (we transcribed them and compared hook rate, hold rate and lead cost), a few working rules follow:
 

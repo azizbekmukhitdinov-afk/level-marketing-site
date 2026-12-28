@@ -65,7 +65,7 @@ Klassik variant [Biznes model: 9 blokli kanva bilan bir varaqda tushuntirish](/b
 
 ## Level Marketing tajribasi: “kanallar” blokini tekshirish
 
-Toshkentdagi marketing agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Canvas’da “Instagram” deb yozish oson, lekin u bitta so‘z hali kanal ishlashini isbotlamaydi.
+Toshkentdagi marketing agentligimiz 3 yildan beri ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Canvas’da “Instagram” deb yozish oson, lekin u bitta so‘z hali kanal ishlashini isbotlamaydi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda Toshkentda $1,27, viloyatlarda $2,13; til markazlarida odatda $2–4 oralig‘ida bo‘ladi. Mebel va interyerda o‘rtacha $4,39. Bu arizalar narxi, xarid emas. Shunday diapazon xarajat va daromad bloklarini real raqam bilan bog‘lashga yordam beradi: lid narxini arizadan to‘lovga o‘tish ulushiga bo‘lsangiz, bitta mijozning taxminiy narxi chiqadi.
 

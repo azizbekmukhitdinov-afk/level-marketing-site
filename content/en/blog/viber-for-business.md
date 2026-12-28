@@ -67,7 +67,7 @@ Calculation: 6 / 120 = 5%. Our rule: if at least 15–20% of respondents choose 
 
 ## From Level Marketing's experience: what the customer poll settles when choosing a channel
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, our team has 25+ specialists, and we have managed more than $600,000 of ad budgets in Meta accounts. One rule follows from that work: the messaging channel is the step after the ad, and it is where a lead is lost most often.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, our team has 25+ specialists, and we have managed more than $700,000 of ad budgets in Meta accounts. One rule follows from that work: the messaging channel is the step after the ad, and it is where a lead is lost most often.
 
 Across our ad accounts, the average cost of a lead-form lead is about $1.59 in education, $0.49 in medicine and $1.89 in B2B and production. In furniture a message to DM (not a lead form) cost about $1.2. These are ad numbers, not sales. The practical conclusion: the more a lead costs, the more money each unanswered enquiry wastes.
 

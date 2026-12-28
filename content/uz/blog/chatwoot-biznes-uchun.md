@@ -60,7 +60,7 @@ Xulosa: 3–5 operatorli kichik jamoa uchun Cloud ko‘pincha arzonroq va xavfsi
 
 ## Level Marketing tajribasi: uch menejer bitta mijozga yozmasligi uchun
 
-Uchta menejer bir xil mijozga ikki marta javob bersa yoki hech biri javob bermasa, reklama puli bekor ketadi. Level Marketing — Toshkentdagi 3 yoshli agentlik, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan, $600 000 dan ortiq reklama byudjetini boshqargan. Shu tajribadan amaliy qoidalar chiqdi.
+Uchta menejer bir xil mijozga ikki marta javob bersa yoki hech biri javob bermasa, reklama puli bekor ketadi. Level Marketing — Toshkentdagi 3 yoshli agentlik, 30 dan ortiq brend va 50 dan ortiq loyiha bilan ishlagan, $700 000 dan ortiq reklama byudjetini boshqargan. Shu tajribadan amaliy qoidalar chiqdi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma lidi narxi (reklama raqami, sotuv emas): elektronika va asbob-uskuna do‘konlarida $0,39, ta’limda $1,59, B2B’da $1,89, mebel va interyerda $4,39. Mebelda DM’ga xabar taxminan $1,2 turadi. Bundan ikkita xulosa:
 

@@ -77,7 +77,7 @@ Nashr qilish qoidasi: Shedevrum lentasiga reklama matni va tijoriy sayt havolala
 
 ## Level Marketing tajribasi: AI rasm va organik video
 
-Biz Level Marketing — Toshkentdagi agentlikmiz, jamoamizda target, SMM, video va analitika bo‘yicha 25+ mutaxassis ishlaydi. Uch yil ichida 50 dan ortiq loyiha olib bordik va Meta kabinetlarida $600 000 dan ko‘p reklama byudjetini boshqardik, shuning uchun ijtimoiy tarmoq rasmlariga raqamlar orqali qaraymiz.
+Biz Level Marketing — Toshkentdagi agentlikmiz, jamoamizda target, SMM, video va analitika bo‘yicha 25+ mutaxassis ishlaydi. Uch yil ichida 50 dan ortiq loyiha olib bordik va Meta kabinetlarida $700 000 dan ko‘p reklama byudjetini boshqardik, shuning uchun ijtimoiy tarmoq rasmlariga raqamlar orqali qaraymiz.
 
 Ijtimoiy tarmoq kontenti bo‘yicha tavsiyamiz: AI rasm fon va ilhom bo‘lsin, hikoyani esa haqiqiy odam va haqiqiy mahsulot aytsin. Biz o‘z reklama videolarimizning taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirdik; shundan hook va uzunlik bo‘yicha qoidalarimiz chiqqan. Organik video natijasi haqida [iTOPS keysi: 3 oyda 6 million organik ko‘rish](/blog/keys-itops/) maqolasini o‘qing.
 

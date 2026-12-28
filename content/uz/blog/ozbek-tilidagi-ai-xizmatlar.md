@@ -84,7 +84,7 @@ Ko‘rib turganingizdek, bitta «eng yaxshi» vosita yo‘q: matn uchun A yoki C
 
 ## Level Marketing tajribasi: o‘zbekcha nutq va matn bilan amaliy ish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, reklama kabinetlarida 600 000 dollardan ko‘p byudjet. Mijozlarimiz o‘zbekcha ham, ruscha ham gaplashadi, shuning uchun til masalasi bizga kundalik ish.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yoshda, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, reklama kabinetlarida 700 000 dollardan ko‘p byudjet. Mijozlarimiz o‘zbekcha ham, ruscha ham gaplashadi, shuning uchun til masalasi bizga kundalik ish.
 
 Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girdik va hook, ushlab turish hamda lid narxini solishtirdik. Shu sababli amaliy qoidamiz: o‘zbek tilidagi transkripsiya sifati vositaga qarab farq qilishi mumkin, shuning uchun to‘liq ish boshlashdan oldin o‘z yozuvlaringizdan 1–2 daqiqalik namuna oling va natijani qo‘lda tekshiring. Aynan shu uchun yuqoridagi jadvalda «nutq → matn» alohida qator.
 

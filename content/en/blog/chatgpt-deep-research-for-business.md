@@ -85,7 +85,7 @@ In a dossier collect only public professional information, not a person's privat
 
 ## From Level Marketing's experience: who checks the research
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. Research is daily work for us, so here is how we treat an AI report.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. Research is daily work for us, so here is how we treat an AI report.
 
 First rule: AI gathers, a human decides. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. A machine produces texts and tables quickly, but the rule "which hook works" is drawn by a person from the numbers. Treat a deep research report the same way: it is a hypothesis, and you find the proof.
 

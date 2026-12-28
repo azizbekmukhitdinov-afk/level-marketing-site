@@ -88,7 +88,7 @@ Qoida: jadvaldagi «dan» so‘zi ostida har doim sababni yozing («narx uzunlik
 
 ## Level Marketing tajribasi: soch ustasi profili va raqamlar
 
-Level Marketing’da 25 dan ortiq mutaxassis ishlaydi, biz 50 dan ortiq loyiha bilan ishlaganmiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu amaliyotdan soch ustasiga foydali bo‘lgan uch qoida quyida.
+Level Marketing’da 25 dan ortiq mutaxassis ishlaydi, biz 50 dan ortiq loyiha bilan ishlaganmiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu amaliyotdan soch ustasiga foydali bo‘lgan uch qoida quyida.
 
 Birinchi qoida — video hook’dan boshlansin. Biz o‘zimizning 3 000 ga yaqin reklama videomizni transkripsiya qilib, hook va ushlab qolish ko‘rsatkichlarini lid narxi bilan solishtirganmiz; hook bo‘yicha qoidalarimiz shu ishdan chiqqan. Keratin uchun amaliy xulosa: Reels’ni silliq, yaltiroq natijadan boshlang («keyin» holati), qanday bajarilishini esa keyin ko‘rsating. Hook g‘oyalari — [Reels uchun hooklar](/blog/reels-uchun-hooklar/) maqolasida.
 

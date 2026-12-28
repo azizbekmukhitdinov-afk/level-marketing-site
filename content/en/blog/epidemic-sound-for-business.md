@@ -65,7 +65,7 @@ The official page does not say whether Uzbek is among the voices: listen during 
 
 ## From Level Marketing's experience: clear the music before the ad budget
 
-Pick music for an ad before the shoot, not after the edit. Level Marketing is a marketing agency in Tashkent, 3 years in business, with 25+ specialists, more than 50 projects and over $600,000 in ad budgets managed in Meta accounts.
+Pick music for an ad before the shoot, not after the edit. Level Marketing is a marketing agency in Tashkent, 3 years in business, with 25+ specialists, more than 50 projects and over $700,000 in ad budgets managed in Meta accounts.
 
 A 48-hour Reels turnaround leaves no room to check a licence at the last minute: build a shortlist of 10-15 approved tracks in advance and mark the plan and channel next to each. We present the monthly report in person at the client's office, and a "music and licences" line in that report builds trust.
 

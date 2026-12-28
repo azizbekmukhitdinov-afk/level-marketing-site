@@ -82,7 +82,7 @@ Unreal Engine asosan uchinchi holatda o‘zini oqlaydi. Sotuv bo‘limida ekran 
 
 ## Level Marketing tajribasi: chiroyli sayr hali ariza emas
 
-Level Marketing Meta kabinetlarida 600 000 dollardan oshiq reklama byudjetini boshqargan. Portfelimizda ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyiha bor, hisoblarimizda shu yo‘nalishdagi o‘rtacha lead-forma arizasi 2,02 dollar, butun mamlakat bo‘yicha 1,29 dollar turgan. Ochiq keyslardan biri: [Global Avenue keysi](/blog/keys-global-avenue/).
+Level Marketing Meta kabinetlarida 700 000 dollardan oshiq reklama byudjetini boshqargan. Portfelimizda ko‘chmas mulk va qurilish bo‘yicha 10 dan ortiq loyiha bor, hisoblarimizda shu yo‘nalishdagi o‘rtacha lead-forma arizasi 2,02 dollar, butun mamlakat bo‘yicha 1,29 dollar turgan. Ochiq keyslardan biri: [Global Avenue keysi](/blog/keys-global-avenue/).
 
 Maslahatimiz: qimmat 3D loyihaga kirishdan oldin oddiy suratlar va qisqa video bilan qaysi taklif va xonadon turiga qiziqish yuqoriligini sinang. Keyin vizualizatsiyani aynan o‘shanga qarating. Reklama rejangizni birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

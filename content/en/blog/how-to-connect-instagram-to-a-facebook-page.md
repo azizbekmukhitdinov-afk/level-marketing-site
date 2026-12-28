@@ -60,7 +60,7 @@ Afterwards you can set up [sharing Reels to Facebook](/en/blog/how-to-share-inst
 
 ## From Level Marketing's experience: access should stay with the client
 
-For context, Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 600,000 dollars of ad budgets managed in Meta accounts. Before launching ads we check the link between Page and account first: without it ads and messages end up scattered.
+For context, Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists and over 700,000 dollars of ad budgets managed in Meta accounts. Before launching ads we check the link between Page and account first: without it ads and messages end up scattered.
 
 Our advice: keep the assets in the business owner’s name and give contractors and staff only the access level they need. Record who made the connection, when and in which portfolio; this saves hours when someone leaves. Once messages arrive in one place, set a response time. We aim to reply to a lead within 30 minutes, and messages from the connected Page count too.
 

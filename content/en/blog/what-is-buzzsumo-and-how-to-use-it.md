@@ -43,7 +43,7 @@ Shares do not mean sales. Tie the topic to the customer's question and your offe
 
 ## From Level Marketing's experience: popularity is not an enquiry
 
-Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 50 projects and over 600,000 dollars of ad budgets. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. Our monthly report is presented in person at the client's office.
+Level Marketing is a marketing agency in Tashkent with 3 years of work, more than 50 projects and over 700,000 dollars of ad budgets. We studied about 3,000 of our own ad videos, comparing hook rate, hold rate and lead cost. Our monthly report is presented in person at the client's office.
 
 Before planning a topic others share widely, ask how it affects your customer's decision. A popular piece unrelated to your offer brings no enquiries. Test each idea in a small way and count enquiries, not views. To see whether your content and ads work towards one goal, [request a free audit](/en/request/).
 

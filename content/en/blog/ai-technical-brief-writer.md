@@ -99,7 +99,7 @@ Prompts 3 and 6 are the most valuable for beginners: they show what your own eye
 
 ## From Level Marketing's experience: a brief is point A and the acceptance condition
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, have worked on more than 50 projects, managed over $600,000 in ad budgets, and are trusted by 30+ brands. Our work follows six steps: brief (point A) → strategy (plan versus actual) → content → launch → optimisation → report (point B).
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, have worked on more than 50 projects, managed over $700,000 in ad budgets, and are trusted by 30+ brands. Our work follows six steps: brief (point A) → strategy (plan versus actual) → content → launch → optimisation → report (point B).
 
 A practical rule for anyone writing a brief follows from this sequence: every task must define two points clearly.
 

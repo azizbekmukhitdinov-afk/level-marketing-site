@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var D = document, U = {"gads": "AW-300446964", "lead": "AW-300446964/h2TSCL_Im7YdEPTpoY8B", "modal": "<div class=\"lm-modal\" id=\"lead-modal\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Book a free audit\">\n  <form class=\"lead-form lm-box\" action=\"https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi\" method=\"post\" data-lang=\"en\" data-phone-bad=\"Please enter the full phone number\" data-need-label=\"What do you need?\">\n    <button class=\"lm-x\" type=\"button\" aria-label=\"×\">×</button>\n    <div class=\"lf-fields\">\n      <h2>Book a free audit</h2>\n      <p class=\"muted\">We call back within 30 minutes</p>\n      <label>Your name<input name=\"name\" required maxlength=\"80\" autocomplete=\"name\"></label>\n      <label>Phone<input name=\"phone\" type=\"tel\" required maxlength=\"25\" autocomplete=\"tel\" value=\"+998 \" inputmode=\"tel\"></label>\n      <label>Your business and goal<input name=\"niche\" required maxlength=\"200\" placeholder=\"E.g.: restaurant, need more leads from Instagram\"></label>\n      <fieldset class=\"need\"><legend>What do you need?</legend><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Paid social ads\" required><span>Paid social ads</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"SMM and content\"><span>SMM and content</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Reels / video\"><span>Reels / video</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"All of it\"><span>All of it</span></label></fieldset>\n      <input class=\"hp\" name=\"hp\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <button class=\"btn\" type=\"submit\">Send request</button>\n      <p class=\"consent\">By clicking the button you agree to the <a href=\"/en/privacy/\">privacy policy</a>.</p>\n      <p class=\"lf-err\" role=\"alert\">Could not send. Please call us or write on Telegram: <a href=\"tel:+998874259090\">+998 87 425 90 90</a> · <a href=\"https://t.me/levelhr\" target=\"_blank\" rel=\"noopener\">@levelhr</a></p>\n    </div>\n    <div class=\"lf-ok\"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>\n  </form>\n</div>"};
+  var D = document, U = {"gads": "AW-300446964", "lead": "AW-300446964/h2TSCL_Im7YdEPTpoY8B", "modal": "<div class=\"lm-modal\" id=\"lead-modal\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Book a free audit\">\n  <form class=\"lead-form lm-box\" action=\"https://hook.eu2.make.com/an8o5307xfa32qt9kxvrnjtibu878iyi\" method=\"post\" data-lang=\"en\" data-phone-bad=\"Please enter the full phone number\" data-need-label=\"What do you need?\">\n    <button class=\"lm-x\" type=\"button\" aria-label=\"×\">×</button>\n    <div class=\"lf-fields\">\n      <h2>Book a free audit</h2>\n      <p class=\"muted\">We get in touch within 30 minutes during working hours</p>\n      <label>Your name<input name=\"name\" required maxlength=\"80\" autocomplete=\"name\"></label>\n      <label>Phone<input name=\"phone\" type=\"tel\" required maxlength=\"25\" autocomplete=\"tel\" value=\"+998 \" inputmode=\"tel\"></label>\n      <label>Your business and goal<input name=\"niche\" required maxlength=\"200\" placeholder=\"E.g.: restaurant, need more leads from Instagram\"></label>\n      <fieldset class=\"need\"><legend>What do you need?</legend><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Paid social ads\" required><span>Paid social ads</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"SMM and content\"><span>SMM and content</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"Reels / video\"><span>Reels / video</span></label><label class=\"opt\"><input type=\"radio\" name=\"need\" value=\"All of it\"><span>All of it</span></label></fieldset>\n      <input class=\"hp\" name=\"hp\" tabindex=\"-1\" autocomplete=\"off\" aria-hidden=\"true\">\n      <button class=\"btn\" type=\"submit\">Send request</button>\n      <p class=\"consent\">By clicking the button you agree to the <a href=\"/en/privacy/\">privacy policy</a>.</p>\n      <p class=\"lf-err\" role=\"alert\">Could not send. Please call us or write on Telegram: <a href=\"tel:+998874259090\">+998 87 425 90 90</a> · <a href=\"https://t.me/levelhr\" target=\"_blank\" rel=\"noopener\">@levelhr</a></p>\n    </div>\n    <div class=\"lf-ok\"><h2>Thank you, your request is in!</h2><p>A marketer will contact you within 30 minutes during working hours.</p></div>\n  </form>\n</div>", "bar": "<nav class=\"mbar\" aria-label=\"Contact us\"><a href=\"tel:+998874259090\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 3.5h4l1.6 4.6-2.3 1.7a13 13 0 0 0 5.9 5.9l1.7-2.3 4.6 1.6v4a1.8 1.8 0 0 1-2 1.8A17 17 0 0 1 3.200 5.500a1.8 1.8 0 0 1 1.8-2Z\"/></svg>Call</a><a href=\"https://t.me/levelhr\" target=\"_blank\" rel=\"noopener\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M21 4 3 11.200l6 2.100L11.300 20l3.200-4 4.500 3.300L21 4ZM9 13.300 16.500 8\"/></svg>Telegram</a><a class=\"btn\" href=\"/en/request/\" data-lead>Free audit</a></nav>"};
   /* Google tag: conversions work at once, the heavy script itself waits until the reader does something */
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
@@ -16,7 +16,15 @@
     var later = function () { setTimeout(loadTag, 5000); };
     if (D.readyState === 'complete') later(); else addEventListener('load', later);
   }
-  D.body.insertAdjacentHTML('beforeend', U.modal);
+  D.body.insertAdjacentHTML('beforeend', U.modal + U.bar);
+  /* the bar with three ways to reach us: on a phone, after the first screen, and only while no other button or form is in sight */
+  var bar = D.querySelector('.mbar'), near = new Set(), tick = false;
+  if (bar && window.IntersectionObserver) {
+    var place = function () { tick = false; bar.classList.toggle('on', scrollY > innerHeight * .8 && !near.size); };
+    var io = new IntersectionObserver(function (list) { list.forEach(function (e) { near[e.isIntersecting ? 'add' : 'delete'](e.target); }); place(); });
+    D.querySelectorAll('.lead-hero, .final, .foot, .post-cta, .c-out, #contact, .nbox, main .btn').forEach(function (e) { io.observe(e); });
+    addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(place); } }, {passive: true});
+  }
 })();
 (function () {
   var q = new URLSearchParams(location.search), us = (q.get('utm_source') || '').toLowerCase(), src = '';
@@ -47,6 +55,11 @@
       var need = f.querySelector('[name=need]:checked');
       if (need) d.set('niche', (d.get('niche') || '') + ' | ' + f.dataset.needLabel + ': ' + need.value);
       d.delete('need');
+      f.querySelectorAll('[data-add]').forEach(function (x) {
+        var c = x.tagName === 'SELECT' ? x : x.querySelector(':checked');
+        if (c && c.value) d.set('niche', (d.get('niche') || '') + ' | ' + x.dataset.add + ': ' + c.value);
+      });
+      d.delete('how'); d.delete('budget');
       d.set('source', keep.source || 'Sayt levelm.uz');
       d.set('utm_source', keep.utm_source || '');
       d.set('utm_campaign', keep.utm_campaign || '');
@@ -88,7 +101,7 @@
 })();
 (function () {
   'use strict';
-  var D = document, U = {"index": "/search/en.json", "blog": "/en/blog/", "none": "Nothing found. Try another word or pick a topic.", "topics": ["Social ads", "Instagram", "Video", "Leads", "SMM", "Telegram", "Google and SEO", "Industries", "Choosing an agency", "Brand", "Sales", "CRM and KPI", "AI", "Start a business", "Finance", "Tax and law", "Trade", "Team", "Careers", "Apps", "Security", "Case"], "panel": "<div class=\"s-panel\" id=\"s-panel\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Search\"><div class=\"s-box\"><button class=\"s-x\" type=\"button\" aria-label=\"Close\">×</button><form class=\"search\" id=\"s-form\" role=\"search\" action=\"/en/blog/\" method=\"get\"><label><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.2 16.2 21 21\"/></svg><input type=\"search\" name=\"q\" placeholder=\"For example: ad budget\" aria-label=\"Search\" autocomplete=\"off\" enterkeyhint=\"search\"></label><div class=\"s-out\" hidden></div></form><div class=\"chips wraps\"><a class=\"chip\" href=\"/en/topic/social-ads/\">Social ads</a><a class=\"chip\" href=\"/en/topic/instagram/\">Instagram</a><a class=\"chip\" href=\"/en/topic/video-and-reels/\">Video</a><a class=\"chip\" href=\"/en/topic/leads/\">Leads</a><a class=\"chip\" href=\"/en/topic/smm-and-content/\">SMM</a><a class=\"chip\" href=\"/en/topic/telegram/\">Telegram</a><a class=\"chip\" href=\"/en/topic/google-and-seo/\">Google and SEO</a><a class=\"chip\" href=\"/en/topic/marketing-by-industry/\">Industries</a><a class=\"chip\" href=\"/en/topic/marketing-agency/\">Choosing an agency</a><a class=\"chip\" href=\"/en/topic/brand-and-design/\">Brand</a><a class=\"chip\" href=\"/en/topic/sales/\">Sales</a><a class=\"chip\" href=\"/en/topic/crm-and-analytics/\">CRM and KPI</a></div></div></div>"};
+  var D = document, U = {"index": "/search/en.json", "blog": "/en/blog/", "none": "Nothing found. Try another word or pick a topic.", "close": "Close", "topics": ["Social ads", "Instagram", "Video", "Leads", "SMM", "Telegram", "Google and SEO", "Industries", "Choosing an agency", "Brand", "Sales", "CRM and KPI", "AI", "Start a business", "Finance", "Tax and law", "Trade", "Team", "Careers", "Apps", "Security", "Case"], "panel": "<div class=\"s-panel\" id=\"s-panel\" hidden role=\"dialog\" aria-modal=\"true\" aria-label=\"Search\"><div class=\"s-box\"><button class=\"s-x\" type=\"button\" aria-label=\"Close\">×</button><form class=\"search\" id=\"s-form\" role=\"search\" action=\"/en/blog/\" method=\"get\"><label><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"M16.2 16.2 21 21\"/></svg><input type=\"search\" name=\"q\" placeholder=\"For example: ad budget\" aria-label=\"Search\" autocomplete=\"off\" enterkeyhint=\"search\"></label><div class=\"s-out\" hidden></div></form><div class=\"chips wraps\"><a class=\"chip\" href=\"/en/topic/social-ads/\">Social ads</a><a class=\"chip\" href=\"/en/topic/instagram/\">Instagram</a><a class=\"chip\" href=\"/en/topic/video-and-reels/\">Video</a><a class=\"chip\" href=\"/en/topic/leads/\">Leads</a><a class=\"chip\" href=\"/en/topic/smm-and-content/\">SMM</a><a class=\"chip\" href=\"/en/topic/telegram/\">Telegram</a><a class=\"chip\" href=\"/en/topic/google-and-seo/\">Google and SEO</a><a class=\"chip\" href=\"/en/topic/marketing-by-industry/\">Industries</a><a class=\"chip\" href=\"/en/topic/marketing-agency/\">Choosing an agency</a><a class=\"chip\" href=\"/en/topic/brand-and-design/\">Brand</a><a class=\"chip\" href=\"/en/topic/sales/\">Sales</a><a class=\"chip\" href=\"/en/topic/crm-and-analytics/\">CRM and KPI</a></div></div></div>"};
   /* menu */
   var burger = D.querySelector('.burger');
   function shut() { D.body.classList.remove('menu-open'); if (burger) burger.setAttribute('aria-expanded', false); }
@@ -100,7 +113,7 @@
   /* pages open faster: the browser fetches a page when the reader is about to open it */
   if (window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {
     var r = D.createElement('script'); r.type = 'speculationrules';
-    r.textContent = JSON.stringify({prefetch: [{where: {and: [{href_matches: '/*'}, {not: {href_matches: '/*.(jpg|xml|json)'}}]}, eagerness: 'moderate'}]});
+    r.textContent = JSON.stringify({prefetch: [{where: {and: [{href_matches: '/*'}, {not: {href_matches: '/*.(jpg|xml|json|mp4)'}}]}, eagerness: 'moderate'}]});
     D.head.appendChild(r);
   }
   /* search: the list of titles is loaded only when somebody searches */
@@ -180,6 +193,19 @@
         D.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) closePanel(); });
       }
       last = b; panel.hidden = false; D.body.classList.add('s-open'); hold(true); ps.input.focus();
+    });
+  });
+  /* client videos open in a window */
+  D.querySelectorAll('[data-video]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (!window.HTMLDialogElement) return;
+      e.preventDefault();
+      var d = D.createElement('dialog'); d.className = 'vd'; d.setAttribute('aria-label', a.getAttribute('aria-label'));
+      d.innerHTML = '<button type="button" aria-label="' + U.close + '">×</button><video controls autoplay playsinline poster="' + a.querySelector('img').getAttribute('src') + '"><source src="' + a.getAttribute('href') + '" type="video/mp4">'
+        + JSON.parse(a.dataset.video).map(function (s) { return '<track kind="subtitles" srclang="' + s[0] + '" label="' + s[1] + '" src="' + s[2] + '"' + (s[3] ? ' default' : '') + '>'; }).join('') + '</video>';
+      D.body.appendChild(d); d.showModal();
+      d.addEventListener('close', function () { d.remove(); a.focus(); });
+      d.addEventListener('click', function (x) { if (x.target === d || x.target.tagName === 'BUTTON') d.close(); });
     });
   });
   /* the chip of the open topic is in view */

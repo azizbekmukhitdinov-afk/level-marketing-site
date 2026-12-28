@@ -66,7 +66,7 @@ Narx material, o‘lcham, joy balandligi va o‘rnatishga bog‘liq. Aniq narxni
 
 ## Level Marketing tajribasi: bir qarashda bitta fikr
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida boshqargan byudjetimiz 600 000 dollardan oshgan. O‘z reklama videolarimizdan taxminan 3 000 tasini o‘rganib chiqqanmiz, hook (boshlang‘ich soniyalar) bo‘yicha qoidalarimiz shundan kelib chiqqan. Bannerga ham shunday yondashishni maslahat beramiz: odam unga bir necha soniya ajratadi, shuning uchun bitta xabar qoldiring.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida boshqargan byudjetimiz 700 000 dollardan oshgan. O‘z reklama videolarimizdan taxminan 3 000 tasini o‘rganib chiqqanmiz, hook (boshlang‘ich soniyalar) bo‘yicha qoidalarimiz shundan kelib chiqqan. Bannerga ham shunday yondashishni maslahat beramiz: odam unga bir necha soniya ajratadi, shuning uchun bitta xabar qoldiring.
 
 Maslahat: bannerni tasdiqlashdan oldin telefon ekranida kichraytirib yoki 5 metrdan ko‘ring — asosiy fikr o‘qiladimi? Reklama kreativlaringizni ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/). Ikki xil sarlavha bilan sinab, qaysisi ko‘proq qo‘ng‘iroq keltirganini yozing. Shu yozuv keyingi banner buyurtmasida pulni to‘g‘ri sarflashga yordam beradi. Har bir aksiyadan keyin qisqa xulosani sanasi bilan yozib qo‘ying.
 

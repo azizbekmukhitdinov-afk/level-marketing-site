@@ -67,7 +67,7 @@ Shuningdek, jami dars sonini tekshiring: guruh talab qilgan soat soni jadvaldagi
 
 ## Level Marketing tajribasi: bo‘sh o‘rin jadvalda ham, reklamada ham pul
 
-Jadval aslida o‘rinlar xaritasi: har bir bo‘sh o‘rin — yo‘qotilgan daromad. O‘quv markazi uchun bu reklama bilan bog‘liq. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 30 dan ortiq brend va Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz.
+Jadval aslida o‘rinlar xaritasi: har bir bo‘sh o‘rin — yo‘qotilgan daromad. O‘quv markazi uchun bu reklama bilan bog‘liq. Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, 30 dan ortiq brend va Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz. Ta’lim sohasida 25 dan ortiq loyiha bilan ishlaganmiz.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari, 2026-yil noyabrgacha): ta’lim sohasida taxminan $146 000 sarf, taxminan 92 000 lid, o‘rtacha lid narxi $1,59.
 

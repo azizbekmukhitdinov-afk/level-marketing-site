@@ -114,7 +114,7 @@ Bu misolda eng katta yo‘qotish «bog‘lanilgan — uchrashuv» orasida: 41 da
 
 ## Level Marketing tajribasi: CRM javob tezligini ko‘rsatsin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet. Bizda lidga 30 daqiqa ichida javob berish tartibi bor, o‘z CRM’imizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet. Bizda lidga 30 daqiqa ichida javob berish tartibi bor, o‘z CRM’imizdagi AI yordamchi esa sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Shundan Bitrix24’da ishlatish uchun uchta amaliy qoida chiqadi. Birinchisi: «Yangi ariza» bosqichida keyingi ishsiz karta qolmasin. Ikkinchisi: har kuni ertalab rahbar kanbanning birinchi ikki ustunini ochsin, eng eski kartadan boshlasin. Uchinchisi: rad sababi tanlanmagan sdelka yopilmasin, aks holda reklama sifatini baholab bo‘lmaydi.
 

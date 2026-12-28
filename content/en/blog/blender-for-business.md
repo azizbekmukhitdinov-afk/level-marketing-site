@@ -66,7 +66,7 @@ Cycles is Blender's built-in physically based renderer. Denoising is in its sett
 
 ## From Level Marketing's experience: a 3D shot and furniture ads
 
-Level Marketing is a marketing agency in Tashkent, three years old; 30+ brands trust us, and across more than 50 projects we have managed over $600,000 of ad budgets. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work.
+Level Marketing is a marketing agency in Tashkent, three years old; 30+ brands trust us, and across more than 50 projects we have managed over $700,000 of ad budgets. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work.
 
 In furniture and interior we have 20+ projects. Across our ad accounts (Meta lead-form ads) the averages are about $20,000 of spend, about 4,600 leads and an average lead cost of $4.39. These are ad numbers, not sales. The practical picture: interior design is the most expensive direction, ready furniture and mattresses run $0.2–3, and a message to DM costs about $1.2.
 

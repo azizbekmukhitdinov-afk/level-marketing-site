@@ -57,7 +57,7 @@ Javoblarni so‘zma-so‘z yozing va suhbatdan keyin takrorlanadigan iboralarni 
 
 ## Level Marketing tajribasi: reklama talabni ko‘rsatadi, lekin kafolatlamaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Startaplarga eng arzon talab sinovlaridan biri lid-forma ekanini aytamiz, ammo lid va sotuvni aralashtirmaslik kerak.
+Level Marketing — Toshkentdagi marketing agentligi, reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Startaplarga eng arzon talab sinovlaridan biri lid-forma ekanini aytamiz, ammo lid va sotuvni aralashtirmaslik kerak.
 
 Kabinetlarimizda ta’lim sohasida o‘rtacha lid 1,59 dollar, ko‘chmas mulk va qurilishda 2,02 dollar chiqqan. Ta’limda bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi.
 

@@ -45,7 +45,7 @@ Check the artwork before printing. Under article 6 of the [Law on Advertising](h
 
 ## From Level Marketing's experience: from banner to enquiry
 
-Level Marketing is a Tashkent agency, three years in business, with more than 600,000 dollars of budgets managed in Meta ad accounts. Online we measure each channel separately by enquiries and their cost. Apply the same to banners: a separate phone number or QR code shows which site brings calls.
+Level Marketing is a Tashkent agency, three years in business, with more than 700,000 dollars of budgets managed in Meta ad accounts. Online we measure each channel separately by enquiries and their cost. Apply the same to banners: a separate phone number or QR code shows which site brings calls.
 
 Our second advice is one banner, one offer. We studied about 3,000 of our own ad videos and learned how much a clear opening matters; in print the rule is simple, because a passer-by reads one idea at a glance. Checking a client's artwork this way will set you apart. To plan outdoor and online together, [request a free audit](/en/request/).
 

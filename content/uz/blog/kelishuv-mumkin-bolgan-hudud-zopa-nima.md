@@ -53,7 +53,7 @@ Bozor narxlarini, ularning mavsumini, shoshilinchligini va muqobillarini o‘rga
 
 ## Level Marketing tajribasi: chegarani raqam bilan bilish
 
-Level Marketing — Toshkentdagi marketing agentligi; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, B2B va ishlab chiqarishda lid-forma arizasi $1,89, ko‘chmas mulk va qurilishda $2,02 bo‘lgan (noyabr 2026 gacha; bular ariza narxi, sotuv emas).
+Level Marketing — Toshkentdagi marketing agentligi; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha o‘rtacha, B2B va ishlab chiqarishda lid-forma arizasi $1,89, ko‘chmas mulk va qurilishda $2,02 bo‘lgan (noyabr 2026 gacha; bular ariza narxi, sotuv emas).
 
 Muzokaraga foydasi shuki, o‘z tomoningizdagi chegarani taxmin bilan emas, hisob bilan qo‘ying: mijozni jalb qilish xarajati tannarxga kiradi. Ariza narxi yuqori bo‘lsa, chegirmaga joy kamayadi. O‘z yo‘nalishingizdagi xarajatni ko‘rib chiqish uchun [bepul audit arizasi](/ariza/) qoldiring.
 

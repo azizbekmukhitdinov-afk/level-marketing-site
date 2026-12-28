@@ -45,7 +45,7 @@ Ish haqi kechiktirilsa ish beruvchi javobgarligi ikki qismdan iborat: xodimga ha
 
 ## Level Marketing tajribasi: kassa rejasi va reklama byudjeti
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklamaga pul sarflashni rejalashtirishda avval majburiy to‘lovlarni — ish haqi, soliq va ijarani — ajratishni maslahat beramiz, keyin reklamaga qoladigan summani belgilang.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklamaga pul sarflashni rejalashtirishda avval majburiy to‘lovlarni — ish haqi, soliq va ijarani — ajratishni maslahat beramiz, keyin reklamaga qoladigan summani belgilang.
 
 Oylik hisobotda reklama xarajati bilan sotuv tushumini yonma-yon ko‘ring: tushum kelishi ish haqi sanasidan kech bo‘lsa, muammo oldindan ko‘rinadi. Reklama xarajati va natijangizni bepul auditda ko‘rib chiqamiz: [ariza qoldiring](/ariza/). Huquqiy masalada yurist, hisobda buxgalter bilan maslahatlashing. Yana qarang: [ish haqi fondi](/blog/ish-haqi-fondi-nima/) va [oylik hisoblash](/blog/ish-haqini-hisoblash/).
 

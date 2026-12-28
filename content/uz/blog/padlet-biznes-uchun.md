@@ -77,7 +77,7 @@ Do‘kon yoki restoran egasi uchun: doskada "Biz nimani qo‘shsak yaxshi bo‘l
 
 ## Level Marketing tajribasi: g‘oyalar doskasidan natijagacha
 
-Biz 3 yildan beri Toshkentda ishlayotgan marketing agentligimiz va 600 000 dollardan ortiq reklama byudjetlarini boshqarganmiz. Taxminan 3 000 ta o‘z reklama videomizni tahlil qildik: ularni matnga o‘girdik va hook rate, hold rate hamda lid narxini solishtirdik. Video uzunligi va hook qoidalarimiz aynan shu tahlildan chiqqan.
+Biz 3 yildan beri Toshkentda ishlayotgan marketing agentligimiz va 700 000 dollardan ortiq reklama byudjetlarini boshqarganmiz. Taxminan 3 000 ta o‘z reklama videomizni tahlil qildik: ularni matnga o‘girdik va hook rate, hold rate hamda lid narxini solishtirdik. Video uzunligi va hook qoidalarimiz aynan shu tahlildan chiqqan.
 
 Amaliy xulosa jamoa doskasi uchun. Miya hujumida g‘oya qancha ko‘p bo‘lsa, shuncha yaxshi, lekin keyingi qadam o‘lchov. Doskada har g‘oya yoniga "qanday o‘lchaymiz" ustunini qo‘shing: ko‘rishlar, ushlab turish (hold rate) va ariza narxi. G‘oya raqamsiz qolsa, u fikr, reja emas. Yana bir qoida: Reels bizda 48 soatda tayyor bo‘ladi, shuning uchun doskadagi g‘oya ham ikki kun ichida ssenariyga aylanmasa, sovib qoladi.
 

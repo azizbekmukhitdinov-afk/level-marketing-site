@@ -68,7 +68,7 @@ A rule for photos: shoulders and hands are fine, a bare body in close-up is not.
 
 ## From Level Marketing's experience: what the text decides in an ad
 
-Level Marketing is a Tashkent agency, 3 years in business, with 25+ specialists, more than 50 projects and more than $600,000 of ad budgets managed in Meta accounts. Ad copy is daily work for us: we write it, analyse it and rewrite it.
+Level Marketing is a Tashkent agency, 3 years in business, with 25+ specialists, more than 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Ad copy is daily work for us: we write it, analyse it and rewrite it.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost; our rules for hooks and video length come from that work. A practical tip for copy: open a massage ad with the name of the service. Instead of a vague "Something new for you!", write a concrete offer: "60 minutes, Chilanzar, 120,000 soums".
 

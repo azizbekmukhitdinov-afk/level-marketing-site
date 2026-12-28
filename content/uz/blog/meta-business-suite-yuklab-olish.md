@@ -63,7 +63,7 @@ Tasdiqlash kodi kelmasa: raqam +998 bilan yozilganini tekshiring, bir necha daqi
 
 ## Level Marketing tajribasi: telefon ariza yo‘qolmasligi uchun
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, mobil ilova shunga qulay: menejer kompyuter oldida bo‘lmasa ham xabar darhol ko‘rinadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil ishlaymiz, jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Bizda arizaga 30 daqiqa ichida javob berish qoidasi bor, mobil ilova shunga qulay: menejer kompyuter oldida bo‘lmasa ham xabar darhol ko‘rinadi.
 
 Amaliy maslahatimiz: sozlash va statistikani kompyuterda ko‘ring, telefonda xabar va bildirishnomalarni qoldiring. Har bir xodimga shaxsiy akkaunti orqali ruxsat bering, umumiy parol bermang: xodim ketsa, faqat uning ruxsatini olib tashlaysiz. Kechqurun va dam olish kuni kim javob berishini ham oldindan kelishing. Reklama bor-u, mijoz jim bo‘lsa, [bepul auditga ariza qoldiring](/ariza/).
 

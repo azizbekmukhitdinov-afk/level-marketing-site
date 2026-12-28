@@ -33,7 +33,7 @@ Boost money is charged daily and another seller can outbid you, so check positio
 
 ## From Level Marketing's experience: ads help a listing, they do not replace it
 
-Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects and managed over $600,000 of ad budgets. Across our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, ranging from $0.16 to $0.47 with an instalment offer. These are Meta advertising figures, not results of boost inside a marketplace.
+Level Marketing is a marketing agency in Tashkent; we have worked on more than 50 projects and managed over $700,000 of ad budgets. Across our ad accounts, electronics and tool stores average $0.39 per lead-form enquiry, ranging from $0.16 to $0.47 with an instalment offer. These are Meta advertising figures, not results of boost inside a marketplace.
 
 The lesson for a seller: before sending outside traffic, make sure the listing answers buyers' questions, or the budget buys views rather than orders. Video helps too; an organic example for electronics is the [iTOPS case](/en/blog/case-itops/). To review a promotion plan for your shop, [book a free audit](/en/request/).
 

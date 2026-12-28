@@ -58,7 +58,7 @@ Tekshirish: 20 soniyalik o‘z videongizni yuklang (bepul tarifda 1 daqiqagacha)
 
 ## Level Marketing tajribasi: avatar yoki jonli ekspert
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjetni boshqarganmiz, 3 000 ga yaqin o‘z reklama videomizni tahlil qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjetni boshqarganmiz, 3 000 ga yaqin o‘z reklama videomizni tahlil qilganmiz.
 
 Amaliy xulosalar avatar videoga ham tegishli. Birinchi: reklama roligida hal qiluvchi narsa — dastlabki soniyalar. Biz hook rate va hold rate bo‘yicha videolarni solishtirganmiz, shuning uchun maslahatimiz: avatar «salom, men sizga ... haqida aytib beraman» deb sekin boshlamasin, birinchi jumlada taklifni ko‘rsating.
 

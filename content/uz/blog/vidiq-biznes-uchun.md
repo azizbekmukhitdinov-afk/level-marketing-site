@@ -75,7 +75,7 @@ Ball formulasi: qiziqish + biznesga yaqinlik − raqobat. Eng yuqori ball «Tosh
 
 ## Level Marketing tajribasi: video mavzusini tanlashda raqam va xulosa
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz.
 
 Video bo‘yicha asosiy saboq: g‘oya emas, tekshiruv hal qiladi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tahlildan hook va video uzunligi bo‘yicha qoidalarimiz chiqqan. Sizga amaliy xulosa: YouTube’da ham birinchi soniyalar ko‘rishni belgilaydi, shuning uchun vidIQ’dan mavzu tanlagach, videoning dastlabki so‘zlarini alohida yozib tekshiring: videoni oxirigacha ko‘rish-ko‘rmaslik shularga bog‘liq.
 

@@ -63,7 +63,7 @@ Names on the official page: Sidekick (AI work assistant), meeting prep agent, me
 
 ## From Level Marketing's experience: what happens to a lead after it lands in the CRM
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed. Ads bring the lead, but the money leaks inside the CRM: no call made, a late reply, a forgotten reminder.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed. Ads bring the lead, but the money leaks inside the CRM: no call made, a late reply, a forgotten reminder.
 
 So the first question when choosing a CRM is not «which looks nicer» but «who answers a lead within 30 minutes». Our own rule is a reply to the client within 30 minutes. Another fact: in our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads with no call. The takeaway for you: in any CRM, monday included, create a «leads without a call» view and a reply-deadline column.
 

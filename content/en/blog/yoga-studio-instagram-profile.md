@@ -82,7 +82,7 @@ Design and covers: [Instagram Highlights design: covers, order and what goes ins
 
 ## From Level Marketing's experience: the profile before the ads
 
-We are a marketing agency in Tashkent: 25+ specialists, more than 50 projects, more than $600 000 of ad budgets managed in Meta accounts. We do not quote a lead cost for yoga because we have no reliable data for this niche.
+We are a marketing agency in Tashkent: 25+ specialists, more than 50 projects, more than $700 000 of ad budgets managed in Meta accounts. We do not quote a lead cost for yoga because we have no reliable data for this niche.
 
 Our general observations on profiles:
 

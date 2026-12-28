@@ -61,7 +61,7 @@ Shartli hisob: ehtimoli yiliga 20% bo‘lgan hodisa 30 000 000 so‘m zarar kelt
 
 ## Level Marketing tajribasi: reklama byudjetidagi risk
 
-Level Marketing — Toshkentdagi 3 yillik agentlik; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga va hududga qarab keskin farq qiladi: ta’limda Toshkentda $1,27, viloyatlarda $2,13; mebel va interyerda o‘rtacha $4,39. Bular reklama raqamlari, sotuv emas. Bundan risk rejasi uchun xulosa: bitta sohadagi raqamni boshqasiga ko‘chirmang.
+Level Marketing — Toshkentdagi 3 yillik agentlik; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga va hududga qarab keskin farq qiladi: ta’limda Toshkentda $1,27, viloyatlarda $2,13; mebel va interyerda o‘rtacha $4,39. Bular reklama raqamlari, sotuv emas. Bundan risk rejasi uchun xulosa: bitta sohadagi raqamni boshqasiga ko‘chirmang.
 
 Narxdan tashqari yana bir risk bor: ariza keladi, lekin qayta ishlanmaydi. Biz arizaga 30 daqiqa ichida javob berishni standart qilganmiz, chunki kechikkan javob byudjetni behuda ketkazadi. Buni ham matritsaga alohida qator qilib yozing va mas’ul menejerni belgilang.
 

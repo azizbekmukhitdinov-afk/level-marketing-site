@@ -42,7 +42,7 @@ Ikkalasida ham parol va mijoz bazasini loyiha papkasidan chiqaring.
 
 ## Level Marketing tajribasi: vositani vazifaga qarab tanlash
 
-Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi. Jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentda 3 yildan beri ishlayotgan marketing agentligi. Jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqarganmiz.
 
 Reklamada vositani mashhurligiga qarab emas, natijaga qarab tanlaymiz: reja va fakt solishtiriladi, keyin optimallashtiriladi. AI-agent tanlashda ham shuni maslahat beramiz — ikkalasiga bir xil uchta vazifa bering va sarflangan vaqt, xatolar soni hamda tuzatishga ketgan kuchni yozib boring. Bizning CRM’imizdagi AI-yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi; undan ham xulosa shuki, AI bahosi odam qarorini to‘ldiradi, o‘rnini bosmaydi.
 

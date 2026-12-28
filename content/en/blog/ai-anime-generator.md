@@ -93,7 +93,7 @@ When a character actually helps you sell is analysed in [Brand mascot: when a ch
 
 ## From Level Marketing's experience: visuals for a young audience
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists (targeting, SMM, video, analytics) and have managed more than $600 000 in Meta ad budgets.
+Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists (targeting, SMM, video, analytics) and have managed more than $700 000 in Meta ad budgets.
 
 Anime is first of all the language of teenagers and school students. The closest niche in our portfolio is education. Across our ad accounts, on 25+ education projects, one lead-form lead cost about $1.59 on average. In Tashkent it was $1.27 and in the regions $2.13. An important nuance: a free first step (a trial lesson or a master class) makes leads several times cheaper.
 

@@ -43,7 +43,7 @@ If conversion is unknown, say so and treat the first two weeks as a measurement 
 
 ## From Level Marketing's experience: add a niche reference point
 
-Level Marketing has worked in Tashkent for 3 years and has managed more than $600,000 of ad budgets in Meta accounts. Average lead-form costs across our ad accounts help you test whether a ceiling is realistic:
+Level Marketing has worked in Tashkent for 3 years and has managed more than $700,000 of ad budgets in Meta accounts. Average lead-form costs across our ad accounts help you test whether a ceiling is realistic:
 
 | Niche | Average cost per lead |
 |---|---|

@@ -56,7 +56,7 @@ Ulgurji narx 55 000 so‘m bo‘lsa, kilogrammdan 15 000 so‘m qoladi. Doimiy x
 
 ## Level Marketing tajribasi: chipsni rafga olib chiqish
 
-Level Marketing Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan va 50 dan ortiq loyiha amalga oshirilgan. Oziq-ovqat sohasida 10 dan ortiq biznes bilan ishlaganmiz, biroq ular bo‘yicha ishonchli o‘rtacha lid narximiz yo‘q. B2B va ishlab chiqarishda reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar. Bu murojaat narxi, sotuv emas: har do‘konga qachon namuna berilgani va qachon qayta borish kerakligini yozib boring.
+Level Marketing Toshkentdagi marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan va 50 dan ortiq loyiha amalga oshirilgan. Oziq-ovqat sohasida 10 dan ortiq biznes bilan ishlaganmiz, biroq ular bo‘yicha ishonchli o‘rtacha lid narximiz yo‘q. B2B va ishlab chiqarishda reklama kabinetlarimiz bo‘yicha lid o‘rtacha 1,89 dollar. Bu murojaat narxi, sotuv emas: har do‘konga qachon namuna berilgani va qachon qayta borish kerakligini yozib boring.
 
 Chipsni yakka xaridorga emas, avval do‘kon, kinoteatr, kafe va distribyutorga sotish maqsadga muvofiq. Tavsiyamiz: degustatsiya videosi, qadoq suratlari va ulgurji shartlarni bitta postda bering, namunani bepul emas, kichik sinov partiyasi sifatida taklif qiling. Ijtimoiy tarmoqda brend nomini takrorlab boring, shunda do‘kondagi paket tanish bo‘ladi. Rejani [bepul auditda](/ariza/) muhokama qilishingiz mumkin.
 

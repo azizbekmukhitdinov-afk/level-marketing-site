@@ -74,7 +74,7 @@ With little data, start like this: pick one product and one audience, run a smal
 
 ## From Level Marketing's experience: a starting figure by niche
 
-Level Marketing is a Tashkent marketing agency trusted by more than 30 brands, with over $600,000 of budgets managed in Meta accounts. For a first estimate, average lead-form figures from our accounts help (ad figures, not sales):
+Level Marketing is a Tashkent marketing agency trusted by more than 30 brands, with over $700,000 of budgets managed in Meta accounts. For a first estimate, average lead-form figures from our accounts help (ad figures, not sales):
 
 | Niche | Average cost per lead |
 |---|---|

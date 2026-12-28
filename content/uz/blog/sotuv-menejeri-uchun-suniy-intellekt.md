@@ -91,7 +91,7 @@ Agar shu vaqtning yarmini kuniga 10 ta qo‘shimcha follow-up’ga sarflasa va u
 
 ## Level Marketing tajribasi: reklamadan so‘ng lid qayerda yo‘qoladi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama kabinetlarida 600 000 dollardan ortiq byudjet. Shu kabinetlardan ko‘rinadi: reklama vazifaning faqat yarmini hal qiladi, ikkinchi yarmi — ariza sotuvchiga yetgandan keyin nima bo‘lishi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va reklama kabinetlarida 700 000 dollardan ortiq byudjet. Shu kabinetlardan ko‘rinadi: reklama vazifaning faqat yarmini hal qiladi, ikkinchi yarmi — ariza sotuvchiga yetgandan keyin nima bo‘lishi.
 
 Shuning uchun o‘z CRM’imizda sotuv bo‘limi uchun AI yordamchi bor: u sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi. Mantiq oddiy: reklama lidni olib keladi, lekin uni sotuvga aylantirish menejer qo‘lida. Mijoz arizasiga 30 daqiqa ichida javob berishni o‘z qoidamiz qilganmiz.
 

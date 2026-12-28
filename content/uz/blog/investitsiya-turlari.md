@@ -38,7 +38,7 @@ Brend, xodim o‘qitish, dasturiy ta’minot va mijozlar bazasi ham sarmoya hiso
 
 ## Level Marketing tajribasi: reklama ham sarmoya kabi o‘lchanadi
 
-Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Reklamani sarmoya deb atasangiz, qaytimini ham hisoblang: kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda taxminan 1,59 dollar, klinikalarda 0,49 dollar, mebel va interyerda 4,39 dollar. Bu ariza narxi, sotuv yoki foyda emas. Maslahatimiz: kichik byudjet bilan sinab, arizaning qancha qismi xaridga aylanishini yozib boring, shundan keyingina ko‘paytiring. Kafolatlangan daromad va’da qilmaymiz. Voronkadagi zaif nuqtani [bepul auditga ariza berib](/ariza/) aniqlash mumkin.
+Level Marketing Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Reklamani sarmoya deb atasangiz, qaytimini ham hisoblang: kabinetlarimiz bo‘yicha o‘rtacha lid narxi ta’limda taxminan 1,59 dollar, klinikalarda 0,49 dollar, mebel va interyerda 4,39 dollar. Bu ariza narxi, sotuv yoki foyda emas. Maslahatimiz: kichik byudjet bilan sinab, arizaning qancha qismi xaridga aylanishini yozib boring, shundan keyingina ko‘paytiring. Kafolatlangan daromad va’da qilmaymiz. Voronkadagi zaif nuqtani [bepul auditga ariza berib](/ariza/) aniqlash mumkin.
 
 Ikkinchi maslahat: sinov natijasini yozma qayd qiling — sana, sarf, arizalar soni va xaridlar. Ikki-uch oylik yozuv bo‘lsa, keyingi sarmoya qarorini taassurotga emas, o‘z raqamlaringizga tayanib qilasiz. Shuningdek, sinov muddati va to‘xtatish chegarasini oldindan belgilang.
 

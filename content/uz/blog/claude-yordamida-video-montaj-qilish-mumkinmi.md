@@ -50,7 +50,7 @@ Claude Code kompyuteringizdagi fayllar bilan ishlaydigan vosita bo‘lib, unga b
 
 ## Level Marketing tajribasi: AI kesadi, lekin nimani qoldirishni kim hal qiladi
 
-Level Marketing — Toshkentdagi marketing agentlik, 25 dan ortiq mutaxassis ishlaydi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. O‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, ushlab qolish va lid narxini solishtirganmiz: boshlanish va uzunlik bo‘yicha qoidalarimiz shundan kelib chiqqan. Bizda Reels 48 soatda tayyorlanadi.
+Level Marketing — Toshkentdagi marketing agentlik, 25 dan ortiq mutaxassis ishlaydi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. O‘zimizning 3 000 ga yaqin reklama videomizni matnga aylantirib, hook rate, ushlab qolish va lid narxini solishtirganmiz: boshlanish va uzunlik bo‘yicha qoidalarimiz shundan kelib chiqqan. Bizda Reels 48 soatda tayyorlanadi.
 
 Bundan kelib chiqadigan maslahat: Claude’ga «qiziqarli joylarini top» deb umumiy topshiriq bermang. Avval bitta maqsad (lid, ko‘rish yoki ishonch) va bitta auditoriyani yozing, keyin o‘z ko‘rsatkichlaringizga qarab qaysi boshlanish ishlaganini belgilab boring. Keyingi promptda shu ro‘yxatni ham qo‘shing. Reklama videolaringizni kim tahlil qilishini bilmasangiz, [bepul audit so‘rang](/ariza/).
 

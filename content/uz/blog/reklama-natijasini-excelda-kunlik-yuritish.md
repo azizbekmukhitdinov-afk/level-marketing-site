@@ -61,7 +61,7 @@ Jami bo‘yicha CTR 1,46%, sifatli ariza narxi 39 844 so‘m, bitta sotuv narxi 
 
 ## Level Marketing tajribasi: raqam reja bilan birga o‘qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Ish jarayonimiz olti bosqichdan iborat, unda strategiya «reja va fakt» ko‘rinishida tuziladi, hisobot esa har oy mijoz ofisida shaxsan taqdim etiladi.
+Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassisimiz bor va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Ish jarayonimiz olti bosqichdan iborat, unda strategiya «reja va fakt» ko‘rinishida tuziladi, hisobot esa har oy mijoz ofisida shaxsan taqdim etiladi.
 
 Shundan kelib chiqqan maslahat: kunlik jadvalga reja ustunini ham qo‘shing. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab juda farq qiladi:
 

@@ -40,7 +40,7 @@ Record arrival date and expiry for every SKU. Put the nearest expiry at the fron
 
 ## From Level Marketing's experience: selling through advice
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and over 25 specialists. More than 600,000 US dollars of advertising budget has been managed in our Meta accounts. We have no separate average lead cost for cosmetics stores, so we promise no figure.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 30 brands and over 25 specialists. More than 700,000 US dollars of advertising budget has been managed in our Meta accounts. We have no separate average lead cost for cosmetics stores, so we promise no figure.
 
 Our advice: show a problem and a solution rather than a product. A short video on what to choose for dry skin brings a customer with a question. We aim to make Reels within 48 hours. Answer direct messages within 30 minutes and state price and availability. Do not promise to treat skin conditions, which is risky for both ads and reputation; refer serious cases to a dermatologist. Judge results by chats and sales, not only views.
 

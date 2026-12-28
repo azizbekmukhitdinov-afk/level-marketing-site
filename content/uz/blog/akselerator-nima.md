@@ -58,7 +58,7 @@ Shartlar va muddatlar o‘zgarib turadi, shuning uchun ariza oldidan platformani
 
 ## Level Marketing tajribasi: dasturga qadar talabni reklama bilan tekshirish
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; asoschimiz Aziz Muxitdinovning marketingdagi tajribasi 6 yil. Meta reklama kabinetlarimiz orqali 600 ming dollardan ortiq byudjet boshqarilgan. Akselerator suhbatida «mijoz bor» degan gapdan ko‘ra lid narxi kabi o‘lchangan raqam ishonchliroq.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; asoschimiz Aziz Muxitdinovning marketingdagi tajribasi 6 yil. Meta reklama kabinetlarimiz orqali 700 ming dollardan ortiq byudjet boshqarilgan. Akselerator suhbatida «mijoz bor» degan gapdan ko‘ra lid narxi kabi o‘lchangan raqam ishonchliroq.
 
 Kabinetlarimizdagi lid-forma reklamasida ko‘p nishalarda faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq chiqadi: masalan, kurslarda o‘rtacha $1,58 va $0,55. Ta’lim sohasida bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Bu reklama raqamlari, sotuv emas.
 

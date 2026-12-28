@@ -53,7 +53,7 @@ The second version costs 3 million soums more each month. A VAT tax-agent duty m
 
 ## From Level Marketing's experience: the brand is new in this market
 
-We are a marketing agency in Tashkent, three years old, trusted by 30+ brands, with more than $600,000 of ad budgets managed in Meta accounts. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads nobody has called.
+We are a marketing agency in Tashkent, three years old, trusted by 30+ brands, with more than $700,000 of ad budgets managed in Meta accounts. In our own CRM an AI assistant checks the quality of sales calls and reminds the team about leads nobody has called.
 
 What it means for you: a name famous abroad does not sell in Tashkent by itself, so prepare local-language content, an address and an offer before opening. Add a local version to the franchisor's materials and write into the contract your right to edit them. Replying to a lead within 30 minutes is our own working rule, and we advise setting the same deadline in your team. We can review your first-year plan at a [free audit](/en/request/).
 

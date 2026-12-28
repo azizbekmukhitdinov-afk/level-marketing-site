@@ -103,7 +103,7 @@ Muhim: logotipning shakli va harflari animatsiya davomida o‘zgarib ketmasligin
 
 ## Level Marketing tajribasi: logotip va brend
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada ishlaganmiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Brend va reklama bog‘lanishini har kuni ko‘ramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyihada ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Brend va reklama bog‘lanishini har kuni ko‘ramiz.
 
 Birinchisi: logotip tanib olish uchun kerak, lekin so‘rovlar oqimini u emas, taklif va kontent belgilaydi. Shuning uchun biz brend bilan ishlashni logotipdan emas, brifdan va A nuqtadan boshlaymiz: 6 bosqichli jarayonimizning birinchi qadami shu.
 

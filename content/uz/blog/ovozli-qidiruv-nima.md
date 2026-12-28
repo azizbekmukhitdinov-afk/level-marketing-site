@@ -64,7 +64,7 @@ Ovozli so‘rov beruvchi odam hozir javob kutadi, sotuvda ham shunday. Biz Toshk
 
 Sayt va kartochkangiz ovozli so‘rovlarga tayyormi, [bepul audit](/ariza/)da birga ko‘rib chiqamiz.
 
-Meta kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarganmiz, va lid formasidan kelgan har bir savolni yozib borish keyingi reklama va sahifa matnini yaxshilaydi: mijozning o‘z so‘zi sotuvchi iborasidan tushunarliroq bo‘ladi. Shu savollarni sayt sarlavhalariga ko‘chiring.
+Meta kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarganmiz, va lid formasidan kelgan har bir savolni yozib borish keyingi reklama va sahifa matnini yaxshilaydi: mijozning o‘z so‘zi sotuvchi iborasidan tushunarliroq bo‘ladi. Shu savollarni sayt sarlavhalariga ko‘chiring.
 
 Reklama videosida ham mijoz savolini uning o‘z so‘zi bilan aytib sinab ko‘ring.
 

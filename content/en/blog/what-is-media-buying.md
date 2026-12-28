@@ -67,7 +67,7 @@ Check legal requirements, such as prices in soums, in [Advertising law in Uzbeki
 
 ## From Level Marketing's experience: a cheap slot is not a cheap enquiry
 
-Level Marketing is a marketing agency in Tashkent, three years old, which has managed over $600,000 of Meta ad budgets. Across our ad accounts the average lead-form lead in B2B and production costs $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
+Level Marketing is a marketing agency in Tashkent, three years old, which has managed over $700,000 of Meta ad budgets. Across our ad accounts the average lead-form lead in B2B and production costs $1.89: $1.33 in the regions and $2.18 in Tashkent. In B2B a call button often works better than a form.
 
 So the same budget performs differently by geography and action type. We advise testing two placements or two methods in parallel with small sums before booking a large buy. These are advertising enquiries, not sales. To look at your budget together, [request a free audit](/en/request/). Keep the test results in writing and use them in the next negotiation with the seller.
 

@@ -54,7 +54,7 @@ State your payment methods and give staff one reply. Advise anyone who lost mone
 
 ## From Level Marketing's experience: one clear official address
 
-To introduce ourselves briefly: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, trusted by over 30 brands, with more than 600,000 dollars of ad budgets managed in Meta accounts.
+To introduce ourselves briefly: Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, trusted by over 30 brands, with more than 700,000 dollars of ad budgets managed in Meta accounts.
 
 Our advice: customers should find the real page at a glance. Use the same username in the bio, website, Telegram channel, business card and packaging, and link to it from your site. Write down who watches Direct and what happens on a suspicious message. A habit of answering leads within 30 minutes makes writing to you easier than writing to a scammer. If you run ads, check the profile link.
 

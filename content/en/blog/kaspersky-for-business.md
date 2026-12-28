@@ -78,7 +78,7 @@ Before talking price, get these in writing:
 
 ## From Level Marketing's experience: account protection before antivirus
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects, and over $600,000 of ad budgets run through Meta ad accounts.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects, and over $700,000 of ad budgets run through Meta ad accounts.
 
 One conclusion follows: if an account that holds an ad budget is hacked, the damage can arrive faster than from a file on a computer. An antivirus protects the machine, but access to Instagram or an ad account depends on a password, a two-step code and the employee's habits. So order is needed in two layers: device protection and account protection.
 

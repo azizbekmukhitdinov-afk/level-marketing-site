@@ -41,7 +41,7 @@ Nima yo‘q yoki noma’lum: o‘zbekcha interfeys va kirish O‘zbekistondan mu
 
 ## Level Marketing tajribasi: ilova tayyor, lid esa kelmaydi
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Biz ilova yasash studiyasi emasmiz, bunday ilovalarga reklama tomonidan qaraymiz. Quyida shu nuqtai nazardan tavsiyalarimiz.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Biz ilova yasash studiyasi emasmiz, bunday ilovalarga reklama tomonidan qaraymiz. Quyida shu nuqtai nazardan tavsiyalarimiz.
 
 - Ilova trafik keltirmaydi. Kalkulyator yoki mijoz kabineti qanchalik yaxshi bo‘lmasin, unga odam kelishi uchun reklama yoki kontent kerak. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi: mebel va interyer $4,39, ta’lim $1,59, B2B $1,89, elektronika do‘konlari $0,39. Kalkulyatorli sahifaga lid keltirishdan oldin bu raqamlarni o‘z nishangiz uchun hisoblang.
 - Biz lidga 30 daqiqada javob beramiz. Ilovadagi forma "ariza qabul qilindi" desa-yu, hech kim qo‘ng‘iroq qilmasa, ilova foydasiz. Forma bilan birga "kim va qachon javob beradi" qoidasini yozing.

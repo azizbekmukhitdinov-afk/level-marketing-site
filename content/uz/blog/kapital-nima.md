@@ -71,7 +71,7 @@ Har chorakda shu ro‘yxatni ko‘zdan kechiring va jadvalni yangilang.
 
 ## Level Marketing tajribasi: kapital va reklama byudjeti
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, asoschisining marketingdagi tajribasi 6 yil, jamoada 25 dan ortiq mutaxassis bor. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, asoschisining marketingdagi tajribasi 6 yil, jamoada 25 dan ortiq mutaxassis bor. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Aylanma kapitalingiz tor bo‘lsa, lid narxini bilish muhim. Kabinetlarimiz bo‘yicha o‘rtacha elektronika va asbob-uskuna do‘konlarida lid narxi 0,39 dollar, bo‘lib to‘lash taklifi bilan u 0,16–0,47 dollar oralig‘igacha tushadi. Bu ariza narxi, sotuv emas: arizalar ko‘payishi ombor va xodimlarga ham pul talab qiladi.
 

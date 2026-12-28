@@ -84,7 +84,7 @@ Highlights are where a client finds answers to their questions. Cover design and
 
 ## From Level Marketing's experience: reply speed beats a pretty bio
 
-Level Marketing's founder Aziz Mukhitdinov has worked in marketing for 6 years; the agency in Tashkent is 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us and more than $600,000 of ad budgets managed in Meta ad accounts. For a photographer that experience points to one rule: a profile brings the client, but reply speed wins the booking.
+Level Marketing's founder Aziz Mukhitdinov has worked in marketing for 6 years; the agency in Tashkent is 3 years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us and more than $700,000 of ad budgets managed in Meta ad accounts. For a photographer that experience points to one rule: a profile brings the client, but reply speed wins the booking.
 
 Our own rule is to reply to a lead within 30 minutes. For a photographer it becomes practical advice:
 

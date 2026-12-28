@@ -53,7 +53,7 @@ A DevOps engineer usually starts by reviewing yesterday's alerts and logs: where
 
 ## From Level Marketing's experience: a broken site burns ad budget
 
-Level Marketing is a Tashkent marketing agency with more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. When ads run while the site, form or integration is down, money is spent and no leads arrive. So we advise asking your technical team for two things in advance.
+Level Marketing is a Tashkent marketing agency with more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. When ads run while the site, form or integration is down, money is spent and no leads arrive. So we advise asking your technical team for two things in advance.
 
 First, an automatic check of the site and form that alerts a named person on failure. Second, a backup route for leads: a phone number, a call button or a lead form on social media. The AI assistant in our CRM reminds the team about leads with no call, but it only sees what reached the system.
 

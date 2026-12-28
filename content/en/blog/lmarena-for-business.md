@@ -89,7 +89,7 @@ Decision rule: the top 3–4 models are candidates; from them pick the one with 
 
 ## From Level Marketing's experience: how to choose an AI tool
 
-Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists (target, SMM, video, analytics), 30+ brands, 50+ projects, more than $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years of work, 25+ specialists (target, SMM, video, analytics), 30+ brands, 50+ projects, more than $700,000 of ad budgets managed in Meta accounts.
 
 We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. One lesson: the result on your own data decides, not a ranking or a pretty demo. That is why we advise checking an AI model on your own prompts too.
 

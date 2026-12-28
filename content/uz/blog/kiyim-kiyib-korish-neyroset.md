@@ -83,7 +83,7 @@ Umumiy AI vazifalari — [kiyim do‘koni uchun sun’iy intellekt](/blog/kiyim-
 
 ## Level Marketing tajribasi: kiyim va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha, 30 dan ortiq brend. Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) va 50 dan ortiq loyiha, 30 dan ortiq brend. Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Kiyim, bolalar tovarlari va zargarlik yo‘nalishida 5 dan ortiq biznes bilan ishlaganmiz. Ular uchun alohida CPL raqami keltirmaymiz — ishonchli o‘rtacha yo‘q. Lekin ishdan olingan qoidalar bor:
 

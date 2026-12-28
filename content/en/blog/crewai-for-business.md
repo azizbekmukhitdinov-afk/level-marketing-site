@@ -57,7 +57,7 @@ One agent takes the numbers from an ad account export, a second compares them wi
 
 ## From Level Marketing's experience: split the task into steps before handing it to agents
 
-Before assembling an agent team, fill in one table: each step, its input and its output. Level Marketing is a marketing agency in Tashkent, 3 years on the market, 25+ specialists, more than 50 projects and over $600,000 of Meta ad budgets managed.
+Before assembling an agent team, fill in one table: each step, its input and its output. Level Marketing is a marketing agency in Tashkent, 3 years on the market, 25+ specialists, more than 50 projects and over $700,000 of Meta ad budgets managed.
 
 An example from our own work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. That is exactly a «chain of steps» task: transcribe → record the metrics → generalise into rules. In a chain like that every step can be measured (how many videos, which columns). Do the same with an agent team: check each agent's output separately, otherwise an error grows down the chain.
 

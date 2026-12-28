@@ -59,7 +59,7 @@ Rule: send the client the **selected** frames, not raw material. Before sending,
 
 ## From Level Marketing's experience: the video chain and the 48-hour rule
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us and more than $600,000 of ad budgets managed. We produce Reels in 48 hours. If you want to keep a deadline that short in your own team, sort out one thing before editing: **how fast and in what order material reaches the editor**.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics), 30+ brands that trust us and more than $700,000 of ad budgets managed. We produce Reels in 48 hours. If you want to keep a deadline that short in your own team, sort out one thing before editing: **how fast and in what order material reaches the editor**.
 
 Three rules follow. First, material must land in one place on the shoot day; a file you will "upload later" breaks the deadline. Second, every clip must be findable by name and album date, or the editor spends time searching. Third, client approval runs through one link in one place.
 

@@ -54,7 +54,7 @@ Bolaning telefonida xaridlarga parol qo‘ying: bir necha bosishda katta summa k
 
 ## Level Marketing tajribasi: sovg‘a pulini reklama pli bilan solishtiring
 
-Level Marketing Toshkentdagi marketing agentligi, Meta kabinetlarimizda 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Shu sabab «sher» narxiga biz biznes ko‘zi bilan qaraymiz: 450 dollar atrofidagi summa reklama uchun katta sinov byudjeti.
+Level Marketing Toshkentdagi marketing agentligi, Meta kabinetlarimizda 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Shu sabab «sher» narxiga biz biznes ko‘zi bilan qaraymiz: 450 dollar atrofidagi summa reklama uchun katta sinov byudjeti.
 
 Masalan, reklama kabinetlarimiz bo‘yicha mebel va interyerda lid-forma arizasi o‘rtacha $4,39, ta’limda $1,59. Shartli hisobda $454 ga mebel sohasida taxminan 100 ta, ta’limda 280 dan ortiq ariza to‘g‘ri keladi. Bu Meta reklamasining o‘rtachalari: TikTok narxi emas, sotuv kafolati ham emas, sizning natijangiz boshqacha bo‘lishi mumkin.
 

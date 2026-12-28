@@ -78,7 +78,7 @@ Endi bu raqamlarga sotuv bo‘limi ko‘zi bilan qarang. Oyiga mingdan ortiq mur
 
 ## Level Marketing tajribasi: chakanaga chiqishni nimadan boshlaymiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $600 000 dan ortiq reklama byudjeti bo‘lgan. Strategiya, video, SMM va target reklama bizda bitta jamoada. Ochiq keyslarimiz orasida ulgurji kompaniyalar va ishlab chiqaruvchilar bor: TEH elektr asboblari, [iTOPS](/blog/keys-itops/) gadjetlari, farmatsevtika brendlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoada 25+ mutaxassis, bizga 30+ brend ishonadi, boshqaruvimizda $700 000 dan ortiq reklama byudjeti bo‘lgan. Strategiya, video, SMM va target reklama bizda bitta jamoada. Ochiq keyslarimiz orasida ulgurji kompaniyalar va ishlab chiqaruvchilar bor: TEH elektr asboblari, [iTOPS](/blog/keys-itops/) gadjetlari, farmatsevtika brendlari.
 
 Ulgurjichi bilan har qanday mijoz bilan bo‘lgani kabi o‘sha olti qadamdan o‘tamiz, lekin chakana savdoga moslab:
 

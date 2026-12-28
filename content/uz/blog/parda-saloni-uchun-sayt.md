@@ -82,7 +82,7 @@ Lid tushadigan joy ham muhim: CRM yoki kamida Telegram guruhi, ariza tushganda b
 
 ## Level Marketing tajribasi: pardalar va uy tekstili uchun ariza oqimi
 
-Biz Toshkentdagi agentlikmiz: jamoada 25 dan ortiq mutaxassis ishlaydi, reklama byudjetlarida 600 000 dollardan ortiq mablag‘ni boshqarganmiz.
+Biz Toshkentdagi agentlikmiz: jamoada 25 dan ortiq mutaxassis ishlaydi, reklama byudjetlarida 700 000 dollardan ortiq mablag‘ni boshqarganmiz.
 
 Pardalar va uy tekstili bo‘yicha tanlanmamiz kichik: Meta lid-forma reklamasiga taxminan 600 dollar sarflanib, taxminan 500 ta ariza olingan. Reklama kabinetlarimiz bo‘yicha o‘rtacha ariza narxi 1,17 dollar, Toshkentda esa 0,81 dollar. Shu sababli bu raqamlarni va’da deb emas, yo‘nalish deb qabul qiling. Mebel va uy buyumlari bo‘yicha esa 20 dan ortiq loyiha bilan ishlaganmiz.
 

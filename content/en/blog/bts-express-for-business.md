@@ -66,7 +66,7 @@ Such a table shortens your reply time. If a customer asks "how much to Nukus?", 
 
 ## From Level Marketing's experience: regional audiences and delivery
 
-Delivery to the regions opens a new market, because in our ad accounts a nationwide audience gives cheaper leads than the capital alone in many niches. Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, and more than $600,000 of ad budgets in Meta accounts.
+Delivery to the regions opens a new market, because in our ad accounts a nationwide audience gives cheaper leads than the capital alone in many niches. Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 30+ brands, and more than $700,000 of ad budgets in Meta accounts.
 
 The numbers (Meta lead-form ads, averages across our accounts): for tools stores a lead costs $0.45 nationwide and $0.68 in Tashkent only; for courses $0.55 and $1.58; for furniture about $0.4 in the regions and about $2 in Tashkent. The exception is medicine, where there is almost no difference. The average lead cost for electronics and tools stores is $0.39.
 

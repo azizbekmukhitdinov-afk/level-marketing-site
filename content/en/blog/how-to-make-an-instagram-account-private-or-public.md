@@ -41,7 +41,7 @@ A professional account is built to be public. If you still need privacy, switch 
 
 ## From Level Marketing's experience: ads lead to a public profile
 
-Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $600,000 of ad budgets managed in Meta accounts. After seeing an ad, a person often opens the profile to learn who is behind it. On a private page they see only the name and bio.
+Level Marketing is a marketing agency in Tashkent trusted by more than 30 brands, with over $700,000 of ad budgets managed in Meta accounts. After seeing an ad, a person often opens the profile to learn who is behind it. On a private page they see only the name and bio.
 
 So we advise keeping a selling page public. Across our ad accounts the average lead-form lead costs $4.39 in furniture and interior and $1.89 in B2B and production; if a visitor finds nothing to rely on after the ad, part of that money is wasted. The same applies to experts, as the [personal brand case](/en/blog/case-personal-brand/) shows. To check together whether your page is ready for ads, [request a free audit](/en/request/).
 

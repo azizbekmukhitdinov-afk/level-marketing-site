@@ -91,7 +91,7 @@ Ish rasmlarini qo‘yishda mijozning roziligini oling, ayniqsa yuzi ko‘rinadig
 
 ## Level Marketing tajribasi: xizmat ko‘rsatish profilini reklamadan oldin tekshirish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Barbershop uchun alohida o‘rtacha lid narxi bizda yo‘q, shuning uchun bu yerda raqam keltirmaymiz — faqat umumiy qoidalar.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi; 25 dan ortiq mutaxassisimiz va 50 dan ortiq loyihamiz bor, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Barbershop uchun alohida o‘rtacha lid narxi bizda yo‘q, shuning uchun bu yerda raqam keltirmaymiz — faqat umumiy qoidalar.
 
 Birinchisi: reklama yoki Reels’dan kelgan odam avval profilga kiradi. Shuning uchun 6 bosqichli jarayonimiz brif va «A nuqta»dan boshlanadi: profil, yozilish yo‘li, javob tezligi. Barber uchun «A nuqta» — havola ishlaydimi, bo‘sh vaqtlar yangilanganmi, narxni topish mumkinmi.
 

@@ -101,7 +101,7 @@ Have a staff member who knows the language read the Russian and English versions
 
 ## From Level Marketing's experience: from enquiry to booking in tourism
 
-We are Level Marketing, an agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. We have worked on 5 tourism projects; we do not have a reliable average lead cost for this niche, so we do not quote one.
+We are Level Marketing, an agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We have worked on 5 tourism projects; we do not have a reliable average lead cost for this niche, so we do not quote one.
 
 What a travel agency owner or guide can take from that:
 

@@ -77,7 +77,7 @@ Tekshirish: avval o‘z ikkinchi hisobingizga sinov xat yuboring va "Show origin
 
 ## Level Marketing tajribasi: javob tezligi va tijorat taklifi
 
-Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 600 000 dollardan ko‘p reklama byudjeti Meta kabinetlarida boshqarilgan. Pochta bilan ishlashda bizga eng yaqin bo‘lgan fakt: lidga 30 daqiqa ichida javob berish. Xat orqali ishlaydigan jamoada bu qoida egasiz qolgan umumiy qutiga tushib qolmasligi kerak, shuning uchun har kirish xatiga bitta mas’ul belgilanadi.
+Level Marketing — Toshkentdagi marketing agentligi: 30 dan ortiq brend bizga ishonadi, 50 dan ortiq loyiha va 700 000 dollardan ko‘p reklama byudjeti Meta kabinetlarida boshqarilgan. Pochta bilan ishlashda bizga eng yaqin bo‘lgan fakt: lidga 30 daqiqa ichida javob berish. Xat orqali ishlaydigan jamoada bu qoida egasiz qolgan umumiy qutiga tushib qolmasligi kerak, shuning uchun har kirish xatiga bitta mas’ul belgilanadi.
 
 B2B va ishlab chiqarish bo‘yicha reklama kabinetlarimizdagi o‘rtacha lid narxi taxminan $1,89 (lid shakli orqali; Toshkent bo‘yicha $2,18, viloyatlarda $1,33). Yana bir kuzatuv: B2B’da forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bundan amaliy xulosa: tijorat taklifi pochtada yuborilgandan keyin xatning o‘zi yetmaydi, taklifdan keyin qo‘ng‘iroq qilish kerak. Bular reklama ko‘rsatkichlari, sotuv emas.
 

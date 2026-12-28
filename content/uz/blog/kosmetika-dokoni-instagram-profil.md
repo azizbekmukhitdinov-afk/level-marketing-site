@@ -87,7 +87,7 @@ Birinchi 9 post ichida kamida 3 tasi video bo‘lsin. Qanday suratga olish: [Ree
 
 ## Level Marketing tajribasi: profil reklamadan oldin nega kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Kosmetika do‘konlari uchun alohida lid narxi raqamini keltirmaymiz, chunki ishonchli ma’lumotimiz yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Kosmetika do‘konlari uchun alohida lid narxi raqamini keltirmaymiz, chunki ishonchli ma’lumotimiz yo‘q.
 
 Biz tajribada ko‘rgan qoida: reklama odamni profilga olib keladi, profil esa ularni yo‘qotadi yoki ushlab qoladi. Reklama berishdan oldin profilni 12 banddan o‘tkazishni tavsiya qilamiz. Reklama bo‘yicha biz taxminan 3000 ta o‘z reklama videomizni transkripsiya qilib, hook va ushlab turish ko‘rsatkichlarini solishtirganmiz; shundan birinchi 3 soniya qoidasi chiqqan, va u profil videolariga ham tegishli.
 

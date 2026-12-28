@@ -49,7 +49,7 @@ Eng mashhur emas, eng mos odam kerak. Besh mezon bo‘yicha har biriga 1 dan 5 g
 
 Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, bizga 30 dan ortiq brend ishonadi. Reklama videolarini o‘rganish uchun o‘zimizning 3 000 ga yaqin rolikni matnga o‘girib, birinchi soniyalarda ushlab qolish, oxirigacha ko‘rish va ariza narxini solishtirganmiz.
 
-Reklama kabinetlarimiz orqali jami 600 000 dollardan ortiq byudjet boshqarilgan, shu sababli ko‘rinishga emas, natijaga qarashni maslahat beramiz. Bizning maslahatimiz: brend yuziga katta pul berishdan oldin bitta ssenariyni uch xil ko‘rinishda sinang — xodim, asoschi va tashqi odam bilan. Qaysi variant arzonroq va sifatliroq ariza bersa, shunga sarmoya kiriting. Ekspert va shaxsiy brend yo‘nalishida ham ish qilganmiz, misollarni [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida ko‘rishingiz mumkin. Jamoamiz Reels’ni 48 soatda tayyorlaydi; sinov rejasini [bepul auditda](/ariza/) tuzib beramiz.
+Reklama kabinetlarimiz orqali jami 700 000 dollardan ortiq byudjet boshqarilgan, shu sababli ko‘rinishga emas, natijaga qarashni maslahat beramiz. Bizning maslahatimiz: brend yuziga katta pul berishdan oldin bitta ssenariyni uch xil ko‘rinishda sinang — xodim, asoschi va tashqi odam bilan. Qaysi variant arzonroq va sifatliroq ariza bersa, shunga sarmoya kiriting. Ekspert va shaxsiy brend yo‘nalishida ham ish qilganmiz, misollarni [shaxsiy brend keyslari](/blog/keys-shaxsiy-brend/) sahifasida ko‘rishingiz mumkin. Jamoamiz Reels’ni 48 soatda tayyorlaydi; sinov rejasini [bepul auditda](/ariza/) tuzib beramiz.
 
 ## Shartnomada nima bo‘lishi kerak
 

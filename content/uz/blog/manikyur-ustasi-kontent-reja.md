@@ -80,7 +80,7 @@ Havola stikerini qanday qo‘yishni [Stories stikerlari](/blog/stories-stikerlar
 
 ## Level Marketing tajribasi: reja ishlashi uchun nimani o‘lchash kerak
 
-Uch yildan beri 50 dan ortiq loyihada ishlab, 600 000 dollardan ko‘p reklama byudjetini boshqarganimizdan keyin bir narsa aniq bo‘ldi: kontent-reja chiroyli jadval sifatida emas, yozilishlar soni bilan baholanadi. Shu sababli hozirgi jadvalning har oyi oxirida bitta savolga javob bering: bu oy Instagram’dan nechta yangi mijoz keldi?
+Uch yildan beri 50 dan ortiq loyihada ishlab, 700 000 dollardan ko‘p reklama byudjetini boshqarganimizdan keyin bir narsa aniq bo‘ldi: kontent-reja chiroyli jadval sifatida emas, yozilishlar soni bilan baholanadi. Shu sababli hozirgi jadvalning har oyi oxirida bitta savolga javob bering: bu oy Instagram’dan nechta yangi mijoz keldi?
 
 Biz o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, ushlab turish va lid narxini solishtirganmiz. Undan chiqqan eng amaliy xulosa shu: kadrning birinchi soniyalarida eng kuchli narsa turishi kerak. Manikyurda bu — tayyor qo‘l yoki qoplama olinayotgan paytning yaqin plani, kirish gaplari («Salom, bugun sizga…») emas. Jadvaldagi har bir Reels shu qoidaga amal qilsin.
 

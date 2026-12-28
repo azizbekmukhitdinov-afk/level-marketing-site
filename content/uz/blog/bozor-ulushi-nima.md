@@ -55,7 +55,7 @@ Bir-ikkita usulni solishtiring va natijani oraliq ko‘rinishida yozing, masalan
 
 ## Level Marketing tajribasi: raqamni o‘z kabinetingizdan o‘qing
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha lead-forma e’lonlarida ko‘pchilik yo‘nalishda Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq: masalan, kurslarda lid narxi taxminan $1.58 va $0.55.
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kabinetlarimiz bo‘yicha lead-forma e’lonlarida ko‘pchilik yo‘nalishda Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq: masalan, kurslarda lid narxi taxminan $1.58 va $0.55.
 
 Bundan ulush haqida xulosa: bitta shaharda ulush uchun kurash qimmatroq bo‘lishi mumkin, shuning uchun hududlarni alohida hisoblang. Bular reklama raqamlari, sotuv emas.
 

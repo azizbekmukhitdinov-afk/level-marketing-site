@@ -78,7 +78,7 @@ To pick a tool, start from [how to use ChatGPT for business](/en/blog/how-to-use
 
 ## From Level Marketing's experience: reading numbers so they lead to decisions
 
-We are a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. Leaders keep asking us the same thing: "There are plenty of numbers, so where is the decision?"
+We are a marketing agency in Tashkent, three years old. We have 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. Leaders keep asking us the same thing: "There are plenty of numbers, so where is the decision?"
 
 Our answer is a routine. Every month we present the report in person at the client's office, with plan and actual side by side. The same works for an AI digest: ask AI to show not the plan but the **gap**. Always give the prompt three columns: plan, actual, deviation.
 

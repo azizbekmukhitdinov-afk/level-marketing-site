@@ -45,7 +45,7 @@ Shartli hisob: xodimning bir soati 40 000 so‘m bo‘lsa, Plus narxi taxminan 6
 
 ## Level Marketing tajribasi: obunadan oldin vazifani yozing
 
-Level Marketing — Toshkentdagi marketing agentlik. Uch yil ichida 50 dan ortiq loyihada ishladik, jamoada 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har qanday xarajatni natija bilan o‘lchashni maslahat beramiz.
+Level Marketing — Toshkentdagi marketing agentlik. Uch yil ichida 50 dan ortiq loyihada ishladik, jamoada 25 dan ortiq mutaxassis bor. Reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har qanday xarajatni natija bilan o‘lchashni maslahat beramiz.
 
 AI obunasiga ham shu nazar bilan qarang. Ta’lim nishasida kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,59 dollar, ya’ni Plus’ning bir oyi taxminan 12 ta lid puliga teng. Maslahatimiz: bir hafta davomida bepul tarifda qaysi vazifani qilganingiz va qayerda limitga urilganingizni yozib boring. Limit ishni to‘xtatmagan bo‘lsa, obuna hali kerak emas.
 

@@ -36,7 +36,7 @@ Tadbirkorlik shakli va soliq rejimini ro‘yxatdan o‘tishdan oldin tanlang: [s
 
 ## Level Marketing tajribasi: kichik tirajni reklama qilish
 
-Level Marketing — Toshkentdagi agentlik, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqargan. Ishlab chiqarish va B2B loyihalarimiz (10 dan ortiq) bo‘yicha lid-forma orqali bitta murojaat o‘rtacha 1,89 dollarga tushgan.
+Level Marketing — Toshkentdagi agentlik, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqargan. Ishlab chiqarish va B2B loyihalarimiz (10 dan ortiq) bo‘yicha lid-forma orqali bitta murojaat o‘rtacha 1,89 dollarga tushgan.
 
 Qadoq sexiga bizning maslahatimiz: reklamada «sifatli qadoq» deb yozmang, o‘lcham, minimal tiraj va tayyor bo‘lish muddatini ko‘rsating — noto‘g‘ri so‘rovlar kamayadi. Videoda stolda yig‘ilayotgan qutini birinchi soniyalarda bering. Biz 3 000 ga yaqin o‘z reklama videolarimizni tahlil qilib, ilgakni ko‘rsatkichlar bo‘yicha solishtirganmiz, shuning uchun har doim bir nechta boshlanishni sinashni tavsiya qilamiz. Viloyatdagi ishlab chiqaruvchilarni ham qamrang: hisobimizda hududlarda B2B lidi 1,33, Toshkentda 2,18 dollar. Namuna sifatida [TEH keysi](/blog/keys-teh-elektr-asboblar/)ni ko‘ring. Sexingiz uchun rejani [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

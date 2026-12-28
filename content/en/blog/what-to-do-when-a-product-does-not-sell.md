@@ -44,7 +44,7 @@ Alternatives to a discount:
 
 ## From Level Marketing's experience: ads do not cure the cause
 
-Level Marketing has worked in Tashkent for 3 years, has taken part in more than 50 projects and has managed over 600,000 dollars in ad budgets. Across our ad accounts, an average lead-form enquiry for electronics and tool shops costs $0.39, while in furniture and home goods it costs $4.39. That is the price of an enquiry, not of a sale.
+Level Marketing has worked in Tashkent for 3 years, has taken part in more than 50 projects and has managed over 700,000 dollars in ad budgets. Across our ad accounts, an average lead-form enquiry for electronics and tool shops costs $0.39, while in furniture and home goods it costs $4.39. That is the price of an enquiry, not of a sale.
 
 The gap shows that one method does not fit every product. Before adding budget to a slow item, we advise collecting objections from chats. Ads bring more people, but the weakness in price or offer stays.
 

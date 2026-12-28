@@ -67,7 +67,7 @@ Group the 30 ideas into six lanes: technique (1–5, 12), home sets (6–9, 28�
 
 ## From Level Marketing's experience: what we know about the first seconds of a video
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts.
+We are Level Marketing, a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts.
 
 The most useful thing for a trainer is the set of rules we derived from our own ad videos. We transcribed about 3,000 of them and compared hook rate (the share of people who do not leave in the first seconds), hold rate (the share who watch to the end) and lead cost. Two practical conclusions carry over to trainer Reels:
 

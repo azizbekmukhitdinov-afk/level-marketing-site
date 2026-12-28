@@ -80,7 +80,7 @@ Shartli misol: 5 kishilik jamoa, Pro tarif yillik to‘lovda: 5 × $14,16 = $70,
 
 ## Level Marketing tajribasi: uchrashuv yozuvi lid tezligini almashtirmaydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Qo‘ng‘iroq va uchrashuvlar savdoning asosiy qismi, shuning uchun qo‘ng‘iroq sifatini nazorat qilish bizga yaqin mavzu.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Qo‘ng‘iroq va uchrashuvlar savdoning asosiy qismi, shuning uchun qo‘ng‘iroq sifatini nazorat qilish bizga yaqin mavzu.
 
 Bizning tajribamizdan 3 qoida:
 

@@ -78,7 +78,7 @@ Illustrative example: 100 leads a month, two managers. Without a flow, 20 leads 
 
 ## From Level Marketing's experience: a lead flow that fits on one board
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600 000 of ad budgets managed. The flow you draw in Whimsical is only as good as the rules in it, so borrow the ones that are measurable.
+We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700 000 of ad budgets managed. The flow you draw in Whimsical is only as good as the rules in it, so borrow the ones that are measurable.
 
 Put the response time on the diagram itself. We reply to a lead within 30 minutes, and the arrow between "lead arrived" and "first contact" is the one worth labelling with a number, so the team sees it every day. For a B2B or production business, add a second branch: across our Meta ad accounts, B2B and production leads cost about $1.89 on average (Tashkent $2.18, regions $1.33), and a call button often works better than a form there. These are ad numbers, not sales. So draw two entrances to the flow, a form and a call, and give each its own owner.
 

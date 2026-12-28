@@ -59,7 +59,7 @@ Three rules for the doctor: one question per video (not a lecture), plain langua
 
 ## From Level Marketing's experience: clinics and medical advertising
 
-Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with 25+ specialists (target, SMM, video, analytics), and we have managed more than $600 000 of ad budgets in Meta accounts. Our portfolio includes 15+ clinic and medical projects.
+Level Marketing is a marketing agency in Tashkent: we have worked for 3 years, with 25+ specialists (target, SMM, video, analytics), and we have managed more than $700 000 of ad budgets in Meta accounts. Our portfolio includes 15+ clinic and medical projects.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026):
 

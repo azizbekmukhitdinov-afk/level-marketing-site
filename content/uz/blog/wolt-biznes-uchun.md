@@ -57,7 +57,7 @@ Xulosa: komissiya 10 punktga oshsa, bir chekdan sof foyda ikki marta kamayadi. S
 
 ## Level Marketing tajribasi: yetkazib berish kanali va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bilan hamkorlik qilganmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Restoran, ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 30 dan ortiq brend bilan hamkorlik qilganmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Restoran, ovqat va mehmonxona sohasida 10 dan ortiq biznes bilan ishlaganmiz.
 
 Shu tajribadan olingan qoida: yetkazib berish platformasi mijozni topadi, lekin brendni sizniki qilmaydi. Platformada mijoz «shu hududdagi eng yaqin variant»ni tanlaydi; o‘z Instagram’ingiz esa takroriy buyurtma va to‘g‘ridan-to‘g‘ri aloqa beradi. Ikkalasini ajrating: platforma — yangi mijoz uchun, o‘z kanalingiz — sodiq mijoz uchun.
 

@@ -69,7 +69,7 @@ Kvadrat qavslarga o‘z qiymatingizni qo‘ying. Shartnoma qachon kerak va oddiy
 
 ## Level Marketing tajribasi: yopish suhbatdan oldin boshlanadi
 
-Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, bizning kabinetlarimiz orqali 600 000 dollardan ortiq reklama byudjeti o‘tgan. Jarayonimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Agentlikda qabul qilgan qoidamiz — lidga 30 daqiqa ichida javob berish.
+Level Marketing — Toshkentda 3 yildan beri ishlaydigan marketing agentligi, bizning kabinetlarimiz orqali 700 000 dollardan ortiq reklama byudjeti o‘tgan. Jarayonimiz olti bosqichdan iborat: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot. Agentlikda qabul qilgan qoidamiz — lidga 30 daqiqa ichida javob berish.
 
 Sotuv bo‘limiga shu qoidani tavsiya qilamiz: eng chiroyli ibora ham bir kun kechikkan javobni qutqarmaydi. Ikkinchi maslahat: har suhbatning oxiriga CRM’da keyingi qadam, sana va mas’ul yozilsin. CRM’imizdagi AI yordamchi qo‘ng‘iroq qilinmagan lidlarni jamoaga eslatadi; bunday vosita bo‘lmasa, rahbar har kuni kechqurun «sanasiz» bitimlar ro‘yxatini ko‘rsin. Ta’lim sohasida lid narxi kabinetlarimizda o‘rtacha $1,59, shuning uchun unutilgan har bir ariza — aniq to‘langan pul. Reklama va sotuv orasida lid qayerda yo‘qolayotganini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

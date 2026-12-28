@@ -44,7 +44,7 @@ Kunlik tadqiqotlar soni va bir vaqtda ishlaydiganlari cheklangan; limitga yaqinl
 
 ## Level Marketing tajribasi: hisobot — boshlanish, javob emas
 
-Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyihada ishlaganmiz va reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarilgan. Bozorni o‘rganishda tashqi manbalar bilan o‘z raqamlarini yonma-yon qo‘yishni maslahat beramiz.
+Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyihada ishlaganmiz va reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarilgan. Bozorni o‘rganishda tashqi manbalar bilan o‘z raqamlarini yonma-yon qo‘yishni maslahat beramiz.
 
 Amaliy tartib: hisobotdan uchta gipoteza ajrating, har biriga alohida e’lon tayyorlang va bir hafta sinang. Qaysi biri arzonroq ariza keltirsa, bozor haqidagi taxminingiz shu tomonga o‘zgaradi. Shunda tadqiqot hujjat bo‘lib qolmay, qarorga aylanadi.
 

@@ -62,7 +62,7 @@ Ulash odatda ariza, hujjatlar, shartnoma va sinov to‘lovidan iborat. Aniq ro�
 
 ## Level Marketing tajribasi: to‘lov qulayligi lid narxida ko‘rinadi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lid-forma orqali o‘rtacha lid narxi taxminan $0,39 bo‘lgan, muddatli to‘lov taklif qilinganda esa $0,16–0,47 oralig‘ida kuzatilgan. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Elektronika va asbob-uskuna do‘konlari bo‘yicha reklama kabinetlarimizda lid-forma orqali o‘rtacha lid narxi taxminan $0,39 bo‘lgan, muddatli to‘lov taklif qilinganda esa $0,16–0,47 oralig‘ida kuzatilgan. Bu reklama raqamlari, sotuv emas.
 
 Amaliy xulosa: xaridor «qanday to‘layman» degan savolga e’londayoq javob olsa, murojaat qilish osonlashadi. Terminal, QR yoki bo‘lib to‘lash bo‘lsa, uni kreativ va e’lon matnida aniq ayting. Ammo ariza kelgach, sotuvchi unga tez javob berishi kerak: bizda me’yor — 30 daqiqa ichida. To‘lov usuli bor-u, telefonga hech kim javob bermasa, ekvayring ham yordam bermaydi. Do‘koningiz reklamasi va to‘lov haqidagi xabar qanday tuzilganini [bepul audit](/ariza/) orqali birga ko‘rib chiqishimiz mumkin.
 

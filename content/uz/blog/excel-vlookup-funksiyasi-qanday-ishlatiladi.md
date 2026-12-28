@@ -48,7 +48,7 @@ Argumentlar orasidagi belgi kompyuterning mintaqaviy sozlamasiga bog‘liq. O‘
 
 ## Level Marketing tajribasi: narx va ariza jadvallari tartibi
 
-Biz Toshkentdagi marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Reklama hisobotida ham kalit bo‘yicha ma’lumot ulash zarur: kampaniya nomiga qarab xarajatni arizalar ro‘yxatiga qo‘shmasangiz, qaysi e’lon qimmatligini ko‘rmaysiz.
+Biz Toshkentdagi marketing agentlikmiz: jamoada 25 dan ortiq mutaxassis bor, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Reklama hisobotida ham kalit bo‘yicha ma’lumot ulash zarur: kampaniya nomiga qarab xarajatni arizalar ro‘yxatiga qo‘shmasangiz, qaysi e’lon qimmatligini ko‘rmaysiz.
 
 Masalan, reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-formadan bir ariza o‘rtacha $0.39 turadi, mebel va interyerda esa $4.39. Bunday farqni bitta umumiy o‘rtacha yashirib yuboradi. Shuning uchun maslahatimiz: har bir qatorda soha yoki mahsulot kodini saqlang va narxni, marjani VLOOKUP bilan shu koddan torting. Qo‘lda ko‘chirilgan raqam bir haftada eskiradi.
 

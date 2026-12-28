@@ -68,7 +68,7 @@ Ish haqiga ijtimoiy soliq va boshqa majburiyatlar ham qo‘shiladi: bank bilan b
 
 ## Level Marketing tajribasi: talab rejasi kredit rejasining bir qismi
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yil ishlaymiz; 50 dan ortiq loyihada qatnashganmiz va $600 000 dan ortiq reklama byudjetini boshqarganmiz. Meta reklama kabinetlarimizda lead-forma arizalari ta’limda o‘rtacha $1,59, mebel va interyerda $4,39 bo‘lgan; bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yil ishlaymiz; 50 dan ortiq loyihada qatnashganmiz va $700 000 dan ortiq reklama byudjetini boshqarganmiz. Meta reklama kabinetlarimizda lead-forma arizalari ta’limda o‘rtacha $1,59, mebel va interyerda $4,39 bo‘lgan; bu ariza narxi, sotuv emas.
 
 Maslahatimiz: biznes-rejadagi sotuv sonini «taxminan» emas, sinov natijasiga tayanib yozing. Kichik reklama testi yoki oldindan buyurtma yig‘ish talabni ko‘rsatadi va bank bilan suhbatda ham asos bo‘ladi. 10 nafar ishchi yollashdan oldin buyurtma oqimini barqarorlashtiring.
 

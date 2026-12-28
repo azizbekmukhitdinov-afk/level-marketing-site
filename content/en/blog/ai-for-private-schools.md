@@ -65,7 +65,7 @@ The 7 hours saved are under an hour a day for an administrator. If one pupil's a
 
 ## From Level Marketing's experience: working with education and private schools
 
-We are a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and more than $600 000 of ad budgets managed in Meta ad accounts. In education (schools, learning centres, courses, trainers) we have worked on 25+ projects. The numbers below are averages across our ad accounts (lead-form ads); they are advertising figures, not sales.
+We are a marketing agency in Tashkent, three years old: 25+ specialists, more than 50 projects and more than $700 000 of ad budgets managed in Meta ad accounts. In education (schools, learning centres, courses, trainers) we have worked on 25+ projects. The numbers below are averages across our ad accounts (lead-form ads); they are advertising figures, not sales.
 
 | Direction | Lead-form spend | Leads | Average cost per lead |
 |---|---|---|---|

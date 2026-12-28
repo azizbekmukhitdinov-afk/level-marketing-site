@@ -99,7 +99,7 @@ The consent rule is simple: before filming an object, get the owner's consent (w
 
 ## From Level Marketing's experience: what video does in real estate
 
-Real estate and construction are 10+ projects in our portfolio. Level Marketing is a Tashkent agency, 3 years old: 25+ specialists, more than 50 projects and over $600 000 of ad budgets in Meta ad accounts.
+Real estate and construction are 10+ projects in our portfolio. Level Marketing is a Tashkent agency, 3 years old: 25+ specialists, more than 50 projects and over $700 000 of ad budgets in Meta ad accounts.
 
 Averages across our ad accounts, lead-form ads (ad numbers, not sales):
 

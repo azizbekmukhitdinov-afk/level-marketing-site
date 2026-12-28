@@ -58,7 +58,7 @@ Terms and deadlines change, so read the current requirements on the platform bef
 
 ## From Level Marketing's experience: test demand with ads before you apply
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; our founder Aziz Mukhitdinov has 6 years in marketing. More than $600,000 of advertising budget has gone through Meta ad accounts we manage. In an accelerator interview, a measured cost per lead is more convincing than saying "people want this".
+Level Marketing is a marketing agency in Tashkent, 3 years old; our founder Aziz Mukhitdinov has 6 years in marketing. More than $700,000 of advertising budget has gone through Meta ad accounts we manage. In an accelerator interview, a measured cost per lead is more convincing than saying "people want this".
 
 Across our ad accounts, an audience limited to Tashkent costs more than a country-wide one in most niches: for courses, the average lead is $1.58 versus $0.55. In education, a free first step such as a trial lesson or master class makes leads several times cheaper. These are advertising figures, not sales.
 

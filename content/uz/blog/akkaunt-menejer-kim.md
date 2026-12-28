@@ -52,7 +52,7 @@ Shunday xat mijozning «nima bo‘lyapti?» deb so‘rashidan oldin javob beradi
 
 ## Level Marketing tajribasi: hisobot yuzma-yuz
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi; 50 dan ortiq loyihada 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bizda oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislar bonusi esa mijozning shartnomani uzaytirishiga bog‘liq. Bu tartib akkaunt ishining maqsadini aniq qiladi: chiroyli slayd emas, davom etayotgan hamkorlik.
+Level Marketing Toshkentda 3 yildan beri ishlaydi; 50 dan ortiq loyihada 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Bizda oylik hisobot mijoz ofisida shaxsan taqdim etiladi, mutaxassislar bonusi esa mijozning shartnomani uzaytirishiga bog‘liq. Bu tartib akkaunt ishining maqsadini aniq qiladi: chiroyli slayd emas, davom etayotgan hamkorlik.
 
 Maslahatimiz: hisobotni «nima qildik» emas, «nima o‘zgardi va keyin nima qilamiz» tartibida tuzing, raqam yonida rejalashtirilgan ko‘rsatkichni ko‘rsating. Jarayonimiz brifdan hisobotgacha olti qadamdan iborat va har qadamda mas’ul bor. O‘z mijozlar xizmatingizni baholash uchun [bepul auditga yozing](/ariza/). Mijozni yo‘qotish xavfi bo‘lsa, rahbarni erta jalb qiling: yuzma-yuz uchrashuv yozishmadan ko‘ra kelishmovchilikni tezroq yopadi. Uchrashuvdan keyin kelishilgan har qaror yonida mas’ulni yozing.
 

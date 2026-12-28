@@ -50,7 +50,7 @@ Hujjatlarni bir papkaga yig‘ing, murojaat sanasi va raqamini yozing. Shikoyat 
 
 ## Level Marketing tajribasi: savolni oldindan yozib oling
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, mijozlarimizning reklama budjetlari bo‘yicha Meta kabinetlarida 600 000 dollardan ortiq sarflaganmiz. Biz yurist emasmiz va huquqiy maslahat bermaymiz. Lekin bir maslahatimiz bor: har bir savolni yozma shakllantiring, jarayonimizdagi briefdagidek, maqsad, faktlar va kutilgan natija bilan.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, mijozlarimizning reklama budjetlari bo‘yicha Meta kabinetlarida 700 000 dollardan ortiq sarflaganmiz. Biz yurist emasmiz va huquqiy maslahat bermaymiz. Lekin bir maslahatimiz bor: har bir savolni yozma shakllantiring, jarayonimizdagi briefdagidek, maqsad, faktlar va kutilgan natija bilan.
 
 Shunday tayyorgarlik yuristga ham, ombudsmanga ham vaqtni tejaydi. Reklama va sotuv jarayoningizni bepul auditda ko‘ramiz: [ariza qoldiring](/ariza/). Huquqiy qism mutaxassisda qolsin. Shuningdek [biznes-ombudsman](/blog/biznes-ombudsman/) va [yuridik firma ochish](/blog/yuridik-firma-ochish/) haqida o‘qing.
 

@@ -57,7 +57,7 @@ Step three is a stress test. If the estimate proves twice too optimistic, 90 uni
 
 ## From Level Marketing's experience: turning a number into a decision
 
-Level Marketing is a marketing agency in Tashkent, three years in business, trusted by 30+ brands, with 50+ projects and over $600,000 of ad budgets (Meta accounts). This is advertising experience, not marketplace sales.
+Level Marketing is a marketing agency in Tashkent, three years in business, trusted by 30+ brands, with 50+ projects and over $700,000 of ad budgets (Meta accounts). This is advertising experience, not marketplace sales.
 
 Two useful ratios from our practice. First: across our ad accounts for electronics and tool shops the average lead-form cost is about $0.39, and with an instalment offer it is $0.16–0.47. So even with an expensive product, splitting the payment opens demand more cheaply. Test the same logic on a marketplace: compare a card that shows the instalment terms with a plain one.
 

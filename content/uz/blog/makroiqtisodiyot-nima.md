@@ -44,7 +44,7 @@ Farq ko‘lamda: makro butun iqtisodiyotga, [mikroiqtisodiyot](/blog/mikroiqtiso
 
 ## Level Marketing tajribasi: katta raqamlar va mahalliy bozor
 
-Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarimiz orqali 600 ming dollardan ortiq byudjet boshqarilgan. Amalda ko‘ramizki, umumiy iqtisodiy manzara bir xil bo‘lsa ham, nishalar va hududlar o‘zini turlicha tutadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida taxminan $0,39, mebel va interyerda taxminan $4,39. B2B va ishlab chiqarishda hududlarda lid $1,33, Toshkentda $2,18. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarimiz orqali 700 ming dollardan ortiq byudjet boshqarilgan. Amalda ko‘ramizki, umumiy iqtisodiy manzara bir xil bo‘lsa ham, nishalar va hududlar o‘zini turlicha tutadi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi elektronika va asbob do‘konlarida taxminan $0,39, mebel va interyerda taxminan $4,39. B2B va ishlab chiqarishda hududlarda lid $1,33, Toshkentda $2,18. Bu reklama raqamlari, sotuv emas.
 
 Shundan amaliy xulosa: makro ko‘rsatkichlarni yo‘nalish uchun o‘qing, lekin byudjet qarorini o‘z so‘rovlaringiz asosida qiling. Kurs yoki narxlar o‘zgargan oyda lid narxi va sotuvga aylanish ulushini alohida kuzatishni maslahat beramiz, hamda Toshkent va viloyatlarni bitta hisobotda aralashtirmang. Reklamangiz bozor o‘zgarishiga qanday javob berayotganini tekshirmoqchi bo‘lsangiz, [bepul auditga ariza qoldiring](/ariza/).
 

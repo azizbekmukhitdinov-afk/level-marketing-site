@@ -40,7 +40,7 @@ Rasmiy sahifaga ko‘ra Plus tarkibida Kinopoisk, Yandex Music, Yandex Books, Ya
 
 ## Level Marketing tajribasi: obunani kim to‘laydi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har bir obunani ham xarajat sifatida sanaymiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har bir obunani ham xarajat sifatida sanaymiz.
 
 Maslahatimiz: AI yordamchiga pul berishdan avval bir hafta bepul variantda ish qiling va qaysi vazifada to‘xtaganingizni yozib boring: post matni, rasm yoki fayl tahlili. Bir-ikki marta to‘xtasangiz, obuna shart emas. Kompaniya to‘lovini xodimning shaxsiy kartasiga ulamang: ketganda avtomatik yechish va akkaunt u bilan qoladi. Yana bir hisob: oyiga 29 999 so‘mlik Plus Multi kichik summa, lekin yiliga 359 988 so‘m bo‘ladi. Bir nechta xizmat shunday qo‘shilsa, byudjetda sezilarli qatorga aylanadi, shuning uchun har chorakda faol obunalarni ko‘rib chiqing va ishlatilmayotganini o‘chiring.
 

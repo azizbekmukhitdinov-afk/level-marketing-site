@@ -92,7 +92,7 @@ Tekshiruv uchun tayyor prompt (ChatGPT, Claude yoki Gemini’ga nusxalang): "Quy
 
 ## Level Marketing tajribasi: ikki tilli reklamada tarjimani kim tekshiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, tajribamiz 3 yil; jamoamizda 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyihada 600 000 dollardan ko‘p reklama byudjetini boshqarganmiz. O‘zbekistonda mijoz bir kunda o‘zbekcha va ruscha yozadi, shuning uchun tarjima masalasi har kuni chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi, tajribamiz 3 yil; jamoamizda 25 dan ortiq mutaxassis ishlaydi, 50 dan ortiq loyihada 700 000 dollardan ko‘p reklama byudjetini boshqarganmiz. O‘zbekistonda mijoz bir kunda o‘zbekcha va ruscha yozadi, shuning uchun tarjima masalasi har kuni chiqadi.
 
 Siz uchun qoida: har bir tilga alohida matn yozing, tarjimani esa faqat qoralama sifatida ishlating. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirganmiz; video ochilishi va davomiyligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Shu sababli reklamaning birinchi jumlasini mashina tarjimasiga qoldirmang: uni mijoz tilida qayta yozing.
 

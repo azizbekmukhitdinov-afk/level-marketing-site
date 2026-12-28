@@ -71,7 +71,7 @@ Toshkentda auditoriya ikki tilli, shuning uchun ikkala tilda alohida e’lon tay
 
 ## Level Marketing tajribasi: matnni tekshirmaguncha g‘olib yo‘q
 
-Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishongan va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama videolarimizning taxminan 3 000 tasini o‘rganib, birinchi soniyalarda to‘xtatib qolish va lid narxini solishtirganmiz. Shu tajribaga tayanib maslahat beramiz: avval birinchi qatorni o‘zgartirib sinang, keyin qolganini.
+Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishongan va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama videolarimizning taxminan 3 000 tasini o‘rganib, birinchi soniyalarda to‘xtatib qolish va lid narxini solishtirganmiz. Shu tajribaga tayanib maslahat beramiz: avval birinchi qatorni o‘zgartirib sinang, keyin qolganini.
 
 Nisha farqini hisobga oling. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid-forma arizasi o‘rtacha 0,39 dollar, ko‘chmas mulk va qurilishda 2,02 dollar. Matn natijasini shu darajadagi o‘z nishangiz bilan solishtiring. Kampaniyangizni ko‘rib chiqishimizni xohlasangiz, [bepul audit so‘rang](/ariza/).
 

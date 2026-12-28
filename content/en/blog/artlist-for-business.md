@@ -59,7 +59,7 @@ What is not confirmed: the official materials do not list registration and payme
 
 ## From Level Marketing's experience: real estate video and ad numbers
 
-Real estate video is usually tied to advertising and a long buyer decision, so check the footage and music licence in advance. Level Marketing is a marketing agency in Tashkent, 3 years in business, with more than 50 projects and over $600,000 in ad budgets managed in Meta accounts.
+Real estate video is usually tied to advertising and a long buyer decision, so check the footage and music licence in advance. Level Marketing is a marketing agency in Tashkent, 3 years in business, with more than 50 projects and over $700,000 in ad budgets managed in Meta accounts.
 
 Once a video brings leads, speed decides the rest: write the rule of replying to a lead within 30 minutes into your team's routine. The AI assistant in our CRM checks call quality and reminds the team about leads with no call; without such a tool, a simple sheet and one responsible person do the same job. In real estate a video only creates interest, and a fast conversation sells the apartment.
 

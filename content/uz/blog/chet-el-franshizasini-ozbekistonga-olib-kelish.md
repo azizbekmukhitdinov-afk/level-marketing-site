@@ -53,7 +53,7 @@ Ikkinchi shartda xarajat oyiga 3 mln so‘m ko‘proq. Bundan tashqari, chet el 
 
 ## Level Marketing tajribasi: brend yangi joyda tanilmagan bo‘ladi
 
-Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Biz Toshkentdagi marketing agentlikmiz: 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi, reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan. O‘z CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Bundan xulosa: xorijda mashhur nom Toshkentda o‘z-o‘zidan sotilmaydi, shuning uchun ochilishdan oldin mahalliy tilda kontent, manzil va taklif tayyor bo‘lsin. Franchayzer bergan reklama materiallari ustiga mahalliy versiyani qo‘shing va shartnomada ularni o‘zgartirish huquqini yozdiring. Arizaga 30 daqiqa ichida javob berishni o‘zimiz ham ish qoidasi qilganmiz, sizga ham shunday muddat belgilashni maslahat beramiz. Birinchi yil rejasini birga ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

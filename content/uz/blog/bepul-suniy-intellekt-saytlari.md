@@ -65,7 +65,7 @@ Tanlashdan oldin o‘zingizga shularni bering:
 
 ## Level Marketing tajribasi: “bepul birinchi qadam” qoidasi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan bepul AI’ga oid ikki xulosa.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Shu tajribadan bepul AI’ga oid ikki xulosa.
 
 Birinchisi — “bepul” tarifning mantig‘i reklamadagi bepul birinchi qadam bilan bir xil. Ta’lim sohasida reklama kabinetlarimiz bo‘yicha o‘rtacha bitta lid 1,59 dollar turadi, lekin bepul birinchi qadam (sinov darsi, master-klass) lidni bir necha barobar arzonlashtiradi. Xizmatlar ham shu uchun bepul tarif beradi: u sinov uchun, ish uchun emas. Qoida: bepul tarifda vazifani sinab ko‘ring, natija ishlasa va u haftasiga qaytarilsa, pullik tarifni hisoblang.
 

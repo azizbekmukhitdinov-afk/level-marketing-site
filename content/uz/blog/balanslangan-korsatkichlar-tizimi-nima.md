@@ -44,7 +44,7 @@ Marja hisobi shartli misolda: oylik tushum 200 000 000 so‘m bo‘lsa, 28% marj
 
 ## Level Marketing tajribasi: o‘lchov odamlar xatti-harakatiga bog‘lansin
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. O‘z ishimizdan ikki misol BSC mantig‘iga mos keladi. Birinchisi, mutaxassisning bonusi mijoz hamkorlikni uzaytirishiga bog‘langan — ya’ni “mijoz” yo‘nalishidagi natija xodim uchun ham muhim bo‘ladi. Ikkinchisi, har oylik hisobot mijoz ofisida shaxsan topshiriladi.
+Level Marketing Toshkentdagi marketing agentligi: 3 yil ichida 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. O‘z ishimizdan ikki misol BSC mantig‘iga mos keladi. Birinchisi, mutaxassisning bonusi mijoz hamkorlikni uzaytirishiga bog‘langan — ya’ni “mijoz” yo‘nalishidagi natija xodim uchun ham muhim bo‘ladi. Ikkinchisi, har oylik hisobot mijoz ofisida shaxsan topshiriladi.
 
 CRM tizimimizdagi AI yordamchi sotuv qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroqsiz qolgan lidlarni eslatadi: bu ichki jarayon ko‘rsatkichi. Maslahatimiz: marketingni faqat lid narxi bilan o‘lchamang. Lid-forma narxi reklama natijasi, sotuv emas; yoniga javob tezligi, uchrashuvga kelish va takroriy xarid ko‘rsatkichini qo‘ying. Qaysi raqamlar yetishmayotganini aniqlash uchun [bepul auditga ariza qoldiring](/ariza/).
 

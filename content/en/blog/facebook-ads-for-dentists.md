@@ -87,7 +87,7 @@ On a small budget do not stop after 3–4 days: Meta needs a learning phase.
 
 ## From Level Marketing's experience: dentistry lead cost and reply speed
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have 15+ projects in clinics and medicine, and dentistry is part of that portfolio.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have 15+ projects in clinics and medicine, and dentistry is part of that portfolio.
 
 Averages across our ad accounts, lead-form ads:
 

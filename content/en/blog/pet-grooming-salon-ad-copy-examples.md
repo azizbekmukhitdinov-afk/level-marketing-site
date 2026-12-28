@@ -125,7 +125,7 @@ One phrase is enough for Stories: "3 free slots left this week, tap the button."
 
 ## From Level Marketing's experience: when copy and video work together
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists, 50+ projects and more than $600 000 of Meta ad budgets managed. We do not state a lead cost for grooming: we have no reliable data for this niche and do not carry numbers over from other niches.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists, 50+ projects and more than $700 000 of Meta ad budgets managed. We do not state a lead cost for grooming: we have no reliable data for this niche and do not carry numbers over from other niches.
 
 What we can confirm:
 

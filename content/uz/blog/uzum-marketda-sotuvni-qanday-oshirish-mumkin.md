@@ -33,7 +33,7 @@ Boost bo‘yicha pul har kuni hisobdan yechiladi, stavkani boshqa sotuvchi yutib
 
 ## Level Marketing tajribasi: reklama kartochkaga yordam beradi, o‘rnini bosmaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasi orqali bitta ariza o‘rtacha $0.39 turadi, bo‘lib to‘lash taklifi bo‘lganda $0.16–0.47 oralig‘ida o‘zgaradi. Bu — Meta reklamasi raqamlari, marketpleys ichidagi Boost natijasi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 50 dan ortiq loyiha ustida ishlaganmiz va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid formasi orqali bitta ariza o‘rtacha $0.39 turadi, bo‘lib to‘lash taklifi bo‘lganda $0.16–0.47 oralig‘ida o‘zgaradi. Bu — Meta reklamasi raqamlari, marketpleys ichidagi Boost natijasi emas.
 
 Marketpleys sotuvchisi uchun xulosa: tashqi trafik yoqishdan oldin kartochka savolga javob berayotganini tekshiring, aks holda reklama puli ko‘rishga aylanadi, sotuvga emas. Video ham ish beradi: elektronika yo‘nalishidagi organik video misoli [iTOPS keysi](/blog/keys-itops/)da. Do‘koningiz uchun reklama rejasini ko‘rib chiqishni istasangiz, [bepul auditga yoziling](/ariza/).
 

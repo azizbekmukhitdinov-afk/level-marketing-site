@@ -60,7 +60,7 @@ The real constraint is the monthly cap. At 60 credits a clip, Standard's 660 cre
 
 ## From Level Marketing's experience: AI video and ad results
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours, reply to a lead within 30 minutes and present the monthly report in person at the client's office.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours, reply to a lead within 30 minutes and present the monthly report in person at the client's office.
 
 Our video rules come from our own analysis: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. One practical rule follows: an AI clip is not a finished video, it is **material**. A human writes the hook of the first 3 seconds and the offer, while Kling animates a finished product photo. Before running a clip in ads, test it on a small budget and judge it by hook and hold.
 

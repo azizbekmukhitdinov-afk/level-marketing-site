@@ -68,7 +68,7 @@ Agent quyidagilardan birini qilsa, topshiriqni darhol to‘xtating: topshiriqda 
 
 ## Level Marketing tajribasi: pulga tegadigan qadamni odam bosadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida bitta arizaning o‘rtacha narxi 0,39 dollar atrofida. Bu reklama arizasining narxi, savdo emas. Xaridorni saytgacha olib kelish mumkin, lekin buyurtma jarayoni chalkash bo‘lsa, uni na odam, na agent oxirigacha yetkazadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida bitta arizaning o‘rtacha narxi 0,39 dollar atrofida. Bu reklama arizasining narxi, savdo emas. Xaridorni saytgacha olib kelish mumkin, lekin buyurtma jarayoni chalkash bo‘lsa, uni na odam, na agent oxirigacha yetkazadi.
 
 Do‘kon egasiga amaliy maslahatimiz: xaridor o‘rniga agent kelishi mumkinligini hisobga oling. Yakuniy narx, yetkazib berish shartlari va qaytarish qoidasi to‘lovdan oldin ko‘rinib tursin, oldindan belgilab qo‘yilgan qo‘shimcha xizmatlar bo‘lmasin. O‘z xaridingizda esa byudjet chegarasini va tasdiqlovchi odamni oldindan belgilang.
 

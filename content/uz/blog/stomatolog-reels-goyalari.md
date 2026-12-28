@@ -102,7 +102,7 @@ Amaliy cheklashlar:
 
 ## Level Marketing tajribasi: stomatologiya videosi va lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Videoga kelsak, 3 000 ga yaqin o‘z reklama videolarimizni transkripsiya qilib, hook rate, ushlab turish va lid narxini solishtirganmiz. Shu yerdan hook birinchi soniyalarda savol bo‘lishi va video qisqa bo‘lishi haqidagi qoidalar kelib chiqqan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yoshda; 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Videoga kelsak, 3 000 ga yaqin o‘z reklama videolarimizni transkripsiya qilib, hook rate, ushlab turish va lid narxini solishtirganmiz. Shu yerdan hook birinchi soniyalarda savol bo‘lishi va video qisqa bo‘lishi haqidagi qoidalar kelib chiqqan.
 
 Tibbiyot bo‘yicha raqamlar (reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalari, 2026-yil noyabrgacha):
 

@@ -75,7 +75,7 @@ Harakatdagi mashina bir necha soniya ko‘rinadi.
 
 ## Level Marketing tajribasi: eslatmani o‘lchanadigan qiling
 
-Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, Meta kabinetlarida boshqarilgan reklama byudjeti 600 000 dollardan oshgan. Bizning raqamli reklama ma’lumotlarimizda ko‘pchilik sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq tushadi (asboblar do‘konida lid $0,68 va $0,45; tibbiyot istisno). Bu taksi emas, lidforma reklamalari bo‘yicha ko‘rsatkich.
+Level Marketing Toshkentdagi marketing agentligi: 25 dan ortiq mutaxassis, Meta kabinetlarida boshqarilgan reklama byudjeti 700 000 dollardan oshgan. Bizning raqamli reklama ma’lumotlarimizda ko‘pchilik sohalarda faqat Toshkent auditoriyasi butun mamlakatga qaraganda qimmatroq tushadi (asboblar do‘konida lid $0,68 va $0,45; tibbiyot istisno). Bu taksi emas, lidforma reklamalari bo‘yicha ko‘rsatkich.
 
 Xulosa: taksidagi reklama shaharni qamraydi, lekin natijasini ko‘rsatish qiyin. Shuning uchun alohida promokod yoki telefon raqami bering va natijani raqamli reklama bilan yonma-yon solishtiring. Sinovni 10–20 mashinadan boshlang va faqat ko‘rinish emas, buyurtma bo‘yicha davom ettiring. Shartnomada fotohisobot talab qiling: o‘rnatilmagan stiker ham pul yeydi.
 

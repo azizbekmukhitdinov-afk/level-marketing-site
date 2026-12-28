@@ -55,7 +55,7 @@ Quyidagi raqamlar shartli misol: haqiqiy narxni o‘z yetkazib beruvchingizdan o
 
 ## Level Marketing tajribasi: o‘rnatuvchi buyurtmani qanday oladi
 
-Biz Toshkentdagi marketing agentlikmiz: 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Quyosh panellari bo‘yicha alohida o‘rtacha lid narximiz yo‘q, shuning uchun uni o‘ylab topmaymiz. Yaqinroq ko‘rsatkich sifatida B2B va ishlab chiqarish loyihalarimizni olish mumkin: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar, Toshkentda 2,18, hududlarda 1,33 dollar. B2B reklamada forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
+Biz Toshkentdagi marketing agentlikmiz: 30 dan ortiq brend bizga ishonadi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Quyosh panellari bo‘yicha alohida o‘rtacha lid narximiz yo‘q, shuning uchun uni o‘ylab topmaymiz. Yaqinroq ko‘rsatkich sifatida B2B va ishlab chiqarish loyihalarimizni olish mumkin: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 1,89 dollar, Toshkentda 2,18, hududlarda 1,33 dollar. B2B reklamada forma o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi.
 
 Maslahatimiz: korxonalar va xonadonlar uchun alohida e’lon tayyorlang, birinchisida elektr hisobini, ikkinchisida uzilish muammosini gapiring. Arizaga 30 daqiqa ichida javob berishni qoida qiling — biz o‘zimiz shunday ishlaymiz. Reklamaga pul ajratishdan avval [bepul audit uchun ariza](/ariza/) qoldirishingiz mumkin.
 

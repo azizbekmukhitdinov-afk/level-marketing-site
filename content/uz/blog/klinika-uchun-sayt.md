@@ -88,7 +88,7 @@ Lokal SEO tafsilotlari uchun [Lokal SEO: mahalliy qidiruv va xaritada yuqoriga c
 
 ## Level Marketing tajribasi: klinika uchun sayt va reklama
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq boshqarilgan byudjet. Tibbiyot sohasida 15 dan ortiq loyiha bilan ishlaganmiz, shuning uchun saytning vazifasi reklamadan keyin boshlanishini bilamiz: lid-forma yoki reklama bosilishi ariza yaratadi, sayt esa uni yozilishga aylantiradi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq boshqarilgan byudjet. Tibbiyot sohasida 15 dan ortiq loyiha bilan ishlaganmiz, shuning uchun saytning vazifasi reklamadan keyin boshlanishini bilamiz: lid-forma yoki reklama bosilishi ariza yaratadi, sayt esa uni yozilishga aylantiradi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, klinika va tibbiyot yo‘nalishida lid-forma orqali bitta ariza taxminan $0,49 turadi (taxminan 132 000 ariza, ≈ $65 000 xarajat); stomatologiyada ma’lumot kamroq, o‘rtacha $1,71, Toshkent uchun taxminiy qoida ≈ $2. Bu reklama raqamlari, sotuv emas. Ulardan bir foydali xulosa: ariza arzon bo‘lsa-da, uning qiymati yozilish tezligi va ishonch bilan belgilanadi. Ya’ni arzon arizani sust sayt yoki kech javob osongina yo‘qotib yuboradi.
 

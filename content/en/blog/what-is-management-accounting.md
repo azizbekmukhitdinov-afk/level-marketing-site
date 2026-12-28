@@ -53,7 +53,7 @@ Wardrobes bring 40% of revenue but only about a fifth of contribution profit. Op
 
 ## From Level Marketing's experience: tie ad spend to each line
 
-Level Marketing is a marketing agency in Tashkent, three years old, and we have managed more than $600,000 of Meta ad budgets. Management reports often show advertising as a single line, although the cost of an enquiry differs sharply between niches. Across our ad accounts the average cost per lead is $4.39 in furniture and interiors, $1.59 in education and $1.89 in B2B and manufacturing. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, and we have managed more than $700,000 of Meta ad budgets. Management reports often show advertising as a single line, although the cost of an enquiry differs sharply between niches. Across our ad accounts the average cost per lead is $4.39 in furniture and interiors, $1.59 in education and $1.89 in B2B and manufacturing. These are advertising figures, not sales.
 
 The spread inside a niche is wide too: interior design is the most expensive, while ready-made furniture and mattresses range from $0.2 to $3. Our advice is to run a separate campaign and a separate cost line for each product line, then compare it with that line's revenue. We build strategy as plan versus actual and present the monthly report in person at the client's office.
 

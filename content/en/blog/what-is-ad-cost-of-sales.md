@@ -57,7 +57,7 @@ Illustrative case: margin 40%, other costs 18% of revenue, desired profit 10%, s
 
 ## From Level Marketing's experience: connecting revenue to ads
 
-Our agency has worked in Tashkent for three years and managed over $600,000 of Meta ad budgets. With lead-form ads the ad account shows the price of an enquiry accurately, but not the revenue. So you get this metric only when enquiries are recorded in a CRM with their source and linked to payments.
+Our agency has worked in Tashkent for three years and managed over $700,000 of Meta ad budgets. With lead-form ads the ad account shows the price of an enquiry accurately, but not the revenue. So you get this metric only when enquiries are recorded in a CRM with their source and linked to payments.
 
 Lead cost in our accounts differs a lot by niche: electronics and tool shops average $0.39, real estate and construction $2.02. A cheap lead does not mean a low ad cost of sales, because poor conversion raises the share. We advise placing monthly account spend next to CRM revenue. If you would like us to check your chain, [request a free audit](/en/request/).
 

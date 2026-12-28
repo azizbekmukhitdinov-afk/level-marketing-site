@@ -66,7 +66,7 @@ If one contract brings 3 000 000 soums a month, the difference is 3–6 million 
 
 ## From Level Marketing's experience: what an SMM specialist should show
 
-Level Marketing is a marketing agency in Tashkent: more than 25 specialists in ads, SMM, video and analytics work with us, we have run more than 50 projects and managed over $600 000 of ad budgets in Meta accounts. From that, three rules follow for an SMM specialist's profile.
+Level Marketing is a marketing agency in Tashkent: more than 25 specialists in ads, SMM, video and analytics work with us, we have run more than 50 projects and managed over $700 000 of ad budgets in Meta accounts. From that, three rules follow for an SMM specialist's profile.
 
 First, proof is a number the client pays for, not views. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. That is why a "good video" for us is one where a person stopped, watched to the end and left an enquiry. Your case card should hold the same chain: view → message → enquiry.
 

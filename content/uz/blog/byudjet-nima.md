@@ -56,7 +56,7 @@ Reja bo‘yicha 6 mln qolishi kerak edi, amalda 2,8 mln: tushum kam bo‘lgani a
 
 ## Level Marketing tajribasi: reklama byudjetini arizadan hisoblash
 
-Level Marketing — Toshkent agentligi; Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Reklama byudjeti «qancha qolsa shuncha» emas, maqsaddan hisoblanganda tushunarli bo‘ladi: kerakli ariza soni × ariza narxi.
+Level Marketing — Toshkent agentligi; Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Reklama byudjeti «qancha qolsa shuncha» emas, maqsaddan hisoblanganda tushunarli bo‘ladi: kerakli ariza soni × ariza narxi.
 
 Kabinetlarimizdagi o‘rtacha lid-forma narxi nichaga qarab juda farq qiladi:
 

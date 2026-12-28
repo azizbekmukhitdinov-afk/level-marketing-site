@@ -73,7 +73,7 @@ Bu sxemaning mantig‘i [marketing dashboard](/blog/marketing-dashboard/) maqola
 
 ## Level Marketing tajribasi: dashboardga qaysi raqam kerak
 
-Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Ish jarayonimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Dashboard aynan “reja va fakt”ni ko‘rsatsa, foydali bo‘ladi.
+Level Marketing — Toshkentdagi 3 yoshli marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Ish jarayonimiz 6 qadamdan iborat: brif va A nuqtasi, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqtasi. Oylik hisobot mijoz ofisida shaxsan taqdim etiladi. Dashboard aynan “reja va fakt”ni ko‘rsatsa, foydali bo‘ladi.
 
 Quyidagi raqamlar reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamasi), sotuv emas. Dashboardingizdagi CPL’ni shu mezonlar bilan solishtiring:
 

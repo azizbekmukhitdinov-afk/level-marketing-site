@@ -112,7 +112,7 @@ Boshqa mahsulotlar bilan shu mezonlar bo‘yicha solishtirish: [Kaspersky nima: 
 
 ## Level Marketing tajribasi: reklama kabineti ofis kompyuteridan boshlanadi
 
-Toshkentda 3 yil ishlayotgan Level Marketing jamoasida 25 dan ortiq mutaxassis bor: targetologlar, SMM, video va tahlilchilar. Biz 30 dan ortiq brend bilan va 50 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida esa 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Toshkentda 3 yil ishlayotgan Level Marketing jamoasida 25 dan ortiq mutaxassis bor: targetologlar, SMM, video va tahlilchilar. Biz 30 dan ortiq brend bilan va 50 dan ortiq loyihada ishlaganmiz, Meta reklama kabinetlarida esa 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Bundan chiqadigan amaliy xulosa: reklama va CRM kalitlari ofis kompyuterida turadi. Antivirusni tanlashda shu nuqtalarni o‘ylang:
 

@@ -58,7 +58,7 @@ Commercial cargo is cleared differently from a personal parcel. Check the rules 
 
 ## From Level Marketing's experience: landed cost before advertising
 
-Level Marketing is a marketing agency in Tashkent that has managed more than 600,000 dollars of ad budgets in Meta accounts. Across our ad accounts the average lead costs $4.39 in furniture and interiors and $0.39 for electronics and tool stores. That is the price of an enquiry, not a sale.
+Level Marketing is a marketing agency in Tashkent that has managed more than 700,000 dollars of ad budgets in Meta accounts. Across our ad accounts the average lead costs $4.39 in furniture and interiors and $0.39 for electronics and tool stores. That is the price of an enquiry, not a sale.
 
 Advice for importers: work out the full cost per unit, cargo included, before planning advertising. Otherwise even cheap leads can end in a loss. We can go through your pricing and ad plan in a [free audit](/en/request/).
 

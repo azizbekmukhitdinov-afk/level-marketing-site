@@ -51,7 +51,7 @@ TikTok’da birinchi kadr va ovoz trendi e’tiborni ushlaydi; e’lon uslubidag
 
 ## Level Marketing tajribasi: hook va ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Taxminan 3 000 ta reklama videomizni matnga aylantirib, e’tiborni ushlash, tomosha qilishda davom etish va ariza narxini solishtirdik; hook va davomiylik qoidalarimiz shu ishdan chiqqan. Reels’larni 48 soatda tayyorlaymiz va arizaga 30 daqiqa ichida javob beramiz.
+Level Marketing — Toshkentdagi marketing agentlik, 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Taxminan 3 000 ta reklama videomizni matnga aylantirib, e’tiborni ushlash, tomosha qilishda davom etish va ariza narxini solishtirdik; hook va davomiylik qoidalarimiz shu ishdan chiqqan. Reels’larni 48 soatda tayyorlaymiz va arizaga 30 daqiqa ichida javob beramiz.
 
 Oylik hisobotni mijozning ofisida shaxsan taqdim etamiz, unda reja va haqiqiy natija yonma-yon turadi. Kanal tanlashni ham shunday hisobot bilan tekshiring.
 

@@ -84,7 +84,7 @@ Honest pay comes down to three rules. First: give a range and explain how it is 
 
 ## From Level Marketing's experience: a vacancy is an ad too
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed. A job ad works like an advertisement: someone sees it, decides in the first lines and either leaves a request or does not.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with more than 25 specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed. A job ad works like an advertisement: someone sees it, decides in the first lines and either leaves a request or does not.
 
 Our working rules:
 

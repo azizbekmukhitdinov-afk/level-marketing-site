@@ -96,7 +96,7 @@ Bolalar ishtirok etadigan matn va suratlar uchun ota-onaning roziligi kerak: [su
 
 ## Level Marketing tajribasi: matn qanday sinab ko‘riladi
 
-Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq byudjet. Fotostudiya nishasi uchun alohida lid narxi yoki konversiya raqamini keltirmaymiz: ishonchli ma’lumot yo‘q, qo‘shni soha raqamini bu yerga ko‘chirish esa noto‘g‘ri.
+Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq byudjet. Fotostudiya nishasi uchun alohida lid narxi yoki konversiya raqamini keltirmaymiz: ishonchli ma’lumot yo‘q, qo‘shni soha raqamini bu yerga ko‘chirish esa noto‘g‘ri.
 
 Matn bo‘yicha amaliy xulosa bizning ishimizdan: reklama videosi va matni birinchi soniyalarda yutadi yoki yutqazadi. Biz o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate va hold rate’ni lid narxi bilan solishtirganmiz. Shu sababli matnning birinchi qatori — taklif yoki mijoz savoli, tanishtiruv emas.
 

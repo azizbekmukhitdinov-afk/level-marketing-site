@@ -85,7 +85,7 @@ The point: of 60 versions only 8 had a likeness, about 13%. That is why you gene
 
 ## From Level Marketing's experience: face and trust
 
-We are Level Marketing, a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed. We have worked with experts and personal brands on 5+ projects; the public results are in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
+We are Level Marketing, a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed. We have worked with experts and personal brands on 5+ projects; the public results are in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 
 Practical rules for a personal-brand portrait:
 

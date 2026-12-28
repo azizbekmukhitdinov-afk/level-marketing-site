@@ -54,7 +54,7 @@ An auto-rotating carousel is hard to read on a phone, so stack three complete ca
 
 ## From Level Marketing's experience: proof matters after the click
 
-We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists, over 30 brands that trust us and more than 50 projects behind us. More than $600,000 of Meta ad budgets has passed through accounts we manage. An advert can bring a person to a page, but the page has to answer the doubts before an enquiry appears.
+We are a marketing agency in Tashkent, 3 years old, with more than 25 specialists, over 30 brands that trust us and more than 50 projects behind us. More than $700,000 of Meta ad budgets has passed through accounts we manage. An advert can bring a person to a page, but the page has to answer the doubts before an enquiry appears.
 
 A published case is essentially a long testimonial with the situation, the work and the change. For experts and professionals, see our [personal brand cases](/en/blog/case-personal-brand/). Follow the same order on your own site: where the client started, what was done, what became different.
 

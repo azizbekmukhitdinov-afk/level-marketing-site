@@ -91,7 +91,7 @@ Bir oy davomida ilovada sarfingizni kuzating: qoldiq doim ko‘p qolsa, arzonroq
 
 ## Level Marketing tajribasi: aloqa narxi emas, javobsiz ariza qimmat
 
-Level Marketing — Toshkentdagi marketing agentligi; reklama budjetlari bo‘yicha 600 000 dollardan ortiq tajribamiz bor. Biz ishimizda arizaga 30 daqiqa ichida javob berishga intilamiz, o‘z CRM’imizda qo‘ng‘iroqsiz qolgan arizalarni eslatadigan yordamchi bor.
+Level Marketing — Toshkentdagi marketing agentligi; reklama budjetlari bo‘yicha 700 000 dollardan ortiq tajribamiz bor. Biz ishimizda arizaga 30 daqiqa ichida javob berishga intilamiz, o‘z CRM’imizda qo‘ng‘iroqsiz qolgan arizalarni eslatadigan yordamchi bor.
 
 Sotuvchiga maslahat: tarifni narxiga emas, ish hajmiga qarab tanlang. Menejer kuniga ko‘p qo‘ng‘iroq qilsa, cheksiz daqiqali tarif daqiqasi tugab qolishidan xavfsizroq. Masalan (shartli hisob), 85 000 so‘mlik tarif oyiga bitta yo‘qotilgan mijozdan arzon. Sotuv raqamini kompaniya nomiga rasmiylashtiring. Ikkinchi maslahat: internet paketini sotuv telefonida oyning boshida tekshiring, chunki trafik tugasa, Telegram va Instagram’dan yozgan mijozga javob kechikadi. Kim raqam uchun javobgar ekanini yozib qo‘ying va to‘lov kunini kalendarga belgilang. Arizalarni qayta ishlashni ko‘rib chiqish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

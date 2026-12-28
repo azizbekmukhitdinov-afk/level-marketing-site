@@ -61,7 +61,7 @@ Do not rely on the good case only. With monthly profit of 20 million the payback
 
 ## From Level Marketing's experience: test demand before investing
 
-Level Marketing is a marketing agency in Tashkent, three years old, and has managed more than 600,000 US dollars of ad budgets in Meta ad accounts. Demand can be tested with ads before money goes in. Averages across our accounts (Meta lead forms, up to November 2026) are about 1.89 dollars per lead in B2B and production and 4.39 dollars in furniture and interiors. These are advertising figures, not sales, and they do not guarantee your result.
+Level Marketing is a marketing agency in Tashkent, three years old, and has managed more than 700,000 US dollars of ad budgets in Meta ad accounts. Demand can be tested with ads before money goes in. Averages across our accounts (Meta lead forms, up to November 2026) are about 1.89 dollars per lead in B2B and production and 4.39 dollars in furniture and interiors. These are advertising figures, not sales, and they do not guarantee your result.
 
 Our advice: before investing, run a small test and measure the lead cost and the share that reaches a purchase. Those figures become a realistic base for your plan. To plan such a test, [request a free audit](/en/request/). Even a small test replaces guesses with answers from real people and is stronger evidence in a talk with an investor.
 

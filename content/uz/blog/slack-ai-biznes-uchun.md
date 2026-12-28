@@ -85,7 +85,7 @@ Muhim: xabarga mijozning to‘liq ma’lumotlarini emas, faqat kerakli minimum (
 
 ## Level Marketing tajribasi: lid xabari qanchalik tez yetib borishi kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarilgan. Quyidagi raqamlar o‘z reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari), sotuv emas, reklama ko‘rsatkichlari.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarilgan. Quyidagi raqamlar o‘z reklama kabinetlarimiz bo‘yicha o‘rtacha (lid-forma reklamalari), sotuv emas, reklama ko‘rsatkichlari.
 
 Tajribadan chiqadigan amaliy qoida: lid arzon bo‘lgan nishada so‘rovlar ko‘p keladi, shuning uchun ularni qo‘lda kuzatib bo‘lmaydi — xabar avtomatik tushishi va kimgadir biriktirilishi shart.
 

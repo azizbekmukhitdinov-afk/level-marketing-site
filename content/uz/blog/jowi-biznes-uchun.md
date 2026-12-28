@@ -99,7 +99,7 @@ Demo va shartnomadan oldin shu savollarni yozib oling va javobini sotuvchidan yo
 
 ## Level Marketing tajribasi: POS ma’lumoti va reklama
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama byudjetlaridan 600 000 dollardan ko‘pini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun ishonchli o‘rtacha lid narxi raqami keltirmaymiz, chunki ishonchli ma’lumot yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va Meta reklama byudjetlaridan 700 000 dollardan ko‘pini boshqarganmiz. Restoran, oziq-ovqat va mehmonxona yo‘nalishida 10 dan ortiq biznes bilan ishlaganmiz. Bu soha uchun ishonchli o‘rtacha lid narxi raqami keltirmaymiz, chunki ishonchli ma’lumot yo‘q.
 
 Amaliy maslahatimiz: reklamani lid soni bilan emas, kassadagi natija bilan baholang. Kelayotgan lid va POS dagi cheklarni yonma-yon qo‘yib, haftalik jadval yuriting: reklama kuni, chek soni, o‘rtacha chek. Reklama yoqilgan kunlarda cheklar o‘smasa, muammo kreativda yoki taklifda.
 

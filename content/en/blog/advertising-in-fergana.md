@@ -73,7 +73,7 @@ General budget rules: [paid ads cost in Uzbekistan in 2026](/en/blog/paid-ads-co
 
 ## From Level Marketing's experience: education lead cost by region
 
-Level Marketing is a marketing agency in Tashkent; we have worked for 3 years, have 50+ projects and have managed over $600,000 of budgets in Meta accounts. Education is one of our biggest directions: 25+ schools, learning centres, courses and trainers in our portfolio. The figures are averages across our ad accounts, for lead-form ads; they are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent; we have worked for 3 years, have 50+ projects and have managed over $700,000 of budgets in Meta accounts. Education is one of our biggest directions: 25+ schools, learning centres, courses and trainers in our portfolio. The figures are averages across our ad accounts, for lead-form ads; they are ad numbers, not sales.
 
 | Education | Average lead cost |
 |---|---|

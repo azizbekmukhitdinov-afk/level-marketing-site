@@ -44,7 +44,7 @@ B1:B5 ga oylik majburiy to‘lovlar, B6 =SUM(B1:B5), B7 ga oylar soni (masalan 4
 
 ## Level Marketing tajribasi: reklama zaxirasi alohida
 
-Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi; 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Zaxira hisoblaganda reklamani butunlay o‘chirishni rejalamang, balki alohida «minimal reklama» qatori qo‘ying: sust oyda u nolga tushsa, keyingi oy arizalar ham kamayishi mumkin. Qancha kerakligini o‘z kabinetingizdagi ariza narxidan chiqaring.
+Level Marketing — 25 dan ortiq mutaxassisli Toshkent marketing agentligi; 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Zaxira hisoblaganda reklamani butunlay o‘chirishni rejalamang, balki alohida «minimal reklama» qatori qo‘ying: sust oyda u nolga tushsa, keyingi oy arizalar ham kamayishi mumkin. Qancha kerakligini o‘z kabinetingizdagi ariza narxidan chiqaring.
 
 Masalan, kabinetlarimizda klinika va tibbiyot arizasi o‘rtacha $0,49, ko‘chmas mulkda $2,02 bo‘lgan; o‘z sohangizdagi raqam boshqacha bo‘lishi mumkin. Hisobni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

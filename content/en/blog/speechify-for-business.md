@@ -87,7 +87,7 @@ On its AI voice generator page Speechify says the voices can be used commerciall
 
 ## From Level Marketing's experience: voice-over for videos and Reels
 
-Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, and more than $600 000 of ad budgets managed in Meta accounts. These are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: three years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects, and more than $700 000 of ad budgets managed in Meta accounts. These are ad numbers, not sales.
 
 Our voice rule grew from one study: we transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. That is where our rules for hooks and video length come from. For voice-over the practical takeaway is simple: the first spoken line must be clear, and subtitles help those who watch without sound.
 

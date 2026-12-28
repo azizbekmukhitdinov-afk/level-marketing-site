@@ -42,7 +42,7 @@ Do not send a discount before you know the reason. Ask whether deliveries arrive
 
 ## From Level Marketing's experience: lead cost in B2B
 
-At Level Marketing in Tashkent we have run ad budgets totalling more than $600,000. Across our ad accounts, a lead-form lead in B2B and production averaged $1.89 (all periods to November 2026; an enquiry, not a deal): $1.33 in the regions and $2.18 in Tashkent. For B2B, a call button often works better than a form.
+At Level Marketing in Tashkent we have run ad budgets totalling more than $700,000. Across our ad accounts, a lead-form lead in B2B and production averaged $1.89 (all periods to November 2026; an enquiry, not a deal): $1.33 in the regions and $2.18 in Tashkent. For B2B, a call button often works better than a form.
 
 For a wholesaler this means testing regions separately instead of searching for dealers only in the capital, and making sure a manager handles enquiries the same day. A sector example: [TEH case: a power tools wholesaler goes online — 18,661 enquiries at $0.51 each](/en/blog/case-teh-power-tools/). You can [request a free audit](/en/request/) of your wholesale channel.
 

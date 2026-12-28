@@ -71,7 +71,7 @@ Qidiruvning o‘zi AI’da emas, [lex.uz](https://lex.uz)’da bo‘ladi. AI esa
 
 ## Level Marketing tajribasi: yurist va xizmat biznesi bilan ishlash
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqargan. Yuridik, buxgalteriya va boshqa biznes-xizmatlar sohasida 5 dan ortiq loyiha bilan ishlaganmiz; bu yerda raqam keltirmaymiz, faqat tajribani aytamiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi; 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqargan. Yuridik, buxgalteriya va boshqa biznes-xizmatlar sohasida 5 dan ortiq loyiha bilan ishlaganmiz; bu yerda raqam keltirmaymiz, faqat tajribani aytamiz.
 
 Bizdan ikkita qoida chiqadi. Birinchisi: yuristda mijoz tanlovi ishonchga tayanadi, shuning uchun AI yozgan matn avval sizning ovozingizdan o‘tishi kerak. Ikkinchisi: reklamada eng yaxshi ishlaydigani baland va’da emas, mijozning aniq savoliga aniq javob.
 

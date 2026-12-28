@@ -71,7 +71,7 @@ Aytaylik, oila haftasiga ikki marta, soatiga 120 000 so‘mdan repetitor bilan s
 
 ## Level Marketing tajribasi: o‘quv markazi va AI vositalari bo‘yicha kuzatuvlar
 
-Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan. Ta’lim biznesi bilan ishlash tajribamiz katta: portfelimizda 25 dan ortiq maktab, o‘quv markazi va kurs bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’lim yo‘nalishida lid formali reklamaning bitta lidi taxminan 1,59 dollar turadi (Toshkentda 1,27, viloyatlarda 2,13 dollar). Til maktablarida odatda 2–4 dollar atrofida. Bu reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, bozorda 3 yildan beri ishlaymiz, 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan. Ta’lim biznesi bilan ishlash tajribamiz katta: portfelimizda 25 dan ortiq maktab, o‘quv markazi va kurs bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’lim yo‘nalishida lid formali reklamaning bitta lidi taxminan 1,59 dollar turadi (Toshkentda 1,27, viloyatlarda 2,13 dollar). Til maktablarida odatda 2–4 dollar atrofida. Bu reklama raqamlari, sotuv emas.
 
 Bundan repetitor va markaz egasi uchun amaliy xulosa: lidni arzonlashtirgan narsa — bepul birinchi qadam (sinov darsi, master-klass). Aynan shu yerda AI repetitor yordam beradi: sinov darsidan keyin o‘quvchiga “uyda 3 kunlik mini-reja” berilsa, u markazga qaytib keladi. Biz buni qo‘llab-quvvatlaymiz, lekin AI’ni dars o‘rniga emas, uy mashqi trenajyori sifatida taklif qilishni tavsiya qilamiz.
 

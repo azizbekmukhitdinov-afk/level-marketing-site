@@ -88,7 +88,7 @@ With a Word or Google Docs plug-in the whole document is checked and this calcul
 
 ## From Level Marketing's experience: copy that gets read to the end
 
-Level Marketing is a marketing agency in Tashkent: three years in business, more than 50 projects, 25+ specialists, and more than $600,000 in ad budgets managed in Meta ad accounts. Ad copy and replies to leads are part of that work, and the rule is simple: a spell checker removes errors but does not make an offer strong.
+Level Marketing is a marketing agency in Tashkent: three years in business, more than 50 projects, 25+ specialists, and more than $700,000 in ad budgets managed in Meta ad accounts. Ad copy and replies to leads are part of that work, and the rule is simple: a spell checker removes errors but does not make an offer strong.
 
 Averages across our ad accounts (lead-form ads, not sales):
 

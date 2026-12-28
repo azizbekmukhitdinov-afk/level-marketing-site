@@ -75,7 +75,7 @@ Hours and rate are illustrative; real numbers depend on the project and the cont
 
 ## From Level Marketing's experience: stages and reply speed first, CRM second
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We have more than 10 B2B and production projects. Across our ad accounts the average B2B lead costs about $1.89 (Tashkent $2.18, regions $1.33). In B2B a call button often works better than a form. The lesson for choosing a CRM: when a lead costs a few dollars, every lead is money, and a licence plus a complex setup will not pay off if it does not help you *work* those leads. Define the process first: lead arrives, first call, next step.
 

@@ -79,7 +79,7 @@ Aniq o‘lchamlar platformalarda o‘zgaradi, shuning uchun raqamlarni eslab qol
 
 ## Level Marketing tajribasi: rasm qachon reklamaning narxini belgilaydi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $600 000 dan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $700 000 dan ortiq byudjet.
 
 Rasm bilan bog‘liq xulosa uchun reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (Meta lead-forma reklamasi, 2026-yil noyabrgacha):
 

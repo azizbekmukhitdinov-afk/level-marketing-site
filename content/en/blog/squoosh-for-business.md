@@ -65,7 +65,7 @@ Uzbekistan has a lot of mobile traffic, and a heavy image loads slower over mobi
 
 ## From Level Marketing's experience: page speed and ad budget
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. These are ad budget figures, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. These are ad budget figures, not sales.
 
 Landing images matter because the cost of a lead is settled on the page, after you have paid for the click. Across our ad accounts, the average cost of a lead-form lead in education is about $1.59. Illustrative example: 100 leads cost about $159; if a heavy page stops part of the visitors before the form, each lost lead wastes that money. So before publishing, open the page on a phone over mobile internet.
 

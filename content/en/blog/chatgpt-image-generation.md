@@ -70,7 +70,7 @@ A good image request has six parts: object, place, style, light, composition and
 
 ## From Level Marketing's experience: why a pretty picture does not sell by itself
 
-We are a marketing agency in Tashkent: three years on the market, more than 25 specialists, more than 50 projects and over $600 000 of ad budgets managed. Working with ad creatives shows one thing: a beautiful image does not decide the sale, the first second and a clear offer do.
+We are a marketing agency in Tashkent: three years on the market, more than 25 specialists, more than 50 projects and over $700 000 of ad budgets managed. Working with ad creatives shows one thing: a beautiful image does not decide the sale, the first second and a clear offer do.
 
 What the data says. We transcribed about 3 000 of our own ad videos and compared hook rate, hold rate and lead cost. The practical rule from it: the first frame and the first words must hold the viewer. A background or picture made by AI must pass the same test: does it grab attention and explain the offer?
 

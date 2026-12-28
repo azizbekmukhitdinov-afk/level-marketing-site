@@ -42,7 +42,7 @@ Shuning uchun «balki tezroq o‘tar» deb matnni o‘zgartirish teskari natija 
 
 ## Level Marketing tajribasi: tekshiruv uchun vaqt zaxirasi
 
-Level Marketing — Toshkentdagi marketing agentligi. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Ishimiz olti bosqichda boradi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
+Level Marketing — Toshkentdagi marketing agentligi. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Ishimiz olti bosqichda boradi: brif, strategiya, kontent, ishga tushirish, optimallashtirish va hisobot.
 
 Shundan kelib chiqib maslahatimiz: ishga tushirish kunini aksiya boshlanadigan kun bilan ustma-ust qo‘ymang. Reklamani kamida bir-ikki ish kuni oldin yuboring va kerakli sanaga boshlanish vaqtini belgilang. Bayram mavsumida yoki katta chegirma oldidan zaxirani yanada kengroq oling. Qo‘lingizda bitta emas, ikkita kreativ bo‘lsin: biri ushlanib qolsa, ikkinchisi bilan boshlaysiz. Kabinetingizda nima ushlab turganini birga ko‘rishni istasangiz, [bepul audit](/ariza/) so‘rang.
 

@@ -95,7 +95,7 @@ Sample prompt: "Here are 10 customer interviews. Find 3 recurring pain points an
 
 ## From Level Marketing's experience: the gap between an idea and demand
 
-Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $600,000 of ad budgets in Meta accounts. The practical lesson of that work: a market number confirms an idea, a chat does not.
+Level Marketing is a three-year-old marketing agency in Tashkent: 25+ specialists, more than 50 projects and over $700,000 of ad budgets in Meta accounts. The practical lesson of that work: a market number confirms an idea, a chat does not.
 
 Across our ad accounts on average (Meta lead-form ads, to November 2026) the cost of a lead depends heavily on the niche: electronics and tool stores about $0.39, education $1.59, furniture and interior $4.39. These are ad numbers, not sales. The rule for you: do not guess the lead cost of your own idea, measure it with a two-week mini ad or a test page.
 

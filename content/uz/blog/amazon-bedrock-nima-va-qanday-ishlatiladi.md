@@ -52,7 +52,7 @@ Shartli hisob: 1 000 ta so‘rov, har biriga 1 500 kirish va 500 chiqish tokeni 
 
 ## Level Marketing tajribasi: xarajatni liddan boshlab hisoblang
 
-Level Marketing — Toshkentdagi marketing agentligi; $600 000 dan ortiq reklama byudjetini boshqarganmiz va raqamni har oy mijozga shaxsan tushuntiramiz. Bedrock bo‘yicha xizmat ko‘rsatmaymiz, ammo AI xarajatini reklama xarajati kabi nazorat qilishni tavsiya etamiz.
+Level Marketing — Toshkentdagi marketing agentligi; $700 000 dan ortiq reklama byudjetini boshqarganmiz va raqamni har oy mijozga shaxsan tushuntiramiz. Bedrock bo‘yicha xizmat ko‘rsatmaymiz, ammo AI xarajatini reklama xarajati kabi nazorat qilishni tavsiya etamiz.
 
 Reklamada biz «bitta ariza qancha turadi» deb so‘raymiz: kabinetlarimiz bo‘yicha Meta lid formasida elektronika do‘konlarida o‘rtacha $0,39, B2B va ishlab chiqarishda $1,89 — bular reklama raqamlari, sotuv emas. AI’da ham shunday: bitta foydali javob yoki bitta qayta ishlangan ariza qanchaga tushganini hisoblang. Arzon model yetarli bo‘lsa, qimmatini ulamang. Qaysi jarayonga avtomatlashtirish kerakligini birga ko‘rish uchun [bepul auditga yoziling](/ariza/).
 

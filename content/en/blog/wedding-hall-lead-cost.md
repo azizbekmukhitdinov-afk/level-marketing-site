@@ -92,7 +92,7 @@ You can see that the price differs several times between niches. The full table 
 
 ## From Level Marketing's experience: who decides whether a lead is good
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists and more than 50 projects, and we have managed more than $600,000 of ad budgets in Meta accounts. In restaurants, food and hotels we have worked with 10+ businesses, and a wedding hall is close to them. Since we have no reliable figure for this niche, we do not give one.
+Level Marketing is a marketing agency in Tashkent, working for 3 years. We have 25+ specialists and more than 50 projects, and we have managed more than $700,000 of ad budgets in Meta accounts. In restaurants, food and hotels we have worked with 10+ businesses, and a wedding hall is close to them. Since we have no reliable figure for this niche, we do not give one.
 
 Three practical rules from our work with ads:
 

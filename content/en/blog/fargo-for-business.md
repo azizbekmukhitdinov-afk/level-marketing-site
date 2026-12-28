@@ -112,7 +112,7 @@ The gap per 100 orders is 1,915,000 soums. Cutting refusals by 10 points is wort
 
 ## From Level Marketing's experience: delivery coverage widens the ad audience
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600,000 of ad budgets managed. When you pick a courier, think about advertising too: the more regions it covers to the door, the wider you can set the audience.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of ad budgets managed. When you pick a courier, think about advertising too: the more regions it covers to the door, the wider you can set the audience.
 
 Across our ad accounts, on average (these are ad numbers, not sales), a Tashkent-only audience costs more per lead than the whole country in most niches:
 

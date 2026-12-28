@@ -68,7 +68,7 @@ Hisob oddiy: A variantda vaqt arzon, lekin brend qiymati yo‘q. B variantda bos
 
 ## Level Marketing tajribasi: kreativ ishda AI qayerda foyda beradi
 
-Level Marketing Toshkentdagi marketing agentligi: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va $600 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing Toshkentdagi marketing agentligi: uch yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 O‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shundan bitta amaliy qoida chiqdi: kreativning qimmati chiroyli rasmda emas, birinchi soniyalardagi fikrda. Shuning uchun variant ko‘paytirishni bemalol AI’ga topshirishni, qaysi variant efirga ketishini esa odamga qoldirishni maslahat beramiz.
 

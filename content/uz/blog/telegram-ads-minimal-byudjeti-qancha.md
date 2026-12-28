@@ -40,7 +40,7 @@ Haqiqiy CPM tanlangan kanallar va raqobatga bog‘liq: minimal stavka ko‘rsatu
 
 ## Level Marketing tajribasi: byudjetni savolga bog‘lash
 
-Level Marketing — Toshkentdagi agentlik; Meta reklama kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz va 50 dan ortiq loyihada qatnashganmiz. Bu raqamlar Telegram Ads’ga emas, Meta’ga tegishli, shuning uchun ularni Telegram narxi sifatida olmang.
+Level Marketing — Toshkentdagi agentlik; Meta reklama kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz va 50 dan ortiq loyihada qatnashganmiz. Bu raqamlar Telegram Ads’ga emas, Meta’ga tegishli, shuning uchun ularni Telegram narxi sifatida olmang.
 
 Oylik hisobotni mijoz ofisida shaxsan taqdim etamiz. Shu amaliyotdan chiqadigan maslahat: byudjet ajratishdan oldin sinov qaysi savolga javob berishini yozib qo‘ying. Masalan, «qaysi ikki kanal guruhi arizaga olib keladi» yoki «qaysi taklif botni ishga tushirtiradi». Savol aniq bo‘lsa, kerakli ko‘rsatuv va summa ham aniqlashadi, xulosa esa «yoqdi-yoqmadi» darajasida qolmaydi. Telegram auditoriyasi bilan bog‘liq ishimizdan namuna: [Onlayn kurslar keysi: Telegram'da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Byudjetingiz va voronkangizni birga hisoblash uchun [bepul audit](/ariza/) so‘rang.
 

@@ -46,7 +46,7 @@ Tejash oyiga 5 600 000 so‘m, yiliga 67 200 000 so‘m. Xomashyoda 6%, ijarada 
 
 ## Level Marketing tajribasi: reklama sarfi qayerda oqadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Reklama xarajatini kesishdan oldin uni tekshirish kerak, chunki auditoriya tanlovi narxni kuchli o‘zgartiradi.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Reklama xarajatini kesishdan oldin uni tekshirish kerak, chunki auditoriya tanlovi narxni kuchli o‘zgartiradi.
 
 Kabinetlarimizda ko‘p nishalarda faqat Toshkentga qaratilgan auditoriya butun mamlakatga qaratilganidan qimmatroq chiqadi: kurslarda lid narxi 1,58 va 0,55 dollar, asbob-uskuna do‘konida 0,68 va 0,45 dollar. Tibbiyot bundan mustasno. Maslahatimiz — xizmatingiz viloyatlarga ham yetib borsa, byudjetni kesmasdan oldin kengroq auditoriyani kichik sinov bilan tekshiring; agar faqat shahar mijozi kerak bo‘lsa, arzon lid foyda bermasligi mumkin.
 

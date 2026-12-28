@@ -49,7 +49,7 @@ O‘zbek tili modellarga bog‘liq: kuchli modellar yaxshi yozadi, arzonlari xat
 
 ## Level Marketing tajribasi: avval ssenariy, keyin model
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) va 50 dan ortiq loyihada Meta kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Bular reklama raqamlari, mijozlar sotuvi emas.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz (target, SMM, video, analitika) va 50 dan ortiq loyihada Meta kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Bular reklama raqamlari, mijozlar sotuvi emas.
 
 Video bilan ishlash tajribamiz katta: Reels’ni 48 soatda tayyorlaymiz, va o‘z reklama videolarimizdan taxminan 3 000 tasini matnga aylantirib, hook rate, hold rate va lid narxini solishtirganmiz. Shu tajribadan tavsiyamiz: AI video yaratish tez, lekin videoning birinchi soniyalari va sizning taklifingiz natijani belgilaydi, model emas. Shuning uchun BotHub kabi agregatorda video yaratganda ham avval ssenariy yozing, modelni esa undan keyin tanlang.
 

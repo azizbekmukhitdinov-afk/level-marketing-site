@@ -60,7 +60,7 @@ Magnific/Freepik’ning O‘zbekistondagi mavjudligi haqida rasmiy ma’lumot to
 
 ## Level Marketing tajribasi: AI vizuallarini reklama natijasi bilan o‘lchash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Video bo‘yicha bizda aniq tajriba bor: taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video davomiyligi qoidalarimiz shundan chiqqan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Video bo‘yicha bizda aniq tajriba bor: taxminan 3 000 ta o‘z reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Hook va video davomiyligi qoidalarimiz shundan chiqqan.
 
 Bu Freepik AI uchun nimani anglatadi? 5 soniyalik AI-klip reklama emas, u faqat xomashyo. Reklamani hook, taklif va murojaat birga tashkil qiladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalarida lid narxi:
 

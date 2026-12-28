@@ -57,7 +57,7 @@ Formulali yo‘l ham bor: katak ichida kichik grafik uchun Insert → Sparklines
 
 ## Level Marketing tajribasi: egaga ko‘rsatiladigan hisobot
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi bo‘lib, Meta reklama kabinetlarida 600 ming dollardan ortiq byudjetni boshqargan. Bizda oylik hisobot mijozning ofisida shaxsan taqdim etiladi, shuning uchun grafik bir qarashda tushunarli bo‘lishi shart.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan marketing agentligi bo‘lib, Meta reklama kabinetlarida 700 ming dollardan ortiq byudjetni boshqargan. Bizda oylik hisobot mijozning ofisida shaxsan taqdim etiladi, shuning uchun grafik bir qarashda tushunarli bo‘lishi shart.
 
 Masalan, reklama kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida lid o‘rtacha 0,39 dollar, ta’limda 1,59, mebelda 4,39 dollar. Bunday solishtirish uchun gorizontal ustunli diagramma eng qulay: nomlar to‘liq o‘qiladi, tartib esa farqni darrov ko‘rsatadi. Doiraviy diagramma bu yerda noto‘g‘ri, chunki narxlar butunning ulushi emas.
 

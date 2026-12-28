@@ -65,7 +65,7 @@ Sabab oddiy: zoom effekti ekranda ko‘rsatilganda yaxshi, qog‘ozga yoki PDF�
 
 ## Level Marketing tajribasi: taqdimot sotuvga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, $600 000 dan ortiq reklama byudjeti Meta kabinetlarida boshqarilgan. Mijozga hisobotni biz oyiga bir marta ofisida shaxsan taqdim etamiz — shu sababli taqdimot qanday tuzilishi biz uchun kundalik masala.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis, 50 dan ortiq loyiha, $700 000 dan ortiq reklama byudjeti Meta kabinetlarida boshqarilgan. Mijozga hisobotni biz oyiga bir marta ofisida shaxsan taqdim etamiz — shu sababli taqdimot qanday tuzilishi biz uchun kundalik masala.
 
 Bu tajribadan olingan qoidalar:
 

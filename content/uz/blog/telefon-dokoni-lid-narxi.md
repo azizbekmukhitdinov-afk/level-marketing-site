@@ -83,7 +83,7 @@ Umumiy narx tuzilmasi — [Target reklama narxi O‘zbekistonda 2026: byudjet hi
 
 ## Level Marketing tajribasi: elektronika do‘konlarida ariza narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisi bor va Meta kabinetlarida 600 000 dollardan ko‘p reklama byudjetini boshqargan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassisi bor va Meta kabinetlarida 700 000 dollardan ko‘p reklama byudjetini boshqargan.
 
 Elektronika va uskunalar do‘konlari bo‘yicha 5 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha ma’lumotlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 

@@ -96,7 +96,7 @@ Bir Wi-Fi tarmog‘ida bir nechta kolonka bo‘lsa, odatda sizga eng yaqini javo
 
 ## Level Marketing tajribasi: qo‘ng‘iroq va eslatma orasidagi farq
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, Meta reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet o‘tgan. Shu ish davomida bir narsa aniq: ovozli yordamchi jamoaga «unutmaslik»da yordam beradi, lekin mijoz bilan ishlash tartibining o‘rnini bosmaydi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 30 dan ortiq brend ishonadi, Meta reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet o‘tgan. Shu ish davomida bir narsa aniq: ovozli yordamchi jamoaga «unutmaslik»da yordam beradi, lekin mijoz bilan ishlash tartibining o‘rnini bosmaydi.
 
 Bizda lidga 30 daqiqa ichida javob berish qoidasi bor, qo‘ng‘iroqsiz qolgan arizalarni esa CRM’imizdagi AI yordamchi eslatib turadi. Kichik biznes uchun maslahat shunday: kolonkadagi eslatmani shaxsiy vazifalarga ishlating (ombor, yetkazib berish, to‘lov sanasi), arizalarni esa CRM yoki jadvalga yozing. Kolonka eslatmasi kim javob bergani va nima deyilganini saqlamaydi.
 

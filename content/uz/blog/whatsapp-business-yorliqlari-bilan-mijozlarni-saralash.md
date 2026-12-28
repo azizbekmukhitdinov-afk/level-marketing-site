@@ -44,7 +44,7 @@ Yorliq bo‘yicha biznes tarqatmasi yuborish mumkin, lekin xabarni faqat raqamin
 
 ## Level Marketing tajribasi: saralash lidni yo‘qotmaslik uchun
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 600 000 dollardan ortiq boshqarilgan Meta reklama byudjeti. O‘z CRM tizimimizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatib turadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 700 000 dollardan ortiq boshqarilgan Meta reklama byudjeti. O‘z CRM tizimimizda sun’iy intellekt yordamchisi qo‘ng‘iroqsiz qolgan lidlar haqida jamoaga eslatib turadi.
 
 Shundan chiqadigan maslahat: yorliq bezak emas, eslatma bo‘lsin. Har kuni kechqurun «Narx berildi» va «Keyinroq» yorliqlarini ko‘rib chiqing va javobsiz qolganlarga yozing. Sotuvchi ikkitadan ortiq bo‘lsa, kim qaysi mijozni yuritishini ham belgilang. Mijozlar ko‘payganda CRM kerak bo‘ladi. Reklamadan kelgan chatlarni alohida yorliq yoki qisqa belgi bilan ajratsangiz, qaysi e’lon haqiqiy xaridor olib kelayotganini ham ko‘rasiz. Faqat xabar soniga qarab byudjetni oshirmang, sotuvgacha yetganini sanang. Lid yo‘qolayotgan joyni topish uchun [bepul auditga yoziling](/ariza/). Bu odat hech kimni unutib qo‘ymaslikka yordam beradi.
 

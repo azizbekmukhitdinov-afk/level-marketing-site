@@ -58,7 +58,7 @@ The first two criteria carry the most weight for a reason. A case with no point 
 
 ## From Level Marketing's experience: what we show when we are checked against a table like this
 
-We are a marketing agency in Tashkent and have been working for three years: performance marketing, SMM, personal branding and video production in one team of 25+ specialists. 30+ brands trust us, and we have managed more than $600,000 in ad budgets. Here is what we show a client who is comparing us with other teams on their own criteria.
+We are a marketing agency in Tashkent and have been working for three years: performance marketing, SMM, personal branding and video production in one team of 25+ specialists. 30+ brands trust us, and we have managed more than $700,000 in ad budgets. Here is what we show a client who is comparing us with other teams on their own criteria.
 
 - **Cases with a clear starting point.** We publish cases only with the client's consent, and they describe where things began. The power tools retailer TEH sold only wholesale before working with us and had no online sales. For the jewellery store Chorsu Gold Center we created the brand identity and, together with the client, shaped the offer "interest-free instalment plan for 5 years"; the campaign ran for 3 months.
 - **A report that shows sales.** Every month: reach, leads, cost per lead and sales. A specialist visits the client and presents the report in person, together with next month's plan. We count sales together with the client.

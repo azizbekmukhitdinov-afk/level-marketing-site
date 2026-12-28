@@ -78,7 +78,7 @@ Ortiqcha haftalar uchun to‘lamaslik uchun reja bilan ishlang. 1-kun: rasmlarni
 
 ## Level Marketing tajribasi: rasm sifati qayerdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 Foto bo‘yicha amaliy xulosalarimiz:
 

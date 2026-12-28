@@ -70,7 +70,7 @@ A regional enquiry is nearly half the price, but profit per sale is more than fo
 
 ## From Level Marketing's experience: lead cost in the regions
 
-Level Marketing is a Tashkent agency: 50+ projects in 3 years and more than $600,000 of Meta ad budgets. We also run ads from Tashkent across the country and measure the regions separately.
+Level Marketing is a Tashkent agency: 50+ projects in 3 years and more than $700,000 of Meta ad budgets. We also run ads from Tashkent across the country and measure the regions separately.
 
 Across our ad accounts (lead-form ads, all periods to November 2026) the gap between Tashkent and the "regions" depends on the niche:
 

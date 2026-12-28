@@ -60,7 +60,7 @@ Ball yaqin bo‘lsa, kichik sinov hal qiladi. Ballarni kim qo‘yganini va nima 
 
 ## Level Marketing tajribasi: nishaga qarab narx boshqacha
 
-Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha lead-forma lidining o‘rtacha narxi sohaga qarab juda farq qiladi:
+Level Marketing — Toshkentdagi marketing agentligi, biz 3 yildan beri ishlaymiz, 50 dan ortiq loyiha qilganmiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha lead-forma lidining o‘rtacha narxi sohaga qarab juda farq qiladi:
 
 | Soha | O‘rtacha lid |
 |---|---|

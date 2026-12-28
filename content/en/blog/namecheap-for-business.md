@@ -101,7 +101,7 @@ The official site lists no confirmed AI features for buying a domain or working 
 
 ## From Level Marketing's experience: the domain account and the request path
 
-Level Marketing is an agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects, more than $600,000 of ad budgets.
+Level Marketing is an agency in Tashkent, 3 years in business: 25+ specialists, more than 50 projects, more than $700,000 of ad budgets.
 
 In advertising the website address is the start of the whole chain: the request page, the pixel and the reports are tied to that domain. Practical rule: register the domain account in the client company's name and give the contractor only the permissions needed. Then ads do not stop, and if the contractor changes, the site and data stay in place.
 

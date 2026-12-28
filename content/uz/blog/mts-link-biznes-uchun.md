@@ -57,7 +57,7 @@ Uzbek tilidagi nutqni matnga o‘girish sifati haqida rasmiy ma’lumot topilmad
 
 ## Level Marketing tajribasi: vebinar mehmonni qanday so‘rovga aylantiradi
 
-Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi; 25 dan ortiq mutaxassis (target, SMM, video, analitika) ishlaydi, 30 dan ortiq brend bizga ishonadi va Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarganmiz.
 
 Vebinarga odam yig‘ish bo‘yicha amaliy qoidalar shu tajribadan kelib chiqadi.
 

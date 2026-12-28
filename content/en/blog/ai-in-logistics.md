@@ -68,7 +68,7 @@ Partners write in Uzbek, Russian and English. AI translates, but Incoterms (FCA,
 
 ## From Level Marketing's experience: logistics and finding B2B clients
 
-We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $600,000 of ad budgets managed in Meta. Logistics is not a separate niche in our portfolio, but we have run 10+ B2B and production projects, and that experience carries over.
+We are a marketing agency in Tashkent, three years old, with more than 50 projects and more than $700,000 of ad budgets managed in Meta. Logistics is not a separate niche in our portfolio, but we have run 10+ B2B and production projects, and that experience carries over.
 
 Averages across our ad accounts (lead-form ads, all periods to November 2026; these are ad numbers, not sales):
 

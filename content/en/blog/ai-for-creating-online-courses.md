@@ -63,7 +63,7 @@ For quizzes and tasks, AI quickly produces questions and an answer key. Each que
 
 ## From Level Marketing's experience: the numbers of selling a course
 
-We are a marketing agency in Tashkent: three years old, more than 50 projects, more than $600,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects, so we can say in numbers what it costs to sell a course once it exists.
+We are a marketing agency in Tashkent: three years old, more than 50 projects, more than $700,000 of ad budgets managed. In education (schools, learning centres, courses, trainers) we have 25+ projects, so we can say in numbers what it costs to sell a course once it exists.
 
 Across our ad accounts the average lead-form lead in education costs $1.59: $1.27 in Tashkent and $2.13 in the regions. For courses, ads aimed only at Tashkent give a lead at about $1.58, while country-wide it is about $0.55. These are ad numbers, not sales: not every lead becomes a buyer.
 

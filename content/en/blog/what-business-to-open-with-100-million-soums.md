@@ -49,7 +49,7 @@ Illustrative example: a coffee point's fixed monthly costs are rent 6,000,000, w
 
 ## From Level Marketing's experience: opening advertising
 
-Level Marketing is a marketing agency in Tashkent with over 25 specialists and more than 30 brands trusting us; we have managed over 600,000 dollars of ad budgets. Across our Meta accounts the average lead cost depends heavily on niche: $0.39 for electronics and tools, $0.49 for clinics, $1.59 in education, $1.89 in manufacturing and B2B and $4.39 in furniture.
+Level Marketing is a marketing agency in Tashkent with over 25 specialists and more than 30 brands trusting us; we have managed over 700,000 dollars of ad budgets. Across our Meta accounts the average lead cost depends heavily on niche: $0.39 for electronics and tools, $0.49 for clinics, $1.59 in education, $1.89 in manufacturing and B2B and $4.39 in furniture.
 
 For a 100 million project, aim opening ads at a specific district and offer rather than at everyone. Test a small amount first and record which ad brings customers. Reply within 30 minutes. For a tutoring room a free trial lesson makes leads much cheaper. To check your plan, [request a free audit](/en/request/).
 

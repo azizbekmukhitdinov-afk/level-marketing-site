@@ -78,7 +78,7 @@ Illustrative example: a shop wants an application server. Lightsail at $5 per mo
 
 ## From Level Marketing's experience: infrastructure should follow leads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and 30+ brands. Over more than 50 projects we have managed over $600,000 of ad budgets, and the money in every one of them is made where an ad turns into a conversation, not where the server stands. That is the lens to use for a cloud decision.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists and 30+ brands. Over more than 50 projects we have managed over $700,000 of ad budgets, and the money in every one of them is made where an ad turns into a conversation, not where the server stands. That is the lens to use for a cloud decision.
 
 - Estimate your lead volume first. A site that receives a few dozen leads a day runs comfortably on ordinary hosting; a cloud makes sense when traffic changes sharply or the application is custom.
 - Make the lead path robust before the server grows: form, notification, CRM. A lead deserves an answer within 30 minutes, the standard we keep, and a server that is up but has a broken form saves nothing.

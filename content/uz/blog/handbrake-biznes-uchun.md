@@ -97,7 +97,7 @@ Mijozning tasdiqlanmagan reklama videoi yoki hujjatli videosi bo‘lsa, kompyute
 
 ## Level Marketing tajribasi: video hajmi va natija
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Video bilan ishlashda ikkita raqam bizga doim kerak. Birinchisi: o‘zimizning taxminan 3 000 ta reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik. Shundan videoning birinchi soniyalari va uzunligi haqidagi qoidalarimiz chiqdi. Xulosa amaliy: siqish sifatni emas, hajmni boshqarish uchun, videoning ta’sirini esa boshlanishi va mazmuni belgilaydi. Chiroyli, lekin 8 soniyada hech narsa demaydigan video HandBrake’dan keyin ham sotmaydi.
 

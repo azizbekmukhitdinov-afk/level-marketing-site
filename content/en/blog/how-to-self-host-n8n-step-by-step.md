@@ -56,7 +56,7 @@ DNS and ports cause most problems. Check the A record points to the right IP and
 
 ## From Level Marketing's experience: the process matters more than the server
 
-Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent with three years of work, more than 25 specialists and over $700,000 of ad budgets managed in Meta accounts.
 
 The costliest mistake in lead automation is notifications that silently stop. Our standard is to reply to a lead within 30 minutes, and nobody can meet it if a free server is off. We advise against connecting your ad lead flow to an untested machine and suggest keeping a second way to see leads, for instance inside Meta itself.
 

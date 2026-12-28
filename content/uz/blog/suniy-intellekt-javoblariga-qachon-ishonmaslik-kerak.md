@@ -58,7 +58,7 @@ AI “har bir lid 2 000 so‘mga tushadi” deb aytdi deylik. Siz o‘tgan oyda 
 
 ## Level Marketing tajribasi: o‘z raqamingiz umumiy maslahatdan ustun
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, Meta kabinetlarida 600 000 dollardan ortiq byudjet. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab juda farq qiladi: ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bitta “o‘rtacha narx” haqidagi javob har qanday biznesga to‘g‘ri kelmaydi.
+Level Marketing Toshkentda 3 yildan beri ishlaydi: 25 dan ortiq mutaxassis, Meta kabinetlarida 700 000 dollardan ortiq byudjet. Kabinetlarimiz bo‘yicha o‘rtacha lid narxi sohaga qarab juda farq qiladi: ta’limda 1,59 dollar, mebel va interyerda 4,39 dollar. Bitta “o‘rtacha narx” haqidagi javob har qanday biznesga to‘g‘ri kelmaydi.
 
 Shuning uchun maslahatimiz: AI bergan benchmarkni reja sifatida emas, savol sifatida qabul qiling va kichik sinov bilan o‘z raqamingizni toping. Sinovni qanday tuzishni birga muhokama qilish uchun [bepul auditga yoziling](/ariza/). Sinov natijasini sana bilan yozib boring: bir necha kampaniyadan keyin o‘z sohangiz uchun ishonchli oraliq paydo bo‘ladi va AI aytgan raqamni unga solishtirib, darhol baholay olasiz. Sinov byudjetini kichik qo‘ying, muddatini oldindan belgilang va natijani ariza soni hamda uning sifati bilan birga baholang.
 

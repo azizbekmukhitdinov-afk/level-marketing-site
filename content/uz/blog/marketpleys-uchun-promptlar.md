@@ -156,7 +156,7 @@ Tekshiruv: raqobatchining matnini nusxalamang, faqat tahlil qiling. Raqamlarni o
 
 ## Level Marketing tajribasi: kartochkadan tashqari mijoz narxi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) va 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan.
 
 Marketpleys sotuvchisi uchun bizning raqamlarimizdan foydali narsa: o‘z kanalingizda (Instagram, Telegram, sayt) mijoz topish narxini bilish. Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamasida:
 

@@ -62,7 +62,7 @@ Connection usually means an application, documents, a contract and a test paymen
 
 ## From Level Marketing's experience: payment options show up in lead cost
 
-We are Level Marketing, a three-year-old marketing agency in Tashkent that has managed more than $600,000 of ad budgets in Meta accounts. For electronics and tool stores, the average lead-form cost in our ad accounts is about $0.39, and where instalments were offered it ran between $0.16 and $0.47. These are advertising figures, not sales.
+We are Level Marketing, a three-year-old marketing agency in Tashkent that has managed more than $700,000 of ad budgets in Meta accounts. For electronics and tool stores, the average lead-form cost in our ad accounts is about $0.39, and where instalments were offered it ran between $0.16 and $0.47. These are advertising figures, not sales.
 
 The practical lesson: when people can see in the ad itself how they will be able to pay, getting in touch feels easier. If you have a terminal, QR payment or instalments, say so in the creative and the ad text. After that, response speed matters. Our rule is to reply to a lead within 30 minutes, because a convenient payment method will not help if nobody answers. If you want a second pair of eyes on what buyers see in your ads and where enquiries drop off, you can [request a free audit](/en/request/).
 

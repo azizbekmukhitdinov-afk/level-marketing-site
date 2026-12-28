@@ -106,7 +106,7 @@ Batafsil: [AI va maxfiy ma’lumotlar](/blog/ai-va-maxfiy-malumotlar/) va [kompa
 
 ## Level Marketing tajribasi: matn bilan ishlash va qo‘ng‘iroqlar
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $600 000 dan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 50 dan ortiq loyiha, 30 dan ortiq brend, Meta reklama kabinetlarida $700 000 dan ortiq byudjet.
 
 Nutqni matnga o‘girish bizga ikki joyda amaliy ahamiyatga ega:
 

@@ -46,7 +46,7 @@ Choose File → Info → Protect Workbook → Encrypt with Password and type it 
 
 ## From Level Marketing's experience: who can touch the customer list
 
-We are a marketing agency in Tashkent and have worked with more than $600,000 of budgets in Meta accounts. Enquiries from advertising are data you paid for: in education alone a lead-form lead averages $1.59 across our accounts. Every row deleted by accident throws that money away.
+We are a marketing agency in Tashkent and have worked with more than $700,000 of budgets in Meta accounts. Enquiries from advertising are data you paid for: in education alone a lead-form lead averages $1.59 across our accounts. Every row deleted by accident throws that money away.
 
 Our advice is to split rights instead of sharing one password: input cells for staff, formulas and prices for the owner. Close the access of anyone who leaves the same day and take a weekly copy. Even a protected sheet can be copied, so do not give the list at all to people who have no need for it.
 

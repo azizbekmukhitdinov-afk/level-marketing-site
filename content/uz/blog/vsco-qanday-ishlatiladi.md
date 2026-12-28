@@ -126,7 +126,7 @@ Shu jadvalni bir marta to‘ldirib, jamoaga yuboring: keyingi xodim nimani va ne
 
 ## Level Marketing tajribasi: chiroyli filtr va sotadigan surat bir xil emas
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Kiyim, bolalar buyumlari va zargarlik sohasida 5 dan ortiq loyiha bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va 50 dan ortiq loyiha. Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Kiyim, bolalar buyumlari va zargarlik sohasida 5 dan ortiq loyiha bilan ishlaganmiz.
 
 Filtr bo‘yicha maslahatimiz oddiy: surat xaridorga buyumni tushuntirsin. Zargarlik buyumi, mato yoki mebelda rang va faktura mahsulotning o‘zi, shuning uchun presetni past kuchda qo‘llang. Zargarlik yo‘nalishidagi ochiq misol: [Chorsu Gold Center keysi: 5 yillik foizsiz muddatli to‘lov taklifi](/blog/keys-chorsu-gold-center/).
 

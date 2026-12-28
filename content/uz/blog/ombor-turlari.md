@@ -40,7 +40,7 @@ O‘z ombori — nazorat to‘liq, lekin sarmoya va doimiy xarajat katta. Ijara 
 
 ## Level Marketing tajribasi: talab rejasi zaxira rejasidan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va reklama kabinetlarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan. Reklama ariza oqimini ko‘paytirsa, ombor ham tayyor bo‘lishi kerak: kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi taxminan 0,39 dollar, ya’ni ariza tez yig‘ilishi mumkin. Maslahatimiz: reklama boshlashdan oldin eng talabgir pozitsiyalar qoldig‘ini tekshiring va qolmagan tovarni e’londan olib qo‘ying. Sotuv va zaxira bo‘yicha kelishilgan haftalik hisobot yuriting. Ulgurji asboblar misoli — [TEH keysi](/blog/keys-teh-elektr-asboblar/). Reklama rejangizni [bepul auditda](/ariza/) tekshiring.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va reklama kabinetlarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan. Reklama ariza oqimini ko‘paytirsa, ombor ham tayyor bo‘lishi kerak: kabinetlarimiz bo‘yicha elektronika va asbob do‘konlarida o‘rtacha lid narxi taxminan 0,39 dollar, ya’ni ariza tez yig‘ilishi mumkin. Maslahatimiz: reklama boshlashdan oldin eng talabgir pozitsiyalar qoldig‘ini tekshiring va qolmagan tovarni e’londan olib qo‘ying. Sotuv va zaxira bo‘yicha kelishilgan haftalik hisobot yuriting. Ulgurji asboblar misoli — [TEH keysi](/blog/keys-teh-elektr-asboblar/). Reklama rejangizni [bepul auditda](/ariza/) tekshiring.
 
 Ikkinchi maslahat: sotuv bo‘limi va omborchi bir xil qoldiq ro‘yxatini ko‘rsin. Tovar tugaganini mijoz birinchi bo‘lib bilsa, ishonch yo‘qoladi, shuning uchun qoldiq o‘zgarishi shu kuni yangilansin.
 

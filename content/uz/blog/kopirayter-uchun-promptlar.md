@@ -114,7 +114,7 @@ Tekshiruv: «[fakt kerak]» belgilarini to‘ldiring; matndagi har bir raqamni m
 
 ## Level Marketing tajribasi: hook va matn qanday sinab ko‘riladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ko‘p byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend va 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ko‘p byudjet boshqarilgan.
 
 Matn bo‘yicha eng foydali tajribamiz — o‘zimizning taxminan 3 000 ta reklama videomizni o‘rganganimiz. Biz ularni transkripsiya qildik va hook rate, ushlab turish va lid narxini yonma-yon solishtirdik. Natijada: matnning birinchi gapi qolganining taqdirini hal qiladi, shuning uchun bir matnga bir hook emas, bir nechta variant yozing va ularni sinab ko‘ring. Kopirayter uchun amaliy xulosa: 8-promptdan 15 ta sarlavha oling, lekin 3 tasini tanlab, real auditoriyada sinab ko‘ring; «yoqadi» degan hissiyot o‘lchovdan ustun turmasin.
 

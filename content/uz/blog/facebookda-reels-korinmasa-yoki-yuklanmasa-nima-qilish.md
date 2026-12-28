@@ -55,7 +55,7 @@ Yuklash paytida ilovadan chiqmang va ekran o‘chib qolmasin. Bir necha marta ke
 
 ## Level Marketing tajribasi: video yuklangani natija emas
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 600 000 dollardan ortiq boshqarilgan Meta reklama byudjeti. Reels’ni 48 soatda tayyorlaymiz va o‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 700 000 dollardan ortiq boshqarilgan Meta reklama byudjeti. Reels’ni 48 soatda tayyorlaymiz va o‘zimizning taxminan 3 000 ta reklama videomizni tahlil qilganmiz.
 
 Maslahat: joylagandan keyin videoni o‘zingizning emas, boshqa telefondan ochib ko‘ring: ovoz, matn va muqova qanday ko‘rinishini bilasiz. Reklama videosi ishga tushmasa, faylning asl nusxasi qo‘lingizda bo‘lsin, tezda qayta yuklaysiz. Ko‘rish kam bo‘lsa, buni nosozlik deb o‘ylamang: birinchi soniyalarni tekshiring. Jamoada videoni kim joylashi va kim natijani tekshirishini oldindan belgilang. Joylangan sana, fayl nomi va holatni jadvalga yozsangiz, yo‘qolgan video bir daqiqada topiladi va bir xil klip ikki marta joylanmaydi. Sahifangiz va videolaringizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/). Javobgar odamni oldindan belgilang.
 

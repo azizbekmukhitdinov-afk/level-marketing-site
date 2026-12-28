@@ -58,7 +58,7 @@ Kalit saqlangan qurilma yo‘qolsa yoki parolni kimdir bilib olsa, darhol ro‘y
 
 ## Level Marketing tajribasi: imzo tezligi ham mijoz tajribasi
 
-Level Marketing Toshkentdagi 3 yoshli agentlik, 25 dan ortiq mutaxassis bilan $600 000 dan ortiq reklama byudjetini boshqarganmiz. Biz uchun tezlik tamoyil: lidga 30 daqiqa ichida javob beramiz, Reelsni 48 soatda tayyorlaymiz, CRMimizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
+Level Marketing Toshkentdagi 3 yoshli agentlik, 25 dan ortiq mutaxassis bilan $700 000 dan ortiq reklama byudjetini boshqarganmiz. Biz uchun tezlik tamoyil: lidga 30 daqiqa ichida javob beramiz, Reelsni 48 soatda tayyorlaymiz, CRMimizdagi AI yordamchi qo‘ng‘iroqsiz qolgan lidlarni eslatadi.
 
 Bu shartnomaga ham tegishli. Maslahatimiz: mijoz «ha» degandan keyin hujjat tayyorlash va imzolash bir necha kunga cho‘zilmasin. Shartnoma andozasini oldindan tayyorlang, kim imzolashi va qaysi tizimda (ERI yoki qog‘oz) ekanini sotuvchi bilsin. Sertifikat muddati tugashini kalendarga kiriting, aks holda bitim oxirgi qadamda to‘xtaydi. Sotuv jarayonidagi uzilishlarni ko‘rib chiqishni istasangiz, [bepul auditga ariza](/ariza/) yuboring.
 

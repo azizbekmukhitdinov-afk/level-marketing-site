@@ -47,7 +47,7 @@ Compare delivery cost with margin for each product category. If delivery eats mo
 
 ## From Level Marketing's experience: ads and delivery promises
 
-Level Marketing has worked in Tashkent for three years and managed over 600,000 dollars of ad budgets. If an ad promises delivery within a day, warehouse and courier capacity must back it, or complaints and returns rise.
+Level Marketing has worked in Tashkent for three years and managed over 700,000 dollars of ad budgets. If an ad promises delivery within a day, warehouse and courier capacity must back it, or complaints and returns rise.
 
 In many niches a Tashkent-only audience costs more in our accounts than the whole country, for a tools store 0.68 against 0.45 dollars. So if you deliver to the regions, the audience can be widened, but work out delivery cost first. These are ad figures, not sales. Answer a lead within 30 minutes and state delivery terms in the first conversation.
 

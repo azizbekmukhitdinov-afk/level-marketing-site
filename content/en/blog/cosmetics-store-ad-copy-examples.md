@@ -109,7 +109,7 @@ The first line should fit in the visible part (roughly 125 characters), so put t
 
 ## From Level Marketing's experience: what our video study means for ad copy
 
-We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets under management. For a narrow niche like cosmetics we do not quote a separate lead-cost figure, because we have no reliable average. So this block is about rules only.
+We are a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets under management. For a narrow niche like cosmetics we do not quote a separate lead-cost figure, because we have no reliable average. So this block is about rules only.
 
 For copy we rely on transcripts of about 3,000 of our own ad videos, comparing hooks, hold rate and lead cost. The main rule that came out of it: say the most important thing in the first seconds and the first sentence, concretely, with no general praise.
 

@@ -59,7 +59,7 @@ State the period, the items, the stock and when points expire. Raising a price j
 
 ## From Level Marketing's experience: how offers work in ads
 
-Level Marketing is a marketing agency in Tashkent that has managed more than 600,000 dollars of Meta budgets and worked with 25+ education projects. In our ad accounts the average lead cost in education is about 1.59 dollars, and a free first step such as a trial lesson or master class can make leads several times cheaper. This is an advertising figure, not a sales guarantee.
+Level Marketing is a marketing agency in Tashkent that has managed more than 700,000 dollars of Meta budgets and worked with 25+ education projects. In our ad accounts the average lead cost in education is about 1.59 dollars, and a free first step such as a trial lesson or master class can make leads several times cheaper. This is an advertising figure, not a sales guarantee.
 
 The lesson: you do not always have to cut the price. A safe first step for the customer, offered as a bonus, is worth testing before a discount. In electronics and tool stores there are cases where instalments lowered the lead cost. For us to look at your offer, [request a free audit](/en/request/).
 

@@ -48,7 +48,7 @@ Sotuv hisoboti ariza, qo‘ng‘iroq, uchrashuv va to‘lov zanjirini ko‘rsata
 
 ## Level Marketing tajribasi: hisobotni qanday topshiramiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Hisobot bizda oxirgi hujjat emas, ish jarayonining bir qismi: oylik hisobotni mijozning ofisida yuzma-yuz topshiramiz va reja bilan faktni solishtiramiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Hisobot bizda oxirgi hujjat emas, ish jarayonining bir qismi: oylik hisobotni mijozning ofisida yuzma-yuz topshiramiz va reja bilan faktni solishtiramiz.
 
 Jarayonimiz olti bosqichdan iborat: brif yoki nuqta A, strategiya, kontent, ishga tushirish, optimizatsiya, nuqta B hisoboti. Shundan bitta qoida chiqadi: boshlang‘ich nuqtani yozmasangiz, yakuniy hisobotda nima o‘zgarganini ayta olmaysiz. O‘z hisobotingizga lid narxini qo‘shing. Reklama kabinetlarimiz bo‘yicha Meta lid formalarida o‘rtacha lid narxi ta’limda $1,59, mebel va interyerda $4,39 — bu reklama raqamlari, sotuv emas. Ariza va sotuv o‘rtasidagi bo‘shliqni [bepul auditda](/ariza/) birga ko‘ramiz. [TEH keysi](/blog/keys-teh-elektr-asboblar/) ulgurji sotuv bilan tanishishga yordam beradi.
 

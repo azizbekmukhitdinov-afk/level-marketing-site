@@ -93,7 +93,7 @@ Giveaway hisobda arzonroq chiqadi, chunki har bir sovg‘a 4 boost beradi, admin
 
 ## Level Marketing tajribasi: Telegram’da ishonch va tezlik
 
-Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama byudjetlarida $600 000 dan ko‘p. Telegram bizda auditoriya va muloqot kanali sifatida ishlaydi, shuning uchun Premium’ni obuna sifatida emas, biznes vazifasi sifatida ko‘rishni tavsiya qilamiz.
+Level Marketing — Toshkentdagi 3 yillik agentlik: 25 dan ortiq mutaxassis, 30 dan ortiq brend, 50 dan ortiq loyiha, Meta reklama byudjetlarida $700 000 dan ko‘p. Telegram bizda auditoriya va muloqot kanali sifatida ishlaydi, shuning uchun Premium’ni obuna sifatida emas, biznes vazifasi sifatida ko‘rishni tavsiya qilamiz.
 
 Birinchi qoida: arizaga 30 daqiqa ichida javob berish bizning standartimiz, chunki lid kechikkan sari sovib ketadi. Telegram Business’dagi salomlashuv va tezkor javoblar shu vazifaga xizmat qiladi: Premium’ning pulini aynan shu funksiyalar qoplaydimi, deb hisoblang. Agar Telegram orqali kuniga bir necha murojaat kelmasa, Business funksiyalari uchun obuna olish shart emas.
 

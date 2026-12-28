@@ -72,7 +72,7 @@ Demak, [brend](/blog/brend-nima/) sizga oyiga kamida 27 mln so‘m, ya’ni 14% 
 
 ## Level Marketing tajribasi: franshiza nuqtasiga mijoz qayerdan keladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 600 000 dollardan ortiq reklama byudjeti. Franshiza hisobida eng kam asoslangan qator odatda «mahalliy reklama» bo‘ladi: u ko‘z bilan qo‘yiladi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida boshqarilgan 700 000 dollardan ortiq reklama byudjeti. Franshiza hisobida eng kam asoslangan qator odatda «mahalliy reklama» bo‘ladi: u ko‘z bilan qo‘yiladi.
 
 Quyida reklama kabinetlarimiz bo‘yicha lid-forma orqali kelgan bitta arizaning o‘rtacha narxi (2026-yil noyabrgacha). Bu reklama raqamlari, sotuv emas.
 

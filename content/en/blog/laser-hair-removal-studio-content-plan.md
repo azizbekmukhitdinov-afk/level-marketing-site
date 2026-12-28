@@ -79,7 +79,7 @@ It is convenient to prepare the whole month at once: one day of shooting and two
 
 We transcribed about 3,000 of our own ad videos and compared them by hook rate, hold rate and lead cost. Our rules for hooks and video length come from that review, and they are written up in [10 Reels hooks](/en/blog/reels-hooks/) and [Instagram Reels length](/en/blog/instagram-reels-length/). On a sensitive topic such as laser hair removal these rules matter even more: in the first second show a question, not a body ("What should you ask before your first session?").
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; founder Aziz Mukhitdinov has 6 years in marketing. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have handled 50+ projects and more than $600,000 of ad budgets.
+Level Marketing is a marketing agency in Tashkent, 3 years old; founder Aziz Mukhitdinov has 6 years in marketing. We have 25+ specialists (targeting, SMM, video, analytics), 30+ brands trust us, and we have handled 50+ projects and more than $700,000 of ad budgets.
 
 Practical points on process:
 

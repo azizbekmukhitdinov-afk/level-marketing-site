@@ -53,7 +53,7 @@ Domen va hosting bo‘yicha asoslar [bu maqolada](/blog/domen-va-hosting-nima/).
 
 ## Level Marketing tajribasi: reklama va ishonch
 
-Level Marketing — Toshkentdagi agentlik. Biz Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamadan sayt formasiga kelgan odam telefonini kiritishdan oldin manzil qatoriga ham qarashi mumkin, brauzer ogohlantirishi esa uni qaytaradi.
+Level Marketing — Toshkentdagi agentlik. Biz Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklamadan sayt formasiga kelgan odam telefonini kiritishdan oldin manzil qatoriga ham qarashi mumkin, brauzer ogohlantirishi esa uni qaytaradi.
 
 Lid formalari Meta ichida ochilsa ham, ko‘p odam keyin kompaniya saytini qidirib ko‘radi. Agar o‘sha paytda brauzer ogohlantirish chiqarsa, ariza qoldirgan odam qo‘ng‘iroqni ko‘tarmasligi mumkin. Shuning uchun faqat reklama sahifasini emas, asosiy saytni ham tekshirishni maslahat beramiz. Tekshiruvni reklama ishga tushadigan kuni ertalab takrorlang va natijani mas’ul odamga yuboring.
 

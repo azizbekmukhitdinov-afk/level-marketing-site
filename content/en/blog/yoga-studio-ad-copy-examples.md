@@ -98,7 +98,7 @@ How to set up the link in Stories: [Instagram link sticker in Stories: placement
 
 ## From Level Marketing's experience: text and video together
 
-Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 50 projects and more than $600 000 of ad budgets managed in Meta accounts. We do not quote a separate lead cost for yoga: we have no reliable number for this niche.
+Level Marketing is a marketing agency in Tashkent with 25+ specialists, more than 50 projects and more than $700 000 of ad budgets managed in Meta accounts. We do not quote a separate lead cost for yoga: we have no reliable number for this niche.
 
 What we know about copy in general:
 

@@ -76,7 +76,7 @@ Namuna fakt jadvali (shartli misol):
 
 ## Level Marketing tajribasi: dashboardga qaysi raqamlar kiradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Meta reklama kabinetlarida $600 000 dan ortiq byudjetni boshqarganmiz. Quyidagilar dashboard va hisobot tuzishda amaliy maslahatlar.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz, jamoada 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor. Meta reklama kabinetlarida $700 000 dan ortiq byudjetni boshqarganmiz. Quyidagilar dashboard va hisobot tuzishda amaliy maslahatlar.
 
 1. **Dashboardni sotuvdan emas, savoldan boshlang.** “Xarajat qancha, lid qancha, har lid qancha turdi, qo‘ng‘iroq qilindimi, kim sotuvga aylandi?” Shu zanjir uzilmasa, hisobot ishlaydi.
 2. **Reklamani CRM bilan bitta jadvalda birlashtiring.** Reklama kabinetidagi lid va CRMdagi lid soni farq qilsa, birinchi bo‘lib shuni topasiz. O‘z CRM’imizdagi AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi; sizda ham “qo‘ng‘iroqsiz lid” ustuni bo‘lsin.

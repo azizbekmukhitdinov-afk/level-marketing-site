@@ -52,7 +52,7 @@ First the sales plan, then unit costs, fixed expenses and investment. Every line
 
 ## From Level Marketing's experience: ad spend inside the financial plan
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, and we have managed over 600,000 dollars in Meta ad accounts. So our advice to CFOs is concrete: do not leave advertising as a single sum on an expense line.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists, and we have managed over 700,000 dollars in Meta ad accounts. So our advice to CFOs is concrete: do not leave advertising as a single sum on an expense line.
 
 Break the budget down by channel and month and put lead count, sales and payment timing beside it. Lead cost varies a lot by niche: across our accounts it averages 1.59 dollars in education, 4.39 in furniture and interiors and 0.49 in clinics, so you cannot plan with another industry’s figures. Count payback from the day the customer pays, not the day the ad runs. We present monthly reports at the client’s office, and we can review your marketing in a [free audit](/en/request/).
 

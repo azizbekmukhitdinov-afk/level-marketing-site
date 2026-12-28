@@ -75,7 +75,7 @@ The fear creative needs care. A salon must not promise "no pain" or "the pet won
 
 ## From Level Marketing's experience: advertising a local service like grooming
 
-Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600 000 of Meta ad budgets managed. We do not give a lead cost for grooming: we have no reliable statistics for this niche, and moving numbers from a neighbouring niche would be wrong.
+Level Marketing is a marketing agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700 000 of Meta ad budgets managed. We do not give a lead cost for grooming: we have no reliable statistics for this niche, and moving numbers from a neighbouring niche would be wrong.
 
 What we can confirm from practice:
 

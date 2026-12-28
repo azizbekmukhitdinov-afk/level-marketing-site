@@ -49,7 +49,7 @@ Amaliy prompt: «Quyida 90 kunlik jadval: tovar, sotilgan soni, qoldiq, tannarx,
 
 ## Level Marketing tajribasi: ulgurji va B2B savdoda ombor hisobi reklama bilan qanday bog‘lanadi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz, 50 dan ortiq loyiha. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89 (taxminan $37 000 xarajat, 20 000 ga yaqin lid), viloyatlarda $1,33, Toshkentda $2,18. Elektronika va asbob do‘konlarida esa $0,39. Bular reklama raqamlari, sotuv emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri bozorda, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz, 50 dan ortiq loyiha. B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor: reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi $1,89 (taxminan $37 000 xarajat, 20 000 ga yaqin lid), viloyatlarda $1,33, Toshkentda $2,18. Elektronika va asbob do‘konlarida esa $0,39. Bular reklama raqamlari, sotuv emas.
 
 B2B uchun amaliy qoida: ulgurji xaridor formani to‘ldirishdan ko‘ra ko‘pincha qo‘ng‘iroq qiladi, shuning uchun “qo‘ng‘iroq” tugmasi formadan yaxshi ishlashi mumkin. Lekin qo‘ng‘iroqqa javob beruvchi menejer ombor qoldig‘ini bilmasa, lid yo‘qoladi. Shu sababli tizimda qoldiq va narx ro‘yxatini menejer telefonida ochiladigan qilib qo‘ying: mijoz so‘ragan zahoti “bor, narxi shu, ertaga yetkazamiz” deyilsin. Biz lidga 30 daqiqa ichida javob berishni talab qilamiz, lekin tezlik faqat to‘g‘ri qoldiq ma’lumoti bilan ma’noga ega.
 

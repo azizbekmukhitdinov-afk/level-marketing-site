@@ -87,7 +87,7 @@ Uchalasini bir vaqtda 5–7 kun sinab ko‘ring: g‘olibi bitta bron narxi arzo
 
 ## Level Marketing tajribasi: massaj reklamasida nimani kuzatamiz
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, Meta kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. Jamoamizda 25 dan ortiq mutaxassis (target, SMM, video, analitika) bor, Meta kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxini solishtirdik; hook va video davomiyligi bo‘yicha qoidalarimiz shu ishdan chiqqan. Massaj reklamasi uchun amaliy maslahat: birinchi kadrda xona yoki qo‘l ishini va aniq yozuvni ko‘rsating: «60 daqiqa, Chilonzor». Xizmat nomi birinchi soniyalarda aytilmasa, odam videoni oxirigacha ko‘rmaydi.
 

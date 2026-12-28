@@ -60,7 +60,7 @@ The limit: Generative Remove must not touch the product itself. If you "remove" 
 
 ## From Level Marketing's experience: visuals and ad results
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics). We have managed more than $600,000 of ad budgets in Meta ad accounts. The figures below are averages across our ad accounts (the cost of a lead-form lead, not sales).
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists (targeting, SMM, video, analytics). We have managed more than $700,000 of ad budgets in Meta ad accounts. The figures below are averages across our ad accounts (the cost of a lead-form lead, not sales).
 
 | Niche | Average cost per lead |
 |---|---|

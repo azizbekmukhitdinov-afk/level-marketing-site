@@ -53,7 +53,7 @@ With this table, ask: "Did textiles fall because of quantity or average price?" 
 
 ## From Level Marketing's experience: an average depends on what you add together
 
-Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than $600,000 of ad budgets managed in Meta accounts. Niches differ a lot: across our ad accounts an education lead averages $1.59, while a furniture and interior lead averages $4.39. Put both in one column and the overall average helps neither a school nor a furniture maker.
+Level Marketing is a three-year-old marketing agency in Tashkent with more than 25 specialists, over 50 projects and more than $700,000 of ad budgets managed in Meta accounts. Niches differ a lot: across our ad accounts an education lead averages $1.59, while a furniture and interior lead averages $4.39. Put both in one column and the overall average helps neither a school nor a furniture maker.
 
 Our practical advice: before uploading, decide which rows may be added up at all. Keep channel, city and month in separate columns and tell the model to group by them. A mistake in its reasoning becomes easier to spot that way, because each group can be compared with what you already know about the business. If you want help deciding which advertising and lead figures to collect, [request a free audit](/en/request/).
 

@@ -62,7 +62,7 @@ Say one call cost 4 USD. 220 USD gives 55 calls. About 30% (16) are real questio
 
 ## From Level Marketing's experience: wholesale and B2B ads
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects, and over $600,000 of budgets managed in Meta accounts. The figures below are averages across our ad accounts, for lead-form ads; they are ad numbers, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists, more than 50 projects, and over $700,000 of budgets managed in Meta accounts. The figures below are averages across our ad accounts, for lead-form ads; they are ad numbers, not sales.
 
 | Direction | Tashkent | Regions (overall average) |
 |---|---|---|

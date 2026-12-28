@@ -66,7 +66,7 @@ SMS ketmayotgan bo‘lsa, telefondagi xabar markazi raqami +998991390102 ekanini
 
 ## Level Marketing tajribasi: sotuv raqami nazoratda tursin
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 600 000 dollardan ortiq reklama budjeti. Reklamadan ariza tushgach, gap aloqaga qoladi. Biz arizaga 30 daqiqa ichida javob berishni ish qoidamiz qilganmiz, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz: 25 dan ortiq mutaxassis, 30 dan ortiq brend, Meta kabinetlarida 700 000 dollardan ortiq reklama budjeti. Reklamadan ariza tushgach, gap aloqaga qoladi. Biz arizaga 30 daqiqa ichida javob berishni ish qoidamiz qilganmiz, o‘z CRM’imizdagi AI yordamchi esa qo‘ng‘iroqsiz qolgan arizalarni jamoaga eslatadi.
 
 Amalda bu shunday ko‘rinadi: Instagram’dagi reklama yaxshi ishlasa ham, qo‘ng‘iroq qilingan raqam o‘chiq turgan yoki balansi tugagan bo‘lsa, ariza uchun to‘langan pul natija bermaydi. Shuning uchun reklama hisobotini ko‘rayotganda arizalar soni bilan birga, nechtasiga qo‘ng‘iroq qilinganini va nechtasi javob bermaganini ham sanang. Javob bermaganlarga ertasi kuni boshqa soatda qayta qo‘ng‘iroq qilish vazifasini aniq bir xodimga yozib bering.
 

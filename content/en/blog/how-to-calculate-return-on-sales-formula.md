@@ -55,7 +55,7 @@ Product C loses money: check price, costs or whether to drop it. Keep the method
 
 ## From Level Marketing's experience: advertising is a cost
 
-Over $600,000 in advertising budgets has passed through Level Marketing, our Tashkent agency. Across our accounts a lead-form lead for electronics and tools stores averaged $0.39 and for furniture and interiors $4.39 (all periods to November 2026; enquiry cost, not sales).
+Over $700,000 in advertising budgets has passed through Level Marketing, our Tashkent agency. Across our accounts a lead-form lead for electronics and tools stores averaged $0.39 and for furniture and interiors $4.39 (all periods to November 2026; enquiry cost, not sales).
 
 For your maths, plan advertising spend around the niche's lead cost; with expensive leads and weak conversion, profit melts quickly. Record how many enquiries become sales. To review your ad costs, [request a free audit](/en/request/).
 

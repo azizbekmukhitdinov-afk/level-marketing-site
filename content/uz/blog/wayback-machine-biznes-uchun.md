@@ -60,7 +60,7 @@ Domen tekshiruvi haqida batafsil: [Domen tanlash: .uz yoki .com](/blog/domen-tan
 
 ## Level Marketing tajribasi: o‘zgarishlarni yozib borish, “A nuqtasi” va hisobot
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 600 000 dollardan ortiq byudjet bor. Bu raqamlar reklama byudjeti haqida, sotuv haqida emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25+ mutaxassis (targetolog, SMM, video, analitika), 50 dan ortiq loyiha va Meta reklama kabinetlarida boshqarilgan 700 000 dollardan ortiq byudjet bor. Bu raqamlar reklama byudjeti haqida, sotuv haqida emas.
 
 Ish jarayonimiz 6 qadamdan iborat: brif va “A nuqtasi” → strategiya (reja va fakt) → kontent → ishga tushirish → optimallashtirish → hisobot va “B nuqtasi”. Wayback Machine aynan birinchi va ikkinchi qadamda foydali bo‘lishi mumkin: reja tuzishdan oldin raqobatchining 1–2 yillik sahifa tarixiga qarasangiz, “bozorda hamma doim shunday sotadi” degan taxmin tekshirilgan faktga aylanadi.
 

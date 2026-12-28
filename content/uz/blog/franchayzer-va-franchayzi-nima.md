@@ -42,7 +42,7 @@ Shartnoma loyihasini yurist bilan o‘qing va quyidagilarni belgilang: muddat va
 
 ## Level Marketing tajribasi: tarmoqda marketing kimniki
 
-Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassisimiz bor va 600 ming dollardan ortiq reklama byudjetini boshqarganmiz. Franshizada eng ko‘p noaniqlik reklama atrofida chiqadi: umumiy brend reklamasini kim qiladi, mahalliy arizalarni kim qabul qiladi.
+Level Marketing — Toshkentdagi agentlik; 25 dan ortiq mutaxassisimiz bor va 700 ming dollardan ortiq reklama byudjetini boshqarganmiz. Franshizada eng ko‘p noaniqlik reklama atrofida chiqadi: umumiy brend reklamasini kim qiladi, mahalliy arizalarni kim qabul qiladi.
 
 Maslahatimiz: shartnomada bitta jadval bo‘lsin — kanal, kim to‘laydi, kim sozlaydi, lid kimga tegishli. Kabinetlarimizda ko‘p nishada Toshkent va viloyatlar lid narxi farq qiladi, masalan B2B’da 2,18 va 1,33 dollar, shuning uchun har nuqtaga bir xil byudjet berish to‘g‘ri emas. Bu reklama raqamlari, sotuv emas. Arizaga javobni 30 daqiqada berishni standartga kiriting.
 

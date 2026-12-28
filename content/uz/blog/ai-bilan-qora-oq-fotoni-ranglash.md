@@ -49,7 +49,7 @@ Ikkinchi manba — o‘sha davrning rangli buyumlari: saqlanib qolgan kiyim, med
 
 ## Level Marketing tajribasi: rang ham sinovdan o‘tadi
 
-Level Marketing Toshkentda 3 yildan beri ishlaydigan agentlik; 25 dan ortiq mutaxassis target, SMM, video va tahlil bilan shug‘ullanadi. Kreativlar bilan ishlaganda bizning qoidamiz oddiy: «chiroyliroq» degan fikr dalil emas, buni raqam hal qiladi. Meta reklama kabinetlarimizda 600 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har bir vizual o‘zgarishni ariza narxi bilan o‘lchaymiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydigan agentlik; 25 dan ortiq mutaxassis target, SMM, video va tahlil bilan shug‘ullanadi. Kreativlar bilan ishlaganda bizning qoidamiz oddiy: «chiroyliroq» degan fikr dalil emas, buni raqam hal qiladi. Meta reklama kabinetlarimizda 700 000 dollardan ortiq byudjet boshqarilgan, shuning uchun har bir vizual o‘zgarishni ariza narxi bilan o‘lchaymiz.
 
 Ranglangan eski surat brend tarixini ko‘rsatish uchun yaxshi material: non do‘koni yoki oilaviy ustaxonaning birinchi yillari. Uni reklamaga qo‘ysangiz, qora-oq asl nusxani ham qatorga qo‘shing — ba’zan aynan asl surat ishonchliroq ko‘rinadi. Ikkalasini bir xil matn va taklif bilan sinang, bir necha kun kutib, qaysi biri arzonroq va sifatliroq ariza olib kelganini solishtiring. Qaysi ko‘rsatkichga qarashni bilmasangiz, [bepul auditga ariza qoldiring](/ariza/).
 

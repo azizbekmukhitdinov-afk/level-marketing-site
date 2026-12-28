@@ -99,7 +99,7 @@ They chose "warm beige plus a wooden area at the entrance". The builder produced
 
 ## From Level Marketing's experience: what a lead costs in construction and real estate
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $600 000 of ad budgets managed in Meta accounts. Here are the facts that relate to this topic.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects and over $700 000 of ad budgets managed in Meta accounts. Here are the facts that relate to this topic.
 
 Averages across our ad accounts for lead-form ads (these are ad numbers, not sales):
 

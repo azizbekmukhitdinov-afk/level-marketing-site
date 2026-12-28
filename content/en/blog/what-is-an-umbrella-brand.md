@@ -50,7 +50,7 @@ Illustrative budget: if a separate brand needs 40 million soums for a name, desi
 
 ## From Level Marketing's experience: each line has its own lead cost
 
-We are a marketing agency in Tashkent and have managed more than $600,000 of Meta ad budgets. When different lines share a name, keep their ad figures apart: the average lead-form cost across our ad accounts depends heavily on the niche.
+We are a marketing agency in Tashkent and have managed more than $700,000 of Meta ad budgets. When different lines share a name, keep their ad figures apart: the average lead-form cost across our ad accounts depends heavily on the niche.
 
 | Niche | Average cost per lead |
 |---|---|

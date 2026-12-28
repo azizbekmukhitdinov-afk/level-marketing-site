@@ -94,7 +94,7 @@ Do not make the first course big. The goal is one product of 2 weeks with one re
 
 ## From Level Marketing's experience: the cost of a lead for an online course
 
-Level Marketing is a marketing agency in Tashkent, 3 years old; 25+ specialists, more than 50 projects, over $600,000 of Meta ad budgets managed.
+Level Marketing is a marketing agency in Tashkent, 3 years old; 25+ specialists, more than 50 projects, over $700,000 of Meta ad budgets managed.
 
 In education we have 25+ projects. Across our ad accounts, on average (lead-form ads, all periods to November 2026): about $146,000 of spend, about 92,000 leads, an average cost per lead of $1.59. These are ad numbers, not sales.
 

@@ -55,7 +55,7 @@ O‘quvchi va talabalar uchun mavzuni qisqa so‘zlarga aylantirishning o‘zi t
 
 ## Level Marketing tajribasi: kartadagi byudjet shoxini qanday to‘ldirish
 
-Level Marketing — Toshkent agentligi; 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Marketing kartasida eng bo‘sh qoladigan shox odatda byudjet bo‘ladi, chunki ariza narxini taxmin qilish qiyin. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma ko‘rsatkichlari boshlang‘ich taxmin bo‘la oladi (bu reklama raqami, sotuv emas):
+Level Marketing — Toshkent agentligi; 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Marketing kartasida eng bo‘sh qoladigan shox odatda byudjet bo‘ladi, chunki ariza narxini taxmin qilish qiyin. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid-forma ko‘rsatkichlari boshlang‘ich taxmin bo‘la oladi (bu reklama raqami, sotuv emas):
 
 | Soha | O‘rtacha ariza narxi |
 |---|---|

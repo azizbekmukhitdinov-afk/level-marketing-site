@@ -106,7 +106,7 @@ Saytda katalog va reja ko‘rinishini ko‘rsatish haqida — [Ko‘chmas mulk a
 
 ## Level Marketing tajribasi: mebel va ko‘chmas mulk reklamasi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarganmiz. Mebel va interyer yo‘nalishida portfelimizda 20 dan ortiq loyiha, ko‘chmas mulk va qurilishda 10 dan ortiq loyiha bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyihamiz va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarganmiz. Mebel va interyer yo‘nalishida portfelimizda 20 dan ortiq loyiha, ko‘chmas mulk va qurilishda 10 dan ortiq loyiha bor.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (lid-forma): mebel va interyerda taxminan 4,39 dollar (20 000 dollar atrofida sarf, 4 600 ga yaqin lid); ko‘chmas mulk va qurilishda taxminan 2,02 dollar (9 000 dollar atrofida sarf). Mebel va interyer ichida eng qimmat lid — interyer dizaynida; tayyor mebel va matras 0,2–3 dollar oralig‘ida, Direct’ga yozilgan xabar esa o‘rtacha 1,2 dollar. Ko‘chmas mulkda butun mamlakat bo‘yicha 1,29 dollar, viloyatlarda 2,75 dollar. Bu reklama raqami, sotuv emas.
 

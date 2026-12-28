@@ -58,7 +58,7 @@ Choose Reel length with [Instagram Reels length](/en/blog/instagram-reels-length
 
 ## From Level Marketing's experience: an industrial city and B2B demand
 
-We are a marketing agency from Tashkent: 3 years, 25+ specialists, 30+ brands, more than 50 projects and over $600,000 of ad budgets in Meta accounts. We do not break our figures down by city; the numbers below are averages for the regions as a whole.
+We are a marketing agency from Tashkent: 3 years, 25+ specialists, 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta accounts. We do not break our figures down by city; the numbers below are averages for the regions as a whole.
 
 In an industrial city buyers come in two kinds: families (retail) and enterprises or workshops (B2B). The lead cost differs between them. Average cost per lead across our ad accounts (lead-form ads):
 

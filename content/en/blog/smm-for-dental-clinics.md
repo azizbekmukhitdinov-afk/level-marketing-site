@@ -87,7 +87,7 @@ This split is illustrative, not a hard rule: on a total budget of 10,000,000 sou
 
 ## From Level Marketing's experience: SMM and ads in dentistry and medicine
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeted ads, SMM, video, analytics), 30+ brands, more than 50 projects and over $600,000 of ad budgets in Meta. In clinics and medicine we have 15+ projects in our portfolio.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists (targeted ads, SMM, video, analytics), 30+ brands, more than 50 projects and over $700,000 of ad budgets in Meta. In clinics and medicine we have 15+ projects in our portfolio.
 
 Average lead cost across our ad accounts (lead-form ads): clinics and medicine overall $0.49, ranging $0.15–3 depending on the service. Dentistry data is thin: about $2,200 spent, about 1,300 leads, $1.71 on average. As a rule of thumb we plan about $2 in Tashkent and $0.5–1 country-wide. These are ad numbers, not sales, and because of the small sample not an exact forecast.
 

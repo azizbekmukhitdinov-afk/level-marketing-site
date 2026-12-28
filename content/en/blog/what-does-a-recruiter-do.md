@@ -60,7 +60,7 @@ Drop empty or discriminatory phrases such as “stress resistant” or “young 
 
 ## From Level Marketing's experience: a vacancy is also a campaign
 
-Level Marketing is a Tashkent agency; we have run advertising for three years and managed more than $600,000 in ad budgets. A plain lesson from that work: people answer one concrete offer more readily than general praise. In a vacancy, we advise describing an ordinary working day, the schedule and the path for growth, not only the job title.
+Level Marketing is a Tashkent agency; we have run advertising for three years and managed more than $700,000 in ad budgets. A plain lesson from that work: people answer one concrete offer more readily than general praise. In a vacancy, we advise describing an ordinary working day, the schedule and the path for growth, not only the job title.
 
 Speed is the second point. We keep to replying to ad leads within 30 minutes, and a same-day answer to candidates leaves less time for another offer to win them. If you use video, we produce Reels in 48 hours, and a short clip from inside the team makes a vacancy feel real. To review your channels for attracting people and clients, ask for a [free audit](/en/request/).
 

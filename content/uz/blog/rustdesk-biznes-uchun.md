@@ -92,7 +92,7 @@ Sahifada pullik tariflar o‘z serveringizga o‘rnatiladigan Pro litsenziya eka
 
 ## Level Marketing tajribasi: masofaviy kirishni kim nazorat qiladi
 
-Level Marketing — Toshkentdagi agentlik, 3 yoshda; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti boshqarganmiz. Mijoz akkauntlari va kabinetlariga kirish — marketingdagi eng sezgir masala, shuning uchun masofaviy kirish bo‘yicha amaliy fikrimiz quyidagicha.
+Level Marketing — Toshkentdagi agentlik, 3 yoshda; 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti boshqarganmiz. Mijoz akkauntlari va kabinetlariga kirish — marketingdagi eng sezgir masala, shuning uchun masofaviy kirish bo‘yicha amaliy fikrimiz quyidagicha.
 
 Birinchi qoida: kirishni vazifa bilan bog‘lang. Mutaxassisga faqat uning vazifasiga kerak hisob beriladi, vazifa tugagach kirish yopiladi. Bizda ish 6 bosqichdan o‘tadi (brif, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot), va har bosqichda kim nimaga javob berishi aniq: bu tartib kirish huquqiga ham mos.
 

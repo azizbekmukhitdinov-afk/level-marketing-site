@@ -60,7 +60,7 @@ For a shop owner: [AI for retail stores: descriptions, sales analysis and a week
 
 ## From Level Marketing's experience: what data to give the algorithm
 
-Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 50 projects and over $600,000 of ad budgets managed. For examples 12–14 (ad algorithms) a practical rule follows from that.
+Level Marketing is a marketing agency in Tashkent: 3 years old, with more than 50 projects and over $700,000 of ad budgets managed. For examples 12–14 (ad algorithms) a practical rule follows from that.
 
 The algorithm learns by itself, but it needs material: a meaningful ad and a correct lead signal. Averages across our ad accounts show that audience width affects price: a Tashkent-only audience costs more than country-wide in many niches. For example, in courses a lead cost $1.58 (Tashkent) against $0.55 (whole country), and in electronics and tools stores $0.68 against $0.45. Medicine is the exception. The rule: before narrowing the audience for the AI, test both options and compare the lead cost.
 

@@ -100,7 +100,7 @@ Promptlar bilan: rejalar 4 × 18 = 72 daqiqa, nazorat ishi 30, topshiriqlar 20, 
 
 ## Level Marketing tajribasi: ta’lim sohasida arizalar narxi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Ta’lim sohasi (maktab, o‘quv markazi, kurs, trener) portfelimizda 25 dan ortiq loyihani tashkil qiladi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Ta’lim sohasi (maktab, o‘quv markazi, kurs, trener) portfelimizda 25 dan ortiq loyihani tashkil qiladi.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha, ta’limdagi lid-forma reklamasiga taxminan 146 000 dollar sarflangan va taxminan 92 000 ariza kelgan; bitta ariza o‘rtacha 1,59 dollar. Bu reklama raqami, sotuv emas.
 

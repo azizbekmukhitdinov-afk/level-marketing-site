@@ -78,7 +78,7 @@ A practical rule: at the start two buttons are enough, "pay the courier" and "pa
 
 ## From Level Marketing's experience: a site and ads for a flower business
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. We have no separate cost-per-lead figure for flower shops, so we give no number here.
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. We have no separate cost-per-lead figure for flower shops, so we give no number here.
 
 Three things from our general practice matter for a site:
 

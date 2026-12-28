@@ -75,7 +75,7 @@ If you searched "remove bg for video": remove.bg was a photo service, and removi
 
 ## From Level Marketing's experience: product photos and ad results
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $600,000 of ad budgets managed in Meta. The numbers below are averages across our ad accounts and describe ads, not sales.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and more than $700,000 of ad budgets managed in Meta. The numbers below are averages across our ad accounts and describe ads, not sales.
 
 For product niches, photo quality is tied to ad cost, so this topic is close to our work:
 

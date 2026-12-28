@@ -112,7 +112,7 @@ Agar oylik to‘lov 600 000 so‘m bo‘lsa, birinchi oyning o‘zi reklamani qo
 
 ## Level Marketing tajribasi: ta’limda matn va lid narxi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz. Ta’lim sohasida (maktablar, o‘quv markazlari, kurslar, trenerlar) 25 dan ortiq loyihamiz bor.
 
 Reklama kabinetlarimiz bo‘yicha lid formali reklamalarning o‘rtacha ko‘rsatkichlari (2026-yil noyabrgacha):
 

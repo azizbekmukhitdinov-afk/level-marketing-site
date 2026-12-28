@@ -85,7 +85,7 @@ Amaliy qoida: reraytdan keyin matnda sizning raqamingiz, sizning misolingiz yoki
 
 ## Level Marketing tajribasi: reraytda nimani yo‘qotmaslik kerak
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Bizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha bajarilgan, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi. Bizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) ishlaydi, 50 dan ortiq loyiha bajarilgan, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Shu tajribadan matn bilan ishlash bo‘yicha uchta qoida kelib chiqadi.
 

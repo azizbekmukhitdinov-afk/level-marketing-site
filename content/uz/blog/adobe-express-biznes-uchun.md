@@ -54,7 +54,7 @@ Qayerda xato qiladi: soch qirralari, shaffof idish, shisha va mayda zanjirlar. K
 
 ## Level Marketing tajribasi: dizayn vositasi emas, tizim kontent beradi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha bajarilgan va Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha bajarilgan va Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan.
 
 Bu tajribadan kelib chiqib, dizayn vositasi haqida uch qoida aytamiz.
 

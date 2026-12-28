@@ -52,7 +52,7 @@ On 28 November 2025 Uzbekistan and the UAE launched the "Five Million AI Leaders
 
 ## From Level Marketing's experience: learning centres and parents' enquiries
 
-Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 50+ projects and more than $600 000 of ad budgets managed in Meta accounts. Education is our most frequent niche: our portfolio holds 25+ projects of schools, learning centres, courses and trainers.
+Level Marketing is a marketing agency in Tashkent, three years old, with 25+ specialists, 50+ projects and more than $700 000 of ad budgets managed in Meta accounts. Education is our most frequent niche: our portfolio holds 25+ projects of schools, learning centres, courses and trainers.
 
 Average numbers from our ad accounts for lead-form ads in education (all periods to November 2026):
 

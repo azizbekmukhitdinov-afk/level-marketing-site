@@ -79,7 +79,7 @@ Shuning uchun birinchi videoni kichik savdo emas, sinov deb belgilang: maqsad ja
 
 ## Level Marketing tajribasi: video bilan ishlash qoidalarimiz
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan. Video — bizning asosiy yo‘nalishlarimizdan biri: Reels’ni 48 soat ichida tayyorlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassis (target, SMM, video, analitika), 50 dan ortiq loyiha, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan. Video — bizning asosiy yo‘nalishlarimizdan biri: Reels’ni 48 soat ichida tayyorlaymiz.
 
 Taxminan 3 000 ta o‘z reklama videomizni transkripsiya qilib, hook rate, hold rate va lid narxi bo‘yicha solishtirdik. Hook va video davomiyligi qoidalarimiz shu tahlildan chiqqan va ular maqolalarimizda yozilgan: [Reels uchun 10 ta hook](/blog/reels-uchun-hooklar/), [Reels davomiyligi](/blog/reels-davomiyligi/). Bu AI’dan foydalanish uchun ham muhim: generatsiya vositasi chiroyli kadr beradi, lekin birinchi 3 soniyani ssenariy hal qiladi.
 

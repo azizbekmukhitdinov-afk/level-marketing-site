@@ -83,7 +83,7 @@ Same traffic, but with a clear bio and one link, bookings went from 4 to 8. Your
 
 ## From Level Marketing's experience: an expert profile and the first session
 
-Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent: 3 years on the market, 25+ specialists (target, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 We have done 5+ projects with experts and personal brands. We do not quote a lead cost for this niche: there is no reliable average, because the price of an enquiry depends on the specialist's topic, content and profile. So we rely on something else: a person coming from an ad or a Reel lands on the profile first, and if the profile loses them, the budget is wasted.
 

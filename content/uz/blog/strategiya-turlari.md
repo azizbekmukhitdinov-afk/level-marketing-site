@@ -66,7 +66,7 @@ O‘sish har doim ham to‘g‘ri emas. Bozor tinch va biznes foydali bo‘lsa, 
 
 ## Level Marketing tajribasi: marketing strategiyasi qayerdan boshlanadi
 
-Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jarayonimiz olti bosqichli: brif yoki nuqta A, strategiya va reja-fakt, kontent, ishga tushirish, optimizatsiya, nuqta B hisoboti.
+Level Marketing — Toshkentdagi marketing agentligi. Biz 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Jarayonimiz olti bosqichli: brif yoki nuqta A, strategiya va reja-fakt, kontent, ishga tushirish, optimizatsiya, nuqta B hisoboti.
 
 Reklama kabinetlarimiz bo‘yicha ko‘p sohada faqat Toshkent auditoriyasi butun mamlakat auditoriyasidan qimmatroq tushadi: masalan kurslarda $1,58 ga $0,55, asbob-uskuna do‘konida $0,68 ga $0,45; tibbiyot bundan mustasno. Bu lid formalaridagi reklama raqamlari, sotuv emas. Strategiyaga xulosa: hududni kengaytirishni xizmat ko‘rsata olish imkoniga qarab sinab ko‘ring. Masalan, butun mamlakatga yetkazib bera olmasangiz, arzon lid foyda bermaydi. Arizaga javob tezligi ham strategiyaning bir qismi: biz lidga 30 daqiqa ichida javob beramiz va buni sizga ham qoida qilishni maslahat beramiz. Strategiyangizni [bepul auditda](/ariza/) muhokama qilamiz.
 

@@ -49,7 +49,7 @@ Mijoz uchun nima muhimligini so‘rang: tezlikmi, ishonchmi, maslahatmi, to‘lo
 
 ## Level Marketing tajribasi: auditoriya tanlovi ham narx masalasi
 
-Reklamada ham arzon «kim bo‘lsa ham» auditoriyasi har doim eng yaxshi natija bermaydi. Biz Toshkentdagi marketing agentlikmiz, 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimiz bo‘yicha ko‘p nishada faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq tushadi: masalan, asboblar do‘konida lid narxi $0,68 va $0,45, kurslarda $1,58 va $0,55. Tibbiyot bundan mustasno.
+Reklamada ham arzon «kim bo‘lsa ham» auditoriyasi har doim eng yaxshi natija bermaydi. Biz Toshkentdagi marketing agentlikmiz, 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Kabinetlarimiz bo‘yicha ko‘p nishada faqat Toshkent auditoriyasi butun mamlakatdan qimmatroq tushadi: masalan, asboblar do‘konida lid narxi $0,68 va $0,45, kurslarda $1,58 va $0,55. Tibbiyot bundan mustasno.
 
 Maslahatimiz: narxni tushirishdan oldin auditoriya va taklifni sinab ko‘ring; arzon lid har doim arzon sotuv degani emas, shuning uchun arizadan sotuvgacha yo‘lni ham o‘lchang. Reklama xarajatingizni ko‘rib chiqish uchun [bepul auditga yoziling](/ariza/).
 

@@ -76,7 +76,7 @@ Shundan keyin: “formani Google Sheets’ga ulash uchun nima kerak?” deb so�
 
 ## Level Marketing tajribasi: sayt va bot vazifasini AI’ga berishdan oldin
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yosh, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ko‘p byudjet boshqarilgan. Sayt yoki bot yaratmoqchi bo‘lgan tadbirkorga amaliy maslahat.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yosh, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ko‘p byudjet boshqarilgan. Sayt yoki bot yaratmoqchi bo‘lgan tadbirkorga amaliy maslahat.
 
 Birinchisi: kod yozishdan oldin brif. Bizning jarayon brif va A nuqtadan boshlanadi, keyin strategiya, kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta keladi. Trae’ga ham xuddi shunday: “sayt yasab ber” emas, kim uchun, qanday taklif, qanday tugma, qaysi natija. Mutaxassislar ko‘p ish brif aniq bo‘lmagani uchun qayta qilinadi, deb bilishadi.
 

@@ -71,7 +71,7 @@ Other ways to connect a form and a checklist are in [connect a Meta lead form to
 
 ## From Level Marketing's experience: fast lead handling and AI
 
-Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects, more than $600,000 of ad budgets in Meta accounts. Our practical rules on automation.
+Level Marketing is a marketing agency in Tashkent: 3 years, 25+ specialists, more than 50 projects, more than $700,000 of ad budgets in Meta accounts. Our practical rules on automation.
 
 First: an ad number is not a sale. Across our ad accounts the average lead cost depends heavily on the niche: about $1.59 in education, about $0.49 in medicine, about $4.39 in furniture and interior (Meta lead-form ads, period to November 2026). The pricier the lead, the pricier each lost one, so a request must never just "fall into a spreadsheet": an automatic message and a reminder exist for exactly that.
 

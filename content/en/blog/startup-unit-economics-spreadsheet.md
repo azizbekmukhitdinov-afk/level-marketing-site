@@ -63,7 +63,7 @@ The two scenarios differ only in churn, yet LTV doubled. This startup should wor
 
 ## From Level Marketing's experience: CAC starts with lead cost
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than $600,000 of ad budgets managed. Our reminder to anyone filling in the CAC cell: the ad account shows the price of a lead, not of a customer.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than $700,000 of ad budgets managed. Our reminder to anyone filling in the CAC cell: the ad account shows the price of a lead, not of a customer.
 
 Across our Meta ad accounts, lead-form leads averaged $1.59 in education and $1.89 in B2B and production. In education the figure was $1.27 in Tashkent and $2.13 in the regions. These are enquiries, not paying customers.
 

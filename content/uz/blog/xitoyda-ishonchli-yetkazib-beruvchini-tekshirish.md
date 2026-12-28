@@ -48,7 +48,7 @@ Eng ko‘p uchraydigan firibgarlik — yozishma o‘rtasida «rekvizit o‘zgard
 
 ## Level Marketing tajribasi: tekshirmay reklamaga pul bermang
 
-Toshkentda joylashgan Level Marketing marketing agentligi 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonch bildirgan va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Xitoy tovari bilan ishlaydigan biznes uchun aloqador raqam shunday: elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu savdo emas, faqat ariza narxi.
+Toshkentda joylashgan Level Marketing marketing agentligi 3 yildan beri ishlaydi, 30 dan ortiq brend bizga ishonch bildirgan va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Xitoy tovari bilan ishlaydigan biznes uchun aloqador raqam shunday: elektronika va asbob-uskuna do‘konlarida reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi 0,39 dollar, muddatli to‘lov bilan esa 0,16–0,47 dollar oralig‘ida bo‘lgan. Bu savdo emas, faqat ariza narxi.
 
 Amaliy xulosa: talab arzon tekshirilishi mumkin, ammo yetkazib beruvchi ishonchsiz bo‘lsa, yig‘ilgan arizalarni bajara olmaysiz. Shu sababli avval namuna va reyestr tekshiruvi, keyin kichik sinov kampaniyasi, shundan so‘ng katta partiya ketma-ketligini maslahat beramiz. Kiruvchi arizalarga tez javob bering: biz 30 daqiqalik qoidaga amal qilamiz. Sotuv rejangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

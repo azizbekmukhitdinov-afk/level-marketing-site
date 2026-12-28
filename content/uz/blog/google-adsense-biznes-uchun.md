@@ -72,7 +72,7 @@ Ya’ni 72 000 so‘m daromad uchun 600 000 so‘mlik yo‘qotish xavfi bor. Yan
 
 ## Level Marketing tajribasi: tashrifning narxi va daromadi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, $600 000 dan ko‘p reklama byudjeti. Biz saytga tashrif va arizani sotib olamiz, shuning uchun har bir tashrifning qiymatini yaxshi bilamiz. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (reklama raqami, sotuv emas):
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 50 dan ortiq loyiha, $700 000 dan ko‘p reklama byudjeti. Biz saytga tashrif va arizani sotib olamiz, shuning uchun har bir tashrifning qiymatini yaxshi bilamiz. Meta reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (reklama raqami, sotuv emas):
 
 | Nisha | O‘rtacha lid narxi |
 |---|---|

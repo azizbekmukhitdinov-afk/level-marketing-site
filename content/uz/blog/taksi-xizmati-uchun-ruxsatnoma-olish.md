@@ -69,7 +69,7 @@ Ijtimoiy soliq jadvalga kirmagan: o‘zini o‘zi band qilganlar staj uchun uni 
 
 ## Level Marketing tajribasi: taksi va xizmat biznesida mijoz
 
-Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Haydovchi uchun reklama kam kerak, ammo taksi parki yoki korporativ transport xizmati ochayotganlarga marketing tomonidan shuni maslahat beramiz: mijozingiz kim ekanini avval aniqlang.
+Level Marketing — Toshkentdagi marketing agentlik, 3 yildan beri ishlaymiz, 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Haydovchi uchun reklama kam kerak, ammo taksi parki yoki korporativ transport xizmati ochayotganlarga marketing tomonidan shuni maslahat beramiz: mijozingiz kim ekanini avval aniqlang.
 
 Korporativ buyurtmada shartnoma, hisobot va javob tezligi muhim; biz o‘z ishimizda arizaga 30 daqiqada javob berishga intilamiz. Haydovchi yollashda ham e’lon matnida shartlarni ochiq yozing: foiz, avtomobil, grafik. Toshkent auditoriyasi odatda butun mamlakatdan qimmatroq chiqadi, shuning uchun hududni alohida sinang. Yo‘nalishingizni [bepul auditda](/ariza/) ko‘ramiz.
 

@@ -73,7 +73,7 @@ Approving a quote, a contract or an expense: the task names an approver, and the
 
 ## From Level Marketing's experience: process first, software second
 
-We are a marketing agency in Tashkent: 3 years of work, more than 50 projects, more than $600,000 of ad budgets managed and a team of 25+ specialists (target, SMM, video, analytics). The main rule for systems like Planfix: software does not create a process, it only keeps an existing process in order.
+We are a marketing agency in Tashkent: 3 years of work, more than 50 projects, more than $700,000 of ad budgets managed and a team of 25+ specialists (target, SMM, video, analytics). The main rule for systems like Planfix: software does not create a process, it only keeps an existing process in order.
 
 Our work with a client follows 6 steps. Each step needs one result and one owner, otherwise the same mess just moves into the system:
 

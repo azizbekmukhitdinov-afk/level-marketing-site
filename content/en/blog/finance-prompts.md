@@ -158,7 +158,7 @@ Check: deposit rates and tax rules change; check current terms with the bank or 
 
 ## From Level Marketing's experience: working with numbers
 
-Level Marketing is a marketing agency in Tashkent, 3 years old. Our team has more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands trust us, we have run more than 50 projects and managed over $600,000 of ad budgets in Meta. Our practical rule for finance is simple: no number, no decision.
+Level Marketing is a marketing agency in Tashkent, 3 years old. Our team has more than 25 specialists (targeting, SMM, video, analytics), more than 30 brands trust us, we have run more than 50 projects and managed over $700,000 of ad budgets in Meta. Our practical rule for finance is simple: no number, no decision.
 
 Every month we present the report to the client in person at their office, and our work follows 6 steps: brief and "point A", strategy (plan versus actual), content, launch, optimisation, report and "point B". In advertising we measure lead cost, but that figure alone is not enough: it must be read together with the selling price and margin. With a thin margin even a cheap lead will not make a profit.
 

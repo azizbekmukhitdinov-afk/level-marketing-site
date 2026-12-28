@@ -45,7 +45,7 @@ If your income is uneven, as with freelance, sales or seasonal work, keep a larg
 
 ## From Level Marketing's experience: compare plan with actual
 
-Level Marketing is a marketing agency in Tashkent, three years old. Personal finance is not our service, but working with advertising budgets teaches one clear lesson: you can manage a budget only when the plan and the actual figures sit side by side. The strategy step of our process is built exactly as "plan versus actual", and we present the monthly report in person at the client's office. More than $600,000 of ad budgets have been managed by our team.
+Level Marketing is a marketing agency in Tashkent, three years old. Personal finance is not our service, but working with advertising budgets teaches one clear lesson: you can manage a budget only when the plan and the actual figures sit side by side. The strategy step of our process is built exactly as "plan versus actual", and we present the monthly report in person at the client's office. More than $700,000 of ad budgets have been managed by our team.
 
 Our advice for a household budget: make two columns, "plan" and "actual". Once a month spend 20 minutes writing down why they differ and adjust the next month. If you run a business and cannot tell where the advertising money goes, [request a free audit](/en/request/).
 

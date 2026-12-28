@@ -64,7 +64,7 @@ Shartli misol: kichik bir tuzatish uchun frilanserga 200 000 so‘m to‘laysiz 
 
 ## Level Marketing tajribasi: AI yordamchi tez qiladi, tekshiruv sizda qoladi
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. AI bizda aniq joyda turadi: o‘z CRM’imizdagi AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25+ mutaxassis (target, SMM, video, analitika), 30+ brend, 50+ loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. AI bizda aniq joyda turadi: o‘z CRM’imizdagi AI yordamchi savdo qo‘ng‘iroqlari sifatini tekshiradi va qo‘ng‘iroq qilinmagan lidlarni eslatadi.
 
 Tajribamizdan 3 qoida:
 

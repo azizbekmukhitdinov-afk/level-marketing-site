@@ -75,7 +75,7 @@ Three questions before outdoor advertising:
 
 ## From Level Marketing's experience: furniture, medicine and the regional gap
 
-Level Marketing is a Tashkent agency, three years old, 25+ specialists, 30+ brands and more than $600,000 of budgets in Meta accounts. We do not break our figures down by city; the numbers below are averages for the regions as a whole, not for Bukhara.
+Level Marketing is a Tashkent agency, three years old, 25+ specialists, 30+ brands and more than $700,000 of budgets in Meta accounts. We do not break our figures down by city; the numbers below are averages for the regions as a whole, not for Bukhara.
 
 Across our ad accounts (Meta lead-form ads, up to November 2026), three observations:
 

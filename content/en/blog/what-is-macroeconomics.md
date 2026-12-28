@@ -44,7 +44,7 @@ The difference is scale: macro studies the whole economy, while [microeconomics]
 
 ## From Level Marketing's experience: the big picture and your market
 
-Level Marketing is a marketing agency in Tashkent. More than 30 brands trust us, and over 600,000 dollars of ad budgets have gone through the Meta accounts we manage. We see that niches behave very differently against the same economic background. Across our ad accounts the average cost per lead is about $0.39 for electronics and tool stores and about $4.39 for furniture and interiors. In B2B and manufacturing a lead costs $1.33 in the regions against $2.18 in Tashkent. These are advertising figures, not sales.
+Level Marketing is a marketing agency in Tashkent. More than 30 brands trust us, and over 700,000 dollars of ad budgets have gone through the Meta accounts we manage. We see that niches behave very differently against the same economic background. Across our ad accounts the average cost per lead is about $0.39 for electronics and tool stores and about $4.39 for furniture and interiors. In B2B and manufacturing a lead costs $1.33 in the regions against $2.18 in Tashkent. These are advertising figures, not sales.
 
 The practical conclusion: read macro indicators to understand direction, but plan budgets from your own enquiries. In a month when the exchange rate or prices shift, we advise tracking lead cost and the share of leads that reach payment separately, and never mixing Tashkent and the regions in one report. To check how your ads react to the market, [request a free audit](/en/request/).
 

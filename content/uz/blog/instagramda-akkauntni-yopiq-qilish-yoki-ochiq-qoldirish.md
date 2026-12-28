@@ -41,7 +41,7 @@ Professional akkaunt ochiq bo‘lishi uchun mo‘ljallangan. Yopish kerak bo‘l
 
 ## Level Marketing tajribasi: reklama ochiq profilga olib keladi
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama ko‘rgan odam profilga kirib, avval nima ekanini tushunishga harakat qiladi. Yopiq sahifada u faqat ism va tavsifni ko‘radi.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bizga ishonadi va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Reklama ko‘rgan odam profilga kirib, avval nima ekanini tushunishga harakat qiladi. Yopiq sahifada u faqat ism va tavsifni ko‘radi.
 
 Shuning uchun sotuvchi sahifani ochiq qoldirishni maslahat beramiz. Kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi mebel va interyerda 4,39 dollar, B2B va ishlab chiqarishda 1,89 dollar: odam reklamadan keyin profilda ishonch topmasa, bu pulning bir qismi bekor ketadi. Reklama boshlashdan oldin profilni boshqa telefondan, obuna bo‘lmagan odam ko‘zi bilan ko‘rib chiqing: tavsif, aloqa tugmasi va oxirgi postlar savollarga javob berayaptimi. Ekspert va shaxsiy brendlarga ham shu qoida tegishli — misol sifatida [shaxsiy brend keysi](/blog/keys-shaxsiy-brend/)ni ko‘ring. Sahifangiz reklamaga tayyormi, birga tekshirish uchun [bepul auditga yoziling](/ariza/).
 

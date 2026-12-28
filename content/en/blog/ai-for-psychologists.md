@@ -97,7 +97,7 @@ Calculation: posts (90 − 40) × 12 = 600 minutes, handouts (120 − 50) × 2 =
 
 ## From Level Marketing's experience: working with expert pages
 
-We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects. Across our Meta ad accounts we have managed over $600,000 in ad budgets.
+We are a marketing agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics) and more than 50 projects. Across our Meta ad accounts we have managed over $700,000 in ad budgets.
 
 Working with experts, meaning doctors, lawyers and psychologists, is a separate line for us: we have more than five personal-brand projects. Our advice: a client trusts the person on camera, not a template. So use AI to organise ideas rather than to write the whole script, and let the hook come from a real client question. Our own rules for hooks and video length come from a review of about 3,000 of our own ad videos, which we transcribed and compared by hook rate, hold rate and lead cost.
 

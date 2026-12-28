@@ -67,7 +67,7 @@ A Russian-language review can be dubbed into another language. The rule: get the
 
 ## From Level Marketing's experience: where video production time really goes
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We produce Reels in 48 hours, and we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
 
 A practitioner's conclusion: in a video project the time goes not on editing but on repeated chores: fixing subtitles, changing format, exporting. Editors like Kapwing shorten exactly that part, but they do not replace the hook and the first 3 seconds. Write down in advance what task you are buying the tool for: if it is “subtitles and format”, Pro is enough; if it is “five videos a day”, the workspace and Brand Kit matter.
 

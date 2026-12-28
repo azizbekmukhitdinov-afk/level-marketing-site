@@ -134,7 +134,7 @@ Xulosa: avval Telegram bot (katalog, buyurtma formasi, operatorga ulanish), keyi
 
 ## Level Marketing tajribasi: ilova sizga mijoz olib keladimi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaydi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan.
 
 Ilova g‘oyasi odatda bir savolga borib taqaladi: odamlar sizga qayerdan keladi? Reklama kabinetlarimiz bo‘yicha o‘rtacha raqamlar (lid-forma reklamasi, bu reklama raqamlari, sotuv emas):
 

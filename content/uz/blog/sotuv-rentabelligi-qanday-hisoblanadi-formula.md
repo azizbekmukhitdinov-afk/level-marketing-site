@@ -55,7 +55,7 @@ C mahsuloti zarar keltiryapti: narxini, xarajatini yoki assortimentdan chiqarish
 
 ## Level Marketing tajribasi: reklama narxi ham xarajat
 
-Toshkentdagi Level Marketing agentligi orqali 600 000 dollardan ortiq reklama byudjeti o‘tgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob do‘konlarida lid-forma arizasi $0,39, mebel va interyerda $4,39 bo‘lgan (noyabr 2026 gacha; ariza narxi, savdo emas).
+Toshkentdagi Level Marketing agentligi orqali 700 000 dollardan ortiq reklama byudjeti o‘tgan. Reklama kabinetlarimiz bo‘yicha o‘rtacha, elektronika va asbob do‘konlarida lid-forma arizasi $0,39, mebel va interyerda $4,39 bo‘lgan (noyabr 2026 gacha; ariza narxi, savdo emas).
 
 Bundan hisobga oid xulosa: rentabellikni hisoblaganda reklama xarajatini nisha narxiga qarab rejalang, qimmat arizali yo‘nalishda konversiyasiz foyda tez yo‘qoladi. Arizalardan qanchasi savdoga aylanganini yozib boring. Reklama xarajatingizni ko‘rib chiqish uchun [bepul audit arizasi](/ariza/) qoldiring.
 

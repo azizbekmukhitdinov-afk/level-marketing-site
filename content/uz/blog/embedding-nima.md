@@ -45,7 +45,7 @@ Nazarda tuting: embedding javob yozmaydi, faqat yaqinlikni topadi.
 
 ## Level Marketing tajribasi: mijozlar bir narsani o‘n xil aytadi
 
-Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Bir xil ehtiyojni odamlar turlicha yozishi mumkin, shu sabab maslahatimiz: e’tirozlarni so‘zma-so‘z emas, ma’no guruhlari bo‘yicha hisoblang. «Qimmat», «o‘ylab ko‘raman», «keyinroq» — har biri boshqa javob talab qiladi.
+Level Marketing — Toshkentdagi marketing agentligi; 30 dan ortiq brend bilan ishlaymiz va Meta reklama kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Bir xil ehtiyojni odamlar turlicha yozishi mumkin, shu sabab maslahatimiz: e’tirozlarni so‘zma-so‘z emas, ma’no guruhlari bo‘yicha hisoblang. «Qimmat», «o‘ylab ko‘raman», «keyinroq» — har biri boshqa javob talab qiladi.
 
 Narx tomoni ham bor. Kabinetlarimiz bo‘yicha o‘rtacha lid elektronika va asbob do‘konlarida $0,39, ko‘chmas mulkda $2,02. Lid arzon bo‘lsa, ular ko‘p keladi va qo‘lda saralash qiyinlashadi; aynan shunda guruhlash foydali bo‘ladi. Lekin avval operator 100 ta murojaatni o‘zi toifalasin — avtomat natijasini shu bilan taqqoslaysiz.
 

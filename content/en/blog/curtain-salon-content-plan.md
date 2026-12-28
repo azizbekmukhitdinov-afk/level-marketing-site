@@ -66,7 +66,7 @@ The rule is simple: change the topics to fit your salon, but keep the rubric pro
 
 ## From Level Marketing's experience: content and enquiries in curtains
 
-Level Marketing is a marketing agency in Tashkent: more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent: more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts.
 
 Data on curtains and home textiles in our ad accounts is thin: about 500 lead-form leads at an average of $1.17 per lead, $0.81 in Tashkent. It is a small sample, so treat it as direction, not a rule. In furniture and home goods we have 20+ projects, where a message to DM costs about $1.2.
 

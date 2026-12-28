@@ -75,7 +75,7 @@ Soat va soatlik stavka — shartli taxmin: haqiqiysi loyiha va ijrochiga bog‘l
 
 ## Level Marketing tajribasi: CRM’dan oldin bosqichlar va javob tezligi
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlayapmiz; 50 dan ortiq loyiha va Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti boshqarilgan.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yil ishlayapmiz; 50 dan ortiq loyiha va Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti boshqarilgan.
 
 B2B va ishlab chiqarish bo‘yicha 10 dan ortiq loyihamiz bor. Reklama kabinetlarimiz bo‘yicha o‘rtacha B2B lid narxi taxminan $1,89 (Toshkentda $2,18, viloyatlarda $1,33). B2B’da shakl o‘rniga qo‘ng‘iroq tugmasi ko‘pincha yaxshiroq ishlaydi. Bundan CRM tanlashga xulosa: lid narxi bir necha dollar bo‘lsa, har bir lid pul, lekin CRM litsenziyasi va murakkab sozlash bu lidlarni qayta ishlashga *yordam bermasa*, foyda yo‘q. Avval jarayonni aniqlang: lid kelishi, birinchi qo‘ng‘iroq, keyingi qadam.
 

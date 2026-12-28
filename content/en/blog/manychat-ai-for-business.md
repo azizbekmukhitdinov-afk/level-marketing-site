@@ -65,7 +65,7 @@ Four parts: who you are, what you know, what you don't do, when you hand over to
 
 ## From Level Marketing's experience: Direct, reply speed and bots
 
-Level Marketing is a marketing agency in Tashkent: three years, 25+ specialists, 30+ brands, and more than $600,000 of ad budgets managed in Meta accounts. Three things from our practice before you set up a bot.
+Level Marketing is a marketing agency in Tashkent: three years, 25+ specialists, 30+ brands, and more than $700,000 of ad budgets managed in Meta accounts. Three things from our practice before you set up a bot.
 
 First, speed. Our standard is a reply to a lead within 30 minutes. A bot can cut that to seconds, but only for the first reply; a person has to close the conversation. The AI assistant in our CRM reminds the team about leads with no call, and a bot needs the same logic: a list of "unanswered chats". A weekly audit routine: [Unanswered Instagram DMs: a weekly audit and reply standard](/en/blog/unanswered-instagram-dm-audit/).
 

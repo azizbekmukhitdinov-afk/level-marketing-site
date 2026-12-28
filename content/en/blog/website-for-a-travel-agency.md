@@ -92,7 +92,7 @@ Such a page is clear to both people and search engines. Write only what you know
 
 ## From Level Marketing's experience: a travel agency site next to advertising
 
-Level Marketing is a marketing agency in Tashkent: three years, 25+ specialists, 30+ brands, and more than $600,000 of budgets managed in our Meta ad accounts. In tourism we have run 5 projects, so we don't publish an average lead cost for this niche.
+Level Marketing is a marketing agency in Tashkent: three years, 25+ specialists, 30+ brands, and more than $700,000 of budgets managed in our Meta ad accounts. In tourism we have run 5 projects, so we don't publish an average lead cost for this niche.
 
 Our observations about sites come from general marketing practice:
 

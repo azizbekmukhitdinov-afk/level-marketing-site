@@ -118,7 +118,7 @@ Pro tarifning 3 000 krediti bu hajmga yetadi ([narxlar](/blog/kling-ai-biznes-uc
 
 ## Level Marketing tajribasi: video qoidalari raqamlardan
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $600 000 dan ortiq reklama byudjeti.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis (targetolog, SMM, video, analitik), 30 dan ortiq brend, 50 dan ortiq loyiha va Meta kabinetlarida $700 000 dan ortiq reklama byudjeti.
 
 Video bo‘yicha qoidalarimiz taxminlardan emas, o‘lchovdan keladi. O‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirdik. Shu sababli biz generator nomidan emas, birinchi soniya va taklifdan boshlaymiz: klipni AI yasadimi, telefon yasadimi, uni bir xil mezonlar bilan o‘lchaymiz.
 

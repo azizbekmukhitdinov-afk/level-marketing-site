@@ -61,7 +61,7 @@ Organik va pullik qamrovni oddiy qo‘shish xato: bir odam ikkalasida ham sanalg
 
 ## Level Marketing tajribasi: qamrov kattaligidan uning sifati muhimroq
 
-Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Shu kabinetlardagi lid formali reklamalar bo‘yicha bir qonuniyat ko‘rinadi: faqat Toshkentga qaratilgan auditoriya ko‘p sohalarda butun mamlakatga qaratilganidan qimmatroq tushadi.
+Level Marketing — Toshkentdagi marketing agentligi, Meta kabinetlarida 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Shu kabinetlardagi lid formali reklamalar bo‘yicha bir qonuniyat ko‘rinadi: faqat Toshkentga qaratilgan auditoriya ko‘p sohalarda butun mamlakatga qaratilganidan qimmatroq tushadi.
 
 | Soha (o‘rtacha lid narxi) | Toshkent | Butun mamlakat |
 |---|---|---|

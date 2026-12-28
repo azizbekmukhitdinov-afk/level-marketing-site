@@ -60,7 +60,7 @@ Katta vazifa bo‘lmasa, agent chaqirish shart emas.
 
 ## Level Marketing tajribasi: vazifani brif kabi yozing
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Ishimiz 6 bosqichdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. AI agent bilan ishlashda ham shu ketma-ketlik yordam beradi, ayniqsa birinchi bosqich. Muharrirni ochishdan oldin uch qatorni yozib qo‘ying: hozir sahifa nima qilyapti, nima o‘zgarishi kerak, natijani nimadan bilasiz. Uchinchi savolga javob bo‘lmasa, agent ham, siz ham ish tugaganini bilmaysiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Ishimiz 6 bosqichdan iborat: brif va boshlang‘ich nuqta, strategiya, kontent, ishga tushirish, optimallashtirish, hisobot. AI agent bilan ishlashda ham shu ketma-ketlik yordam beradi, ayniqsa birinchi bosqich. Muharrirni ochishdan oldin uch qatorni yozib qo‘ying: hozir sahifa nima qilyapti, nima o‘zgarishi kerak, natijani nimadan bilasiz. Uchinchi savolga javob bo‘lmasa, agent ham, siz ham ish tugaganini bilmaysiz.
 
 Tekshiruvni pulga bog‘lang. Lead-forma reklamalarimiz bo‘yicha bitta arizaning o‘rtacha narxi:
 

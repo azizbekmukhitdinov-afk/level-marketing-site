@@ -74,7 +74,7 @@ Yillik Pro 12 oylik to‘lovga nisbatan $40 tejaydi, lekin pul bir yo‘la ketad
 
 ## Level Marketing tajribasi: narxni ish soati bilan solishtiring
 
-Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va 600 000 dollardan ortiq boshqarilgan reklama byudjeti. O‘z CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi ishlaydi, ya’ni avtomatlashtirish bizga begona emas.
+Level Marketing Toshkentdagi marketing agentligi: 50 dan ortiq loyiha va 700 000 dollardan ortiq boshqarilgan reklama byudjeti. O‘z CRM tizimimizda qo‘ng‘iroqlar sifatini tekshiradigan AI yordamchi ishlaydi, ya’ni avtomatlashtirish bizga begona emas.
 
 Maslahatimiz: obuna narxiga emas, bitta takroriy vazifaga qarang. Masalan, haftalik arizalar hisoboti qo‘lda 2 soat olsa va oyda 4 marta qilinsa, bu 8 soat. Shartli misol: soati 60 000 so‘m bo‘lsa, 480 000 so‘m, Pro esa taxminan 241 000 so‘m. Skriptni tekshirishga ketadigan vaqtni ham hisobga oling. Mijozlar ma’lumotini tayyor bo‘lmasdan papkaga qo‘ymang. Marketing va arizalar jarayoningizni birga ko‘rish uchun [bepul auditga ariza qoldiring](/ariza/).
 

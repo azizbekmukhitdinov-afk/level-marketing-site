@@ -59,7 +59,7 @@ A learning centre owns `center.uz` while its page sits at `center.platform.app`:
 
 ## From Level Marketing's experience: test the domain before ads
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 30 brands trusting us and over $600,000 of budgets managed in Meta ad accounts. Before switching ads on, open the link on a phone over mobile data, check the address with and without www and send a test enquiry from the form.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 30 brands trusting us and over $700,000 of budgets managed in Meta ad accounts. Before switching ads on, open the link on a phone over mobile data, check the address with and without www and send a test enquiry from the form.
 
 Do not start a campaign on the day you connect the domain, because some visitors may still reach the old or unavailable page. If you collect conversions in Meta, plan [domain verification](/en/blog/meta-domain-verification/). We aim to reply to a lead within 30 minutes, so decide who receives the notification.
 

@@ -75,7 +75,7 @@ Compare the result with the source. Do not paste internal documents, price lists
 
 ## From Level Marketing's experience: which browser to test your ads in
 
-Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, over $600,000 of ad budgets managed in Meta accounts and 25+ specialists. At that scale the most expensive mistake is often technical: a form that does not submit or a pixel that sends nothing while the budget keeps running.
+Level Marketing is a marketing agency in Tashkent, 3 years old, with more than 50 projects, over $700,000 of ad budgets managed in Meta accounts and 25+ specialists. At that scale the most expensive mistake is often technical: a form that does not submit or a pixel that sends nothing while the budget keeps running.
 
 So the practical rule: before ads go live, open the page on a computer and a phone, in a browser with an ad blocker and one without, and fill in the form yourself. Replying to an enquiry within 30 minutes is our standard; if the form is broken, those 30 minutes never start.
 

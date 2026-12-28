@@ -46,7 +46,7 @@ File → Info → Protect Workbook → Encrypt with Password ni tanlang va parol
 
 ## Level Marketing tajribasi: mijoz bazasiga kim kiradi
 
-Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida $600 000 dan ortiq byudjet bilan ishlaganmiz. Reklamadan kelgan arizalar — pul to‘lab olingan ma’lumot: ta’lim yo‘nalishida birgina lid-forma arizasi kabinetlarimiz bo‘yicha o‘rtacha $1.59 turadi. Bazaning har bir tasodifan o‘chgan qatori shu xarajatni yo‘qotadi.
+Biz Toshkentdagi marketing agentlikmiz va Meta reklama kabinetlarida $700 000 dan ortiq byudjet bilan ishlaganmiz. Reklamadan kelgan arizalar — pul to‘lab olingan ma’lumot: ta’lim yo‘nalishida birgina lid-forma arizasi kabinetlarimiz bo‘yicha o‘rtacha $1.59 turadi. Bazaning har bir tasodifan o‘chgan qatori shu xarajatni yo‘qotadi.
 
 Maslahatimiz: bitta umumiy parol o‘rniga huquqlarni ajrating — kiritish kataklari xodimga, formulalar va narxlar egaga. Ishdan ketgan xodimning kirishini o‘sha kunning o‘zida yoping va haftalik nusxa oling. Parol qo‘yilgan varaq ham ko‘chirib olinishi mumkin, shuning uchun maxfiy bazani keraksiz odamga umuman bermang.
 

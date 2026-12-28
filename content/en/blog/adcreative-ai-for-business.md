@@ -65,7 +65,7 @@ An illustrative example: a learning centre tests 2 creatives. A is an AI banner 
 
 ## From Level Marketing's experience: creative cost vs lead cost
 
-Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We analysed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
+Level Marketing is a marketing agency in Tashkent: 3 years in business, more than 25 specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We analysed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost.
 
 Average lead cost across our ad accounts (Meta lead-form ads, periods to November 2026) depends heavily on the niche:
 

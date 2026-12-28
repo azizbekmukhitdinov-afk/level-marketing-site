@@ -84,7 +84,7 @@ In a small city the audience runs out quickly. When one person sees the same ad 
 
 ## From Level Marketing's experience: numbers for the regions
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, have managed more than $600,000 of ad budgets in Meta accounts and worked on more than 50 projects. We also have tourism experience (5 projects), but we give no tourism numbers: there is no reliable average.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists, have managed more than $700,000 of ad budgets in Meta accounts and worked on more than 50 projects. We also have tourism experience (5 projects), but we give no tourism numbers: there is no reliable average.
 
 We have no separate statistics for Samarkand. What we do have is averages across our own ad accounts (Meta lead-form ads, up to November 2026) split into "Tashkent" and "regions". These are averages for the regions as a whole, not for Samarkand:
 

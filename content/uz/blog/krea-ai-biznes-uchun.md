@@ -88,7 +88,7 @@ Natija: oyiga 108 000 so‘m evaziga butun katalogni yangilash mumkin, ammo har 
 
 ## Level Marketing tajribasi: foto sifati ariza narxiga qanday ta’sir qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $600 000 dan ortiq reklama byudjeti. Zargarlik, kiyim, bolalar tovarlari va restoran kabi vizual nishalarda ishlaganmiz: ularning har birida 5 tadan, restoranlarda 10 tadan ortiq loyiha bor.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta kabinetlarida $700 000 dan ortiq reklama byudjeti. Zargarlik, kiyim, bolalar tovarlari va restoran kabi vizual nishalarda ishlaganmiz: ularning har birida 5 tadan, restoranlarda 10 tadan ortiq loyiha bor.
 
 Bu ishdan chiqargan xulosalarimiz:
 

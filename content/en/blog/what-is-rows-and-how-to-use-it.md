@@ -54,7 +54,7 @@ If you did not export in time, contact support; we cannot promise the data still
 
 ## From Level Marketing's experience: do not tie reports to a tool
 
-Level Marketing is a marketing agency in Tashkent. We have managed more than $600,000 of ad budgets and present monthly reports in person at the client's office. We are not saying we used Rows; this is general advice.
+Level Marketing is a marketing agency in Tashkent. We have managed more than $700,000 of ad budgets and present monthly reports in person at the client's office. We are not saying we used Rows; this is general advice.
 
 When a service closes, what usually disappears is not the numbers but how they were calculated. So write the formula and source beside each metric: cost per lead = spend ÷ leads, source = ad account export. Keep advertising metrics and sales in separate columns. With such a glossary you can move to any spreadsheet in a day, and a new colleague can read the report without asking what a column means. To review your report structure, [request a free audit](/en/request/). It also helps when handing work to a new colleague.
 

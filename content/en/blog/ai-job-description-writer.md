@@ -81,7 +81,7 @@ Prompts 1 and 5 bring the most value: the first gathers raw material, the second
 
 ## From Level Marketing's experience: a description works when the task can be measured
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, have worked on more than 50 projects and managed over $600,000 in ad budgets. Our team has 25+ specialists across targeting, SMM, video and analytics. The practical lesson for anyone writing a job description: different professions have different measures, and the description must reflect that.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, have worked on more than 50 projects and managed over $700,000 in ad budgets. Our team has 25+ specialists across targeting, SMM, video and analytics. The practical lesson for anyone writing a job description: different professions have different measures, and the description must reflect that.
 
 Here are checkable facts about how our work is organised:
 

@@ -46,7 +46,7 @@ Illustrative example: a shop sold goods worth 90 million soums, their cost was 6
 
 Level Marketing is a marketing agency in Tashkent, three years old. In legal, accounting and business services we have worked on 5+ projects; we do not quote a lead cost for this niche because the data is thin. An accounting firm looking for clients can start with our [guide to marketing accounting services](/en/blog/accounting-services-marketing/).
 
-Reporting is mandatory for us too: results are presented monthly in person at the client's office, and a specialist's bonus depends on whether the client renews. We have managed more than $600,000 of Meta ad budgets and suggest a simple rule: keep advertising spend as a separate line and compare it with the number of enquiries. Then the question "did the advertising pay off" has an answer. To check your advertising from this angle, [request a free audit](/en/request/).
+Reporting is mandatory for us too: results are presented monthly in person at the client's office, and a specialist's bonus depends on whether the client renews. We have managed more than $700,000 of Meta ad budgets and suggest a simple rule: keep advertising spend as a separate line and compare it with the number of enquiries. Then the question "did the advertising pay off" has an answer. To check your advertising from this angle, [request a free audit](/en/request/).
 
 ## Accounting versus tax accounting
 

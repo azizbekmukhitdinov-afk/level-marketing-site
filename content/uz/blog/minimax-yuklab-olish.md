@@ -54,7 +54,7 @@ Ilovalar bepul yuklanadi, ichida pullik obuna va paketlar bor. MiniMax Code sahi
 
 ## Level Marketing tajribasi: avval vazifa, keyin o‘rnatish
 
-Biz Toshkentda 3 yildan beri reklama bilan shug‘ullanamiz, Meta kabinetlarimiz orqali 600 ming dollardan ortiq byudjet o‘tgan. Vositani «kelajak uchun» emas, aniq material uchun tanlashni maslahat beramiz.
+Biz Toshkentda 3 yildan beri reklama bilan shug‘ullanamiz, Meta kabinetlarimiz orqali 700 ming dollardan ortiq byudjet o‘tgan. Vositani «kelajak uchun» emas, aniq material uchun tanlashni maslahat beramiz.
 
 Masalan, shunday. Tovar suratidan qisqa rolik kerak bo‘lsa, Hailuo’ni sinang. Ovoz yoki musiqa kerak bo‘lsa, brauzer yetadi. Jadval, hisobot va taqdimot qoralamasi uchun MiniMax Code. Kompyuterdagi fayllarni ko‘radigan agentni mijozlar bazasi va parollar turgan papkada ishga tushirmang: nusxalar bilan alohida ish papkasi oching.
 

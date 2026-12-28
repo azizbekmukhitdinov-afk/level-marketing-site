@@ -83,7 +83,7 @@ This is a calculation method, not a promise. More: [Lead value: what one lead is
 
 ## From Level Marketing's experience: a chain, not one number
 
-Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We do not publish a lead cost for veterinary care: we have no reliable figure for this niche, and applying numbers from clinics for people to animal clinics would be wrong.
+Level Marketing is a marketing agency in Tashkent, 3 years on the market, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We do not publish a lead cost for veterinary care: we have no reliable figure for this niche, and applying numbers from clinics for people to animal clinics would be wrong.
 
 The rules we use:
 

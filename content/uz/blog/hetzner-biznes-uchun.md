@@ -83,7 +83,7 @@ Hetzner Cloud sahifalarida tasdiqlangan sun’iy intellekt funksiyalari ko‘rsa
 
 ## Level Marketing tajribasi: server tezligi va arizaga javob
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $600 000 dan ortiq byudjet.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yillik tajriba, 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida $700 000 dan ortiq byudjet.
 
 Server — ko‘pincha reklama voronkasining oxirgi halqasi: odam reklamani bosadi, sahifa ochiladi, forma yuboriladi. Reklama kabinetlarimiz bo‘yicha o‘rtacha lid narxi (bu reklama raqamlari, sotuv emas): elektronika va asbob do‘konlarida $0,39, B2B va ishlab chiqarishda $1,89, ta’limda $1,59. Har bir lid shu pul bilan olingani uchun sekin yoki ishlamay qolgan server shu summani yoqib yuboradi.
 

@@ -89,7 +89,7 @@ Username qo‘ysangiz, sizni raqamsiz ham topib yozishlari mumkin. Kerak bo‘lm
 
 ## Level Marketing tajribasi: Telegram’ni ish vositasiga aylantirish
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Meta’da $600 000 dan ortiq reklama byudjetini boshqarganmiz. O‘sha tajribadan chiqadigan xulosa: reklama xabarlar oqimini keltiradi, lekin ularni kim va qancha vaqtda ko‘rishi oldindan hal qilinmasa, pul behuda ketadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va 50 dan ortiq loyiha. Meta’da $700 000 dan ortiq reklama byudjetini boshqarganmiz. O‘sha tajribadan chiqadigan xulosa: reklama xabarlar oqimini keltiradi, lekin ularni kim va qancha vaqtda ko‘rishi oldindan hal qilinmasa, pul behuda ketadi.
 
 Bizda arizaga 30 daqiqa ichida javob berish odati bor. Telegram’da buni quyidagicha tashkil qilishni maslahat beramiz:
 

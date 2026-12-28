@@ -91,7 +91,7 @@ Kapitali kam odamga odatda xizmat ko‘rsatish osonroq: omborda pul qotmaydi, bi
 
 ## Level Marketing tajribasi: yangi biznesda birinchi arizalar
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ortiq loyiha va 600 000 dollardan oshiq reklama byudjeti. Yangi tadbirkor uchun eng foydali raqamimiz — bitta ariza qancha turishi. Quyidagilar Meta reklama kabinetlarimizdagi lid-forma reklamalari bo‘yicha o‘rtacha qiymat; bu ariza narxi, sotuv emas.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: jamoada 25 dan ortiq mutaxassis, ortimizda 50 dan ortiq loyiha va 700 000 dollardan oshiq reklama byudjeti. Yangi tadbirkor uchun eng foydali raqamimiz — bitta ariza qancha turishi. Quyidagilar Meta reklama kabinetlarimizdagi lid-forma reklamalari bo‘yicha o‘rtacha qiymat; bu ariza narxi, sotuv emas.
 
 | Soha | O‘rtacha ariza narxi | Hisobga oling |
 |---|---|---|

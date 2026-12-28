@@ -59,7 +59,7 @@ Rasmiy sahifada Edge for Business xavfsiz korporativ brauzer sifatida ta’rifla
 
 ## Level Marketing tajribasi: brauzer va hisoblar tartibi
 
-Level Marketing — Toshkentdagi 3 yoshli agentlik: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va Meta kabinetlarida 600 000 dollardan ortiq byudjet. Mutaxassislar ko‘p mijoz bilan ishlaganda brauzer tartibi vaqtni ham, xatoni ham belgilaydi.
+Level Marketing — Toshkentdagi 3 yoshli agentlik: 25 dan ortiq mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend va Meta kabinetlarida 700 000 dollardan ortiq byudjet. Mutaxassislar ko‘p mijoz bilan ishlaganda brauzer tartibi vaqtni ham, xatoni ham belgilaydi.
 
 Amaliy tavsiya birinchi: loyiha uchun umumiy havolalar to‘plami (Workspace yoki oddiy hujjat) yarating: reklama kabineti, hisobot, kontent-reja, tasdiqlash chati. Yangi odam birinchi kuni 15 ta havolani so‘ramasligi kerak. Ikkinchi: javob tezligi — lidga 30 daqiqa ichida javob berishni qoida qilganmiz; shuning uchun CRM va chatga kiradigan brauzer oynasi doim ochiq turishi kerak, aks holda tezlik yo‘qoladi.
 

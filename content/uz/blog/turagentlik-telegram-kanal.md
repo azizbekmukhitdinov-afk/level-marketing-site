@@ -111,7 +111,7 @@ Umra bilan bog‘liq postlarda diniy ko‘rsatma bermang: faqat tashkiliy ma’l
 
 ## Level Marketing tajribasi: turizm va Telegram auditoriyasi
 
-Turizm sohasida 5 ta loyiha bilan ishlaganmiz. Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlarida 600 000 dollardan ko‘p. Turizm bo‘yicha amaliy qoidalar:
+Turizm sohasida 5 ta loyiha bilan ishlaganmiz. Level Marketing — Toshkentdagi 3 yillik agentlik: 25+ mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlarida 700 000 dollardan ko‘p. Turizm bo‘yicha amaliy qoidalar:
 
 - Biz ish jarayonini 6 qadamga bo‘lamiz: brif va A nuqta, strategiya (reja va fakt), kontent, ishga tushirish, optimallashtirish, hisobot va B nuqta. Turagentlik kanali uchun bu: kim kelishini aniqlang, rubrikalarni belgilang, postlar yozing, havolalarni ishga tushiring, oyiga bir marta natijani ko‘ring.
 - Telegram’da auditoriya noldan yig‘ish mumkinligini amalda ko‘rganmiz: [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/). Turagentlik uchun kurs emas, tur sotiladi, lekin obuna manbalari va doimiy rubrikalar mantig‘i o‘xshash.

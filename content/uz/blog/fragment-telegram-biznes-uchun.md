@@ -79,7 +79,7 @@ Qaror qoidasi: agar eski username’ni almashtirmasdan ishlatish xarajati va obu
 
 ## Level Marketing tajribasi: Telegram manzili brend aktivi sifatida
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjetni boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, jamoamizda 25 dan ortiq mutaxassis (targetolog, SMM, video, analitika) bor, 50 dan ortiq loyiha va 30 dan ortiq brend bilan ishlaganmiz, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjetni boshqarganmiz.
 
 Telegram tomoni bo‘yicha amaliy xulosa shu: username kanalning o‘sishiga emas, xotirada qolishiga yordam beradi. Obunachilar ko‘paytirish tartibi kontent, reklama va ishonchga tayanadi; qisqa nom bunga faqat qo‘shimcha. Telegram auditoriyani noldan yig‘ish tajribasi uchun [Onlayn kurslar keysi: Telegram’da noldan 35 000 va 25 000 obunachi](/blog/keys-onlayn-kurs-telegram-auditoriya/) sahifasini ko‘ring.
 

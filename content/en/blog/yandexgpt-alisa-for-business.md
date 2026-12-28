@@ -49,7 +49,7 @@ In a YandexGPT vs ChatGPT comparison the answer depends on the task. For Russian
 
 ## From Level Marketing's experience: choosing AI by ad numbers
 
-We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. We test AI on our own work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson is simple: AI writes the text, but only an ad test shows which text works.
+We are a marketing agency in Tashkent: 3 years in business, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. We test AI on our own work: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. The lesson is simple: AI writes the text, but only an ad test shows which text works.
 
 Before choosing a Russian-language tool, ask which language your customer writes in. Below are averages across our ad accounts (lead-form ads, all periods to November 2026). These are ad numbers, not sales.
 

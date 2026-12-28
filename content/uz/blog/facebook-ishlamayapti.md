@@ -65,7 +65,7 @@ Dating bo‘limi alohida holat. Facebook’ning [kimlar foydalana olishi haqidag
 
 ## Level Marketing tajribasi: sahifa ochilmasa, arizalar yo‘qolmasin
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet o‘tgan. Shu tajribadan bitta maslahat: biznesingiz arizalarni Facebook yoki Instagram formasidan olsa, ularni faqat Facebook ichida saqlamang.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, Meta reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet o‘tgan. Shu tajribadan bitta maslahat: biznesingiz arizalarni Facebook yoki Instagram formasidan olsa, ularni faqat Facebook ichida saqlamang.
 
 Sababi oddiy: Meta [o‘z qoidasiga ko‘ra](https://www.facebook.com/business/help/1526849577619206) lid ma’lumotlarini 90 kundan keyin yuklab olishga bermaydi. Sahifaga kirish vaqtincha yopilsa yoki akkaunt muammoga uchrasa, mijoz raqami CRM yoki jadvalda turgan bo‘lishi kerak. Biz o‘zimiz lidga 30 daqiqa ichida javob berishni qoida qilganmiz — bu faqat arizalar bir joyga darhol tushsa mumkin.
 

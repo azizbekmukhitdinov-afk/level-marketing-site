@@ -66,7 +66,7 @@ The last row is the one people forget: if Uzbek letters break in headings, the t
 
 ## From Level Marketing's experience: the site is where ad clicks land
 
-Level Marketing is a marketing agency in Tashkent, three years in business, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts.
+Level Marketing is a marketing agency in Tashkent, three years in business, with 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts.
 
 One rule follows from those numbers for a site owner: ad budget ends up on a page. Our process has six steps: brief and point A, strategy, content, launch, optimisation, report and point B. An old Joomla site is part of point A: does the page open, does the enquiry form work, does the enquiry reach sales. If the form throws an error or the page loads slowly on a phone, the ad money is wasted.
 

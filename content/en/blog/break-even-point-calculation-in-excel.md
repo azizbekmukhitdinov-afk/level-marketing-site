@@ -42,7 +42,7 @@ What price is needed if you sell 1,500 cups? Put profit in B10 as =(B1-B2)*B9-B3
 
 ## From Level Marketing's experience: count advertising as a cost
 
-Level Marketing is a marketing agency in Tashkent with more than 25 specialists that has managed over $600,000 of Meta ad budgets. We advise showing advertising separately: add the fixed part to B3 and the part that grows with sales to B2.
+Level Marketing is a marketing agency in Tashkent with more than 25 specialists that has managed over $700,000 of Meta ad budgets. We advise showing advertising separately: add the fixed part to B3 and the part that grows with sales to B2.
 
 If you know the cost of a lead, estimate ad cost per sale as lead cost divided by the share of leads that buy. Across our accounts the average lead costs $1.59 in education and $0.39 in electronics and tool stores; the conversion share must come from your own records. To review the calculation, request a [free audit](/en/request/).
 

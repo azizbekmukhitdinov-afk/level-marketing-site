@@ -66,7 +66,7 @@ Egasi hisobini yaratgach, sinov workflow yig‘ing: jadval bo‘yicha ishga tush
 
 ## Level Marketing tajribasi: server emas, jarayon muhim
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, Meta kabinetlarida $600 000 dan ortiq reklama byudjetini boshqarganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, Meta kabinetlarida $700 000 dan ortiq reklama byudjetini boshqarganmiz.
 
 Lid bilan bog‘liq avtomatlashtirishda eng qimmat xato — bildirishnoma jimgina to‘xtab qolishi. Bizning me’yorimizda lidga 30 daqiqada javob beriladi; bepul server o‘chib qolsa, buni hech kim bajara olmaydi. Shuning uchun maslahat: reklamadan keladigan arizalar oqimini sinovdan o‘tmagan serverga ulab qo‘ymang, ikkinchi nusxa kanal (masalan, Meta’ning o‘zidan lidlarni ko‘rib turish) qoldiring.
 

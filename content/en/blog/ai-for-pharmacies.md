@@ -75,7 +75,7 @@ The general list of limits is in [what not to delegate to AI](/en/blog/what-not-
 
 ## From Level Marketing's experience: working with medicine and pharma
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists, more than 50 projects behind us and over $600,000 of ad budgets managed in Meta accounts.
+Level Marketing is a marketing agency in Tashkent, three years old. We have more than 25 specialists, more than 50 projects behind us and over $700,000 of ad budgets managed in Meta accounts.
 
 We have worked with more than 15 medical projects. Across our ad accounts (lead-form ads, all periods up to November 2026) the average cost of a lead in clinics and medicine is about $0.49, with almost no difference between Tashkent and the regions, and from $0.15 to $3 depending on the service. These are ad numbers, not sales.
 

@@ -59,7 +59,7 @@ Take revenue and receipts from the till software. Count visitors with a door cou
 
 ## From Level Marketing's experience: link ads to KPIs
 
-Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists and more than 600,000 dollars of Meta ad budgets managed. In our accounts the average lead for electronics and tool stores cost 0.39 dollars, 0.16 to 0.47 with instalments. A lead price is not a sale price.
+Level Marketing is a Tashkent marketing agency, three years old, with over 25 specialists and more than 700,000 dollars of Meta ad budgets managed. In our accounts the average lead for electronics and tool stores cost 0.39 dollars, 0.16 to 0.47 with instalments. A lead price is not a sale price.
 
 Our suggestion: add to the KPI sheet the number of ad enquiries, the share who visited and the share who bought. Record enquiries in a CRM rather than memory; we use an AI assistant that reminds us of leads without a call. Set a 30-minute reply rule and measure it. Test Tashkent and the regions separately, since the capital often costs more. We can review the numbers in a [free audit](/en/request/).
 

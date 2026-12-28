@@ -57,7 +57,7 @@ A name and number alone are of little use. Add three simple tags: what the perso
 
 ## From Level Marketing's experience: an unrecorded lead is lost
 
-Level Marketing is a three-year-old agency in Tashkent with its own CRM, where an AI assistant checks call quality and reminds the team of leads with no call. Over 600,000 US dollars of budget has passed through our ad accounts: every lead was paid for.
+Level Marketing is a three-year-old agency in Tashkent with its own CRM, where an AI assistant checks call quality and reminds the team of leads with no call. Over 700,000 US dollars of budget has passed through our ad accounts: every lead was paid for.
 
 Our advice: every contact from advertising should enter the base at once with an owner and a reply deadline, or part of the paid leads stays in direct messages or a notebook. Average lead cost differs sharply between niches, for example $4.39 in furniture and $0.49 in clinics across our accounts. We can check your process in a [free audit](/en/request/).
 

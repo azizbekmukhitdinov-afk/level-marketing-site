@@ -70,7 +70,7 @@ Do not let the image generator write the cover text: AI often garbles letters, s
 
 ## From Level Marketing's experience: numbers from video
 
-Level Marketing is a marketing agency in Tashkent. We are 3 years old, 30+ brands trust us, we have done more than 50 projects and managed over $600 000 of ad budgets in Meta ad accounts. Our team has 25+ specialists in targeting, SMM, video and analytics.
+Level Marketing is a marketing agency in Tashkent. We are 3 years old, 30+ brands trust us, we have done more than 50 projects and managed over $700 000 of ad budgets in Meta ad accounts. Our team has 25+ specialists in targeting, SMM, video and analytics.
 
 Three facts about video: we produce Reels in 48 hours; we transcribed about 3 000 of our own ad videos and compared hook rate (the share of viewers kept in the first seconds), hold rate (the share who keep watching) and cost per lead; and we reply to a lead within 30 minutes.
 

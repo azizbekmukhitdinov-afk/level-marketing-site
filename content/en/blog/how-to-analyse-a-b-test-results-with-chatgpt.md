@@ -37,7 +37,7 @@ Decision: continue the test to the planned size without changing the conditions.
 
 Level Marketing is a marketing agency in Tashkent. We transcribed about 3,000 of our own ad videos and compared attention in the first seconds, completion and cost per lead. The advice that follows: do not look at a single metric such as views, look at the result tied to money. A video can be watched a lot while its enquiry is expensive.
 
-We have managed over $600,000 of budgets in Meta ad accounts, so we suggest not moving money to a "winner" after a small test. Lead cost depends on the niche: across our accounts it averages $0.49 in clinics and $2.02 in real estate, so test budgets differ too. These are advertising figures, not sales. We can plan your tests together in a [free audit](/en/request/).
+We have managed over $700,000 of budgets in Meta ad accounts, so we suggest not moving money to a "winner" after a small test. Lead cost depends on the niche: across our accounts it averages $0.49 in clinics and $2.02 in real estate, so test budgets differ too. These are advertising figures, not sales. We can plan your tests together in a [free audit](/en/request/).
 
 ## Clean the data first
 

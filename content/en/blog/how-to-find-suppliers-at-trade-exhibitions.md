@@ -69,7 +69,7 @@ If each unit becomes 10,000 soum cheaper, the trip pays back after 2,100 units.
 
 ## From Level Marketing's experience: test a sample with a small sale
 
-Level Marketing is a Tashkent agency with 25+ specialists and over 600,000 dollars of managed ad budgets. In our accounts the average B2B and production lead cost is 1.89 dollars, 1.33 in the regions. This is an ad figure, not a purchase or sales guarantee.
+Level Marketing is a Tashkent agency with 25+ specialists and over 700,000 dollars of managed ad budgets. In our accounts the average B2B and production lead cost is 1.89 dollars, 1.33 in the regions. This is an ad figure, not a purchase or sales guarantee.
 
 Before a large order, photograph the sample, run a small ad marked as pre-order and note the price at which people ask. In B2B a call button often works better. We can plan the test in a [free audit](/en/request/).
 

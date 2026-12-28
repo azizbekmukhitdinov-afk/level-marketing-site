@@ -81,7 +81,7 @@ Yordam markaziga ko‘ra, OpenAI hisobini yaratish yoki ChatGPT’dan foydalanis
 
 ## Level Marketing tajribasi: hisob egasi va jamoa tartibi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 50 dan ortiq loyiha va 600 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Shu hajmda bir narsa aniq bo‘ldi: hisob muammosi ko‘pincha texnik emas, “kim egasi” degan savolga javob yo‘qligidan chiqadi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor (target, SMM, video, analitika), 50 dan ortiq loyiha va 700 000 dollardan ortiq reklama byudjeti bilan ishlaganmiz. Shu hajmda bir narsa aniq bo‘ldi: hisob muammosi ko‘pincha texnik emas, “kim egasi” degan savolga javob yo‘qligidan chiqadi.
 
 Bizda mijoz arizasiga 30 daqiqa ichida javob berish qoidasi bor. AI yordamida javob tayyorlaydigan jamoaga bundan amaliy xulosa: bitta xodimning telefoniga kelgan kodga bog‘lanib qolgan hisob eng muhim paytda ishni to‘xtatadi. Ish hisobini kompaniya emailida oching va egasini yozib qo‘ying.
 

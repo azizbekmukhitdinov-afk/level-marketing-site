@@ -59,7 +59,7 @@ The timer starts when the request is created and stops when a queue team member 
 
 ## From Level Marketing's experience: the 30-minute rule belongs in a timer, not on paper
 
-Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, run more than 50 projects and managed over $600,000 of ad budgets in Meta ad accounts. Our rule is simple: reply to a lead within 30 minutes. If paid ads bring an enquiry and it sits unanswered, the difference in lead cost stops mattering.
+Level Marketing is a marketing agency in Tashkent. We have worked for 3 years, run more than 50 projects and managed over $700,000 of ad budgets in Meta ad accounts. Our rule is simple: reply to a lead within 30 minutes. If paid ads bring an enquiry and it sits unanswered, the difference in lead cost stops mattering.
 
 Average cost per lead across our ad accounts (Meta lead-form ads; these are ad numbers, not sales):
 

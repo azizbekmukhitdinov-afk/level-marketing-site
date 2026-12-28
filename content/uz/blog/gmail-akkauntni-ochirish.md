@@ -79,7 +79,7 @@ Google akkauntini butunlay o‘chirishdan oldin buni yaxshi o‘ylang: Google’
 
 ## Level Marketing tajribasi: pochta o‘chsa, nima uziladi
 
-Level Marketing — Toshkentdagi 3 yillik agentlik, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarganmiz. Marketingda pochta ko‘pincha bir necha kirishning kaliti: reklama kabineti, analitika, ijtimoiy tarmoqlarni tiklash va domen.
+Level Marketing — Toshkentdagi 3 yillik agentlik, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarganmiz. Marketingda pochta ko‘pincha bir necha kirishning kaliti: reklama kabineti, analitika, ijtimoiy tarmoqlarni tiklash va domen.
 
 Shuning uchun maslahatimiz: xodim ketganda eski pochtani shoshib o‘chirmang. Avval qaysi xizmatlar unga bog‘langanini ro‘yxat qiling, egalikni kompaniya akkauntiga o‘tkazing, parolni almashtiring va faqat shundan keyin o‘chirish haqida o‘ylang. Jamoa kirishlarini tartibga solish haqida [biznes akkaunt xavfsizligi](/blog/biznes-akkaunt-xavfsizligi/) maqolasida yozganmiz. Muhim hujjatlar va mijoz yozishmalari shaxsiy qutida qolib ketmasin. Arizalar va reklama yo‘lini birga tekshirmoqchi bo‘lsangiz, [bepul audit uchun yozing](/ariza/).
 

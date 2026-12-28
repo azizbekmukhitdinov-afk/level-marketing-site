@@ -88,7 +88,7 @@ Get written consent from a parent or customer before using a child's or a custom
 
 ## From Level Marketing's experience: advertising local salons
 
-We are Level Marketing, an agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $600,000 of ad budgets managed in Meta ad accounts. Optics is a narrow niche, so we do not quote a lead cost for optical stores specifically: carrying over a number from a neighbouring niche would be wrong.
+We are Level Marketing, an agency in Tashkent: 25+ specialists (targeting, SMM, video, analytics), 50+ projects and more than $700,000 of ad budgets managed in Meta ad accounts. Optics is a narrow niche, so we do not quote a lead cost for optical stores specifically: carrying over a number from a neighbouring niche would be wrong.
 
 What from our practice applies here too:
 

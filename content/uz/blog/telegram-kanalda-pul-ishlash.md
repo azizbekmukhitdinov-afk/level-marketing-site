@@ -43,7 +43,7 @@ Kanal — kichik vitrinadir: narx, mavjudlik, fikrlar va buyurtma tugmasi. Kanal
 
 ## Level Marketing tajribasi: javob tezligi daromadni hal qiladi
 
-Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va 600 000 dollardan ortiq reklama byudjetini boshqarganmiz. Onlayn kurslar uchun Telegram auditoriyasi yig‘ish bo‘yicha ochiq ish namunamiz bor: [onlayn kurs uchun Telegram auditoriya](/blog/keys-onlayn-kurs-telegram-auditoriya/).
+Biz Toshkentdagi marketing agentlikmiz, 30 dan ortiq brend bizga ishonadi va 700 000 dollardan ortiq reklama byudjetini boshqarganmiz. Onlayn kurslar uchun Telegram auditoriyasi yig‘ish bo‘yicha ochiq ish namunamiz bor: [onlayn kurs uchun Telegram auditoriya](/blog/keys-onlayn-kurs-telegram-auditoriya/).
 
 Maslahatimiz: avval kim uchun kanal ochayotganingizni bir jumlada yozing, keyin obunachi yig‘ing. Sotuvdan keladigan savolga 30 daqiqa ichida javob bering — biz o‘zimiz shu me’yorga amal qilamiz. Kanal o‘sishi uchun reklama qo‘yishdan oldin, kirgan odam birinchi uch postdan nimani tushunishini tekshiring. Kanalingiz bo‘yicha fikr olish uchun [bepul auditga ariza](/ariza/) qoldiring.
 

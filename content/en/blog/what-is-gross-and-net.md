@@ -50,7 +50,7 @@ Gross profit is revenue minus the cost of the goods sold. Net profit is what is 
 
 ## From Level Marketing's experience: which number to read
 
-We are a Tashkent agency, three years old, and have managed more than $600,000 in ad budgets. Advertising has its own gross and net: all the enquiries that arrive are one figure, and the ones fit for a sale are another. A cheap lead is therefore not automatically a good lead.
+We are a Tashkent agency, three years old, and have managed more than $700,000 in ad budgets. Advertising has its own gross and net: all the enquiries that arrive are one figure, and the ones fit for a sale are another. A cheap lead is therefore not automatically a good lead.
 
 In production and B2B, the average lead cost across our ad accounts is $1.89, with $1.33 in the regions and $2.18 in Tashkent. For such clients a call button often works better than a form. These are advertising figures, not sales results. Our advice: add a "fits" or "does not fit" mark for every lead in your report, and divide ad spend by the qualified enquiries as well. You then see which ad is genuinely useful and which only raises the counter.
 

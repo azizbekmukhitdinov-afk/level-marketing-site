@@ -55,7 +55,7 @@ Avoid “Is quality important to you?”. Everyone says yes and you learn nothin
 
 ## From Level Marketing's experience: testing pains in ads
 
-Level Marketing is an agency in Tashkent with more than 25 specialists, and over $600,000 of ad budget has passed through the Meta accounts we manage. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We advise treating pain points the same way: instead of debating which one is stronger in a meeting, put each into the opening sentence of a separate video.
+Level Marketing is an agency in Tashkent with more than 25 specialists, and over $700,000 of ad budget has passed through the Meta accounts we manage. We transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. We advise treating pain points the same way: instead of debating which one is stronger in a meeting, put each into the opening sentence of a separate video.
 
 A practical order: three pains, three videos, with the same offer, remaining script and budget. Then record not only the cost per lead but also the share of requests your manager marks as relevant. For reference, in education the average lead in our accounts cost $1.59, $1.27 in Tashkent and $2.13 in the regions. That is an advertising figure, not sales. We can decide which pain to test first during a [free audit](/en/request/).
 

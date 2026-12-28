@@ -94,7 +94,7 @@ Illustrative example: a group has 20 seats and 14 contracts already. For the rem
 
 ## From Level Marketing's experience: what we see in education
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, have worked with more than 30 brands and managed more than $600,000 of ad budgets in Meta accounts. In education (schools, learning centres, courses, trainers) we have 25+ projects.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, have worked with more than 30 brands and managed more than $700,000 of ad budgets in Meta accounts. In education (schools, learning centres, courses, trainers) we have 25+ projects.
 
 Across our ad accounts the average lead-form cost in education is about $1.59 ($1.27 in Tashkent, $2.13 in the regions). Those are ad numbers, not sales. Three conclusions follow for content:
 

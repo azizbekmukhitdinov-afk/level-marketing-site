@@ -44,7 +44,7 @@ Agar siz hech narsa o‘zgartirmagan bo‘lsangiz-u, email almashgani haqida xat
 
 ## Level Marketing tajribasi: akkaunt kimning nomida
 
-Level Marketing — 3 yillik Toshkent marketing agentligi; 30 dan ortiq brend bizga ishonadi va reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama, profil va ariza yo‘li bitta akkauntga bog‘langan bo‘ladi, shuning uchun kirish ma’lumotlari biznes egasining nazoratida turishini maslahat beramiz.
+Level Marketing — 3 yillik Toshkent marketing agentligi; 30 dan ortiq brend bizga ishonadi va reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama, profil va ariza yo‘li bitta akkauntga bog‘langan bo‘ladi, shuning uchun kirish ma’lumotlari biznes egasining nazoratida turishini maslahat beramiz.
 
 Kabinetlarimiz bo‘yicha o‘rtacha lid-forma narxi ta’limda 1,59 dollar, klinika va tibbiyotda 0,49 dollar. Akkauntga kirish yo‘qolsa, to‘langan reklama va yozayotgan mijozlar bilan aloqa birga uzilib qolishi mumkin. Shaxsiy raqamini biriktirgan xodim ketsa, muammo aynan o‘sha kuni boshlanadi. Shu sababli agentlik yoki frilanser bilan ishlasangiz ham, kirish emaili va raqami sizniki bo‘lib qolsin, ijrochiga esa alohida ruxsat bering. Kirish huquqlari va reklamaga tayyorlikni birga tekshirish uchun [bepul auditga yoziling](/ariza/). Audit bepul, parol yoki kod so‘ralmaydi.
 

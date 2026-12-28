@@ -52,7 +52,7 @@ Javobsiz qoldirsa yoki faqat bitta yaxshi raqam bersa, shuni ham yozib qo‘ying
 
 ## Level Marketing tajribasi: kim bilan ishlashni raqam hal qilsin
 
-Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Reklama hisoblarimiz orqali 600 000 dollardan ortiq byudjet boshqarilgan, shuning uchun pul sarflashdan oldin raqamni tekshirishga odatlanganmiz.
+Level Marketing Toshkentda 3 yildan beri ishlaydi, jamoamizda 25 dan ortiq mutaxassis bor, 30 dan ortiq brend bizga ishonadi. Reklama hisoblarimiz orqali 700 000 dollardan ortiq byudjet boshqarilgan, shuning uchun pul sarflashdan oldin raqamni tekshirishga odatlanganmiz.
 
 Blogerga ham shu maslahatimiz: auditoriya sizning shahringizda bo‘lmasa, haqiqiy bo‘lsa ham sotuv bermaydi. Kichik sinov reklamasi bering, alohida promokod yoki havola qo‘ying va natijani o‘lchang. Sinov tugagach, natijani target reklamadagi lid narxi bilan yonma-yon qo‘ying, lekin ikkalasini bitta raqamga qo‘shmang. Kim bilan ishlashni raqam ko‘rsatsin, obunachi soni emas. Blogerlar bilan bir qatorda target reklama ham kerak bo‘lsa, [bepul audit uchun ariza qoldiring](/ariza/). Metrikalar haqida [Bo‘sh metrikalar (vanity metrics): obunachi va layk o‘rniga nima](/blog/bosh-metrikalar-vanity/) maqolasi foydali.
 

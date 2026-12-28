@@ -74,7 +74,7 @@ Jami taxminan 12,5 soat. Bir soat ishingizni 100 000 so‘mdan baholasangiz, shu
 
 ## Level Marketing tajribasi: kontent va shaxsiy brend yo‘nalishida
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 50 dan ortiq loyiha, 600 000 dollardan ortiq reklama byudjeti va 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaganmiz. Reels’ni 48 soat ichida tayyorlaymiz.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yildan beri ishlaymiz. 50 dan ortiq loyiha, 700 000 dollardan ortiq reklama byudjeti va 25 dan ortiq mutaxassis (target, SMM, video, analitika) bilan ishlaganmiz. Reels’ni 48 soat ichida tayyorlaymiz.
 
 Biz o‘z reklamamizning taxminan 3 000 ta videosini matnga aylantirib, hook, ushlab turish va lid narxini solishtirganmiz. Fotograf uchun xulosa shu: ishonchli surat yoki video ham birinchi soniyalarda qaror qabul qilinadigan joyda yutadi. Portfolio’ning birinchi uchta kadrini xuddi hook kabi tanlang, chunki mijoz ko‘pincha shu yerda to‘xtaydi yoki varaq aylantirib ketadi.
 

@@ -69,7 +69,7 @@ Sukutdan qo‘rqmang. Taklif aytilgach, darrov o‘z taklifingizni yumshatmang. 
 
 ## Level Marketing tajribasi: shartni yozma qilish
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, reklama kabinetlarimiz orqali 600 000 dollardan ko‘p byudjet o‘tgan. Oylik hisobotni mijoz ofisida shaxsan ko‘rsatamiz: reja va fakt yonma-yon turadi.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, reklama kabinetlarimiz orqali 700 000 dollardan ko‘p byudjet o‘tgan. Oylik hisobotni mijoz ofisida shaxsan ko‘rsatamiz: reja va fakt yonma-yon turadi.
 
 Shundan kelib chiqib maslahat: narx kelishuvini og‘zaki qoldirmang va natijani bir necha oydan keyin raqam bilan tekshiring. Yetkazib beruvchi va reklama xizmati bilan ham shu — nima kutilayotgani yozilmasa, keyin har ikki tomon o‘zicha eslaydi. Agar kelishilgan chegirma evaziga hajm va’da qilsangiz, sotuv rejangiz shu hajmni ko‘tarishiga ishonch hosil qiling: aks holda ortiqcha zaxira qotib qoladi.
 

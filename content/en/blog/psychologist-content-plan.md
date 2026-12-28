@@ -95,7 +95,7 @@ Psychologists have professional codes of ethics and advertising rules; check the
 
 ## From Level Marketing's experience: working with psychologists and experts
 
-Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. We have worked with experts and personal brands on more than five projects.
+Level Marketing is a marketing agency in Tashkent, three years old. We have 25+ specialists (targeting, SMM, video, analytics), more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. We have worked with experts and personal brands on more than five projects.
 
 Our rule for a psychologist: **Reels first, channel second.** When we launched one psychologist's Telegram channel, we wrote and filmed the Reels scripts first and only then opened the channel; the full story is in [How I got a psychologist 30,000 subscribers in 15 days](/en/blog/30000-subscribers-for-a-psychologist-in-15-days/). Other projects in this direction are collected in [Personal brand cases: lawyers, doctors and experts](/en/blog/case-personal-brand/).
 

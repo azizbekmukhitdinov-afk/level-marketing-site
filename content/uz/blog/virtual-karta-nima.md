@@ -42,7 +42,7 @@ Chet eldan olingan «tayyor» kartalar yoki birovning nomiga ochilgan hisoblarda
 
 ## Level Marketing tajribasi: reklama to‘lovi uchun alohida karta
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va boshqaruvimizda 600 000 dollardan ortiq reklama budjeti bo‘lgan. Amaliy maslahatimiz: reklama to‘lovlari uchun alohida karta oching. Shaxsiy xaridlar bilan aralashmaydi, xarajatni hisobotda ko‘rish oson bo‘ladi va limit tasodifiy yechishdan saqlaydi.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil, 25 dan ortiq mutaxassis va boshqaruvimizda 700 000 dollardan ortiq reklama budjeti bo‘lgan. Amaliy maslahatimiz: reklama to‘lovlari uchun alohida karta oching. Shaxsiy xaridlar bilan aralashmaydi, xarajatni hisobotda ko‘rish oson bo‘ladi va limit tasodifiy yechishdan saqlaydi.
 
 Kartada har doim kichik zaxira qoldiring: to‘lov o‘tmasa, reklama to‘xtab qolishi mumkin. Shartli misol: kuniga $20 sarflaydigan kampaniyada bir haftalik zaxira $140. Kabinetlarimizda ta’lim sohasida o‘rtacha ariza $1,59 bo‘lib, to‘xtab qolgan kun bir necha arizani yo‘qotishi mumkin. [Meta reklama to‘lovi](/blog/meta-reklama-tolovi/) haqida alohida yozganmiz. Reklama kabinetingizni tekshirtirish uchun [bepul audit](/ariza/) so‘rang. Har oy oxirida karta ko‘chirmasini reklama kabinetidagi summa bilan solishtirishni ham odat qiling.
 

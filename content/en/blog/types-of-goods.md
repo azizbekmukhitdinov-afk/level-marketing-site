@@ -59,7 +59,7 @@ Types matter in range planning. Convenience goods bring traffic, shopping goods 
 
 ## From Level Marketing's experience: goods type changes ad cost
 
-Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 600,000 dollars of managed ad budgets. Across our ad accounts the average Meta lead-form cost is $0.39 in electronics and tool shops, $1.17 in curtains and home textiles and $4.39 in furniture and interiors. For ready furniture and mattresses it ranges from $0.2 to $3. These are ad figures, not sales.
+Level Marketing is a marketing agency in Tashkent, three years old, trusted by more than 30 brands, with over 700,000 dollars of managed ad budgets. Across our ad accounts the average Meta lead-form cost is $0.39 in electronics and tool shops, $1.17 in curtains and home textiles and $4.39 in furniture and interiors. For ready furniture and mattresses it ranges from $0.2 to $3. These are ad figures, not sales.
 
 The lesson: for expensive, slowly considered goods a lead may cost more, but one sale is bigger. So judge lead cost together with average ticket and margin. See the [iComfort case](/en/blog/case-icomfort/) and the [TEH case](/en/blog/case-teh-power-tools/). We can review the channel for your product in a [free audit](/en/request/) and advise replying to enquiries within 30 minutes.
 

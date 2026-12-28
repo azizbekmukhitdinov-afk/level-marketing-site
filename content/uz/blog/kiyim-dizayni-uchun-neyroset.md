@@ -82,7 +82,7 @@ Bepul asboblar odatda kunlik limit, past o‘lcham va suv belgisi bilan beradi, 
 
 ## Level Marketing tajribasi: kiyim brendini sotishda nimaga e’tibor berish kerak
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqarilgan. Kiyim, bolalar mollari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yil bozorda, 25+ mutaxassis (target, SMM, video, analitika), 30 dan ortiq brend ishonadi, Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqarilgan. Kiyim, bolalar mollari va zargarlik sohasida 5 dan ortiq biznes bilan ishlaganmiz.
 
 Kiyim bo‘yicha ishonchli o‘rtacha lid narxi bizda yo‘q, shuning uchun raqam keltirmaymiz va taxmin qilmaymiz. Amaliy qoidalarga kelsak:
 

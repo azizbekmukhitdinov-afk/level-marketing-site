@@ -84,7 +84,7 @@ Bu jarayonning foydasi: mijoz “nima olaman”ni ko‘radi, e’tiroz “o‘yl
 
 ## Level Marketing tajribasi: 3D rasmdan lidgacha
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va $600 000 dan ziyod reklama byudjeti bilan. Mebel va interyer yo‘nalishida 20 dan ortiq loyihamiz bo‘lgan.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi, 25 dan ortiq mutaxassis, 50 dan ortiq loyiha va $700 000 dan ziyod reklama byudjeti bilan. Mebel va interyer yo‘nalishida 20 dan ortiq loyihamiz bo‘lgan.
 
 Reklama kabinetlarimiz bo‘yicha o‘rtacha ko‘rsatkichlar (lid-forma reklamasi, 2026-yil noyabrgacha):
 

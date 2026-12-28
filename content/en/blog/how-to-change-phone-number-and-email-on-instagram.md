@@ -44,7 +44,7 @@ If you did not change anything, treat it as serious. Instagram sends a message f
 
 ## From Level Marketing's experience: whose account is it
 
-Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with over $600,000 of ad budgets managed in ad accounts. Advertising, the profile and the path of an enquiry usually hang on one account, so we advise that the business owner controls the login details.
+Level Marketing is a three-year-old marketing agency in Tashkent trusted by more than 30 brands, with over $700,000 of ad budgets managed in ad accounts. Advertising, the profile and the path of an enquiry usually hang on one account, so we advise that the business owner controls the login details.
 
 Across our ad accounts the average lead-form lead costs $1.59 in education and $0.49 in clinics and medicine. If access is lost, advertising and contact with customers who are writing can both break at once. And when an employee whose private number is attached to the page leaves, the trouble starts that same day. So even if an agency or freelancer runs your page, keep the login email and number yours and give the contractor separate access. To check access and readiness for ads together, [request a free audit](/en/request/).
 

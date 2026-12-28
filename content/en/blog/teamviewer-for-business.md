@@ -69,7 +69,7 @@ On voice faking, read separately: [Deepfake fraud against businesses: fake direc
 
 ## From Level Marketing's experience: remote help and speed of handling leads
 
-Level Marketing is a marketing agency in Tashkent, working for 3 years: 25+ specialists, 50+ projects and more than $600,000 of ad budgets in Meta accounts. Our advice on remote access rests on one rule: speed of handling enquiries costs money.
+Level Marketing is a marketing agency in Tashkent, working for 3 years: 25+ specialists, 50+ projects and more than $700,000 of ad budgets in Meta accounts. Our advice on remote access rests on one rule: speed of handling enquiries costs money.
 
 Average cost of a lead across our own ad accounts (Meta lead-form ads; these are ad numbers, not sales): B2B and production $1.89, education $1.59, electronics and tool stores $0.39. So on days when the till or the CRM is down, every lost hour costs money: each enquiry was already paid for in advertising.
 

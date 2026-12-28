@@ -83,7 +83,7 @@ Narxni AI o‘ylab topmasin. Unga narxnomadan uch variant va har biriga nima kir
 
 ## Level Marketing tajribasi: soha raqami taklifni aniq qiladi
 
-Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet. Kabinetlarimiz bo‘yicha arizaning o‘rtacha narxi sohadan sohaga keskin farq qiladi: tibbiyotda 0,49 dollar atrofida, mebel va interyerda 4,39 dollar, ta’limda 1,59 dollar. Bu reklama raqamlari, savdo emas.
+Level Marketing — Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet. Kabinetlarimiz bo‘yicha arizaning o‘rtacha narxi sohadan sohaga keskin farq qiladi: tibbiyotda 0,49 dollar atrofida, mebel va interyerda 4,39 dollar, ta’limda 1,59 dollar. Bu reklama raqamlari, savdo emas.
 
 Oylik hisobotni mijoz ofisida shaxsan taqdim etish tartibimiz bor; taklifda ham mijozga natijani qachon va qanday ko‘rsatishingizni yozing, shunda u pulini nimaga to‘layotganini tushunadi.
 

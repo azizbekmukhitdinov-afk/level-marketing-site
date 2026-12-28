@@ -62,7 +62,7 @@ Maxfiylik: mijozlar bazasi, shartnoma va hujjat skrinshotlarini Firefly’ga yuk
 
 ## Level Marketing tajribasi: AI vositasini reklama vazifasiga bog‘lash
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 600 000 dollardan ortiq byudjet boshqarilgan. Reklamada rasm yoki video o‘zi emas, uning hook’i va taklifi natija beradi — bu qoidani o‘z tahlilimizdan olganmiz.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama kabinetlarida 700 000 dollardan ortiq byudjet boshqarilgan. Reklamada rasm yoki video o‘zi emas, uning hook’i va taklifi natija beradi — bu qoidani o‘z tahlilimizdan olganmiz.
 
 Shu sababli biz o‘zimizning taxminan 3 000 ta reklama videomizni matnga o‘girib, hook rate, hold rate va lid narxini solishtirganmiz. Xulosa Firefly’ga ham tegishli: AI bilan 10 ta rasm chizishdan oldin, qaysi bittasini reklamada sinashingizni belgilang. Reklama kabinetlarimiz bo‘yicha o‘rtacha, lid-forma reklamalarida:
 

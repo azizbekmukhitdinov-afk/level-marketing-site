@@ -48,7 +48,7 @@ Besides the viewer, the archive holds data files: conversations as JSON, plus ot
 
 ## From Level Marketing's experience: where to keep the copy
 
-At our agency in Tashkent, 25+ specialists work on targeting, SMM, video and analytics, and more than $600,000 of ad budgets have gone through the accounts we managed. In work like that a chat archive is not just text, because client plans may be inside.
+At our agency in Tashkent, 25+ specialists work on targeting, SMM, video and analytics, and more than $700,000 of ad budgets have gone through the accounts we managed. In work like that a chat archive is not just text, because client plans may be inside.
 
 So we suggest three rules. Do not drop the archive into a group chat or put it in cloud storage with an open link. Move what you actually need, such as good prompts and approved copy, into a separate working document, since hunting for one line in a large JSON file is awkward. Keep the ZIP somewhere protected and delete it once it has served its purpose.
 

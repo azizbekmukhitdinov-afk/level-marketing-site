@@ -86,7 +86,7 @@ Ba’zan ekspeditor yoki kargo kompaniyasi o‘z polisiga qo‘shishni taklif qi
 
 ## Level Marketing tajribasi: xavfni raqamga aylantiring
 
-Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyihada Meta kabinetlarida 600 ming dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob sotuvchilarida kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘ida.
+Level Marketing Toshkentdagi marketing agentligi: 3 yildan beri ishlaymiz, 25 dan ortiq mutaxassisimiz bor, 50 dan ortiq loyihada Meta kabinetlarida 700 ming dollardan ortiq byudjet boshqarganmiz. Elektronika va asbob sotuvchilarida kabinetlarimiz bo‘yicha lid-forma arizasi o‘rtacha $0,39, bo‘lib to‘lash taklifi bilan esa $0,16–0,47 oralig‘ida.
 
 Arzon ariza talabni tez oshiradi, ammo ombor bo‘sh bo‘lsa, foydasi yo‘q. Partiya yo‘lda shikastlansa, reklamaga sarflangan pul ham zoye ketadi. Shuning uchun reklama rejasi bilan ta’minot rejasini bitta jadvalga yozishni maslahat beramiz: partiya summasi, yetib kelish sanasi, sug‘urta, shu sanagacha nechta ariza kutilyapti. Onlayn savdo yo‘lini ko‘rsatadigan misol [iComfort keysida](/blog/keys-icomfort/). Rejangizni [bepul auditda](/ariza/) birga ko‘rib chiqamiz.
 

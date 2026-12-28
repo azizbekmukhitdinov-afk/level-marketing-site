@@ -48,7 +48,7 @@ Elastiklik savdogarning eng ko‘p beriladigan savoliga javob beradi: tovar qimm
 
 ## Level Marketing tajribasi: xaridor nima uchun narxga sezgir
 
-Level Marketing — Toshkentdagi agentlik; 600 ming dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Narx sezgirligi reklamada ham ko‘rinadi. Kabinetlarimiz bo‘yicha elektronika do‘konlarida lid formasidagi o‘rtacha murojaat $0,39, bo‘lib to‘lash bilan $0,16–0,47: to‘lov shakli qiziqishni sezilarli o‘zgartiradi. Mebelda esa murojaat o‘rtacha $4,39, interyer dizayni eng qimmati, tayyor mebel va matraslar $0,2–3.
+Level Marketing — Toshkentdagi agentlik; 700 ming dollardan ortiq reklama byudjetini Meta kabinetlarida boshqarganmiz. Narx sezgirligi reklamada ham ko‘rinadi. Kabinetlarimiz bo‘yicha elektronika do‘konlarida lid formasidagi o‘rtacha murojaat $0,39, bo‘lib to‘lash bilan $0,16–0,47: to‘lov shakli qiziqishni sezilarli o‘zgartiradi. Mebelda esa murojaat o‘rtacha $4,39, interyer dizayni eng qimmati, tayyor mebel va matraslar $0,2–3.
 
 Demak, narxni tushirishdan oldin to‘lov shartini sinab ko‘ring: bo‘lib to‘lash, avvalgi to‘lovsiz xarid yoki bosqichma-bosqich to‘lov. Ammo arzon lid — hali sotuv emas, shuning uchun natijani CRM dagi to‘lovlar bilan tekshiring. Elektronika do‘konining [iComfort keysi](/blog/keys-icomfort/) bunga misol bo‘la oladi. Narx va reklama bog‘lanishini [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

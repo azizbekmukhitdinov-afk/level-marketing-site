@@ -90,7 +90,7 @@ If your own file is flagged by mistake, the official guidance is to click "Reana
 
 ## From Level Marketing's experience: protect ad access before something happens
 
-Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. We have managed more than $600 000 of ad budgets in Meta ad accounts, so we know that access to an ad account is a key to money.
+Level Marketing is a marketing agency in Tashkent, three years old, with more than 25 specialists. We have managed more than $700 000 of ad budgets in Meta ad accounts, so we know that access to an ad account is a key to money.
 
 Practical rules that follow:
 

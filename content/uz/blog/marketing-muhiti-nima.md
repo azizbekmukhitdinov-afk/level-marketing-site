@@ -57,7 +57,7 @@ Jadvaldan ko‘rinadi: filial haqidagi qaror faqat talabga emas, quvvat va ta’
 
 ## Level Marketing tajribasi: hudud ham muhit omili
 
-Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va Meta kabinetlarida 600 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha ko‘p sohalarda faqat Toshkentga yo‘naltirilgan auditoriya butun mamlakatnikidan qimmatroq: asbob do‘konlarida $0.68 ga qarshi $0.45, o‘quv kurslarida $1.58 ga qarshi $0.55, mebelda esa taxminan $2 ga qarshi viloyatlarda $0.4. Tibbiyot bundan mustasno: u yerda Toshkent va viloyatlar orasida farq deyarli yo‘q.
+Level Marketing — Toshkentdagi marketing agentligi; 3 yildan beri ishlaymiz va Meta kabinetlarida 700 000 dollardan ortiq byudjet boshqarganmiz. Reklama kabinetlarimiz bo‘yicha ko‘p sohalarda faqat Toshkentga yo‘naltirilgan auditoriya butun mamlakatnikidan qimmatroq: asbob do‘konlarida $0.68 ga qarshi $0.45, o‘quv kurslarida $1.58 ga qarshi $0.55, mebelda esa taxminan $2 ga qarshi viloyatlarda $0.4. Tibbiyot bundan mustasno: u yerda Toshkent va viloyatlar orasida farq deyarli yo‘q.
 
 Maslahatimiz: hududni muhit tahlilining alohida qatori qiling va viloyat auditoriyasini kichik sinov bilan tekshiring, lekin avval yetkazib bera olishingizni va qo‘ng‘iroqlarga javob bera olishingizni hisoblang. Bu raqamlar reklama arizalari, sotuv emas. Bozoringizni birga ko‘rib chiqish uchun [bepul auditga ariza qoldiring](/ariza/).
 

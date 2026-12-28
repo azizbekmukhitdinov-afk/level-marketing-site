@@ -67,7 +67,7 @@ Check three things: is the offer visible in the first 3 seconds, is the text rea
 
 ## From Level Marketing's experience: what decides a template video
 
-We are Level Marketing, an agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics) and 30+ brands. We have managed more than $600,000 of ad budgets.
+We are Level Marketing, an agency in Tashkent: 3 years in business, 25+ specialists (targeting, SMM, video, analytics) and 30+ brands. We have managed more than $700,000 of ad budgets.
 
 Our video rules come from studying our own ads: we transcribed about 3,000 of our own ad videos and compared hook rate, hold rate and lead cost. Our rules for hooks and video length come from that study. The advice that follows: in a template service most time goes into choosing a template, while the result is decided by the text and idea of the first seconds. Write the hook first, then choose the template.
 

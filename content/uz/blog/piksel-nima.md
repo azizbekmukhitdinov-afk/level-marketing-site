@@ -45,7 +45,7 @@ Shartli misol: kurs saytida forma bor. To‘g‘ri sozlashda hodisa foydalanuvch
 
 ## Level Marketing tajribasi: qayerda piksel muhim
 
-Toshkentdagi agentligimiz Meta reklama kabinetlarida $600 000 dan ortiq byudjet boshqargan. Shuni eslatamiz: hamma loyiha saytga olib bormaydi. Ko‘p bizneslarda ariza Meta lid-formasida qoladi va u holda platforma natijani o‘zi ko‘radi.
+Toshkentdagi agentligimiz Meta reklama kabinetlarida $700 000 dan ortiq byudjet boshqargan. Shuni eslatamiz: hamma loyiha saytga olib bormaydi. Ko‘p bizneslarda ariza Meta lid-formasida qoladi va u holda platforma natijani o‘zi ko‘radi.
 
 Kabinetlarimizdagi lid-formalar o‘rtacha narxi klinikalarda $0,49, ta’limda $1,59, B2B va ishlab chiqarishda $1,89. Sayt ishlatilsa, piksel hodisalarini reklamadan oldin sinab ko‘rishni maslahat beramiz: forma yuborib, hodisa kelganini tekshiring. Aks holda byudjet noto‘g‘ri signalga moslashadi. Saytingizdagi kuzatuvni ko‘rib chiqishimiz uchun [bepul auditga yoziling](/ariza/).
 

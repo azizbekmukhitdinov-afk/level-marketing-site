@@ -74,7 +74,7 @@ Ask for the reason in writing and sort it into three groups: documents (missing 
 
 ## From Level Marketing's experience: a guarantee does not cancel the debt
 
-Level Marketing is a three-year-old marketing agency in Tashkent, trusted by over 30 brands, with more than $600,000 of ad budgets managed. In our Meta accounts a B2B and production lead cost on average $1.89; that is lead cost, not sales.
+Level Marketing is a three-year-old marketing agency in Tashkent, trusted by over 30 brands, with more than $700,000 of ad budgets managed. In our Meta accounts a B2B and production lead cost on average $1.89; that is lead cost, not sales.
 
 Start a weekly sales report before repayments begin, so the risk of delay shows early.
 

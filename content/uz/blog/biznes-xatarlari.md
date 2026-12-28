@@ -53,7 +53,7 @@ Kechiktirilgan to‘lov bermoqchi bo‘lsangiz, avval [kontragentni tekshiring](
 
 ## Level Marketing tajribasi: bitta kanalga qaramlik
 
-Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli agentlik, biz boshqarganlar orasida 600 000 dollardan ortiq Meta reklama byudjeti bor. Ko‘p biznes barcha arizani bitta kanaldan oladi: kanal to‘xtasa, sotuv ham to‘xtaydi. Bu xatarni jadvalga alohida qator qilib yozing.
+Level Marketing — Toshkentdagi 25 dan ortiq mutaxassisli agentlik, biz boshqarganlar orasida 700 000 dollardan ortiq Meta reklama byudjeti bor. Ko‘p biznes barcha arizani bitta kanaldan oladi: kanal to‘xtasa, sotuv ham to‘xtaydi. Bu xatarni jadvalga alohida qator qilib yozing.
 
 Maslahat: ariza bazasini o‘zingizda saqlang, sayt yoki Telegram kanalni zaxira qiling va haftada bir marta ariza narxini yozib boring. Reklama kabinetlarimiz bo‘yicha elektronika do‘konlarida o‘rtacha ariza $0,39, ko‘chmas mulkda $2,02, demak nisha bo‘yicha chegara turlicha. Kanal tuzilmangizni [bepul auditda](/ariza/) ko‘rib chiqamiz.
 

@@ -79,7 +79,7 @@ The next step is to turn views into leads. If clicks to a form or landing page a
 
 ## From Level Marketing's experience: Telegram audiences and ads
 
-Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta accounts. The most useful rule we took from Telegram channel work: audit the audience the way you audit an ad account, looking at quality, not at the headline number.
+Level Marketing is a marketing agency in Tashkent, 3 years old: 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta accounts. The most useful rule we took from Telegram channel work: audit the audience the way you audit an ad account, looking at quality, not at the headline number.
 
 A public case: for online courses we built 35,000 and 25,000 Telegram subscribers from zero, see [Online course cases: 35,000 and 25,000 Telegram subscribers from zero](/en/blog/case-online-courses-telegram-audience/). What follows for you: the subscriber count is only the starting point; the real indicator is what people do inside the channel.
 

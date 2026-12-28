@@ -85,7 +85,7 @@ The Cloud Billing documentation states plainly that an alerts-only budget does n
 
 ## From Level Marketing's experience: data is useful only when it ties ads to leads
 
-Level Marketing is a Tashkent agency, three years old, with 25+ specialists. Across 50+ projects we have managed over $600,000 of ad budgets in Meta ad accounts, and the question an owner needs answered comes down to one chain: ad, lead, call, sale. A warehouse like BigQuery is worth building only if it helps to close that chain.
+Level Marketing is a Tashkent agency, three years old, with 25+ specialists. Across 50+ projects we have managed over $700,000 of ad budgets in Meta ad accounts, and the question an owner needs answered comes down to one chain: ad, lead, call, sale. A warehouse like BigQuery is worth building only if it helps to close that chain.
 
 - Decide the question before the tool. "Which source brings paying clients" needs ad cost, lead source and sale status; "how many leads" needs far less and fits a spreadsheet.
 - Keep source tags consistent from the first day, so the data can be joined later.

@@ -97,7 +97,7 @@ Konstruktorlarni solishtirish: [Telegram bot konstruktorlari](/blog/telegram-bot
 
 ## Level Marketing tajribasi: kofeyna kanali va kontent
 
-Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlarida 600 000 dollardan ko‘p mablag‘ni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Kofeynada asosiy natija reklama lidi emas, qaytib keladigan mehmon.
+Level Marketing — Toshkentdagi 3 yillik marketing agentligi: 25 dan ortiq mutaxassis, 50 dan ortiq loyiha, Meta reklama byudjetlarida 700 000 dollardan ko‘p mablag‘ni boshqarganmiz. Restoran, oziq-ovqat va mehmonxona sohasidagi 10 dan ortiq biznes bilan ishlaganmiz. Kofeynada asosiy natija reklama lidi emas, qaytib keladigan mehmon.
 
 Amaliy xulosalar shu tajribadan:
 

@@ -97,7 +97,7 @@ Keyingi oylar uchun reja: [Instagram kontent-reja](/blog/instagram-kontent-reja/
 
 ## Level Marketing tajribasi: profil — reklamadan keyingi birinchi sahifa
 
-Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 50 dan ortiq loyiha va 600 000 dollardan ko‘p Meta byudjeti bilan ishlagan. Raqs studiyalari bo‘yicha o‘z o‘rtacha raqamimiz yo‘q, shuning uchun bu soha uchun raqam keltirmaymiz. Yaqin soha — ta’lim: ta’limda 25 dan ortiq loyiha, reklama kabinetlarimiz bo‘yicha lid-formali reklamada o‘rtacha lid narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13). Bu raqamlar **qo‘shni sohaning benchmarki**, raqs studiyasining natijasi emas.
+Level Marketing — Toshkentdagi marketing agentligi, 3 yilda 50 dan ortiq loyiha va 700 000 dollardan ko‘p Meta byudjeti bilan ishlagan. Raqs studiyalari bo‘yicha o‘z o‘rtacha raqamimiz yo‘q, shuning uchun bu soha uchun raqam keltirmaymiz. Yaqin soha — ta’lim: ta’limda 25 dan ortiq loyiha, reklama kabinetlarimiz bo‘yicha lid-formali reklamada o‘rtacha lid narxi $1,59 (Toshkentda $1,27, viloyatlarda $2,13). Bu raqamlar **qo‘shni sohaning benchmarki**, raqs studiyasining natijasi emas.
 
 Profil uchun xulosa shu: ta’limda bepul birinchi qadam lidni bir necha barobar arzonlashtiradi — shuning uchun “Birinchi dars — bepul” iborasi bioda, qadalgan postda va aktualda takrorlansin. Reklama raqami sotuv emas: reklamadan kelgan odam profilda javob topmasa, ariza bermaydi. Arizaga esa 30 daqiqa ichida javob berish kerak: biz lidlarga shunday javob beramiz va mijozlarga ham shuni tavsiya qilamiz.
 

@@ -59,7 +59,7 @@ Illustrative calculation: an event with a 20% yearly chance and a loss of 30,000
 
 ## From Level Marketing's experience: risk in an ad budget
 
-Level Marketing is a Tashkent agency, three years old, that has managed more than 600,000 dollars of ad budgets. Across our ad accounts the average lead cost varies sharply by niche and region: in education it is $1.27 in Tashkent and $2.13 in the regions, while furniture and interior averages $4.39. These are advertising figures, not sales. The lesson for a risk plan is not to copy one niche's number into another.
+Level Marketing is a Tashkent agency, three years old, that has managed more than 700,000 dollars of ad budgets. Across our ad accounts the average lead cost varies sharply by niche and region: in education it is $1.27 in Tashkent and $2.13 in the regions, while furniture and interior averages $4.39. These are advertising figures, not sales. The lesson for a risk plan is not to copy one niche's number into another.
 
 We advise testing with a small part of the budget, scaling after results and not depending on a single channel. In our six-step process plan and actual are compared, so a deviation shows early. To review the risks in your budget, [request a free audit](/en/request/). How an enquiry turns into a sale is explained in our article on the [sales funnel](/en/blog/what-is-a-sales-funnel/).
 

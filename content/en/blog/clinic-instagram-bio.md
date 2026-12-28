@@ -76,7 +76,7 @@ If you mention a licence, write only a real number and check it from time to tim
 
 ## From Level Marketing's experience: the clinic profile and the path to booking
 
-Medicine is one of the large niches in our portfolio. Level Marketing is a Tashkent agency, three years old, with more than 50 projects and over $600,000 of ad budgets in Meta accounts. More than 15 of those projects are clinics and medical centres: about $65,000 went into their lead-form ads, roughly 132,000 leads came in, and the average cost per lead across our ad accounts is $0.49.
+Medicine is one of the large niches in our portfolio. Level Marketing is a Tashkent agency, three years old, with more than 50 projects and over $700,000 of ad budgets in Meta accounts. More than 15 of those projects are clinics and medical centres: about $65,000 went into their lead-form ads, roughly 132,000 leads came in, and the average cost per lead across our ad accounts is $0.49.
 
 | Niche | Projects | Lead-form spend | Leads | Average CPL |
 |---|---|---|---|---|

@@ -85,7 +85,7 @@ Get the answers from a specialist, not from AI: it only helps you phrase the que
 
 ## From Level Marketing's experience: the lead flow comes before the payment method
 
-Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $600,000 of ad budgets managed in Meta ad accounts. One rule follows from that practice: the payment system is the last step of a sale, and customers are usually lost much earlier.
+Level Marketing is a marketing agency in Tashkent: we are 3 years old, with 25+ specialists, more than 50 projects and over $700,000 of ad budgets managed in Meta ad accounts. One rule follows from that practice: the payment system is the last step of a sale, and customers are usually lost much earlier.
 
 Across our ad accounts the average cost of a lead depends heavily on the niche: education $1.59, electronics and tools stores $0.39, furniture and interior $4.39 (Meta lead-form ads, periods up to November 2026). These are ad numbers, not sales. Still, the conclusion is simple: in a niche with an expensive lead, every lost enquiry costs real money.
 

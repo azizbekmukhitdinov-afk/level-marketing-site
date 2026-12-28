@@ -53,7 +53,7 @@ QQS to‘lovchisi bo‘lsangiz, to‘langan QQSni hisobga olish masalasini buxga
 
 ## Level Marketing tajribasi: import tovarni sotish
 
-Level Marketing — Toshkentdagi agentlik; reklama kabinetlarimiz orqali $600 000 dan ortiq byudjet boshqarilgan. Import tovar bilan savdo qiladiganlar orasida elektronika va asbob-uskuna do‘konlari bor: bu yo‘nalishda 5 dan ortiq loyihada lid formalariga taxminan $12 000 sarflanib, 30 000 ga yaqin murojaat olingan, o‘rtacha lid narxi $0,39.
+Level Marketing — Toshkentdagi agentlik; reklama kabinetlarimiz orqali $700 000 dan ortiq byudjet boshqarilgan. Import tovar bilan savdo qiladiganlar orasida elektronika va asbob-uskuna do‘konlari bor: bu yo‘nalishda 5 dan ortiq loyihada lid formalariga taxminan $12 000 sarflanib, 30 000 ga yaqin murojaat olingan, o‘rtacha lid narxi $0,39.
 
 Bo‘lib to‘lash taklif qilinganda lid narxi $0,16–0,47 oralig‘igacha tushgan. Bu savdo emas, faqat murojaat narxi: marjani baribir o‘zingiz hisoblaysiz. Ulgurji savdoga yaqin misol — [elektr asboblar ulgurji savdosi keysi](/blog/keys-teh-elektr-asboblar/).
 
