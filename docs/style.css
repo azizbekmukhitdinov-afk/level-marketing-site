@@ -703,3 +703,25 @@ a[href^="tel:"], #menu a { white-space: nowrap; }
   .top { position: relative; }
   .vcard { flex-basis: max(168px, calc((100svh - 24px) * 9 / 16)); }
 }
+
+/* landing pages of services and industries */
+.o-facts { padding-bottom: 28px; }
+.o-facts .c-nums { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: 22px 0 0; }
+.o-facts .c-nums span { font-size: 15px; }
+.o-rev { display: grid; grid-template-columns: 236px 1fr; gap: 40px; align-items: center; }
+.o-rev .vrow { display: block; margin: 0; padding: 0; overflow: visible; }
+.o-rev .vcard figcaption { display: none; }
+.o-rev blockquote { margin: 0 0 18px; font-size: 21px; line-height: 1.5; font-weight: 600; max-width: 620px; }
+.chips.wraps { flex-wrap: wrap; }
+.h-sm + .chips { margin-top: 14px; }
+@media (min-width: 901px) { .svcs > .svc:last-child:nth-child(3n+1) { grid-column: 1 / -1; } }
+@media (min-width: 701px) and (max-width: 900px) { .svcs > .svc:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (max-width: 700px) {
+  .o-facts .c-nums { grid-template-columns: 1fr 1fr; }
+  .o-facts .c-nums b { font-size: 24px; }
+  .o-facts .c-nums div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .o-facts .c-nums span { font-size: 14px; }
+  .o-rev { grid-template-columns: 1fr; gap: 20px; }
+  .o-rev .vcard { max-width: 236px; }
+  .o-rev blockquote { font-size: 18px; }
+}

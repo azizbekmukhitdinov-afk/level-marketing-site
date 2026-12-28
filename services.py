@@ -61,12 +61,12 @@ SERVICES = [
         "articles": ["target-reklama-narxi-ozbekistonda", "lid-narxi-sohalar-boyicha", "target-reklama-kalit-topshirish-toshkent"],
         "ru": {
             "path": "/uslugi/target/",
-            "title": "Таргетированная реклама в Ташкенте: услуги таргета — Level Marketing",
+            "title": "Услуги таргета в Ташкенте: таргетированная реклама — Level",
             "desc": "Таргет под ключ в Ташкенте: стратегия, креативы, запуск в Instagram, Facebook, Google и TikTok, ежедневный контроль цены заявки и отчёт с продажами каждый месяц.",
             "name": "Таргетированная реклама",
             "card": "Реклама в Instagram, Facebook, Google и TikTok с контролем цены заявки.",
             "kicker": "Таргет · Ташкент",
-            "h1": "Таргетированная реклама в Ташкенте",
+            "h1": "Профессиональные услуги таргетированной рекламы в Ташкенте",
             "lead": "Настраиваем и ведём рекламу в Instagram, Facebook, Google и TikTok. Считаем не охваты, а заявки, цену заявки и продажи — и каждый месяц показываем это у вас в офисе.",
             "ticks": ["Более $700 000 рекламного бюджета под управлением", "Креативы снимает наша же команда: Reels за 48 часов", "Цену заявки контролируем каждый день", "Бонус специалиста зависит от того, продлеваете ли вы работу с нами"],
             "incl_h": "Что входит в услугу",
@@ -78,7 +78,19 @@ SERVICES = [
                 ["Оптимизация", "По итогам A/B-тестов переносим бюджет туда, где заявка дешевле и качественнее."],
                 ["Отчёт с продажами", "Раз в месяц: расход, заявки, цена заявки и продажи. Что сработало, что нет и план дальше."],
             ],
-            "body": """## Сколько стоит заявка: цифры наших кабинетов
+            "body": """## Какую рекламу мы запускаем
+
+Таргет показывает объявление людям, которых вы выбрали: по городу, возрасту, интересам или по тому, что они уже заходили к вам в профиль. Площадку и цель подбираем под то, как у вас покупают.
+
+| Ваша задача | Что запускаем | Где подробнее |
+|---|---|---|
+| Нужны номера телефонов | Форма заявки в Instagram и Facebook | [Заявки для бизнеса]({offer:leads}) |
+| Клиентам удобнее написать | Реклама на сообщения в Direct, в Telegram ведём по ссылке | [Продвижение в Instagram]({offer:instagram}) |
+| Товар уже ищут | Объявления в поиске Google | [Реклама в Google]({offer:google}) |
+| Нужны охват и узнаваемость | Короткие вертикальные ролики в Reels, в TikTok после проверки доступа | [Реклама в TikTok]({offer:tiktok}) |
+| Покупатели долго решают | Реклама, которая собирает подписчиков в ваш канал | [Реклама в Telegram]({offer:telegram}) |
+
+## Сколько стоит заявка: цифры наших кабинетов
 
 Средняя цена заявки по рекламным кабинетам наших клиентов (лид-формы Meta). Это показатели рекламы, а не продаж, и внутри ниши разброс бывает большим.
 
@@ -97,11 +109,28 @@ SERVICES = [
 
 Сумма складывается из трёх строк: рекламный бюджет (идёт напрямую платформе), услуги команды и контент. Точную сумму считаем после брифа — она зависит от ниши, города и цели. Как устроен расчёт и где граница, когда вести рекламу самому выгоднее, — в статье [сколько стоит таргет в Узбекистане]({a:target-reklama-narxi-ozbekistonda}).
 
+## Настроить один раз или вести постоянно
+
+Настройки хватит, если у вас есть сотрудник, который дальше сам будет следить за цифрами, и запас роликов на замену. Без присмотра реклама обычно дорожает: одни и те же люди снова и снова видят один ролик. При ведении работа идёт по кругу:
+
+1. Смотрим цену заявки по каждому объявлению и останавливаем слабые.
+2. Спрашиваем у ваших продавцов, какие заявки были от настоящих покупателей.
+3. Запускаем новые ролики на смену тем, что приелись.
+4. Переносим бюджет туда, откуда приходят покупатели.
+
+Сравнение двух вариантов есть в статье [настройка или ведение]({a:bir-martalik-sozlash-yoki-doimiy-yuritish}). Если вы ищете именно специалиста, посмотрите страницу [таргетолог в Ташкенте]({offer:targetolog}).
+
+## Когда таргет не поможет
+
+- На заявки некому отвечать. Человек оставил номер, ему не перезвонили, и он купил в другом месте.
+- Цена и условия хуже, чем у конкурентов, и объяснить разницу нечем. Тогда начинаем со [стратегии и предложения]({offer:strategy}).
+- Услуга нужна срочно: прорвало трубу, заглохла машина. Такого клиента проще найти через поиск Google, чем в ленте.
+
 Что остаётся на вашей стороне: рекламный бюджет и быстрый ответ на заявки. Продажи считаем вместе с вами — без этого дешёвая заявка остаётся просто красивой цифрой.""",
             "faq": [
                 ["Какой нужен рекламный бюджет?", "Зависит от ниши, города и цели. После брифа посчитаем сумму и ожидаемую цену заявки. Ориентир по нишам есть в таблице выше."],
                 ["Когда придут первые заявки?", "Обычно в первые дни после запуска. Стабильная цена заявки появляется после тестов и оптимизации, как правило со 2–3-го месяца."],
-                ["На каких площадках вы запускаете рекламу?", "Meta (Instagram, Facebook), Google Ads и TikTok Ads. Какая площадка подходит вашему бизнесу, определяем на этапе стратегии."],
+                ["На каких площадках вы запускаете рекламу?", "Meta (Instagram, Facebook), Google Ads, TikTok Ads и Telegram. Какая площадка подходит вашему бизнесу, определяем на этапе стратегии."],
                 ["Ролики для рекламы тоже делаете вы?", "Да. В команде есть видеографы, монтажёры и дизайнеры. Готовые Reels отдаём за 48 часов."],
                 ["Вы гарантируете результат?", "Конкретную цифру честно гарантировать нельзя: она зависит от предложения, цены и работы отдела продаж. Мы даём план на месяц, сравниваем с ним факт и показываем отчёт лично."],
             ],
@@ -113,7 +142,7 @@ SERVICES = [
             "name": "Target reklama",
             "card": "Instagram, Facebook, Google va TikTok’da reklama, ariza narxi nazorati bilan.",
             "kicker": "Target reklama · Toshkent",
-            "h1": "Toshkentda target reklama xizmati",
+            "h1": "Toshkentda professional target reklama xizmati",
             "lead": "Instagram, Facebook, Google va TikTok’da reklamani sozlaymiz va yuritamiz. Qamrovni emas, arizalar, ariza narxi va sotuvlarni hisoblaymiz — har oy ofisingizda ko‘rsatamiz.",
             "ticks": ["$700 000 dan ortiq reklama byudjeti boshqaruvimizda bo‘lgan", "Kreativlarni o‘z jamoamiz suratga oladi: Reels 48 soatda", "Ariza narxini har kuni nazorat qilamiz", "Mutaxassis bonusi hamkorlikni davom ettirishingizga bog‘liq"],
             "incl_h": "Xizmatga nimalar kiradi",
@@ -125,7 +154,19 @@ SERVICES = [
                 ["Optimallashtirish", "A/B testlar natijasiga qarab byudjetni ariza arzon va sifatli kelayotgan joyga o‘tkazamiz."],
                 ["Sotuvlar bilan hisobot", "Oyiga bir marta: xarajat, arizalar, ariza narxi va sotuvlar. Nima ishladi, nima ishlamadi va keyingi reja."],
             ],
-            "body": """## Ariza qancha turadi: kabinetlarimiz raqamlari
+            "body": """## Qanday reklama yuritamiz
+
+Target e’lonni siz tanlagan odamlarga ko‘rsatadi: shahri, yoshi, qiziqishi yoki profilingizga kirgani bo‘yicha. Platforma va maqsadni mijozlaringiz qanday xarid qilishiga qarab tanlaymiz.
+
+| Vazifangiz | Nima ishga tushiramiz | Batafsil |
+|---|---|---|
+| Telefon raqamlari kerak | Instagram va Facebook’da ariza formasi | [Biznes uchun arizalar]({offer:leads}) |
+| Mijozlarga yozish qulayroq | Direct’ga yozishga chorlaydigan reklama, Telegram’ga esa havola orqali olib boramiz | [Instagram reklama]({offer:instagram}) |
+| Mahsulotingizni odamlar o‘zi qidiradi | Google qidiruvida e’lonlar | [Google reklama]({offer:google}) |
+| Tanilish va qamrov kerak | Reels’da qisqa vertikal roliklar, TikTok’da esa reklama ochiqligini tekshirgandan keyin | [TikTok reklama]({offer:tiktok}) |
+| Xaridorlar uzoq o‘ylaydi | Kanalingizga obunachi yig‘adigan reklama | [Telegram reklama]({offer:telegram}) |
+
+## Ariza qancha turadi: kabinetlarimiz raqamlari
 
 Mijozlarimiz reklama kabinetlari bo‘yicha o‘rtacha ariza narxi (Meta lid-formalari). Bu reklama ko‘rsatkichlari, sotuv emas; bitta soha ichida ham farq katta bo‘lishi mumkin.
 
@@ -144,11 +185,28 @@ To‘liq jadval va izohlar — [sohalar bo‘yicha lid narxi]({a:lid-narxi-sohal
 
 Summa uch qatordan iborat: reklama byudjeti (to‘g‘ridan to‘g‘ri platformaga ketadi), jamoa xizmati va kontent. Aniq summani brifdan keyin hisoblaymiz — u soha, shahar va maqsadga bog‘liq. Hisob qanday tuzilishi [O‘zbekistonda target reklama narxi]({a:target-reklama-narxi-ozbekistonda}) maqolasida ko‘rsatilgan.
 
+## Bir marta sozlashmi yoki doimiy yuritishmi
+
+Raqamlarni keyin o‘zi kuzatadigan xodimingiz va almashtirishga tayyor roliklaringiz bo‘lsa, sozlashning o‘zi yetadi. Qarovsiz qolgan reklama odatda qimmatlashadi: bir xil odamlar bitta rolikni qayta-qayta ko‘radi. Doimiy yuritishda ish shu tartibda takrorlanadi:
+
+1. Har bir e’lon bo‘yicha ariza narxini ko‘ramiz, kuchsizini to‘xtatamiz.
+2. Sotuvchilaringizdan qaysi arizani haqiqiy xaridor qoldirganini so‘raymiz.
+3. Jonga tekkan roliklar o‘rniga yangisini qo‘yamiz.
+4. Byudjetni xaridor kelayotgan joyga o‘tkazamiz.
+
+Ikki variantni [sozlash yoki yuritish]({a:bir-martalik-sozlash-yoki-doimiy-yuritish}) maqolasida solishtirganmiz. Aynan mutaxassis qidirayotgan bo‘lsangiz, [Toshkentda targetolog]({offer:targetolog}) sahifasini oching.
+
+## Target qachon yordam bermaydi
+
+- Arizaga javob beradigan xodim yo‘q. Odam raqamini qoldiradi, unga hech kim qo‘ng‘iroq qilmaydi va u boshqa joydan xarid qiladi.
+- Narx va shartlaringiz raqobatchilarnikidan yomonroq, sababini tushuntirish ham qiyin. Unda ishni [strategiya va taklifdan]({offer:strategy}) boshlaymiz.
+- Xizmat zudlik bilan kerak: quvur yorilgan, mashina yo‘lda qolgan. Bunday mijozni lentadan ko‘ra Google qidiruvida topish osonroq.
+
 Sizning tomoningizda qoladigani: reklama byudjeti va arizalarga tez javob. Sotuvlarni siz bilan birga hisoblaymiz — busiz arzon ariza shunchaki chiroyli raqam bo‘lib qoladi.""",
             "faq": [
                 ["Reklama uchun qancha byudjet kerak?", "Bu soha, shahar va maqsadga bog‘liq. Brifdan keyin summa va kutilayotgan ariza narxini hisoblab beramiz. Sohalar bo‘yicha mo‘ljal yuqoridagi jadvalda."],
                 ["Birinchi arizalar qachon keladi?", "Odatda ishga tushgan dastlabki kunlarda. Barqaror ariza narxi test va optimallashtirishdan keyin, odatda 2–3-oydan ko‘rinadi."],
-                ["Qaysi platformalarda reklama berasiz?", "Meta (Instagram, Facebook), Google Ads va TikTok Ads. Biznesingizga qaysi biri mos kelishini strategiya bosqichida aniqlaymiz."],
+                ["Qaysi platformalarda reklama berasiz?", "Meta (Instagram, Facebook), Google Ads, TikTok Ads va Telegram. Biznesingizga qaysi biri mos kelishini strategiya bosqichida aniqlaymiz."],
                 ["Reklama roliklarini ham o‘zingiz tayyorlaysizmi?", "Ha. Jamoamizda videograf, montajchi va dizaynerlar bor. Tayyor Reels 48 soat ichida beriladi."],
                 ["Natijaga kafolat berasizmi?", "Aniq raqamni halol kafolatlab bo‘lmaydi: u taklif, narx va sotuv bo‘limi ishiga bog‘liq. Biz oylik reja beramiz, faktni u bilan solishtiramiz va hisobotni yuzma-yuz ko‘rsatamiz."],
             ],
@@ -160,7 +218,7 @@ Sizning tomoningizda qoladigani: reklama byudjeti va arizalarga tez javob. Sotuv
             "name": "Paid social ads",
             "card": "Ads on Instagram, Facebook, Google and TikTok with cost per lead under control.",
             "kicker": "Paid ads · Tashkent",
-            "h1": "Paid social ads in Tashkent",
+            "h1": "Professional paid social advertising in Tashkent",
             "lead": "We set up and run ads on Instagram, Facebook, Google and TikTok. We count leads, cost per lead and sales rather than reach, and present the numbers in your office every month.",
             "ticks": ["More than $700,000 in ad budgets managed", "Creatives come from our own team: Reels in 48 hours", "Cost per lead is checked every day", "Our specialist's bonus depends on you renewing"],
             "incl_h": "What the service includes",
@@ -172,7 +230,19 @@ Sizning tomoningizda qoladigani: reklama byudjeti va arizalarga tez javob. Sotuv
                 ["Optimisation", "A/B test results tell us where to move the budget for cheaper, better leads."],
                 ["A report with sales", "Once a month: spend, leads, cost per lead and sales. What worked, what did not, and the next plan."],
             ],
-            "body": """## What a lead costs: numbers from our ad accounts
+            "body": """## Which ads we run
+
+Paid social shows your ad to the people you choose: by city, age, interests, or because they have already visited your profile. We pick the platform and the goal to match the way your customers buy.
+
+| Your goal | What we launch | More |
+|---|---|---|
+| You need phone numbers | An enquiry form on Instagram and Facebook | [Lead generation]({offer:leads}) |
+| Customers prefer to write | Ads that open a chat in Instagram Direct; for Telegram we use a link | [Instagram marketing]({offer:instagram}) |
+| People already search for it | Ads in Google search | [Google Ads]({offer:google}) |
+| You need reach and recognition | Short vertical videos in Reels, and in TikTok once access is checked | [TikTok ads]({offer:tiktok}) |
+| Buyers take a long time to decide | Ads that bring subscribers to your channel | [Telegram ads]({offer:telegram}) |
+
+## What a lead costs: numbers from our ad accounts
 
 Average cost per lead across our clients' ad accounts (Meta lead forms). These are ad metrics, not sales, and the spread inside one industry can be wide.
 
@@ -191,11 +261,28 @@ The full table with notes is in [cost per lead by industry]({a:lid-narxi-sohalar
 
 The total has three lines: the ad budget (paid straight to the platform), the team's fee and content. We calculate the exact amount after the brief, because it depends on your industry, city and goal. The logic is explained in [how much paid ads cost in Uzbekistan]({a:target-reklama-narxi-ozbekistonda}).
 
+## One-off setup or ongoing management
+
+A setup is enough if someone on your staff will watch the numbers afterwards and you have spare videos to swap in. Ads left alone usually get more expensive, because the same people keep seeing the same video. With ongoing management the work goes in a loop:
+
+1. We check the cost per lead for each ad and stop the weak ones.
+2. We ask your sales people which leads came from real buyers.
+3. We launch new videos in place of the worn-out ones.
+4. We move the budget to where the buyers come from.
+
+The two options are compared in [setup or management]({a:bir-martalik-sozlash-yoki-doimiy-yuritish}). If you are looking for one specialist, see [paid social specialist in Tashkent]({offer:targetolog}).
+
+## When paid social will not help
+
+- Nobody answers the leads. A person leaves a number, nobody calls back, and they buy elsewhere.
+- Your price and terms are worse than your competitors' and you cannot explain the difference. Then we start with [strategy and the offer]({offer:strategy}).
+- The service is needed urgently: a burst pipe, a car that will not start. Such a customer is easier to reach through Google search than in the feed.
+
 Two things stay on your side: the ad budget and fast replies to leads. We count sales together with you, because without that a cheap lead is only a nice number.""",
             "faq": [
                 ["How much ad budget do I need?", "It depends on your industry, city and goal. After the brief we calculate the amount and the expected cost per lead. The table above gives a benchmark by industry."],
                 ["When will the first leads come in?", "Usually in the first days after launch. A stable cost per lead comes after testing and optimisation, typically from month two or three."],
-                ["Which platforms do you run ads on?", "Meta (Instagram, Facebook), Google Ads and TikTok Ads. We choose the right mix during strategy."],
+                ["Which platforms do you run ads on?", "Meta (Instagram, Facebook), Google Ads, TikTok Ads and Telegram. We choose the right mix during strategy."],
                 ["Do you make the ad videos too?", "Yes. Our team includes videographers, editors and designers. Finished Reels are delivered within 48 hours."],
                 ["Do you guarantee results?", "A specific number cannot be honestly guaranteed: it depends on your offer, price and sales team. We give a monthly plan, compare actuals against it and present the report in person."],
             ],
@@ -207,13 +294,13 @@ Two things stay on your side: the ad budget and fast replies to leads. We count 
         "articles": ["smm-xizmati-narxi", "smm-sotmaydi", "instagram-kontent-reja"],
         "ru": {
             "path": "/uslugi/smm/",
-            "title": "SMM-агентство в Ташкенте: услуги SMM — Level Marketing",
-            "desc": "Услуги SMM в Ташкенте: ведение Instagram, Telegram и YouTube. Контент-план, съёмка Reels, дизайн, Stories и отчёт каждый месяц. Своя продакшн-команда.",
+            "title": "SMM в Ташкенте: профессиональное ведение соцсетей — Level Marketing",
+            "desc": "Профессиональные услуги SMM в Ташкенте: ведение Instagram, Telegram и YouTube. Контент-план, съёмка Reels, дизайн, Stories и отчёт каждый месяц.",
             "name": "SMM",
             "card": "Ведение Instagram, Telegram и YouTube: контент-план, Reels, дизайн и Stories.",
             "kicker": "SMM · Ташкент",
-            "h1": "SMM-агентство в Ташкенте: ведение Instagram, Telegram и YouTube",
-            "lead": "Берём на себя соцсети бизнеса: стратегию, контент-план, съёмку, дизайн и публикации. Цель — профиль, которому доверяют и в который пишут, а не лента ради ленты.",
+            "h1": "Профессиональное ведение SMM в Ташкенте: соцсети на нас, отчёт в обращениях, а не в лайках",
+            "lead": "Берём на себя Instagram, Telegram и YouTube: план, сценарии, съёмку, дизайн и публикации. Каждый пост отвечает на вопрос покупателя, а в конце месяца вы видите, сколько людей написали.",
             "ticks": ["Съёмка, монтаж и дизайн — в нашей команде", "Готовые Reels за 48 часов", "Контент-план и план на месяц согласуем заранее", "Отчёт каждый месяц у вас в офисе"],
             "incl_h": "Что входит в услугу",
             "incl": [
@@ -224,42 +311,82 @@ Two things stay on your side: the ad budget and fast replies to leads. We count 
                 ["Публикации и Stories", "Регулярный выход контента по плану."],
                 ["Отчёт", "Раз в месяц: что вышло, охват, обращения и план на следующий месяц."],
             ],
-            "body": """## Что SMM даёт бизнесу
+            "body": """## Что даёт SMM-продвижение
 
-Реклама приводит человека в профиль, а решает он уже там. Поэтому мы начинаем со страницы: лицо, отзывы, открытая цена, понятные ответы на главные вопросы. Примеры из наших опубликованных кейсов:
+Мало кто пишет после первого поста. Человек подписывается, присматривается, читает отзывы и пишет, когда товар понадобится. Задача SMM — чтобы к этому дню на странице было всё для решения: живые люди, отзывы, открытая цена и ответы на главные вопросы. Примеры из наших опубликованных кейсов:
 
-| Проект | Что делали | Результат на странице кейса |
+| Проект | Что делали | Результат |
 |---|---|---|
-| AutoRobot, детейлинг | Контент-матрица и видео «до / после» | 11 000 подписчиков с нуля за 8 месяцев без таргета |
-| iTOPS, гаджеты Apple | Живые видео с лицом в кадре | 6 млн и 4 млн органических просмотров у лучших Reels |
-| Онлайн-курсы | Аудитория в Telegram до старта продаж | 35 000 и 25 000 подписчиков с нуля |
+| [AutoRobot]({a:keys-autorobot}), детейлинг | План, где чередуются процесс, результат и истории клиентов; видео «до / после» | 11 000 подписчиков с нуля без таргета |
+| [iTOPS]({a:keys-itops}), гаджеты Apple | Живые видео с человеком в кадре | 6 млн и 4 млн органических просмотров у лучших Reels |
+| [Онлайн-курсы]({a:keys-onlayn-kurslar}) | Аудитория в Telegram до старта продаж | 35 000 и 25 000 подписчиков с нуля |
 
 Это лучшие результаты, а не обещание: цифра зависит от ниши, продукта и регулярности.
 
-## SMM и таргет: когда нужно вместе
+## Первый месяц по неделям
 
-Органика редко даёт заявки сама по себе. Обычно сильные ролики из ленты мы усиливаем рекламой — подробнее на странице [таргетированная реклама]({svc:target}). Почему соцсети могут «не продавать» и что с этим делать, разобрали в статье [почему SMM не продаёт]({a:smm-sotmaydi}).
+1. **Неделя 1, знакомство.** Записываем точку А: сколько людей пишет сейчас, что есть на странице, какие вопросы повторяются. От вас бриф на 1–2 часа, продажи за последние месяцы и доступ к странице.
+2. **Неделя 2, план.** Приносим площадки, рубрики, темы Reels и Stories и цифры, к которым идём. Вы читаете, спорите и утверждаете. У каждого ролика одна роль: привести новых людей, снять сомнение или продать. Если в плане только продающие посты, новые люди не приходят. Если только развлекательные, они приходят и не покупают.
+3. **Неделя 3, съёмка.** Приезжаем к вам со сценариями, монтируем и начинаем публиковать. От вас время, место, продукт и быстрые ответы на сообщения.
+4. **Неделя 4, разбор.** Смотрим, какие ролики досмотрели и после каких написали. Слабые рубрики убираем, показываем первый отчёт и план на второй месяц. Вы говорите, кто из написавших купил.
 
-## Сколько стоит SMM
+Дальше круг повторяется. Для роста без рекламы ориентир — около 12 Reels в месяц, точное число записываем в план.
+
+Без рекламы рост идёт рывками: один ролик выстрелит, несколько следующих пройдут тихо. Поэтому сравниваем месяц с месяцем, а не пост с постом. Чего ждать через месяц, три и шесть, написали в статье [когда SMM даёт результат]({a:smm-natijasi-qachon-korinadi}).
+
+## Что остаётся за вами
+
+- Человек, который покажет товар и расскажет о нём в кадре.
+- Место, продукт и время на съёмку.
+- Цены и условия: сообщайте об изменениях до того, как вышел пост.
+- Согласование плана и роликов, примерно 30–60 минут в неделю.
+- Ответы на сообщения и честный список: кто спросил, а кто купил.
+
+Сценарии, монтаж, дизайн, подписи и публикации берём на себя.
+
+## Как отличить профессиональный SMM от постов ради постов
+
+| Посты ради постов | Профессиональное ведение |
+|---|---|
+| Поздравление с праздником и картинка из интернета | Ваш товар, ваши люди, ваши отзывы |
+| Тему придумали утром | План согласован заранее, у каждой темы своя задача: охват, доверие или продажа |
+| «Цена в Direct» | Цена открыта или хотя бы написано «от», есть раздел с ценами |
+| Пост заканчивается ничем | Понятно, что делать: написать, позвонить, приехать |
+| В отчёте лайки | В отчёте сообщения, заявки и сколько из них купили |
+
+Откройте свою страницу и сравните. Если узнали левую колонку в трёх строках из пяти, менять нужно подход, одного нового дизайна не хватит. Проверить ленту подробнее поможет [чек-лист аудита]({a:smm-audit-chek-listi}).
+
+## Когда одного SMM мало
+
+Органика редко даёт заявки сама по себе. Обычно сильные ролики из ленты мы усиливаем через [таргетированную рекламу]({svc:target}). Без неё не обойтись, если:
+
+- продажи нужны на этой неделе, а страница только начинается;
+- товар простой и недорогой, его покупают с одного объявления;
+- вас мало кто знает, и показывать ролики пока некому.
+
+А ещё SMM не поможет, если на сообщения в Direct отвечают через день: сначала найдите того, кто будет отвечать. Другие причины разобрали в статье [почему SMM не продаёт]({a:smm-sotmaydi}). Если у вас одна площадка и задача получать с неё обращения, посмотрите страницу [продвижение в Instagram]({offer:instagram}).
+
+## Сколько стоит ведение Instagram и других соцсетей
 
 Стоимость зависит от числа площадок, объёма съёмки и количества публикаций. Считаем после брифа. Из чего складывается цена на рынке — в статье [сколько стоит SMM]({a:smm-xizmati-narxi}).""",
             "faq": [
-                ["Какие соцсети вы ведёте?", "Instagram, Telegram и YouTube. Набор площадок определяем на этапе стратегии."],
+                ["Какие соцсети вы ведёте?", "Instagram, Telegram и YouTube. Набор площадок определяем на этапе стратегии: если покупатели сидят в одной, распыляться на три незачем."],
                 ["Съёмка проходит у нас?", "Да. Съёмочный день проходит у вас: нужны время, место и продукт. Сценарии готовим заранее."],
                 ["Сколько Reels будет в месяц?", "Зависит от цели и бюджета. Практический ориентир для органики — около 12 Reels в месяц; точное число фиксируем в плане."],
-                ["Можно заказать только SMM без рекламы?", "Можно. Но для заявок контент обычно усиливают таргетом — это обсудим на брифе."],
+                ["Можно заказать только SMM без рекламы?", "Можно. Но для заявок контент обычно усиливают таргетом, это обсудим на брифе."],
+                ["Кто отвечает на комментарии и сообщения?", "На вопросы о цене и наличии быстрее всего отвечает ваш продавец. Кто и за какое время отвечает, решаем на брифе и записываем в план."],
                 ["Как вы отчитываетесь?", "Каждый месяц специалист приезжает к вам и показывает результаты и план на следующий месяц."],
             ],
         },
         "uz": {
             "path": "/xizmatlar/smm/",
-            "title": "Toshkentda SMM xizmati: SMM agentligi — Level Marketing",
-            "desc": "Toshkentda SMM xizmati: Instagram, Telegram va YouTube’ni yuritish. Kontent-reja, Reels suratga olish, dizayn, Stories va har oy hisobot. O‘z prodakshn jamoamiz.",
+            "title": "Toshkentda SMM xizmati: professional yuritish — Level Marketing",
+            "desc": "Toshkentda professional SMM xizmati: Instagram, Telegram va YouTube’ni yuritamiz. Kontent-reja, Reels suratga olish, dizayn, Stories va har oy hisobot.",
             "name": "SMM",
             "card": "Instagram, Telegram va YouTube’ni yuritish: kontent-reja, Reels, dizayn va Stories.",
             "kicker": "SMM · Toshkent",
-            "h1": "Toshkentda SMM xizmati: Instagram, Telegram va YouTube’ni yuritamiz",
-            "lead": "Biznesingiz ijtimoiy tarmoqlarini to‘liq o‘z zimmamizga olamiz: strategiya, kontent-reja, suratga olish, dizayn va joylash. Maqsad — ishonch uyg‘otadigan va yozishadigan sahifa.",
+            "h1": "Toshkentda professional SMM xizmati: sahifalarni biz yuritamiz, hisobotda layk emas, murojaatlar",
+            "lead": "Instagram, Telegram va YouTube’ni o‘z zimmamizga olamiz: reja, ssenariy, suratga olish, dizayn va joylash. Har bir post xaridorning savoliga javob beradi, oy oxirida esa nechta odam yozganini ko‘rasiz.",
             "ticks": ["Suratga olish, montaj va dizayn — o‘z jamoamizda", "Tayyor Reels 48 soatda", "Kontent-reja va oylik reja oldindan kelishiladi", "Har oy ofisingizda hisobot"],
             "incl_h": "Xizmatga nimalar kiradi",
             "incl": [
@@ -272,40 +399,80 @@ Two things stay on your side: the ad budget and fast replies to leads. We count 
             ],
             "body": """## SMM biznesga nima beradi
 
-Reklama odamni profilga olib keladi, qarorni esa u o‘sha yerda qabul qiladi. Shuning uchun sahifadan boshlaymiz: yuz, sharhlar, ochiq narx, asosiy savollarga tushunarli javob. E’lon qilingan keyslarimizdan misollar:
+Birinchi postdan keyin kamdan-kam odam yozadi. Odam obuna bo‘ladi, kuzatadi, sharhlarni o‘qiydi va mahsulot kerak bo‘lganda yozadi. SMM’ning vazifasi shu kungacha sahifada qaror uchun kerakli hamma narsani tayyorlab qo‘yish: jonli odamlar, sharhlar, ochiq narx va asosiy savollarga javob. E’lon qilingan keyslarimizdan misollar:
 
-| Loyiha | Nima qildik | Keys sahifasidagi natija |
+| Loyiha | Nima qildik | Natija |
 |---|---|---|
-| AutoRobot, deteyling | Kontent-matritsa va «oldin / keyin» videolar | 8 oyda noldan 11 000 obunachi, targetsiz |
-| iTOPS, Apple gadjetlari | Kadrda yuz bilan jonli videolar | Eng yaxshi Reels’larda 6 mln va 4 mln organik ko‘rish |
-| Onlayn kurslar | Sotuvdan oldin Telegram’da auditoriya | Noldan 35 000 va 25 000 obunachi |
+| [AutoRobot]({a:keys-autorobot}), deteyling | Jarayon, natija va mijoz hikoyalari almashib turadigan reja; «oldin / keyin» videolar | Noldan 11 000 obunachi, targetsiz |
+| [iTOPS]({a:keys-itops}), Apple gadjetlari | Kadrda odam bor jonli videolar | Eng yaxshi Reels’larda 6 mln va 4 mln organik ko‘rish |
+| [Onlayn kurslar]({a:keys-onlayn-kurslar}) | Sotuvdan oldin Telegram’da auditoriya | Noldan 35 000 va 25 000 obunachi |
 
 Bular eng yaxshi natijalar, va’da emas: raqam soha, mahsulot va muntazamlikka bog‘liq.
 
-## SMM va target: qachon birga kerak
+## Birinchi oy haftama-hafta
 
-Organik kontent o‘zi kamdan-kam ariza beradi. Odatda lentadagi kuchli roliklarni reklama bilan kuchaytiramiz — batafsil [target reklama]({svc:target}) sahifasida. Nega ijtimoiy tarmoq «sotmasligi» mumkinligi [SMM nega sotmaydi]({a:smm-sotmaydi}) maqolasida.
+1. **1-hafta, tanishuv.** A nuqtani yozib olamiz: hozir nechta odam yozadi, sahifada nima bor, qaysi savollar takrorlanadi. Sizdan 1–2 soatlik brif, oxirgi oylardagi savdo raqamlari va sahifaga ruxsat kerak.
+2. **2-hafta, reja.** Platformalar, rubrikalar, Reels va Stories mavzulari hamda ko‘zlagan raqamlarimizni olib kelamiz. Siz o‘qiysiz, bahslashasiz va tasdiqlaysiz. Har bir rolikning bitta vazifasi bor: yangi odam olib kelish, shubhani yo‘qotish yoki sotish. Rejada faqat sotuv postlari bo‘lsa, yangi odam kelmaydi. Faqat ko‘ngilochar bo‘lsa, keladi-yu, sotib olmaydi.
+3. **3-hafta, suratga olish.** Ssenariylar bilan sizga boramiz, montaj qilamiz va joylashni boshlaymiz. Sizdan vaqt, joy, mahsulot va xabarlarga tez javob.
+4. **4-hafta, tahlil.** Qaysi rolik oxirigacha ko‘rilgani va qaysidan keyin yozishganiga qaraymiz. Kuchsiz rubrikalarni olib tashlaymiz, birinchi hisobot va ikkinchi oy rejasini ko‘rsatamiz. Siz yozganlardan kim sotib olganini aytasiz.
 
-## SMM xizmati narxi
+Keyin shu aylana takrorlanadi. Reklamasiz o‘sish uchun mo‘ljal — oyiga taxminan 12 ta Reels, aniq sonini rejaga yozamiz.
 
-Narx platformalar soni, suratga olish hajmi va nashrlar soniga bog‘liq. Brifdan keyin hisoblaymiz. Bozorda narx nimalardan tashkil topishi [SMM xizmati narxi]({a:smm-xizmati-narxi}) maqolasida.""",
+Reklamasiz o‘sish bir tekis bo‘lmaydi: bitta rolik ko‘p ko‘riladi, keyingi bir nechtasi jimgina o‘tib ketadi. Shuning uchun postni post bilan emas, oyni oy bilan solishtiramiz. Bir, uch va olti oydan keyin nimani kutish mumkinligi [SMM natijasi qachon ko‘rinadi]({a:smm-natijasi-qachon-korinadi}) maqolasida yozilgan.
+
+## Sizning zimmangizda nima qoladi
+
+- Mahsulotni kadrda ko‘rsatib, u haqida gapirib beradigan odam.
+- Suratga olish uchun joy, mahsulot va vaqt.
+- Narx va shartlar: o‘zgarsa, post chiqishidan oldin ayting.
+- Reja va roliklarni tasdiqlash, haftasiga taxminan 30–60 daqiqa.
+- Xabarlarga javob va ochiq ro‘yxat: kim so‘radi, kim sotib oldi.
+
+Ssenariy, montaj, dizayn, post matni va joylashni o‘zimizga olamiz.
+
+## Professional SMM shunchaki post tashlashdan nimasi bilan farq qiladi
+
+| Shunchaki post | Professional yuritish |
+|---|---|
+| Bayram tabrigi va internetdan olingan rasm | O‘z mahsulotingiz, odamlaringiz, mijozlaringiz fikri |
+| Mavzu ertalab o‘ylab topilgan | Reja oldindan kelishilgan, har bir mavzuning vazifasi bor: qamrov, ishonch yoki savdo |
+| «Narxi Direct’da» | Narx ochiq yoki hech bo‘lmasa «...dan» deb yozilgan, narxlar bo‘limi bor |
+| Post hech narsa bilan tugamaydi | Nima qilish aniq: yozish, qo‘ng‘iroq qilish, kelish |
+| Hisobotda layklar | Hisobotda xabarlar, arizalar va ulardan qanchasi sotib olgani |
+
+Sahifangizni ochib solishtiring. Besh qatordan uchtasida chap ustunni tanisangiz, yondashuvni o‘zgartirish kerak, yangi dizaynning o‘zi yetmaydi. Lentani batafsil tekshirishga [SMM audit chek-listi]({a:smm-audit-chek-listi}) yordam beradi.
+
+## SMM’ning o‘zi qachon kamlik qiladi
+
+Organik kontent o‘zi kamdan-kam ariza beradi. Odatda lentadagi kuchli roliklarni [target reklama]({svc:target}) bilan kuchaytiramiz. Quyidagi holatlarda usiz bo‘lmaydi:
+
+- savdo shu hafta kerak, sahifa esa endi boshlanyapti;
+- tovar oddiy va arzon, uni bitta e’londan keyin olishaveradi;
+- sizni hali kam odam biladi, rolikni ko‘rsatadigan auditoriya yo‘q.
+
+Direct’dagi xabarga bir kundan keyin javob berilsa ham SMM yordam bermaydi: avval javob beradigan odamni toping. Boshqa sabablarni [SMM nega sotmaydi]({a:smm-sotmaydi}) maqolasida yozganmiz. Sizda bitta platforma bo‘lsa va undan murojaat olmoqchi bo‘lsangiz, [Instagram reklama]({offer:instagram}) sahifasiga qarang.
+
+## Instagram va boshqa tarmoqlarni yuritish narxi
+
+Narx platformalar soni, suratga olish hajmi va nashrlar soniga bog‘liq. Aniq summani brifdan keyin hisoblab beramiz. Bozorda narx nimalardan tashkil topishi [SMM xizmati narxi]({a:smm-xizmati-narxi}) maqolasida.""",
             "faq": [
-                ["Qaysi ijtimoiy tarmoqlarni yuritasiz?", "Instagram, Telegram va YouTube. Platformalar to‘plamini strategiya bosqichida aniqlaymiz."],
+                ["Qaysi ijtimoiy tarmoqlarni yuritasiz?", "Instagram, Telegram va YouTube. Platformalarni strategiya bosqichida tanlaymiz: xaridorlaringiz bittasida bo‘lsa, uchtasiga bo‘linib ketishning keragi yo‘q."],
                 ["Suratga olish bizning joyimizda bo‘ladimi?", "Ha. Suratga olish kuni sizda o‘tadi: vaqt, joy va mahsulot kerak. Ssenariylar oldindan tayyorlanadi."],
                 ["Oyiga nechta Reels bo‘ladi?", "Maqsad va byudjetga bog‘liq. Organik uchun amaliy mo‘ljal — oyiga taxminan 12 ta Reels; aniq son rejada yoziladi."],
-                ["Faqat SMM, reklamasiz buyurtma qilsa bo‘ladimi?", "Bo‘ladi. Lekin arizalar uchun kontent odatda target bilan kuchaytiriladi — buni brifda muhokama qilamiz."],
+                ["Faqat SMM, reklamasiz buyurtma qilsa bo‘ladimi?", "Bo‘ladi. Lekin arizalar uchun kontent odatda target bilan kuchaytiriladi, buni brifda muhokama qilamiz."],
+                ["Izoh va xabarlarga kim javob beradi?", "Narx va mahsulot bor-yo‘qligi haqidagi savolga eng tez javobni sotuvchingiz beradi. Kim va qancha vaqtda javob berishini brifda hal qilib, rejaga yozamiz."],
                 ["Hisobot qanday beriladi?", "Har oy mutaxassisimiz ofisingizga kelib natijalar va keyingi oy rejasini ko‘rsatadi."],
             ],
         },
         "en": {
             "path": "/services/smm/",
-            "title": "SMM agency in Tashkent: social media management — Level Marketing",
-            "desc": "SMM services in Tashkent, Uzbekistan: Instagram, Telegram and YouTube management. Content plan, Reels production, design, Stories and a monthly report from one team.",
+            "title": "Professional SMM services in Tashkent — Level Marketing",
+            "desc": "Professional SMM in Tashkent, Uzbekistan: Instagram, Telegram and YouTube management. Content plan, Reels production, design, Stories and a monthly report.",
             "name": "SMM",
             "card": "Instagram, Telegram and YouTube management: content plan, Reels, design and Stories.",
             "kicker": "SMM · Tashkent",
-            "h1": "SMM agency in Tashkent: Instagram, Telegram and YouTube management",
-            "lead": "We take over your social media: strategy, content plan, filming, design and publishing. The goal is a profile people trust and write to, not a feed for its own sake.",
+            "h1": "Professional SMM services in Tashkent: we run your pages and report enquiries, not likes",
+            "lead": "We take over your Instagram, Telegram and YouTube: planning, scripts, filming, design and publishing. Every post answers a buyer’s question, and at the end of the month you see how many people wrote to you.",
             "ticks": ["Filming, editing and design in our own team", "Finished Reels in 48 hours", "Content plan and monthly plan agreed in advance", "A monthly report in your office"],
             "incl_h": "What the service includes",
             "incl": [
@@ -318,29 +485,69 @@ Narx platformalar soni, suratga olish hajmi va nashrlar soniga bog‘liq. Brifda
             ],
             "body": """## What SMM gives a business
 
-Ads bring a person to your profile, and the decision is made there. So we start with the page: a face, reviews, an open price and clear answers to the main questions. Examples from our published case studies:
+Few people write after the first post. They follow you, watch for a while, read the reviews and write when they need the product. The job of SMM is to have everything ready on the page by that day: real people, reviews, an open price and answers to the main questions. Examples from our published case studies:
 
-| Project | What we did | Result on the case page |
+| Project | What we did | Result |
 |---|---|---|
-| AutoRobot, detailing | Content matrix and before/after videos | 11,000 followers from zero in 8 months, no paid ads |
-| iTOPS, Apple gadgets | Live videos with a face on camera | 6M and 4M organic views on the best Reels |
-| Online courses | A Telegram audience built before sales | 35,000 and 25,000 subscribers from zero |
+| [AutoRobot]({a:keys-autorobot}), detailing | A plan that alternates process, results and customer stories, plus before/after videos | 11,000 followers from zero, no paid ads |
+| [iTOPS]({a:keys-itops}), Apple gadgets | Lively videos with a person on camera | 6M and 4M organic views on the best Reels |
+| [Online courses]({a:keys-onlayn-kurslar}) | A Telegram audience built before sales | 35,000 and 25,000 subscribers from zero |
 
 These are best results, not a promise: the number depends on the industry, the product and consistency.
 
-## SMM and paid ads: when you need both
+## The first month, week by week
 
-Organic content rarely brings leads by itself. We usually amplify the strongest videos with ads; see [paid social ads]({svc:target}). Why social media may not sell, and what to do about it, is covered in [why SMM does not sell]({a:smm-sotmaydi}).
+1. **Week 1, getting to know you.** We write down the starting point: how many people message you now, what is on the page, which questions keep coming up. From you: a brief of 1–2 hours, sales for the last few months and access to the page.
+2. **Week 2, the plan.** We bring the platforms, content themes, topics for Reels and Stories and the numbers we are aiming for. You read, argue and approve. Every video has one job: bring in new people, remove a doubt or sell. If the plan is all selling posts, new people do not come. If it is all entertainment, they come and do not buy.
+3. **Week 3, filming.** We come to you with scripts, edit and start publishing. From you: time, a place, the product and quick replies to messages.
+4. **Week 4, review.** We look at which videos were watched to the end and which ones made people write. Weak themes go, and you get the first report and a plan for month two. You tell us which of those people bought.
 
-## What SMM costs
+Then the cycle repeats. For growth without ads the benchmark is about 12 Reels a month, and the exact number goes into the plan.
+
+Without ads growth comes in jumps: one video takes off and the next few pass quietly. So we compare month with month, not post with post. What to expect after one, three and six months is covered in [how long SMM takes to show results]({a:smm-natijasi-qachon-korinadi}).
+
+## What stays with you
+
+- A person who will show the product and talk about it on camera.
+- A place, the product and time for filming.
+- Prices and terms: tell us about changes before a post goes out.
+- Approving the plan and videos, roughly 30–60 minutes a week.
+- Replies to messages and an honest list of who asked and who bought.
+
+Scripts, editing, design, captions and publishing are on us.
+
+## How to tell professional SMM from posting for the sake of posting
+
+| Posting for the sake of posting | Professional management |
+|---|---|
+| A holiday greeting and a picture from the internet | Your product, your people, your reviews |
+| The topic was invented this morning | The plan is agreed in advance and every topic has a job: reach, trust or a sale |
+| “Message us for the price” | The price is open, or at least a “from”, and there is a prices section |
+| The post leads nowhere | It is clear what to do: write, call or visit |
+| The report shows likes | The report shows messages, enquiries and how many of them bought |
+
+Open your own page and compare. If you recognise the left column in three rows out of five, the approach has to change, and a new design alone will not be enough. Our [audit checklist]({a:smm-audit-chek-listi}) will help you check the feed in detail.
+
+## When SMM alone is not enough
+
+Organic content rarely brings enquiries by itself. We usually amplify the strongest videos with [paid social ads]({svc:target}). You will need them if:
+
+- you need sales this week and the page is only starting;
+- the product is simple and cheap, and people buy it from a single ad;
+- few people know you yet, so there is nobody to show the videos to.
+
+SMM will not help either if messages in Direct are answered a day later: first find the person who will reply. Other reasons are covered in [why SMM does not sell]({a:smm-sotmaydi}). If you have one platform and want enquiries from it, see [Instagram marketing]({offer:instagram}).
+
+## What it costs to run Instagram and other networks
 
 The price depends on the number of platforms, the amount of filming and how much is published. We calculate it after the brief. What makes up the price on the market is explained in [SMM pricing]({a:smm-xizmati-narxi}).""",
             "faq": [
-                ["Which platforms do you manage?", "Instagram, Telegram and YouTube. We choose the mix during strategy."],
+                ["Which platforms do you manage?", "Instagram, Telegram and YouTube. We choose the mix during strategy: if your buyers are on one of them, there is no need to spread over three."],
                 ["Does filming happen at our place?", "Yes. The filming day takes place at your location: we need time, space and the product. Scripts are prepared in advance."],
                 ["How many Reels per month will there be?", "It depends on the goal and budget. A practical benchmark for organic growth is about 12 Reels a month; the exact number is fixed in the plan."],
-                ["Can I order SMM without ads?", "Yes. For leads, though, content is usually amplified with paid ads. We discuss that at the brief."],
-                ["How do you report?", "Every month our specialist visits your office and presents the results and next month's plan."],
+                ["Can I order SMM without ads?", "Yes. For enquiries, though, content is usually amplified with paid ads. We discuss that at the brief."],
+                ["Who answers comments and messages?", "Your salesperson is the quickest to answer questions about price and availability. Who replies and how fast is decided at the brief and written into the plan."],
+                ["How do you report?", "Every month our specialist visits your office and presents the results and next month’s plan."],
             ],
         },
     },

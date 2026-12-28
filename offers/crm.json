@@ -1,0 +1,251 @@
+{
+ "ru": {
+  "title": "Настройка CRM и аналитики в Ташкенте — Level Marketing",
+  "desc": "Собираем заявки из форм, Direct, Telegram, с сайта и звонков в одну CRM, подключаем Pixel и Google Analytics. Видно, какая реклама принесла продажу.",
+  "name": "CRM и аналитика",
+  "card": "Все обращения в одном списке: откуда пришли, кто ответил, чем закончилось.",
+  "kicker": "CRM и аналитика · Ташкент",
+  "h1": "Настройка CRM и аналитики в Ташкенте: видно, кому не ответили и какая реклама продаёт",
+  "lead": "Люди пишут в Direct, звонят, оставляют номер в форме, и часть обращений теряется между ними. Сводим всё в один список: у каждой заявки есть источник, ответственный и итог.",
+  "ticks": [
+   "Формы Meta, переписки, сайт и звонки в одном месте",
+   "Заявка без ответа сразу заметна руководителю",
+   "Продажа привязана к рекламе, с которой пришёл человек",
+   "Работаем с вашей CRM, если она уже есть"
+  ],
+  "facts": [
+   [
+    "4 927",
+    "обращений TEH пришли перепиской, мимо форм"
+   ],
+   [
+    "42 %",
+    "нажатий «Позвонить» у Beki Kitchen стали разговором"
+   ],
+   [
+    "90 дней",
+    "столько Meta даёт скачать заявки из форм"
+   ],
+   [
+    "30 минут",
+    "наш собственный срок ответа на заявку"
+   ]
+  ],
+  "incl_h": "Что настраиваем",
+  "incl": [
+   [
+    "Приём обращений",
+    "Подключаем формы Meta, переписки, сайт, а при наличии телефонии и звонки. Карточка создаётся без ручной выгрузки."
+   ],
+   [
+    "Источник",
+    "Метки в ссылках, поля для кампании и объявления. По заявке из рекламы не приходится спрашивать, откуда человек о вас узнал."
+   ],
+   [
+    "Этапы сделки",
+    "Записываем ваш настоящий путь: новая, дозвонились, встреча или замер, оплата, отказ с причиной."
+   ],
+   [
+    "Список неотвеченных",
+    "Обращения, по которым нет ни звонка, ни сообщения, собираются отдельно. Утром понятно, с кого начать."
+   ],
+   [
+    "Pixel и Google Analytics",
+    "Считаем, что люди делают на сайте: отправили форму, нажали на телефон, ушли в мессенджер."
+   ],
+   [
+    "Отчёт для владельца",
+    "Расход, заявки, продажи и сумма по каждой рекламе на одном экране. Если рекламу ведём мы, раз в месяц разбираем его у вас в офисе."
+   ]
+  ],
+  "body": "## Где обращения теряются без учёта\n\nНастройка CRM и аналитики начинается с простого вопроса: откуда вам пишут и звонят сегодня и кто это записывает.\n\n| Откуда пришёл человек | Что бывает без учёта | Как будет |\n|---|---|---|\n| Форма Meta | Файл выгружают раз в день, вечерние заявки ждут до утра | Карточка сразу у менеджера |\n| Direct, Telegram | Переписка живёт в телефоне сотрудника | Разговор виден в карточке клиента |\n| Звонок | О пропущенном никто не знает | При подключённой телефонии пропущенный становится задачей |\n| Сайт | Письмо без указания рекламы | Заявка с кампанией и объявлением |\n| Визит в магазин | Не записывают совсем | Продавец отмечает источник сам |\n\nНасколько важны звонки, видно по [Beki Kitchen]({a:keys-beki-kitchen}): кнопку «Позвонить» нажали 6 038 раз, а разговоров дольше 20 секунд было 2 528. Для этого проекта мы разработали CRM, чтобы обращения не терялись. А у [TEH]({a:keys-teh}) 4 927 обращений из 18 661 пришли перепиской: учёт одних форм показал бы владельцу меньше трёх четвертей картины.\n\nОбиднее всего терять вечерние заявки и пропущенные звонки. Реклама, которая их привела, уже оплачена, а человек пишет следующему в списке.\n\n## Два объявления: дешёвое и то, что продаёт\n\nУсловный пример. На каждое из двух объявлений потратили $300. Первое дало 300 заявок, второе 100, и рекламный кабинет хвалит первое: $1 за заявку против $3.\n\nТеперь смотрим в CRM. По первому купили 6 человек, по второму 12. Продажа обошлась в $50 и в $25. Без записи о продаже вы бы выключили объявление, которое работает вдвое лучше. Сведения о покупателях можно передать обратно в Meta, чтобы реклама искала похожих на них, а не всех, кто готов оставить номер.\n\n## Пять шагов: от пути покупателя до сверки с кассой\n\n1. Рисуем путь вашего покупателя: от объявления до оплаты.\n2. Договариваемся, что считать продажей: оплату, аванс или подписанный договор.\n3. Подключаем источники и отправляем пробную заявку через настоящее объявление.\n4. Показываем менеджерам, как вести карточку и какие поля обязательны.\n5. Сверяем три списка: рекламный кабинет, CRM и кассу.\n\nСистему выбираете и оплачиваете вы, она оформлена на вашу компанию. Мы отвечаем за дорогу от рекламы до карточки и за отчёт. Склад, сложные права и телефонию лучше доверить специалисту по вашей CRM. Кто что делает, расписано в статье о [подключении рекламы к CRM]({a:crm-va-reklama-kim-sozlaydi}).\n\n## Когда хватит обычной таблицы\n\nС внедрением можно не спешить в трёх случаях:\n\n- Обращений несколько в неделю. Хватит [шаблона в Google Таблицах]({a:google-sheetsda-crm-shablon}).\n- Никто не готов менять статусы. Тогда любая система через месяц опустеет.\n- Обращений почти нет. Сначала нужен поток, а это [лидогенерация]({offer:leads}).\n\nОт вас понадобятся доступы к рекламному кабинету, сайту и CRM, честный рассказ о том, как проходит продажа, и один человек, который следит за карточками. Не знаете, где сейчас теряете покупателей, — приходите на [бесплатный аудит]({lead}).",
+  "faq": [
+   [
+    "Какую CRM вы посоветуете?",
+    "Ту, в которой вашим продавцам удобно работать с телефона и которая принимает заявки из форм и переписок. Если система уже есть, начинаем с неё."
+   ],
+   [
+    "Можно заказать настройку без рекламы у вас?",
+    "Да, аналитика и CRM у нас отдельное направление. Рекламу, которую ведёт другой подрядчик или ваш сотрудник, тоже можно свести в CRM, если будет доступ."
+   ],
+   [
+    "Менеджеры не заполняют карточки. Можно это исправить?",
+    "Помогают короткая карточка и понятное правило на каждый этап. И нужен руководитель, который раз в неделю открывает пустые карточки вместе с командой."
+   ],
+   [
+    "Вы увидите наших клиентов и суммы?",
+    "Для отчёта достаточно просмотра сделок. Права выдаёте вы и можете забрать их в любой день."
+   ],
+   [
+    "Почему в кабинете Meta заявок больше, чем в CRM?",
+    "Часто один человек отправил форму дважды, а CRM склеила дубли. Бывает и хуже: связь с формой оборвалась, и заявки не доходят. Проверяем это сверкой двух списков."
+   ]
+  ]
+ },
+ "uz": {
+  "title": "Toshkentda CRM va analitikani sozlash — Level Marketing",
+  "desc": "Forma, Direct, Telegram, sayt va qo‘ng‘iroqdan arizalarni bitta CRM’ga yig‘amiz, Pixel va Google Analytics’ni ulaymiz. Qaysi reklama sotgani ko‘rinadi.",
+  "name": "CRM va analitika",
+  "card": "Barcha murojaatlar bitta ro‘yxatda: qayerdan keldi, kim javob berdi, nima bilan tugadi.",
+  "kicker": "CRM va analitika · Toshkent",
+  "h1": "Toshkentda CRM va analitikani sozlash: kimga javob berilmagan va qaysi reklama sotyapti",
+  "lead": "Odamlar Direct’ga yozadi, qo‘ng‘iroq qiladi, formada raqam qoldiradi, bir qismi esa shular orasida yo‘qoladi. Hammasini bitta ro‘yxatga yig‘amiz: har bir arizaning manbasi, mas’uli va natijasi bo‘ladi.",
+  "ticks": [
+   "Meta formalari, yozishma, sayt va qo‘ng‘iroq bir joyda",
+   "Javobsiz qolgan ariza rahbarga darrov ko‘rinadi",
+   "Sotuv odam kelgan reklamaga bog‘lanadi",
+   "CRM’ingiz bor bo‘lsa, o‘sha bilan ishlaymiz"
+  ],
+  "facts": [
+   [
+    "4 927",
+    "TEH’da formadan emas, yozishmadan kelgan murojaat"
+   ],
+   [
+    "42 %",
+    "Beki Kitchen’da qo‘ng‘iroq bosishlarining suhbatga aylangani"
+   ],
+   [
+    "90 kun",
+    "Meta forma arizalarini yuklab olish uchun beradigan muddat"
+   ],
+   [
+    "30 daqiqa",
+    "o‘zimiz arizaga javob beradigan muddat"
+   ]
+  ],
+  "incl_h": "Nimalarni sozlaymiz",
+  "incl": [
+   [
+    "Murojaatlarni qabul qilish",
+    "Meta formalari, yozishmalar, sayt, telefoniya bo‘lsa, qo‘ng‘iroqlarni ham ulaymiz. Kartochka qo‘lda yuklamasdan ochiladi."
+   ],
+   [
+    "Manba",
+    "Havolalardagi belgilar, kampaniya va e’lon uchun maydonlar. Reklamadan kelgan arizada «bizni qayerdan bildingiz» deb so‘rashga hojat qolmaydi."
+   ],
+   [
+    "Bitim bosqichlari",
+    "Sizdagi haqiqiy yo‘lni yozamiz: yangi, bog‘landik, uchrashuv yoki o‘lchov, to‘lov, sababi bilan rad."
+   ],
+   [
+    "Javob berilmaganlar ro‘yxati",
+    "Qo‘ng‘iroq ham, xabar ham bo‘lmagan arizalar alohida yig‘iladi. Ertalab kimdan boshlash ma’lum bo‘ladi."
+   ],
+   [
+    "Pixel va Google Analytics",
+    "Odamlar saytda nima qilganini hisoblaymiz: forma yubordi, telefonni bosdi, messenjerga o‘tdi."
+   ],
+   [
+    "Biznes egasi uchun hisobot",
+    "Har bir reklama bo‘yicha xarajat, ariza, sotuv va summa bitta ekranda. Reklamani biz yuritsak, oyiga bir marta uni ofisingizda birga ko‘ramiz."
+   ]
+  ],
+  "body": "## Hisob bo‘lmasa, murojaat qayerda yo‘qoladi\n\nCRM va analitikani sozlash oddiy savoldan boshlanadi: bugun sizga qayerdan yozib, qo‘ng‘iroq qilishadi va buni kim yozib boradi?\n\n| Odam qayerdan keldi | Hisobsiz nima bo‘ladi | Qanday bo‘ladi |\n|---|---|---|\n| Meta formasi | Fayl kuniga bir marta yuklanadi, kechki ariza ertalabgacha kutadi | Kartochka darrov menejerda |\n| Direct, Telegram | Yozishma xodimning telefonida qoladi | Suhbat mijoz kartochkasida ko‘rinadi |\n| Qo‘ng‘iroq | O‘tkazib yuborilganini hech kim bilmaydi | Telefoniya ulangan bo‘lsa, o‘tkazib yuborilgani vazifaga aylanadi |\n| Sayt | Reklamasi ko‘rsatilmagan xat | Kampaniya va e’loni yozilgan ariza |\n| Do‘konga tashrif | Umuman yozilmaydi | Sotuvchi manbani o‘zi belgilaydi |\n\nQo‘ng‘iroq hisobi qanchalik muhimligi [Beki Kitchen]({a:keys-beki-kitchen}) keysida ko‘rinadi: «Qo‘ng‘iroq qilish» tugmasi 6 038 marta bosilgan, 20 soniyadan uzoq suhbat esa 2 528 ta bo‘lgan. Bu loyihaga murojaatlar yo‘qolmasligi uchun CRM ishlab chiqdik. [TEH]({a:keys-teh}) keysida esa 18 661 ta murojaatning 4 927 tasi yozishma edi: faqat formalar hisobga olinsa, rahbar manzaraning to‘rtdan uch qismini ham ko‘rmasdi.\n\nEng alamlisi — kechki arizalar va o‘tkazib yuborilgan qo‘ng‘iroqlar. Ularni olib kelgan reklamaga pul to‘langan, odam esa ro‘yxatdagi keyingi kompaniyaga yozadi.\n\n## Ikki e’lon: arzoni va sotadigani\n\nShartli misol. Ikki e’longa $300 dan sarflandi. Birinchisi 300 ta, ikkinchisi 100 ta ariza berdi va reklama kabineti birinchisini maqtaydi: ariza $1, ikkinchisida $3.\n\nEndi CRM’ga qaraymiz. Birinchisidan 6 kishi, ikkinchisidan 12 kishi xarid qilgan. Bitta sotuv $50 va $25 ga tushgan. Sotuv yozib borilmaganda, ikki barobar yaxshi ishlayotgan e’lonni o‘chirib qo‘yardingiz. Xaridorlar haqidagi ma’lumotni Meta’ga qaytarib uzatsa ham bo‘ladi: shunda reklama raqam qoldirishga tayyor har kimni emas, xaridorlarga o‘xshash odamlarni qidiradi.\n\n## Besh qadam: xaridor yo‘lidan kassagacha\n\n1. Xaridoringiz yo‘lini chizamiz: e’londan to‘lovgacha.\n2. Nima sotuv hisoblanishini kelishamiz: to‘lov, avans yoki imzolangan shartnoma.\n3. Manbalarni ulab, haqiqiy e’lon orqali sinov arizasi yuboramiz.\n4. Menejerlarga kartochkani qanday yuritish va qaysi maydonlar majburiyligini ko‘rsatamiz.\n5. Uch ro‘yxatni solishtiramiz: reklama kabineti, CRM va kassa.\n\nTizimni siz tanlaysiz va to‘laysiz, u kompaniyangiz nomiga ochiladi. Biz reklamadan kartochkagacha bo‘lgan yo‘l va hisobot uchun javob beramiz. Ombor hisobi, xodimlarning murakkab ruxsatlari va telefoniyani CRM’ingiz bo‘yicha mutaxassisga topshirgan ma’qul. Kim nima qilishi [reklamani CRM’ga ulash]({a:crm-va-reklama-kim-sozlaydi}) maqolasida yozilgan.\n\n## Qachon oddiy jadval yetadi\n\nUch holatda CRM’ga shoshilmasa ham bo‘ladi:\n\n- Haftasiga bir nechta murojaat keladi. [Google Sheets’dagi shablon]({a:google-sheetsda-crm-shablon}) yetadi.\n- Ariza holatini belgilab boradigan odam yo‘q. Unda har qanday tizim bir oyda bo‘shab qoladi.\n- Murojaat deyarli yo‘q. Avval oqim kerak, bu esa [lidogeneratsiya]({offer:leads}).\n\nSizdan reklama kabineti, sayt va CRM’ga ruxsat, sotuv aslida qanday o‘tishi haqida ochiq suhbat va kartochkalarni kuzatib boradigan bir kishi kerak bo‘ladi. Xaridorni qayerda yo‘qotayotganingizni bilmasangiz, [bepul auditga]({lead}) yozing.",
+  "faq": [
+   [
+    "Qaysi CRM’ni maslahat berasiz?",
+    "Sotuvchilaringiz telefondan qulay ishlaydigan, forma va yozishmadan ariza qabul qiladiganini. Tizimingiz bor bo‘lsa, o‘shandan boshlaymiz."
+   ],
+   [
+    "Reklamani sizga bermasdan, faqat sozlashni buyursa bo‘ladimi?",
+    "Ha, analitika va CRM bizda alohida yo‘nalish. Ruxsat bo‘lsa, boshqa pudratchi yoki xodimingiz yuritayotgan reklamani ham CRM’ga ulasa bo‘ladi."
+   ],
+   [
+    "Menejerlar kartochkani to‘ldirmaydi. Buni tuzatsa bo‘ladimi?",
+    "Qisqa kartochka va har bosqich uchun aniq qoida yordam beradi. Yana haftada bir marta bo‘sh kartochkalarni jamoa bilan ochib ko‘radigan rahbar kerak."
+   ],
+   [
+    "Mijozlarimiz va summalarni ko‘rasizmi?",
+    "Hisobot uchun bitimlarni ko‘rish huquqi yetadi. Ruxsatni siz berasiz va istagan kuni qaytarib olasiz."
+   ],
+   [
+    "Nega Meta kabinetida ariza CRM’dagidan ko‘p?",
+    "Ko‘pincha bir odam formani ikki marta yuborgan, CRM esa takrorini birlashtirgan. Yomonrog‘i ham bo‘ladi: forma bilan aloqa uzilib, arizalar yetib kelmaydi. Buni ikki ro‘yxatni solishtirib tekshiramiz."
+   ]
+  ]
+ },
+ "en": {
+  "title": "CRM and analytics setup in Tashkent — Level Marketing",
+  "desc": "We bring leads from forms, Direct, Telegram, your site and calls into one CRM and connect Pixel and Google Analytics. You see which ad made the sale.",
+  "name": "CRM and analytics",
+  "card": "Every enquiry in one list: where it came from, who replied and how it ended.",
+  "kicker": "CRM and analytics · Tashkent",
+  "h1": "CRM and analytics setup in Tashkent: see who got no reply and which ad sells",
+  "lead": "People write in Direct, phone you, leave a number in a form, and some of them slip through the gaps. We put everything into one list, where each lead has a source, a person in charge and an outcome.",
+  "ticks": [
+   "Meta forms, chats, website and calls in one place",
+   "A lead without a reply is visible to the manager at once",
+   "Each sale is tied to the ad that brought the person",
+   "If you already have a CRM, we work with it"
+  ],
+  "facts": [
+   [
+    "4,927",
+    "TEH enquiries came by chat, outside any form"
+   ],
+   [
+    "42%",
+    "of Beki Kitchen’s call taps became conversations"
+   ],
+   [
+    "90 days",
+    "is how long Meta lets you download form leads"
+   ],
+   [
+    "30 minutes",
+    "is our own time limit for answering a lead"
+   ]
+  ],
+  "incl_h": "What we set up",
+  "incl": [
+   [
+    "Intake",
+    "We connect Meta forms, chats, the website and, if you have telephony, calls. A card opens without manual exports."
+   ],
+   [
+    "Source",
+    "Tags in links, fields for the campaign and the ad. For leads from ads, nobody has to ask how the person heard about you."
+   ],
+   [
+    "Deal stages",
+    "We write down your real path: new, reached, meeting or measuring visit, payment, refusal with a reason."
+   ],
+   [
+    "The unanswered list",
+    "Leads with no call and no message are gathered separately. In the morning it is clear whom to start with."
+   ],
+   [
+    "Pixel and Google Analytics",
+    "We count what people do on the site: sent a form, tapped the phone number, moved to a messenger."
+   ],
+   [
+    "A report for the owner",
+    "Spend, leads, sales and revenue for each ad on one screen. If we run your ads, we go through it in your office once a month."
+   ]
+  ],
+  "body": "## Where enquiries go missing without records\n\nCRM and analytics setup begins with a simple question: where do people write and call from today, and who writes it down?\n\n| Where the person came from | What happens without records | What changes |\n|---|---|---|\n| Meta form | The file is exported once a day, evening leads wait until morning | The card reaches the manager at once |\n| Direct, Telegram | The chat lives in an employee’s phone | The conversation is visible in the client card |\n| Phone call | Nobody knows about the missed one | With telephony connected, a missed call becomes a task |\n| Website | An email that does not name the ad | A lead with its campaign and ad |\n| Visit to the store | Not recorded at all | The salesperson notes the source |\n\n[Beki Kitchen]({a:keys-beki-kitchen}) shows why calls matter: the “Call now” button was tapped 6,038 times, while 2,528 conversations lasted over 20 seconds. We developed a CRM for that project so that enquiries would not get lost. At [TEH]({a:keys-teh}), 4,927 of 18,661 enquiries came through chats: counting forms alone would have shown the owner less than three quarters of the picture.\n\nEvening leads and missed calls hurt most. The advertising that brought them is already paid for, and the person simply writes to the next company on the list.\n\n## Two ads: the cheap one and the one that sells\n\nAn illustrative example. Two ads got $300 each. The first brought 300 leads and the second 100, so the ad account praises the first: $1 a lead against $3.\n\nNow look in the CRM. Six people from the first ad bought, and twelve from the second. A sale cost $50 and $25. With no record of sales, you would have switched off the ad that works twice as well. Data on buyers can also be sent back to Meta, so that ads look for people like them instead of anyone willing to leave a number.\n\n## Five steps, from the buyer’s path to the till\n\n1. We draw your buyer’s path from the ad to the payment.\n2. We agree on what counts as a sale: a payment, a deposit or a signed contract.\n3. We connect the sources and send a test lead through a live ad.\n4. We show managers how to keep a card and which fields are required.\n5. We compare three lists: the ad account, the CRM and the till.\n\nYou choose and pay for the system, and it is registered to your company. We are responsible for the path from the ad to the card and for the report. Stock control, complex permissions and telephony are better left to a specialist in your CRM. Who does what is laid out in the article on [connecting ads to a CRM]({a:crm-va-reklama-kim-sozlaydi}).\n\n## When a plain spreadsheet is enough\n\nThere is no rush in three cases:\n\n- You get a few enquiries a week. A [Google Sheets template]({a:google-sheetsda-crm-shablon}) is enough.\n- Nobody is ready to update statuses. Any system will be empty within a month.\n- There are hardly any enquiries. You need a flow first, and that is [lead generation]({offer:leads}).\n\nFrom you we need access to the ad account, the website and the CRM, a frank account of how a sale happens, and one person who looks after the cards. If you do not know where you are losing buyers, come for a [free audit]({lead}).",
+  "faq": [
+   [
+    "Which CRM do you recommend?",
+    "One your salespeople can use comfortably on a phone and that accepts leads from forms and chats. If you already have a system, we start with that."
+   ],
+   [
+    "Can we order the setup without running ads with you?",
+    "Yes, analytics and CRM are a separate service of ours. Ads run by another contractor or by your employee can be connected to the CRM too, if we are given access."
+   ],
+   [
+    "Our managers do not fill in the cards. Can that be fixed?",
+    "A short card and a clear rule for each stage help. You also need a manager who opens the empty cards with the team once a week."
+   ],
+   [
+    "Will you see our customers and revenue?",
+    "View-only access to deals is enough for the report. You grant the rights and can take them back any day."
+   ],
+   [
+    "Why does the Meta account show more leads than the CRM?",
+    "Often one person sent the form twice and the CRM merged the duplicates. Sometimes it is worse: the link to the form broke and leads do not arrive. We check by comparing the two lists."
+   ]
+  ]
+ }
+}

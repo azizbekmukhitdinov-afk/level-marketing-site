@@ -1,0 +1,239 @@
+{
+ "ru": {
+  "title": "Маркетинг для ресторанов и кафе в Ташкенте — Level Marketing",
+  "desc": "Реклама ресторана и кафе в Ташкенте: находим пустые часы, снимаем блюда, показываем рекламу людям рядом. В отчёте брони и столы, которые пришли.",
+  "name": "Рестораны и кафе",
+  "card": "Находим часы, когда зал пустует, и делаем под них повод, ролики и рекламу вокруг заведения.",
+  "kicker": "Рестораны и кафе · Ташкент",
+  "h1": "Реклама ресторана и кафе в Ташкенте: начинаем с часов, когда зал пустует",
+  "lead": "Смотрим, в какие дни и часы столы стоят свободными. Под это время подбираем повод: обед, семейный ужин, день рождения. Снимаем блюда и показываем ролики тем, кто живёт или работает недалеко от вас.",
+  "ticks": [
+   "10+ проектов: рестораны, еда и отели",
+   "Обед, банкет и доставка идут отдельными кампаниями",
+   "Рекламу видят только там, откуда к вам реально доедут",
+   "Главная строка отчёта: сколько забронированных столов пришло"
+  ],
+  "facts": [
+   [
+    "10+",
+    "проектов с ресторанами, едой и отелями"
+   ],
+   [
+    "48 часов",
+    "от съёмки до готового короткого ролика"
+   ],
+   [
+    "~3 000",
+    "своих рекламных видео мы разобрали по цифрам"
+   ]
+  ],
+  "incl_h": "Что делаем для ресторана, кафе или кофейни",
+  "incl": [
+   [
+    "Разбор загрузки",
+    "Часы, дни недели, средний чек, банкетный зал. Из этих данных видно, какие столы заполнять в первую очередь."
+   ],
+   [
+    "Повод прийти",
+    "Вместо «вкусно и уютно» пишем конкретно: обед к часу дня, детское меню в выходные, зал на двадцать гостей."
+   ],
+   [
+    "Съёмка еды",
+    "Блюдо крупным планом в первые секунды, потом цена, адрес и часы работы. За съёмочный день собираем ролики под разные поводы."
+   ],
+   [
+    "Реклама вокруг заведения",
+    "Для обеда берём соседние кварталы, для ужина и банкета шире. Доставку показываем только там, куда вы возите."
+   ],
+   [
+    "Карты и профиль",
+    "Проверяем, чтобы в Google и Яндекс Картах и в Instagram совпадали адрес, часы, меню и способ забронировать."
+   ],
+   [
+    "Учёт гостей",
+    "Администратор отмечает, откуда пришла бронь. Если таблицы мало, настраиваем CRM с базой постоянных гостей."
+   ]
+  ],
+  "body": "## Какой повод под какие часы\n\nРеклама ресторана со словами «приходите к нам» не помогает ни обеду, ни банкету. Сначала находим пустое место в расписании, потом решаем, чем его занять.\n\n| Где пусто | Что рекламируем | Куда ведём человека | Что считаем |\n|---|---|---|---|\n| Обед в будни | Комплекс с ценой и временем подачи | Сообщение или звонок | Гости, которые назвали рекламу |\n| Вечер со вторника по четверг | Ужин для семьи или компании | Бронь стола | Столы, которые пришли |\n| Банкетный зал | День рождения или корпоратив с ценой на гостя | Форма с датой и числом гостей | Подтверждённые банкеты |\n| Кухня свободна днём | Доставка в ближайшие районы | Telegram или сайт | Заказы и повторные заказы |\n\nЕсли пустых мест несколько, берём сначала то, где прибыль со стола выше. С одним поводом быстрее понятно, сработал он или нет.\n\nЦели кампаний, радиусы и расписание показов подробно разобраны в статье [о таргете для ресторана]({a:restoran-target-reklama}).\n\n## Почему мы не называем среднюю цену заявки\n\nПо клиникам и магазинам мы показываем цифры, а по ресторанам нет. Рекламный кабинет видит переписку, но не видит, пришёл ли гость и на какую сумму поел. Средняя цена сообщения выглядела бы красиво и ничего вам не сказала.\n\nСчитаем по-другому. Условный пример: на рекламу ужинов ушло $200, забронировали 40 столов, пришли 32. Один занятый стол обошёлся примерно в $6,3. Сравните эту сумму с прибылью со стола, а не с чеком, и станет понятно, продолжать или менять повод.\n\n## Что нужно от заведения\n\n1. Человек, который отвечает на сообщения и звонки, пока идёт реклама. Вопрос «есть ли стол на вечер» через час уже не нужен.\n2. Официанты и администратор, которые знают, что именно обещано в ролике.\n3. Время на кухне для съёмки, желательно до открытия, и повар, который согласен готовить при камере.\n4. Отметка «из рекламы» у каждой брони.\n5. Актуальные цены. Если меню дорожает, предупредите заранее, чтобы в рекламе не осталась старая сумма.\n\nЗа базой гостей стоит следить с самого начала. Кондитер Юсуф Пайзиев из Mycake в видеоотзыве говорит о ней так: «Работать с клиентами стало намного легче, появилась и своя база клиентов». Про настройку есть страница [CRM и аналитика]({offer:crm}), а вернуть гостя без рекламы помогает [Telegram-канал ресторана]({a:restoran-telegram-kanal}).\n\n## Когда сначала кухня и карты, а потом реклама\n\n- На картах плохие отзывы о еде или сервисе, и на них никто не отвечает. Гость из рекламы первым делом откроет карту.\n- Кухня не справляется уже сейчас, и ждать приходится по часу.\n- У вас маленькая кофейня в проходном месте. Начните с карт и вывески, порядок действий есть в статье [о маркетинге ресторана и кафе]({a:restoran-kafe-marketing}).\n\nЕсли нужны только ролики без рекламы, подойдёт [съёмка Reels]({svc:video}).\n\nНапишите в [заявке]({lead}), какие дни у вас самые тихие. На бесплатном аудите посмотрим профиль и карты и предложим первый повод.",
+  "faq": [
+   [
+    "Гости придут в первый же вечер?",
+    "Обещать этого нельзя. Первые дни платформа подбирает, кому показывать рекламу, поэтому выводы делаем через две-три недели и по пришедшим столам."
+   ],
+   [
+    "Нужна ли скидка, чтобы реклама сработала?",
+    "Необязательно. Сначала пробуем понятный повод с ценой: обед к часу дня или зал на двадцать гостей. Скидку оставляем для часов, которые иначе не заполнить."
+   ],
+   [
+    "Кто снимает блюда?",
+    "Наш видеограф приезжает к вам. С вас кухня, продукты и повар, сценарий и список кадров присылаем заранее."
+   ],
+   [
+    "Можно рекламировать одну доставку, без зала?",
+    "Да. Показываем её только в районах, куда вы возите, и отдельно от рекламы зала: у них разные люди и разные расчёты."
+   ],
+   [
+    "Мы открываемся через месяц. Уже пора?",
+    "Самое время. До открытия нужно успеть снять блюда, заполнить карты и профиль, а саму рекламу открытия обычно включают за две-три недели."
+   ]
+  ]
+ },
+ "uz": {
+  "title": "Toshkentda restoran va kafe marketingi — Level Marketing",
+  "desc": "Toshkentda restoran va kafe reklamasi: bo‘sh soatlarni topamiz, taomlarni suratga olamiz, reklamani yaqin atrofga ko‘rsatamiz. Hisobotda bron va kelgan stollar.",
+  "name": "Restoran va kafelar",
+  "card": "Zal bo‘sh turadigan soatlarni topib, shu vaqtga taklif, rolik va atrofdagilarga reklama tayyorlaymiz.",
+  "kicker": "Restoran va kafe · Toshkent",
+  "h1": "Toshkentda restoran va kafe reklamasi: ishni zal bo‘sh turadigan soatlardan boshlaymiz",
+  "lead": "Qaysi kun va soatda stollar bo‘sh turishini ko‘ramiz. Shu vaqtga mos taklif topamiz: tushlik, oilaviy kechki ovqat, tug‘ilgan kun. Taomlarni suratga olib, roliklarni sizga yaqin yashaydigan yoki ishlaydigan odamlarga ko‘rsatamiz.",
+  "ticks": [
+   "10 dan ortiq loyiha: restoran, oziq-ovqat va mehmonxona",
+   "Tushlik, banket va yetkazib berish alohida kampaniyada",
+   "Reklama mehmon haqiqatan keladigan masofada ko‘rsatiladi",
+   "Hisobotdagi asosiy qator: bron qilingan stollardan nechtasi keldi"
+  ],
+  "facts": [
+   [
+    "10+",
+    "loyiha: restoran, oziq-ovqat va mehmonxona"
+   ],
+   [
+    "48 soat",
+    "suratga olishdan tayyor qisqa rolikkacha"
+   ],
+   [
+    "~3 000",
+    "o‘z reklama videomizni raqamlar bo‘yicha ko‘rib chiqqanmiz"
+   ]
+  ],
+  "incl_h": "Restoran, kafe yoki qahvaxona uchun nima qilamiz",
+  "incl": [
+   [
+    "Bandlik tahlili",
+    "Soatlar, hafta kunlari, o‘rtacha chek, banket zali. Shu ma’lumotdan birinchi navbatda qaysi stollarni to‘ldirish kerakligi ko‘rinadi."
+   ],
+   [
+    "Kelish uchun sabab",
+    "«Mazali va shinam» deb yozmaymiz. Aniq aytamiz: soat birga tayyor tushlik, dam olish kuni bolalar menyusi, yigirma kishilik zal."
+   ],
+   [
+    "Taomni suratga olish",
+    "Birinchi soniyalarda taom yaqindan, keyin narx, manzil va ish vaqti. Bir kunlik suratga olishdan bir nechta taklifga rolik chiqadi."
+   ],
+   [
+    "Atrofdagilarga reklama",
+    "Tushlik uchun qo‘shni mahallalar, kechki ovqat va banket uchun kengroq hudud. Yetkazib berish faqat siz boradigan joylarda ko‘rinadi."
+   ],
+   [
+    "Xarita va profil",
+    "Google va Yandex xaritalarida hamda Instagram’da manzil, ish vaqti, menyu va bron qilish yo‘li bir xil ekanini tekshiramiz."
+   ],
+   [
+    "Mehmonlar hisobi",
+    "Administrator bron qayerdan kelganini belgilaydi. Jadval kamlik qilsa, doimiy mehmonlar bazasi bilan CRM sozlaymiz."
+   ]
+  ],
+  "body": "## Qaysi soatga qanday taklif\n\n«Bizga keling» degan restoran reklamasi tushlikka ham, banketga ham yordam bermaydi. Avval jadvaldagi bo‘sh joyni topamiz, keyin uni nima bilan to‘ldirishni hal qilamiz.\n\n| Qayer bo‘sh | Nimani reklama qilamiz | Odam qayerga yozadi | Nimani sanaymiz |\n|---|---|---|---|\n| Ish kunlari tushlik | Narxi va tayyor bo‘lish vaqti aytilgan to‘plam | Xabar yoki qo‘ng‘iroq | «Reklamadan keldim» degan mehmonlar |\n| Seshanbadan payshanbagacha kechqurun | Oila yoki do‘stlar uchun kechki ovqat | Stol broni | Kelgan stollar |\n| Banket zali | Tug‘ilgan kun yoki korporativ, bir mehmon narxi bilan | Sana va mehmon soni so‘raladigan forma | Tasdiqlangan banketlar |\n| Kunduzi oshxona bo‘sh | Yaqin tumanlarga yetkazib berish | Telegram yoki sayt | Buyurtma va qayta buyurtmalar |\n\nBo‘sh joy bir nechta bo‘lsa, avval stoldan qoladigan foyda ko‘proq bo‘lganini olamiz. Taklif bitta bo‘lsa, ishlagan-ishlamagani tezroq bilinadi.\n\nKampaniya maqsadi, radius va ko‘rsatish vaqti [restoran uchun target]({a:restoran-target-reklama}) maqolasida batafsil yozilgan.\n\n## Nega o‘rtacha ariza narxini aytmaymiz\n\nKlinika va do‘konlar bo‘yicha raqam ko‘rsatamiz, restoran bo‘yicha yo‘q. Reklama kabineti yozishmani ko‘radi, mehmon kelganini va qancha hisob to‘laganini ko‘rmaydi. O‘rtacha xabar narxi chiroyli ko‘rinardi-yu, sizga hech narsa aytmasdi.\n\nBiz boshqacha hisoblaymiz. Shartli misol: kechki ovqat reklamasiga $200 ketdi, 40 ta stol bron qilindi, 32 tasi keldi. Bitta band stol taxminan $6,3 ga tushdi. Bu summani chek bilan emas, bitta stoldan qoladigan foyda bilan solishtiring: davom etish kerakmi yoki taklifni almashtirishmi, shunda bilinadi.\n\n## Sizdan nima kerak\n\n1. Reklama ketayotgan paytda xabar va qo‘ng‘iroqqa javob beradigan odam. «Kechqurunga joy bormi» degan savol bir soatdan keyin eskiradi.\n2. Rolikda nima va’da qilinganini biladigan ofitsiant va administrator.\n3. Suratga olish uchun oshxonada vaqt, yaxshisi ochilishdan oldin, va kamera oldida pishirishga rozi oshpaz.\n4. Har bir bronda «reklamadan» belgisi.\n5. To‘g‘ri narxlar. Menyu qimmatlashadigan bo‘lsa, oldindan ayting, reklamada eski summa qolib ketmasin.\n\nMehmonlar bazasini boshidan yig‘ib borgan ma’qul. Mycake qandolatchisi Yusuf Payziyev video fikrida shunday deydi: «Klientlar bilan ishlash ancha osonlashdi, klientlar bazasiga ham ega bo‘ldim». Sozlash haqida [CRM va analitika]({offer:crm}) sahifasi bor, mehmonni reklamasiz qaytarishga esa [restoranning Telegram kanali]({a:restoran-telegram-kanal}) yordam beradi.\n\n## Qachon avval oshxona va xarita, keyin reklama\n\n- Xaritada taom yoki xizmat haqida yomon sharhlar turibdi va ularga hech kim javob bermagan. Reklamadan kelgan mehmon birinchi bo‘lib xaritani ochadi.\n- Oshxona hozirning o‘zida ulgurmayapti, mehmon bir soatlab kutyapti.\n- Odam ko‘p o‘tadigan joyda kichik qahvaxonangiz bor. Xarita va peshlavhadan boshlang, tartibi [restoran va kafe marketingi]({a:restoran-kafe-marketing}) maqolasida.\n\nReklamasiz, faqat rolik kerak bo‘lsa, [Reels suratga olish]({svc:video}) xizmati to‘g‘ri keladi.\n\n[Arizada]({lead}) qaysi kunlar eng tinch o‘tishini yozing. Bepul auditda profil va xaritalaringizni ko‘rib, qaysi taklifdan boshlashni aytamiz.",
+  "faq": [
+   [
+    "Mehmonlar birinchi kechadayoq keladimi?",
+    "Bunga va’da berib bo‘lmaydi. Dastlabki kunlari platforma reklamani kimga ko‘rsatishni tanlaydi, shuning uchun xulosani ikki-uch haftadan keyin, kelgan stollarga qarab chiqaramiz."
+   ],
+   [
+    "Reklama ishlashi uchun chegirma kerakmi?",
+    "Shart emas. Avval narxi aytilgan aniq taklifni sinaymiz: soat birga tayyor tushlik yoki yigirma kishilik zal. Chegirmani boshqa yo‘l bilan to‘lmaydigan soatlarga qoldiramiz."
+   ],
+   [
+    "Taomlarni kim suratga oladi?",
+    "Videografimiz sizga boradi. Oshxona, masalliq va oshpaz sizdan, ssenariy va kadrlar ro‘yxatini oldindan yuboramiz."
+   ],
+   [
+    "Zalsiz, faqat yetkazib berishni reklama qilsa bo‘ladimi?",
+    "Ha. Uni faqat siz yetkazadigan tumanlarda va zal reklamasidan alohida ko‘rsatamiz: odamlari ham, hisobi ham boshqa."
+   ],
+   [
+    "Bir oydan keyin ochilamiz. Hozir murojaat qilsak ertami?",
+    "Ayni vaqti. Ochilishgacha taomlarni suratga olish, xarita va profilni to‘ldirish kerak, ochilish reklamasi esa odatda ikki-uch hafta oldin yoqiladi."
+   ]
+  ]
+ },
+ "en": {
+  "title": "Restaurant and café marketing in Tashkent — Level Marketing",
+  "desc": "Restaurant and café advertising in Tashkent: we find the empty hours, film your dishes and show ads to people nearby. The report counts tables that turned up.",
+  "name": "Restaurants and cafés",
+  "card": "We find the hours when the room is empty and build a reason, videos and local ads around them.",
+  "kicker": "Restaurants and cafés · Tashkent",
+  "h1": "Restaurant and café advertising in Tashkent: we begin with the hours when tables are empty",
+  "lead": "We look at the days and hours when tables stand free and find a reason to come at that time: lunch, a family dinner, a birthday. Then we film your dishes and show the videos to people who live or work nearby.",
+  "ticks": [
+   "10+ projects with restaurants, food businesses and hotels",
+   "Lunch, banquets and delivery run as separate campaigns",
+   "Ads are shown only as far away as guests will really travel",
+   "The main line in the report: how many booked tables turned up"
+  ],
+  "facts": [
+   [
+    "10+",
+    "projects with restaurants, food and hotels"
+   ],
+   [
+    "48 hours",
+    "from filming to a finished short video"
+   ],
+   [
+    "~3,000",
+    "of our own ad videos analysed by the numbers"
+   ]
+  ],
+  "incl_h": "What we do for a restaurant, café or coffee shop",
+  "incl": [
+   [
+    "A look at your busy hours",
+    "Times, weekdays, average bill, the banquet room. This shows which tables need filling first."
+   ],
+   [
+    "A reason to come",
+    "Instead of “tasty and cosy” we are specific: lunch on the table by one, a children’s menu at weekends, a room for twenty guests."
+   ],
+   [
+    "Filming the food",
+    "The dish close up in the first seconds, then the price, address and opening hours. One filming day gives videos for several occasions."
+   ],
+   [
+    "The distance guests travel",
+    "The neighbouring blocks for lunch, a wider circle for dinner and banquets. Delivery ads appear only where you deliver."
+   ],
+   [
+    "Maps and profile",
+    "We check that Google Maps, Yandex Maps and Instagram show the same address, hours, menu and way to book."
+   ],
+   [
+    "Counting guests",
+    "Your host or manager marks where each booking came from. If a spreadsheet is not enough, we set up a CRM with a base of regulars."
+   ]
+  ],
+  "body": "## Which occasion fits which hours\n\nRestaurant advertising that just says “come and visit us” helps neither lunch nor banquets. We find the gap in the week first and then decide what should fill it.\n\n| Where it is empty | What we advertise | Where people respond | What we count |\n|---|---|---|---|\n| Weekday lunch | A set meal with its price and serving time | Message or call | Guests who mentioned the ad |\n| Tuesday to Thursday evenings | Dinner for a family or a group | Table booking | Tables that turned up |\n| Banquet room | A birthday or company party priced per guest | A form with the date and number of guests | Confirmed banquets |\n| A quiet kitchen in the daytime | Delivery to the nearest districts | Telegram or website | Orders and repeat orders |\n\nIf there are several gaps, we take the one with the higher profit per table first. With a single occasion it is quicker to see whether it worked.\n\nCampaign goals, distances and ad schedules are set out in our guide to [restaurant ads]({a:restoran-target-reklama}).\n\n## Why we don’t quote an average cost per lead\n\nWe publish figures for clinics and shops, but not for restaurants. An ad account sees a chat. It does not see whether the guest came or how much they spent. An average cost per message would look good and tell you nothing.\n\nWe count differently. Suppose dinner ads cost $200, 40 tables were booked and 32 turned up. Each occupied table cost about $6.30. Compare that with your profit per table rather than with the bill, and you will know whether to carry on or change the occasion.\n\n## What we need from the venue\n\n1. Someone to answer messages and calls while the ads run. “Is there a table tonight?” is out of date an hour later.\n2. Waiters and a manager who know exactly what the video promises.\n3. Time in the kitchen for filming, ideally before opening, and a cook who is happy to work on camera.\n4. A “from the ad” mark on every booking.\n5. Correct prices. If the menu is about to go up, warn us in advance so that no ad shows the old sum.\n\nIt pays to build a guest base from the start. Yusuf Payziyev, the confectioner behind Mycake, says in his video review: “Working with clients became much easier, and I got my own client base.” Setting one up is described on the [CRM and analytics]({offer:crm}) page, and a [Telegram channel for the restaurant]({a:restoran-telegram-kanal}) brings guests back without ads.\n\n## When the kitchen and the maps come first\n\n- Your map listing has bad reviews of the food or service and nobody has replied. A guest who saw the ad opens the map first.\n- The kitchen is already struggling and people wait an hour for their food.\n- You have a small coffee shop on a busy street. Start with maps and the sign; the order of steps is in [restaurant and café marketing]({a:restoran-kafe-marketing}).\n\nIf you only need videos and no ads, look at [Reels production]({svc:video}).\n\nTell us in your [request]({lead}) which days are the quietest. At the free audit we will look at your profile and map listings and suggest the first occasion.",
+  "faq": [
+   [
+    "Will guests come on the very first evening?",
+    "Nobody can promise that. In the first days the platform is still working out whom to show the ads to, so we judge after two or three weeks, by tables that turned up."
+   ],
+   [
+    "Do we need a discount for the ads to work?",
+    "Not necessarily. We first try a clear occasion with a price, such as lunch on the table by one or a room for twenty guests. A discount is kept for the hours that nothing else will fill."
+   ],
+   [
+    "Who films the dishes?",
+    "Our videographer comes to you. You provide the kitchen, ingredients and cook; we send the script and shot list in advance."
+   ],
+   [
+    "Can we advertise delivery only, without the dining room?",
+    "Yes. It is shown only in the districts you deliver to and kept apart from ads for the dining room, because the people and the sums are different."
+   ],
+   [
+    "We open in a month. Is it too early to come to you?",
+    "It is the right time. Before opening there are dishes to film and maps and a profile to fill in, while the opening ads themselves usually start two or three weeks ahead."
+   ]
+  ]
+ }
+}

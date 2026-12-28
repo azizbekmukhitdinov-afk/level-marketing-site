@@ -1,0 +1,239 @@
+{
+ "ru": {
+  "title": "Реклама в Google в Ташкенте под ключ — Level Marketing",
+  "desc": "Контекстная реклама в Google в Ташкенте: проверяем спрос, собираем запросы на русском и узбекском, пишем объявления, считаем звонки и заявки.",
+  "name": "Реклама в Google",
+  "card": "Поисковая реклама для тех, кого уже ищут: запросы на двух языках, минус-слова, учёт звонков.",
+  "kicker": "Google Ads · Ташкент",
+  "h1": "Реклама в Google в Ташкенте: сначала проверим, ищут ли вас, потом потратим бюджет",
+  "lead": "Контекстная реклама показывает объявление человеку, который сам набрал «ремонт кондиционера» или «автошкола Юнусабад». Смотрим, сколько таких запросов в вашей теме, и запускаем поиск там, где спрос есть.",
+  "ticks": [
+   "Запросы на русском и на узбекском, латиницей и кириллицей",
+   "Список минус-слов готов до первого показа",
+   "Бюджет вы платите напрямую Google, обычно за клик",
+   "Если в поиске вас почти не ищут, скажем об этом сразу"
+  ],
+  "facts": [
+   [
+    "3",
+    "написания одного запроса: русский, латиница, кириллица"
+   ],
+   [
+    "2–4 недели",
+    "нужно, чтобы отладить ключевые и минус-слова"
+   ],
+   [
+    "30 минут",
+    "на ответ по вашей заявке в рабочее время"
+   ]
+  ],
+  "incl_h": "Что входит в ведение Google Ads",
+  "incl": [
+   [
+    "Проверка спроса",
+    "Смотрим, какими словами и как часто вас ищут в вашем городе. Если запросов единицы, говорим об этом до запуска."
+   ],
+   [
+    "Запросы с намерением купить",
+    "Берём «услуга и город», «цена», «проблема». Общие слова вроде «кондиционер» на старте не трогаем."
+   ],
+   [
+    "Тексты объявлений",
+    "В заголовке услуга, которую искали, рядом цена или условие. Телефон и адрес добавляем отдельными полями под объявлением."
+   ],
+   [
+    "Страница после клика",
+    "Проверяем, что на ней именно эта услуга, цена и телефон, а текст есть на узбекском и на русском. Клик на главную страницу часто пропадает зря."
+   ],
+   [
+    "Чистка запросов",
+    "Читаем, по каким фразам объявление показали на самом деле, и закрываем лишние."
+   ],
+   [
+    "Учёт звонков и форм",
+    "Подключаем Google Analytics. Но Google видит лишь нажатие на номер, а не сам разговор, поэтому советуем отдельный номер для рекламы и сводим звонки в CRM."
+   ]
+  ],
+  "body": "## Кому нужен поиск, а кому лента\n\nПоиск забирает спрос, который уже есть. Лента Instagram показывает вещь тем, кто о ней пока не думал. Поэтому первый вопрос звучит так: что делает ваш клиент за минуту до покупки?\n\n| Как у вас покупают | С чего начать | Почему |\n|---|---|---|\n| Срочно: сантехник, эвакуатор, ремонт техники | Google | Человек звонит первому, кто отвечает его запросу |\n| Сравнивают: клиника, автошкола, юрист, курсы | Google, затем Instagram | В поиске находят, в профиле присматриваются |\n| Закупают для компании: оборудование, опт | Google | Закупщик вводит точное название |\n| Новинка, о которой ещё не слышали | Instagram | Искать пока нечего |\n| Покупка по настроению: одежда, декор | Instagram | Решает картинка |\n\nПодробное сравнение — в статье [Google Ads или Meta Ads]({a:google-ads-yoki-meta-ads}). Если ваш случай из двух последних строк, вам нужна [таргетированная реклама]({svc:target}).\n\n## Один клиент, три написания\n\nВ Ташкенте одну и ту же услугу набирают по-разному:\n\n- «ремонт кондиционера ташкент»;\n- «konditsioner ta’miri toshkent»;\n- «кондиционер таъмири тошкент».\n\nЕсли в кампании только русские слова, двое других покупателей вас не увидят. Поэтому собираем все варианты в один список.\n\nЕсть ограничение, о котором лучше знать заранее. Узбекского нет в списке языков Google Ads, и объявления на нём площадка отклоняет (проверили в декабре 2026 года, перед запуском посмотрим ещё раз). Само объявление пишем на русском, а узбекский текст ждёт человека на странице. Подробнее: [как ищут на узбекском]({a:lotin-kirill-qidiruv}) и [на каком языке давать рекламу]({a:reklama-tili-ozbek-yoki-rus}).\n\nРядом ведём второй список: слова, по которым показываться нельзя. «Вакансия», «своими руками», «бесплатно», «скачать» — такие клики стоят денег, а звонка после них не будет. Узбекские варианты этих слов добавляем туда же.\n\n## Как посчитать бюджет заранее\n\nЦену клика каждый раз решает аукцион, она зависит от темы, слова и качества страницы. До проверки спроса любая сумма будет догадкой. Считаем по шагам:\n\n1. Сколько новых клиентов в месяц вам нужно.\n2. Сколько из десяти обратившихся покупают. Эту цифру знаете только вы.\n3. Сколько посетителей страницы звонят или оставляют заявку. Это покажет тест.\n4. Умножаем нужное число кликов на среднюю цену клика по вашим словам.\n\nРасчёт с цифрами есть в статье [сколько стоит реклама в Google]({a:google-reklama-narxi}). Кейсов по Google с открытыми цифрами у нас пока нет, поэтому заранее ничего не обещаем. Сравнивать будем на ваших цифрах: во что обошёлся покупатель из поиска и во что из Instagram.\n\n## Когда Google вам не нужен\n\n- **Вас почти не ищут.** Так бывает с новым продуктом и очень узкой темой. Объявление либо не покажут, либо покажут не тем.\n- **Некому взять трубку.** Человек из поиска открывает несколько объявлений подряд и остаётся с тем, кто ответил. Если звонки принимаете только днём, рекламу на ночь выключаем.\n- **Нет страницы, куда вести.** Начните с бесплатной [карточки на картах]({a:biznesni-xaritalarga-qoshish}): она приводит людей из вашего района без рекламного бюджета.\n\nОт вас нужны доступ к сайту, цены, часы работы и честный рассказ, какие звонки стали заказами. Не уверены, есть ли спрос в вашей теме? Проверим это на [бесплатном аудите]({lead}).",
+  "faq": [
+   [
+    "Можно запустить рекламу в Google без сайта?",
+    "Лучше со страницей. Создавать объявления «только для звонков» Google больше не даёт, а кнопка звонка работает рядом со ссылкой на сайт. Хватит одной страницы с ценой, телефоном и формой."
+   ],
+   [
+    "Когда пойдут звонки?",
+    "Первые могут прийти вскоре после запуска. Ещё 2–4 недели уходит на то, чтобы убрать лишние запросы и найти слова, которые приводят покупателей."
+   ],
+   [
+    "Почему клик здесь дороже, чем в Instagram?",
+    "Часто так и есть: за одно слово борются несколько компаний, зато человек уже ищет. Сравнивайте цену заявки и покупки, а не клика."
+   ],
+   [
+    "Мы всегда будем на первой строке?",
+    "Обещать этого нельзя: место определяет аукцион при каждом запросе. На него влияют ставка, качество объявления и страница."
+   ],
+   [
+    "Нас покажут в Google Картах?",
+    "Если привязать к рекламе карточку компании с адресом, объявление может появляться и на картах. Саму карточку заполните заранее, она полезна и без рекламы."
+   ]
+  ]
+ },
+ "uz": {
+  "title": "Toshkentda Google reklama xizmati — Level Marketing",
+  "desc": "Toshkentda Google’da kontekst reklama: talabni tekshiramiz, o‘zbekcha va ruscha so‘rovlarni yig‘amiz, e’lon yozamiz, qo‘ng‘iroq va arizalarni hisoblaymiz.",
+  "name": "Google reklama",
+  "card": "Sizni allaqachon qidirayotganlar uchun reklama: ikki tilda so‘rovlar, minus so‘zlar, qo‘ng‘iroqlar hisobi.",
+  "kicker": "Google Ads · Toshkent",
+  "h1": "Toshkentda Google reklama: avval sizni qidirishadimi, tekshiramiz, keyin pul sarflaymiz",
+  "lead": "Kontekst reklama e’loningizni «konditsioner ta’miri» yoki «avtomaktab Yunusobod» deb o‘zi yozgan odamga ko‘rsatadi. Sohangizda bunday so‘rovlar qancha ekanini ko‘ramiz va reklamani talab bor joyda yoqamiz.",
+  "ticks": [
+   "So‘rovlar o‘zbekcha va ruscha, lotin va kirill yozuvida",
+   "Minus so‘zlar ro‘yxati birinchi ko‘rsatishdan oldin tayyor",
+   "Byudjetni to‘g‘ridan to‘g‘ri Google’ga to‘laysiz, odatda bosish uchun",
+   "Qidiruvda sizni deyarli izlashmasa, buni darrov aytamiz"
+  ],
+  "facts": [
+   [
+    "3 xil",
+    "yozuvda qidirishadi: lotin, kirill va ruscha"
+   ],
+   [
+    "2–4 hafta",
+    "kalit va minus so‘zlarni sozlashga ketadi"
+   ],
+   [
+    "30 daqiqa",
+    "ichida arizangizga javob beramiz, ish vaqtida"
+   ]
+  ],
+  "incl_h": "Google Ads yuritishga nimalar kiradi",
+  "incl": [
+   [
+    "Talabni tekshirish",
+    "Shahringizda sizni qaysi so‘zlar bilan va qanchalik ko‘p qidirishlarini ko‘ramiz. So‘rov juda kam bo‘lsa, ishga tushirishdan oldin aytamiz."
+   ],
+   [
+    "Xarid niyati bor so‘rovlar",
+    "«Xizmat va shahar», «narxi», «muammo» turidagi so‘zlarni olamiz. «Konditsioner» kabi umumiy so‘zlarga boshida tegmaymiz."
+   ],
+   [
+    "E’lon matnlari",
+    "Sarlavhada odam qidirgan xizmat, yonida narx yoki shart turadi. Telefon va manzil e’lon ostida alohida ko‘rinadi."
+   ],
+   [
+    "Bosgandan keyingi sahifa",
+    "Unda aynan shu xizmat, narx va telefon borligini, matn o‘zbekcha ham, ruscha ham yozilganini tekshiramiz. Bosh sahifaga olib borgan bosish ko‘pincha bekor ketadi."
+   ],
+   [
+    "So‘rovlarni tozalash",
+    "E’lon aslida qaysi so‘zlar bo‘yicha chiqqanini o‘qiymiz va keraksizini yopamiz."
+   ],
+   [
+    "Qo‘ng‘iroq va formalar hisobi",
+    "Google Analytics’ni ulaymiz. Lekin Google faqat raqam bosilganini ko‘radi, suhbatni emas. Shuning uchun reklamaga alohida raqam olishni maslahat beramiz va qo‘ng‘iroqlarni CRM’da jamlaymiz."
+   ]
+  ],
+  "body": "## Kimga qidiruv, kimga lenta kerak\n\nQidiruv tayyor talabni oladi. Instagram lentasi esa mahsulotni u haqida hali o‘ylamagan odamga ko‘rsatadi. Shuning uchun birinchi savol shunday: mijozingiz xariddan bir daqiqa oldin nima qiladi?\n\n| Sizdan qanday sotib olishadi | Nimadan boshlash | Nega |\n|---|---|---|\n| Shoshilinch: santexnik, evakuator, texnika ta’miri | Google | Odam so‘roviga mos chiqqan birinchi raqamga qo‘ng‘iroq qiladi |\n| Solishtirib: klinika, avtomaktab, yurist, kurslar | Google, keyin Instagram | Qidiruvda topadi, sahifada yaqindan tanishadi |\n| Kompaniya uchun: uskuna, ulgurji tovar | Google | Xaridor aniq nomini yozadi |\n| Hali hech kim eshitmagan yangilik | Instagram | Qidiradigan narsaning o‘zi yo‘q |\n| Kayfiyatga qarab: kiyim, dekor | Instagram | Qarorni rasm hal qiladi |\n\nBatafsil taqqoslash [Google Ads yoki Meta Ads]({a:google-ads-yoki-meta-ads}) maqolasida. Sizniki oxirgi ikki qatorda bo‘lsa, [target reklama]({svc:target}) to‘g‘ri keladi.\n\n## Bitta mijoz, uch xil yozuv\n\nToshkentda bitta xizmatni har kim har xil yozib qidiradi:\n\n- o‘zbekcha, lotin yozuvida: «konditsioner ta’miri toshkent»;\n- o‘zbekcha, kirill yozuvida;\n- ruscha.\n\nKampaniyada faqat bitta yozuvdagi so‘zlar bo‘lsa, qolgan ikki xaridor sizni ko‘rmaydi. Shuning uchun hamma variantni bitta ro‘yxatga yig‘amiz.\n\nOldindan bilib qo‘yish kerak bo‘lgan bitta cheklov bor. Google Ads tillari ro‘yxatida o‘zbek tili yo‘q, o‘zbekcha e’lonni platforma rad etadi (2026-yil dekabrda tekshirdik, ishga tushirishdan oldin yana qaraymiz). E’lonning o‘zini ruscha yozamiz, o‘zbekcha matn esa odamni sahifada kutib oladi. Batafsil: [o‘zbekcha qanday qidirishadi]({a:lotin-kirill-qidiruv}) va [reklamani qaysi tilda berish kerak]({a:reklama-tili-ozbek-yoki-rus}).\n\nYonida ikkinchi ro‘yxat turadi: qaysi so‘zlarda ko‘rinmasligimiz kerak. «Vakansiya», «o‘z qo‘lim bilan», «bepul», «yuklab olish» — bunday bosishlar pul turadi, qo‘ng‘iroq esa bo‘lmaydi. Ruscha variantlarini ham shu ro‘yxatga qo‘shamiz.\n\n## Byudjetni oldindan qanday hisoblash mumkin\n\nBosish narxini har safar auksion belgilaydi, u mavzu, so‘z va sahifa sifatiga bog‘liq. Talabni tekshirmasdan aytilgan har qanday summa taxmin bo‘ladi. Qadamma-qadam hisoblaymiz:\n\n1. Oyiga sizga nechta yangi mijoz kerak.\n2. Murojaat qilgan o‘n kishidan nechtasi sotib oladi. Bu raqamni faqat siz bilasiz.\n3. Sahifaga kirganlarning qanchasi qo‘ng‘iroq qiladi yoki ariza qoldiradi. Buni test ko‘rsatadi.\n4. Kerakli bosishlar sonini so‘zlaringizning o‘rtacha bosish narxiga ko‘paytiramiz.\n\nRaqamlar bilan hisob [Google’da reklama narxi]({a:google-reklama-narxi}) maqolasida bor. Google bo‘yicha raqamlari ochiq keysimiz hozircha yo‘q, shuning uchun oldindan hech narsa va’da qilmaymiz. Sizning raqamlaringizda solishtiramiz: qidiruvdan kelgan xaridor qanchaga tushdi, Instagram’dan kelgani qanchaga.\n\n## Google sizga qachon kerak emas\n\n- **Sizni deyarli qidirishmaydi.** Yangi mahsulot va juda tor mavzuda shunday bo‘ladi. E’lon yo chiqmaydi, yo begona odamga chiqadi.\n- **Go‘shakni ko‘taradigan odam yo‘q.** Qidirayotgan odam ketma-ket bir nechta e’lonni ochadi va javob bergani bilan qoladi. Qo‘ng‘iroqni faqat kunduzi qabul qilsangiz, tunda reklamani o‘chirib qo‘yamiz.\n- **Olib boradigan sahifa yo‘q.** Bepul [xaritadagi kartochkadan]({a:biznesni-xaritalarga-qoshish}) boshlang: u tumaningizdagi odamlarni reklama pulisiz olib keladi.\n\nSizdan saytga ruxsat, narxlar, ish vaqti va qaysi qo‘ng‘iroqlar buyurtmaga aylangani haqida ochiq gap kerak. Sohangizda talab bor-yo‘qligiga ishonchingiz komil emasmi? Buni [bepul auditda]({lead}) tekshirib beramiz.",
+  "faq": [
+   [
+    "Saytsiz Google’da reklama bersa bo‘ladimi?",
+    "Sahifa bo‘lgani yaxshi. «Faqat qo‘ng‘iroq» e’lonini Google endi yaratishga ruxsat bermaydi, qo‘ng‘iroq tugmasi esa saytga havola yonida ishlaydi. Narx, telefon va forma yozilgan bitta sahifa yetadi."
+   ],
+   [
+    "Qo‘ng‘iroqlar qachon boshlanadi?",
+    "Birinchilari ishga tushgandan keyin tez kelishi mumkin. Keraksiz so‘rovlarni yopish va xaridor olib keladigan so‘zlarni topishga yana 2–4 hafta ketadi."
+   ],
+   [
+    "Nega bu yerda bosish Instagram’dan qimmatroq?",
+    "Ko‘pincha shunday: bitta so‘z uchun bir nechta kompaniya raqobat qiladi, lekin odam o‘zi qidirib turibdi. Bosishni emas, ariza va xarid narxini solishtiring."
+   ],
+   [
+    "E’lonimiz doim birinchi qatorda turadimi?",
+    "Bunga va’da berib bo‘lmaydi: o‘rinni har bir so‘rovda auksion hal qiladi. Unga stavka, e’lon sifati va sahifa ta’sir qiladi."
+   ],
+   [
+    "Google xaritalarida ham chiqamizmi?",
+    "Reklamaga manzilli kompaniya kartochkasini ulasak, e’lon xaritada ham chiqishi mumkin. Kartochkani oldindan to‘ldiring, u reklamasiz ham foyda beradi."
+   ]
+  ]
+ },
+ "en": {
+  "title": "Google Ads in Tashkent: search advertising — Level Marketing",
+  "desc": "Google search ads in Tashkent: we check demand, collect queries in Russian and Uzbek, write the ads, cut wasted clicks and count calls and enquiries.",
+  "name": "Google Ads",
+  "card": "Search ads for people already looking for you: queries in two languages, negative keywords, call tracking.",
+  "kicker": "Google Ads · Tashkent",
+  "h1": "Google Ads in Tashkent: we check that people search for you before spending the budget",
+  "lead": "Search advertising shows your ad to someone who has just typed “air conditioner repair” or “driving school Yunusabad”. We look at how many such searches your field has and launch where the demand is real.",
+  "ticks": [
+   "Queries in Russian and in Uzbek, Latin and Cyrillic",
+   "A list of negative keywords ready before the first impression",
+   "You pay Google directly, usually per click",
+   "If hardly anyone searches for you, we say so at once"
+  ],
+  "facts": [
+   [
+    "3",
+    "spellings of one query: Russian, Latin, Cyrillic"
+   ],
+   [
+    "2–4 weeks",
+    "to tune the keywords and negative keywords"
+   ],
+   [
+    "30 minutes",
+    "to answer your request during working hours"
+   ]
+  ],
+  "incl_h": "What running Google Ads includes",
+  "incl": [
+   [
+    "Demand check",
+    "We see which words people use and how often they search in your city. If there are only a handful of searches, you hear it before launch."
+   ],
+   [
+    "Queries with intent to buy",
+    "We take “service plus city”, “price” and “problem” phrases. General words such as “air conditioner” are left alone at the start."
+   ],
+   [
+    "Ad copy",
+    "The headline names the service people searched for, next to a price or a condition. Your phone number and address go into separate fields below the ad."
+   ],
+   [
+    "The page after the click",
+    "We check that it shows this very service, a price and a phone number, with the text in both Uzbek and Russian. A click sent to the home page is often wasted."
+   ],
+   [
+    "Query clean-up",
+    "We read which phrases actually triggered the ad and block the ones you do not need."
+   ],
+   [
+    "Counting calls and forms",
+    "We connect Google Analytics. Google sees only a tap on the number, not the conversation, so we advise a separate number for the ads and gather the calls in your CRM."
+   ]
+  ],
+  "body": "## Who needs search and who needs the feed\n\nSearch picks up demand that already exists. The Instagram feed shows a product to people who were not thinking about it. So the first question is this: what does your customer do a minute before buying?\n\n| How people buy from you | Where to start | Why |\n|---|---|---|\n| Urgently: plumber, tow truck, appliance repair | Google | They call the first result that matches their search |\n| By comparing: clinic, driving school, lawyer, courses | Google, then Instagram | They find you in search and take a closer look on the profile |\n| For a company: equipment, wholesale | Google | The buyer types the exact name |\n| Something new nobody has heard of | Instagram | There is nothing to search for yet |\n| On impulse: clothes, home décor | Instagram | The picture decides |\n\nA detailed comparison is in [Google Ads vs Meta Ads]({a:google-ads-yoki-meta-ads}). If you are in the last two rows, you need [paid social ads]({svc:target}).\n\n## One customer, three spellings\n\nPeople in Tashkent type the same service in different ways:\n\n- in Russian;\n- in Uzbek with Latin letters: “konditsioner ta’miri toshkent”;\n- in Uzbek with Cyrillic letters.\n\nIf a campaign holds only one spelling, the other two buyers never see you. So we collect all the versions in one list.\n\nThere is a limit worth knowing in advance. Uzbek is not on the list of Google Ads languages, and the platform rejects ads written in it (checked in December 2026, and we look again before launch). The ad itself is written in Russian, and the Uzbek text waits for the person on your page. More on this: [how people search in Uzbek]({a:lotin-kirill-qidiruv}) and [which language to advertise in]({a:reklama-tili-ozbek-yoki-rus}).\n\nNext to it we keep a second list: words that must not trigger the ad. “Jobs”, “do it yourself”, “free”, “download”: these clicks cost money and never turn into a call. Their Russian and Uzbek versions go on the list too.\n\n## How to estimate the budget in advance\n\nThe price of a click is set by an auction each time and depends on the topic, the word and the quality of your page. Before a demand check any figure is a guess. We go step by step:\n\n1. How many new customers a month you need.\n2. How many out of ten people who contact you buy. Only you know this number.\n3. How many visitors to the page call or leave a request. A test will show it.\n4. We multiply the clicks you need by the average click price for your words.\n\nThere is a worked example in [what Google advertising costs]({a:google-reklama-narxi}). We have no Google case with open figures yet, so we promise nothing in advance. We will compare using your own figures: what a buyer from search cost and what a buyer from Instagram cost.\n\n## When you do not need Google\n\n- **Hardly anyone searches for you.** This happens with new products and very narrow fields. The ad is either not shown or shown to the wrong people.\n- **Nobody can pick up the phone.** A person who searches opens several ads in a row and stays with whoever answers. If you take calls only in the daytime, we switch the ads off at night.\n- **There is no page to send people to.** Start with a free [listing on the maps]({a:biznesni-xaritalarga-qoshish}): it brings people from your area without an ad budget.\n\nFrom you we need access to the website, prices, opening hours and an honest account of which calls became orders. Not sure there is demand in your field? We will check it in a [free audit]({lead}).",
+  "faq": [
+   [
+    "Can we advertise on Google without a website?",
+    "It is better to have a page. Google no longer lets anyone create call-only ads, and the call button works alongside a link to a website. One page with a price, a phone number and a form is enough."
+   ],
+   [
+    "When will the calls start?",
+    "The first ones may come soon after launch. It takes another 2–4 weeks to remove irrelevant searches and find the words that bring buyers."
+   ],
+   [
+    "Why is a click more expensive than on Instagram?",
+    "It often is: several companies compete for the same word, but the person is already searching. Compare the cost of an enquiry and a purchase rather than a click."
+   ],
+   [
+    "Will we always be on the first line?",
+    "Nobody can promise that: an auction decides the position for every search. Your bid, the quality of the ad and the page all count."
+   ],
+   [
+    "Will we appear on Google Maps?",
+    "If your business listing with an address is linked to the ads, they can show on the map too. Fill in the listing beforehand, it is useful even without ads."
+   ]
+  ]
+ }
+}
